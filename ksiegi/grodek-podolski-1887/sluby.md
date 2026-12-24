@@ -6,7 +6,7 @@
 
 Gródek · ślub 25.01.1887 · 24 lata, włościanin, kawaler, Gródek; 19 lat, włościanka, panna, Gródek · [skan, str. 123](https://commons.wikimedia.org/w/index.php?curid=96149574&page=123) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/m123-1)
 
-ojciec pana młodego: Mateusz Piskoran (włościanin); matka pana młodego: Agnieszka Piskoran z d. Pieranchan (włościanka); ojciec panny młodej: Błażej Szkawron (włościanin); matka panny młodej: Apolonia Szkawron z d. Prosiatkowska (włościanka); świadek: Kasper Doliński (włościanin); świadek: Iwan Gulka (włościanin)
+ojciec pana młodego: Mateusz Piskoran (włościanin); matka pana młodego: Agnieszka Piskoran z d. Pieranchan (włościanka); ojciec panny młodej: Błażej Szkawron (włościanin); matka panny młodej: Apolonia Szkawron z d. Prosiatkowska (włościanka); świadek: Kasper Doliński (włościanin); świadek: Jan Gulka (włościanin)
 
 *Uwaga: Niepewny odczyt nazwisk rodowych matek: Пѣранхановъ (Pieranchan) i Просятковскихъ (Prosiatkowska). Niepewne imię i nazwisko świadka: Госперъ Долинскій (może Доминскій).*
 
@@ -16,7 +16,7 @@ ojciec pana młodego: Mateusz Piskoran (włościanin); matka pana młodego: Agni
 
 Gródek · ślub 25.01.1887 · 23 lata, włościanin, kawaler, Gródek; 19 lat, włościanka, panna, Gródek · [skan, str. 123](https://commons.wikimedia.org/w/index.php?curid=96149574&page=123) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/m123-2)
 
-ojciec pana młodego: Łukasz Gulka (włościanin); matka pana młodego: Salomea Gulka z d. Pasternak (włościanka); ojciec panny młodej: Błażej Kraczak (włościanin); matka panny młodej: Teresa Kraczak z d. Sagadin (włościanka); świadek: Iwan Gulka (włościanin); świadek: Kasper Doliński (włościanin)
+ojciec pana młodego: Łukasz Gulka (włościanin); matka pana młodego: Salomea Gulka z d. Pasternak (włościanka); ojciec panny młodej: Błażej Kraczak (włościanin); matka panny młodej: Teresa Kraczak z d. Sagadin (włościanka); świadek: Jan Gulka (włościanin); świadek: Kasper Doliński (włościanin)
 
 *Uwaga: Niepewny odczyt nazwiska panny młodej: Крачаковъ (Kraczak, może Krochak) i nazwiska rodowego jej matki: Сагадиновъ (Sagadin). Niepewne imię i nazwisko świadka: Госперъ Долинскій (może Доминскій).*
 
@@ -36,17 +36,17 @@ ojciec pana młodego: Bartłomiej Biłozor (włościanin); matka pana młodego: 
 
 Lisiszczyńce · ślub 1.02.1887 · 22 lata, włościanin, kawaler, Lisiszczyńce; 18 lat, włościanka, panna, Lisiszczyńce · [skan, str. 124](https://commons.wikimedia.org/w/index.php?curid=96149574&page=124) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/m124-4)
 
-ojciec pana młodego: Iwan Szuliowski (włościanin); matka pana młodego: Anna Szuliowska z d. Szymoniuk (włościanka); ojciec panny młodej: Stanisław Szuliowski (włościanin); matka panny młodej: Agnieszka Szuliowska z d. Juzyszyna (włościanka); świadek: Mateusz Szymaniuk (włościanin); świadek: Piotr Szuliowski (włościanin)
+ojciec pana młodego: Jan Szuliowski (włościanin); matka pana młodego: Anna Szuliowska z d. Szymoniuk (włościanka); ojciec panny młodej: Stanisław Szuliowski (włościanin); matka panny młodej: Agnieszka Szuliowska z d. Juzyszyna (włościanka); świadek: Mateusz Szymaniuk (włościanin); świadek: Piotr Szuliowski (włościanin)
 
 *Uwaga: Oboje narzeczeni noszą to samo nazwisko. Bardzo niepewny odczyt nazwiska rodowego matki panny młodej (Юзьышыныхъ, Juzyszyna) i nazwy wsi (Лисищинецъ, Lisiszczyńce). Niepewne też Шымонюковъ / Шыманюка (Szymoniuk / Szymaniuk).*
 
 > Шуліовскихъ ¶ … Седмого … Февраля Первого … Грудецкомъ … Ксендзъ Алоизій Матковскій На стоятель оного Костела … 11. Января … 18, Января … 25, Января … 1887 года … ¶ Крестьянинъ Антонъ Шуліовскій холостъ лѣтъ отъ роду двадцать два, съ Крестьянкою Маріянною Шуліовскою восемнадцать лѣтъ дѣвицею обоихъ изъ Селенія Лисищинецъ\[?\] Грудецкого Костела … ¶ Кр: Ивана и Анны съ Шымонюковъ\[?\] Шуліовскихъ … Кр: Станислава и Агнѣшки съ Юзьы-\[?\] шыныхъ\[?\] Шуліовскихъ … Крестьянъ Матеуша Шыманюка\[?\], Петра Шуліовского …
 
-### 5. Iwan Galaros i Antonina Sarnowska
+### 5. Jan Galaros i Antonina Sarnowska
 
 Słobódka Kuźmińska · ślub 1.02.1887 · 27 lat, żołnierz, kawaler, Słobódka Kuźmińska; 23 lata, szlachcianka, panna, Słobódka Kuźmińska · [skan, str. 125](https://commons.wikimedia.org/w/index.php?curid=96149574&page=125) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/m125-5)
 
-ojciec pana młodego: Ignacy Galaros (były jednodworzec); matka pana młodego: Tekla Galaros z d. Sakonowska; ojciec panny młodej: Franciszek Sarnowski (szlachcic); matka panny młodej: Rozalia Sarnowska z d. Wojtycka; świadek: Iwan Sarnowski (szlachcic); świadek: Grzegorz Wodziański (jednodworzec)
+ojciec pana młodego: Ignacy Galaros (były jednodworzec); matka pana młodego: Tekla Galaros z d. Sakonowska; ojciec panny młodej: Franciszek Sarnowski (szlachcic); matka panny młodej: Rozalia Sarnowska z d. Wojtycka; świadek: Jan Sarnowski (szlachcic); świadek: Grzegorz Wodziański (jednodworzec)
 
 *Uwaga: Pan młody: były jednodworzec, żołnierz urlopowany (za biletem). Niepewne odczyty: nazwisko panieńskie matki pana młodego (Саконовскихъ), nazwisko panieńskie matki panny młodej (Войтыцкихъ), nazwisko świadka Grzegorza (Водзянскимъ).*
 
@@ -72,7 +72,7 @@ ojciec pana młodego: Antoni Mostowy (włościanin); matka pana młodego: Marian
 
 > Мостовыхъ ¶ … Седмого … Февраля Первого … Грудецкомъ … Ксіондзъ Алоизій Матковскій Настоятель оного Костела … 18. Января … 25. Января … 1. Февраля … 1887 Года … ¶ Крестьянинъ Войцѣхъ Мостовы холостъ лѣтъ Двадцать два изъ Селенія Чарныводы съ Крестьянкою Антониною Тепторобою\[?\] дѣвицею лѣтъ восемнадцать изъ М. Грудка, обоихъ сего Грудецкого Костела … ¶ Крест: Антона и Маріянны съ Блашковъ Мостовыхъ … Крестьянъ Госифа\[?\] и Екатерины съ Свитановъ\[?\] Тепторобовъ\[?\] … Крестьянъ Матеуша Мостового, Онуфрея Сивца\[?\] …
 
-### 8. Iwan Sawicki i Agnieszka Jarocka
+### 8. Jan Sawicki i Agnieszka Jarocka
 
 Kupin · ślub 1.02.1887 · 28 lat, były jednodworzec, kawaler, Kupin; 30 lat, była jednodworka, wdowa, Kupin · [skan, str. 126](https://commons.wikimedia.org/w/index.php?curid=96149574&page=126) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/m126-8)
 

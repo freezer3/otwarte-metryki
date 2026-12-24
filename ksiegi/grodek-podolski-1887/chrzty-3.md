@@ -76,7 +76,7 @@ ojciec: Jan Galarus (żołnierz); matka: Antonina Galarus z d. Sarnowska; chrzes
 
 Bedrychowce · ur. 24.11.1887, chrzest 25.11.1887 · [skan, str. 108](https://commons.wikimedia.org/w/index.php?curid=96149574&page=108) [skan, str. 109](https://commons.wikimedia.org/w/index.php?curid=96149574&page=109) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u108-307)
 
-ojciec: Ksawery Wełniak (włościanin); matka: Barbara Wełniak z d. Kulpa (włościanka); chrzestny: Iwan Kulpa (włościanin); chrzestna: Aniela Nawrocka (żona Andrzeja)
+ojciec: Ksawery Wełniak (włościanin); matka: Barbara Wełniak z d. Kulpa (włościanka); chrzestny: Jan Kulpa (włościanin); chrzestna: Aniela Nawrocka (żona Andrzeja)
 
 *Uwaga: Nazwisko rodziny niepewne: Велняковъ, możliwe też Велиняковъ. Nazwisko Kulpa i imię chrzestnej (Aniela) odczytane niepewnie.*
 
@@ -86,7 +86,7 @@ ojciec: Ksawery Wełniak (włościanin); matka: Barbara Wełniak z d. Kulpa (wł
 
 Gródek · ur. 26.11.1887, chrzest 27.11.1887 · [skan, str. 108](https://commons.wikimedia.org/w/index.php?curid=96149574&page=108) [skan, str. 109](https://commons.wikimedia.org/w/index.php?curid=96149574&page=109) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u108-308)
 
-matka: Anna Rualicka\[?\] (jednodworka, córka Iwana); chrzestny: Iwan Baran (włościanin); chrzestna: Katarzyna Bystralicka\[?\] (wdowa)
+matka: Anna Rualicka\[?\] (jednodworka, córka Iwana); chrzestny: Jan Baran (włościanin); chrzestna: Katarzyna Bystralicka\[?\] (wdowa)
 
 *Uwaga: Dziecko nieślubne. Nazwisko matki niepewne: środek wyrazu nieczytelny (Ру-…ицкой), możliwe Rusnicka, Rudnicka lub podobne. Nazwisko chrzestnej (Быстр-…ицкою) także niepewne.*
 

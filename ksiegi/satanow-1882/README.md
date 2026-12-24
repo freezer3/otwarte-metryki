@@ -4,5 +4,5 @@
 - Archiwum: Державний архів Хмельницької області (Archiwum Państwowe Obwodu Chmielnickiego), sygnatura 17-1-402
 - Skany: [ДАХмО 17-1-402. 1882. Метрична книга Сатанівського костелу.pdf](https://commons.wikimedia.org/entity/M155008111), 232 stron, Public domain
 - Czeka na mapę stron
-- Daty są takie jak w księdze. W zaborze rosyjskim to kalendarz juliański,
-  w XIX wieku o 12, a w XX wieku o 13 dni wcześniejszy od naszego.
+- Daty są takie jak w księdze. W zaborze rosyjskim to kalendarz juliański: nasza data jest późniejsza
+  o 12 dni, a od marca 1900 roku o 13 dni.

@@ -314,7 +314,7 @@ ojciec: Franciszek Raciboroszyński (były jednodworzec); matka: Apolonia Racibo
 
 Gródek · ur. 28.01.1887, chrzest 29.01.1887 · [skan, str. 13](https://commons.wikimedia.org/w/index.php?curid=96149574&page=13) [skan, str. 14](https://commons.wikimedia.org/w/index.php?curid=96149574&page=14) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u13-32)
 
-ojciec: Mateusz Horczyca (włościanin); matka: Rozalia Horczyca z d. Horbaniuk; chrzestny: Iwan Pachołek (włościanin); chrzestna: Tekla Słobodzian (żona Mikołaja)
+ojciec: Mateusz Horczyca (włościanin); matka: Rozalia Horczyca z d. Horbaniuk; chrzestny: Jan Pachołek (włościanin); chrzestna: Tekla Słobodzian (żona Mikołaja)
 
 *Uwaga: Bliźnięta: pierwsze z dwojga, drugie pod nr 33 (Marianna). Napis na marginesie wspólny dla nr 32 i 33. Nazwisko Горчица możliwe też jako Gorczyca. Niepewny odczyt nazwiska panieńskiego matki i nazwiska chrzestnego (Пачолекъ lub podobnie).*
 
@@ -334,7 +334,7 @@ ojciec: Mateusz Horczyca (włościanin); matka: Rozalia Horczyca z d. Horbaniuk;
 
 Nowosiółka · ur. 28.01.1887, chrzest 29.01.1887 · [skan, str. 13](https://commons.wikimedia.org/w/index.php?curid=96149574&page=13) [skan, str. 14](https://commons.wikimedia.org/w/index.php?curid=96149574&page=14) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u13-34)
 
-ojciec: Józef Radiuk (włościanin, gmina Kuźmin); matka: Katarzyna Radiuk z d. Bielska; chrzestny: Iwan Radiuk (włościanin); chrzestna: Agnieszka Maciura (żona Wincentego)
+ojciec: Józef Radiuk (włościanin, gmina Kuźmin); matka: Katarzyna Radiuk z d. Bielska; chrzestny: Jan Radiuk (włościanin); chrzestna: Agnieszka Maciura (żona Wincentego)
 
 *Uwaga: Niepewny odczyt imienia i nazwiska chrzestnej (Агнишкою, Мацюры).*
 
@@ -1260,7 +1260,7 @@ ojciec: Bartłomiej Śnigurski (żołnierz urlopowany); matka: Martona Śnigursk
 
 Gródek · ur. 14.04.1887, chrzest 14.04.1887 · [skan, str. 45](https://commons.wikimedia.org/w/index.php?curid=96149574&page=45) [skan, str. 46](https://commons.wikimedia.org/w/index.php?curid=96149574&page=46) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u45-127)
 
-ojciec: Iwan Szkawron (żołnierz, gmina Gródek); matka: Antonina Szkawron z d. Baran; chrzestny: Iwan Baran (włościanin); chrzestna: Agnieszka Pilonka (żona Bartłomieja)
+ojciec: Jan Szkawron (żołnierz, gmina Gródek); matka: Antonina Szkawron z d. Baran; chrzestny: Jan Baran (włościanin); chrzestna: Agnieszka Pilonka (żona Bartłomieja)
 
 *Uwaga: Nazwisko chrzestnej (Пилонки) – odczyt niepewny. Ojciec: żołnierz „побилетный” (urlopowany).*
 
@@ -1310,7 +1310,7 @@ ojciec: Wincenty Tiutiunik (włościanin); matka: Katarzyna Tiutiunik z d. Owsia
 
 Gródek · ur. 22.04.1887, chrzest 23.04.1887 · [skan, str. 45](https://commons.wikimedia.org/w/index.php?curid=96149574&page=45) [skan, str. 46](https://commons.wikimedia.org/w/index.php?curid=96149574&page=46) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u45-132)
 
-ojciec: Iwan Nowosielski (włościanin, gmina Gródek); matka: Franciszka Nowosielska z d. Owsiak (włościanka, gmina Gródek); chrzestny: Józef Owsiak (włościanin); chrzestna: Ludwika Lisniarowska (żona Józefa)
+ojciec: Jan Nowosielski (włościanin, gmina Gródek); matka: Franciszka Nowosielska z d. Owsiak (włościanka, gmina Gródek); chrzestny: Józef Owsiak (włościanin); chrzestna: Ludwika Lisniarowska (żona Józefa)
 
 *Uwaga: Karta przedarta: uszkodzony początek imienia matki (\[...\]ранцишки, zapewne Franciszka) i słowo z datą chrztu (dzień 23 z kolumny). Końcówka nazwiska na marginesie i nazwisko chrzestnej (Лисняровского) – odczyt niepewny.*
 

@@ -104,7 +104,7 @@ ojciec: Michał Wnukowski (włościanin); matka: Petronela Wnukowska z d. Leng\[
 
 Gródek · zm. 11.11.1887, pogrzeb 13.11.1887 · 1 rok 4 miesiące · [skan, str. 182](https://commons.wikimedia.org/w/index.php?curid=96149574&page=182) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/z182-161)
 
-ojciec: Iwan Baran (żołnierz); matka: Anastazja Baran z d. Horbatiuk
+ojciec: Jan Baran (żołnierz); matka: Anastazja Baran z d. Horbatiuk
 
 *Uwaga: Nazwisko w księdze w formie „Барановъ” (Baran lub Baranow). Nazwisko panieńskie matki odczytane niepewnie.*
 
@@ -164,7 +164,7 @@ syn: Franciszek; córka: Katarzyna; córka: Marianna; córka: Aniela \[?\]; cór
 
 Gródek · zm. 22.11.1887, pogrzeb 24.11.1887 · 1 tydzień, włościanin · [skan, str. 183](https://commons.wikimedia.org/w/index.php?curid=96149574&page=183) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/z183-167)
 
-ojciec: Iwan Hikawy \[?\] (włościanin); matka: Katarzyna Hikawa \[?\] z d. Chołodowa \[?\] (włościanka)
+ojciec: Jan Hikawy \[?\] (włościanin); matka: Katarzyna Hikawa \[?\] z d. Chołodowa \[?\] (włościanka)
 
 *Uwaga: Nazwisko rodziny niepewne (Hikawy lub Gikawy); nazwisko panieńskie matki niepewne (Chołodowa lub Chołoda).*
 
@@ -192,7 +192,7 @@ ojciec: Mateusz Szaturski (włościanin); matka: Helena Szaturska z d. Gałka \[
 
 Gródek · zm. 26.11.1887, pogrzeb 28.11.1887 · 18 lat, włościanin, kawaler · [skan, str. 183](https://commons.wikimedia.org/w/index.php?curid=96149574&page=183) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/z183-170)
 
-ojciec: Iwan Pagosiuk \[?\] (włościanin); matka: Marianna Pagosiuk \[?\] z d. Kochmaniewicz \[?\] (włościanka)
+ojciec: Jan Pagosiuk \[?\] (włościanin); matka: Marianna Pagosiuk \[?\] z d. Kochmaniewicz \[?\] (włościanka)
 
 *Uwaga: Nazwisko rodziny niepewne na marginesie i w tekście; nazwisko panieńskie matki odczytane niepewnie. Dziury w papierze przy marginesie.*
 

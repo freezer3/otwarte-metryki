@@ -696,7 +696,7 @@ ojciec: Józef Leng (włościanin); matka: Julia Leng (włościanka)
 
 Gródek · zm. 29.04.1887, pogrzeb 1.05.1887 · 70 lat, żołnierka · [skan, str. 164](https://commons.wikimedia.org/w/index.php?curid=96149574&page=164) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/z164-71)
 
-mąż: Iwan Lewicki (żołnierz, wdowiec); syn: Aleksander Lewicki
+mąż: Jan Lewicki (żołnierz, wdowiec); syn: Aleksander Lewicki
 
 > Левицка. ¶ Тысяча восемьсотъ восем десятъ Седмого Года Апрѣ ля двадцать девята го дня, въ М. Грудкѣ скончалась Солдат ка Теодора Левиц ка отъ Падучей болѣ зни была Пріобщена Св. тайнами. — ¶ Оставшегося вдовцемъ Солдата Ивана Ле вицкого жена жив шая отъ роду лѣтъ Семдесятъ Грудецкого Костела Прихожан ка Оставила Сына Александра. — ¶ Тѣло ея Ксіондзъ Ало изій Матковскій На стоятель оного Костела сего Года Мая Первого дня на Грудецкомъ Р. К. Приходскомъ Кладбищѣ Публично Похоронилъ. —
 
@@ -734,7 +734,7 @@ ojciec: Błażej Smirski \[?\] (włościanin); matka: Julia Smirska \[?\] z d. S
 
 Gródek · zm. 8.05.1887, pogrzeb 10.05.1887 · 53 lata, włościanka · [skan, str. 164](https://commons.wikimedia.org/w/index.php?curid=96149574&page=164) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/z164-75)
 
-mąż: Iwan Czyrski \[?\] (włościanin, wdowiec); syn: Wincenty Czyrski \[?\]; syn: Stanisław Czyrski \[?\]
+mąż: Jan Czyrski \[?\] (włościanin, wdowiec); syn: Wincenty Czyrski \[?\]; syn: Stanisław Czyrski \[?\]
 
 *Uwaga: Pierwsze litery nazwiska niepewne (Чирска, może Цирска).*
 

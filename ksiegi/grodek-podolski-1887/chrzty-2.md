@@ -664,7 +664,7 @@ ojciec: Mateusz Słobodzian (włościanin); matka: Tekla Słobodzian z d. Zagór
 
 Czarnowody · ur. 6.08.1887, chrzest 6.08.1887 · [skan, str. 75](https://commons.wikimedia.org/w/index.php?curid=96149574&page=75) [skan, str. 76](https://commons.wikimedia.org/w/index.php?curid=96149574&page=76) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u75-217)
 
-ojciec: Mikołaj Ogrodnik (włościanin, gmina Gródek); matka: Apolonia Ogrodnik z d. Bieleńka (włościanka, gmina Gródek); chrzestny: Iwan Ogrodnik (włościanin); chrzestna: Marianna Perdyk (panna)
+ojciec: Mikołaj Ogrodnik (włościanin, gmina Gródek); matka: Apolonia Ogrodnik z d. Bieleńka (włościanka, gmina Gródek); chrzestny: Jan Ogrodnik (włościanin); chrzestna: Marianna Perdyk (panna)
 
 *Uwaga: Nazwisko panieńskie matki (Бѣленькихъ) i nazwisko chrzestnej (Пердыкова) odczytane niepewnie.*
 
@@ -674,7 +674,7 @@ ojciec: Mikołaj Ogrodnik (włościanin, gmina Gródek); matka: Apolonia Ogrodni
 
 Gródek · ur. 5.08.1887, chrzest 6.08.1887 · [skan, str. 75](https://commons.wikimedia.org/w/index.php?curid=96149574&page=75) [skan, str. 76](https://commons.wikimedia.org/w/index.php?curid=96149574&page=76) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u75-218)
 
-ojciec: Błażej Guńko (włościanin); matka: Józefa Guńko z d. Kołoda (włościanka); chrzestny: Iwan Deda (włościanin); chrzestna: Józefa Kołoda (żona Grzegorza)
+ojciec: Błażej Guńko (włościanin); matka: Józefa Guńko z d. Kołoda (włościanka); chrzestny: Jan Deda (włościanin); chrzestna: Józefa Kołoda (żona Grzegorza)
 
 *Uwaga: Nazwisko w dopełniaczu l.mn. (Гуньковъ); mianownik może brzmieć Guńko lub Guńka. Nazwisko panieńskie matki i nazwiska chrzestnych (Деда, Колоды) odczytane niepewnie.*
 
@@ -704,7 +704,7 @@ ojciec: Jakub Czajkowski (jednodworzec); matka: Marianna Czajkowska z d. Okulska
 
 Kupin · ur. 4.08.1887, chrzest 9.08.1887 · [skan, str. 75](https://commons.wikimedia.org/w/index.php?curid=96149574&page=75) [skan, str. 76](https://commons.wikimedia.org/w/index.php?curid=96149574&page=76) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u75-221)
 
-ojciec: Józef Drozd (włościanin, gmina Kupin); matka: Marianna Drozd z d. Godym (włościanka, gmina Kupin); chrzestny: Iwan Gwoździkiewicz (włościanin); chrzestna: Katarzyna Zając (żona Iwana)
+ojciec: Józef Drozd (włościanin, gmina Kupin); matka: Marianna Drozd z d. Godym (włościanka, gmina Kupin); chrzestny: Jan Gwoździkiewicz (włościanin); chrzestna: Katarzyna Zając (żona Iwana)
 
 *Uwaga: Imię ojca (Осипа) i nazwisko panieńskie matki (Годымовъ) odczytane niepewnie. Nazwisko chrzestnego zapisane jako Гвоздзикевичъ, por. Гоздзикевичовъ we wpisie 219.*
 
@@ -992,7 +992,7 @@ ojciec: Władysław Żaborowski (szlachcic, gubernia wołyńska, powiat zasławs
 
 Kuźmin · ur. 19.09.1887, chrzest 27.09.1887 · [skan, str. 88](https://commons.wikimedia.org/w/index.php?curid=96149574&page=88) [skan, str. 89](https://commons.wikimedia.org/w/index.php?curid=96149574&page=89) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u88-249)
 
-ojciec: Iwan Żurkowski (żołnierz); matka: Anna Żurkowska z d. Wojnowska; chrzestny: Paweł Stadlecki (jednodworzec); chrzestna: Marianna Wojnowska (żona Józefa)
+ojciec: Jan Żurkowski (żołnierz); matka: Anna Żurkowska z d. Wojnowska; chrzestny: Paweł Stadlecki (jednodworzec); chrzestna: Marianna Wojnowska (żona Józefa)
 
 *Uwaga: Niepewny odczyt nazwiska rodziny (Журковскихъ; środkowe litery niewyraźne na marginesie i w tekście) oraz nazwiska chrzestnego (Стадлецкій?). Ojciec: żołnierz urlopowany (побилетный).*
 
@@ -1002,7 +1002,7 @@ ojciec: Iwan Żurkowski (żołnierz); matka: Anna Żurkowska z d. Wojnowska; chr
 
 Kuźmin · ur. 12.09.1887, chrzest 27.09.1887 · [skan, str. 88](https://commons.wikimedia.org/w/index.php?curid=96149574&page=88) [skan, str. 89](https://commons.wikimedia.org/w/index.php?curid=96149574&page=89) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u88-250)
 
-ojciec: Iwan Łukijan (żołnierz, gmina Kuźmin); matka: Franciszka Łukijan z d. Lipiowska; chrzestny: Grzegorz Sawicki (jednodworzec); chrzestna: Honorata Jankowska (żona Stanisława)
+ojciec: Jan Łukijan (żołnierz, gmina Kuźmin); matka: Franciszka Łukijan z d. Lipiowska; chrzestny: Grzegorz Sawicki (jednodworzec); chrzestna: Honorata Jankowska (żona Stanisława)
 
 *Uwaga: Nazwisko zapisane w dopełniaczu l.mn. (Лукіяновъ), możliwa też forma Łukijanow. Niepewny odczyt nazwiska panieńskiego matki (Липіовскихъ?) i imienia chrzestnej. Ojciec: żołnierz urlopowany (побилетный).*
 
@@ -1032,7 +1032,7 @@ ojciec: Antoni Kołacki (włościanin, gmina Jarmolińce); matka: Franciszka Ko�
 
 Gródek · ur. 24.09.1887, chrzest 27.09.1887 · [skan, str. 90](https://commons.wikimedia.org/w/index.php?curid=96149574&page=90) [skan, str. 91](https://commons.wikimedia.org/w/index.php?curid=96149574&page=91) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u90-253)
 
-ojciec: Iwan Chirszyński (jednodworzec, gmina gródecka); matka: Joanna Chirszyńska z d. Singurska; chrzestny: Kazimierz Zagurski (włościanin); chrzestna: Tekla Buduś (żona Bartłomieja)
+ojciec: Jan Chirszyński (jednodworzec, gmina gródecka); matka: Joanna Chirszyńska z d. Singurska; chrzestny: Kazimierz Zagurski (włościanin); chrzestna: Tekla Buduś (żona Bartłomieja)
 
 *Uwaga: Nazwisko dziecka i rodziców odczytane niepewnie (Хиршинскiй / Хиршинскихъ, możliwe też Хирминск- lub podobne). Imię matki niepewne (Іоанны?). Końcówka imienia dziecka przy grzbiecie księgi słabo widoczna.*
 
@@ -1052,7 +1052,7 @@ ojciec: Antoni Grabianka (szlachcic, gubernia podolska, powiat kamieniecki); mat
 
 Oleksiniec Polny · ur. 30.09.1887, chrzest 1.10.1887 · [skan, str. 90](https://commons.wikimedia.org/w/index.php?curid=96149574&page=90) [skan, str. 91](https://commons.wikimedia.org/w/index.php?curid=96149574&page=91) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u90-255)
 
-ojciec: Franciszek Bednarz (włościanin, gmina jarmoliniecka); matka: Paulina Bednarz z d. Wandulak; chrzestny: Iwan Bednarz (włościanin); chrzestna: Małgorzata Harmatiuk (żona Daniela)
+ojciec: Franciszek Bednarz (włościanin, gmina jarmoliniecka); matka: Paulina Bednarz z d. Wandulak; chrzestny: Jan Bednarz (włościanin); chrzestna: Małgorzata Harmatiuk (żona Daniela)
 
 *Uwaga: Nazwisko panieńskie matki odczytane niepewnie (Вандуляковъ?). Pierwszy człon nazwy wsi niewyraźny; przyjęto Oleksiniec Polny.*
 
@@ -1082,7 +1082,7 @@ ojciec: Ludwik Żukowski (włościanin); matka: Antonina Żukowska z d. Janczews
 
 Ludwipol · ur. 3.10.1887, chrzest 4.10.1887 · [skan, str. 90](https://commons.wikimedia.org/w/index.php?curid=96149574&page=90) [skan, str. 91](https://commons.wikimedia.org/w/index.php?curid=96149574&page=91) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u90-258)
 
-ojciec: Iwan Sitarczuk (włościanin); matka: Helena Sitarczuk z d. Malecka; chrzestny: Eustachy Targowski (szlachcic); chrzestna: Magdalena Jarmołowicz (żona Iwana)
+ojciec: Jan Sitarczuk (włościanin); matka: Helena Sitarczuk z d. Malecka; chrzestny: Eustachy Targowski (szlachcic); chrzestna: Magdalena Jarmołowicz (żona Iwana)
 
 *Uwaga: Nazwisko panieńskie matki odczytane niepewnie (Малецкихъ?). Karta przedarta przy grzbiecie, tekst czytelny.*
 

@@ -13,8 +13,8 @@
 - Skany: [17-1-48. 1887. Метрична книга Городокського костелу.pdf](https://commons.wikimedia.org/entity/M96149574), 187 stron, Public domain
 - Przeczytane: 91 z 91 grup stron
 - Czytał model: claude-opus-5-6. Człowiek tego nie sprawdził, więc zajrzyj do skanu.
-- Daty są takie jak w księdze. W zaborze rosyjskim to kalendarz juliański,
-  w XIX wieku o 12, a w XX wieku o 13 dni wcześniejszy od naszego.
+- Daty są takie jak w księdze. W zaborze rosyjskim to kalendarz juliański: nasza data jest późniejsza
+  o 12 dni, a od marca 1900 roku o 13 dni.
 
 ## Do sprawdzenia ze skanem
 
