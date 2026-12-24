@@ -12,6 +12,8 @@ def dodaj(options: argparse.Namespace) -> None:
     found = commons.opis_pliku(options.plik)
     if found["licencja"] not in commons.OPEN_LICENCES:
         raise SystemExit(f"licencja {found['licencja']}: bierzemy tylko domenę publiczną i CC0")
+    if options.rok > sprawdz.LAST_YEAR:
+        raise SystemExit(f"rok {options.rok}: bierzemy księgi najpóźniej z {sprawdz.LAST_YEAR} roku")
     found.pop("adres")
     ksiega.Ksiega(
         id=options.id,

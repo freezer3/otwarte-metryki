@@ -9,7 +9,7 @@ from collections.abc import Iterator
 from metryki.czytaj import bledy_formatu
 from metryki.ksiega import Ksiega, zadania
 
-LAST_YEAR = {"U": 1925, "M": 1945, "Z": 1945}
+LAST_YEAR = 1920  # a child named in the youngest entry would be over 105 today
 READER = {"model", "effort", "dnia"}
 MARKUP = re.compile(r"<\s*[a-zA-Z/!]|https?:|javascript:|\[[^\]]*\]\(")
 
@@ -44,9 +44,9 @@ def bledy_odczytu(book: Ksiega, pages: list[int], reading: dict) -> list[str]:
             wrong.append(f"wpis {entry['nr']}: brak tekstu z księgi")
         if not entry["osoby"]:
             wrong.append(f"wpis {entry['nr']}: brak osób")
-        for date in filter(None, (entry["data"], entry["data_aktu"])):
-            if int(date[:4]) > LAST_YEAR[entry["typ"]]:
-                wrong.append(f"wpis {entry['nr']}: rok {date[:4]} jest za młody, te osoby mogą żyć")
+        years = [int(date[:4]) for date in (entry["data"], entry["data_aktu"]) if date]
+        if max(years, default=book.rok) > LAST_YEAR:
+            wrong.append(f"wpis {entry['nr']}: bierzemy wpisy najpóźniej z {LAST_YEAR} roku")
     return wrong
 
 

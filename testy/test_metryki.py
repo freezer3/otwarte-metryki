@@ -45,7 +45,7 @@ def test_a_helper_gives_an_answer_and_the_lists_follow(book, capsys):
     assert "odczyt wies-1887: 003" in capsys.readouterr().out
     assert sprawdz.bledy(book) == [] and sprawdz.uwagi(book) == []
     assert [pages for _, pages in pomoc.wolne(set())] == [[5, 6], [7]]
-    assert buduj.zbuduj_wszystko().startswith("1 wpisów, 2 osób")
+    assert buduj.zbuduj_wszystko().startswith("1 wpis, 2 wzmianki o osobach, 1 księga")
     text = (book.folder / "chrzty.md").read_text(encoding="utf-8")
     assert "### 1. Jan Nowak" in text and "ur. 2.01.1887, chrzest 5.01.1887" in text
     assert "окрещено дитя Иванъ" in text and "curid=7&page=3" in text and "#wies-1887/u3-1" in text
@@ -56,7 +56,7 @@ def test_a_helper_gives_an_answer_and_the_lists_follow(book, capsys):
 @pytest.mark.parametrize(
     "changes",
     [
-        {"data": "1926-01-01"},
+        {"data": "1921-01-01"},
         {"data": "2 stycznia 1887"},
         {"str": [5]},
         {"typ": "X"},
@@ -108,6 +108,12 @@ def test_dates_that_differ_in_the_two_places_are_pointed_out(book):
 
 def test_text_columns_join_words_split_between_lines():
     assert buduj.ciagly("въ При-|ходскомъ|Костелѣ") == "въ Приходскомъ Костелѣ"
+
+
+def test_a_young_book_without_dates_is_refused(book):
+    book.rok = 1944
+    reading = {"strony": [3, 4], "czytal": {"model": "m", "effort": "e", "dnia": "d"}, "inne": ""}
+    assert sprawdz.bledy_odczytu(book, [3, 4], reading | {"wpisy": [entry(data="", data_aktu="")]})
 
 
 def test_format_check_accepts_the_example():

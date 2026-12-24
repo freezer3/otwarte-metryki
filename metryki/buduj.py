@@ -105,8 +105,8 @@ def _opis_ksiegi(book: Ksiega, entries: list[dict], files: list[tuple[str, str]]
     lines += [f"- Przeczytane: {len(readings)} z {len(groups)} grup stron" if groups else "- Czeka na mapę stron"]
     if readers:
         lines += [f"- Czytał model: {readers}. Człowiek tego nie sprawdził, więc zajrzyj do skanu."]
-    lines += ["- Daty są takie jak w księdze. W zaborze rosyjskim to kalendarz juliański,"]
-    lines += ["  w XIX wieku o 12, a w XX wieku o 13 dni wcześniejszy od naszego."]
+    lines += ["- Daty są takie jak w księdze. W zaborze rosyjskim to kalendarz juliański: nasza data jest późniejsza"]
+    lines += ["  o 12 dni, a od marca 1900 roku o 13 dni."]
     if notes := sprawdz.uwagi(book):
         lines += ["", "## Do sprawdzenia ze skanem", "", *(f"- {_bez_znacznikow(note)}" for note in notes)]
     other = [(reading["strony"][0], ciagly(reading["inne"])) for reading in readings if _slowa(reading["inne"])]
@@ -146,7 +146,7 @@ def zbuduj_ksiege(book: Ksiega) -> list[dict]:
     entries = wpisy(book)
     files = _listy(book, entries)
     if entries:
-        ksiega.pisz(book.folder / "osoby.tsv", _tabela([COLUMNS, *_wiersze_osob(book, entries)]))
+        ksiega.pisz(book.folder / "osoby.tsv", "\ufeff" + _tabela([COLUMNS, *_wiersze_osob(book, entries)]))
     ksiega.pisz(book.folder / "README.md", _opis_ksiegi(book, entries, files))
     return entries
 
@@ -181,7 +181,8 @@ def zbuduj_wszystko() -> str:
         entries = zbuduj_ksiege(book)
         groups, done = len(ksiega.zadania(book.mapa())), len(book.odczyty())
         books.append({"id": book.id, "parafia": book.parafia, "rok": book.rok, "wpisow": len(entries)})
-        books[-1] |= {"grup": groups, "gotowe": done, "commons": book.commons_id, "sygnatura": book.sygnatura}
+        books[-1] |= {"grup": groups, "gotowe": done, "commons": book.commons_id, "plik": book.plik}
+        books[-1] |= {"archiwum": book.archiwum, "sygnatura": book.sygnatura}
         index += _wiersze_indeksu(book, number, entries)
         if entries:
             ksiega.pisz(data / f"{book.id}.json", json.dumps(_na_strone(book, entries), ensure_ascii=False))
@@ -196,13 +197,30 @@ def zbuduj_wszystko() -> str:
     return totals["README.md"]
 
 
+def odmiana(count: int, one: str, few: str, many: str) -> str:
+    """Polish plural: 1 księga, 2 księgi, 5 ksiąg, 12 ksiąg, 22 księgi."""
+    if count == 1:
+        return f"1 {one}"
+    return f"{count} {few if count % 10 in (2, 3, 4) and count % 100 not in (12, 13, 14) else many}"
+
+
 def _podsumowanie(books: list[dict], people: int) -> dict[str, str]:
     read = [book for book in books if book["wpisow"]]
     entries = sum(book["wpisow"] for book in read)
-    years = f"{min(book['rok'] for book in read)}-{max(book['rok'] for book in read)}" if read else "-"
+    years = (
+        "-".join(map(str, sorted({min(book["rok"] for book in read), max(book["rok"] for book in read)})))
+        if read
+        else "-"
+    )
+    polish = [
+        odmiana(entries, "wpis", "wpisy", "wpisów"),
+        odmiana(people, "wzmianka", "wzmianki", "wzmianek") + " o osobach",
+        odmiana(len(read), "księga", "księgi", "ksiąg"),
+    ]
+    english = [f"{entries} entries", f"{people} mentions of people", f"{len(read)} register{'s' * (len(read) != 1)}"]
     return {
-        "README.md": f"{entries} wpisów, {people} osób, {len(read)} ksiąg z lat {years}",
-        "README.en.md": f"{entries} entries, {people} people, {len(read)} registers, years {years}",
+        "README.md": ", ".join([*polish, f"lata {years}"]),
+        "README.en.md": ", ".join([*english, f"years {years}"]),
     }
 
 
