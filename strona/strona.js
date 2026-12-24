@@ -29,7 +29,22 @@ const loadBook = (id) => {
 const date = (iso) => (iso ? `${Number(iso.slice(8))}.${iso.slice(5, 7)}.${iso.slice(0, 4)}` : "?");
 const fullName = ([, first, last, maiden]) =>
   [first, last, maiden && `z d. ${maiden}`].filter(Boolean).join(" ") || "bez nazwiska";
-const scan = (book, page) => `https://commons.wikimedia.org/w/index.php?curid=${book.commons}&page=${page}`;
+const scanPage = (book, page) => `https://commons.wikimedia.org/w/index.php?curid=${book.commons}&page=${page}`;
+const picture = (book, page) =>
+  `https://commons.wikimedia.org/w/thumb.php?f=${encodeURIComponent(book.plik)}&page=${page}&w=1280`;
+
+/** The photograph loads only when somebody opens it, next to the text it is compared with. */
+function scan(book, page) {
+  const link = node("a", { href: scanPage(book, page) }, "Ta strona w Wikimedia Commons");
+  const details = node("details", { class: "skan" }, node("summary", {}, `Pokaż skan, str. ${page}`));
+  details.addEventListener("toggle", () => {
+    if (!details.open || details.querySelector("img")) return;
+    const image = node("img", { src: picture(book, page), alt: `Skan strony ${page} księgi ${book.sygnatura}`, width: "1280" });
+    image.addEventListener("error", () => image.replaceWith(node("p", {}, "Skan się nie wczytał. Otwórz go w Wikimedia Commons.")));
+    details.append(node("a", { href: picture(book, page), class: "powieksz" }, image), node("p", {}, link));
+  });
+  return details;
+}
 
 function wholeEntry(book, entry) {
   const [first, second] = EVENTS[entry.typ];
@@ -46,10 +61,11 @@ function wholeEntry(book, entry) {
     node("ul", { class: "osoby" }, ...people),
     entry.uwagi ? node("p", { class: "uwaga" }, `Uwaga czytającego: ${entry.uwagi}`) : null,
     node("blockquote", { lang: "ru" }, ...entry.tekst.map((text) => node("p", {}, text))),
+    ...entry.str.map((page) => scan(book, page)),
+    node("p", { class: "cicho" }, `Księga ${book.sygnatura}, ${book.archiwum}`),
     node("p", { class: "linki" },
-      ...entry.str.map((page) => node("a", { href: scan(book, page) }, `Skan, str. ${page}`)),
       node("a", { href: `#${book.id}/${entry.klucz}` }, "Link do wpisu"),
-      node("a", { href: issue.href }, "Zgłoś błąd")));
+      node("a", { href: issue.href }, "Zgłoś błąd (konto GitHub)")));
 }
 
 async function open(details, book, key) {
@@ -104,22 +120,22 @@ function search() {
   const query = element("pytanie").value.trim();
   element("wyniki").replaceChildren();
   state.pokazane = 0;
-  element("zbior").hidden = Boolean(query);
-  if (!query) {
+  const typ = element("typ").value;
+  const od = Number(element("od").value) || 0;
+  const doRoku = Number(element("do").value) || 9999;
+  const everything = !query && !typ && !od && doRoku === 9999;
+  element("zbior").hidden = !everything;
+  if (everything) {
     state.wyniki = [];
     element("wiecej").hidden = true;
     return summary();
   }
-  state.wyniki = szukaj(state.zbior, query, {
-    typ: element("typ").value,
-    od: Number(element("od").value) || 0,
-    doRoku: Number(element("do").value) || 9999,
-  });
+  state.wyniki = szukaj(state.zbior, query, { typ, od, doRoku });
   const similar = state.wyniki.filter((item) => item.ocena === 2).length;
   const exact = state.wyniki.length - similar;
   element("stan").textContent = state.wyniki.length
     ? `Znaleziono ${plural(exact, "wpis", "wpisy", "wpisów")}` + (similar ? ` i ${similar} o podobnej pisowni` : "")
-    : `Nie ma „${query}” w przeczytanych księgach. Spróbuj krótszego początku nazwiska albo usuń lata. Zbiór obejmuje na razie tylko księgi z listy niżej.`;
+    : `${query ? `Nie ma „${query}”` : "Nie ma takich wpisów"} w przeczytanych księgach. Spróbuj krótszego początku nazwiska albo usuń lata. Zbiór obejmuje na razie tylko księgi z listy niżej.`;
   if (!state.wyniki.length) element("zbior").hidden = false;
   more();
 }
@@ -128,7 +144,7 @@ function summary() {
   const read = state.ksiegi.filter((book) => book.wpisow);
   const entries = read.reduce((sum, book) => sum + book.wpisow, 0);
   element("stan").textContent =
-    `W zbiorze: ${plural(entries, "wpis", "wpisy", "wpisów")} i ${plural(state.zbior.people.length, "osoba", "osoby", "osób")} w ${read.length} księgach.`;
+    `W zbiorze: ${plural(entries, "wpis", "wpisy", "wpisów")} i ${plural(state.zbior.people.length, "wzmianka", "wzmianki", "wzmianek")} o osobach, ${plural(read.length, "księga", "księgi", "ksiąg")}.`;
 }
 
 function listBooks() {

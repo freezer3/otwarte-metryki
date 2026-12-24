@@ -1,28 +1,8 @@
 // Pure search logic: no page, no network. Tested by testy/szukaj.test.mjs.
 
+import { slowa } from "./pisownia.js";
+
 export const POLA = { nazwisko: 0, panienskie: 1, imie: 2, rola: 3, rok: 4, miejsce: 5, ksiega: 6, klucz: 7, margines: 8 };
-const OLD_CYRILLIC = { ѣ: "е", і: "и", ї: "и", ѳ: "ф", ъ: "", ь: "", ы: "и" };
-
-/** One spelling for letters people type in different ways: Słobódzki, slobodzki, Слободзкій. */
-export function prosto(text) {
-  return text
-    .toLowerCase()
-    .replace(/[ѣіїѳъьы]/g, (letter) => OLD_CYRILLIC[letter])
-    .normalize("NFD")
-    .replace(/\p{M}/gu, "")
-    .replace(/ł/g, "l")
-    .replace(/[^\p{L}\p{N}]+/gu, " ")
-    .trim();
-}
-
-/** Surnames in -ski and -ska, -cki and -cka are one family. */
-export function rdzen(word) {
-  return word.replace(/(sk|ck|dzk)(i|a|ich|iej|iego)$/, "$1");
-}
-
-export function slowa(text) {
-  return prosto(text).split(" ").filter(Boolean).map(rdzen);
-}
 
 /** Number of single-letter changes between two words, or limit + 1 when there are more. */
 export function roznica(a, b, limit) {
@@ -63,11 +43,11 @@ export function przygotuj(rows) {
 
 /**
  * Every asked word must fit the same person: a name, a maiden name, the place or the surname in the margin.
+ * Without words it lists everything the filters let through.
  * Returns one result per entry, best match first, then by year.
  */
 export function szukaj({ people, vocabulary }, query, { typ = "", od = 0, doRoku = 9999 } = {}) {
   const asked = slowa(query);
-  if (!asked.length) return [];
   const scores = asked.map((token) => {
     const fitting = new Map();
     for (const word of vocabulary) {

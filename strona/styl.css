@@ -55,6 +55,10 @@ summary:hover .kto { text-decoration: underline; }
 .uwaga { color: var(--uwaga); }
 blockquote { margin: 1rem 0; padding: .25rem 0 .25rem 1rem; border-left: 3px solid var(--atrament); font-family: "Iowan Old Style", Palatino, Georgia, serif; }
 blockquote p { margin: .5rem 0; }
+.skan { margin: .5rem 0; background: var(--tlo); }
+.skan summary { padding: .6rem .8rem; color: var(--atrament); text-decoration: underline; }
+.skan p { margin: 0; padding: .5rem .8rem .8rem; }
+.skan img { display: block; width: 100%; height: auto; }
 .linki { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
 #wiecej { margin-top: 1rem; }
 .lata { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); gap: .4rem 1rem; }
