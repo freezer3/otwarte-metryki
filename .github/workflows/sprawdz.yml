@@ -1,0 +1,41 @@
+name: sprawdz
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  odczyty:
+    # Runs our checker from the main branch on files from the pull request. No secrets, no code from the pull request.
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          path: nasze
+          persist-credentials: false
+      - uses: actions/checkout@v7
+        with:
+          path: zmiana
+          persist-credentials: false
+      - run: python3 -m metryki sprawdz --uwagi
+        working-directory: nasze
+        env:
+          METRYKI_KSIEGI: ${{ github.workspace }}/zmiana/ksiegi
+  kod:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.9"
+      - run: python3 -m metryki sprawdz
+      - run: pip install pytest ruff pillow pypdf
+      - run: ruff check && ruff format --check
+      - run: python3 -m pytest -q
+      - run: node --test testy/*.mjs
