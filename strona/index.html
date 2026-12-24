@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Otwarte metryki: szukaj przodków w starych księgach</title>
+<meta name="description" content="Pełne teksty starych metryk (chrzty, śluby, zgony) z linkiem do skanu. Szukaj po nazwisku albo miejscowości.">
+<meta property="og:title" content="Otwarte metryki">
+<meta property="og:description" content="Stare metryki przepisane słowo w słowo, przy każdej link do skanu.">
+<link rel="stylesheet" href="styl.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path fill='%238a3b22' d='M2 2h5l1 1 1-1h5v11H9l-1 1-1-1H2z'/></svg>">
+<script type="module" src="strona.js"></script>
+</head>
+<body>
+<header>
+  <h1>Otwarte metryki</h1>
+  <p>Stare metryki przepisane słowo w&nbsp;słowo. Przy każdym wpisie jest link do&nbsp;skanu.</p>
+  <p lang="en" class="cicho">Old parish registers, word for word. Type a surname in any spelling, Polish or Cyrillic.</p>
+</header>
+<main>
+  <form id="szukaj" role="search">
+    <label for="pytanie">Nazwisko, imię lub miejscowość</label>
+    <div class="wiersz">
+      <input id="pytanie" type="search" autocomplete="off" spellcheck="false" placeholder="np. Słobodzian Kasper">
+      <button type="submit">Szukaj</button>
+    </div>
+    <div class="wiersz filtry">
+      <label>Wpisy
+        <select id="typ">
+          <option value="">wszystkie</option>
+          <option value="u">chrzty</option>
+          <option value="m">śluby</option>
+          <option value="z">zgony</option>
+        </select>
+      </label>
+      <label>Od roku <input id="od" type="number" inputmode="numeric" min="1500" max="1950"></label>
+      <label>Do roku <input id="do" type="number" inputmode="numeric" min="1500" max="1950"></label>
+    </div>
+  </form>
+  <p id="stan" role="status" aria-live="polite">Wczytuję zbiór…</p>
+  <ol id="wyniki"></ol>
+  <button id="wiecej" type="button" hidden>Pokaż więcej</button>
+  <section id="zbior" aria-labelledby="zbior-tytul">
+    <h2 id="zbior-tytul">Co jest w zbiorze</h2>
+    <div id="ksiegi"></div>
+  </section>
+  <section>
+    <h2>Zanim zaufasz</h2>
+    <p>Teksty czytał model AI i&nbsp;nikt ich jeszcze nie sprawdził. W&nbsp;próbie mylił około 3&nbsp;na&nbsp;100&nbsp;nazwisk i&nbsp;imion. Do drzewa przepisuj dane ze&nbsp;skanu. Znak [?] stoi przy słowie, którego model nie był pewny.</p>
+    <p>Teksty są w&nbsp;domenie publicznej (CC0). Możesz pomóc czytać dalej albo pobrać całość: <a href="https://github.com/freezer3/otwarte-metryki">github.com/freezer3/otwarte-metryki</a>.</p>
+  </section>
+</main>
+</body>
+</html>

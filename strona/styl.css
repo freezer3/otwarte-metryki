@@ -1,0 +1,63 @@
+:root {
+  --tlo: #f6f3ec; --karta: #fffdf8; --tekst: #26221c; --cichy: #625a4d; --linia: #d8d0c0; --atrament: #8a3b22;
+  --na-atramencie: #fff; --uwaga: #6b4b00;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --tlo: #1b1916; --karta: #24211d; --tekst: #ece6da; --cichy: #b3a998; --linia: #403a32; --atrament: #eb9a7c;
+    --na-atramencie: #1b1916; --uwaga: #e3c27a;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--tlo); color: var(--tekst);
+  font: 1.0625rem/1.55 system-ui, sans-serif; overflow-wrap: break-word;
+}
+header, main { max-width: 46rem; margin-inline: auto; padding: 0 max(16px, env(safe-area-inset-right)) 0 max(16px, env(safe-area-inset-left)); }
+header { padding-top: 2.5rem; }
+main { padding-bottom: 4rem; }
+h1, h2, h3 { font-family: "Iowan Old Style", Palatino, Georgia, serif; line-height: 1.2; text-wrap: balance; }
+h1 { font-size: 2.25rem; margin: 0 0 .5rem; }
+h2 { font-size: 1.4rem; margin: 2.5rem 0 .5rem; }
+h3 { font-size: 1.1rem; margin: 1.25rem 0 .5rem; }
+p { text-wrap: pretty; }
+header p { margin: .25rem 0; }
+.cicho, .gdzie, .rola, .lata span { color: var(--cichy); }
+a { color: var(--atrament); }
+form { margin-top: 1.75rem; }
+form > label { display: block; font-weight: 600; margin-bottom: .4rem; }
+.wiersz { display: flex; flex-wrap: wrap; gap: .5rem; }
+.wiersz + .wiersz { margin-top: .75rem; }
+input, select, button { font: inherit; color: inherit; background: var(--karta); border: 1px solid var(--cichy); border-radius: 6px; padding: .55rem .7rem; min-height: 44px; }
+#pytanie { flex: 1 1 14rem; min-width: 0; }
+button { background: var(--atrament); color: var(--na-atramencie); border-color: var(--atrament); font-weight: 600; cursor: pointer; }
+button:hover { filter: brightness(1.1); }
+:focus-visible { outline: 3px solid var(--atrament); outline-offset: 2px; }
+.filtry label { display: flex; align-items: center; gap: .4rem; color: var(--cichy); font-size: .95rem; }
+.filtry input { width: 6rem; }
+.filtry input, .filtry select { color: var(--tekst); }
+#stan { margin: 1.25rem 0 .75rem; font-weight: 600; }
+#wyniki { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
+#wyniki > li { min-width: 0; }
+.podobne { color: var(--cichy); font-weight: 600; margin-top: 1rem; }
+details { background: var(--karta); border: 1px solid var(--linia); border-radius: 8px; }
+summary { cursor: pointer; padding: .7rem .9rem; list-style: none; display: grid; }
+summary::-webkit-details-marker { display: none; }
+summary:hover .kto { text-decoration: underline; }
+.kto { font-weight: 600; }
+.gdzie { font-size: .95rem; }
+.wpis, details > p { padding: 0 .9rem .5rem; }
+.wpis > p:first-child { margin-top: 0; }
+.osoby { margin: 0; padding: 0; list-style: none; }
+.osoby li { padding: .2rem 0; }
+.uwaga { color: var(--uwaga); }
+blockquote { margin: 1rem 0; padding: .25rem 0 .25rem 1rem; border-left: 3px solid var(--atrament); font-family: "Iowan Old Style", Palatino, Georgia, serif; }
+blockquote p { margin: .5rem 0; }
+.linki { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
+#wiecej { margin-top: 1rem; }
+.lata { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); gap: .4rem 1rem; }
+.lata li { display: flex; gap: .5rem; align-items: baseline; }
+.lata a { font-variant-numeric: tabular-nums; }
+.lata span { font-size: .9rem; }

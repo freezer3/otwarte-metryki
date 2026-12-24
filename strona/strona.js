@@ -1,0 +1,186 @@
+import { POLA, przygotuj, szukaj } from "./szukaj.js";
+
+const REPO = "https://github.com/freezer3/otwarte-metryki";
+const PAGE = 50;
+const KINDS = { U: "chrzest", M: "ślub", Z: "zgon" };
+const EVENTS = { U: ["ur.", "chrzest"], M: ["ślub", ""], Z: ["zm.", "pogrzeb"] };
+const element = (id) => document.getElementById(id);
+const state = { ksiegi: [], zbior: null, wyniki: [], pokazane: 0, dane: new Map() };
+
+/** Builds a node from text only: readings come from strangers, so nothing in them becomes markup. */
+function node(tag, attributes = {}, ...children) {
+  const made = document.createElement(tag);
+  for (const [name, value] of Object.entries(attributes)) made.setAttribute(name, value);
+  made.append(...children.filter((child) => child !== null && child !== ""));
+  return made;
+}
+
+async function load(name) {
+  const answer = await fetch(`dane/${name}.json`);
+  if (!answer.ok) throw new Error(`${name}: ${answer.status}`);
+  return answer.json();
+}
+
+const loadBook = (id) => {
+  if (!state.dane.has(id)) state.dane.set(id, load(id));
+  return state.dane.get(id);
+};
+
+const date = (iso) => (iso ? `${Number(iso.slice(8))}.${iso.slice(5, 7)}.${iso.slice(0, 4)}` : "?");
+const fullName = ([, first, last, maiden]) =>
+  [first, last, maiden && `z d. ${maiden}`].filter(Boolean).join(" ") || "bez nazwiska";
+const scan = (book, page) => `https://commons.wikimedia.org/w/index.php?curid=${book.commons}&page=${page}`;
+
+function wholeEntry(book, entry) {
+  const [first, second] = EVENTS[entry.typ];
+  const dates = `${first} ${date(entry.data)}${second && entry.data_aktu ? `, ${second} ${date(entry.data_aktu)}` : ""}`;
+  const people = entry.osoby.map((person) => {
+    const details = person.slice(4).filter(Boolean).join(", ");
+    return node("li", {}, node("span", { class: "rola" }, person[0]), " ", fullName(person), details ? `, ${details}` : "");
+  });
+  const issue = new URL(`${REPO}/issues/new`);
+  issue.searchParams.set("title", `Błąd: ${book.id}/${entry.klucz}`);
+  issue.searchParams.set("body", `Wpis: ${location.origin}${location.pathname}#${book.id}/${entry.klucz}\n\nJest:\nPowinno być:\n`);
+  return node("div", { class: "wpis" },
+    node("p", {}, [entry.miejsce, dates, `wpis ${entry.nr || "bez numeru"}`].filter(Boolean).join(" · ")),
+    node("ul", { class: "osoby" }, ...people),
+    entry.uwagi ? node("p", { class: "uwaga" }, `Uwaga czytającego: ${entry.uwagi}`) : null,
+    node("blockquote", { lang: "ru" }, ...entry.tekst.map((text) => node("p", {}, text))),
+    node("p", { class: "linki" },
+      ...entry.str.map((page) => node("a", { href: scan(book, page) }, `Skan, str. ${page}`)),
+      node("a", { href: `#${book.id}/${entry.klucz}` }, "Link do wpisu"),
+      node("a", { href: issue.href }, "Zgłoś błąd")));
+}
+
+async function open(details, book, key) {
+  if (details.dataset.loaded) return;
+  details.dataset.loaded = "1";
+  const waiting = node("p", {}, "Wczytuję wpis…");
+  details.append(waiting);
+  try {
+    const entry = (await loadBook(book.id)).find((candidate) => candidate.klucz === key);
+    waiting.replaceWith(entry ? wholeEntry(book, entry) : node("p", {}, "Nie ma takiego wpisu."));
+  } catch {
+    delete details.dataset.loaded;
+    state.dane.delete(book.id);
+    waiting.replaceWith(node("p", {}, "Nie udało się wczytać wpisu. Zamknij i otwórz ponownie."));
+  }
+}
+
+function result({ osoby }) {
+  const row = osoby[0];
+  const book = state.ksiegi[row[POLA.ksiega]];
+  const kind = row[POLA.klucz][0].toUpperCase();
+  const names = osoby.map((person) => {
+    const maiden = person[POLA.panienskie] ? `z d. ${person[POLA.panienskie]}` : "";
+    return [person[POLA.imie], person[POLA.nazwisko], maiden].filter(Boolean).join(" ") + ` (${person[POLA.rola]})`;
+  });
+  const about = [`${KINDS[kind]} ${row[POLA.rok]}`, row[POLA.miejsce], book.parafia].filter(Boolean).join(" · ");
+  const details = node("details", {}, node("summary", {}, node("span", { class: "kto" }, names.join(", ")), node("span", { class: "gdzie" }, about)));
+  details.addEventListener("toggle", () => details.open && open(details, book, row[POLA.klucz]));
+  return node("li", {}, details);
+}
+
+function more() {
+  const next = state.wyniki.slice(state.pokazane, state.pokazane + PAGE);
+  for (const item of next) {
+    if (item.ocena === 2 && !element("wyniki").querySelector(".podobne")) {
+      element("wyniki").append(node("li", { class: "podobne" }, "Podobna pisownia"));
+    }
+    element("wyniki").append(result(item));
+  }
+  state.pokazane += next.length;
+  element("wiecej").hidden = state.pokazane >= state.wyniki.length;
+}
+
+function plural(count, one, few, many) {
+  if (count === 1) return `1 ${one}`;
+  const last = count % 10;
+  const teen = count % 100 >= 12 && count % 100 <= 14;
+  return `${count.toLocaleString("pl")} ${last >= 2 && last <= 4 && !teen ? few : many}`;
+}
+
+function search() {
+  const query = element("pytanie").value.trim();
+  element("wyniki").replaceChildren();
+  state.pokazane = 0;
+  element("zbior").hidden = Boolean(query);
+  if (!query) {
+    state.wyniki = [];
+    element("wiecej").hidden = true;
+    return summary();
+  }
+  state.wyniki = szukaj(state.zbior, query, {
+    typ: element("typ").value,
+    od: Number(element("od").value) || 0,
+    doRoku: Number(element("do").value) || 9999,
+  });
+  const similar = state.wyniki.filter((item) => item.ocena === 2).length;
+  const exact = state.wyniki.length - similar;
+  element("stan").textContent = state.wyniki.length
+    ? `Znaleziono ${plural(exact, "wpis", "wpisy", "wpisów")}` + (similar ? ` i ${similar} o podobnej pisowni` : "")
+    : `Nie ma „${query}” w przeczytanych księgach. Spróbuj krótszego początku nazwiska albo usuń lata. Zbiór obejmuje na razie tylko księgi z listy niżej.`;
+  if (!state.wyniki.length) element("zbior").hidden = false;
+  more();
+}
+
+function summary() {
+  const read = state.ksiegi.filter((book) => book.wpisow);
+  const entries = read.reduce((sum, book) => sum + book.wpisow, 0);
+  element("stan").textContent =
+    `W zbiorze: ${plural(entries, "wpis", "wpisy", "wpisów")} i ${plural(state.zbior.people.length, "osoba", "osoby", "osób")} w ${read.length} księgach.`;
+}
+
+function listBooks() {
+  const parishes = new Map();
+  for (const book of state.ksiegi) parishes.set(book.parafia, [...(parishes.get(book.parafia) ?? []), book]);
+  for (const [parish, books] of parishes) {
+    const links = books.map((book) =>
+      node("li", { class: book.wpisow ? "" : "czeka" },
+        node("a", { href: `${REPO}/tree/main/ksiegi/${book.id}` }, String(book.rok)),
+        node("span", {}, book.wpisow ? plural(book.wpisow, "wpis", "wpisy", "wpisów") : "czeka")));
+    element("ksiegi").append(node("h3", {}, parish), node("ul", { class: "lata" }, ...links));
+  }
+}
+
+function fromAddress() {
+  const [id, key] = decodeURIComponent(location.hash.slice(1)).split("/");
+  const book = state.ksiegi.find((candidate) => candidate.id === id);
+  if (!book || !key) return false;
+  const row = state.zbior.people.find((person) => person.row[POLA.klucz] === key && state.ksiegi[person.row[POLA.ksiega]] === book);
+  if (!row) return false;
+  element("wyniki").replaceChildren(result({ osoby: [row.row] }));
+  element("wyniki").querySelector("details").open = true;
+  element("stan").textContent = `Wpis ${id}/${key}`;
+  element("wiecej").hidden = true;
+  element("zbior").hidden = true;
+  return true;
+}
+
+async function start() {
+  try {
+    const [books, people] = await Promise.all([load("ksiegi"), load("osoby")]);
+    state.ksiegi = books;
+    state.zbior = przygotuj(people);
+  } catch {
+    element("stan").textContent = "Nie udało się wczytać zbioru. Odśwież stronę.";
+    return;
+  }
+  listBooks();
+  element("szukaj").addEventListener("submit", (event) => {
+    event.preventDefault();
+    search();
+  });
+  let timer = 0;
+  element("szukaj").addEventListener("input", () => {
+    clearTimeout(timer);
+    timer = setTimeout(search, 250);
+  });
+  element("wiecej").addEventListener("click", more);
+  addEventListener("hashchange", fromAddress);
+  if (fromAddress()) return;
+  if (element("pytanie").value) search();
+  else summary();
+}
+
+start();
