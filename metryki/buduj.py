@@ -102,7 +102,7 @@ def _opis_ksiegi(book: Ksiega, entries: list[dict], files: list[tuple[str, str]]
         lines += [*(f"- [{title}]({name})" for name, title in files), "- [Wszystkie osoby w tabeli](osoby.tsv)", ""]
     lines += [f"- Parafia dziś: {book.parafia_dzis}", f"- Archiwum: {book.archiwum}, sygnatura {book.sygnatura}"]
     lines += [f"- Skany: [{book.plik}]({book.link}), {book.stron} stron, {book.licencja}"]
-    lines += [f"- Przeczytane: {len(readings)} z {len(groups)} grup stron"]
+    lines += [f"- Przeczytane: {len(readings)} z {len(groups)} grup stron" if groups else "- Czeka na mapę stron"]
     if readers:
         lines += [f"- Czytał model: {readers}. Człowiek tego nie sprawdził, więc zajrzyj do skanu."]
     lines += ["- Daty są takie jak w księdze. W zaborze rosyjskim to kalendarz juliański,"]
@@ -210,5 +210,6 @@ def _stan(books: list[dict]) -> None:
     rows = ["# Co jest przeczytane", "", "| Księga | Wpisy | Przeczytane grupy stron |", "|---|--:|--:|"]
     for book in sorted(books, key=lambda book: (not book["gotowe"], book["parafia"], book["rok"])):
         name = f"[{book['parafia']}, {book['rok']}](ksiegi/{book['id']}/)"
-        rows.append(f"| {name} | {book['wpisow']} | {book['gotowe']} z {book['grup']} |")
+        done = f"{book['gotowe']} z {book['grup']}" if book["grup"] else "czeka na mapę stron"
+        rows.append(f"| {name} | {book['wpisow']} | {done} |")
     ksiega.pisz(Path("STAN.md"), "\n".join(rows) + "\n")
