@@ -1,0 +1,214 @@
+"""Files for people and for search, made only from the stored readings: lists, tables, website data."""
+
+from __future__ import annotations
+
+import json
+import re
+from pathlib import Path
+
+from metryki import ksiega, sprawdz
+from metryki.ksiega import Ksiega
+
+SECTIONS = {"U": ("chrzty", "Chrzty"), "M": ("sluby", "Śluby"), "Z": ("zgony", "Zgony")}
+EVENTS = {"U": ("ur.", "chrzest"), "M": ("ślub", ""), "Z": ("zm.", "pogrzeb")}
+MAIN_ROLES = {"U": ("dziecko",), "M": ("pan młody", "panna młoda"), "Z": ("zmarły", "zmarła")}
+COLUMNS = ["id", "typ", "data", "rola", "imie", "nazwisko", "panienskie", "wiek", "stan", "miejsce_osoby", "miejsce"]
+COLUMNS += ["skan"]
+SITE = Path("strona")
+WWW = "https://freezer3.github.io/otwarte-metryki/"
+PART = 150  # entries in one file: GitHub does not show texts over 512 KB
+COUNTER = re.compile(r"(<!-- licznik -->).*?(<!-- /licznik -->)", re.S)
+
+
+def ciagly(cell: str) -> str:
+    """A text column as running text: words split over two lines are joined, the line ends disappear."""
+    return re.sub(r"\s*\|\s*", " ", re.sub(r"[-=]\s*\|\s*", "", cell)).strip()
+
+
+def data_pl(date: str) -> str:
+    return f"{int(date[8:])}.{date[5:7]}.{date[:4]}" if date else "?"
+
+
+def wpisy(book: Ksiega) -> list[dict]:
+    """Entries in the order of the book, each with a stable id and its reader."""
+    entries, used = [], set()
+    for reading in book.odczyty():
+        for entry in reading["wpisy"]:
+            number = re.sub(r"\W+", "", entry["nr"]) or "x"
+            key = base = f"{entry['typ'].lower()}{entry['str'][0]}-{number}"
+            suffix = 1
+            while key in used:
+                suffix += 1
+                key = f"{base}-{suffix}"
+            used.add(key)
+            entries.append(entry | {"klucz": key, "czytal": reading["czytal"]["model"]})
+    return entries
+
+
+def glowni(entry: dict) -> list[list[str]]:
+    found = [person for person in entry["osoby"] if person[0] in MAIN_ROLES[entry["typ"]]]
+    return found or entry["osoby"][:1]
+
+
+def nazwa(person: list[str]) -> str:
+    _, first, last, maiden, *_ = person
+    return " ".join(filter(None, [first, last, f"z d. {maiden}" if maiden else ""])) or "bez nazwiska"
+
+
+def _osoba(person: list[str]) -> str:
+    details = ", ".join(filter(None, person[4:]))
+    return f"{person[0]}: {nazwa(person)}" + (f" ({details})" if details else "")
+
+
+def _bez_znacznikow(text: str) -> str:
+    return re.sub(r"([\\`*_<>#])", r"\\\1", text).replace("[?]", "\\[?\\]").replace("[...]", "\\[...\\]")
+
+
+def _wpis_md(book: Ksiega, entry: dict) -> str:
+    main = glowni(entry)
+    first, second = EVENTS[entry["typ"]]
+    dates = f"{first} {data_pl(entry['data'])}"
+    if second and entry["data_aktu"]:
+        dates += f", {second} {data_pl(entry['data_aktu'])}"
+    place = entry["miejsce"] or "miejscowość nieczytelna"
+    scans = " ".join(f"[skan, str. {page}]({book.link_strony(page)})" for page in entry["str"])
+    link = f"[na stronie]({WWW}#{book.id}/{entry['klucz']})"
+    details = "; ".join(filter(None, (", ".join(filter(None, person[4:])) for person in main)))
+    title = f"{entry['nr'] or 'bez numeru'}. {' i '.join(nazwa(person) for person in main)}"
+    others = "; ".join(_osoba(person) for person in entry["osoby"] if person not in main)
+    texts = [ciagly(text) for text in [entry["margines"], *entry["tekst"]]]
+    parts = [f"### {_bez_znacznikow(title)}"]
+    parts += [" · ".join(filter(None, [_bez_znacznikow(place), dates, _bez_znacznikow(details), scans, link]))]
+    parts += [_bez_znacznikow(others)] if others else []
+    parts += [f"*Uwaga: {_bez_znacznikow(entry['uwagi'])}*"] if entry["uwagi"] else []
+    parts += [f"> {_bez_znacznikow(' ¶ '.join(filter(None, texts)))}"]
+    return "\n\n".join(parts) + "\n"
+
+
+def _tabela(rows: list[list[str]]) -> str:
+    return "".join("\t".join(re.sub(r"\s+", " ", field) for field in row) + "\n" for row in rows)
+
+
+def _slowa(text: str) -> bool:
+    """True for real notes, false for the page and register numbers at the edge of nearly every page."""
+    return len(re.findall(r"[^\W\d_]{3,}", text)) > 1
+
+
+def _opis_ksiegi(book: Ksiega, entries: list[dict], files: list[tuple[str, str]]) -> str:
+    groups, readings = ksiega.zadania(book.mapa()), book.odczyty()
+    readers = ", ".join(sorted({reading["czytal"]["model"] for reading in readings}))
+    lines = [f"# {book.parafia}, {book.rok}", ""]
+    if entries:
+        lines += [*(f"- [{title}]({name})" for name, title in files), "- [Wszystkie osoby w tabeli](osoby.tsv)", ""]
+    lines += [f"- Parafia dziś: {book.parafia_dzis}", f"- Archiwum: {book.archiwum}, sygnatura {book.sygnatura}"]
+    lines += [f"- Skany: [{book.plik}]({book.link}), {book.stron} stron, {book.licencja}"]
+    lines += [f"- Przeczytane: {len(readings)} z {len(groups)} grup stron"]
+    if readers:
+        lines += [f"- Czytał model: {readers}. Człowiek tego nie sprawdził, więc zajrzyj do skanu."]
+    lines += ["- Daty są takie jak w księdze. W zaborze rosyjskim to kalendarz juliański,"]
+    lines += ["  w XIX wieku o 12, a w XX wieku o 13 dni wcześniejszy od naszego."]
+    if notes := sprawdz.uwagi(book):
+        lines += ["", "## Do sprawdzenia ze skanem", "", *(f"- {_bez_znacznikow(note)}" for note in notes)]
+    other = [(reading["strony"][0], ciagly(reading["inne"])) for reading in readings if _slowa(reading["inne"])]
+    if other:
+        lines += ["", "## Inne zapiski w księdze", ""]
+        lines += [f"- [str. {page}]({book.link_strony(page)}): {_bez_znacznikow(text)}" for page, text in other]
+    return "\n".join(lines) + "\n"
+
+
+def _wiersze_osob(book: Ksiega, entries: list[dict]) -> list[list[str]]:
+    rows = []
+    for entry in entries:
+        common = [f"{book.id}#{entry['klucz']}", entry["typ"], entry["data"] or entry["data_aktu"]]
+        rows += [[*common, *person, entry["miejsce"], book.link_strony(entry["str"][0])] for person in entry["osoby"]]
+    return rows
+
+
+def _listy(book: Ksiega, entries: list[dict]) -> list[tuple[str, str]]:
+    """Writes the readable lists and returns their file names with titles."""
+    for name, _ in SECTIONS.values():
+        for old in book.folder.glob(f"{name}*.md"):
+            old.unlink()
+    files = []
+    for kind, (name, title) in SECTIONS.items():
+        chosen = [entry for entry in entries if entry["typ"] == kind]
+        for start in range(0, len(chosen), PART):
+            part = chosen[start : start + PART]
+            file = f"{name}.md" if start == 0 else f"{name}-{start // PART + 1}.md"
+            label = f"{title} {part[0]['nr']}-{part[-1]['nr']}"
+            heading = f"# {label}: {book.parafia}, {book.rok}\n\n[Opis księgi](README.md)\n\n"
+            ksiega.pisz(book.folder / file, heading + "\n".join(_wpis_md(book, entry) for entry in part))
+            files.append((file, label))
+    return files
+
+
+def zbuduj_ksiege(book: Ksiega) -> list[dict]:
+    entries = wpisy(book)
+    files = _listy(book, entries)
+    if entries:
+        ksiega.pisz(book.folder / "osoby.tsv", _tabela([COLUMNS, *_wiersze_osob(book, entries)]))
+    ksiega.pisz(book.folder / "README.md", _opis_ksiegi(book, entries, files))
+    return entries
+
+
+def _na_strone(book: Ksiega, entries: list[dict]) -> list[dict]:
+    keys = ("klucz", "typ", "nr", "str", "data", "data_aktu", "miejsce", "osoby", "uwagi")
+    return [
+        {key: entry[key] for key in keys}
+        | {"tekst": [ciagly(text) for text in [entry["margines"], *entry["tekst"]] if text]}
+        for entry in entries
+    ]
+
+
+def _wiersze_indeksu(book: Ksiega, number: int, entries: list[dict]) -> list[list]:
+    rows = []
+    for entry in entries:
+        year = int((entry["data"] or entry["data_aktu"] or str(book.rok))[:4])
+        margin = ciagly(entry["margines"])
+        for role, first, last, maiden, *_ in entry["osoby"]:
+            rows.append([last, maiden, first, role, year, entry["miejsce"], number, entry["klucz"], margin])
+    return rows
+
+
+def zbuduj_wszystko() -> str:
+    """Rebuilds every generated file and returns the totals in words. Running it twice changes nothing."""
+    data = SITE / "dane"
+    for old in data.glob("*.json"):
+        old.unlink()
+    index: list[list] = []
+    books: list[dict] = []
+    for number, book in enumerate(ksiega.wszystkie()):
+        entries = zbuduj_ksiege(book)
+        groups, done = len(ksiega.zadania(book.mapa())), len(book.odczyty())
+        books.append({"id": book.id, "parafia": book.parafia, "rok": book.rok, "wpisow": len(entries)})
+        books[-1] |= {"grup": groups, "gotowe": done, "commons": book.commons_id, "sygnatura": book.sygnatura}
+        index += _wiersze_indeksu(book, number, entries)
+        if entries:
+            ksiega.pisz(data / f"{book.id}.json", json.dumps(_na_strone(book, entries), ensure_ascii=False))
+    ksiega.pisz(data / "ksiegi.json", json.dumps(books, ensure_ascii=False))
+    ksiega.pisz(data / "osoby.json", json.dumps(index, ensure_ascii=False, separators=(",", ":")))
+    _stan(books)
+    totals = _podsumowanie(books, len(index))
+    for name, words in totals.items():
+        if Path(name).exists():
+            text = Path(name).read_text(encoding="utf-8")
+            ksiega.pisz(Path(name), COUNTER.sub(rf"\g<1>{words}\g<2>", text))
+    return totals["README.md"]
+
+
+def _podsumowanie(books: list[dict], people: int) -> dict[str, str]:
+    read = [book for book in books if book["wpisow"]]
+    entries = sum(book["wpisow"] for book in read)
+    years = f"{min(book['rok'] for book in read)}-{max(book['rok'] for book in read)}" if read else "-"
+    return {
+        "README.md": f"{entries} wpisów, {people} osób, {len(read)} ksiąg z lat {years}",
+        "README.en.md": f"{entries} entries, {people} people, {len(read)} registers, years {years}",
+    }
+
+
+def _stan(books: list[dict]) -> None:
+    rows = ["# Co jest przeczytane", "", "| Księga | Wpisy | Przeczytane grupy stron |", "|---|--:|--:|"]
+    for book in sorted(books, key=lambda book: (not book["gotowe"], book["parafia"], book["rok"])):
+        name = f"[{book['parafia']}, {book['rok']}](ksiegi/{book['id']}/)"
+        rows.append(f"| {name} | {book['wpisow']} | {book['gotowe']} z {book['grup']} |")
+    ksiega.pisz(Path("STAN.md"), "\n".join(rows) + "\n")

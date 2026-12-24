@@ -1,0 +1,34 @@
+[project]
+name = "metryki"
+version = "0.1.0"
+description = "Odczyt starych ksiąg metrykalnych z otwartych skanów"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = [
+    "pillow>=11",
+    "pypdf>=5",
+]
+
+[project.scripts]
+metryki = "metryki.__main__:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["metryki"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["testy"]
+pythonpath = ["."]

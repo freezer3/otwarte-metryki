@@ -1,0 +1,126 @@
+"""Files and pages from Wikimedia Commons. Pillow and pypdf load only when a whole book is read, not for helpers."""
+
+from __future__ import annotations
+
+import json
+import os
+import shutil
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+from metryki.ksiega import Ksiega
+
+CACHE = Path(os.environ.get("METRYKI_PAMIEC", ".pamiec"))
+CLIENT = {"User-Agent": "OtwarteMetryki/0.1 (https://github.com/freezer3/otwarte-metryki)"}
+READING_WIDTH = 1350
+READY_WIDTH = 1280  # Commons keeps ready pictures only in a few widths
+API = "https://commons.wikimedia.org/w/api.php?"
+OPEN_LICENCES = ("Public domain", "CC0")
+
+
+def _open(url: str):
+    for _ in range(8):
+        try:
+            return urllib.request.urlopen(urllib.request.Request(url, headers=CLIENT), timeout=120)
+        except urllib.error.HTTPError as error:
+            if error.code not in (429, 503):
+                raise
+            time.sleep(int(error.headers.get("Retry-After") or 30) + 1)
+    raise TimeoutError(url)
+
+
+def opis_pliku(title: str) -> dict:
+    """Number, address, checksum, page count and licence of one file."""
+    query = {
+        "action": "query",
+        "titles": f"File:{title}",
+        "prop": "imageinfo",
+        "iiprop": "size|url|sha1|extmetadata",
+        "iiextmetadatafilter": "LicenseShortName",
+        "format": "json",
+        "formatversion": "2",
+    }
+    with _open(API + urllib.parse.urlencode(query)) as answer:
+        page = json.load(answer)["query"]["pages"][0]
+    if "imageinfo" not in page:
+        raise FileNotFoundError(title)
+    info = page["imageinfo"][0]
+    return {
+        "commons_id": page["pageid"],
+        "adres": info["url"],
+        "sha1": info["sha1"],
+        "stron": info.get("pagecount", 1),
+        "licencja": info["extmetadata"]["LicenseShortName"]["value"],
+    }
+
+
+def pobierz(book: Ksiega) -> Path:
+    path = CACHE / f"{book.id}.pdf"
+    if not path.exists():
+        CACHE.mkdir(parents=True, exist_ok=True)
+        part = path.with_suffix(".part")
+        with _open(opis_pliku(book.plik)["adres"]) as answer, part.open("wb") as target:
+            shutil.copyfileobj(answer, target)
+        part.rename(path)
+    return path
+
+
+def strona(book: Ksiega, number: int) -> Path:
+    """The photograph of one page as JPEG at its own resolution."""
+    path = CACHE / book.id / f"{number:03}.jpg"
+    if not path.exists():
+        from pypdf import PdfReader
+
+        path.parent.mkdir(parents=True, exist_ok=True)
+        photos = PdfReader(pobierz(book)).pages[number - 1].images
+        photo = max(photos, key=lambda image: len(image.data))
+        if photo.image.format == "JPEG":
+            path.write_bytes(photo.data)
+        else:
+            photo.image.convert("RGB").save(path, quality=88)
+    return path
+
+
+def zdjecie_gotowe(book: Ksiega, number: int, target: Path) -> Path:
+    """One page enlarged by Commons itself. For a helper who reads a few pages and needs no whole book."""
+    if not target.exists():
+        query = {"action": "query", "pageids": book.commons_id, "prop": "imageinfo", "iiprop": "url"}
+        query |= {"iiurlwidth": READY_WIDTH, "iiurlparam": f"page{number}-{READY_WIDTH}px"}
+        query |= {"format": "json", "formatversion": "2"}
+        with _open(API + urllib.parse.urlencode(query)) as answer:
+            address = json.load(answer)["query"]["pages"][0]["imageinfo"][0]["thumburl"]
+        target.parent.mkdir(parents=True, exist_ok=True)
+        with _open(address) as answer:
+            target.write_bytes(answer.read())
+    return target
+
+
+def powiekszona(book: Ksiega, number: int) -> Path:
+    """The page at reading width. Enlarging small photographs cut wrong names from 10% to 3% in our test (JAKOSC.md)."""
+    path = CACHE / book.id / f"{number:03}d.jpg"
+    if not path.exists():
+        from PIL import Image
+
+        with Image.open(strona(book, number)) as image:
+            height = round(image.height * READING_WIDTH / image.width)
+            image.resize((READING_WIDTH, height), Image.Resampling.LANCZOS).save(path, quality=90)
+    return path
+
+
+def miniatura(book: Ksiega, number: int, height: int = 560) -> Path:
+    path = CACHE / book.id / f"{number:03}m.jpg"
+    if not path.exists():
+        from PIL import Image
+
+        with Image.open(strona(book, number)) as image:
+            image.thumbnail((height, height))
+            image.save(path, quality=80)
+    return path
+
+
+def sprzataj(book: Ksiega) -> None:
+    (CACHE / f"{book.id}.pdf").unlink(missing_ok=True)
+    shutil.rmtree(CACHE / book.id, ignore_errors=True)
