@@ -1,0 +1,80 @@
+{
+ "strony": [147, 148],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "49",
+   "str": [147],
+   "margines": "Яричевскихъ.",
+   "kolumny": ["15."],
+   "tekst": ["… Седмого | … Ноября | Пятнадцатого | … Грудецкомъ | … Ксендзъ | Станиславъ Бржостов[?]- | скій Викарный она- | го Костела | … 1.го | Ноября … | 8го Ноября | … 15го Ноября | … 1887 Года …", "Крестьянинъ Стани- | славъ Яричевскій | лѣтъ Двадцать | три холостъ изъ | С. Ивахновецъ Купка[?]- | вецкого[?] Костела При- | хожанинъ, съ Крестьян- | кого Францишкою | Сулiовского[?] Двадца- | ти двухъ лѣтъ Дѣ- | вицего, изъ М. Грудка | Грудецкого Костела При- | хожанкого обоихъ | ~~прихожанъ~~ …", "Кресть: Андрея и Екате- | рины изъ Чорныхъ Я- | ричевскихъ | … Крестьянъ Фран- | ца и Маріянны изъ | Левандовскихъ | Сулiовскихъ[?] | … Крестьянъ | Иванъ Казимирчу- | къ, Иванъ Химчукъ[?] | Петръ Миркивъ[?] | …"],
+   "data": "1887-11-15",
+   "data_aktu": "1887-11-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Stanisław", "Jaryczewski", "", "23 lata", "włościanin, kawaler", "Iwachnowce"],
+    ["panna młoda", "Franciszka", "Suliowska", "", "22 lata", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Andrzej", "Jaryczewski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Katarzyna", "Jaryczewska", "Czorna", "", "włościanka", ""],
+    ["ojciec panny młodej", "Franciszek", "Suliowski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marianna", "Suliowska", "Lewandowska", "", "włościanka", ""],
+    ["świadek", "Jan", "Kazimirczuk", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Chimczuk", "", "", "włościanin", ""],
+    ["świadek", "Piotr", "Mirkiw", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panny młodej i jej rodziców (Suliowska, być może Suriowska lub Sumowska), nazwisk świadków Chimczuk i Mirkiw oraz nazwy parafii pana młodego. Nazwisko panieńskie matki pana młodego zapisane w l. mn. „изъ Чорныхъ”."
+  },
+  {
+   "typ": "M",
+   "nr": "50",
+   "str": [147],
+   "margines": "Войцѣховскихъ",
+   "kolumny": ["15."],
+   "tekst": ["… Седмого | … Ноября | Пятнадцатого | … Грудецкомъ | … Ксендзъ | Станиславъ Бржостов[?]- | скій Викарный о- | ного Костела | … 1го | Ноября … | 8го Ноября | … 15го Ноября | … 1887 Года …", "Однодворецъ Шымонъ | Войцѣховскій лѣтъ | двадцать одинъ хо- | лостъ изъ С. Бальмой[?] | Лѣвады Тыненского[?] | Костела Прихожанинъ | съ Однодворкою Ан- | тониною Косовского | лѣтъ двадцать о- | динъ дѣвицего изъ Д. | Малой Лѣвады, Грудец- | кого Костела Прихо- | жанкого обоихъ | ~~прихожанъ~~ …", "Одно: Викентія и | Анѣліи[?] изъ Гарганов[?]- | скихъ Войцѣховскихъ | … Однодворцевъ Ивана | и Маріянны изъ Ла- | гцевскихъ[?] Косовскихъ | … Одно́д: Ада- | мъ Войцѣховскимъ | Павлъ Дудзинскимъ | Іорданъ[?] Войцѣховскимъ | …"],
+   "data": "1887-11-15",
+   "data_aktu": "1887-11-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Szymon", "Wojciechowski", "", "21 lat", "jednodworzec, kawaler", "Balma Lewada"],
+    ["panna młoda", "Antonina", "Kosowska", "", "21 lat", "jednodworka, panna", "Mała Lewada"],
+    ["ojciec pana młodego", "Wincenty", "Wojciechowski", "", "", "jednodworzec", ""],
+    ["matka pana młodego", "Aniela", "Wojciechowska", "Garganowska", "", "jednodworka", ""],
+    ["ojciec panny młodej", "Jan", "Kosowski", "", "", "jednodworzec", ""],
+    ["matka panny młodej", "Marianna", "Kosowska", "Lagcewska", "", "jednodworka", ""],
+    ["świadek", "Adam", "Wojciechowski", "", "", "jednodworzec", ""],
+    ["świadek", "Paweł", "Dudziński", "", "", "jednodworzec", ""],
+    ["świadek", "Jordan", "Wojciechowski", "", "", "jednodworzec", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwiska panieńskie matek (Garganowska; Lagcewska, być może Łagcewska lub Łaszczewska), imię świadka Jordan (być może Bogdan), nazwa wsi pana młodego (Balma Lewada, być może Wielka Lewada) i jego parafii (prawdopodobnie Tynna)."
+  },
+  {
+   "typ": "M",
+   "nr": "51",
+   "str": [148],
+   "margines": "Островскихъ.",
+   "kolumny": ["15."],
+   "tekst": ["… Седмого | … Ноября | Пятнадцатого | … Грудецкомъ | … Ксендзъ | Станиславъ Бржостов[?]- | скій Викарный о- | ного Костела | … 1го | Ноября … | 8го Ноября | … 15го Ноября | … 1887 Года …", "Отставной Солдатъ | Антонъ Островскій | лѣтъ тридцать | Семь вдовъ съ Крестьян- | кого Антониного | Билоусового Семнад- | цати лѣтъ Дѣви- | цего обоихъ изъ | М. Грудка сего же | Грудецкого Костела | …", "Крестъ: Шымона и Апо- | лоніи изъ Цисельскихъ[?] | Островскихъ | … Крестьянъ Викен- | тія и Елисаветы изъ | Пържхаловъ[?] Би- | лоусовъ, | … Крестьянъ | Лукъ Грановскимъ[?] | Войцѣхъ Каковскимъ[?] | Иванъ Смульскимъ | …"],
+   "data": "1887-11-15",
+   "data_aktu": "1887-11-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Antoni", "Ostrowski", "", "37 lat", "żołnierz dymisjonowany, wdowiec", "Gródek"],
+    ["panna młoda", "Antonina", "Biłous", "", "17 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Szymon", "Ostrowski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Apolonia", "Ostrowska", "Cisielska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Wincenty", "Biłous", "", "", "włościanin", ""],
+    ["matka panny młodej", "Elżbieta", "Biłous", "Pierzchała", "", "włościanka", ""],
+    ["świadek", "Łukasz", "Granowski", "", "", "włościanin", ""],
+    ["świadek", "Wojciech", "Kakowski", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Smulski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwiska panieńskie matek (Cisielska, Pierzchała) oraz nazwiska świadków Granowski (być może Gramowski) i Kakowski (być może Kachowski)."
+  }
+ ],
+ "inne": "196 75 | Число 37[?] | Что сіи копіи съ подлиннымъ вѣрны[?] | подписомъ моимъ и приложеніемъ | Костельной печати удостовѣряю | 28[?] Января 1888 года М. Грудекъ[?] | Настоятель Грудецкого Рк. Приходского | Костела Ксендзъ Матковскій[?] | [pieczęć:] SIGILLUM ECCLESIAE PAROCHIALIS GRODICENSIS[?] | №554[?] | Съ подлиннымъ вѣрно. Каме- | нецкій Уѣздный Деканъ | Каноникъ Н. Городницкій[?] | [pieczęć:] SIGIL. ECCL. ROM. CATHOL. CATHEDR. CAMENE[...]"
+}

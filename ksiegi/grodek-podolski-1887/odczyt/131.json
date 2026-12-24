@@ -1,0 +1,99 @@
+{
+ "strony": [131, 132],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "17",
+   "str": [131],
+   "margines": "Чарнѣцкихъ.",
+   "kolumny": ["24."],
+   "tekst": ["… Седмаго|… Мая Двадцать|Четвертого|…|… Ксіондзъ|Алоизій Матковскій На-|стоятель оного Костела|… 10.|Мая …|17. Мая|… 24. Мая|… 1887 Года …", "Крестьянинъ Иванъ|Чарнѣцкій холостъ|лѣтъ двадцать|одинъ, съ Крестьянкою|Теклею Гановичовою[?]|двадцати лѣтъ дѣ-|вицею, обоихъ изъ|М. Грудка, сего Гру-|децкого Костела|…", "Крестъ: Франца и Ма-|ріянны съ Билоусовъ[?]|Чарнѣцкихъ|… Крестьянъ Марти-|на и Францишки съ|Горецкихъ Гановичовъ|… Крестьянъ|Антона Сивца[?],|Николая Балицкого|…"],
+   "data": "1887-05-24",
+   "data_aktu": "1887-05-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Czarniecki", "", "21 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Tekla", "Hanowicz", "", "20 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Franciszek", "Czarniecki", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Czarniecka", "Biłous", "", "włościanka", ""],
+    ["ojciec panny młodej", "Marcin", "Hanowicz", "", "", "włościanin", ""],
+    ["matka panny młodej", "Franciszka", "Hanowicz", "Gorecka", "", "włościanka", ""],
+    ["świadek", "Antoni", "Siwiec", "", "", "włościanin", ""],
+    ["świadek", "Mikołaj", "Balicki", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Miejsce na nazwę kościoła w formularzu niewypełnione. Niepewny odczyt: nazwisko panny młodej Гановичъ (Hanowicz lub Ganowicz), nazwisko panieńskie matki pana młodego (Билоусовъ) oraz nazwisko świadka (Сивца)."
+  },
+  {
+   "typ": "M",
+   "nr": "18",
+   "str": [131],
+   "margines": "Мѣльничуковъ.",
+   "kolumny": ["24."],
+   "tekst": ["… Седмаго|… Мая Двадцать|Четвертого|… Грудецкомъ|… Ксіондзъ|Алоизій Матковскій На-|стоятель оного Костела|… 10.|Мая …|17. Мая|… 24. Мая|… 1887 Года …", "Крестьянинъ Францъ|Мѣльничукъ холостъ|лѣтъ двадцать изъ|С. Ярошерки[?], съ Крестьян-|кою Терессою Циса-|ровою, восемнадца-|ти лѣтъ дѣвицею|изъ С. Завадынецъ|обоихъ сего Грудец-|кого Костела|…", "Крестъ: Франца и Роза-|ліи съ Кашубовъ|Мѣльничуковъ|… Крестьянъ Николая|и Антонины съ Би-|ляховъ[?] Цисаровъ|… Крестьянъ|Григорія Зарично-[?]|го, Михаила Возня-[?]|кевича|…"],
+   "data": "1887-05-24",
+   "data_aktu": "1887-05-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Franciszek", "Mielniczuk", "", "20 lat", "włościanin, kawaler", "Jaroszerka"],
+    ["panna młoda", "Teresa", "Cisar", "", "18 lat", "włościanka, panna", "Zawadyńce"],
+    ["ojciec pana młodego", "Franciszek", "Mielniczuk", "", "", "włościanin", ""],
+    ["matka pana młodego", "Rozalia", "Mielniczuk", "Kaszub", "", "włościanka", ""],
+    ["ojciec panny młodej", "Mikołaj", "Cisar", "", "", "włościanin", ""],
+    ["matka panny młodej", "Antonina", "Cisar", "Bilach", "", "włościanka", ""],
+    ["świadek", "Grzegorz", "Zariczny", "", "", "włościanin", ""],
+    ["świadek", "Michał", "Woźniakiewicz", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwa wsi pana młodego (Ярошерки), nazwisko panieńskie matki panny młodej (Биляховъ) oraz nazwiska świadków (Заричного, Вознякевича). Podano miejsce ślubu; młodzi pochodzą z różnych wsi."
+  },
+  {
+   "typ": "M",
+   "nr": "19",
+   "str": [132],
+   "margines": "Собковъ.",
+   "kolumny": ["24."],
+   "tekst": ["… Седмаго|… Мая Двадцать|Четвертого|… Грудецкомъ|… Ксіондзъ|Алоизій Матковскій На-|стоятель оного Костела|… 10.|Мая …|17 Мая|… 24 Мая|… 1887 Года …", "Побилетный Солдатъ|Матеушъ Собковъ хо-|лостъ лѣтъ двад-|цать восемь изъ Оле-|ксинецкой Слободки,|съ Крестьянкою Ма-|ріянною Гологор-|скою Семнадцати лѣтъ|дѣвицею изъ С. Олек-|синца Подлесного[?], обоихъ|сего Грудецкого Костела|…", "Крестъ: Войцѣха и|Маріянны съ Гнаповъ[?]|Собковъ|… Крестьянъ Ивана|и Анны съ Ганчаровъ[?]|Гологорскихъ|… Крестьянъ|Гомера[?] Яськова[?]|Феодора Ярмолови-[?]|ча|…"],
+   "data": "1887-05-24",
+   "data_aktu": "1887-05-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Mateusz", "Sobków", "", "28 lat", "żołnierz, kawaler", "Słobódka Oleksiniecka"],
+    ["panna młoda", "Marianna", "Hołogórska", "", "17 lat", "włościanka, panna", "Oleksiniec Podleśny"],
+    ["ojciec pana młodego", "Wojciech", "Sobków", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Sobków", "Hnap", "", "włościanka", ""],
+    ["ojciec panny młodej", "Jan", "Hołogórski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Anna", "Hołogórska", "Hanczar", "", "włościanka", ""],
+    ["świadek", "Homer", "Jaśków", "", "", "włościanin", ""],
+    ["świadek", "Teodor", "Jarmołowicz", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Pan młody: żołnierz „побилетный” (na bilecie, urlopowany). Niepewny odczyt: nazwiska panieńskie matek (Гнаповъ, Ганчаровъ), imię i nazwisko pierwszego świadka (Гомера Яськова), nazwisko drugiego świadka (Ярмоловича). Nazwisko Собковъ może mieć formę podstawową Sobków lub Sobko. Podano miejsce ślubu; młodzi pochodzą z różnych wsi."
+  },
+  {
+   "typ": "M",
+   "nr": "20",
+   "str": [132],
+   "margines": "Менчинскихъ.",
+   "kolumny": ["31."],
+   "tekst": ["… Седмаго|… Мая Тридцать|Первого|… Грудецкомъ|… Ксіондзъ|Алоизій Матковскій На-|стоятель оного Костела|… 10.|Мая …|17 Мая|… 24 Мая|… 1887 Года …", "Крестьянинъ Антонъ|Менчинскій холостъ|лѣтъ восемнадцать|съ Крестьянкою Ви-|кторіею Ленговою|восемнадцати лѣтъ|дѣвицею, обоихъ|изъ М. Грудка сего|Грудецкого Костела|…", "Крестъ: Адама и Ан-|ны съ Студзинскихъ|Менчинскихъ|… Крестьянъ Григо-|рія и Евы съ Копы-[?]|цяховъ[?] Ленговъ|… Крестьянъ|Викентія Мен-|чинского, Войцѣха|Шкаврона|…"],
+   "data": "1887-05-31",
+   "data_aktu": "1887-05-31",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Antoni", "Menczyński", "", "18 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Wiktoria", "Leng", "", "18 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Adam", "Menczyński", "", "", "włościanin", ""],
+    ["matka pana młodego", "Anna", "Menczyńska", "Studzińska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Grzegorz", "Leng", "", "", "włościanin", ""],
+    ["matka panny młodej", "Ewa", "Leng", "Kopyciach", "", "włościanka", ""],
+    ["świadek", "Wincenty", "Menczyński", "", "", "włościanin", ""],
+    ["świadek", "Wojciech", "Szkawron", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki panny młodej (Копыцяховъ). Nazwisko panny młodej w księdze: Ленговою, Ленговъ; forma podstawowa Leng lub Lenga."
+  }
+ ],
+ "inne": "188[?] | 67[?]"
+}

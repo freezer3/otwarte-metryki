@@ -1,0 +1,99 @@
+{
+ "strony": [125, 126],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "5",
+   "str": [125],
+   "margines": "Галяросовъ",
+   "kolumny": ["1"],
+   "tekst": ["… Седмого | … Февраля | Первого | … Грудецкомъ | … Ксіондзъ | Алоизій Матковскій На- | стоятель оного Костела | … 18. | Января … | 25. Января | … 1. Февраля | … 1887 года …", "б. Однодвор: Побилет- | ный Салдатъ Иванъ | Галяросъ холостъ | лѣтъ отъ роду | двадцать Семь, съ | Дворянкою Антони- | ною Сарновскою | лѣтъ двадцать | три дѣвицею обоихъ | изъ Кузьминской Сло- | бодки сего Грудецкого | Костела …", "б. Одно: Игнатія и Тек- | ли съ Саконовскихъ[?] | Галяросовъ | … Дворянъ Фран- | ца и Розаліи съ Вой- | тыцкихъ[?] Сарнов- | скихъ | … Дворянинъ | Иванъ Сарновскимъ | Однодворцъ Григорію | Водзянскимъ[?] …"],
+   "data": "1887-02-01",
+   "data_aktu": "1887-02-01",
+   "miejsce": "Słobódka Kuźmińska",
+   "osoby": [
+    ["pan młody", "Iwan", "Galaros", "", "27 lat", "żołnierz, kawaler", "Słobódka Kuźmińska"],
+    ["panna młoda", "Antonina", "Sarnowska", "", "23 lata", "szlachcianka, panna", "Słobódka Kuźmińska"],
+    ["ojciec pana młodego", "Ignacy", "Galaros", "", "", "były jednodworzec", ""],
+    ["matka pana młodego", "Tekla", "Galaros", "Sakonowska", "", "", ""],
+    ["ojciec panny młodej", "Franciszek", "Sarnowski", "", "", "szlachcic", ""],
+    ["matka panny młodej", "Rozalia", "Sarnowska", "Wojtycka", "", "", ""],
+    ["świadek", "Iwan", "Sarnowski", "", "", "szlachcic", ""],
+    ["świadek", "Grzegorz", "Wodziański", "", "", "jednodworzec", ""]
+   ],
+   "uwagi": "Pan młody: były jednodworzec, żołnierz urlopowany (za biletem). Niepewne odczyty: nazwisko panieńskie matki pana młodego (Саконовскихъ), nazwisko panieńskie matki panny młodej (Войтыцкихъ), nazwisko świadka Grzegorza (Водзянскимъ)."
+  },
+  {
+   "typ": "M",
+   "nr": "6",
+   "str": [125],
+   "margines": "Коморскихъ",
+   "kolumny": ["1"],
+   "tekst": ["… Седмого | … Февраля | Первого | … Грудецкомъ | … Ксіондзъ | Алоизій Матковскій На- | стоятель оного Костела | … 11. | Января … | 18. Января | … 25 Января | … 1887 года …", "Отставной Салдатъ | Яковъ Коморскій | холостъ лѣтъ отъ | роду двадцать Семь, | съ Крестьянкою Фран- | цишкою Ковальскою | восемнадцать лѣтъ | дѣвицею обоихъ | изъ М. Грудка сего | Грудецкого Костела …", "Кр: Госпера[?] и Маріян- | ны съ Галасовъ Ко- | морскихъ | … Кр: Николая и | Текли съ Балицкихъ | Ковальскихъ | … Крестьянъ | Петра Пташника, | Петра Гьоры[?] …"],
+   "data": "1887-02-01",
+   "data_aktu": "1887-02-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jakub", "Komorski", "", "27 lat", "żołnierz dymisjonowany, kawaler", "Gródek"],
+    ["panna młoda", "Franciszka", "Kowalska", "", "18 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Kasper", "Komorski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Komorska", "Galas", "", "", ""],
+    ["ojciec panny młodej", "Mikołaj", "Kowalski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Tekla", "Kowalska", "Balicka", "", "", ""],
+    ["świadek", "Piotr", "Ptasznik", "", "", "włościanin", ""],
+    ["świadek", "Piotr", "Góra", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczyty: imię ojca pana młodego (Госпера – Kasper, możliwe też Józef) oraz nazwisko drugiego świadka (Гьоры)."
+  },
+  {
+   "typ": "M",
+   "nr": "7",
+   "str": [126],
+   "margines": "Мостовыхъ",
+   "kolumny": ["1"],
+   "tekst": ["… Седмого | … Февраля | Первого | … Грудецкомъ | … Ксіондзъ | Алоизій Матковскій | Настоятель оного Костела | … 18. | Января … | 25. Января | … 1. Февраля | … 1887 Года …", "Крестьянинъ Войцѣхъ | Мостовы холостъ | лѣтъ Двадцать два | изъ Селенія Чарныводы | съ Крестьянкою | Антониною Теп- | торобою[?] дѣвицею | лѣтъ восемнадцать | изъ М. Грудка, обоихъ | сего Грудецкого Костела …", "Крест: Антона и Маріян- | ны съ Блашковъ Мо- | стовыхъ | … Крестьянъ Госи- | фа[?] и Екатерины | съ Свитановъ[?] Теп- | торобовъ[?] | … Крестьянъ | Матеуша Мосто- | вого, Онуфрея Сивца[?] …"],
+   "data": "1887-02-01",
+   "data_aktu": "1887-02-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Wojciech", "Mostowy", "", "22 lata", "włościanin, kawaler", "Czarnowody"],
+    ["panna młoda", "Antonina", "Teptoroba", "", "18 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Antoni", "Mostowy", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Mostowy", "Błaszków", "", "", ""],
+    ["ojciec panny młodej", "Józef", "Teptoroba", "", "", "włościanin", ""],
+    ["matka panny młodej", "Katarzyna", "Teptoroba", "Switan", "", "", ""],
+    ["świadek", "Mateusz", "Mostowy", "", "", "włościanin", ""],
+    ["świadek", "Onufry", "Siwiec", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Pan młody ze wsi Czarnowody, panna młoda z Gródka. Niepewne odczyty: nazwisko panny młodej (Тепторобою / Тепторобовъ), imię jej ojca (Госифа), nazwisko panieńskie jej matki (Свитановъ), nazwisko świadka Onufrego (Сивца). Nazwisko panieńskie matki pana młodego (Блашковъ) może brzmieć Błaszko lub Błaszków."
+  },
+  {
+   "typ": "M",
+   "nr": "8",
+   "str": [126],
+   "margines": "Савицкихъ",
+   "kolumny": ["1"],
+   "tekst": ["… Седмого | … Февраля | Первого | … Грудецкомъ | … Ксіондзъ | Алоизій Матковскій На- | стоятель оного Костела | … 18. | Января … | 25. Января | … 1. Февраля | … 1887 Года …", "б. Однодворецъ Иванъ | Савицкій холостъ | лѣтъ Двадцать во- | семь, съ б. Однодворкою | Агнишкою Яроц- | кою тридцати лѣтъ | вдовою, обоихъ изъ | М. Купина сего Гру- | децкого Костела …", "б. Однод: Госифа[?] и Вар- | вары съ Бронковскихъ[?] | Савицкихъ | … Крестьянъ Ва- | силія и Юліи съ | Косміовъ[?] Бабліовъ[?] | … Однодворцахъ | Михаила Носков- | ского, Госифа[?] Савицкого …"],
+   "data": "1887-02-01",
+   "data_aktu": "1887-02-01",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["pan młody", "Iwan", "Sawicki", "", "28 lat", "były jednodworzec, kawaler", "Kupin"],
+    ["panna młoda", "Agnieszka", "Jarocka", "", "30 lat", "była jednodworka, wdowa", "Kupin"],
+    ["ojciec pana młodego", "Józef", "Sawicki", "", "", "były jednodworzec", ""],
+    ["matka pana młodego", "Barbara", "Sawicka", "Bronkowska", "", "", ""],
+    ["ojciec panny młodej", "Bazyli", "Babli", "", "", "włościanin", ""],
+    ["matka panny młodej", "Julia", "Babli", "Kosmi", "", "", ""],
+    ["świadek", "Michał", "Noskowski", "", "", "jednodworzec", ""],
+    ["świadek", "Józef", "Sawicki", "", "", "jednodworzec", ""]
+   ],
+   "uwagi": "Panna młoda jest wdową; Jarocka to zapewne nazwisko po pierwszym mężu, rodzice zapisani jako Бабліовъ. Niepewne odczyty: nazwisko rodziców panny młodej (Бабліовъ) i nazwisko panieńskie jej matki (Косміовъ), ich forma podstawowa jest niepewna; nazwisko panieńskie matki pana młodego (Бронковскихъ); imię ojca pana młodego i drugiego świadka (Госифа – Józef, możliwe też Kasper)."
+  }
+ ],
+ "inne": "185 64"
+}

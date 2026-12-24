@@ -1,0 +1,99 @@
+{
+ "strony": [123, 124],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "1",
+   "str": [123],
+   "margines": "Пискорановъ",
+   "kolumny": ["25"],
+   "tekst": ["… Седмого|… Января|двадцать Пятого|… Грудецкомъ|… Ксендзъ|Алоизій Матковскій|Настоятель оного Костела|… 11.го|Января …|18, Января|… 25, Января|… 1887 года|…", "Крестьянинъ Томашъ|Пискоранъ холостъ|лѣтъ отъ роду двад|цать Четыре, съ Кресть-|янкою Агнѣшкою|Шкавроновою дѣ-|вицею лѣтъ отъ|роду девятнадцать,|обоихъ изъ М. Грудка|Грудецкого Костела|…", "Кр: Матвея и Агнѣшки|съ Пѣранхановъ[?]|Пискорановъ|… Кр: Блажея и|Аполоніи съ Про-|сятковскихъ[?] Шкав-|роновъ|… Крестьянъ|Госпера[?] Долинского[?],|Ивана Гульки,|…"],
+   "data": "1887-01-25",
+   "data_aktu": "1887-01-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Tomasz", "Piskoran", "", "24 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Agnieszka", "Szkawron", "", "19 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Mateusz", "Piskoran", "", "", "włościanin", ""],
+    ["matka pana młodego", "Agnieszka", "Piskoran", "Pieranchan", "", "włościanka", ""],
+    ["ojciec panny młodej", "Błażej", "Szkawron", "", "", "włościanin", ""],
+    ["matka panny młodej", "Apolonia", "Szkawron", "Prosiatkowska", "", "włościanka", ""],
+    ["świadek", "Kasper", "Doliński", "", "", "włościanin", ""],
+    ["świadek", "Iwan", "Gulka", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk rodowych matek: Пѣранхановъ (Pieranchan) i Просятковскихъ (Prosiatkowska). Niepewne imię i nazwisko świadka: Госперъ Долинскій (może Доминскій)."
+  },
+  {
+   "typ": "M",
+   "nr": "2",
+   "str": [123],
+   "margines": "Гульковъ",
+   "kolumny": ["25"],
+   "tekst": ["… Седмого|… Января|двадцать Пятого|… Грудецкомъ|… Ксендзъ|Алоизій Матковскій|Настоятель оного Костела|… 11,|Января …|18, Января|… 25, Января|… 1887 года|…", "Крестьянинъ Францъ|Гулька холостъ|лѣтъ отъ роду двад|цать три, съ Кресть-|янкою Розаліею Кра|чаковою[?] дѣвицею|лѣтъ отъ роду девя|тнадцать, обоихъ|изъ М. Грудка, Гру-|децкого Костела|…", "Кр: Луки и Саломеи|съ Пастернаковъ|Гульковъ|… Кр: Блажея и|Терессы съ Сагадиновъ[?]|Крачаковъ[?]|… Крестьянъ|Ивана Гульки,|Госпера[?] Долинского[?]|…"],
+   "data": "1887-01-25",
+   "data_aktu": "1887-01-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Franciszek", "Gulka", "", "23 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Rozalia", "Kraczak", "", "19 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Łukasz", "Gulka", "", "", "włościanin", ""],
+    ["matka pana młodego", "Salomea", "Gulka", "Pasternak", "", "włościanka", ""],
+    ["ojciec panny młodej", "Błażej", "Kraczak", "", "", "włościanin", ""],
+    ["matka panny młodej", "Teresa", "Kraczak", "Sagadin", "", "włościanka", ""],
+    ["świadek", "Iwan", "Gulka", "", "", "włościanin", ""],
+    ["świadek", "Kasper", "Doliński", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panny młodej: Крачаковъ (Kraczak, może Krochak) i nazwiska rodowego jej matki: Сагадиновъ (Sagadin). Niepewne imię i nazwisko świadka: Госперъ Долинскій (może Доминскій)."
+  },
+  {
+   "typ": "M",
+   "nr": "3",
+   "str": [124],
+   "margines": "Билозоровъ",
+   "kolumny": ["25"],
+   "tekst": ["… Седмого|… Января|двадцать Пятого|… Грудецкомъ|… Ксендзъ|Алоизій Матковскій На|стоятель оного Костела|… 11,|Января …|18, Января|… 25, Января|… 1887 года|…", "Крестьянинъ Нико-|лай Билозоръ хо-|лостъ лѣтъ отъ|роду двадцать Четы-|ре, съ Крестьянкою|Екатериною Бу-|ковскою дѣвицею|лѣтъ отъ роду|Шестнадцать|обоихъ изъ М. Грудка|Грудецкого Костела|…", "Кр: Варфоломея и Ека-|терины съ Киньчаковъ[?]|Билозоровъ|… Кр: Ѳомы и Агнѣш-|ки съ Левандовскихъ|Буковскихъ|… Крестьянъ|Франца Аксинов-[?]|ского, Амброзія Сви-|тали[?]|…"],
+   "data": "1887-01-25",
+   "data_aktu": "1887-01-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Mikołaj", "Biłozor", "", "24 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Katarzyna", "Bukowska", "", "16 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Bartłomiej", "Biłozor", "", "", "włościanin", ""],
+    ["matka pana młodego", "Katarzyna", "Biłozor", "Kińczak", "", "włościanka", ""],
+    ["ojciec panny młodej", "Tomasz", "Bukowski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Agnieszka", "Bukowska", "Lewandowska", "", "włościanka", ""],
+    ["świadek", "Franciszek", "Aksinowski", "", "", "włościanin", ""],
+    ["świadek", "Ambroży", "Świtała", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodowego matki pana młodego: Киньчаковъ (Kińczak) oraz nazwisk świadków: Аксиновскій (Aksinowski) i Свитала (Świtała)."
+  },
+  {
+   "typ": "M",
+   "nr": "4",
+   "str": [124],
+   "margines": "Шуліовскихъ",
+   "kolumny": ["1"],
+   "tekst": ["… Седмого|… Февраля|Первого|… Грудецкомъ|… Ксендзъ|Алоизій Матковскій На|стоятель оного Костела|… 11.|Января …|18, Января|… 25, Января|… 1887 года|…", "Крестьянинъ Антонъ|Шуліовскій холостъ|лѣтъ отъ роду двад-|цать два, съ Крестьян-|кою Маріянною|Шуліовскою восем-|надцать лѣтъ дѣ-|вицею обоихъ изъ|Селенія Лисищинецъ[?]|Грудецкого Костела|…", "Кр: Ивана и Анны|съ Шымонюковъ[?] Шу-|ліовскихъ|… Кр: Станислава|и Агнѣшки съ Юзьы-[?]|шыныхъ[?] Шуліов-|скихъ|… Крестьянъ|Матеуша Шы-|манюка[?], Петра|Шуліовского|…"],
+   "data": "1887-02-01",
+   "data_aktu": "1887-02-01",
+   "miejsce": "Lisiszczyńce",
+   "osoby": [
+    ["pan młody", "Antoni", "Szuliowski", "", "22 lata", "włościanin, kawaler", "Lisiszczyńce"],
+    ["panna młoda", "Marianna", "Szuliowska", "", "18 lat", "włościanka, panna", "Lisiszczyńce"],
+    ["ojciec pana młodego", "Iwan", "Szuliowski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Anna", "Szuliowska", "Szymoniuk", "", "włościanka", ""],
+    ["ojciec panny młodej", "Stanisław", "Szuliowski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Agnieszka", "Szuliowska", "Juzyszyna", "", "włościanka", ""],
+    ["świadek", "Mateusz", "Szymaniuk", "", "", "włościanin", ""],
+    ["świadek", "Piotr", "Szuliowski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Oboje narzeczeni noszą to samo nazwisko. Bardzo niepewny odczyt nazwiska rodowego matki panny młodej (Юзьышыныхъ, Juzyszyna) i nazwy wsi (Лисищинецъ, Lisiszczyńce). Niepewne też Шымонюковъ / Шыманюка (Szymoniuk / Szymaniuk)."
+  }
+ ],
+ "inne": "184 63"
+}
