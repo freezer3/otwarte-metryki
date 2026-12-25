@@ -1,4 +1,4 @@
-import { GLOWNI, OSOBA, PARAFIA, PODOBNA, przygotuj, RAZEM, szukaj, WPIS } from "./szukaj.js";
+import { GLOWNI, MIEJSCE, OSOBA, PARAFIA, PODOBNA, PODOBNE_MIEJSCE, przygotuj, RAZEM, szukaj, WPIS } from "./szukaj.js";
 
 const REPO = "https://github.com/freezer3/otwarte-metryki";
 const PAGE = 50;
@@ -109,7 +109,7 @@ function result({ wpis, osoby }) {
 }
 
 const FIELDS = { q: "pytanie", typ: "typ", od: "od", do: "do" }; // name in the address: field on the page
-const HEADINGS = { [PARAFIA]: "Inne miejscowości tej parafii", [RAZEM]: "Słowa pasują do różnych osób z jednego wpisu", [PODOBNA]: "Podobna pisownia" };
+const HEADINGS = { [MIEJSCE]: "Miejscowość o takiej nazwie", [PODOBNE_MIEJSCE]: "Miejscowość o podobnej nazwie", [PARAFIA]: "Inne miejscowości tej parafii", [RAZEM]: "Słowa pasują do różnych osób z jednego wpisu", [PODOBNA]: "Podobna pisownia" };
 
 function more() {
   const next = state.wyniki.slice(state.pokazane, state.pokazane + PAGE);
@@ -121,6 +121,7 @@ function more() {
     element("wyniki").append(result(item));
   }
   state.pokazane += next.length;
+  if (!location.hash) history.replaceState({ pokazane: state.pokazane }, ""); // Back from one entry shows as many again
   element("wiecej").hidden = state.pokazane >= state.wyniki.length;
 }
 
@@ -131,7 +132,8 @@ function plural(count, one, few, many) {
   return `${count.toLocaleString("pl")} ${last >= 2 && last <= 4 && !teen ? few : many}`;
 }
 
-function search() {
+/** "ile": how many answers to show at once, more than a page after Back. */
+function search(ile = PAGE) {
   const query = element("pytanie").value.trim();
   element("wyniki").replaceChildren();
   state.pokazane = 0;
@@ -146,19 +148,21 @@ function search() {
     return summary();
   }
   state.wyniki = szukaj(state.zbior, query, { typ, od, doRoku });
-  const similar = state.wyniki.filter((item) => item.ocena === PODOBNA).length;
-  const around = state.wyniki.filter((item) => item.ocena === PARAFIA).length;
-  const together = state.wyniki.filter((item) => item.ocena === RAZEM).length;
-  const exact = state.wyniki.length - similar - around - together;
+  const count = (...ranks) => state.wyniki.filter((item) => ranks.includes(item.ocena)).length;
+  const [village, around, together, similar] = [count(MIEJSCE), count(PARAFIA), count(RAZEM), count(PODOBNA, PODOBNE_MIEJSCE)];
+  const exact = state.wyniki.length - village - around - together - similar;
   const parts = [plural(exact, "wpis", "wpisy", "wpisów")];
+  if (village) parts.push(`${village} z\u00a0miejscowości o\u00a0tej nazwie`);
   if (around) parts.push(`${around} z\u00a0innych miejscowości parafii`);
   if (together) parts.push(`${together} ze\u00a0słowami u\u00a0różnych osób`);
   if (similar) parts.push(`${similar}\u00a0o\u00a0podobnej pisowni`);
+  const left = state.wyniki.pominiete.join(", ");
   element("stan").textContent = state.wyniki.length
-    ? `Znaleziono ${parts.join(", ")}.`
-    : `${query ? `Nie ma „${query}”` : "Nie ma takich wpisów"} w tym, co już przeczytane. Spróbuj samego nazwiska, krótszego jego początku albo usuń lata. Lista niżej pokazuje, które księgi są gotowe.`;
+    ? `Znaleziono ${parts.join(", ")}.` + (left ? ` Bez słów, których nie ma w zbiorze: ${left}.` : "")
+    : `${query ? `Nie ma „${query}”` : "Nie ma takich wpisów"} w tym, co już przeczytane. Spróbuj samego nazwiska, krótszego jego początku albo usuń lata. Lista niżej pokazuje, które księgi są gotowe. (Nothing found. Try the surname alone.)`;
   if (!state.wyniki.length) element("zbior").hidden = false;
-  more();
+  do more();
+  while (state.pokazane < Math.min(ile, state.wyniki.length));
 }
 
 function summary() {
@@ -195,7 +199,7 @@ function fromAddress() {
     // a broken address is the same as none
   }
   const [id, key] = address.split("/");
-  if (!id || !key) return search();
+  if (!id || !key) return search(history.state?.pokazane);
   const found = state.zbior.entries.find(({ wpis }) => wpis[WPIS.klucz] === key && state.ksiegi[wpis[WPIS.ksiega]].id === id);
   element("wiecej").hidden = true;
   element("zbior").hidden = Boolean(found);

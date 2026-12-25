@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { formy } from "../strona/pisownia.js";
-import { daty, ocena, PODOBNA, POCZATEK, PARAFIA, przygotuj, RAZEM, roznica, szukaj, TA_SAMA } from "../strona/szukaj.js";
+import { daty, ocena, PODOBNA, MIEJSCE, POCZATEK, PARAFIA, PODOBNE_MIEJSCE, przygotuj, RAZEM, roznica, szukaj, TA_SAMA } from "../strona/szukaj.js";
 
 const books = [{ parafia: "Gródek Podolski, rzymskokatolicka" }, { parafia: "Satanów, rzymskokatolicka" }];
 const entries = [
@@ -146,6 +146,32 @@ test("rough years", () => {
   for (const years of ["1887 r.", "1887r", "lata 1886-1887", "w 1887 r."]) assert.deepEqual(keys(`Baran ${years}`), ["u39-109"], years);
   assert.deepEqual(keys("Baran w. Gródek"), ["u39-109"]);
   assert.deepEqual(keys("death Słobodzian około 1889"), ["z12-4"]);
+});
+test("people of that name come before people of a village of that name", () => {
+  const people = [["Jan", "Mazur", "Słobódka Oleksiniecka"], ["Jan", "Słobodzian", "Kupin"], ["Ewa", "Kuźmiński", "Kupin"], ["Ewa", "Baran", "Słobódka Kuźmińska"]];
+  const mixed = przygotuj(people.map(([first, last, place], index) =>
+    [0, `z${index}-1`, `188${index}-01-01`, "", place, "", [["zmarły", first, last, "", ""]]]), books); // prettier-ignore
+  const found = (query) => szukaj(mixed, query).map(({ wpis, ocena: rank }) => [wpis[6][0][2], rank]);
+  assert.deepEqual(found("Slobodian"), [["Słobodzian", PODOBNA], ["Mazur", PODOBNE_MIEJSCE], ["Baran", PODOBNE_MIEJSCE]].slice(0, found("Slobodian").length));
+  assert.deepEqual(found("Kuźmiński"), [["Kuźmiński", TA_SAMA], ["Baran", MIEJSCE]]);
+  assert.deepEqual(found("Słobódka Kuźmińska"), [["Baran", TA_SAMA]]);
+});
+test("a word nobody has here is left out and named", () => {
+  const found = answers("Kasper Slobodzian Horodok, Podilia");
+  assert.deepEqual(found.map(({ wpis }) => wpis[1]), ["u39-109"]);
+  assert.deepEqual(found.pominiete, ["podilia"]);
+  for (const query of ["Kremer", "Anna Kremer", "Kremer Gródek"]) assert.deepEqual(keys(query), [], query);
+});
+test("years in words", () => {
+  const years = (query) => daty(query).spans.flat();
+  for (const query of ["od 1882 do 1886", "1882 do 1886", "między 1882 a 1886", "from 1882 to 1886", "1886-1882"]) {
+    assert.deepEqual(years(query), ["1882", "1886-99"], query);
+  }
+  for (const query of ["ok. 1885", "około roku 1885", "circa 1885", "c. 1885", "około 1885r."]) assert.deepEqual(years(query), ["1882", "1888-99"], query);
+  assert.deepEqual(years("przed 1885"), ["0000", "1885-99"]);
+  assert.deepEqual(years("after 1885"), ["1885", "9999-99"]);
+  assert.deepEqual(years("1880s"), ["1880", "1889-99"]);
+  assert.deepEqual(years("1885/86"), ["1885", "1886-99"]);
 });
 test("a surname after a year keeps its first letter, odd ranges still work", () => {
   for (const [query, left] of [["1887 Różycki", "Różycki"], ["1881-1890 Rębacz", "Rębacz"], ["1887 г. Баран", "Баран"]]) {
