@@ -158,6 +158,8 @@ def _bledy_opisu(book: Ksiega) -> list[str]:
     if any(not isinstance(text, str) or "\n" in text for text in texts):
         return ["pola opisu mają być tekstem w jednej linii"]
     wrong = _bledy_tekstu(texts)
+    if not book.id.endswith(f"-{book.rok}"):
+        wrong.append("nazwa folderu ma się kończyć rokiem księgi")
     if book.do_roku and book.do_roku <= book.rok:
         wrong.append("do_roku to ostatni rok księgi z kilku lat, późniejszy niż rok")
     if not 1500 < book.rok <= LAST_YEAR or book.do_roku > LAST_YEAR:
@@ -206,12 +208,13 @@ def bledy(folder: Path) -> list[str]:
 
 
 def powtorzone(books: list[Ksiega]) -> list[str]:
-    """One register stored under two names."""
+    """One register stored under two names: the same link or the same first photograph."""
     first: dict[str, str] = {}
     return [
-        f"{book.id}: ta sama księga co {first[book.link]}"
+        f"{book.id}: ta sama księga co {first[sign]}"
         for book in books
-        if first.setdefault(book.link, book.id) != book.id
+        for sign in (book.link, *book.skany()[:1])
+        if first.setdefault(sign, book.id) != book.id
     ]
 
 

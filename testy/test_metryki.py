@@ -469,7 +469,7 @@ def test_the_catalogue_is_searched_without_polish_accents(polish, capsys):
         ("Mielec", "Mielcu"), ("Suwałki", "Suwałkach"), ("Tarnowskie Góry", "Tarnowskich Górach"), ("Dąb", "Dębie"),
         ("Zamość", "Zamościu"), ("Końskie", "Końskich"), ("Gniezno", "Gnieźnie"), ("Ełk", "Ełku"), ("Łódź", "Łodzi"),
         ("Gołąb", "Gołębiu"), ("Narew", "Narwi"), ("Kodeń", "Kodniu"), ("Kamienny Most", "Kamiennym Moście"),
-        ("Biały Kościół", "Białym Kościele"), ("Kobiele", "Kobieli"), ("Zator", "Zatorze"),
+        ("Biały Kościół", "Białym Kościele"), ("Kobiele", "Kobieli"), ("Zator", "Zatorze"), ("Bydgoszcz", "Bydgoszczy"),
     ],
 )  # fmt: skip
 def test_a_place_is_found_under_its_usual_name(name, written):
@@ -522,6 +522,44 @@ def test_a_town_goes_before_a_street_of_the_same_name(polish, monkeypatch, capsy
     monkeypatch.setattr(commons, "zdjecie_gotowe", lambda book, page, target: target)
     pomoc.pomoz(9, "Łęg")
     assert "wies-1887" not in capsys.readouterr().out
+
+
+@pytest.mark.parametrize(
+    "asked, title",
+    [
+        ("urodzenia", "Akta urodzeń"),
+        ("małżeństwa", "Księga małżeństw"),
+        ("śluby", "Akta zaślubionych"),
+        ("zgony", "zmarłych"),
+    ],
+)
+def test_a_kind_of_record_is_found_in_the_words_of_the_archive(asked, title):
+    assert katalog.pasuje(f"Turek {asked}", f"Parafia w Turku {title}")
+    assert not katalog.pasuje("Turek chrzty", "Parafia w Turku Akta zgonów")
+
+
+def test_a_book_id_means_only_this_book(polish, monkeypatch, capsys):
+    shutil.copytree(polish.folder, "ksiegi/leg-zydowska-1850")
+    text = (polish.folder / "ksiega.json").read_text(encoding="utf-8")
+    ksiega.pisz(Path("ksiegi/leg-zydowska-1850/ksiega.json"), text.replace("leg-1850", "leg-zydowska-1850"))
+    monkeypatch.setattr(pomoc, "otwarte_zmiany", set)
+    monkeypatch.setattr(pomoc, "_juz_przyjety", lambda book, pages: False)
+    monkeypatch.setattr(commons, "zdjecie_gotowe", lambda book, page, target: target)
+    pomoc.pomoz(9, "leg-1850")
+    assert "leg-zydowska" not in capsys.readouterr().out
+
+
+def test_a_register_outside_the_lists_needs_its_number_of_scans(polish, monkeypatch):
+    ksiega.pisz(Path("nazwy.txt"), "\n".join(letter * 64 for letter in "def"))
+    words = ["dodaj", "--id", "deb-1826", "--rok", "1826", "--parafia", "Dąb", "--dzis", "Dąb", "--jednostka", "99"]
+    words += ["--archiwum", "Archiwum", "--sygnatura", "1/9", "--do-roku", "1830"]
+    for more in (["--skany", "brak.txt"], ["--skany", "nazwy.txt"], ["--skany", "nazwy.txt", "--skanow", "4"]):
+        monkeypatch.setattr(sys, "argv", ["metryki", *words, *more])
+        with pytest.raises(SystemExit):
+            __main__.main()
+    monkeypatch.setattr(sys, "argv", ["metryki", *words, "--skany", "nazwy.txt", "--skanow", "3"])
+    __main__.main()
+    assert ksiega.wczytaj("deb-1826").lata == "1826-1830"
 
 
 def test_registers_we_have_are_named_and_not_counted_as_waiting(polish, capsys):

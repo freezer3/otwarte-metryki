@@ -17,7 +17,7 @@ YEAR = re.compile(r"\b1[5-9]\d\d\b")
 # "Babice" stands in the tables as "w Babicach": the end of the usual name, and what stands there in other cases.
 # Written without Polish accents, like everything that is compared here.
 ENDINGS = {
-    "": "a i u iu ie zie em owi m ch mi",
+    "": "a i y u iu ie zie em owi m ch mi",
     "a": "y i ie e ze zie ej iej",
     "ia": "i",
     "ka": "ce ki",
@@ -48,14 +48,27 @@ ENDINGS = {
 }
 
 
-# How people ask for a confession, and the words the archives use.
-CONFESSIONS = {
+# How a word people ask with begins, and how the words of the archives for the same thing begin.
+_JEWISH = ("zydow", "izrael", "mojzesz", "bozni")
+_LUTHERAN = ("ewang", "luter", "protest")
+_BIRTHS = ("urodz", "chrzt", "chrzc", "chrzest", "natorum", "natus", "bapti", "geburt", "tauf")
+_MARRIAGES = ("malz", "slub", "zaslub", "copul", "heirat", "trauung")
+_DEATHS = ("zgon", "zejsc", "zmar", "pogrz", "umar", "mortu", "sterbe", "tod")
+SAME = {
     "katol": ("rzymskokatol", "katol"),
-    "zydow": ("zydow", "izrael", "mojzesz", "bozni"),
-    "zydzi": ("zydow", "izrael", "mojzesz", "bozni"),
-    "ewang": ("ewang", "luter", "protest"),
-    "luter": ("ewang", "luter"),
     "grecko": ("grecko", "greko", "unic"),
+    "zydow": _JEWISH,
+    "zydzi": _JEWISH,
+    "ewang": _LUTHERAN,
+    "luter": _LUTHERAN,
+    "urodz": _BIRTHS,
+    "chrzest": _BIRTHS,
+    "chrzt": _BIRTHS,
+    "malzen": _MARRIAGES,
+    "slub": _MARRIAGES,
+    "zgon": _DEATHS,
+    "smier": _DEATHS,
+    "pogrzeb": _DEATHS,
 }
 
 
@@ -88,7 +101,7 @@ def pasuje(asked: str, text: str, years: str = "", podobne: bool = False) -> boo
     return all(
         (YEAR.fullmatch(word) and _rok_pasuje(int(word), years))
         or not words.isdisjoint(odmiany(word))
-        or any(other.startswith(CONFESSIONS.get(word[:5], CONFESSIONS.get(word[:6], ()))) for other in words)
+        or any(other.startswith(same) for key, same in SAME.items() if word.startswith(key) for other in words)
         or (podobne and any(other.startswith(word) for other in words))
         for word in re.findall(r"\w+", bez_ogonkow(asked))
     )
@@ -140,7 +153,9 @@ def pokaz(asked: str) -> None:
     """Prints waiting registers of a place, and names the registers the collection already has."""
     here = [book for book in ksiega.wszystkie() if pasuje(asked, book.nazwa_miejsca, book.lata)]
     if here:
-        print(f"W zbiorze już są: {', '.join(book.id for book in here)}. Wolne strony: pomoz --gdzie NAZWA")
+        print(f"W zbiorze już są: {', '.join(book.id for book in here)}")
+        if waiting := [book.id for book in here if len(book.odczyty()) < len(book.grupy())]:
+            print(f"Są w nich wolne strony: python3 -m metryki pomoz --gdzie {waiting[0]}")
     ours = _nasze()
     rows = [row for row in wiersze() if not ours.keys() & {row.get("link"), row.get("plik")}]
     found = [row for row in rows if pasuje(asked, _nazwy(row), _lata(row))]
