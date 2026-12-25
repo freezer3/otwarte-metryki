@@ -1,0 +1,189 @@
+{
+ "strony": [201, 202],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "125",
+   "str": [201],
+   "margines": "Корчвинскихъ[?]",
+   "kolumny": ["28", "75"],
+   "tekst": ["Тысяча восмсотъ восем|десятъ третяго Года Іюня|двадцать восмаго дня въ|М. Купинѣ умерла|Анна съ Андрушке|вичовъ Корчвинская[?] отъ|старости была приоб|щена Св таинами", "б. Однодворка имѣ|ла отроду семде|сятъ пять лѣтъ|оставила мужа|Антона Корчвин|скаго сыновей|Антона Каэта|на дочери Агнѣш|ку Каролину", "Тѣло ее похоро|нилъ Настоя|тель Грудецкаго|Костела Кс. ~~Іо|аннъ Даргевичъ~~[?]|Викентій Жу|раковскій Ію|ня тридцатаго|дня на Купинс|комъ кладбищѣ."],
+   "data": "1883-06-28",
+   "data_aktu": "1883-06-30",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Anna", "Korczwińska", "Andruszkiewicz", "75 lat", "jednodworka", ""],
+    ["mąż", "Antoni", "Korczwiński", "", "", "", ""],
+    ["syn", "Antoni", "Korczwiński", "", "", "", ""],
+    ["syn", "Kajetan", "Korczwiński", "", "", "", ""],
+    ["córka", "Agnieszka", "Korczwińska", "", "", "", ""],
+    ["córka", "Karolina", "Korczwińska", "", "", "", ""]
+   ],
+   "uwagi": "Odczyt nazwiska Korczwińska niepewny (możliwe też Korczyńska lub Korczewińska). W kolumnie pochówku wpisano najpierw ks. Jana Dargiewicza, potem proboszcza Wincentego Żurakowskiego; skreślenie pierwszego nazwiska niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "126",
+   "str": [201],
+   "margines": "Горбанюковъ",
+   "kolumny": ["3.", "1."],
+   "tekst": ["Тысяча восмсотъ во|семдесятъ третяго|Года Іюля третяго|дня въ М Грудкѣ умеръ|младенецъ Стани|славъ отъ конвулсіи", "Крестьянъ Ви|кентого и Пет|рунелійсъ[?] Бла|жескихъ[?] Горба|нюковъ законныхъ|супруговъ сынъ|имѣлъ отроду|одинъ годъ.", "Тѣло его похо|ронилъ Вика|рій упомянутаго|Костела Кс. Іо|аннъ Даргевичъ|Іюля пятаго|дня на Грудец|комъ приходскомъ|кладбищѣ"],
+   "data": "1883-07-03",
+   "data_aktu": "1883-07-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Stanisław", "Horbaniuk", "", "1 rok", "włościanin", ""],
+    ["ojciec", "Wincenty", "Horbaniuk", "", "", "włościanin", ""],
+    ["matka", "Petronela", "Horbaniuk", "Błażeska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Błażeska) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "127",
+   "str": [201],
+   "margines": "Мигаліовъ[?]",
+   "kolumny": ["4.", "9."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ третяго|года Іюля четверта|го дня въ с. Кормичу[?]|новомъ умерла дѣ|вица Павлина отъ|конвулсій", "Одставнаго Сол|дата Эліяша|и Еленны съ Гу|бановъ[?] Мигаліов[?]|законныхъ супругов|дочь имѣла отроду|девять лѣтъ.", "Тѣло ее похоро|нилъ Викарій|упомянутого|костела Кс. Іо|аннъ Даргевичъ|Іюля шестаго|дня на Грудецкомъ|приходскомъ кла|дбищѣ."],
+   "data": "1883-07-04",
+   "data_aktu": "1883-07-06",
+   "miejsce": "[?]",
+   "osoby": [
+    ["zmarły", "Paulina", "Migal", "", "9 lat", "panna", ""],
+    ["ojciec", "Eliasz", "Migal", "", "", "żołnierz dymisjonowany", ""],
+    ["matka", "Helena", "Migal", "Huban", "", "", ""]
+   ],
+   "uwagi": "Nazwisko Migal (możliwe też Migal/Michał-) i panieńskie matki Huban (możliwe Ruban) odczytane niepewnie. Nazwa wsi niepewna, w tekście „Кормичу|новомъ”; formy polskiej nie ustalono."
+  },
+  {
+   "typ": "Z",
+   "nr": "128",
+   "str": [201],
+   "margines": "Сокальскихъ",
+   "kolumny": ["13.", "73."],
+   "tekst": ["Тысяча восмсотъ во|семдесятъ третяго Го|да Іюля тринадца|таго дня въ М Грудкѣ|умеръ Павло Со|кальскій отъ старо|сти былъ приобщенъ|Св. таинами.", "Крестьянинъ|имѣлъ отроду|семдесятъ три|года Оставилъ|жену Аполонію|сыновей Игнатія|Вардоламѣ[?]. дочь|Іозефу.", "Тѣло его похо|ронилъ Викарій|упомянутого Ко|стела Кс. Іоаннъ|Даргевичъ Іюля|пятнадцатаго|дня на Грудецкомъ|приходскомъ клад|бищѣ."],
+   "data": "1883-07-13",
+   "data_aktu": "1883-07-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Paweł", "Sokalski", "", "73 lata", "włościanin", ""],
+    ["żona", "Apolonia", "Sokalska", "", "", "", ""],
+    ["syn", "Ignacy", "Sokalski", "", "", "", ""],
+    ["syn", "Bartłomiej", "Sokalski", "", "", "", ""],
+    ["córka", "Józefa", "Sokalska", "", "", "", ""]
+   ],
+   "uwagi": "Imię syna Bartłomiej odczytane niepewnie. Imię księdza częściowo zalane atramentem."
+  },
+  {
+   "typ": "Z",
+   "nr": "129",
+   "str": [201],
+   "margines": "Будусіовъ[?]",
+   "kolumny": ["15.", "4."],
+   "tekst": ["Тысяча восмсотъ восем|десятъ третяго Года Ію|ля пятнадцатого дня|въ М Грудкѣ умерла|дѣвица Агнѣшка|отъ крупы.", "Крестьянъ Мате|уша и Розаліи|съ Горецкой[?] Бу|дусіовъ[?] законныхъ|супруговъ дочь|имѣла отроду|четире года.", "Тѣло ее похоро|нилъ Викарій|упомянутого|костела Кс. Іо|аннъ Даргевичъ|Іюля семнадцата[го]|дня на Грудецкомъ|приходскомъ кладбищ[ѣ]"],
+   "data": "1883-07-15",
+   "data_aktu": "1883-07-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Agnieszka", "Buduś", "", "4 lata", "panna", ""],
+    ["ojciec", "Mateusz", "Buduś", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Buduś", "Horecka", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko Buduś (w tekście „Будусіовъ”) i panieńskie matki Horecka (możliwe Gorecka) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "130",
+   "str": [202],
+   "margines": "Тронсвиковъ[?]",
+   "kolumny": ["18", "72"],
+   "tekst": ["Тысяча восмсотъ во|семдесятъ третяго|Года Іюля восмнад|цатого дня въ с Бед|риховцахъ умерла|Агнѣшка Тронсви|кова[?] отъ старости|была приобщена|Св. таинами", "Крестьянка и|мѣла отъ роду|семдесятъ два|года вдова оста|вила сыновей|Матвея Игна|тія прихожан|ка Грудецкаго|костела", "Тѣло ее похо|ронилъ Насто|ятель Грудецкаго|Костела Кс. Ви|кентій Жура|ковскій Іюля|двадцатого дня|на Грудецкомъ|приходскомъ|Кладбищѣ."],
+   "data": "1883-07-18",
+   "data_aktu": "1883-07-20",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["zmarły", "Agnieszka", "Tronświk", "", "72 lata", "włościanka, wdowa", ""],
+    ["syn", "Mateusz", "Tronświk", "", "", "", ""],
+    ["syn", "Ignacy", "Tronświk", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko Tronświk odczytane niepewnie; środkowe litery poprawiane lub niewyraźne. Pierwsza cyfra numeru wpisu ukryta w zszyciu."
+  },
+  {
+   "typ": "Z",
+   "nr": "131",
+   "str": [202],
+   "margines": "Вышкоскихъ[?]",
+   "kolumny": ["18.", "60"],
+   "tekst": ["Тысяча восмсотъ во|семдесятъ третяго|Года Іюля восмнад|цатого дня въ М Куз|минѣ умеръ Ма|теушъ Вышкоскій[?]|отъ воспаленія|былъ приобщенъ Св|таинами.", "б. Однодворецъ|имѣлъ отроду|шесдесятъ лѣтъ|оставилъ жену|Екатерину.|Дочери Маріян|ну Регину и|Анну.", "Тѣло его похо|ронилъ Вика|рій упомяну|того Костела|Кс. Іоаннъ Дар|гевичъ Іюля|двадцатого дня|на Грудецкомъ|приходскомъ Кла|дбищѣ."],
+   "data": "1883-07-18",
+   "data_aktu": "1883-07-20",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["zmarły", "Mateusz", "Wyszkoski", "", "60 lat", "jednodworzec", ""],
+    ["żona", "Katarzyna", "Wyszkoska", "", "", "", ""],
+    ["córka", "Marianna", "Wyszkoska", "", "", "", ""],
+    ["córka", "Regina", "Wyszkoska", "", "", "", ""],
+    ["córka", "Anna", "Wyszkoska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko w tekście bez „в”: „Вышкоскій” (zapewne Wyszkowski), odczyt niepewny. Pierwsza cyfra numeru wpisu ukryta w zszyciu. Na prawym marginesie dopisek „то[?]”."
+  },
+  {
+   "typ": "Z",
+   "nr": "132",
+   "str": [202],
+   "margines": "Лысаковскихъ[?]",
+   "kolumny": ["20.", "25."],
+   "tekst": ["Тысяча восмсотъ во|семдесятъ третяго|Года Іюля двадцатого|дня въ с. Яромиркѣ|умерла Францишка[?]|~~[...]~~ка Лысаковска|отъ родовъ была при|общена Св таинами", "По билетна Сол|дата жена имѣ|ла отроду двад|цать пять лѣтъ|Оставила мужа|Варфоломея Лы|саковскаго и сы|на Антона.", "Тѣло ее похоро|нилъ Викарій|упомянутого|Костела Кс. Іо|аннъ Даргевичъ|Іюля двадцать|втораго дня на|Грудецкомъ при|ходскомъ клад|бищѣ."],
+   "data": "1883-07-20",
+   "data_aktu": "1883-07-22",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["zmarły", "Franciszka", "Łysakowska", "", "25 lat", "żona żołnierza", ""],
+    ["mąż", "Bartłomiej", "Łysakowski", "", "", "żołnierz", ""],
+    ["syn", "Antoni", "Łysakowski", "", "", "", ""]
+   ],
+   "uwagi": "Zmarła przy porodzie. Pierwsza cyfra numeru wpisu ukryta w zszyciu; nazwisko na marginesie słabo czytelne."
+  },
+  {
+   "typ": "Z",
+   "nr": "133",
+   "str": [202],
+   "margines": "Бѣнсицкихъ[?]",
+   "kolumny": ["25.", "35."],
+   "tekst": ["Тысяча восмсотъ во|семдесятъ третяго Го|да Іюля двадцать пя|таго дня въ М. Грудкѣ|умерла Дѣвица Ели|савета Бѣнсицка[?] отъ|чиходки[?] была приобщен[а]|Св таинами.", "б Однодворцовъ|Михаила и Ека|терины съ Орлос|кой[?] Бѣнсицкихъ[?]|законныхъ супру|говъ дочь имѣла отъ|роду тридцать пять|лѣтъ.", "Тѣло ее похоро|нилъ Викарій упо|мянутого Костела|Кс. Іоаннъ Дарге|вичъ Іюля двадцать|седмаго дня на Гру|децкомъ приход|скомъ кладбищѣ."],
+   "data": "1883-07-25",
+   "data_aktu": "1883-07-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Elżbieta", "Biensicka", "", "35 lat", "panna, jednodworka", ""],
+    ["ojciec", "Michał", "Biensicki", "", "", "jednodworzec", ""],
+    ["matka", "Katarzyna", "Biensicka", "Orłoska", "", "jednodworka", ""]
+   ],
+   "uwagi": "Nazwisko Biensicka (możliwe Bieńsicka/Bieniecka) i panieńskie matki Orłoska (zapewne Orłowska) odczytane niepewnie. Pierwsza cyfra numeru wpisu ukryta w zszyciu."
+  },
+  {
+   "typ": "Z",
+   "nr": "134",
+   "str": [202],
+   "margines": "Михальскихъ[?]",
+   "kolumny": ["27", "31."],
+   "tekst": ["Тысяча восмсотъ во|семдесятъ третяго Года|Іюля двадцать седмаго|дня въ М Грудкѣ умер|ла Екатерина Ми|хальска отъ родовъ|была приобщена Св та|инами.", "Крестьянка имѣ|ла отроду тридцать|одинъ годъ Остави|ла Мужа Станис|лава Михальскаго|дочери Маріянну|Антонину. При|хожанка Грудецкого|костела", "Тѣло ее похоро|нилъ Викарій|упомянутого Кос|тела Кс. Іоаннъ|Даргевичъ Іюля|двадцать девятого|дня на Грудецкомъ|приходскомъ Кладбищѣ"],
+   "data": "1883-07-27",
+   "data_aktu": "1883-07-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Katarzyna", "Michalska", "", "31 lat", "włościanka", ""],
+    ["mąż", "Stanisław", "Michalski", "", "", "", ""],
+    ["córka", "Marianna", "Michalska", "", "", "", ""],
+    ["córka", "Antonina", "Michalska", "", "", "", ""]
+   ],
+   "uwagi": "Zmarła przy porodzie. Pierwsza cyfra numeru wpisu ukryta w zszyciu; nazwisko na marginesie słabo czytelne."
+  }
+ ],
+ "inne": ""
+}

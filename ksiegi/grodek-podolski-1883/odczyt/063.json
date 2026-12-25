@@ -1,0 +1,125 @@
+{
+ "strony": [63, 64],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "178",
+   "str": [63, 64],
+   "margines": "Гаіовскихъ",
+   "kolumny": ["", "83", "15", "17"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго Года|Іюля семнадцатого дня въ Грудецкомъ Рим|ко Католическомъ Приходскомъ Костелѣ|окрещена дѣвица по Имени Людовика|Кс Іоанномъ Даргевичемъ Викаріемъ у|помянутого Костела съ совершеніемъ в|сѣхъ обрядовъ таинства", "Крестьянъ Петра и|Маріянны съ Мазуровъ|Гаіовскихъ законныхъ|супруговъ дочь родивша|яся Іюля пятнадцатого|дня въ Д Людвиполе", "Воспріемниками были Кре|стьянѣ Войцехъ Гаіовскій|съ Елисаветою Петра Ру|виньскаго женою."],
+   "data": "1883-07-15",
+   "data_aktu": "1883-07-17",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Ludwika", "Gajowska", "", "", "", ""],
+    ["ojciec", "Piotr", "Gajowski", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Gajowska", "Mazur", "", "włościanka", ""],
+    ["chrzestny", "Wojciech", "Gajowski", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Ruwińska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Рувиньскаго) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "179",
+   "str": [63, 64],
+   "margines": "Бурликовъ",
+   "kolumny": ["96", "", "12", "17"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго|Года Іюля семнадцатого дня въ Грудецкомъ|Римско Католическомъ Приходскомъ Ко|стелѣ окрещенъ младенецъ по Имени|Иванъ Кс Іоаномъ Даргевичемъ Викаріемъ|упомянутого костела съ совершеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ Подольской|Каменецкаго уѣзда Грудец|кой Волости Станислава|и Маріянны съ Савичскихъ[?]|Бурликовъ законныхъ|супруговъ сынъ родившійся|Іюля двинадцатого дня|1883 Года въ Д. Людвиполе", "Воспріемниками были|Крестьянѣ Матвей Са|вѣтевскій[?] съ Екатериною|Михаила Карпиньскаго|женою."],
+   "data": "1883-07-12",
+   "data_aktu": "1883-07-17",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Jan", "Burlik", "", "", "", ""],
+    ["ojciec", "Stanisław", "Burlik", "", "", "włościanin", "gmina Gródek, powiat kamieniecki"],
+    ["matka", "Marianna", "Burlik", "Sawicka", "", "włościanka", "gmina Gródek, powiat kamieniecki"],
+    ["chrzestny", "Mateusz", "Sawitewski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Karpińska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Савичскихъ?) i nazwiska chrzestnego (Савѣтевскій?)."
+  },
+  {
+   "typ": "U",
+   "nr": "180",
+   "str": [63, 64],
+   "margines": "Жвѣловскихъ[?]",
+   "kolumny": ["", "84", "10", "17"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго|Года Іюля семнадцатого дня въ Грудецкомъ|Римско Католическомъ Приходскомъ|Костелѣ окрещена дѣвица по Имени|Юлія Кс Іоанномъ Даргевичемъ Ви|каріемъ упомянутого Костела съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Викентого|и Маріянны съ Зѣмбиц|кихъ Жвѣловскихъ[?] за|конныхъ супруговъ дочь|родившаяся Іюля десятого|дня въ М Грудкѣ", "Воспріемниками были|Крестьянѣ Петръ Ко|люда съ Юліею Шостаго|вою вдовою."],
+   "data": "1883-07-10",
+   "data_aktu": "1883-07-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Żwiłowska", "", "", "", ""],
+    ["ojciec", "Wincenty", "Żwiłowski", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Żwiłowska", "Ziembicka", "", "włościanka", ""],
+    ["chrzestny", "Piotr", "Koluda", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Szostak", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Жвѣловскихъ, możliwe też Жвыловскихъ lub Жиловскихъ. Nazwisko chrzestnej zapisane „Шостаговою”."
+  },
+  {
+   "typ": "U",
+   "nr": "181",
+   "str": [63, 64],
+   "margines": "Паіосиковъ[?]",
+   "kolumny": ["", "85", "16", "17"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго Года|Іюля семнадцатого дня въ Грудецкомъ Римско|Католическомъ Приходскомъ Костелѣ окре|щена дѣвица по Имени Маріянна Кс|Іоанномъ Даргевичемъ Викаріемъ упомя|нутого костела съ совершеніемъ всѣхъ обря|довъ таинства", "Крестьянъ Ивана и Мар|іянны съ Нохманевичовъ[?]|Пагосиковъ[?] законныхъ|супруговъ дочь родившая|ся Іюля шеснадцатого|дня въ М Грудкѣ", "Воспріемниками были|Крестьянѣ Иванъ Федощукъ|съ Анною Іосифа Пискорша[?]|женою", "На"],
+   "data": "1883-07-16",
+   "data_aktu": "1883-07-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Pagosik", "", "", "", ""],
+    ["ojciec", "Jan", "Pagosik", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Pagosik", "Nochmanowicz", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Fedoszczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Piskorsz", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: na marginesie jakby Паіосиковъ, w kolumnie rodziców Пагосиковъ lub Пачосиковъ (możliwe Paczosik). Nazwisko panieńskie matki niepewne (Нохманевичовъ lub Лохманевичовъ). Nazwisko chrzestnej niepewne (Пискорша lub Пискорта). W kolumnie podpisów samo „На”."
+  },
+  {
+   "typ": "U",
+   "nr": "182",
+   "str": [63, 64],
+   "margines": "Собковыхъ",
+   "kolumny": ["97", "", "15", "19[?]"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго Года|Іюля девятнадцатого дня въ Грудецкомъ Римско Ка|толическомъ Приходскомъ Костелѣ окрещенъ|Младенецъ по Имени Викентій Кс Іоанномъ|Даргевичемъ Викаріемъ упомянутои Костела|съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Подольской|Губер Проскуровскаго Уѣзда|Ярмолинецкой Волости|Франца и Еленны съ Ган|чаровъ Собковыхъ законныхъ|супруговъ сынъ родившій|ся Іюля пятнадцатого|дня 1883 Года въ с. Олексинку[?]|Подлѣсномъ", "Воспріемниками были|Крестьянѣ Казимиръ Му|зыка съ Маріянною Ивана|Крываго женою."],
+   "data": "1883-07-15",
+   "data_aktu": "1883-07-19",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Wincenty", "Sobkowy", "", "", "", ""],
+    ["ojciec", "Franciszek", "Sobkowy", "", "", "włościanin", "gmina Jarmolińce, powiat płoskirowski"],
+    ["matka", "Helena", "Sobkowy", "Hanczar", "", "włościanka", "gmina Jarmolińce, powiat płoskirowski"],
+    ["chrzestny", "Kazimierz", "Muzyka", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Krywy", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Dzień chrztu w kolumnie liczbowej wygląda jak 10 lub 19; w tekście słownie dziewiętnasty. Nazwisko rodziców w dopełniaczu (Собковыхъ), możliwa forma Sobków. Odczyt nazwy miejscowości niepewny. Karta uszkodzona (rozdarcie przy zszyciu)."
+  },
+  {
+   "typ": "U",
+   "nr": "183",
+   "str": [63, 64],
+   "margines": "Мазуровъ",
+   "kolumny": ["", "86", "20", "21"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго Го|да Іюля двадцать первого дня въ Грудецкомъ|Римско Католическомъ Приходскомъ Ко|стелѣ окрещена дѣвица по Имени Ю|лія Кс Іоанномъ Даргевичемъ Вика|ріемъ упомянутого Костела съ[?] совер|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Антона|и Викторіи съ Чвѣрскихъ[?]|Мазуровъ законныхъ суп|руговъ дочь родившаяся|Ию[...] двадцатого дня|въ М Грудкѣ", "Воспріемниками были|Крестьянѣ Николай Вой|товичъ съ Францишкою|Петра Зѣмбицкаго женою"],
+   "data": "1883-07-20",
+   "data_aktu": "1883-07-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Mazur", "", "", "", ""],
+    ["ojciec", "Antoni", "Mazur", "", "", "włościanin", ""],
+    ["matka", "Wiktoria", "Mazur", "Ćwierska", "", "włościanka", ""],
+    ["chrzestny", "Mikołaj", "Wojtowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Ziembicka", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Чвѣрскихъ, możliwe Чверскихъ lub Чеерскихъ). Karta uszkodzona: nazwa miesiąca urodzenia częściowo nieczytelna, lipiec przyjęty według kolumny liczbowej i daty chrztu."
+  }
+ ],
+ "inne": ""
+}

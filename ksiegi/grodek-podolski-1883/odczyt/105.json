@@ -1,0 +1,125 @@
+{
+ "strony": [105, 106],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "302",
+   "str": [105, 106],
+   "margines": "Малецкій",
+   "kolumny": ["161", "", "5", "8"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго|Года Ноября восмаго дня въ Грудецкомъ Рим|ско Католическомъ Приходскомъ Косте|лѣ окрещенъ младенецъ по Имени|Брониславъ КС Іоанномъ Даргевичемъ[?]|Викаріемъ упомянутого Костела съ совер|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Подольской|Губер Каменецкаго Уѣз|да Грудецкой Волости|Ивана и Доминцели[?]|съ Гановъ[?] Малецкихъ|законныхъ супруговъ сынъ ро|дившійся Ноября пятаго|дня 1883 Года въ М Грудкѣ", "Воспріемниками были|Крестьянѣ Іосифъ Ганъ[?]|съ Елисаветою Собести|яна Роговскаго женою", ""],
+   "data": "1883-11-05",
+   "data_aktu": "1883-11-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Malecki", "", "", "", ""],
+    ["ojciec", "Jan", "Malecki", "", "", "włościanin", "Gródek"],
+    ["matka", "Domicela", "Malecka", "Gan", "", "włościanka", "Gródek"],
+    ["chrzestny", "Józef", "Gan", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Rogowska", "", "", "żona Sebastiana", ""]
+   ],
+   "uwagi": "Imię matki zapisane niewyraźnie (Domicela?); nazwisko panieńskie matki i nazwisko chrzestnego (Gan) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "303",
+   "str": [105, 106],
+   "margines": "Загурскій",
+   "kolumny": ["162", "", "9", "10"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго года|Ноября десятого дня въ Грудецкомъ Римско|Католическомъ Приходскомъ Костелѣ окре|щенъ младенецъ по Имени Францъ КС Іо|аномъ Даргевичемъ[?] Викаріемъ упомянутого|Костела съ совершеніемъ всѣхъ обрядовъ та|инства.", "Крестьянъ Подольской Губ|Каменецкаго Уѣзда Грудец|кой Волости Ивана и Мар|іянны[?] съ Долинскихъ За|гурскихъ законныхъ супру|говъ сынъ родившійся Ноября|девятого дня 1883 года въ М|Грудкѣ", "Воспріемниками бы|ли Крестьянѣ Иванъ Барано[?]|съ Феклею Матвея Загурс|каго женою", ""],
+   "data": "1883-11-09",
+   "data_aktu": "1883-11-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Zagurski", "", "", "", ""],
+    ["ojciec", "Jan", "Zagurski", "", "", "włościanin", "Gródek"],
+    ["matka", "Marianna", "Zagurska", "Dolińska", "", "włościanka", "Gródek"],
+    ["chrzestny", "Jan", "Barano", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Zagurska", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego dochodzi do linii kolumny, odczyt niepewny (Барано..., być może niedokończone). Imię matki na przełomie wierszy niewyraźne (Marianna?)."
+  },
+  {
+   "typ": "U",
+   "nr": "304",
+   "str": [105, 106],
+   "margines": "Рудницкій",
+   "kolumny": ["163", "", "12", "13"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго Года|Ноября тринадцатого дня въ Грудецкомъ|Римско Католическомъ Приходскомъ Косте|лѣ Окрещенъ младенецъ по Имени Андрей|КС Іоанномъ Даргевичемъ[?] Викаріемъ упо|мянутого Костела съ совершеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ Подольской Губер|Каменецкаго Уѣзда Купинс|кой Волости Антона|и Агнѣшки съ Ситночу[?]|ковъ[?] Рудницкихъ закон|ныхъ супруговъ сынъ родив|шійся Ноября двинадцатого|дня 1883 года въ М. Купинѣ", "Воспріемниками были|Салдатъ Мартинъ Сави|чевскій[?] съ Юліею Ивана|Рейтеровскаго[?] женою", ""],
+   "data": "1883-11-12",
+   "data_aktu": "1883-11-13",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Andrzej", "Rudnicki", "", "", "", ""],
+    ["ojciec", "Antoni", "Rudnicki", "", "", "włościanin", "Kupin"],
+    ["matka", "Agnieszka", "Rudnicka", "Sitnoczuk", "", "włościanka", "Kupin"],
+    ["chrzestny", "Marcin", "Sawiczewski", "", "", "żołnierz", ""],
+    ["chrzestna", "Julia", "Rejterowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki bardzo niepewne (Ситночуковъ?). Nazwiska chrzestnych (Sawiczewski, Rejterowska) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "305",
+   "str": [105, 106],
+   "margines": "Балицкихъ[?]",
+   "kolumny": ["", "142", "12", "13"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго года|Ноября тринадцатого дня въ Грудецкомъ Римс|ко Католическомъ Приходскомъ Костелѣ окре|щена дѣвица по Имени Агнѣшка КС Іоанномъ|Даргевичемъ[?] Викаріемъ упомянутого Косте|ла съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Каѣтана|и Францишки съ Кро|таковъ[?] Балицкихъ за|конныхъ супруговъ дочь|родившаяся Ноября двинад|цатого дня въ М Грудкѣ.", "Воспріемниками были|Крестьянѣ Францъ Низѣ|вичъ[?] съ Францишкою Ива|на Низѣвича[?] женою", "Стс[?]"],
+   "data": "1883-11-12",
+   "data_aktu": "1883-11-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Balicka", "", "", "", ""],
+    ["ojciec", "Kajetan", "Balicki", "", "", "włościanin", "Gródek"],
+    ["matka", "Franciszka", "Balicka", "Krotak", "", "włościanka", "Gródek"],
+    ["chrzestny", "Franciszek", "Niziewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Niziewicz", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Кротаковъ? pierwsza litera drugiego wiersza przy zszyciu niewyraźna). Nazwisko chrzestnych (Niziewicz) – odczyt niepewny. W kolumnie podpisów krótki nieczytelny dopisek."
+  },
+  {
+   "typ": "U",
+   "nr": "306",
+   "str": [105, 106],
+   "margines": "Слободзяновъ",
+   "kolumny": ["164", "", "12", "13"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго Года|Ноября тринадцатого дня въ Грудецкомъ Римс|ко Католическомъ Приходскомъ Костелѣ окре|щенъ младенецъ по Имени Станиславъ|КС Іоанномъ Даргевичемъ[?] Викаріемъ упо|мянутого Костела съ совершеніемъ [...] [об][?]|рядовъ таинства", "Крестьянъ Подольской Гу|бер Проскуровскаго Уѣзда|Кузминской Волости Пет|ра и Розаліи съ Банасовъ|Слободзяновъ законныхъ|супруговъ сынъ родившійся|Ноября[?] двинадцатого дня|1883 года въ С Кременной", "Воспріемниками были|Крестьянѣ Иванъ Слобо|дзянъ съ Екатериною Ивана|Гнота[?] женою", ""],
+   "data": "1883-11-12",
+   "data_aktu": "1883-11-13",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Stanisław", "Słobodzian", "", "", "", ""],
+    ["ojciec", "Piotr", "Słobodzian", "", "", "włościanin", "Krzemienna"],
+    ["matka", "Rozalia", "Słobodzian", "Banas", "", "włościanka", "Krzemienna"],
+    ["chrzestny", "Jan", "Słobodzian", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Gnot", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Karta naddarta przy zszyciu: uszkodzony koniec przedostatniego wiersza tekstu chrztu i słowo „Ноября” w kolumnie rodziców. Nazwisko chrzestnej (Gnot) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "307",
+   "str": [105, 106],
+   "margines": "Шараварскій",
+   "kolumny": ["165", "", "2", "14"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго года|Ноября четырнадцатого дня въ Грудец|комъ Римско Католическомъ Приходс|комъ Костелѣ окрещенъ младенецъ по Име|ни Михаилъ КС Іоанномъ Дарге|вичемъ[?] Викаріемъ упомянут[...] Кос[...]|ла съ совершеніемъ всѣхъ обрядовъ та|инства", "Крестьянъ Подольской Губер|Каменецкаго Уѣзда Купинс|кой Волости Ивана и|Павлины съ Радюковъ[?]|Шараварскихъ законныхъ|[...]говъ[?] сынъ родивша|гося[?] Ноября второго дня|1883 года въ С. Зава|динцахъ[?]", "Воспріемниками были|Крестьянѣ Лука Оздоба|съ Францишкою Мойсея|Шараварскаго женою", ""],
+   "data": "1883-11-02",
+   "data_aktu": "1883-11-14",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Michał", "Szarawarski", "", "", "", ""],
+    ["ojciec", "Jan", "Szarawarski", "", "", "włościanin", "Zawadyńce"],
+    ["matka", "Paulina", "Szarawarska", "Radiuk", "", "włościanka", "Zawadyńce"],
+    ["chrzestny", "Łukasz", "Ozdoba", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Szarawarska", "", "", "żona Mojżesza", ""]
+   ],
+   "uwagi": "Karta naddarta przy zszyciu, część słów uszkodzona. Nazwisko panieńskie matki niepewne (Радюковъ?). Nazwa miejscowości częściowo niewyraźna (Завадинцахъ?)."
+  }
+ ],
+ "inne": ""
+}

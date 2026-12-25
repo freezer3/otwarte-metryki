@@ -1,0 +1,98 @@
+{
+ "strony": [124, 125],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "1",
+   "str": [124],
+   "margines": "Мушвѣнскихъ[?]",
+   "kolumny": ["16"],
+   "tekst": ["…|третяго … Января|шеснадцатого|… Грудецкомъ|…|… Кс. Викен|тій Жураковскій На|стоятель упомяну|того костела|…|… шестаго|… дѣвятого …|шеснадцатого …|… Января …|…", "Крестьянинъ Іосифъ|Мушвенскій[?] холостъ|лѣтъ тридцать двохъ|съ Крестьянкою Ека|териною Сагадино[?]|вою дѣвицею лѣтъ|двадцать двохъ обп|ихъ съ М. Грудка|тогожъ Костела.|…", "Крестьянки Маро[?]|ліи[?] Мушвенской[?]|незаконно прожив[?]|тія[?] …|… Крестьян|Станислава и Ан|ны съ Кокоскихъ[?]|Сагадиновъ[?]|…|… Крестьян|Андрея Кули[?]|та[?] Іосифа Цы[?]|бень[?].|…"],
+   "data": "1883-01-16",
+   "data_aktu": "1883-01-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Józef", "Muszwieński", "", "32 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Katarzyna", "Sagadin", "", "22 lata", "włościanka, panna", "Gródek"],
+    ["matka pana młodego", "Marcela [?]", "Muszwieńska", "", "", "włościanka", ""],
+    ["ojciec panny młodej", "Stanisław", "Sagadin", "", "", "włościanin", ""],
+    ["matka panny młodej", "Anna", "Sagadin", "Kokoska [?]", "", "włościanka", ""],
+    ["świadek", "Andrzej", "Kulita [?]", "", "", "włościanin", ""],
+    ["świadek", "Józef", "Cybeń [?]", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Pan młody nieślubny: podano tylko matkę, z dopiskiem o nieślubnym pochodzeniu (odczyt „незаконно прожив|тія” niepewny). Imię matki pana młodego wchodzi w zszycie, odczyt niepewny. Niepewny odczyt nazwisk: Muszwieński (możliwe Muszbiński / Muszwiński), Sagadin (możliwe Sahadyn; w kolumnie nowożeńców zapis z „-ино-” lub „-ано-”), Kokoska, Kulita, Cybeń."
+  },
+  {
+   "typ": "M",
+   "nr": "2",
+   "str": [124],
+   "margines": "Лысаковскихъ",
+   "kolumny": ["16"],
+   "tekst": ["…|третяго … Января|шеснадцатого|… Грудецкомъ|…|… Кс. Іоаннъ|Даргевичъ Викарій|упомянутого Костела|…|… шестаго|… девятого …|шеснадцатого …|… Января …|…", "Крестьянинъ Андрей|Лысаковскій вдовъ по|первому браку лѣтъ|тридцать восмь съ|С. Яромирки съ Крест|янкою Іюзефою|Доброгорскою дѣвицею|лѣтъ девятнадцати|съ Д Людвиполя обп|ихъ Грудецкаго Косте|ла.|…", "Крестьянъ Анто|на и Екатерины|Лысаковскихъ|…|… Крестьян|Войцѣха и Те|резіи Доброгорс|кихъ|…|… Крестъ|янъ Михаилъ|Бурликъ[?] Ан|тонъ Фаворо[?]|вичъ[?].|…"],
+   "data": "1883-01-16",
+   "data_aktu": "1883-01-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Andrzej", "Łysakowski", "", "38 lat", "włościanin, wdowiec", "Jaromirka"],
+    ["panna młoda", "Józefa", "Dobrogórska", "", "19 lat", "włościanka, panna", "Ludwipol"],
+    ["ojciec pana młodego", "Antoni", "Łysakowski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Katarzyna", "Łysakowska", "", "", "włościanka", ""],
+    ["ojciec panny młodej", "Wojciech", "Dobrogórski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Teresa", "Dobrogórska", "", "", "włościanka", ""],
+    ["świadek", "Michał", "Burlik [?]", "", "", "włościanin", ""],
+    ["świadek", "Antoni", "Faworowicz [?]", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Pan młody wdowiec po pierwszym małżeństwie. Niepewny odczyt nazwisk świadków: Burlik, Faworowicz (możliwe Fagorowicz / Fedorowicz)."
+  },
+  {
+   "typ": "M",
+   "nr": "3",
+   "str": [125],
+   "margines": "Горчвѣцовъ[?]",
+   "kolumny": ["23"],
+   "tekst": ["…|третяго … Января|двадцать третяго|… Грудецкомъ|…|… Кс. Іоаннъ|Даргевичъ Викарій|упомянутого Косте|ла|…|… шестаго|… девятого …|шеснадцатого …|… Января …|…", "Побилетній Салдатъ|Иванъ Горчвеца[?] холо|стъ лѣтъ двадцать|пяти съ Д. Людвипо|ля съ Крестьянкою|Маріянною Овсяко|вою дѣвицею лѣтъ|восмнадцати обп|ихъ Грудецкаго Косте|ла она съ Ксендзовои|Слободки.|…", "Крестьянъ Вой|цѣха и Екатери|ны Горчвецовъ[?]|…|… Крестьянъ|Блажея и Ядвиги|съ Квасніовской[?] Ов|сяковъ|…|… Кресть|янъ Иванъ Бу|ковскій Варфо|ломеи Крочакъ[?]|[...]|…"],
+   "data": "1883-01-23",
+   "data_aktu": "1883-01-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Gorczwieca [?]", "", "25 lat", "żołnierz, kawaler", "Ludwipol"],
+    ["panna młoda", "Marianna", "Owsiak", "", "18 lat", "włościanka, panna", "Ksiendzowa Słobódka"],
+    ["ojciec pana młodego", "Wojciech", "Gorczwieca [?]", "", "", "włościanin", ""],
+    ["matka pana młodego", "Katarzyna", "Gorczwieca [?]", "", "", "włościanka", ""],
+    ["ojciec panny młodej", "Błażej", "Owsiak", "", "", "włościanin", ""],
+    ["matka panny młodej", "Jadwiga", "Owsiak", "Kwaśniowska [?]", "", "włościanka", ""],
+    ["świadek", "Jan", "Bukowski", "", "", "włościanin", ""],
+    ["świadek", "Bartłomiej", "Kroczak [?]", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Pan młody: żołnierz urlopowany („побилетній салдатъ”). Niepewny odczyt nazwiska pana młodego: Gorczwieca (możliwe Gorczyca / Gorczwica / Gorzbieca); na marginesie forma w dopełniaczu liczby mnogiej. Niepewne także Kwaśniowska i Kroczak. Pod nazwiskami świadków krótki nieczytelny dopisek przy krawędzi kolumny."
+  },
+  {
+   "typ": "M",
+   "nr": "4",
+   "str": [125],
+   "margines": "Гульковъ",
+   "kolumny": ["23"],
+   "tekst": ["…|третяго … Января|двадцать третяго|… Грудецкомъ|…|… Кс. Іоаннъ|Даргевичъ Викарій|упомянутои Кос|тела|…|… шестаго|… девятои …|шеснадцатого …|… Января …|…", "Крестьянъ Блажея|Гульки холоста лѣтъ|двадцать четирохъ|съ Ксендзовои Слободки|съ Крестьянкою|Іосифою Колю|довою дѣвицею|лѣтъ восмнадцати|съ С. Бедриковецъ[?]|обѣихъ упомянутого|Костела.|…", "Крестьянъ Григо|рія и Маріянны|съ Навроцкои Гуль|ковъ …|… Крестьян|Николая и Агаты|съ Барановъ Колю|довъ|…|… Крестья|нъ Блажея|Гульки Іоси|фа Колюдзи[?]|…"],
+   "data": "1883-01-23",
+   "data_aktu": "1883-01-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Błażej", "Gulka", "", "24 lata", "włościanin, kawaler", "Ksiendzowa Słobódka"],
+    ["panna młoda", "Józefa", "Koluda", "", "18 lat", "włościanka, panna", "Bedrykowce [?]"],
+    ["ojciec pana młodego", "Grzegorz", "Gulka", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Gulka", "Nawrocka", "", "włościanka", ""],
+    ["ojciec panny młodej", "Mikołaj", "Koluda", "", "", "włościanin", ""],
+    ["matka panny młodej", "Agata", "Koluda", "Baran", "", "włościanka", ""],
+    ["świadek", "Błażej", "Gulka", "", "", "włościanin", ""],
+    ["świadek", "Józef", "Koluda [?]", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Świadek Błażej Gulka nosi to samo imię i nazwisko co pan młody; tak w księdze. Nazwisko Gulka może brzmieć też Hulka (ros. Г), a Koluda – Koluda / Kolędа, w księdze „Колюд-”. Końcówka nazwiska świadka Józefa niepewna. Odczyt nazwy wsi Bedrykowce niepewny."
+  }
+ ],
+ "inne": ""
+}

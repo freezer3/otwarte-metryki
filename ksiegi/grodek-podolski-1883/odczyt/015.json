@@ -1,0 +1,127 @@
+{
+ "strony": [15, 16],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "34",
+   "str": [15, 16],
+   "margines": "Дозорцовъ",
+   "kolumny": ["19", "", "24", "25"],
+   "tekst": ["Тысяча восемсотъ восемдсятъ тре|тяго Года Январія двадцать пятаго|дня въ Грудецкомъ Римско Католи|ческомъ Приходскомъ Костелѣ окре|щенъ младенецъ Францъ Кс. Ви|кѣнтіемъ Жураковскимъ Настоя|телемъ упомянутого Костела съ|совершеніемъ всѣхъ обрядовъ таин|ства.", "Побилетнаго Салдата Подоль|ской Губер Каменецкаго Уѣзда|Грудецкой Волости Іосифа|и Зофіи съ Буковской Дозор|цовъ законыхъ супруговъ сынъ ро|дившійся Января двадцать чет|вертаго дня 1883 Года въ М Грудкѣ.", "Воспріемниками|были Крестьянѣ|Іосифъ Киньчвкъ[?] съ|Марійною Войцѣха|Малиновскаго Женою"],
+   "data": "1883-01-24",
+   "data_aktu": "1883-01-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Dozorec", "", "", "", ""],
+    ["ojciec", "Józef", "Dozorec", "", "", "żołnierz urlopowany", "Gródek"],
+    ["matka", "Zofia", "Dozorec", "Bukowska", "", "", "Gródek"],
+    ["chrzestny", "Józef", "Kińczyk", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Malinowska", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne (Kińczyk?). Nazwisko dziecka w księdze tylko w formie „Дозорцовъ”; forma podstawowa (Dozorec lub Dozorca) niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "35",
+   "str": [15, 16],
+   "margines": "Ленговъ[?]",
+   "kolumny": ["", "16", "23", "25"],
+   "tekst": ["Тысяча восемсотъ восемдсятъ третяго|Года Января двадцать пятаго дня въ Гру|децкомъ Римско Католическомъ Приход|скомъ Костелѣ окрещена дѣвица по|Имени Агнѣшка Кс. Викѣнтіемъ Жу|раковскимъ Настоятелемъ упомянутого|Костела съ совершеніемъ всѣхъ обрядовъ та|инства.", "Крестьянъ Антона и Маркелліаны[?]|съ Рудницкой Ленговъ законыхъ|супруговъ дочь родившаяся Января|двадцать третяго дня въ М Грудкѣ", "Воспріемниками|были Крестьянѣ|Иванъ Ленговъ съ Лу|кіею Степана Кинь|чвка[?] Женою."],
+   "data": "1883-01-23",
+   "data_aktu": "1883-01-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Leng", "", "", "", ""],
+    ["ojciec", "Antoni", "Leng", "", "", "włościanin", "Gródek"],
+    ["matka", "Marcelina", "Leng", "Rudnicka", "", "", "Gródek"],
+    ["chrzestny", "Jan", "Leng", "", "", "włościanin", ""],
+    ["chrzestna", "Łucja", "Kińczyk", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: „Ленговъ”, możliwe też „Лсиговъ” lub „Лонговъ” (Leng / Long). Imię matki (Marcelina?) i nazwisko chrzestnej (Kińczyk?) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "36",
+   "str": [15, 16],
+   "margines": "Колюдовъ",
+   "kolumny": ["20", "", "25", "26"],
+   "tekst": ["Тысяча восемсотъ восемдсятъ третяго|Года Январія двадцать шестаго дня|въ Грудецкомъ Римско Католическомъ|Приходскомъ Костелѣ окрещенъ младе|нецъ по Имени Павло Кс. Викѣнтіемъ|Жураковскимъ Настоятелемъ упомяну|того Костела съ совершеніемъ всѣхъ обря|довъ таинства", "Крестьянъ Подольской Губерніи|Проскуровскаго уѣзда Кузминьской|Волости Ивана и Анны съ Бе|резовой[?] Колюдовъ законыхъ суп|руговъ сынъ, родившійся Января|двадцать пятаго дня 1883 года въ|С Бедриховцахъ", "Воспріемниками|были Крестьянѣ|Григорій Колюда съ|Марійною Петра|Тржевика[?] Женою."],
+   "data": "1883-01-25",
+   "data_aktu": "1883-01-26",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Paweł", "Koluda", "", "", "", ""],
+    ["ojciec", "Jan", "Koluda", "", "", "włościanin", "gmina Kuźmin, powiat płoskirowski"],
+    ["matka", "Anna", "Koluda", "Berezowa", "", "", "gmina Kuźmin, powiat płoskirowski"],
+    ["chrzestny", "Grzegorz", "Koluda", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Trzewik", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko panieńskie matki (Berezowa?) i nazwisko chrzestnej (Trzewik?)."
+  },
+  {
+   "typ": "U",
+   "nr": "37",
+   "str": [15, 16],
+   "margines": "Федощуковъ[?]",
+   "kolumny": ["21", "", "25", "27"],
+   "tekst": ["Тысяча восемсотъ восемдсятъ третяго Го|да Января двадцать седмаго дня въ Грудец|комъ Римско Католическомъ Приходскомъ|Костелѣ окрещенъ Младенецъ по Имени|Викѣнтій Кс. Викѣнтіемъ Жураковскимъ|Настоятелемъ упомянутого Костела съ совер|шеніемъ всѣхъ обрядовъ таинства", "Одставнаго Салдата Подольской Гу|берніи Каменецкаго уѣзда Грудец|кой Волости Антона и Екатерины|съ Экштыновыхъ[?] Федощуковъ[?] закон|ныхъ супруговъ сынъ родившійся Ян|варя двадцать пятаго дня 1883 года|въ Д. Людвиполе.", "Воспріемниками|были Крестьянѣ Ан|тонъ Линокъ[?] съ Мар|целиною Михаила|Бурлика[?] Женою."],
+   "data": "1883-01-25",
+   "data_aktu": "1883-01-27",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Wincenty", "Fedoszczuk", "", "", "", ""],
+    ["ojciec", "Antoni", "Fedoszczuk", "", "", "żołnierz dymisjonowany", "Ludwipol"],
+    ["matka", "Katarzyna", "Fedoszczuk", "", "", "", "Ludwipol"],
+    ["chrzestny", "Antoni", "Linok", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Burlik", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki nieczytelne (w tekście odczyt przybliżony „Экштыновыхъ”), dlatego pominięte w wykazie osób. Niepewne także: nazwisko dziecka (Fedoszczuk / Fedaszczuk / Fedońciuk?), chrzestnego (Linok?) i chrzestnej (Burlik / Burlak?)."
+  },
+  {
+   "typ": "U",
+   "nr": "38",
+   "str": [15, 16],
+   "margines": "Плютовъ",
+   "kolumny": ["", "17", "26", "28"],
+   "tekst": ["Тысяча восемсотъ восемдсятъ третяго Го|да Января двадцать восмаго дня въ Грудец|комъ Римско Католическомъ Приходскомъ Ко|стелѣ окрещена дѣвица по Имени Мар|іянна Кс. Іоанномъ Даргевичемъ[?] Викаріемъ|упомянутого Костела съ совершеніемъ всѣхъ|обрядовъ таинства", "Побилетнаго Салдата Ивана и Ю|ліи[?] съ Слободзяновъ Плютовъ закон|ныхъ супруговъ дочь родившаяся|Января двадцать шестаго дня въ|М. Грудкѣ.", "Воспріемниками|были Крестьянѣ|Павло Квасніовскій[?]|съ Марійною Степана|Буцлыка[?] Женою."],
+   "data": "1883-01-26",
+   "data_aktu": "1883-01-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Pluta", "", "", "", ""],
+    ["ojciec", "Jan", "Pluta", "", "", "żołnierz urlopowany", "Gródek"],
+    ["matka", "Julia", "Pluta", "Słobodzian", "", "", "Gródek"],
+    ["chrzestny", "Paweł", "Kwaśniowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Bucłyk", "", "", "żona Szczepana", ""],
+    ["ksiądz", "Jan", "Dargiewicz", "", "", "wikariusz", "Gródek"]
+   ],
+   "uwagi": "Imię matki uszkodzone plamą (Julia?). Niepewne: nazwisko chrzestnego (Kwaśniowski / Kwaśniewski?), chrzestnej (Bucłyk?) i księdza (Dargiewicz?). Nazwisko dziecka w księdze w formie „Плютовъ” (Pluta lub Plut)."
+  },
+  {
+   "typ": "U",
+   "nr": "39",
+   "str": [15, 16],
+   "margines": "Казимѣный[?]",
+   "kolumny": ["", "18", "27", "30"],
+   "tekst": ["Тысяча восемсотъ восемдсятъ третяго|Года Января тридцатого дня въ Грудецкомъ|Римско Католическомъ Приходскомъ Косте|лѣ окрещена дѣвица по Имени Анѣ|ля Кс. Іоанномъ Даргевичемъ[?] Вика|ріемъ упомянутого Костела съ совер|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Антона и Анны|съ Билыковъ Казимѣныхъ[?] за|конныхъ супруговъ дочь родив|шаяся Января двадцать седмаго|дня въ С. Яромиркѣ", "Воспріемниками|были Крестьянѣ|Францъ Билыкъ|съ Марійнною Ми|хаила Шаіоваго[?]|Женою"],
+   "data": "1883-01-27",
+   "data_aktu": "1883-01-30",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Aniela", "Kazimienna", "", "", "", ""],
+    ["ojciec", "Antoni", "Kazimienny", "", "", "włościanin", "Jaromirka"],
+    ["matka", "Anna", "Kazimienna", "Biłyk", "", "", "Jaromirka"],
+    ["chrzestny", "Franciszek", "Biłyk", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Szajowa", "", "", "żona Michała", ""],
+    ["ksiądz", "Jan", "Dargiewicz", "", "", "wikariusz", "Gródek"]
+   ],
+   "uwagi": "Nazwisko dziecka bardzo niepewne: na marginesie i w kolumnie rodziców odczyt przybliżony (Kazimienny / Kazilwinny / Kaźmienny?). Niepewne też nazwisko chrzestnej (Szajowa?) i księdza (Dargiewicz?). Plama w kolumnie rodziców na słowie „законныхъ”."
+  }
+ ],
+ "inne": ""
+}

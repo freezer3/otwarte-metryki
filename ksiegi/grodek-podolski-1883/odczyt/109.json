@@ -1,0 +1,125 @@
+{
+ "strony": [109, 110],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "314",
+   "str": [109, 110],
+   "margines": "Зиньковская[?]",
+   "kolumny": ["", "145", "21", "22"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго|Года Ноября двадцать втораго дня въ Гру|децкомъ Римско Католическомъ Приход|скомъ Костелѣ окрещена дѣвица по|Имени Екатерина Кс. Викентіемъ|Жураковскимъ Настоятелемъ упомя|нутого Костела съ совершеніемъ всѣхъ об|рядовъ таинства", "Побилетнаго Солдата|Іосифа и Розаліи съ|Вандуляковъ[?] Зинкос|кихъ законныхъ супру|говъ дочь родившаяся Нояб|ря двинадцатого дня въ|с Жищинцахъ", "Воспріемниками была|Крестьянѣ Яковъ Зинкос|кій съ Анною Андрея|Поендыка[?] женою"],
+   "data": "1883-11-21",
+   "data_aktu": "1883-11-22",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Zińkowska", "", "", "", ""],
+    ["ojciec", "Józef", "Zinkoski", "", "", "żołnierz urlopowany", "Żyszczyńce"],
+    ["matka", "Rozalia", "Zinkoska", "Wandulak", "", "", ""],
+    ["chrzestny", "Jakub", "Zinkoski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Pojendyk", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie: Зиньковская (odczyt niepewny), w kolumnie rodziców: Зинкоскихъ. Data urodzenia rozbieżna: w kolumnie liczbowej 21, w tekście „двинадцатого” (12) listopada; podano datę z kolumny. Niepewny odczyt nazwiska panieńskiego matki (Вандуляковъ) i nazwiska chrzestnej (Поендыка)."
+  },
+  {
+   "typ": "U",
+   "nr": "315",
+   "str": [109, 110],
+   "margines": "Кокоская",
+   "kolumny": ["", "146", "21", "23"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго|Года Ноября двадцать третяго дня въ Гру|децкомъ Римско Католическомъ Приход-|комъ Костелѣ окрещена дѣвица по|Имени Цецылія Кс. Викентіемъ Жу|раковскимъ Настоятелемъ упомянутого|Костела съ совершеніемъ всѣхъ обрядовъ|таинства", "Крестьянъ Петра|и Францишки съ Роз|манковъ[?] Кокоскихъ|законныхъ супруговъ дочь|родившаяся Ноября|двадцать перваго дня въ|М Грудкѣ", "Воспріемниками были|Крестьянѣ Антонъ Сви|тана[?] съ Агнѣшкою Мат|вея Внуковскаго женою."],
+   "data": "1883-11-21",
+   "data_aktu": "1883-11-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Cecylia", "Kokoska", "", "", "", ""],
+    ["ojciec", "Piotr", "Kokoski", "", "", "włościanin", "Gródek"],
+    ["matka", "Franciszka", "Kokoska", "Rozmanek", "", "włościanka", "Gródek"],
+    ["chrzestny", "Antoni", "Switana", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Wnukowska", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Розманковъ) i nazwiska chrzestnego (Свитана)."
+  },
+  {
+   "typ": "U",
+   "nr": "316",
+   "str": [109, 110],
+   "margines": "Сивцовъ",
+   "kolumny": ["", "147", "22", "24"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго|Года Ноября двадцать четвертого дня въ|Грудецкомъ Римско Католическомъ При|ходскомъ Костелѣ окрещена дѣвица|по Имени Екатерина Кс. Викентіе[?]|Жураковскимъ Настоятелемъ упомя|нутого Костела съ совершеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ Матвея и|Агнѣшки съ Загурскихъ|Сивцовъ законныхъ суп|руговъ дочь родившаяся|Ноября двадцать втораго|дня въ М Грудкѣ", "Воспріемниками были|Крестьянѣ Антонъ Чвер[?]|скій съ Феклею[?] Матвея|Загурскаго женою", "Ксендзъ[?]"],
+   "data": "1883-11-22",
+   "data_aktu": "1883-11-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Siwiec", "", "", "", ""],
+    ["ojciec", "Mateusz", "Siwiec", "", "", "włościanin", "Gródek"],
+    ["matka", "Agnieszka", "Siwiec", "Zagurska", "", "włościanka", "Gródek"],
+    ["chrzestny", "Antoni", "Czwerski", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Zagurska", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska chrzestnego (Чверскій) i imienia chrzestnej (Феклею). Nazwisko dziecka zapisane tylko w dopełniaczu l. mn. (Сивцовъ), forma Siwiec odtworzona. W ostatniej kolumnie, u dołu wiersza, dopisek lub podpis inną ręką, odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "317",
+   "str": [109, 110],
+   "margines": "Залуцкихъ",
+   "kolumny": ["", "148", "23", "24"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго года|Ноября двадцать четвертаго дня въ Грудецкомъ|Римско Католическомъ Приходскомъ Косте|лѣ окрещена дѣвица по Имени Екатерина|Кс. Іоанномъ Даргевичемъ Викаріемъ упомя|нутого Костела съ совершеніемъ всѣхъ обря|довъ таинства", "Крестьянъ Франца|и Розаліи съ Банасовъ|Залуцкихъ законныхъ|супруговъ дочь родивша|яся Ноября двадцать|третяго дня въ М Грудкѣ", "Воспріемниками были|крестьянѣ Станиславъ|Залуцкій съ Анѣлею|Франца Шостака женою"],
+   "data": "1883-11-23",
+   "data_aktu": "1883-11-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Załucka", "", "", "", ""],
+    ["ojciec", "Franciszek", "Załucki", "", "", "włościanin", "Gródek"],
+    ["matka", "Rozalia", "Załucka", "Banas", "", "włościanka", "Gródek"],
+    ["chrzestny", "Stanisław", "Załucki", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Szostak", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "318",
+   "str": [109, 110],
+   "margines": "Горчыцовъ[?]",
+   "kolumny": ["170", "", "22", "27"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго го|да Ноября двадцать седмаго дня въ Грудец|комъ Римско Католическомъ Приходс|комъ Костелѣ окрещенъ младенецъ по|по Имени Григорій Кс. Іоанномъ Дар|гевичемъ Викаріемъ упомянут[...]|ла съ совершеніемъ всѣхъ обрядовъ таин|ства", "Крестьянъ Подолской|Губ. Каменецкаго Уѣзда Гру|децкой Волости Нико|лая и Юзефы съ Бучыловъ[?]|Горчыцовъ[?] законныхъ|супруговъ сынъ родившійс|Ноября двадцать втора|го дня 1883 года въ Д. Ловиполе[?]", "Воспріемниками были|крестьянѣ Тытусъ Люш|ніовскій[?] съ Іоганною Ма|теуша Денисюка[?] женою"],
+   "data": "1883-11-22",
+   "data_aktu": "1883-11-27",
+   "miejsce": "Lowipole",
+   "osoby": [
+    ["dziecko", "Grzegorz", "Gorczyca", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Gorczyca", "", "", "włościanin", "Lowipole"],
+    ["matka", "Józefa", "Gorczyca", "Buczyło", "", "włościanka", "Lowipole"],
+    ["chrzestny", "Tytus", "Luszniowski", "", "", "włościanin", ""],
+    ["chrzestna", "Joanna", "Denisiuk", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: Горчыцовъ (forma Gorczyca odtworzona), Бучыловъ, Люшніовскій, Денисюка oraz nazwy wsi (Ловиполе). Papier uszkodzony, część słów na lewej stronie nieczytelna."
+  },
+  {
+   "typ": "U",
+   "nr": "319",
+   "str": [109, 110],
+   "margines": "Шараварскихъ[?]",
+   "kolumny": ["171", "", "22", "27"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго го|да Ноября двадцать седмаго дня въ Грудец|комъ Римско Католическомъ Приходскомъ|Костелѣ окрещенъ младенецъ по име|ни Андрей Кс. Іоанномъ Даргеви|чемъ Викаріемъ упомянутого [...]|съ совершеніемъ всѣхъ обрядовъ та|инства", "Крестьянъ Подольской Гу|берніи Каменецкаго Уѣзда|Купинской Волости Лав|рентія[?] и Гонораты|Шараварскихъ закон|ныхъ супруговъ сынъ|родившійся Ноября двад|цать втораго дня 1883|года въ с Завадинцахъ", "Воспріемниками были|крестьянѣ Иванъ Прозор|скій съ Францишкою|Луки Шараварскаго же|ною."],
+   "data": "1883-11-22",
+   "data_aktu": "1883-11-27",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Andrzej", "Szarawarski", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Szarawarski", "", "", "włościanin", "Zawadyńce"],
+    ["matka", "Honorata", "Szarawarska", "", "", "włościanka", "Zawadyńce"],
+    ["chrzestny", "Jan", "Prozorski", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Szarawarska", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie słabo czytelne, przyjęto według kolumny rodziców (Шараварскихъ). Niepewny odczyt imienia ojca (Лаврентія). Nazwiska panieńskiego matki nie podano. Papier uszkodzony, część słów na lewej stronie nieczytelna."
+  }
+ ],
+ "inne": ""
+}

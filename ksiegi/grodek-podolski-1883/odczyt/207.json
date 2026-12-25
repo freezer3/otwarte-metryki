@@ -1,0 +1,187 @@
+{
+ "strony": [207, 208],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "155",
+   "str": [207],
+   "margines": "Чайковскихъ",
+   "kolumny": ["19.", "11"],
+   "tekst": ["Тысяча восмсотъ во|смдесятъ третяго го|да Сентября одинад|цатого дня въ Слободкѣ|Кузминьской умерла|дѣвица по имени|Анѣля отъ шкарля|тыны.", "Дворянъ Іюліяна|и Маріянны съ|Сарновской Чай|ковскихъ закон|ныхъ супруговъ дочь|имѣла отъ роду|одинадцать лѣтъ", "Тѣло ее похо|ронилъ Викарій|Грудецкаго Ко|стела Кс. Іоаннъ|Даргевичъ Сен|тября двадцать|перваго дня на|Грудецкомъ при|ходскомъ кладбищѣ"],
+   "data": "1883-09-19",
+   "data_aktu": "1883-09-21",
+   "miejsce": "Słobódka Kuźmińska",
+   "osoby": [
+    ["zmarły", "Aniela", "Czajkowska", "", "11 lat", "szlachcianka, panna", "Słobódka Kuźmińska"],
+    ["ojciec", "Julian", "Czajkowski", "", "", "szlachcic", ""],
+    ["matka", "Marianna", "Czajkowska", "Sarnowska", "", "szlachcianka", ""]
+   ],
+   "uwagi": "Rozbieżność daty śmierci: w kolumnie dzień 19, w tekście „одинадцатого” (11); przyjęto 19 według kolumny i kolejności wpisów, data niepewna. Przyczyna śmierci: szkarlatyna. Por. wpis 159 (siostra)."
+  },
+  {
+   "typ": "Z",
+   "nr": "156",
+   "str": [207],
+   "margines": "Жуковскихъ",
+   "kolumny": ["22.", "2."],
+   "tekst": ["Тысяча восмсотъ во|смдесятъ третяго года|Сентября двадцать|втораго дня въ М. Куз|минѣ умеръ младе|нецъ по имени Вой|цѣхъ отъ шкарлятыны", "б. Однодворковъ Сте|пана и Маріяны съ|Пясецкой Жуков|скихъ законыхъ суп|руговъ сынъ имѣлъ|отъ роду два года", "Тѣло его похо|ронилъ Викарій|упомянутого Ко|стела Іоаннъ Да[?]|гевичъ Сентября|двадцать четвер|таго дня на Гру|децкомъ Приход|скомъ кладбищѣ"],
+   "data": "1883-09-22",
+   "data_aktu": "1883-09-24",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["zmarły", "Wojciech", "Żukowski", "", "2 lata", "jednodworzec", "Kuźmin"],
+    ["ojciec", "Szczepan", "Żukowski", "", "", "były jednodworzec", ""],
+    ["matka", "Marianna", "Żukowska", "Piasecka", "", "", ""]
+   ],
+   "uwagi": "Przyczyna śmierci: szkarlatyna."
+  },
+  {
+   "typ": "Z",
+   "nr": "157",
+   "str": [207],
+   "margines": "Сюдаковъ",
+   "kolumny": ["23", "1."],
+   "tekst": ["Тысяча восмсотъ во|смдесятъ третяго года|Сентября двадцать|третяго дня въ М. Груд|кѣ умерла дѣвица по|имени Екатерина|отъ коклюшу", "Австрійскихъ|подданыхъ Ива|на и Анны съ|Пачтыковъ[?] Сю|даковъ законыхъ|супруговъ дочь имѣ|ла отъ роду одинъ|годъ.", "Тѣло ее похоро|нилъ Викарій|упомянутого|Костела Кс. Іо|аннъ Даргевичъ|Сентября двад|цать пятаго дня|на Грудецкомъ|приходскомъ кла|дбищѣ."],
+   "data": "1883-09-23",
+   "data_aktu": "1883-09-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Katarzyna", "Siudak", "", "1 rok", "panna", "Gródek"],
+    ["ojciec", "Jan", "Siudak", "", "", "poddany austriacki", ""],
+    ["matka", "Anna", "Siudak", "Pacztyk", "", "poddana austriacka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: „Пачтыковъ” (możliwe też „Партыковъ”). Nazwisko Сюдаковъ może odpowiadać formie Siudak lub Siudaków. Przyczyna śmierci: koklusz."
+  },
+  {
+   "typ": "Z",
+   "nr": "158",
+   "str": [207],
+   "margines": "Казмирчыковъ",
+   "kolumny": ["25.", "Мѣсяц[?] 4."],
+   "tekst": ["Тысяча восмсотъ во|смдесятъ третяго года|Сентября двадцать|пятаго дня въ М. Грудкѣ|умеръ младенецъ по име|ни Павло отъ конвуль|сіи.", "Крестьянъ Собе|стіяна и Феклы[?]|съ Грабовской|Казмирчыковъ|законныхъ супру|говъ сынъ имѣлъ отъ|роду четыре мѣсяца", "Тѣло его похо|ронилъ Викарій|упомянутого Ко|стела Кс. Іоаннъ|Даргевичъ Сен|тября двадцать|седмаго дня на|Грудецкомъ при|ходскомъ кладбищѣ"],
+   "data": "1883-09-25",
+   "data_aktu": "1883-09-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Paweł", "Kazmirczyk", "", "4 miesiące", "włościanin", "Gródek"],
+    ["ojciec", "Sebastian", "Kazmirczyk", "", "", "włościanin", ""],
+    ["matka", "Tekla", "Kazmirczyk", "Grabowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Imię matki niepewne (Феклы?). Przyczyna śmierci: konwulsje."
+  },
+  {
+   "typ": "Z",
+   "nr": "159",
+   "str": [207],
+   "margines": "Чайковскихъ",
+   "kolumny": ["25.", "17."],
+   "tekst": ["Тысяча восмсотъ восмде|сятъ третяго года Сен|тября двадцать пятаго|дня въ Слободкѣ Куз|миньской умерла|дѣвица по имени Аг|нѣшка отъ шкарля|тыны была приобщена|Св. тайнами", "Дворянъ Іюліяна|и Маріянны съ|Сарновской Чай|ковскихъ законыхъ|супруговъ дочь имѣ|ла отъ роду семнад|цать лѣтъ", "Тѣло ее похо|ронилъ Викарій|упомянутого Ко|стела Кс. Іоаннъ|Даргевичъ Сентяб|ря двадцать сед|маго дня на Грудец|комъ Приходскомъ|кладбищѣ"],
+   "data": "1883-09-25",
+   "data_aktu": "1883-09-27",
+   "miejsce": "Słobódka Kuźmińska",
+   "osoby": [
+    ["zmarły", "Agnieszka", "Czajkowska", "", "17 lat", "szlachcianka, panna", "Słobódka Kuźmińska"],
+    ["ojciec", "Julian", "Czajkowski", "", "", "szlachcic", ""],
+    ["matka", "Marianna", "Czajkowska", "Sarnowska", "", "szlachcianka", ""]
+   ],
+   "uwagi": "Przyczyna śmierci: szkarlatyna. Por. wpis 155 (siostra)."
+  },
+  {
+   "typ": "Z",
+   "nr": "160",
+   "str": [208],
+   "margines": "Легѣзѣвичъ[?]",
+   "kolumny": ["25.", "80."],
+   "tekst": ["Тысяча восмсотъ во|смдесятъ третяго года|Сентября двадцать пя|таго дня въ с. Скипчу|умеръ Кароль Легѣ|зѣвичъ[?] отъ старости|былъ приобщенъ Св. тай|нами.", "Дворянинъ имѣлъ|отъ роду восмдесятъ|лѣтъ вдовъ оста|вилъ сына Севе|рына дочери Лу|цію Евелину Ка|ролину и Маріянну.", "Тѣло его Похоро|нилъ Настоятель|Грудецкаго Костела|Кс. Викентій[?] Жура|ковскій[?] Сентяб|ря двадцать сед|маго дня на Купинь|скомъ кладбищѣ"],
+   "data": "1883-09-25",
+   "data_aktu": "1883-09-27",
+   "miejsce": "Skipcze",
+   "osoby": [
+    ["zmarły", "Karol", "Legiezewicz", "", "80 lat", "szlachcic, wdowiec", "Skipcze"],
+    ["syn", "Seweryn", "Legiezewicz", "", "", "", ""],
+    ["córka", "Łucja", "Legiezewicz", "", "", "", ""],
+    ["córka", "Ewelina", "Legiezewicz", "", "", "", ""],
+    ["córka", "Karolina", "Legiezewicz", "", "", "", ""],
+    ["córka", "Marianna", "Legiezewicz", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zmarłego niepewne: „Легѣзѣвичъ” (możliwe Legiezewicz, Legęzewicz lub Leńzewicz). Imię i nazwisko proboszcza (Викентій Жураковскій) odczytane niepewnie. Pochowany na cmentarzu w Kupinie. Nazwiska dzieci podano za ojcem, w tekście tylko imiona."
+  },
+  {
+   "typ": "Z",
+   "nr": "161",
+   "str": [208],
+   "margines": "Валяниковъ[?]",
+   "kolumny": ["26.", "60"],
+   "tekst": ["Тысяча восмсотъ во|смдесятъ третяго года|Сентября двадцать шес|таго дня въ с. Жищинцахъ|умеръ Иванъ Валяника[?]|отъ воспаленія былъ|приобщенъ Св. тайнами.", "Крестьянинъ|имѣлъ отъ роду|шедесятъ лѣтъ|оставилъ жену Вар|вару съ Остаповъ[?]|сыновей Франца|Ивана дочери Мар|іянну Емилію и|Антонину.", "Тѣло его Похоро|нилъ Викарій|упомянутого Ко|стела Кс. Іоаннъ|Даргевичъ Сентяб|ря двадцать вос|маго дня на Гру|децкомъ приход|скомъ кладбищѣ."],
+   "data": "1883-09-26",
+   "data_aktu": "1883-09-28",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Jan", "Walanik", "", "60 lat", "włościanin, żonaty", "Żyszczyńce"],
+    ["żona", "Barbara", "Walanik", "Ostap", "", "", ""],
+    ["syn", "Franciszek", "Walanik", "", "", "", ""],
+    ["syn", "Jan", "Walanik", "", "", "", ""],
+    ["córka", "Marianna", "Walanik", "", "", "", ""],
+    ["córka", "Emilia", "Walanik", "", "", "", ""],
+    ["córka", "Antonina", "Walanik", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko niepewne i różnie zapisane: na marginesie „Валяниковъ”, w tekście „Валяника” (możliwe też Walenik, Wołanik). Nazwisko panieńskie żony niepewne (Остаповъ: Ostap lub Ostapów). Przyczyna śmierci: zapalenie. Nazwiska dzieci podano za ojcem, w tekście tylko imiona."
+  },
+  {
+   "typ": "Z",
+   "nr": "162",
+   "str": [208],
+   "margines": "Ерслиньскихъ[?]",
+   "kolumny": ["2.", "65."],
+   "tekst": ["Тысяча восмсотъ восм|десятъ третяго года|Октября втораго дня|въ М. Купинѣ умеръ|Михаилъ Петровъ|Ерслиньскій[?] скоро|постижною смертью.", "Одставной Сал|датъ имѣлъ отъ|роду шесдесятъ|пять лѣтъ вдовъ|прихожанинъ Гру|децкаго Костела", "Тѣло его Похоро|нилъ Настоятель|Куткевецкаго[?]|Костела Кс. Анд[?]|Крыньскій[?] Ок|тября четвер|таго дня на Ку|пинскомъ клад|бищѣ."],
+   "data": "1883-10-02",
+   "data_aktu": "1883-10-04",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Michał", "Jersliński", "", "65 lat", "żołnierz dymisjonowany, wdowiec, syn Piotra", "Kupin"],
+    ["ksiądz", "Andrzej", "Kryński", "", "", "proboszcz", "Kutkowce"]
+   ],
+   "uwagi": "Nazwisko zmarłego niepewne: „Ерслиньскій” (możliwe też Jerzliński, Jeśliński lub Breliński). Imię i nazwisko księdza oraz nazwa jego parafii odczytane niepewnie. Śmierć nagła. Pochowany na cmentarzu w Kupinie."
+  },
+  {
+   "typ": "Z",
+   "nr": "163",
+   "str": [208],
+   "margines": "Тромбовъ[?]",
+   "kolumny": ["2.", "2."],
+   "tekst": ["Тысяча восмсотъ восм|десятъ третяго года Ок|тября втораго дня въ|с. Жищинцахъ умерла|дѣвица Петрунеля|отъ шкарлятыны", "Побилетнаго сал|дата Леона и|Францишки съ|Колацкой[?] Тром|бовъ[?] законныхъ суп|руговъ дочь имѣла|отъ роду два года", "Тѣло ее Похоро|нилъ Викарій Гру|децкаго Костела|Кс. Іоаннъ Дарге|вичъ Октября|четвертаго дня|на Грудецкомъ|приходскомъ кладби|щѣ."],
+   "data": "1883-10-02",
+   "data_aktu": "1883-10-04",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Petronela", "Tromb", "", "2 lata", "panna", "Żyszczyńce"],
+    ["ojciec", "Leon", "Tromb", "", "", "żołnierz urlopowany", ""],
+    ["matka", "Franciszka", "Tromb", "Kolacka", "", "", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: „Тромбовъ” (możliwe Tromb, Trąba lub Tromba). Nazwisko panieńskie matki niepewne (Колацкой). Przyczyna śmierci: szkarlatyna."
+  },
+  {
+   "typ": "Z",
+   "nr": "164",
+   "str": [208],
+   "margines": "Перцовъ[?]",
+   "kolumny": ["2.", "12."],
+   "tekst": ["Тысяча восмсотъ во|смдесятъ третяго года|Октября втораго дня въ|с. Бедриховцахъ[?] умеръ|младенецъ Иванъ отъ|кору.", "Крестьянъ Лав|рентія и Анны|съ Шалабской[?] Пер|цовъ[?] законныхъ су|пруговъ сынъ имѣлъ|отъ роду двинадцать|лѣтъ", "Тѣло его Похо|ронилъ Викарій|упомянутого Ко|стела Кс. Іоаннъ|Даргевичъ Октября|четвертаго дня|на Грудецкомъ|приходскомъ кладбищѣ"],
+   "data": "1883-10-02",
+   "data_aktu": "1883-10-04",
+   "miejsce": "Fredrychowce",
+   "osoby": [
+    ["zmarły", "Jan", "Perc", "", "12 lat", "włościanin", "Fredrychowce"],
+    ["ojciec", "Wawrzyniec", "Perc", "", "", "włościanin", ""],
+    ["matka", "Anna", "Perc", "Szalabska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: „Перцовъ” (możliwe też „Порцовъ”). Nazwisko panieńskie matki niepewne (Шалабской). Nazwa wsi odczytana niepewnie (Бедриховцахъ), utożsamienie z Fredrychowcami przypuszczalne. Zmarły nazwany „младенецъ” mimo wieku 12 lat. Przyczyna śmierci: odra."
+  }
+ ],
+ "inne": "ст а[?]"
+}

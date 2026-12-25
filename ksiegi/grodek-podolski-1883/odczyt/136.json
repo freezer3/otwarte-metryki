@@ -1,0 +1,99 @@
+{
+ "strony": [136, 137],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "25",
+   "str": [136],
+   "margines": "Шымчышыныхъ[?]",
+   "kolumny": ["13."],
+   "tekst": ["… Третяго … февраля[?] | тринадцатого | … Грудецкомъ | … Настоя | тель онаго Кс. Ви | кѣнтій Жура | ковскій | … 23го | … 30. Января … | Второго … | … февраля …", "Крестьянинъ Андрей | Шимчышынъ. хо | лостъ лѣтъ Двадцать | три. изъ С. Кремен | ной. съ Крестьянкою | Маріянною Свита | новою. дѣвицею лѣтъ | Двадцать. изъ М ка | Грудка. упомяну | того Костела. | …", "Кр. Ивана и Маріян | ны съ Банасовъ Шым[?] | чышыныхъ | … Кр. Ивана | и Агнѣшки съ Ленго[...] | Свитановъ. | … Крестъ: | Николай Гера, | Мартинъ Ба | насъ.— | …"],
+   "data": "1883-02-13",
+   "data_aktu": "1883-02-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Andrzej", "Szymczyszyn", "", "23 lata", "włościanin, kawaler", "Krzemienna"],
+    ["panna młoda", "Marianna", "Świtan", "", "20 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Jan", "Szymczyszyn", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Szymczyszyn", "Banas", "", "włościanka", ""],
+    ["ojciec panny młodej", "Jan", "Świtan", "", "", "włościanin", ""],
+    ["matka panny młodej", "Agnieszka", "Świtan", "Lengo[...]", "", "włościanka", ""],
+    ["świadek", "Mikołaj", "Gera", "", "", "włościanin", ""],
+    ["świadek", "Marcin", "Banas", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Nazwisko pana młodego pisane różnie: Шимчышынъ w tekście, Шымчышыныхъ[?] na marginesie i przy rodzicach. Nazwisko panieńskie matki panny młodej (Ленго...) ucięte przy grzbiecie księgi, końcówka nieczytelna. Miejsce: pan młody z Krzemiennej, panna młoda z Gródka."
+  },
+  {
+   "typ": "M",
+   "nr": "26",
+   "str": [136],
+   "margines": "Зѣлинскихъ[?]",
+   "kolumny": ["13"],
+   "tekst": ["… Третяго … февра | ля тринадцатого | … Грудецкомъ | … Настоя | тель онаго Кс. Ви | кѣнтій Жу- | раковскій | … 23го | … 30. Января … | Второго … | … февраля …", "Побилет: Солдатъ | Францъ Зѣлинскій | холостъ лѣтъ | Двадцать Шесть | съ Однодворкою Евою | Орловскою дѣвицею | лѣтъ Восемнад- | цать, обои изъ Села | Олексинца подлес | наго, Упомянутого | Костела | …", "Од. Антона и Марі | янны съ Медынь- | скихъ Зѣлинь- | скихъ … однодвор | Степана и Регины | съ Гловиньскихъ | Орловскихъ. | … Однодвор: | Станиславъ Піот[?] | ровскій, Иванъ | Сцѣлесциньскій[?] | …"],
+   "data": "1883-02-13",
+   "data_aktu": "1883-02-13",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["pan młody", "Franciszek", "Zieliński", "", "26 lat", "żołnierz, kawaler", "Oleksiniec Podleśny"],
+    ["panna młoda", "Ewa", "Orłowska", "", "18 lat", "jednodworka, panna", "Oleksiniec Podleśny"],
+    ["ojciec pana młodego", "Antoni", "Zieliński", "", "", "jednodworzec", ""],
+    ["matka pana młodego", "Marianna", "Zielińska", "Medyńska", "", "jednodworka", ""],
+    ["ojciec panny młodej", "Szczepan", "Orłowski", "", "", "jednodworzec", ""],
+    ["matka panny młodej", "Regina", "Orłowska", "Głowińska", "", "jednodworka", ""],
+    ["świadek", "Stanisław", "Piotrowski", "", "", "jednodworzec", ""],
+    ["świadek", "Jan", "Ścieleściński", "", "", "jednodworzec", ""]
+   ],
+   "uwagi": "Pan młody określony jako „Побилет: Солдатъ” (żołnierz zwolniony za biletem). Nazwiska świadków przy grzbiecie księgi: Піот[?]ровскій oraz Сцѣлесциньскій[?] – odczyt niepewny."
+  },
+  {
+   "typ": "M",
+   "nr": "27",
+   "str": [137],
+   "margines": "Войталюковъ[?]",
+   "kolumny": ["13."],
+   "tekst": ["… Третяго … февра | ля Тринадцатого | … Грудецкомъ | … Настоя | тель онаго Кс. Ви | кѣнтій Жура- | ковскій | … 23го | … 30. Января … | Второго … | … февраля …", "Крестьянинъ Войцѣхъ | Войталюкъ[?]. холостъ | лѣтъ Двадцать | два, изъ С. Завадинецъ. | съ Крестьянкою Ан | тониною Пташ- | никовою. дѣвицею | лѣтъ Девятнад- | цать, изъ М. Грудка | упомянутого | Костела | …", "Кр. Каспра и Ма | ріянны съ Овся | ковъ Войталю- | ковъ … крестьянъ | Якова и Еленны съ | Гаіовской Пта- | шниковъ. | … крестьянъ | Петръ Пташникъ | Гавріилъ Король | …"],
+   "data": "1883-02-13",
+   "data_aktu": "1883-02-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Wojciech", "Wojtaluk", "", "22 lata", "włościanin, kawaler", "Zawadyńce"],
+    ["panna młoda", "Antonina", "Ptasznik", "", "19 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Kasper", "Wojtaluk", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Wojtaluk", "Owsiak", "", "włościanka", ""],
+    ["ojciec panny młodej", "Jakub", "Ptasznik", "", "", "włościanin", ""],
+    ["matka panny młodej", "Helena", "Ptasznik", "Gajowska", "", "włościanka", ""],
+    ["świadek", "Piotr", "Ptasznik", "", "", "włościanin", ""],
+    ["świadek", "Gabriel", "Król", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Margines ukryty w grzbiecie księgi, odczyt niepewny. Nazwisko pana młodego: Войталюкъ[?], możliwe też Войташокъ/Войтамокъ. Świadek zapisany „Король” (Król lub Korol). Przy prawym brzegu trzeciej kolumny osobny dopisek „го”. Miejsce: pan młody z Zawadyniec, panna młoda z Gródka."
+  },
+  {
+   "typ": "M",
+   "nr": "28",
+   "str": [137],
+   "margines": "[...]",
+   "kolumny": ["13"],
+   "tekst": ["… Третяго … февра | ля тринадцатого | … Грудецкомъ | … Кс. Викѣн | тій Жураковскій | Настоятель Гру- | децкого Костела | … Второго. | … Шестого … | Тринадцатого … | … февраля …", "Однодворецъ Иванъ | Скульскій холостъ | лѣтъ Двадцать | три. изъ С. Кутко- | вецъ прихожанинъ | Кутковецкого Косте | ла. съ Однод: Гонора | тою Кормäньскою[?] | дѣвицею лѣтъ Де | вятнадцать. Прихо | жанкою сего Костела | …", "Од: Людвика и Го | нораты съ Окунь | ской Скульскихъ | … однодвор. | Викѣнтія и Марі | янны съ Чайкоской[?] | Карманьскихъ[?] | … однодвор. | Иванъ Янкоскій | Карлъ Рачокъ | …"],
+   "data": "1883-02-13",
+   "data_aktu": "1883-02-13",
+   "miejsce": "Kutkowce",
+   "osoby": [
+    ["pan młody", "Jan", "Skulski", "", "23 lata", "jednodworzec, kawaler", "Kutkowce"],
+    ["panna młoda", "Honorata", "Karmańska", "", "19 lat", "jednodworka, panna", "parafia Gródek"],
+    ["ojciec pana młodego", "Ludwik", "Skulski", "", "", "jednodworzec", ""],
+    ["matka pana młodego", "Honorata", "Skulska", "Okuńska", "", "jednodworka", ""],
+    ["ojciec panny młodej", "Wincenty", "Karmański", "", "", "jednodworzec", ""],
+    ["matka panny młodej", "Marianna", "Karmańska", "Czajkowska", "", "jednodworka", ""],
+    ["świadek", "Jan", "Jankowski", "", "", "jednodworzec", ""],
+    ["świadek", "Karol", "Raczok", "", "", "jednodworzec", ""]
+   ],
+   "uwagi": "Margines ukryty w grzbiecie księgi, nieczytelny. Nazwisko panny młodej: Karmańska lub Kormańska – odczyt niepewny. Nazwisko panieńskie matki panny młodej zapisane „Чайкоской[?]”, odczyt niepewny; świadek zapisany „Янкоскій” (bez в). Pan młody z parafii Kutkowce; miejscowość panny młodej niepodana, tylko parafia."
+  }
+ ],
+ "inne": ""
+}

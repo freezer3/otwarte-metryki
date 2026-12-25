@@ -1,0 +1,125 @@
+{
+ "strony": [31, 32],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "82",
+   "str": [31, 32],
+   "margines": "Перцовъ",
+   "kolumny": ["45", "", "18", "18"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго|Года Марта восемнадцатого дня въ Грудец|комъ Римско Католическомъ приходскомъ|Костелѣ окрещенъ младенецъ по Имени|Іосифъ Кс. Викѣнтіемъ Жураковскимъ|Настоятелемъ упомянутого Косте|ла съ совершеніемъ всѣхъ обрядовъ таин|ства", "Крестьянъ Подольской Губер Прос|куровскаго Уѣзда Кузминьской Во|лости Лаврентія и Анны съ Ша|лапской Перцовъ законныхъ су|пруговъ свенъ родившійся Марта|восемнадцатого дня 1883 Года въ С Бед|риховцахъ", "Воспріемниками|были Салдатъ Ка|рли[?] Береза съ Пав|линою Игнатія|Ольховскаго женою."],
+   "data": "1883-03-18",
+   "data_aktu": "1883-03-18",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Józef", "Perec", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Perec", "", "", "włościanin", "gmina Kuźmin, powiat płoskirowski"],
+    ["matka", "Anna", "Perec", "Szałapska", "", "włościanka", "gmina Kuźmin, powiat płoskirowski"],
+    ["chrzestny", "Karol", "Bereza", "", "", "żołnierz", ""],
+    ["chrzestna", "Paulina", "Olchowska", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Nazwisko zapisane tylko w formie „Перцовъ”; forma podstawowa Perec niepewna (możliwe też Perc). Imię chrzestnego odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "83",
+   "str": [31, 32],
+   "margines": "Пташниковъ",
+   "kolumny": ["", "38", "15", "20"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго Года|Марта двадцатого дня въ Грудецкомъ Римс|ко Католическомъ приходскомъ Косте|лѣ окрещена дѣвица по Имени Мар|іянна Кс. Іоанномъ Даргевичемъ Ви|каріемъ упомянутого Костела съ совер|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Петра и Викторіи съ|Колюдовъ[?] Пташниковъ законныхъ|супруговъ дочь родившаяся Марта|пятнадцатого дня 1883 Года въ М|Грудкѣ.", "Воспріемниками бы|ли Крестьянѣ Мат|вей Коталка[?] съ Фран|цишкою Петра Пташ|ника женою."],
+   "data": "1883-03-15",
+   "data_aktu": "1883-03-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Ptasznik", "", "", "", ""],
+    ["ojciec", "Piotr", "Ptasznik", "", "", "włościanin", ""],
+    ["matka", "Wiktoria", "Ptasznik", "Koluda", "", "włościanka", ""],
+    ["chrzestny", "Mateusz", "Kotałka", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Ptasznik", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Колюдовъ) i nazwiska chrzestnego (Коталка)."
+  },
+  {
+   "typ": "U",
+   "nr": "84",
+   "str": [31, 32],
+   "margines": "Буржыньскихъ",
+   "kolumny": ["46", "", "20", "20"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго Года|Марта двадцатого дня въ Грудецкомъ Римско|Католическомъ приходскомъ Костелѣ ок|рещенъ младенецъ двохъ именъ Артюръ|Іосифъ Кс. Викѣнтіемъ Жураковскимъ|Настоятелемъ упомянутого Костела съ|совершеніемъ всѣхъ обрядовъ таинства", "Дворянъ Станислава и Маріянны|съ Островедзкой[?] Буржыньскихъ за|коныхъ супруговъ свенъ родившійся Мар|та двадцатого дня 1883 Года въ М Груд|кѣ.", "Воспріемниками были|Дворяне Василій Манд|рыко[?] съ Юзефою Буржы|нскою вговою[?]"],
+   "data": "1883-03-20",
+   "data_aktu": "1883-03-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Artur Józef", "Burzyński", "", "", "", ""],
+    ["ojciec", "Stanisław", "Burzyński", "", "", "szlachcic", ""],
+    ["matka", "Marianna", "Burzyńska", "Ostrowiedzka", "", "szlachcianka", ""],
+    ["chrzestny", "Bazyli", "Mandryko", "", "", "szlachcic", ""],
+    ["chrzestna", "Józefa", "Burzyńska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Dziecko dwojga imion. Niepewny odczyt nazwiska panieńskiego matki (możliwe też Остромедзкой) i nazwiska chrzestnego. Ostatnie słowo o chrzestnej wygląda na „вговою”, zapewne „вдовою” (wdowa)."
+  },
+  {
+   "typ": "U",
+   "nr": "85",
+   "str": [31, 32],
+   "margines": "Смульскихъ",
+   "kolumny": ["47", "", "22", "22"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго Года въ[?]|Марта двадцать второго дня въ Грудецкомъ|Римско Католическомъ Приходскомъ Ко|стелѣ окрещенъ младенецъ по Имени|Шымонъ Кс. Іоанномъ Даргевичемъ|Викаріемъ упомянутого Костела съ со|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Подольской Губерніи|Каменецкаго Уѣзда Грудецкой Воло|сти Лаврентія и Маріянны съ|Марчуковъ Смульскихъ законыхъ|супруговъ свенъ родившійся Марта|двадцать второго дня 1883 Года въ Ксен|дзовой Слободки", "Воспріемниками|были Салдатъ|Марко Шалапскій|съ Агнѣшкою Лю|довика Чайковскаго|женою", "то[?]"],
+   "data": "1883-03-22",
+   "data_aktu": "1883-03-22",
+   "miejsce": "Księdzowa Słobódka",
+   "osoby": [
+    ["dziecko", "Szymon", "Smulski", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Smulski", "", "", "włościanin", "gmina Gródek, powiat kamieniecki"],
+    ["matka", "Marianna", "Smulska", "Marczuk", "", "włościanka", "gmina Gródek, powiat kamieniecki"],
+    ["chrzestny", "Marek", "Szałapski", "", "", "żołnierz", ""],
+    ["chrzestna", "Agnieszka", "Czajkowska", "", "", "żona Ludwika", ""]
+   ],
+   "uwagi": "W kolumnie podpisów świadków krótki dopisek, odczytany niepewnie jako „то”."
+  },
+  {
+   "typ": "U",
+   "nr": "86",
+   "str": [31, 32],
+   "margines": "Дидоровъ",
+   "kolumny": ["", "39", "21", "23"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго Го|да Марта двадцать третяго дня въ Гру|децкомъ Римско Католическомъ Приход|скомъ Костелѣ окрещена дѣвица по Имени|Агнѣшка Кс. Іоанномъ Даргевичемъ|Викаріемъ упомянутого Костела съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Антона и Аполоніи съ|Сорокатыхъ Дидоровъ законыхъ|супруговъ дочь родившаяся Марта|двадцать перваго дня въ С. Чарново|дахъ.", "Воспріемниками бы|ли Крестьянѣ Мат|вей Шемейко[?] съ Мар|іянною Томаша Ди|дора женою."],
+   "data": "1883-03-21",
+   "data_aktu": "1883-03-23",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Dydor", "", "", "", ""],
+    ["ojciec", "Antoni", "Dydor", "", "", "włościanin", ""],
+    ["matka", "Apolonia", "Dydor", "Sorokata", "", "włościanka", ""],
+    ["chrzestny", "Mateusz", "Szemejko", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Dydor", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska chrzestnego (Шемейко). Drobne uszkodzenie papieru przy nazwisku księdza i dacie urodzenia."
+  },
+  {
+   "typ": "U",
+   "nr": "87",
+   "str": [31, 32],
+   "margines": "Перцовъ",
+   "kolumny": ["", "40", "21", "23"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго|Года Марта двадцать третяго дня въ Гру|децкомъ Римско Католическомъ приходскомъ|Костелѣ окрещена дѣвица по Имени|Екатерина Кс. Іоанномъ Дарге|вичемъ Викаріемъ упомянутого|Костела съ совершеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ Казимира и Петрунеліи|съ Мирдывов[?] Перцовъ законыхъ суп|руговъ дочь родившаяся Марта|двадцать перваго дня въ С Бед|риховцахъ", "Воспріемниками|были Крестьянѣ|Иванъ Шендера съ|Доротою Петра|Кушнира женою."],
+   "data": "1883-03-21",
+   "data_aktu": "1883-03-23",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Perec", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Perec", "", "", "włościanin", ""],
+    ["matka", "Petronela", "Perec", "Mirdyw", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Szendera", "", "", "włościanin", ""],
+    ["chrzestna", "Dorota", "Kusznir", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki bardzo niepewne (Мирдывов[?]). Nazwisko zapisane tylko w formie „Перцовъ”; forma podstawowa Perec niepewna (możliwe też Perc). Drobne uszkodzenie papieru przy imieniu dziecka i dacie urodzenia."
+  }
+ ],
+ "inne": ""
+}

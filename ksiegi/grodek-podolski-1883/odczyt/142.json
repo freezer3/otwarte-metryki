@@ -1,0 +1,99 @@
+{
+ "strony": [142, 143],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "37",
+   "str": [142],
+   "margines": "Вешенскихъ[?]",
+   "kolumny": ["20"],
+   "tekst": ["… Третяго … февра|ля Двадцатого|… Грудецкомъ|… Кс. Иванъ|Даргевичъ Викарій|Грудецкого Костела|… Шестого|… тринадцаго …|Двадцатого …|… февраля …", "Крестьянинъ Петръ|Вышиньскій хо|лостъ лѣтъ Двад|цать. съ кресть|янкою Антониною|Ленговою, дѣвицею|Лѣтъ Восемнад|цать. обои изъ М.|Грудка упомяну|того Костела|…", "Кр. Варѳоломея и|Елены[?] съ Тютюнни[?]|ковъ Вышыньскихъ|… Кр. Франца|и Анны съ Кинчыков[?]|Ленговъ|… Крестьянъ|Войцѣхъ Шковронъ|Францъ Цѣсѣльскі[?]|…"],
+   "data": "1883-02-20",
+   "data_aktu": "1883-02-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Piotr", "Wyszyński", "", "20 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Antonina", "Leng", "", "18 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Bartłomiej", "Wyszyński", "", "", "włościanin", ""],
+    ["matka pana młodego", "Helena", "Wyszyńska", "Tiutiunnik", "", "", ""],
+    ["ojciec panny młodej", "Franciszek", "Leng", "", "", "włościanin", ""],
+    ["matka panny młodej", "Anna", "Leng", "Kinczyk", "", "", ""],
+    ["świadek", "Wojciech", "Szkowron", "", "", "włościanin", ""],
+    ["świadek", "Franciszek", "Ciesielski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie zapisane inaczej niż w tekście (margines: Вешенскихъ[?], tekst: Вышиньскій, Вышыньскихъ). Niepewne odczyty: imię matki pana młodego (Елены) oraz nazwiska panieńskie matek (Tiutiunnik, Kinczyk). Końce wierszy ostatniej kolumny schowane w zszyciu."
+  },
+  {
+   "typ": "M",
+   "nr": "38",
+   "str": [142],
+   "margines": "Редкѣвичовъ",
+   "kolumny": ["20."],
+   "tekst": ["… Третяго … февра|ля Двадцатого|… Грудецкомъ|… Кс. Иванъ|Даргевичъ Викарій|Грудецкого Костела|… Шестого|… тринадцаго …|Двадцатого …|… февраля …", "Отставной|Солдатъ Мартинъ|Редкѣвичъ. вдовъ|Лѣтъ Сорокъ два, изъ|М. Фельштина при|хожанинъ Фельштин|ского Костела, съ Однод:|Саломею Грабовского[?]|дѣвицею Лѣтъ трид|цать. изъ М. Кузмина|упомянутого Ко|стела|…", "Однодвор: Ивана и|Маріянны Редкѣ|вичовъ.|… Однодворц[?]|Ивана и Маріянны|съ Орнатской[?] Гра|бовскихъ|… Однодворца[?]|Иванъ Маѣвскій[?]|Николай Янковск[?]|…"],
+   "data": "1883-02-20",
+   "data_aktu": "1883-02-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Marcin", "Redkiewicz", "", "42 lata", "żołnierz dymisjonowany, wdowiec", "Felsztyn"],
+    ["panna młoda", "Salomea", "Grabowska", "", "30 lat", "jednodworka, panna", "Kuźmin"],
+    ["ojciec pana młodego", "Jan", "Redkiewicz", "", "", "jednodworzec", ""],
+    ["matka pana młodego", "Marianna", "Redkiewicz", "", "", "", ""],
+    ["ojciec panny młodej", "Jan", "Grabowski", "", "", "jednodworzec", ""],
+    ["matka panny młodej", "Marianna", "Grabowska", "Ornatska", "", "", ""],
+    ["świadek", "Jan", "Majewski", "", "", "jednodworzec", ""],
+    ["świadek", "Mikołaj", "Jankowski", "", "", "jednodworzec", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki panny młodej (Орнатской) i nazwisko świadka (Маѣвскій) niepewne. Nazwiska panieńskiego matki pana młodego nie podano. Końce wierszy ostatniej kolumny schowane w zszyciu; koniec nazwiska Янковск... niewidoczny. Jako miejsce podano miejsce ślubu, bo młodzi pochodzą z różnych miejscowości."
+  },
+  {
+   "typ": "M",
+   "nr": "39",
+   "str": [143],
+   "margines": "",
+   "kolumny": ["20."],
+   "tekst": ["… Третяго … февра|ля Двадцатого|… Грудецкомъ|… Кс. Иванъ|Даргѣвичъ Викарій|Грудецкого Костела|… Шестого|… тринадцаго …|Двадцатого …|… февраля …", "Крестьянинъ Григорій|Китлиньскій, вдовъ|лѣтъ тридцать семъ,|изъ С. Мадриголовъ[?] Ска|зинецкого Костела при|хожанинъ, съ кресть.|Францишкою Даш|кѣвичовою. дѣвицею|Лѣтъ Двадцать шесть|изъ С. Жищинецъ|Грудецкого Костела|…", "Кр. Франца и Костан-|цій съ Бабіовъ Кит|линьскихъ|… крестьянъ|Степана и Екатерины|Дашкѣвичовъ|… крестьянъ|Карлъ Бабій,|Іосифъ Карвацкій|…"],
+   "data": "1883-02-20",
+   "data_aktu": "1883-02-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Grzegorz", "Kitliński", "", "37 lat", "włościanin, wdowiec", "Madryhołowy[?]"],
+    ["panna młoda", "Franciszka", "Daszkiewicz", "", "26 lat", "włościanka, panna", "Żyszczyńce"],
+    ["ojciec pana młodego", "Franciszek", "Kitliński", "", "", "włościanin", ""],
+    ["matka pana młodego", "Konstancja", "Kitlińska", "Babij", "", "", ""],
+    ["ojciec panny młodej", "Szczepan", "Daszkiewicz", "", "", "włościanin", ""],
+    ["matka panny młodej", "Katarzyna", "Daszkiewicz", "", "", "", ""],
+    ["świadek", "Karol", "Babij", "", "", "włościanin", ""],
+    ["świadek", "Józef", "Karwacki", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Kolumna marginesowa schowana w zszyciu: nazwisko na marginesie nieczytelne, z numeru widoczna tylko cyfra 9 (39 wynika z kolejności). Nazwa wsi pana młodego (Мадриголовъ) niepewna. Nazwiska panieńskiego matki panny młodej nie podano. W dolnym rogu ostatniej kolumny dopisek inną ręką: „Ка”[?]. Jako miejsce podano miejsce ślubu, bo młodzi pochodzą z różnych miejscowości."
+  },
+  {
+   "typ": "M",
+   "nr": "40",
+   "str": [143],
+   "margines": "",
+   "kolumny": ["15"],
+   "tekst": ["… третяго … Мая|пятнадцатого|… Грудецкомъ|… Кс Іоаннъ|Даргевичъ Викарій|упомянутого Костела|… второго|… восмаго …|пятнадцатого …|… Мая. …", "Крестьянинъ Войцѣхъ|Ксіондзыкъ холостъ|лѣтъ двадцати съ|кр Антониною|Бедратою[?] дѣвицею|лѣтъ восемнадцати|обоихъ съ с. Жбищы[?]|нѣцъ упомянутого|Костела|…", "Кр. Казимира и|Анны съ Бомыковъ[?]|Ксіондзиковъ|… Крестьян|Викѣнтого и Екате|рины съ Велнянковъ[?]|Бедратыхъ[?]|… Кресть|янъ Михаилъ|Шулговскій[?]|Антонъ Олейникъ|…"],
+   "data": "1883-05-15",
+   "data_aktu": "1883-05-15",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["pan młody", "Wojciech", "Ksiondzyk", "", "20 lat", "włościanin, kawaler", "Żyszczyńce"],
+    ["panna młoda", "Antonina", "Bedrata", "", "18 lat", "włościanka, panna", "Żyszczyńce"],
+    ["ojciec pana młodego", "Kazimierz", "Ksiondzyk", "", "", "włościanin", ""],
+    ["matka pana młodego", "Anna", "Ksiondzyk", "Bomyk", "", "", ""],
+    ["ojciec panny młodej", "Wincenty", "Bedraty", "", "", "włościanin", ""],
+    ["matka panny młodej", "Katarzyna", "Bedrata", "Welnianka", "", "", ""],
+    ["świadek", "Michał", "Szulgowski", "", "", "włościanin", ""],
+    ["świadek", "Antoni", "Olejnik", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Kolumna marginesowa schowana w zszyciu: nazwisko na marginesie nieczytelne, z numeru widoczna tylko cyfra 0 (40 wynika z kolejności). Wpis inną ręką, pismo mało wyraźne. Niepewne odczyty: nazwisko panny młodej (Бедратою / Бедратыхъ), nazwiska panieńskie matek (Bomyk, Welnianka), świadek Szulgowski oraz nazwa wsi (Жбищынѣцъ[?], przyjęto Żyszczyńce). Nazwisko pana młodego zapisane dwojako: Ксіондзыкъ, Ксіондзиковъ."
+  }
+ ],
+ "inne": ""
+}

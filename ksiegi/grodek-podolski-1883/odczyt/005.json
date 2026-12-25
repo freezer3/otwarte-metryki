@@ -1,0 +1,111 @@
+{
+ "strony": [5, 6],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "6",
+   "str": [5, 6],
+   "margines": "Велнянковъ",
+   "kolumny": ["5", "", "2", "2"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ тре|тяго Года Января втораго дня|въ Грудецкомъ Римско Католичес|комъ приходскомъ костелѣ окре|щенъ Младенецъ по Имени Францъ|Кс Викентіемъ Жураковскимъ|Настоятелемъ упомянутого Косте|ла съ совершеніемъ всѣхъ обрядовъ|таинства", "Побилетнаго Салдата Подольс|кои Губер Проскуровскаго Уѣзда|Ярмолинецкои Волости Іоси|фа и Екатерины съ Кацю|бовъ[?] Велнянковъ законныхъ|супруговъ сынъ родившійся Ян|варя втораго дня 1883 Года въ|С Жищинцахъ", "Воспріемниками|были Крестьяне|Францъ Галакъ[?] съ|Францишкою Ле|она Тромбы[?] женою."],
+   "data": "1883-01-02",
+   "data_aktu": "1883-01-02",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Franciszek", "Welnianko", "", "", "", ""],
+    ["ojciec", "Józef", "Welnianko", "", "", "żołnierz urlopowany", "gmina Jarmolińce, powiat płoskirowski"],
+    ["matka", "Katarzyna", "Welnianko", "Kaciuba", "", "", ""],
+    ["chrzestny", "Franciszek", "Galak", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Tromba", "", "", "żona Leona", ""],
+    ["ksiądz", "Wincenty", "Żurakowski", "", "", "proboszcz", "Gródek"]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko dziecka i rodziców (Велнянковъ, możliwe też Велнянокъ/Wolnianko), nazwisko panieńskie matki (Кацюбовъ) oraz nazwiska chrzestnych (Галакъ, Тромбы)."
+  },
+  {
+   "typ": "U",
+   "nr": "7",
+   "str": [5, 6],
+   "margines": "Плазинскихъ",
+   "kolumny": ["6", "", "1", "2"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ|третяго Года Января втораго|дня въ Грудецкомъ Римско Като|лическомъ приходскомъ Костелѣ|окрещенъ Младенецъ по Имени Иванъ|Кс. Іоанномъ Доргевичемъ[?] Вика|ріемъ упомянутого Костела съ совер|шеніемъ всѣхъ обрядовъ таинства", "б. Однодворцовъ Подольскои|Губер Каменецкаго Уѣзда Гру|децкои Волости Матвея и|Францишки съ Брушнѣвс[?]|кои Плазинскихъ законныхъ|супруговъ сынъ родившійся Ян|варя перваго дня 1883 Года въ|М Грудкѣ", "Воспріемниками|были Однодворцы|Антонъ Высочанс[?]|скій съ Гоноратою|Станислава Ян|чевскаго женою."],
+   "data": "1883-01-01",
+   "data_aktu": "1883-01-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Płaziński", "", "", "", ""],
+    ["ojciec", "Mateusz", "Płaziński", "", "", "były jednodworzec", "gmina Gródek, powiat kamieniecki"],
+    ["matka", "Franciszka", "Płazińska", "Bruszniewska", "", "", ""],
+    ["chrzestny", "Antoni", "Wysoczański", "", "", "jednodworzec", ""],
+    ["chrzestna", "Honorata", "Janczewska", "", "", "żona Stanisława", ""],
+    ["ksiądz", "Jan", "Dorgiewicz", "", "", "wikariusz", "Gródek"]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Брушнѣвской), nazwisko chrzestnego (Высочанскій) i nazwisko wikariusza (Доргевичъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "8",
+   "str": [5, 6],
+   "margines": "Лютвышныхъ[?]",
+   "kolumny": ["7", "", "2", "3"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ тре|тяго Года Января третяго дня|въ Грудецкомъ Римско Католичес|комъ приходскомъ Костелѣ окре|щенъ Младенецъ по Имени Блажей|Кс. Іоанномъ Доргевичемъ[?] Вика|ріемъ упомянутого Костела съ со|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Подолскои Губерніи|Каменецкаго Уѣзда Грудецкои|Волости Антона и Оршули|съ Фурмановъ Лютвышныхъ[?]|законныхъ супруговъ сынъ родив|шійся Января втораго дня 1883|Года въ Ксендзовои Слободки", "Воспріемниками|были Салдатъ|Войцѣхъ Личня[?]|ровскій съ Анною|Мартина Овсяга[?]|женою"],
+   "data": "1883-01-02",
+   "data_aktu": "1883-01-03",
+   "miejsce": "Słobódka Księdzowa",
+   "osoby": [
+    ["dziecko", "Błażej", "Lutwyszny", "", "", "", ""],
+    ["ojciec", "Antoni", "Lutwyszny", "", "", "włościanin", "gmina Gródek, powiat kamieniecki"],
+    ["matka", "Urszula", "Lutwyszna", "Furman", "", "", ""],
+    ["chrzestny", "Wojciech", "Licznierowski", "", "", "żołnierz", ""],
+    ["chrzestna", "Anna", "Owsiaga", "", "", "żona Marcina", ""],
+    ["ksiądz", "Jan", "Dorgiewicz", "", "", "wikariusz", "Gródek"]
+   ],
+   "uwagi": "Bardzo niepewne nazwisko dziecka i rodziców (Лютвышныхъ, środek wyrazu nieczytelny na marginesie i w tekście). Niepewne też nazwiska chrzestnych (Личняровскій, Овсяга) i wikariusza (Доргевичъ). W kolumnie podpisów drobny nieczytelny znak."
+  },
+  {
+   "typ": "U",
+   "nr": "9",
+   "str": [5, 6],
+   "margines": "Марчуковъ",
+   "kolumny": ["", "2", "2", "3"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ тре|тяго Года Января третяго дня|въ Грудецкомъ Римско Католичес|комъ приходскомъ Костелѣ окре|щена дѣвица по Имени Агнѣш|ка Кс. Іоанномъ Доргевичемъ[?] Ви|каріемъ упомянутого Костела съ совер|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Станислава и|Петрунеліи съ Цегеньковъ[?]|Марчуковъ законныхъ супруговъ|дочь родившаяся Января втораго|въ С Бедриховцахъ.", "Воспріемниками|были Крестьяне|Лаврентіи Шен|дера съ Маріяною|Петра Тржевика[?]|женою."],
+   "data": "1883-01-02",
+   "data_aktu": "1883-01-03",
+   "miejsce": "Fryderykowce (Bedrychowce)",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Marczuk", "", "", "", ""],
+    ["ojciec", "Stanisław", "Marczuk", "", "", "włościanin", ""],
+    ["matka", "Petronela", "Marczuk", "Cegieńko", "", "", ""],
+    ["chrzestny", "Wawrzyniec", "Szendera", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Trzewik", "", "", "żona Piotra", ""],
+    ["ksiądz", "Jan", "Dorgiewicz", "", "", "wikariusz", "Gródek"]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Цегеньковъ), nazwisko chrzestnej (Тржевика) i nazwisko wikariusza (Доргевичъ). Miejscowość w księdze: Бедриховцы."
+  },
+  {
+   "typ": "U",
+   "nr": "10",
+   "str": [5, 6],
+   "margines": "Буковскихъ",
+   "kolumny": ["8", "", "5", "6"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ тре|тяго Года Января шестаго дня въ|Грудецкомъ Римско Католичес|комъ приходскомъ Костелѣ окре|щенъ Младенецъ по Имени|Петръ Кс. Іоанномъ Дорге|вичемъ[?] Викаріемъ упомян[...]того|Костела съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Подольскои Губер|Каменецкаго Уѣзда Грудец|кои Волости Ивана и Анны|съ Загурскои Буковскихъ|законныхъ супруговъ сынъ ро|дившійся Января пятаго|дня 1883 Года въ М Грудкѣ", "Воспріемника|ми были Кресть|яне Францъ|Тржевикъ[?] съ Мар|янною Казимира|Гульки[?] женою."],
+   "data": "1883-01-05",
+   "data_aktu": "1883-01-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Piotr", "Bukowski", "", "", "", ""],
+    ["ojciec", "Jan", "Bukowski", "", "", "włościanin", "gmina Gródek, powiat kamieniecki"],
+    ["matka", "Anna", "Bukowska", "Zagórska", "", "", ""],
+    ["chrzestny", "Franciszek", "Trzewik", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Gulka", "", "", "żona Kazimierza", ""],
+    ["ksiądz", "Jan", "Dorgiewicz", "", "", "wikariusz", "Gródek"]
+   ],
+   "uwagi": "Karta lekko uszkodzona (dziurki i plamy) przy początku wpisu oraz w słowach «упомянутого» i «родившійся». Niepewne odczytanie nazwisk chrzestnych (Тржевикъ, Гульки) i wikariusza (Доргевичъ)."
+  }
+ ],
+ "inne": ""
+}

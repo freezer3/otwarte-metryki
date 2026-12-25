@@ -1,0 +1,125 @@
+{
+ "strony": [27, 28],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "70",
+   "str": [27, 28],
+   "margines": "Тромбовъ",
+   "kolumny": ["35", "", "5", "9"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третьяго Года|Марта девятого дня въ Грудецкомъ Римско|Католическомъ Приходскомъ Костелѣ|Окрещенъ Младенецъ по Имени Александръ|Кс. Іоанномъ Даргевичемъ[?] Викаріемъ упо|мянутого костела съ совершеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ Подольской Губер Проскуров|скаго Уѣзда Ярмолинецкой Волости|Матвѣя и Каролины съ Наконеч|ною[?] Тромбовъ законныхъ супруговъ|сынъ родившійся Марта пятнадцатого[?]|дня 1883 Года въ С Жищинцахъ.", "Воспріемниками бы|ли Крестьяни Фра|нцъ Шепорко[?] съ Юо|лією[?] Ивана Гречу|ка женою.", ""],
+   "data": "1883-03-05",
+   "data_aktu": "1883-03-09",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Aleksander", "Tromb", "", "", "", ""],
+    ["ojciec", "Mateusz", "Tromb", "", "", "włościanin", ""],
+    ["matka", "Karolina", "Tromb", "Nakoneczna", "", "włościanka", ""],
+    ["chrzestny", "Franciszek", "Szeporko", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Greczuk", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Data urodzenia niezgodna: w kolumnie 5, w tekście o rodzicach zapisano słownie, jak się zdaje, „piętnastego” marca, co jest niemożliwe przy chrzcie 9 marca; przyjęto 5. Nazwisko zapisane tylko w formie „Тромбовъ” (możliwe Tromb, Trąb lub Trombow). Niepewne odczyty: nazwisko panieńskie matki (Nakoneczna), nazwisko chrzestnego (Szeporko), imię chrzestnej (Julia)."
+  },
+  {
+   "typ": "U",
+   "nr": "71",
+   "str": [27, 28],
+   "margines": "Медвеньскихъ[?]",
+   "kolumny": ["36", "", "8", "9"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третьяго Года|Марта девятого дня въ Грудецкомъ Римско|Католическомъ приходскомъ Костелѣ окре|щенъ Младенецъ по Имени Іосифъ Кс|Іоанномъ Даргевичемъ[?] Викаріемъ упо|мянутого Костела съ совершеніемъ|всѣхъ обрядовъ таинства", "б. Однодворцовъ Подольской Губерніи|Проскуровскаго Уѣзда Ярмолинецкой|Волости Игнатія и Ѳеклы съ Са|вицкой Медвеньскихъ[?] законныхъ су|пруговъ сынъ родившійся Марта|восмаго дня 1883 Года въ С. Олексин|цу Подлисномъ", "Воспріемниками|были Однодворци|Мартинъ Медвеньскій[?]|съ Маріянною Ивана|Надаховскаго[?] женою.", ""],
+   "data": "1883-03-08",
+   "data_aktu": "1883-03-09",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Józef", "Medweński", "", "", "", ""],
+    ["ojciec", "Ignacy", "Medweński", "", "", "były jednodworzec", ""],
+    ["matka", "Tekla", "Medweńska", "Sawicka", "", "", ""],
+    ["chrzestny", "Marcin", "Medweński", "", "", "jednodworzec", ""],
+    ["chrzestna", "Marianna", "Nadachowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: czytane Medweński; na marginesie możliwe też „Медвыньскихъ” lub „Медыньскихъ” (Medyński). Nazwisko męża chrzestnej (Nadachowski) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "72",
+   "str": [27, 28],
+   "margines": "Шендеровъ",
+   "kolumny": ["37", "", "8", "9"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третьяго Года|Марта девятого дня въ Грудецкомъ Римско|Католическомъ Приходскомъ Костелѣ окре|щенъ Младенецъ по Имени Томашъ Кс Іо|анномъ Даргевичемъ[?] Викаріемъ упомянутого Ко|стела съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Подольской Губер Проску|ровскаго Уѣзда Кузминской Волости Ива|на и Домицели съ Шоповаловъ Шен|деровъ законныхъ супруговъ сынъ родив|шійся Марта восмаго дня 1883 Года въ|с Бедриховцахъ.", "Воспріемниками бы|ли Крестьяни Иванъ|Колюда[?] съ Анѣлею|Матеуша Перца[?] женою.", ""],
+   "data": "1883-03-08",
+   "data_aktu": "1883-03-09",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Tomasz", "Szender", "", "", "", ""],
+    ["ojciec", "Jan", "Szender", "", "", "włościanin", ""],
+    ["matka", "Domicela", "Szender", "Szopował", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Koluda", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Perec", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko chrzestnego (Koluda) i nazwisko męża chrzestnej („Перца”: Perec lub Perc)."
+  },
+  {
+   "typ": "U",
+   "nr": "73",
+   "str": [27, 28],
+   "margines": "Скоповскихъ[?]",
+   "kolumny": ["38", "", "7", "9"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третьяго Го|да Марта девятого дня въ Грудецкомъ|Римско Католическомъ Приходскомъ Косте|лѣ Окрещенъ Младенецъ по Имени Гиппо|литъ Кс. Іоанномъ Даргевичемъ[?] Викаріемъ|упомянутого Костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Мѣщанъ Хотинскаго Общества|Варѳоломея и Маріянны съ Гановъ|Скоповскихъ законныхъ супруговъ|сынъ родившійся Марта седмаго дня|1883 Года въ М Грудкѣ", "Воспріемниками бы|ли Крестьяни До|миникъ Ганъ съ Мар|целиною Ивана Ско|повскаго женою.", "Ско[?]"],
+   "data": "1883-03-07",
+   "data_aktu": "1883-03-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Hipolit", "Skopowski", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Skopowski", "", "", "mieszczanin", "Chocim"],
+    ["matka", "Marianna", "Skopowska", "Gan", "", "mieszczanka", "Chocim"],
+    ["chrzestny", "Dominik", "Gan", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Skopowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Początek nazwiska na marginesie słabo czytelny (widoczne „…коповскихъ”); w kolumnie rodziców wyraźnie „Скоповскихъ”. W kolumnie podpisów krótki dopisek, odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "74",
+   "str": [27, 28],
+   "margines": "Шендеровъ",
+   "kolumny": ["", "36", "9", "10"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третьяго Года|Марта десятого дня въ Грудецкомъ Римско Ка|толическомъ приходскомъ Костелѣ|окрещена дѣвица по Имени Юозефа|Кс. Іоанномъ Даргевичемъ[?] Викаріемъ|упомянутого Костела съ соверш[...]|всѣхъ обрядовъ таинства", "Крестьянъ Шымона и Фран|цишки съ Пташниковъ Шенде|ровъ законныхъ супруговъ сынъ родив|шійся Марта девятого дня въ С|Б[...]риховцахъ", "Воспріемниками|были Крестьяни|Петръ Пташникъ съ|Клярою Станислава|Навроцкаго женою.", ""],
+   "data": "1883-03-09",
+   "data_aktu": "1883-03-10",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Józefa", "Szender", "", "", "", ""],
+    ["ojciec", "Szymon", "Szender", "", "", "włościanin", ""],
+    ["matka", "Franciszka", "Szender", "Ptasznik", "", "włościanka", ""],
+    ["chrzestny", "Piotr", "Ptasznik", "", "", "włościanin", ""],
+    ["chrzestna", "Klara", "Nawrocka", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "W kolumnie rodziców omyłkowo „сынъ родившійся” (syn), choć ochrzczono dziewczynkę Józefę, liczoną w kolumnie żeńskiej. Nazwa wsi częściowo uszkodzona, uzupełniona według wpisu 72."
+  },
+  {
+   "typ": "U",
+   "nr": "75",
+   "str": [27, 28],
+   "margines": "Птенковъ[?]",
+   "kolumny": ["39", "", "9", "10"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третьяго Го|да Марта десятого дня въ Грудецкомъ|Римско Католическомъ Приходскомъ|Костелѣ окрещенъ младенецъ по Име|ни Іосифъ Кс. Іоанномъ Даргевичемъ[?]|Викаріемъ упомянутого Костела съ со|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Подольской Губер Каме|нецкаго Уѣзда Грудецкой Волости Иг|натія и Елисаветы съ Крочаковъ[?]|Птенковъ[?] законныхъ супруговъ|сынъ родившійся Марта девятого|дня 1883 Года въ М Грудка.", "Воспріемниками|были Крестьяни|Адамъ Баранъ съ|Юозефою Матвѣя|Загурскаго женою.", ""],
+   "data": "1883-03-09",
+   "data_aktu": "1883-03-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Ptenko", "", "", "", ""],
+    ["ojciec", "Ignacy", "Ptenko", "", "", "włościanin", ""],
+    ["matka", "Elżbieta", "Ptenko", "Kroczak", "", "włościanka", ""],
+    ["chrzestny", "Adam", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Zagórska", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: w kolumnie rodziców kleks na środku słowa, na marginesie „Птенковъ” lub „Пшенковъ” (Ptenko, Ptenek lub Pszenko). Nazwisko panieńskie matki (Kroczak) niepewne."
+  }
+ ],
+ "inne": ""
+}

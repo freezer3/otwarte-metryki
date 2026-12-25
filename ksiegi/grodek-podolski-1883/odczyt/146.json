@@ -1,0 +1,99 @@
+{
+ "strony": [146, 147],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "45",
+   "str": [146],
+   "margines": "Щыгѣльскій[?]",
+   "kolumny": ["22"],
+   "tekst": ["… третяго … Мая | двадцать втораго | … Грудецкомъ | … Кс Викен | тій Жураковскій На | стоятель упомяну | таго Костела | … восмаго | … пятнадцатого … | двадцать втораго … | … Мая …", "б. Одноворцовъ Кар | ла Щыгѣльскій[?] | вдовъ по первому | браку лѣтъ тридцать | съ Од: Яромирки[?] съ Од. | Гиполитою Плазинь | скою дѣвицею лѣтъ | восмнадцати съ М Груд | ка обѣихъ упомяну | того Костела …", "Од: Николая и Анны | съ Піонтковской | Щыгѣльскихъ[?] | … Однодвор | Ивана и Францыш | ки съ Буковской Пла | зиньскихъ | … Однодвор | цы Францъ Ива | ницкій Василій | Куликовскій | …"],
+   "data": "1883-05-22",
+   "data_aktu": "1883-05-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Karol", "Szczygielski", "", "30 lat", "jednodworzec, wdowiec", "Jaromirka"],
+    ["panna młoda", "Hipolita", "Płazińska", "", "18 lat", "jednodworzec, panna", "Gródek"],
+    ["ojciec pana młodego", "Mikołaj", "Szczygielski", "", "", "jednodworzec", ""],
+    ["matka pana młodego", "Anna", "Szczygielska", "Piątkowska", "", "jednodworzec", ""],
+    ["ojciec panny młodej", "Jan", "Płaziński", "", "", "jednodworzec", ""],
+    ["matka panny młodej", "Franciszka", "Płazińska", "Bukowska", "", "jednodworzec", ""],
+    ["świadek", "Franciszek", "Iwanicki", "", "", "jednodworzec", ""],
+    ["świadek", "Bazyli", "Kulikowski", "", "", "jednodworzec", ""]
+   ],
+   "uwagi": "Nazwisko pana młodego odczytane niepewnie (Szczygielski?); środkowe litery niewyraźne na marginesie i w tekście. Nazwa miejscowości pana młodego (Jaromirka) niepewna. Wdowiec po pierwszym małżeństwie."
+  },
+  {
+   "typ": "M",
+   "nr": "46",
+   "str": [146],
+   "margines": "Ящвитынъихъ[?]",
+   "kolumny": ["29."],
+   "tekst": ["… третяго … Мая | двадцать девятого | … Грудецкомъ | … Кс Викен | тій Жураковскій На | стоятель упомянутого | Костела. | … пятнадцатого | … двадцать девят[?] … | двадцать шестаго. … | … Мая. …", "Крестьянинъ Антоні | Ящвитынъ[?] холостъ | лѣтъ двадцать съ Ека | териною Бундзол | ковою дѣвицею. | лѣтъ девятнадцать | обѣихъ съ С Жища | нецъ Грудецкаго Ко | стела …", "Кр Ивана и Маріянны | съ Ксіондзыковъ Ящ | чвитынъ[?] | … Крестьянъ | Ивана и Анастазіи | съ Делнянковъ[?] Бун | дзолковъ | … Крестьяне | Станиславъ Си | рота, Иванъ Ящ | чвитынъ[?]. | …"],
+   "data": "1883-05-29",
+   "data_aktu": "1883-05-29",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["pan młody", "Antoni", "Jaszczwityn", "", "20 lat", "włościanin, kawaler", "Żyszczyńce"],
+    ["panna młoda", "Katarzyna", "Bundzołek", "", "19 lat", "włościanka, panna", "Żyszczyńce"],
+    ["ojciec pana młodego", "Jan", "Jaszczwityn", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Jaszczwityn", "Ksiondzyk", "", "włościanka", ""],
+    ["ojciec panny młodej", "Jan", "Bundzołek", "", "", "włościanin", ""],
+    ["matka panny młodej", "Anastazja", "Bundzołek", "Delnianek", "", "włościanka", ""],
+    ["świadek", "Stanisław", "Sirota", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Jaszczwityn", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Nazwisko pana młodego odczytane niepewnie; na marginesie i w kolumnie nowożeńców „Ящв-”, w kolumnie rodziców i świadków „Ящчв-”. Nazwisko panieńskie matki panny młodej (Delnianek) niepewne. Data drugiej zapowiedzi wygląda na „двадцать девят”, co nie zgadza się z kolejnością zapowiedzi (15, ?, 26 maja)."
+  },
+  {
+   "typ": "M",
+   "nr": "47",
+   "str": [147],
+   "margines": "Зинькоскихъ",
+   "kolumny": ["29."],
+   "tekst": ["… третяго … Мая | двадцать девятого | … Грудецкомъ | … Кс. Викен | тій Жураковскій На | стоятель упомянутого | Костела. | … восмаго | … пятнадцатого … | двадцать втораго … | … Мая. …", "Крестянинъ Казимиръ | Зинькоскій вдовъ по | 1му браку лѣтъ двад | цать восемь съ С Жи | щинецъ съ Крестянкою[?] | Анастазіею Цеганз[?] | ковою дѣвицею лѣтъ | двадцати съ С Бедри | ховецъ обѣихъ упо | мянутого Костела …", "Кр Казимира и | Екатерины съ Пром[?] | бовъ Зинкоскихъ | … Крестья | Матвѣя и Юліи съ | Трэпсвиковъ[?] Цеганз[?] | ковъ. | … Крестьяне | Лаврентій Шен | дера Дворянинъ | Иванъ Саковскій | … ли[?] …"],
+   "data": "1883-05-29",
+   "data_aktu": "1883-05-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Kazimierz", "Zińkoski", "", "28 lat", "włościanin, wdowiec", "Żyszczyńce"],
+    ["panna młoda", "Anastazja", "Ceganzek", "", "20 lat", "włościanka, panna", "Bedrychowce"],
+    ["ojciec pana młodego", "Kazimierz", "Zińkoski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Katarzyna", "Zińkoska", "Promb", "", "włościanka", ""],
+    ["ojciec panny młodej", "Mateusz", "Ceganzek", "", "", "włościanin", ""],
+    ["matka panny młodej", "Julia", "Ceganzek", "Trepswik", "", "włościanka", ""],
+    ["świadek", "Wawrzyniec", "Szendera", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Sakowski", "", "", "szlachcic", ""]
+   ],
+   "uwagi": "Numer wpisu częściowo ukryty w zszyciu, ustalony z kolejności. Nazwisko panny młodej (Ceganzek) oraz nazwiska panieńskie obu matek (Promb, Trepswik) odczytane niepewnie. Pisownia nazwiska pana młodego: „Зинькоскій”, u rodziców „Зинкоскихъ”. Wdowiec po pierwszym małżeństwie. W polu miejsce podano miejsce ślubu, bo nowożeńcy pochodzą z różnych wsi."
+  },
+  {
+   "typ": "M",
+   "nr": "48",
+   "str": [147],
+   "margines": "Кокоскихъ[?]",
+   "kolumny": ["29."],
+   "tekst": ["… третяго … Мая | двадцать девятого | … Грудецкомъ | … Кс Викен | тій Жураковскій На | стоятель упомянутого | Костела. | … втораго | … восмаго … | пятнадцатого … | … Мая. …", "Крестянинъ Францъ | Кокоскій холостъ | лѣтъ двадцать одинъ | съ Елисаветою Роз | манковою дѣвицею | лѣтъ восмнадцати | обѣихъ съ М Грудка | упомянутого Косте | ла …", "Кр Казимира и | Агнѣшки съ Коза | чиньской[?] Кокос | кихъ … | … Австріи | под. Степана и Ан | ны съ Пепловой[?] | Розманковъ | … Крестья | не Матвей Ко | коскій съ Иванъ | Малиновскій | …"],
+   "data": "1883-05-29",
+   "data_aktu": "1883-05-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Franciszek", "Kokoski", "", "21 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Elżbieta", "Rozmanek", "", "18 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Kazimierz", "Kokoski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Agnieszka", "Kokoska", "Kozaczyńska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Szczepan", "Rozmanek", "", "", "poddany austriacki", ""],
+    ["matka panny młodej", "Anna", "Rozmanek", "Pepłowa", "", "poddana austriacka", ""],
+    ["świadek", "Mateusz", "Kokoski", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Malinowski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Numer wpisu i margines częściowo ukryte w zszyciu; numer ustalony z kolejności. Nazwiska panieńskie matek (Kozaczyńska, Pepłowa) odczytane niepewnie. Rodzice panny młodej są poddanymi austriackimi."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,126 @@
+{
+ "strony": [25, 26],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "64",
+   "str": [25, 26],
+   "margines": "Пшонковъ",
+   "kolumny": ["32", "", "27", "28"],
+   "tekst": ["Тысяча восемсотъ восмдесятъ тре|тяго Года Февраля двадцать восма[го]|дня въ Грудецкомъ Римско Католичес|комъ Приходскомъ Костелѣ окре|щенъ Младенецъ младенецъ по Имени|Іосифъ КС. Іоанномъ Даргевичемъ|Викаріемъ упомянутого Костела съ со|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Подольской Губер Каме|нецкаго Уѣзда Грудецкой Волости|Антона и Юліи съ Малиновской|Пшонковъ законныхъ супруговъ сынъ|родившійся Февраля двадцать сед|маго дня 1883 года въ М. Грудкѣ", "Воспріемниками|были Крестьяне|Иванъ Малиновскій|съ Анною Станислава|Галецкаго[?] женою"],
+   "data": "1883-02-27",
+   "data_aktu": "1883-02-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Pszonka", "", "", "", ""],
+    ["ojciec", "Antoni", "Pszonka", "", "", "włościanin", "Gródek"],
+    ["matka", "Julia", "Pszonka", "Malinowska", "", "włościanka", "Gródek"],
+    ["chrzestny", "Jan", "Malinowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Galecka", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Słowo „младенецъ” zapisane dwukrotnie. Nazwisko chrzestnej niepewne: Галецкаго lub Голецкаго."
+  },
+  {
+   "typ": "U",
+   "nr": "65",
+   "str": [25, 26],
+   "margines": "Ситарчуковъ",
+   "kolumny": ["", "33", "Февра 27", "1"],
+   "tekst": ["Тысяча восемсотъ восмдесятъ третяго|Года (Февраля) Марта перваго дня въ|Грудецкомъ Римско Католическомъ|приходскомъ костелѣ окрещена дѣ|вица по Имени Еленна КС. Викен|тіемъ Жураковскимъ Настоятелемъ|упомянутого Костела съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Викентого и Кароли|ны съ Дроздовъ Ситарчуковъ за|конныхъ супруговъ дочь родившаяся|Февраля двадцать седмаго дня въ|Д. Людвиполе", "Воспріемниками|были Крестьяне|Францъ Бурликъ[?] съ|Наталіею Войцѣха|Корчака женою"],
+   "data": "1883-02-27",
+   "data_aktu": "1883-03-01",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Helena", "Sitarczuk", "", "", "", ""],
+    ["ojciec", "Wincenty", "Sitarczuk", "", "", "włościanin", "Ludwipol"],
+    ["matka", "Karolina", "Sitarczuk", "Drozd", "", "włościanka", "Ludwipol"],
+    ["chrzestny", "Franciszek", "Burlik", "", "", "włościanin", ""],
+    ["chrzestna", "Natalia", "Korczak", "", "", "żona Wojciecha", ""],
+    ["ksiądz", "Wincenty", "Żurakowski", "", "", "proboszcz", "Gródek"]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne (Бурликъ). Słowo „Февраля” ujęte w nawias jako omyłkowe. Chrzcił proboszcz, pozostałe chrzty na tych stronach wikary Jan Dargiewicz."
+  },
+  {
+   "typ": "U",
+   "nr": "66",
+   "str": [25, 26],
+   "margines": "Ціионскихъ[?]",
+   "kolumny": ["33", "", "Февра 27", "1"],
+   "tekst": ["Тысяча восемсотъ восмдесятъ третяго|Года Марта перваго дня въ Грудецкомъ|Римско Католическомъ Приходскомъ|Костелѣ окрещенъ Младенецъ по Имени|Іосифъ КС. Іоанномъ Даргевичемъ|Викаріемъ упомянутого Костела съ со|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Подольской Губер Каме|нецкаго Уѣзда Грудецкой Волости|Франца и Анели съ Велнянковъ[?] Ци|іоньскихъ[?] законныхъ супруговъ сынъ ро|дившійся Февраля двадцать седмаго дня|1883 года въ М Грудкѣ", "Воспріемниками бы|ли Крестьяне Мар|тинъ Борыта[?] съ Фра|нцишкою Станислава|Барана женою"],
+   "data": "1883-02-27",
+   "data_aktu": "1883-03-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Cijoński", "", "", "", ""],
+    ["ojciec", "Franciszek", "Cijoński", "", "", "włościanin", "Gródek"],
+    ["matka", "Aniela", "Cijońska", "Welnianka", "", "włościanka", "Gródek"],
+    ["chrzestny", "Marcin", "Boryta", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Baran", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie Ціионскихъ, w kolumnie rodziców Циіоньскихъ (możliwe Cijoński, Cioński). Niepewne także nazwisko panieńskie matki (Велнянковъ) i nazwisko chrzestnego (Борыта)."
+  },
+  {
+   "typ": "U",
+   "nr": "67",
+   "str": [25, 26],
+   "margines": "Вандуляковъ",
+   "kolumny": ["34", "", "4", "5"],
+   "tekst": ["Тысяча восемсотъ восімдесятъ третяго Го|да Марта пятого дня въ Грудецкомъ Римско|Католическомъ приходскомъ Костелѣ окре|щенъ младенецъ Александръ КС. Іоанномъ|Даргевичемъ Викаріемъ упомянутого|Костела съ совершеніемъ всѣхъ обрядовъ|таинства", "Крестьянъ Подольской Губер Проску|ровскаго Уѣзда Ярмолинецкой[?] Воло|сти Михаила и Викторіи съ Музы|ковъ[?] Вандуляковъ законныхъ супру|говъ сынъ родившійся Марта четвер|таго дня 1883 года въ С Олекшнецу[?]|польномъ", "Воспріемниками бы|ли Крестьяне Лаврен|тій Вандулякъ съ Мар|іянною Казиміра Му|зыги[?] женою", "Расп[?]"],
+   "data": "1883-03-04",
+   "data_aktu": "1883-03-05",
+   "miejsce": "Oleksiniec Polny",
+   "osoby": [
+    ["dziecko", "Aleksander", "Wandulak", "", "", "", ""],
+    ["ojciec", "Michał", "Wandulak", "", "", "włościanin", "Oleksiniec Polny"],
+    ["matka", "Wiktoria", "Wandulak", "Muzyka", "", "włościanka", "Oleksiniec Polny"],
+    ["chrzestny", "Wawrzyniec", "Wandulak", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Muzyga", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Музыковъ) i nazwisko chrzestnej (Музыги) niepewne, może to samo nazwisko. Nazwa wsi zapisana niewyraźnie, odczytana jako Oleksiniec Polny. W kolumnie podpisów krótki dopisek, odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "68",
+   "str": [25, 26],
+   "margines": "Овсяковъ",
+   "kolumny": ["", "34", "5", "6"],
+   "tekst": ["Тысяча восемсотъ восмдесятъ третяго|Года Марта шестаго дня въ Грудецкомъ Ри|мско Католическомъ Приходскомъ Косте|лѣ окрещена дѣвица по Имени Фран|цишка КС. Іоанномъ Даргевичемъ Ви|каріемъ упомянутого Костела съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Войцѣха и Соломеи съ|Загурской Овсяковъ законныхъ су|пруговъ[?] дочь родившаяся Марта|пятаго дня въ Ксендзовой Слободкѣ", "Воспріемниками бы|ли Крестьяне Иванъ|Гудыма[?] съ Францишк|кою Томаша Овсяка|женою"],
+   "data": "1883-03-05",
+   "data_aktu": "1883-03-06",
+   "miejsce": "Słobódka Księdzowa",
+   "osoby": [
+    ["dziecko", "Franciszka", "Owsiak", "", "", "", ""],
+    ["ojciec", "Wojciech", "Owsiak", "", "", "włościanin", "Słobódka Księdzowa"],
+    ["matka", "Salomea", "Owsiak", "Zagórska", "", "włościanka", "Słobódka Księdzowa"],
+    ["chrzestny", "Jan", "Gudyma", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Owsiak", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne (Гудыма lub Гудвыма). Drobne uszkodzenie papieru przy imieniu dziecka i słowie „супруговъ”."
+  },
+  {
+   "typ": "U",
+   "nr": "69",
+   "str": [25, 26],
+   "margines": "Будусіовъ[?]",
+   "kolumny": ["", "35", "5", "8"],
+   "tekst": ["Тысяча восемсотъ восмдесятъ тре|тяго Года Марта восмаго дня въ Грудец|комъ Римско Католическомъ приходскомъ|Костелѣ окрещена дѣвица по Имени|Францишка КС. Іоанномъ Даргевичемъ|Викаріемъ упомянутого Костела съ со|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Матеуша и Роза|ліи съ Горецкой Будусіовъ[?] за|конныхъ супруговъ дочь родившаяся|Марта пятаго дня въ М Грудкѣ", "Воспріемниками|были Салдатъ Фра|нцъ Кохмановичъ[?]|съ Екатериною Ма|теуша Горецкаго|женою"],
+   "data": "1883-03-05",
+   "data_aktu": "1883-03-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszka", "Buduś", "", "", "", ""],
+    ["ojciec", "Mateusz", "Buduś", "", "", "włościanin", "Gródek"],
+    ["matka", "Rozalia", "Buduś", "Gorecka", "", "włościanka", "Gródek"],
+    ["chrzestny", "Franciszek", "Kochmanowicz", "", "", "żołnierz", ""],
+    ["chrzestna", "Katarzyna", "Gorecka", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Будусіовъ (Buduś lub Budusio). Nazwisko chrzestnego niepewne (Кохмановичъ). Drobne uszkodzenie papieru."
+  }
+ ],
+ "inne": ""
+}

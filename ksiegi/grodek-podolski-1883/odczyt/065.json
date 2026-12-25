@@ -1,0 +1,125 @@
+{
+ "strony": [65, 66],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "184",
+   "str": [65, 66],
+   "margines": "Попѣліовъ",
+   "kolumny": ["..", "87", "20", "24"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго го|да Іюля двадцать четвертаго дня въ Грудец|комъ Римско Католическомъ Приходскомъ|костелѣ окрещена дѣвица по Имени|Елена [?] КС. Іоанномъ Даргевичемъ Вика|ріемъ упомянутого костела съ соверше|ніемъ всѣхъ обрядовъ таинства", "б. Однодворцовъ Іосифа|и Францишки съ Чело[?]с|кои[?] Попѣліовъ закон|ныхъ супруговъ дочь родив|шаяся Іюля двадцатого|дня въ М. Грудкѣ", "Воспріемниками были|Однодворцы Іосифъ Буда|рецкій [?] съ Анною Ивана|Крушевскаго женою."],
+   "data": "1883-07-20",
+   "data_aktu": "1883-07-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Helena", "Popiel", "", "", "", ""],
+    ["ojciec", "Józef", "Popiel", "", "", "były jednodworzec", ""],
+    ["matka", "Franciszka", "Popiel", "", "", "była jednodworka", ""],
+    ["chrzestny", "Józef", "Budarecki", "", "", "jednodworzec", ""],
+    ["chrzestna", "Anna", "Kruszewska", "", "", "żona Iwana (Jana)", ""]
+   ],
+   "uwagi": "Nazwisko w księdze: Попѣліовъ (forma podstawowa niepewna: Popiel lub Popielow). Nazwisko panieńskie matki nieczytelne pewnie: „съ Чело[?]с|кои[?]”. Nazwisko chrzestnego Budarecki niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "185",
+   "str": [65, 66],
+   "margines": "Буйницкихъ",
+   "kolumny": ["98", "..", "23", "24"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго|года Іюля двадцать четвертаго дня|въ Грудецкомъ Римско Католичес|комъ Приходскомъ костелѣ окре|щенъ младенецъ по Имени Генрыкъ|КС. Іоанномъ Даргевичемъ Викаріемъ|упомянутого костела съ совершеніемъ|всѣхъ обрядовъ таинства", "Хотиньскаго общества [?]|Мартина и Фран|цишки съ Томашев|скихъ Буйницкихъ|законныхъ супруговъ|сынъ родившійся Іюля|двадцать третяго дня|1883 года въ с. Порѣчіу [?]|Новомъ", "Воспріемниками бы|ли крестьянѣ Варѳо|ломей Скоповскій съ|Анѣлею Петра Паго|сиха [?] женою."],
+   "data": "1883-07-23",
+   "data_aktu": "1883-07-24",
+   "miejsce": "Porzecze Nowe",
+   "osoby": [
+    ["dziecko", "Henryk", "Bujnicki", "", "", "", ""],
+    ["ojciec", "Marcin", "Bujnicki", "", "", "", ""],
+    ["matka", "Franciszka", "Bujnicka", "Tomaszewska", "", "", ""],
+    ["chrzestny", "Bartłomiej", "Skopowski", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Pagosich", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Rodzice zapisani do gminy (общество) chocimskiej. Niepewne: nazwa wsi Porzecze Nowe, nazwisko chrzestnej (Пагосиха?)."
+  },
+  {
+   "typ": "U",
+   "nr": "186",
+   "str": [65, 66],
+   "margines": "Кантонистыхъ",
+   "kolumny": ["..", "88", "17", "24"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго|года Іюля двадцать четвертаго дня|въ Грудецкомъ Римско Католическомъ|приходскомъ костелѣ окрещена дѣвица|по имени Маріянна КС. Іоанномъ|Даргевичемъ Викаріемъ упомянутого|костела съ совершеніемъ всѣхъ обрядовъ|таинства", "Крестьянъ Іосифа и|Екатерины съ Мидз[?]|вовъ Кантонистыхъ|законныхъ супруговъ дочь|родившаяся Іюля сем|надцатого дня въ С. Кре|менной.", "Воспріемниками бы|ли крестьянѣ Іосифъ|Шаварскій съ Маріяною|Мартына Мидзвы [?] женою."],
+   "data": "1883-07-17",
+   "data_aktu": "1883-07-24",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Marianna", "Kantonisty", "", "", "", ""],
+    ["ojciec", "Józef", "Kantonisty", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Kantonisty", "Midzwa", "", "włościanka", ""],
+    ["chrzestny", "Józef", "Szawarski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Midzwa", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki i nazwisko chrzestnej (Midzwa) odczytane niepewnie, być może to samo nazwisko. Forma podstawowa nazwiska Кантонистыхъ niepewna (Kantonisty / Kantonista)."
+  },
+  {
+   "typ": "U",
+   "nr": "187",
+   "str": [65, 66],
+   "margines": "Литыньскихъ",
+   "kolumny": ["99", "..", "17", "24"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ тре|тяго года Іюля двадцать четвертаго|дня въ Грудецкомъ Римско Католи|ческомъ Приходскомъ Костелѣ окре|щенъ младенецъ по Имени Адольфъ|КС. Іоанномъ Даргевичемъ Викаріемъ|упомянутого костела съ совершеніемъ|всѣхъ обрядовъ таинства", "б. Однодворцовъ Подоль|ской Губер. Каменецкого|уѣзда Ивана и Анѣ|ли съ Бялобржыскихъ|Литыньскихъ закон|ныхъ супруговъ сынъ ро|дившійся Іюля семнад|цатого дня 1883 года въ|с. Порѣчіу [?] Новомъ", "Воспріемниками бы|ли крестьянѣ Иванъ|Баранъ съ Брыгидою|Николая Сикорскаго же|ною.", "[...]"],
+   "data": "1883-07-17",
+   "data_aktu": "1883-07-24",
+   "miejsce": "Porzecze Nowe",
+   "osoby": [
+    ["dziecko", "Adolf", "Lityński", "", "", "", ""],
+    ["ojciec", "Jan", "Lityński", "", "", "były jednodworzec", "powiat kamieniecki"],
+    ["matka", "Aniela", "Lityńska", "Białobrzyska", "", "była jednodworka", "powiat kamieniecki"],
+    ["chrzestny", "Jan", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Brygida", "Sikorska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "W kolumnie podpisów świadków krótki nieczytelny dopisek przy prawej krawędzi. Nazwa wsi Porzecze Nowe odczytana niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "188",
+   "str": [65, 66],
+   "margines": "Загурскихъ",
+   "kolumny": ["100", "..", "19", "24"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго го|да Іюля двадцать четвертаго дня въ Гру|децкомъ Римско Католическомъ Приход[?]с|комъ Костелѣ окрещенъ младенецъ по|Имени Викентій КС. Іоанномъ Даргеви|чемъ Викаріемъ упомянутого костела со|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Подольской Губер.|Каме[...]ецкаго уѣзда Грудец|кой Волости Ивана и Ан|ны съ Копыцяновъ [?] Загур|скихъ законныхъ супруговъ|сынъ родившійся Іюля де|вятнадцатого дня 1883 года|въ М. Грудкѣ.", "Воспріемниками были|крестьянѣ Іосифъ Воль|скій съ Маріянною Пет|ра Калиновскаго женою"],
+   "data": "1883-07-19",
+   "data_aktu": "1883-07-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Wincenty", "Zagórski", "", "", "", ""],
+    ["ojciec", "Jan", "Zagórski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Zagórska", "Kopycian", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Wolski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kalinowska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Копыцяновъ) niepewne. Karta uszkodzona (dziura) w nazwie powiatu."
+  },
+  {
+   "typ": "U",
+   "nr": "189",
+   "str": [65, 66],
+   "margines": "Зѣмбицкихъ",
+   "kolumny": ["..", "89", "27", "28"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго|года Іюля двадцать восмаго дня въ Грудец|комъ Римско Католическомъ Пр[...]комъ|Костелѣ окрещена дѣвица по Имени|Маріянна КС. Іоанномъ Даргевичемъ|Викаріемъ упомянутого Костела съ совер|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Матвѣя [?] и Анны|съ Вагадиновъ [?] Зѣмбицкихъ за|кон[...] супруговъ дочь родив|шаяся Іюля двадцать седма|го дня въ М. Грудкѣ", "Воспріемниками были|Крестьянѣ Иванъ Вой|товичъ съ Маріянною Ива|на Слободзяна женою."],
+   "data": "1883-07-27",
+   "data_aktu": "1883-07-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Ziembicka", "", "", "", ""],
+    ["ojciec", "Maciej", "Ziembicki", "", "", "włościanin", ""],
+    ["matka", "Anna", "Ziembicka", "Wagadin", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Wojtowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Słobodzian", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Вагадиновъ?) bardzo niepewne; imię ojca (Матвѣя / Матыя) zapisane niewyraźnie. Karta uszkodzona (dziury) w tekście chrztu i w kolumnie rodziców."
+  }
+ ],
+ "inne": ""
+}

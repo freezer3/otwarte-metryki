@@ -1,0 +1,125 @@
+{
+ "strony": [61, 62],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "172",
+   "str": [61, 62],
+   "margines": "Квасніовскій",
+   "kolumny": ["93", "", "1", "3"],
+   "tekst": ["Тысяча восмсотъ восмдесятъ третяго го|да Іюля третяго дня въ Грудецкомъ Римско|Католическомъ Приходскомъ Костелѣ окре|щенъ младенецъ по имени Павло КС|Іоанномъ Даргевичемъ Викаріемъ упомя|нутого костела со совершеніемъ всѣхъ об|рядовъ таинства", "Побилетнаго[?] Салдата Подол|ской Губ Каменецкаго Уѣзда|Грудецкой Волости Петра|и Екатерины съ Малецкихъ[?]|Квасніовскихъ законныхъ|супруговъ сынъ родившійся|Іюля перваго дня 1883 года|въ М Грудкѣ", "Воспріемниками были кре|стьянѣ Иванъ Кубай съ Эю|лією Франца Свитаны[?] же|ною", ""],
+   "data": "1883-07-01",
+   "data_aktu": "1883-07-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Paweł", "Kwaśniowski", "", "", "", ""],
+    ["ojciec", "Piotr", "Kwaśniowski", "", "", "żołnierz", "gmina Gródek"],
+    ["matka", "Katarzyna", "Kwaśniowska", "Malecka", "", "", ""],
+    ["chrzestny", "Jan", "Kubaj", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Switana", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Малецкихъ) i nazwisko chrzestnej (Свитаны) – odczyt niepewny. Imię chrzestnej zapisane „Эюлією”, odczytane jako Julia."
+  },
+  {
+   "typ": "U",
+   "nr": "173",
+   "str": [61, 62],
+   "margines": "Думиховъ",
+   "kolumny": ["94", "", "2", "4"],
+   "tekst": ["Тысяча восмсотъ восмдесятъ третяго го|да Іюля четвертаго дня въ Грудецкомъ|Римско Католическомъ Приходскомъ Ко|стелѣ окрещенъ младенецъ по Имени|Іюліянъ КС Іоанномъ Даргевичемъ Ви|каріемъ упомянутого костела съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Подольской Гу|берніи Каменецкаго Уѣзда|Грудецкой Волости Анто|на и Домицели съ Букос|кой[?] Думиховъ законныхъ|супруговъ сынъ родившійся|Іюля втораго дня 1883 года|въ М Грудкѣ", "Воспріемниками были кре|стьянѣ Крестьянѣ Иванъ|Шкромыкъ[?] съ Екатериною|Ивана Надворнаго женою", ""],
+   "data": "1883-07-02",
+   "data_aktu": "1883-07-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julian", "Dumich", "", "", "", ""],
+    ["ojciec", "Antoni", "Dumich", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Domicela", "Dumich", "Bukoska", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Szkromyk", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Nadworna", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Букоской) i nazwisko chrzestnego (Шкромыкъ) – odczyt niepewny. Słowo „крестьянѣ” zapisane dwukrotnie."
+  },
+  {
+   "typ": "U",
+   "nr": "174",
+   "str": [61, 62],
+   "margines": "Банасовъ",
+   "kolumny": ["", "80", "4", "5"],
+   "tekst": ["Тысяча восмсотъ восмдесятъ третяго го|да Іюля пятаго дня въ Грудецкомъ Римс|ко Католическомъ Приходскомъ Костелѣ|окрещена дѣвица по Имени Магдаленна|КС. Іоанномъ Даргевичемъ Викаріемъ упо|мянутого Костела съ совершеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ Эліяша|и Розаліи съ Банасовъ|законныхъ супруговъ дочь ро|дившаяся Іюля четвер|таго дня въ С Кременой", "Воспріемниками были|Крестьянѣ Антонъ Мар|чукъ[?] съ Петрунелією Ка|зимира Перца женою.", ""],
+   "data": "1883-07-04",
+   "data_aktu": "1883-07-05",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Magdalena", "Banas", "", "", "", ""],
+    ["ojciec", "Eliasz", "Banas", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Banas", "", "", "włościanka", ""],
+    ["chrzestny", "Antoni", "Marczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Perc", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "W kolumnie rodziców „Розаліи съ Банасовъ” – wpisano tylko jedno nazwisko, zgodne z marginesem; nazwisko panieńskie matki prawdopodobnie pominięte. Nazwisko chrzestnego (Марчукъ lub Мерчукъ) – odczyt niepewny. Nazwisko chrzestnej w dopełniaczu „Перца”, możliwa forma Perc lub Perec."
+  },
+  {
+   "typ": "U",
+   "nr": "175",
+   "str": [61, 62],
+   "margines": "Дроздовъ",
+   "kolumny": ["", "81", "9", "10"],
+   "tekst": ["Тысяча восмсотъ восмдесятъ третяго|года Іюля десятого дня въ Грудецкомъ Римс|ко Католическомъ Приходскомъ Косте|лѣ окрещена дѣвица по Имени Анеля|КС Іоанномъ Даргевичемъ Викаріемъ|упомянутого костела съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Томаша и|Маріянны съ Гудымовъ[?]|Дроздовъ законныхъ су|пруговъ дочь родившаяся|Іюля девятого дня въ М|Купинѣ.", "Воспріемниками были|крестьянѣ Иванъ Заяцъ|съ Екатериною Ивана Гвоз|дзикѣвича[?] женою", "Оши[?]"],
+   "data": "1883-07-09",
+   "data_aktu": "1883-07-10",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Aniela", "Drozd", "", "", "", ""],
+    ["ojciec", "Tomasz", "Drozd", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Drozd", "Gudym", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Zając", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Gwoździkiewicz", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Гудымовъ) i nazwisko chrzestnej (Гвоздзикѣвича) – odczyt niepewny. W ostatniej kolumnie krótki, nieczytelny dopisek."
+  },
+  {
+   "typ": "U",
+   "nr": "176",
+   "str": [61, 62],
+   "margines": "Чорскій[?]",
+   "kolumny": ["95", "", "10", "10"],
+   "tekst": ["Тысяча восмсотъ восмдесятъ третяго го|да Іюля десятого дня въ Грудецкомъ Римс|ко Католическомъ Приходскомъ Костелѣ|окрещенъ Младенецъ по Имени Иванъ|КС Іоанномъ Даргевичемъ Викаріемъ упо|мянутого костела съ совершеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ Подолской|Губ Каменецкаго Уѣзда|Грудецкой Волости Тома|ша и Маріянны съ Пер|цовъ Чорскихъ[?] законныхъ|супруговъ сынъ родившійся|Іюля десятого дня 1883 года|въ М Грудкѣ.", "Воспріемниками были кре|стьянѣ Антонъ Мазуръ съ|Петрунелією Казимира Пер|ца женою", ""],
+   "data": "1883-07-10",
+   "data_aktu": "1883-07-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Czorski", "", "", "", ""],
+    ["ojciec", "Tomasz", "Czorski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Czorska", "Perc", "", "włościanka", ""],
+    ["chrzestny", "Antoni", "Mazur", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Perc", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Nazwisko dziecka – odczyt niepewny: Чорскій lub Черскій (Czorski / Czerski). Nazwisko Perc w dopełniaczu, możliwa forma Perec. Karta uszkodzona (przedarcie) przy dacie urodzenia."
+  },
+  {
+   "typ": "U",
+   "nr": "177",
+   "str": [61, 62],
+   "margines": "Котлярчуковъ",
+   "kolumny": ["", "82", "11", "13"],
+   "tekst": ["Тысяча восмсотъ восмдесятъ третяго года|Іюля тринадцатого дня въ Грудецкомъ|Римско Католическомъ Приходскомъ|Костелѣ окрещена дѣвица по Имени|Анна КС Іоанномъ Даргевичемъ Вика|ріемъ упомянутого костела [...] со[?]|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Николая и|Францишки съ Рудницкихъ|Котлярчуковъ законныхъ|супруговъ дочь родивша|яся Іюля одинадцатого|дня въ[?] М Грудкѣ", "Воспріемниками были|крестьянѣ Иванъ Рудниц|кій съ Анною Станислава|Жыловскаго[?] женою", ""],
+   "data": "1883-07-11",
+   "data_aktu": "1883-07-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Anna", "Kotlarczuk", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Kotlarczuk", "", "", "włościanin", ""],
+    ["matka", "Franciszka", "Kotlarczuk", "Rudnicka", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Rudnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Żyłowska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Жыловскаго) – odczyt niepewny. Karta uszkodzona (przedarcie) w tekście chrztu i przy miejscu urodzenia."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,125 @@
+{
+ "strony": [47, 48],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "130",
+   "str": [47, 48],
+   "margines": "Цебрженьскій[?]",
+   "kolumny": ["", "62", "4", "8"],
+   "tekst": ["Тысяча восмсотъ восмдесятъ третяго|Года Мая восмаго дня въ Грудецкомъ|Римско Католическомъ Приходскомъ|Костелѣ окрещена дѣвица по Име|ни Францишка КС. Іоанномъ Дар|гевичемъ[?] Викаріемъ упомянутого Ко|стела съ совершеніемъ всѣхъ обрядовъ|таинства", "б. Однодворцовъ Войцѣха и Петру|нелій съ Петрыкоскои[?] Цебржень|скихъ[?] законныхъ супруговъ дочь ро|дившаяся Мая четвертаго дня въ|с. Олексинцу Подлѣсновымъ[?]", "Воспріемниками|были Однодворцы|Александръ Левицкій|съ Екатериною Алек|сандра Лашевскаго[?]|женою", ""],
+   "data": "1883-05-04",
+   "data_aktu": "1883-05-08",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Franciszka", "Cebrzeńska", "", "", "", ""],
+    ["ojciec", "Wojciech", "Cebrzeński", "", "", "jednodworzec", ""],
+    ["matka", "Petronela", "Cebrzeńska", "Petrykoska", "", "", ""],
+    ["chrzestny", "Aleksander", "Lewicki", "", "", "jednodworzec", ""],
+    ["chrzestna", "Katarzyna", "Łaszewska", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Odczyt nazwiska Cebrzeński niepewny (na marginesie i w kolumnie rodziców). Niepewne także nazwisko panieńskie matki (Petrykoska), nazwisko chrzestnej (Łaszewska) i drugi człon nazwy wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "131",
+   "str": [47, 48],
+   "margines": "Третьяковъ[?]",
+   "kolumny": ["69", "", "8", "9"],
+   "tekst": ["Тысяча восмсотъ восмдесятъ третяго|Года Мая девятого дня въ Грудецкомъ Римс|ко Католическомъ Приходскомъ Костелѣ|окрещенъ младенецъ Станиславъ|КС. Викентіемъ Жураковскимъ Настоя|телемъ упомянутого Костела съ со|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Подольскои Губер Проску|ровскаго Уѣзда Кузминьскои Во|лости Матвѣя и Анны съ Пер|цовъ Третяковъ[?] законныхъ супру|говъ сынъ родившійся Мая восмаго дня|въ С. Бедриховцахъ", "Воспріемниками|были Крестьяне|Иванъ Перецъ съ Юлією|Матвѣя Цегельки[?] же|ною.", ""],
+   "data": "1883-05-08",
+   "data_aktu": "1883-05-09",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Tretiak", "", "", "", ""],
+    ["ojciec", "Mateusz", "Tretiak", "", "", "włościanin", ""],
+    ["matka", "Anna", "Tretiak", "Perec", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Perec", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Cegielka", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Odczyt nazwiska dziecka i rodziców niepewny (Tretiak?); pisownia na marginesie i w kolumnie rodziców zdaje się różnić. Nazwisko chrzestnej (Cegielka) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "132",
+   "str": [47, 48],
+   "margines": "Зюшьвенвныхъ[?]",
+   "kolumny": ["70", "", "11", "15"],
+   "tekst": ["Тысяча восмсотъ восмдесятъ третяго|Года Мая пятнадцатого дня въ Грудецкомъ|Римско Католическомъ Приходскомъ Косте|лѣ окрещенъ младенецъ по Имени Ста|ниславъ КС. Викентіем Жураков|скимъ Настоятелемъ упомянутого|Костела съ совершеніемъ всѣхъ обря|довъ таинства", "Крестьянъ Подолскои Губер Проску|ровскаго Уѣзда Ярмолинецкои Во|лости Матвѣя и Юзефы съ Гал|ковъ[?] Зюшьвенвеныхъ[?] законныхъ|супруговъ сынъ родившійся Мая|одинадцатого дня 1883 Года въ С|Жвенцвенецкахъ[?]", "Воспріемниками|были Крестьяне|Матвѣй Бундголка[?]|съ Юзефою Игната|Цмуха[?] женою.", ""],
+   "data": "1883-05-11",
+   "data_aktu": "1883-05-15",
+   "miejsce": "Żwencweneckie",
+   "osoby": [
+    ["dziecko", "Stanisław", "Ziuszwenwny", "", "", "", ""],
+    ["ojciec", "Mateusz", "Ziuszwenwny", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Ziuszwenwna", "Galek", "", "włościanka", ""],
+    ["chrzestny", "Mateusz", "Bundgołka", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Cmuch", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców bardzo niepewne, podane tylko w przybliżeniu; wymaga sprawdzenia na zdjęciu. Niepewne też: nazwisko panieńskie matki (Galek lub Galko), nazwiska chrzestnych i nazwa wsi (gmina jarmoliniecka), podana w transliteracji."
+  },
+  {
+   "typ": "U",
+   "nr": "133",
+   "str": [47, 48],
+   "margines": "Солодкаский[?]",
+   "kolumny": ["71", "", "14", "15"],
+   "tekst": ["Тысяча восмсотъ восмдесятъ третяго Года|Мая пятнадцатого дня въ Грудецкомъ Римско|Католическомъ приходскомъ Костелѣ|окрещенъ младенецъ по Имени Иванъ КС Іо|анномъ Даргевичемъ[?] Викаріемъ упомяну|того Костела съ совершеніемъ всѣхъ об|рядовъ таинства", "Крестьянъ Подолскои Губер Проскуров|скаго Уѣзда Кузминьскои Волости Шы|мона и Антонины съ Смульскои|Солодкоскихъ законныхъ супруговъ|сынъ родившійся Мая четырнадцатого|дня 1883 Года въ С Бедриховцахъ", "Воспріемниками|были Крестьяне|Иванъ Билоусъ съ|Анѣлею Матеуша|Перца женою.", "Ксендзъ[?]"],
+   "data": "1883-05-14",
+   "data_aktu": "1883-05-15",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Jan", "Sołodkoski", "", "", "", ""],
+    ["ojciec", "Szymon", "Sołodkoski", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Sołodkoska", "Smulska", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Biłous", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Perec", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Na marginesie nazwisko zapisane jakby „Солодкаский”, w kolumnie rodziców „Солодкоскихъ”. W ostatniej kolumnie (podpisy świadków) jedno słowo, prawdopodobnie „Ксендзъ”."
+  },
+  {
+   "typ": "U",
+   "nr": "134",
+   "str": [47, 48],
+   "margines": "Кокоскій",
+   "kolumny": ["72", "", "16", "16"],
+   "tekst": ["Тысяча восмсотъ восмдесятъ третяго Го|да Мая шеснадцатого дня въ Грудецкомъ|Римско Католическомъ Приходскомъ Ко|стелѣ окрещенъ младенецъ по Имени|Иванъ КС Викентіемъ Жураковскимъ|Настоятелемъ упомянутого Костела|съ совершеніемъ всѣхъ обрядовъ таинства", "Побилетнаго Салдата Подольскои Губ|Каменецкаго Уѣзда Грудецкои Волости|Войцѣха и Францишки съ Франова[?]|говъ[?] Кокоскихъ законныхъ супруговъ|сынъ родившійся Мая шеснадцатого|дня 1883 года въ М Грудкѣ.", "Воспріемниками|были Крестьяне|Иванъ Билоусъ Анѣ|лею Матеуша Пер|ца женою.", ""],
+   "data": "1883-05-16",
+   "data_aktu": "1883-05-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Kokoski", "", "", "", ""],
+    ["ojciec", "Wojciech", "Kokoski", "", "", "żołnierz", ""],
+    ["matka", "Franciszka", "Kokoska", "[?]", "", "", ""],
+    ["chrzestny", "Jan", "Biłous", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Perec", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: zapis „съ Франова|говъ”. Ojciec: żołnierz urlopowany (побилетный). Karta uszkodzona przy nazwisku księdza i przy nazwisku rodziców."
+  },
+  {
+   "typ": "U",
+   "nr": "135",
+   "str": [47, 48],
+   "margines": "Бурликовъ[?]",
+   "kolumny": ["", "63", "19", "19"],
+   "tekst": ["Тысяча восмсотъ восмдесятъ третяго Го|да Мая деветнадцатого дня въ Грудецкомъ|Римско Католическомъ Приходскомъ|Костелѣ окрещена дѣвица по [...]|ни Юлія КС Іоанномъ Дарге|вичемъ[?] Викаріемъ упомянутого|Костела съ совершеніемъ всѣхъ обрядовъ|таинства", "Крестьянъ Франца и Антони|ны съ Мацѣяшковъ[?] Бурли|ковъ законныхъ супруговъ дочь|р[...]шаяся Мая деветнадцатого|дня въ Д. Людвиполѣ.", "Воспріемниками|были Крестьяне|Викентій Витар|чукъ[?] съ Терезією Вой|цѣха Доброгорскаго|женою", ""],
+   "data": "1883-05-19",
+   "data_aktu": "1883-05-19",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Julia", "Burlik", "", "", "", ""],
+    ["ojciec", "Franciszek", "Burlik", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Burlik", "Maciejaszek", "", "włościanka", ""],
+    ["chrzestny", "Wincenty", "Witarczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Dobrogorska", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Karta uszkodzona (dziury) w tekście chrztu i w kolumnie rodziców. Niepewne: nazwisko panieńskie matki (Maciejaszek), nazwisko chrzestnego (Witarczuk lub Sitarczuk) oraz odczyt nazwiska na marginesie."
+  }
+ ],
+ "inne": ""
+}

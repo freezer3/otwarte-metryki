@@ -1,0 +1,128 @@
+{
+ "strony": [9, 10],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "17",
+   "str": [9, 10],
+   "margines": "Шкавроновъ",
+   "kolumny": ["..", "6", "5", "9"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ тре|тяго Года Января девятого дня въ|Грудецкомъ Римско Католическомъ|приходскомъ костелѣ окрещена|дѣвица по Имени Анастазія Кс.|Іоанномъ Даргевичемъ Викаріемъ|упомянутого костела съ совершеніем|всѣхъ обрядовъ таинства", "По билетного Солдата Михаи|ла и Агнѣшки съ Шумовской[?]|Шкавроновъ законныхъ супру|говъ дочь родившаяся Января|пятаго дня въ С. Жищинцахъ", "Воспріемниками|были Крестьяне|Лаврентій Скочъ|лясъ[?] съ Евою Григо|рія Бурбуцкаго[?] же|ною."],
+   "data": "1883-01-05",
+   "data_aktu": "1883-01-09",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Anastazja", "Szkawron", "", "", "", ""],
+    ["ojciec", "Michał", "Szkawron", "", "", "żołnierz biletowy", ""],
+    ["matka", "Agnieszka", "Szkawron", "Szumowska", "", "", ""],
+    ["chrzestny", "Wawrzyniec", "Skoczlas", "", "", "włościanin", ""],
+    ["chrzestna", "Ewa", "Burbucka", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Шумовской lub Шуміовской) oraz nazwisk chrzestnych (Скочълясъ, Бурбуцкаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "18",
+   "str": [9, 10],
+   "margines": "Радзишевскій",
+   "kolumny": ["12.", "..", "Декаб|10 дня|1882.", "9."],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго|Года Января девятого дня въ Грудец|комъ Римско Католическомъ Приходс|комъ Костелѣ окрещенъ младенецъ|двохъ Именъ Владиславъ Маріянъ|КС. Іоанномъ Даргевичемъ Викаріемъ|упомянутого костела съ совершеніем|всѣхъ обрядовъ таинства", "Дворянъ Адольфа и Луціи съ|урожденной Опацкой Радзи|шевскихъ законныхъ супруговъ|сынъ родившійся Декабря деся|того дня 1882 Года въ М. Грудкѣ", "Воспріемниками бы|ли Дворяне Ясонъ Кля|ва[?] съ Викторіею Опац|кою вдовою Присутство|вали Двор. Марцелій|Опацкій съ Еленною|Ясона Клявы[?] женою."],
+   "data": "1882-12-10",
+   "data_aktu": "1883-01-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław Marian", "Radziszewski", "", "", "", ""],
+    ["ojciec", "Adolf", "Radziszewski", "", "", "szlachcic", ""],
+    ["matka", "Łucja", "Radziszewska", "Opacka", "", "szlachcianka", ""],
+    ["chrzestny", "Jazon", "Klawa", "", "", "szlachcic", ""],
+    ["chrzestna", "Wiktoria", "Opacka", "", "", "wdowa", ""],
+    ["asysta", "Marceli", "Opacki", "", "", "szlachcic", ""],
+    ["asysta", "Helena", "Klawa", "", "", "żona Jazona", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska chrzestnego (Клява)."
+  },
+  {
+   "typ": "U",
+   "nr": "19",
+   "str": [9, 10],
+   "margines": "Жуковскихъ",
+   "kolumny": ["..", "7.", "7.", "11."],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго Го|да Января одинадцатого дня въ Грудецкомъ|Римско Католическомъ Приходскомъ Косте|лѣ окрещена дѣвица по Имени Аполонія|КС. Викентіемъ Жураковскимъ настоя|телемъ упомянутого Костела съ соверше|ніемъ всѣхъ обрядовъ таинства", "б. Однодворцовъ Станислава и Мар|целины съ Пясецкой Жуковскихъ|законныхъ супруговъ дочь родившаяся|Января Седмаго дня въ М. Кузми|нѣ.", "Воспріемниками бы|ли Однодворецъ Карлъ|Сарновскій съ Мал|горжатою Франца|Городыскаго женою.", "Гру[?]"],
+   "data": "1883-01-07",
+   "data_aktu": "1883-01-11",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Apolonia", "Żukowska", "", "", "", ""],
+    ["ojciec", "Stanisław", "Żukowski", "", "", "były jednodworzec", ""],
+    ["matka", "Marcelina", "Żukowska", "Piasecka", "", "", ""],
+    ["chrzestny", "Karol", "Sarnowski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Małgorzata", "Horodyska", "", "", "żona Franciszka", ""],
+    ["ksiądz", "Wincenty", "Żurakowski", "", "", "proboszcz", "Gródek"]
+   ],
+   "uwagi": "Chrztu udzielił proboszcz, a nie wikariusz Dargiewicz jak w pozostałych wpisach. W ostatniej kolumnie krótki, niejasny dopisek (Гру?)."
+  },
+  {
+   "typ": "U",
+   "nr": "20",
+   "str": [9, 10],
+   "margines": "Загурскихъ",
+   "kolumny": ["13.", "..", "11.", "13."],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго|Года Января тринадцатого дня въ Гру|децкомъ Римско Католическомъ При|ходскомъ костелѣ окрещенъ младенецъ|по Имени Іосифъ КС. Іоанномъ Дар|гевичемъ Викаріемъ упомянутого Ко|стела съ совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Подолской Губерн. Каме|нецкаго уѣзда Грудецкой Волости|Лаврентія и Петрунеліи съ Горба|нюковъ Загурскихъ законныхъ|супруговъ сынъ, родившійся Янва|ря одинадцатого дня 1883 Года въ|Ксіндзовой Слободкѣ", "Воспріемниками|были Крестьяне|Иванъ Люшнѣовскій[?]|съ Юстыною Стани|слава Гульки женою."],
+   "data": "1883-01-11",
+   "data_aktu": "1883-01-13",
+   "miejsce": "Księdzowa Słobódka",
+   "osoby": [
+    ["dziecko", "Józef", "Zagurski", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Zagurski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Petronela", "Zagurska", "Horbaniuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Luszniowski", "", "", "włościanin", ""],
+    ["chrzestna", "Justyna", "Hulka", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska chrzestnego (Люшнѣовскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "21",
+   "str": [9, 10],
+   "margines": "Саліовъ",
+   "kolumny": ["14.", "..", "16", "17."],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго года|Января семнадцатого дня въ Грудецкомъ|Римско Католическомъ приходскомъ косте|лѣ окрещенъ младенецъ по Имени К[...]ъ|КС. Іоанномъ Даргевичемъ Викаріемъ|упомянутого костела съ соверше|ніемъ всѣхъ обрядовъ таинства", "Австрійскихъ Подданыхъ Григорія|и Дороты съ Цогапанковъ[?] Са|ліов законныхъ супруговъ сынъ|родившійся Января шеснадцатого|дня 1883. Года въ С. Олексинцу Под|лесномъ", "Воспріемниками|были Крестьяне|Иванъ Рудый съ Ека|териною Ивана Руб|левскаго[?] женою"],
+   "data": "1883-01-16",
+   "data_aktu": "1883-01-17",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "", "Sal", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Sal", "", "", "poddany austriacki", ""],
+    ["matka", "Dorota", "Sal", "Cohapanek", "", "poddana austriacka", ""],
+    ["chrzestny", "Jan", "Rudy", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Rublewska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Papier uszkodzony w miejscu imienia dziecka: widoczne tylko początkowe К i końcowe ъ, imienia nie ustalono. Uszkodzone także nazwisko w kolumnie rodziców; na marginesie Саліовъ, forma podstawowa niepewna (Sal, Sali lub Salij). Niepewne nazwisko panieńskie matki (Цогапанковъ) i nazwisko chrzestnej (Рублевскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "22",
+   "str": [9, 10],
+   "margines": "Чайковскихъ",
+   "kolumny": ["..", "8.", "6", "17."],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго|Года Января семнадцатого дня въ Грудец|комъ Римско Католическомъ при|ходскомъ костелѣ окрещен[...] дѣ[?]ви|ца по Имени Гонората КС Іоа|нномъ Даргевичемъ Викаріемъ упо|мянутого костела съ совершеніемъ|всѣхъ обрядовъ таинства", "Дворянъ Игнатія и Анѣли съ|Матковской Чайковскихъ за|конныхъ супруговъ дочь родивша|яся Января шестаго дня въ С|Яромиркѣ", "Воспріемниками|были Австрійски|Подданъ Игнатій|Дроздовскій съ Вик|торіею Двонизого[?]|Гуменюка женою"],
+   "data": "1883-01-06",
+   "data_aktu": "1883-01-17",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Honorata", "Czajkowska", "", "", "", ""],
+    ["ojciec", "Ignacy", "Czajkowski", "", "", "szlachcic", ""],
+    ["matka", "Aniela", "Czajkowska", "Matkowska", "", "szlachcianka", ""],
+    ["chrzestny", "Ignacy", "Drozdowski", "", "", "poddany austriacki", ""],
+    ["chrzestna", "Wiktoria", "Humeniuk", "", "", "żona Dionizego", ""]
+   ],
+   "uwagi": "Papier uszkodzony w tekście chrztu przy słowach „окрещена дѣвица”. Niepewne odczytanie imienia męża chrzestnej (Двонизого)."
+  }
+ ],
+ "inne": ""
+}

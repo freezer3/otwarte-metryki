@@ -1,0 +1,99 @@
+{
+ "strony": [152, 153],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "57",
+   "str": [152],
+   "margines": "Цѣсѣльскихъ",
+   "kolumny": ["5"],
+   "tekst": ["… третяго … Iюня | пятаго | … Грудецкомъ | … Кс. Викѣн | тій Жураковскій На | стоятель упомяну | того костела | … 22 | … 26 … | 29 Мая … | … Iюня …", "Крестьянинъ Францъ[?] | Цѣсѣльскій холостъ | лѣтъ двадцать два | съ М. Грудка съ Кре | стянкою Екате | риною Личняров[?] | скою дѣвицею лѣтъ | деветнадцать съ | Ксендзовои Слобо[?] | ки обѣихъ упомя | нутого Костела | …", "Кр Войцѣха и | Магдалены съ Ко | вачевьскои[?] Цѣсѣл[?] | скихъ … | … Кресть | ян Павла и Фра | цишки съ Антоня[?] | ковъ Личняровскихъ[?] | … Кресть | янъ Ивана Сло | бодзяна Иван[?] | Вишняровска[...] | …"],
+   "data": "1883-06-05",
+   "data_aktu": "1883-06-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Franciszek", "Cisielski", "", "22 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Katarzyna", "Liczniarowska", "", "19 lat", "włościanka, panna", "Ksiendzowa Słobódka"],
+    ["ojciec pana młodego", "Wojciech", "Cisielski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Magdalena", "Cisielska", "Kowaczewska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Paweł", "Liczniarowski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Franciszka", "Liczniarowska", "Antoniak", "", "włościanka", ""],
+    ["świadek", "Jan", "Słobodzian", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Wiszniarowski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Końce wierszy prawej kolumny częściowo ukryte w zszyciu księgi. Niepewne odczytanie nazwiska panny młodej (Личняровская) oraz nazwisk rodowych matek (Ковачевская, Антоняковъ)."
+  },
+  {
+   "typ": "M",
+   "nr": "58",
+   "str": [152],
+   "margines": "Снигурскихъ",
+   "kolumny": ["5"],
+   "tekst": ["… третяго … Iюня | пятаго | … Грудецкомъ | … Кс. Викѣнтій[?] | Жураковскій Настоя | тель упомянутого | Костела | … восмаго | … пятнадцатого … | 22 Мая. … | … Iюня. …", "Крестьянинъ Вар | ѳоломей Снигурскій | холостъ лѣтъ двад | цать пять съ Кресть | янкою Маріяною | Смѣртельною дѣ | вицею лѣтъ двадцать | двохъ обѣихъ упо | мянутого Костела | …", "Кр Войцѣха и Ап[?] | лоніи съ Гульков[?] | Снигурскихъ | … | … Крестья[?] | Николая и Малгор | ты съ Окраинцов[?] | Смѣртельныхъ | … Крестья[?] | Мартинъ Фра[?] | новичъ Варѳо[?] | ломей Крочак[?] | …"],
+   "data": "1883-06-05",
+   "data_aktu": "1883-06-05",
+   "miejsce": "",
+   "osoby": [
+    ["pan młody", "Bartłomiej", "Snigurski", "", "25 lat", "włościanin, kawaler", ""],
+    ["panna młoda", "Marianna", "Śmiertelna", "", "22 lata", "włościanka, panna", ""],
+    ["ojciec pana młodego", "Wojciech", "Snigurski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Apolonia", "Snigurska", "Gulków", "", "włościanka", ""],
+    ["ojciec panny młodej", "Mikołaj", "Śmiertelny", "", "", "włościanin", ""],
+    ["matka panny młodej", "Małgorzata", "Śmiertelna", "Okrainiec", "", "włościanka", ""],
+    ["świadek", "Marcin", "Franowicz", "", "", "włościanin", ""],
+    ["świadek", "Bartłomiej", "Kroczak", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Końce wierszy prawej kolumny częściowo ukryte w zszyciu księgi. Miejscowości nie podano, oboje z parafii Gródek. Niepewne: nazwisko rodowe matki pana młodego (Гульков..., może Gulko) oraz nazwiska świadków (Фра.новичъ, Крочак...)."
+  },
+  {
+   "typ": "M",
+   "nr": "59",
+   "str": [153],
+   "margines": "Канѣцкихъ[?]",
+   "kolumny": ["5"],
+   "tekst": ["… третяго … Iюня | пятаго | … Грудецкомъ | … Кс Викѣнтій | Жураковскій Настоя | тель упомянутого Ко | стела. | … восмаго | … пятнадцатого … | двадцать второго … | … Iюня …", "Крестьянинъ Томашъ | Канѣцкій[?] холостъ лѣтъ | двадцать шесть съ | С Завадинѣцъ съ Кре | стьянкою Франци | шкою Кокорудзо | вою дѣвицею лѣтъ | двадцать два съ М | Грудка обѣихъ упо | мянутого костела | …", "Кр Франца и Апо | лоніи съ Нагуля | ковъ[?] Канѣцкихъ[?] | … | … Крестьянъ | Шымона и Фран | цишки съ Птонковъ[?] | Кокорудзовъ | … Крестьян[?] | Варѳоломей | Пташникъ | Григорій Мой | ко. | …"],
+   "data": "1883-06-05",
+   "data_aktu": "1883-06-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Tomasz", "Kaniecki", "", "26 lat", "włościanin, kawaler", "Zawadyńce"],
+    ["panna młoda", "Franciszka", "Kokorudza", "", "22 lata", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Franciszek", "Kaniecki", "", "", "włościanin", ""],
+    ["matka pana młodego", "Apolonia", "Kaniecka", "Naguliak", "", "włościanka", ""],
+    ["ojciec panny młodej", "Szymon", "Kokorudz", "", "", "włościanin", ""],
+    ["matka panny młodej", "Franciszka", "Kokorudz", "Ptonek", "", "włościanka", ""],
+    ["świadek", "Bartłomiej", "Ptasznik", "", "", "włościanin", ""],
+    ["świadek", "Grzegorz", "Mojko", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska pana młodego (Канѣцкій, może Ланѣцкій) oraz nazwisk rodowych matek (Нагуляковъ, Птонковъ). Forma podstawowa nazwiska panny młodej niepewna: Kokorudz lub Kokorudza."
+  },
+  {
+   "typ": "M",
+   "nr": "60",
+   "str": [153],
+   "margines": "Зарембскихъ",
+   "kolumny": ["12"],
+   "tekst": ["… третяго … Iюня | двинадцатого | … Грудецкомъ | … Кс. Викѣн | тій Жураковскій | Настоятель упомя | нутого Костела | … пятаго | … шестаго … | двинадцатого … | … Iюня. …", "Однодворецъ Еразмъ | Зарембскій вдов[?] | по 1мъ браку лѣтъ двад | цать восмь съ С Свир | шковецъ[?] Кутковец | каго Прихода съ Однод | воркою Оклею[?] Ян | кѣвичового дѣвицею | лѣтъ двадцать че | тирохъ С Д Верба[?] | чнои[?] прихожанка[?] | упомянутого Костела | …", "Од. Казимира и | Маріянны съ Пиля[?] | кои[?] Зарембскихъ | … | … Однодвор | Ивана и Розаліи | съ Кичоскои[?] Янкѣ | вичовъ | … Однодвор | цы Иванъ Сѣль[?] | скій Петръ Чай | ковскій[?] | …"],
+   "data": "1883-06-12",
+   "data_aktu": "1883-06-12",
+   "miejsce": "",
+   "osoby": [
+    ["pan młody", "Erazm", "Zarembski", "", "28 lat", "jednodworzec, wdowiec", "Świrszkowce"],
+    ["panna młoda", "Tekla", "Jankiewicz", "", "24 lata", "jednodworka, panna", "Werbiczna"],
+    ["ojciec pana młodego", "Kazimierz", "Zarembski", "", "", "jednodworzec", ""],
+    ["matka pana młodego", "Marianna", "Zarembska", "Pilacka", "", "jednodworka", ""],
+    ["ojciec panny młodej", "Jan", "Jankiewicz", "", "", "jednodworzec", ""],
+    ["matka panny młodej", "Rozalia", "Jankiewicz", "Kiczoska", "", "jednodworka", ""],
+    ["świadek", "Jan", "Sielski", "", "", "jednodworzec", ""],
+    ["świadek", "Piotr", "Czajkowski", "", "", "jednodworzec", ""]
+   ],
+   "uwagi": "Pan młody wdowiec po pierwszym małżeństwie, z parafii kutkowieckiej. Niepewne: imię panny młodej (zapis podobny do Оклею, odczytane jako Tekla), jej miejscowość (Верба...чнои), nazwiska rodowe matek (Пиля...кои, Кичоскои) i nazwiska świadków (Сѣльскій, Чайковскій)."
+  }
+ ],
+ "inne": ""
+}

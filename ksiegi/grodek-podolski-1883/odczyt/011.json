@@ -1,0 +1,125 @@
+{
+ "strony": [11, 12],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "23",
+   "str": [11, 12],
+   "margines": "Станиславскихъ",
+   "kolumny": ["", "9", "16", "18"],
+   "tekst": ["Тысяча восмсотъ восмдесятъ третяго|Года Января восмнадцатого дня въ Грудец|комъ Римско Католическомъ приходскомъ|Костелѣ окрещена дѣвица по Имени|Маріянна Кс. Іоанномъ Даргевичемъ|Викаріемъ упомянутого Костела съ со|вершеніемъ всѣхъ обрядовъ таинства", "б. Однодворцовъ Іосифа и Өек|ли съ Муравской Станиславскихъ|законныхъ супруговъ дочь родившая|ся Января шеснадцатого дня въ|М. Кузминѣ", "Воспріемниками|были Однодворцы|Шымонъ Ольшевскій [?]|съ Викторіею Николая|Янковскаго женою."],
+   "data": "1883-01-16",
+   "data_aktu": "1883-01-18",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Marianna", "Stanisławska", "", "", "", ""],
+    ["ojciec", "Józef", "Stanisławski", "", "", "były jednodworzec", ""],
+    ["matka", "Tekla", "Stanisławska", "Murawska", "", "była jednodworka", ""],
+    ["chrzestny", "Szymon", "Olszewski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Wiktoria", "Jankowska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Olszewski) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "24",
+   "str": [11, 12],
+   "margines": "Сѣльскихъ",
+   "kolumny": ["15", "", "16", "18"],
+   "tekst": ["Тысяча восмсотъ восмдесятъ третяго|Года Января восмнадцатого дня въ Грудец|комъ Римско Католическомъ Приходскомъ|Костелѣ окрещенъ младенецъ по Име|ни Павло Кс. Іоанномъ Даргевичемъ|Викаріемъ упомянутого костела съ со|вершеніемъ всѣхъ обрядовъ таинства", "б. Однодворцовъ Подольской Губер|Проскуровскаго Уѣзда Кузминь|ской Волости Михаила и Өеклы|съ Корманьской [?] Сѣльскихъ зако|нныхъ супруговъ сынъ родившій|ся Января шеснадцатого дня въ|1883 года въ М Кузминѣ.", "Воспріемниками|были Салдатъ Фра|нцъ Станиславскій|съ Анною Ивана|Сѣльскаго женою."],
+   "data": "1883-01-16",
+   "data_aktu": "1883-01-18",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Paweł", "Sielski", "", "", "", ""],
+    ["ojciec", "Michał", "Sielski", "", "", "były jednodworzec", ""],
+    ["matka", "Tekla", "Sielska", "Kormańska", "", "była jednodworka", ""],
+    ["chrzestny", "Franciszek", "Stanisławski", "", "", "żołnierz", ""],
+    ["chrzestna", "Anna", "Sielska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Корманьской) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "25",
+   "str": [11, 12],
+   "margines": "Сокальскихъ",
+   "kolumny": ["16", "", "21", "22"],
+   "tekst": ["Тысяча восмсотъ восмдесятъ третяго Го|да Января двадцать второго дня въ Гру|децкомъ Римско Католическомъ Приход|скомъ Костелѣ окрещенъ младенецъ по име|ни Іосифъ Кс. Іоанномъ Даргевичемъ|Викаріемъ упомянутого Костела съ со|вершеніемъ всѣхъ обрядовъ таинства", "б. Однодворцовъ Подольской Губер|Праскуровскаи [?] Уѣзда Кузминьской|Волости Ивана и Антонины съ|Карской [?] Сокальскихъ законныхъ|супруговъ сынъ родившійся Января|двадцать перваго дня 1883 года въ М|Кузминѣ.", "Воспріемниками|были Однодворцы|Иванъ Янковскій съ|Өеклею Викентого|Сѣльскаго женою"],
+   "data": "1883-01-21",
+   "data_aktu": "1883-01-22",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Józef", "Sokalski", "", "", "", ""],
+    ["ojciec", "Jan", "Sokalski", "", "", "były jednodworzec", ""],
+    ["matka", "Antonina", "Sokalska", "Karska", "", "była jednodworka", ""],
+    ["chrzestny", "Jan", "Jankowski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Tekla", "Sielska", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Карской) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "26",
+   "str": [11, 12],
+   "margines": "Кухаровъ",
+   "kolumny": ["17", "", "18", "23"],
+   "tekst": ["Тысяча восмсотъ восмдесятъ третяго Года|въ Грудецкомъ Римско Католическомъ приходскомъ|Костелѣ окрещенъ младенецъ по Имени Фра|нцъ Кс. Іоанномъ Даргевичемъ Викарі|емъ упомянутого костела съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Подольской Губер Каме|нецкаго Уѣзда Кузминьской Волости|Петра и Францишки съ Шаіовъ [?]|Кухаровъ законныхъ супруговъ сынъ|родившійся Январ. восмнадцатого|дня 1883 Года въ С Завадинцахъ", "Воспріемниками бы|ли крестьяни Иванъ|Мазуръ съ Францѣш|кою Дмитра Било|зоръ [?] женою."],
+   "data": "1883-01-18",
+   "data_aktu": "1883-01-23",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Franciszek", "Kuchar", "", "", "", ""],
+    ["ojciec", "Piotr", "Kuchar", "", "", "włościanin", ""],
+    ["matka", "Franciszka", "Kuchar", "Szaj", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Mazur", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Biłozor", "", "", "żona Dymitra", ""]
+   ],
+   "uwagi": "W tekście chrztu brak dnia i miesiąca; data chrztu według kolumny liczbowej i sąsiednich wpisów. Nazwisko panieńskie matki (Шаіовъ) i nazwisko chrzestnej (Билозоръ) odczytane niepewnie. Nazwisko rodziny w dopełniaczu (Кухаровъ), możliwa też forma Kucharów."
+  },
+  {
+   "typ": "U",
+   "nr": "27",
+   "str": [11, 12],
+   "margines": "Баймановъ [?]",
+   "kolumny": ["~~[...]~~", "10", "22", "23"],
+   "tekst": ["Тысяча восмсотъ восмдесятъ третяго Го|да Января двадцать третяго дня въ Гру|децкомъ Римско Католическомъ Приходскомъ|Костелѣ окрещенъ Младенецъ по Имени|Марія Кс. Іоанномъ Даргевичемъ Ви[?]|каріемъ упомянутого Костела съ соверше|ніемъ всѣхъ обрядовъ таинства", "Австрійскихъ подданыхъ Іогана|и Теофили съ Плаушевской [?] Бай|мановъ [?] законныхъ супруговъ дочь родив|шаяся [?] Января двадцать перваго дня|въ М. Грудкѣ", "Воспріемниками бы|ли Крестьяни Томашъ|Цѣсѣльскій съ Зофіею|Еміята [?] Равта [?] женою."],
+   "data": "1883-01-21",
+   "data_aktu": "1883-01-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Maria", "Bajman", "", "", "", ""],
+    ["ojciec", "Johann", "Bajman", "", "", "poddany austriacki", ""],
+    ["matka", "Teofila", "Bajman", "Plauszewska", "", "poddana austriacka", ""],
+    ["chrzestny", "Tomasz", "Ciesielski", "", "", "włościanin", ""],
+    ["chrzestna", "Zofia", "Rawta", "", "", "żona Emiata [?]", ""]
+   ],
+   "uwagi": "Data urodzenia rozbieżna: w kolumnie 22, w tekście 21 stycznia (przyjęto tekst). Nazwisko rodziny (Баймановъ, może Батмановъ lub Бахмановъ), nazwisko panieńskie matki (Плаушевской) oraz imię i nazwisko męża chrzestnej (Еміята Равта) odczytane niepewnie. Imię dziecka poprawiane ciemniejszym atramentem; w tekście chrztu „младенецъ”, lecz wpis w kolumnie żeńskiej i „дочь”. Liczba w kolumnie męskiej zatarta. Uszkodzenie papieru."
+  },
+  {
+   "typ": "U",
+   "nr": "28",
+   "str": [11, 12],
+   "margines": "Пачосиковъ [?]",
+   "kolumny": ["18", "", "22", "23"],
+   "tekst": ["Тысяча восмсотъ восмдесятъ третяго|Года Январія двадцать третяго дня|въ Грудецкомъ Римско Католическомъ|Приходскомъ Костелѣ окрещенъ|младенецъ по Имени Иванъ Кс. Іо|анномъ Даргевичемъ Викаріемъ|упомянутого Костела съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Подольской Губер Каме|нецкаго Уѣзда Грудецкой Волости|Лукаша и Маріянны съ Галеш|кѣвичовъ [?] Пачосиковъ [?] законныхъ|супруговъ сынъ родившійся Янва|ря двадцать второго дня 1883|Года въ М. Грудкѣ.", "Воспріемниками|были Крестьяни|Иванъ Марчукъ съ|Маріянною Ивана|Цѣсѣльскаго женою."],
+   "data": "1883-01-22",
+   "data_aktu": "1883-01-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Paczosik", "", "", "", ""],
+    ["ojciec", "Łukasz", "Paczosik", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Paczosik", "Galeszkiewicz", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Marczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Ciesielska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko rodziny (Пачосиковъ) i nazwisko panieńskie matki (Галешкѣвичовъ) odczytane niepewnie; plama i dziurka w papierze przy nazwisku matki."
+  }
+ ],
+ "inne": "дец [?]"
+}

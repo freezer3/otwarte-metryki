@@ -1,0 +1,125 @@
+{
+ "strony": [21, 22],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "52",
+   "str": [21, 22],
+   "margines": "Коваліовъ",
+   "kolumny": ["27", "", "10", "15"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго Года|февраля пятнадцатого дня въ Грудецкомъ|Римско Католическомъ приходскомъ Костелѣ|окрещенъ Младенецъ по Имени Антонъ|КС. Іоанномъ Даргевичемъ Викаріемъ|упомянутого Костела съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Подольской Губерніи Ка|менецкаго Уѣзда Купинской Волости|Матвея и Елены съ Мѣльниковъ|Коваліовъ законныхъ супруговъ сынъ|родившійся февраля десятого дня въ|1883 года въ С Яромиркѣ", "Воспріемниками|были Крестьяне|Петръ Квасница съ[?]|Александрою Нико|лая Коваля женою."],
+   "data": "1883-02-10",
+   "data_aktu": "1883-02-15",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Antoni", "Kowalow", "", "", "", ""],
+    ["ojciec", "Mateusz", "Kowalow", "", "", "włościanin", "Jaromirka"],
+    ["matka", "Helena", "Kowalow", "Mielnik", "", "włościanka", "Jaromirka"],
+    ["chrzestny", "Piotr", "Kwaśnica", "", "", "włościanin", ""],
+    ["chrzestna", "Aleksandra", "Kowal", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko rodziny zapisane jako „Коваліовъ” (na marginesie i w kolumnie rodziców); możliwa forma Kowal lub Kowalów. Nazwisko panieńskie matki w dopełniaczu „Мѣльниковъ” (Mielnik lub Mielnikow)."
+  },
+  {
+   "typ": "U",
+   "nr": "53",
+   "str": [21, 22],
+   "margines": "Стасьвтыныхъ[?]",
+   "kolumny": ["", "26", "12", "15"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго Го|да февраля пятнадцатого дня въ Гру|децкомъ Римско Католическомъ приходс|комъ Костелѣ окрещена дѣвица по|Имени Петрунеля КС. Іоанномъ Даргевичемъ|Викаріемъ упомянутого Костела съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Матеуша и Саломеи[?] съ|Гнаповъ (Станиславскихъ) Ста|сьвтвеныхъ[?] законныхъ супруговъ|дочь родившаяся февраля двинадца|того дня въ С Чарноводахъ.", "Воспріемниками|были Крестьяне|Иванъ Гнаповъ съ Ан|тониною Стасьв|твеною[?] женою."],
+   "data": "1883-02-12",
+   "data_aktu": "1883-02-15",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Petronela", "Staświtwen[?]", "", "", "", ""],
+    ["ojciec", "Mateusz", "Staświtwen[?]", "", "", "włościanin", "Czarnowody"],
+    ["matka", "Salomea[?]", "Staświtwen[?]", "Gnap", "", "włościanka", "Czarnowody"],
+    ["chrzestny", "Jan", "Gnap", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Staświtwen[?]", "", "", "żona", ""]
+   ],
+   "uwagi": "Nazwisko rodziny bardzo niepewne: na marginesie, w kolumnie rodziców i u chrzestnej odczytane różnie, do sprawdzenia na zdjęciu. W kolumnie rodziców dopisano w nawiasie drugie nazwisko „Станиславскихъ” (Stanisławski). Imię matki niepewne. Przy chrzestnej słowo „женою” bez imienia męża."
+  },
+  {
+   "typ": "U",
+   "nr": "54",
+   "str": [21, 22],
+   "margines": "Гнаповъ",
+   "kolumny": ["", "27", "16", "17"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго Го|да февраля семнадцатого дня въ Грудец|комъ Римско Католическомъ Приходскомъ|Костелѣ окрещена дѣвица по Имени|Юлія КС. Іоанномъ Даргевичемъ Вика|ріемъ упомянутои Костелъ съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Варфоломея и Гонораты|съ Ржезицкой[?] Гнаповъ законныхъ|супруговъ дочь родившаяся февраля|шеснадцатого дня въ М Грудкѣ", "Воспріемниками бы|ли крестьяни Антонъ|Бялковъ[?] съ Маріянною|Степана Олейника|женою."],
+   "data": "1883-02-16",
+   "data_aktu": "1883-02-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Gnap", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Gnap", "", "", "włościanin", "Gródek"],
+    ["matka", "Honorata", "Gnap", "Rzezicka[?]", "", "włościanka", "Gródek"],
+    ["chrzestny", "Antoni", "Białkow[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Olejnik", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki („Ржезицкой”) i nazwiska chrzestnego („Бялковъ”, możliwe też „Былковъ”)."
+  },
+  {
+   "typ": "U",
+   "nr": "55",
+   "str": [21, 22],
+   "margines": "Залудзкихъ",
+   "kolumny": ["", "28", "16", "17"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго Го|да февраля семнадцатого дня въ Грудец|комъ Римско Католическомъ приходскомъ|Костелѣ окрещена дѣвица по Имени|Терезія КС. Іоанномъ Даргевичемъ|Викаріемъ упомянутого Костела|съ совершеніемъ всѣхъ обрядовъ та|инства.", "Крестьянъ Матвея и Анто|нины съ Пѣржхайловъ[?] За|лудзкихъ законныхъ супруговъ|дочь родившаяся февраля шес|надцатого дня въ М Грудкѣ", "Воспріемниками|были Крестьяне|Францъ Шостакъ|съ Малгоржатою|Іосифа Копыцяка[?]|женою."],
+   "data": "1883-02-16",
+   "data_aktu": "1883-02-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teresa", "Załudzka", "", "", "", ""],
+    ["ojciec", "Mateusz", "Załudzki", "", "", "włościanin", "Gródek"],
+    ["matka", "Antonina", "Załudzka", "Pierzchajło[?]", "", "włościanka", "Gródek"],
+    ["chrzestny", "Franciszek", "Szostak", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Kopyciak[?]", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki („Пѣржхайловъ”) i nazwiska chrzestnej („Копыцяка”). Przy prawym brzegu strony, na wysokości wpisu, drobny nieczytelny dopisek."
+  },
+  {
+   "typ": "U",
+   "nr": "56",
+   "str": [21, 22],
+   "margines": "Корчыньскихъ",
+   "kolumny": ["28", "", "15", "20"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго Го|да февраля двадцато дня въ Грудецкомъ|Римско Католическомъ приходскомъ Ко|стелѣ окрещенъ младенецъ по Имени|Валерый КС. Викентіемъ Журановс[?]|кимъ Настоятелемъ упомянутого Костела[?]|съ совершеніемъ всѣхъ обрядовъ таинства", "б. Однодворцовъ Подольской Губерніи|Каменецкаго Уѣзда Купинской Воло|сти Каетана и Маріянны съ Лѣ|сѣцкой[?] Корчыньскихъ законныхъ|супруговъ сынъ родившійся февраля|пятнадцатого дня 1883 года въ М. Купинѣ", "Воспріемниками|были Однодворцы|Романъ Шейперъ[?] съ|Домицелею Шумин|ского[?] вдовою."],
+   "data": "1883-02-15",
+   "data_aktu": "1883-02-20",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Walery", "Korczyński", "", "", "", ""],
+    ["ojciec", "Kajetan", "Korczyński", "", "", "jednodworzec", "Kupin"],
+    ["matka", "Marianna", "Korczyńska", "Lesiecka[?]", "", "jednodworzec", "Kupin"],
+    ["chrzestny", "Roman", "Szejper[?]", "", "", "jednodworzec", ""],
+    ["chrzestna", "Domicela", "Szumińska[?]", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Rodzice zapisani jako byli („б.”) jednodworcy. Niepewny odczyt nazwiska panieńskiego matki oraz nazwisk obojga chrzestnych. Chrztu udzielił proboszcz, ks. Wincenty Żuranowski[?] (możliwe też Żurakowski). Drobne uszkodzenie papieru na obu stronach."
+  },
+  {
+   "typ": "U",
+   "nr": "57",
+   "str": [21, 22],
+   "margines": "Внуковскихъ",
+   "kolumny": ["29", "", "20", "22"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ третяго|Года февраля двадцать второго дня въ|Грудецкомъ Римско Католическомъ|приходскомъ костелѣ окрещенъ мла|денецъ по Имени Иванъ КС. Іоанномъ|Даргевичемъ Викаріемъ упомянутого|костела съ совершеніемъ всѣхъ обря|довъ таинства", "Крестьянъ Подольской Губерніи|Каменецкаго Уѣзда Грудецкой|Волости Іосифа и Терезіи съ|Струсовской[?] Внуковскихъ|законныхъ супруговъ сынъ родивши|ся февраля двадцатого дня|1883 года въ М Грудкѣ.", "Воспріемниками|были Крестьяне|Людовикъ Внуковскій|съ Анелею Ивана|Пѣтуха женою."],
+   "data": "1883-02-20",
+   "data_aktu": "1883-02-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Wnukowski", "", "", "", ""],
+    ["ojciec", "Józef", "Wnukowski", "", "", "włościanin", "Gródek"],
+    ["matka", "Teresa", "Wnukowska", "Strusowska[?]", "", "włościanka", "Gródek"],
+    ["chrzestny", "Ludwik", "Wnukowski", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Pietuch", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki („Струсовской”). Drobne uszkodzenie papieru na obu stronach."
+  }
+ ],
+ "inne": ""
+}

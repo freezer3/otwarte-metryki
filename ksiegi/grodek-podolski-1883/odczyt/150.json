@@ -1,0 +1,99 @@
+{
+ "strony": [150, 151],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "53",
+   "str": [150],
+   "margines": "Кульповъ",
+   "kolumny": ["5"],
+   "tekst": ["… третьяго … Іюня | пятаго | … Грудецкомъ | … Кс. Викен | тій Жураковскій На | стоятель упомя | нутои Костела | … двадцат шестаго | … 29. Мая … | пятаи … | … Іюня. …", "Крестьянинъ Ма | теушъ Кульпа | вдовъ по 1му браку | лѣтъ сорокъ восемь | съ С. Бедриховецъ съ | Крестьянкою Ека | териною Стефан | ковою вдовою по | 1му браку лѣтъ трид | цать пять съ С. Кре | меннои обоихъ Гру- | децкаго Костела …", "Крестьянъ Ивана и | Агнѣшки съ Леван | довскои[?] Кульповъ | … Крестьян[...] | Николая и Францы | шки съ Щуровъ[?] Сте[?] | фанковыхъ | … Крестья[...] | Павло Сохацк[...] | Лаврентій Пе | рецъ …"],
+   "data": "1883-06-05",
+   "data_aktu": "1883-06-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Mateusz", "Kulpa", "", "48 lat", "włościanin, wdowiec", "Bedrychowce"],
+    ["panna młoda", "Katarzyna", "Stefanków", "", "35 lat", "włościanka, wdowa", "Krzemienna"],
+    ["ojciec pana młodego", "Jan", "Kulpa", "", "", "włościanin", ""],
+    ["matka pana młodego", "Agnieszka", "Kulpa", "Lewandowska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Mikołaj", "Stefanków", "", "", "włościanin", ""],
+    ["matka panny młodej", "Franciszka", "Stefanków", "Szczur", "", "włościanka", ""],
+    ["świadek", "Paweł", "Sochacki", "", "", "włościanin", ""],
+    ["świadek", "Wawrzyniec", "Perec", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Prawy brzeg trzeciej kolumny ukryty w grzbiecie księgi, końcówki wierszy niewidoczne. Niepewne nazwiska rodowe matek: Lewandowska i Szczur (zapis „съ Щуровъ”). Nazwisko panny młodej zapisane „Стефанковою”, możliwa też forma Stefanko. Nazwisko świadka Sochacki ucięte na końcu."
+  },
+  {
+   "typ": "M",
+   "nr": "54",
+   "str": [150],
+   "margines": "Бурликовъ",
+   "kolumny": ["5"],
+   "tekst": ["… третьяго … Іюня | пятаго | … Грудецкомъ | … Кс. Викен | тій Жураковскій На | стоятель упомяну | того Костела | … 22 | … 26 … | двадцат девятаи … | … Мая …", "Крестьянинъ Петръ | Бурликъ холостъ | лѣтъ двадцать одинъ | съ Крестьянкою Пет | рунелією Шатур | скою дѣвицею лѣтъ | двадцать пять съ | Д. Людвиполя обо | ихъ упомянутаго | Костела …", "Кр Карла и Ан[...] | невъ[?] Бурликовъ | … Крестья[...] | Михаила и Т[?][...] | заліи[?] Шатурски[...] | … Крестья[...] | Станиславъ | Богунѣвичъ[?] и | Станиславъ | Бурлика …"],
+   "data": "1883-06-05",
+   "data_aktu": "1883-06-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Piotr", "Burlik", "", "21 lat", "włościanin, kawaler", "Ludwipol"],
+    ["panna młoda", "Petronela", "Szaturska", "", "25 lat", "włościanka, panna", "Ludwipol"],
+    ["ojciec pana młodego", "Karol", "Burlik", "", "", "włościanin", ""],
+    ["matka pana młodego", "", "Burlik", "", "", "włościanka", ""],
+    ["ojciec panny młodej", "Michał", "Szaturski", "", "", "włościanin", ""],
+    ["matka panny młodej", "", "Szaturska", "", "", "włościanka", ""],
+    ["świadek", "Stanisław", "Boguniewicz", "", "", "włościanin", ""],
+    ["świadek", "Stanisław", "Burlik", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Prawy brzeg trzeciej kolumny ukryty w grzbiecie księgi. Imię matki pana młodego ucięte („Ан[...]невъ”, może Anna lub Agnieszka). Imię matki panny młodej ucięte („[...]заліи”, może Rozalia). Nazwisko świadka Boguniewicz niepewne (możliwe Bogurewicz). Nazwisko panny młodej może brzmieć Szaturska lub Szacurska."
+  },
+  {
+   "typ": "M",
+   "nr": "",
+   "str": [151],
+   "margines": "",
+   "kolumny": ["5"],
+   "tekst": ["… третьяго … Іюня | пятаго | … Грудецкомъ | … Кс Викен | тій Жураковскій На | стоятель упомянутаго | Костела | … перваго | … восмаго … | 15 – Мая. … | … ~~Іюня~~ …", "Крестьянинъ Степанъ | Зѣмбицкій холостъ | лѣтъ двадцать два | съ Крестьянкою | Францишкою Пѣр | жхайловою[?] дѣ | вицею лѣтъ девят | надцать обѣихъ | съ М Грудка упо | мянутого Костела …", "Кр Антона и Те | резіи съ Бакаляровъ | Зѣмбицкихъ. | … Крестьян | Ивана и Анны съ | Казмирыковъ[?] Пѣр | жхайловъ[?]. | … Крестьян | Томашъ Зѣм | бицкій и Ста | ниславъ Квас | ніовскій | ска[?] …"],
+   "data": "1883-06-05",
+   "data_aktu": "1883-06-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Szczepan", "Ziembicki", "", "22 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Franciszka", "Pierzchajło", "", "19 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Antoni", "Ziembicki", "", "", "włościanin", ""],
+    ["matka pana młodego", "Teresa", "Ziembicka", "Bakalar", "", "włościanka", ""],
+    ["ojciec panny młodej", "Jan", "Pierzchajło", "", "", "włościanin", ""],
+    ["matka panny młodej", "Anna", "Pierzchajło", "Kazmiryk", "", "włościanka", ""],
+    ["świadek", "Tomasz", "Ziembicki", "", "", "włościanin", ""],
+    ["świadek", "Stanisław", "Kwaśniowski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Numer wpisu i nazwisko na marginesie ukryte w grzbiecie księgi; z kolejności wynika numer 55. Niepewne: nazwisko panny młodej (Pierzchajło) i nazwisko rodowe jej matki (Kazmiryk). Przy prawym brzegu, nad drukiem końcowym, osobny dopisek „ска[?]” o niejasnym znaczeniu."
+  },
+  {
+   "typ": "M",
+   "nr": "",
+   "str": [151],
+   "margines": "",
+   "kolumny": ["5"],
+   "tekst": ["… третьяго … Іюня | пятаго | … Грудецкомъ | … Кс. Викен | тій Жураковскій На | стоятель упомянутаго | Костела. | … 15 | … 22 … | 26 Мая. … | … Іюня. …", "Крестьянинъ Иванъ | Кульпа холостъ | лѣтъ двадцать двохъ | съ Крестьянкою | Францишкою | Сокальскою дѣви | цею лѣтъ восем | надцать обѣихъ | съ С. Бедриховецъ | упомянутого Косте | ла. …", "Кр Викентого и | Францишки съ Вел | нянковъ[?] Кульповъ | … Крестьян | Павла и Францы | шки съ Пшонковъ[?] | Сокальскихъ. | … Крестьян | Андреи Нав | роцкій Оноф | реи Янковъ …"],
+   "data": "1883-06-05",
+   "data_aktu": "1883-06-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Kulpa", "", "22 lata", "włościanin, kawaler", "Bedrychowce"],
+    ["panna młoda", "Franciszka", "Sokalska", "", "18 lat", "włościanka, panna", "Bedrychowce"],
+    ["ojciec pana młodego", "Wincenty", "Kulpa", "", "", "włościanin", ""],
+    ["matka pana młodego", "Franciszka", "Kulpa", "Welnianka", "", "włościanka", ""],
+    ["ojciec panny młodej", "Paweł", "Sokalski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Franciszka", "Sokalska", "Pszonka", "", "włościanka", ""],
+    ["świadek", "Andrzej", "Nawrocki", "", "", "włościanin", ""],
+    ["świadek", "Onufry", "Janków", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Numer wpisu i nazwisko na marginesie ukryte w grzbiecie księgi; z kolejności wynika numer 56. Niepewne nazwiska rodowe matek: Welnianka (zapis „Велнянковъ”) i Pszonka (zapis „Пшонковъ”)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,125 @@
+{
+ "strony": [91, 92],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "260",
+   "str": [91, 92],
+   "margines": "Люшніовскихъ",
+   "kolumny": ["140.", "..", "25", "28"],
+   "tekst": ["Тысяча восмсотъ восмдесятъ третяго го|да Сентября двадцать восмаго дня въ Гру|децкомъ Римско Католическомъ Приход-|комъ Костелѣ окрещенъ младенецъ по|Имени Станиславъ Кс Іоанномъ Дарге|вичемъ Викаріемъ упомянутого Косте|ла съ совершеніемъ всѣхъ обрядовъ та|инства", "Крестьянъ Подолской Гу|берніи Каменецкаго Уѣзда|Грудецкой Волости Іоси|фа и Розаліи съ Остров[?]|ской[?] Люшніовскихъ за|конныхъ супруговъ сынъ|родившійся Сентября двад|цать пятаго дня 1883 года|въ М Грудкѣ", "Воспріемниками бы|ли Салдатъ Касперъ|Люшніовскій съ Юліею|Іосифа Кинчвеха[?] женою"],
+   "data": "1883-09-25",
+   "data_aktu": "1883-09-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Luszniowski", "", "", "", ""],
+    ["ojciec", "Józef", "Luszniowski", "", "", "włościanin", "Gródek"],
+    ["matka", "Rozalia", "Luszniowska", "Ostrowska", "", "włościanka", "Gródek"],
+    ["chrzestny", "Kasper", "Luszniowski", "", "", "żołnierz", ""],
+    ["chrzestna", "Julia", "Kinczwech", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Ostrowska) poprawiane w rękopisie, odczyt niepewny. Nazwisko chrzestnej (Кинчвеха) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "261",
+   "str": [91, 92],
+   "margines": "Деркачовъ",
+   "kolumny": ["..", "121.", "Сентяб 26", "1."],
+   "tekst": ["Тысяча восмсотъ восмдесятъ третяго|года Октября перваго дня въ Грудецкомъ|Римско Католическомъ Приходскомъ|Костелѣ окрещена дѣвица по Имени|Ѳекля Кс Викентіемъ Жураковскимъ[?]|Настоятелемъ упомянутого Костела|съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Ивана и|Павлины съ Комидо[?]|ковъ[?] Деркачовъ закон|ныхъ супруговъ дочь ро|дившаяся Сентября|двадцать шестаго дня въ|С. Лѣсоводахъ", "Воспріемниками были|крестьянѣ Антонъ Ка|зина[?] съ Каролиною Тома|ша Опольскаго женою"],
+   "data": "1883-09-26",
+   "data_aktu": "1883-10-01",
+   "miejsce": "Lisowody",
+   "osoby": [
+    ["dziecko", "Tekla", "Derkacz", "", "", "", ""],
+    ["ojciec", "Jan", "Derkacz", "", "", "włościanin", "Lisowody"],
+    ["matka", "Paulina", "Derkacz", "Komidok", "", "włościanka", "Lisowody"],
+    ["chrzestny", "Antoni", "Kazina", "", "", "włościanin", ""],
+    ["chrzestna", "Karolina", "Opolska", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Комидоковъ) niepewne, środkowe litery niewyraźne. Nazwisko chrzestnego (Казина) niepewne. Chrzcił proboszcz Wincenty Żurakowski (odczyt nazwiska niepewny)."
+  },
+  {
+   "typ": "U",
+   "nr": "262",
+   "str": [91, 92],
+   "margines": "Мацюровъ",
+   "kolumny": ["..", "122.", "Сентяб 25.", "2"],
+   "tekst": ["Тысяча восмсотъ восмдесятъ третяго года|Октября втораго дня въ Грудецкомъ|Римско Католическомъ приходскомъ Ко|стелѣ окрещена дѣвица по Имени|Ѳекля Кс Іоанномъ Даргевичемъ Ви|каріемъ упомянутого Костела съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Викентого|и Агнѣшки съ Канто|нистыхъ Мацюровъ за|конныхъ супруговъ дочь|родившаяся Сентября|двадцать пятаго дня въ|Д. Новосіолки", "Воспріемниками были|крестьянѣ Іосифъ Канто|нистый[?] съ Екатериною Іо|сифа Радюха[?] женою"],
+   "data": "1883-09-25",
+   "data_aktu": "1883-10-02",
+   "miejsce": "Nowosiółki",
+   "osoby": [
+    ["dziecko", "Tekla", "Maciur", "", "", "", ""],
+    ["ojciec", "Wincenty", "Maciur", "", "", "włościanin", "Nowosiółki"],
+    ["matka", "Agnieszka", "Maciur", "Kantonista", "", "włościanka", "Nowosiółki"],
+    ["chrzestny", "Józef", "Kantonisty", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Radiuch", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko rodowe matki i nazwisko chrzestnego zapisano jako Кантонистыхъ / Кантонистый; forma polska niepewna. Nazwisko chrzestnej (Радюха) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "263",
+   "str": [91, 92],
+   "margines": "Сивцовъ",
+   "kolumny": ["..", "123", "Сентяб 27", "2."],
+   "tekst": ["Тысяча восмсотъ восмдесятъ третяго года|Октября втораго дня въ Грудецкомъ Римс|ко Католическомъ Приходскомъ Костелѣ|окрещена дѣвица по Имени Розалія Кс|Іоанномъ Даргевичемъ Викаріемъ упомяну|того Костела съ совершеніемъ всѣхъ обрядовъ|таинства", "Крестьянъ Павла и|Маріянны съ Трэнцин[?]|ской[?] Сивцовъ законныхъ|супруговъ дочь родившая|ся Сентября двадцать|седмаго дня въ М Грудкѣ", "Воспріемниками бы|ли крестьянѣ Петръ|Низѣвилъ[?] съ Маріянною|Карла Трциньскаго[?] женою"],
+   "data": "1883-09-27",
+   "data_aktu": "1883-10-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Rozalia", "Siwiec", "", "", "", ""],
+    ["ojciec", "Paweł", "Siwiec", "", "", "włościanin", "Gródek"],
+    ["matka", "Marianna", "Siwiec", "Trencińska", "", "włościanka", "Gródek"],
+    ["chrzestny", "Piotr", "Niziwił", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Trcińska", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Трэнцинской), nazwisko chrzestnego (Низѣвилъ) i chrzestnej (Трциньскаго). Nazwisko dziecka zapisano jako Сивцовъ; forma podstawowa Siwiec jest domysłem (możliwe też Siwc)."
+  },
+  {
+   "typ": "U",
+   "nr": "264",
+   "str": [91, 92],
+   "margines": "Ленговъ",
+   "kolumny": ["..", "124.", "Сентяб 27", "2."],
+   "tekst": ["Тысяча восмсотъ восмдесятъ тре|тяго года Октября втораго дня въ Гру|децкомъ Римско Католическомъ при|ходскомъ Костелѣ окрещена дѣвица|по Имени Розалія Кс Іоанномъ|Даргевичемъ Викаріемъ упомянутого|Костела съ совершеніемъ всѣхъ обрядовъ[?]|таинства", "Крестьянъ Григорія|и Евы съ Копыцяковъ[?]|Ленговъ законныхъ|супруговъ дочь родивша|яся Сентября двадцать|седмаго дня въ М. Грудкѣ", "Воспріемниками были|крестьянѣ Павло Бу|ковскій[?] съ Екатериною|Андрея Боргвецы[?] женою"],
+   "data": "1883-09-27",
+   "data_aktu": "1883-10-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Rozalia", "Leng", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Leng", "", "", "włościanin", "Gródek"],
+    ["matka", "Ewa", "Leng", "Kopyciak", "", "włościanka", "Gródek"],
+    ["chrzestny", "Paweł", "Bukowski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Borgweca", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Копыцяковъ), nazwisko chrzestnego (Буковскій) i chrzestnej (Боргвецы). Nazwisko dziecka zapisano jako Ленговъ; forma podstawowa Leng lub Lenga. Karta uszkodzona (dziura) przy słowie „обрядовъ”."
+  },
+  {
+   "typ": "U",
+   "nr": "265",
+   "str": [91, 92],
+   "margines": "Войнарскихъ",
+   "kolumny": ["", "125.", "Сентяб 26", "2"],
+   "tekst": ["Тысяча восмсотъ восмдесятъ третяго|года Октября втораго дня въ Грудецкомъ|Римско Католическомъ Приходскомъ Ко|стелѣ окрещена дѣвица по Имени|Розалія Кс. Іоанномъ Даргевичемъ|Викаріемъ упомянутого Костела съ со[?]|вершеніемъ всѣхъ обрядовъ таинства[?]", "б. Однодворцовъ Адама|и Маріянны съ Корман|скихъ[?] Войнарскихъ|законныхъ супруговъ дочь|родившаяс. Сентября|двадцать шестаго дня|въ М Кузминѣ", "Воспріемниками были|Салдатъ Францъ Ста|ниславскій съ Антони|ною Николая Сѣльскаго[?]|женою."],
+   "data": "1883-09-26",
+   "data_aktu": "1883-10-02",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Rozalia", "Wojnarska", "", "", "", ""],
+    ["ojciec", "Adam", "Wojnarski", "", "", "były jednodworzec", "Kuźmin"],
+    ["matka", "Marianna", "Wojnarska", "Kormańska", "", "była jednodworka", "Kuźmin"],
+    ["chrzestny", "Franciszek", "Stanisławski", "", "", "żołnierz", ""],
+    ["chrzestna", "Antonina", "Sielska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Корманскихъ) i nazwisko chrzestnej (Сѣльскаго). Karta uszkodzona (dziura) w dolnej części wpisu."
+  }
+ ],
+ "inne": ""
+}

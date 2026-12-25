@@ -1,0 +1,99 @@
+{
+ "strony": [134, 135],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "21",
+   "str": [134],
+   "margines": "Слободзяновъ",
+   "kolumny": ["13"],
+   "tekst": ["… Третяго … Февра|ля Тринадцатого|… Грудецкомъ|… Настоятель|Онаго Кс. Викентій|Жураковскій|… 23го|… 30 Января …|Второго …|… февраля …", "Крестьянинъ Викен|тій Слободзянъ|Холостъ Лѣтъ|Двадцать одинъ|съ Крестьянкою|Агнѣшкою Мали|новскою Дѣвицею|Лѣтъ Восемнад|цать обои съ М.|Грудка упомяну|того Костела.— …", "Кресть. Николая|и Касприны съ Зѣм[?]|бицкой Слободзя|новъ …|… Кресть:|Якова и Магдалены|съ Козачыньской[?]|Малиновскихъ|… Кресть:|Людвикъ Михал[?]|скій, Иванъ Мар[?]|чукъ.— …"],
+   "data": "1883-02-13",
+   "data_aktu": "1883-02-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Wincenty", "Słobodzian", "", "21 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Agnieszka", "Malinowska", "", "18 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Mikołaj", "Słobodzian", "", "", "włościanin", ""],
+    ["matka pana młodego", "Kaspryna", "Słobodzian", "Ziembicka", "", "", ""],
+    ["ojciec panny młodej", "Jakub", "Malinowski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Magdalena", "Malinowska", "Kozaczyńska", "", "", ""],
+    ["świadek", "Ludwik", "Michalski", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Marczuk", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Końce wierszy prawej kolumny giną w zszyciu księgi: niepewne nazwisko panieńskie matki pana młodego (Зѣм|бицкой) oraz nazwiska świadków (Михал|скій, Мар|чукъ). Niepewny też odczyt nazwiska Козачыньской."
+  },
+  {
+   "typ": "M",
+   "nr": "22",
+   "str": [134],
+   "margines": "Войтовичовъ",
+   "kolumny": ["13."],
+   "tekst": ["… Третяго … Фев|раля Тринадцатого|… Грудецкомъ|… Насто|ятель онаго Кс.|Викѣнтій Жура|ковскій|… 23го|… 30 Января …|Второго …|… февраля …", "Побилетный[?] Солдатъ|Николай Войто|вичъ. Холостъ|Лѣтъ Двадцать|Шесть. съ Кресть:|Іозефою Шоста|ковою Дѣвицею|лѣтъ Семнадцать|обои изъ М. Грудка|упомянутого Костела …", "Кр: Ивана, и Фран|цишки съ Балицкой[?]|Войтовичовъ|…|… Кр. Ивана|и Екатерины съ М[?]|зуровъ Шостаков[...]|… Кресть|Михаилъ Вой|товичъ. Антон[...]|Перецъ …"],
+   "data": "1883-02-13",
+   "data_aktu": "1883-02-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Mikołaj", "Wojtowicz", "", "26 lat", "żołnierz, kawaler", "Gródek"],
+    ["panna młoda", "Józefa", "Szostak", "", "17 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Jan", "Wojtowicz", "", "", "włościanin", ""],
+    ["matka pana młodego", "Franciszka", "Wojtowicz", "Balicka", "", "", ""],
+    ["ojciec panny młodej", "Jan", "Szostak", "", "", "włościanin", ""],
+    ["matka panny młodej", "Katarzyna", "Szostak", "Mazur", "", "", ""],
+    ["świadek", "Michał", "Wojtowicz", "", "", "włościanin", ""],
+    ["świadek", "Antoni", "Perec", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Końce wierszy prawej kolumny giną w zszyciu księgi: niepewne nazwiska panieńskie matek (Балицкой; М[...]зуровъ, zapewne Mazur). Nazwisko panny młodej zapisane jako Шостаковою, forma podstawowa Szostak lub Szostakowa."
+  },
+  {
+   "typ": "M",
+   "nr": "23",
+   "str": [135],
+   "margines": "Зѣмбицкихъ",
+   "kolumny": ["13"],
+   "tekst": ["… Третяго … февраля|тринадцатого|… Грудецкомъ|… Настоя|тель онаго Кс. Ви|кѣнтій Жура|ковскій|… 30. Января|… Второго, …|Шестого …|… февраля …", "Побилет: Солдатъ|Мартинъ Зѣмбиц|кій Холостъ Лѣтъ|Двадцать Семъ. съ|Кресть. Юстиною|Бедратою. дѣвицею|Лѣтъ Двадцать|пять. обои упо|мянутого Косте|ла. …", "Кр. Станислава и|Екатерины|Зѣмбицкихъ|…|… съ Кр. Ива|на и Маріянны|съ Коцюбовъ Бедратыхъ|… Кресть:|Матвей Залуцкій[?]|Викѣнтій Жы|ловскій[?]. —|ка[?] …"],
+   "data": "1883-02-13",
+   "data_aktu": "1883-02-13",
+   "miejsce": "",
+   "osoby": [
+    ["pan młody", "Marcin", "Ziembicki", "", "27 lat", "żołnierz, kawaler", ""],
+    ["panna młoda", "Justyna", "Bedrata", "", "25 lat", "włościanka, panna", ""],
+    ["ojciec pana młodego", "Stanisław", "Ziembicki", "", "", "włościanin", ""],
+    ["matka pana młodego", "Katarzyna", "Ziembicka", "", "", "", ""],
+    ["ojciec panny młodej", "Jan", "Bedraty", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marianna", "Bedrata", "Kociuba", "", "", ""],
+    ["świadek", "Maciej", "Załucki", "", "", "włościanin", ""],
+    ["świadek", "Wincenty", "Żyłowski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Miejscowość młodych niepodana, tylko parafia (gródecka). Nazwisko panieńskie matki pana młodego niepodane. Niepewny odczyt nazwisk świadków: Залуцкій, Жыловскій. U dołu prawej kolumny osobny dopisek „ка”, znaczenie niejasne."
+  },
+  {
+   "typ": "M",
+   "nr": "24",
+   "str": [135],
+   "margines": "Зинкоскихъ[?]",
+   "kolumny": ["13."],
+   "tekst": ["… Третяго … февраля.|тринадцатого|… Грудецкомъ|… Настоя|тель Онаго Кс. Ви|кѣнтій Жура|ковскій|… 30 Января|… Второго …|Шестого …|… февраля …", "Побилет: Солдатъ|Іосифъ Зинкоскій|холостъ Лѣтъ двад|цать девять изъ|С. Жищинецъ. съ|Кр. Розаліею Волы|нинъ[?]. вдовою Лѣтъ|двадцать восемъ.|изъ С. Олексинца Поль|наго. упомянутого|Костела. — …", "Кр. Блажея и Марій|съ Верстинниковъ[?]|Зинкоскихъ|…|… Кр. Ивана|и Маріянны съ Шим|чишиной[?] Вандуляковъ[?]|… Кресть:|Яковъ Зинькоскій,|Тимофей Чернѣцъ[?]. …"],
+   "data": "1883-02-13",
+   "data_aktu": "1883-02-13",
+   "miejsce": "",
+   "osoby": [
+    ["pan młody", "Józef", "Zinkoski", "", "29 lat", "żołnierz, kawaler", "Żyszczyńce"],
+    ["panna młoda", "Rozalia", "Wołynin", "", "28 lat", "włościanka, wdowa", "Oleksiniec Polny"],
+    ["ojciec pana młodego", "Błażej", "Zinkoski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Maria", "Zinkoska", "Werstinnik", "", "", ""],
+    ["ojciec panny młodej", "Jan", "Wandulak", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marianna", "Wandulak", "Szymczyszyna", "", "", ""],
+    ["świadek", "Jakub", "Zinkoski", "", "", "włościanin", ""],
+    ["świadek", "Tymoteusz", "Czerniec", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Młodzi z dwóch różnych wsi: on z Жищинецъ, ona z Олексинца Польнаго. Panna młoda jest wdową, zapisana pod nazwiskiem Волынинъ (odczyt niepewny), zapewne po pierwszym mężu; rodzice noszą nazwisko Вандуляковъ (odczyt niepewny). Niepewne nazwiska panieńskie matek (Верстинниковъ, Шимчишиной) i świadka Чернѣцъ. Nazwisko pana młodego pisane Зинкоскій, u świadka Зинькоскій (bez „в”)."
+  }
+ ],
+ "inne": ""
+}
