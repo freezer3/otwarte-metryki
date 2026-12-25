@@ -1,0 +1,109 @@
+{
+ "strony": [52, 53],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "121",
+   "str": [52, 53],
+   "margines": "Чайковская[?]",
+   "kolumny": ["\"", "64", "4", "8"],
+   "tekst": ["… седьмого … | Апрѣля восьмого … | … Викторія … Іосиф[?] | Садовскимъ настоят[?] Кумановска …", "Дворянъ ~~…~~ Станислава и Леонарды | изъ Савицкихъ[?] Чайков- | скихъ … дочь | … аяся … | … Апрѣля четвертаго | … м. Кузьминѣ | …", "… | … Карлъ Лео-[?] | невскій[?] съ Марьяной | Гуньковою[?] дѣвицей"],
+   "data": "1907-04-04",
+   "data_aktu": "1907-04-08",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Czajkowska", "", "", "", ""],
+    ["ojciec", "Stanisław", "Czajkowski", "", "", "szlachcic", ""],
+    ["matka", "Leonarda", "Czajkowska", "Sawicka", "", "szlachcianka", ""],
+    ["chrzestny", "Karol", "Leoniewski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Guńkowa", "", "", "panna", ""],
+    ["ksiądz", "Józef", "Sadowski", "", "", "proboszcz", "Kumanów"]
+   ],
+   "uwagi": "Drukowane słowo „Крестьянъ” przekreślone, nad nim wpisano „Дворянъ”. Niepewne odczytanie: nazwisko panieńskie matki (Sawicka), nazwiska chrzestnych (Leoniewski, Guńkowa; możliwe też Gulkowa)."
+  },
+  {
+   "typ": "U",
+   "nr": "122",
+   "str": [52, 53],
+   "margines": "Балинскій[?]",
+   "kolumny": ["58", "\"", "8", "8"],
+   "tekst": ["… седьмого … | Апрѣля восьмого … | … Станиславъ … Іосиф[?] | Садовскимъ наст. Кумановска …", "… Цыковской волости | Бонифація и Антонины изъ Крженевскихъ[?] | Балинскихъ[?] … сынъ | … ійся … | … Марта восьмого | … м. Кузьминѣ | …", "… | … Людвикъ | Лисовскій съ Ма- | ріей Паславской[?] | дѣвицей."],
+   "data": "1907-03-08",
+   "data_aktu": "1907-04-08",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Stanisław", "Baliński", "", "", "", ""],
+    ["ojciec", "Bonifacy", "Baliński", "", "", "włościanin", "gmina Cykowa"],
+    ["matka", "Antonina", "Balińska", "Krzeniewska", "", "włościanka", "gmina Cykowa"],
+    ["chrzestny", "Ludwik", "Lisowski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Pasławska", "", "", "panna", ""],
+    ["ksiądz", "Józef", "Sadowski", "", "", "proboszcz", "Kumanów"]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka i rodziców (Baliński; możliwe też Paliński lub Baniński), nazwiska panieńskiego matki (Krzeniewska) i nazwiska chrzestnej (Pasławska). Urodzenie wpisano na 8 marca, chrzest 8 kwietnia."
+  },
+  {
+   "typ": "U",
+   "nr": "123",
+   "str": [52, 53],
+   "margines": "Весновскій[?]",
+   "kolumny": ["\"", "65", "5", "8"],
+   "tekst": ["… седьмого … | Апрѣля восьмого … | … Марія … Іосиф[?] | Садовскимъ наст. Кумановска …", "… Кузьминской волости | Михаила и Антонины изъ Литинскихъ[?] | Весновскихъ[?] … дочь | … аяся … | … Апрѣля пятаго[?] | … м. Кузьминѣ | …", "… | … Францъ | Иваницкій съ Фран- | цишкою Весновскою[?]"],
+   "data": "1907-04-05",
+   "data_aktu": "1907-04-08",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Maria", "Wesnowska", "", "", "", ""],
+    ["ojciec", "Michał", "Wesnowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Antonina", "Wesnowska", "Lityńska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Franciszek", "Iwanicki", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Wesnowska", "", "", "", ""],
+    ["ksiądz", "Józef", "Sadowski", "", "", "proboszcz", "Kumanów"]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka i rodziców (Wesnowski; możliwe też Wesołowski, na marginesie zapis zbliżony do „Веселовскій”) oraz nazwiska panieńskiego matki (Lityńska). Dzień urodzenia według kolumny: 5; słowo w tekście nieczytelne, możliwe też „третьяго” (3)."
+  },
+  {
+   "typ": "U",
+   "nr": "124",
+   "str": [52, 53],
+   "margines": "Чарнецкая[?]",
+   "kolumny": ["\"", "66", "8", "11"],
+   "tekst": ["… седьмого … | Апрѣля одинадцатаго … | … Марьянна … [...] | вомъ Доманевскимъ вик. …", "… Городокской волости | Ивана и Феклы[?] изъ Гановичовъ[?] | Чарнецкихъ … дочь | … аяся … | … Апрѣля восьмого | … м. Городкѣ | …", "… | … Антонъ | Чарнецкій съ Юзефою | Фомы[?] Чарнецкаго | супругой."],
+   "data": "1907-04-08",
+   "data_aktu": "1907-04-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Czarnecka", "", "", "", ""],
+    ["ojciec", "Jan", "Czarnecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Tekla", "Czarnecka", "Ganowicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Czarnecki", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Czarnecka", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imię matki (Tekla), jej nazwisko panieńskie (Ganowicz; możliwe też Panowicz) oraz imię męża chrzestnej (Tomasz). Nazwisko Czarnecki możliwe też jako Czarnicki. Imię księdza Domaniewskiego, wikarego, częściowo ukryte w zgięciu karty."
+  },
+  {
+   "typ": "U",
+   "nr": "125",
+   "str": [52, 53],
+   "margines": "Геровъ[?]",
+   "kolumny": ["59", "\"", "11", "12"],
+   "tekst": ["… седьмого … | Апрѣля двѣнадцатаго … | … Болеславъ … [...] | вомъ Доманевскимъ вик …", "… Городокской волости | Іосифа и Анны изъ Шостаковъ | Геровъ[?] … сынъ | … ійся … | … Апрѣля одинадцатаго | … м. Городкѣ | …", "… | … Людвикъ[?] | Шостакъ съ Розаліей[?] | Якова Николаева[?] | супругой."],
+   "data": "1907-04-11",
+   "data_aktu": "1907-04-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Ger", "", "", "", ""],
+    ["ojciec", "Józef", "Ger", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Ger", "Szostak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Ludwik", "Szostak", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Nikołajew", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców bardzo niepewne: zapis „Геровъ” lub „Перовъ” (Ger, Gier, Pero); na marginesie zapis może mieć dodatkową literę („Герзовъ”?). Niepewne także imię chrzestnego (Ludwik), imię chrzestnej (Rozalia) i nazwisko jej męża (Nikołajew). Imię księdza Domaniewskiego, wikarego, częściowo ukryte w zgięciu karty."
+  }
+ ],
+ "inne": ""
+}

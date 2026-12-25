@@ -1,0 +1,106 @@
+{
+ "strony": [121, 122],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "291",
+   "str": [121, 122],
+   "margines": "Крокшинскихъ[?]",
+   "kolumny": ["148.", "\"", "27.", "7. Октября"],
+   "tekst": ["… седьмого …|Октября седьмого …|…|…|… Брониславъ … До[?]|никомъ Кузьминскимъ наст. …|…", "… Кузьминской волости|Мартина и Антонины изъ|[...]шинскихъ[?] … Сынъ|… шiйся …|… Сентября двадцать седьмого|… м. Кузьминѣ|…", "… Иванъ Ту-[?]|рожанскiй[?] съ Викто-|рiею Франца Сви-|дерскаго[?] супругою.-"],
+   "data": "1907-09-27",
+   "data_aktu": "1907-10-07",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Bronisław", "Krokszyński", "", "", "", ""],
+    ["ojciec", "Marcin", "Krokszyński", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Antonina", "Krokszyńska", "", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Turożański", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Świderska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie niepewne (Крокшинскихъ?); w kolumnie rodziców początek nazwiska ukryty w zszyciu. Po „изъ” nie widać nazwiska panieńskiego matki. Nazwiska chrzestnych (Turożański, Świderski) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "292",
+   "str": [121, 122],
+   "margines": "Корчакова[?]",
+   "kolumny": ["149.", "\"", "6. Октября", "7."],
+   "tekst": ["… седьмого …|Октября седьмого …|…|…|… Брониславъ[?] … До[?]|никомъ Кузьминскимъ наст. …|…", "… Городокской волости|Антона и Юзефы изъ Ситарчуковъ[?]|Корчаковъ[?] … Сынъ|… шiйся …|… Октября шестого|… Людвиповкѣ[?]|…", "… Иванъ Га-|ворскiй съ Марьян-|ною Николая|Мазчука[?] супругою."],
+   "data": "1907-10-06",
+   "data_aktu": "1907-10-07",
+   "miejsce": "Ludwipówka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Korczak", "", "", "", ""],
+    ["ojciec", "Antoni", "Korczak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Korczak", "Sitarczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Gaworski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Mazczuk", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Imię dziecka niepewne (Брониславъ lub Бориславъ). Niepewne nazwiska: Korczak (początek w kolumnie rodziców ukryty w zszyciu), Sitarczuk, Mazczuk; niepewna też nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "293",
+   "str": [121, 122],
+   "margines": "Тионцова[?]",
+   "kolumny": ["\"", "144.", "1.", "7."],
+   "tekst": ["… седьмого …|Октября седьмого …|…|…|… Анеля[?] … До[?]|никомъ Кузьминскимъ наст. …|…", "… Городокскiй волости|Осифа и Брониславы изъ Ковальскихъ|Тионцовъ[?] … дочь|… аяся …|… Октября перваго|… Чарныводахъ|…", "… Иванъ Ман-|дзiй[?] съ Марьянною|Людвика Огродника|супругою.-"],
+   "data": "1907-10-01",
+   "data_aktu": "1907-10-07",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Aniela", "Tionc", "", "", "", ""],
+    ["ojciec", "Józef", "Tionc", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Bronisława", "Tionc", "Kowalska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Mandzij", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Ogrodnik", "", "", "żona Ludwika", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne (Тионцова / Тионцовъ, może Piątek lub Pionc); niepewne także imię dziecka (Анеля?) i nazwisko chrzestnego. Późniejsze dopiski fioletowym atramentem: „Выдано спр. о рожд. № 403 29/VI 67[?]” oraz daty w nowym stylu „14/X” (urodzenie) i „20/X” (chrzest)."
+  },
+  {
+   "typ": "U",
+   "nr": "294",
+   "str": [121, 122],
+   "margines": "Заiонцовъ",
+   "kolumny": ["\"", "145.", "1.", "7."],
+   "tekst": ["… седьмого …|Октября седьмого …|…|…|… Марьянна … До[?]|никомъ Кузьминскимъ. …|…", "… Купинской волости|Людвика[?] и Гонораты изъ Подвысоцкихъ[?]|Заiонцовъ … дочь|… аяся …|… Октября перваго|… м. Купинѣ|…", "… Иванъ Гвоз-|дзкевичъ[?] съ Анною|Якова[?] Заiонца|супругою.-"],
+   "data": "1907-10-01",
+   "data_aktu": "1907-10-07",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Marianna", "Zając", "", "", "", ""],
+    ["ojciec", "Ludwik", "Zając", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Honorata", "Zając", "Podwysocka", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Jan", "Gwozdkiewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Zając", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Imię ojca niepewne, początek ukryty w zszyciu (Людвика?). Niepewne: nazwisko panieńskie matki (Подвысоцкихъ?), nazwisko chrzestnego i imię męża chrzestnej (Якова?). Nazwisko Заiонцъ zapisane fonetycznie, w polskiej formie Zając."
+  },
+  {
+   "typ": "U",
+   "nr": "295",
+   "str": [121, 122],
+   "margines": "Люшневскихъ[?]",
+   "kolumny": ["\"", "146", "5.", "14."],
+   "tekst": ["… седьмого …|Октября четырнадцатаго …|…|…|… Аполонiя[?] … До[?]|никомъ Кузьминскимъ наст. …|…", "… Кузьминской волости|Ивана и Михалины изъ Вроновъ[?]|Люшневскихъ[?] … дочь|… аяся …|… Октября пятаго|… Кузьминскiй Слободкѣ[?]|…", "… Iосифъ Пет-|ровскiй съ Марiею|Казимира Скуджинец-[?]|каго супругою.-"],
+   "data": "1907-10-05",
+   "data_aktu": "1907-10-14",
+   "miejsce": "Słobódka Kuźmińska",
+   "osoby": [
+    ["dziecko", "Apolonia", "Luszniewska", "", "", "", ""],
+    ["ojciec", "Jan", "Luszniewski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Michalina", "Luszniewska", "Wrona", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Pietrowski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Skudżyniecka", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne (Люшневскихъ?), początek w kolumnie rodziców ukryty w zszyciu. Niepewne: imię dziecka (Аполонiя, możliwe Антонiя), nazwisko panieńskie matki (Вроновъ?) i nazwisko chrzestnej. Karta uszkodzona, ubytki papieru zakrywają część druku."
+  }
+ ],
+ "inne": ""
+}

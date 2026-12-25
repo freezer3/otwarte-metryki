@@ -1,0 +1,106 @@
+{
+ "strony": [90, 91],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "216",
+   "str": [90, 91],
+   "margines": "Ташимирова[?]",
+   "kolumny": ["", "108", "25", "26"],
+   "tekst": ["… седьмого …|Іюня двадцать шестого …|… Анна … Ста[?]|славомъ Доманьскимъ вик[?] …", "… Городокской волости|Казимира и Маріянны изъ Кійяшковъ[?]|Ташимировъ[?] … дочь|… шаяся …|… Іюня двадцать пятаго|… м. Городкѣ|…", "…|… Іосифъ По-|влавга[?] съ Юліею|Савцовою[?] дѣвицею"],
+   "data": "1907-06-25",
+   "data_aktu": "1907-06-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Anna", "Taszymir", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Taszymir", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Marianna", "Taszymir", "Kijaszko", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Józef", "Powławga", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Sawców", "", "", "panna", ""]
+   ],
+   "uwagi": "Odczyt nazwisk niepewny: dziecka i ojca (Taszymir / Ptaszymir / Tkaszymir?), rodowego matki (Kijaszko?) oraz chrzestnych (Powławga? Sawców / Sawcowa?). Nazwisko księdza: Domański, imię częściowo w zgięciu strony."
+  },
+  {
+   "typ": "U",
+   "nr": "217",
+   "str": [90, 91],
+   "margines": "Бѣльскій[?]",
+   "kolumny": ["109", "", "25", "26"],
+   "tekst": ["… седьмого …|Іюня двадцать шестого …|… Иванъ … Ста[?]|славомъ Доманьскимъ вик[?] …", "… Кузьминской волости|Ивана и Маріи изъ Рачковъ[?]|Бѣльскихъ … сынъ|… шійся …|… Іюня двадцать пятаго|… Кременной|…", "…|… Казимиръ|Бѣльскій съ Маріян-|ною Андрея Яким-[?]|чинскаго[?] супругою. –"],
+   "data": "1907-06-25",
+   "data_aktu": "1907-06-26",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Jan", "Bielski", "", "", "", ""],
+    ["ojciec", "Jan", "Bielski", "", "", "włościanin", "gmina kuźmińska"],
+    ["matka", "Maria", "Bielska", "Raczek", "", "włościanka", "gmina kuźmińska"],
+    ["chrzestny", "Kazimierz", "Bielski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Jakimczyńska", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Zapis na marginesie trudno czytelny, nazwisko przyjęto według kolumny rodziców. Niepewne: nazwisko rodowe matki (Raczek / Raczko / Gaczek?) i nazwisko chrzestnej (Jakimczyńska / Ikimczyńska?)."
+  },
+  {
+   "typ": "U",
+   "nr": "218",
+   "str": [90, 91],
+   "margines": "Мазуровъ",
+   "kolumny": ["110", "", "25", "29"],
+   "tekst": ["… седьмого …|Іюня двадцать девятаго …|… Алоизій[?] … Доми-[?]|никомъ Кузьминскимъ[?] наст.[?] …", "… Городокской волости|Антона и Маріи изъ Островскихъ|Мазуровъ … сынъ|… шійся …|… Іюня двадцать пятаго|… м. Городкѣ. –|…", "…|… Павелъ|Войтовичъ съ|Розаліею Антона|Бурка[?] супругою"],
+   "data": "1907-06-25",
+   "data_aktu": "1907-06-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Alojzy", "Mazur", "", "", "", ""],
+    ["ojciec", "Antoni", "Mazur", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Maria", "Mazur", "Ostrowska", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Paweł", "Wojtowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Burka", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewne: imię dziecka (Alojzy?), nazwisko chrzestnej (Burka / Burek / Wurka?) oraz nazwisko księdza (Kuźmiński / Kuźminski?)."
+  },
+  {
+   "typ": "U",
+   "nr": "219",
+   "str": [90, 91],
+   "margines": "Мацюровъ[?]",
+   "kolumny": ["111", "", "20", "29"],
+   "tekst": ["… седьмого …|Іюня двадцать девятаго …|… Антонъ … Доми-[?]|никомъ Кузьминскимъ[?] наст.[?] …", "… Кузьминской волости|Войцеха и Розаліи изъ Бѣльскихъ|Мацюровъ[?] … сынъ|… шійся …|… Іюня двадцатаго|… Новоселкѣ[?]|…", "…|… Войцехъ|Мацюра[?] съ Анаста-|сіею Бѣльскою|вдовою. –"],
+   "data": "1907-06-20",
+   "data_aktu": "1907-06-29",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Antoni", "Maciura", "", "", "", ""],
+    ["ojciec", "Wojciech", "Maciura", "", "", "włościanin", "gmina kuźmińska"],
+    ["matka", "Rozalia", "Maciura", "Bielska", "", "włościanka", "gmina kuźmińska"],
+    ["chrzestny", "Wojciech", "Maciura", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Bielska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko dziecka, ojca i chrzestnego (Maciura / Maciur?), nazwa wsi (Nowosiółka?) oraz nazwisko księdza (Kuźmiński?)."
+  },
+  {
+   "typ": "U",
+   "nr": "220",
+   "str": [90, 91],
+   "margines": "Галковъ[?]",
+   "kolumny": ["112", "", "26", "29"],
+   "tekst": ["… седьмог …|Іюня двадцать девятаг …|… Геронимъ … Доми-[?]|никомъ Кузьминскимъ[?] наст.[?] …", "… Городокской волости|Іосифа и Юзефы изъ Галковъ[?]|Галковъ[?] … сынъ|… [...]ійся …|… Іюня двадцать девятаго[?]|… Лютвиновкѣ[?]|…", "…|… Іосифъ|Богатырь[?] съ|Петронеліею|Власія[?] Чайков-|скаго супругою.."],
+   "data": "1907-06-26",
+   "data_aktu": "1907-06-29",
+   "miejsce": "Litwinówka",
+   "osoby": [
+    ["dziecko", "Hieronim", "Gałka", "", "", "", ""],
+    ["ojciec", "Józef", "Gałka", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Józefa", "Gałka", "Gałka", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Józef", "Bogatyr", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Czajkowska", "", "", "żona Błażeja", ""]
+   ],
+   "uwagi": "Sprzeczność dat urodzenia: w kolumnie liczbowej 26, w tekście prawej strony, jak się zdaje, dwudziestego dziewiątego czerwca; przyjęto 26. Niepewne: nazwisko dziecka i rodziców oraz rodowe matki (Gałka / Gałek / Hałka / Gajek?), nazwisko chrzestnego (Bogatyr?), imię męża chrzestnej (Błażej?), nazwa wsi (Litwinówka / Lutwinówka?) i nazwisko księdza (Kuźmiński?). Słowo „родившійся” zamazane."
+  }
+ ],
+ "inne": ""
+}

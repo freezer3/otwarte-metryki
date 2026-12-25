@@ -1,0 +1,180 @@
+{
+ "strony": [225, 226],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "81",
+   "str": [225],
+   "margines": "Мазуровъ.",
+   "kolumny": ["29.", "1."],
+   "tekst": ["… седьмого …|Марта … двад-|цать девятаго …|… м. Купинѣ|…ась дѣвочка|по имени Адель|… конвульсіи", "Крестьянъ|Павла и Фран-|цишки изъ Коза-|чинскихъ[?] Мазу-|ровъ зак. суп.|дочь жила|одинъ годъ", "… ея …|Доминикъ Кузьминскій|… Настоятель|похоронилъ Марта|тридцать перваго …|…"],
+   "data": "1907-03-29",
+   "data_aktu": "1907-03-31",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Adela", "Mazur", "", "1 rok", "włościanka", "Kupin"],
+    ["ojciec", "Paweł", "Mazur", "", "", "włościanin", ""],
+    ["matka", "Franciszka", "Mazur", "Kozaczyńska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Козачинскихъ) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "82",
+   "str": [225],
+   "margines": "Ющишинъ[?]",
+   "kolumny": ["1.", "10 м."],
+   "tekst": ["… седьмого …|Апрѣля … пер-|ваго …|…|…ась дѣвочка|по имени Антонина|… простуды", "Крестьянъ Ѳо-|мы и Марьян-|ны изъ Богуце-|вичовъ[?] Ющи-|шиныхъ[?] зак.|суп. дочь жи-|ла десять|мѣсяцевъ.", "… ея …|Станиславъ Доманевскій|… викарный|похоронилъ Ап-|рѣля второго …|…"],
+   "data": "1907-04-01",
+   "data_aktu": "1907-04-02",
+   "miejsce": "",
+   "osoby": [
+    ["zmarły", "Antonina", "Juszczyszyn", "", "10 miesięcy", "włościanka", ""],
+    ["ojciec", "Tomasz", "Juszczyszyn", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Juszczyszyn", "Bogucewicz", "", "włościanka", ""]
+   ],
+   "uwagi": "Miejsce zgonu niewpisane (puste po „въ с.”). Nazwisko niepewne: Ющишинъ albo Юцишинъ; końcówka na marginesie niewyraźna. Nazwisko panieńskie matki (Богуцевичовъ) również niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "83",
+   "str": [225],
+   "margines": "Атамановъ",
+   "kolumny": ["2.", "1 г."],
+   "tekst": ["… седьмого …|Апрѣля … вто-|рого …|… Новоселкѣ[?]|…ся мальчикъ|по имени Антонъ|… простуды", "Крестьянъ|Евстафія и|Розаліи изъ Ма-|зуровъ Ата-|мановъ зак. суп.|сынъ жилъ|одинъ годъ", "… его …|Станиславъ Доманевскій|… викарный|похоронилъ Апрѣ-|ля четвертаго …|…"],
+   "data": "1907-04-02",
+   "data_aktu": "1907-04-04",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["zmarły", "Antoni", "Ataman", "", "1 rok", "włościanin", "Nowosiółka"],
+    ["ojciec", "Eustachy", "Ataman", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Ataman", "Mazur", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwa miejscowości odczytana niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "84",
+   "str": [225],
+   "margines": "Слободзяновъ",
+   "kolumny": ["3.", "2 г."],
+   "tekst": ["… седьмого …|Апрѣля … тре-|тьяго …|… м. Городкѣ|…ся младенецъ|по имени Юліанъ|… простуды", "Крестьянъ|Франца и Ма-|ріи изъ Бора-|товъ[?] Слободзя-|новъ зак. суп.|сынъ жилъ|два года", "… его …|Станиславъ Доманевскій|… викарный|похоронилъ Апрѣля|четвертаго …|…"],
+   "data": "1907-04-03",
+   "data_aktu": "1907-04-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Julian", "Słobodzian", "", "2 lata", "włościanin", "Gródek"],
+    ["ojciec", "Franciszek", "Słobodzian", "", "", "włościanin", ""],
+    ["matka", "Maria", "Słobodzian", "Borat", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Боратовъ) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "85",
+   "str": [225],
+   "margines": "Миржвовъ[?]",
+   "kolumny": ["4.", "8 л."],
+   "tekst": ["… седьмого …|Апрѣля … чет-|вертаго …|… м. Городкѣ|…ась дѣвочка|по имени Марьянна|… простуды", "Крестьянъ Ни-|колая и Люд-|вики изъ Гра-|бовскихъ Мир-|жвовъ[?] зак. суп.|дочь жила|восемь лѣтъ", "… ея …|Доминикъ Кузьминскій|… Настоятель|похоронилъ Ап-|рѣля шестого …|…"],
+   "data": "1907-04-04",
+   "data_aktu": "1907-04-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Marianna", "Mirżwa", "", "8 lat", "włościanka", "Gródek"],
+    ["ojciec", "Mikołaj", "Mirżwa", "", "", "włościanin", ""],
+    ["matka", "Ludwika", "Mirżwa", "Grabowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko Миржвовъ odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "86",
+   "str": [226],
+   "margines": "Миржвовъ[?]",
+   "kolumny": ["4.", "9 м."],
+   "tekst": ["… седьмого …|Апрѣля … четвер-|таго …|… м. Городкѣ|…ся младенецъ|по имени Францъ|… коклюша", "Крестьянъ|Людвика и|Анны изъ Ко-|ковскихъ[?] Сни-|гурскихъ зак.|суп. сынъ жилъ|девять мѣся-|цевъ", "… его …|Станиславъ Доманев[...]|… викарн[...]|похоронилъ Ап-|рѣля шестого …|…"],
+   "data": "1907-04-04",
+   "data_aktu": "1907-04-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Franciszek", "Snigurski", "", "9 miesięcy", "włościanin", "Gródek"],
+    ["ojciec", "Ludwik", "Snigurski", "", "", "włościanin", ""],
+    ["matka", "Anna", "Snigurska", "Kokowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie (Миржвовъ) nie zgadza się z tekstem (Снигурскихъ); od tego wpisu do nr 89 nazwiska na marginesie są przesunięte o jeden wpis, margines powtarza nazwisko z nr 85. Nazwisko panieńskie matki (Коковскихъ) niepewne. Prawy brzeg strony zasłonięty."
+  },
+  {
+   "typ": "Z",
+   "nr": "87",
+   "str": [226],
+   "margines": "Снигурскихъ",
+   "kolumny": ["5.", "3 м."],
+   "tekst": ["… седьмого …|Апрѣля … пята-|го …|… м. Городкѣ|…ся дѣвочка|по имени Анна|… простуды", "Крестьянъ Нико-|лая и Анны|изъ Загурскихъ|Личнеровскихъ[?]|зак. суп. дочь|жила три|мѣсяца", "… ея …|Станиславъ Доманев[...]|… викарн[...]|похоронилъ Ап-|рѣля седьмого …|…"],
+   "data": "1907-04-05",
+   "data_aktu": "1907-04-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Anna", "Licznerowska", "", "3 miesiące", "włościanka", "Gródek"],
+    ["ojciec", "Mikołaj", "Licznerowski", "", "", "włościanin", ""],
+    ["matka", "Anna", "Licznerowska", "Zagurska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie (Снигурскихъ) nie zgadza się z tekstem (Личнеровскихъ); margines przesunięty o jeden wpis. Nazwisko Личнеровскихъ niepewne, możliwe też Лихнеровскихъ (Lichnerowski). Prawy brzeg strony zasłonięty."
+  },
+  {
+   "typ": "Z",
+   "nr": "88",
+   "str": [226],
+   "margines": "Личнеровская[?]",
+   "kolumny": ["5.", "29."],
+   "tekst": ["… седьмого …|Апрѣля … пя-|таго …|… м. Городкѣ|…ась Анна|изъ Войтовичовъ Слободзянъ|… простуды", "Крестьянка жив-|шая отъ роду|двадцать девять|лѣтъ остави-|ла мужа Пе-|тра, сына Ви-|кентія, дочерей|Станиславу и|Юлію.", "… ея …|Доминикъ Кузьмин[...]|… Настояте[...]|похоронилъ Ап-|рѣля седьмого …|…"],
+   "data": "1907-04-05",
+   "data_aktu": "1907-04-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Anna", "Słobodzian", "Wojtowicz", "29 lat", "włościanka", "Gródek"],
+    ["mąż", "Piotr", "Słobodzian", "", "", "", ""],
+    ["syn", "Wincenty", "Słobodzian", "", "", "", ""],
+    ["córka", "Stanisława", "Słobodzian", "", "", "", ""],
+    ["córka", "Julia", "Słobodzian", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie (Личнеровская) nie zgadza się z tekstem (Слободзянъ); margines przesunięty o jeden wpis. Prawy brzeg strony zasłonięty."
+  },
+  {
+   "typ": "Z",
+   "nr": "89",
+   "str": [226],
+   "margines": "Слободзянова",
+   "kolumny": ["6.", "74."],
+   "tekst": ["… седьмого …|Апрѣля … ше-|стого …|… м. Городкѣ|…ась Агнешка изъ|Ницевичовъ[?] Котлярчукова|… старости", "Крестьянка|жила семь-|десятъ че-|тыре года", "… ея …|Доминикъ Кузьмин[...]|… Настояте[...]|похоронилъ Апрѣ-|ля восьмого …|…"],
+   "data": "1907-04-06",
+   "data_aktu": "1907-04-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Agnieszka", "Kotlarczuk", "Nicewicz", "74 lata", "włościanka", "Gródek"]
+   ],
+   "uwagi": "Nazwisko na marginesie (Слободзянова) nie zgadza się z tekstem (Котлярчукова); margines przesunięty o jeden wpis. Nazwisko panieńskie niepewne: Ницевичовъ, możliwe też Нацевичовъ lub Мацевичовъ. Prawy brzeg strony zasłonięty."
+  },
+  {
+   "typ": "Z",
+   "nr": "90",
+   "str": [226],
+   "margines": "Янковскій",
+   "kolumny": ["6.", "80"],
+   "tekst": ["… седьмого …|Апрѣля … ше-|стого …|… м. Кузьминѣ|…ся Николай|Янковскій|… старости", "Крестьянинъ|вдовъ жив-|шій отъ роду|восемьдесятъ|лѣтъ оставилъ|дочь Анну.", "… его …|Станиславъ Доманев[...]|… викарн[...]|похоронилъ Ап-|рѣля восьмого …|…"],
+   "data": "1907-04-06",
+   "data_aktu": "1907-04-08",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["zmarły", "Mikołaj", "Jankowski", "", "80 lat", "włościanin, wdowiec", "Kuźmin"],
+    ["córka", "Anna", "Jankowska", "", "", "", ""]
+   ],
+   "uwagi": "Prawy brzeg strony zasłonięty."
+  }
+ ],
+ "inne": ""
+}

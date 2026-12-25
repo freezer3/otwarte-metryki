@@ -1,0 +1,179 @@
+{
+ "strony": [209, 210],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "1",
+   "str": [209],
+   "margines": "Скочилясовъ[?]",
+   "kolumny": ["1.", ""],
+   "tekst": ["… седьмого … | Января … пер- | ваго … | … Жищинцахъ[?] | … ась Франциска | изъ Шулевскихъ[?] Скочиляс[?] | … отъ утробы[?]", "Крестьянка жив- | шая отъ роду | [...]", "… ея … | Станиславъ Доманевскій | … викарный | сего года Января | второго …"],
+   "data": "1907-01-01",
+   "data_aktu": "1907-01-02",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Franciszka", "Skoczylas", "Szulewska", "", "włościanka", "Żyszczyńce"]
+   ],
+   "uwagi": "Wiek nie został wpisany. Nazwisko zmarłej (na marginesie Скочилясовъ, w tekście zapewne Скочиляс) oraz nazwisko panieńskie odczytane niepewnie. Przyczyna śmierci niepewna."
+  },
+  {
+   "typ": "Z",
+   "nr": "2",
+   "str": [209],
+   "margines": "Команда[?]",
+   "kolumny": ["3.", "85."],
+   "tekst": ["… седьмого … | Января … тре- | тьяго … | … м Городкѣ | … ся Войцехъ Коман- | да бывъ пріобщенъ Св. Таинъ | … старости", "Крестьянинъ жив- | шій отъ роду восем- | десятъ пять | лѣтъ, вдовъ оста- | вилъ сына Ивана | и дочь Анастасію.", "… его … | Станиславъ Доманевскій | … Викарный | сего года Января | четвертаго …"],
+   "data": "1907-01-03",
+   "data_aktu": "1907-01-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Wojciech", "Komanda", "", "85 lat", "włościanin, wdowiec", "Gródek"],
+    ["syn", "Jan", "Komanda", "", "", "", ""],
+    ["córka", "Anastazja", "Komanda", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko odczytane niepewnie: Команда, możliwe też Команда/Кошанда."
+  },
+  {
+   "typ": "Z",
+   "nr": "3",
+   "str": [209],
+   "margines": "Орловская[?]",
+   "kolumny": ["3.", "50."],
+   "tekst": ["… седьмого … | Января … тре- | тьяго … | … м. Купинѣ | … ась Марьянна изъ | Мазуровъ Орловская[?] | … старости", "Крестьянка жив- | шая отъ роду пять- | десятъ лѣтъ оста- | вила сына Ивана | дочерей Анну и Юлію.", "… ея … | Станиславъ Доманевскій | … викарный | сего года Января | четвертаго …"],
+   "data": "1907-01-03",
+   "data_aktu": "1907-01-04",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Marianna", "Orłowska", "Mazur", "50 lat", "włościanka", "Kupin"],
+    ["syn", "Jan", "Orłowski", "", "", "", ""],
+    ["córka", "Anna", "Orłowska", "", "", "", ""],
+    ["córka", "Julia", "Orłowska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko odczytane niepewnie: Орловская, możliwe też Орновская."
+  },
+  {
+   "typ": "Z",
+   "nr": "4",
+   "str": [209],
+   "margines": "Костржицкій[?]",
+   "kolumny": ["4.", "3 м."],
+   "tekst": ["… седьмого … | Января … чет- | вертаго … | … м Городкѣ | … ся младенецъ | по имени Сигизмундъ | … простуды", "Крестьянъ Городок- | ской волости Кар- | ла и Маріи изъ | Сканскихъ[?] Костржиц- | кихъ[?] зак. суп. сынъ | жившій отъ роду | три мѣсяца", "… его … | Станиславъ Доманевскій | … викарный | сего года Января | пятаго …"],
+   "data": "1907-01-04",
+   "data_aktu": "1907-01-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Zygmunt", "Kostrzycki", "", "3 miesiące", "", ""],
+    ["ojciec", "Karol", "Kostrzycki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Maria", "Kostrzycka", "Skańska", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Nazwisko (Кострж...) i nazwisko panieńskie matki odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "5",
+   "str": [209],
+   "margines": "Филиповичъ[?]",
+   "kolumny": ["5.", "60."],
+   "tekst": ["… седьмого … | Января … пята- | го … | … м. Городкѣ | … ся Аполонія изъ | Личкровскихъ[?] Филиповичъ | … старости", "Крестьянка жив- | шая отъ роду | шестьдесятъ лѣтъ | оставила мужа | Іосифа.-", "… ея … | Станиславъ Доманевскій | … викарный | сего года Янва- | ря седьмого[?] …"],
+   "data": "1907-01-05",
+   "data_aktu": "1907-01-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Apolonia", "Filipowicz", "Liczkrowska", "60 lat", "włościanka", "Gródek"],
+    ["mąż", "Józef", "Filipowicz", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie zmarłej odczytane bardzo niepewnie (Личкровскихъ?). Końcówka nazwiska na marginesie i dzień pogrzebu niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "6",
+   "str": [210],
+   "margines": "Зиньковскихъ[?]",
+   "kolumny": ["7.", "3 м."],
+   "tekst": ["… седьмого … | Января … седь- | мого … | … Жищинцахъ[?] | … ась дѣвочка | по имени Аделія | … коклюша", "Крестьянъ Ярмо- | линецкой волости | Станислава и Ан- | ны изъ Корпѣевъ[?] | Зиньковскихъ | зак. суп. дочь | жила три м-ца", "… ея … | Станиславъ Доманевскій | … викарный | сего года Янва- | ря седьмого[?] …"],
+   "data": "1907-01-07",
+   "data_aktu": "1907-01-07",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Adela", "Zińkowska", "", "3 miesiące", "", "Żyszczyńce"],
+    ["ojciec", "Stanisław", "Zińkowski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Anna", "Zińkowska", "Korpiej", "", "włościanka", "gmina Jarmolińce"]
+   ],
+   "uwagi": "Nazwisko panieńskie matki odczytane niepewnie (Корпѣевъ lub Корнѣевъ). Dzień pogrzebu, taki sam jak dzień śmierci, odczytany niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "7",
+   "str": [210],
+   "margines": "Грановскій[?]",
+   "kolumny": ["7.", "76."],
+   "tekst": ["… седьмого … | Января … седьмо- | го. … | … м. Городкѣ | … ся Лука Грановскій[?] | бывъ пріобщенъ Св. Таинъ | … старости", "Крестьянинъ Го- | родокской волости | жившій отъ роду | семьдесятъ шесть | лѣтъ вдовъ оста- | вилъ дочерей Марі- | янну и Юлію.-", "… его … | Станиславъ Доманевскій | … викарный | сего года Января | девятаго …"],
+   "data": "1907-01-07",
+   "data_aktu": "1907-01-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Łukasz", "Granowski", "", "76 lat", "włościanin, wdowiec", "Gródek"],
+    ["córka", "Marianna", "Granowska", "", "", "", ""],
+    ["córka", "Julia", "Granowska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko odczytane niepewnie: Грановскій, możliwe też Брановскій lub Бановскій."
+  },
+  {
+   "typ": "Z",
+   "nr": "8",
+   "str": [210],
+   "margines": "Банасовъ[?]",
+   "kolumny": ["8.", "2."],
+   "tekst": ["… седьмого … | Января … вось- | мого … | … Кременной | … ся младенецъ | по имени Іосифъ | … чахотки", "Крестьянъ Кузь- | минской волости | Ивана и Антони- | ны изъ Цесельсковъ[?] | Банасовъ[?] зак. суп. | сынъ жилъ два | года", "… его … | Станиславъ Доманевскій | … викарный | сего года Января | девятаго …"],
+   "data": "1907-01-08",
+   "data_aktu": "1907-01-09",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["zmarły", "Józef", "Banas", "", "2 lata", "", "Krzemienna"],
+    ["ojciec", "Jan", "Banas", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Antonina", "Banas", "Cesielsk", "", "włościanka", "gmina Kuźmin"]
+   ],
+   "uwagi": "Nazwisko odczytane niepewnie (Банасовъ lub Батасовъ). Nazwisko panieńskie matki bardzo niepewne (Цес...ковъ)."
+  },
+  {
+   "typ": "Z",
+   "nr": "9",
+   "str": [210],
+   "margines": "Гимоновъ[?]",
+   "kolumny": ["8.", "4 м."],
+   "tekst": ["… седьмого … | Января … вось- | мого … | … Новоселкѣ[?] | … ся младенецъ | по имени Антоній | … коклюша", "Кузьминской во- | лости крестьянъ | Николая и Анаста- | сіи изъ Бѣньскихъ[?] | Гимоновъ[?] зак. суп. | сынъ жилъ че- | тыре мѣсяца", "… его … | Станиславъ Доманевскій | … викарный | сего года Янва- | ря девятаго …"],
+   "data": "1907-01-08",
+   "data_aktu": "1907-01-09",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["zmarły", "Antoni", "Gimon", "", "4 miesiące", "", "Nowosiółka"],
+    ["ojciec", "Mikołaj", "Gimon", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anastazja", "Gimon", "Bieńska", "", "włościanka", "gmina Kuźmin"]
+   ],
+   "uwagi": "Nazwisko odczytane niepewnie: Гимоновъ, możliwe też Тимоновъ. Nazwisko panieńskie matki i nazwa miejscowości niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "10",
+   "str": [210],
+   "margines": "Мироньовъ[?]",
+   "kolumny": ["12.", "3."],
+   "tekst": ["… седьмого … | Января … двѣ- | надцатаго … | … м. Городкѣ | … ся младенецъ | по имени Францишекъ[?] | … чахотки", "Крестьянъ Городок- | ской волости До- | миника и Антони- | ны изъ Мончинскихъ[?] | Мироньовъ[?] зак. суп. | сынъ жилъ три | года.-", "… его … | Станиславъ Доманевскій | … викарный | сего года Января[?] | тринадцатаго …"],
+   "data": "1907-01-12",
+   "data_aktu": "1907-01-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Franciszek", "Miroń", "", "3 lata", "", "Gródek"],
+    ["ojciec", "Dominik", "Miroń", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Miroń", "Mończyńska", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Nazwisko odczytane niepewnie: Мироньовъ, możliwe też Мирековъ lub Мирковъ. Nazwisko panieńskie matki niepewne. Miejsce z nazwą miesiąca pogrzebu uszkodzone."
+  }
+ ],
+ "inne": ""
+}

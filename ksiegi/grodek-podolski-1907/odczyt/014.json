@@ -1,0 +1,106 @@
+{
+ "strony": [14, 15],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "26",
+   "str": [14, 15],
+   "margines": "Рудницкихъ[?]",
+   "kolumny": ["10", "", "24", "26"],
+   "tekst": ["… седьмого … | Января двадцать шестого … | … Франциска … Стани-|славомъ Доманевичемъ[?] …", "… Кузьминской волости | Семена и Анны изъ Чайковскихъ[?] | Рудницкихъ … сынъ | …ійся … | … Января двадцать четвертаго | … Бедриковцахъ …", "… Лука Руд-|ницкій съ Маргари-|тою Ивана Рудни-|цкаго супругою"],
+   "data": "1907-01-24",
+   "data_aktu": "1907-01-26",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Franciszek", "Rudnicki", "", "", "", ""],
+    ["ojciec", "Szymon", "Rudnicki", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Rudnicka", "Czajkowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Łukasz", "Rudnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Rudnicka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Czajkowska) odczytane niepewnie. Zapis nazwiska na marginesie niewyraźny. Nazwisko księdza (Domaniewicz) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "27",
+   "str": [14, 15],
+   "margines": "Сикорсковъ[?]",
+   "kolumny": ["11", "", "16", "27"],
+   "tekst": ["… седьмого … | Января двадцать седьмого … | … Антоній … Стани-|славомъ Доманевичемъ[?] …", "… Купинской волости | Войцѣха[?] и Людвики изъ Красовскихъ[?] | Сикорскихъ[?] … сынъ | …ійся … | … Января шеснадцатаго | … м. Купинѣ …", "… Иванъ | Заецъ[?] съ Елиса-|ветою Сикорско-|вою[?]"],
+   "data": "1907-01-16",
+   "data_aktu": "1907-01-27",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Antoni", "Sikorski[?]", "", "", "", ""],
+    ["ojciec", "Wojciech[?]", "Sikorski[?]", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Ludwika", "Sikorska[?]", "Krasowska[?]", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Jan", "Zając[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Sikorska[?]", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie i u chrzestnej możliwe też Sikora / Sikorów (Сикоровъ, Сикоровою), w kolumnie rodziców końcówka jak -скихъ. Niepewne także imię ojca, nazwisko panieńskie matki i nazwisko chrzestnego."
+  },
+  {
+   "typ": "U",
+   "nr": "28",
+   "str": [14, 15],
+   "margines": "Сокальскихъ[?]",
+   "kolumny": ["12", "", "16", "27"],
+   "tekst": ["… седьмого … | Января двадцать седьмого … | … Иванъ … Стани-|славомъ Доманевичемъ[?] …", "… Городокской волости | Маркеліа[?] и Юліи изъ Геровъ[?] | Сокальскихъ[?] … сынъ | …ійся … | … Января шеснадцатаго | … м. Городкѣ …", "… Яковъ Гера[?] | съ Агнешкою Доми-|ника Геры[?] супру-|гою"],
+   "data": "1907-01-16",
+   "data_aktu": "1907-01-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Sokalski[?]", "", "", "", ""],
+    ["ojciec", "Marceli[?]", "Sokalski[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Sokalska[?]", "Gera[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jakub", "Gera[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Gera[?]", "", "", "żona Dominika", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: margines czyta się jak Сокальскихъ, w kolumnie rodziców początek słowa niewyraźny. Imię ojca niepewne (Marceli lub Maurycy). Nazwisko Gera niepewne, możliwe też Bera."
+  },
+  {
+   "typ": "U",
+   "nr": "29",
+   "str": [14, 15],
+   "margines": "Запуровскихъ[?]",
+   "kolumny": ["", "17", "16", "27"],
+   "tekst": ["… седьмого … | Января двадцать седьмого … | … Вероника … Стани-|славомъ Доманевичемъ[?] …", "… Городокской волости | Станислава и Мартыны изъ Крочковъ[?] | Запуровскихъ[?] … дочь | …аяся … | … Января шеснадцатаго | … м. Городкѣ …", "… Маркелій[?] | Баретъ[?] съ Марь-|яною Михаила | Шостака[?] супругою"],
+   "data": "1907-01-16",
+   "data_aktu": "1907-01-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Weronika", "Zapurowska[?]", "", "", "", ""],
+    ["ojciec", "Stanisław", "Zapurowski[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Martyna", "Zapurowska[?]", "Kroczek[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Marceli[?]", "Baret[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Szostak[?]", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: Zapurowski lub Zagurowski / Zagórowski. Niepewne także nazwisko panieńskie matki (Kroczek lub Kryczek), imię i nazwisko chrzestnego oraz nazwisko chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "30",
+   "str": [14, 15],
+   "margines": "Сарновскихъ[?]",
+   "kolumny": ["", "18", "28", "28"],
+   "tekst": ["… седьмого … | Января двадцать восьмого … | … Франциска … Стани-|славомъ Доманевичемъ[?] …", "… Кузьминской волости | Ивана и Петронеліи[?] изъ Станиславскихъ[?] | Сарновскихъ[?] … дочь | …аяся … | … Января двадцать восьмого | … Кузьминской Слободкѣ …", "… Михаилъ | Водзянскій[?] съ Каро-|линою Ивана | Сарновскаго[?] супру-|гою"],
+   "data": "1907-01-28",
+   "data_aktu": "1907-01-28",
+   "miejsce": "Słobódka Kuźmińska",
+   "osoby": [
+    ["dziecko", "Franciszka", "Sarnowska[?]", "", "", "", ""],
+    ["ojciec", "Jan", "Sarnowski[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Petronela[?]", "Sarnowska[?]", "Stanisławska[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Wodziański[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Karolina", "Sarnowska[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: Sarnowski lub Sarnecki / Sarnicki. Niepewne także imię i nazwisko panieńskie matki oraz nazwisko chrzestnego. Dzień urodzenia i chrztu ten sam (28). Plama na druku, dół strony pofałdowany."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [26, 27],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "56",
+   "str": [26, 27],
+   "margines": "Огродниковъ",
+   "kolumny": ["", "31", "1. янв.", "11. фев."],
+   "tekst": ["… седьмого …|Февраля одинадцатаго …|…|…|… Анна … Стани-|славомъ Доманевскимъ[?] вик. …|…", "… Антона и Фран-|циски изъ Словецкихъ[?] Огродни-|ковъ … дочь|… аяся …|… Января перваго|… м. Городкѣ|…", "…|… Брониславъ|Врублевскій съ Юлія[?]|Касира[?] Мазуровою[?]|супругою.-", ""],
+   "data": "1907-01-01",
+   "data_aktu": "1907-02-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Anna", "Ogrodnik", "", "", "", ""],
+    ["ojciec", "Antoni", "Ogrodnik", "", "", "włościanin", ""],
+    ["matka", "Franciszka", "Ogrodnik", "Słowecka", "", "włościanka", ""],
+    ["chrzestny", "Bronisław", "Wróblewski", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Mazur", "", "", "żona Kaspra", ""]
+   ],
+   "uwagi": "Wątpliwe odczytanie: nazwisko panieńskie matki (Словецкихъ), imię chrzestnej (Юлія), imię jej męża (Касира, może Kasper) i nazwisko (Мазуровою)."
+  },
+  {
+   "typ": "U",
+   "nr": "57",
+   "str": [26, 27],
+   "margines": "Фадюкова[?]",
+   "kolumny": ["", "32", "3", "11"],
+   "tekst": ["… седьмого …|Февраля одинадцатаго …|…|…|… Агата … Стани-|славомъ Доманевскимъ[?] вик. …|…", "… Кузьминской волости|Ивана и Анны изъ Тимоновъ[?]|Фадюковъ[?] … дочь|… аяся …|… Февраля третьяго|… Новоселкѣ[?]|…", "…|… Касіянъ[?]|Марчукъ съ Анною|Ивана Бѣльскаго[?]|супругою-", ""],
+   "data": "1907-02-03",
+   "data_aktu": "1907-02-11",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Agata", "Fadiuk", "", "", "", ""],
+    ["ojciec", "Jan", "Fadiuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Fadiuk", "Timon", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kasjan", "Marczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Bielska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Wątpliwe odczytanie: nazwisko dziecka (Фадюковъ, może Радюковъ), nazwisko panieńskie matki (Тимоновъ), imię chrzestnego (Касіянъ), nazwisko chrzestnej (Бѣльскаго) i nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "58",
+   "str": [26, 27],
+   "margines": "Піотровскихъ[?]-",
+   "kolumny": ["26", "", "4", "11"],
+   "tekst": ["… седьмого …|Февраля одинадцатаго …|…|…|… Витольдъ … Стани-|славомъ Доманевскимъ[?] вик. …|…", "… Ярмолинецкой волости|Павла и Юзефы изъ Венгриковъ[?]|Петровскихъ … сынъ|… ійся …|… Февраля четвертаго|… Жищинцахъ|…", "…|… Іосифъ Пе-|тровскій съ Юзефою|Войцеха Войтови-|ча супругою.-", ""],
+   "data": "1907-02-04",
+   "data_aktu": "1907-02-11",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Witold", "Piotrowski", "", "", "", ""],
+    ["ojciec", "Paweł", "Piotrowski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Józefa", "Piotrowska", "Węgryk", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Józef", "Piotrowski", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Wojtowicz", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie: Піотровскихъ[?], w kolumnie rodziców: Петровскихъ. Wątpliwe odczytanie nazwiska panieńskiego matki (Венгриковъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "59",
+   "str": [26, 27],
+   "margines": "Пуньковъ[?]",
+   "kolumny": ["27", "", "11", "13"],
+   "tekst": ["… седьмого …|Февраля тринадцатаго …|…|…|… Петръ … Стани-|славомъ Доманевскимъ[?] …|…", "… Городокской волости|Франца и Розаліи изъ Крюковъ[?]|Пуньковъ[?] … сынъ|… ійся …|… Февраля одинадцатаго|… м. Городкѣ|…", "…|… Варѳоло-|мей Будусъ[?] съ|Домицилею[?] Ви-|кентія Слободзяна|супругою.-", ""],
+   "data": "1907-02-11",
+   "data_aktu": "1907-02-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Piotr", "Puńko", "", "", "", ""],
+    ["ojciec", "Franciszek", "Puńko", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Puńko", "Kruk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Bartłomiej", "Budus", "", "", "włościanin", ""],
+    ["chrzestna", "Domicela", "Słobodzian", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Wątpliwe odczytanie: nazwisko dziecka (Пуньковъ, może Пульковъ lub Гуньковъ), nazwisko panieńskie matki (Крюковъ), nazwisko chrzestnego (Будусъ), imię chrzestnej (Домицилею)."
+  },
+  {
+   "typ": "U",
+   "nr": "60",
+   "str": [26, 27],
+   "margines": "Сандлинскихъ[?]",
+   "kolumny": ["", "33", "15. янв.", "16"],
+   "tekst": ["… седьмого …|Февраля шеснадцатаго …|…|…|… Ванда … Стани-|славомъ Доманевскимъ[?] …|…", "Мѣщанъ-|… г. Варшавы Анто-|на и Марьянны изъ Дубецкихъ[?]|Сандлинскихъ[?] … дочь|… аяся …|… Января пятнадцатаго|… Лысоводахъ|…", "…|… Игнатій|Новоторскій[?] съ|Анною Яржа-|новскою-[?]", ""],
+   "data": "1907-01-15",
+   "data_aktu": "1907-02-16",
+   "miejsce": "Łysowody",
+   "osoby": [
+    ["dziecko", "Wanda", "Sandlińska", "", "", "", ""],
+    ["ojciec", "Antoni", "Sandliński", "", "", "mieszczanin", "Warszawa"],
+    ["matka", "Marianna", "Sandlińska", "Dubecka", "", "mieszczanka", "Warszawa"],
+    ["chrzestny", "Ignacy", "Nowotorski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Jarzanowska", "", "", "", ""]
+   ],
+   "uwagi": "Nad drukowanym słowem „Крестьянъ” dopisano „Мѣщанъ”. Nazwisko dziecka bardzo niepewne (Сандлинскихъ); na marginesie końcówka ucięta. Wątpliwe także: nazwisko panieńskie matki (Дубецкихъ) i nazwiska chrzestnych (Новоторскій, Яржановскою)."
+  }
+ ],
+ "inne": ""
+}

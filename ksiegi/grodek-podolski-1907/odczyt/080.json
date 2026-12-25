@@ -1,0 +1,107 @@
+{
+ "strony": [80, 81],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "191",
+   "str": [80, 81],
+   "margines": "Туроцкихъ[?]",
+   "kolumny": ["94.", "\"", "27.", "28"],
+   "tekst": ["… седьмого … | Іюня двадцать восьмого … | … | … | … Владиславъ … До- | миникомъ Кузьминскимъ наст. … | …", "… Городовской волости | Антона и Павлины изъ Печосирозъ[?] | [...]роцкихъ[?] … сынъ | …шійся … | … Іюня двадцать седьмого | … м. Городкѣ | …", "… Петръ | Кубай съ Антони- | ною Станислава | Гурецкаго[?] супру- | гою. –", ""],
+   "data": "1907-06-27",
+   "data_aktu": "1907-06-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław", "Turocki[?]", "", "", "", ""],
+    ["ojciec", "Antoni", "Turocki[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Paulina", "Turocka[?]", "Peczosir[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Kubaj", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Gurecka[?]", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko dziecka na marginesie niepewne (Turocki lub Kurocki); w kolumnie rodziców początek nazwiska ukryty w zszyciu. Nazwisko panieńskie matki i nazwisko chrzestnej (Gurecka lub Turecka) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "192",
+   "str": [80, 81],
+   "margines": "Вильчинскихъ[?]",
+   "kolumny": ["\"", "98.", "13. Іюня 1906.", "28 1907."],
+   "tekst": ["… седьмого … | Іюня двадцать восьмого … | … | … | … Марьянна … До- | миникомъ Кузьминскимъ наст. … | …", "… Купинской волости | Михаила и Екатерины изъ Крокъяжановъ[?] | Вильчинскихъ … дочь | …аяся … | … 1906 г. Іюня тринадцатаго | … Яромиркѣ Вербецкой[?] | …", "… Луціянъ | Манастырскій съ | Антониною Але- | ксандра Монастыр- | скаго супругой.", ""],
+   "data": "1906-06-13",
+   "data_aktu": "1907-06-28",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Marianna", "Wilczyńska[?]", "", "", "", ""],
+    ["ojciec", "Michał", "Wilczyński[?]", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Katarzyna", "Wilczyńska[?]", "Krokiażan[?]", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Lucjan", "Manastyrski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Monastyrska", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Dziecko urodzone 13 czerwca 1906, ochrzczone rok później, w 1907. Na marginesie nazwiska wpisów 192 i 193 zapisane jedno pod drugim, bez wyraźnego rozdzielenia: przy wpisie 192 widać raczej „Хутор[...]нскихъ[?]”, przy 193 „Вильчинскихъ”, odwrotnie niż w kolumnie rodziców; zapewne zamienione. Nazwisko panieńskie matki bardzo niepewne. Nazwisko chrzestnych zapisane raz przez „а”, raz przez „о”."
+  },
+  {
+   "typ": "U",
+   "nr": "193",
+   "str": [80, 81],
+   "margines": "Хутор[...]нскихъ[?]",
+   "kolumny": ["\"", "99.", "20.", "1."],
+   "tekst": ["… седьмого … | Іюля перваго … | … | … | … Антонина … Фа[...] | славомъ[?] Доманевскимъ[?] … | …", "… Купинской волости | Александра и Клотильды изъ Бернацки- | хъ[?] Хутор[...]нскихъ[?] … дочь | …аяся … | … Іюня двадцатаго | … Вербецкой[?] Яромиркѣ | …", "… Михаилъ | Гарвортъ[?] съ Маг- | даленою Григорія | Корнацкаго супру- | гою. –", ""],
+   "data": "1907-06-20",
+   "data_aktu": "1907-07-01",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Antonina", "Chutor[...]ńska[?]", "", "", "", ""],
+    ["ojciec", "Aleksander", "Chutor[...]ński[?]", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Klotylda", "Chutor[...]ńska[?]", "Bernacka[?]", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Michał", "Garwort[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Kornacka", "", "", "żona Grzegorza", ""],
+    ["ksiądz", "[...]sław[?]", "Domaniewski[?]", "", "", "ksiądz", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne, środek nieczytelny. Na marginesie przy tym wpisie stoi raczej „Вильчинскихъ”, a „Хутор[...]нскихъ[?]” przy wpisie 192; zapewne zamienione względem kolumny rodziców. Nazwisko panieńskie matki, nazwisko chrzestnego oraz imię i nazwisko księdza niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "194",
+   "str": [80, 81],
+   "margines": "Войкова[?]",
+   "kolumny": ["95.", "\"", "28.", "2."],
+   "tekst": ["… седьмого … | Іюля второго … | … | … | … Петръ … До- | миникомъ Кузьминскимъ наст. … | …", "… Городовской волости | Даніила[?] и Юзефы изъ Богуцевичевъ[?] | Войковъ[?] … сынъ | …шійся … | … Іюня двадцать восьмого | … м. Городкѣ | …", "… Францъ | Курекъ[?] съ Марьян- | ною Савы[?] Ленчи[?] | супругою –", ""],
+   "data": "1907-06-28",
+   "data_aktu": "1907-07-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Piotr", "Wojków[?]", "", "", "", ""],
+    ["ojciec", "Daniel[?]", "Wojków[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Wojków[?]", "Bogucewicz[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Kurek[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Lencza[?]", "", "", "żona Sawy[?]", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Wojków, Wojtków lub Wojk). Początek imienia ojca w zszyciu, odczyt niepewny. Nazwisko panieńskie matki oraz nazwiska chrzestnych niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "195",
+   "str": [80, 81],
+   "margines": "Бонецкихъ[?]",
+   "kolumny": ["96.", "\"", "11. Мая", "8."],
+   "tekst": ["… седьмого … | Іюля восьмого … | … | … | … Доминикъ … До- | миникомъ Кузьминскимъ наст. … | …", "… Пировской[?] волости | Болеслава[?] и Анны изъ Кузьминскихъ | Бонецкихъ[?] … сынъ | …шійся … | … Мая одинадцатаго | … м. Городкѣ | …", "… Діяконъ[?] | Станиславъ Кузь- | минскій съ Юліей[?] | Бонецкой[?] дѣви- | цею. –", ""],
+   "data": "1907-05-11",
+   "data_aktu": "1907-07-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Dominik", "Bonecki[?]", "", "", "", ""],
+    ["ojciec", "Bolesław[?]", "Bonecki[?]", "", "", "włościanin", "gmina Pirowska[?]"],
+    ["matka", "Anna", "Bonecka[?]", "Kuzmińska", "", "włościanka", "gmina Pirowska[?]"],
+    ["chrzestny", "Stanisław", "Kuzmiński", "", "", "diakon[?]", ""],
+    ["chrzestna", "Julia[?]", "Bonecka[?]", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Bonecki lub Boniecki). Ostatnia cyfra numeru wpisu poprawiana. Imię ojca, nazwa gminy, słowo „Діяконъ” i imię chrzestnej niepewne."
+  }
+ ],
+ "inne": ""
+}

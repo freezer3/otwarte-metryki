@@ -1,0 +1,106 @@
+{
+ "strony": [68, 69],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "161",
+   "str": [68, 69],
+   "margines": "Лисневская[?]",
+   "kolumny": ["\"", "80.", "27. Апр.", "15 Мая"],
+   "tekst": ["… седьмого … | Мая пятнадцатаго … | … Марія … Ста[?]- | славомъ Домашевскимъ[?] …", "… Кузьминской волости | Карла[?] и Антонины изъ Свидерскихъ | Лисневскихъ[?] … дочь | …аяся … | … Апрѣля двадцать седьмого | … Кузьминской Слободкѣ | …", "… Павелъ Кин- | чикъ[?] съ Ѳеофилею[?] | Возницкою[?].—"],
+   "data": "1907-04-27",
+   "data_aktu": "1907-05-15",
+   "miejsce": "Słobódka Kuźmińska",
+   "osoby": [
+    ["dziecko", "Maria", "Lisniewska", "", "", "", ""],
+    ["ojciec", "Karol", "Lisniewski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Antonina", "Lisniewska", "Świderska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Paweł", "Kinczyk", "", "", "włościanin", ""],
+    ["chrzestna", "Teofila", "Woźnicka", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko dziecka (Лисневская), imię ojca (początek słowa w zgięciu karty), nazwisko chrzestnego (Кинчикъ), imię i nazwisko chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "162",
+   "str": [68, 69],
+   "margines": "Фатковъ[?]",
+   "kolumny": ["82", "\"", "13.", "17."],
+   "tekst": ["… седьмого … | Мая семьнадцатаго … | … Иванъ … Ста[?]- | славомъ Домашевскимъ[?] вик. …", "… Городокской волости | Ѳомы[?] и Анны изъ Внуковскихъ | Фатковъ[?] … сынъ | …ійся … | … Мая тринадцатаго | … м. Городкѣ | …", "… Антонъ | Тустановскій съ | Маріею Николая | Тустановскаго | супругой.."],
+   "data": "1907-05-13",
+   "data_aktu": "1907-05-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Fatków", "", "", "", ""],
+    ["ojciec", "Tomasz", "Fatków", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Fatków", "Wnukowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Tustanowski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Tustanowska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko dziecka (Фатковъ, może Файковъ lub Фапковъ) i imię ojca (początek słowa w zgięciu karty)."
+  },
+  {
+   "typ": "U",
+   "nr": "163",
+   "str": [68, 69],
+   "margines": "Творицкая[?]",
+   "kolumny": ["\"", "81.", "12.", "20."],
+   "tekst": ["… седьмого … | Мая двадцатаго … | … Юлія … Доми- | никомъ Кузьминскимъ наст. …", "… Городокской волости | Петра и Магдалены изъ Бискупскихъ[?] | Творицкихъ[?] … дочь | …аяся … | … Мая двѣнадцатаго | … м. Городкѣ | …", "… Антонъ | Рудницкій съ Фран- | цискою Антона | Калиновскаго супру | гой."],
+   "data": "1907-05-12",
+   "data_aktu": "1907-05-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Tworzycka", "", "", "", ""],
+    ["ojciec", "Piotr", "Tworzycki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Magdalena", "Tworzycka", "Biskupska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Rudnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Kalinowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka bardzo niepewne: na marginesie i w kolumnie rodziców odczytane jako Творицк-, środek słowa nieczytelny; do sprawdzenia z oryginałem. Niepewne też nazwisko panieńskie matki (Бискупскихъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "164",
+   "str": [68, 69],
+   "margines": "Гульковъ[?]",
+   "kolumny": ["\"", "82.", "16.", "20."],
+   "tekst": ["… седьмого … | Мая двадцатаго … | … Аделя … Доми- | никомъ Кузьминскимъ наст. …", "… Городокской волости | Николая[?] и Розаліи изъ Грожевиковъ[?] | Гульковъ[?] … дочь | …аяся … | … Мая шеснадцатаго | … м. Городкѣ | …", "… Андрей | Цесенько[?] съ Розаліей | Франца Кушниро- | ва супругой.."],
+   "data": "1907-05-16",
+   "data_aktu": "1907-05-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Gulków", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Gulków", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Gulków", "Grożewik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Andrzej", "Ceseńko", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Kusznirów", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko dziecka (Гульковъ, może Пульковъ), imię ojca (początek słowa w zgięciu karty), nazwisko panieńskie matki (Грожевиковъ, może Прожевиковъ) i nazwisko chrzestnego (Цесенько, może Целенько)."
+  },
+  {
+   "typ": "U",
+   "nr": "165",
+   "str": [68, 69],
+   "margines": "Горчицова[?]",
+   "kolumny": ["\"", "83.", "14.", "20."],
+   "tekst": ["… седьмого … | Мая двадцатаго … | … Петронелія … Доми- | никомъ Кузьминскимъ наст. …", "… Городокской волости | Петра и Розаліи изъ Радомскихъ | Горчицовъ[?] … дочь | …аяся … | … Мая четвернадцатаго | … м. Городкѣ.. | …", "… Иванъ Вну- | ковскій съ Людвикою | Іосифа Личков- | скаго[?] супругой.—"],
+   "data": "1907-05-14",
+   "data_aktu": "1907-05-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Petronela", "Gorczyców", "", "", "", ""],
+    ["ojciec", "Piotr", "Gorczyców", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Gorczyców", "Radomska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Wnukowski", "", "", "włościanin", ""],
+    ["chrzestna", "Ludwika", "Liczkowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko dziecka (Горчицов-, może Говчицов-) i nazwisko chrzestnej (Личковскаго)."
+  }
+ ],
+ "inne": ""
+}

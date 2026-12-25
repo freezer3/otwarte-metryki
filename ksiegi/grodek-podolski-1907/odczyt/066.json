@@ -1,0 +1,106 @@
+{
+ "strony": [66, 67],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "156",
+   "str": [66, 67],
+   "margines": "Бендеровичовъ[?]",
+   "kolumny": ["78.", "\"", "7.", "13."],
+   "tekst": ["… седьмого … | Мая тринадцатаго … | … | … | … Анна … Стани[?] | славомъ Домановскимъ[?] вик. …", "… Ярмолинецкой волости | Варѳоломея и Каролины изъ Венцко[?] | въ Бендеровичовъ[?] … дочь | … аяся … | … Мая седьмого | … Жищинцахъ | …", "… | … Антонъ | Конацкій[?] съ Анто- | ніею Андрея Шулев[?] | скаго супругой."],
+   "data": "1907-05-07",
+   "data_aktu": "1907-05-13",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Anna", "Benderowicz", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Benderowicz", "", "", "włościanin", "gmina jarmoliniecka"],
+    ["matka", "Karolina", "Benderowicz", "Węcków", "", "włościanka", "gmina jarmoliniecka"],
+    ["chrzestny", "Antoni", "Konacki", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Szulewska", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Dziewczynka wpisana liczbą 78 w kolumnie płci męskiej. Niepewny odczyt nazwiska Benderowicz (na marginesie i w tekście), nazwiska panieńskiego matki (Венцковъ?) oraz nazwisk chrzestnych (Конацкій, Шулевскій). Niepewny odczyt nazwiska księdza (Домановскій?)."
+  },
+  {
+   "typ": "U",
+   "nr": "157",
+   "str": [66, 67],
+   "margines": "Брушновскихъ[?]",
+   "kolumny": ["\"", "79.", "6.", "13."],
+   "tekst": ["… седьмого … | Мая тринадцатаго … | … | … | … Эмилія … Стани[?] | славомъ Домановскимъ[?] вик. …", "… Ярмолинецкой волости | Ивана и Юзефы изъ Трожцинскихъ[?] | Брушневскихъ[?] … дочь | … аяся … | … Мая шестого | … Олеринцъ[?] Подлѣсномъ[?] | …", "… | … Михаилъ | Трожцинскій[?] съ Ан- | ной Ивана Трожцин[?] | скаго супругой."],
+   "data": "1907-05-06",
+   "data_aktu": "1907-05-13",
+   "miejsce": "Olerińc Podlisny [?]",
+   "osoby": [
+    ["dziecko", "Emilia", "Bruszniewska", "", "", "", ""],
+    ["ojciec", "Jan", "Bruszniewski", "", "", "włościanin", "gmina jarmoliniecka"],
+    ["matka", "Józefa", "Bruszniewska", "Trożcińska", "", "włościanka", "gmina jarmoliniecka"],
+    ["chrzestny", "Michał", "Trożciński", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Trożcińska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie Брушновскихъ[?], w kolumnie rodziców Брушневскихъ[?]. Niepewny odczyt nazwiska panieńskiego matki i chrzestnych (Трожцинскій?) oraz nazwy miejsca urodzenia (Олеринцъ Подлѣсномъ?)."
+  },
+  {
+   "typ": "U",
+   "nr": "158",
+   "str": [66, 67],
+   "margines": "Бендеровъ",
+   "kolumny": ["79.", "\"", "13.", "13."],
+   "tekst": ["… седьмого … | Мая тринадцатаго … | … | … | … Карлъ … Стани[?] | славомъ Домановскимъ[?] …", "… Крестьянъ Ярмолин. вол. | Андрея и Магдалены изъ Колацкихъ[?] | Бендеровъ … сынъ | … ійся[?] … | … Мая тринадцатаго | … Жищинцахъ | …", "… | … Казимиръ | Шулевскій[?] съ Екате- | риною Карпа Ющи- | шина[?] супругой."],
+   "data": "1907-05-13",
+   "data_aktu": "1907-05-13",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Karol", "Bender", "", "", "", ""],
+    ["ojciec", "Andrzej", "Bender", "", "", "włościanin", "gmina jarmoliniecka"],
+    ["matka", "Magdalena", "Bender", "Kolacka", "", "włościanka", "gmina jarmoliniecka"],
+    ["chrzestny", "Kazimierz", "Szulewski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Juszczyszyn", "", "", "żona Karpa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Колацкихъ?) i nazwisk chrzestnych (Шулевскій, Ющишинъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "159",
+   "str": [66, 67],
+   "margines": "Гладинскихъ[?]",
+   "kolumny": ["80.", "\"", "13.", "13."],
+   "tekst": ["… седьмого … | Мая тринадцатаго … | … | … | … Генрихъ … Стани[?] | славомъ Домановскимъ[?] вик. …", "… Городокской волости | Станислава и Анны изъ Рыщаковъ[?] | Гладинскихъ[?] … сынъ | … ійся[?] … | … Мая тринадцатаго | … м. Городкѣ | …", "… | … Николай | Новосельскій съ | Францишкой Огрод- | никовою"],
+   "data": "1907-05-13",
+   "data_aktu": "1907-05-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Henryk", "Gladiński", "", "", "", ""],
+    ["ojciec", "Stanisław", "Gladiński", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Anna", "Gladińska", "Ryszczak", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Mikołaj", "Nowosielski", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Ogrodnik", "", "", "", ""]
+   ],
+   "uwagi": "Liczba 80 w kolumnie płci męskiej poprawiana. Niepewny odczyt nazwiska dziecka (Гладинскихъ?) i nazwiska panieńskiego matki (Рыщаковъ?). Nazwisko chrzestnej w formie Огродниковою, możliwe też Ogrodnikowa."
+  },
+  {
+   "typ": "U",
+   "nr": "160",
+   "str": [66, 67],
+   "margines": "Барановъ",
+   "kolumny": ["81.", "4.", "4.", "13."],
+   "tekst": ["… седьмого … | Мая тринадцатаго … | … | … | … Браниславъ … Станисла[?] | вомъ Домановскимъ[?] вик. …", "… Крестьянъ Городок. волости | Францишка и Доминики[?] изъ Рудницкихъ[?] | Барановъ … сынъ | … ійся[?] … | … Мая четвертаго | … м. Городкѣ | …", "… | … Касперъ | Жиловскій[?] съ Роза- | ліею Ивана Бара- | на супругой."],
+   "data": "1907-05-04",
+   "data_aktu": "1907-05-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Baran", "", "", "", ""],
+    ["ojciec", "Franciszek", "Baran", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Dominika", "Baran", "Rudnicka", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Kasper", "Żyłowski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Baran", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "W kolumnie płci żeńskiej wpisano 4., zapewne omyłkowo. Niepewny odczyt imienia matki (Доминики?), jej nazwiska panieńskiego (Рудницкихъ?) i nazwiska chrzestnego (Жиловскій?). Karta miejscami uszkodzona."
+  }
+ ],
+ "inne": ""
+}

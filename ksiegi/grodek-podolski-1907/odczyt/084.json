@@ -1,0 +1,106 @@
+{
+ "strony": [84, 85],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "201",
+   "str": [84, 85],
+   "margines": "Люшневскихъ[?]",
+   "kolumny": ["101", "", "11", "15"],
+   "tekst": ["… седьмого … | Іюля[?] пятнадцатаго … | … | … | … Станиславъ … Кано[?]|никомъ Доминикомъ[?] Кузьминскимъ … | …", "… Городокской волости | Григорія[?] и Маргариты изъ Овсяковъ[?] | Люшневскихъ … сынъ | … ійся … | … Іюля[?] одинадцатаго | … м. Городкѣ | …", "… | … Юліянъ | Бдринъ[?] съ Юзефою | Люшневскою дѣви|цею.-"],
+   "data": "1907-07-11",
+   "data_aktu": "1907-07-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Luszniewski", "", "", "", ""],
+    ["ojciec", "Grzegorz [?]", "Luszniewski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Małgorzata", "Luszniewska", "Owsiak [?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Julian", "Bdrin [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Luszniewska", "", "", "panna", ""]
+   ],
+   "uwagi": "Miesiąc odczytany jako lipiec (Іюля), możliwy też czerwiec (Іюня). Niepewne: imię ojca, nazwisko panieńskie matki i nazwisko chrzestnego."
+  },
+  {
+   "typ": "U",
+   "nr": "202",
+   "str": [84, 85],
+   "margines": "Чарнецкихъ[?]",
+   "kolumny": ["102", "", "13", "15"],
+   "tekst": ["… седьмого … | Іюля[?] пятнадцатаго … | … | … | … Станиславъ … Кано[?]|никомъ Кузьминскимъ наст[?] … | …", "… Городокской волости | Антонія[?] и Терезы[?] изъ Почосиковъ[?] | Чарнецкихъ[?] … сынъ | … ійся … | … Іюля[?] тринадцатаго | … м. Городкѣ | …", "… | … Иванъ Чар-|нецкій съ Петро-|неліею Франца | Перопелы[?] супругою"],
+   "data": "1907-07-13",
+   "data_aktu": "1907-07-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Czarnecki", "", "", "", ""],
+    ["ojciec", "Antoni [?]", "Czarnecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Teresa [?]", "Czarnecka", "Poczosik [?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Czarnecki", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Peropela [?]", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Miesiąc odczytany jako lipiec (Іюля), możliwy też czerwiec (Іюня). Początek wierszy z imieniem ojca i nazwiskiem rodziców słabo widoczny przy grzbiecie. Niepewne: nazwisko panieńskie matki (może Paczosik lub Polosik) i nazwisko chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "203",
+   "str": [84, 85],
+   "margines": "Ѳіедроновъ[?]",
+   "kolumny": ["103", "", "8", "15"],
+   "tekst": ["… седьмого … | Іюля[?] пятнадцатаго … | … | … | … Брониславъ … Стани[?]|славомъ Доманевскимъ[?] вик[?] … | …", "… Городокской волости | Станислава и Гонораты изъ Быстрицкихъ | Ожедроновъ[?] … сынъ | … ійся … | … Іюля[?] восьмого | … м. Городкѣ | …", "… | … Юліянъ | Витковскій съ | Вероникою Гано-|вичовою[?] дѣвицею"],
+   "data": "1907-07-08",
+   "data_aktu": "1907-07-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Fiedron [?]", "", "", "", ""],
+    ["ojciec", "Stanisław", "Fiedron [?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Honorata", "Fiedron [?]", "Bystrzycka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Julian", "Witkowski", "", "", "włościanin", ""],
+    ["chrzestna", "Weronika", "Ganowicz [?]", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko rodziny bardzo niepewne: na marginesie jakby Ѳіедроновъ, w kolumnie rodziców jakby Ожедроновъ; koniecznie sprawdzić w oryginale. Miesiąc odczytany jako lipiec (Іюля), możliwy też czerwiec (Іюня). Nazwisko chrzestnej niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "204",
+   "str": [84, 85],
+   "margines": "Мазуровъ",
+   "kolumny": ["", "101", "11", "15"],
+   "tekst": ["… седьмого … | Іюля[?] пятнадцатаго … | … | … | … Аделія … Стани[?]|славомъ Доманевскимъ[?] … | …", "… Купинской волости | Станислава и Анны изъ Мазуровъ | Мазуровъ … дочь | … аяся … | … Іюля[?] одинадцатаго | … Завадынцахъ | …", "… | … Іосифъ | Гранатъ съ Мар-|циною[?] Гранато-|вою.-"],
+   "data": "1907-07-11",
+   "data_aktu": "1907-07-15",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Adela", "Mazur", "", "", "", ""],
+    ["ojciec", "Stanisław", "Mazur", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Anna", "Mazur", "Mazur", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Józef", "Granat", "", "", "włościanin", ""],
+    ["chrzestna", "Marcina [?]", "Granat", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki takie samo jak nazwisko męża (Мазуровъ). Miesiąc odczytany jako lipiec (Іюля), możliwy też czerwiec (Іюня). Imię chrzestnej niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "205",
+   "str": [84, 85],
+   "margines": "Банасовъ",
+   "kolumny": ["", "102", "12", "15"],
+   "tekst": ["… седьмого … | Іюля[?] пятнадцатаго … | … | … | … Антонина … Стани[?]|славомъ Доманевскимъ[?] вик[?] … | …", "… Кузьминской волости | Іосифа и Анны изъ Мацидзыновъ[?] | Банасовъ … дочь | … аяся … | … Іюля[?] двѣнадцатаго | … Кременной | …", "… | … Казимиръ | Огродникъ[?] съ | Юзефою Шавур-[?]|скою.-"],
+   "data": "1907-07-12",
+   "data_aktu": "1907-07-15",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Antonina", "Banas", "", "", "", ""],
+    ["ojciec", "Józef", "Banas", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Banas", "Macidzyn [?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kazimierz", "Ogrodnik [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Szawurska [?]", "", "", "", ""]
+   ],
+   "uwagi": "Miesiąc odczytany jako lipiec (Іюля), możliwy też czerwiec (Іюня). Niepewne: nazwisko panieńskie matki i nazwiska chrzestnych. Drobne uszkodzenie papieru przy grzbiecie."
+  }
+ ],
+ "inne": ""
+}

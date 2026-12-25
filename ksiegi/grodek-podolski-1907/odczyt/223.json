@@ -1,0 +1,185 @@
+{
+ "strony": [223, 224],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "71",
+   "str": [223],
+   "margines": "Дѣдовая",
+   "kolumny": ["18.", "64."],
+   "tekst": ["… седьмого …|Марта … девя-|тнадцатаго [?] …|… м. Городкѣ|… ась Марцелина|изъ Малецкихъ Дѣдовая|… старости.-", "Крестьянка имѣ-|вшая отъ роду|шестьдесятъ|~~лѣтъ~~ [?] четыре|года, оставила|мужа Кази-|мира, сын. Петра|Николая и Ан-|дрея доч. Анну Мар-|ѳину [?], Юзефію [?] и Мар-|ѳину [?].-", "… ея …|Станиславъ Доманевскій|… викарный|похоронилъ Марта|двадцатаго …|…"],
+   "data": "1907-03-18",
+   "data_aktu": "1907-03-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Marcelina", "Dziadowa", "Malecka", "64 lata", "włościanka", "Gródek"],
+    ["mąż", "Kazimierz", "Dziad", "", "", "", ""],
+    ["syn", "Piotr", "", "", "", "", ""],
+    ["syn", "Mikołaj", "", "", "", "", ""],
+    ["syn", "Andrzej", "", "", "", "", ""],
+    ["córka", "Anna", "", "", "", "", ""],
+    ["córka", "Józefa", "", "", "", "", ""]
+   ],
+   "uwagi": "Kolumna daty śmierci podaje 18, w tekście słownie raczej „девятнадцатаго” (19). Nazwisko Дѣдовая / Дедовая: odczyt i forma polska (Dziad, Dziadowa) niepewne. Imiona dwóch córek obok Anny i Józefy, na końcu listy dzieci, nieczytelne (być może Marcina/Marcelina, Magdalena); imię Józefa niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "72",
+   "str": [223],
+   "margines": "Мисецкихъ [?]",
+   "kolumny": ["18.", "6 м."],
+   "tekst": ["… седьмого …|Марта … восем-|надцатаго …|… Людвиковкѣ|… ась дѣвочка|по имени Юзефа|… конвульсіи.-", "Крестьянъ Ка-|зимира и Ан-|тонины изъ Си-|торчуковъ [?] Ми-|сецкихъ [?] закон-|ныхъ супруговъ|дочь жила|шесть мѣ-|сяцевъ.-", "… ея …|Станиславъ Доманевскій|… викарный|похоронилъ Мар-|та двадцатаго …|…"],
+   "data": "1907-03-18",
+   "data_aktu": "1907-03-20",
+   "miejsce": "Ludwikówka",
+   "osoby": [
+    ["zmarły", "Józefa", "Misiecka", "", "6 miesięcy", "włościanka", "Ludwikówka"],
+    ["ojciec", "Kazimierz", "Misiecki", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Misiecka", "Sitorczuk", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko Misiecka niepewne, na marginesie słabo czytelne; nazwisko panieńskie matki (Ситорчукъ) niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "73",
+   "str": [223],
+   "margines": "Гунькова [?]",
+   "kolumny": ["18", "33."],
+   "tekst": ["… седьмого …|Марта … восем-|надцатаго …|… м. Городкѣ|… ась Магдалена|изъ Мороквовъ [?] Гунькова [?]|… паралича сердца", "Крестьянка|имѣвшая отъ|роду тридцать|три года, оста-|вила мужа|Франца, сына|Ивана и дочь", "… ея …|Станиславъ Доманевскій|… викарный|похоронилъ Мар-|та двадцатаго …|…"],
+   "data": "1907-03-18",
+   "data_aktu": "1907-03-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Magdalena", "Guńkowa", "Morokwa", "33 lata", "włościanka", "Gródek"],
+    ["mąż", "Franciszek", "Guńko", "", "", "", ""],
+    ["syn", "Jan", "", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko Гунькова niepewne (margines słabo czytelny), podobnie nazwisko panieńskie Мороквовъ. Imienia córki nie wpisano."
+  },
+  {
+   "typ": "Z",
+   "nr": "74",
+   "str": [223],
+   "margines": "Калиновская",
+   "kolumny": ["19.", "24."],
+   "tekst": ["… седьмого …|Марта … девят-|надцатаго …|… м. Городкѣ|… ась Анна изъ|Мороквовъ [?] Калиновская|… воспаленія легкихъ [?]", "Крестьянка|имѣвшая отъ|роду двадцать|четыре года|оставила му-|жа Іосифа|и дочь Ѳеофилу", "… ея …|Станиславъ Доманевскій|… викарный|похоронилъ Мар-|та двадцать перваго …|…"],
+   "data": "1907-03-19",
+   "data_aktu": "1907-03-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Anna", "Kalinowska", "Morokwa", "24 lata", "włościanka", "Gródek"],
+    ["mąż", "Józef", "Kalinowski", "", "", "", ""],
+    ["córka", "Teofila", "Kalinowska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie Мороквовъ niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "75",
+   "str": [223],
+   "margines": "Островскій [?]",
+   "kolumny": ["22.", "3 м."],
+   "tekst": ["… седьмого …|Марта … двад-|цать второго …|… м. Городкѣ|… ся младенецъ|по имени Станиславъ|… коклюша.-", "Крестьянъ Пе-|тра и Юзефы|изъ Велиц-|ковъ [?] Островскихъ|законныхъ супру-|говъ сынъ жилъ|три мѣсяца -", "… его …|Станиславъ Доманевскій|… викарный|похоронилъ Марта|двадцать третьяго …|…"],
+   "data": "1907-03-22",
+   "data_aktu": "1907-03-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Stanisław", "Ostrowski", "", "3 miesiące", "włościanin", "Gródek"],
+    ["ojciec", "Piotr", "Ostrowski", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Ostrowska", "Wielicka", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Велицковъ?) niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "76",
+   "str": [224],
+   "margines": "Загурскій",
+   "kolumny": ["22.", "60."],
+   "tekst": ["… седьмого …|Марта … двад-|цать второго …|… м. Городкѣ|… ся Францъ|Загурскій|… старости", "Крестьянинъ|имѣвшій отъ|роду шесть-|десятъ лѣтъ|оставилъ жену|Екатерину изъ|Снигурскихъ [?] и|дочь Марьяну", "… его …|Станиславъ Доманевскій|… викарный|похоронилъ Мар-|та двадцать третьяго …|…"],
+   "data": "1907-03-22",
+   "data_aktu": "1907-03-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Franciszek", "Zagurski", "", "60 lat", "włościanin", "Gródek"],
+    ["żona", "Katarzyna", "Zagurska", "Snigurska", "", "", ""],
+    ["córka", "Marianna", "Zagurska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie żony (Снигурскихъ) niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "77",
+   "str": [224],
+   "margines": "Навроцкая",
+   "kolumny": ["23.", "5 м."],
+   "tekst": ["… седьмого …|Марта … двадцать|третьяго …|… Бедриковцахъ|… ась дѣвочка|по имени Цецилія|… простуды.-", "Крестьянъ Ива-|на и Марья-|ны изъ Марчу-|ковъ [?] Навроцкихъ|закон. супруговъ|дочь жила|пять мѣсяцевъ", "… ея …|Станиславъ Доманевскій|… викарный|похоронилъ Марта|двадцать четвертаго …|…"],
+   "data": "1907-03-23",
+   "data_aktu": "1907-03-24",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["zmarły", "Cecylia", "Nawrocka", "", "5 miesięcy", "włościanka", "Bedrykowce"],
+    ["ojciec", "Jan", "Nawrocki", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Nawrocka", "Marczuk", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Марчуковъ) niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "78",
+   "str": [224],
+   "margines": "Шкавроновъ [?]",
+   "kolumny": ["23.", "3."],
+   "tekst": ["… седьмого …|Марта … двад-|цать третьяго …|… м. Городкѣ|… ся мальчикъ|по имени Иванъ|… конвульсіи", "Крестьянъ|Матвѣя и Ка-|ролины изъ Ры-|жовыхъ [?] Шка-|вроновъ [?] зак. суп.|сынъ жилъ|три мѣсяца.", "… его …|Станиславъ Доманевскій|… викарный|похоронилъ Марта|двадцать пятаго [?] …|…"],
+   "data": "1907-03-23",
+   "data_aktu": "1907-03-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Jan", "Szkawron", "", "3 miesiące", "włościanin", "Gródek"],
+    ["ojciec", "Mateusz", "Szkawron", "", "", "włościanin", ""],
+    ["matka", "Karolina", "Szkawron", "Ryżowa", "", "włościanka", ""]
+   ],
+   "uwagi": "Pierwsza litera nazwiska niepewna (Шкавронъ lub Скавронъ); nazwisko panieńskie matki (Рыжовыхъ) niepewne. Dzień pogrzebu niepewny. W kolumnie wieku samo „3”, w tekście trzy miesiące."
+  },
+  {
+   "typ": "Z",
+   "nr": "79",
+   "str": [224],
+   "margines": "Загурская",
+   "kolumny": ["28.", "30"],
+   "tekst": ["… седьмого …|Марта … двад-|цать восьмого …|… м. Городкѣ|… ась Анеля изъ|Перцовъ [?] Загурская|… простуды", "Крестьянка имѣ-|вшая отъ|роду тридцать|лѣтъ остави-|ла мужа Ива-|на и дочь|Антонину.-", "… ея …|Станиславъ Доманевскій|… викарный|похоронилъ Марта|двадцать девятаго …|…"],
+   "data": "1907-03-28",
+   "data_aktu": "1907-03-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Aniela", "Zagurska", "Perec", "30 lat", "włościanka", "Gródek"],
+    ["mąż", "Jan", "Zagurski", "", "", "", ""],
+    ["córka", "Antonina", "Zagurska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie (Перцовъ) niepewne, w mianowniku Perec lub Perc."
+  },
+  {
+   "typ": "Z",
+   "nr": "80",
+   "str": [224],
+   "margines": "Гасцкихъ [?].-",
+   "kolumny": ["29.", "11 м."],
+   "tekst": ["… седьмого …|Марта … двад-|цать девятаго …|… Завадынцахъ [?]|… ся младенецъ|по имени Іосифъ|…", "Крестьянъ|Николая и|Розаліи изъ Кух-|таржовъ [?] Га-|сцкихъ [?] зак.|суп. сынъ|жилъ одинад-|цать мѣсяцевъ", "… его …|Станиславъ Доманевскій|… викарный|похоронилъ Марта|тридцатаго …|…"],
+   "data": "1907-03-29",
+   "data_aktu": "1907-03-30",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["zmarły", "Józef", "Gascki", "", "11 miesięcy", "włościanin", "Zawadyńce"],
+    ["ojciec", "Mikołaj", "Gascki", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Gascka", "Kuchtarz", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko zmarłego bardzo niepewne na marginesie i w tekście (Гасцкихъ, Гасицкихъ lub Пасицкихъ?); nazwisko panieńskie matki (Кухтаржовъ) i nazwa wsi niepewne. Przyczyny śmierci nie wpisano."
+  }
+ ],
+ "inne": ""
+}

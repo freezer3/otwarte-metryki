@@ -1,0 +1,106 @@
+{
+ "strony": [143, 144],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "346",
+   "str": [143, 144],
+   "margines": "Цыврва[?]",
+   "kolumny": ["175", "", "23", "25"],
+   "tekst": ["… седьмого … | Ноября двадцать пятаго … | … | … | … Клеменсъ … Іо[?] | фомъ Садовскимъ наст. … | …", "… Городокской волости | [...]ислава и Агнешки изъ Задорожныхъ[?] | Цыврвовъ[?] … сынъ | …шійся … | … Ноября двадцать третьяго | … м. Городкѣ | …", "… | … Ѳома Шка-[?] | вронъ[?] съ Юзефою | Касира[?] Гульки[?] | супругою."],
+   "data": "1907-11-23",
+   "data_aktu": "1907-11-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Klemens", "Cywrwa[?]", "", "", "", ""],
+    ["ojciec", "Stanisław[?]", "Cywrwa[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Cywrwa[?]", "Zadorożna[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Tomasz", "Szkawron[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Gulka[?]", "", "", "żona Kacpra[?]", ""]
+   ],
+   "uwagi": "Nazwisko dziecka bardzo niepewne (margines i kolumna rodziców trudno czytelne). Początek imienia ojca ukryty w zszyciu: widoczne „...ислава”, możliwe Stanisław. Nazwiska chrzestnych, imię męża chrzestnej i nazwisko panieńskie matki niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "347",
+   "str": [143, 144],
+   "margines": "Знуковскій[?]",
+   "kolumny": ["176", "", "21", "25"],
+   "tekst": ["… седьмого … | Ноября двадцать пятаго … | … | … | … Антонъ … Іоса-[?] | фомъ Садовскимъ наст. … | …", "… Городокской волости | Павла[?] и Петронели изъ Потютовъ[?] | [...]нуковскихъ … сынъ | …шійся … | … Ноября двадцать перваго | … м. Городкѣ. | …", "… | … Иванъ | Димитровъ съ | Паулиною Павла | Филиповича супру- | гою. –"],
+   "data": "1907-11-21",
+   "data_aktu": "1907-11-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Znukowski[?]", "", "", "", ""],
+    ["ojciec", "Paweł[?]", "Znukowski[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Petronela", "Znukowska[?]", "Potiuta[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Dymitrów", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Filipowicz", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Początek nazwiska rodziców i imienia ojca ukryty w zszyciu; pierwsza litera nazwiska na marginesie niepewna. Nazwisko panieńskie matki niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "348",
+   "str": [143, 144],
+   "margines": "Франтцеровъ[?] близнецы",
+   "kolumny": ["177", "", "25", "27"],
+   "tekst": ["… седьмого … | Ноября двадцать седьмого … | … | … | … Станиславъ … Іоса-[?] | фомъ Садовскимъ наст. … | …", "… Радомской губерніи | Ивана и Михалины изъ Славецкихъ[?] | Францеровъ[?] … сынъ | …шійся … | … Ноября двадцать пятаго | … Кременной. | …", "… | … Иванъ Стру-[?] | тынскій[?] съ Петро- | нелію Арчевскою[?] | дѣвицею. –"],
+   "data": "1907-11-25",
+   "data_aktu": "1907-11-27",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Stanisław", "Francer[?]", "", "", "", ""],
+    ["ojciec", "Jan", "Francer[?]", "", "", "włościanin", "gubernia radomska"],
+    ["matka", "Michalina", "Francer[?]", "Sławecka[?]", "", "włościanka", "gubernia radomska"],
+    ["chrzestny", "Jan", "Strutyński[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Arczewska[?]", "", "", "panna", ""]
+   ],
+   "uwagi": "Bliźnięta z nr 349; wspólny zapis na marginesie dla obu wpisów. Nazwisko rodziny niepewne: na marginesie jakby „Франтцеровъ”, w kolumnie rodziców „Францеровъ”. Nazwisko panieńskie matki i nazwiska chrzestnych niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "349",
+   "str": [143, 144],
+   "margines": "Франтцеровъ[?] близнецы",
+   "kolumny": ["178", "", "25", "27"],
+   "tekst": ["… седьмого … | Ноября двадцать седьмого … | … | … | … Іосифъ … Іоса-[?] | фомъ Садовскимъ наст. … | …", "… Радомск. губ. Опатовскаго уѣз. | Ивана и Михалины изъ Славецкихъ[?] | Францеровъ[?] … сынъ | …шійся … | … Ноября двадцать пятаго | … Кременной. | …", "… | … Іосифъ Си- | дорскій[?] съ Феклою | Мартина Окульскаго[?] | супругою. –"],
+   "data": "1907-11-25",
+   "data_aktu": "1907-11-27",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Józef", "Francer[?]", "", "", "", ""],
+    ["ojciec", "Jan", "Francer[?]", "", "", "włościanin", "powiat opatowski, gubernia radomska"],
+    ["matka", "Michalina", "Francer[?]", "Sławecka[?]", "", "włościanka", "powiat opatowski, gubernia radomska"],
+    ["chrzestny", "Józef", "Sidorski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Okulska[?]", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Bliźnięta z nr 348; wspólny zapis na marginesie dla obu wpisów. Nazwisko rodziny niepewne: na marginesie jakby „Франтцеровъ”, w kolumnie rodziców „Францеровъ”. Nazwisko panieńskie matki i nazwiska chrzestnych niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "350",
+   "str": [143, 144],
+   "margines": "Садовскій[?]",
+   "kolumny": ["179", "", "2", "27"],
+   "tekst": ["… седьмого … | Ноября двадцать седьмого … | … | … | … Станиславъ … Іоса-[?] | фомъ Садовскимъ наст. … | …", "Дворянъ … Подольской Губерніи | Брониславa[?] и Людвики изъ Ивашкевичовъ | Садовскихъ … сынъ | …шійся … | … Ноября[?] второго дня | … Большой Мочалкѣ[?] Гранов- | скаго[?] …", "… | … Леонъ Иваш- | кевичъ съ Твороми-[?] | мирою[?] Ивашкеви- | ча супругою. –"],
+   "data": "1907-11-02",
+   "data_aktu": "1907-11-27",
+   "miejsce": "Bolszaja Moczałka[?]",
+   "osoby": [
+    ["dziecko", "Stanisław", "Sadowski", "", "", "", ""],
+    ["ojciec", "Bronisław[?]", "Sadowski", "", "", "szlachcic", "gubernia podolska"],
+    ["matka", "Ludwika", "Sadowska", "Iwaszkiewicz", "", "szlachcianka", "gubernia podolska"],
+    ["chrzestny", "Leon", "Iwaszkiewicz", "", "", "", ""],
+    ["chrzestna", "[?]", "Iwaszkiewicz", "", "", "mężatka", ""]
+   ],
+   "uwagi": "Nad drukowanym „Крестьянъ” dopisano „Дворянъ”. Miesiąc urodzenia częściowo zakryty plamą, odczyt „Ноября” niepewny. Miejsce urodzenia w innej parafii (nazwa nad drukowanym „Городокскаго”, odczyt „Грановскаго” niepewny); nazwa wsi niepewna. Imię chrzestnej nieczytelne (jakby „Творомимира”)."
+  }
+ ],
+ "inne": ""
+}

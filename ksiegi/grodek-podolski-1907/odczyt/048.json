@@ -1,0 +1,106 @@
+{
+ "strony": [48, 49],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "111",
+   "str": [48, 49],
+   "margines": "Пискурновъ[?]",
+   "kolumny": ["51", "", "16", "6"],
+   "tekst": ["… седьмого … | Апрѣля шестого … | … Антоній … Ста[...] | вомъ Доманевскимъ вик. …", "… Городокской волости | Станислава и Викторіи изъ Марчуковъ | Пискуртовъ[?] … сынъ | … ійся … | … Марта шестнадцатаго | … м. Городкѣ | …", "… | … Эдуардъ | Сагадинъ[?] съ Павли- | ною Внуковскою[?] | дѣвицей."],
+   "data": "1907-03-16",
+   "data_aktu": "1907-04-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Piskurt[?]", "", "", "", ""],
+    ["ojciec", "Stanisław", "Piskurt[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Wiktoria", "Piskurt[?]", "Marczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Edward", "Sagadin[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Wnukowska[?]", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie jakby „Пискурновъ”, w kolumnie rodziców jakby „Пискуртовъ”. Nazwiska chrzestnych niepewne. Imię księdza częściowo ukryte w grzbiecie księgi."
+  },
+  {
+   "typ": "U",
+   "nr": "112",
+   "str": [48, 49],
+   "margines": "Тустановскій[?]",
+   "kolumny": ["52", "", "26", "6"],
+   "tekst": ["… седьмого … | Апрѣля (двадцать) шестого … | … Казимиръ … Ста[...] | вомъ Доманевскимъ вик. …", "… Купинской волости | Николая[?] и Маріянны изъ Рогульскихъ[?] | Тустановскихъ[?] … сынъ | … ійся … | … Марта двадцать шестого | … м. Городкѣ | …", "… | … Антонъ | Тустановскій[?] съ | Августиною Ха- | бовской[?] дѣвицей."],
+   "data": "1907-03-26",
+   "data_aktu": "1907-04-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Kazimierz", "Tustanowski[?]", "", "", "", ""],
+    ["ojciec", "Mikołaj[?]", "Tustanowski[?]", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Marianna", "Tustanowska[?]", "Rogulska[?]", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Antoni", "Tustanowski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Augustyna", "Chabowska[?]", "", "", "panna", ""]
+   ],
+   "uwagi": "Pierwsza litera nazwiska dziecka niepewna (Т lub П: Tustanowski / Pustanowski). Imię ojca niepewne, początek ukryty w grzbiecie. W tekście chrztu słowo „двадцать” ujęte w nawias jako omyłkowe; data chrztu 6 kwietnia według kolumny."
+  },
+  {
+   "typ": "U",
+   "nr": "113",
+   "str": [48, 49],
+   "margines": "Драчковскій[?]",
+   "kolumny": ["53", "", "3", "8"],
+   "tekst": ["… седьмого … | Апрѣля восьмого … | … Феликсъ … Ста[...] | славомъ Доманевскимъ вик. …", "… Городокской волости | Франца и Марцелины изъ Овсяковъ[?] | Драчковскихъ[?] … сынъ | … ійся … | … Апрѣля третьяго | … м. Городкѣ | …", "… | … Иванъ Соб- | ковичъ съ Анною | Ивана Овсяка[?] су- | пругою."],
+   "data": "1907-04-03",
+   "data_aktu": "1907-04-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Feliks", "Draczkowski[?]", "", "", "", ""],
+    ["ojciec", "Franciszek", "Draczkowski[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marcelina", "Draczkowska[?]", "Owsiak[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Sobkowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Owsiak[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne w środkowych literach (Draczkowski / Dragowski / Dwaczkowski). Nazwisko panieńskie matki i nazwisko chrzestnej (to samo) niepewne: Owsiak lub Owadek."
+  },
+  {
+   "typ": "U",
+   "nr": "114",
+   "str": [48, 49],
+   "margines": "Тимонова[?]",
+   "kolumny": ["", "61", "5", "8"],
+   "tekst": ["… седьмого … | Апрѣля восьмого … | … Франциска … Ста[...] | славомъ Доманевскимъ вик. …", "… Кузьминской волости | Петра и Екатерины изъ Якубовскихъ | Тимоновыхъ[?] … дочь | … аяся … | … Апрѣля пятаго | … Новоселкѣ | …", "… | … Іосифъ | Радюкъ съ Анною | Ивана Радюка суп- | пругою."],
+   "data": "1907-04-05",
+   "data_aktu": "1907-04-08",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Franciszka", "Timonow[?]", "", "", "", ""],
+    ["ojciec", "Piotr", "Timonow[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Katarzyna", "Timonow[?]", "Jakubowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Radiuk", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Radiuk", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka bardzo niepewne: pierwsza litera Т lub Г, zakończenie na marginesie nieczytelne (możliwe też Timokow, Gimonow, Timonowicz); w kolumnie rodziców pismo ściśnięte przy grzbiecie."
+  },
+  {
+   "typ": "U",
+   "nr": "115",
+   "str": [48, 49],
+   "margines": "Долинская[?]",
+   "kolumny": ["", "62", "6", "8"],
+   "tekst": ["… седьмого … | Апрѣля восьмого … | … Доминика … Ста[...] | славомъ Доманевскимъ вик. …", "… Городокской волости | Станислава и Маріянны изъ Гонтар[?] | овъ Долинскихъ[?] … дочь. | … аяся … | … Апрѣля восьмого | … м. Городкѣ | …", "… | … Романъ | Филиповичъ съ | Екатериною Сте- | пана Тютюника | супругой."],
+   "data": "1907-04-06",
+   "data_aktu": "1907-04-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Dominika", "Dolińska[?]", "", "", "", ""],
+    ["ojciec", "Stanisław", "Doliński[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Dolińska[?]", "Gontar[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Roman", "Filipowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Tiutiunik", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Rozbieżność daty urodzenia: w kolumnie 6, w tekście „восьмого” (8 kwietnia, dzień chrztu); przyjęto datę z kolumny. Nazwisko dziecka niepewne (Dolińska / Dowińska / Domińska), nazwisko panieńskie matki bardzo niepewne. Papier uszkodzony przy grzbiecie."
+  }
+ ],
+ "inne": ""
+}

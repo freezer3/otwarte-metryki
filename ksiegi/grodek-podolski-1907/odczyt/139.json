@@ -1,0 +1,106 @@
+{
+ "strony": [139, 140],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "336",
+   "str": [139, 140],
+   "margines": "Блажкова[?]",
+   "kolumny": ["", "168", "16", "18"],
+   "tekst": ["… седьмого … | Ноября восемьнадцатаго … | … | … | … Екатерина … Стани[?]|славомъ Доманевскимъ[?] … | …", "… Купинской волости | [...]анислава и Антонины изъ Романчуковъ[?] | Блажковъ[?] … дочь | …аяся … | … Ноября шеснадцатаго | … Завадинцахъ | …", "… | … Францъ | Рудой[?] съ Паули-|ною Іосифа Огрод-|ника супругою.-", ""],
+   "data": "1907-11-16",
+   "data_aktu": "1907-11-18",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Błażków", "", "", "", ""],
+    ["ojciec", "Stanisław", "Błażków", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Antonina", "Błażków", "Romańczuk", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Franciszek", "Rudy", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Ogrodnik", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: dziecka i rodziców (Блажкова / Блажковъ), rodowego matki (Романчуковъ) i chrzestnego (Рудой). Początek imienia ojca ukryty w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "337",
+   "str": [139, 140],
+   "margines": "Заенцова[?]",
+   "kolumny": ["", "169", "14", "18"],
+   "tekst": ["… седьмого … | Ноября восемьнадцатаго … | … | … | … Екатерина … Стани[?]|славомъ Доманевскимъ[?] … | …", "… Купинской волости | [...]на[?] и Марьянны изъ Кушнировъ | [...]аенцовъ[?] … дочь | …аяся … | … Ноября четырнадцатаго | … м. Купинѣ | …", "… | … Викентій | Старжинскій[?] съ | Анною Луки Орлов-|скаго[?] супругою.-", ""],
+   "data": "1907-11-14",
+   "data_aktu": "1907-11-18",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Zajenców", "", "", "", ""],
+    ["ojciec", "", "Zajenców", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Marianna", "Zajenców", "Kusznir", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Wincenty", "Starzyński", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Orłowska", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Początek imienia ojca ukryty w zszyciu, imię nieodczytane. Niepewny odczyt nazwisk: dziecka i rodziców (Заенцова, możliwa podstawa Zając), chrzestnego (Старжинскій) i chrzestnej (Орловскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "338",
+   "str": [139, 140],
+   "margines": "Гранатовы близнецы[?]",
+   "kolumny": ["169", "", "21", "22"],
+   "tekst": ["… седьмого … | Ноября двадцать второго … | … | … | … Николай … Стани[?]|славомъ Доманевскимъ[?] … | …", "… Купинской волости | Антона и Розаліи изъ Войталюковъ[?] | Гранатовъ … сынъ | …ійся … | … Ноября двадцать перваго | … Завадынцахъ | …", "… | … Лука Лысый[?] | съ Терессою Фабіяна | Лысаго[?] супру-|гою.-", ""],
+   "data": "1907-11-21",
+   "data_aktu": "1907-11-22",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Granat", "", "", "", ""],
+    ["ojciec", "Antoni", "Granat", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Rozalia", "Granat", "Wojtaluk", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Łukasz", "Łysy", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Łysy", "", "", "żona Fabiana", ""]
+   ],
+   "uwagi": "Bliźnięta z nr 339; wspólny zapis na marginesie dla obu wpisów, drugie słowo niepewne. Niepewny odczyt nazwiska rodowego matki (Войталюковъ, w nr 339 zapis wygląda na Войтовюковъ) i nazwiska chrzestnych (Лысый)."
+  },
+  {
+   "typ": "U",
+   "nr": "339",
+   "str": [139, 140],
+   "margines": "Гранатовы близнецы[?]",
+   "kolumny": ["170", "", "21", "22"],
+   "tekst": ["… седьмого … | Ноября двадцать второго … | … | … | … Іосифъ … Стани[?]|славомъ Доманевскимъ[?] … | …", "… Купинской волости | Антона и Розаліи Войтовюковъ[?] | Гранатовъ … сынъ | …ійся … | … Ноября двадцать перваго | … Завадынцахъ | …", "… | … Францъ | Гранатъ съ Ан-|ною Іосифа Дуд-|кова[?] супругою.-", ""],
+   "data": "1907-11-21",
+   "data_aktu": "1907-11-22",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Józef", "Granat", "", "", "", ""],
+    ["ojciec", "Antoni", "Granat", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Rozalia", "Granat", "Wojtaluk", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Franciszek", "Granat", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Dudków", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Bliźnięta z nr 338; wspólny zapis na marginesie dla obu wpisów, drugie słowo niepewne. Niepewny odczyt nazwiska rodowego matki (tu jakby Войтовюковъ, w nr 338 Войталюковъ) i nazwiska chrzestnej (Дудкова)."
+  },
+  {
+   "typ": "U",
+   "nr": "340",
+   "str": [139, 140],
+   "margines": "Одынецкій[?]",
+   "kolumny": ["171", "", "4", "22"],
+   "tekst": ["… седьмого … | Ноября двадцать второго … | … | … | … Казимиръ … Стани[?]|славомъ Доманевскимъ[?] … | …", "… Купинской волости | Сигизмунда[?] и Эмиліи изъ Галиковскихъ[?] | Одынецкихъ[?] … сынъ | …ійся … | … Ноября четвертаго | … Лквадѣ[?].- | …", "… | … Касперъ | Зарожицкій[?] съ | съ Брониславою | Петра Кочки-|ковскаго[?] супру-|гою.-", ""],
+   "data": "1907-11-04",
+   "data_aktu": "1907-11-22",
+   "miejsce": "Lkwada",
+   "osoby": [
+    ["dziecko", "Kazimierz", "Odyniecki", "", "", "", ""],
+    ["ojciec", "Zygmunt", "Odyniecki", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Emilia", "Odyniecka", "Galikowska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Kasper", "Zarożycki", "", "", "włościanin", ""],
+    ["chrzestna", "Bronisława", "Koczkikowska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko na marginesie i u rodziców (Одынецкій), imię ojca (Сигизмундъ), nazwisko rodowe matki (Галиковскихъ), nazwiska chrzestnych (Зарожицкій, Кочкиковскаго) oraz nazwa wsi (Лквадѣ, być może Лѣвадѣ – Lewada). Słowo «съ» powtórzone w oryginale. Plama przy miesiącu urodzenia."
+  }
+ ],
+ "inne": ""
+}

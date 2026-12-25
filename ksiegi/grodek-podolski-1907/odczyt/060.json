@@ -1,0 +1,106 @@
+{
+ "strony": [60, 61],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "141",
+   "str": [60, 61],
+   "margines": "Малиновскихъ[?]",
+   "kolumny": ["69", "", "26", "29"],
+   "tekst": ["… седьмого …|Апрѣля двадцать девятаго … Станиславъ … Доми|никомъ Кузьминскимъ наст. …", "… Городокской волости|Антона и Екатерины изъ Залуцкихъ[?]|Малиновскихъ[?] … сынъ|… ійся … Апрѣля двадцать шестого|… м. Городкѣ|…", "… Лука Ющи|шинъ[?] съ Юліей|Іосифа Малинов|скаго супругой"],
+   "data": "1907-04-26",
+   "data_aktu": "1907-04-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Malinowski", "", "", "", ""],
+    ["ojciec", "Antoni", "Malinowski", "", "", "włościanin", "Gródek"],
+    ["matka", "Katarzyna", "Malinowska", "Załucka", "", "włościanka", "Gródek"],
+    ["chrzestny", "Łukasz", "Juszczyszyn", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Malinowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko rodziców w kolumnie rodziców ściśnięte przy zszyciu, odczyt Malinowski niepewny. Niepewne także nazwisko panieńskie matki (Załucka?) i nazwisko chrzestnego (Ющишинъ?)."
+  },
+  {
+   "typ": "U",
+   "nr": "142",
+   "str": [60, 61],
+   "margines": "Пекторобова[?]",
+   "kolumny": ["", "73", "23", "29"],
+   "tekst": ["… седьмого …|Апрѣля двадцать девятаго … Вероника … Доми|никомъ Кузьминскимъ наст. …", "… Городокской волости|Юліана[?] и Розаліи изъ Войтовичовъ|Пекторобовъ[?] … дочь|… аяся … Апрѣля двадцать третьяго|… м. Городкѣ|…", "… Александръ|Гонсычъ[?] съ Анной|Петра Горчицы[?]|супругой."],
+   "data": "1907-04-23",
+   "data_aktu": "1907-04-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Weronika", "Pektorob", "", "", "", ""],
+    ["ojciec", "Julian", "Pektorob", "", "", "włościanin", "Gródek"],
+    ["matka", "Rozalia", "Pektorob", "Wojtowicz", "", "włościanka", "Gródek"],
+    ["chrzestny", "Aleksander", "Gonsycz", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Horczyca", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców bardzo niepewne (Пекторобовъ? Пелторобовъ? Пенторобовъ?), do sprawdzenia w innych aktach. Imię ojca niepewne (Юліана?). Nazwiska chrzestnych niepewne (Гонсычъ?, Горчица?)."
+  },
+  {
+   "typ": "U",
+   "nr": "143",
+   "str": [60, 61],
+   "margines": "Шимонюкова[?]",
+   "kolumny": ["", "74", "19", "29"],
+   "tekst": ["… седьмого …|Апрѣля двадцать девятого … Ѳеофила[?] … Доми|никомъ Кузьминскимъ наст. …", "… Городокской волости|Ивана и Терезы[?] изъ Цивоньскихъ[?]|Шимонюковъ … дочь|… аяся … Апрѣля двадцать девятого[?]|… м. Городкѣ|…", "… Антонъ|Горчица[?] съ Юліей|Ивана Пачоська[?]|супругой."],
+   "data": "1907-04-19",
+   "data_aktu": "1907-04-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teofila", "Szymoniuk", "", "", "", ""],
+    ["ojciec", "Jan", "Szymoniuk", "", "", "włościanin", "Gródek"],
+    ["matka", "Teresa", "Szymoniuk", "Cywońska", "", "włościanka", "Gródek"],
+    ["chrzestny", "Antoni", "Horczyca", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Paczosek", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Rozbieżność daty urodzenia: w kolumnie liczbowej 19, w tekście, jak się zdaje, 29 kwietnia; przyjęto datę z kolumny. Niepewne: imię dziecka (Ѳеофила?), imię matki (Терезы?), jej nazwisko panieńskie (Цивоньскихъ?) oraz nazwiska chrzestnych (Горчица?, Пачоська?)."
+  },
+  {
+   "typ": "U",
+   "nr": "144",
+   "str": [60, 61],
+   "margines": "Островскихъ[?]",
+   "kolumny": ["", "75", "27", "29"],
+   "tekst": ["… седьмого …|Апрѣля двадцать девятаго … Ѳеофила … Доми|никомъ Кузьминскимъ …", "… Городокской волости|Антона и Антонины изъ Бѣлоу|совъ[?] Островскихъ … дочь|… аяся … Апрѣля двадцать седьмого|… м. Городкѣ|…", "… Иванъ Бѣ|лоусъ съ Маріан|ной Викентія|Островскаго супру|гой"],
+   "data": "1907-04-27",
+   "data_aktu": "1907-04-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teofila", "Ostrowska", "", "", "", ""],
+    ["ojciec", "Antoni", "Ostrowski", "", "", "włościanin", "Gródek"],
+    ["matka", "Antonina", "Ostrowska", "Biłous", "", "włościanka", "Gródek"],
+    ["chrzestny", "Jan", "Biłous", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Ostrowska", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki ściśnięte przy brzegu i niepewne (Бѣлоусовъ?); końcówka nazwiska na marginesie niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "145",
+   "str": [60, 61],
+   "margines": "Вержбицкихъ[?]",
+   "kolumny": ["70", "", "21", "29"],
+   "tekst": ["… седьмого …|Апрѣля двадцать девятаго … Францъ … Доми|никомъ Кузьминскимъ наст. …", "… Городокской волости|Антона и Ѳекліи[?] изъ Медынскихъ[?]|Вержбицкихъ … сынъ|… ійся … Апрѣля двадцать перваго|… м. Городкѣ|…", "… Игнатій|Медынскій[?] съ Юзе|фой Михаила|Медынскаго[?] супру|гой."],
+   "data": "1907-04-21",
+   "data_aktu": "1907-04-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Wierzbicki", "", "", "", ""],
+    ["ojciec", "Antoni", "Wierzbicki", "", "", "włościanin", "Gródek"],
+    ["matka", "Tekla", "Wierzbicka", "Medyńska", "", "włościanka", "Gródek"],
+    ["chrzestny", "Ignacy", "Medyński", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Medyńska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Imię matki niepewne (Ѳекліи? Эмиліи?). Nazwisko Медынскій może brzmieć Мадынскій, pierwsza samogłoska niewyraźna."
+  }
+ ],
+ "inne": ""
+}

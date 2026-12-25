@@ -1,0 +1,106 @@
+{
+ "strony": [104, 105],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "251",
+   "str": [104, 105],
+   "margines": "Мацюковъ[?]",
+   "kolumny": ["127", "", "23", "2"],
+   "tekst": ["… седьмого … |Сентября второго … |… Людвикъ … Доми|никомъ Кузьминскимъ наст. …", "… Купинской волости|Луки и Франциски изъ Лысыхъ|Мацюковъ[?] … сынъ|…шійся …|… Августа двадцать третьяго|… Завадинцахъ|…", "…|… Фабіянъ|Лысый съ Викто-|ріею Лукаша Лыса-|го супругою.-"],
+   "data": "1907-08-23",
+   "data_aktu": "1907-09-02",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Ludwik", "Maciuk", "", "", "", ""],
+    ["ojciec", "Łukasz", "Maciuk", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Franciszka", "Maciuk", "Łysa", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Fabian", "Łysy", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Łysa", "", "", "żona Łukasza Łysego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i ojca (Мацюковъ) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "252",
+   "str": [104, 105],
+   "margines": "Войчиковскихъ[?]",
+   "kolumny": ["128", "", "13", "2"],
+   "tekst": ["… седьмого … |Сентября второго … |… Станиславъ … Доми|никомъ Кузьминскимъ наст. …", "… Куявской[?] волости Петра|и Брониславы изъ Сенилевичовъ[?]|Войчиковскихъ[?] … сынъ|…шійся …|… Августа двадц[?] тринадцатаго|… Лѣвадѣ|…", "…|… Ѳома Косов-|скій съ Петронеліею|Николая Галецкаго|супругою.-"],
+   "data": "1907-08-13",
+   "data_aktu": "1907-09-02",
+   "miejsce": "Lewada",
+   "osoby": [
+    ["dziecko", "Stanisław", "Wojczykowski", "", "", "", ""],
+    ["ojciec", "Piotr", "Wojczykowski", "", "", "włościanin", "gmina Kujawy"],
+    ["matka", "Bronisława", "Wojczykowska", "Senilewicz", "", "włościanka", "gmina Kujawy"],
+    ["chrzestny", "Tomasz", "Kosowski", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Galecka", "", "", "żona Mikołaja Galeckiego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i ojca (Войчиковскихъ) odczytane bardzo niepewnie, w kolumnie rodziców zapisane ciasno i niewyraźnie. Niepewne także nazwisko panieńskie matki (Сенилевичовъ) i nazwa gminy. W dacie urodzenia przed słowem „тринадцатаго” stoi zaczęte słowo „двадц”; kolumna liczbowa podaje 13."
+  },
+  {
+   "typ": "U",
+   "nr": "253",
+   "str": [104, 105],
+   "margines": "Бѣльскихъ",
+   "kolumny": ["", "125", "30", "2"],
+   "tekst": ["… седьмого … |Сентября второго … |… Мальвина[?] … Доми|никомъ Кузьминскимъ наст. …", "… Кузьминской волости|Гаетана[?] и Марцелины[?] изъ Федюковъ[?]|Бѣльскихъ … дочь|…аяся …|… Августа тридцатаго|… Новоселкѣ[?]|…", "…|… Николай Гу-|тякъ[?] съ Францис-|кою Побѣнюковою[?].-"],
+   "data": "1907-08-30",
+   "data_aktu": "1907-09-02",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Malwina", "Bielska", "", "", "", ""],
+    ["ojciec", "Kajetan", "Bielski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marcelina", "Bielska", "Fediuk", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Gutiak", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Pobieniuk", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imię dziecka (Мальвина), imiona rodziców (Гаетана, Марцелины), nazwisko panieńskie matki (Федюковъ), nazwiska chrzestnych (Гутякъ, Побѣнюковою) oraz nazwa wsi (Новоселкѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "254",
+   "str": [104, 105],
+   "margines": "Лысаковскихъ",
+   "kolumny": ["", "126", "27", "2"],
+   "tekst": ["… седьмого … |Сентября второго … |… Юлія[?] … Доми|никомъ Кузьминскимъ наст. …", "… Купинской волости|Степана и Мальвины[?] изъ Мацишиныхъ[?]|Лысаковскихъ … дочь|…аяся …|… Августа двадцать седьмого|… Яромирка[?]|…", "…|… Францъ|Лысаковскій съ Ане-|ліей Карла Стахо-|вича супругою.-"],
+   "data": "1907-08-27",
+   "data_aktu": "1907-09-02",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Julia", "Łysakowska", "", "", "", ""],
+    ["ojciec", "Szczepan", "Łysakowski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Malwina", "Łysakowska", "Maciszyn", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Franciszek", "Łysakowski", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Stachowicz", "", "", "żona Karola Stachowicza", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imię dziecka (Юлія), imię matki (Мальвины), jej nazwisko panieńskie (Мацишиныхъ) oraz nazwa wsi (Яромирка)."
+  },
+  {
+   "typ": "U",
+   "nr": "255",
+   "str": [104, 105],
+   "margines": "Хантовичовъ[?]",
+   "kolumny": ["129", "", "25", "3"],
+   "tekst": ["… седьмого … |Сентября третьяго … |… Антонъ … Брони[?]|славомъ Домановскимъ[?] вик. …", "Мѣщанъ … города Проскурова|Людвика и Франциски изъ Жиловскихъ[?]|Хантовичовъ[?] … сынъ|…шійся …|… Августа двадцать пятаго|… м. Городкѣ.-|…", "…|… Станиславъ|Галинскій съ Мальви-|ною[?] Босанюковою[?]"],
+   "data": "1907-08-25",
+   "data_aktu": "1907-09-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Chantowicz", "", "", "", ""],
+    ["ojciec", "Ludwik", "Chantowicz", "", "", "mieszczanin", "Płoskirów"],
+    ["matka", "Franciszka", "Chantowicz", "Żyłowska", "", "mieszczanka", "Płoskirów"],
+    ["chrzestny", "Stanisław", "Galiński", "", "", "włościanin", ""],
+    ["chrzestna", "Malwina", "Bosaniuk", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko dziecka i ojca (Хантовичовъ, możliwe Хаптовичовъ), nazwisko panieńskie matki (Жиловскихъ, pierwsza litera niejasna, możliwe Окиловскихъ), imię i nazwisko chrzestnej (Мальвиною Босанюковою). Nad drukowanym „Крестьянъ” wpisano „Мѣщанъ”. Chrztu udzielił wikary, jego imię (Брони-/Стани-славомъ) i nazwisko niepewne."
+  }
+ ],
+ "inne": ""
+}

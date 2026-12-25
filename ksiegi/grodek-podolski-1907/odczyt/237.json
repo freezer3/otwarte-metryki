@@ -1,0 +1,185 @@
+{
+ "strony": [237, 238],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "141",
+   "str": [237],
+   "margines": "Паніевъ[?]",
+   "kolumny": ["30", "10"],
+   "tekst": ["… седьмаго …|Іюня … тридъ-|цатаго …|… м. Городкѣ|… ась дѣвица|по имени Маріанна|… конвульсіи", "Крестьянъ|Іосифа и [...]|[...] изъ Слобо-|дзяновъ Паневъ[?]|зак. суп. дочь|жила десять|лѣтъ", "… ея …|Станиславъ Доманскій|… викарный|похоронилъ Іюня[?]|тридцатаго[?] …|…"],
+   "data": "1907-06-30",
+   "data_aktu": "",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Marianna", "Panij", "", "10 lat", "panna", "Gródek"],
+    ["ojciec", "Józef", "Panij", "", "", "włościanin", ""],
+    ["matka", "", "Panij", "Słobodzian", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko wątpliwe: na marginesie Паніевъ[?], w tekście Паневъ[?]; forma Panij odtworzona z dopełniacza. Imię matki nieczytelne (może Tekla). Data pochówku niepewna, wygląda na 30 czerwca."
+  },
+  {
+   "typ": "Z",
+   "nr": "142",
+   "str": [237],
+   "margines": "Жиловскихъ[?]",
+   "kolumny": ["10", "7 м."],
+   "tekst": ["… седьмаго …|Іюля … деся-|таго …|… м. Городкѣ|… ась дѣвочка|по имени Розалія|… конвульсіи", "Крестьянъ|Лаврентія|и Агнешки|изъ Пиньков-|скихъ[?] Жилов-|скихъ[?] зак. суп.|дочь жила|семь мѣся-|цевъ", "… ея …|Доминикъ Кузьминскій|… Настоятель|похоронилъ Іюля|одиннадцатаго[?] …|…"],
+   "data": "1907-07-10",
+   "data_aktu": "1907-07-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Rozalia", "Żyłowska", "", "7 miesięcy", "", "Gródek"],
+    ["ojciec", "Wawrzyniec", "Żyłowski", "", "", "włościanin", ""],
+    ["matka", "Agnieszka", "Żyłowska", "Pińkowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko wątpliwe: Жиловскихъ lub Жилавскихъ. Nazwisko panieńskie matki niepewne. Dzień pochówku poprawiany w rękopisie, odczyt niepewny."
+  },
+  {
+   "typ": "Z",
+   "nr": "143",
+   "str": [237],
+   "margines": "Квасницевъ[?]",
+   "kolumny": ["11", "5."],
+   "tekst": ["… седьмаго …|Іюля … одинад-|цатаго …|… Яромиркѣ[?]|… ась дѣвочка|по имени Антонина|…", "Крестьянъ Ле-|она и Кароли-|ны изъ Корков-|скихъ[?] Квасни-|цевъ[?] зак. суп.|дочь жила|пять лѣтъ", "… ея …|Доминикъ Кузьминскій|… Настоятель|похоронилъ Іюля|тринадцатаго …|…"],
+   "data": "1907-07-11",
+   "data_aktu": "1907-07-13",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["zmarły", "Antonina", "Kwaśnic", "", "5 lat", "", "Jaromirka"],
+    ["ojciec", "Leon", "Kwaśnic", "", "", "włościanin", ""],
+    ["matka", "Karolina", "Kwaśnic", "Korkowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko wątpliwe: Квасницевъ[?], forma mianownika niepewna. Nazwisko panieńskie matki i nazwa wsi niepewne. Przyczyny śmierci nie wpisano."
+  },
+  {
+   "typ": "Z",
+   "nr": "144",
+   "str": [237],
+   "margines": "Петровскій",
+   "kolumny": ["12.", "54."],
+   "tekst": ["… седьмаго …|Іюля … двѣнад-|цатаго …|… Жищинцахъ|… ся Викентій|Петровскій|… старости", "Крестьянинъ, оста-|вилъ жену Леон-|тину изъ Новоже-|невскихъ[?], сыновъ|Феликса, Павла|и Іосифа доч.|Михалину и|Брониславу|жилъ пятьде-|сятъ четыре|года.", "… его …|Станиславъ Доманскій|… викарный|похоронилъ Іюля|четырнадцатаго …|…"],
+   "data": "1907-07-12",
+   "data_aktu": "1907-07-14",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Wincenty", "Petrowski", "", "54 lata", "włościanin", "Żyszczyńce"],
+    ["żona", "Leontyna", "Petrowska", "Nowożeniewska", "", "", ""],
+    ["syn", "Feliks", "Petrowski", "", "", "", ""],
+    ["syn", "Paweł", "Petrowski", "", "", "", ""],
+    ["syn", "Józef", "Petrowski", "", "", "", ""],
+    ["córka", "Michalina", "Petrowska", "", "", "", ""],
+    ["córka", "Bronisława", "Petrowska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie żony niepewne: Новоженевскихъ[?], pierwsza litera może być К."
+  },
+  {
+   "typ": "Z",
+   "nr": "145",
+   "str": [237],
+   "margines": "Осинскихъ[?]",
+   "kolumny": ["17.", "18."],
+   "tekst": ["… седьмаго …|Іюля … семь-|надцатаго …|… м. Кузьминѣ|… ся младенецъ[?]|по имени Францъ|… чахотки", "Крестьянъ|Викентія и|Маріи изъ Крако-|винскихъ[?] Осинь-|скихъ[?] зак. суп.|сынъ жилъ|восемнад-|цать лѣтъ", "… его …|Станиславъ Доманскій|… викарный|похоронилъ Іюля|девятнадцатаго …|…"],
+   "data": "1907-07-17",
+   "data_aktu": "1907-07-19",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["zmarły", "Franciszek", "Osiński", "", "18 lat", "", "Kuźmin"],
+    ["ojciec", "Wincenty", "Osiński", "", "", "włościanin", ""],
+    ["matka", "Maria", "Osińska", "Krakowińska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko zmarłego wątpliwe: Осинскихъ[?]. Nazwisko panieńskie matki niepewne. Zmarły określony słowem младенецъ[?] mimo wieku 18 lat."
+  },
+  {
+   "typ": "Z",
+   "nr": "146",
+   "str": [238],
+   "margines": "Бурликовъ[?]",
+   "kolumny": ["17.", "1 г."],
+   "tekst": ["… седьмаго …|Іюля … семь-|надцатаго …|… Людвиковкѣ[?]|… ся младенецъ|по имени Анна|…", "Крестьянъ|Рафаила и|Гонораты|изъ Врублевъ[?]|Бурликовъ[?] зак.|суп. дочь жила|одинъ годъ", "… ея …|Доминикъ Кузьминскій|… Настоятель|похоронилъ Іюля|девятнадцатаго …|…"],
+   "data": "1907-07-17",
+   "data_aktu": "1907-07-19",
+   "miejsce": "Ludwikówka",
+   "osoby": [
+    ["zmarły", "Anna", "Burlik", "", "1 rok", "", "Ludwikówka"],
+    ["ojciec", "Rafał", "Burlik", "", "", "włościanin", ""],
+    ["matka", "Honorata", "Burlik", "Wróbel", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko wątpliwe: Бурликовъ[?]. Nazwisko panieńskie matki niepewne (Wróbel lub Wróblewska). Nazwa wsi niepewna. Przyczyny śmierci nie wpisano."
+  },
+  {
+   "typ": "Z",
+   "nr": "147",
+   "str": [238],
+   "margines": "Горчицовъ",
+   "kolumny": ["17.", "13"],
+   "tekst": ["… седьмаго …|Іюля … семь-|надцатаго …|… Людвиковкѣ[?]|утонулъ нечаянно|въ рѣкѣ Смотричѣ|~~отъ~~ мальчикъ по имени Петръ", "Крестьянъ Ива-|на и Маріанны|изъ Овецкихъ[?] Гор-|чицовъ зак. суп.|сынъ жилъ|тринадцать|лѣтъ.-", "… его …|Станиславъ Доманскій|… викарный|похоронилъ Іюля|девятнадцатаго …|…"],
+   "data": "1907-07-17",
+   "data_aktu": "1907-07-19",
+   "miejsce": "Ludwikówka",
+   "osoby": [
+    ["zmarły", "Piotr", "Gorczyca", "", "13 lat", "", "Ludwikówka"],
+    ["ojciec", "Jan", "Gorczyca", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Gorczyca", "Owiecka", "", "włościanka", ""]
+   ],
+   "uwagi": "Utonął przypadkowo w rzece Smotrycz; drukowane słowa скончал i отъ przekreślone. Nazwisko panieńskie matki i nazwa wsi niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "148",
+   "str": [238],
+   "margines": "Корчаковскихъ",
+   "kolumny": ["24.", "10 м."],
+   "tekst": ["… седьмаго …|Іюля … двад-|цать четвертаго …|… Новомъ Порѣчьѣ|… ся младенецъ|по имени Михаилъ|… поноса.-", "Крестьянъ Ан-|тона и Эми-|ліи изъ Пховонев-|скихъ[?] Корчаков-|скихъ зак. суп.|сынъ жилъ де-|сять мѣсяцевъ", "… его …|Станиславъ Доманскій|… викарный|похоронилъ Іюля|двадцать пятаго[?] …|…"],
+   "data": "1907-07-24",
+   "data_aktu": "1907-07-25",
+   "miejsce": "Nowe Porzecze",
+   "osoby": [
+    ["zmarły", "Michał", "Korczakowski", "", "10 miesięcy", "", "Nowe Porzecze"],
+    ["ojciec", "Antoni", "Korczakowski", "", "", "włościanin", ""],
+    ["matka", "Emilia", "Korczakowska", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki bardzo niepewne: Пховоневскихъ[?], dlatego pominięte w wykazie osób. Dzień pochówku niepewny."
+  },
+  {
+   "typ": "Z",
+   "nr": "149",
+   "str": [238],
+   "margines": "Шафранскихъ",
+   "kolumny": ["25.", "1/3 м."],
+   "tekst": ["… седьмаго …|Іюля … двад-|цать пятаго …|… м. Городкѣ|… ся дѣвочка по|имени Вероника|… конвульсіи.", "Крестьянъ|Каспра[?] и Ви-|кторіи изъ|Внуковскихъ|Шафранскихъ|зак. суп. дочь|жила одинъ|годъ и три|мѣсяца", "… ея …|Станиславъ Доманскій|… викарный|похоронилъ Іюля|двадцать седьмаго …|…"],
+   "data": "1907-07-25",
+   "data_aktu": "1907-07-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Weronika", "Szafrańska", "", "1 rok 3 miesiące", "", "Gródek"],
+    ["ojciec", "Kasper", "Szafrański", "", "", "włościanin", ""],
+    ["matka", "Wiktoria", "Szafrańska", "Wnukowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Imię ojca niepewne: Каспра[?]."
+  },
+  {
+   "typ": "Z",
+   "nr": "150",
+   "str": [238],
+   "margines": "Кашельковъ[?]",
+   "kolumny": ["27.", "2/3 м."],
+   "tekst": ["… седьмаго …|Іюля … двадцать|седьмаго …|… м. Городкѣ|… ся младенецъ|по имени Августинъ|…", "Крестьянъ Ан-|тона и Веро-|ники изъ Войце-|ховскихъ[?] Каше-|льковъ[?] зак. суп.|сынъ жилъ|два года и|три мѣся-|ца.-", "… его …|Станиславъ Доманскій|… викарный|похоронилъ Іюля|двадцать восьмаго …|…"],
+   "data": "1907-07-27",
+   "data_aktu": "1907-07-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Augustyn", "Kaszelek", "", "2 lata 3 miesiące", "", "Gródek"],
+    ["ojciec", "Antoni", "Kaszelek", "", "", "włościanin", ""],
+    ["matka", "Weronika", "Kaszelek", "Wojciechowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko wątpliwe: Кашельковъ[?], może Кашалковъ lub Кошельковъ. Nazwisko panieńskie matki niepewne. Przyczyny śmierci nie wpisano."
+  }
+ ],
+ "inne": ""
+}

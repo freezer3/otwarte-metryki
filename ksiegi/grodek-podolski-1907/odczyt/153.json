@@ -1,0 +1,106 @@
+{
+ "strony": [153, 154],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "371",
+   "str": [153, 154],
+   "margines": "Прокцинскихъ[?]",
+   "kolumny": ["193", "", "16", "26"],
+   "tekst": ["… седьмого …|Декабря двадцать шестого …|…|…|… Флоріянъ[?] … [...]|фомъ Садовскимъ наст. …|…", "… Городокской волости|[...]іяна и Юліи изъ Ленговъ|[...]цинскихъ[?] … сынъ|… ійся …|… Декабря шеснадцатаго|… м. Городкѣ|…", "…|… Петръ|Ленга съ Викторіею|Орловскою дѣвицею."],
+   "data": "1907-12-16",
+   "data_aktu": "1907-12-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Florian", "Prokciński", "", "", "", ""],
+    ["ojciec", "", "Prokciński", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Prokcińska", "Lenga", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Lenga", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Orłowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka odczytane z marginesu, niepewne (Prokciński?); w kolumnie rodziców początek nazwiska ukryty w zszyciu. Imię ojca widoczne tylko w końcówce „-іяна” (np. Marian lub Florian). Imię dziecka odczytane jako Florian, niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "372",
+   "str": [153, 154],
+   "margines": "Лукашевичовъ",
+   "kolumny": ["", "179", "20", "27"],
+   "tekst": ["… седмого …|Декабря двадцать седьмого …|…|…|… Антонина … [...]|славомъ Домановскимъ[?] …|…", "… Австрійскихъ подданыхъ|[...]альберта и Эмиліи изъ Мазяковъ[?]|[...]кашевичовъ … дочь|… аяся …|… Декабря двадцатаго|… м. Купинѣ|…", "…|… Андрей Ка-|дотъ[?] съ Наталіею[?]|Крыльскою[?] дѣвицею"],
+   "data": "1907-12-20",
+   "data_aktu": "1907-12-27",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Antonina", "Łukaszewicz", "", "", "", ""],
+    ["ojciec", "Wojciech", "Łukaszewicz", "", "", "poddany austriacki", ""],
+    ["matka", "Emilia", "Łukaszewicz", "Maziak", "", "poddana austriacka", ""],
+    ["chrzestny", "Andrzej", "Kadot", "", "", "włościanin", ""],
+    ["chrzestna", "Natalia", "Krylska", "", "", "panna", ""]
+   ],
+   "uwagi": "Początek imienia ojca ukryty w zszyciu: „[...]альберта”, zapewne Walbert/Wojciech. Niepewne nazwisko panieńskie matki (Maziak?), nazwisko chrzestnego (Kadot?) oraz imię i nazwisko chrzestnej (Natalia Krylska?)."
+  },
+  {
+   "typ": "U",
+   "nr": "373",
+   "str": [153, 154],
+   "margines": "Юцишиныхъ[?]",
+   "kolumny": ["194", "", "26", "30"],
+   "tekst": ["… седьмого …|Декабря тридцатаго …|…|…|… Иванъ … [...]|славомъ Домановскимъ[?] …|…", "… Городокской волости|Михаила и Францишки изъ Крамарчуковъ[?]|Юцишиныхъ[?] … сынъ|… ійся …|… Декабря двадцать шестого|… м. Городкѣ|…", "…|… Петръ|Горчица[?] съ Петро-|неліею Франца|Мазура супругою.-"],
+   "data": "1907-12-26",
+   "data_aktu": "1907-12-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Juciszyn", "", "", "", ""],
+    ["ojciec", "Michał", "Juciszyn", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Juciszyn", "Kramarczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Horczyca", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Mazur", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka (Juciszyn?), nazwiska panieńskiego matki (Kramarczuk?) i nazwiska chrzestnego (Horczyca/Gorczyca?)."
+  },
+  {
+   "typ": "U",
+   "nr": "374",
+   "str": [153, 154],
+   "margines": "Борвытовъ[?]",
+   "kolumny": ["", "180", "24", "30"],
+   "tekst": ["… седьмого …|Декабря тридцатаго …|…|…|… Юлія … [...]|славомъ Домановскимъ[?] …|…", "… Городокской волости|Станислава и Терезы[?] изъ Слободзяновъ|Борвытовъ[?] … дочь|… аяся …|… Декабря двадцать четвертаго|… м. Городкѣ|…", "…|… Антонъ|Малецкій съ Еленою|Станислава Копыця[?]|ка[?] супругою.-"],
+   "data": "1907-12-24",
+   "data_aktu": "1907-12-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Borwyt", "", "", "", ""],
+    ["ojciec", "Stanisław", "Borwyt", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Teresa", "Borwyt", "Słobodzian", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Malecki", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Kopyciak", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka (Borwyt? możliwe też Borowyt, Boryt), imienia matki (Teresa?) i nazwiska chrzestnej (Kopyciak?)."
+  },
+  {
+   "typ": "U",
+   "nr": "375",
+   "str": [153, 154],
+   "margines": "Козеевъ[?]",
+   "kolumny": ["195", "", "30", "31"],
+   "tekst": ["… седьмого …|Декабря тридцать перваго …|…|…|… Францъ … Іоси|фомъ Садовскимъ настоятелемъ …|…", "… Городокской волости|Каспра и Агнешки изъ Люшневскихъ[?]|Козеевъ[?] … сынъ|… ійся …|… Декабря тридцатаго|… м. Городкѣ|…", "…|… Павелъ|Войтовичъ съ|Францишкою Ста-|нислава Войтови|ча супругою.-"],
+   "data": "1907-12-30",
+   "data_aktu": "1907-12-31",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Koziej", "", "", "", ""],
+    ["ojciec", "Kasper", "Koziej", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Koziej", "Luszniewska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Paweł", "Wojtowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Wojtowicz", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka (Koziej? w zapisie „Козеевъ”, możliwe też Kozieja) i nazwiska panieńskiego matki (Luszniewska? możliwe też Leszniewska)."
+  }
+ ],
+ "inne": "Настоятель Городок[...]|скаго[?] Рим. Кат. Кост. Ксендзъ Іосифъ Садовскій | [pieczęć:] SIGILLUM ECCLES[...]ROCHIALIS GRODICENSIS[?]"
+}

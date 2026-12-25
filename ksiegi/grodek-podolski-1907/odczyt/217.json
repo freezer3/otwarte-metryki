@@ -1,0 +1,181 @@
+{
+ "strony": [217, 218],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "41",
+   "str": [217],
+   "margines": "Мазуръ",
+   "kolumny": ["22.", "65."],
+   "tekst": ["… седьмого … | Февраля … двадцать | второго … | … Завадинцахъ | …ся Яковъ Мазуръ | бывъ пріобщенъ Св. Таинъ | … старости", "Крестьянинъ | имѣвшій отъ | роду шестьдесятъ | пять лѣтъ оста- | вилъ жену Францишку[?] | изъ [...] | сына отъ 1го брака[?] | Антона, доч. Марь- | янну и Францишку.", "… его … | Станиславъ Доманевскій[?] | … Викарный | сего года Февраля | двадцать четвертаго … | …"],
+   "data": "1907-02-22",
+   "data_aktu": "1907-02-24",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["zmarły", "Jakub", "Mazur", "", "65 lat", "włościanin", "Zawadyńce"],
+    ["żona", "Franciszka", "Mazur", "", "", "", ""],
+    ["syn", "Antoni", "Mazur", "", "", "", ""],
+    ["córka", "Marianna", "Mazur", "", "", "", ""],
+    ["córka", "Franciszka", "Mazur", "", "", "", ""]
+   ],
+   "uwagi": "Numer wpisu częściowo zasłonięty w zgięciu księgi, ustalony z kolejności. Fragment o żonie i dzieciach (słowa po „Францишку”, prawdopodobnie „z 1. małżeństwa”) słabo czytelny."
+  },
+  {
+   "typ": "Z",
+   "nr": "42",
+   "str": [217],
+   "margines": "Гандзиновъ[?]",
+   "kolumny": ["23.", "2."],
+   "tekst": ["… седьмого … | Февраля … двадцать | третьяго … | … Завадинцахъ | …ся младенецъ | по имени Андрей. | … коклюша.", "Крестьянъ Ни- | колая и Агнеш- | ки изъ Огродниковъ[?] | Гандзиновъ[?] зак. | суп. сынъ жилъ | два года.", "… его … | Станиславъ Доманевскій[?] | … Викарный | сего года Февраля | двадцать четвертаго[?] … | …"],
+   "data": "1907-02-23",
+   "data_aktu": "1907-02-24",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["zmarły", "Andrzej", "Gandzin", "", "2 lata", "", "Zawadyńce"],
+    ["ojciec", "Mikołaj", "Gandzin", "", "", "włościanin", ""],
+    ["matka", "Agnieszka", "Gandzin", "Ogrodnik", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko zmarłego (Gandzin?) bardzo niepewne, zarówno na marginesie, jak i w tekście; nazwisko panieńskie matki (Ogrodnik?) i dzień pogrzebu niepewne. Numer wpisu częściowo zasłonięty."
+  },
+  {
+   "typ": "Z",
+   "nr": "43",
+   "str": [217],
+   "margines": "Билыкъ[?]",
+   "kolumny": ["24.", "36."],
+   "tekst": ["… седьмого … | Февраля … двадцать | четвертаго … | … Завадинцахъ | …ась Агнешка изъ | Билыковъ[?] Билыкъ[?] | … простуды", "Крестьянка вдова | имѣвшая отъ | роду тридцать | шесть лѣтъ | оставила сына | Михаила. —", "… ея … | Станиславъ Доманевскій[?] | … Викарный | сего года Февраля | двадцать шестого … | …"],
+   "data": "1907-02-24",
+   "data_aktu": "1907-02-26",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["zmarły", "Agnieszka", "Biłyk", "Biłyk", "36 lat", "wdowa, włościanka", "Zawadyńce"],
+    ["syn", "Michał", "Biłyk", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko i nazwisko panieńskie (Biłyk?) niepewne; w tekście oba wyglądają podobnie. Numer wpisu częściowo zasłonięty."
+  },
+  {
+   "typ": "Z",
+   "nr": "44",
+   "str": [217],
+   "margines": "Русяновская[?]",
+   "kolumny": ["25.", "59."],
+   "tekst": ["… седьмого … | Февраля … двадцать | пятаго … | … Завадинцахъ | …ась Эмилія изъ | Головецкихъ[?] Русяновская[?] | … чахотки", "Крестьянка имѣ- | вшая отъ роду | пятьдесятъ девять | лѣтъ оставила | мужа Андрея", "… ея … | Доминикъ[?] Кузьминскій[?] | … Настоятель | сего года Февраля | двадцать седьмого … | …"],
+   "data": "1907-02-25",
+   "data_aktu": "1907-02-27",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["zmarły", "Emilia", "Rusianowska", "Hołowecka", "59 lat", "włościanka", "Zawadyńce"],
+    ["mąż", "Andrzej", "Rusianowski", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: Rusianowska lub Rusinowska; nazwisko panieńskie (Hołowecka?) niepewne. Numer wpisu częściowo zasłonięty."
+  },
+  {
+   "typ": "Z",
+   "nr": "45",
+   "str": [217],
+   "margines": "Пушковъ[?]",
+   "kolumny": ["25.", "8."],
+   "tekst": ["… седьмого … | Февраля … двадцать | пятаго — … | … м. Городкѣ | …ся младенецъ | по имени Петръ | … простуды", "Крестьянъ Нико- | лая и Тересы[?] | изъ Пташниковъ[?] | Пушковъ[?] зак. суп. | сынъ жилъ | восемь лѣтъ", "… его … | Станиславъ Доманевскій[?] | … Викарный | сего года Февраля | двадцать седьмого[?] … | …"],
+   "data": "1907-02-25",
+   "data_aktu": "1907-02-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Piotr", "Puszek", "", "8 lat", "", "Gródek"],
+    ["ojciec", "Mikołaj", "Puszek", "", "", "włościanin", ""],
+    ["matka", "Teresa", "Puszek", "Ptasznik", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko zmarłego bardzo niepewne (Пушковъ? – Puszek lub Puszko), margines słabo czytelny. Niepewne także imię matki (Teresa?), jej nazwisko panieńskie (Ptasznik?) i dzień pogrzebu."
+  },
+  {
+   "typ": "Z",
+   "nr": "46",
+   "str": [218],
+   "margines": "Бальскихъ[?]",
+   "kolumny": ["25.", "7."],
+   "tekst": ["… седьмого … | Февраля … двадцать | пятаго … | … Новоселки[?] | …ась дѣвочка | по имени Розалія | … коклюша", "Крестьянъ Іоси- | фа и Марьянны | изъ Слободяновъ | Бальскихъ[?] зак. суп. | дочь жила семь | лѣтъ.", "… ея … | Станиславъ Доманевскій[?] | … Викарный | сего года Февраля | двадцать седьмого … | …"],
+   "data": "1907-02-25",
+   "data_aktu": "1907-02-27",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["zmarły", "Rozalia", "Balska", "", "7 lat", "", "Nowosiółka"],
+    ["ojciec", "Józef", "Balski", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Balska", "Słobodzian", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: Balska lub Bielska."
+  },
+  {
+   "typ": "Z",
+   "nr": "47",
+   "str": [218],
+   "margines": "Шуневскихъ[?]",
+   "kolumny": ["26.", "7 м."],
+   "tekst": ["… седьмого … | Февраля … двадцать | шестого … | … Жищинцахъ | …ась дѣвочка | по имени Францишка | … коклюша", "Крестьянъ Ива- | на и Францишки | изъ Шатырскихъ[?] | Шуневскихъ[?] зак. | суп. дочь жила | семь мѣсяцевъ", "… ея … | Станиславъ Доманевскій[?] | … Викарный | сего года Февраля | двадцать седьмого … | …"],
+   "data": "1907-02-26",
+   "data_aktu": "1907-02-27",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Franciszka", "Szuniewska", "", "7 miesięcy", "", "Żyszczyńce"],
+    ["ojciec", "Jan", "Szuniewski", "", "", "włościanin", ""],
+    ["matka", "Franciszka", "Szuniewska", "Szatyrska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne (Szuniewska? Szulewska? Szczuniewska?), nazwisko panieńskie matki także niepewne (Szatyrska? Szaturska?). Zapewne siostra zmarłej z wpisu 48."
+  },
+  {
+   "typ": "Z",
+   "nr": "48",
+   "str": [218],
+   "margines": "Шуневскихъ[?]",
+   "kolumny": ["27.", "12."],
+   "tekst": ["… седьмого … | Февраля … двадцать | седьмого … | … Жищинцахъ | …ась дѣвочка по | имени Анна | … коклюша", "Крестьянъ Ивана | и Францишки изъ | Шатырскихъ[?] Шу- | невскихъ[?] зак. суп. | дочь жила | двѣнадцать | лѣтъ. —", "… ея … | Станиславъ Доманевскій[?] | … Викарный | сего года Февраля | двадцать девятаго[?] … | …"],
+   "data": "1907-02-27",
+   "data_aktu": "",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Anna", "Szuniewska", "", "12 lat", "", "Żyszczyńce"],
+    ["ojciec", "Jan", "Szuniewski", "", "", "włościanin", ""],
+    ["matka", "Franciszka", "Szuniewska", "Szatyrska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne (Szuniewska? Szulewska? Szczuniewska?), nazwisko panieńskie matki także niepewne (Szatyrska? Szaturska?). Zapewne siostra zmarłej z wpisu 47. Dzień pogrzebu wygląda na 29 lutego, a taka data w 1907 r. nie istniała."
+  },
+  {
+   "typ": "Z",
+   "nr": "49",
+   "str": [218],
+   "margines": "Слободяновъ",
+   "kolumny": ["28.", "2г. 6м."],
+   "tekst": ["… седьмого … | Февраля … двадцать | восьмого … | … м. Городкѣ | …ась дѣвочка по | имени Тереса | … поноса", "Крестьянъ Ста- | нислава и Анны | изъ Коттерндзковъ[?] | Слободяновъ зак. | суп. дочь жила | два года шесть | мѣсяцевъ —", "… ея … | Станиславъ Доманевскій[?] | … Викарный | сего года Февраля | двадцать девятаго[?] … | …"],
+   "data": "1907-02-28",
+   "data_aktu": "",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Teresa", "Słobodzian", "", "2 lata 6 miesięcy", "", "Gródek"],
+    ["ojciec", "Stanisław", "Słobodzian", "", "", "włościanin", ""],
+    ["matka", "Anna", "Słobodzian", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki nieustalone (zapis podobny do „Коттерндзковъ”). Dzień pogrzebu wygląda na 29 lutego, a taka data w 1907 r. nie istniała."
+  },
+  {
+   "typ": "Z",
+   "nr": "50",
+   "str": [218],
+   "margines": "Вроновъ[?]",
+   "kolumny": ["1.", "1г. 3м."],
+   "tekst": ["… седьмого … | Марта … пер- | ваго — … | … | …ся младенецъ | по имени Іосифъ | … конвульсій", "Крестьянъ Ан- | тона и Софіи | изъ Синевскихъ[?] | Вроновъ[?] зак. суп. | сынъ жилъ одинъ | годъ и три м-ца.", "… его … | Станиславъ Доманевскій[?] | … Викарный | сего года Марта | второго … | …"],
+   "data": "1907-03-01",
+   "data_aktu": "1907-03-02",
+   "miejsce": "",
+   "osoby": [
+    ["zmarły", "Józef", "Wrona", "", "1 rok 3 miesiące", "", ""],
+    ["ojciec", "Antoni", "Wrona", "", "", "włościanin", ""],
+    ["matka", "Zofia", "Wrona", "Siniewska", "", "włościanka", ""]
+   ],
+   "uwagi": "Miejsce zgonu nie wpisane. Nazwisko w dopełniaczu l. mn. „Вроновъ”, forma podstawowa Wrona lub Wron niepewna; nazwisko panieńskie matki (Siniewska?) niepewne."
+  }
+ ],
+ "inne": ""
+}

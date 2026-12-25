@@ -1,0 +1,107 @@
+{
+ "strony": [70, 71],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "166",
+   "str": [70, 71],
+   "margines": "Возницкихъ[?]",
+   "kolumny": ["83", "\"", "27", "27"],
+   "tekst": ["… седьмого …|Мая двадцать седьмого …|… Ювіянъ[?] … Фран[?]|славомъ Доманевскимъ вик. …", "… Ярмолинецкой волости|Валеріяна[?] и Антонины изъ Слободзяновъ[?]|Возницкихъ … Сынъ|…ійся …|… Мая двадцать седьмого|… м. Городкѣ|…", "…|… Павелъ|Кипчукъ[?] съ Ѳеофи-|лею[?] Возницкою."],
+   "data": "1907-05-27",
+   "data_aktu": "1907-05-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julian", "Woźnicki", "", "", "", ""],
+    ["ojciec", "Walerian", "Woźnicki", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Antonina", "Woźnicka", "Słobodzian", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Paweł", "Kipczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Teofila", "Woźnicka", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt: imię dziecka (Ювіянъ, prawdopodobnie Julian), imię ojca, nazwisko panieńskie matki, nazwisko chrzestnego (Kipczuk?) i imię chrzestnej. Imię księdza wikarego częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "167",
+   "str": [70, 71],
+   "margines": "Хиловскихъ[?]",
+   "kolumny": ["84", "\"", "27", "28"],
+   "tekst": ["… седьмого …|Мая двадцать восьмого …|… Станиславъ … Фран[?]|славомъ Доманевскимъ вик. …", "… Купинской волости|Іосифа и Ѳеодоніи[?] изъ Тустановскихъ|Хиловскихъ[?] … Сынъ|…ійся …|… Мая двадцать седьмого|… м. Купинѣ|…", "…|… Антонъ|Тустановскій съ|Маріею Яковая[?]|Тустановского|супругою."],
+   "data": "1907-05-27",
+   "data_aktu": "1907-05-28",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Stanisław", "Chiłowski", "", "", "", ""],
+    ["ojciec", "Józef", "Chiłowski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Teodozja", "Chiłowska", "Tustanowska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Antoni", "Tustanowski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Tustanowska", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Niepewny odczyt: pierwsza litera nazwiska dziecka (Chiłowski? Żyłowski?), imię matki (Teodozja?) oraz imię męża chrzestnej (Jakub?)."
+  },
+  {
+   "typ": "U",
+   "nr": "168",
+   "str": [70, 71],
+   "margines": "Овсяковъ[?]",
+   "kolumny": ["\"", "84", "30", "31"],
+   "tekst": ["… седьмого …|Мая тридцать перваго …|… Петронелія[?] … Фран[?]|славомъ Доманевскимъ вик. …", "… Городокской волости|Іова[?] и Терезы изъ Казимирчу-|ковъ Овсяковъ[?] … дочь|…аяся …|… Мая тридцатаго|… м. Городкѣ|…", "…|… Антонъ|Казимирчукъ съ|Викторіею Ивана|Казачинскаго супру-|гою. —"],
+   "data": "1907-05-30",
+   "data_aktu": "1907-05-31",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Petronela", "Owsiak", "", "", "", ""],
+    ["ojciec", "Hiob", "Owsiak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Teresa", "Owsiak", "Kazimirczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Kazimirczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Kazaczyńska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko dziecka (na marginesie jakby Овсяковъ, w kolumnie rodziców jakby Оваяковъ/Овсяковъ) oraz imię ojca, którego początek jest ukryty w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "169",
+   "str": [70, 71],
+   "margines": "Водзянскихъ[?]",
+   "kolumny": ["\"", "85", "30", "1.|Іюнь"],
+   "tekst": ["… седьмого …|Іюня перваго …|… Адольфина … Іос[...]|Садовскимъ[?] наст. Кумановска…", "… Кузьминской волости|Ивана[?] и Анны изъ Улановичовъ[?]|Водзянскихъ … дочь|…аяся …|… Мая тридцать перваго|… с. Кузьминской Слободкѣ|…", "…|… Иванъ Сар-|новскій съ Леонар-|дою Чайковскою."],
+   "data": "1907-05-31",
+   "data_aktu": "1907-06-01",
+   "miejsce": "Słobódka Kuźmińska",
+   "osoby": [
+    ["dziecko", "Adolfina", "Wodziańska", "", "", "", ""],
+    ["ojciec", "Jan", "Wodziański", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Wodziańska", "Ulanowicz", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Sarnowski", "", "", "włościanin", ""],
+    ["chrzestna", "Leonarda", "Czajkowska", "", "", "", ""],
+    ["ksiądz", "Józef", "Sadowski", "", "", "proboszcz", "Kumanów"]
+   ],
+   "uwagi": "Sprzeczne daty urodzenia: w kolumnie liczbowej 30, w tekście 31 maja (przyjęto datę z tekstu). Niepewny odczyt: nazwisko dziecka, imię ojca, nazwisko panieńskie matki oraz nazwisko księdza; imię księdza (Józef?) częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "170",
+   "str": [70, 71],
+   "margines": "Францкевичъ[?]",
+   "kolumny": ["85", "\"", "31", "3"],
+   "tekst": ["… седьмого …|Іюня третьяго …|… Ришардъ … Фран[?]|славомъ Доманевскимъ вик. …", "~~…~~ Мѣщанъ Подольской губ. Каменецк. уѣз.|Владислава и Елены[?] изъ Прушинскихъ[?]|Францкевичовъ[?] … Сынъ|…ійся …|… Апрѣля[?] третьяго|… м. Городкѣ|…", "…|… Генрихъ[?]|и Софія Зингрод-|ская[?] дѣвица. —"],
+   "data": "",
+   "data_aktu": "1907-06-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Ryszard", "Franckiewicz", "", "", "", ""],
+    ["ojciec", "Władysław", "Franckiewicz", "", "", "mieszczanin", "powiat kamieniecki, gubernia podolska"],
+    ["matka", "Helena", "Franckiewicz", "Pruszyńska", "", "mieszczanka", "powiat kamieniecki, gubernia podolska"],
+    ["chrzestny", "Henryk", "Zingrodzki", "", "", "", ""],
+    ["chrzestna", "Zofia", "Zingrodzka", "", "", "panna", ""]
+   ],
+   "uwagi": "Sprzeczne daty urodzenia: w kolumnie liczbowej 31 (zapewne maja), w tekście trzeci dzień miesiąca odczytanego niepewnie jako kwiecień; datę urodzenia pozostawiono pustą. Drukowane słowo „Крестьянъ” przekreślone, nad nim wpisano „Мѣщанъ”. Niepewny odczyt: nazwisko dziecka, imię i nazwisko panieńskie matki, imię chrzestnego oraz nazwisko chrzestnych (Zingrodzki?)."
+  }
+ ],
+ "inne": ""
+}

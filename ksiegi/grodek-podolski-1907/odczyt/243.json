@@ -1,0 +1,198 @@
+{
+ "strony": [243, 244],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "171",
+   "str": [243],
+   "margines": "Миговъ[?]",
+   "kolumny": ["10.", "9."],
+   "tekst": ["… седьмого …|Октября … десята-|го …|… Бедриковцахъ|… ась дѣвочка|по имени Антонина|… горячки", "Крестьянъ Ива-|на и Петроне-|ли изъ Бѣлоу-|совъ[?] Миговъ[?]|зак. суп. дочь|жила девять|лѣтъ", "… сей …|Станиславъ Доманевскій|… викарный|похоронилъ Октяб-|ря двѣнадцатаго …|…"],
+   "data": "1907-10-10",
+   "data_aktu": "1907-10-12",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["zmarły", "Antonina", "Migów[?]", "", "9 lat", "córka Jana", ""],
+    ["ojciec", "Jan", "Migów[?]", "", "", "włościanin", ""],
+    ["matka", "Petronela", "Migów[?]", "Biłous[?]", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska zmarłej (Миговъ, może forma od „Mig”) oraz nazwiska panieńskiego matki. Przyczyna śmierci: gorączka."
+  },
+  {
+   "typ": "Z",
+   "nr": "172",
+   "str": [243],
+   "margines": "Грабовская",
+   "kolumny": ["10", "37."],
+   "tekst": ["… седьмого …|Октября … десятаго|…|… Жищинцахъ|… ась Марія изъ|Чаховскихъ[?] Грабовская|… чахотки", "Крестьянка жив-|шая отъ роду|тридцать семь|лѣтъ оставила|мужа Іосифа|сынов. Казимира|Станислава, доч.|Ядвигу, Елену[?] и|Софію. —", "… сей …|Станиславъ Доманевскій|… викарный|похоронилъ Октября|двѣнадцатаго …|…"],
+   "data": "1907-10-10",
+   "data_aktu": "1907-10-12",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Maria", "Grabowska", "Czachowska[?]", "37 lat", "włościanka", ""],
+    ["mąż", "Józef", "Grabowski", "", "", "", ""],
+    ["syn", "Kazimierz", "Grabowski", "", "", "", ""],
+    ["syn", "Stanisław", "Grabowski", "", "", "", ""],
+    ["córka", "Jadwiga", "Grabowska", "", "", "", ""],
+    ["córka", "Helena[?]", "Grabowska", "", "", "", ""],
+    ["córka", "Zofia", "Grabowska", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego zmarłej (Чаховскихъ) i imienia córki (Елену). Przyczyna śmierci: suchoty."
+  },
+  {
+   "typ": "Z",
+   "nr": "173",
+   "str": [243],
+   "margines": "Цебенева[?]",
+   "kolumny": ["19.", "1. 6 m[?]"],
+   "tekst": ["… седьмого …|Октября … девят-|надцатаго …|… м. Городкѣ|… ась дѣвочка|по имени Вероника|… конвульсіи", "Крестьянъ|Якова и Юліи|изъ Чарнецкихъ|Цебеневъ[?] зак.|суп. дочь жила|одинъ годъ и|шесть мѣся-|цевъ. —", "… сей …|Станиславъ Доманевскій|… викарный|похоронилъ Октября|двадцать перваго …|…"],
+   "data": "1907-10-19",
+   "data_aktu": "1907-10-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Weronika", "Cebeń[?]", "", "1 rok 6 miesięcy", "córka Jakuba", ""],
+    ["ojciec", "Jakub", "Cebeń[?]", "", "", "włościanin", ""],
+    ["matka", "Julia", "Cebeń[?]", "Czarnecka", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska zmarłej (na marginesie Цебенева[?], w tekście Цебеневъ[?]). Przyczyna śmierci: konwulsje."
+  },
+  {
+   "typ": "Z",
+   "nr": "174",
+   "str": [243],
+   "margines": "Милецкая[?]",
+   "kolumny": ["22", "60."],
+   "tekst": ["… седьмого …|Октября … двад-|цать второго …|… Бедриковцахъ|… ась Елена изъ|Собковичей[?] Милецкая[?]|… старости", "Крестьянка вдо-|ва жившая|отъ роду шесть-|десятъ лѣтъ|оставила сын.|Ивана и Викентія[?]|доч. Малгоржату,|Викторію и Анто-|нину. —", "… сей …|Станиславъ Доманевскій|… викарный|похоронилъ Октября|двадцать третьяго …|…"],
+   "data": "1907-10-22",
+   "data_aktu": "1907-10-23",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["zmarły", "Helena", "Milecka[?]", "Sobkowicz[?]", "60 lat", "włościanka, wdowa", ""],
+    ["syn", "Jan", "Milecki[?]", "", "", "", ""],
+    ["syn", "Wincenty[?]", "Milecki[?]", "", "", "", ""],
+    ["córka", "Małgorzata", "Milecka[?]", "", "", "", ""],
+    ["córka", "Wiktoria", "Milecka[?]", "", "", "", ""],
+    ["córka", "Antonina", "Milecka[?]", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska zmarłej (Милецкая), jej nazwiska panieńskiego (Собковичей) i imienia syna (Викентія). Przyczyna śmierci: starość."
+  },
+  {
+   "typ": "Z",
+   "nr": "175",
+   "str": [243],
+   "margines": "Билецкая[?]",
+   "kolumny": ["26", "37."],
+   "tekst": ["… седьмого …|Октября … двад-|цать шестого …|… Кременной|… ась Эмилія|изъ Чайковскихъ[?] Билецкая[?]|…", "Крестьянка оста-|вила мужа|Николая, сынов.|Игнатія, Адама|и Іосифа, жила|тридцать семь|лѣтъ. —", "… сей …|Станиславъ Доманевскій|… викарный|похоронилъ Октября|двадцать седьмого …|…"],
+   "data": "1907-10-26",
+   "data_aktu": "1907-10-27",
+   "miejsce": "Kremienna",
+   "osoby": [
+    ["zmarły", "Emilia", "Bilecka[?]", "Czajkowska[?]", "37 lat", "włościanka", ""],
+    ["mąż", "Mikołaj", "Bilecki[?]", "", "", "", ""],
+    ["syn", "Ignacy", "Bilecki[?]", "", "", "", ""],
+    ["syn", "Adam", "Bilecki[?]", "", "", "", ""],
+    ["syn", "Józef", "Bilecki[?]", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska zmarłej (Билецкая) i nazwiska panieńskiego (Чайковскихъ). Przyczyny śmierci nie wpisano."
+  },
+  {
+   "typ": "Z",
+   "nr": "176",
+   "str": [244],
+   "margines": "Питуховъ[?]",
+   "kolumny": ["26.", "10."],
+   "tekst": ["… седьмого …|Октября … двад-|цать шестого …|… м. Городкѣ|… ося младенецъ|по имени Антонъ|… конвульсіи", "Крестьянъ Ива-|на и Екатерины[?]|изъ Мироньовъ[?]|Питуховъ[?] зак.|суп. сынъ жилъ|десять мѣ-|сяцевъ —", "… его …|Станиславъ Доманевскій|… викарный|похоронилъ Октября|двадцать седьмого …|…"],
+   "data": "1907-10-26",
+   "data_aktu": "1907-10-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Antoni", "Pituch[?]", "", "10 miesięcy", "syn Jana", ""],
+    ["ojciec", "Jan", "Pituch[?]", "", "", "włościanin", ""],
+    ["matka", "Katarzyna[?]", "Pituch[?]", "Miroń[?]", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska zmarłego (Питуховъ) oraz imienia i nazwiska panieńskiego matki. W kolumnie wieku samo „10.”, według tekstu 10 miesięcy. Przyczyna śmierci: konwulsje."
+  },
+  {
+   "typ": "Z",
+   "nr": "177",
+   "str": [244],
+   "margines": "Юцишинъ[?]",
+   "kolumny": ["28", "74."],
+   "tekst": ["… седьмого …|Октября … двад-|цать восьмого …|… м. Городкѣ|… ся Станиславъ|Юцишинъ[?] —|… старости", "Крестьянинъ|вдовъ жившій|отъ роду семь-|десятъ четыре|года оставилъ|сына Николая", "… его …|Іосифъ Садовскій|… Настоятель|похоронилъ Октября|двадцать восьмого[?] …|…"],
+   "data": "1907-10-28",
+   "data_aktu": "1907-10-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Stanisław", "Jucyszyn[?]", "", "74 lata", "włościanin, wdowiec", ""],
+    ["syn", "Mikołaj", "Jucyszyn[?]", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska (Юцишинъ). Dzień pochówku odczytany jako 28, ten sam co dzień śmierci; odczyt niepewny. Przyczyna śmierci: starość."
+  },
+  {
+   "typ": "Z",
+   "nr": "178",
+   "str": [244],
+   "margines": "Загурскихъ[?]",
+   "kolumny": ["28", "10 м"],
+   "tekst": ["… седьмого …|Октября … двад-|цать восьмого …|… м. Городкѣ|… ась дѣвочка|по имени Ѳеофила[?]|… коклюша", "Крестьянъ|Франциска и|Антонины изъ|Левандовскихъ|Загурскихъ[?] зак.|суп. дочь жила|десять мѣся-|цевъ. —", "… сей …|Станиславъ Доманевскій|… викарный|похоронилъ Октября|двадцать восьмого[?] …|…"],
+   "data": "1907-10-28",
+   "data_aktu": "1907-10-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Teofila[?]", "Zagórska[?]", "", "10 miesięcy", "córka Franciszka", ""],
+    ["ojciec", "Franciszek", "Zagórski[?]", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Zagórska[?]", "Lewandowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska na marginesie i w tekście (Загурскихъ) oraz imienia zmarłej. Dzień pochówku odczytany jako 28, ten sam co dzień śmierci; odczyt niepewny. Przyczyna śmierci: koklusz."
+  },
+  {
+   "typ": "Z",
+   "nr": "179",
+   "str": [244],
+   "margines": "Жолецкій[?]",
+   "kolumny": ["2.", "50."],
+   "tekst": ["… седьмого …|Ноября … второ-|го — …|… м. Купинѣ|… ся Владиславъ|Жолецкій[?]|… апоплексіи", "Австрійскій|подданный вдовъ|оставилъ сына|Ивана, и дочерей|Ольгу, Лидію[?], Васи-|лису[?], Валентину|Стефанію.|жилъ пятьде-|сятъ лѣтъ.", "… его …|Іосифъ Садовскій|… Настоятель|похоронилъ Нояб-|ря четвертаго …|…"],
+   "data": "1907-11-02",
+   "data_aktu": "1907-11-04",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Władysław", "Żolecki[?]", "", "50 lat", "poddany austriacki, wdowiec", ""],
+    ["syn", "Jan", "Żolecki[?]", "", "", "", ""],
+    ["córka", "Olga", "Żolecka[?]", "", "", "", ""],
+    ["córka", "Lidia[?]", "Żolecka[?]", "", "", "", ""],
+    ["córka", "Wasylisa[?]", "Żolecka[?]", "", "", "", ""],
+    ["córka", "Walentyna", "Żolecka[?]", "", "", "", ""],
+    ["córka", "Stefania", "Żolecka[?]", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska (Жолецкій, możliwe także Жалецкій lub Желецкій) oraz imion córek Лидію i Василису. Przyczyna śmierci: apopleksja."
+  },
+  {
+   "typ": "Z",
+   "nr": "180",
+   "str": [244],
+   "margines": "Пацукъ[?]",
+   "kolumny": ["2.", "56."],
+   "tekst": ["… седьмого …|Ноября … вто-|рого — …|… м. Городкѣ|… ся Францъ|Пацукъ[?]|… апоплексіи", "Крестьянинъ|оставилъ жену|Юлію изъ Кицю-|ковъ[?], сынов. Іоси-|фа и Антона,|дочерей Маріанну[?]|Доминикію[?],|Франциску и|Антонину, —|жилъ пятьде-|[...]", "… его …|Іосифъ Садовскій|… Настоятель|похоронилъ Ноября|четвертаго — …|…"],
+   "data": "1907-11-02",
+   "data_aktu": "1907-11-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Franciszek", "Pacuk[?]", "", "56 lat", "włościanin", ""],
+    ["żona", "Julia", "Pacuk[?]", "Kiciuk[?]", "", "", ""],
+    ["syn", "Józef", "Pacuk[?]", "", "", "", ""],
+    ["syn", "Antoni", "Pacuk[?]", "", "", "", ""],
+    ["córka", "Marianna[?]", "Pacuk[?]", "", "", "", ""],
+    ["córka", "Dominika[?]", "Pacuk[?]", "", "", "", ""],
+    ["córka", "Franciszka", "Pacuk[?]", "", "", "", ""],
+    ["córka", "Antonina", "Pacuk[?]", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska zmarłego (na marginesie i w tekście, możliwe także Паукъ), nazwiska panieńskiego żony oraz imion córek Маріанну i Доминикію. Koniec drugiej kolumny tekstu urywa się przy dolnej krawędzi strony; wiek z kolumny liczbowej. Przyczyna śmierci: apopleksja."
+  }
+ ],
+ "inne": ""
+}

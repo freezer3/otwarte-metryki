@@ -1,0 +1,106 @@
+{
+ "strony": [34, 35],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "76",
+   "str": [34, 35],
+   "margines": "Сторцова[?]",
+   "kolumny": ["", "41.", "28. Фев.", "4."],
+   "tekst": ["… седьмого … | Марта четвертаго … Аделя … Стани[?]|славомъ Домановскимъ вик …", "… Кузьминской[?] волости | Матвѣя[?] и Юзефы изъ Банасовъ | Сторцовъ[?] … дочь | …аяся … | … Февраля двадцать восьмого | … Бедриковцахъ | …", "… Іосифъ | Банасъ съ Юліею | Конюдовою[?] дѣвицею."],
+   "data": "1907-02-28",
+   "data_aktu": "1907-03-04",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Adela", "Storc[?]", "", "", "", ""],
+    ["ojciec", "Mateusz[?]", "Storc[?]", "", "", "włościanin", "gmina Kuźmin[?]"],
+    ["matka", "Józefa", "Storc[?]", "Banas", "", "włościanka", "gmina Kuźmin[?]"],
+    ["chrzestny", "Józef", "Banas", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Koniuda[?]", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne (Сторц- lub Стерц-). Niepewne także imię ojca i nazwisko chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "77",
+   "str": [34, 35],
+   "margines": "Врублевскій",
+   "kolumny": ["36.", "", "27. Ноября 1906.", "4."],
+   "tekst": ["… седьмого … | Марта четвертаго … Яковъ … Стани[?]|славомъ Домановскимъ вик …", "… Городокской волости | Якова и Марьянны изъ Сокальскихъ[?] | Врублевскихъ … сынъ | …шійся … | … Ноября двадцать седьмого | … см.[?] Городкѣ | …", "… Иванъ Чехов-|скій съ Софіею Антона | Вроны супругою.-"],
+   "data": "1906-11-27",
+   "data_aktu": "1907-03-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jakub", "Wróblewski", "", "", "", ""],
+    ["ojciec", "Jakub", "Wróblewski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Wróblewska", "Sokalska[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Czechowski", "", "", "włościanin", ""],
+    ["chrzestna", "Zofia", "Wrona", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Rok urodzenia 1906 według kolumny dat; druk w tekście mówi o tym samym roku co chrzest. Nazwisko panieńskie matki niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "78",
+   "str": [34, 35],
+   "margines": "Чиховскій[?]",
+   "kolumny": ["37.", "", "27. Фев.", "4."],
+   "tekst": ["… седьмого … | Марта четвертаго … Станиславъ … Стани[?]|славомъ Домановскимъ вик …", "… Ярмолинецкой волости | Ксаверія и Юзефы изъ Чайковскихъ[?] | Чеховскихъ[?] … сынъ | …шійся … | … Февраля двадцать седьмого | … Жищинцахъ | …", "… Иванъ Чехов-|скій съ (Антониною) | Софіею Антона | Вроны супругою.-"],
+   "data": "1907-02-27",
+   "data_aktu": "1907-03-04",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Czechowski[?]", "", "", "", ""],
+    ["ojciec", "Ksawery", "Czechowski[?]", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Józefa", "Czechowska[?]", "Czajkowska[?]", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Czechowski", "", "", "włościanin", ""],
+    ["chrzestna", "Zofia", "Wrona", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie wygląda na Чиховскій, w kolumnie rodziców na Чеховскихъ; odczyt niepewny. Nazwisko panieńskie matki niepewne (Чайковскихъ lub Гайковскихъ). Przy chrzestnej imię Антониною w nawiasie, po nim Софіею."
+  },
+  {
+   "typ": "U",
+   "nr": "79",
+   "str": [34, 35],
+   "margines": "Бендеревичовъ[?]",
+   "kolumny": ["38.", "", "1", "4."],
+   "tekst": ["… седьмого … | Марта четвертаго … Алоизій … Стани[?]|славомъ Домановскимъ вик …", "… Ярмолинецкой волости | Викентія[?] и Анеліи[?] изъ Манчуровъ[?] | Бендеревичовъ[?] … сынъ | …шійся … | … Марта перваго | … Жищинцахъ | …", "… Игнатій | Величко[?] съ | Агнешкою Кази-|мира Сидоры[?] супру-|гою."],
+   "data": "1907-03-01",
+   "data_aktu": "1907-03-04",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Alojzy", "Benderewicz[?]", "", "", "", ""],
+    ["ojciec", "Wincenty[?]", "Benderewicz[?]", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Aniela[?]", "Benderewicz[?]", "Manczur[?]", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Ignacy", "Weliczko[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Sidora[?]", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko dziecka (Бендеревич- lub Бендыревич-), imiona rodziców, nazwisko panieńskie matki oraz nazwiska chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "80",
+   "str": [34, 35],
+   "margines": "Смотиха[?]",
+   "kolumny": ["", "42.", "2.", "4."],
+   "tekst": ["… седьмого … | Марта четвертаго … Елена … Стани[?]|славомъ Домановскимъ …", "… Купинской[?] волости | Карла и Анеліи[?] изъ Козачинскихъ | Смот[...]хъ[?] … дочь | …аяся … | … Марта второго | … Яромирки[?] | …", "… Михаилъ | Мазуръ съ Фран-|цишкою Павла | Мазура супругою."],
+   "data": "1907-03-02",
+   "data_aktu": "1907-03-04",
+   "miejsce": "Jaromirka[?]",
+   "osoby": [
+    ["dziecko", "Helena", "Smoticha[?]", "", "", "", ""],
+    ["ojciec", "Karol", "Smoticha[?]", "", "", "włościanin", "gmina Kupin[?]"],
+    ["matka", "Aniela[?]", "Smoticha[?]", "Kozaczyńska", "", "włościanka", "gmina Kupin[?]"],
+    ["chrzestny", "Michał", "Mazur", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Mazur", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców bardzo niepewne: na marginesie jakby Смотиха, w kolumnie rodziców czytelny tylko początek Смот- i końcówka -хъ; sprawdzić w oryginale. Imię dziecka podkreślone czerwoną kredką. Niepewna nazwa miejscowości."
+  }
+ ],
+ "inne": ""
+}

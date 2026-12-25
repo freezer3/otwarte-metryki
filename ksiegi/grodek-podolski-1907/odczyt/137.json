@@ -1,0 +1,106 @@
+{
+ "strony": [137, 138],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "331",
+   "str": [137, 138],
+   "margines": "Сикирковъ[?]",
+   "kolumny": ["365.", "\"", "11.", "15."],
+   "tekst": ["… седьмого … | Ноября пятнадцатаго … | … | … | … Николай … Іос[?]|фатъ Садовскимъ наст. … | …", "… Купинской волости | [Ан]тона и Людвики изъ Косцюбскихъ[?] | [Сик]ирковъ … сынъ | …шійся … | … Ноября одинадцатаго | … м. Купинѣ | …", "… | … Людвикъ | Драгомирскій съ | Маріею Гнаповою[?] | дѣвицею.-", ""],
+   "data": "1907-11-11",
+   "data_aktu": "1907-11-15",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Sikirków", "", "", "", ""],
+    ["ojciec", "Antoni", "Sikirków", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Ludwika", "Sikirków", "Kosciubska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Ludwik", "Dragomirski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Gnap", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Сикирковъ, może Сикорковъ); początek nazwiska i imienia ojca w kolumnie rodziców ukryty w zszyciu. Nazwisko panieńskie matki i nazwisko chrzestnej niepewne. W kolumnie płci męskiej zapisano 365, z kolejności wynika 165."
+  },
+  {
+   "typ": "U",
+   "nr": "332",
+   "str": [137, 138],
+   "margines": "Грановецкая[?]",
+   "kolumny": ["\"", "167.", "13.", "15."],
+   "tekst": ["… седьмого … | Ноября пятнадцатаго … | … | … | … Ѳеофила[?] … Іос[?]|фатъ Садовскимъ наст. … | …", "… Городокской волости | [...]ана[?] и Розаліи изъ Копыцковъ[?] | [Гр]ановецкихъ … дочь | …шаяся … | … Ноября тринадцатаго | … м. Городкѣ | …", "… | … Карлъ До-|линскій съ Анною | Казимира Бѣло-|уса супругою.-", ""],
+   "data": "1907-11-13",
+   "data_aktu": "1907-11-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teofila", "Granowiecka", "", "", "", ""],
+    ["ojciec", "Jan", "Granowiecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Granowiecka", "Kopycki", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Karol", "Doliński", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Biłous", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Imię dziecka niepewne: Ѳеофила lub Ѳеофина. Imię ojca częściowo ukryte w zszyciu, odczyt Jan niepewny. Nazwisko Granowiecki i nazwisko panieńskie matki (Копыцковъ) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "333",
+   "str": [137, 138],
+   "margines": "Мельниковъ.",
+   "kolumny": ["166.", "\"", "16.", "16."],
+   "tekst": ["… седьмого … | Ноября шеснадцатаго … | … | … | … Брониславъ … Стани|славомъ Домалевскимъ[?] … | …", "… Кульской[?] волости | [Д]имитрія и Анны изъ Загурскихъ | Мельниковъ … сынъ | …шійся … | … Ноября шеснадцатаго | … м. Городкѣ | …", "… | … Иванъ | Федощукъ[?] съ Ан-|тониною Варѳоло-|мея Снигурскаго | супругою.-", ""],
+   "data": "1907-11-16",
+   "data_aktu": "1907-11-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Melników", "", "", "", ""],
+    ["ojciec", "Dymitr", "Melników", "", "", "włościanin", "gmina Kulska[?]"],
+    ["matka", "Anna", "Melników", "Zagórska", "", "włościanka", "gmina Kulska[?]"],
+    ["chrzestny", "Jan", "Fedoszczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Snigurska", "", "", "żona Bartłomieja", ""]
+   ],
+   "uwagi": "Numer na stronie czytelny jako 333 (pierwsze cyfry pisane niewyraźnie). Nazwa gminy rodziców (Кульской) i nazwisko chrzestnego niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "334",
+   "str": [137, 138],
+   "margines": "Видоровъ[?]",
+   "kolumny": ["167.", "\"", "15.", "18."],
+   "tekst": ["… седьмого … | Ноября восемьнадцатаго … | … | … | … Войцехъ[?] … Стани|славомъ Домалевскимъ[?] … | …", "… Городокской волости | Антона и Антонины изъ Личкровскихъ[?] | Видоровъ[?] … сынъ | …шійся … | … Ноября пятнадцатаго | … Людвиповкѣ[?] | …", "… | … Иванъ | Корчакъ[?] съ Агатіею[?] | Франца Видора[?] | супругою.-", ""],
+   "data": "1907-11-15",
+   "data_aktu": "1907-11-18",
+   "miejsce": "Ludwipówka",
+   "osoby": [
+    ["dziecko", "Wojciech", "Widor", "", "", "", ""],
+    ["ojciec", "Antoni", "Widor", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Widor", "Liczkrowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Korczak", "", "", "włościanin", ""],
+    ["chrzestna", "Agata", "Widor", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewne: imię dziecka (Войцехъ, może Вопуст-/Августъ), nazwisko Видоровъ (możliwe też Задоровъ/Кидоровъ), nazwisko panieńskie matki, nazwisko chrzestnego i imię chrzestnej. Nazwa wsi może brzmieć Людвиковка."
+  },
+  {
+   "typ": "U",
+   "nr": "335",
+   "str": [137, 138],
+   "margines": "Рекошовъ[?]",
+   "kolumny": ["168.", "\"", "13.", "18."],
+   "tekst": ["… седьмого … | Ноября восемьнадцатаго … | … | … | … Николай … Стани[?]|славомъ Домалевскимъ[?] вик … | …", "… Городокской волости | Франца и Антонины изъ Галковъ[?] | Рокошовъ[?] … сынъ | …шійся … | … Ноября тринадцатаго | … Людвиповкѣ[?] | …", "… | … Іосифъ | Шатурскій[?] съ | Елисаветою | Николая Галки | супругою-.", ""],
+   "data": "1907-11-13",
+   "data_aktu": "1907-11-18",
+   "miejsce": "Ludwipówka",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Rekosz", "", "", "", ""],
+    ["ojciec", "Franciszek", "Rokosz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Rokosz", "Gałka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Szaturski", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Gałka", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie wygląda na Рекошовъ, w kolumnie rodziców na Рокошовъ; oba odczyty niepewne. Nazwisko chrzestnego niepewne. Dzień chrztu w kolumnie niewyraźny (18 lub 13), w tekście восемьнадцатаго. Przy imieniu księdza dopisek nad wierszem i zamazanie. Nazwa wsi może brzmieć Людвиковка."
+  }
+ ],
+ "inne": ""
+}

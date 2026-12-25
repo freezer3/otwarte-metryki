@@ -1,0 +1,98 @@
+{
+ "strony": [157, 158],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "1",
+   "str": [157],
+   "margines": "Пшонкова[?]",
+   "kolumny": ["7"],
+   "tekst": ["…всотъ|седьмого … Января|Седьмого|… Городокскомъ|… Ксендзомъ|Доминикомъ Кузь-|минскимъ|… 31 Декабря|… 1 Января …|6 Января …|… 1907 года …", "Іосифа Пшонки|холоста жителя|села Папирни[?] съ|Брониславою Уси-|ковою[?] дѣвицею жи-|тельницей с. Папир-[?]|ни[?]|Городокскаго|костела …", "Крестьянъ Ивана|и Розаліи изъ Коп[...]|щуковъ[?]|Пшонковъ|… Крестьянъ[?]|Ивана и Екате-|рины изъ Ковальч[...]|Усиковъ[?]|…|Крестьянъ|Николая Сагади-[?]|на,[?] Матвѣя|Пшонки|…"],
+   "data": "1907-01-07",
+   "data_aktu": "1907-01-07",
+   "miejsce": "Papiernia",
+   "osoby": [
+    ["pan młody", "Józef", "Pszonka", "", "", "kawaler, włościanin", "Papiernia"],
+    ["panna młoda", "Bronisława", "Usik", "", "", "panna, włościanka", "Papiernia"],
+    ["ojciec pana młodego", "Jan", "Pszonka", "", "", "włościanin", ""],
+    ["matka pana młodego", "Rozalia", "Pszonka", "", "", "włościanka", ""],
+    ["ojciec panny młodej", "Jan", "Usik", "", "", "włościanin", ""],
+    ["matka panny młodej", "Katarzyna", "Usik", "", "", "włościanka", ""],
+    ["świadek", "Mikołaj", "Sagadin", "", "", "włościanin", ""],
+    ["świadek", "Maciej", "Pszonka", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Prawy brzeg ostatniej kolumny schowany w zgięciu księgi, końce wierszy częściowo nieczytelne. Nazwiska panieńskie matek niepełne: matka pana młodego „Коп[...]щуковъ” (może Kopeszczuk lub podobne), matka panny młodej „Ковальч[...]” (może Kowalczuk lub Kowalczyk). Wątpliwe odczytanie nazwiska panny młodej (Usik) i świadka (Sagadin) oraz nazwy wsi (Papiernia). Wiek młodych niepodany."
+  },
+  {
+   "typ": "M",
+   "nr": "2",
+   "str": [157],
+   "margines": "Голубовъ[?]",
+   "kolumny": ["14"],
+   "tekst": ["…всотъ|седьмого … Января|Четырнадцатого|… Городокскомъ|… Ксендзомъ|Доминикомъ Кузь-|минскимъ|… 31 Декабря|… 6 Января …|7 Января …|… 1907 года …", "Павла Голуба|вдовца тридцати|шести[?] лѣтъ съ|Агнесою Гранатъ|дѣвицей двадцати|двухъ[?] лѣтъ обоихъ|жителей с. Зава-|дынецъ[?] Городок-|скаго костела …", "Крестьянъ Мар-[?]|тина[?] и Анны изъ|Ковалевъ[?] Голубовъ|… Крестьянъ|Станислава и Мар[...]|изъ Каспришиныхъ[?]|Гранатовъ|…|Крестьянъ Ива-|на Мативодзин[...][?]|Василія Гуме[...][?]|…"],
+   "data": "1907-01-14",
+   "data_aktu": "1907-01-14",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["pan młody", "Paweł", "Gołub", "", "36 lat", "wdowiec, włościanin", "Zawadyńce"],
+    ["panna młoda", "Agnieszka", "Granat", "", "22 lata", "panna, włościanka", "Zawadyńce"],
+    ["ojciec pana młodego", "Marcin", "Gołub", "", "", "włościanin", ""],
+    ["matka pana młodego", "Anna", "Gołub", "Kowal", "", "włościanka", ""],
+    ["ojciec panny młodej", "Stanisław", "Granat", "", "", "włościanin", ""],
+    ["matka panny młodej", "", "Granat", "Kaspryszyn", "", "włościanka", ""],
+    ["świadek", "Jan", "", "", "", "włościanin", ""],
+    ["świadek", "Bazyli", "", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Prawy brzeg ostatniej kolumny schowany w zgięciu księgi. Imię matki panny młodej ucięte („Мар[...]”, może Maria lub Marianna). Nazwiska świadków ucięte i niepewne: „Мативодзин[...]”, „Гуме[...]”. Wątpliwe: imię ojca pana młodego (Marcin), nazwiska panieńskie Kowal (może Kowalów) i Kaspryszyn, wiek pana młodego (36 lat) i panny młodej (22 lata), nazwa wsi."
+  },
+  {
+   "typ": "M",
+   "nr": "3",
+   "str": [158],
+   "margines": "Барановъ",
+   "kolumny": ["14"],
+   "tekst": ["…всотъ|седьмого … Января|четырнадцатаго|… Городокскомъ|… Ксендзомъ|Доминикомъ|Кузьминскимъ|… 1 Января|… 6 Января …|7 Января …|… 1907 года …", "Іосифа Барана|холоста двадца-|ти одного года|жителя м. Город-|ка съ Домициллою[?]|Горубецъ[?] дѣвицей|двадцати лѣтъ|жительницей с.|Поморной[?] Городок-|скаго костела …", "Крестьянъ Ада-|ма и Магдалены|изъ Пацановъ[?]|Барановъ|… Крестьянъ|Григорія и Елены|изъ Колодѣевъ[?] Го-|робецъ[?]|…|Крестьянъ|Павла Бара-|на, Петра Пшон-|ки.|…"],
+   "data": "1907-01-14",
+   "data_aktu": "1907-01-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Józef", "Baran", "", "21 lat", "kawaler, włościanin", "Gródek"],
+    ["panna młoda", "Domicela", "Horobec", "", "20 lat", "panna, włościanka", "Pomorna"],
+    ["ojciec pana młodego", "Adam", "Baran", "", "", "włościanin", ""],
+    ["matka pana młodego", "Magdalena", "Baran", "Pacan", "", "włościanka", ""],
+    ["ojciec panny młodej", "Grzegorz", "Horobec", "", "", "włościanin", ""],
+    ["matka panny młodej", "Helena", "Horobec", "Kołodiej", "", "włościanka", ""],
+    ["świadek", "Paweł", "Baran", "", "", "włościanin", ""],
+    ["świadek", "Piotr", "Pszonka", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Nazwisko panny młodej zapisane różnie: „Горубецъ” w kolumnie nowożeńców, „Горобецъ” przy rodzicach. Wątpliwe: imię panny młodej (Domicela), nazwiska panieńskie matek (Pacan, Kołodiej) i nazwa wsi panny młodej („Поморной”)."
+  },
+  {
+   "typ": "M",
+   "nr": "4",
+   "str": [158],
+   "margines": "Дозорцевъ[?]",
+   "kolumny": ["21"],
+   "tekst": ["…всотъ|седьмого … Января|двадцать перваго|… Городокскомъ|… Ксендзомъ|Доминикомъ Кузь-|минскимъ|… 7 Января[?]|… 14 Января …|21 Января …|… 1907 года …", "Франца Дозорцы[?]|холоста двадца-|ти четырехъ лѣтъ|жителя м. Городка|съ Феклою[?] Бана-|совою[?] дѣвицею|двадцати лѣтъ|жительницей с.|Кременной[?] Горо-|докскаго костела …", "Крестьянъ Іосифа|и Софіи изъ Бу-[?]|ковскихъ[?] Дозорцовъ[?]|… Крестьянъ|Іосифа и Розаліи|изъ Сидоровъ[?]|Банасовъ[?]|…|Викентія Ра-[?]|домскаго[?]|…"],
+   "data": "1907-01-21",
+   "data_aktu": "1907-01-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Franciszek", "Dozorca", "", "24 lata", "kawaler, włościanin", "Gródek"],
+    ["panna młoda", "Tekla", "Banas", "", "20 lat", "panna, włościanka", "Kremienna"],
+    ["ojciec pana młodego", "Józef", "Dozorca", "", "", "włościanin", ""],
+    ["matka pana młodego", "Zofia", "Dozorca", "Bukowska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Józef", "Banas", "", "", "włościanin", ""],
+    ["matka panny młodej", "Rozalia", "Banas", "Sidor", "", "włościanka", ""],
+    ["świadek", "Wincenty", "Radomski", "", "", "", ""]
+   ],
+   "uwagi": "Wątpliwe: nazwisko pana młodego (Dozorca), imię i nazwisko panny młodej (Tekla Banas), nazwiska panieńskie matek (Bukowska, Sidor), nazwisko świadka (Radomski) i nazwa wsi panny młodej (Kremienna). Wpisany tylko jeden świadek."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [12, 13],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "21",
+   "str": [12, 13],
+   "margines": "Зимбицкій[?]",
+   "kolumny": ["9", "", "10", "18"],
+   "tekst": ["… седьмого … | Января восемнадцатаго … | … | … | … Аугустинъ … Рати-[?] | славомъ Домашевичемъ[?] вик[?] … | …", "… Городокской волости | Матеуша и Марціянны[?] изъ Ленговъ[?] | Зимбицких[?] … сынъ | …шійся … | … Января десятаго | … м. Городкѣ | …", "… | … Францъ | Пасславскій[?] съ Ан-|тониною Антона | Цисельскаго[?] супругою"],
+   "data": "1907-01-10",
+   "data_aktu": "1907-01-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Augustyn", "Zimbicki", "", "", "", ""],
+    ["ojciec", "Mateusz", "Zimbicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marcjanna", "Zimbicka", "Leng", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Pasławski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Cisielska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka (Zimbicki), imię matki (Marcjanna) i jej nazwisko panieńskie (Leng), nazwiska chrzestnych (Pasławski, Cisielska) oraz nazwisko księdza."
+  },
+  {
+   "typ": "U",
+   "nr": "22",
+   "str": [12, 13],
+   "margines": "Казимирковъ[?]",
+   "kolumny": ["", "13", "20 Декабря", "21 Января"],
+   "tekst": ["… седьмого … | Января двадцать перваго … | … | … | … Ева … Доми-|никомъ Кузьминскимъ[?] наст. … | …", "… Городокской волости | Антона и Марціянны[?] изъ Мосьцихъ[?] | Казимирковъ[?] … дочь | …аяся 1906 … | … Декабря двадцатаго | … м. Городкѣ | …", "… | … Юліанъ[?] | Рудницкій съ Павли-|ною Внуковскою[?] | дѣвицею."],
+   "data": "1906-12-20",
+   "data_aktu": "1907-01-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Ewa", "Kazimirków", "", "", "", ""],
+    ["ojciec", "Antoni", "Kazimirków", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marcjanna", "Kazimirków", "Mości", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Julian", "Rudnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Wnukowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Rok urodzenia 1906 dopisany nad drukowanym „того-жъ”. Niepewne odczyty: nazwisko dziecka (Kazimirków, może Kaźmirczuk), imię matki (Marcjanna) i jej nazwisko panieńskie (Mości), imię chrzestnego (Julian), nazwisko chrzestnej (Wnukowska)."
+  },
+  {
+   "typ": "U",
+   "nr": "23",
+   "str": [12, 13],
+   "margines": "Глуховецкихъ[?]",
+   "kolumny": ["", "14", "6 Декабря", "21 Янв."],
+   "tekst": ["… седьмого … | Января двадцать перваго … | … | … | … Камилія[?] … Доми-|никомъ Кузьминскимъ[?] наст. … | …", "… Ярмолинецкой волости | Николая и Елены изъ Кучеровъ[?] | Глуховецкихъ[?] … дочь | …аяся 1906 … | … Декабря шестого | … с. Скаржинцахъ[?] Подлесныхъ[?] | …", "… | … Иванъ | Попель[?] съ Маріан-|ною[?] Антона Глу-|ховскаго[?] супругою."],
+   "data": "1906-12-06",
+   "data_aktu": "1907-01-21",
+   "miejsce": "Skarżyńce",
+   "osoby": [
+    ["dziecko", "Kamila", "Głuchowiecka", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Głuchowiecki", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Helena", "Głuchowiecka", "Kuczer", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Popiel", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Głuchowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Rok urodzenia 1906 dopisany nad drukowanym „того-жъ”. Niepewne odczyty: imię dziecka (Kamila), nazwisko dziecka (Głuchowiecka), nazwisko panieńskie matki (Kuczer), nazwisko chrzestnego (Popiel), imię i nazwisko chrzestnej (Marianna Głuchowska), nazwa wsi (Skarżyńce) i jej drugi człon."
+  },
+  {
+   "typ": "U",
+   "nr": "24",
+   "str": [12, 13],
+   "margines": "Домитовъ[?]",
+   "kolumny": ["", "15", "19", "21"],
+   "tekst": ["… седьмого … | Января двадцать перваго … | … | … | … Анеля[?] … Рати-[?] | славомъ Домашевичемъ[?] … | …", "… Городокской волости | Якова[?] и Анны изъ Карвацкихъ | Домитовъ[?] … | …аяся … | … Января девятнадцатаго | … с. Патиркѣ[?] | …", "… | … Симонъ | Сороканый[?] съ | Францишкою Сомы[?] | Мандзія[?] супругою"],
+   "data": "1907-01-19",
+   "data_aktu": "1907-01-21",
+   "miejsce": "Patyrka",
+   "osoby": [
+    ["dziecko", "Aniela", "Domitów", "", "", "", ""],
+    ["ojciec", "Jakub", "Domitów", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Domitów", "Karwacka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Szymon", "Sorokany", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Mandzij", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Po słowie „супруговъ” nie wpisano „дочь”. Niepewne odczyty: imię dziecka (Aniela), nazwisko dziecka (Domitów), imię ojca (Jakub), nazwisko chrzestnego (Sorokany), nazwisko chrzestnej (Mandzij) i imię jej męża (Сома, przyjęto Tomasz), nazwa wsi (Patyrka)."
+  },
+  {
+   "typ": "U",
+   "nr": "25",
+   "str": [12, 13],
+   "margines": "Гудзьмовъ[?]",
+   "kolumny": ["", "16", "18", "21"],
+   "tekst": ["… седьмого … | Января двадцать перваго … | … | … | … Петронеля[?] … Рати-[?] | славомъ Домашевичемъ[?] … | …", "… Городокской волости | Казимира и Викторіи изъ Слободзяновъ[?] | Гудзьмовъ[?] … | …аяся … | … Января восемнадцатаго | … м. Городкѣ | …", "… | … Сома[?] Гудзь-|ма[?] съ Мартиною[?] | Александра Явор-|скаго супругою."],
+   "data": "1907-01-18",
+   "data_aktu": "1907-01-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Petronela", "Gudźma", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Gudźma", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Wiktoria", "Gudźma", "Słobodzian", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Tomasz", "Gudźma", "", "", "włościanin", ""],
+    ["chrzestna", "Martyna", "Jaworska", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Po słowie „супруговъ” nie wpisano „дочь”. Niepewne odczyty: imię dziecka (Petronela), nazwisko dziecka i chrzestnego (Gudźma), nazwisko panieńskie matki (Słobodzian), imię chrzestnego (Сома, przyjęto Tomasz), imię chrzestnej (Martyna)."
+  }
+ ],
+ "inne": ""
+}

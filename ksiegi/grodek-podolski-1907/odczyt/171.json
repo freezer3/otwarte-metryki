@@ -1,0 +1,99 @@
+{
+ "strony": [171, 172],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "29",
+   "str": [171],
+   "margines": "Пѣрцевъ[?]",
+   "kolumny": ["18"],
+   "tekst": ["… всотъ | седьмого … Февраля | восемнадцатаго | … Городокскомъ | … Ксендзомъ | Доминикомъ Кузь- | минскимъ | … 2 Февраля | … 4 Февраля … | 11 Февраля … | … 1907 года …", "Войцеха Пѣрца[?] | холоста двадцати | четырехъ лѣтъ | съ Екатериною | Венцриковою[?] дѣ- | вицею двадцати | трехъ лѣтъ | обоихъ жителей | с. Бебраковецъ[?] | Городокскаго Ко- | стела …", "Крестьянъ Кас- | пра и Петро- | нили изъ Мар- | ковъ[?] Пѣрцовъ[?] | … Крестьянъ | Ксаверія и Варвары | изъ Кургановъ[?] | Венцриковъ[?] | … | Крестьянъ Ива- | на Банаса | Антона Пѣрца[?] | …"],
+   "data": "1907-02-18",
+   "data_aktu": "1907-02-18",
+   "miejsce": "Bebrakowce[?]",
+   "osoby": [
+    ["pan młody", "Wojciech", "Pierzec[?]", "", "24 lata", "kawaler", ""],
+    ["panna młoda", "Katarzyna", "Wencryk[?]", "", "23 lata", "panna", ""],
+    ["ojciec pana młodego", "Kasper", "Pierzec[?]", "", "", "włościanin", ""],
+    ["matka pana młodego", "Petronela", "Pierzec[?]", "Marek[?]", "", "włościanka", ""],
+    ["ojciec panny młodej", "Ksawery", "Wencryk[?]", "", "", "włościanin", ""],
+    ["matka panny młodej", "Barbara", "Wencryk[?]", "Kurgan[?]", "", "włościanka", ""],
+    ["świadek", "Jan", "Banas", "", "", "włościanin", ""],
+    ["świadek", "Antoni", "Pierzec[?]", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk Pierzec, Wencryk, Marek i Kurgan oraz nazwy wsi. Numer wpisu wygląda jak 20 lub 29; przyjęto 29, bo następny wpis ma nr 30. Prawy brzeg kolumny rodziców częściowo zakryty w zgięciu księgi."
+  },
+  {
+   "typ": "M",
+   "nr": "30",
+   "str": [171],
+   "margines": "Собковичовъ",
+   "kolumny": ["18"],
+   "tekst": ["… всотъ | седьмого … Февраля | восемнадцатаго | … Городокскомъ | … Ксендзомъ | Доминикомъ Кузь- | минскимъ | … 14 Января | … 21 Января … | 28 Января … | … 1907 года …", "Франца Собкови- | ча холоста двад- | цати лѣтъ отъ | роду съ Маріанной | Цисельской[?] дѣвицей | восемнадцати | лѣтъ отъ роду | обоихъ жителей м. | Городка Городок- | скаго костела …", "Крестьянъ Ивана | и Петронили | изъ Копыцяковъ[?] | Собковичовъ | … Крестьянъ | Франца и Екате- | рины[?] изъ Личков- | скихъ[?] Цисельскихъ[?] | … | Крестьянъ | Луки Орловскаго | Ивана Квин- | скаго[?] | …"],
+   "data": "1907-02-18",
+   "data_aktu": "1907-02-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Franciszek", "Sobkowicz", "", "20 lat", "kawaler", "Gródek"],
+    ["panna młoda", "Marianna", "Cisielska[?]", "", "18 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Jan", "Sobkowicz", "", "", "włościanin", ""],
+    ["matka pana młodego", "Petronela", "Sobkowicz", "Kopyciak[?]", "", "włościanka", ""],
+    ["ojciec panny młodej", "Franciszek", "Cisielski[?]", "", "", "włościanin", ""],
+    ["matka panny młodej", "Katarzyna[?]", "Cisielska[?]", "Liczkowska[?]", "", "włościanka", ""],
+    ["świadek", "Łukasz", "Orłowski", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Kwiński[?]", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk Cisielska, Kopyciak, Liczkowska i Kwiński oraz imienia matki panny młodej. Prawy brzeg kolumny rodziców częściowo zakryty w zgięciu księgi."
+  },
+  {
+   "typ": "M",
+   "nr": "31",
+   "str": [172],
+   "margines": "Попадзиныхъ[?]",
+   "kolumny": ["18"],
+   "tekst": ["… всотъ | седьмого … Февраля | восемнадцатаго | … Городокскомъ | … Ксендзомъ | Доминикомъ Кузь- | минскимъ | … 4 Февраля | … 11 Февраля … | 18 Февраля … | … 1907 года …", "Петра Попадзи- | на[?] вдовца тридца- | ти лѣтъ отъ | роду жителя с. Лю- | дкуноля[?] съ Юліею | Орловской дѣвицей | восемнадцати | лѣтъ отъ роду | жительницей м.[?] | Купина Городокска- | го Костела …", "Крестьянъ Нико- | лая и Анны изъ | Янчуковъ[?] Попадзи- | ныхъ[?] | … Крестьянъ | Викентія и | Маріанны[?] изъ Мазу- | ровъ Орловскихъ | … | Крестьяне | Матвѣя Ленги[?], | Игнатія Копы- | цяка[?] | …"],
+   "data": "1907-02-18",
+   "data_aktu": "1907-02-18",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["pan młody", "Piotr", "Popadzin[?]", "", "30 lat", "wdowiec", "Ludkunol[?]"],
+    ["panna młoda", "Julia", "Orłowska", "", "18 lat", "panna", "Kupin"],
+    ["ojciec pana młodego", "Mikołaj", "Popadzin[?]", "", "", "włościanin", ""],
+    ["matka pana młodego", "Anna", "Popadzin[?]", "Janczuk[?]", "", "włościanka", ""],
+    ["ojciec panny młodej", "Wincenty", "Orłowski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marianna[?]", "Orłowska", "Mazur", "", "włościanka", ""],
+    ["świadek", "Maciej", "Lenga[?]", "", "", "włościanin", ""],
+    ["świadek", "Ignacy", "Kopyciak[?]", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk Popadzin, Janczuk, Lenga i Kopyciak, imienia matki panny młodej oraz miejscowości pana młodego. Jako miejsce podano miejscowość panny młodej."
+  },
+  {
+   "typ": "M",
+   "nr": "32",
+   "str": [172],
+   "margines": "Загоровскихъ[?]",
+   "kolumny": ["18"],
+   "tekst": ["… всотъ | седьмого … Февраля | восемнадцатаго | … Городокскомъ | … Ксендзомъ | Доминикомъ Кузь- | минскимъ | … 28 Января | … 2 Февраля … | 4 Февраля … | … 1907 года …", "Василія Загоров- | скаго[?] холоста | двадцати четы- | рехъ лѣтъ отъ роду | съ Маріанною Пта- | шниковою дѣвицею | двадцати одного | года отъ роду обоихъ | жителей м. Городка | Городокскаго Костела …", "Крестьянъ Стефа- | на и Доминики[?] | изъ Смольскихъ[?] Заго- | ровскихъ[?] | … Крестьянъ | Павла[?] и Фран- | цишки изъ Копыця- | ковъ[?] Пташниковъ | … | Крестьянъ Фран- | ца Загоровска- | го[?], Петра Наволь- | скаго[?] | …"],
+   "data": "1907-02-18",
+   "data_aktu": "1907-02-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Bazyli", "Zagorowski[?]", "", "24 lata", "kawaler", "Gródek"],
+    ["panna młoda", "Marianna", "Ptasznik", "", "21 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Stefan", "Zagorowski[?]", "", "", "włościanin", ""],
+    ["matka pana młodego", "Dominika[?]", "Zagorowska[?]", "Smolska[?]", "", "włościanka", ""],
+    ["ojciec panny młodej", "Paweł[?]", "Ptasznik", "", "", "włościanin", ""],
+    ["matka panny młodej", "Franciszka", "Ptasznik", "Kopyciak[?]", "", "włościanka", ""],
+    ["świadek", "Franciszek", "Zagorowski[?]", "", "", "włościanin", ""],
+    ["świadek", "Piotr", "Nawolski[?]", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska pana młodego (Zagorowski lub Zagórowski, możliwe też Zaprowski), nazwisk Smolska, Kopyciak i Nawolski oraz imion matki pana młodego i ojca panny młodej."
+  }
+ ],
+ "inne": ""
+}

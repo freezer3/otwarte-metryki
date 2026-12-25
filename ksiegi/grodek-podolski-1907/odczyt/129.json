@@ -1,0 +1,106 @@
+{
+ "strony": [129, 130],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "311",
+   "str": [129, 130],
+   "margines": "Запрецкихъ[?]",
+   "kolumny": ["", "153", "21", "28"],
+   "tekst": ["… седьмого …|Октября двадцать восьмого …|… Эмилія[?] … Іоси|фомъ Садовскимъ настоят. …", "… Городокской волости|Іосифа и Екатерины изъ Буковскихъ[?]|Запрецкихъ[?] … дочь|… аяся …|… Октября двадцать перваго|… м. Городкѣ|…", "…|… Иванъ Коза-|чинскій съ Магдале-|ною Франца Кил-|янчука[?] супругою"],
+   "data": "1907-10-21",
+   "data_aktu": "1907-10-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Emilia", "Zaprecka", "", "", "", ""],
+    ["ojciec", "Józef", "Zaprecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Zaprecka", "Bukowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Kozaczyński", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Kilanczuk", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko dziecka (Zaprecki?), imię dziecka (Emilia?), nazwisko panieńskie matki (Bukowska?) i nazwisko chrzestnej (Kilanczuk?). Początki wierszy w kolumnie rodziców częściowo ukryte w grzbiecie."
+  },
+  {
+   "typ": "U",
+   "nr": "312",
+   "str": [129, 130],
+   "margines": "Жиловскихъ[?]",
+   "kolumny": ["", "154", "25", "28"],
+   "tekst": ["… седьмого …|Октября двадцать восьмого …|… Янина … Іоси|фомъ Садовскимъ наст. …", "… Городокской волости|Антона и Софіи изъ Пагосюковъ[?]|Жиловскихъ[?] … дочь|… аяся …|… Октября двадцать пятаго|… м. Городкѣ|…", "…|… Юліанъ[?] Руд=|ницкій[?] съ Анеліею[?]|Матеуша Галецка-|го[?] супругою"],
+   "data": "1907-10-25",
+   "data_aktu": "1907-10-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Janina", "Żyłowska", "", "", "", ""],
+    ["ojciec", "Antoni", "Żyłowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Zofia", "Żyłowska", "Pagosiuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Julian", "Rudnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Galecka", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko dziecka (Жиловскихъ?), nazwisko panieńskie matki (Pagosiuk?), chrzestny (Julian Rudnicki?), chrzestna (Aniela Galecka lub Ganecka?)."
+  },
+  {
+   "typ": "U",
+   "nr": "313",
+   "str": [129, 130],
+   "margines": "Зарожицкихъ[?]",
+   "kolumny": ["159", "", "14", "28"],
+   "tekst": ["… седьмого …|Октября двадцать восьмого …|… Леонарда … Іоси|фомъ Садовскимъ наст. …", "… Городокской волости|Леона и Антонины изъ Надворныхъ[?]|Зарожицкихъ[?] … дочь|… аяся …|… Октября четырнадцатаго|… м. Городкѣ|…", "…|… Антонъ Су-|левскій[?] съ Аделіею|Жиловскою[?] дѣвицею"],
+   "data": "1907-10-14",
+   "data_aktu": "1907-10-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Leonarda", "Zarożycka", "", "", "", ""],
+    ["ojciec", "Leon", "Zarożycki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Zarożycka", "Nadworna", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Sulewski", "", "", "włościanin", ""],
+    ["chrzestna", "Adela", "Żyłowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Numer 159 wpisano w kolumnie płci męskiej, choć w tekście jest córka (дочь, Леонарда). Niepewny odczyt: nazwisko dziecka (Zarożycki?), nazwisko panieńskie matki (Nadworna?), nazwiska chrzestnych (Sulewski?, Żyłowska?)."
+  },
+  {
+   "typ": "U",
+   "nr": "314",
+   "str": [129, 130],
+   "margines": "Мацеюковъ",
+   "kolumny": ["", "155", "29", "1 Ноября"],
+   "tekst": ["… седьмого …|Ноября перваго …|… Вероника … Іоси|фомъ Садовскимъ наст. …", "… Городокской волости|Каспра[?] и Агнешки изъ Морквовъ[?]|Мацеюковъ … дочь|… аяся …|… Октября двадцать девятаго|… м. Городкѣ|…", "…|… Антонъ|Мацѣюкъ[?] съ Анто-|ниною Морквовою[?]|дѣвицею"],
+   "data": "1907-10-29",
+   "data_aktu": "1907-11-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Weronika", "Maciejuk", "", "", "", ""],
+    ["ojciec", "Kasper", "Maciejuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Maciejuk", "Morkwa", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Maciejuk", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Morkwa", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt: imię ojca (Kasper?), nazwisko panieńskie matki i nazwisko chrzestnej (Morkwa?), nazwisko chrzestnego (Maciejuk?)."
+  },
+  {
+   "typ": "U",
+   "nr": "315",
+   "str": [129, 130],
+   "margines": "Скибицкихъ",
+   "kolumny": ["", "156", "29", "2"],
+   "tekst": ["… седьмого …|Ноября второго …|… Марьяна[?] … Іосиф[?]|Садовскимъ настоят. …", "… Ярмолинецкой волости|Григорія[?] и Клементины изъ Якубовскихъ|Скибицкихъ … дочь|… аяся …|… Октября двадцать девятаго|… м. Городкѣ|…", "…|… Піусъ[?] Яку-|бовскій съ Анеліею[?]|Морквовою[?] дѣвицею"],
+   "data": "1907-10-29",
+   "data_aktu": "1907-11-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Skibicka", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Skibicki", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Klementyna", "Skibicka", "Jakubowska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Pius", "Jakubowski", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Morkwa", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt: imię dziecka (Marianna?), imię ojca (Grzegorz?), imię chrzestnego (Pius?), chrzestna (Aniela Morkwa?). Plama na tekście chrztu."
+  }
+ ],
+ "inne": ""
+}

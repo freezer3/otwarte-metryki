@@ -1,0 +1,106 @@
+{
+ "strony": [82, 83],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "196",
+   "str": [82, 83],
+   "margines": "Гриньковъ[?]",
+   "kolumny": ["97.", "", "6.", "8."],
+   "tekst": ["… седьмого … | Іюля восьмого. … | … | … | … Іосифъ … До- | миникомъ Кузьминскимъ наст. … | …", "… Городокской волости | Николая и Аполоніи изъ Личнеровскихъ[?] | Гриньковъ[?] … сынъ | …ійся … | … Іюля шестого | … м. Городкѣ | …", "… | … Касперъ | Гринька[?] съ Магда- | леною Франца Ки- | лійчука[?] супругою.-"],
+   "data": "1907-07-06",
+   "data_aktu": "1907-07-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Gryńko", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Gryńko", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Apolonia", "Gryńko", "Licznerowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Kasper", "Gryńka", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Kilijczuk", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: dziecka (Гриньковъ), panieńskiego matki (Личнеровскихъ) oraz chrzestnych (Гринька, Килійчука)."
+  },
+  {
+   "typ": "U",
+   "nr": "197",
+   "str": [82, 83],
+   "margines": "Защурукъ[?]",
+   "kolumny": ["98", "", "5.", "8."],
+   "tekst": ["… седьмого … | Іюля восьмого. … | … | … | … Фаустинъ … До- | миникомъ Кузьминскимъ наст. … | …", "… Городокской волости | Станислава[?] и Людвики изъ Войтовичовъ | Защурукъ[?] … сынъ | …ійся … | … Іюля пятаго | … м. Городкѣ | …", "… | … Иванъ Кор- | чакъ[?] съ Анастасіею | Мартина Чайки | супругою.-"],
+   "data": "1907-07-05",
+   "data_aktu": "1907-07-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Faustyn", "Zaszczuruk", "", "", "", ""],
+    ["ojciec", "Stanisław", "Zaszczuruk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Ludwika", "Zaszczuruk", "Wojtowicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Korczak", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Czajka", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko dziecka bardzo niepewne: zapis na marginesie ma nieczytelne zakończenie (być może -ка) i może różnić się od zapisu w kolumnie rodziców, którego początek ginie w zszyciu. Niepewne także imię ojca (Станислава) i nazwisko chrzestnego (Корчакъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "198",
+   "str": [82, 83],
+   "margines": "Гранатовъ",
+   "kolumny": ["", "100.", "13 Іюня", "8."],
+   "tekst": ["… седьмого … | Іюля восьмого … | … | … | … Анна … До- | миникомъ Кузьминскимъ … | …", "… Купинской волости | Ивана и Марьянны[?] изъ Мазуровъ | Гранатовъ … дочь | …аяся … | … Іюня тринадцатаго | … м. Купинѣ | …", "… | … Мартинъ | Гранатъ съ Ека- | териною Франца | Брозовскаго[?] супругою."],
+   "data": "1907-06-13",
+   "data_aktu": "1907-07-08",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Anna", "Granat", "", "", "", ""],
+    ["ojciec", "Jan", "Granat", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Marianna", "Granat", "Mazur", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Marcin", "Granat", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Brozowska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem na lewej stronie: \"Выдано | спр- о рожд. № 172 | 3/III 66,\" i nieczytelny podpis (wydano zaświadczenie o urodzeniu). Imię dziecka podkreślone na czerwono. Niepewne imię matki (Марьянны) i nazwisko chrzestnej (Брозовскаго, możliwe też Грозовскаго lub Прозовскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "199",
+   "str": [82, 83],
+   "margines": "Астроженбскій[?]",
+   "kolumny": ["99.", "", "4.", "8."],
+   "tekst": ["… седьмого … | Іюля восьмого … | … | … | … Николай … До- | миникомъ Кузьминскимъ наст. … | …", "… Ярмолинецкой волости | Доминика[?] и Юзефы изъ Андрушкевичовъ[?] | Остроженбскихъ[?] … сынъ | …ійся … | … Іюля четвертаго | … Олексинцѣ Подлѣсномъ[?] | …", "… | … Иванъ Бро- | цкій[?] съ Антони- | ною Петра Водзин- | скаго[?] супругою.-"],
+   "data": "1907-07-04",
+   "data_aktu": "1907-07-08",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Ostrożembski", "", "", "", ""],
+    ["ojciec", "Dominik", "Ostrożembski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Józefa", "Ostrożembska", "Andruszkiewicz", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Brocki", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Wodzińska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Pierwsza litera nazwiska dziecka niepewna: na marginesie raczej А (Астроженбскій), w kolumnie rodziców raczej О (Остроженбскихъ). Niepewne także imię ojca (początek w zszyciu), nazwisko panieńskie matki i nazwiska chrzestnych (Броцкій, Водзинскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "200",
+   "str": [82, 83],
+   "margines": "Радищуковъ[?]",
+   "kolumny": ["100.", "", "9.", "9."],
+   "tekst": ["… седьмого … | Іюля девятаго … | … | … | … Леонардъ … До- | миникомъ Кузьминскимъ наст. … | …", "… Городокской волости | Антона и Елены[?] изъ Пташниковъ | Радищуковъ[?] … сынъ | …ійся … | … Іюля девятаго | … м. Городкѣ | …", "… | … Осипъ Чар- | нецкій[?] съ Юліею[?] | Карла Костриц- | каго[?] супругою.-"],
+   "data": "1907-07-09",
+   "data_aktu": "1907-07-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Leonard", "Radyszczuk", "", "", "", ""],
+    ["ojciec", "Antoni", "Radyszczuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Helena", "Radyszczuk", "Ptasznik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Czarnecki", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Kostrzycka", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Радищуковъ, możliwe też Федищуковъ lub Родзищуковъ). Niepewne także imię matki (Елены), nazwisko chrzestnego (Чарнецкій) oraz imię i nazwisko chrzestnej (Юліею, Кострицкаго)."
+  }
+ ],
+ "inne": ""
+}

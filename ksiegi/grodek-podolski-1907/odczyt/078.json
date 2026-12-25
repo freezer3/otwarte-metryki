@@ -1,0 +1,106 @@
+{
+ "strony": [78, 79],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "186",
+   "str": [78, 79],
+   "margines": "Рудницкихъ[?]",
+   "kolumny": ["91", "", "13", "17"],
+   "tekst": ["… седьмого …|Іюня семнадцатаго …|… Антонъ … Ста[...]|славомъ Доманевскимъ[?] …", "… Купинской волости|Михаила[?] и Павлины[?] изъ Гнотовъ[?] (Рудницкихъ)|Рудницкихъ …|…ійся …|… Іюня тринадцатаго|… м. Купинѣ|…", "…|… Андрей|Гнотъ[?] съ Марце-|линою Викентія|Гнота[?] супругою -"],
+   "data": "1907-06-13",
+   "data_aktu": "1907-06-17",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Antoni", "Rudnicki", "", "", "", ""],
+    ["ojciec", "Michał", "Rudnicki", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Paulina", "Rudnicka", "Gnot", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Andrzej", "Gnot", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Gnot", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki dopisane nad wierszem, nad słowem „(Рудницкихъ)” w nawiasie; odczyt Gnot niepewny (możliwe Gnat). Imiona rodziców niepewne. Brak słowa „сынъ”. Koniec wiersza z imieniem księdza ukryty w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "187",
+   "str": [78, 79],
+   "margines": "Пташниковъ[?]",
+   "kolumny": ["92", "", "4", "21"],
+   "tekst": ["… седьмого …|Іюня двадцать перваго …|… Болеславъ … Ста[...]|славомъ Доманевскимъ[?] …", "… Городокской волости|Петра и Маріанны изъ Коковскихъ[?]|Пташниковъ[?] … сынъ|…ійся …|… Іюня четвертаго|… м. Городки|…", "…|… Василій|Загуровскій[?] съ Маріан-|ною Франца Ко-|ковскаго[?] супругой"],
+   "data": "1907-06-04",
+   "data_aktu": "1907-06-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Ptasznik", "", "", "", ""],
+    ["ojciec", "Piotr", "Ptasznik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Ptasznik", "Kokowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Bazyli", "Zagurowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kokowska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: Ptasznik (możliwe Ptasznikow), Kokowska (możliwe Konowska; dotyczy matki i chrzestnej), Zagurowski. Koniec wiersza z imieniem księdza ukryty w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "188",
+   "str": [78, 79],
+   "margines": "Радомскихъ",
+   "kolumny": ["93", "", "21", "25"],
+   "tekst": ["… седьмого …|Іюня двадцать пятаго …|… Антонъ … Ста[...]|славомъ Доманевскимъ[?] вик …", "… Городокской волости|Іосифа и Маріанны изъ Ротыцуковъ[?]|Радомскихъ … сынъ|…ійся …|… Іюня двадцать перваго|… м. Городки|…", "…|… Андрей|Радомскій съ Мар-|целиною Викен-|тія Ющишина[?]|супругою. —"],
+   "data": "1907-06-21",
+   "data_aktu": "1907-06-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Radomski", "", "", "", ""],
+    ["ojciec", "Józef", "Radomski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Radomska", "Rotycuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Andrzej", "Radomski", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Juszczyszyn", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki bardzo niepewne (ściśnięte na końcu wiersza). Nazwisko chrzestnej niepewne (zapis „Ющишина”). Koniec wiersza z imieniem księdza ukryty w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "189",
+   "str": [78, 79],
+   "margines": "Бачковъ[?]",
+   "kolumny": ["", "96", "21", "26"],
+   "tekst": ["… седьмого …|Іюня двадцать шестого …|… Марія … Ста[...]|славомъ Доманевскимъ[?] …", "… Городокской волости|Антона и Францишки изъ Личидров[?]|ыхъ Бычковъ[?] … дочь|…аяся …|… Іюня двадцать перваго|… Черныводахъ|…", "…|… Лука Ше-|лейко[?] съ Людвикой|Игнатія Ши-|монюка[?] супру-|гою. —"],
+   "data": "1907-06-21",
+   "data_aktu": "1907-06-26",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Maria", "Byczek", "", "", "", ""],
+    ["ojciec", "Antoni", "Byczek", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Byczek", "Liczydrow", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Łukasz", "Szelejko", "", "", "włościanin", ""],
+    ["chrzestna", "Ludwika", "Szymoniuk", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie raczej „Бачковъ”, w kolumnie rodziców raczej „Бычковъ” (możliwe Byczek, Baczek, Byczkow). Nazwisko panieńskie matki bardzo niepewne; niepewne też Szelejko i Szymoniuk. Późniejsze dopiski niebieskim atramentem: „Выдано спр. о рожд №131 3/III 67г[?]” oraz daty nowego stylu „4/VII” i „9/VII”. Imię dziecka podkreślone na czerwono. Koniec wiersza z imieniem księdza ukryty w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "190",
+   "str": [78, 79],
+   "margines": "Бидоровъ[?]",
+   "kolumny": ["", "97", "20", "26"],
+   "tekst": ["… седьмого …|Іюня двадцать шестого …|… Франциска … Ста[...]|славомъ Доманевскимъ[?] вик …", "… Городокской волости|Франца и Анели[?] изъ Гранатовъ[?]|Бидоровъ[?] … дочь|…аяся …|… Іюня двадцатаго|… Людвиковки[?]|…", "…|… Іосифъ Бо-|гуневичъ[?] съ Анной|Александра Штат-|чука[?] супругой."],
+   "data": "1907-06-20",
+   "data_aktu": "1907-06-26",
+   "miejsce": "Ludwikówka",
+   "osoby": [
+    ["dziecko", "Franciszka", "Bidor", "", "", "", ""],
+    ["ojciec", "Franciszek", "Bidor", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Aniela", "Bidor", "Granat", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Boguniewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Sztatczuk", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne (możliwe Bidor, Bador, Didor). Niepewne także: imię matki, nazwisko panieńskie Granat, Boguniewicz, Sztatczuk (możliwe Starczuk) oraz nazwa wsi. Późniejszy dopisek niebieskim atramentem: „вид. III-БВ[?] №803835[?] 18.09.1971 р”. Koniec wiersza z imieniem księdza ukryty w zszyciu."
+  }
+ ],
+ "inne": ""
+}

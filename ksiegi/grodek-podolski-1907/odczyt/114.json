@@ -1,0 +1,105 @@
+{
+ "strony": [114, 115],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "276",
+   "str": [114, 115],
+   "margines": "Горбатюковъ",
+   "kolumny": ["141.", "\"", "20.", "23."],
+   "tekst": ["… седьмого …|Сентября двадцать третьяго …|…|…|… Теодоръ … Доми-|никомъ Кузьминскимъ наст. …|…", "… Городокской волости|Ивана и Юліи изъ Зембицкихъ[?]|Горбатюковъ … сынъ|…шійся …|… сентября двадцатаго|… м. Городкѣ|…", "…|… Марьянъ|Пачосикъ[?] съ Юліею|Ивана Малиновскаго|супругою.-"],
+   "data": "1907-09-20",
+   "data_aktu": "1907-09-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teodor", "Horbatiuk", "", "", "", ""],
+    ["ojciec", "Jan", "Horbatiuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Horbatiuk", "Zembicka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Marian", "Paczosik", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Malinowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Зембицкихъ) i nazwiska chrzestnego (Пачосикъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "277",
+   "str": [114, 115],
+   "margines": "Жиловскихъ[?]",
+   "kolumny": ["142.", "\"", "15.", "23."],
+   "tekst": ["… седьмого …|Сентября двадцать третьяго …|…|…|… Болеславъ … Доми-|никомъ Кузьминскимъ наст. …|…", "… Городокской волости|Франца и Анны изъ Погорѣльскихъ[?]|Жиловскихъ[?] … сынъ|…шійся …|… Сентября пятнадцатаго|… м. Городкѣ|…", "…|… Петръ|Сакальскій[?] и Марія|Ивана Марковскаго[?]|супруга.-"],
+   "data": "1907-09-15",
+   "data_aktu": "1907-09-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Żyłowski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Żyłowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Żyłowska", "Pogorzelska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Sakalski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Markowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Жиловскихъ, może Жилавскихъ lub Киловскихъ), nazwiska panieńskiego matki (Погорѣльскихъ) oraz nazwisk chrzestnych (Сакальскій, może Сокальскій; Марковскаго). Początek nazwiska w kolumnie rodziców ukryty w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "278",
+   "str": [114, 115],
+   "margines": "Витковскихъ[?]",
+   "kolumny": ["\"", "136.", "8. Авг.", "24. сент."],
+   "tekst": ["… седьмого …|Сентября двадцать четвертаго …|…|…|… Софія … Доми-|никомъ Кузьминскимъ наст. …|…", "… Прусскихъ подданныхъ|Антона и Софіи изъ Красновскихъ[?]|Витковскихъ[?] … дочь|…шаяся …|… Августа восьмого|… Лысоводахъ.-|…", "…|~~…~~ Дворяне Евгеній|и Цецилія Оку-|ровскіе[?].-"],
+   "data": "1907-08-08",
+   "data_aktu": "1907-09-24",
+   "miejsce": "Łysowody",
+   "osoby": [
+    ["dziecko", "Zofia", "Witkowska", "", "", "", ""],
+    ["ojciec", "Antoni", "Witkowski", "", "", "poddany pruski", ""],
+    ["matka", "Zofia", "Witkowska", "Krasnowska", "", "poddana pruska", ""],
+    ["chrzestny", "Eugeniusz", "Okurowski", "", "", "szlachcic", ""],
+    ["chrzestna", "Cecylia", "Okurowska", "", "", "szlachcianka", ""]
+   ],
+   "uwagi": "Rodzice poddani pruscy. Niepewny odczyt nazwiska dziecka (Витковскихъ, może Зитковскихъ lub Зейтковскихъ), nazwiska panieńskiego matki (Красновскихъ, może Красковскихъ) i nazwiska chrzestnych (Окуровскіе). Drukowane słowo „крестьяне” przekreślone, nadpisano „Дворяне”."
+  },
+  {
+   "typ": "U",
+   "nr": "279",
+   "str": [114, 115],
+   "margines": "Грабовской.",
+   "kolumny": ["143.", "\"", "23.", "26."],
+   "tekst": ["… седьмого …|Сентября двадцать шестого …|…|…|… Іосифъ … Доми-|никомъ Кузьминскимъ наст. …|…", "…ки Городокской волости|Францишки Ивановны Грабов-|ской ~~…~~ сынъ|…шійся …|… сентября двадцать третьяго|… м. Городкѣ|…", "…|… Николай|Руссукій[?] съ Еленою|Ивана Броневиц-[?]|каго супругою.."],
+   "data": "1907-09-23",
+   "data_aktu": "1907-09-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Grabowski", "", "", "", ""],
+    ["matka", "Franciszka", "Grabowska", "", "", "włościanka, córka Jana", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Russuki", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Broniewicka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Dziecko nieślubne: podana tylko matka, drukowane „законныхъ супруговъ” przekreślone. Niepewny odczyt nazwisk chrzestnych (Руссукій, może Русецкій; Броневицкаго, może Броневскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "280",
+   "str": [114, 115],
+   "margines": "Жиловскихъ[?]",
+   "kolumny": ["144.", "~~13.~~", "13.", "27."],
+   "tekst": ["… седьмого …|Сентября двадцать седьмого …|…|…|… Брониславъ[?] … Доми-|никомъ Кузьминскимъ наст. …|…", "… Городокской волости|Франца и Анны изъ Погорскихъ[?]|Жиловскихъ[?] … сынъ|…шійся …|… сентября тринадцатаго|… м. Городкѣ|…", "…|… Юліянъ|Горчица[?] съ ~~съ~~[?] Юліею|Запрскою[?] дѣвицею"],
+   "data": "1907-09-13",
+   "data_aktu": "1907-09-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Żyłowski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Żyłowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Żyłowska", "Pogorska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Julian", "Horczyca", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Zaprska", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt imienia dziecka (Брониславъ, może Болеславъ), nazwiska dziecka (Жиловскихъ), nazwiska panieńskiego matki (Погорскихъ) i nazwisk chrzestnych (Горчица, Запрскою). Rodzice o tych samych imionach i podobnie czytanym nazwisku co w akcie nr 277, lecz z inną datą urodzenia dziecka. W kolumnie płci żeńskiej wytarta liczba 13. Drobne uszkodzenie papieru przy tekście chrztu."
+  }
+ ],
+ "inne": ""
+}

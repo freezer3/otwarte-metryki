@@ -1,0 +1,106 @@
+{
+ "strony": [50, 51],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "116",
+   "str": [50, 51],
+   "margines": "Паяковъ[?]",
+   "kolumny": ["54", "", "30", "8"],
+   "tekst": ["… седьмого …|Апрѣля восьмого …|… Францискъ … Фан[?]|славомъ Домановскимъ[?] вик. …", "… Городокской волости|Войцеха[?] и Антонины изъ Сваньскихъ[?]|Паяковъ[?] … сынъ|…шійся …|… Марта тридцатаго|… м. Городкѣ|…", "… Иванъ Мер-|ва съ Каролиною|Становскою дѣвицей"],
+   "data": "1907-03-30",
+   "data_aktu": "1907-04-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Pajak", "", "", "", ""],
+    ["ojciec", "Wojciech", "Pajak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Pajak", "Swańska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Merwa", "", "", "włościanin", ""],
+    ["chrzestna", "Karolina", "Stanowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka i rodziców (Паяковъ), imienia ojca oraz nazwiska panieńskiego matki (Сваньскихъ). Niepewne także imię i nazwisko wikarego."
+  },
+  {
+   "typ": "U",
+   "nr": "117",
+   "str": [50, 51],
+   "margines": "Радюкова",
+   "kolumny": ["", "63", "5", "8"],
+   "tekst": ["… седьмого …|Апрѣля восьмого …|… Бронислава … Фан[?]|славомъ Домановскимъ[?] вик. …", "… Кузьминской волости|Іосифа и Екатерины изъ Янчуковъ[?]|Радюковъ … дочь|…аяся …|… Апрѣля пятаго|… Новоселкѣ[?]|…", "… Василій Ра-|дюкъ съ Францис-|кою Іосифа Радюка|супругою."],
+   "data": "1907-04-05",
+   "data_aktu": "1907-04-08",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Bronisława", "Radiuk", "", "", "", ""],
+    ["ojciec", "Józef", "Radiuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Katarzyna", "Radiuk", "Janczuk", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Bazyli", "Radiuk", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Radiuk", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Янчуковъ) oraz nazwy wsi urodzenia (Новоселкѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "118",
+   "str": [50, 51],
+   "margines": "Пташниковъ",
+   "kolumny": ["55", "", "6", "8"],
+   "tekst": ["… седьмого …|Апрѣля восьмого …|… Феликсъ … Фан[?]|славомъ Домановскимъ[?] вик. …", "… Кузьминской волости|Николая и Юзефы изъ Рашковъ[?]|Пташниковъ … сынъ|…шійся …|… Апрѣля шестого|… Кременной[?]|…", "… Іосифъ Ба-|нась[?] съ Оскілово[?]|Пташниковою|дѣвицею."],
+   "data": "1907-04-06",
+   "data_aktu": "1907-04-08",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Feliks", "Ptasznik", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Ptasznik", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Józefa", "Ptasznik", "Raszek", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Banaś", "", "", "włościanin", ""],
+    ["chrzestna", "", "Ptasznik", "", "", "panna", ""]
+   ],
+   "uwagi": "Imię chrzestnej nieczytelne (zapis podobny do „Оскілово”). Niepewne: nazwisko panieńskie matki (Рашковъ), nazwisko chrzestnego (Банась) i nazwa wsi (Кременной)."
+  },
+  {
+   "typ": "U",
+   "nr": "119",
+   "str": [50, 51],
+   "margines": "Горбанюкова[?]",
+   "kolumny": ["56", "", "7", "8"],
+   "tekst": ["… седьмого …|Апрѣля восьмого …|… Брониславъ … Фан[?]|славомъ Домановскимъ[?] вик. …", "… Городокской волости|Станислава и Терезы изъ Чарнецкихъ|Горбанюковъ[?] … сынъ|…шійся …|… Апрѣля седьмого|… м. Городкѣ|…", "… Николай Са-|гадинъ[?] съ Марьян-|ною Мартина|Чарнецкаго супругой"],
+   "data": "1907-04-07",
+   "data_aktu": "1907-04-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Horbaniuk", "", "", "", ""],
+    ["ojciec", "Stanisław", "Horbaniuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Teresa", "Horbaniuk", "Czarnecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Sagadin", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Czarnecka", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka i rodziców (Горбанюковъ) oraz nazwiska chrzestnego (Сагадинъ). Na marginesie końcówka nazwiska wygląda na żeńską, choć dziecko jest chłopcem."
+  },
+  {
+   "typ": "U",
+   "nr": "120",
+   "str": [50, 51],
+   "margines": "Мирдковъ[?]",
+   "kolumny": ["57", "", "8", "8"],
+   "tekst": ["… седьмого …|Апрѣля восьмого …|… Брониславъ … Фан[?]|славомъ Домановскимъ[?] вик. …", "… Городокской волости|Матвѣя и Розаліи изъ Венгриковъ[?]|Мирдковъ[?] … сынъ|…шійся …|… Апрѣля восьмого|… м. Городкѣ|…", "… Павелъ Ква-|сневскій[?] съ Марьян-|ною Петра Коков-|скаго[?] супругой."],
+   "data": "1907-04-08",
+   "data_aktu": "1907-04-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Mirdek", "", "", "", ""],
+    ["ojciec", "Mateusz", "Mirdek", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Mirdek", "Wengryk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Paweł", "Kwaśniewski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kokowska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców bardzo niepewne (Мирдковъ), zapis na marginesie i w tekście trudno czytelny. Niepewne także nazwisko panieńskie matki (Венгриковъ) oraz nazwiska chrzestnych (Квасневскій, Коковскаго)."
+  }
+ ],
+ "inne": ""
+}

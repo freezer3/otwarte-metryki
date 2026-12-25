@@ -1,0 +1,108 @@
+{
+ "strony": [58, 59],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "136",
+   "str": [58, 59],
+   "margines": "Овсякова",
+   "kolumny": ["\"", "70", "20.", "24."],
+   "tekst": ["… седьмого … | Апрѣля двадцать четвертаго … | … | … | … Цецилія … Ста[?]|[...]вомъ[?] Доманевскимъ[?] викар. … | …", "… Городокской волости | Андрея и Маріянны изъ Савицкихъ | Овсяковъ … дочь | … аяся … | … Апрѣля двадцатаго | … м. Городкѣ | …", "… | … Антонъ | Солсвецкій[?] съ Юліей | Павла Овсяка | супругой. -"],
+   "data": "1907-04-20",
+   "data_aktu": "1907-04-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Cecylia", "Owsiak", "", "", "", ""],
+    ["ojciec", "Andrzej", "Owsiak", "", "", "włościanin", "Gródek"],
+    ["matka", "Marianna", "Owsiak", "Sawicka", "", "włościanka", "Gródek"],
+    ["chrzestny", "Antoni", "Solswecki[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Owsiak", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne (Солсвецкій?, może Сольскій). Imię księdza wikarego częściowo ukryte w zgięciu karty, nazwisko niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "137",
+   "str": [58, 59],
+   "margines": "Котвдзюкова[?]",
+   "kolumny": ["\"", "71.", "14.", "24."],
+   "tekst": ["… седьмого … | Апрѣля двадцать четвертаго … | … | … | … Доминцелія[?] … Ста[?]|славомъ[?] Доманевскимъ[?] вик. … | …", "… Городокской волости | Филиппа[?] и Луціи изъ Гребелевъ[?] | Котвдзюковъ[?] … дочь | … аяся … | … Апрѣля четырнадцатаго | … Людвиковкѣ | …", "… | … Казимиръ | Денесюкъ[?] съ Марце|линою Николая Кра[?]|пинскаго[?] супругой."],
+   "data": "1907-04-14",
+   "data_aktu": "1907-04-24",
+   "miejsce": "Ludwikówka",
+   "osoby": [
+    ["dziecko", "Domicela[?]", "Kotwdziuk[?]", "", "", "", ""],
+    ["ojciec", "Filip[?]", "Kotwdziuk[?]", "", "", "włościanin", "Ludwikówka"],
+    ["matka", "Łucja", "Kotwdziuk[?]", "Grebel[?]", "", "włościanka", "Ludwikówka"],
+    ["chrzestny", "Kazimierz", "Denesiuk[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Krapińska[?]", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne, początek w kolumnie rodziców ukryty w zgięciu karty. Niepewne także: imię dziecka, imię ojca (Филиппа? Якима? Никона?), nazwisko panieńskie matki, nazwiska chrzestnych oraz nazwisko księdza."
+  },
+  {
+   "typ": "U",
+   "nr": "138",
+   "str": [58, 59],
+   "margines": "Сольскій[?]",
+   "kolumny": ["67.", "\"", "21.", "26."],
+   "tekst": ["… седьмого … | Апрѣля двадцать шестого … | … | … | … Александръ … Іос[...] | Садовскимъ наст. Куманов. … | …", "… Кузьминской волости | Войцѣха и Аксельдоины[?] изъ Жуковскихъ[?] | Сольскихъ … сынъ | … ійся … | … Апрѣля двадцать перваго | … м. Кузьминѣ | …", "… | … Болеславъ | Манковичъ[?] съ Ви-|кторіей Гумин[?]|ской дѣвицей."],
+   "data": "1907-04-21",
+   "data_aktu": "1907-04-26",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Aleksander", "Solski", "", "", "", ""],
+    ["ojciec", "Wojciech", "Solski", "", "", "włościanin", "Kuźmin"],
+    ["matka", "Akseldoina[?]", "Solska", "Żukowska[?]", "", "włościanka", "Kuźmin"],
+    ["chrzestny", "Bolesław", "Mańkowicz[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Gumińska[?]", "", "", "panna", ""],
+    ["ksiądz", "Józef[?]", "Sadowski", "", "", "proboszcz", "Kumanów"]
+   ],
+   "uwagi": "Niepewne: imię matki i jej nazwisko panieńskie, nazwiska chrzestnych (Манковичъ lub Майковичъ; Гуминская), końcówka nazwiska na marginesie. Chrzcił proboszcz z Kumanowa, imię częściowo ukryte w zgięciu karty."
+  },
+  {
+   "typ": "U",
+   "nr": "139",
+   "str": [58, 59],
+   "margines": "Сольскій[?]",
+   "kolumny": ["68.", "\"", "3.", "26."],
+   "tekst": ["… седьмого … | Апрѣля двадцать шестого … | … | … | … Брониславъ … Іос[...] | Садовскимъ наст. Кумановск. … | …", "… Кузьминской волости | Діонисія и Эмиліи изъ Яничевскихъ[?] | Сольскихъ … сынъ | … ійся … | … Апрѣля третьяго | … м. Кузьминѣ. - | …", "… | … Болеславъ | Манковичъ[?] съ Ви-|кторіей Гумин[?]-|ской дѣвицей"],
+   "data": "1907-04-03",
+   "data_aktu": "1907-04-26",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Bronisław", "Solski", "", "", "", ""],
+    ["ojciec", "Dionizy", "Solski", "", "", "włościanin", "Kuźmin"],
+    ["matka", "Emilia", "Solska", "Janiczewska[?]", "", "włościanka", "Kuźmin"],
+    ["chrzestny", "Bolesław", "Mańkowicz[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Gumińska[?]", "", "", "panna", ""],
+    ["ksiądz", "Józef[?]", "Sadowski", "", "", "proboszcz", "Kumanów"]
+   ],
+   "uwagi": "Niepewne: nazwisko panieńskie matki, nazwiska chrzestnych (ci sami co we wpisie 138), końcówka nazwiska na marginesie. Chrzcił proboszcz z Kumanowa, imię częściowo ukryte w zgięciu karty."
+  },
+  {
+   "typ": "U",
+   "nr": "140",
+   "str": [58, 59],
+   "margines": "Музыкова[?]",
+   "kolumny": ["\"", "72", "26.", "27."],
+   "tekst": ["… седьмого … | Апрѣля двадцать седьмого … | … | … | … Марьянна[?] … [...]|рикомъ[?] Кузьминскимъ[?] наст. … | …", "… Городокской волости | Войцѣха и Терезы изъ Мостовыхъ[?] | Музыковъ … дочь | … аяся … | … Апрѣля двадцать шестого | … м. Городкѣ | …", "… | … Матвѣй | Вжелзицкій[?] съ | Юзефой[?] Каспра[?] | Гнапа[?] супругой."],
+   "data": "1907-04-26",
+   "data_aktu": "1907-04-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna[?]", "Muzyka[?]", "", "", "", ""],
+    ["ojciec", "Wojciech", "Muzyka[?]", "", "", "włościanin", "Gródek"],
+    ["matka", "Teresa", "Muzyka[?]", "Mostowa[?]", "", "włościanka", "Gródek"],
+    ["chrzestny", "Mateusz", "Wżelzicki[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa[?]", "Gnap[?]", "", "", "żona Kaspra[?]", ""]
+   ],
+   "uwagi": "Niepewne: imię dziecka, nazwisko rodziny (Музыка lub Музыкъ), nazwisko panieńskie matki, nazwisko chrzestnego, imię i nazwisko chrzestnej oraz imię i nazwisko księdza proboszcza, częściowo ukryte w zgięciu karty."
+  }
+ ],
+ "inne": ""
+}

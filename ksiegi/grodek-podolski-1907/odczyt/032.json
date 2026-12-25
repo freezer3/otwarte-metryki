@@ -1,0 +1,106 @@
+{
+ "strony": [32, 33],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "71",
+   "str": [32, 33],
+   "margines": "Лосіевичъ[?]",
+   "kolumny": ["\"", "39.", "3", "27."],
+   "tekst": ["… седьмого …|Февраля двадцать седьмого … Елена … Стани[?]|славомъ Доманевскимъ[?] вик. …", "Дворянъ … Александра и Климен-|тины изъ Кульчицкихъ Лосевичъ[?]|… дочь|… аяся …|… Февраля третьяго[?] дня|… Лысоводахъ|…", "… Игнатій|Новошарскій[?] съ Со-|фіею Антона Вит-|ковскаго[?] супругою."],
+   "data": "1907-02-03",
+   "data_aktu": "1907-02-27",
+   "miejsce": "Lisowody",
+   "osoby": [
+    ["dziecko", "Helena", "Losiewicz", "", "", "", ""],
+    ["ojciec", "Aleksander", "Losiewicz", "", "", "szlachcic", ""],
+    ["matka", "Klementyna", "Losiewicz", "Kulczycka", "", "szlachcianka", ""],
+    ["chrzestny", "Ignacy", "Nowoszarski", "", "", "włościanin", ""],
+    ["chrzestna", "Zofia", "Witkowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie raczej Лосіевичъ, w rubryce rodziców raczej Лосевичъ. Nazwiska chrzestnych niepewne (Новошарскій; Витковскій lub Виньковскій). Dzień urodzenia w tekście trudno czytelny, w rubryce liczbowej 3. Drukowane „Крестьянъ” zastąpione dopiskiem „Дворянъ”."
+  },
+  {
+   "typ": "U",
+   "nr": "72",
+   "str": [32, 33],
+   "margines": "Лабовъ Близнецы",
+   "kolumny": ["33", "\"", "26.", "28."],
+   "tekst": ["… седьмого …|Февраля двадцать восьмого … Іосифъ … Стани[?]|славомъ Доманевскимъ[?] вик. …", "… Ярмолинецкой волости|Іосифа и Марцелины изъ Шидюковъ[?]|Лабовъ … сынъ|… ійся …|… Февраля двадцать второго[?]|… Жищинцахъ|…", "… Францъ|Зиньковскій съ Марь-|янною Луки Кудры-|ша[?] супругою.—"],
+   "data": "1907-02-26",
+   "data_aktu": "1907-02-28",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Józef", "Łab", "", "", "", ""],
+    ["ojciec", "Józef", "Łab", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Marcelina", "Łab", "Szydiuk", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Franciszek", "Zińkowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kudrysz", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Bliźnięta z nr 73 (na marginesie „Близнецы”, wspólne dla obu wpisów). Data urodzenia rozbieżna: w rubryce 26, w tekście raczej „двадцать второго” (22); przyjęto 26, zgodnie z wpisem bliźniaczki. Nazwisko zapisane tylko jako Лабовъ; forma podstawowa niepewna (Łab, Łaba lub Łabow). Nazwisko panieńskie matki (Шидюковъ) i nazwisko chrzestnej niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "73",
+   "str": [32, 33],
+   "margines": "Лабовъ Близнецы",
+   "kolumny": ["\"", "40.", "26.", "28."],
+   "tekst": ["… седьмого …|Февраля двадцать восьмого … Юлія … Стани[?]|славомъ Доманевскимъ[?] вик. …", "… Ярмолинецкой волости|Іосифа и Марцелины изъ Шидюковъ[?]|Лабовъ … дочь|… аяся …|… Февраля двадцать шестого|… Жищинцахъ|…", "… Францъ|Зиньковскій съ|Маріянною Луки|Кудрыша[?] супругою."],
+   "data": "1907-02-26",
+   "data_aktu": "1907-02-28",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Julia", "Łab", "", "", "", ""],
+    ["ojciec", "Józef", "Łab", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Marcelina", "Łab", "Szydiuk", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Franciszek", "Zińkowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kudrysz", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Bliźnięta z nr 72 (na marginesie „Близнецы”, wspólne dla obu wpisów). Nazwisko zapisane tylko jako Лабовъ; forma podstawowa niepewna (Łab, Łaba lub Łabow). Nazwisko panieńskie matki (Шидюковъ) i nazwisko chrzestnej niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "74",
+   "str": [32, 33],
+   "margines": "Шапурскихъ[?]",
+   "kolumny": ["34.", "\"", "20 Февр.", "1. Марта"],
+   "tekst": ["… седьмого …|Марта перваго … Болеславъ … Стани[?]|славомъ Доманевскимъ[?] вик. …", "… Городокской волости|Михаила и Елисаветы изъ Михальскихъ[?]|Шапурскихъ[?] … сынъ|… ійся …|… Февраля двадцатаго|… м.[?] Городкѣ|…", "… Яковъ Ци-|сельскій[?] съ Ѳеклою[?]|Сапурковою[?].—"],
+   "data": "1907-02-20",
+   "data_aktu": "1907-03-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Szapurski", "", "", "", ""],
+    ["ojciec", "Michał", "Szapurski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Elżbieta", "Szapurska", "Michalska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jakub", "Cisielski", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Sapurko", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców bardzo niepewne (możliwe też Шатурскихъ, Шапурко lub podobne). Niepewne także nazwisko panieńskie matki, nazwisko chrzestnego oraz imię i nazwisko chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "75",
+   "str": [32, 33],
+   "margines": "Сваркова[?]",
+   "kolumny": ["35.", "\"", "2.", "4."],
+   "tekst": ["… седьмого …|Марта четвертаго … Брониславъ … Стани[?]|славомъ Доманевскимъ[?] …", "… Городокской волости|Станислава и Анны изъ Домитовъ[?]|Сварковъ[?] … сынъ|… ійся …|… Марта второго|… м.[?] Городкѣ|…", "… Степанъ[?]|Маньскій[?] съ Магда-|леною Франца|Климчука[?] су-|пругою.—"],
+   "data": "1907-03-02",
+   "data_aktu": "1907-03-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Swarek", "", "", "", ""],
+    ["ojciec", "Stanisław", "Swarek", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Swarek", "Domit", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Szczepan", "Mański", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Klimczuk", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców bardzo niepewne (na marginesie raczej Сваркова, w rubryce rodziców raczej Сварковъ; możliwe też Свацковъ), forma podstawowa domyślna. Niepewne także nazwisko panieńskie matki (Домитовъ lub Комитовъ), imię i nazwisko chrzestnego oraz nazwisko chrzestnej."
+  }
+ ],
+ "inne": ""
+}

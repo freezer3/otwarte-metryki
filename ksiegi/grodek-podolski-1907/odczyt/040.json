@@ -1,0 +1,107 @@
+{
+ "strony": [40, 41],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "91",
+   "str": [40, 41],
+   "margines": "Заіонцовъ[?]",
+   "kolumny": ["\"", "48", "15", "18"],
+   "tekst": ["… седьмого …|Марта восемьнадцатаго …|… Аделія … Ра-[?]|славомъ Томашевскимъ[?] …", "… Кузьминской волости|Ивана и Марцелины изъ Сикирковъ[?]|Заенцовъ[?] … дочь|… аяся …|… Марта пятнадцатаго|… с. Купинѣ[?]|…", "… Войцехъ|Гнаранюкъ[?] съ Ане-|лією[?] Іосифа Гвоздз-[?]|кевича[?] супругою."],
+   "data": "1907-03-15",
+   "data_aktu": "1907-03-18",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Adela", "Zając", "", "", "", ""],
+    ["ojciec", "Jan", "Zając", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marcelina", "Zając", "Sikirka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Wojciech", "Gnaraniuk", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Gwoździkiewicz", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka na marginesie „Заіонцовъ[?]”, w kolumnie rodziców „Заенцовъ[?]”; forma Zając niepewna. Niepewne także nazwisko panieńskie matki (Sikirka), nazwiska chrzestnych (Gnaraniuk, Gwoździkiewicz), imię chrzestnej, miejsce urodzenia oraz nazwisko księdza."
+  },
+  {
+   "typ": "U",
+   "nr": "92",
+   "str": [40, 41],
+   "margines": "Мазуминыхъ[?]",
+   "kolumny": ["44", "\"", "12", "18"],
+   "tekst": ["… седьмого …|Марта восемьнадцатаго …|… Іосифъ … Ра-[?]|славомъ Томашевскимъ[?] …", "… Купинской волости|Ивана и Юліи[?] изъ Войтовичовъ|Мазуминыхъ[?] … сынъ|… ійся …|… Марта двѣнадцатаго|… м. Городкѣ|…", "… Иванъ Ма-|зуръ съ Викторією|Ивана Буковскаго[?]|супругою.-"],
+   "data": "1907-03-12",
+   "data_aktu": "1907-03-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Mazumin[?]", "", "", "", ""],
+    ["ojciec", "Jan", "Mazumin[?]", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Julia", "Mazumin[?]", "Wojtowicz", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Jan", "Mazur", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Bukowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców bardzo niepewne na marginesie i w kolumnie rodziców (początek zasłonięty przy grzbiecie księgi). Niepewne także imię matki (Julia), nazwisko chrzestnej (Bukowska) i nazwisko księdza."
+  },
+  {
+   "typ": "U",
+   "nr": "93",
+   "str": [40, 41],
+   "margines": "Лоренсовъ[?]",
+   "kolumny": ["\"", "49", "15", "18"],
+   "tekst": ["… седьмого …|Марта восемьнадцатаго …|… Елена … Ра-[?]|славомъ Томашевскимъ[?] вик[?] …", "… Кудѣвской[?] волости|Карла[?] и Марцелины[?] изъ Пашкевичовъ[?]|Лоренсовъ[?] … дочь|… аяся …|… Марта пятнадцатаго|… м. Городкѣ|…", "… Іосифъ Моро-|зовичъ[?] съ Юлією[?]|Іосифа Бирецкаго[?]|супругою.-"],
+   "data": "1907-03-15",
+   "data_aktu": "1907-03-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Helena", "Lorens", "", "", "", ""],
+    ["ojciec", "Karol", "Lorens", "", "", "włościanin", ""],
+    ["matka", "Marcelina", "Lorens", "Paszkiewicz", "", "włościanka", ""],
+    ["chrzestny", "Józef", "Morozowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Birecka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko rodziny (Lorens), imiona rodziców (Karol, Marcelina), nazwisko panieńskie matki (Paszkiewicz), nazwiska chrzestnych (Morozowicz, Birecka), imię chrzestnej, nazwa gminy (Кудѣвская[?]) oraz nazwisko księdza."
+  },
+  {
+   "typ": "U",
+   "nr": "94",
+   "str": [40, 41],
+   "margines": "Сольвцика[?].",
+   "kolumny": ["\"", "50", "15", "18"],
+   "tekst": ["… седьмого …|Марта восемьнадцатаго …|… Янина[?] … Іоси-[?]|фомъ Садовскимъ наст.[?] Кумановскаго[?] …", "… Кузьминской волости|Ивана и Антонины[?] изъ [...]|Сольвцикъ[?] … дочь|… аяся …|… Марта пятнадцатаго|… с. Кузьминѣ|…", "… Францъ|Иваницкій съ|Францискою Грихов-[?]|скою.-"],
+   "data": "1907-03-15",
+   "data_aktu": "1907-03-18",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Janina", "Solwcik[?]", "", "", "", ""],
+    ["ojciec", "Jan", "Solwcik[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Antonina", "Solwcik[?]", "", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Franciszek", "Iwanicki", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Grychowska", "", "", "", ""],
+    ["ksiądz", "Józef", "Sadowski", "", "", "proboszcz[?]", "Kumanów[?]"]
+   ],
+   "uwagi": "Nazwisko rodziny bardzo niepewne na marginesie i w kolumnie rodziców. Po słowie „изъ” nie odczytano nazwiska panieńskiego matki (być może nie wpisano). Niepewne: imię dziecka (Janina), imię matki (Antonina), nazwisko chrzestnej (Grychowska), imię, urząd i parafia księdza. Papier uszkodzony i podklejony u dołu wpisu."
+  },
+  {
+   "typ": "U",
+   "nr": "95",
+   "str": [40, 41],
+   "margines": "Снигурскихъ[?]",
+   "kolumny": ["\"", "51", "15", "18"],
+   "tekst": ["… седьмого …|Марта восемьнадцатаго …|… Марцелина[?] … Ра-[?]|славомъ Томашевскимъ[?] …", "… Городокской[?] волости|Казимира и Францишки изъ Квятковскихъ[?]|Снигурскихъ[?] … дочь|… аяся …|… Марта пятнадцатаго|… м. Городкѣ|…", "… Викентій[?]|Квятковскій[?] съ|Антониною Бара-|новою[?] дѣвицею."],
+   "data": "1907-03-15",
+   "data_aktu": "1907-03-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marcelina", "Snigurska", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Snigurski", "", "", "włościanin", ""],
+    ["matka", "Franciszka", "Snigurska", "Kwiatkowska", "", "włościanka", ""],
+    ["chrzestny", "Wincenty", "Kwiatkowski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Baran", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewne: imię dziecka (Marcelina), nazwisko rodziny (Snigurski), nazwisko panieńskie matki i chrzestnego (Kwiatkowski), imię chrzestnego (Wincenty), nazwisko chrzestnej (Baran), nazwa gminy oraz nazwisko księdza."
+  }
+ ],
+ "inne": ""
+}

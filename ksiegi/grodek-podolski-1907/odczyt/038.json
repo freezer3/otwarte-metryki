@@ -1,0 +1,106 @@
+{
+ "strony": [38, 39],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "86",
+   "str": [38, 39],
+   "margines": "Колиодовъ[?]",
+   "kolumny": ["\"", "45", "8", "11"],
+   "tekst": ["… седьмого …|Марта одинадцатаго …|… Францискъ … Бро-[?]|славомъ Доманевскимъ, вик.[?] …", "… Кузьминской волости|Іосифа[?] и Викторіи изъ Кульповъ[?]|Коліодовъ[?] … сынъ|…ійся …|… Марта восьмого|… Бедриковцахъ|…", "… Иванъ Со-|кальскій съ Екатери-|ною Франциска|Марчука супругою."],
+   "data": "1907-03-08",
+   "data_aktu": "1907-03-11",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Franciszek", "Kolioda", "", "", "", ""],
+    ["ojciec", "Józef", "Kolioda", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Wiktoria", "Kolioda", "Kulpa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Sokalski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Marczuk", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców odczytane niepewnie (Колиодовъ / Коліодовъ), początek wiersza w kolumnie rodziców ukryty w zgięciu. Imię ojca i nazwisko panieńskie matki (Кульповъ) niepewne. Numer porządkowy 45 wpisany w kolumnie płci żeńskiej, choć dziecko jest chłopcem (Францискъ, сынъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "87",
+   "str": [38, 39],
+   "margines": "Павлюковъ",
+   "kolumny": ["42", "\"", "5", "11"],
+   "tekst": ["… седьмого …|Марта одинадцатаго …|… Францискъ … Бро-[?]|славомъ Доманевскимъ …", "… Городокской волости|Петра[?] и Викторіи изъ Горчицовъ[?]|Павлюковъ … сынъ|…ійся …|… Марта пятаго|… Людвиковкѣ[?]|…", "… Францъ|Дидовъ[?] съ Анною|Антона Федорови-|ча супругою."],
+   "data": "1907-03-05",
+   "data_aktu": "1907-03-11",
+   "miejsce": "Ludwikówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Pawluk", "", "", "", ""],
+    ["ojciec", "Piotr", "Pawluk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Wiktoria", "Pawluk", "Gorczyca", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Didow", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Fedorowicz", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Imię ojca niepewne (początek wiersza w zgięciu). Nazwisko panieńskie matki (Горчицовъ), nazwisko chrzestnego (Дидовъ) i nazwa miejscowości odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "88",
+   "str": [38, 39],
+   "margines": "Дорошовъ[?]",
+   "kolumny": ["\"", "46", "6", "11"],
+   "tekst": ["… седьмого …|Марта одинадцатаго …|… Агнешка[?] … Бро-[?]|славомъ Доманевскимъ вик.[?] …", "… Городокской волости|Власія[?] и Екатерины изъ Велентуковъ[?]|Дорошовъ[?] … дочь|…аяся …|… Марта шестого|… Сатыркѣ[?]|…", "… Иванъ|Майдзій[?] съ Марь-|яною Фомы[?]|Ющишина[?] супру-|гою."],
+   "data": "1907-03-06",
+   "data_aktu": "1907-03-11",
+   "miejsce": "Satyrka [?]",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Dorosz", "", "", "", ""],
+    ["ojciec", "Błażej", "Dorosz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Dorosz", "Welentuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Majdzij", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Juszczyszyn", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko dziecka i rodziców (Дорошовъ), imię dziecka i ojca (Власій), nazwisko panieńskie matki (Велентуковъ), nazwiska chrzestnych (Майдзій, Ющишинъ), imię męża chrzestnej oraz nazwa miejscowości (Сатыркѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "89",
+   "str": [38, 39],
+   "margines": "Горватовъ[?]",
+   "kolumny": ["43", "\"", "6", "11"],
+   "tekst": ["… седьмого …|Марта одинадцатаго …|… Брониславъ … Бро-[?]|славомъ Доманевскимъ …", "… Кузьминской волости|Михаила и Антонины изъ Билецкихъ[?]|Горватовъ[?] … сынъ|…ійся …|… Марта шестого|… Яромиркѣ|…", "… Карлъ[?] Изи-[?]|гальскій[?] съ Терезою[?]|Константина Те-[?]|шковскаго[?] супругою."],
+   "data": "1907-03-06",
+   "data_aktu": "1907-03-11",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Horwat", "", "", "", ""],
+    ["ojciec", "Michał", "Horwat", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Antonina", "Horwat", "Bilecka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Karol", "Izygalski", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Teszkowska", "", "", "żona Konstantego", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko dziecka i rodziców (Горватовъ), nazwisko panieńskie matki (Билецкихъ), imiona i nazwiska chrzestnych (Изигальскій, Тешковскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "90",
+   "str": [38, 39],
+   "margines": "Жуковскихъ[?]",
+   "kolumny": ["\"", "47", "8", "11"],
+   "tekst": ["… седьмого …|Марта одинадцатаго …|… Янина … Бро-[?]|славомъ Доманевскимъ …", "… Кузьминской волости|Валентія[?] и Антонины изъ|Жуковскихъ[?] … дочь|…аяся …|… Марта восьмого|… м.[?] Кузьминѣ|…", "… Іосифъ|Хоптынскій[?] съ Па-|влиною Оспьякою[?]|дѣвицею."],
+   "data": "1907-03-08",
+   "data_aktu": "1907-03-11",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Janina", "Żukowska", "", "", "", ""],
+    ["ojciec", "Walenty", "Żukowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Antonina", "Żukowska", "", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Choptyński", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Ospiak", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niewpisane: po „изъ” następuje od razu nazwisko małżonków. Odczyt niepewny: nazwisko dziecka i rodziców (Жуковскихъ), imię ojca (Валентія), nazwiska chrzestnych (Хоптынскій, Оспьякою). Plamy i uszkodzenie papieru w dolnej części wpisu."
+  }
+ ],
+ "inne": ""
+}

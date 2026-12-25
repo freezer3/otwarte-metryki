@@ -1,0 +1,106 @@
+{
+ "strony": [10, 11],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "16",
+   "str": [10, 11],
+   "margines": "Раднюковъ",
+   "kolumny": ["7", "\"", "11", "14"],
+   "tekst": ["… седьмого …|Января четырнадцатаго …|…|…|… Антонъ … Стани|славомъ Доманевскимъ вик[?] …|…", "… Кузьминской волости|Ивана и Францишки изъ Бельскихъ[?]|Раднюковъ … сынъ|… шійся …|… Января одинадцатаго|… Новоселкѣ|…", "…|… Иванъ Рад-|нюкъ съ Анною|Ивана Бельскаго[?]|супругою.-", ""],
+   "data": "1907-01-11",
+   "data_aktu": "1907-01-14",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Antoni", "Radniuk", "", "", "", ""],
+    ["ojciec", "Jan", "Radniuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Radniuk", "Bielska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Radniuk", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Bielska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki i nazwisko chrzestnej (Bielska) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "17",
+   "str": [10, 11],
+   "margines": "Бурликовъ[?]",
+   "kolumny": ["\"", "10", "11", "14"],
+   "tekst": ["… седьмого …|Января четырнадцатаго …|…|…|… Вероника … Стани|славомъ Доманевскимъ …|…", "… Городокской волости|Григорія и Агнешки изъ Линковъ|Бурликовъ[?] … дочь|… шаяся …|… Января одинадцатаго|… Людвиповкѣ[?].|…", "…|… Касьянъ[?]|Ситарчукъ съ Агне-|шкою Мартина|Линка супругою.", ""],
+   "data": "1907-01-11",
+   "data_aktu": "1907-01-14",
+   "miejsce": "Ludwipówka",
+   "osoby": [
+    ["dziecko", "Weronika", "Burlik", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Burlik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Burlik", "Link", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Kasjan", "Sitarczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Link", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Burlik lub Burnik. Niepewne także imię chrzestnego (Kasjan) i nazwa miejscowości (Ludwipówka)."
+  },
+  {
+   "typ": "U",
+   "nr": "18",
+   "str": [10, 11],
+   "margines": "Оздобовъ[?]",
+   "kolumny": ["\"", "11", "11", "14"],
+   "tekst": ["… седьмого …|Января одинадцатаго …|…|…|… Ядвiга[?] … Стани|славомъ Доманевскимъ …|…", "… Кузминской волости|Михаила и Юзефы изъ Гнатовъ[?]|Оздобовъ[?] … дочь|… шаяся …|… Января одинадцатаго|… Завадинцахъ|…", "…|… Войцехъ|Рудый[?] съ Екатери-|ною Франца Про-|дорскаго[?] супругою", ""],
+   "data": "1907-01-11",
+   "data_aktu": "1907-01-14",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Jadwiga", "Ozdoba", "", "", "", ""],
+    ["ojciec", "Michał", "Ozdoba", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Józefa", "Ozdoba", "Gnat", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Wojciech", "Rudy", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Prodorska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Data chrztu: w rubryce 14, w tekście słownie 11 stycznia (jak data urodzenia); przyjęto datę z rubryki. Niepewne: imię dziecka (Jadwiga), nazwisko Ozdoba (może Zdob), nazwisko panieńskie matki (Gnat) oraz nazwiska chrzestnych (Rudy, Prodorska)."
+  },
+  {
+   "typ": "U",
+   "nr": "19",
+   "str": [10, 11],
+   "margines": "Антiпчуковъ[?]",
+   "kolumny": ["8", "\"", "15", "15"],
+   "tekst": ["… седьмого …|Января пятнадцатаго[?] …|…|…|… Станиславъ … Стани|славомъ Доманевскимъ …|…", "… Городокской волости|Франца и Магдалены изъ Малиновскихъ|Антiпчуковъ[?] … сынъ|… шійся …|… Января пятнадцатаго|… м. Городкѣ|…", "…|… Иванъ Гор-|банюкъ[?] съ Францi-|скою Карла Федо-|щука[?] супругою.", ""],
+   "data": "1907-01-15",
+   "data_aktu": "1907-01-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Antipczuk", "", "", "", ""],
+    ["ojciec", "Franciszek", "Antipczuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Magdalena", "Antipczuk", "Malinowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Horbaniuk", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Fedoszczuk", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców (Antipczuk) odczytane niepewnie, początek nazwiska w rubryce rodziców ukryty w zszyciu. Niepewne także nazwiska chrzestnych (Horbaniuk, Fedoszczuk). Numer na stronie częściowo nieczytelny, widoczne „9”, z kolejności 19."
+  },
+  {
+   "typ": "U",
+   "nr": "20",
+   "str": [10, 11],
+   "margines": "Шостако",
+   "kolumny": ["\"", "12", "10", "17"],
+   "tekst": ["… седьмого …|Января семьнадцатаго. …|…|…|… Цецилiя[?] … Стани|славомъ Доманевскимъ …|…", "… Городокской волости|Станислава и Марцелли[?] изъ Залуцкихъ[?]|Шостаковъ … дочь|… шаяся …|… Января десятаго[?]|… м. Городкѣ|…", "…|… Феликсъ|Шостакъ съ Анто-|ниною Матвѣя|Залуцкаго[?] супругою.", ""],
+   "data": "1907-01-10",
+   "data_aktu": "1907-01-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Cecylia", "Szostak", "", "", "", ""],
+    ["ojciec", "Stanisław", "Szostak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marcela", "Szostak", "Załucka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Feliks", "Szostak", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Załucka", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie dopisane ołówkiem, inną ręką: „Шостако”, w rubryce rodziców „Шостаковъ”. Niepewne: imię dziecka (Cecylia), imię matki (Marcela) i nazwisko Załucka. Dzień urodzenia: w rubryce 10, zapis słowny niewyraźny (dziesiątego lub dziewiątego)."
+  }
+ ],
+ "inne": ""
+}

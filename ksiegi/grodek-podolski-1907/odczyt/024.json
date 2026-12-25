@@ -1,0 +1,106 @@
+{
+ "strony": [24, 25],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "51",
+   "str": [24, 25],
+   "margines": "Цисельскихъ",
+   "kolumny": ["23", "\"", "1. Янв.", "11. Фев."],
+   "tekst": ["… седьмого …|Февраля одинадцатаго …|…|…|… Брониславъ … Стани|славомъ Кошаневскимъ[?] вик. …|…", "… Городокской волости|Франца и Розаліи[?] изъ Шостаковъ|Цисельскихъ … сынъ|…шійся …|… Января перваго|… м. Городкѣ|…", "…|… Иванъ Ци-|сельскій съ Анною|Ивана Цисельскаго|супругою.-"],
+   "data": "1907-01-01",
+   "data_aktu": "1907-02-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Cisielski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Cisielski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Cisielska", "Szostak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Cisielski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Cisielska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie imienia matki (Rozalia) i nazwiska księdza (Кошаневскимъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "52",
+   "str": [24, 25],
+   "margines": "Хоттынскихъ[?]",
+   "kolumny": ["24", "\"", "7.", "11."],
+   "tekst": ["… седьмого …|Февраля одинадцатаго …|…|…|… Станиславъ … Стани|славомъ Кошаневскимъ[?] …|…", "… Кузьминской волости|Іосифа и Юзефы изъ Зелинскихъ Хот-[?]|тынскихъ[?] … сынъ|…шійся …|… Февраля седьмого|… м. Кузьминѣ|…", "…|… Викентій|Жуковскій съ Анною|Людвика Сальскаго[?]|супругою.-"],
+   "data": "1907-02-07",
+   "data_aktu": "1907-02-11",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Stanisław", "Chottyński", "", "", "", ""],
+    ["ojciec", "Józef", "Chottyński", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Józefa", "Chottyńska", "Zielińska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Wincenty", "Żukowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Salska", "", "", "żona Ludwika", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka i rodziców (Chottyński, może Chotyński) oraz nazwiska chrzestnej (Salska)."
+  },
+  {
+   "typ": "U",
+   "nr": "53",
+   "str": [24, 25],
+   "margines": "Лонговъ[?]",
+   "kolumny": ["\"", "29.", "10.", "11."],
+   "tekst": ["… седьмого …|Февраля одинадцатаго …|…|…|… Вероника … Стани|славомъ Кошаневскимъ[?] вик. …|…", "… Городокской волости|Матвѣя[?] и Марцелины[?] изъ|Лонговъ[?] … дочь|…шаяся …|… Февраля десятаго|… м. Городкѣ|…", "…|… Иванъ Ма-|слоцкій[?] съ Марцели-[?]|ною[?] Фомы[?] Лонги[?]|супругою.-"],
+   "data": "1907-02-10",
+   "data_aktu": "1907-02-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Weronika", "Longa", "", "", "", ""],
+    ["ojciec", "Mateusz", "Longa", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marcelina", "Longa", "", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Masłocki", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Longa", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki nie wpisane: po „изъ” wolne miejsce. Niepewne odczytanie nazwiska rodziny (Longa, może Lenga), imion ojca i matki, nazwiska chrzestnego (Masłocki) oraz imienia chrzestnej i jej męża."
+  },
+  {
+   "typ": "U",
+   "nr": "54",
+   "str": [24, 25],
+   "margines": "Курковъ",
+   "kolumny": ["25.", "\"", "4.", "11."],
+   "tekst": ["… седьмого …|Февраля одинадцатаго …|…|…|… Антонъ … Стани|славомъ Кошаневскимъ[?] …|…", "… Городокской волости|Франца и Марцелины[?] изъ Свитоковъ[?]|Курковъ … сынъ|…шійся …|… Февраля четвертаго|… м. Городкѣ|…", "…|… Францъ|Файка[?] съ Анною|Петра Горчицы[?] су-|пругою.-"],
+   "data": "1907-02-04",
+   "data_aktu": "1907-02-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Kurek", "", "", "", ""],
+    ["ojciec", "Franciszek", "Kurek", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marcelina", "Kurek", "Switok", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Fajka", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Horczyca", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko zapisane tylko w dopełniaczu l.mn. „Курковъ”: Kurek lub Kurka/Kurko. Niepewne odczytanie imienia matki (Marcelina), jej nazwiska panieńskiego (Свитоковъ, może Свитаковъ) oraz nazwisk chrzestnych (Fajka, Horczyca)."
+  },
+  {
+   "typ": "U",
+   "nr": "55",
+   "str": [24, 25],
+   "margines": "Куркова",
+   "kolumny": ["\"", "30", "29.", "11."],
+   "tekst": ["… седьмого …|Февраля одинадцатаго …|…|…|… Елена[?] … Стани|славомъ Кошаневскимъ[?] …|…", "… Городокской волости|Павла[?] и Петронеліи[?] изъ Сенкевичовъ[?]|Курковъ … дочь|…шаяся …|… Января двадцатьдевятаго|… м. Городкѣ|…", "…|… Францъ|Панецкій[?] съ Петро-|неліею Антона|Горбанюка[?] супру-|гою.-"],
+   "data": "1907-01-29",
+   "data_aktu": "1907-02-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Helena", "Kurek", "", "", "", ""],
+    ["ojciec", "Paweł", "Kurek", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Petronela", "Kurek", "Sienkiewicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Paniecki", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Horbaniuk", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko w formach „Куркова”, „Курковъ”: Kurek lub Kurka/Kurko. Niepewne odczytanie imienia dziecka (Елена), imienia ojca (Paweł), imienia i nazwiska panieńskiego matki (Petronela Sienkiewicz) oraz nazwisk chrzestnych (Paniecki, Horbaniuk)."
+  }
+ ],
+ "inne": ""
+}

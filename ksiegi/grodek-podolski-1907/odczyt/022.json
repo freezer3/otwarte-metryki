@@ -1,0 +1,106 @@
+{
+ "strony": [22, 23],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "46",
+   "str": [22, 23],
+   "margines": "Войтовичова",
+   "kolumny": ["\"", "26", "4", "6"],
+   "tekst": ["… седьмого …|Февраля шестого …|…|…|… Агнешка … Стани-|славомъ Домановскимъ вик. …|…", "… Городокской волости|Томы[?] и Агнѣи[?] изъ Горчицовъ[?]|Войтовичовъ … дочь|… аяся …|… Февраля четвертаго|… м. Городкѣ|…", "…|… Антонъ|Низавичъ[?] съ Брони-|славою Горчицовою[?]"],
+   "data": "1907-02-04",
+   "data_aktu": "1907-02-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Wojtowicz", "", "", "", ""],
+    ["ojciec", "Tomasz", "Wojtowicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Wojtowicz", "Horczyca", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Nizawicz", "", "", "włościanin", ""],
+    ["chrzestna", "Bronisława", "Horczyca", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imiona rodziców (Томы, Агнѣи), nazwisko rodowe matki i chrzestnej (Горчицовъ / Горчицовою), nazwisko chrzestnego (Низавичъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "47",
+   "str": [22, 23],
+   "margines": "Крушевская[?]",
+   "kolumny": ["\"", "27", "4", "8"],
+   "tekst": ["… седьмого …|Февраля восьмого …|…|…|… Отія[?] … Стани-|славомъ Домановскимъ вик. …|…", "… Городокской волости|Іосифа и Петронели изъ Закурскихъ[?]|Крушевскихъ[?] … дочь|… аяся …|… Февраля четвертаго|… м. Городкѣ|…", "…|… Доминикъ|Орловскій съ Марьян-|ною Николая Ры-|щака[?] супругою.-"],
+   "data": "1907-02-04",
+   "data_aktu": "1907-02-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Otylia", "Kruszewska", "", "", "", ""],
+    ["ojciec", "Józef", "Kruszewski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Petronela", "Kruszewska", "Zakurska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Dominik", "Orłowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Ryszczak", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imię dziecka (Отія, może Otylia), nazwisko rodziny (Крушевскихъ), nazwisko rodowe matki (Закурскихъ), nazwisko chrzestnej (Рыщака)."
+  },
+  {
+   "typ": "U",
+   "nr": "48",
+   "str": [22, 23],
+   "margines": "Малецкихъ[?]",
+   "kolumny": ["21", "\"", "8", "10"],
+   "tekst": ["… седьмого …|Февраля десятаго …|…|…|… Антонъ … Стани-|славомъ Домановскимъ вик. …|…", "… Городокской волости|Фомы[?] и Теофили изъ Барановъ|Малецкихъ … сынъ|… ійся …|… Февраля восьмого|… м. Городкѣ|…", "…|… Антонъ|Овсярокъ[?] съ Мар-|целиною Франца|Пташника[?] супругою"],
+   "data": "1907-02-08",
+   "data_aktu": "1907-02-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Malecki", "", "", "", ""],
+    ["ojciec", "Tomasz", "Malecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Teofila", "Malecka", "Baran", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Owsiarok", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Ptasznik", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imię ojca (Фомы), nazwisko chrzestnego (Овсярокъ), nazwisko chrzestnej (Пташника), końcówka nazwiska na marginesie."
+  },
+  {
+   "typ": "U",
+   "nr": "49",
+   "str": [22, 23],
+   "margines": "Казимируковъ[?]",
+   "kolumny": ["\"", "28", "1", "10"],
+   "tekst": ["… седьмого …|Февраля десятаго …|…|…|… Регина … Стани-|славомъ Домановскимъ …|…", "… Городокской волости|Антона и Михалины изъ Сѣковскихъ[?]|Казимируковъ[?] … дочь|… аяся …|… Февраля перваго|… м. Городкѣ|…", "…|… Павелъ|Баранъ съ Лео-|нардою Леонтія[?]|Квятковскаго су-|пругою.-"],
+   "data": "1907-02-01",
+   "data_aktu": "1907-02-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Regina", "Kazimiruk", "", "", "", ""],
+    ["ojciec", "Antoni", "Kazimiruk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Michalina", "Kazimiruk", "Sekowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Paweł", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Leonarda", "Kwiatkowska", "", "", "żona Leoncjusza", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko rodziny (Казимируковъ, w kolumnie rodziców częściowo na druku), nazwisko rodowe matki (Сѣковскихъ), imię męża chrzestnej (Леонтія)."
+  },
+  {
+   "typ": "U",
+   "nr": "50",
+   "str": [22, 23],
+   "margines": "Крыжановскихъ[?]",
+   "kolumny": ["22", "\"", "6", "10"],
+   "tekst": ["… седьмого …|Февраля десятаго …|…|…|… Доминикъ … Стани-|славомъ Домановскимъ …|…", "… Куткицкой[?] волости|Станислава и Юзефы изъ Городецкихъ[?]|Крыжановскихъ[?] … сынъ|… ійся …|… Февраля шестого|… с. Левадѣ.-|…", "…|… Фома Косов-|скій[?] съ Евою Нико-|лая Митрашев-|скаго[?] супругою.-"],
+   "data": "1907-02-06",
+   "data_aktu": "1907-02-10",
+   "miejsce": "Lewada",
+   "osoby": [
+    ["dziecko", "Dominik", "Krzyżanowski", "", "", "", ""],
+    ["ojciec", "Stanisław", "Krzyżanowski", "", "", "włościanin", "gmina Kutkowce[?]"],
+    ["matka", "Józefa", "Krzyżanowska", "Gródecka", "", "włościanka", "gmina Kutkowce[?]"],
+    ["chrzestny", "Tomasz", "Kosowski", "", "", "włościanin", ""],
+    ["chrzestna", "Ewa", "Mitraszewska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko rodziny (Крыжановскихъ; w kolumnie rodziców zapis ściśnięty, częściowo na druku), nazwisko rodowe matki (Городецкихъ), nazwa gminy (Куткицкой), nazwiska chrzestnych (Косовскій, Митрашевскаго). Na lewej stronie plama i drobne uszkodzenie papieru na tekście drukowanym."
+  }
+ ],
+ "inne": ""
+}

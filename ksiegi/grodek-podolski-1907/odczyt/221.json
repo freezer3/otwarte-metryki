@@ -1,0 +1,189 @@
+{
+ "strony": [221, 222],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "61",
+   "str": [221],
+   "margines": "Слотова[?]",
+   "kolumny": ["8.", "75."],
+   "tekst": ["… седьмого … | Марта … вось- | мого … | … м. Городкѣ | … ась Марьянна[?] | изъ Врублевскихъ | … старости.", "Крестьянка | жившая отъ | роду семьдесятъ | лѣтъ оста- | вила мужа[?] | [...], сыновей | Карла, Григорія, | Александра, Ива- | на и дочь Евгенію.", "… ея … | Станиславъ Доманевскій | … викарный | похоронилъ Мар- | та десятаго … | …"],
+   "data": "1907-03-08",
+   "data_aktu": "1907-03-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Marianna", "Słot", "Wróblewska", "75 lat", "włościanka", ""],
+    ["syn", "Karol", "Słot", "", "", "", ""],
+    ["syn", "Grzegorz", "Słot", "", "", "", ""],
+    ["syn", "Aleksander", "Słot", "", "", "", ""],
+    ["syn", "Jan", "Słot", "", "", "", ""],
+    ["córka", "Eugenia", "Słot", "", "", "", ""]
+   ],
+   "uwagi": "Numer częściowo ukryty w zszyciu, ustalony z kolejności. Nazwisko Słot tylko na marginesie, odczyt niepewny. Imię zmarłej niepewne (Marianna lub Marcelina). Imię męża nieczytelne (może „Созиска”). Wiek: w kolumnie 75, w tekście odczytano tylko „siedemdziesiąt”."
+  },
+  {
+   "typ": "Z",
+   "nr": "62",
+   "str": [221],
+   "margines": "Слизикъ[?]",
+   "kolumny": ["9.", "28"],
+   "tekst": ["… седьмого … | Марта … деся- | таго … | … Новоселкѣ[?] | … ся Петръ | Слизикъ[?] | … простуды", "Крестьянинъ жи- | вшій отъ роду | двадцать восемь | лѣтъ оставилъ | жену Антонію[?] | изъ Фольштин- | скихъ[?] и дочь | Адель. –", "… его … | Станиславъ Доманевскій | … викарный | похоронилъ Мар- | та одинадцатаго … | …"],
+   "data": "1907-03-09",
+   "data_aktu": "1907-03-11",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["zmarły", "Piotr", "Slizik", "", "28 lat", "włościanin", ""],
+    ["żona", "Antonina", "Slizik", "Folsztyńska", "", "", ""],
+    ["córka", "Adela", "Slizik", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zmarłego bardzo niepewne na marginesie i w tekście (Slizik, Slizuk lub podobne). Imię żony (Antonina lub Antonia), jej nazwisko panieńskie i nazwa wsi niepewne. Data: w kolumnie 9, w tekście odczytano „деся-таго” (10), odczyt niepewny; przyjęto datę z kolumny."
+  },
+  {
+   "typ": "Z",
+   "nr": "63",
+   "str": [221],
+   "margines": "Ленговъ[?]",
+   "kolumny": ["10.", "1/4"],
+   "tekst": ["… седьмого … | Марта … деся- | таго … | … м. Городкѣ | … ась дѣвочка | по имени Аделія | … коклюша", "Крестьянъ Осипа[?] | и Павлины изъ | Новосельскихъ | Ленговъ закон- | ныхъ супруговъ | дочь жила одинъ | годъ четыре | мѣсяца. –", "… ея … | Станиславъ Доманевскій | … викарный | похоронилъ | Марта двѣнадцатаго … | …"],
+   "data": "1907-03-10",
+   "data_aktu": "1907-03-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Adela", "Leng", "", "1 rok 4 miesiące", "", ""],
+    ["ojciec", "Józef", "Leng", "", "", "włościanin", ""],
+    ["matka", "Paulina", "Leng", "Nowosielska", "", "włościanka", ""]
+   ],
+   "uwagi": "Imię ojca niepewne. Nazwisko w formie „Ленговъ”; forma podstawowa Leng lub Lenga."
+  },
+  {
+   "typ": "Z",
+   "nr": "64",
+   "str": [221],
+   "margines": "Колюда",
+   "kolumny": ["10.", "69."],
+   "tekst": ["… седьмого … | Марта … деся- | таго … | … м. Городкѣ | … ся Власій | Колюда | … старости. –", "Крестьянинъ жи- | вшій отъ роду | шестьдесятъ девять[?] | оставилъ жену | Петронилу | изъ Витковскихъ[?], сы- | новей Осипа[?], Іосифа[?] | и Станислава, доч. | Франциску, Юзефу[?] | и Анну. –", "… его … | Станиславъ Доманевскій | … викарный | похоронилъ Мар- | та двѣнадцатаго … | …"],
+   "data": "1907-03-10",
+   "data_aktu": "1907-03-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Błażej", "Koluda", "", "69 lat", "włościanin", ""],
+    ["żona", "Petronela", "Koluda", "Witkowska", "", "", ""],
+    ["syn", "Józef", "Koluda", "", "", "", ""],
+    ["syn", "Józef", "Koluda", "", "", "", ""],
+    ["syn", "Stanisław", "Koluda", "", "", "", ""],
+    ["córka", "Franciszka", "Koluda", "", "", "", ""],
+    ["córka", "Józefa", "Koluda", "", "", "", ""],
+    ["córka", "Anna", "Koluda", "", "", "", ""]
+   ],
+   "uwagi": "Imiona dwóch pierwszych synów niepewne (odczytane jako „Осипа” i „Іосифа”, oba odpowiadają Józefowi, więc co najmniej jedno może być błędne). Niepewne też imię córki Józefy i nazwisko panieńskie żony (Witkowska lub Wińkowska). Imię zmarłego w księdze: Власій."
+  },
+  {
+   "typ": "Z",
+   "nr": "65",
+   "str": [221],
+   "margines": "Кульпова",
+   "kolumny": ["11", "11."],
+   "tekst": ["… седьмого … | Марта … оди- | надцатаго … | … Бедриковцахъ | … ась дѣвица | по имени Марцелина | … горячки. –", "Крестьянъ | Ивана и Софіи[?] | изъ Перцовъ[?] | Кульповъ | зак. суп. дочь | жила оди- | надцать | лѣтъ", "… ея … | Доминикъ Кузьминскій[?] | … настоятель | похоронилъ Мар- | та тринадцатаго … | …"],
+   "data": "1907-03-11",
+   "data_aktu": "1907-03-13",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["zmarły", "Marcelina", "Kulpa", "", "11 lat", "panna", ""],
+    ["ojciec", "Jan", "Kulpa", "", "", "włościanin", ""],
+    ["matka", "Zofia", "Kulpa", "Perc", "", "włościanka", ""]
+   ],
+   "uwagi": "Imię matki i jej nazwisko panieńskie („Перцовъ”) niepewne. Pochował miejscowy proboszcz, nie wikary."
+  },
+  {
+   "typ": "Z",
+   "nr": "66",
+   "str": [222],
+   "margines": "Кульпова",
+   "kolumny": ["11.", "6/3м"],
+   "tekst": ["… седьмого … | Марта … одинад- | цатаго … | … | … ась дѣвочка | по имени Марьянна[?] | … горячки", "Крестьянъ Па- | вла и Анны[?] | изъ Березовъ[?] Куль- | повъ законныхъ | супруговъ дочь | жила шесть лѣтъ | и три м-ца. –", "… ея … | Станиславъ Доман[...] | … ~~Настоят~~[?] | викарный похоронилъ | Марта тринадцатаго[?] | …"],
+   "data": "1907-03-11",
+   "data_aktu": "1907-03-13",
+   "miejsce": "",
+   "osoby": [
+    ["zmarły", "Marianna", "Kulpa", "", "6 lat 3 miesiące", "", ""],
+    ["ojciec", "Paweł", "Kulpa", "", "", "włościanin", ""],
+    ["matka", "Anna", "Kulpa", "Bereza", "", "włościanka", ""]
+   ],
+   "uwagi": "Miejsce zgonu niewpisane. Imię zmarłej (Marianna lub Marcelina), imię matki, jej nazwisko panieńskie i dzień pogrzebu niepewne. Prawy brzeg strony zasłonięty."
+  },
+  {
+   "typ": "Z",
+   "nr": "67",
+   "str": [222],
+   "margines": "Ленговъ[?]",
+   "kolumny": ["15", "80"],
+   "tekst": ["… седьмого … | Марта … пят- | надцатаго … | … м. Городкѣ | … ась Марьянна | изъ Буковскихъ[?] Ленговая | … старости.", "Крестьянка вдо- | ва оставила | сына [...] и | дочь Екатерину | жила восемь- | десятъ лѣтъ.", "… ея … | Станиславъ Доман[...] | … викарный | похоронилъ Мар[...] | семнадцатаго[?] … | …"],
+   "data": "1907-03-15",
+   "data_aktu": "1907-03-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Marianna", "Leng", "Bukowska", "80 lat", "wdowa", ""],
+    ["syn", "", "Leng", "", "", "", ""],
+    ["córka", "Katarzyna", "Leng", "", "", "", ""]
+   ],
+   "uwagi": "Imię syna nieczytelne (może „Якова” lub „Льва”). Nazwisko panieńskie i dzień pogrzebu niepewne. Nazwisko w tekście „Ленговая”, na marginesie „Ленговъ”; forma podstawowa Leng lub Lenga. Prawy brzeg strony zasłonięty."
+  },
+  {
+   "typ": "Z",
+   "nr": "68",
+   "str": [222],
+   "margines": "Вроновъ[?]",
+   "kolumny": ["16.", "23."],
+   "tekst": ["… седьмого … | Марта … шеснад- | цатаго … | … Жищинцахъ | … ся младенецъ | по имени | … чахотки[?]", "Мѣщанъ Подоль- | ской губ. Проску- | ровскаго уѣзда | Антона и Ека- | терины изъ Ли- | совскихъ Вро- | новъ зак. суп. | сынъ жилъ | двадцать три | года. –", "… его … | Станиславъ Доманевск[...] | … викарный | похоронилъ Мар- | та восемнадцатаго … | …"],
+   "data": "1907-03-16",
+   "data_aktu": "1907-03-18",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "", "Wrona", "", "23 lata", "mieszczanin", ""],
+    ["ojciec", "Antoni", "Wrona", "", "", "mieszczanin", "powiat płoskirowski"],
+    ["matka", "Katarzyna", "Wrona", "Lisowska", "", "mieszczanka", "powiat płoskirowski"]
+   ],
+   "uwagi": "Imię zmarłego niewpisane (po „по имени” puste miejsce). Zapisany jako „младенецъ” (niemowlę), choć wiek podano jako 23 lata w kolumnie i w tekście. Nazwisko w formie „Вроновъ”; forma podstawowa Wrona lub Wron."
+  },
+  {
+   "typ": "Z",
+   "nr": "69",
+   "str": [222],
+   "margines": "Капчикова[?]",
+   "kolumny": ["16.", "6м."],
+   "tekst": ["… седьмого … | Марта … шеснад- | цатаго … | … м. Городкѣ | … ся младенецъ | по имени Августинъ | … кашля", "Крестьянъ | Ивана и Фран- | циски изъ Го- | рецкихъ[?] Кип- | чиковъ[?] зак. суп. | сынъ жилъ | шесть мѣся- | цевъ. –", "… его … | Станиславомъ Дома- | невскимъ … викарнымъ | похоронено[?] Марта | восемнадцатаго … | …"],
+   "data": "1907-03-16",
+   "data_aktu": "1907-03-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Augustyn", "Kipczyk", "", "6 miesięcy", "", ""],
+    ["ojciec", "Jan", "Kipczyk", "", "", "włościanin", ""],
+    ["matka", "Franciszka", "Kipczyk", "Gorecka", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: w tekście „Кипчиковъ”, na marginesie raczej „Капчикова”. Nazwisko panieńskie matki niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "70",
+   "str": [222],
+   "margines": "Ильницкихъ[?]",
+   "kolumny": ["18.", "8."],
+   "tekst": ["… седьмого … | Марта … восем- | надцатаго … | … м. Городкѣ | … ась дѣвица | по имени Елена | … коклюша. –", "Крестьянъ Ива- | на и Елены | изъ Чуловскихъ[?] | Ильницкихъ[?] | законныхъ су- | пруговъ дочь | жила восемь | лѣтъ. –", "… ея … | Станиславъ Доманевск[...] | … викарный | похоронилъ Мар- | та девятнадцатаго[?] … | …"],
+   "data": "1907-03-18",
+   "data_aktu": "1907-03-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Helena", "Ilnicka", "", "8 lat", "panna", ""],
+    ["ojciec", "Jan", "Ilnicki", "", "", "włościanin", ""],
+    ["matka", "Helena", "Ilnicka", "Czułowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko rodziny (Ilnicki, może Mielnicki) i nazwisko panieńskie matki niepewne. Dzień pogrzebu niepewny."
+  }
+ ],
+ "inne": ""
+}

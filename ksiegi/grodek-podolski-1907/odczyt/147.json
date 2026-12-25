@@ -1,0 +1,107 @@
+{
+ "strony": [147, 148],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "356",
+   "str": [147, 148],
+   "margines": "Буковецкій[?]",
+   "kolumny": ["184", "\"", "5", "6"],
+   "tekst": ["… седьмого … | Декабря шестого … | … Николай … Ка-[?] | ~~[...]~~ роломъ[?] Домашевскимъ[?] …", "… Городокской волости | [...]рантія[?] и Антонины изъ Почосюковъ[?] | [Б]уковецкихъ … сынъ | …ійся … | … Декабря пятаго | … м. Городкѣ | …", "… Францъ | Низевичъ[?] съ Юліею | Іосифа Буковецкаго | супругою. -", ""],
+   "data": "1907-12-05",
+   "data_aktu": "1907-12-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Bukowiecki", "", "", "", ""],
+    ["ojciec", "", "Bukowiecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Bukowiecka", "Poczosiuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Niziewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Bukowiecka", "", "", "żona Józefa", ""],
+    ["ksiądz", "", "Domaszewski", "", "", "", ""]
+   ],
+   "uwagi": "Początek wierszy na prawej stronie ukryty w zszyciu: imię ojca nieczytelne (widoczna tylko końcówka, może „-рантія”). Niepewne: nazwisko panieńskie matki (Почосюкъ?), nazwisko chrzestnego (Низевичъ?), imię i nazwisko księdza."
+  },
+  {
+   "typ": "U",
+   "nr": "257",
+   "str": [147, 148],
+   "margines": "Кутришова[?]",
+   "kolumny": ["\"", "173", "3", "7"],
+   "tekst": ["… седьмого … | Декабря седьмого … | … Анна … Іоси- | фомъ Садовскимъ наст. …", "… Крестьянъ Ярмолинецкой во. | Луки[?] и Маріанны[?] изъ Швендрскихъ[?] | [...]ришовъ[?] … дочь | …аяся … | … Декабря третьяго | … Жищинцахъ | …", "… Михаилъ | Швендрскій[?] съ Юзефою | Михаила Швендрскаго[?] | супругою. -", ""],
+   "data": "1907-12-03",
+   "data_aktu": "1907-12-07",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Anna", "Kutrysz", "", "", "", ""],
+    ["ojciec", "Łukasz", "Kutrysz", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Marianna", "Kutrysz", "Szwendrska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Michał", "Szwendrski", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Szwendrska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Numer zapisany jako 257, z kolejności powinno być 357. Niepewne: nazwisko dziecka (Кутришова?), początek nazwiska rodziców ukryty w zszyciu; imiona rodziców (Луки?, Маріанны?); nazwisko Швендрскій (może Швендровскій lub podobne)."
+  },
+  {
+   "typ": "U",
+   "nr": "258",
+   "str": [147, 148],
+   "margines": "Целещицкій[?]",
+   "kolumny": ["185", "\"", "3", "9"],
+   "tekst": ["… седьмого … | Декабря девятаго … | … Николай … Іос. | Садовскимъ настоятелемъ …", "… Ярмолинецкой волости | Станислава и Магдалены[?] изъ Пеневъ[?] | Целещицкихъ[?] … сынъ | …ійся … | … Декабря третьяго | … Олексинцѣ Подлѣсномъ[?] | …", "… Николай | Целещинскій[?] съ Юзе- | фою Семена Пеневы[?] | супругою -", ""],
+   "data": "1907-12-03",
+   "data_aktu": "1907-12-09",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Celeszczycki", "", "", "", ""],
+    ["ojciec", "Stanisław", "Celeszczycki", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Magdalena", "Celeszczycka", "Peniew", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Mikołaj", "Celeszczyński", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Peniew", "", "", "żona Szymona", ""]
+   ],
+   "uwagi": "Numer zapisany jako 258, z kolejności powinno być 358. Późniejszy dopisek fioletowym atramentem: „Выдано | спр. о рож[?] № 762 | 22 XII[?]-47 г.” (wydano zaświadczenie o urodzeniu). Ołówkiem pod datami dopisane 13/16 i 13/22 (odczyt niepewny), zapewne przeliczenie na nowy styl. Niepewne: nazwisko dziecka i rodziców (Целещицкій / Целещинскій?), u chrzestnego odczytane w innej postaci; nazwisko panieńskie matki i nazwisko chrzestnej (Пенева?); imię matki."
+  },
+  {
+   "typ": "U",
+   "nr": "359",
+   "str": [147, 148],
+   "margines": "Экседицкій[?]",
+   "kolumny": ["186", "\"", "7", "9"],
+   "tekst": ["… седьмого … | Декабря девятаго … | … Брониславъ … Іоси- | фомъ Садовскимъ наст. …", "… Городокской волости | [Іо]сифа и Францишки изъ Шимонюковъ[?] | [...]селедицкихъ[?] … сынъ | …ійся … | … Декабря седьмого | … Черныводахъ | …", "… Мацей | Пшонка[?] съ Марь- | янною Павла | Дидора[?] супругою.", ""],
+   "data": "1907-12-07",
+   "data_aktu": "1907-12-09",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Bronisław", "", "", "", "", ""],
+    ["ojciec", "Józef", "", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "", "Szymoniuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Maciej", "Pszonka", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Didor", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców nieustalone: na marginesie odczytane jako „Экседицкій[?]”, w kolumnie rodziców „[...]селедицкихъ[?]”, początek ukryty w zszyciu; wymaga sprawdzenia na oryginale. Niepewne: nazwisko panieńskie matki (Шимонюкъ?), nazwiska chrzestnych (Пшонка?, Дидоръ?)."
+  },
+  {
+   "typ": "U",
+   "nr": "360",
+   "str": [147, 148],
+   "margines": "Мироньова[?]",
+   "kolumny": ["\"", "174", "5", "11"],
+   "tekst": ["… седьмого … | Декабря одинадцатаго … | … Ѳеофила[?] … Іоси- | фомъ Садовскимъ наст. …", "… Городокской волости | Петра и Францишки изъ Мироньовъ[?] | Мироньовъ[?] … дочь | …аяся … | … Декабря пятаго | … м. Городкѣ | …", "… Людвикъ | Миронь[?] съ Викто-[?] | ріею[?] Ивана Козачин-[?] | скаго супругою. -", ""],
+   "data": "1907-12-05",
+   "data_aktu": "1907-12-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teofila", "Miroń", "", "", "", ""],
+    ["ojciec", "Piotr", "Miroń", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Miroń", "Miroń", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Ludwik", "Miroń", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Kozaczyńska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki wygląda tak samo jak nazwisko ojca. Niepewne: nazwisko rodziny (Миронь / Миронюкъ?), imię dziecka (Ѳеофила?), imię i nazwisko chrzestnej (Викторія?, Козачинская?)."
+  }
+ ],
+ "inne": ""
+}

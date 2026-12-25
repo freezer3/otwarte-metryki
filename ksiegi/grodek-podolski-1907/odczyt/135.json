@@ -1,0 +1,106 @@
+{
+ "strony": [135, 136],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "326",
+   "str": [135, 136],
+   "margines": "Котвицковъ.",
+   "kolumny": ["", "163", "9", "11"],
+   "tekst": ["… седьмого …|Ноября одинадцатаго …|…|…|… Францишка … Іоси[?]|фомъ Садовскимъ наст. …|…", "… Городокской волости|Ивана[?] и Юліи изъ Сучковъ|Котвицковъ … дочь|… аяся …|… Октября девятаго|… м. Городкѣ|…", "… Николай|Слободзянъ съ|Марьянною Сучко-|вою дѣвицею.-"],
+   "data": "1907-10-09",
+   "data_aktu": "1907-11-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszka", "Kotwicki", "", "", "", ""],
+    ["ojciec", "Jan", "Kotwicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Kotwicki", "Suczek", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Słobodzian", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Suczek", "", "", "panna", ""]
+   ],
+   "uwagi": "W tekście miesiąc urodzenia: październik (Октября), chrzest 11 listopada; w kolumnie tylko dzień 9, możliwa pomyłka pisarza zamiast listopada. Nazwisko dziecka w dopełniaczu Котвицковъ, forma podstawowa niepewna (Kotwicki / Kotwicko / Kotwicek). Początek imienia ojca ukryty w zszyciu, odczyt Ивана niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "327",
+   "str": [135, 136],
+   "margines": "Петровскій[?]",
+   "kolumny": ["364", "", "4", "11"],
+   "tekst": ["… седьмого …|Ноября одинадцатаго …|…|…|… Іосифъ … Ста[?]|лавомъ[?] Домановскимъ[?] …|…", "… Ярмолинецкой волости|[...]ифа[?] и Юліи[?] изъ Яблонскихъ|Петровскихъ[?] … сынъ|… шійся[?] …|… Ноября четвертаго|… Олексинцѣ Подлѣсномъ[?]|…", "… Игнатій|Медынскій съ Апо-|лонією Ивана|Волинскаго[?] супругою"],
+   "data": "1907-11-04",
+   "data_aktu": "1907-11-11",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Józef", "Piotrowski", "", "", "", ""],
+    ["ojciec", "Józef", "Piotrowski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Julia", "Piotrowska", "Jabłońska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Ignacy", "Medyński", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Woliński", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Numer w rubryce płci męskiej zapisany jako 364, z kolejności wynika 164 lub zbliżony. Początek imienia ojca ukryty w zszyciu, odczyt Józef niepewny; imię matki (Julia) niepewne. Nazwisko Piotrowski niepewne: początek w kolumnie rodziców ukryty w zszyciu. Nazwisko męża chrzestnej (Волинскаго) niepewne. Imię i nazwisko księdza częściowo w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "328",
+   "str": [135, 136],
+   "margines": "Броницицка[?]",
+   "kolumny": ["", "164", "7", "11"],
+   "tekst": ["… седьмого …|Ноября одинадцатаго …|…|…|… Марьянна … Ста[?]|лавомъ[?] Домановскимъ[?] …|…", "… Ярмолинецкой волости|Петра и Аксенты[?] изъ Горецкихъ|Броницицкихъ[?] … дочь|… аяся …|… Ноября седьмого|… Олексинцѣ Подлѣсномъ[?]|…", "… Николай|Целесцинскій[?] съ|Юзефою Ивана|Брушневскаго[?] су-|пругою.-"],
+   "data": "1907-11-07",
+   "data_aktu": "1907-11-11",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Marianna", "Bronicicka", "", "", "", ""],
+    ["ojciec", "Piotr", "Bronicicki", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "", "Bronicicka", "Gorecka", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Mikołaj", "Celescyński", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Bruszniewska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców bardzo niepewne (Броницицка?), na marginesie i w kolumnie rodziców nieczytelne. Imię matki niepewne (Аксента? Аневта?), dlatego nie podano go w osobach. Nazwiska chrzestnych niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "329",
+   "str": [135, 136],
+   "margines": "Тустановскій[?]",
+   "kolumny": ["", "165", "12", "12"],
+   "tekst": ["… седьмого …|Ноября двѣнадцатаго …|…|…|… Анна … Іоси|фомъ Садовскимъ наст …|…", "… Купинской волости|Антона и Брониславы изъ Хибовскихъ[?]|Тустановскихъ … дочь|… аяся …|… Ноября двѣнадцатаго|… м. Купинѣ|…", "… Ѳома Ту-|становскій съ|Марьянною Нико-|лая Тустановска-|го супругою.-"],
+   "data": "1907-11-12",
+   "data_aktu": "1907-11-12",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Anna", "Tustanowska", "", "", "", ""],
+    ["ojciec", "Antoni", "Tustanowski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Bronisława", "Tustanowska", "Chibowska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Tomasz", "Tustanowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Tustanowska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem pod numerami: \"25/XI- Видано спр. о рожд. № 502 29/VIII-67г.\" (wydano zaświadczenie o urodzeniu; 25/XI to data według nowego stylu). Imię dziecka podkreślone na czerwono. Nazwisko panieńskie matki niepewne (Хибовскихъ?)."
+  },
+  {
+   "typ": "U",
+   "nr": "330",
+   "str": [135, 136],
+   "margines": "Венгjрова[?]",
+   "kolumny": ["", "166", "12", "13"],
+   "tekst": ["… седьмого …|Ноября тринадцатаго …|…|…|… Аделя … Стани[?]|лавомъ[?] Домановскимъ[?] …|…", "… Кузьминской волости|Ксаверія и Варвары изъ Кульповъ[?]|Венгжновъ[?] … дочь|… аяся …|… Ноября двѣнадцатаго|… Бедриковцахъ[?]|…", "… Иванъ|Кульпа съ Марце-|линою Франца|Кульпы супругою."],
+   "data": "1907-11-12",
+   "data_aktu": "1907-11-13",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Adela", "Węgrzyn", "", "", "", ""],
+    ["ojciec", "Ksawery", "Węgrzyn", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Barbara", "Węgrzyn", "Kulpa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Kulpa", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Kulpa", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: na marginesie i w kolumnie rodziców odczyty się różnią, początek w zszyciu; Węgrzyn to tylko przypuszczenie. Nazwa miejscowości (Бедриковцахъ) niepewna."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,107 @@
+{
+ "strony": [42, 43],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "96",
+   "str": [42, 43],
+   "margines": "Чайковскій[?]",
+   "kolumny": ["45", "", "15", "19"],
+   "tekst": ["… седьмо[?] … | Марта девятнадцатаго … | … | … | … Францъ … Кон[?]- | ниватъ[?] Кузьминскимъ[?] наст. … | …", "… Городокской волости | Мартина и Анастасіи изъ Шавар- | ск.[?] Чайковскихъ[?] … сынъ | …шійся … | … Марта пятнадцатаго | … Людвиполѣ[?] | …", "… | … Ѳома Ша- | варскій съ Кларой | Шатурской[?]."],
+   "data": "1907-03-15",
+   "data_aktu": "1907-03-19",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Franciszek", "Czajkowski", "", "", "", ""],
+    ["ojciec", "Marcin", "Czajkowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anastazja", "Czajkowska", "Szawarska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Tomasz", "Szawarski", "", "", "włościanin", ""],
+    ["chrzestna", "Klara", "Szaturska", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne na marginesie i w kolumnie rodziców (Czajkowski?). Nazwisko panieńskie matki ściśnięte przy brzegu, odczytane z pomocą nazwiska chrzestnego. Niepewne: nazwisko chrzestnej (Szaturska?), nazwa wsi (Ludwipol?) oraz imię i nazwisko księdza."
+  },
+  {
+   "typ": "U",
+   "nr": "97",
+   "str": [42, 43],
+   "margines": "Горецкихъ[?]",
+   "kolumny": ["", "52", "16", "19"],
+   "tekst": ["… седьмого … | Марта девятнадцатаго … | … | … | … Камилія[?] … Кон[?]- | ниватъ[?] Кузьминскимъ[?] наст. … | …", "… Ярмолинецкой волости | Ивана и Юліи[?] изъ Краинскихъ[?] | Горецкихъ … дочь | …аяся … | … Марта шестнадцатаго | … Олексинцѣ Подлѣсномъ[?] | …", "… | … Петръ Во- | дзянскій[?] съ Анелей[?] | Петра Брокцин-[?] | скаго супругой."],
+   "data": "1907-03-16",
+   "data_aktu": "1907-03-19",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Kamila", "Gorecki", "", "", "", ""],
+    ["ojciec", "Jan", "Gorecki", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Julia", "Gorecka", "Kraińska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Piotr", "Wodziański", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Brokcińska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewne: imię dziecka (Kamila?), imię matki (Julia?), jej nazwisko panieńskie (Kraińska?), nazwiska chrzestnych (Wodziański?, Brokcińska?), imię chrzestnej (Aniela?), nazwa wsi oraz imię i nazwisko księdza."
+  },
+  {
+   "typ": "U",
+   "nr": "98",
+   "str": [42, 43],
+   "margines": "Тхосикова[?]",
+   "kolumny": ["", "53", "10", "20"],
+   "tekst": ["… седьмого … | Марта двадцатаго … | … | … | … Аделія … Ста-[?] | [...]ватъ[?] Котовскимъ[?] вик.[?] … | …", "… Городокской волости | Викентія и Марьянны изъ Грановск.[?] | Тхосиковъ[?] … дочь | …аяся … | … Марта десятаго | … м. Городкѣ | …", "… | … Матвѣй | Ганецкій[?] съ Розаліей | Франца Цисельскаго[?] | супругой."],
+   "data": "1907-03-10",
+   "data_aktu": "1907-03-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Tchosik", "", "", "", ""],
+    ["ojciec", "Wincenty", "Tchosik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Tchosik", "Granowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mateusz", "Ganecki", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Cisielska", "", "", "żona Franciszka", ""],
+    ["ksiądz", "", "Kotowski", "", "", "wikariusz", ""]
+   ],
+   "uwagi": "Nazwisko dziecka bardzo niepewne (Tchosik? Tchorzyk? Pachosik?). Niepewne: nazwisko panieńskie matki (Granowska?), nazwiska chrzestnych (Ganecki?, Cisielska?). Chrzcił inny ksiądz niż w sąsiednich wpisach; jego imię nieczytelne, nazwisko i urząd niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "99",
+   "str": [42, 43],
+   "margines": "Попелевъ[?]",
+   "kolumny": ["", "54", "20", "22"],
+   "tekst": ["… седьмого … | Марта двадцать второго … | … | … | … Ѳеофила … Кон[?]- | ниватъ[?] Кузьминскимъ[?] наст. … | …", "… Ярмолинецкой волости | Ивана и Эмиліи[?] изъ Глутовскихъ[?] | Попелевъ[?] … дочь | …аяся … | … Марта двадцатаго | … Олексинцѣ Подлѣсномъ[?] | …", "… | … Викторъ | Попель[?] съ Марьян- | ной Антона Глу-[?] | товскаго[?] супругой."],
+   "data": "1907-03-20",
+   "data_aktu": "1907-03-22",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Teofila", "Popiel", "", "", "", ""],
+    ["ojciec", "Jan", "Popiel", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Emilia", "Popiel", "Głutowska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Wiktor", "Popiel", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Głutowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko dziecka (Popiel? Popel?), imię matki (Emilia?), jej nazwisko panieńskie i nazwisko chrzestnej (Głutowska? Gutowska?), nazwa wsi oraz imię i nazwisko księdza."
+  },
+  {
+   "typ": "U",
+   "nr": "100",
+   "str": [42, 43],
+   "margines": "Говстовъ[?].",
+   "kolumny": ["46", "", "16", "22"],
+   "tekst": ["… седьмого … | Марта двадцать второго … | … | … | … Іосифъ … Кон[?]- | ниватъ[?] Кузьминскимъ[?] наст. … | …", "… Австр. Подданыхъ Констан- | тина и Марьянны изъ Гребенюковъ[?] | Говстовъ[?] … сынъ | …ійся … | … Марта шестнадцатаго | … м. Городкѣ | …", "… | … Иванъ Ба- | ранъ съ Тересой | Федощуковою[?] вдо- | вою"],
+   "data": "1907-03-16",
+   "data_aktu": "1907-03-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Gowst", "", "", "", ""],
+    ["ojciec", "Konstanty", "Gowst", "", "", "poddany austriacki", ""],
+    ["matka", "Marianna", "Gowst", "Hrebeniuk", "", "poddana austriacka", ""],
+    ["chrzestny", "Jan", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Fedoszczuk", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Rodzice są poddanymi austriackimi. Nazwisko dziecka bardzo niepewne (Gowst? Towstow? Gojst?). Niepewne: nazwisko panieńskie matki (Hrebeniuk?), nazwisko chrzestnej (Fedoszczuk?) oraz imię i nazwisko księdza."
+  }
+ ],
+ "inne": ""
+}

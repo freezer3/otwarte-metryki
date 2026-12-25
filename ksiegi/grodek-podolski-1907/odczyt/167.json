@@ -1,0 +1,99 @@
+{
+ "strony": [167, 168],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "21",
+   "str": [167],
+   "margines": "Малиновскихъ",
+   "kolumny": ["4."],
+   "tekst": ["… всотъ | седьмого … Февраля | Четвертаго | … Городокскомъ | … | … Ксендзомъ | Доминикомъ Кузь- | минскимъ | … | … 28 Января | … 2 Февраля … | 4 Февраля … | … 1907 года … | …", "Іосифа Малинов- | скаго юношта | двадцати двухъ | лѣтъ съ Михали- | ною[?] Личевской[?] дѣ- | вицей восемнад- | цати лѣтъ обоихъ | жителей м. Кузь- | мина Городокска- | го костела | …", "Крестьянъ Авгу- | стина и Марце- | лины[?] изъ Винярск.[?] | Малиновскихъ | … | … Крестьянъ | Станислава и Го- | нораты изъ Пога- | рансикъ[?] Личевскихъ[?] | … | Ивана Милец- | каго[?] Мартина | Городыскаго | …"],
+   "data": "1907-02-04",
+   "data_aktu": "1907-02-04",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["pan młody", "Józef", "Malinowski", "", "22 lata", "kawaler", ""],
+    ["panna młoda", "Michalina", "Liczewska", "", "18 lat", "panna", ""],
+    ["ojciec pana młodego", "Augustyn", "Malinowski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marcelina", "Malinowska", "Winiarska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Stanisław", "Liczewski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Honorata", "Liczewska", "", "", "włościanka", ""],
+    ["świadek", "Jan", "Milecki", "", "", "", ""],
+    ["świadek", "Marcin", "Gorodyski", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panny młodej niepewne (Личевская, może Янчевская lub podobne). Imię matki pana młodego (Marcelina) i jej nazwisko panieńskie (Winiarska) niepewne, koniec wiersza w zgięciu karty. Nazwisko panieńskie matki panny młodej nieczytelne (Пога-|рансикъ?). Nazwisko świadka Milecki niepewne."
+  },
+  {
+   "typ": "M",
+   "nr": "22",
+   "str": [167],
+   "margines": "Буковскихъ",
+   "kolumny": ["11."],
+   "tekst": ["… всотъ | седьмого … Февраля | одинадцатаго | … Городокскомъ | … | … Ксендзомъ | Доминикомъ Кузь- | минскимъ | … | … 21 Января | … 28 Января … | 2 Февраля … | … 1907 года … | …", "Варѳоломея Бу- | ковскаго юношта | двадцати двухъ | лѣтъ съ Каролиной | Загурскою дѣвицею | девятнадцати[?] лѣтъ | отъ роду обоихъ жи- | телей м. Городка | Городокскаго костела | …", "Крестьянъ Ивана | и Софіи изъ Лисов.[?] | Буковскихъ | … | … Крестьянъ | Лаврентія и Ев-[?] | гогіи[?] изъ Козач-[?] | скихъ Загурскихъ | … | Крестьянъ | Григорія За- | гурскаго[?] Ива- | на Заремби[?] | …"],
+   "data": "1907-02-11",
+   "data_aktu": "1907-02-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Bartłomiej", "Bukowski", "", "22 lata", "kawaler", ""],
+    ["panna młoda", "Karolina", "Zagórska", "", "19 lat", "panna", ""],
+    ["ojciec pana młodego", "Jan", "Bukowski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Zofia", "Bukowska", "", "", "włościanka", ""],
+    ["ojciec panny młodej", "Wawrzyniec", "Zagórski", "", "", "włościanin", ""],
+    ["matka panny młodej", "", "Zagórska", "", "", "włościanka", ""],
+    ["świadek", "Grzegorz", "Zagórski", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Zaremba", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Wiek panny młodej (19 lat) niepewny. Nazwisko panieńskie matki pana młodego niepewne (Лисов...), koniec wiersza w zgięciu karty. Imię matki panny młodej niepewne (może Eufemia lub Zofia), jej nazwisko panieńskie niepewne (Козач...ская). Nazwiska świadków Zagórski i Zaremba niepewne."
+  },
+  {
+   "typ": "M",
+   "nr": "23",
+   "str": [168],
+   "margines": "Городыскихъ",
+   "kolumny": ["11."],
+   "tekst": ["… всотъ | седьмого … Февраля | одинадцатаго | … Городокскомъ | … | … Ксендзомъ | Доминикомъ Кузь- | минскимъ | … | … 21 Января | … 28 Января … | 2 Февраля … | … 1907 года … | …", "Войцеха Городыс- | каго юношта | двадцати пяти | лѣтъ отъ роду | съ Юзефою Лиснев-[?] | скою дѣвицею два- | дцати шести[?] лѣтъ | отъ роду обоихъ жи- | телей м. Кузьмина | Городокскаго костела | …", "Крестьянъ Фран- | циска и Маріан-[?] | ны изъ Вафоловскихъ[?] | Городыскихъ | … | … Крестьянъ | Ивана и Анны | изъ Ливовскихъ[?] | Лисневскихъ[?] | … | Крестьянъ | Ѳомы[?] Лиснев-[?] | скаго, Станисла- | ва Ольшевскаго | …"],
+   "data": "1907-02-11",
+   "data_aktu": "1907-02-11",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["pan młody", "Wojciech", "Gorodyski", "", "25 lat", "kawaler", ""],
+    ["panna młoda", "Józefa", "Lisniewska", "", "26 lat", "panna", ""],
+    ["ojciec pana młodego", "Franciszek", "Gorodyski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Gorodyska", "", "", "włościanka", ""],
+    ["ojciec panny młodej", "Jan", "Lisniewski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Anna", "Lisniewska", "", "", "włościanka", ""],
+    ["świadek", "Tomasz", "Lisniewski", "", "", "włościanin", ""],
+    ["świadek", "Stanisław", "Olszewski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Nazwisko panny młodej niepewne (Лисневская, może Лисиевская). Wiek panny młodej (26 lat) niepewny. Imię matki pana młodego (Marianna) niepewne. Nazwiska panieńskie matek niepewne: Вафоловская (pan młody), Ливовская lub Линовская (panna młoda). Imię świadka Tomasz niepewne."
+  },
+  {
+   "typ": "M",
+   "nr": "24",
+   "str": [168],
+   "margines": "Бурликовъ[?]",
+   "kolumny": ["11."],
+   "tekst": ["… всотъ | седьмого … Февраля | одинадцатаго | … Городокскомъ | … | … Ксендзомъ | Доминикомъ Кузь- | минскимъ | … | … 21 Января | … 28 Января … | 2 Февраля … | … 1907 года … | …", "Антона Бур- | лика[?] юношта | двадцати одного | года отъ роду съ | Мартиною[?] Кобуа-[?] | ковою[?] дѣвицей | шеснадцати лѣтъ | отъ роду обоихъ жи- | телей с. Людвиковки[?] | Городокскаго костела | …", "Крестьянъ Игна- | тія и Елисаве- | ты изъ Лисовскихъ[?] | Бурликовъ[?] | … | … Крестьянъ | Тимоѳея и Маг- | далины изъ Жилов-[?] | скихъ Кобуаковъ[?] | … | Крестьянъ | Франца Дудара[?] | Ивана Дудара[?] | …"],
+   "data": "1907-02-11",
+   "data_aktu": "1907-02-11",
+   "miejsce": "Ludwikówka",
+   "osoby": [
+    ["pan młody", "Antoni", "Burlik", "", "21 lat", "kawaler", ""],
+    ["panna młoda", "Martyna", "Kobuak", "", "16 lat", "panna", ""],
+    ["ojciec pana młodego", "Ignacy", "Burlik", "", "", "włościanin", ""],
+    ["matka pana młodego", "Elżbieta", "Burlik", "Lisowska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Tymoteusz", "Kobuak", "", "", "włościanin", ""],
+    ["matka panny młodej", "Magdalena", "Kobuak", "", "", "włościanka", ""],
+    ["świadek", "Franciszek", "Dudar", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Dudar", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Nazwisko pana młodego niepewne (Бурликъ, może Бурмикъ lub Бурникъ). Imię panny młodej (Martyna) i jej nazwisko (Кобуакъ, może Кобчакъ lub Ковчукъ) bardzo niepewne. Nazwiska panieńskie matek niepewne: Лисовская, Жиловская. Nazwisko obu świadków (Dudar) i nazwa wsi (Ludwikówka) niepewne."
+  }
+ ],
+ "inne": ""
+}

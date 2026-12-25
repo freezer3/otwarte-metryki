@@ -1,0 +1,108 @@
+{
+ "strony": [102, 103],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "246",
+   "str": [102, 103],
+   "margines": "Буртикова[?]",
+   "kolumny": ["", "120.", "21.", "26."],
+   "tekst": ["… седьмого …|Августа двадцать шестого …|… Аделя … Доми-[?]|никомъ Кузьминскимъ наст. …", "… Городокской волости|Фомы[?] и Антоніи[?] изъ Задорожныхъ|Буртиковъ[?] … дочь|… аяся …|… Августа двадцать перваго|… Людвиповкѣ[?]|…", "… Антонъ|Шатурскій[?] съ Ан-|ною Антона Федоро-|вича супругою.-", ""],
+   "data": "1907-08-21",
+   "data_aktu": "1907-08-26",
+   "miejsce": "Ludwipówka",
+   "osoby": [
+    ["dziecko", "Adela", "Burtyk", "", "", "", ""],
+    ["ojciec", "Tomasz", "Burtyk", "", "", "włościanin", "Ludwipówka"],
+    ["matka", "Antonina", "Burtyk", "Zadorożna", "", "włościanka", "Ludwipówka"],
+    ["chrzestny", "Antoni", "Szaturski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Fedorowicz", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Odczyt nazwiska dziecka i rodziców niepewny (Burtyk / Burtnik?). Niepewne także: imię ojca (Tomasz), imię matki (Antonina), nazwisko chrzestnego (Szaturski / Szapurski?). Chrzcił ks. Dominik Kuźmiński."
+  },
+  {
+   "typ": "U",
+   "nr": "247",
+   "str": [102, 103],
+   "margines": "Личнировская[?]",
+   "kolumny": ["", "121.", "23.", "26."],
+   "tekst": ["… седьмого …|Августа двадцать шестого …|… Михалина … Доми-[?]|никомъ Кузьминскимъ наст. …", "… Городокской волости|Іосифа и Францишки изъ Барановыхъ[?]|Личнеровскихъ[?] … дочь|… аяся …|… Августа двадцать третьяго|… м. Городкѣ|…", "… Францъ|Собковичъ съ Марьян-|ною Барановою|дѣвицею.-", ""],
+   "data": "1907-08-23",
+   "data_aktu": "1907-08-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Michalina", "Licznerowska", "", "", "", "Gródek"],
+    ["ojciec", "Józef", "Licznerowski", "", "", "włościanin", "Gródek"],
+    ["matka", "Franciszka", "Licznerowska", "Baran", "", "włościanka", "Gródek"],
+    ["chrzestny", "Franciszek", "Sobkowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Baran", "", "", "panna", ""]
+   ],
+   "uwagi": "Odczyt nazwiska dziecka i rodziców niepewny (Licznerowski / Licznirowski / Liczkowski?); pisownia na marginesie i w kolumnie rodziców zdaje się różnić. Nazwisko Baran może brzmieć Baranow. Chrzcił ks. Dominik Kuźmiński."
+  },
+  {
+   "typ": "U",
+   "nr": "248",
+   "str": [102, 103],
+   "margines": "Овсяковъ[?]|близницы",
+   "kolumny": ["", "122.", "1.", "1. сентября"],
+   "tekst": ["… седьмого …|Сентября перваго …|… Анна … [...]|го настоятелемъ Сатановскаго ~~…~~ …", "… Городокской волости|Власія и Юліи изъ Ковальскихъ|Овсяковъ[?] … дочь|… аяся …|… Сентября перваго|… м. Сатановѣ.|…", "… Іосифъ Па-|линскій[?] съ Юзефою|Францишка Черняв-[?]|скаго супругою.-", ""],
+   "data": "1907-09-01",
+   "data_aktu": "1907-09-01",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Anna", "Owsiak", "", "", "", "Satanów"],
+    ["ojciec", "Błażej", "Owsiak", "", "", "włościanin", "Satanów"],
+    ["matka", "Julia", "Owsiak", "Kowalska", "", "włościanka", "Satanów"],
+    ["chrzestny", "Józef", "Paliński", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Czerniawska", "", "", "żona Franciszka", ""],
+    ["ksiądz", "", "", "", "", "proboszcz satanowski", "Satanów"]
+   ],
+   "uwagi": "Bliźnięta: na marginesie «близницы», wspólny dopisek z wpisem 249 (Katarzyna). Odczyt nazwiska niepewny (Owsiak / Owsiaków?). Niepewne nazwiska chrzestnych: Paliński, Czerniawska. Chrzcił proboszcz kościoła satanowskiego, jego nazwisko nieczytelne (ukryte w zszyciu)."
+  },
+  {
+   "typ": "U",
+   "nr": "249",
+   "str": [102, 103],
+   "margines": "Овсяковъ[?]|близницы",
+   "kolumny": ["", "123.", "1.", "1."],
+   "tekst": ["… седьмого …|Сентября перваго …|… Екатерина … [...]|го настоятелемъ Сатановскаго ~~…~~ …", "… Городокской волости|Власія и Юліи изъ Ковальскихъ|Овсяковъ[?] … дочь|… аяся …|… Сентября перваго|… м. Сатановѣ|…", "… Иванъ Мар-|чевскій[?] съ Маріею|Антона Молодов-[?]|скаго супругою.-", ""],
+   "data": "1907-09-01",
+   "data_aktu": "1907-09-01",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Owsiak", "", "", "", "Satanów"],
+    ["ojciec", "Błażej", "Owsiak", "", "", "włościanin", "Satanów"],
+    ["matka", "Julia", "Owsiak", "Kowalska", "", "włościanka", "Satanów"],
+    ["chrzestny", "Jan", "Marczewski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Mołodowska", "", "", "żona Antoniego", ""],
+    ["ksiądz", "", "", "", "", "proboszcz satanowski", "Satanów"]
+   ],
+   "uwagi": "Bliźnięta: na marginesie «близницы», wspólny dopisek z wpisem 248 (Anna). Odczyt nazwiska niepewny (Owsiak / Owsiaków?). Niepewne nazwiska chrzestnych: Marczewski, Mołodowska. Chrzcił proboszcz kościoła satanowskiego, jego nazwisko nieczytelne (ukryte w zszyciu)."
+  },
+  {
+   "typ": "U",
+   "nr": "250",
+   "str": [102, 103],
+   "margines": "Лисевацкая[?]",
+   "kolumny": ["", "124.", "26.", "2."],
+   "tekst": ["… седьмого …|Сентября второго …|… Юзефа … [...]|славомъ[?] Романовскимъ[?] вик.[?] …", "… Кузьминской волости|Ивана и Феофилы[?] изъ Чарнецкихъ[?]|Лисевацкихъ[?] … дочь|… аяся …|… Августа двадцать шестого|… м. Кузьминѣ|…", "… Казимиръ|Сольскій[?] съ Марьян-|ною Николая Васи-[?]|ловскаго[?] супругою.", ""],
+   "data": "1907-08-26",
+   "data_aktu": "1907-09-02",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Józefa", "Lisiewacka", "", "", "", "Kuźmin"],
+    ["ojciec", "Jan", "Lisiewacki", "", "", "włościanin", "Kuźmin"],
+    ["matka", "Teofila", "Lisiewacka", "Czarnecka", "", "włościanka", "Kuźmin"],
+    ["chrzestny", "Kazimierz", "Solski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Wasiłowska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Odczyt nazwiska dziecka i rodziców bardzo niepewny (Lisiewacki / Lisiecki?); koniec nazwiska na marginesie ucięty u dołu strony. Niepewne także: imię matki (Teofila), jej nazwisko panieńskie (Czarnecka), nazwiska chrzestnych (Solski / Sielski?, Wasiłowska / Wesołowska?) oraz nazwisko księdza (Romanowski?), częściowo ukryte w zszyciu. Urodzona w sierpniu, ochrzczona we wrześniu."
+  }
+ ],
+ "inne": ""
+}

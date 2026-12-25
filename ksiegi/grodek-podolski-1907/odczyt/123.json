@@ -1,0 +1,106 @@
+{
+ "strony": [123, 124],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "296",
+   "str": [123, 124],
+   "margines": "Попель[?]",
+   "kolumny": ["", "147", "11", "14"],
+   "tekst": ["… седьмого … | Октября четырнадцатого … | … | … | … Франциска … Доми-| никомъ Кузьминскимъ наст. … | …", "… Ярмолинецкой волости | Виктора[?] и Юзефы изъ Горецкихъ | Попель[?] … дочь | …аяся … | … Октября одинадцатаго | … Скаржинцѣ[?] Подлѣсномъ[?] | …", "… | … Іосифъ Пе-| тровскій съ Эмиліею | Ивана Попель[?] | супругою.-"],
+   "data": "1907-10-11",
+   "data_aktu": "1907-10-14",
+   "miejsce": "Skarżyńce Podleśne[?]",
+   "osoby": [
+    ["dziecko", "Franciszka", "Popiel", "", "", "", ""],
+    ["ojciec", "Wiktor", "Popiel", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Józefa", "Popiel", "Gorecka", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Józef", "Piotrowski", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia", "Popiel", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie i w kolumnie rodziców odczytane niepewnie (Popiel?). Imię ojca (Wiktor?) częściowo w zgięciu karty. Nazwa wsi niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "297",
+   "str": [123, 124],
+   "margines": "Скочилясовъ[?]",
+   "kolumny": ["", "148", "9", "14"],
+   "tekst": ["… седьмого … | Октября четырнадцатаго … | … | … | … Вероника … Доми-| никомъ Кузьминскимъ наст. … | …", "… Ярмолинецкой волости | Станислава и Антонины изъ Мостовыхъ[?] | Скочилясовъ[?] … дочь | …аяся … | … Октября девятаго | … Жищинцахъ[?] | …", "… | … Петръ Бе-| дратый[?] съ Терессою | Франца Велиндяка[?] | супругою.-"],
+   "data": "1907-10-09",
+   "data_aktu": "1907-10-14",
+   "miejsce": "Żyszczyńce[?]",
+   "osoby": [
+    ["dziecko", "Weronika", "Skoczylas", "", "", "", ""],
+    ["ojciec", "Stanisław", "Skoczylas", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Antonina", "Skoczylas", "Mostowa", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Piotr", "Bedraty", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Welindiak", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka (Skoczylas?), nazwisko panieńskie matki (Mostowa?), nazwiska chrzestnych (Bedraty?, Welindiak?) oraz nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "298",
+   "str": [123, 124],
+   "margines": "Цибжинскій[?]",
+   "kolumny": ["150", "", "1", "14"],
+   "tekst": ["… седьмого … | Октября четырнадцатаго … | … | … | … Францискъ … Доми-| никомъ Кузьминскимъ наст. … | …", "… Купинской волости | Іосифа и Анны изъ Бендеровскихъ[?] | Цибржинскихъ[?] … сынъ | …ійся … | … Октября перваго | … м. Купинѣ | …", "… | … Иванъ | Стаховскій[?] съ Аме-| ліею Михаила | Казовскаго[?] супругою."],
+   "data": "1907-10-01",
+   "data_aktu": "1907-10-14",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Franciszek", "Cybrzyński", "", "", "", ""],
+    ["ojciec", "Józef", "Cybrzyński", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Anna", "Cybrzyńska", "Benderowska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Jan", "Stachowski", "", "", "włościanin", ""],
+    ["chrzestna", "Amelia", "Kazowska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko rodziny bardzo niepewne; zapis na marginesie i w kolumnie rodziców (początek w zgięciu karty) może się różnić. Niepewne także: nazwisko panieńskie matki (Benderowska?) i nazwiska chrzestnych (Stachowski?, Kazowska?)."
+  },
+  {
+   "typ": "U",
+   "nr": "299",
+   "str": [123, 124],
+   "margines": "Перцовъ",
+   "kolumny": ["151", "", "8", "14"],
+   "tekst": ["… седьмого … | Октября четырнадцатаго … | … | … | … Францъ … Доми-| никомъ Кузьминскимъ наст. … | …", "… Кузьминской волости | Станислава и Антонины изъ Тржесьяковъ[?] | Перцовъ … сынъ | …ійся … | … Октября восьмого | … | …", "… | … Францъ | Кульпа съ Марце-| линою Николая | Перца супругою.-"],
+   "data": "1907-10-08",
+   "data_aktu": "1907-10-14",
+   "miejsce": "",
+   "osoby": [
+    ["dziecko", "Franciszek", "Perc", "", "", "", ""],
+    ["ojciec", "Stanisław", "Perc", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Antonina", "Perc", "Trzesiak", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Franciszek", "Kulpa", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Perc", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Miejsce urodzenia niewpisane (puste miejsce w druku). Nazwisko panieńskie matki niepewne (Trzesiak?). Nazwisko Perc zapisane w dopełniaczu: Перцовъ, Перца; możliwa też forma Perec."
+  },
+  {
+   "typ": "U",
+   "nr": "300",
+   "str": [123, 124],
+   "margines": "Иваницкихъ[?]",
+   "kolumny": ["152", "", "1", "14"],
+   "tekst": ["… седьмого … | Октября четырнадцатаго … | … | … | … Іеронимъ … Доми-| никомъ Кузьминскимъ наст. … | …", "… Городокской волости | Ивана и Люціи изъ Лисневскихъ[?] | Иваницкихъ … сынъ | …ійся … | … Октября перваго | … м. Городкѣ | …", "… | … Владиславъ | Иваницкій и Анаста-| сія Климчукъ[?] | дѣвица.—"],
+   "data": "1907-10-01",
+   "data_aktu": "1907-10-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Hieronim", "Iwanicki", "", "", "", ""],
+    ["ojciec", "Jan", "Iwanicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Łucja", "Iwanicka", "Lisniewska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Władysław", "Iwanicki", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Klimczuk", "", "", "panna", ""]
+   ],
+   "uwagi": "Koniec nazwiska na marginesie ucięty na dole karty. Nazwisko panieńskie matki (Lisniewska?) i nazwisko chrzestnej (Klimczuk?) niepewne."
+  }
+ ],
+ "inne": ""
+}

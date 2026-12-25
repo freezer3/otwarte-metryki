@@ -1,0 +1,198 @@
+{
+ "strony": [245, 246],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "181",
+   "str": [245],
+   "margines": "Ситарукова",
+   "kolumny": ["2.", "75"],
+   "tekst": ["… седьмого …|Ноября … вто-|рого …|… Людвиполѣ|… ась Ева изъ|Рутыцкихъ[?] Ситарукова|… старости", "Крестьянка вдова|оставила сына|Людвика, дочерей|Доминику, Анто-|нину, Агнешку,|Барбару, жила|семьдесятъ|пять лѣтъ", "… ея …|Станиславъ Домансвскій[?]|… Викарный|похоронилъ Ноября|четвертаго …"],
+   "data": "1907-11-02",
+   "data_aktu": "1907-11-04",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["zmarły", "Ewa", "Sitaruk", "Rutycka", "75 lat", "włościanka, wdowa", "Ludwipol"],
+    ["syn", "Ludwik", "Sitaruk", "", "", "", ""],
+    ["córka", "Dominika", "Sitaruk", "", "", "", ""],
+    ["córka", "Antonina", "Sitaruk", "", "", "", ""],
+    ["córka", "Agnieszka", "Sitaruk", "", "", "", ""],
+    ["córka", "Barbara", "Sitaruk", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie zmarłej (Рутыцкихъ) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "183",
+   "str": [245],
+   "margines": "Собчикъ",
+   "kolumny": ["7.", "80."],
+   "tekst": ["… седьмого …|Ноября … седь-|мого …|… м. Городкѣ|… ся Михаилъ|Собчикъ.|… старости", "Крестьянинъ|оставилъ же-|ну Екатерину|изъ Гнисюков-[?]|скихъ, жилъ|лѣтъ восемь-|десятъ.", "… его …|Станиславъ Доманевскій[?]|… Викарный|похоронилъ Ноября|девятаго …"],
+   "data": "1907-11-07",
+   "data_aktu": "1907-11-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Michał", "Sobczyk", "", "80 lat", "włościanin", "Gródek"],
+    ["żona", "Katarzyna", "Sobczyk", "Gnisiukowska", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie żony odczytane bardzo niepewnie. W księdze wpis 183 stoi przed wpisem 182."
+  },
+  {
+   "typ": "Z",
+   "nr": "182",
+   "str": [245],
+   "margines": "Прозорская[?]",
+   "kolumny": ["7.", "56."],
+   "tekst": ["… седьмого …|Ноября … седьмо-|го …|… Яроширкѣ[?]|… ась Гонората|изъ Лисаровскихъ[?] Прозорская[?]|… простуды", "Крестьянка|оставила му-|жа Гавріила|сыновъ. Никодима[?],|Доминика[?], Семе-|на и дочь Зофію[?].|жила пять-|десятъ шесть|лѣтъ.", "… ея …|Іосифъ Садовскій|… Настоятель|похоронилъ Ноября|девятаго …"],
+   "data": "1907-11-07",
+   "data_aktu": "1907-11-09",
+   "miejsce": "Jaroszyrka",
+   "osoby": [
+    ["zmarły", "Honorata", "Prozorska", "Lisarowska", "56 lat", "włościanka", "Jaroszyrka"],
+    ["mąż", "Gabriel", "Prozorski", "", "", "", ""],
+    ["syn", "Nikodem", "Prozorski", "", "", "", ""],
+    ["syn", "Dominik", "Prozorski", "", "", "", ""],
+    ["syn", "Szymon", "Prozorski", "", "", "", ""],
+    ["córka", "Zofia", "Prozorska", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko zmarłej, nazwisko panieńskie, miejscowość oraz imiona synów Nikodema i Dominika i córki Zofii."
+  },
+  {
+   "typ": "Z",
+   "nr": "184.",
+   "str": [245],
+   "margines": "Радзюкъ[?]",
+   "kolumny": ["8", "40."],
+   "tekst": ["… седьмого|Ноября … вось-|мого …|… Новосёлкѣ|… ся Иванъ|Радзюкъ[?]|… простуды", "Крестьянинъ|оставилъ|жену Фран-|циску изъ|Бельскихъ, сы-|новъ. Матеуша[?],|Луку и Ивана,|дочь Марьянну|жилъ сорокъ лѣтъ", "… его …|Станиславъ Доманевскій[?]|… Викарный|похоронилъ Ноября|десятаго …"],
+   "data": "1907-11-08",
+   "data_aktu": "1907-11-10",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["zmarły", "Jan", "Radziuk", "", "40 lat", "włościanin", "Nowosiółka"],
+    ["żona", "Franciszka", "Radziuk", "Bielska", "", "", ""],
+    ["syn", "Mateusz", "Radziuk", "", "", "", ""],
+    ["syn", "Łukasz", "Radziuk", "", "", "", ""],
+    ["syn", "Jan", "Radziuk", "", "", "", ""],
+    ["córka", "Marianna", "Radziuk", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zmarłego niepewne (Радзюкъ lub Радюкъ); imię syna Mateusza niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "185.",
+   "str": [245],
+   "margines": "Гуловъ[?]",
+   "kolumny": ["11.", "10."],
+   "tekst": ["… седьмого …|Ноября … оди-|надцатаго …|… м. Городкѣ|… ся мальчикъ|по имени Петръ.|… простуды", "Крестьянъ|Франца и|Розаліи изъ|Кочаровъ[?] Гуло-[?]|вовъ[?] зак. суп.|сынъ жилъ|десять лѣтъ.", "… его …|Станиславъ Доманевскій[?]|… Викарный|похоронилъ Ноября|тринадцатаго …"],
+   "data": "1907-11-11",
+   "data_aktu": "1907-11-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Piotr", "Gulow", "", "10 lat", "", "Gródek"],
+    ["ojciec", "Franciszek", "Gulow", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Gulow", "Koczar", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko rodziny na marginesie i w tekście bardzo niewyraźne, odczytanie Gulow tylko przypuszczalne; nazwisko panieńskie matki (Кочаровъ) także niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "186.",
+   "str": [246],
+   "margines": "Весоловская",
+   "kolumny": ["11.", "76."],
+   "tekst": ["… седьмого …|Ноября … оди-|надцатаго …|… м. Кузьминѣ[?]|… ась Юлія изъ|Цисневичовъ[?] Весоловская|… старости.", "Крестьянка вдо-|ва оставила|сыновей Антона,|Іосифа, Франца,|Карла и Михаила|дочерей Викторію|и Антонину жи-|ла семьдесятъ|шесть лѣтъ.", "… ея …|Станиславъ Доманевскій[?]|… Викарный|похоронилъ Ноября|тринадцатаго …"],
+   "data": "1907-11-11",
+   "data_aktu": "1907-11-13",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["zmarły", "Julia", "Wesołowska", "Cisniewicz", "76 lat", "włościanka, wdowa", "Kuźmin"],
+    ["syn", "Antoni", "Wesołowski", "", "", "", ""],
+    ["syn", "Józef", "Wesołowski", "", "", "", ""],
+    ["syn", "Franciszek", "Wesołowski", "", "", "", ""],
+    ["syn", "Karol", "Wesołowski", "", "", "", ""],
+    ["syn", "Michał", "Wesołowski", "", "", "", ""],
+    ["córka", "Wiktoria", "Wesołowska", "", "", "", ""],
+    ["córka", "Antonina", "Wesołowska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie zmarłej i nazwa miejscowości odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "187.",
+   "str": [246],
+   "margines": "Лициминыхъ[?]",
+   "kolumny": ["12.", "3."],
+   "tekst": ["… седьмого …|Ноября … двѣнад-|цатаго …|… Жищинцахъ|… ась дѣвочка|по имени Анна|… простуды.", "Крестьянъ Яко-|ва и Юліи изъ|Шимонюковъ Лици-[?]|миныхъ[?] законныхъ|супруговъ дочь|жила три года", "… ея …|Станиславъ Доманевскій[?]|… Викарный|похоронилъ Ноября|тринадцатаго …"],
+   "data": "1907-11-12",
+   "data_aktu": "1907-11-13",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Anna", "Licimin", "", "3 lata", "", "Żyszczyńce"],
+    ["ojciec", "Jakub", "Licimin", "", "", "włościanin", ""],
+    ["matka", "Julia", "Licimin", "Szymoniuk", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko rodziny (Лициминыхъ) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "188",
+   "str": [246],
+   "margines": "Капитовичовъ[?]",
+   "kolumny": ["16.", "3."],
+   "tekst": ["… седьмого …|Ноября … шеснад-|цатаго …|… м. Городкѣ|… ась дѣвочка|по имени Елена|… конвульсіи", "Проскуровскихъ|мѣщанъ Люд-|вика и Францис-|ки изъ Жилов-[?]|скихъ Капитови-[?]|човъ зак. суп.|дочь жила три|года.", "… ея …|Станиславъ Доманевскій[?]|… Викарный|похоронилъ Ноября|семьнадцатаго …"],
+   "data": "1907-11-16",
+   "data_aktu": "1907-11-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Helena", "Kapitowicz", "", "3 lata", "", "Gródek"],
+    ["ojciec", "Ludwik", "Kapitowicz", "", "", "mieszczanin", "Płoskirów"],
+    ["matka", "Franciszka", "Kapitowicz", "Żyłowska", "", "mieszczanka", "Płoskirów"]
+   ],
+   "uwagi": "Nazwisko rodziny (Капитовичовъ) i nazwisko panieńskie matki (Жиловскихъ) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "189",
+   "str": [246],
+   "margines": "Сокальскихъ[?]",
+   "kolumny": ["16.", "23"],
+   "tekst": ["… седьмого …|Ноября … шеснад-|цатаго …|… м. Городкѣ|… ся Станиславъ|бывъ пріобщенъ Св. Таинъ|… чахотки", "Крестьянъ Вар-|ѳоломея и Ма-|ріанны изъ Бур-[?]|мировъ[?] Сокаль-|скихъ. зак. суп.|сынъ жилъ|двадцать три|года.", "… его …|Іосифъ Садовскій|… Настоятель|Ноября восемнад-|цатаго дня похоронилъ"],
+   "data": "1907-11-16",
+   "data_aktu": "1907-11-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Stanisław", "Sokalski", "", "23 lata", "", "Gródek"],
+    ["ojciec", "Bartłomiej", "Sokalski", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Sokalska", "Burmir", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Бурмировъ) odczytane niepewnie; zapis nazwiska na marginesie niewyraźny."
+  },
+  {
+   "typ": "Z",
+   "nr": "190.",
+   "str": [246],
+   "margines": "Бельская.",
+   "kolumny": ["21.", "66."],
+   "tekst": ["… седьмого …|Ноября … двад-|цать перваго …|… Новосёлкѣ|… ась Розалія изъ|Гуменюковъ Бельская|… старости", "Крестьянка оста-|вила мужа|Ѳому сыновей|Іосифа, Каэта-|на, Игнатія, Ив-[?]|она[?] и дочь Луцію[?]|жила шесть-|десятъ шесть|лѣтъ.", "… ея …|Іосифъ Садовскій|… Настоятель|похоронилъ Ноября|двадцать третьяго[?] …"],
+   "data": "1907-11-21",
+   "data_aktu": "1907-11-23",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["zmarły", "Rozalia", "Bielska", "Humeniuk", "66 lat", "włościanka", "Nowosiółka"],
+    ["mąż", "Tomasz", "Bielski", "", "", "", ""],
+    ["syn", "Józef", "Bielski", "", "", "", ""],
+    ["syn", "Kajetan", "Bielski", "", "", "", ""],
+    ["syn", "Ignacy", "Bielski", "", "", "", ""],
+    ["syn", "Jan", "Bielski", "", "", "", ""],
+    ["córka", "Łucja", "Bielska", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imię czwartego syna (Jan?), imię córki (Łucja?) oraz dzień pogrzebu (23?)."
+  }
+ ],
+ "inne": ""
+}

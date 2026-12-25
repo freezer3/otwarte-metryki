@@ -1,0 +1,106 @@
+{
+ "strony": [100, 101],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "241",
+   "str": [100, 101],
+   "margines": "Рудницкихъ",
+   "kolumny": ["124", "\"", "10", "19"],
+   "tekst": ["… седьмого …|Августа девятнадцатаго …|…|…|… Брониславъ … Доми-|никомъ Кузьминскимъ наст. …|…", "… Кузьминской волости|Ивана и Розаліи изъ Гаврилюковъ[?]|Рудницкихъ … сынъ|…ійся …|… Августа десятаго|… Бедриковцахъ|…", "… Антонъ|Пересць[?] съ Францис-|скою Іосифа Коллю-|ды[?] супругою.-", ""],
+   "data": "1907-08-10",
+   "data_aktu": "1907-08-19",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Rudnicki", "", "", "", ""],
+    ["ojciec", "Jan", "Rudnicki", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Rudnicka", "Hawryluk", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Peresć", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Kolluda", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Гаврилюковъ?) oraz nazwisk chrzestnych (Пересць?, Коллюды?)."
+  },
+  {
+   "typ": "U",
+   "nr": "242",
+   "str": [100, 101],
+   "margines": "Стаховыхъ[?]",
+   "kolumny": ["125", "\"", "12", "19"],
+   "tekst": ["… седьмого …|Августа девятнадцатаго …|…|…|… Францъ … Доми-|никомъ Кузьминскимъ наст. …|…", "… Купинской волости|Іосифа и Розаліи изъ Банасовъ[?]|Стаховыхъ[?] … сынъ|…ійся …|… Августа двѣнадцатаго|… Ярошовкѣ[?]|…", "… Францъ|Лясковскій[?] съ|Павлиною Игна-|тія Мацышина[?]|супругою.-", ""],
+   "data": "1907-08-12",
+   "data_aktu": "1907-08-19",
+   "miejsce": "Jaroszówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Stachow", "", "", "", ""],
+    ["ojciec", "Józef", "Stachow", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Rozalia", "Stachow", "Banas", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Franciszek", "Laskowski", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Macyszyn", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny (Стаховыхъ?), nazwiska panieńskiego matki (Банасовъ?), nazwisk chrzestnych (Лясковскій?, Мацышина?) i nazwy wsi (Ярошовкѣ?)."
+  },
+  {
+   "typ": "U",
+   "nr": "243",
+   "str": [100, 101],
+   "margines": "Ковальчуковъ",
+   "kolumny": ["126", "\"", "13", "19"],
+   "tekst": ["… седьмого …|Августа девятнадцатаго …|…|…|… Іосифъ … Доми-|никомъ Кузьминскимъ наст. …|…", "… Купинской волости|Николая и Юліи изъ Квасницовъ[?]|Ковальчуковъ … сынъ|…ійся …|… Августа тринадцатаго|… Ярошовкѣ[?]|…", "… Леонъ Стри-|хулякъ[?] съ Каролиною|Леона Квасницы[?]|супругою.-", ""],
+   "data": "1907-08-13",
+   "data_aktu": "1907-08-19",
+   "miejsce": "Jaroszówka",
+   "osoby": [
+    ["dziecko", "Józef", "Kowalczuk", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Kowalczuk", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Julia", "Kowalczuk", "Kwaśnica", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Leon", "Strychulak", "", "", "włościanin", ""],
+    ["chrzestna", "Karolina", "Kwaśnica", "", "", "żona Leona", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Квасницовъ?), nazwisk chrzestnych (Стрихулякъ?, Квасницы?) i nazwy wsi (Ярошовкѣ?)."
+  },
+  {
+   "typ": "U",
+   "nr": "244",
+   "str": [100, 101],
+   "margines": "Бѣнецкихъ[?]",
+   "kolumny": ["\"", "118", "11", "19"],
+   "tekst": ["… седьмого …|Августа девятнадцатаго …|…|…|… Вероника … Доми-|никомъ Кузьминскимъ наст. …|…", "… Городокской волости|Антона и Павлины изъ Гвоздкевичовъ[?]|Бинецкихъ[?] … дочь|…аяся …|… Августа одинадцатаго|… Людвиновкѣ[?]|…", "… Доминикъ|Гвоздкевичъ[?] съ|Анною Лукаша|Орловскаго супругою.", ""],
+   "data": "1907-08-11",
+   "data_aktu": "1907-08-19",
+   "miejsce": "Ludwinówka",
+   "osoby": [
+    ["dziecko", "Weronika", "Biniecka", "", "", "", ""],
+    ["ojciec", "Antoni", "Biniecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Paulina", "Biniecka", "Gwozdkiewicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Dominik", "Gwozdkiewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Orłowska", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny: na marginesie Бѣнецкихъ? (możliwe też Бѣлецкихъ lub Биноцкихъ), w rubryce rodziców Бинецкихъ?. Niepewne także nazwisko Гвоздкевичъ i nazwa wsi (Людвиновкѣ?)."
+  },
+  {
+   "typ": "U",
+   "nr": "245",
+   "str": [100, 101],
+   "margines": "Шидловъ[?]",
+   "kolumny": ["\"", "119", "26", "26"],
+   "tekst": ["… седьмого …|Августа двадцать шестого …|…|…|… Францишка[?] … Доми-|никомъ Кузьминскимъ наст. …|…", "… Австрійскихъ подданыхъ|Станислава и Екатерины изъ Мазуровъ|Шидловъ[?] … дочь|…аяся …|… Августа двадцать шестого|… м. Городкѣ|…", "… Касперъ|Гулька[?] съ Маріан-|ною Каспра Гло-|вацкаго[?] супругою.", ""],
+   "data": "1907-08-26",
+   "data_aktu": "1907-08-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszka", "Szydło", "", "", "", ""],
+    ["ojciec", "Stanisław", "Szydło", "", "", "poddany austriacki", ""],
+    ["matka", "Katarzyna", "Szydło", "Mazur", "", "poddana austriacka", ""],
+    ["chrzestny", "Kasper", "Gulka", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Głowacka", "", "", "żona Kaspra", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny (Шидловъ?), imienia dziecka (końcówka nieczytelna, płeć żeńska według rubryk i słowa дочь) oraz nazwisk chrzestnych (Гулька?, Гловацкаго?). Plama na wierszu z datą urodzenia."
+  }
+ ],
+ "inne": ""
+}

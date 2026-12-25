@@ -1,0 +1,107 @@
+{
+ "strony": [145, 146],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "351",
+   "str": [145, 146],
+   "margines": "Водзинскій[?]",
+   "kolumny": ["180", "", "26", "28"],
+   "tekst": ["… седьмого …|Ноября двадцать восьмого …|… Иванъ … Фа[?]-|славомъ Домалевскимъ …", "… Городокской волости|[...]ифа[?] и Вероники изъ Овсковскихъ[?]|[...]зинскихъ[?] … сынъ|…шійся …|… Ноября двадцать шестого|… м. Городкѣ|…", "… Игнатій|Гульва[?] съ Магдаленою|Франца Килиянчу-[?]|ка супругою.", ""],
+   "data": "1907-11-26",
+   "data_aktu": "1907-11-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Wodziński", "", "", "", ""],
+    ["ojciec", "Józef", "Wodziński", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Weronika", "Wodzińska", "Owskowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Ignacy", "Gulwa", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Kilijanczuk", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: dziecka (Водзинскій), panieńskiego matki (Овсковскихъ) oraz chrzestnych (Гульва, Килиянчукъ). Początki wierszy w kolumnie rodziców ukryte w zszyciu; imię ojca (Józef) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "352",
+   "str": [145, 146],
+   "margines": "Мацеяшковъ[?]",
+   "kolumny": ["181", "", "25", "2"],
+   "tekst": ["… седьмого …|Декабря второго …|… Владиславъ … Фа[?]-|славомъ Домалевскимъ …", "… Городокской волости|[...]икса[?] и Юзефы изъ Гловинскихъ|[...]цеяшковъ[?] … сынъ|…шійся …|… Ноября двадцать пятаго|… м. Городкѣ|…", "… Антонъ|Мацеяшко[?] съ Викто-|ріею Француска[?]|Лении[?] супругою.-", ""],
+   "data": "1907-11-25",
+   "data_aktu": "1907-12-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław", "Maciejaszek", "", "", "", ""],
+    ["ojciec", "Feliks", "Maciejaszek", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Maciejaszek", "Głowińska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Maciejaszek", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka (Мацеяшковъ, może Мацеяковъ lub podobnie). Imię ojca częściowo ukryte w zszyciu, Feliks niepewne. Nazwisko chrzestnej nieczytelne (Лении?)."
+  },
+  {
+   "typ": "U",
+   "nr": "353",
+   "str": [145, 146],
+   "margines": "Бучковскій[?]",
+   "kolumny": ["", "172", "25", "2"],
+   "tekst": ["… седьмого …|Декабря второго …|… Екатерина … Фа[?]-|славомъ Домалевскимъ …", "… Городокской волости|[...]рѳоломея[?] и Каролины изъ Загурскихъ|Бучковскихъ[?] … дочь|…шаяся …|… Ноября двадцать пятаго|… м. Городкѣ|…", "… Іосифъ Ма-|зуръ съ Анѣлькою[?]|Бенкотовою[?] дѣ-|вицею.-", ""],
+   "data": "1907-11-25",
+   "data_aktu": "1907-12-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Buczkowska", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Buczkowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Karolina", "Buczkowska", "Zagórska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Mazur", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Benkot", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka (Бучковскій lub Буйковскій, Бурковскій) oraz imienia i nazwiska chrzestnej (Анѣлькою Бенкотовою). Początek imienia ojca ukryty w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "354",
+   "str": [145, 146],
+   "margines": "Галковъ[?]",
+   "kolumny": ["182", "", "28", "2"],
+   "tekst": ["… седьмого …|Декабря второго …|… Іосифъ … Фа[?]-|славомъ Домалевскимъ …", "… Городокской волости|[...]кентія[?] и Антоніи[?] изъ Симарчуковъ[?]|Галковъ[?] … сынъ|…шійся …|… Ноября двадцать восьмого|… Людвиковкѣ[?]|…", "… Лаврентій|Симарчукъ[?] съ|Терессою Андрея|Радкова[?] супругою.", ""],
+   "data": "1907-11-28",
+   "data_aktu": "1907-12-02",
+   "miejsce": "Ludwikówka",
+   "osoby": [
+    ["dziecko", "Józef", "Galk", "", "", "", ""],
+    ["ojciec", "Wincenty", "Galk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Galk", "Simarczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wawrzyniec", "Simarczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Radkow", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka (Галковъ, może Ганковъ lub Гапковъ; forma podstawowa Galk/Galka), nazwisk Симарчукъ i Радковъ, imienia matki oraz miejscowości (Людвиковка). Początek imienia ojca ukryty w zszyciu, Wincenty niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "355",
+   "str": [145, 146],
+   "margines": "Левандовскій",
+   "kolumny": ["183", "", "3", "5"],
+   "tekst": ["… седьмого …|Декабря пятаго …|… Францъ … Іоси-|фомъ Садовскимъ наст.[?] …", "… Кузьминской волости|Андрея и Марьянны изъ Марчуковъ[?]|Левандовскихъ … сынъ|…шійся …|… Декабря третьяго|… Бебраковцахъ[?]|…", "… Антонъ|Паръсцъ[?] съ Марьян-|ною Карла Ма-|лецкаго[?] супругою.", ""],
+   "data": "1907-12-03",
+   "data_aktu": "1907-12-05",
+   "miejsce": "Bebrakowce",
+   "osoby": [
+    ["dziecko", "Franciszek", "Lewandowski", "", "", "", ""],
+    ["ojciec", "Andrzej", "Lewandowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Lewandowska", "Marczuk", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Malecka", "", "", "żona Karola", ""],
+    ["ksiądz", "Józef", "Sadowski", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Марчуковъ, może Мазуковъ), nazwiska chrzestnego (Паръсцъ?), nazwiska chrzestnej (Малецкаго lub Милецкаго) oraz miejscowości (Бебраковцахъ). Chrzcił ks. Józef Sadowski, inny niż w pozostałych wpisach na tej stronie."
+  }
+ ],
+ "inne": ""
+}

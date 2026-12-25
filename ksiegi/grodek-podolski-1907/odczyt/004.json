@@ -1,0 +1,106 @@
+{
+ "strony": [4, 5],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "1",
+   "str": [4, 5],
+   "margines": "Уташкевичовъ[?]",
+   "kolumny": ["", "1.", "21. декабря", "1."],
+   "tekst": ["… седьмого …|Января перваго …|… Викторія … Стани[?]|славомъ Доманскимъ[?] вик. …", "… Городокской волости|Якова и Евгеніи изъ Заобурныхъ[?]|Уташкевичовъ[?] … дочь|… аяся …|… Декабря двадцать перваго|… м. Городкѣ|…", "…|… Николай Ры-|щакъ[?] съ Марьянною[?]|Антона Бурлика[?]|супругою."],
+   "data": "1906-12-21",
+   "data_aktu": "1907-01-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Utaszkiewicz", "", "", "", ""],
+    ["ojciec", "Jakub", "Utaszkiewicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Eugenia", "Utaszkiewicz", "Zaoburna", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Ryszczak", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Burlik", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Уташкевичовъ, możliwe też Игнашкевичовъ lub podobne. Niepewne także: nazwisko panieńskie matki (Заобурныхъ), nazwiska chrzestnych (Рыщакъ, Бурлика) i imię chrzestnej. Imię i nazwisko księdza odczytane niepewnie. Urodzenie w grudniu, więc przyjęto rok 1906, choć formularz mówi o tym samym roku."
+  },
+  {
+   "typ": "U",
+   "nr": "2",
+   "str": [4, 5],
+   "margines": "Питуховъ[?]",
+   "kolumny": ["1.", "", "30. Декабря", "1."],
+   "tekst": ["… седьмого …|Января перваго …|… Антоній … Стани[?]|славомъ Доманскимъ[?] …", "… Городокской волости|Ивана и Марьянны[?] изъ Мурожвовъ[?]|Питуховъ[?] … сынъ|… ійся …|… Декабря тридцатаго|… м. Городкѣ|…", "…|… Іосифъ Мур-|жва[?] съ Юліею Мур-|жвовою[?] дѣвицею."],
+   "data": "1906-12-30",
+   "data_aktu": "1907-01-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Pituch", "", "", "", ""],
+    ["ojciec", "Jan", "Pituch", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Pituch", "Murożwa", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Murżwa", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Murżwa", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Питуховъ, możliwe Питуловъ). Niepewne nazwisko panieńskie matki (Мурожвовъ lub Мурокьовъ), być może to samo co nazwisko chrzestnych (Муржва, też niepewne). Imię matki niepewne. Urodzenie w grudniu, więc przyjęto rok 1906, choć formularz mówi o tym samym roku."
+  },
+  {
+   "typ": "U",
+   "nr": "3",
+   "str": [4, 5],
+   "margines": "Загурскихъ[?]",
+   "kolumny": ["", "2.", "1. Января", "4."],
+   "tekst": ["… Седьмого …|Января четвертаго …|… Іосефина[?] … [...]|славомъ Доманскимъ[?] вик. …", "… Городокской волости|Франциска и Антонины изъ Левандовскихъ|Загурскихъ …|… аяся …|… Января перваго|… м. Городкѣ|…", "…|… Францъ|Желобицкій[?] съ Ма-|рьянною[?] Ивана За-|гурскаго супругою"],
+   "data": "1907-01-01",
+   "data_aktu": "1907-01-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józefina", "Zagurska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Zagurski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Zagurska", "Lewandowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Żełobicki", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Zagurska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Brzeg lewej karty oddarty, ubytek w imieniu księdza. Niepewne: pisownia imienia dziecka, nazwisko chrzestnego (Желобицкій) i imię chrzestnej. Słowo „дочь” nie zostało wpisane."
+  },
+  {
+   "typ": "U",
+   "nr": "4",
+   "str": [4, 5],
+   "margines": "Шендерова[?]",
+   "kolumny": ["", "3.", "1.", "6."],
+   "tekst": ["… седьмого …|Января шестого …|… Розалія … Ста[?]|славомъ Доманскимъ[?] вик. …", "… Кузьминской волости|Варѳоломея и Екатерины изъ Ладовскихъ[?]|Шендеровъ[?] … дочь|… аяся …|… Января перваго|… Бедриковцахъ|…", "…|… Симонъ|Шендера[?] съ Розаліею|Франца Марчука[?]|супругою."],
+   "data": "1907-01-01",
+   "data_aktu": "1907-01-06",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Rozalia", "Szendera", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Szendera", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Katarzyna", "Szendera", "Ladowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Szymon", "Szendera", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Marczuk", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: środkowe litery nieczytelne (Шендеровъ, możliwe Шенфровъ lub Шенцеровъ), tak samo u chrzestnego. Niepewne także nazwisko panieńskie matki (Ладовскихъ) i nazwisko chrzestnej (Марчука). Pierwsza litera nazwy wsi poprawiana."
+  },
+  {
+   "typ": "U",
+   "nr": "5",
+   "str": [4, 5],
+   "margines": "Коц[?][...]",
+   "kolumny": ["", "4.", "3.", "7."],
+   "tekst": ["… седьмого …|Января седьмого …|… Аделія[?] [...]", "… Ярмолинецкой волости|Антона и Елены изъ Лысыхъ[?]|Коцубовъ[?] … дочь|… аяся …|… Января третьяго|… Жищинцахъ|…", "…|… Иванъ Ре-|форматовъ[?] съ Аг-|нешкою[?] Антона|Поповича[?] супругою."],
+   "data": "1907-01-03",
+   "data_aktu": "1907-01-07",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Adelia", "Kocuba", "", "", "", ""],
+    ["ojciec", "Antoni", "Kocuba", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Helena", "Kocuba", "Łysa", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Reformatow", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Popowicz", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Dół lewej karty oddarty: brak końca nazwiska na marginesie i zakończenia tekstu chrztu z nazwiskiem księdza. Nazwisko dziecka niepewne (Коцубовъ, możliwe Коцюбовъ). Niepewne także: imię dziecka, nazwisko panieńskie matki (Лысыхъ), nazwiska chrzestnych (Реформатовъ, Поповича) i imię chrzestnej."
+  }
+ ],
+ "inne": ""
+}

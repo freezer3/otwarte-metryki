@@ -1,0 +1,106 @@
+{
+ "strony": [16, 17],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "31",
+   "str": [16, 17],
+   "margines": "Стржонацкихъ[?]",
+   "kolumny": ["13", "", "26.", "28"],
+   "tekst": ["… седьмого …|Января двадцать восьмого …|…|…|… Павелъ … Стани|славомъ Доманевскимъ[?] вик.[?] …|…", "… Ярмолинецкой волости|Казимира и Маріи изъ Савицкихъ|Стржонецкихъ[?] … сынъ|… ійся …|… Января двадцать восьмого[?]|… Жищинцахъ|…", "…|… Иванъ Раци-[?]|боржинскій[?] съ Марь|яною Карла|Вроны[?] супругою"],
+   "data": "1907-01-26",
+   "data_aktu": "1907-01-28",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Paweł", "Strzonecki", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Strzonecki", "", "", "włościanin", "Żyszczyńce"],
+    ["matka", "Maria", "Strzonecka", "Sawicka", "", "włościanka", "Żyszczyńce"],
+    ["chrzestny", "Jan", "Raciborzyński", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Wrona", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie jakby Стржонацкихъ, w kolumnie rodziców jakby Стржонецкихъ. Nazwiska chrzestnych (Raciborzyński, Wrona) niepewne. Data urodzenia: w rubryce liczbowej 26, w tekście chyba „двадцать восьмого” (28); przyjęto 26."
+  },
+  {
+   "typ": "U",
+   "nr": "32",
+   "str": [16, 17],
+   "margines": "Гловацкая",
+   "kolumny": ["", "19.", "26.", "28"],
+   "tekst": ["… седьмого …|Января двадцать восьмого …|…|…|… Юзефа … Стани|славомъ Доманевскимъ[?] …|…", "… Кузьминской волости|Каспра и Маріанны изъ Ильцговъ[?]|Гловацкихъ … дочь|… аяся …|… Января двадцать восьмого[?]|… Бедриковцахъ|…", "…|… Иванъ Мар-|чукъ съ Францискою|Іосифа Колтыка[?]|супругою.-"],
+   "data": "1907-01-26",
+   "data_aktu": "1907-01-28",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Józefa", "Głowacka", "", "", "", ""],
+    ["ojciec", "Kasper", "Głowacki", "", "", "włościanin", "Bedrykowce"],
+    ["matka", "Marianna", "Głowacka", "Ilcg", "", "włościanka", "Bedrykowce"],
+    ["chrzestny", "Jan", "Marczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Kołtyk", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki bardzo niepewne (Ильцговъ?, może Шлензовъ lub podobne); nazwisko chrzestnej (Kołtyk) niepewne. Data urodzenia: w rubryce liczbowej 26, w tekście chyba „двадцать восьмого” (28); przyjęto 26. Późniejszy dopisek fioletowym atramentem: „8/II- выд. спр. о рожд. N 213 31/III [...]” (wydano zaświadczenie o urodzeniu; daty i rok niepewne). Imię podkreślone na czerwono."
+  },
+  {
+   "typ": "U",
+   "nr": "33",
+   "str": [16, 17],
+   "margines": "Дидоровъ[?].",
+   "kolumny": ["14", "25.[?]", "25", "28."],
+   "tekst": ["… седьмого …|Января двадцать восьмого …|…|…|… Иванъ … Стани|славомъ Доманевскимъ[?] вик.[?] …|…", "… Ярмолинецкой волости|Казимира и Агнешки изъ Бодратыхъ[?]|Дидоровъ[?] … сынъ|… ійся …|… Января двадцать пятого|… Жищинцахъ|…", "…|… Павелъ|Дидоръ[?] съ Ѳеклою[?]|Франца Вжезиц=[?]|каго супругою.-"],
+   "data": "1907-01-25",
+   "data_aktu": "1907-01-28",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Jan", "Dydor", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Dydor", "", "", "włościanin", "Żyszczyńce"],
+    ["matka", "Agnieszka", "Dydor", "Bodraty", "", "włościanka", "Żyszczyńce"],
+    ["chrzestny", "Paweł", "Dydor", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Wrzezicka", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne w pierwszej literze (Дидоровъ, może Видоровъ, Сидоровъ lub Ѳедоровъ). Nazwisko panieńskie matki (Бодратыхъ?) bardzo niepewne. Imię i nazwisko chrzestnej niepewne (Вжезицкаго, może Ржезицкаго). W rubryce płci żeńskiej blada liczba, jakby 25, zapewne omyłkowa; dziecko jest chłopcem."
+  },
+  {
+   "typ": "U",
+   "nr": "34",
+   "str": [16, 17],
+   "margines": "Черевиковъ",
+   "kolumny": ["15.", "", "21.", "29."],
+   "tekst": ["… седьмого …|Января двадцать девятаго …|…|…|… Иванъ … Стани|славомъ Доманевскимъ[?] …|…", "… Кузьминской волости|Казимира и Маріанны изъ Березовъ[?]|Черевиковъ … сынъ|… ійся …|… Января двадцать перваго|… Бедриковцахъ|…", "…|… Іосифъ|Перецъ[?] съ Анною|Ѳомы[?] Черевика су-|пругою-"],
+   "data": "1907-01-21",
+   "data_aktu": "1907-01-29",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Jan", "Czerewik", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Czerewik", "", "", "włościanin", "Bedrykowce"],
+    ["matka", "Marianna", "Czerewik", "Bereza", "", "włościanka", "Bedrykowce"],
+    ["chrzestny", "Józef", "Perec", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Czerewik", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Березовъ, może Борозовъ). Nazwisko chrzestnego (Перецъ?) i imię męża chrzestnej (Ѳомы?) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "35",
+   "str": [16, 17],
+   "margines": "Гольменцк[...][?]",
+   "kolumny": ["", "20.", "27", "30."],
+   "tekst": ["… седьмого …|Января тридцатаго …|…|…|… Юлія … Стани|славомъ Доманевскимъ[?] вик.[?] …|…", "… Городокской волости|Антона и Маріанны изъ Ротожеровъ[?]|Гольменскихъ[?] … дочь|… аяся …|… Января двадцать седьмого|… м. Городкѣ|…", "…|… Захарій|Ильницкій съ|Агнешкою Ива-|на Пацана[?] супру-|гою.-"],
+   "data": "1907-01-27",
+   "data_aktu": "1907-01-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Holmeńska", "", "", "", ""],
+    ["ojciec", "Antoni", "Holmeński", "", "", "włościanin", "Gródek"],
+    ["matka", "Marianna", "Holmeńska", "Rotożer", "", "włościanka", "Gródek"],
+    ["chrzestny", "Zachariasz", "Ilnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Pacan", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie jakby Гольменцк..., koniec ucięty na dole strony; w kolumnie rodziców jakby Гольменскихъ (może też Гольшецкихъ). Nazwisko panieńskie matki (Ротожеровъ?) bardzo niepewne; nazwisko chrzestnej (Pacan) niepewne."
+  }
+ ],
+ "inne": ""
+}

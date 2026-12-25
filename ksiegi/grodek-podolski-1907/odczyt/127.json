@@ -1,0 +1,106 @@
+{
+ "strony": [127, 128],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "306",
+   "str": [127, 128],
+   "margines": "Петровскій[?]",
+   "kolumny": ["155", "", "12", "22"],
+   "tekst": ["… седьмого … | Октября двадцать второго … | … | … | … Иванъ … Ста[?]- | лавомъ Доманевскимъ вик. … | …", "… Шаровецкой волости | Леиза[?] и Феофилы[?] изъ Выджомирскихъ[?] | Петровскихъ … сынъ | …шійся … | … Октября двѣнадцатаго | … с. Чорныводахъ | …", "… | … Іосифъ Пе- | тровскій съ Марцели-[?] | ною Павла Сороков- | скаго супругою.-"],
+   "data": "1907-10-12",
+   "data_aktu": "1907-10-22",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Jan", "Piotrowski", "", "", "", ""],
+    ["ojciec", "Alojzy", "Piotrowski", "", "", "włościanin", "gmina Szarówka"],
+    ["matka", "Teofila", "Piotrowska", "Wydżomirska", "", "włościanka", "gmina Szarówka"],
+    ["chrzestny", "Józef", "Piotrowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Sorokowska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko na marginesie (końcówka), imię ojca (Леиза?, może Alojzy), imię matki (Teofila?) i jej nazwisko panieńskie (Wydżomirska?), imię chrzestnej (Marcelina?). Początki wierszy prawej strony częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "307",
+   "str": [127, 128],
+   "margines": "Жуковскій[?]",
+   "kolumny": ["156", "", "18", "22"],
+   "tekst": ["… седьмого … | Октября двадцать второго … | … | … | … Карлъ … Ста[?]- | лавомъ Доманевскимъ … | …", "… Кузьминской волости | Карла и Маторжаты[?] изъ Сидерскихъ[?] | Жуковскихъ[?] … сынъ | …шійся … | … Октября восемнадцатаго | … м. Кузьминѣ | …", "… | … Карлъ Гавор- | скій и Вероника Ива- | на Гаворскаго супру- | гою.-"],
+   "data": "1907-10-18",
+   "data_aktu": "1907-10-22",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Karol", "Żukowski", "", "", "", ""],
+    ["ojciec", "Karol", "Żukowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Małgorzata", "Żukowska", "Siderska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Karol", "Gaworski", "", "", "włościanin", ""],
+    ["chrzestna", "Weronika", "Gaworska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko dziecka i rodziców (Żukowski?; pierwsza litera niejasna), imię matki (Małgorzata?) i jej nazwisko panieńskie (Siderska?). Początki wierszy prawej strony częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "308",
+   "str": [127, 128],
+   "margines": "Радзюкова[?]",
+   "kolumny": ["", "152", "24", "28"],
+   "tekst": ["… седьмого … | Октября двадцать восьмого … | … | … | … Анеля … Іоси- | фомъ Садовскимъ настоятелемъ … | …", "… Кузьминской волости | Войцеха и Викторіи изъ Мазуровъ | Радзюковъ[?] … дочь | …шаяся … | … Октября двадцать четвертаго | … м. Купинѣ | …", "… | … Мартинъ | Крель[?] съ Терезою | Андрея Радзюка[?] су- | пругою.-"],
+   "data": "1907-10-24",
+   "data_aktu": "1907-10-28",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Aniela", "Radziuk", "", "", "", ""],
+    ["ojciec", "Wojciech", "Radziuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Wiktoria", "Radziuk", "Mazur", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Marcin", "Krel", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Radziuk", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko dziecka i rodziców (Radziuk? lub Radiuk), nazwisko chrzestnego (Krel?). Początki wierszy prawej strony częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "309",
+   "str": [127, 128],
+   "margines": "Поздзяевыновъ[?]",
+   "kolumny": ["157", "", "22", "28"],
+   "tekst": ["… седьмого … | Октября двадцать восьмого … | … | … | … Николай … Іоси- | фомъ Садовскимъ настоят. … | …", "… Городокской волости | Доминика и Аполоніи изъ Заіонцовъ | Поздзевыновъ[?] … сынъ | …шійся … | … Октября двадцать второго | … м. Купинѣ | …", "… | … Юліанъ[?] За- | іонцъ съ Павли- | ною Антона Би-[?] | нецкаго[?] супругою.-"],
+   "data": "1907-10-22",
+   "data_aktu": "1907-10-28",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Pozdziewyn", "", "", "", ""],
+    ["ojciec", "Dominik", "Pozdziewyn", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Apolonia", "Pozdziewyn", "Zając", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Julian", "Zając", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Biniecka", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców bardzo niepewne; margines i kolumna rodziców zdają się różnić (Поздзяевыновъ? / Поздзевыновъ?). Niepewne także imię chrzestnego (Julian?) i nazwisko chrzestnej (Biniecka?). Początki wierszy prawej strony częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "310",
+   "str": [127, 128],
+   "margines": "Бенецкій[?]",
+   "kolumny": ["158", "", "24", "28"],
+   "tekst": ["… седьмого … | Октября двадцать восьмого … | … | … | … Іосифъ … Іоси- | фомъ Садовскимъ настоят. … | …", "… Городокской волости | Ивана и Розаліи[?] изъ Галецкихъ | Бенецкихъ[?] … сынъ | …шійся … | … Октября двадцать четвертаго | … с. Новоселкѣ[?] | …", "… | … Антонъ | Галецкій съ Роза- | ліею Николая | Галецкаго супру- | гою.-"],
+   "data": "1907-10-24",
+   "data_aktu": "1907-10-28",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Józef", "Beniecki", "", "", "", ""],
+    ["ojciec", "Jan", "Beniecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Beniecka", "Galecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Galecki", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Galecka", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko dziecka i rodziców (Beniecki?), imię matki (Rozalia?), nazwa miejscowości (Nowosiółka?). Plamy na dole obu stron; początki wierszy prawej strony częściowo ukryte w zszyciu."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,189 @@
+{
+ "strony": [247, 248],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "191",
+   "str": [247],
+   "margines": "Ясекъ",
+   "kolumny": ["21.", "21."],
+   "tekst": ["… седьмого …|Ноября … двад-|цать перваго …|… с. Патринѣ[?]|… ся Іосифъ|Ясекъ|… простуды", "Крестьянинъ|Радомской губер-|ніи Козеницкаго|уѣзда Гмины[?]|облясы[?] с. Люци-|мья[?] оставилъ|жену Елену изъ|Павловичевъ[?] и|дочь Елисавету|жилъ двадцать одинъ|годъ.", "… его …|Станиславъ Доманскій[?]|… викарный|похоронилъ Ноября|двадцать третьяго …"],
+   "data": "1907-11-21",
+   "data_aktu": "1907-11-23",
+   "miejsce": "Patryn",
+   "osoby": [
+    ["zmarły", "Józef", "Jasek", "", "21 lat", "włościanin", "gubernia radomska, powiat kozienicki"],
+    ["żona", "Helena", "Jasek", "Pawłowicz", "", "", ""],
+    ["córka", "Elżbieta", "Jasek", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne: nazwa miejsca zgonu (Патринѣ), nazwa gminy i wsi pochodzenia (być może Oblasy, Lucimia), nazwisko panieńskie żony oraz nazwisko księdza."
+  },
+  {
+   "typ": "Z",
+   "nr": "192",
+   "str": [247],
+   "margines": "Гранатовая[?]",
+   "kolumny": ["22", "24."],
+   "tekst": ["… седьмого …|Ноября … двад-|цать второго …|… с. Завадинцахъ|… ась Розалія изъ|Вотошевъ[?] Гранатова[?]|… родовъ", "Крестьянка оста-|вила мужа|Антона сыно-|вей Іосифа и|Николая жила|двадцать четы-|ре года", "… ея …|Іосифъ Садовскій|… Настоятель|похоронилъ Ноября|двадцать четвертаго[?] …"],
+   "data": "1907-11-22",
+   "data_aktu": "1907-11-24",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["zmarły", "Rozalia", "Granat", "Wotosz", "24 lata", "włościanka", ""],
+    ["mąż", "Antoni", "Granat", "", "", "", ""],
+    ["syn", "Józef", "Granat", "", "", "", ""],
+    ["syn", "Mikołaj", "Granat", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko zmarłej (na marginesie Гранатовая, w tekście Гранатова), nazwisko panieńskie (Вотошевъ) i dzień pogrzebu."
+  },
+  {
+   "typ": "Z",
+   "nr": "193",
+   "str": [247],
+   "margines": "Малецкій[?]",
+   "kolumny": ["29.", "24"],
+   "tekst": ["… седьмого …|Ноября … двадцать|девятаго …|… м. Городкѣ|… ся юноша по|имени Францъ|… чахотки.", "Крестьянъ|Ивана и Фран-|циски изъ Раков-|скихъ Малец-|кихъ[?] зак. суп.|сынъ жилъ|двадцать четы-|ре года.", "… его …|Станиславъ Доманскій[?]|… викарный|похоронилъ Ноября|тридцатаго …"],
+   "data": "1907-11-29",
+   "data_aktu": "1907-11-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Franciszek", "Malecki", "", "24 lata", "włościanin", ""],
+    ["ojciec", "Jan", "Malecki", "", "", "włościanin", ""],
+    ["matka", "Franciszka", "Malecka", "Rakowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko zmarłego (Малецкій) na marginesie i w tekście oraz nazwisko księdza."
+  },
+  {
+   "typ": "Z",
+   "nr": "194",
+   "str": [247],
+   "margines": "Лукашевичъ",
+   "kolumny": ["29.", "50"],
+   "tekst": ["… седьмого …|Ноября … двадцать|девятаго …|… м. Купинѣ|… ся Адальбертъ|Лукашевичъ|… чахотки", "Австрійскій|подданный оста-|вилъ жену Эми-|лію изъ Марго-|новыхъ[?]; сыновей|Іосифа, Казими-|ра и Ѳому[?]; дочерей|Брониславу и|Марію жилъ лѣтъ|пятьдесятъ", "… его …|Іосифъ Садовскій|… Настоятель|похоронилъ Ноября|тридцатаго …"],
+   "data": "1907-11-29",
+   "data_aktu": "1907-11-30",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Wojciech", "Łukaszewicz", "", "50 lat", "poddany austriacki", ""],
+    ["żona", "Emilia", "Łukaszewicz", "Margon[?]", "", "", ""],
+    ["syn", "Józef", "Łukaszewicz", "", "", "", ""],
+    ["syn", "Kazimierz", "Łukaszewicz", "", "", "", ""],
+    ["syn", "Tomasz", "Łukaszewicz", "", "", "", ""],
+    ["córka", "Bronisława", "Łukaszewicz", "", "", "", ""],
+    ["córka", "Maria", "Łukaszewicz", "", "", "", ""]
+   ],
+   "uwagi": "W oryginale imię Адальбертъ (Adalbert = Wojciech). Niepewne: nazwisko panieńskie żony (Маргоновыхъ; we wpisie 195 zapisane inaczej, być może Марчаковыхъ) i imię syna Tomasza. Por. wpis 195 (syn Józef)."
+  },
+  {
+   "typ": "Z",
+   "nr": "195",
+   "str": [247],
+   "margines": "Лукашевичъ",
+   "kolumny": ["9.", "20."],
+   "tekst": ["… седьмого …|Декабря … девя-|таго …|… м. Купинѣ|… ся Іосифъ бывъ[?]|пріобщенъ Св. Таинъ|… чахотки", "Австрійскихъ|подданныхъ Адаль-|берта и Эми-|ліи изъ Марчако-|выхъ[?] Лукаше-|вичевъ; жилъ[?]|зак. суп. сынъ жилъ|лѣтъ двадцать", "… его …|Іосифъ Садовскій|… Настоятель|похоронилъ Декабря|одинадцатаго …"],
+   "data": "1907-12-09",
+   "data_aktu": "1907-12-11",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Józef", "Łukaszewicz", "", "20 lat", "poddany austriacki", ""],
+    ["ojciec", "Wojciech", "Łukaszewicz", "", "", "poddany austriacki", ""],
+    ["matka", "Emilia", "Łukaszewicz", "Marczak[?]", "", "poddana austriacka", ""]
+   ],
+   "uwagi": "Niepewne nazwisko panieńskie matki (Марчаковыхъ; we wpisie 194 być może Маргоновыхъ). Ojciec w oryginale Адальбертъ; por. wpis 194."
+  },
+  {
+   "typ": "Z",
+   "nr": "196",
+   "str": [248],
+   "margines": "Запурскій[?]",
+   "kolumny": ["11.", "45."],
+   "tekst": ["… седьмого …|Декабря … одинад-|цатаго …|… м. Городкѣ|… ся Иванъ За-|пурскій[?]|… простуды", "Крестьянинъ|оставилъ же-|ну Маріянну|изъ Барановъ,|сыновей отъ 1ой Іо-|сифа отъ 2ой Ста-|нислава, Альбина[?]|жилъ сорокъ|пять лѣтъ.", "… его …|Станиславъ Доманскій[?]|… викарный|похоронилъ Дека-|бря тринадцатаго …"],
+   "data": "1907-12-11",
+   "data_aktu": "1907-12-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Jan", "Zapurski", "", "45 lat", "włościanin", ""],
+    ["żona", "Marianna", "Zapurska", "Baran", "", "", ""],
+    ["syn", "Józef", "Zapurski", "", "", "z 1. małżeństwa", ""],
+    ["syn", "Stanisław", "Zapurski", "", "", "z 2. małżeństwa", ""],
+    ["syn", "Albin", "Zapurski", "", "", "z 2. małżeństwa", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko zmarłego (Запурскій, możliwe też Запрудзкій lub podobne), imię syna Albina i nazwisko księdza. Synowie z dwóch małżeństw."
+  },
+  {
+   "typ": "Z",
+   "nr": "197",
+   "str": [248],
+   "margines": "Сивицкій",
+   "kolumny": ["17.", "76."],
+   "tekst": ["… седьмого …|Декабря … семь-|надцатаго …|… с. Жищинцахъ|… ся Антонъ|Сивицкій|… старости", "Крестьянинъ|вдовъ оставилъ|сыновей Фран-|ца и Михаила|жилъ семьде-|сятъ шесть|лѣтъ.", "… его …|Станиславъ Доманскій[?]|… викарный|похоронилъ Декабря|двадцать третьяго[?] …"],
+   "data": "1907-12-17",
+   "data_aktu": "1907-12-23",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Antoni", "Siwicki", "", "76 lat", "włościanin, wdowiec", ""],
+    ["syn", "Franciszek", "Siwicki", "", "", "", ""],
+    ["syn", "Michał", "Siwicki", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne: dzień pogrzebu i nazwisko księdza."
+  },
+  {
+   "typ": "Z",
+   "nr": "198",
+   "str": [248],
+   "margines": "Гимоновъ[?]",
+   "kolumny": ["18", "6."],
+   "tekst": ["… седьмого …|Декабря … восем-|надцатаго …|… с. Новоселкѣ|… ся мальчикъ|по имени Станиславъ|… простуды", "Крестьянъ Пе-|тра и Екате-|рины изъ Яку-|бовскихъ Гимо-|новъ[?] зак. суп.|сынъ жилъ|шесть лѣтъ.", "… его …|Станиславъ Доманскій[?]|… викарный|похоронилъ Декабря|двадцатаго …"],
+   "data": "1907-12-18",
+   "data_aktu": "1907-12-20",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["zmarły", "Stanisław", "Gimon[?]", "", "6 lat", "", ""],
+    ["ojciec", "Piotr", "Gimon[?]", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Gimon[?]", "Jakubowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko rodziny (Гимоновъ, możliwe też Тимоновъ lub Пилоновъ) i nazwisko księdza."
+  },
+  {
+   "typ": "Z",
+   "nr": "199",
+   "str": [248],
+   "margines": "Навроцкій",
+   "kolumny": ["21.", "34."],
+   "tekst": ["… седьмого …|Декабря … двад-|цать перваго …|… с. Бедриковцахъ|… ся Иванъ На-|вроцкій|… простуды", "Крестьянинъ|оставилъ жену|Маріянну изъ|Марчуковъ[?]; дочерей|Аделю[?] и Эми-|лію жилъ|лѣтъ трид-|цать четыре.", "… его …|Станиславъ Доманскій[?]|… викарный|похоронилъ Декабря|двадцать третьяго …"],
+   "data": "1907-12-21",
+   "data_aktu": "1907-12-23",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["zmarły", "Jan", "Nawrocki", "", "34 lata", "włościanin", ""],
+    ["żona", "Marianna", "Nawrocka", "Marczuk[?]", "", "", ""],
+    ["córka", "Adela[?]", "Nawrocka", "", "", "", ""],
+    ["córka", "Emilia", "Nawrocka", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko panieńskie żony (Марчуковъ), imię córki Adeli i nazwisko księdza."
+  },
+  {
+   "typ": "Z",
+   "nr": "200",
+   "str": [248],
+   "margines": "Федещукова[?]",
+   "kolumny": ["21.", "39."],
+   "tekst": ["… седьмого …|Декабря … двад-|цать перваго …|… м. Городкѣ|… ась Антонина|Федещукова[?]|… простуды", "Крестьянка|оставила му-|жа Ивана и|дочь Петроне-|лію жила|лѣтъ трид-|цать девять.", "… ея …|Станиславъ Доманскій[?]|… викарный|похоронилъ Декабря|двадцать третьяго …"],
+   "data": "1907-12-21",
+   "data_aktu": "1907-12-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Antonina", "Fedeszczuk[?]", "", "39 lat", "włościanka", ""],
+    ["mąż", "Jan", "Fedeszczuk[?]", "", "", "", ""],
+    ["córka", "Petronela", "Fedeszczuk[?]", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko zmarłej (Федещукова, możliwe też Фѣтищукова lub podobne) i nazwisko księdza."
+  }
+ ],
+ "inne": ""
+}

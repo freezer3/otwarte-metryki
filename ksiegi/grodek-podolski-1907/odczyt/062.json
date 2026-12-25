@@ -1,0 +1,106 @@
+{
+ "strony": [62, 63],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "146",
+   "str": [62, 63],
+   "margines": "Квасницовъ[?]",
+   "kolumny": ["71", "", "23", "29"],
+   "tekst": ["… седьмого …|Апрѣля двадцать девятаго …|… Иванъ … Доми|никомъ Кузьминскимъ наст. …", "… Купинской[?] волости|Леона[?] и Каролины изъ Корнацкихъ|Квасницов.[?] … Сынъ|… ійся …|… Апрѣля двадцать шестого[?]|… Яромирки|…", "… Николай Кор-|нацкій съ Антони-|ной Николая Доли|ны[?] супругой"],
+   "data": "1907-04-23",
+   "data_aktu": "1907-04-29",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Jan", "Kwasnicow", "", "", "", ""],
+    ["ojciec", "Leon", "Kwasnicow", "", "", "włościanin", "gmina kupińska"],
+    ["matka", "Karolina", "Kwasnicow", "Kornacka", "", "włościanka", "gmina kupińska"],
+    ["chrzestny", "Mikołaj", "Kornacki", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Dolina", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Data urodzenia niezgodna: w kolumnie dat 23, w tekście prawdopodobnie „двадцать шестого” (26); w polu data podano dzień z kolumny. Nazwisko dziecka (Квасницовъ) niepewne, możliwe Kwaśnica lub podobne; w kolumnie rodziców zapis ściśnięty. Imię ojca (Leon) i nazwisko chrzestnej (Dolina) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "147",
+   "str": [62, 63],
+   "margines": "Кинчиковъ[?]",
+   "kolumny": ["72", "", "25", "29"],
+   "tekst": ["… седьмого …|Апрѣля двадцать девятаго …|… Адольфъ … Доми|никомъ Кузьминскимъ наст. …", "… Городокской волости|Петра и Юліи изъ Жиловскихъ[?]|Кинчиковъ[?] … Сынъ|… ійся …|… Апрѣля двадцать пятаго|… м. Городкѣ|…", "… Андрей Жи|ловскій[?] съ Розаліей|Юліяна[?] Жиловскаго[?]|супругой."],
+   "data": "1907-04-25",
+   "data_aktu": "1907-04-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adolf", "Kinczyk", "", "", "", ""],
+    ["ojciec", "Piotr", "Kinczyk", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Julia", "Kinczyk", "Żyłowska", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Andrzej", "Żyłowski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Żyłowska", "", "", "żona Juliana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka (Кинчиковъ) niepewne, możliwe też Kiniczuk lub podobne. Nazwisko rodowe matki i chrzestnych (Жиловскій) niepewne, możliwe Żygłowski lub Kisłowski. Imię męża chrzestnej (Julian) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "148",
+   "str": [62, 63],
+   "margines": "Грабовецкая[?]",
+   "kolumny": ["", "76", "24", "29"],
+   "tekst": ["… седьмого …|Апрѣля двадцать девятаго …|… Камилія[?] … Стани|славомъ Доманскимъ[?] вик. …", "… Городокской волости|Франца и Эмиліи[?] изъ Шендеровъ[?]|Грабовецких[?] … Дочь|… аяся …|… Апрѣля двадцать четвертаго|… м. Городкѣ|…", "… Михаилъ|Пирожанскій[?] съ Ми-|халиною[?] Грабов-|ской[?] дѣвицей."],
+   "data": "1907-04-24",
+   "data_aktu": "1907-04-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Kamila", "Grabowiecka", "", "", "", ""],
+    ["ojciec", "Franciszek", "Grabowiecki", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Emilia", "Grabowiecka", "Szender", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Michał", "Pirożański", "", "", "włościanin", ""],
+    ["chrzestna", "Michalina", "Grabowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Grabowiecka lub Grabowska (u chrzestnej zapis bliższy Grabowska). Niepewne także: imię dziecka (Kamila), imię matki (Emilia), nazwisko rodowe matki (Szender), nazwisko chrzestnego (Pirożański) i imię chrzestnej (Michalina)."
+  },
+  {
+   "typ": "U",
+   "nr": "149",
+   "str": [62, 63],
+   "margines": "Внуковскихъ[?]",
+   "kolumny": ["", "77", "21", "2"],
+   "tekst": ["… седьмого …|Мая второго …|… Яцентія[?] … Стани|славомъ Доманскимъ[?] вик. …", "… Городокской волости|Ивана и Мартины[?] Босныковъ[?]|Внуковских[?] … Дочь|… аяся …|… Апрѣля двадцать перваго|… м. Городкѣ|…", "… Иванъ Лен-|га[?] съ Зофіей[?] Ивана|Босныка[?] супругой"],
+   "data": "1907-04-21",
+   "data_aktu": "1907-05-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jacenta", "Wnukowska", "", "", "", ""],
+    ["ojciec", "Jan", "Wnukowski", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Martyna", "Wnukowska", "Bosnyk", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Jan", "Lenga", "", "", "włościanin", ""],
+    ["chrzestna", "Zofia", "Bosnyk", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię dziecka niepewne (Яцентія, możliwe inne). Nazwisko dziecka (Внуковскій) niepewne. Niepewne także: imię matki (Martyna lub Marcjanna), jej nazwisko rodowe (Bosnyk, możliwe Bochnyk), nazwisko chrzestnego (Lenga) i imię chrzestnej (Zofia)."
+  },
+  {
+   "typ": "U",
+   "nr": "150",
+   "str": [62, 63],
+   "margines": "Хитиковичъ[?]",
+   "kolumny": ["73", "", "26", "6"],
+   "tekst": ["… седьмого …|Мая шестого …|… Брониславъ … Стани|славомъ Доманскимъ[?] вик. …", "… Городокской волости|Павла и Павлины изъ Вивчуровъ[?]|Хитиковичей[?] … Сынъ|… ійся …|… Апрѣля двадцать шестого|… м. Городкѣ|…", "… Иванъ Бо-|рыта[?] съ Анной|Петра Зимбицкаго[?]|супругой."],
+   "data": "1907-04-26",
+   "data_aktu": "1907-05-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Chitikowicz", "", "", "", ""],
+    ["ojciec", "Paweł", "Chitikowicz", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Paulina", "Chitikowicz", "Wiwczur", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Jan", "Boryta", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Zimbicka", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko dziecka bardzo niepewne: margines przy dolnej krawędzi, w kolumnie rodziców zapis ściśnięty; możliwe Kitikowicz, Filipowicz lub podobne. Niepewne także: nazwisko rodowe matki (Wiwczur), nazwisko chrzestnego (Boryta) i nazwisko chrzestnej (Zimbicka)."
+  }
+ ],
+ "inne": ""
+}

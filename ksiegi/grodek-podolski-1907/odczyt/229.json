@@ -1,0 +1,189 @@
+{
+ "strony": [229, 230],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "101",
+   "str": [229],
+   "margines": "Надворный",
+   "kolumny": ["17.", "41."],
+   "tekst": ["… седьмого …|Апрѣля … семь-|надцатаго …|… м. Городки|… ся Николай Над-|ворный бывъ пріобщенъ Св. Т.|… чахотки.-", "Крестьянинъ|вдовъ жив-|шій отъ роду|сорокъ одинъ|годъ оставилъ|сыновей:|Юліяна и|Франциска", "… его …|Доминикъ Кузьминскій|… Настоятель|похоронилъ Апрѣ-|ля девятнадцатаго[?] …|…"],
+   "data": "1907-04-17",
+   "data_aktu": "1907-04-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Mikołaj", "Nadworny", "", "41 lat", "włościanin, wdowiec", ""],
+    ["syn", "Julian", "Nadworny", "", "", "", ""],
+    ["syn", "Franciszek", "Nadworny", "", "", "", ""]
+   ],
+   "uwagi": "Numer na marginesie częściowo ukryty w zszyciu, ustalony z kolejności wpisów. Dzień pogrzebu odczytany niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "102",
+   "str": [229],
+   "margines": "Щуревская[?]",
+   "kolumny": ["19.", "60"],
+   "tekst": ["… седьмого …|Апрѣля … девят-|надцатаго …|… Жищинцахъ|… ась Франциска|изъ Анцишиныхъ[?] Щуревская[?]|… старости.-", "Крестьянка|вдова жив-|шая отъ роду|шестьдесятъ|лѣтъ остави-|ла дочерей:|Елисавету[?]|и Агнешку.-", "… ея …|Доминикъ Кузьминскій|… Настоятель|похоронилъ Ап-|рѣля двадцать перваго …|…"],
+   "data": "1907-04-19",
+   "data_aktu": "1907-04-21",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Franciszka", "Szczurewska", "Anciszyn", "60 lat", "włościanka, wdowa", ""],
+    ["córka", "Elżbieta", "", "", "", "", ""],
+    ["córka", "Agnieszka", "", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zmarłej (Щуревская) i nazwisko panieńskie (Анцишиныхъ) odczytane niepewnie; imię córki Elżbiety niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "103",
+   "str": [229],
+   "margines": "Огродникъ",
+   "kolumny": ["20", "96"],
+   "tekst": ["… седьмого …|Апрѣля … двад-|цатаго …|… Завадинцахъ|… ся Николай|Огродникъ|… старости.-", "Крестьянинъ|вдовъ жив-|шій отъ роду|девяносто шесть|лѣтъ, оставивъ|сыновъ Матвѣя|Михаила и Казимира|доч. Теклю[?] и Агнеш.[?]|Антонину.-", "… его …|Доминикъ Кузьминскій|… Настоятель|похоронилъ Апрѣля|двадцать перваго …|…"],
+   "data": "1907-04-20",
+   "data_aktu": "1907-04-21",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["zmarły", "Mikołaj", "Ogrodnik", "", "96 lat", "włościanin, wdowiec", ""],
+    ["syn", "Mateusz", "Ogrodnik", "", "", "", ""],
+    ["syn", "Michał", "Ogrodnik", "", "", "", ""],
+    ["syn", "Kazimierz", "Ogrodnik", "", "", "", ""],
+    ["córka", "Tekla", "", "", "", "", ""],
+    ["córka", "Agnieszka", "", "", "", "", ""],
+    ["córka", "Antonina", "", "", "", "", ""]
+   ],
+   "uwagi": "Imiona córek Tekli i Agnieszki odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "104",
+   "str": [229],
+   "margines": "Квасневскій[?]",
+   "kolumny": ["23.", "8 м"],
+   "tekst": ["… седьмого …|Апрѣля … двад-|цать третьяго …|… м. Городки|… ся младенецъ|по имени Францъ|… простуды.-", "Крестьянъ|Петра и|Марьяны изъ|Залуцкихъ[?]|Квасневскихъ[?]|зак. суп. сынъ|жилъ восемь|мѣсяцевъ", "… его …|Доминикъ Кузьминскій|… Настоятель|похоронилъ Апрѣля|двадцать четвертаго[?] …|…"],
+   "data": "1907-04-23",
+   "data_aktu": "1907-04-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Franciszek", "Kwaśniewski", "", "8 miesięcy", "", ""],
+    ["ojciec", "Piotr", "Kwaśniewski", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Kwaśniewska", "Załucka", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko (Квасневскій) i nazwisko panieńskie matki (Залуцкихъ) odczytane niepewnie; dzień pogrzebu niepewny."
+  },
+  {
+   "typ": "Z",
+   "nr": "105",
+   "str": [229],
+   "margines": "Филиповичъ[?]",
+   "kolumny": ["23.", "84."],
+   "tekst": ["… седьмого …|Апрѣля … двад-|цать третьяго …|… м. Городки|… ся Іосифъ|Филиповичъ|… старости", "Крестьянинъ|жившій отъ|роду восемь-|десятъ четыре|года, оставилъ|сынов. Романа|Ивана, Павла|и дочь Анну.-", "… его …|Станиславъ Доманскій[?]|… Викарный|похоронилъ Апрѣ-|ля двадцать пятаго[?] …|…"],
+   "data": "1907-04-23",
+   "data_aktu": "1907-04-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Józef", "Filipowicz", "", "84 lata", "włościanin", ""],
+    ["syn", "Roman", "Filipowicz", "", "", "", ""],
+    ["syn", "Jan", "Filipowicz", "", "", "", ""],
+    ["syn", "Paweł", "Filipowicz", "", "", "", ""],
+    ["córka", "Anna", "", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie słabo czytelne przy zszyciu. Dzień pogrzebu i nazwisko wikariusza odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "106",
+   "str": [230],
+   "margines": "Комарницкихъ[?]",
+   "kolumny": ["23", "5 л"],
+   "tekst": ["… седьмого …|Апрѣля … двад-|цать третьяго …|… м. Купинѣ|… ась дѣвочка|по имени Каролина|… конвульсій", "Крестьянъ Ста-|нислава и Анны|изъ Чирскихъ[?] Комар-|ницкихъ зак. суп.|дочь жила|пять лѣтъ.", "… ея …|Станиславъ Доман[...]|… Викарный|похоронилъ Апрѣ[...]|двадцать пятаго[?] …|…"],
+   "data": "1907-04-23",
+   "data_aktu": "1907-04-25",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Karolina", "Komarnicka", "", "5 lat", "", ""],
+    ["ojciec", "Stanisław", "Komarnicki", "", "", "włościanin", ""],
+    ["matka", "Anna", "Komarnicka", "Czyrska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Чирскихъ) odczytane niepewnie; dzień pogrzebu niepewny. Prawy brzeg ostatniej kolumny ukryty w zszyciu."
+  },
+  {
+   "typ": "Z",
+   "nr": "107",
+   "str": [230],
+   "margines": "Ярмуловичъ[?]",
+   "kolumny": ["23.", "26."],
+   "tekst": ["… седьмого …|Апрѣля … двад-|цать третьяго …|… м. Городки|… ась Елена|Ярмуловичъ[?]|… чахотки.", "Крестьянка|жившая|отъ роду двад-|цать шесть|лѣтъ.-", "… ея …|Доминикъ Кузьмин[...]|… Настоятель|похоронилъ Ап[...]|двадцать пятаго[?] …|…"],
+   "data": "1907-04-23",
+   "data_aktu": "1907-04-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Helena", "Jarmułowicz", "", "26 lat", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko (Ярмуловичъ) i dzień pogrzebu odczytane niepewnie. Prawy brzeg ostatniej kolumny ukryty w zszyciu."
+  },
+  {
+   "typ": "Z",
+   "nr": "108",
+   "str": [230],
+   "margines": "Сербанюковая[?]",
+   "kolumny": ["24.", "65."],
+   "tekst": ["… седьмого …|Апрѣля … двад-|цать четвертаго …|… м. Купинѣ|… ась Розалія изъ|Старжинскихъ[?] Сербанюковая[?]|… старости", "Крестьянка|жившая отъ|роду шестьде-|сятъ лѣтъ оста-|вила мужа|Илью[?], сына|Леона и дочь|Харитину.-", "… ея …|Доминикъ Кузьмин[...]|… Настоятель|похоронилъ Апрѣ[...]|двадцать шестаго …|…"],
+   "data": "1907-04-24",
+   "data_aktu": "1907-04-26",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Rozalia", "Serbaniuk", "Starzyńska", "65 lat", "włościanka", ""],
+    ["mąż", "Eliasz", "Serbaniuk", "", "", "", ""],
+    ["syn", "Leon", "Serbaniuk", "", "", "", ""],
+    ["córka", "Charytyna", "", "", "", "", ""]
+   ],
+   "uwagi": "Wiek rozbieżny: w kolumnie 65, w tekście 60 lat. Nazwisko panieńskie (Старжинскихъ), nazwisko Сербанюковая i imię męża odczytane niepewnie. Prawy brzeg ostatniej kolumny ukryty w zszyciu."
+  },
+  {
+   "typ": "Z",
+   "nr": "109",
+   "str": [230],
+   "margines": "Вольская[?]",
+   "kolumny": ["24.", "60."],
+   "tekst": ["… седьмого …|Апрѣля … двад-|цать четвертаго …|… Вербычной[?]|… ась Антонія|изъ Кржижановскихъ[?] Вольская[?]|… старости.", "Крестьянка|жившая отъ|роду шесть-|десятъ пять|лѣтъ, оставила|мужа Викен-|тія.", "… ея …|Станиславъ Доман[...]|… Викарный|похоронилъ Апрѣ[...]|двадцать шестаго …|…"],
+   "data": "1907-04-24",
+   "data_aktu": "1907-04-26",
+   "miejsce": "Wierzbiczna",
+   "osoby": [
+    ["zmarły", "Antonina", "Wolska", "Krzyżanowska", "60 lat", "włościanka", ""],
+    ["mąż", "Wincenty", "Wolski", "", "", "", ""]
+   ],
+   "uwagi": "Wiek rozbieżny: w kolumnie 60, w tekście 65 lat. Nazwisko Вольская, nazwisko panieńskie (Кржижановскихъ) i nazwa wsi (Вербычной) odczytane niepewnie; imię zmarłej w oryginale Антонія. Prawy brzeg ostatniej kolumny ukryty w zszyciu."
+  },
+  {
+   "typ": "Z",
+   "nr": "110",
+   "str": [230],
+   "margines": "Генсеровскій[?]",
+   "kolumny": ["25", "56."],
+   "tekst": ["… седьмого …|Апрѣля … двад-|цать пятаго …|… Лысоводахъ|… ся Карлъ|Генсеровскій[?]|… старости.", "Крестьянинъ|жившій отъ|роду пятьде-|сятъ шесть|лѣтъ оставилъ|жену Розалію|сын. Феликса|Іосифа, дочерей|Каролину, Анну|и Антонину.-", "… его …|Доминикъ Кузьмин[...]|… Настоятель|похоронилъ Апрѣля|двадцать седьмаго[?] …|…"],
+   "data": "1907-04-25",
+   "data_aktu": "1907-04-27",
+   "miejsce": "Łysowody",
+   "osoby": [
+    ["zmarły", "Karol", "Gęsierowski", "", "56 lat", "włościanin", ""],
+    ["żona", "Rozalia", "Gęsierowska", "", "", "", ""],
+    ["syn", "Feliks", "Gęsierowski", "", "", "", ""],
+    ["syn", "Józef", "Gęsierowski", "", "", "", ""],
+    ["córka", "Karolina", "", "", "", "", ""],
+    ["córka", "Anna", "", "", "", "", ""],
+    ["córka", "Antonina", "", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko (Генсеровскій, możliwe też Gensierowski) i dzień pogrzebu odczytane niepewnie. Prawy brzeg ostatniej kolumny ukryty w zszyciu."
+  }
+ ],
+ "inne": ""
+}

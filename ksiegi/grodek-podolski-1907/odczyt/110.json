@@ -1,0 +1,106 @@
+{
+ "strony": [110, 111],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "266",
+   "str": [110, 111],
+   "margines": "Войцукова[?]",
+   "kolumny": ["\"", "129", "16", "16"],
+   "tekst": ["… седьмого …|Сентября шеснадцатаго …|… Марьяна … Стани[?]|славомъ Домалевскимъ[?] вик. …", "… Городокской волости|Карла[?] и Францишки изъ Малиновскихъ|Водоцуковъ[?] … дочь|…аяся …|… Сентября шеснадцатаго|… м. Городкѣ|…", "… Иванъ Федо-|рукъ[?] съ Магдаленою|Франца Филипчу-|ка супругою.-"],
+   "data": "1907-09-16",
+   "data_aktu": "1907-09-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Wojciuk[?]", "", "", "", ""],
+    ["ojciec", "Karol[?]", "Wojciuk[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Wojciuk[?]", "Malinowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Fedoruk[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Filipczuk", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: na marginesie jakby „Войцукова”, w kolumnie rodziców jakby „Водоцуковъ”. Imię ojca częściowo zasłonięte w zszyciu, odczyt niepewny. Nazwisko chrzestnego niepewne (Fedoruk lub Fedorczuk)."
+  },
+  {
+   "typ": "U",
+   "nr": "267",
+   "str": [110, 111],
+   "margines": "Мазурова",
+   "kolumny": ["\"", "130", "12", "17"],
+   "tekst": ["… седьмого …|Сентября семьнадцатаго …|… Янитія[?] … Стани[?]|славомъ Домалевскимъ[?] вик. …", "… Ярмолинецкой волости|Станислава и Анны изъ Баранецкихъ|Мазуровъ … дочь|…аяся …|… Сентября двѣнадцатаго|… Скаринцахъ[?] Подлѣсномъ[?]|…", "… Павелъ|Боднаръ, съ Оль-|гою Николая Глу-|ховскаго[?] супругою."],
+   "data": "1907-09-12",
+   "data_aktu": "1907-09-17",
+   "miejsce": "Skarzyńce[?]",
+   "osoby": [
+    ["dziecko", "Janina[?]", "Mazur", "", "", "", ""],
+    ["ojciec", "Stanisław", "Mazur", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Anna", "Mazur", "Baranecka", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Paweł", "Bodnar", "", "", "włościanin", ""],
+    ["chrzestna", "Olga", "Głuchowska[?]", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Imię dziecka niepewne: zapis wygląda jak „Янитія” lub „Янинія”. Nazwa miejscowości urodzenia i nazwisko chrzestnej niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "268",
+   "str": [110, 111],
+   "margines": "Цісельховъ[?]",
+   "kolumny": ["138", "\"", "15", "18"],
+   "tekst": ["… седьмого …|Сентября восемьнадцатаго …|… Брониславъ … Доми-|никомъ Кузьминскимъ наст. …", "… Кузьминской волости|Людвига[?] и Маріи изъ Вышинскихъ|Цісельховъ[?] … сынъ|…ійся …|… Сентября пятнадцатаго|… Бедриковцахъ|…", "… Иванъ Высо-|чинскій[?] съ Екатери-|ною Викентія Вит-|бицкаго[?] супругою-"],
+   "data": "1907-09-15",
+   "data_aktu": "1907-09-18",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Cisielch[?]", "", "", "", ""],
+    ["ojciec", "Ludwik[?]", "Cisielch[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Cisielch[?]", "Wyszyńska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Wysoczyński[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Witbicka[?]", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców bardzo niepewne, środkowe litery nieczytelne (możliwe też „Цесельковъ”, „Цѣпеньковъ”). Imię ojca częściowo zasłonięte w zszyciu. Nazwiska chrzestnych niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "269",
+   "str": [110, 111],
+   "margines": "Мержвова[?]",
+   "kolumny": ["\"", "131", "19", "20"],
+   "tekst": ["… седьмого …|Сентября двадцатаго …|… Юлія … Стани[?]|славомъ Домалевскимъ[?] вик. …", "… Городокской волости|Николая и Ядвиги изъ Грабовскихъ|Мержвовъ[?] … дочь|…аяся …|… Сентября девятнадцатаго|… м. Городкѣ.|…", "… Ѳома Гуль-|ка[?] съ Софіею Мат-|вѣя Колодѣя[?] су-|пругою.-"],
+   "data": "1907-09-19",
+   "data_aktu": "1907-09-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Mierzwa[?]", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Mierzwa[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Jadwiga", "Mierzwa[?]", "Grabowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Tomasz", "Gulka[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Zofia", "Kołodziej[?]", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne. Nazwiska chrzestnych niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "270",
+   "str": [110, 111],
+   "margines": "Крутоповска[?]",
+   "kolumny": ["\"", "132", "18", "23"],
+   "tekst": ["… седьмого …|Сентября двадцать третьяго …|… Вероника … Доми-|никомъ Кузьминскимъ наст. …", "… Ольховецкой волости|Геронима и Антонины изъ Жульскихъ[?]|Крутоповскихъ[?] … дочь|…аяся …|… Сентября восемьнадцатаго|… Кременной.|…", "… Николай|Мушинскій съ|Вероникою Мушин-|скою дѣвицею-"],
+   "data": "1907-09-18",
+   "data_aktu": "1907-09-23",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Weronika", "Krutopowska[?]", "", "", "", ""],
+    ["ojciec", "Hieronim", "Krutopowski[?]", "", "", "włościanin", "gmina Olchowiec"],
+    ["matka", "Antonina", "Krutopowska[?]", "Żulska[?]", "", "włościanka", "gmina Olchowiec"],
+    ["chrzestny", "Mikołaj", "Muszyński", "", "", "włościanin", ""],
+    ["chrzestna", "Weronika", "Muszyńska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne (możliwe też „Крутановск-”, „Крустановск-”); końcówka na marginesie ucięta przy dolnym brzegu strony. Nazwisko panieńskie matki niepewne."
+  }
+ ],
+ "inne": ""
+}

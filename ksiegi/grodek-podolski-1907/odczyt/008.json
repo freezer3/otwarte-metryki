@@ -1,0 +1,105 @@
+{
+ "strony": [8, 9],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "11",
+   "str": [8, 9],
+   "margines": "Рожицкій[?]",
+   "kolumny": ["4", "", "5", "7"],
+   "tekst": ["… седьмого … | Января седьмаго … | … | … | … Антоній … Стани- | славомъ Домашевскимъ[?] … | …", "… Городокской волости | Антона и Марьянны изъ Грамскихъ[?] | Рожицкихъ[?] … сынъ | …шійся … | … Января пятаго | … м. Городкѣ | …", "… | … Иванъ Кали- | новскій съ Антони- | ною Ивана Вру- | блевскаго супругою"],
+   "data": "1907-01-05",
+   "data_aktu": "1907-01-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Rożycki", "", "", "", ""],
+    ["ojciec", "Antoni", "Rożycki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Rożycka", "Gramska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Kalinowski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Wróblewska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Рожицкій, możliwe też Родзицкій lub Годлицкій. Nazwisko panieńskie matki (Грамскихъ) niepewne. Nazwisko księdza częściowo ukryte w zszyciu, odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "12",
+   "str": [8, 9],
+   "margines": "Трокцинскій[?]",
+   "kolumny": ["5", "", "3", "7"],
+   "tekst": ["… седьмого … | Января седьмаго … | … | … | … Иванъ … Стани- | славомъ Домашевскимъ[?] … | …", "… Городокской волости | Франца и Наталіи[?] изъ Цилесцинскихъ[?] | Трокцинскихъ[?] … сынъ | …шійся … | … Января третьяго | … Жищинцахъ | …", "… | … Лаврентій | Водзянскій съ Ека- | териною Ивана | Гвибицкаго[?] супругою"],
+   "data": "1907-01-03",
+   "data_aktu": "1907-01-07",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Jan", "Trokciński", "", "", "", ""],
+    ["ojciec", "Franciszek", "Trokciński", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Natalia", "Trokcińska", "Cilescińska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wawrzyniec", "Wodziański", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Gwibicka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne (Трокцинскій, możliwe też Тропцинскій lub Трокчинскій). Niepewne także imię matki (Наталіи), jej nazwisko panieńskie (Цилесцинскихъ) i nazwisko chrzestnej (Гвибицкаго, możliwe Рыбицкаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "13",
+   "str": [8, 9],
+   "margines": "Марцинишинъ",
+   "kolumny": ["6", "", "9", "13"],
+   "tekst": ["… седьмого … | Января тринадцатаго … | … | … | … Каспаръ … Стани- | славомъ Домашевскимъ[?] … | …", "… Купинской волости | Петронеліи Мартиновой Мар- | цинишинъ ~~законныхъ супруговъ~~[?] сынъ | …шійся … | … Января девятаго | … м. Купинѣ | …", "… | … Антонъ | Рудницкій съ Иреною | Марка Беня[?] супру- | гою.–"],
+   "data": "1907-01-09",
+   "data_aktu": "1907-01-13",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Kasper", "Marciniszyn", "", "", "", ""],
+    ["matka", "Petronela", "Marciniszyn", "", "", "córka Marcina, włościanka", "gmina Kupin"],
+    ["chrzestny", "Antoni", "Rudnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Irena", "Beń", "", "", "żona Marka", ""]
+   ],
+   "uwagi": "Ojca nie podano, zapisana tylko matka; prawdopodobnie dziecko nieślubne. Drukowane słowa „законныхъ супруговъ” wydają się wykreślone. Nazwisko chrzestnej (Беня) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "14",
+   "str": [8, 9],
+   "margines": "Личняровска[?]",
+   "kolumny": ["", "8", "13", "14"],
+   "tekst": ["… седьмого … | Января четырнадцатаго … | … | … | … Феликса … Стани- | славомъ Домашевскимъ[?] … | …", "… Городокской волости | Рока[?] и Анны изъ Шиманскихъ | Личняровскихъ[?] … дочь | …шаяся … | … Января тринадцатаго | … м. Городкѣ | …", "… | … Николай | Личняровскій[?] съ | Антониною Вой- | цѣха Шиманскаго | супругою –"],
+   "data": "1907-01-13",
+   "data_aktu": "1907-01-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Feliksa", "Liczniarowska", "", "", "", ""],
+    ["ojciec", "Roch", "Liczniarowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Liczniarowska", "Szymańska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Liczniarowski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Szymańska", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne w szczegółach (Личняровскій, możliwe Личняровскій/Личнеровскій). Imię ojca (Рока) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "15",
+   "str": [8, 9],
+   "margines": "Свитанова[?]",
+   "kolumny": ["", "9", "13", "14"],
+   "tekst": ["… седьмого … | Января четырнадцатаго … | … | … | … Вероника … Стани- | славомъ Домашевскимъ[?] … | …", "… Городокской волости | Мацѣя[?] и Францишки изъ Рудницкихъ[?] | Свитановъ[?] … дочь | …шаяся … | … Января тринадцатаго | … м. Городкѣ | …", "… | … Іосифъ Ма- | линовскій съ Юзе- | фою Доминика | Рудницкаго супру- | гою.–"],
+   "data": "1907-01-13",
+   "data_aktu": "1907-01-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Weronika", "Switan", "", "", "", ""],
+    ["ojciec", "Maciej", "Switan", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Switan", "Rudnicka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Malinowski", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Rudnicka", "", "", "żona Dominika", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: na marginesie Свитанова, w kolumnie rodziców Свитановъ; forma podstawowa Switan lub Switanow. Niepewne imię ojca (Мацѣя) i nazwisko panieńskie matki (Рудницкихъ). Drobne uszkodzenia papieru."
+  }
+ ],
+ "inne": ""
+}
