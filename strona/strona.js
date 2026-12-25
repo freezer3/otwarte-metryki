@@ -152,7 +152,7 @@ function search() {
   const exact = state.wyniki.length - similar - around - together;
   const parts = [plural(exact, "wpis", "wpisy", "wpisów")];
   if (around) parts.push(`${around} z innych miejscowości parafii`);
-  if (together) parts.push(`${together}, gdzie słowa pasują do różnych osób`);
+  if (together) parts.push(`${together} ze słowami u różnych osób`);
   if (similar) parts.push(`${similar} o podobnej pisowni`);
   element("stan").textContent = state.wyniki.length
     ? `Znaleziono ${parts.join(", ")}.`
