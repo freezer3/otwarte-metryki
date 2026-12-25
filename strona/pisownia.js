@@ -19,32 +19,43 @@ const LATIN = [
 const SAME_NAME = {
   iwan: "ian", iogn: "ian", iosif: "iozef", osip: "iozef", iosep: "iozef", iosepg: "iozef", petr: "piotr", peter: "piotr",
   micail: "mical", micael: "mical", andrei: "andzei", andrew: "andzei", grigori: "gzegoz", gregori: "gzegoz",
-  nikolai: "mikolai", nicolas: "mikolai", iakow: "iakub", iacob: "iakub", stepan: "scepan", stefan: "scepan",
+  nikolai: "mikolai", nicolas: "mikolai", iakow: "iakub", iacob: "iakub", stepan: "sepan", stefan: "sepan",
   ekaterina: "katazina", katerina: "katazina", gelena: "elena", gelen: "elena", elisaweta: "elzbeta", elizabet: "elzbeta",
-  anton: "antoni", wikenti: "wincenti", wincent: "wincenti", gosper: "kasper", kaspar: "kasper", franc: "franciska",
+  anton: "antoni", wikenti: "wincenti", wincent: "wincenti", gosper: "kasper", kaspar: "kasper", franc: "francisek",
   mariana: "maria", mari: "maria", wasili: "wasil", gorodok: "grodek", gorodek: "grodek",
 }; // prettier-ignore
 
 // The registers name a family in the genitive: "Слободзяновъ", "of the Słobodzians".
 const OLD_GENITIVE = /(?<=.{3})(?:ов|ев|ых|их)ъ$/;
 
-/** Letters only: small, without Polish or Cyrillic signs, one letter for one sound. */
-export function prosto(word) {
-  const nominative = word.toLowerCase().replace(OLD_GENITIVE, "");
-  let text = [...nominative].map((letter) => CYRILLIC[letter] ?? letter).join("");
-  text = text.normalize("NFD").replace(/\p{M}/gu, "").replace(/ł/g, "l");
-  for (const [pattern, letter] of LATIN) text = text.replace(pattern, letter);
-  text = text.replace(/ie/g, "e").replace(/li([aou])/g, "l$1").replace(/(.)\1+/g, "$1");
-  return SAME_NAME[text] ?? text;
+/** Small letters, no Polish signs, Cyrillic turned into Latin. Close to what was typed, so beginnings still fit. */
+export function litery(word) {
+  const latin = [...word.toLowerCase()].map((letter) => CYRILLIC[letter] ?? letter).join("");
+  return latin.normalize("NFD").replace(/\p{M}/gu, "").replace(/ł/g, "l");
 }
 
-/** Endings of -ski and -cki surnames: Piotrowska, Piotrowskich, Піотровского, Piotrovsky are one family. */
-const rdzen = (word) => word.replace(/(.{2}[scz]k)(?:i|a|aia|oi|ei|ic|ego|ogo)$/, "$1");
+/** One letter for one sound: rz, ж and zh are the same, so are w and v, ch and х. */
+function dzwieki(word) {
+  let text = word;
+  for (const [pattern, letter] of LATIN) text = text.replace(pattern, letter);
+  text = text.replace(/ie/g, "e").replace(/li([aou])/g, "l$1").replace(/(.)\1+/g, "$1");
+  // Piotrowska, Piotrowskich, Піотровского and Piotrovsky are one family.
+  return text.replace(/(.{2}[scz]k)(?:i|a|aia|oi|ei|ic|ego|ogo)$/, "$1");
+}
+
+/** All simplified forms of one word: as typed, by sound, with nasal vowels spelled out, and its Polish namesake. */
+export function formy(word) {
+  const lower = word.toLowerCase().replace(OLD_GENITIVE, "");
+  const nasal = lower.replace(/ą(?=[bp])/g, "om").replace(/ę(?=[bp])/g, "em").replace(/ą/g, "on").replace(/ę/g, "en");
+  const spelled = litery(lower);
+  const sounds = new Set([dzwieki(spelled), dzwieki(litery(nasal))]);
+  for (const sound of [...sounds]) if (SAME_NAME[sound]) sounds.add(SAME_NAME[sound]);
+  return { litery: spelled, dzwieki: [...sounds] };
+}
 
 export function slowa(text) {
   return text
+    .toLowerCase()
     .split(/[^\p{L}\p{M}\p{N}]+/u)
-    .filter(Boolean)
-    .map((word) => rdzen(prosto(word)))
     .filter(Boolean);
 }

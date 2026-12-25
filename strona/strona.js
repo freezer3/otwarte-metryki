@@ -159,21 +159,40 @@ function listBooks() {
   }
 }
 
+/** Shows what the address names: one entry, or the search when there is no entry in it. */
 function fromAddress() {
-  const [id, key] = decodeURIComponent(location.hash.slice(1)).split("/");
-  const book = state.ksiegi.find((candidate) => candidate.id === id);
-  if (!book || !key) return false;
-  const row = state.zbior.people.find((person) => person.row[POLA.klucz] === key && state.ksiegi[person.row[POLA.ksiega]] === book);
-  if (!row) return false;
-  element("wyniki").replaceChildren(result({ osoby: [row.row] }));
-  element("wyniki").querySelector("details").open = true;
-  element("stan").textContent = `Wpis ${id}/${key}`;
+  const [id, key] = location.hash.slice(1).split("/");
+  if (!id || !key) return search();
+  const row = state.zbior.people.find(({ row }) => row[POLA.klucz] === key && state.ksiegi[row[POLA.ksiega]].id === id);
   element("wiecej").hidden = true;
-  element("zbior").hidden = true;
-  return true;
+  element("zbior").hidden = Boolean(row);
+  element("wyniki").replaceChildren();
+  if (!row) {
+    element("stan").textContent = "Nie ma takiego wpisu. Mógł dostać nowy numer po poprawce, poszukaj go po nazwisku.";
+    return;
+  }
+  element("wyniki").append(result({ osoby: [row.row] }));
+  element("wyniki").querySelector("details").open = true;
+  element("stan").textContent = "Jeden wpis z linku";
+}
+
+/** A new question replaces the single entry that a link opened. */
+function ask() {
+  if (location.hash) history.pushState(null, "", location.pathname + location.search);
+  if (state.zbior) search();
 }
 
 async function start() {
+  let timer = 0;
+  element("szukaj").addEventListener("submit", (event) => {
+    event.preventDefault();
+    clearTimeout(timer);
+    ask();
+  });
+  element("szukaj").addEventListener("input", () => {
+    clearTimeout(timer);
+    timer = setTimeout(ask, 250);
+  });
   try {
     const [books, people] = await Promise.all([load("ksiegi"), load("osoby")]);
     state.ksiegi = books;
@@ -183,20 +202,10 @@ async function start() {
     return;
   }
   listBooks();
-  element("szukaj").addEventListener("submit", (event) => {
-    event.preventDefault();
-    search();
-  });
-  let timer = 0;
-  element("szukaj").addEventListener("input", () => {
-    clearTimeout(timer);
-    timer = setTimeout(search, 250);
-  });
   element("wiecej").addEventListener("click", more);
   addEventListener("hashchange", fromAddress);
-  if (fromAddress()) return;
-  if (element("pytanie").value) search();
-  else summary();
+  addEventListener("popstate", fromAddress);
+  fromAddress();
 }
 
 start();
