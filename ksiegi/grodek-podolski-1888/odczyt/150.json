@@ -1,0 +1,103 @@
+{
+ "strony": [150, 151],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "49",
+   "str": [150],
+   "margines": "Котлярчуковъ",
+   "kolumny": ["19"],
+   "tekst": ["…|восьмого … Іюня|девятнадцатого|… Грудецкомъ|… Ксендзъ|Станиславъ Бржос-|товскій Викарный|оного Костела|… 5го Іюня|… 12го Іюня …|19го Іюня …|… 1888 года …", "Шымона холосто|го двадцати четы|рехъ лѣтъ жителя|Д. Людвиполя съ|Луцыною дѣвицею|двадцати лѣтъ|жителькою М.|Купина обоихъ|Грудецкого Ко-|стела|…", "Крестьянъ, Ѳомы[?] и|Петронеліи изъ Сто[?]|ликовъ[?] Котляр-|чуковъ …|… Крестьянъ|Антона и Маріян|ны изъ Ружицкихъ|Гребелёвъ|… Крестьяне|Иванъ Рокушъ[?],|Иванъ Ситар-|чукъ, Матвѣе|Малецкимъ|…"],
+   "data": "1888-06-19",
+   "data_aktu": "1888-06-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Szymon", "Kotlarczuk", "", "24 lata", "włościanin, kawaler", "Ludwipol"],
+    ["panna młoda", "Łucyna", "Grebel", "", "20 lat", "włościanka, panna", "Kupin"],
+    ["ojciec pana młodego", "Tomasz", "Kotlarczuk", "", "", "włościanin", ""],
+    ["matka pana młodego", "Petronela", "Kotlarczuk", "Stolik", "", "włościanka", ""],
+    ["ojciec panny młodej", "Antoni", "Grebel", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marianna", "Grebel", "Różycka", "", "włościanka", ""],
+    ["świadek", "Jan", "Rokusz", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Sitarczuk", "", "", "włościanin", ""],
+    ["świadek", "Mateusz", "Malecki", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczyty: imię ojca pana młodego (Ѳома?), nazwisko panieńskie matki pana młodego (koniec wiersza przy oprawie: Столиковъ?), nazwisko świadka Rokusz (Рокушъ?). Nazwisko panny młodej w dopełniaczu „Гребелёвъ”, forma mianownika (Grebel) niepewna."
+  },
+  {
+   "typ": "M",
+   "nr": "50",
+   "str": [150],
+   "margines": "Олишевскихъ",
+   "kolumny": ["26"],
+   "tekst": ["…|восьмого … Іюня|двадцать Шестого|… Грудецкомъ|… Ксендзъ|Станиславъ Бржо|стовскій Викарный|оного Костела|… 12го Іюня|… 19го Іюня …|23го Іюня …|… 1888 года …", "Побилетного Салда|та Ивана холос-|того двадцати|Шести лѣтъ жи-|теля М. Кузьмина|съ Юзефою дѣвицею|восемнадцати лѣтъ|жителькою Кузь-|минской Слободки|обоихъ Грудецкого|Костела|…", "Однодворцевъ, Карла|и Викторіи изъ Весо|ловскихъ Олишев-|скихъ …|… Однодворцевъ|Петра и Францыш|ки изъ Піотровскихъ|Цыбульскихъ|… Однодворцы[?]|Игнатіи Лисов-|скимъ, Ка[...]лаꙏ[?]|Весоловскимъ,|Иванъ Чайков-|скимъ|…"],
+   "data": "1888-06-26",
+   "data_aktu": "1888-06-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Oliszewski", "", "26 lat", "żołnierz, kawaler", "Kuźmin"],
+    ["panna młoda", "Józefa", "Cybulska", "", "18 lat", "jednodworka, panna", "Słobódka Kuźmińska"],
+    ["ojciec pana młodego", "Karol", "Oliszewski", "", "", "jednodworzec", ""],
+    ["matka pana młodego", "Wiktoria", "Oliszewska", "Wesołowska", "", "jednodworka", ""],
+    ["ojciec panny młodej", "Piotr", "Cybulski", "", "", "jednodworzec", ""],
+    ["matka panny młodej", "Franciszka", "Cybulska", "Piotrowska", "", "jednodworka", ""],
+    ["świadek", "Ignacy", "Lisowski", "", "", "jednodworzec", ""],
+    ["świadek", "", "Wesołowski", "", "", "jednodworzec", ""],
+    ["świadek", "Jan", "Czajkowski", "", "", "jednodworzec", ""]
+   ],
+   "uwagi": "Imię świadka Wesołowskiego uszkodzone (dziura w papierze), być może Mikołaj lub inne imię; nieodczytane. Pan młody: żołnierz urlopowany („побилетный солдатъ”)."
+  },
+  {
+   "typ": "M",
+   "nr": "51",
+   "str": [151],
+   "margines": "Щенсневичовъ[?]",
+   "kolumny": ["3"],
+   "tekst": ["…|восьмого … Іюля|Третьяго|… Грудецкомъ|… Ксендзъ Ста|ниславъ Бржостов-|скій Викарный|оного Костела|… 23го Іюня|… 26го Іюня …|29го Іюня …|… 1888 года …", "Ивана холостого|двадцати одного года|жителя С. Хопты-|нецъ Кумановского|Прихода съ Маріян|ною дѣвицею двадца|ти лѣтъ житель-|кою Кузьминской|Слободки, Грудецкого|костела прихожан|кою обоихъ|~~прихожанъ~~, …", "Дворянъ, Юліяна и|Юзефы изъ Крышта|ловичовъ Щенснѣ-[?]|вичовъ …|… Однодворцевъ|Григорія и Юзефы|изъ Чугаевскихъ|Лисніовскихъ|… Однодворцевъ|Петръ Быстр-|жицкимъ, Людви|къ Мисѣцкимъ[?],|Александръ По-|дольскимъ|…"],
+   "data": "1888-07-03",
+   "data_aktu": "1888-07-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Szczęśniewicz", "", "21 lat", "szlachcic, kawaler", "Choptyńce"],
+    ["panna młoda", "Marianna", "Liśniowska", "", "20 lat", "jednodworka, panna", "Słobódka Kuźmińska"],
+    ["ojciec pana młodego", "Julian", "Szczęśniewicz", "", "", "szlachcic", ""],
+    ["matka pana młodego", "Józefa", "Szczęśniewicz", "Krysztalowicz", "", "szlachcianka", ""],
+    ["ojciec panny młodej", "Grzegorz", "Liśniowski", "", "", "jednodworzec", ""],
+    ["matka panny młodej", "Józefa", "Liśniowska", "Czugajewska", "", "jednodworka", ""],
+    ["świadek", "Piotr", "Bystrzycki", "", "", "jednodworzec", ""],
+    ["świadek", "Ludwik", "Misiecki", "", "", "jednodworzec", ""],
+    ["świadek", "Aleksander", "Podolski", "", "", "jednodworzec", ""]
+   ],
+   "uwagi": "Pan młody z parafii Kumanów. Nazwisko pana młodego niepewne w środkowej części; pisownia na marginesie i w kolumnie rodziców zdaje się różnić (Щенсневичовъ? / Щенснѣвичовъ?). Niepewny odczyt nazwiska świadka Misiecki. Drukowane słowo „прихожанъ” skreślone."
+  },
+  {
+   "typ": "M",
+   "nr": "52",
+   "str": [151],
+   "margines": "Ярышевскихъ",
+   "kolumny": ["18"],
+   "tekst": ["…|восьмого … Сентября|восемнадцатого|… Грудецкомъ|… Ксендзъ Ста|ниславъ Бржостов-|скій Викарный|оного Костела|… 4го Сентября|… 8го Сентября …|11го Сентября …|… 1888 года …", "Петра холостого|двадцати одного|года съ Анною дѣ|вицею двадцати двухъ|лѣтъ обоихъ жи|телей М. Грудка|и Грудецкого Косте|ла|…", "Крестьянъ, Ивана и|Луцыны изъ Кали-|новскихъ Ярышев-|скихъ …|… Крестьянъ|Войцѣха и Фран-|цишки изъ Ленговъ[?]|Драчковскихъ|… Крестьянъ|Антонъ Ярышев|скимъ, Адамъ|Велнянкъ[?], Вой-|цѣхъ Клинчикъ[?]|…"],
+   "data": "1888-09-18",
+   "data_aktu": "1888-09-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Piotr", "Jaryszewski", "", "21 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Anna", "Draczkowska", "", "22 lata", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Jan", "Jaryszewski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Łucyna", "Jaryszewska", "Kalinowska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Wojciech", "Draczkowski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Franciszka", "Draczkowska", "Leng", "", "włościanka", ""],
+    ["świadek", "Antoni", "Jaryszewski", "", "", "włościanin", ""],
+    ["świadek", "Adam", "Wełniank", "", "", "włościanin", ""],
+    ["świadek", "Wojciech", "Klinczyk", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki panny młodej (Ленговъ?, może Leng lub Lenga), nazwiska świadków Wełniank (Велнянкъ?) i Klinczyk (Клинчикъ?)."
+  }
+ ],
+ "inne": ""
+}

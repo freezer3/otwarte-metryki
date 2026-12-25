@@ -1,0 +1,102 @@
+{
+ "strony": [126, 127],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "1",
+   "str": [126],
+   "margines": "Малецкихъ",
+   "kolumny": ["17"],
+   "tekst": ["… восьмого … Ян-|варя Семнадцата-|го|… Грудецкомъ|… Ксендзъ|Станиславъ Бржо-|стовскій Викарный|оного Костела|… 6го Января|… 10го Января …|17. Января …|… 1888 года …", "Матвѣя холосто-|го двадцати одного|года съ Малгоржа-|тою дѣвицею сем-|надцати лѣтъ,|обоихъ Жителей|Д. Людвиполя|Грудецкого Ко-|стела …", "Крестьянъ Антона|и Агнѣшки изъ Ли-|совскихъ Малец-|кихъ …|… Крестьянъ|Фомы[?] и Петроне-|ліи изъ Антоховыхъ[?]|Котлярчуковъ|… Крестьяна-|Антонъ Бур-|ликъ, Антонъ|Шараварскими …"],
+   "data": "1888-01-17",
+   "data_aktu": "1888-01-17",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["pan młody", "Mateusz", "Malecki", "", "21 lat", "kawaler, włościanin", "Ludwipol"],
+    ["panna młoda", "Małgorzata", "Kotlarczuk", "", "17 lat", "panna, włościanka", "Ludwipol"],
+    ["ojciec pana młodego", "Antoni", "Malecki", "", "", "włościanin", ""],
+    ["matka pana młodego", "Agnieszka", "Malecka", "Lisowska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Tomasz", "Kotlarczuk", "", "", "włościanin", ""],
+    ["matka panny młodej", "Petronela", "Kotlarczuk", "Antochow", "", "włościanka", ""],
+    ["świadek", "Antoni", "Burlik", "", "", "włościanin", ""],
+    ["świadek", "Antoni", "Szarawarski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Imię ojca panny młodej (Fomy – Tomasz) i nazwisko panieńskie jej matki (Antochowych) – odczyt niepewny. Imię pana młodego zapisane jako Матвѣй (Mateusz lub Maciej). Końce wierszy przy grzbiecie księgi słabo widoczne."
+  },
+  {
+   "typ": "M",
+   "nr": "2",
+   "str": [126],
+   "margines": "Тютюниковъ",
+   "kolumny": ["24"],
+   "tekst": ["… восьмого … Ян-|варя двадцать|Четвертого|… Грудецкомъ|… Ксендзъ|Станиславъ Бржо-|стовскій Викарный|оного Костела|… 10го Января|… 17го Января …|24го Января …|… 1888 года …", "Казимира холосто-|го девятнадцати|лѣтъ – съ Петроне-|лією девицею двад-|цати Двухъ лѣтъ,|обоихъ жителей|м. Грудка и Гру-|децкого Костела …", "Кресть: Щепана и|Викторіи изъ Квас-|ніовскихъ Тютю-|никовъ …|… Крестьянъ|Франца и Аполо-|ніи изъ Пискоржовъ|Буковскихъ|… Крестьяна-|Иванъ Слободзянъ[?]|Викент[...] Тю-|тюникъ, Лукъ[?]|Райтаровскими …"],
+   "data": "1888-01-24",
+   "data_aktu": "1888-01-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Kazimierz", "Tiutiunik", "", "19 lat", "kawaler, włościanin", "Gródek"],
+    ["panna młoda", "Petronela", "Bukowska", "", "22 lata", "panna, włościanka", "Gródek"],
+    ["ojciec pana młodego", "Szczepan", "Tiutiunik", "", "", "włościanin", ""],
+    ["matka pana młodego", "Wiktoria", "Tiutiunik", "Kwaśniowska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Franciszek", "Bukowski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Apolonia", "Bukowska", "Piskorz", "", "włościanka", ""],
+    ["świadek", "Jan", "Słobodzian", "", "", "włościanin", ""],
+    ["świadek", "Wincenty", "Tiutiunik", "", "", "włościanin", ""],
+    ["świadek", "Łukasz", "Rajtarowski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Dziura w papierze uszkadza imię świadka Wincentego Tiutiunika. Koniec nazwiska świadka Słobodzian przy grzbiecie księgi słabo widoczny; imię świadka Rajtarowskiego (Łukasz) – odczyt niepewny."
+  },
+  {
+   "typ": "M",
+   "nr": "3",
+   "str": [127],
+   "margines": "Грановскихъ",
+   "kolumny": ["31"],
+   "tekst": ["… восьмого … Янва-|ря тридцать пер-|вого|… Грудецкомъ|… Ксендзъ|Станиславъ Бржо-|стовскій Викарный|оного Костела|… 17. Января|… 24 Января …|31го Января …|… 1888 года …", "Франца холостого|двадцати Шести|лѣтъ – съ Екатери-|ною девицею девят-|надцати, лѣтъ|обоихъ жителей|м. Грудка и Гру-|децкого Костела …", "Крестьянъ, Блажѣя|и Анны изъ Балиц-|кихъ Грановскихъ|…|… Крестьянъ|Николая и Гелены|изъ Чернецкихъ|Войтовичовъ|… Крестьяна-|Станиславъ Ба-|ранъ, Станисла-|въ Грановскимъ,|Антонъ Сив-|цъ[?] …"],
+   "data": "1888-01-31",
+   "data_aktu": "1888-01-31",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Franciszek", "Granowski", "", "26 lat", "kawaler, włościanin", "Gródek"],
+    ["panna młoda", "Katarzyna", "Wojtowicz", "", "19 lat", "panna, włościanka", "Gródek"],
+    ["ojciec pana młodego", "Błażej", "Granowski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Anna", "Granowska", "Balicka", "", "włościanka", ""],
+    ["ojciec panny młodej", "Mikołaj", "Wojtowicz", "", "", "włościanin", ""],
+    ["matka panny młodej", "Helena", "Wojtowicz", "Czernecka", "", "włościanka", ""],
+    ["świadek", "Stanisław", "Baran", "", "", "włościanin", ""],
+    ["świadek", "Stanisław", "Granowski", "", "", "włościanin", ""],
+    ["świadek", "Antoni", "Siwc", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Nazwisko świadka Antoniego (Сив-цъ, może Siwiec) – odczyt niepewny."
+  },
+  {
+   "typ": "M",
+   "nr": "4",
+   "str": [127],
+   "margines": "Островскихъ",
+   "kolumny": ["31"],
+   "tekst": ["… восьмого … Января|тридцать Первого|… Грудецкомъ|… Ксендзъ|Станиславъ Бржо-|стовскій Викарный|оного Костела|… 17. Января|… 24 Января …|31го Января …|… 1888 года …", "Матеуша холосто-|го двадцати пя-|ти лѣтъ – съ Мар-|целиною девицею|восемнадцати лѣтъ|обоихъ жителей|м. Грудка и Гру-|децкого Косте-|ла …", "Кресть: Ивана и|Францишки изъ Смя-[?]|ловскихъ Остров-|скихъ …|… Крестьянъ|Михаила и Петро-|неліи изъ Ленговъ[?]|Внуковскихъ|… Крестьяна-|Матеушъ Горец-|кимъ Францъ|Пържхалъ[?],|Фомъ[?] Ленгъ[?] …"],
+   "data": "1888-01-31",
+   "data_aktu": "1888-01-31",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Mateusz", "Ostrowski", "", "25 lat", "kawaler, włościanin", "Gródek"],
+    ["panna młoda", "Marcelina", "Wnukowska", "", "18 lat", "panna, włościanka", "Gródek"],
+    ["ojciec pana młodego", "Jan", "Ostrowski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Franciszka", "Ostrowska", "Smiałowska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Michał", "Wnukowski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Petronela", "Wnukowska", "Leng", "", "włościanka", ""],
+    ["świadek", "Mateusz", "Gorecki", "", "", "włościanin", ""],
+    ["świadek", "Franciszek", "Pierzchał", "", "", "włościanin", ""],
+    ["świadek", "Tomasz", "Leng", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko panieńskie matki pana młodego (Smiałowska), nazwisko panieńskie matki panny młodej i świadka (Leng), nazwisko świadka Franciszka (Пържхалъ) oraz imię świadka Lenga (Tomasz)."
+  }
+ ],
+ "inne": ""
+}

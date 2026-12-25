@@ -1,0 +1,125 @@
+{
+ "strony": [5, 6],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "7",
+   "str": [5, 6],
+   "margines": "Бѣльскихъ.-",
+   "kolumny": ["", "4", "8", "10"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ вось|мого Года Января десятого дня, въ|Грудецкомъ Римско-Католическомъ|Приходскомъ Костелѣ окрещено|дитя по имени Анастазія, Ксен-|дзомъ Станиславомъ Бржостов|скимъ Викарнымъ оного Костела|съ совершеніемъ всѣхъ обрядовъ Таин-|ства.-", "Крестьянъ, Игнатія и Екатери|ны изъ Рудницкихъ Белскихъ|законныхъ супруговъ дочь, ро-|дившаяся сего Года и Мѣсяца|восьмого дня, сего Прихода|въ Д. Новосіолкѣ.-", "Воспріемниками бы-|ли Кресть: Варфо|ломей Рудницкій,|съ Розаліею супругою|Михаила Коморниц|кого.-"],
+   "data": "1888-01-08",
+   "data_aktu": "1888-01-10",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Anastazja", "Bielska", "", "", "", ""],
+    ["ojciec", "Ignacy", "Bielski", "", "", "włościanin", "Nowosiółka"],
+    ["matka", "Katarzyna", "Bielska", "Rudnicka", "", "włościanka", "Nowosiółka"],
+    ["chrzestny", "Bartłomiej", "Rudnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Komornicka", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie: Бѣльскихъ [?], w kolumnie rodziców: Белскихъ."
+  },
+  {
+   "typ": "U",
+   "nr": "8",
+   "str": [5, 6],
+   "margines": "Зѣлинскихъ",
+   "kolumny": ["4", "", "6", "10"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ|восьмого Года Января десятого дня|въ Грудецкомъ Римско-Католиче|скомъ Приходскомъ Костелѣ окре|щено дитя по имени Карлъ, Ксен-|дзомъ Станиславомъ Бржостов|скимъ Викарнымъ оного Костела|съ совершеніемъ всѣхъ обрядовъ Таинства.", "Побилет: Солд: Ярмолинецкой|Волости Франца и Евы изъ Ор-|ловскихъ Зѣлинскихъ, закон-|ныхъ супруговъ сынъ, родив-|шійся сего Года и Мѣсяца ше|стого дня, сего Прихода въ С.|Подлесномъ Олексинцѣ.-", "Воспріемниками были|Однод: Станиславъ|Піотровскій, съ|Маріянною супру|гою Михаила|Тхоржевского."],
+   "data": "1888-01-06",
+   "data_aktu": "1888-01-10",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Karol", "Zieliński", "", "", "", ""],
+    ["ojciec", "Franciszek", "Zieliński", "", "", "żołnierz urlopowany", "Oleksiniec Podleśny"],
+    ["matka", "Ewa", "Zielińska", "Orłowska", "", "", "Oleksiniec Podleśny"],
+    ["chrzestny", "Stanisław", "Piotrowski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Marianna", "Tchorzewska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Ojciec z gminy (wołości) jarmolinieckiej. Nazwisko panieńskie matki (Орловскихъ) podzielone między wiersze, pierwsza sylaba słabo czytelna."
+  },
+  {
+   "typ": "U",
+   "nr": "9",
+   "str": [5, 6],
+   "margines": "Пискоржовъ",
+   "kolumny": ["5", "", "9", "10"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ вось|мого Года Января десятого дня,|въ Грудецкомъ Римско-Католиче|скомъ Приходскомъ Костелѣ окре|щено дитя по имени Иванъ, Ксен-|дзомъ Станиславомъ Бржостов-|скимъ Викарнымъ оного Костела|съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ, Грудецкой Волости|Ѳомы и Агнѣшки изъ Шкавро|новъ Пискоржовъ, законныхъ|супруговъ сынъ, родившійся се|го Года и Мѣсяца девятого|дня, сего Прихода въ М. Грудкѣ", "Воспріемниками были|Кресть: Иванъ Шка|вронъ съ Францищ|кою супругою Роха|Сивца.-"],
+   "data": "1888-01-09",
+   "data_aktu": "1888-01-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Piskorz", "", "", "", ""],
+    ["ojciec", "Tomasz", "Piskorz", "", "", "włościanin", "Gródek"],
+    ["matka", "Agnieszka", "Piskorz", "Szkawron", "", "włościanka", "Gródek"],
+    ["chrzestny", "Jan", "Szkawron", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Siwiec", "", "", "żona Rocha", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej w dopełniaczu: Сивца; mianownik Siwiec (możliwe też Siwca)."
+  },
+  {
+   "typ": "U",
+   "nr": "10",
+   "str": [5, 6],
+   "margines": "Оздобовъ.-",
+   "kolumny": ["6", "", "10", "12"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ вось|мого Года Января двѣнадцатого дня|въ Грудецкомъ Римско-Католиче|скомъ Приходскомъ Костелѣ окре|щено дитя по имени Іосифъ, Ксен|дзомъ Станиславомъ Бржостов-|скимъ Викарнымъ оного Грудец|кого Костела съ совершеніемъ|всѣхъ обрядовъ таинства.-", "Побилет: Солд: Купинской Волости|Луки и Екатерины изъ Пара|нюковъ[?] Оздобовъ, законныхъ су|пруговъ сынъ, родившійся сего|Года и Мѣсяца десятого дня|сего Прихода въ С. Завадинцахъ", "Воспріемниками были|Кресть: Францъ Би-|лыкъ съ Екатери-|ною супругою Фран|ца Ваврука.-"],
+   "data": "1888-01-10",
+   "data_aktu": "1888-01-12",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Józef", "Ozdoba", "", "", "", ""],
+    ["ojciec", "Łukasz", "Ozdoba", "", "", "żołnierz urlopowany", "Zawadyńce"],
+    ["matka", "Katarzyna", "Ozdoba", "Paraniuk", "", "", "Zawadyńce"],
+    ["chrzestny", "Franciszek", "Biłyk", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Wawruk", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Ojciec z gminy (wołości) kupińskiej. Niepewny odczyt nazwiska panieńskiego matki (Паранюковъ [?]). Nazwisko rodziny w dopełniaczu: Оздобовъ; mianownik Ozdoba lub Ozdob."
+  },
+  {
+   "typ": "U",
+   "nr": "11",
+   "str": [5, 6],
+   "margines": "Марчуковъ",
+   "kolumny": ["7", "", "11", "12"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ восьмого|Года Января двѣнадцатого дня, въ|Грудецкомъ Римско-Католическомъ|Приходскомъ Костелѣ окрещено ди|тя по имени Блажей, Ксендзомъ|Станиславомъ Бржостовскимъ|Викарнымъ оного Косте[...] со-|вершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ, Кузьминской Волости|Франца и Францишки изъ Ру-|дницкихъ Марчуковъ, закон-|ныхъ супруговъ сынъ, родившій|ся сего Года и Мѣсяца одинад|цатого дня, сего Прихода въ|С. Бедриховцахъ.-", "Воспріемниками бы|ли Кресть: Францъ|Марчукъ съ Анною|супругою Феодора|Березовского.-"],
+   "data": "1888-01-11",
+   "data_aktu": "1888-01-12",
+   "miejsce": "Fredrychowce",
+   "osoby": [
+    ["dziecko", "Błażej", "Marczuk", "", "", "", ""],
+    ["ojciec", "Franciszek", "Marczuk", "", "", "włościanin", "Fredrychowce"],
+    ["matka", "Franciszka", "Marczuk", "Rudnicka", "", "włościanka", "Fredrychowce"],
+    ["chrzestny", "Franciszek", "Marczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Berezowska", "", "", "żona Teodora", ""]
+   ],
+   "uwagi": "Rodzice z gminy (wołości) kuźmińskiej. Karta przedarta, ubytek w tekście chrztu i w dacie urodzenia słownej (dzień potwierdza kolumna liczbowa). Miejscowość w oryginale: Бедриховцы; polska forma Fredrychowce niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "12",
+   "str": [5, 6],
+   "margines": "Цисѣльскихъ.-",
+   "kolumny": ["", "5", "11", "12"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ восьмого|Года Января двѣнадцатого дня, въ Гру|децкомъ Римско-Католическомъ При|ходскомъ Костелѣ окрещено дитя по|имени Маріянна, Ксендзомъ Стани-|славомъ Бржостовскимъ Викарнымъ|оного Костела съ совершеніемъ в[...]хъ|обрядовъ Таинства.-", "Крестьянъ, Франца и Екатери|ны изъ Личняровскихъ[?] Цисѣль-|скихъ, законныхъ супруговъ|дочь, родившаяся сего Года и Мѣ|сяца одинадцатого дня, сего|Пр[...]да въ М. Грудкѣ.-", "Воспріемниками бы|ли Кресть: Францъ|Буковскій съ Анною|супругою Людвика|Снигурского.-"],
+   "data": "1888-01-11",
+   "data_aktu": "1888-01-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Cisielska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Cisielski", "", "", "włościanin", "Gródek"],
+    ["matka", "Katarzyna", "Cisielska", "Liczniarowska", "", "włościanka", "Gródek"],
+    ["chrzestny", "Franciszek", "Bukowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Snigurska", "", "", "żona Ludwika", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Личняровскихъ [?]). Karta przedarta, drobne ubytki tekstu."
+  }
+ ],
+ "inne": ""
+}
