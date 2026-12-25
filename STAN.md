@@ -22,7 +22,7 @@
 | [Gródek Podolski, rzymskokatolicka, 1912](ksiegi/grodek-podolski-1912/) | 704 | 128 z 128 |
 | [Gródek Podolski, rzymskokatolicka, 1913](ksiegi/grodek-podolski-1913/) | 705 | 126 z 126 |
 | [Gródek Podolski, rzymskokatolicka, 1915](ksiegi/grodek-podolski-1915/) | 730 | 120 z 120 |
-| [Satanów, rzymskokatolicka, 1881](ksiegi/satanow-1881/) | 0 | 0 z 68 |
+| [Satanów, rzymskokatolicka, 1881](ksiegi/satanow-1881/) | 400 | 68 z 68 |
 | [Satanów, rzymskokatolicka, 1882](ksiegi/satanow-1882/) | 0 | 0 z 101 |
 | [Satanów, rzymskokatolicka, 1883](ksiegi/satanow-1883/) | 0 | 0 z 80 |
 | [Satanów, rzymskokatolicka, 1884](ksiegi/satanow-1884/) | 0 | 0 z 89 |
