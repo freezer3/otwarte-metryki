@@ -1,0 +1,106 @@
+{
+ "strony": [91, 92],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "221",
+   "str": [91, 92],
+   "margines": "Загурскихъ",
+   "kolumny": ["", "115.", "12. Іюня", "18. Іюня"],
+   "tekst": ["Тысяча девятьсотъ шестого года | Іюня восемнадцатаго дня въ Горо- | докскомъ Римско-Католическомъ | приходскомъ костелѣ окрещено дитя | по имени Маріанна[?] Ксендзомъ | Доминикомъ Кузьминскимъ насто- | ятелемъ онаго костела съ совер- | шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости | Павла и Софіи[?] изъ Федонцу- | ковъ[?] Загурскихъ законныхъ | супруговъ дочь родившаяся | сего года и м-ца двѣнадца- | таго дня въ м. Городкѣ.", "Воспріемниками были: | Николай Русѣцкій[?] | съ Агнесою Ива- | на Пацана су- | пругой."],
+   "data": "1906-06-12",
+   "data_aktu": "1906-06-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Zagórska", "", "", "", ""],
+    ["ojciec", "Paweł", "Zagórski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Zofia", "Zagórska", "Fedoncuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Rusiecki", "", "", "", ""],
+    ["chrzestna", "Agnieszka", "Pacan", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczyty: imię dziecka (Marianna), imię matki (Zofia, pierwsze litery poprawiane), nazwisko panieńskie matki (Fedoncuk) i nazwisko chrzestnego (Rusiecki)."
+  },
+  {
+   "typ": "U",
+   "nr": "222",
+   "str": [91, 92],
+   "margines": "Вроновъ.",
+   "kolumny": ["", "116.", "15. Іюня", "20. Іюня"],
+   "tekst": ["Тысяча девятьсотъ шестого года | Іюня двадцатаго дня въ Городокскомъ | Римско-Католическомъ приходскомъ | костелѣ окрещено дитя по имени | Маріанна Ксендзомъ Доминикомъ | Кузьминскимъ настоятелемъ онаго | костела съ совершеніемъ всѣхъ | обрядовъ таинства.", "Крестьянъ Ярмолинецкой | волости Павла и Марьянны | изъ Янковскихъ Вроновъ | законныхъ супруговъ дочь | родившаяся сего года и м-ца | пятнадцатаго дня въ с. Жи- | шинцахъ[?]", "Воспріемниками были: | Антонъ Врона | съ Марьянною | Высоловскою[?]."],
+   "data": "1906-06-15",
+   "data_aktu": "1906-06-20",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Marianna", "Wrona", "", "", "", ""],
+    ["ojciec", "Paweł", "Wrona", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Marianna", "Wrona", "Jankowska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Antoni", "Wrona", "", "", "", ""],
+    ["chrzestna", "Marianna", "Wysołowska", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczyty: miejsce urodzenia (Żyszczyńce) i nazwisko chrzestnej (Wysołowska)."
+  },
+  {
+   "typ": "U",
+   "nr": "223",
+   "str": [91, 92],
+   "margines": "Шостаковъ.",
+   "kolumny": ["107.", "", "14. Іюня.", "22. Іюня."],
+   "tekst": ["Тысяча девятьсотъ шестого года | Іюня двадцать второго дня въ Го- | родокскомъ Римско-Католическомъ | приходскомъ костелѣ окрещено ди- | тя по имени Антонъ Ксен- | дзомъ Доминикомъ Кузьминскимъ | настоятелемъ онаго костела съ | совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости | Викентія и Людвики изъ | Мазярскихъ[?] Шостаковъ за- | конныхъ супруговъ сынъ | родившійся сего года и м-ца | четырнадцатаго дня въ м. | Городкѣ", "Воспріемниками были: | Антонъ Оржехов- | скій[?] съ Марьянною | Франциска Загур- | скаго супругой."],
+   "data": "1906-06-14",
+   "data_aktu": "1906-06-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Szostak", "", "", "", ""],
+    ["ojciec", "Wincenty", "Szostak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Ludwika", "Szostak", "Maziarska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Orzechowski", "", "", "", ""],
+    ["chrzestna", "Marianna", "Zagórska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Maziarska) i nazwisko chrzestnego (Orzechowski)."
+  },
+  {
+   "typ": "U",
+   "nr": "224",
+   "str": [91, 92],
+   "margines": "Гнаповъ[?].",
+   "kolumny": ["", "117.", "20. Іюня.", "23. Іюня."],
+   "tekst": ["Тысяча девятьсотъ шестого года | Іюня двадцать третьяго дня въ Го- | родокскомъ Римско-Католическомъ | приходскомъ костелѣ окрещено | дитя по имени Марьянна Ксен- | дзомъ Доминикомъ Кузьминскимъ | настоятелемъ онаго костела съ со- | вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости | Станислава и Ѳеклы[?] изъ | Лихняровскихъ[?] Гнаповъ[?] | законныхъ супруговъ дочь | родившаяся сего года и м-ца | двадцатаго дня въ с. Горны- | водахъ[?].", "Воспріемниками были: | Маркъ Городецъ[?] | съ Марьянною | Луки Касправши- | на[?] супругой."],
+   "data": "1906-06-20",
+   "data_aktu": "1906-06-23",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Marianna", "Gnap", "", "", "", ""],
+    ["ojciec", "Stanisław", "Gnap", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Tekla", "Gnap", "Lichniarowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Marek", "Horodec", "", "", "", ""],
+    ["chrzestna", "Marianna", "Kasprawszyn", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem na lewej stronie, ze strzałką do tego wpisu: «видано спр. о рожд. N 617 9/XII-66 г.» (wydano zaświadczenie o urodzeniu; miesiąc niepewny). Imię dziecka podkreślone na czerwono. Niepewne odczyty: nazwisko rodziny (Gnap), imię matki (Tekla), nazwisko panieńskie matki (Lichniarowska), nazwiska chrzestnych (Horodec, Kasprawszyn) oraz miejsce urodzenia (zapis wygląda na «Горныводахъ», być może Czarnowody)."
+  },
+  {
+   "typ": "U",
+   "nr": "225",
+   "str": [91, 92],
+   "margines": "Шатурскихъ[?].",
+   "kolumny": ["", "118.", "18. Іюня", "23. Іюня"],
+   "tekst": ["Тысяча девятьсотъ шестого года | Іюня двадцать третьяго дня въ Го- | родокскомъ Римско-Католическомъ | приходскомъ костелѣ окрещено ди- | тя по имени Анна Ксендзомъ | Доминикомъ Кузьминскимъ | настоятелемъ онаго костела съ | совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской воло- | сти Іосифа и Геронимы[?] | изъ Лисовскихъ Шатурскихъ[?] | законныхъ супруговъ дочь ро- | дившаяся сего года и м-ца | восемнадцатаго дня въ с. | Людвиковкѣ[?]", "Воспріемниками были | Юліянъ Доброгор- | скій съ Еленою[?] | Ивана Старука[?] | супругой."],
+   "data": "1906-06-18",
+   "data_aktu": "1906-06-23",
+   "miejsce": "Ludwikówka",
+   "osoby": [
+    ["dziecko", "Anna", "Szaturska", "", "", "", ""],
+    ["ojciec", "Józef", "Szaturski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Hieronima", "Szaturska", "Lisowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Julian", "Dobrogórski", "", "", "", ""],
+    ["chrzestna", "Helena", "Staruk", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko rodziny (Szaturski, możliwe też Szamurski), imię matki (Hieronima), imię i nazwisko chrzestnej (Helena Staruk) oraz miejsce urodzenia (Ludwikówka). Karta przedziurawiona przy brzegu, bez większej utraty tekstu."
+  }
+ ],
+ "inne": ""
+}

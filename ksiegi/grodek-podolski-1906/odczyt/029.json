@@ -1,0 +1,106 @@
+{
+ "strony": [29, 30],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "66",
+   "str": [29, 30],
+   "margines": "Тютюниковъ",
+   "kolumny": ["", "31", "12", "13"],
+   "tekst": ["Тысяча девятьсотъ шестого года|февраля тринадцатого дня въ|Городокскомъ Римско-Католи-|ческомъ приходскомъ костелѣ окре-|щено дитя по имени Юлія ксен-|дзомъ Эразмомъ Чачковскимъ насто-|ятелемъ онаго костела съ соверше-|ніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Городокской волости|Стефана и Екатерины изъ|Боритовъ[?] Тютюниковъ за-|конныхъ супруговъ дочь родив-|шаяся сего года и м-ца двѣ-|надцатаго дня въ м. Городкѣ|сего прихода.", "Воспріемниками были:|Каспаръ Мазуровичъ|съ Петронелею[?]|Казимира Мазу-|ровича супругой"],
+   "data": "1906-02-12",
+   "data_aktu": "1906-02-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Tiutiunik", "", "", "", ""],
+    ["ojciec", "Szczepan", "Tiutiunik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Tiutiunik", "Boryt", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Kasper", "Mazurowicz", "", "", "", ""],
+    ["chrzestna", "Petronela", "Mazurowicz", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Боритовъ) odczytane niepewnie. Imię chrzestnej niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "67",
+   "str": [29, 30],
+   "margines": "Войцеховскихъ",
+   "kolumny": ["36", "", "12", "14"],
+   "tekst": ["Тысяча девятьсотъ шестого|года февраля четырнадцатаго дня|въ Городокскомъ Римско-Католиче-|скомъ приходскомъ костелѣ окре-|щено дитя по имени Владиславъ|ксендзомъ Эразмомъ Чачковскимъ|настоятелемъ онаго костела съ|совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской воло-|сти Петра и Маріянны изъ|Паіонковъ[?] Войцеховскихъ[?] за-|конныхъ супруговъ сынъ ро-|дившійся сего года и м-ца|двѣнадцатаго дня въ м.|Кузьминѣ сего прихода.", "Воспріемниками были|Людовикъ Жуков-|скій съ Павлиною|Михаила Войце-|ховскаго[?] супругой."],
+   "data": "1906-02-12",
+   "data_aktu": "1906-02-14",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Władysław", "Wojciechowski", "", "", "", ""],
+    ["ojciec", "Piotr", "Wojciechowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Wojciechowska", "Pajonk", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Ludwik", "Żukowski", "", "", "", ""],
+    ["chrzestna", "Paulina", "Wojciechowska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Паіонковъ) odczytane niepewnie. Nazwisko Wojciechowski wyraźne na marginesie, w kolumnie rodziców i u chrzestnej zapisane niewyraźnie."
+  },
+  {
+   "typ": "U",
+   "nr": "68",
+   "str": [29, 30],
+   "margines": "Миродюкъ[?]",
+   "kolumny": ["", "32", "6", "18"],
+   "tekst": ["Тысяча девятьсотъ шестого года|февраля восемьнадцатаго дня въ|Городокскомъ Римско-Католиче-|скомъ приходскомъ костелѣ окре-|щено дитя по имени Эмилія|ксендзомъ Эразмомъ Чачковскимъ|настоятелемъ онаго костела|съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Матѳія и Розаліи изъ Вен-|щиковъ[?] Мурокъовъ[?] законныхъ|супруговъ дочь родившаяся|сего года и м-ца шестого|дня въ м. Городкѣ сего прихо-|да.", "Воспріемниками бы-|ли: Францискъ По-|ковскій[?] съ Евгеніею|Николая Машкеви-|ча[?] супругой."],
+   "data": "1906-02-06",
+   "data_aktu": "1906-02-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Emilia", "Murok [?]", "", "", "", ""],
+    ["ojciec", "Maciej", "Murok [?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Murok [?]", "Wenszczyk [?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Pokowski [?]", "", "", "", ""],
+    ["chrzestna", "Eugenia", "Maszkiewicz [?]", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko dziecka wątpliwe: na marginesie jakby Миродюкъ, w kolumnie rodziców jakby Мурокъовъ; oba odczyty niepewne, sprawdzić ze skanem. Niepewne także nazwisko panieńskie matki i nazwiska chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "69",
+   "str": [29, 30],
+   "margines": "Скочеляс[?]",
+   "kolumny": ["37", "", "15", "19"],
+   "tekst": ["Тысяча девятьсотъ шестого года|февраля девятнадцатаго дня|въ Городокскомъ Римско-Като-|лическомъ приходскомъ костелѣ|окрещено дитя по имени|Алоизій ксендзомъ Эразмомъ|Чачковскимъ настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Ярмолинецкой воло-|сти Михаила и Елизаветы|изъ Скочилясовъ[?] Велчняковъ[?]|законныхъ супруговъ сынъ ро-|дившійся сего года и м-ца|пятнадцатаго дня въ с.|Жищинцахъ[?] сего прихода.", "Воспріемниками были:|Михаилъ Колацкій[?]|съ Юліею Іосифа|Велчняка[?] супругой"],
+   "data": "1906-02-15",
+   "data_aktu": "1906-02-19",
+   "miejsce": "Żyszczyńce [?]",
+   "osoby": [
+    ["dziecko", "Alojzy", "Wełczniak [?]", "", "", "", ""],
+    ["ojciec", "Michał", "Wełczniak [?]", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Elżbieta", "Wełczniak [?]", "Skoczylas", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Michał", "Kołacki [?]", "", "", "", ""],
+    ["chrzestna", "Julia", "Wełczniak [?]", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Na marginesie nazwisko Скочеляс, które w kolumnie rodziców stoi jako panieńskie matki (изъ Скочилясовъ); nazwisko ojca (Велчняковъ) odczytane niepewnie. Niepewne też nazwisko chrzestnego i nazwa wsi. Karta przedziurawiona, tekst nieznacznie uszkodzony."
+  },
+  {
+   "typ": "U",
+   "nr": "70",
+   "str": [29, 30],
+   "margines": "Войтовичовъ",
+   "kolumny": ["", "33", "17", "19"],
+   "tekst": ["Тысяча девятьсотъ шестого года|февраля девятнадцатаго дня|въ Городокскомъ Римско-Католи-|ческомъ приходскомъ костелѣ|окрещено дитя по имени Веро-|ника ксендзомъ Эразмомъ Чачков-|скимъ настоятелемъ онаго костела|съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Викентія и Терезы изъ|Корчаковъ[?] Войтовичовъ за-|конныхъ супруговъ дочь ро-|дившаяся сего года и м-ца|семьнадцатаго дня въ м. Город-|кѣ сего прихода.", "Воспріемниками были:|Францискъ Залуц-|кій[?] съ Доминикой|Казимира Залуц-|скаго[?] супругой."],
+   "data": "1906-02-17",
+   "data_aktu": "1906-02-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Weronika", "Wojtowicz", "", "", "", ""],
+    ["ojciec", "Wincenty", "Wojtowicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Teresa", "Wojtowicz", "Korczak [?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Załucki [?]", "", "", "", ""],
+    ["chrzestna", "Dominika", "Załucka [?]", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Początek nazwiska panieńskiego matki uszkodzony dziurą w karcie, odczyt Корчаковъ niepewny. Nazwisko chrzestnych (Залуцкій) niepewne."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [118, 119],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "286",
+   "str": [118, 119],
+   "margines": "Ганковъ.",
+   "kolumny": ["150.", "", "1. Сентября", "3."],
+   "tekst": ["Тысяча девятьсотъ шестого года|сентября третьяго дня въ Го-|родокскомъ Римско Католическом|приходскомъ костелѣ окрещено|дитя по имени Антонъ ксен-|дзомъ Доминикомъ Кузьминским|съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Василія и Антонины[?] изъ Си-|тарчуковъ[?] Ганковъ[?] зак. суп.|сынъ родившійся сего года и|м-ца перваго дня въ с. Лю-|дьиповкѣ[?]", "Воспріемниками были|Иванъ Яроцкій[?] съ|Елисаветою Лав-|рентія Ситарчука[?]|супругой."],
+   "data": "1906-09-01",
+   "data_aktu": "1906-09-03",
+   "miejsce": "Ludwipówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Ganków", "", "", "", ""],
+    ["ojciec", "Bazyli", "Ganków", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Ganków", "Sitarczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Jarocki", "", "", "", ""],
+    ["chrzestna", "Elżbieta", "Sitarczuk", "", "", "żona Wawrzyńca", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka i ojca (Ганковъ, może Гапковъ lub Галковъ; forma podstawowa może brzmieć Ganek/Ganko), imienia matki, jej nazwiska panieńskiego (Sitarczuk), nazwiska chrzestnego oraz nazwy wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "287",
+   "str": [118, 119],
+   "margines": "Дудовскихъ[?]",
+   "kolumny": ["", "137.", "1. Сентября", "3."],
+   "tekst": ["Тысяча девятьсотъ шестого года|сентября третьяго дня въ Городок-|скомъ Р. К. приходскомъ костелѣ окре|щено дитя по имени Марьян-|на ксендзомъ Доминикомъ Кузь-|минскимъ съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Купинской волости|Іосифа и Анны изъ Мазу-|ровъ[?] Дудовскихъ[?] законныхъ|суп. дочь родившаяся сего года|и м-ца перваго дня въ с.|Завадынцах", "Воспріемниками были|Францискъ Гранатъ[?]|съ Францишкою|Стефана Мазурука[?]|супругой."],
+   "data": "1906-09-01",
+   "data_aktu": "1906-09-03",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Marianna", "Dudowska", "", "", "", ""],
+    ["ojciec", "Józef", "Dudowski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Anna", "Dudowska", "Mazur", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Franciszek", "Granat", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Mazuruk", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: Дудовскихъ (Dudowski, może Dutkowski lub Dubowski), Мазуровъ (Mazur), Гранатъ (Granat) i Мазурука (Mazuruk, może Mazurczuk)."
+  },
+  {
+   "typ": "U",
+   "nr": "288",
+   "str": [118, 119],
+   "margines": "Бурликовъ[?]",
+   "kolumny": ["", "138.", "8. Сентября.", "10."],
+   "tekst": ["Тысяча девятьсотъ шестого года|сентября десятаго дня въ Горо-|докскомъ Р.К. приходскомъ косте-|лѣ окрещено дитя по имени|Марьянна[?] ксендзомъ Доми|никомъ Кузьминскимъ настоя-|телемъ онаго костела съ совер|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Антонія и Анны изъ Де-|несюковъ[?] Бурликовъ[?] зак. суп.|дочь родившаяся сего года|и м-ца восьмого дня въ с.|Людьиповкѣ[?]", "Воспріемниками были|Францискъ Бур-|ликъ[?] съ Франци-|скою Дударовою[?]|дѣвицею."],
+   "data": "1906-09-08",
+   "data_aktu": "1906-09-10",
+   "miejsce": "Ludwipówka",
+   "osoby": [
+    ["dziecko", "Marianna", "Burlik", "", "", "", ""],
+    ["ojciec", "Antoni", "Burlik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Burlik", "Denesiuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Burlik", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Dudar", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imię dziecka (Marianna, może Marcelina), nazwisko Бурликовъ (Burlik, może Burmik lub Burszik), nazwisko panieńskie matki (Denesiuk), nazwisko chrzestnej (Dudar) oraz nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "289",
+   "str": [118, 119],
+   "margines": "Голынскихъ[?]",
+   "kolumny": ["151.", "", "3. Сентября", "10."],
+   "tekst": ["Тысяча девятьсотъ шестого го-|да сентября десятаго дня въ|Городокскомъ Р.К. приходскомъ|костелѣ окрещено дитя по|имени Иванъ ксендзомъ Доми|никомъ Кузьминскимъ настоя-|телемъ онаго костела съ совер|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Ивана и Розаліи[?] изъ Вро-|новъ[?] Голынскихъ[?] зак.|суп. сынъ родившійся сего года|и м-ца третьяго дня въ м.|Городкѣ", "Воспріемниками были|Петръ Личняровскій[?]|съ Анною Ильниц|кою[?] дѣвицею."],
+   "data": "1906-09-03",
+   "data_aktu": "1906-09-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Hołyński", "", "", "", ""],
+    ["ojciec", "Jan", "Hołyński", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Hołyńska", "Wrona", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Liczniarowski", "", "", "", ""],
+    ["chrzestna", "Anna", "Ilnicka", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko Голынскихъ (Hołyński lub Golyński), imię matki (Rozalia) i jej nazwisko panieńskie (Wrona lub Wron), nazwiska chrzestnych (Liczniarowski, Ilnicka)."
+  },
+  {
+   "typ": "U",
+   "nr": "290",
+   "str": [118, 119],
+   "margines": "Грабовскихъ.",
+   "kolumny": ["152.", "", "3. Сентября", "10."],
+   "tekst": ["Тысяча девятьсотъ шестого|года сентября десятаго дня въ[?]|Городокскомъ Р.К. приходскомъ|костелѣ окрещено дитя по име-|ни Станиславъ ксендзомъ До-|миникомъ Кузьминскимъ на-|стоятелемъ онаго костела [...]|совершеніемъ всѣхъ обрядовъ таин-|ства.", "Крестьянъ Городокской волости|Ивана и Юзефы изъ Корча-|ковъ[?] Грабовскихъ зак. суп.|сынъ родившійся сего года|и м-ца третьяго дня въ|[...] Городкѣ", "Воспріемниками были|Карлъ Долинскій[?]|съ Юзефою До-|линскою[?]."],
+   "data": "1906-09-03",
+   "data_aktu": "1906-09-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Grabowski", "", "", "", ""],
+    ["ojciec", "Jan", "Grabowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Grabowska", "Korczak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Karol", "Doliński", "", "", "", ""],
+    ["chrzestna", "Józefa", "Dolińska", "", "", "", ""]
+   ],
+   "uwagi": "Karta przedziurawiona w dwóch miejscach, ubytki pojedynczych liter i krótkich słów. Niepewne odczytanie nazwiska panieńskiego matki (Korczak, może Korgak) i nazwiska chrzestnych (Doliński, może Domiński)."
+  }
+ ],
+ "inne": ""
+}

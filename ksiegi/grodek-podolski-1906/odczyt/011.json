@@ -1,0 +1,106 @@
+{
+ "strony": [11, 12],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "20",
+   "str": [11, 12],
+   "margines": "Дашкевичъ",
+   "kolumny": ["", "10", "5", "17"],
+   "tekst": ["Тысяча девятьсотъ шестого года|января семьнадцатаго дня въ Горо|докскомъ Римско-Католическомъ|приходскомъ костелѣ окрещено дитя|по имени Ирена ксендзомъ Боле|славомъ Савицкимъ викаріемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Дворянъ Іосифа и Елены изъ|Красюковъ Дашкевичовъ закон|ныхъ супруговъ дочь родившая|ся тысяча девятьсотъ пята|го года Декабря пятаго дня|въ м. Купинѣ сего прихода.", "Воспріемниками бы|ли: Дворянинъ Іосифъ|Скотницкій[?] съ Ма|ріею Лещинской|дѣвицей."],
+   "data": "1905-12-05",
+   "data_aktu": "1906-01-17",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Irena", "Daszkiewicz", "", "", "", ""],
+    ["ojciec", "Józef", "Daszkiewicz", "", "", "szlachcic", ""],
+    ["matka", "Helena", "Daszkiewicz", "Krasiuk", "", "szlachcianka", ""],
+    ["chrzestny", "Józef", "Skotnicki", "", "", "szlachcic", ""],
+    ["chrzestna", "Maria", "Leszczyńska", "", "", "panna", ""],
+    ["ksiądz", "Bolesław", "Sawicki", "", "", "wikariusz", "Gródek"]
+   ],
+   "uwagi": "Urodzona w grudniu 1905, ochrzczona w styczniu 1906. Nazwisko chrzestnego (Skotnicki) odczytane niepewnie. Na lewym marginesie znak ptaszka."
+  },
+  {
+   "typ": "U",
+   "nr": "21",
+   "str": [11, 12],
+   "margines": "Пискоржовъ[?]",
+   "kolumny": ["11", "", "14", "19"],
+   "tekst": ["Тысяча девятьсотъ шестого го|да января девятнадцатаго дня|въ Городокскомъ Римско-Католи|ческомъ приходскомъ костелѣ|окрещено дитя по имени Мар-|целъ[?] ксендзомъ Эразмомъ Чач-|ковскимъ настоятелемъ онаго|костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Городокской волости|Ѳомы и Агнесы изъ Шкавро|ковъ[?] Пискоржовъ[?] законныхъ|супруговъ сынъ родившійся се|го года и м-ца четвернадца|таго дня въ м. Городкѣ сего|прихода.", "Воспріемниками были:|Иванъ Чарнецкій съ|Петронелею Павла|Цисельскаго[?] супру|гой."],
+   "data": "1906-01-14",
+   "data_aktu": "1906-01-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marceli", "Piskorz", "", "", "", ""],
+    ["ojciec", "Tomasz", "Piskorz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Piskorz", "Szkawrok", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Czarnecki", "", "", "", ""],
+    ["chrzestna", "Petronela", "Cisielska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: Piskorz (może Piskorż), nazwisko panieńskie matki Szkawrok (może Szkawron), chrzestna Cisielska. Końcówka imienia dziecka (Марцелъ / Марцелій) niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "22",
+   "str": [11, 12],
+   "margines": "Бабіевой[?]",
+   "kolumny": ["", "11", "19", "22"],
+   "tekst": ["Тысяча девятьсотъ шестого|года января двадцать второго|дня въ Городокскомъ Римско-Като-|лическомъ приходскомъ костелѣ|окрещено дитя по имени Анеля[?]|ксендзомъ Эразмомъ Чачковскимъ|настоятелемъ онаго костела съ|совершеніемъ всѣхъ обрядовъ таинства.", "Крестьянки Купинской волости|Людовики Николаевой Ба-|біевой[?] дѣвки незамужней дочь|родившаяся сего года и м-ца|девятнадцатаго дня въ м.|Купинѣ сего прихода.", "Воспріемниками были|Антонъ Бѣлляр-|скій[?] съ Анастасіею|Іакима Пашки[?]|супругой."],
+   "data": "1906-01-19",
+   "data_aktu": "1906-01-22",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Aniela", "Babij", "", "", "", ""],
+    ["matka", "Ludwika", "Babij", "", "", "włościanka, panna, córka Mikołaja", "gmina Kupin"],
+    ["chrzestny", "Antoni", "Bilarski", "", "", "", ""],
+    ["chrzestna", "Anastazja", "Paszka", "", "", "żona Joachima", ""]
+   ],
+   "uwagi": "Dziecko nieślubne, ojca nie podano. Niepewne odczytanie: imię dziecka (Анеля), nazwisko matki (Бабіевой; Babij, może Babijowa), nazwiska chrzestnych Bilarski i Paszka."
+  },
+  {
+   "typ": "U",
+   "nr": "23",
+   "str": [11, 12],
+   "margines": "Мироньовъ[?]",
+   "kolumny": ["", "12", "20", "22"],
+   "tekst": ["Тысяча девятьсотъ шестого|года января двадцать второго дня|въ Городокскомъ Римско-Католи-|ческомъ приходскомъ костелѣ окре|щено дитя по имени Агнеса ксен|дзомъ Эразмомъ Чачковскимъ насто|ятелемъ онаго костела съ соверше|ніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Городокской волости|Іосифа и Юліи изъ Малец-|кихъ[?] Мироньовъ[?] законныхъ|супруговъ дочь родившаяся се|го года и м-ца двадцатаго дня|въ м. Городкѣ сего прихода.", "Воспріемниками бы-|ли: Николай Малец-|кій[?] съ Агнесой Ка-|спара Мацѣяшки[?]|супругой."],
+   "data": "1906-01-20",
+   "data_aktu": "1906-01-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Miroń", "", "", "", ""],
+    ["ojciec", "Józef", "Miroń", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Miroń", "Malecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Malecki", "", "", "", ""],
+    ["chrzestna", "Agnieszka", "Maciaszka", "", "", "żona Kaspra", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: Miroń, Malecki/Malecka (może Mańcucki lub podobne), chrzestna Maciaszka (może Maciaszek). Karta uszkodzona (dziury) przy końcu tekstu chrztu."
+  },
+  {
+   "typ": "U",
+   "nr": "24",
+   "str": [11, 12],
+   "margines": "Думиховъ[?]",
+   "kolumny": ["12", "", "18", "22"],
+   "tekst": ["Тысяча девятьсотъ шестого года ян|варя двадцать второго дня въ Го-|родокскомъ Римско-Католическомъ|приходскомъ костелѣ окрещено [...]|тя по имени Николай ксендзомъ|Эразмомъ Чачковскимъ настояте|лемъ онаго костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Городокской волости|Ѳеодора и Гонораты изъ|Совкатыхъ[?] Думиховъ[?] закон|ныхъ супруговъ сынъ родив-|шійся сего года и м-ца восемь|надцатаго дня въ с. Лопушнѣ[?]|сего прихода.", "Воспріемниками были:|Ѳома Ющишинъ[?]|съ Францискою|Луки Бѣлецкаго[?]|супругой."],
+   "data": "1906-01-18",
+   "data_aktu": "1906-01-22",
+   "miejsce": "Łopuszna",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Dumich", "", "", "", ""],
+    ["ojciec", "Teodor", "Dumich", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Honorata", "Dumich", "Sowkata", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Tomasz", "Juszczyszyn", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Bielecka", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko Dumich (może Dunich), nazwisko panieńskie matki (Совкатыхъ, może Сохатыхъ lub Сорокатыхъ), chrzestni Juszczyszyn i Bielecka, miejsce urodzenia Łopuszna. Karta uszkodzona: dziura w słowie „дитя” na str. 11 i przy słowie „законныхъ” na str. 12."
+  }
+ ],
+ "inne": ""
+}

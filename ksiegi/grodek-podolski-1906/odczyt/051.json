@@ -1,0 +1,106 @@
+{
+ "strony": [51, 52],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "121",
+   "str": [51, 52],
+   "margines": "Рудницкихъ",
+   "kolumny": ["", "63.", "26.", "3."],
+   "tekst": ["Тысяча девятьсотъ шестого го|да Апрѣля третьяго дня въ Горо|докскомъ Римско-Католическомъ|приходскомъ костелѣ окрещено ди-|тя по имени Адель ксендзомъ|Ксаверіемъ Березою съ соверше-|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской волости|Частана[?] и Екатерины изъ|Собковичовъ Рудницкихъ зак.|супруговъ дочь родившаяся сего|года марта двадцать ше-|стого дня въ с. Бедриковцахъ[?]", "Воспріемниками были:|Иванъ Навроцкій[?] съ|Гоноратою Пе-|тра Кохиры[?] супру|гой."],
+   "data": "1906-03-26",
+   "data_aktu": "1906-04-03",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Adela", "Rudnicka", "", "", "", ""],
+    ["ojciec", "Kajetan", "Rudnicki", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Katarzyna", "Rudnicka", "Sobkowicz", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Nawrocki", "", "", "", ""],
+    ["chrzestna", "Honorata", "Kochira", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem pod numerem: \"споч[?] 98[?] | № 1941043 | 13/VI-1964 г.\", a pod datami przeliczenie na nowy styl: 8/IV i 16/IV. Imię ojca odczytane niepewnie (Частана lub Кастана, zapewne Kajetan). Niepewne nazwiska chrzestnych: Навроцкій i Кохиры. Niepewna nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "122",
+   "str": [51, 52],
+   "margines": "Качоровскихъ",
+   "kolumny": ["", "64.", "20", "3"],
+   "tekst": ["Тысяча девятьсотъ шестого|года Апрѣля третьяго дня въ|Городокскомъ Римско Католиче-|скомъ приходскомъ костелѣ окре-|щено дитя по имени Марьянна|ксендзомъ Ксаверіемъ Березою съ со|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Игнатія и Чеславы[?] изъ Чай-|ковскихъ Качоровскихъ закон-|ныхъ супруговъ дочь родившая|ся сего года марта двад-|цатаго дня въ с. Жищинцахъ", "Воспріемниками были|Иванъ Свитана[?] съ|Марьянною Пе-|тра Ковальскаго|супругой."],
+   "data": "1906-03-20",
+   "data_aktu": "1906-04-03",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Marianna", "Kaczorowska", "", "", "", ""],
+    ["ojciec", "Ignacy", "Kaczorowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Czesława", "Kaczorowska", "Czajkowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Świtana", "", "", "", ""],
+    ["chrzestna", "Marianna", "Kowalska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewne: imię matki (Чеславы) i nazwisko chrzestnego (Свитана)."
+  },
+  {
+   "typ": "U",
+   "nr": "123",
+   "str": [51, 52],
+   "margines": "Зѣлинскихъ[?]",
+   "kolumny": ["", "65.", "20.", "3"],
+   "tekst": ["Тысяча девятьсотъ шестого|года Апрѣля третьяго дня|въ Городокскомъ Римско-Като-|лическомъ приходскомъ костелѣ|окрещено дитя по имени|Ядвига ксендзомъ Ксаве-|ріемъ Березою съ совершеніемъ|всѣхъ обрядовъ таинства.", "Мѣщанъ Города Варшавы|Юлія и Янины[?] изъ Пруси-|новскихъ[?] Зѣлинскихъ[?] закон|ныхъ супруговъ дочь родивша|яся тысяча девятьсотъ пятаго|года Ноября двадцатаго дня въ|м. Городкѣ", "Воспріемниками были|Михаилъ Синховскій[?]|съ Мартиною Ры-|бинскою."],
+   "data": "1905-11-20",
+   "data_aktu": "1906-04-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jadwiga", "Zielińska", "", "", "", ""],
+    ["ojciec", "Juliusz", "Zieliński", "", "", "mieszczanin", "Warszawa"],
+    ["matka", "Janina", "Zielińska", "Prusinowska", "", "mieszczanka", "Warszawa"],
+    ["chrzestny", "Michał", "Sinchowski", "", "", "", ""],
+    ["chrzestna", "Martyna", "Rybińska", "", "", "", ""]
+   ],
+   "uwagi": "Dziecko urodzone w listopadzie 1905, ochrzczone w kwietniu 1906. Niepewne: nazwisko rodziny (Зѣлинскихъ), imię matki (Янины), jej nazwisko panieńskie (Прусиновскихъ) i nazwisko chrzestnego (Синховскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "124",
+   "str": [51, 52],
+   "margines": "Медынскихъ",
+   "kolumny": ["59.", "", "31.", "3."],
+   "tekst": ["Тысяча девятьсотъ шесто-|го года Апрѣля третьяго|дня въ Городокскомъ Римско-|Католическомъ приходскомъ|костелѣ окрещено дитя|по имени Николай ксен-|дзомъ Ксаверіемъ Березою|съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Ярмолинецкой волости|Игнатія и Марцелины изъ|Вержбицкихъ Медынскихъ|законныхъ супруговъ сынъ роди|вшійся сего года марта три|дцать перваго дня въ Олексин|цѣ-Подлѣсномъ", "Воспріемниками были|Михаилъ Медынскій|съ Марьянною Ста|нислава Сцеле-|стинскаго[?] супру-|гой."],
+   "data": "1906-03-31",
+   "data_aktu": "1906-04-03",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Medyński", "", "", "", ""],
+    ["ojciec", "Ignacy", "Medyński", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Marcelina", "Medyńska", "Wierzbicka", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Michał", "Medyński", "", "", "", ""],
+    ["chrzestna", "Marianna", "Scelestyńska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Сцелестинскаго) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "125",
+   "str": [51, 52],
+   "margines": "Піотровскихъ",
+   "kolumny": ["", "66.", "4.", "3."],
+   "tekst": ["Тысяча девятьсотъ шестого|года Апрѣля третьяго д[...]|въ Городокскомъ Римско-Като|лическомъ приходскомъ косте-|лѣ окрещено дитя по име-|ни Казимира ксендзомъ|Ксаверіемъ Березою съ сов[...]|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Ярмолинецкой воло-|сти Іосифа и Елены изъ|Яблонскихъ Піотровскихъ|законныхъ супруговъ дочь ро-|дившаяся сего года марта|четвертаго дня въ с. Олек-|синцѣ Подлѣсномъ", "Воспріемниками были|Станиславъ Піотров-|скій съ Юзефою|Виктора Паньковъ[?]|супругой."],
+   "data": "1906-03-04",
+   "data_aktu": "1906-04-03",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Kazimiera", "Piotrowska", "", "", "", ""],
+    ["ojciec", "Józef", "Piotrowski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Helena", "Piotrowska", "Jabłońska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Stanisław", "Piotrowski", "", "", "", ""],
+    ["chrzestna", "Józefa", "Pańków", "", "", "żona Wiktora", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Паньковъ) odczytane niepewnie. Końce dwóch wierszy na lewej stronie zasłonięte spinaczem lub uszkodzone."
+  }
+ ],
+ "inne": ""
+}

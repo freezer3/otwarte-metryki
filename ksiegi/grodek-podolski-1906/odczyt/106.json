@@ -1,0 +1,106 @@
+{
+ "strony": [106, 107],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "256",
+   "str": [106, 107],
+   "margines": "Иваницкихъ.[?]",
+   "kolumny": ["130.", "", "11. Августа", "13."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Августа тринадцатаго дня въ Го-|родокскомъ Римско-Католическомъ|приходскомъ костелѣ окрещено|дитя по имени Иванъ Ксендзомъ|Доминикомъ Кузьминскимъ на-|стоятелемъ оного костела съ совер-|шеніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Кузьминской волости|Францишка и Ядвиги[?] изъ|Янковскихъ Иваницкихъ[?]|законныхъ супруговъ сынъ ро-|дившійся сего года и м-ца оди-|надцатаго дня въ м. Кузьминѣ", "Воспріемниками были:|Станиславъ Сельскій[?]|съ Анною Іосифа|Садурскаго супру-|гой."],
+   "data": "1906-08-11",
+   "data_aktu": "1906-08-13",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Jan", "Iwanicki", "", "", "", ""],
+    ["ojciec", "Franciszek", "Iwanicki", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Jadwiga", "Iwanicka", "Jankowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Stanisław", "Sielski", "", "", "", ""],
+    ["chrzestna", "Anna", "Sadurska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko Iwanicki odczytane z wątpliwością (margines i kolumna rodziców niewyraźne); niepewne także imię matki (Jadwiga) i nazwisko chrzestnego (Sielski)."
+  },
+  {
+   "typ": "U",
+   "nr": "257",
+   "str": [106, 107],
+   "margines": "Шкавроновъ.",
+   "kolumny": ["131.", "", "12. Августа", "15."],
+   "tekst": ["Тысяча девятьсотъ шестого года Ав-|густа пятнадцатаго дня въ Горо-|докскомъ Римско-Католическомъ|приходскомъ костелѣ окрещено|дитя по имени Карлъ Ксендзомъ|Доминикомъ Кузьминскимъ насто-|ятелемъ оного костела съ совер-|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Яська[?] и Анны изъ Гульковъ|Шкавроновъ законныхъ су-|пруговъ сынъ родившійся се-|го года и м-ца двѣнадца-|таго дня въ м. Городкѣ.", "Воспріемниками были:|Францъ Гулька|съ Анною Писко-|рожовою.[?]"],
+   "data": "1906-08-12",
+   "data_aktu": "1906-08-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Karol", "Szkawron", "", "", "", ""],
+    ["ojciec", "Jan", "Szkawron", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Szkawron", "Gulka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Gulka", "", "", "", ""],
+    ["chrzestna", "Anna", "Piskoroż", "", "", "", ""]
+   ],
+   "uwagi": "Imię ojca bardzo niepewne (odczytane jako „Яська”, stąd Jan). Nazwisko chrzestnej (Piskoroż) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "258",
+   "str": [106, 107],
+   "margines": "Бурликовъ.[?]",
+   "kolumny": ["", "127.", "12. Августа", "15."],
+   "tekst": ["Тысяча девятьсотъ шестого года Ав-|густа пятнадцатаго дня въ Горо-|докскомъ Римско-Католическомъ|приходскомъ костелѣ окрещено ди-|тя по имени Цецилія Ксендзомъ|Доминикомъ Кузьминскимъ на-|стоятелемъ оного костела съ совер-|шеніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Городокской волости|Францишка и Елены[?] изъ|Бурликовъ[?] Бурликовъ[?]|законныхъ супруговъ дочь ро-|дившаяся сего года и м-ца|двѣнадцатаго дня въ м.|Городкѣ", "Воспріемниками были|Николай Бурликъ[?]|съ Анною Анто-|на Гульки супру-|гой."],
+   "data": "1906-08-12",
+   "data_aktu": "1906-08-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Cecylia", "Burlik", "", "", "", ""],
+    ["ojciec", "Franciszek", "Burlik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Helena", "Burlik", "Burlik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Burlik", "", "", "", ""],
+    ["chrzestna", "Anna", "Gulka", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: Burlik, możliwe też Burtik lub Burtnik; nazwisko panieńskie matki zapisane tak samo jak nazwisko ojca. Imię matki (Helena) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "259",
+   "str": [106, 107],
+   "margines": "Гвоздзевичовъ[?]",
+   "kolumny": ["132.", "", "10. Августа.", "15."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Августа пятнадцатаго дня въ Го-|родокскомъ Римско-Католическомъ|приходскомъ костелѣ окрещено|дитя по имени Антонъ Ксен-|дзомъ Доминикомъ Кузьминскимъ|настоятелемъ оного костела съ совер-|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Купинской волости|Ивана и Маріи изъ Старо-|жинскихъ[?] Гвоздзякевичовъ[?]|законныхъ супруговъ сынъ ро-|дившійся сего года и м-ца|десятаго дня въ м. Купинѣ", "Воспріемниками были:|Иванъ Гвоздзякевичъ[?]|съ Феликсою Си-|корковою.[?]"],
+   "data": "1906-08-10",
+   "data_aktu": "1906-08-15",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Antoni", "Gwoździakiewicz", "", "", "", ""],
+    ["ojciec", "Jan", "Gwoździakiewicz", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Maria", "Gwoździakiewicz", "Starożyńska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Jan", "Gwoździakiewicz", "", "", "", ""],
+    ["chrzestna", "Feliksa", "Sikorka", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie wygląda na krótsze (Гвоздзевичовъ) niż w kolumnie rodziców (Гвоздзякевичовъ); przyjęto formę z kolumny rodziców. Niepewne nazwisko panieńskie matki (Starożyńska, możliwe Starzyńska) i nazwisko chrzestnej (Sikorka)."
+  },
+  {
+   "typ": "U",
+   "nr": "260",
+   "str": [106, 107],
+   "margines": "Гыровъ.[?]",
+   "kolumny": ["133.", "1", "15. Августа", "16."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Августа шестнадцатаго дня|въ Городокскомъ Римско-Католическомъ|приходскомъ костелѣ окрещено ди-|тя по имени Петръ[?] Ксендзомъ|Доминикомъ Кузьминскимъ на-|стоятелемъ оного костела съ совер-|шеніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Городокской волости|Юстина[?] и Ольги изъ Зали-|пиковъ[?] Гыровъ[?] законныхъ|супруговъ сынъ родившійся|сего года и м-ца пятнадцата-|го дня въ м. Городкѣ.", "Воспріемниками были:|Антонъ Гурецкій[?]|съ Францишкою|Іосифа Николаева[?]|супругой."],
+   "data": "1906-08-15",
+   "data_aktu": "1906-08-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Piotr", "Gyr", "", "", "", ""],
+    ["ojciec", "Justyn", "Gyr", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Olga", "Gyr", "Zalipik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Gurecki", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Nikołajew", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko rodziny bardzo niepewne (Гыровъ lub podobne). Niepewne także: imię dziecka (Piotr), imię ojca (Justyn), nazwisko panieńskie matki (Zalipik) oraz nazwiska chrzestnych. W kolumnie płci żeńskiej stoi „1”, choć zapis dotyczy syna. Dziury w papierze przy zszyciu."
+  }
+ ],
+ "inne": ""
+}

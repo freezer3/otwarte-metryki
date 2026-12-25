@@ -1,0 +1,106 @@
+{
+ "strony": [154, 155],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "376",
+   "str": [154, 155],
+   "margines": "Запрскихъ[?]",
+   "kolumny": ["198", "", "8 Ноября", "18 Ноября"],
+   "tekst": ["Тысяча девятьсотъ шестого го-|да Ноября восемьнадцатаго дня|въ Городокскомъ Р.К. приходскомъ ко-|стелѣ окрещено дитя по имени|Владиславъ Кс. Станиславомъ|Доманевскимъ викарнымъ онаго|костела со совершеніемъ всѣхъ|обрядовъ таинства.-", "Крестьянъ Городокской волости|Антона и Екатерины изъ|Грабовскихъ Запрскихъ[?] зак.|суп. сынъ родившійся сего го-|да и м-ца восьмого дня въ|М. Городкѣ.-", "Воспріемниками были|Доминикъ Жилов-[?]|скій съ Екатериною|Антона Ольнь-[?]|скаго супругой.-"],
+   "data": "1906-11-08",
+   "data_aktu": "1906-11-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław", "Zaprski", "", "", "", ""],
+    ["ojciec", "Antoni", "Zaprski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Zaprska", "Grabowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Dominik", "Żyłowski", "", "", "", ""],
+    ["chrzestna", "Katarzyna", "Olńska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Запрскихъ, być może Запурскихъ lub Запѣрскихъ (Zapurski / Zapierski). Nazwiska chrzestnych niepewne: Жиловскій (Żyłowski), Ольньскаго (może Olński, Oleński lub Osiński)."
+  },
+  {
+   "typ": "U",
+   "nr": "377",
+   "str": [154, 155],
+   "margines": "Пацановъ.",
+   "kolumny": ["199", "", "9 Ноября", "19 Ноября"],
+   "tekst": ["Тысяча девятьсотъ шестого|года Ноября девятнадцатаго|дня въ Городокскомъ Р.К. приход-|скомъ костелѣ окрещено дитя|по имени Марцелій Кс. Ста-|ниславомъ Доманевскимъ ви-|карнымъ онаго костела съ совер-|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Іосифа и Юліи изъ Шубин-[?]|скихъ Пацановъ зак. суп.|сынъ родившійся сего года и|м-ца девятаго дня въ М.|Городкѣ.-", "Воспріемниками были|Марцелій Баранъ|съ Каролиною Ста-|нислава Сокаль-[?]|скаго супругой.-"],
+   "data": "1906-11-09",
+   "data_aktu": "1906-11-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marceli", "Pacan", "", "", "", ""],
+    ["ojciec", "Józef", "Pacan", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Pacan", "Szubińska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Marceli", "Baran", "", "", "", ""],
+    ["chrzestna", "Karolina", "Sokalska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Шубинскихъ) i nazwiska chrzestnej (Сокальскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "378",
+   "str": [154, 155],
+   "margines": "Барановъ.",
+   "kolumny": ["200", "", "14 Ноября", "19 Ноября"],
+   "tekst": ["Тысяча девятьсотъ шестого го-|да Ноября девятнадцатаго|дня въ Городокскомъ Р.К. приход-|скомъ костелѣ окрещено дитя|по имени Станиславъ Кс.|Станиславомъ Доманевскимъ|викарнымъ онаго костела съ со-|вершеніемъ всѣхъ обрядовъ таинс[...]", "Крестьянъ Городокской волости|Людвика и Станиславы изъ|Рацибуржинскихъ[?] Барановъ|зак. суп. сынъ родившійся се-|го года и м-ца четырнад-|цатаго дня въ М. Городкѣ", "Воспріемниками были|Брониславъ Раци-|буржинскій[?] съ|Юліею Крочакъ[?]|дѣвицею.-"],
+   "data": "1906-11-14",
+   "data_aktu": "1906-11-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Baran", "", "", "", ""],
+    ["ojciec", "Ludwik", "Baran", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Stanisława", "Baran", "Raciburzyńska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Bronisław", "Raciburzyński", "", "", "", ""],
+    ["chrzestna", "Julia", "Kroczak", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: Рацибуржинскій (może Raciborzyński) i Крочакъ (może Krogak)."
+  },
+  {
+   "typ": "U",
+   "nr": "379",
+   "str": [154, 155],
+   "margines": "Снигурскихъ[?]",
+   "kolumny": ["1[?]", "179", "19 Ноября", "19 Ноября"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Ноября девятнадцатаго дня въ|Городокскомъ Р.К. приходскомъ ко-|стелѣ окрещено дитя по име-|ни Брониславъ[?] Кс. Станисла-|вомъ Доманевскимъ Викар-|нымъ онаго костела съ соверше-|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Феликса и Марьяны изъ|Пачосиковъ[?] Снигурскихъ[?] зак.|суп. дочь родившаяся сего го-|да и м-ца девятнадцатаго|дня въ М. Городкѣ.-", "Воспріемниками были|Григорій[?] Запрскій[?]|съ Анною Людви-|ка Снигурскаго[?] су-|пругой.-"],
+   "data": "1906-11-19",
+   "data_aktu": "1906-11-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisława", "Snigurski", "", "", "", ""],
+    ["ojciec", "Feliks", "Snigurski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Snigurska", "Pachosik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Grzegorz", "Zaprski", "", "", "", ""],
+    ["chrzestna", "Anna", "Snigurska", "", "", "żona Ludwika", ""]
+   ],
+   "uwagi": "Sprzeczność co do płci: w tekście chrztu imię wygląda na męskie Брониславъ, lecz w kolumnie rodziców zapisano «дочь родившаяся», a wpis policzono wśród dziewcząt (179); przyjęto Bronisława. W kolumnie płci męskiej niejasny znak lub cyfra. Niepewne nazwiska: Снигурскихъ (może Smagurski), Пачосиковъ (Paczosik / Pachosik), Запрскій (może Zapurski / Zapierski); niepewne też imię chrzestnego."
+  },
+  {
+   "typ": "U",
+   "nr": "380",
+   "str": [154, 155],
+   "margines": "Пайдкановъ[?]",
+   "kolumny": ["201", "", "19 Ноября", "19 Ноября"],
+   "tekst": ["Тысяча девятьсотъ шестого|года Ноября девятнадцатаго|дня въ Городокскомъ Р.К. при-|ходскомъ кладбищенскомъ[?]|костелѣ окрещено дитя по|имени Адольфъ Кс. Ста-|ниславомъ Доманевскимъ|викарнымъ онаго костела съ совер-|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской воло-|сти Франциска и Петро-|нилы[?] изъ Островскихъ[?] Пай-[?]|[...]ановъ зак. суп. сынъ ро-|дившійся сего года и м-ца|девятнадцатаго дня въ|М. Городкѣ.-", "Воспріемниками были|Антонъ Горискій[?]|съ Теклею[?] Ивана|Жиловскаго[?] су-|пругой.-"],
+   "data": "1906-11-19",
+   "data_aktu": "1906-11-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adolf", "Pajdkan", "", "", "", ""],
+    ["ojciec", "Franciszek", "Pajdkan", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Petronela", "Pajdkan", "Ostrowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Goriski", "", "", "", ""],
+    ["chrzestna", "Tekla", "Żyłowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców bardzo niepewne: na marginesie Пайдкановъ (może Пайдхановъ), w kolumnie rodziców częściowo zniszczone dziurą w papierze. Niepewne także: Островскихъ, Горискій (może Górski), Теклею, Жиловскаго oraz słowo «кладбищенскомъ»."
+  }
+ ],
+ "inne": ""
+}

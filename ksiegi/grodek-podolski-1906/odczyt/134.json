@@ -1,0 +1,106 @@
+{
+ "strony": [134, 135],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "326",
+   "str": [134, 135],
+   "margines": "Бурликовъ[?]",
+   "kolumny": ["", "154", "5 Октября", "8"],
+   "tekst": ["Тысяча девятьсотъ шестого|года октября восьмого дня въ Го-|родокскомъ Рк. приходскомъ косте-|лѣ окрещено дитя по имени|Анна кс. Станиславомъ До-|маневскимъ викаріемъ онаго ко-|стела съ совершеніемъ всѣхъ обря-|довъ таинства.", "Крестьянъ Городокской волости|Адама и Гонораты изъ|Воробьевъ Бурликовъ[?] зак.|суп. дочь родившаяся сего го-|да и м-ца пятаго дня въ|с. Людвиковкѣ[?].–", "Воспріемниками были|Лука Сокальскій съ|Францишкою|Францишка Гаите-[?]|ка супругой.–"],
+   "data": "1906-10-05",
+   "data_aktu": "1906-10-08",
+   "miejsce": "Ludwikówka",
+   "osoby": [
+    ["dziecko", "Anna", "Burlik", "", "", "", ""],
+    ["ojciec", "Adam", "Burlik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Honorata", "Burlik", "Worobiew", "", "", ""],
+    ["chrzestny", "Łukasz", "Sokalski", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Gaitek", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i ojca niepewne (Бурликовъ, na marginesie pismo niewyraźne, może Бурликовъ lub podobne). Nazwisko rodowe matki zapisane „изъ Воробьевъ” – możliwa też forma Worobij / Wróbel. Nazwisko chrzestnej (Гаитека?) i nazwa wsi niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "327",
+   "str": [134, 135],
+   "margines": "Бнятарскихъ[?]",
+   "kolumny": ["", "155", "1 Октября", "8"],
+   "tekst": ["Тысяча девятьсотъ шестого го-|да октября восьмого дня въ Го-|родокскомъ Рк. приходскомъ ко-|стелѣ окрещено дитя по име-|ни Вероника кс. Станисла-|вомъ Доманевскимъ викаріемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Купинской волости|Станислава и Терессы изъ|Денесюковъ Бнятарскихъ[?]|зак. суп. дочь родившаяся|сего года и м-ца перваго дня|въ м. Купинѣ.–", "Воспріемниками были:|Андрей Денесюкъ|съ Терессою Анто-[?]|на Бнятарскаго[?]|супругой.."],
+   "data": "1906-10-01",
+   "data_aktu": "1906-10-08",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Weronika", "Bniatarska", "", "", "", ""],
+    ["ojciec", "Stanisław", "Bniatarski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Teresa", "Bniatarska", "Denesiuk", "", "", ""],
+    ["chrzestny", "Andrzej", "Denesiuk", "", "", "", ""],
+    ["chrzestna", "Teresa", "Bniatarska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i ojca niepewne (Бнятарскихъ, możliwe też Гнятарскихъ / Бинтарскихъ). Imię męża chrzestnej (Антона) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "328",
+   "str": [134, 135],
+   "margines": "Врублевскихъ[?]",
+   "kolumny": ["173", "", "21 Сентября", "8 Октября"],
+   "tekst": ["Тысяча девятьсотъ шестого го-|да октября восьмого дня въ Го-|родокскомъ Рк. приходскомъ ко-|стелѣ окрещено дитя по име-|ни Марьянъ кс. Станиславомъ|Доманевскимъ викаріемъ онаго|костела съ совершеніемъ всѣхъ|обрядовъ таинства.–", "Крестьянъ Фельштинской|волости Брониславы[?] и|Антонины изъ Грольскихъ[?]|Врублевскихъ[?] зак. суп. сынъ|родившійся сего года сентября|двадцать перваго дня въ м.|Городкѣ.–", "Воспріемниками были|Францискъ Вруб-|левскій[?] съ Павли-|ною Грольскою[?]|дѣвицею.–"],
+   "data": "1906-09-21",
+   "data_aktu": "1906-10-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marian", "Wróblewski", "", "", "", ""],
+    ["ojciec", "Bronisław", "Wróblewski", "", "", "włościanin", "gmina Felsztyn"],
+    ["matka", "Antonina", "Wróblewska", "Grolska", "", "", ""],
+    ["chrzestny", "Franciszek", "Wróblewski", "", "", "", ""],
+    ["chrzestna", "Paulina", "Grolska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i ojca niepewne (Врублевскихъ, możliwe też Выблевскихъ lub podobne). Nazwisko rodowe matki i chrzestnej niepewne (Грольскихъ, możliwe Гропскихъ / Гронскихъ). Końcówka imienia ojca niewyraźna."
+  },
+  {
+   "typ": "U",
+   "nr": "329",
+   "str": [134, 135],
+   "margines": "Марчуковъ",
+   "kolumny": ["174", "", "15 Октября", "15"],
+   "tekst": ["Тысяча девятьсотъ шестого года|октября пятнадцатаго дня въ Городок-|скомъ Рк. приходскомъ костелѣ окре-|щено дитя по имени Брониславъ|кс. Станиславомъ Доманевскимъ|викаріемъ онаго костела съ совер-|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской[?] волости|Францишка и Екатерины изъ|Кульковъ[?] Марчуковъ зак. суп.|сынъ родившійся сего года и|м-ца пятнадцатаго дня въ|с. Бедриковцахъ", "Воспріемниками были|Іосифъ Колода[?] съ|Юзефою Ивана|Марчука супру-|гой.–"],
+   "data": "1906-10-15",
+   "data_aktu": "1906-10-15",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Marczuk", "", "", "", ""],
+    ["ojciec", "Franciszek", "Marczuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Katarzyna", "Marczuk", "Kulek", "", "", ""],
+    ["chrzestny", "Józef", "Kołoda", "", "", "", ""],
+    ["chrzestna", "Józefa", "Marczuk", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko rodowe matki niepewne (Кульковъ, możliwa też forma Kulk / Kulka lub inna pierwsza litera). Nazwisko chrzestnego niepewne (Колода / Колюда). Nazwa gminy niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "330",
+   "str": [134, 135],
+   "margines": "Кушнинова[?]",
+   "kolumny": ["175", "", "9 Октября", "15"],
+   "tekst": ["Тысяча девятьсотъ шестого|года октября пятнадцатаго|дня въ Городокскомъ Рк. при-|ходскомъ костелѣ окрещено|дитя по имени Болеславъ|кс. Станиславомъ Доманев-|скимъ викаріемъ онаго косте-|ла съ совершеніемъ всѣхъ|обрядовъ таинства.–", "Крестьянъ Городокской волости|Францишка и Софіи изъ|Крушевскихъ Кушниновыхъ[?]|зак. суп. сынъ родившійся|сего года и м-ца девятаго|дня въ м. Городкѣ", "Воспріемниками были|Игнатій Шелестюкъ[?]|съ Анною Ивана|Овсяка[?] супругой.–"],
+   "data": "1906-10-09",
+   "data_aktu": "1906-10-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Kusznin", "", "", "", ""],
+    ["ojciec", "Franciszek", "Kusznin", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Zofia", "Kusznin", "Kruszewska", "", "", ""],
+    ["chrzestny", "Ignacy", "Szelestiuk", "", "", "", ""],
+    ["chrzestna", "Anna", "Owsiak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i ojca bardzo niepewne: na marginesie jakby Кушнинова / Кушнинска, w kolumnie rodziców Кушниновыхъ / Кишиневыхъ. Nazwisko rodowe matki (Крушевскихъ) oraz nazwiska chrzestnych (Шелестюкъ, Овсяка) niepewne. Drobne dziury w papierze na prawej stronie."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,101 @@
+{
+ "strony": [192, 193],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "41",
+   "str": [192],
+   "margines": "",
+   "kolumny": ["14."],
+   "tekst": ["… всотъ|шестого … Мая|четырнадцатаго|… Городокскомъ|… Ксендзъ|Гразнъ[?] Гачковскій[?]|настоятель онаго|костела|… 30 Апрѣля|… 7 мая …|11 Мая …|… 1906 года …", "Викентія Жуков-|скаго холостаго два|дцати семи лѣтъ|жителя м. Кузь-|мина съ Михали-|ною Высочинскою|дѣвицею двадца|ти пяти[?] лѣтъ житель|ницей Кузьминской|слободки Городок-|скаго костела|…", "Крестьянъ Нико-|лая и Екатерины|изъ Зелинскихъ|Жуковскихъ …|… Крестьянъ|Антона и Ане-|ли изъ Юрковскихъ|Высочинскихъ|…|Крестьянъ|Людвика Сопь-[?]|скаго, Стани-|слава Винарска|го|…"],
+   "data": "1906-05-14",
+   "data_aktu": "1906-05-14",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["pan młody", "Wincenty", "Żukowski", "", "27 lat", "kawaler", "Kuźmin"],
+    ["panna młoda", "Michalina", "Wysoczyńska", "", "25 lat", "panna", "Słobódka Kuźmińska"],
+    ["ojciec pana młodego", "Mikołaj", "Żukowski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Katarzyna", "Żukowska", "Zielińska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Antoni", "Wysoczyński", "", "", "włościanin", ""],
+    ["matka panny młodej", "Aniela", "Wysoczyńska", "Jurkowska", "", "włościanka", ""],
+    ["świadek", "Ludwik", "Sopski", "", "", "włościanin", ""],
+    ["świadek", "Stanisław", "Winarski", "", "", "włościanin", ""],
+    ["ksiądz", "", "Gaczkowski", "", "", "proboszcz", "Gródek"]
+   ],
+   "uwagi": "Niepewne odczytanie: imię i nazwisko księdza (Гразнъ Гачковскій), nazwisko świadka Ludwika (Сопьскаго, może Соньскаго), wiek panny młodej (25 lat). Inny ksiądz niż w kolejnych wpisach."
+  },
+  {
+   "typ": "M",
+   "nr": "42",
+   "str": [192],
+   "margines": "",
+   "kolumny": ["21."],
+   "tekst": ["… всотъ|шестого … Мая|двадцать перваго|… Городокскомъ|… Ксендзъ|Доминикъ Кузь-|минскій настоя|тель онаго костела|… 11 Мая|… 14 Мая …|21 Мая …|… 1906 года …", "Игнатія Шулев-[?]|скаго холостаго два|дцати пяти[?] лѣтъ|съ Екатериной Зинь|ковской дѣвицей|девятнадцати|лѣтъ обоихъ жи-|телей с. Кремен|ной Городокска|го костела|…", "Крестьянъ Ста-|нислава и Анны|изъ Велняковъ[?] Шу-|левскихъ[?] …|… Крестьянъ|Іосифа и Розаліи[?]|изъ Вандуляковъ[?]|Зиньковскихъ|…|Крестьянъ|Луки Крутье[?]|го, Ивана Вел-|няка[?]|…"],
+   "data": "1906-05-21",
+   "data_aktu": "1906-05-21",
+   "miejsce": "Kremenna",
+   "osoby": [
+    ["pan młody", "Ignacy", "Szulewski", "", "25 lat", "kawaler", "Kremenna"],
+    ["panna młoda", "Katarzyna", "Zińkowska", "", "19 lat", "panna", "Kremenna"],
+    ["ojciec pana młodego", "Stanisław", "Szulewski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Anna", "Szulewska", "Welniak", "", "włościanka", ""],
+    ["ojciec panny młodej", "Józef", "Zińkowski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Rozalia", "Zińkowska", "Wandulak", "", "włościanka", ""],
+    ["świadek", "Łukasz", "Kruty", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Welniak", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko pana młodego (Шулевскій), wiek pana młodego, nazwisko rodowe jego matki i świadka Jana (Велнякъ), imię matki panny młodej (Rozalia) i jej nazwisko rodowe (Вандулякъ), nazwisko świadka Łukasza (Крутье|го)."
+  },
+  {
+   "typ": "M",
+   "nr": "43",
+   "str": [193],
+   "margines": "",
+   "kolumny": ["21."],
+   "tekst": ["… всотъ|шестого … Мая|двадцать перваго|… Городокскомъ|… Ксендзъ|Доминикъ Кузь-|минскій настоя-|тель онаго костела|… 14 Мая|… 21 Мая …|… 1906 года …", "Зоб.[?] солд. Ивана|Мизевича[?] холостаго|двадцати восьми|лѣтъ съ Викто-|ріей Свитана[?]|дѣвицей двадцати|двухъ лѣтъ обоихъ|жителей м.|Городка Городок|скаго костела|…", "Крестьянъ Миха|ила и Антони|ны изъ Гопснтовскихъ[?]|Мизевичовъ[?] …|… Крестьянъ|Іосифа и Петро-|нели изъ Копы-|цяковъ[?] Свитановъ[?]|…|Крестьянъ|Андрея Вой-|товича, Іоси-|фа Копыцяка[?]|…"],
+   "data": "1906-05-21",
+   "data_aktu": "1906-05-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Mizewicz", "", "28 lat", "żołnierz, kawaler", "Gródek"],
+    ["panna młoda", "Wiktoria", "Switana", "", "22 lata", "panna", "Gródek"],
+    ["ojciec pana młodego", "Michał", "Mizewicz", "", "", "włościanin", ""],
+    ["matka pana młodego", "Antonina", "Mizewicz", "[?]", "", "włościanka", ""],
+    ["ojciec panny młodej", "Józef", "Switana", "", "", "włościanin", ""],
+    ["matka panny młodej", "Petronela", "Switana", "Kopyciak", "", "włościanka", ""],
+    ["świadek", "Andrzej", "Wojtowicz", "", "", "włościanin", ""],
+    ["świadek", "Józef", "Kopyciak", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko pana młodego (Мизевичъ, może Лизевичъ lub Низевичъ), nazwisko panny młodej (Свитана), nazwisko rodowe matki pana młodego (Гопснтовскихъ, nieczytelne), nazwisko Копыцякъ, skrót przed „солд.”. Data trzeciej zapowiedzi niewpisana."
+  },
+  {
+   "typ": "M",
+   "nr": "44",
+   "str": [193],
+   "margines": "",
+   "kolumny": ["28"],
+   "tekst": ["… всотъ|шестого … Мая|двадцать восьмого|… Городокскомъ|… Ксендзъ|Доминикъ Кузьмин|скій настоятель|онаго костела|… 14 Мая|… 21 Мая …|28 Мая …|… 1906 года …", "Николая Пташ-|ника холостаго два|дцати трехъ лѣтъ|съ Юзефою Бѣпскою[?]|дѣвицею двадцати|лѣтъ обоихъ жи-|телей с. Кремен|ной Городокска|го костела|…", "Крестьянъ Войце|ха и Варвары изъ|Банасовъ Пта|шниковъ …|… Крестьянъ|Ивана и Марьян-|ны изъ Рачковъ[?]|Бѣпскихъ[?]|…|Крестьянъ|Николая Пта|шника, Войце|ха Пташника,|Якова Банаса|…"],
+   "data": "1906-05-28",
+   "data_aktu": "1906-05-28",
+   "miejsce": "Kremenna",
+   "osoby": [
+    ["pan młody", "Mikołaj", "Ptasznik", "", "23 lata", "kawaler", "Kremenna"],
+    ["panna młoda", "Józefa", "Bepska", "", "20 lat", "panna", "Kremenna"],
+    ["ojciec pana młodego", "Wojciech", "Ptasznik", "", "", "włościanin", ""],
+    ["matka pana młodego", "Barbara", "Ptasznik", "Banas", "", "włościanka", ""],
+    ["ojciec panny młodej", "Jan", "Bepski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marianna", "Bepska", "Raczek", "", "włościanka", ""],
+    ["świadek", "Mikołaj", "Ptasznik", "", "", "włościanin", ""],
+    ["świadek", "Wojciech", "Ptasznik", "", "", "włościanin", ""],
+    ["świadek", "Jakub", "Banas", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panny młodej (Бѣпская, może Бѣнская lub Бельская) oraz nazwisko rodowe jej matki (Рачковъ: Raczek lub Raczko)."
+  }
+ ],
+ "inne": ""
+}

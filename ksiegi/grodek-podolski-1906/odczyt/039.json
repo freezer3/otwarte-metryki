@@ -1,0 +1,106 @@
+{
+ "strony": [39, 40],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "91",
+   "str": [39, 40],
+   "margines": "Шафранскихъ",
+   "kolumny": ["", "46", "1", "10"],
+   "tekst": ["Тысяча девятьсотъ шестого года|марта десятаго дня въ Городок-|скомъ Римско-Католическомъ при-|ходскомъ костелѣ окрещено дитя по|имени Эмилія ксендзомъ Эразмомъ|Чачковскимъ настоятелемъ онаго|костела съ совершеніемъ всѣхъ обря-|довъ таинства.", "Крестьянъ Городокской волости|Ивана и Юліи изъ Пилипковъ[?]|Шафранскихъ законныхъ су-|пруговъ дочь родившаяся сего|года и м-ца перваго дня въ|м. Городкѣ сего прихода.", "Воспріемниками были:|Николай Рыщакъ[?] съ|Марьянною Ивана|Мурожки[?] супругой."],
+   "data": "1906-03-01",
+   "data_aktu": "1906-03-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Emilia", "Szafrańska", "", "", "", ""],
+    ["ojciec", "Jan", "Szafrański", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Szafrańska", "Pilipek", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Ryszczak", "", "", "", ""],
+    ["chrzestna", "Marianna", "Murożka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Пилипковъ) oraz nazwisk chrzestnych (Рыщакъ, Мурожки)."
+  },
+  {
+   "typ": "U",
+   "nr": "92",
+   "str": [39, 40],
+   "margines": "Новосельскихъ",
+   "kolumny": ["46", "", "8", "12"],
+   "tekst": ["Тысяча девятьсотъ шестого го-|да марта двѣнадцатаго дня въ|Городокскомъ Римско-Католическомъ|приходскомъ костелѣ окрещено ди-|тя по имени Іосифъ ксендзомъ|Эразмомъ Чачковскимъ настояте-|лемъ онаго костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Городокской волости|Михаила и Маріи изъ Гра-|бовскихъ Новосельскихъ закон-|ныхъ супруговъ сынъ родившій-|ся тысяча восемьсотъ девяно-|сто пятаго года января восьмого|дня въ м. Городкѣ сего прихода.", "Воспріемниками были:|Николай Банасъ[?]|съ Терезою Загур-|скою."],
+   "data": "1895-01-08",
+   "data_aktu": "1906-03-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Nowosielski", "", "", "", ""],
+    ["ojciec", "Michał", "Nowosielski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Maria", "Nowosielska", "Grabowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Banas", "", "", "", ""],
+    ["chrzestna", "Teresa", "Zagórska", "", "", "", ""]
+   ],
+   "uwagi": "Chrzest po 11 latach: według tekstu dziecko urodzone 8 stycznia 1895 r. Niepewne odczytanie nazwiska chrzestnego (Банасъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "93",
+   "str": [39, 40],
+   "margines": "Туржанскихъ[?]",
+   "kolumny": ["", "47", "8", "12"],
+   "tekst": ["Тысяча девятьсотъ шестого года|марта двѣнадцатаго дня въ Горо-|докскомъ Римско-Католическомъ при-|ходскомъ костелѣ окрещено дитя по|имени Юзефа ксендзомъ Ксаверіемъ|Березою съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Кузьминской волости|Викентія и Михалины изъ|Стольскихъ[?] Туржанскихъ|законныхъ супруговъ дочь родив-|шаяся сего года и м-ца восьмого дня|въ м. Купинѣ сего прихода.", "Воспріемниками были:|Николай Стольскій[?]|съ Марьянною Ви-|кентія Стольскаго[?]|супругой."],
+   "data": "1906-03-08",
+   "data_aktu": "1906-03-12",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Józefa", "Turżańska", "", "", "", ""],
+    ["ojciec", "Wincenty", "Turżański", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Michalina", "Turżańska", "Stolska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Stolski", "", "", "", ""],
+    ["chrzestna", "Marianna", "Stolska", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki i nazwiska chrzestnych (Стольскій, możliwe też Стальскій lub Сѣльскій). Końcówka nazwiska na marginesie niewyraźna."
+  },
+  {
+   "typ": "U",
+   "nr": "94",
+   "str": [39, 40],
+   "margines": "Собковичовъ",
+   "kolumny": ["47", "", "23", "12"],
+   "tekst": ["Тысяча девятьсотъ шестого года|марта двѣнадцатаго дня въ Го-|родокскомъ Римско-Католическомъ|приходскомъ костелѣ окрещено ди-|тя по имени Владиславъ ксен-|дзомъ Ксаверіемъ Березою съ со-|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Станислава и Анны изъ Ольш-[?]|новскихъ[?] Собковичовъ законныхъ|супруговъ сынъ родившійся сего|года двадцать третьяго февраля въ|Городкѣ сего прихода.", "Воспріемниками были:|Петръ Сокальскій[?]|съ Эмиліею Будуре-[?]|вою[?] дѣвицею."],
+   "data": "1906-02-23",
+   "data_aktu": "1906-03-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław", "Sobkowicz", "", "", "", ""],
+    ["ojciec", "Stanisław", "Sobkowicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Sobkowicz", "Olsznowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Sokalski", "", "", "", ""],
+    ["chrzestna", "Emilia", "Budurewa", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Ольшновскихъ, możliwe też Ольпиновскихъ lub Отвиновскихъ) oraz nazwisk chrzestnych (Сокальскій, Будуревою)."
+  },
+  {
+   "typ": "U",
+   "nr": "95",
+   "str": [39, 40],
+   "margines": "Сивцова[?]",
+   "kolumny": ["", "48", "9", "12"],
+   "tekst": ["Тысяча девятьсотъ шестого года|марта двѣнадцатаго дня въ Го-|родокскомъ Римско-Католическомъ|приходскомъ костелѣ окрещено|дитя по имени Уцилія[?]|ксендзомъ Ксаверіемъ Березою|съ совершеніемъ всѣхъ обрядо[...]|таинства.", "Крестьянъ Городокской волости|Карла[?] и Юліи изъ Долинскихъ[?]|Сивцовъ[?] законныхъ супруговъ|дочь родившаяся сего года и|м-ца девятаго дня въ м. Го-|родкѣ сего прихода.", "Воспріемниками были:|Францискъ Марков-|скій съ Анною Іо-|сифа Войтовича|супругой."],
+   "data": "1906-03-09",
+   "data_aktu": "1906-03-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Cecylia", "Siwiec", "", "", "", ""],
+    ["ojciec", "Karol", "Siwiec", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Siwiec", "Dolińska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Markowski", "", "", "", ""],
+    ["chrzestna", "Anna", "Wojtowicz", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Imię dziecka niepewne: zapis wygląda na Уцилія, zapewne Cecylia (Цецилія). Nazwisko na marginesie Сивцова, w tekście Сивцовъ, odczyt niepewny. Nazwisko panieńskie matki niepewne (Долинскихъ, możliwe też Данинскихъ). Dziurki po zszyciu uszkodziły początek imienia ojca i koniec wiersza w tekście chrztu."
+  }
+ ],
+ "inne": ""
+}

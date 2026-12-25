@@ -1,0 +1,106 @@
+{
+ "strony": [142, 143],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "346",
+   "str": [142, 143],
+   "margines": "Навроцкихъ",
+   "kolumny": ["", "163.", "16 Октября", "22"],
+   "tekst": ["Тысяча девятьсотъ шестого|года Октября двадцать второ|го дня въ Городокскомъ Рк. приход|скомъ костелѣ окрещено дитя|по имени Людвія[?] Кс. Домини|комъ Кузьминскимъ настояте|лемъ онаго костела съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской воло|сти Ивана и Магдалины|изъ Мазуровъ Навроцкихъ|зак. суп. дочь родившаяся|сего года и м-ца шеснад|цатаго дня въ с. Бедриковцахъ", "Воспріемниками были|Іосифъ Коинда[?] съ|Алисою[?] Николая|Березы[?] супру-|гой.-"],
+   "data": "1906-10-16",
+   "data_aktu": "1906-10-22",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Ludwika[?]", "Nawrocka", "", "", "", ""],
+    ["ojciec", "Jan", "Nawrocki", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Magdalena", "Nawrocka", "Mazur", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Koinda[?]", "", "", "", ""],
+    ["chrzestna", "Alicja[?]", "Bereza[?]", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Imię dziecka bardzo niewyraźne, odczyt niepewny. Niepewne nazwisko chrzestnego oraz imię i nazwisko chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "347.",
+   "str": [142, 143],
+   "margines": "Шаварскихъ",
+   "kolumny": ["184.", "", "20 Октября", "22"],
+   "tekst": ["Тысяча девятьсотъ шестого го|да Октября двадцать второго|дня въ Городокскомъ Рк. приходскомъ|костелѣ окрещено дитя по име|ни Карлъ Кс. Доминикомъ Кузь|минскимъ настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Кузьминской волости|Ѳомы[?] и Юзефы изъ Бичковъ[?]|Шаварскихъ зак. суп. сынъ|родившійся сего года и м-ца|двадцатаго дня въ с. Кре-|менной.-", "Воспріемниками были|Іосифъ Банась|съ Анною Якова|Банаса супругой"],
+   "data": "1906-10-20",
+   "data_aktu": "1906-10-22",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Karol", "Szawarski", "", "", "", ""],
+    ["ojciec", "Tomasz[?]", "Szawarski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Józefa", "Szawarska", "Biczek[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Banaś", "", "", "", ""],
+    ["chrzestna", "Anna", "Banaś", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Niepewne imię ojca i nazwisko panieńskie matki."
+  },
+  {
+   "typ": "U",
+   "nr": "348",
+   "str": [142, 143],
+   "margines": "Кковскихъ[?]",
+   "kolumny": ["185.", "", "19 Октября", "22"],
+   "tekst": ["Тысяча девятьсотъ шестого|года Октября двадцать вто|рого дня въ Городокскомъ Рк. при|ходскомъ костелѣ окрещено ди|тя по имени Болеславъ Кс.|Доминикомъ Кузьминскимъ|настоятелемъ онаго костела|съ совершеніемъ всѣхъ обрядовъ таинст[?]", "Крестьянъ Городокской волости|Францишка и Магдалины|изъ Аситняковъ[?] Кіков-[?]|скихъ зак. суп. сынъ родив|шійся сего года и м-ца|девятнадцатаго дня въ м.|Городкѣ.-", "Воспріемниками бы|ли Петръ Ковальскій|съ Юліею Николая|Мироквы[?] супругой"],
+   "data": "1906-10-19",
+   "data_aktu": "1906-10-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Kikowski[?]", "", "", "", ""],
+    ["ojciec", "Franciszek", "Kikowski[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Magdalena", "Kikowska[?]", "Asitniak[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Kowalski", "", "", "", ""],
+    ["chrzestna", "Julia", "Mirokwa[?]", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: początek nieczytelny zarówno na marginesie, jak i w kolumnie rodziców. Niepewne nazwisko panieńskie matki i nazwisko chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "349.",
+   "str": [142, 143],
+   "margines": "Гранатовъ[?]",
+   "kolumny": ["186.", "", "11. Октября", "22"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Октября двадцать второго дня|въ Городокскомъ Рк. приходскомъ|костелѣ окрещено дитя по име|ни Антонъ Кс. Доминикомъ|Кузьминскимъ настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Кузьминской волости|Казимира и Антонины изъ|Донасюковъ[?] Гранатовъ[?]|зак. суп. сынъ родившійся|сего года и м-ца одинад|цатаго дня въ с. Завадинцахъ", "Воспріемниками были:|Антонъ Мазуръ|съ Павлиною[?] Іоси|фа Хасцкаго[?] су-|пругой"],
+   "data": "1906-10-11",
+   "data_aktu": "1906-10-22",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Antoni", "Granat[?]", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Granat[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Antonina", "Granat[?]", "Donasiuk[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Mazur", "", "", "", ""],
+    ["chrzestna", "Paulina[?]", "Chascka[?]", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Granat lub Granasz). Niepewne nazwisko panieńskie matki oraz imię i nazwisko chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "350",
+   "str": [142, 143],
+   "margines": "Кутришовъ[?]",
+   "kolumny": ["187.", "", "13 Октября", "22"],
+   "tekst": ["Тысяча девятьсотъ шестого года Ок|тября двадцать второго дня въ|Городокскомъ Рк. приходскомъ ко|стелѣ окрещено дитя по имени|Иванъ Кс. Доминикомъ Кузьмин|скимъ настоятелемъ онаго косте|ла съ совершеніемъ всѣхъ обря|довъ таинства.-", "Крестьянъ Ярмолинецкой воло|сти Луки и Маріанны[?]|изъ Шкляревихъ[?] Кутрове-[?]|шевъ зак. суп. сынъ родив|шійся сего года и м-ца|тринадцатаго дня въ с.|Жищинцахъ[?]-", "Воспріемниками бы|ли Іосифъ Лабен-[?]|скій съ Антони-|ною Войцеха|Лищишина[?] супру|гой.-"],
+   "data": "1906-10-13",
+   "data_aktu": "1906-10-22",
+   "miejsce": "Żyszczyńce[?]",
+   "osoby": [
+    ["dziecko", "Jan", "Kutrysz[?]", "", "", "", ""],
+    ["ojciec", "Łukasz", "Kutrysz[?]", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Marianna[?]", "Kutrysz[?]", "Szklarewa[?]", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Józef", "Łabeński[?]", "", "", "", ""],
+    ["chrzestna", "Antonina", "Liszczyszyn[?]", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie „Кутришовъ[?]”, w kolumnie rodziców „Кутровешевъ[?]”. Niepewne imię i nazwisko panieńskie matki, nazwiska chrzestnych i nazwa wsi. Karta przedziurawiona, drobne ubytki tekstu."
+  }
+ ],
+ "inne": ""
+}

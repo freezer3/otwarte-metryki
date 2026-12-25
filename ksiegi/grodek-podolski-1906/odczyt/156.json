@@ -1,0 +1,106 @@
+{
+ "strony": [156, 157],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "381",
+   "str": [156, 157],
+   "margines": "Рокульская[?]",
+   "kolumny": ["", "180", "29. Ноября.", "30."],
+   "tekst": ["Тысяча девятьсотъ шестого го-|да Ноября тридцатаго дня въ|Городокскомъ Р.К. приходскомъ косте-|лѣ окрещено дитя по имени|Адель[?] кс. Станиславомъ Дома-|ньскимъ[?] викарнымъ онаго костела|съ совершеніемъ всѣхъ обрядовъ таин[...]", "Крестьянъ Купинской волости|Ивана и Юліи изъ Мазуровъ[?]|Рокульскихъ зак. суп. дочь ро-|дившаяся сего года Ноября|двадцать девятаго дня въ|с. Завадынцахъ.-", "Воспріемниками были|Ксаверій[?] Велищ-|ко[?] съ Марьянною|Кароля Бень-|скаго супругой.-"],
+   "data": "1906-11-29",
+   "data_aktu": "1906-11-30",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Adela", "Rokulska", "", "", "", ""],
+    ["ojciec", "Jan", "Rokulski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Julia", "Rokulska", "Mazur", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Ksawery", "Weliszczko", "", "", "", ""],
+    ["chrzestna", "Marianna", "Bieńska", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imię dziecka (Адель), nazwisko panieńskie matki (Мазуровъ), imię i nazwisko chrzestnego, nazwisko na marginesie. Koniec tekstu chrztu niewidoczny przy grzbiecie księgi."
+  },
+  {
+   "typ": "U",
+   "nr": "382",
+   "str": [156, 157],
+   "margines": "Кульпова[?]",
+   "kolumny": ["202.", "", "27. Ноября", "30."],
+   "tekst": ["Тысяча девятьсотъ шестого|года Ноября тридцатаго дня|въ Городокскомъ Р.К. приходскомъ|костелѣ окрещено дитя по|имени Андрей кс. Станисла-|вомъ Доманьскимъ[?] викарнымъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ таинства.-", "Крестьянъ Кузьминской воло-|сти Ивана и Францишки изъ|Сокальскихъ Кульповъ[?] зак. суп.|сынъ родившійся сего года Но-|ября двадцать седьмого дня въ|с. Бедриковцахъ.-", "Воспріемниками были|Ксаверій[?] Велищко[?]|съ Марьянною Каро-|ля Беньскаго супру-|гой.-"],
+   "data": "1906-11-27",
+   "data_aktu": "1906-11-30",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Andrzej", "Kulpa", "", "", "", ""],
+    ["ojciec", "Jan", "Kulpa", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Kulpa", "Sokalska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Ksawery", "Weliszczko", "", "", "", ""],
+    ["chrzestna", "Marianna", "Bieńska", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i ojca niepewne (Кульповъ[?], na marginesie Кульпова[?]). Niepewne także imię i nazwisko chrzestnego; ta sama para chrzestnych co we wpisie 381."
+  },
+  {
+   "typ": "U",
+   "nr": "383",
+   "str": [156, 157],
+   "margines": "Войцеховская[?]",
+   "kolumny": ["", "181.", "10. Ноября", "3. Декабря"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Декабря третьяго дня въ Городок-|скомъ Р.К. приходскомъ костелѣ|окрещено дитя по имени Ева|кс. Станиславомъ Доманевскимъ[?]|викарнымъ онаго костела съ со-|вершеніемъ всѣхъ обрядовъ та-|инства.-", "Крестьянъ Кузьминской воло-|сти Михаила и Павлины|изъ Гуменюковъ Войцехов-|скихъ[?] зак. суп. дочь родив-|шаяся сего года Ноября деся-|таго дня въ М. Кузьминѣ", "Воспріемниками были|Григорій Гуменюкъ|съ Эмиліей[?] Викто-|ра Гуменюка супру-|гой.-"],
+   "data": "1906-11-10",
+   "data_aktu": "1906-12-03",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Ewa", "Wojciechowska", "", "", "", ""],
+    ["ojciec", "Michał", "Wojciechowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Paulina", "Wojciechowska", "Humeniuk", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Grzegorz", "Humeniuk", "", "", "", ""],
+    ["chrzestna", "Emilia", "Humeniuk", "", "", "żona Wiktora", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka i ojca (Войцеховскихъ[?]) oraz imienia chrzestnej (Эмиліей[?])."
+  },
+  {
+   "typ": "U",
+   "nr": "384",
+   "str": [156, 157],
+   "margines": "Доброгорскій[?]",
+   "kolumny": ["203.", "", "19. Ноября", "3. Декабря"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Декабря третьяго дня въ Городок-|скомъ Р.К. приходскомъ костелѣ окре-|щено дитя по имени Фран-|цискъ кс. Станиславомъ Дома-|ньскимъ[?] викарнымъ онаго ко-|стела съ совершеніемъ всѣхъ обрядовъ|таинства.-", "Крестьянъ Городокской волости|Иліи[?] и Петронели изъ|Килимчуковъ[?] Доброгорскихъ[?]|зак. суп. сынъ родившійся сего|года Ноября девятнадцатаго|дня въ с. Людвиковкѣ[?]", "Воспріемниками были|Антонъ Килимчукъ[?]|съ Юзефою[?] Кази-|мира Вирштю-|ка[?] супругой.-"],
+   "data": "1906-11-19",
+   "data_aktu": "1906-12-03",
+   "miejsce": "Ludwikówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Dobrogórski", "", "", "", ""],
+    ["ojciec", "Eliasz", "Dobrogórski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Petronela", "Dobrogórska", "Kilimczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Kilimczuk", "", "", "", ""],
+    ["chrzestna", "Józefa", "Wirsztiuk", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imię ojca (Иліи[?]), nazwisko dziecka i ojca (Доброгорскихъ[?]), nazwisko panieńskie matki i chrzestnego (Килимчукъ[?]), imię i nazwisko chrzestnej (szczególnie wątpliwe nazwisko), nazwa wsi (Людвиковкѣ[?]). Dziura w papierze pod wpisem."
+  },
+  {
+   "typ": "U",
+   "nr": "385",
+   "str": [156, 157],
+   "margines": "Перцовъ[?].-",
+   "kolumny": ["204.", "", "26. Ноября", "3. Декабря"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Декабря третьяго дня въ Городок-|скомъ Р.К. приходскомъ костелѣ|окрещено дитя по имени|Иванъ кс. Станиславомъ|Доманевскимъ[?] викарнымъ|онаго костела съ соверше-|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской воло-|сти Антона и Анисіи[?]|изъ Червяковъ[?] Перцовъ[?]|зак. суп. сынъ родившійся|сего года Ноября двадцать|шестого дня въ с. Бедриков-|цахъ..", "Воспріемниками были:|Матвѣй Перецъ[?]|съ Анною Ѳеодора|Колюды[?] супругой."],
+   "data": "1906-11-26",
+   "data_aktu": "1906-12-03",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Jan", "Perec", "", "", "", ""],
+    ["ojciec", "Antoni", "Perec", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anizja", "Perec", "Czerwiak", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mateusz", "Perec", "", "", "", ""],
+    ["chrzestna", "Anna", "Koluda", "", "", "żona Teodora", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko dziecka i ojca (Перцовъ[?], forma podstawowa według zapisu chrzestnego Перецъ[?]), imię matki (Анисіи[?]), jej nazwisko panieńskie (Червяковъ[?]), nazwisko chrzestnej (Колюды[?]). Dziury w papierze uszkadzają pojedyncze litery."
+  }
+ ],
+ "inne": ""
+}

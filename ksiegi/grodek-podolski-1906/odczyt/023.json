@@ -1,0 +1,125 @@
+{
+ "strony": [23, 24],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "50",
+   "str": [23, 24],
+   "margines": "Бенскихъ[?]",
+   "kolumny": ["28", "", "29", "5"],
+   "tekst": ["Тысяча девятьсотъ шестого года|февраля пятаго дня въ Городокскомъ|Римско-Католическомъ Приходскомъ|костелѣ окрещено дитя по имени|Францискъ ксендзомъ Эразмомъ|Чачковскимъ[?] Настоятелемъ онаго|костела съ совершеніемъ всѣхъ обря-|довъ таинства.", "Крестьянъ Курыловской[?] волости|Іосифа и Марьянны изъ Сло-|бодяновъ Бенскихъ[?] законныхъ|супруговъ сынъ родившійся сего|года января двадцать девя-|таго дня въ с. Новоселкѣ сего|прихода.", "Воспріемниками были:|Леонъ Бенскій[?] съ|Марьянною Каэтана|Бенскаго[?] супругой"],
+   "data": "1906-01-29",
+   "data_aktu": "1906-02-05",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Beński", "", "", "", ""],
+    ["ojciec", "Józef", "Beński", "", "", "włościanin", "gmina kuryłowska"],
+    ["matka", "Marianna", "Beńska", "Słobodzian", "", "włościanka", "gmina kuryłowska"],
+    ["chrzestny", "Leon", "Beński", "", "", "", ""],
+    ["chrzestna", "Marianna", "Beńska", "", "", "żona Kajetana", ""]
+   ],
+   "uwagi": "Nazwisko Beński niepewne: litery н i п w tym piśmie są podobne, możliwe też Bepski. Nazwa gminy (Kuryłowska) niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "51",
+   "str": [23, 24],
+   "margines": "Высочинскихъ",
+   "kolumny": ["", "23", "2", "5"],
+   "tekst": ["Тысяча девятьсотъ шестого года|февраля пятаго дня въ Городокскомъ|Римско-Католическомъ приходскомъ|костелѣ окрещено дитя по имени|Адель ксендзомъ Эразмомъ Чачков-|скимъ[?] настоятелемъ онаго косте-|ла съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Александра и Юліи[?] изъ Жи-|ловскихъ[?] Высочинскихъ закон-|ныхъ супруговъ дочь родившая-|ся сего года и м-ца второго|дня въ м. Городкѣ сего прихода.", "Воспріемниками были:|Иванъ Личняровскій[?]|съ Розаліею Бѣля-|ковою[?] дѣвицею."],
+   "data": "1906-02-02",
+   "data_aktu": "1906-02-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Wysoczyńska", "", "", "", ""],
+    ["ojciec", "Aleksander", "Wysoczyński", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Julia", "Wysoczyńska", "Żyłowska", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Jan", "Liczniarowski", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Bielak", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt: imię matki (Julia), jej nazwisko panieńskie (Żyłowska) oraz nazwiska chrzestnych (Liczniarowski, Bielak)."
+  },
+  {
+   "typ": "U",
+   "nr": "52",
+   "str": [23, 24],
+   "margines": "Рыбицкихъ",
+   "kolumny": ["29", "", "22", "5"],
+   "tekst": ["Тысяча девятьсотъ шестого года|февраля пятаго дня въ Городокскомъ|Римско-Католическомъ приходскомъ|костелѣ окрещено дитя по имени|Францискъ ксендзомъ Эразмомъ|Чачковскимъ[?] настоятелемъ онаго|костела съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Дунаевецкой[?] волости|Викентія и Екатерины изъ|Гловинскихъ[?] Рыбицкихъ за-|конныхъ супруговъ сынъ родившій-|ся сего года января двадцать второго|дня въ с. Жищинцахъ[?] сего прихода.", "Воспріемниками были.|Антонъ Сикорскій съ|Маргаритою Ивана|Городыскаго[?] супру-|гой."],
+   "data": "1906-01-22",
+   "data_aktu": "1906-02-05",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Franciszek", "Rybicki", "", "", "", ""],
+    ["ojciec", "Wincenty", "Rybicki", "", "", "włościanin", "gmina dunajowiecka"],
+    ["matka", "Katarzyna", "Rybicka", "Głowińska", "", "włościanka", "gmina dunajowiecka"],
+    ["chrzestny", "Antoni", "Sikorski", "", "", "", ""],
+    ["chrzestna", "Małgorzata", "Horodyska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko panieńskie matki (Głowińska), nazwisko chrzestnej (Horodyska), nazwa gminy (Dunajowiecka) i miejsce urodzenia (Żyszczyńce)."
+  },
+  {
+   "typ": "U",
+   "nr": "53",
+   "str": [23, 24],
+   "margines": "Сикирковъ",
+   "kolumny": ["", "24", "29", "5"],
+   "tekst": ["Тысяча девятьсотъ шестого года|февраля пятаго дня въ Городок-|скомъ Римско-Католическомъ при-|ходскомъ костелѣ окрещено дитя|по имени Эмилія ксендзомъ|Эразмомъ Чачковскимъ[?] настояте-|лемъ онаго костела съ соверше-|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Купинской волости|Игнатія и Феофили изъ|Старжинскихъ[?] Сикирковъ|законныхъ супруговъ дочь ро-|дившаяся сего года января два|дцать девятаго дня въ м. Купи-|нѣ сего прихода.", "Воспріемниками были:|Антонъ Сикирка съ|Марцелиною Ива-|на Заіонца супру-|гой."],
+   "data": "1906-01-29",
+   "data_aktu": "1906-02-05",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Emilia", "Sikirka", "", "", "", ""],
+    ["ojciec", "Ignacy", "Sikirka", "", "", "włościanin", "gmina kupińska"],
+    ["matka", "Teofila", "Sikirka", "Starzyńska", "", "włościanka", "gmina kupińska"],
+    ["chrzestny", "Antoni", "Sikirka", "", "", "", ""],
+    ["chrzestna", "Marcelina", "Zając", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Starzyńska) niepewne. Nazwisko chrzestnej zapisane jako Заіонца (Zając)."
+  },
+  {
+   "typ": "U",
+   "nr": "54",
+   "str": [23, 24],
+   "margines": "Бенкотовъ[?]|близнецы",
+   "kolumny": ["", "25", "10", "10"],
+   "tekst": ["Тысяча девятьсотъ шестого года фев-|раля десятаго дня въ Городокскомъ|Римско-Католическомъ приходскомъ ко-|стелѣ окрещено дитя по имени Роза-|лія ксендзомъ Эразмомъ Чачковскимъ[?]|настоятелемъ онаго костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Городокской волости|Андрея и Вероники изъ Ша-|турскихъ[?] Бенкотовъ[?]|закон. суп. дочь родившаяся сего|года и м-ца десятаго дня въ|м. Городкѣ сего прихода.", "Воспріемниками были|Иванъ Шатурскій[?]|съ Анною Викен-|тія Мироквы[?] су-|пругой."],
+   "data": "1906-02-10",
+   "data_aktu": "1906-02-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Rozalia", "Benkot", "", "", "", ""],
+    ["ojciec", "Andrzej", "Benkot", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Weronika", "Benkot", "Szaturska", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Jan", "Szaturski", "", "", "", ""],
+    ["chrzestna", "Anna", "Mirokwa", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Bliźnięta, zob. nr 55. Niepewny odczyt nazwisk: Benkot, Szaturski, a zwłaszcza chrzestnej (Mirokwa). Otwory w papierze przy tym wpisie."
+  },
+  {
+   "typ": "U",
+   "nr": "55",
+   "str": [23, 24],
+   "margines": "Бенкотовъ[?]|близнецы",
+   "kolumny": ["", "26", "10", "10"],
+   "tekst": ["Сего же года, м-ца и числа въ томъ же|костелѣ окрещено дитя по имени Ан-|тонина ксендзомъ Эразмомъ Чачков-|скимъ[?] настоятелемъ онаго костела съ|совершеніемъ всѣхъ обрядовъ таинства.", "Тѣхъ же родителей дочь роди|вшаяся сего же м-ца и числа|въ м. Городкѣ сего прихода.", "Воспріемниками были:|Иванъ Югрининъ[?] съ|Юліею Петра Мандзія[?]|супругой."],
+   "data": "1906-02-10",
+   "data_aktu": "1906-02-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antonina", "Benkot", "", "", "", ""],
+    ["ojciec", "Andrzej", "Benkot", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Weronika", "Benkot", "Szaturska", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Jan", "Jugrynin", "", "", "", ""],
+    ["chrzestna", "Julia", "Mandzij", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Bliźnięta, zob. nr 54; zapis na marginesie wspólny dla obu wpisów, dane rodziców przejęte z nr 54 („Тѣхъ же родителей”). Nazwiska chrzestnych (Jugrynin, Mandzij) oraz nazwisko Benkot niepewne."
+  }
+ ],
+ "inne": ""
+}

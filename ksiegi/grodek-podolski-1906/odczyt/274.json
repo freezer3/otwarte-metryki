@@ -1,0 +1,173 @@
+{
+ "strony": [274, 275],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "281",
+   "str": [274],
+   "margines": "Баносова[?]",
+   "kolumny": ["15", "6 м."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Декаб|бря пятнадцатаго|дня въ с. Кременной|умеръ отъ падучей|болѣзни младенецъ|по имени Антонъ", "Крестьянъ Городо|цкой волости Яко|ва и Анны изъ|Ленговъ[?] Бана|совъ зак. суп.|сынъ жившій|отъ роду шесть мѣ|сяцевъ.", "Тѣло его Кс. Ста|ниславомъ До|маньскимъ[?]|похоронено на|Городокскомъ Кр.|приходскомъ кла|дбищѣ сего года|и м-ца семьнад|цатаго дня."],
+   "data": "1906-12-15",
+   "data_aktu": "1906-12-17",
+   "miejsce": "Kremenna",
+   "osoby": [
+    ["zmarły", "Antoni", "Banas", "", "6 miesięcy", "", ""],
+    ["ojciec", "Jakub", "Banas", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Banas", "Leng", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Nazwisko na marginesie odczytane jako „Баносова”, w tekście „Банасовъ”; odczyt niepewny. Nazwisko panieńskie matki (Ленговъ) niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "282",
+   "str": [274],
+   "margines": "Пшковская[?]",
+   "kolumny": ["16.", "2."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Декаб|бря шеснадцатаго|дня въ с. Чорныводахъ|умерла отъ коклю|ша дѣвочка по име|ни Адель.", "Крестьянъ Городо|цкой волости Юлі|яна[?] и Теофили[?]|изъ Лисевирскихъ[?]|Пшковскихъ[?] зак.|суп. дочь живша|я отъ роду|два года", "Тѣло ея Кс. Ста|ниславомъ До|маньскимъ[?] по|хоронено на Го|родокскомъ Кр.|приходскомъ кла|дбищѣ сего года|и м-ца восемь|надцатаго дня"],
+   "data": "1906-12-16",
+   "data_aktu": "1906-12-18",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["zmarły", "Adela", "Pszkowska", "", "2 lata", "", ""],
+    ["ojciec", "Julian", "Pszkowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Teofila", "Pszkowska", "Lisewirska", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska zmarłej (margines i tekst; możliwe też Piotrowska lub podobne), imion rodziców oraz nazwiska panieńskiego matki."
+  },
+  {
+   "typ": "Z",
+   "nr": "283",
+   "str": [274],
+   "margines": "Значкая[?]",
+   "kolumny": ["17.", "46."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Дека-|бря семьнадцатаго|дня въ с. Чорныводахъ|умерла отъ чахот-|ки Марьянна изъ Же-|рицкихъ[?] Значкая[?]|бывъ пріобщена Св. Таинъ", "Кр. Городокской во|лости жившая|отъ роду сорокъ|шесть лѣтъ|оставила мужа До-|миника, сыновей|Николая, Людвика|и Петра и дочь|Францишку.-", "Тѣло ея Кс. Стани|славомъ Домань|скимъ[?] похоронен|на Городокскомъ|Кр. приходскомъ|кладбищѣ сего|года и м-ца|девятнадца|таго дня."],
+   "data": "1906-12-17",
+   "data_aktu": "1906-12-19",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["zmarły", "Marianna", "Znaczka", "Żerycka", "46 lat", "włościanka", "gmina Gródek"],
+    ["mąż", "Dominik", "Znaczki", "", "", "", ""],
+    ["syn", "Mikołaj", "Znaczki", "", "", "", ""],
+    ["syn", "Ludwik", "Znaczki", "", "", "", ""],
+    ["syn", "Piotr", "Znaczki", "", "", "", ""],
+    ["córka", "Franciszka", "Znaczka", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska zmarłej (Значкая) i nazwiska panieńskiego (Жерицкихъ). Nazwisko męża i dzieci przyjęte według nazwiska zmarłej."
+  },
+  {
+   "typ": "Z",
+   "nr": "284",
+   "str": [274],
+   "margines": "Ленга",
+   "kolumny": ["20", "40."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Декабря|двадцатаго дня въ м.|Городкѣ умеръ отъ ча-|хотки Францискъ|Ленга бывъ прича-|щенъ Св. Таинъ", "Крестьянинъ Горо|докской волости|жившій отъ роду|сорокъ лѣтъ, оста-|вилъ жену Елену[?]|изъ Маковскихъ[?]|сына Людвика и|дочь Екатерину.", "Тѣло его Кс. Стани|славомъ Домань|скимъ[?] похоронен|на Городокскомъ Кр.|приходскомъ кла|дбищѣ сего года|и м-ца двадцать|второго дня."],
+   "data": "1906-12-20",
+   "data_aktu": "1906-12-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Franciszek", "Lenga", "", "40 lat", "włościanin", "gmina Gródek"],
+    ["żona", "Helena", "Lenga", "Makowska", "", "", ""],
+    ["syn", "Ludwik", "Lenga", "", "", "", ""],
+    ["córka", "Katarzyna", "Lenga", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt imienia żony (Елену) i jej nazwiska panieńskiego (Маковскихъ)."
+  },
+  {
+   "typ": "Z",
+   "nr": "285",
+   "str": [274],
+   "margines": "Гапрова[?]",
+   "kolumny": ["24.", "4 м."],
+   "tekst": ["Тысяча девятьсотъ шестого|года Декабря двадцать|четвертаго дня въ с.|Лесоводахъ[?] умеръ отъ|падучей болѣзни младе-|нецъ по имени Антонъ", "Кр. Городокской волости|Василія и Антонины|изъ Сарчуковъ[?] Гап|ровъ[?] зак. суп. сынъ|жившій отъ роду че|тыре мѣсяца", "Тѣло его Кс. Станиславо|Доманьскимъ[?] похоро|нено на Городокскомъ|Кр. приходскомъ кла|дбищѣ сего года и м-ца|двадцать шестого[?]|дня.-"],
+   "data": "1906-12-24",
+   "data_aktu": "1906-12-26",
+   "miejsce": "Lisowody",
+   "osoby": [
+    ["zmarły", "Antoni", "Gapr", "", "4 miesiące", "", ""],
+    ["ojciec", "Bazyli", "Gapr", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Gapr", "Sarczuk", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska (margines i tekst), nazwiska panieńskiego matki, miejscowości oraz dnia pogrzebu."
+  },
+  {
+   "typ": "Z",
+   "nr": "286",
+   "str": [275],
+   "margines": "Василькевичъ[?]",
+   "kolumny": ["24.", "74."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Декаб|бря двадцать четвер|таго дня въ с. Зава|дынцахъ умерла отъ|старости Текля[?]|изъ Грамотовъ[?] Ва-|силькевичъ бывъ при|чащена Св. Таинъ", "Крестьянка Ку-|минской[?] воло-|сти жившая|отъ роду семь|десятъ четы|ре года, вдова[?]", "Тѣло ея Кс. Ста|ниславомъ До-|маньскимъ[?]|похоронено на|Городокскомъ|Кр. приходскомъ|кладбищѣ се|го года и м-ца|двадцать ше[?]|таго дня."],
+   "data": "1906-12-24",
+   "data_aktu": "1906-12-26",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["zmarły", "Tekla", "Wasilkiewicz", "Gramot", "74 lata", "wdowa", "gmina Kumińska"]
+   ],
+   "uwagi": "Niepewny odczyt imienia, nazwiska panieńskiego, nazwy gminy, słowa „вдова” oraz dnia pogrzebu. Numer częściowo ukryty w zszyciu."
+  },
+  {
+   "typ": "Z",
+   "nr": "287",
+   "str": [275],
+   "margines": "Калиновскій",
+   "kolumny": ["27", "57."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Дека|бря двадцать седь|мого дня въ м. Го-|родкѣ умеръ отъ|старости Петръ|Калиновскій бывъ|причащенъ Св. Таинъ", "Крестьянинъ Го|родокской воло|сти жившій|отъ роду пять|десятъ семь|лѣтъ, оставилъ|жену Марьян-|ну изъ Бедовъ[?],|сыновей Іосифа,|Симона и Мар-|целія[?], дочерей|Маріанну[?] и|Терезу[?].", "Тѣло его Кс. Ста|ниславомъ|Доманьскимъ[?]|похоронено на|Городокскомъ|Кр. приходскомъ|кладбищѣ|сего года и м-ца|двадцать|девятаго дня."],
+   "data": "1906-12-27",
+   "data_aktu": "1906-12-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Piotr", "Kalinowski", "", "57 lat", "włościanin", "gmina Gródek"],
+    ["żona", "Marianna", "Kalinowska", "Beda", "", "", ""],
+    ["syn", "Józef", "Kalinowski", "", "", "", ""],
+    ["syn", "Szymon", "Kalinowski", "", "", "", ""],
+    ["syn", "Marceli", "Kalinowski", "", "", "", ""],
+    ["córka", "Marianna", "Kalinowska", "", "", "", ""],
+    ["córka", "Teresa", "Kalinowska", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego żony (Бедовъ) oraz imion syna Marcelego i córek. Numer częściowo ukryty w zszyciu."
+  },
+  {
+   "typ": "Z",
+   "nr": "288",
+   "str": [275],
+   "margines": "Мулярович[?]",
+   "kolumny": ["27.", "46."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Декаб|бря двадцать седь|мого дня въ м. Город|кѣ умерла отъ ча|хотки Марцелина|изъ Новосельскихъ|Муляровичъ[?] бывъ|причащена Св. Таинъ", "Крестьянка Горо|докской волости|жившая отъ роду|сорокъ шесть лѣтъ|оставила мужа|Николая, сыно-|вей Николая, Ми|хаила и дочь|Анну.-", "Тѣло ея Кс. Каэи|миромъ[?] Кузьмин|скимъ[?] похороне|но на Городок|скомъ Кр. приход|скомъ кладби|щѣ сего года|и м-ца двадцать|девятаго дня."],
+   "data": "1906-12-27",
+   "data_aktu": "1906-12-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Marcelina", "Mularowicz", "Nowosielska", "46 lat", "włościanka", "gmina Gródek"],
+    ["mąż", "Mikołaj", "Mularowicz", "", "", "", ""],
+    ["syn", "Mikołaj", "Mularowicz", "", "", "", ""],
+    ["syn", "Michał", "Mularowicz", "", "", "", ""],
+    ["córka", "Anna", "Mularowicz", "", "", "", ""],
+    ["ksiądz", "Kazimierz", "Kuźmiński", "", "", "ksiądz", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska (Муляровичъ), a także imienia i nazwiska księdza (inny niż w pozostałych wpisach). Numer częściowo ukryty w zszyciu."
+  },
+  {
+   "typ": "Z",
+   "nr": "289",
+   "str": [275],
+   "margines": "Пшиб[...][?]",
+   "kolumny": ["28", "27"],
+   "tekst": ["Тысяча девятьсотъ|шестого года Декаб|бря двадцать вось|мого дня въ с. Оки-|нинцахъ[?] умеръ отъ|простуды Иванъ|бывъ причащенъ|Св. Таинъ", "Крестьянъ Ермо|линецкой[?] воло|сти Викентія|и Антоніи[?] изъ|Калинскихъ[?] Пе|тровскихъ[?] зак. суп.|сынъ жившій|отъ роду двадцать|семь лѣтъ", "Тѣло его Кс. Стани|славомъ Домань|скимъ[?] похороне|но на Городок|скомъ Кр. прихо|скомъ кладбищѣ|сего года и м-ца|тридцатаго дня"],
+   "data": "1906-12-28",
+   "data_aktu": "1906-12-30",
+   "miejsce": "Okinińce",
+   "osoby": [
+    ["zmarły", "Jan", "Piotrowski", "", "27 lat", "włościanin", "gmina Jarmolińce"],
+    ["ojciec", "Wincenty", "Piotrowski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Antonina", "Piotrowska", "Kalińska", "", "włościanka", "gmina Jarmolińce"]
+   ],
+   "uwagi": "Nazwisko bardzo niepewne: w tekście odczytane jako „Петровскихъ”, na marginesie słabo czytelne i częściowo ukryte w zszyciu, być może inne. Niepewne także: miejscowość, gmina, imię i nazwisko panieńskie matki. Numer częściowo ukryty w zszyciu."
+  }
+ ],
+ "inne": ""
+}

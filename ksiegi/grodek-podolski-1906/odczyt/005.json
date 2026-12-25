@@ -1,0 +1,106 @@
+{
+ "strony": [5, 6],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "5",
+   "str": [5, 6],
+   "margines": "Новотарскихъ.",
+   "kolumny": ["2", "", "2 Января", "7."],
+   "tekst": ["Тысяча девятьсотъ шестого го-|да Января седьмого дня въ Горо-|докскомъ Римско-Католическомъ|приходскомъ костелѣ окрещено ди-|тя по имени Никодимъ ксен-|дзомъ Болеславомъ Савицкимъ|викаріемъ онаго костела съ совер-|ніемъ[?] всѣхъ обрядовъ таинства.", "Крестьянъ Макаровской волости|Ушицкаго уѣзда Игнатія и|Эмиліи изъ Зарембовъ[?] Нова-|тарскихъ законныхъ супруговъ|сынъ родившійся сего года и м-ца|второго дня сего прихода въ с.|Лысоводахъ.", "Воспріемниками были:|кр. Антонъ Ратубин-|скій[?] съ Софіею Анто-|на Витковскаго су-|пругой."],
+   "data": "1906-01-02",
+   "data_aktu": "1906-01-07",
+   "miejsce": "Łysowody",
+   "osoby": [
+    ["dziecko", "Nikodem", "Nowotarski", "", "", "", ""],
+    ["ojciec", "Ignacy", "Nowotarski", "", "", "włościanin", "Łysowody"],
+    ["matka", "Emilia", "Nowotarska", "Zaremba", "", "włościanka", "Łysowody"],
+    ["chrzestny", "Antoni", "Ratubiński", "", "", "włościanin", ""],
+    ["chrzestna", "Zofia", "Witkowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Na marginesie „Новотарскихъ”, w kolumnie rodziców „Новатарскихъ”. Niepewny odczyt nazwiska panieńskiego matki (Zaremba) i nazwiska chrzestnego (Ratubiński). Rodzice zapisani do gminy makarowskiej powiatu uszyckiego."
+  },
+  {
+   "typ": "U",
+   "nr": "6",
+   "str": [5, 6],
+   "margines": "Мазуровъ.",
+   "kolumny": ["", "4.", "2 Января", "8"],
+   "tekst": ["Тысяча девятьсотъ шестого г.|Января восьмого дня въ Городок-|скомъ Римско-Католическомъ при-|ходскомъ костелѣ окрещено дитя|по имени Адель ксендзомъ Эраз-|момъ Чачковскимъ[?] настояте-|лемъ онаго костела съ соверше-|ніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Городокской волости|Павла и Францишки изъ|Казминыхъ[?] Мазуровъ закон-|ныхъ супруговъ дочь родившая-|ся сего года и м-ца второго дня|сего прихода въ с. Яромиркѣ.", "Воспріемниками бы-|ли: Іосифъ Мазуръ|съ Анною Мазуро-|вою дѣвицею."],
+   "data": "1906-01-02",
+   "data_aktu": "1906-01-08",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Adela", "Mazur", "", "", "", ""],
+    ["ojciec", "Paweł", "Mazur", "", "", "włościanin", "Jaromirka"],
+    ["matka", "Franciszka", "Mazur", "Kaźmin", "", "włościanka", "Jaromirka"],
+    ["chrzestny", "Józef", "Mazur", "", "", "", ""],
+    ["chrzestna", "Anna", "Mazur", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki („Казминыхъ”)."
+  },
+  {
+   "typ": "U",
+   "nr": "7",
+   "str": [5, 6],
+   "margines": "Смульскихъ[?]",
+   "kolumny": ["3.", "", "2.", "8."],
+   "tekst": ["Тысяча девятьсотъ шестого го-|да Января восьмого дня въ Горо-|докскомъ Римско-Католическомъ|приходскомъ костелѣ окрещено|дитя по имени Брониславъ|ксендзомъ Болеславомъ Савиц-|кимъ викаріемъ онаго костела съ|совершеніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Городокской волости|Іосифа и Марьянны изъ Гор-|банюковъ Смульскихъ[?] закон-|ныхъ супруговъ сынъ родив-|шійся сего года и м-ца вто-|рого дня сего прихода въ м. Го-|родкѣ.", "Воспріемниками были:|Викентій Пачосикъ[?]|съ Юліею Ивана Гор-|банюка супругой."],
+   "data": "1906-01-02",
+   "data_aktu": "1906-01-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Smulski", "", "", "", ""],
+    ["ojciec", "Józef", "Smulski", "", "", "włościanin", "Gródek"],
+    ["matka", "Marianna", "Smulska", "Horbaniuk", "", "włościanka", "Gródek"],
+    ["chrzestny", "Wincenty", "Paczosik", "", "", "", ""],
+    ["chrzestna", "Julia", "Horbaniuk", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Smulski, możliwe też Smólski lub Smirski) oraz nazwiska chrzestnego (Paczosik)."
+  },
+  {
+   "typ": "U",
+   "nr": "8",
+   "str": [5, 6],
+   "margines": "Сиведовъ[?]",
+   "kolumny": ["", "5.", "1.", "8."],
+   "tekst": ["Тысяча девятьсотъ шестого|года Января восьмого дня въ Го-|родокскомъ Римско-Католическомъ|приходскомъ костелѣ окрещено|дитя по имени Лонгина[?] ксендзомъ|Болеславомъ Савицкимъ вика-|ріемъ онаго костела съ соверше-|ніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Городокской волости|Людовика и Францишки изъ|Кинчиковъ[?] Сиведовъ[?] законныхъ|супруговъ дочь родившаяся се-|го года и м-ца перваго дня|сего прихода въ м. Городкѣ.", "Воспріемниками были:|Феликсъ Сиведъ[?] съ|Еленою Кинчиковою[?]|супругою."],
+   "data": "1906-01-01",
+   "data_aktu": "1906-01-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Longina", "Siwed", "", "", "", ""],
+    ["ojciec", "Ludwik", "Siwed", "", "", "włościanin", "Gródek"],
+    ["matka", "Franciszka", "Siwed", "Kinczyk", "", "włościanka", "Gródek"],
+    ["chrzestny", "Feliks", "Siwed", "", "", "", ""],
+    ["chrzestna", "Helena", "Kinczyk", "", "", "mężatka", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem na lewej stronie: „Выдано | свид. о рожд. № 84 | 14/I 66 г. | [podpis nieczytelny]” (wydano świadectwo urodzenia, 14 stycznia 1966 [?]). Niepewny odczyt imienia dziecka (Longina) oraz nazwisk Siwed i Kinczyk."
+  },
+  {
+   "typ": "U",
+   "nr": "9",
+   "str": [5, 6],
+   "margines": "Ленговъ.",
+   "kolumny": ["", "6.", "6. Января", "8."],
+   "tekst": ["Тысяча девятьсотъ шестого|года Января восьмого дня въ Горо-|докскомъ Римско-Католическомъ|приходскомъ костелѣ окрещено ди-|тя по имени Михалина [...]|дзомъ Эразмомъ Чачковскимъ[?]|викаріемъ онаго костела съ со-|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Петра и Юзефы изъ Ленговъ[?]|Ленговъ законныхъ супруговъ|дочь родившаяся сего года и|м-ца шестого дня сего прихода|въ м. Городкѣ.", "Воспріемниками были:|Петръ Ленга съ Ро-|заліею Антона|Курка[?] супругой."],
+   "data": "1906-01-06",
+   "data_aktu": "1906-01-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Michalina", "Lenga", "", "", "", ""],
+    ["ojciec", "Piotr", "Lenga", "", "", "włościanin", "Gródek"],
+    ["matka", "Józefa", "Lenga", "Lenga", "", "włościanka", "Gródek"],
+    ["chrzestny", "Piotr", "Lenga", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Kurek", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Dziury w papierze na obu stronach; na lewej brak początku słowa „ксендзомъ” po imieniu dziecka. Nazwisko panieńskie matki odczytane tak samo jak nazwisko męża, odczyt niepewny. Nazwisko chrzestnej z formy „Курка”: Kurek lub Kurka. Ksiądz Erazm nazwany tu wikariuszem, a we wpisie 6 proboszczem („настоятелемъ”)."
+  }
+ ],
+ "inne": ""
+}

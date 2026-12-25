@@ -1,0 +1,106 @@
+{
+ "strony": [61, 62],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "146",
+   "str": [61, 62],
+   "margines": "Пѣржхаловъ[?].",
+   "kolumny": ["", "76.", "8.", "16."],
+   "tekst": ["Тысяча девятьсотъ шестого|года Апрѣля шеснадцатаго дня|въ Городокскомъ Римско Католиче-|скомъ приходскомъ костелѣ окре-|щено дитя по имени Адель|Ксендзомъ Эразмомъ Чачковскимъ[?]|настоятелемъ онаго костела съ со-|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Іосифа и Петронеліи изъ|Пѣржхаловъ[?] Сивецовъ[?] за-|конныхъ супруговъ дочь роди-|вшаяся сего года и м-ца во-|сьмого дня въ м. Городкѣ сего|прихода.", "Воспріемниками были|Иванъ Олеяржъ[?]|съ Тересою Чарнец-|кою.", ""],
+   "data": "1906-04-08",
+   "data_aktu": "1906-04-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Siwiec", "", "", "", ""],
+    ["ojciec", "Józef", "Siwiec", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Petronela", "Siwiec", "Pierzchała", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Olejarz", "", "", "", ""],
+    ["chrzestna", "Teresa", "Czarnecka", "", "", "", ""]
+   ],
+   "uwagi": "Na marginesie nazwisko odczytane jako „Пѣржхаловъ”, a w kolumnie rodziców stoi ono po „изъ” (miejsce nazwiska panieńskiego matki), po nim „Сивецовъ”; nie jest pewne, które nazwisko nosi dziecko: Siwiec czy Pierzchała. Odczyt nazwisk Pierzchała, Siwiec i Olejarz (chrzestny) niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "147",
+   "str": [61, 62],
+   "margines": "Загурскихъ[?]",
+   "kolumny": ["", "77.", "20.", "23."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Апрѣля двадцать третьяго дня|въ Городокскомъ Римско-Католиче-|скомъ приходскомъ костелѣ окре-|щено дитя по имени Агнеса|Ксендзомъ Эразмомъ Чачковскимъ[?]|настоятелемъ онаго костела съ со-|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Франциска и Екатерины|изъ Балицкихъ Загурскихъ[?]|законныхъ супруговъ дочь ро-|дившаяся сего года и м-ца|двадцатаго дня въ м. Город-|кѣ сего прихода.", "Воспріемниками были:|Францискъ Мир-|жва[?] съ Агнесою|Балицкою дѣви-|цею.", ""],
+   "data": "1906-04-20",
+   "data_aktu": "1906-04-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Zagórska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Zagórski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Zagórska", "Balicka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Mirżwa", "", "", "", ""],
+    ["chrzestna", "Agnieszka", "Balicka", "", "", "panna", ""]
+   ],
+   "uwagi": "Odczyt nazwiska Zagórski niepewny w środkowych literach (margines i kolumna rodziców). Nazwisko chrzestnego „Миржва” niepewne, może Mierzwa."
+  },
+  {
+   "typ": "U",
+   "nr": "148",
+   "str": [61, 62],
+   "margines": "Колюдовъ[?].",
+   "kolumny": ["71.", "", "16.[?]", "23."],
+   "tekst": ["Тысяча девятьсотъ шестого го-|да Апрѣля двадцать третьяго|дня въ Городокскомъ Римско-Като-|лическомъ приходскомъ костелѣ|окрещено дитя по имени Бро-|ниславъ Ксендзомъ Эразмомъ|Чачковскимъ[?] настоятелемъ она-|го костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Кузьминской волости|Іосифа и Франциски изъ|Гуньковъ[?] Колюдовъ закон-|ныхъ супруговъ сынъ родив-|шійся сего года и м-ца|семьнадцатаго дня въ с.|Бедриковцахъ сего прихода.", "Воспріемниками были:|Игнатій Колюда съ|Гоноратою Павла|Колюды супругой.", ""],
+   "data": "1906-04-17",
+   "data_aktu": "1906-04-23",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Koluda", "", "", "", ""],
+    ["ojciec", "Józef", "Koluda", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Koluda", "Guńka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Ignacy", "Koluda", "", "", "", ""],
+    ["chrzestna", "Honorata", "Koluda", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Dzień urodzenia: w kolumnie liczbowej 16 (odczyt niepewny), w tekście słownie siedemnasty; przyjęto datę z tekstu. Nazwisko panieńskie matki „Гуньковъ” niepewne (może Гульковъ), forma mianownika Guńka lub Guńko."
+  },
+  {
+   "typ": "U",
+   "nr": "149",
+   "str": [61, 62],
+   "margines": "Бешкихъ[?].",
+   "kolumny": ["", "78.", "19.", "23."],
+   "tekst": ["Тысяча девятьсотъ шестого|года Апрѣля двадцать тре-|тьяго дня въ Городокскомъ Рим-|ско-Католическомъ приходскомъ|костелѣ окрещено дитя по|имени Адель Ксендзомъ Эраз-|момъ Чачковскимъ[?] настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Городокской волости|Ивана и Розаліи изъ Галец-|кихъ Бешкихъ[?] законныхъ|супруговъ дочь родившаяся|сего года и м-ца девятна-|дцатаго дня въ с. Новосел-|кѣ[?] сего прихода.", "Воспріемниками были:|Антонъ Галецкій|съ Францискою|Франциска Ми-|лецкаго[?] супругой.", ""],
+   "data": "1906-04-19",
+   "data_aktu": "1906-04-23",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Adela", "Beszka", "", "", "", ""],
+    ["ojciec", "Jan", "Beszki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Beszka", "Galecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Galecki", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Milecka", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: „Бешкихъ”, może Бельскихъ (Bielski); zapis na marginesie słabo czytelny. Nazwisko chrzestnej Milecka i końcówka nazwy wsi (Новоселкѣ) niepewne; początek ostatniego wiersza uszkodzony przez otwór w karcie."
+  },
+  {
+   "typ": "U",
+   "nr": "150",
+   "str": [61, 62],
+   "margines": "Солодковскихъ.",
+   "kolumny": ["72.", "", "1.", "25."],
+   "tekst": ["Тысяча девятьсотъ шестого года Апрѣ-|ля двадцать пятаго[?] дня въ Городок-|скомъ Римско Католическомъ|приходскомъ костелѣ окрещено дитя|по имени Антонъ Ксендзомъ|Эразмомъ Чачковскимъ[?] настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Городокской волости|Войцеха и Каролины изъ|Бинковскихъ Солодковскихъ|законныхъ супруговъ сынъ роди-|вшійся сего года и м-ца перваго|дня въ м. Купинѣ[?] сего прихода.", "Воспріемниками были:|Іосифъ Богатырь[?]|съ Павлиною Бин-|ковскою.", ""],
+   "data": "1906-04-01",
+   "data_aktu": "1906-04-25",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Antoni", "Sołodkowski", "", "", "", ""],
+    ["ojciec", "Wojciech", "Sołodkowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Karolina", "Sołodkowska", "Binkowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Bogatyr", "", "", "", ""],
+    ["chrzestna", "Paulina", "Binkowska", "", "", "", ""]
+   ],
+   "uwagi": "Dzień chrztu w tekście nieczytelnie zapisany; przyjęto 25 zgodnie z kolumną liczbową. Nazwa miejscowości (Купинѣ) i nazwisko chrzestnego (Богатырь) niepewne."
+  }
+ ],
+ "inne": ""
+}

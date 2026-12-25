@@ -1,0 +1,99 @@
+{
+ "strony": [212, 213],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "81",
+   "str": [212],
+   "margines": "Денесюковъ",
+   "kolumny": ["22."],
+   "tekst": ["… всотъ | шестого … Октября | двадцать второго | … Городокскомъ | … Ксендзъ | Доминикъ Кузь- | минскій настоя | тель онаго костела. | … 1 октября | … 8 октября … | 15 октября … | … 1906 года. …", "Варѳоломея Де- | несюка холоста | двадцати лѣтъ | жителя с Люд- | виполя съ Анто- | ниною Явной | дѣвицей девятнад | цати лѣтъ житель | ницей с Папирной[?] | Городокскаго костела | …", "Крестьянъ Мат- | фія и Іоанны изъ | Казимирчуковъ Де- | несюковъ … | … Крестьянъ | Карла и Анны | изъ Бялыхъ | Явныхъ | … | Крестьянъ | Якова Дрозды | Франциска | Бѣлаго. | …"],
+   "data": "1906-10-22",
+   "data_aktu": "1906-10-22",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["pan młody", "Bartłomiej", "Denesiuk", "", "20 lat", "kawaler", "Ludwipol"],
+    ["panna młoda", "Antonina", "Jawna", "", "19 lat", "panna", "Papiernia"],
+    ["ojciec pana młodego", "Maciej", "Denesiuk", "", "", "włościanin", ""],
+    ["matka pana młodego", "Joanna", "Denesiuk", "Kazimirczuk", "", "włościanka", ""],
+    ["ojciec panny młodej", "Karol", "Jawny", "", "", "włościanin", ""],
+    ["matka panny młodej", "Anna", "Jawna", "Biała", "", "włościanka", ""],
+    ["świadek", "Jakub", "Drozda", "", "", "włościanin", ""],
+    ["świadek", "Franciszek", "Biały", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Panna młoda z innej miejscowości niż pan młody: zapis „Папирной”, odczyt i polska forma nazwy (Papiernia) niepewne. Nazwisko matki panny młodej zapisane „Бялыхъ”, świadka „Бѣлаго”."
+  },
+  {
+   "typ": "M",
+   "nr": "82",
+   "str": [212],
+   "margines": "Гранатовъ",
+   "kolumny": ["29."],
+   "tekst": ["… всотъ | шестого … Октября | двадцать девятаго | … Городокскомъ | … Ксендзъ | Доминикъ Кузь- | минскій настоя | тель онаго костела | … 8 октября | … 15 октября … | 22 октября … | … 1906 года. …", "Іосифа Граната | холоста двадцати | четырехъ лѣтъ | съ Анеліей Мазу- | ровой дѣвицей | двадцати лѣтъ | обоихъ жителей с | Завадынецъ Горо- | докскаго костела. | …", "Крестьянъ Петра | и Петрониллы | изъ Чернецкихъ Ма- | зуровъ … | … Крестьянъ | Станислава и Фран | циски изъ Каспри[?] | шиныхъ[?] Мазуровъ | … | Крестьянъ | Мартина Гра- | ната Николая | Мандзія[?]. | …"],
+   "data": "1906-10-29",
+   "data_aktu": "1906-10-29",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["pan młody", "Józef", "Granat", "", "24 lata", "kawaler", "Zawadyńce"],
+    ["panna młoda", "Aniela", "Mazur", "", "20 lat", "panna", "Zawadyńce"],
+    ["ojciec pana młodego", "Piotr", "Mazur", "", "", "włościanin", ""],
+    ["matka pana młodego", "Petronela", "Mazur", "Czerniecka", "", "włościanka", ""],
+    ["ojciec panny młodej", "Stanisław", "Mazur", "", "", "włościanin", ""],
+    ["matka panny młodej", "Franciszka", "Mazur", "Kaspryszyna [?]", "", "włościanka", ""],
+    ["świadek", "Marcin", "Granat", "", "", "włościanin", ""],
+    ["świadek", "Mikołaj", "Mandzij [?]", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Rodzice pana młodego zapisani pod nazwiskiem „Мазуровъ”, a pan młody i margines: Granat; prawdopodobnie pomyłka pisarza, zachowano zapis księgi. Niepewny odczyt nazwiska panieńskiego matki panny młodej (Каспришиныхъ) i nazwiska świadka Mikołaja (Мандзія lub Мандія)."
+  },
+  {
+   "typ": "M",
+   "nr": "83",
+   "str": [213],
+   "margines": "Глуховскихъ[?]",
+   "kolumny": ["29."],
+   "tekst": ["… всотъ | шестого … Октября | двадцать девятаго | … Городокскомъ | … Ксендзъ | Доминикъ Кузь- | минскій настоя | тель онаго костела. | … 1 октября | … 8 октября … | 15 октября … | … 1906 года. …", "Адольфа Глуховс-[?] | каго холоста двад | цати лѣтъ съ Эми | ліей Брушневско[?] | дѣвицей семьнад | цати лѣтъ обоихъ | жителей с Олексин | ца Подлѣснаго Горо | докскаго костела. | …", "Крестьянъ Фран | циска и Антони | ны изъ Сикорскихъ | Брушневскихъ | … | … Крестьянъ | Ивана и Юзефы | изъ Трокцинскихъ[?] | Брушневскихъ | … | Ивана Попеля | Ивана Глуховс-[?] | каго. | …"],
+   "data": "1906-10-29",
+   "data_aktu": "1906-10-29",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["pan młody", "Adolf", "Głuchowski [?]", "", "20 lat", "kawaler", "Oleksiniec Podleśny"],
+    ["panna młoda", "Emilia", "Bruszniewska", "", "17 lat", "panna", "Oleksiniec Podleśny"],
+    ["ojciec pana młodego", "Franciszek", "Bruszniewski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Antonina", "Bruszniewska", "Sikorska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Jan", "Bruszniewski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Józefa", "Bruszniewska", "Trokcińska [?]", "", "włościanka", ""],
+    ["świadek", "Jan", "Popiel", "", "", "", ""],
+    ["świadek", "Jan", "Głuchowski [?]", "", "", "", ""]
+   ],
+   "uwagi": "Rodzice pana młodego zapisani pod nazwiskiem „Брушневскихъ”, a pan młody pod innym (Głuchowski); prawdopodobnie pomyłka pisarza, zachowano zapis księgi. Niepewny odczyt środkowych liter nazwiska pana młodego i świadka (Глуховскій) oraz nazwiska panieńskiego matki panny młodej (Трокцинскихъ)."
+  },
+  {
+   "typ": "M",
+   "nr": "84",
+   "str": [213],
+   "margines": "Галинскихъ",
+   "kolumny": ["29"],
+   "tekst": ["… всотъ | шестого … октября | двадцать девятаго | … Городокскомъ | … Ксендзъ | Доминикъ Кузь- | минскій настоя- | тель онаго костела. | … 1 октября | … 8 октября … | 15 октября … | … 1906 года. …", "Станислава Галин | скаго холоста двад | цати трехъ лѣтъ | жителя м Солобко- | вецъ съ Саломеей | Коковской[?] дѣвицей | двадцати лѣтъ | жительницей м | Городка Городокскаго костела | …", "Крестьянъ Іосифа | и Луціи изъ Ла- | винскихъ[?] Галинс | кихъ … | … Крестьянъ | Франциска и Ели | саветы изъ Розенбер[?] | говъ[?] Коковскихъ[?]. | … | Крестьянъ | Франциска Га- | линскаго Петра | Пташника | …"],
+   "data": "1906-10-29",
+   "data_aktu": "1906-10-29",
+   "miejsce": "Sołobkowce",
+   "osoby": [
+    ["pan młody", "Stanisław", "Galiński", "", "23 lata", "kawaler", "Sołobkowce"],
+    ["panna młoda", "Salomea", "Kokowska [?]", "", "20 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Józef", "Galiński", "", "", "włościanin", ""],
+    ["matka pana młodego", "Łucja", "Galińska", "Ławińska [?]", "", "włościanka", ""],
+    ["ojciec panny młodej", "Franciszek", "Kokowski [?]", "", "", "włościanin", ""],
+    ["matka panny młodej", "Elżbieta", "Kokowska [?]", "Rozenberg [?]", "", "włościanka", ""],
+    ["świadek", "Franciszek", "Galiński", "", "", "włościanin", ""],
+    ["świadek", "Piotr", "Ptasznik", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Panna młoda z Gródka, pan młody z Sołobkowiec. Niepewny odczyt nazwisk: panny młodej (Коковская), panieńskiego matki pana młodego (Лавинскихъ) i panieńskiego matki panny młodej (Розенберговъ)."
+  }
+ ],
+ "inne": ""
+}

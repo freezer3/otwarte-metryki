@@ -1,0 +1,106 @@
+{
+ "strony": [77, 78],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "186",
+   "str": [77, 78],
+   "margines": "Банасовъ",
+   "kolumny": ["94.", "", "5. Іюня.", "11."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Іюня одинадцатаго дня въ Городок-|скомъ Римско Католическомъ при-|ходскомъ костелѣ окрещено дитя|по имени Антонъ ксендзомъ|Доминикомъ Кузьминскимъ на-|стоятелемъ онаго костела съ со-|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской волости|Якова и Анны изъ Ленговъ[?]|Банасовъ законныхъ супру-|говъ сынъ родившійся сего года|и м-ца пятаго дня въ с.|Кременной", "Воспріемниками были:|Іосифъ Ленга[?] съ|Еленою Якова Бѣ-|ровы[?] супругой."],
+   "data": "1906-06-05",
+   "data_aktu": "1906-06-11",
+   "miejsce": "Kremenna",
+   "osoby": [
+    ["dziecko", "Antoni", "Banas", "", "", "", ""],
+    ["ojciec", "Jakub", "Banas", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Banas", "Lenga", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Lenga", "", "", "", ""],
+    ["chrzestna", "Helena", "Bera", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki i chrzestnego (Ленга) – odczyt niepewny; nazwisko chrzestnej (Бѣровы) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "187",
+   "str": [77, 78],
+   "margines": "Мацѣдзюковъ[?]",
+   "kolumny": ["95.", "", "3. Іюня", "11."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Іюня одинадцатаго дня въ Горо-|докскомъ Римско Католическомъ|приходскомъ костелѣ окрещено|дитя по имени Болеславъ|ксендзомъ Доминикомъ Кузьмин-|скимъ настоятелемъ онаго костела|съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Феликса и Юзефы изъ Гло-|винскихъ[?] Мацѣдзюковъ[?] закон-|ныхъ супруговъ сынъ родившійся|сего года и м-ца третьяго|дня въ м. Городкѣ.", "Воспріемниками были:|Петръ[?] Горчица[?] съ|Софіею Антона|Жиловскаго[?] супру-|гой."],
+   "data": "1906-06-03",
+   "data_aktu": "1906-06-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Maciedziuk", "", "", "", ""],
+    ["ojciec", "Feliks", "Maciedziuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Maciedziuk", "Głowińska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Horczyca", "", "", "", ""],
+    ["chrzestna", "Zofia", "Żyłowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne w środku wyrazu (Мацѣдзюковъ lub podobnie). Niepewne także: nazwisko panieńskie matki (Гловинскихъ), imię i nazwisko chrzestnego (Петръ Горчица) oraz nazwisko chrzestnej (Жиловскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "188",
+   "str": [77, 78],
+   "margines": "Могинскихъ[?]",
+   "kolumny": ["", "93.", "6. Іюня", "11."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Іюня одинадцатаго дня въ Городок|скомъ Римско Католическомъ при-|ходскомъ костелѣ окрещено дитя|по имени Антонина ксендзомъ|Доминикомъ Кузьминскимъ на-|стоятелемъ онаго костела съ совер-|шеніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Городокской волости|Людвика и Юліи изъ Радзике-|вичовъ[?] Могинскихъ[?] законныхъ|супруговъ дочь родившаяся сего|года и м-ца шестого дня въ|Новомъ Порѣчьѣ.", "Воспріемниками были:|Михаилъ Ясиржем-|бскій[?] съ Юзефою|Ивана Мароквы[?]|супругой."],
+   "data": "1906-06-06",
+   "data_aktu": "1906-06-11",
+   "miejsce": "Nowe Porzecze",
+   "osoby": [
+    ["dziecko", "Antonina", "Mogińska", "", "", "", ""],
+    ["ojciec", "Ludwik", "Mogiński", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Mogińska", "Radzikiewicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Michał", "Jasirzembski", "", "", "", ""],
+    ["chrzestna", "Józefa", "Marokwa", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Могинскихъ lub Мочинскихъ. Niepewne także: nazwisko panieńskie matki (Радзикевичовъ), nazwisko chrzestnego (Ясиржембскій, może Jastrzembski) i chrzestnej (Мароквы)."
+  },
+  {
+   "typ": "U",
+   "nr": "189",
+   "str": [77, 78],
+   "margines": "Заіонцовъ.",
+   "kolumny": ["", "94.", "2. Іюня.", "11."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Іюня одинадцатаго дня въ Горо-|докскомъ Римско Католическомъ|приходскомъ костелѣ окрещено|дитя по имени Аполонія ксен-|дзомъ Доминикомъ Кузьминскимъ|настоятелемъ онаго костела съ соверше-|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Купинской волости|Николая и Анны изъ Яроцкихъ[?]|Заіонцовъ законныхъ супру-|говъ дочь родившаяся сего года|и м-ца второго дня въ м. Ку-|пинѣ", "Воспріемниками были:|Юліянъ Заіонцъ|съ Гоноратою|Феликса Заіонца|супругой."],
+   "data": "1906-06-02",
+   "data_aktu": "1906-06-11",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Apolonia", "Zając", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Zając", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Anna", "Zając", "Jarocka", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Julian", "Zając", "", "", "", ""],
+    ["chrzestna", "Honorata", "Zając", "", "", "żona Feliksa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Яроцкихъ) – odczyt niepewny. Koniec tekstu chrztu częściowo uszkodzony przez otwór po zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "190",
+   "str": [77, 78],
+   "margines": "Велищиковъ[?]",
+   "kolumny": ["96.", "", "7. Іюня", "11."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Іюня одинадцатаго дня въ Горо-|докскомъ Римско Католическомъ|приходскомъ костелѣ окрещено|дитя по имени Антонъ ксендзомъ|Доминикомъ Кузьминскимъ насто-|ятелемъ онаго костела съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Станислава и Розаліи изъ Фе-|дощуковъ[?] Велищиковъ[?] закон-|ныхъ супруговъ сынъ родив-|шійся сего года и м-ца оди-|надцатаго дня въ м. Городкѣ", "Воспріемниками были:|Францискъ Турскій[?]|съ Екатериною[?] Вели-|щиковою[?] дѣвицею."],
+   "data": "1906-06-07",
+   "data_aktu": "1906-06-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Weliszczyk", "", "", "", ""],
+    ["ojciec", "Stanisław", "Weliszczyk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Weliszczyk", "Fedoszczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Turski", "", "", "", ""],
+    ["chrzestna", "Katarzyna", "Weliszczyk", "", "", "panna", ""]
+   ],
+   "uwagi": "Rozbieżność daty urodzenia: w rubryce liczb 7 czerwca, w tekście o rodzicach 11 czerwca (dzień chrztu); przyjęto datę z rubryki. Nazwisko dziecka niepewne (Велищиковъ lub Велничковъ / Вельниковъ). Niepewne także: nazwisko panieńskie matki (Федощуковъ), nazwisko chrzestnego (Турскій) i imię chrzestnej. Tekst chrztu częściowo uszkodzony przez otwór po zszyciu."
+  }
+ ],
+ "inne": ""
+}

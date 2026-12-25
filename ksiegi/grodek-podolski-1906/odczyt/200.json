@@ -1,0 +1,99 @@
+{
+ "strony": [200, 201],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "57",
+   "str": [200],
+   "margines": "Лысыхъ",
+   "kolumny": ["27."],
+   "tekst": ["… всотъ|шестого … Августа|двадцать седьмого|… Городокскомъ|… Ксендзъ|Доминикъ Кузь-|минскій настоя|тель онаго костела|… 13 Августа|… 15 Августа …|20 Августа …|… 1906 года …", "Фабіяна Лы-|сого холоста двад|цати четырехъ|лѣтъ съ Тересою|Хасуцкой[?] дѣвицей|девятнадцати|лѣтъ обоихъ жи-|телей с. Завады-|нецъ Городокскаго|костела.|…", "Крестьянъ Фран|циска и Екатери|ны Гранатовъ|Лысыхъ … Крестьянъ|Іосифа и Маріи|изъ Шароварс-|кихъ Хасуцкихъ[?]|…|Франциска|Бѣляка|Мартина|Граната.|…"],
+   "data": "1906-08-27",
+   "data_aktu": "1906-08-27",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["pan młody", "Fabian", "Łysy", "", "24 lata", "kawaler, włościanin", "Zawadyńce"],
+    ["panna młoda", "Teresa", "Chasucka", "", "19 lat", "panna, włościanka", "Zawadyńce"],
+    ["ojciec pana młodego", "Franciszek", "Łysy", "", "", "włościanin", ""],
+    ["matka pana młodego", "Katarzyna", "Łysa", "Granat", "", "włościanka", ""],
+    ["ojciec panny młodej", "Józef", "Chasucki", "", "", "włościanin", ""],
+    ["matka panny młodej", "Maria", "Chasucka", "Szarowarska", "", "włościanka", ""],
+    ["świadek", "Franciszek", "Bielak", "", "", "", ""],
+    ["świadek", "Marcin", "Granat", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panny młodej niepewne: Хасуцкая, możliwe też Хасецкая lub Хащцкая. Przed nazwiskiem panieńskim matki pana młodego (Гранатовъ) brak słowa „изъ”."
+  },
+  {
+   "typ": "M",
+   "nr": "58",
+   "str": [200],
+   "margines": "Раковскихъ",
+   "kolumny": ["1."],
+   "tekst": ["… всотъ|шестого … Сентября|перваго|… Городокскомъ|… Ксендзъ|Доминикъ Кузь-|минскій настоя|тель онаго костела.|… шестого|… тринадцатаго …|пятнадцатаго …|… 1906 года …", "Адольфа Раковс|каго холоста двад|цати одного года|съ Антониною|Личняровской[?] дѣ-|вицею девятнад-|цати лѣтъ обоихъ|жителей м Город-|ка Городокскаго костела|…", "Крестьянъ Фран|циска и Юзефы|изъ Снигурскихъ|Раковскихъ … Крестьянъ|Франциска и|Маріанны изъ Ку-[?]|курудзовъ[?] Личняровс[?]|…|Ивана Орловс-|каго Антона|Вивчурки.|…"],
+   "data": "1906-09-01",
+   "data_aktu": "1906-09-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Adolf", "Rakowski", "", "21 lat", "kawaler, włościanin", "Gródek"],
+    ["panna młoda", "Antonina", "Liczniarowska", "", "19 lat", "panna, włościanka", "Gródek"],
+    ["ojciec pana młodego", "Franciszek", "Rakowski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Józefa", "Rakowska", "Śnigurska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Franciszek", "Liczniarowski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marianna", "Liczniarowska", "Kukurudza", "", "włościanka", ""],
+    ["świadek", "Jan", "Orłowski", "", "", "", ""],
+    ["świadek", "Antoni", "Wiwczurka", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panny młodej niepewne: Личняровская, możliwe też Мочняровская lub Мичняровская; w kolumnie rodziców koniec nazwiska ginie w zszyciu. Nazwisko panieńskie jej matki niepewne (Кукурудзовъ lub Кокурудзовъ). Zapowiedzi podano bez miesiąca."
+  },
+  {
+   "typ": "M",
+   "nr": "59",
+   "str": [201],
+   "margines": "Гранатовъ",
+   "kolumny": ["1."],
+   "tekst": ["… всотъ|шестого … Сентября|перваго|… Городокскомъ|… Ксендзъ|Доминикъ Кузь-|минскій настоя|тель онаго костела|… 30 Іюня|… 6 Іюля …|13 Іюля …|… 1906 года …", "Франциска Гра|ната холоста|двадцати пяти|лѣтъ съ Францис|кой Бѣляковой|дѣвицей шеснад-|цати лѣтъ обоихъ|жителей ~~м~~ с Зава-|дынецъ Городокскаго|костела|…", "Крестьянъ Ивана|и Тересы изъ Ог-|родниковъ Грана-|товъ … Крестьянъ|Фаддея и Маріан|ны изъ Федоицу[?]|ковъ[?] Бѣляковъ|…|Якова Мазура|Мартина|Граната|…"],
+   "data": "1906-09-01",
+   "data_aktu": "1906-09-01",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["pan młody", "Franciszek", "Granat", "", "25 lat", "kawaler, włościanin", "Zawadyńce"],
+    ["panna młoda", "Franciszka", "Bielak", "", "16 lat", "panna, włościanka", "Zawadyńce"],
+    ["ojciec pana młodego", "Jan", "Granat", "", "", "włościanin", ""],
+    ["matka pana młodego", "Teresa", "Granat", "Ogrodnik", "", "włościanka", ""],
+    ["ojciec panny młodej", "Tadeusz", "Bielak", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marianna", "Bielak", "Fedoicuk", "", "włościanka", ""],
+    ["świadek", "Jakub", "Mazur", "", "", "", ""],
+    ["świadek", "Marcin", "Granat", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki panny młodej niepewne: Федоицуковъ, możliwe też Федошуковъ lub Федоищуковъ."
+  },
+  {
+   "typ": "M",
+   "nr": "60",
+   "str": [201],
+   "margines": "Борытовъ",
+   "kolumny": ["9."],
+   "tekst": ["… всотъ|шестого … Сентября|девятаго|… Городокскомъ|… Ксендзъ|Доминикъ Кузь-|минскій настоя-|тель онаго костела|… 20 Августа|… 27 Августа …|3 сентября …|… 1906 года. …", "Ивана Борыты|холоста двадцати|трехъ лѣтъ съ Це|циліей Балиц-[?]|кой дѣвицей восем|надцати лѣтъ|обоихъ жителей|м Городка Городокс-|каго костела|…", "Крестьянъ Силь-|вестра и Францис|ки изъ Овсяковъ[?] Бо-|рытовъ … Крестьянъ|Николая и Марце-|лины изъ Подъте-[?]|левъ[?] Балицкихъ[?]|…|Іосифа Завад-|скаго Николая|Слободзяна.|…"],
+   "data": "1906-09-09",
+   "data_aktu": "1906-09-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Boryta", "", "23 lata", "kawaler, włościanin", "Gródek"],
+    ["panna młoda", "Cecylia", "Balicka", "", "18 lat", "panna, włościanka", "Gródek"],
+    ["ojciec pana młodego", "Sylwester", "Boryta", "", "", "włościanin", ""],
+    ["matka pana młodego", "Franciszka", "Boryta", "Owsiak", "", "włościanka", ""],
+    ["ojciec panny młodej", "Mikołaj", "Balicki", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marcelina", "Balicka", "Podtel", "", "włościanka", ""],
+    ["świadek", "Józef", "Zawadzki", "", "", "", ""],
+    ["świadek", "Mikołaj", "Słobodzian", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panny młodej niepewne: Балицкая, możliwe też Галицкая. Nazwisko panieńskie jej matki niepewne (Подътелевъ lub Подателевъ). Nazwisko panieńskie matki pana młodego (Овсяковъ) niepewne."
+  }
+ ],
+ "inne": ""
+}

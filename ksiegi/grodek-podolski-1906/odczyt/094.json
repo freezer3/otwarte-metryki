@@ -1,0 +1,106 @@
+{
+ "strony": [94, 95],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "226",
+   "str": [94, 95],
+   "margines": "Навроцкихъ.",
+   "kolumny": ["108.", "", "20.", "23. Іюля"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Іюля двадцать третьяго дня въ Горо|докскомъ Римско-Католическомъ|Приходскомъ костелѣ окрещено ди|тя по имени Станиславъ Ксен-|дзомъ Доминикомъ Кузьминскимъ|настоятелемъ онаго костела съ со|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Антона и Людвики изъ Стры[?]|ковъ[?] Навроцкихъ законныхъ|супруговъ сынъ родившійся|сего года и м-ца двадцата-|го дня въ м. Городкѣ", "Воспріемниками были:|Матвѣй Гурецкій[?]|съ Терезою Даміа-|на Лопацкаго[?] су-|пругой."],
+   "data": "1906-07-20",
+   "data_aktu": "1906-07-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Nawrocki", "", "", "", ""],
+    ["ojciec", "Antoni", "Nawrocki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Ludwika", "Nawrocka", "Stryk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Maciej", "Gurecki", "", "", "", ""],
+    ["chrzestna", "Teresa", "Łopacka", "", "", "żona Damiana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Stryk lub Struk), nazwiska chrzestnych Gurecki (może Górecki lub Turecki) i Łopacka. Miesiąc odczytany jako lipiec (Іюля), zapis podobny do Іюня."
+  },
+  {
+   "typ": "U",
+   "nr": "227",
+   "str": [94, 95],
+   "margines": "Свитановъ.",
+   "kolumny": ["109.", "", "14.", "23. Іюля"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Іюля двадцать третьяго дня въ|Городокскомъ Римско-Католиче-|скомъ Приходскомъ костелѣ окреще|но дитя по имени Станиславъ|Ксендзомъ Доминикомъ Кузь-|минскимъ настоятелемъ онаго костела|съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Франциска и Юзефы изъ|Климчиковъ[?] Свитановъ за-|конныхъ супруговъ сынъ ро-|дившійся сего года и м-ца|четырнадцатаго дня въ|м. Городкѣ", "Воспріемниками были:|Феликсъ Шостакъ съ|Юліею[?] Петра[?]|Кимчика[?] супругой."],
+   "data": "1906-07-14",
+   "data_aktu": "1906-07-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Switan", "", "", "", ""],
+    ["ojciec", "Franciszek", "Switan", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Switan", "Klimczik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Feliks", "Szostak", "", "", "", ""],
+    ["chrzestna", "Julia", "Kimczik", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Klimczik lub Kimczik) oraz imię i nazwisko chrzestnej (Julia lub Józia; Kimczik lub Klimczik) i imię jej męża; być może to samo nazwisko. Miesiąc odczytany jako lipiec (Іюля), zapis podobny do Іюня."
+  },
+  {
+   "typ": "U",
+   "nr": "228",
+   "str": [94, 95],
+   "margines": "Будусовъ.",
+   "kolumny": ["110.", "", "20", "23. Іюля."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Іюля двадцать третьяго дня въ|Городокскомъ Римско-Католи-|ческомъ Приходскомъ костелѣ окре|щено дитя по имени Нарцизъ|Ксендзомъ Доминикомъ Кузьминскимъ|настоятелемъ онаго костела съ со-|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Антона и Розаліи изъ Са-|ляшовскихъ[?] Будусовъ[?] за-|конныхъ супруговъ сынъ|родившійся сего года и м-ца|двадцатаго дня въ м.|Городкѣ", "Воспріемниками были:|Александръ Лебикъ[?]|съ Марцелиною Ан-|тона Островскаго|супругой."],
+   "data": "1906-07-20",
+   "data_aktu": "1906-07-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Narcyz", "Budus", "", "", "", ""],
+    ["ojciec", "Antoni", "Budus", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Budus", "Salaszowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Aleksander", "Lebik", "", "", "", ""],
+    ["chrzestna", "Marcelina", "Ostrowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko Budus (w kolumnie rodziców środkowa litera poprawiana lub niewyraźna), nazwisko panieńskie matki (Salaszowska lub podobne), nazwisko chrzestnego (Lebik lub Lebin). Miesiąc odczytany jako lipiec (Іюля), zapis podobny do Іюня."
+  },
+  {
+   "typ": "U",
+   "nr": "229",
+   "str": [94, 95],
+   "margines": "Банасовъ.",
+   "kolumny": ["111.", "", "18.", "23. Іюля"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Іюля двадцать третьяго дня въ|Городокскомъ Римско-Католиче|скомъ приходскомъ костелѣ окре-|щено дитя по имени Іосифъ[?]|Ксендзомъ Доминикомъ Кузьмин|скимъ настоятелемъ онаго костела съ|совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской|волости Ивана и Антони|ны изъ Цыганьковъ[?] Ба-|насовъ законныхъ супруговъ|сынъ родившійся сего года|и м-ца восемьнадцатаго|дня въ с. Кременной", "Воспріемниками были:|Сава[?] Шаворокъ[?]|съ Францискою|Марчуковою[?] дѣви-|цею."],
+   "data": "1906-07-18",
+   "data_aktu": "1906-07-23",
+   "miejsce": "Kremenna",
+   "osoby": [
+    ["dziecko", "Józef", "Banas", "", "", "", ""],
+    ["ojciec", "Jan", "Banas", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Antonina", "Banas", "Cyganek", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Sawa", "Szaworok", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Marczuk", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Цыганьковъ; Cyganek lub Cygańko), imię i nazwisko chrzestnego, nazwisko chrzestnej (Marczuk lub Marcuk). Miesiąc odczytany jako lipiec (Іюля), zapis podobny do Іюня."
+  },
+  {
+   "typ": "U",
+   "nr": "230",
+   "str": [94, 95],
+   "margines": "Кушниевичовъ[?].",
+   "kolumny": ["112.", "", "17.", "23. Іюля."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Іюля двадцать третьяго дня въ|Городокскомъ Римско-Католиче-|скомъ Приходскомъ костелѣ окре-|щено дитя по имени Фран[?]|цискъ Ксендзомъ Домини-|комъ Кузьминскимъ настояте-|лемъ онаго костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Городокской волости|Николая и Екатерины изъ|Яронишевскихъ[?] Кушмане-[?]|вичовъ[?] законныхъ супру-|говъ сынъ родившійся сего|года и м-ца семьнадцатаго|дня въ м. Городкѣ", "Воспріемниками были|Иванъ Внуковскій|съ Анною Ѳеодора[?]|Внуковскаго су-|пругой."],
+   "data": "1906-07-17",
+   "data_aktu": "1906-07-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Kuszniewicz", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Kuszniewicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Kuszniewicz", "Jaroniszewska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Wnukowski", "", "", "", ""],
+    ["chrzestna", "Anna", "Wnukowska", "", "", "żona Teodora", ""]
+   ],
+   "uwagi": "Nazwisko rodziny bardzo niepewne: na marginesie jakby Кушниевичовъ, w kolumnie rodziców jakby Кушманевичовъ; w osobach podano formę z marginesu, konieczne sprawdzenie w innych aktach. Niepewne także nazwisko panieńskie matki. Dziura w papierze uszkadza imię dziecka (Фран|цискъ). Miesiąc odczytany jako lipiec (Іюля), zapis podobny do Іюня."
+  }
+ ],
+ "inne": ""
+}

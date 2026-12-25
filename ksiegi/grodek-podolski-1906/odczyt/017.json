@@ -1,0 +1,106 @@
+{
+ "strony": [17, 18],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "35",
+   "str": [17, 18],
+   "margines": "Козыровъ.",
+   "kolumny": ["", "17.", "25.", "29."],
+   "tekst": ["Тысяча девятьсотъ шестого го-|да Января двадцать девятаго дня|въ Городокскомъ Римско-Католиче-|скомъ Костелѣ окрещено дитя по|имени Адель ксендзомъ Эразмомъ|Чачковскимъ[?] настоятелемъ онаго|костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Городокской волости|Петра и Генуэфы[?] изъ Мали-|цкихъ[?] Козыровъ законныхъ су-|пруговъ дочь родившаяся сего го-|да и м-ца двадцать пятаго|дня въ с. Бедриковцахъ сего при-|хода.", "Воспріемниками были:|Каетанъ Рудницкій|съ Юліею Якова Чар-|нецкаго[?] супругой."],
+   "data": "1906-01-25",
+   "data_aktu": "1906-01-29",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Adela", "Kozyr", "", "", "", ""],
+    ["ojciec", "Piotr", "Kozyr", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Genowefa", "Kozyr", "Malicka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Kajetan", "Rudnicki", "", "", "", ""],
+    ["chrzestna", "Julia", "Czarnecka", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem: „Выдано | свид. о рожд. № 124 | 18/II 66 г.” i podpis (wydano świadectwo urodzenia; odczyt roku niepewny). Imię dziecka podkreślone na czerwono. Niepewny odczyt imienia matki (Genowefa), jej nazwiska panieńskiego (Malicka) oraz nazwiska chrzestnej (Czarnecka)."
+  },
+  {
+   "typ": "U",
+   "nr": "36",
+   "str": [17, 18],
+   "margines": "Косовскихъ.",
+   "kolumny": ["", "18.", "18.", "29."],
+   "tekst": ["Тысяча девятьсотъ шестого го-|да Января двадцать девятаго дня|въ Городокскомъ Римско-Католи-|ческомъ костелѣ окрещено дитя|по имени Петронеля ксендзомъ|Эразмомъ Чачковскимъ[?] настоя-|телемъ онаго костела съ соверше-|ніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Купинской волости|Ѳомы и Агаты изъ Михаль-|скихъ[?] Косовскихъ законныхъ|супруговъ дочь родившаяся се-|го года и м-ца восемьнадца-|таго дня въ Купинской Лева-|дѣ[?] сего прихода.", "Воспріемниками были:|Іорданъ[?] Войцехов-|скій съ Франциш-|кою[?] Петра Кропе-|чковскаго[?] супругой."],
+   "data": "1906-01-18",
+   "data_aktu": "1906-01-29",
+   "miejsce": "Kupińska Lewada",
+   "osoby": [
+    ["dziecko", "Petronela", "Kosowska", "", "", "", ""],
+    ["ojciec", "Tomasz", "Kosowski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Agata", "Kosowska", "Michalska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Jordan", "Wojciechowski", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Kropeczkowska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Michalska), imienia chrzestnego (Jordan), imienia i nazwiska chrzestnej (Franciszka Kropeczkowska) oraz nazwy miejsca urodzenia (Kupińska Lewada)."
+  },
+  {
+   "typ": "U",
+   "nr": "37",
+   "str": [17, 18],
+   "margines": "Гротсбенюковъ[?].",
+   "kolumny": ["19.", "", "26.", "29."],
+   "tekst": ["Тысяча девятьсотъ шестого го-|да Января двадцать девятаго|дня въ Городокскомъ Римско Като-|лическомъ приходскомъ костелѣ|окрещено дитя по имени Бо-|леславъ ксендзомъ Эразмомъ|Чачковскимъ[?] настоятелемъ она-|го костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Городокской волости|Іосифа и Доминики изъ|Форытовъ[?] Гротсбенюковъ[?] за-|конныхъ супруговъ сынъ ро-|дившійся сего года и м-ца|двадцать шестого дня въ|м. Городкѣ сего прихода.", "Воспріемниками были:|Войцехъ Смигловскій[?]|съ Елизаветою|Николая Гофрыка[?]|супругой."],
+   "data": "1906-01-26",
+   "data_aktu": "1906-01-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Grotsbeniuk", "", "", "", ""],
+    ["ojciec", "Józef", "Grotsbeniuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Dominika", "Grotsbeniuk", "Foryt", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wojciech", "Śmigłowski", "", "", "", ""],
+    ["chrzestna", "Elżbieta", "Hofryk", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne (Grotsbeniuk, może Grożebeniuk lub Hrebeniuk) – sprawdzić na zdjęciu. Niepewny też odczyt nazwiska panieńskiego matki (Foryt) oraz nazwisk chrzestnych (Śmigłowski, Hofryk)."
+  },
+  {
+   "typ": "U",
+   "nr": "38",
+   "str": [17, 18],
+   "margines": "Козачинскихъ.",
+   "kolumny": ["", "19.", "28.", "29."],
+   "tekst": ["Тысяча девятьсотъ шестого го-|да Января двадцать девятаго|дня въ Городокскомъ Римско-Ка-|толическомъ приходскомъ ко-|стелѣ окрещено дитя по име-|ни Адель ксендзомъ Эразмомъ|Чачковскимъ[?] настоятелемъ|онаго костела съ совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Городокской волости|Франциска и Марцелины[?]|изъ Долинскихъ[?] Козачин-|скихъ законныхъ супруговъ|дочь родившаяся сего года|и м-ца двадцать восьмого|дня въ м. Городкѣ сего при-|хода.", "Воспріемниками были:|Іосифъ Малинов-|скій съ Петроне-|лею Николая Га-|лецкаго[?] супругой."],
+   "data": "1906-01-28",
+   "data_aktu": "1906-01-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Kozaczyńska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Kozaczyński", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marcelina", "Kozaczyńska", "Dolińska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Malinowski", "", "", "", ""],
+    ["chrzestna", "Petronela", "Galecka", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewny odczyt imienia matki (Marcelina, może Magdalena), jej nazwiska panieńskiego (Dolińska, może Domińska) oraz nazwiska chrzestnej (Galecka). Dziurki w papierze przy dolnych wierszach wpisu."
+  },
+  {
+   "typ": "U",
+   "nr": "39",
+   "str": [17, 18],
+   "margines": "Гнуневскихъ[?].",
+   "kolumny": ["", "20.", "23.", "29."],
+   "tekst": ["Тысяча девятьсотъ шестого года Января|двадцать девятаго дня въ Городокскомъ|Римско-Католическомъ костелѣ окрещено|дитя по имени Каролина ксендзомъ|Эразмомъ Чачковскимъ[?] настоятелемъ|онаго костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Городокской волости|Григорія и Доминики[?] изъ|[...]ыковъ[?] Гнуневскихъ[?] закон-|ныхъ супруговъ дочь родившая-|ся сего года и м-ца двадцать тре-|тьяго дня въ с. Жищинцахъ[?] сего|прихода.", "Воспріемниками были:|Антонъ Капацкій[?]|съ Анною Григорія|Велиндки[?] супру-|гой."],
+   "data": "1906-01-23",
+   "data_aktu": "1906-01-29",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Karolina", "Gnuniewska", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Gnuniewski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Dominika", "Gnuniewska", "", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Kapacki", "", "", "", ""],
+    ["chrzestna", "Anna", "Welindka", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne (Gnuniewski, może Gzuniewski lub Giżuniewski). Początek nazwiska panieńskiego matki zniszczony przez dziurę w papierze, czytelne tylko zakończenie „-ыковъ”[?]. Niepewny też odczyt imienia matki (Dominika), nazwisk chrzestnych (Kapacki, Welindka) i miejsca urodzenia (Żyszczyńce)."
+  }
+ ],
+ "inne": ""
+}

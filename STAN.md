@@ -13,7 +13,7 @@
 | [Gródek Podolski, rzymskokatolicka, 1892](ksiegi/grodek-podolski-1892/) | 694 | 96 z 96 |
 | [Gródek Podolski, rzymskokatolicka, 1893](ksiegi/grodek-podolski-1893/) | 623 | 97 z 97 |
 | [Gródek Podolski, rzymskokatolicka, 1894](ksiegi/grodek-podolski-1894/) | 708 | 104 z 104 |
-| [Gródek Podolski, rzymskokatolicka, 1906](ksiegi/grodek-podolski-1906/) | 0 | 0 z 136 |
+| [Gródek Podolski, rzymskokatolicka, 1906](ksiegi/grodek-podolski-1906/) | 800 | 136 z 136 |
 | [Gródek Podolski, rzymskokatolicka, 1907](ksiegi/grodek-podolski-1907/) | 0 | 0 z 121 |
 | [Gródek Podolski, rzymskokatolicka, 1908](ksiegi/grodek-podolski-1908/) | 0 | 0 z 134 |
 | [Gródek Podolski, rzymskokatolicka, 1909](ksiegi/grodek-podolski-1909/) | 0 | 0 z 133 |

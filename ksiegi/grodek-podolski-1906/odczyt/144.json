@@ -1,0 +1,107 @@
+{
+ "strony": [144, 145],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "351",
+   "str": [144, 145],
+   "margines": "Рудницкихъ",
+   "kolumny": ["188", "", "23 Октября", "25"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Октября двадцать пятаго дня|въ Городокскомъ Рк. приходскомъ|костелѣ окрещено дитя по|имени Иванъ Кс. Станисла-|вомъ Домашевскимъ[?] викаріемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Городокской волости|Петра и Петронели изъ|Ленговъ Рудницкихъ зак.|суп. сынъ родившійся сего|года и м-ца двадцать|третьяго дня въ м. Городкѣ", "Воспріемниками были|Мартинъ Свитана[?]|съ Маріею Юлія-|на Михальскаго|супругой.-"],
+   "data": "1906-10-23",
+   "data_aktu": "1906-10-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Rudnicki", "", "", "", ""],
+    ["ojciec", "Piotr", "Rudnicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Petronela", "Rudnicka", "Lenga", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Marcin", "Switana", "", "", "", ""],
+    ["chrzestna", "Maria", "Michalska", "", "", "żona Juliana", ""],
+    ["ksiądz", "Stanisław", "Domaszewski", "", "", "wikariusz", "Gródek"]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska chrzestnego (Свитана) i nazwiska wikariusza (Домашевскимъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "352",
+   "str": [144, 145],
+   "margines": "Жезицкихъ близнецы[?]",
+   "kolumny": ["", "164", "27 Октября", "28"],
+   "tekst": ["Тысяча девятьсотъ шестого|года Октября двадцать вось-|мого дня въ Городокскомъ Рк.|приходскомъ костелѣ окрещено|дитя по имени Анна Кс.|Доминикомъ Кузьминскимъ на-|стоятелемъ онаго костела|съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Матвѣя и Маріанны[?]|изъ Малатовъ[?] Жезицкихъ[?]|зак. суп. дочь родившаяся сего|года и м-ца двадцать седь-|мого дня въ с. Чорныводахъ", "Воспріемниками были|Францъ Жезицкій[?]|съ Терезою Люд-|вика Значнаго[?]|супругой.-"],
+   "data": "1906-10-27",
+   "data_aktu": "1906-10-28",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Anna", "Żezicki", "", "", "bliźnię", ""],
+    ["ojciec", "Mateusz", "Żezicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Żezicka", "Małat", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Żezicki", "", "", "", ""],
+    ["chrzestna", "Teresa", "Znaczny", "", "", "żona Ludwika", ""]
+   ],
+   "uwagi": "Bliźnięta, zob. nr 353 (wspólny zapis na marginesie dla obu wpisów). Niepewne odczytanie nazwiska rodziny (Жезицкихъ, możliwe też Джезицкихъ), imienia matki, jej nazwiska panieńskiego (Малатовъ; w nr 353 raczej Милатовъ) i nazwiska chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "353",
+   "str": [144, 145],
+   "margines": "Жезицкихъ близнецы[?]",
+   "kolumny": ["", "165", "27 Октября", "28"],
+   "tekst": ["Тысяча девятьсотъ шестого года Ок-|тября двадцать восьмого дня|въ Городокскомъ Рк. приходскомъ|костелѣ окрещено дитя по име-|ни Маріанна[?] Кс. Доминикомъ|Кузьминскимъ настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Городокской волости|Матвѣя и Маріанны[?] изъ|Милатовъ[?] Жезицкихъ[?] зак.|суп. дочь родившаяся сего|года и м-ца двадцать седь-|мого дня въ с. Чорныводахъ.", "Воспріемниками бы-|ли Даміанъ[?] Ры-|бакъ[?] съ Доми-|цилею[?] Жезиц-|кою.-"],
+   "data": "1906-10-27",
+   "data_aktu": "1906-10-28",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Marianna", "Żezicki", "", "", "bliźnię", ""],
+    ["ojciec", "Mateusz", "Żezicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Żezicka", "Miłat", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Damian", "Rybak", "", "", "", ""],
+    ["chrzestna", "Domicela", "Żezicka", "", "", "", ""]
+   ],
+   "uwagi": "Bliźnięta, zob. nr 352. Niepewne odczytanie nazwiska rodziny (Жезицкихъ, możliwe też Джезицкихъ), imion dziecka i matki, nazwiska panieńskiego matki (Милатовъ; w nr 352 raczej Малатовъ) oraz imienia i nazwiska chrzestnego."
+  },
+  {
+   "typ": "U",
+   "nr": "354",
+   "str": [144, 145],
+   "margines": "Ленговъ",
+   "kolumny": ["", "166", "21 Октября", "29"],
+   "tekst": ["Тысяча девятьсотъ шестого|года Октября двадцать девя-|таго дня въ Городокскомъ Рк.|приходскомъ костелѣ окрещено|дитя по имени Адель Кс. До-|миникомъ Кузьминскимъ насто-|ятелемъ онаго костела съ совер-|шеніемъ всѣхъ обрядовъ таи[...]", "Крестьянъ Городокской волос.|Ивана и Михалины[?] изъ|Коковскихъ[?] Ленговъ зак.|суп. дочь родившаяся сего|года и м-ца двадцать пер-|ваго дня въ м. Городкѣ", "Воспріемниками были|Антонъ Ленга|съ Домицелею[?]|Викентія Ленги|супругой.-"],
+   "data": "1906-10-21",
+   "data_aktu": "1906-10-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Lenga", "", "", "", ""],
+    ["ojciec", "Jan", "Lenga", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Michalina", "Lenga", "Kokowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Lenga", "", "", "", ""],
+    ["chrzestna", "Domicela", "Lenga", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie imienia matki, jej nazwiska panieńskiego (Коковскихъ) i imienia chrzestnej. Koniec tekstu chrztu uszkodzony (dziura w karcie)."
+  },
+  {
+   "typ": "U",
+   "nr": "355",
+   "str": [144, 145],
+   "margines": "Мандзіевъ.",
+   "kolumny": ["189", "", "22 Октября", "29"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Октября двадцать девятаго|дня въ Городокскомъ Рк. приход-|скомъ костелѣ окрещено дитя|по имени Михаилъ Кс. Доми-|никомъ Кузьминскимъ настояте-|лемъ онаго костела съ соверше-|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Ярмолинецкой[?] воло-|сти Альбина и Юзефы изъ|Зиньковскихъ[?] Мандзіевъ зак.|суп. сынъ родившійся сего|года и м-ца двадцать|второго дня въ с. Жищинцахъ[?]", "Воспріемниками были|Лука Кутрыкъ[?]|съ Розаліею Фран-|циска Мандзія|супругой.-"],
+   "data": "1906-10-22",
+   "data_aktu": "1906-10-29",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Michał", "Mandzij", "", "", "", ""],
+    ["ojciec", "Albin", "Mandzij", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Józefa", "Mandzij", "Zińkowska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Łukasz", "Kutryk", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Mandzij", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwy gminy, miejsca urodzenia (Жищинцахъ), nazwiska panieńskiego matki (Зиньковскихъ) i nazwiska chrzestnego (Кутрыкъ). Karta uszkodzona (dziury przy grzbiecie)."
+  }
+ ],
+ "inne": ""
+}

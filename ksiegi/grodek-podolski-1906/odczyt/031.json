@@ -1,0 +1,106 @@
+{
+ "strony": [31, 32],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "71",
+   "str": [31, 32],
+   "margines": "Мазуковъ.",
+   "kolumny": ["38.", "", "16", "19."],
+   "tekst": ["Тысяча девятьсотъ шестого года|февраля девятнадцатаго дня, въ|Городокскомъ Римско Католическомъ|приходскомъ костелѣ окрещено ди-|тя по имени Людовикъ Ксендзомъ|Эразмомъ Чачковскимъ настояте-|лемъ онаго костела съ соверше-|ніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Кузьминской волости|Іосифа и Петронелы[?] изъ|Колтодовъ[?] Мазуковъ закон-|ныхъ супруговъ сынъ родивший-|ся сего года и м-ца шестнад-|цатаго дня въ с. Бедриков-|цахъ сего прихода.", "Воспріемниками были:|Викентій Перецъ[?]|съ Францишкою|Власія[?] Милец-|каго[?] супругой."],
+   "data": "1906-02-16",
+   "data_aktu": "1906-02-19",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Ludwik", "Mazuk", "", "", "", ""],
+    ["ojciec", "Józef", "Mazuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Petronela", "Mazuk", "Kołtod", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Wincenty", "Perec", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Milecka", "", "", "żona Błażeja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko Mazuk, nazwisko panieńskie matki (Kołtod), nazwiska chrzestnych (Perec, Milecka) oraz imię męża chrzestnej (Własij)."
+  },
+  {
+   "typ": "U",
+   "nr": "72",
+   "str": [31, 32],
+   "margines": "Новоселецъ Слива",
+   "kolumny": ["", "34", "15.", "19."],
+   "tekst": ["Тысяча девятьсотъ шестого го-|да февраля девятнадцатаго дня|въ Городокскомъ Римско Католи-|ческомъ приходскомъ костелѣ|окрещено дитя по имени Юзе-[?]|фина Ксендзомъ Эразмомъ Чач-|ковскимъ настоятелемъ онаго|костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Городокской волости|Михаила и Марьянны изъ|Грабовскихъ Новоселецъ-Сли-|ва законныхъ супруговъ дочь|родившаяся сего года и м-ца|пятнадцатаго дня въ м.|Городкѣ сего прихода.", "Воспріемниками были:|Францискъ Файка[?]|съ Екатериною|Антона Занув-[?]|скаго[?] супругой."],
+   "data": "1906-02-15",
+   "data_aktu": "1906-02-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józefina", "Nowosielec-Śliwa", "", "", "", ""],
+    ["ojciec", "Michał", "Nowosielec-Śliwa", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Nowosielec-Śliwa", "Grabowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Fajka", "", "", "", ""],
+    ["chrzestna", "Katarzyna", "Zanuwska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imię dziecka (Józefina; początek słowa niewyraźny), nazwiska chrzestnych (Fajka, Zanuwska)."
+  },
+  {
+   "typ": "U",
+   "nr": "73",
+   "str": [31, 32],
+   "margines": "Сацюковъ.[?]",
+   "kolumny": ["", "35.", "14.", "19."],
+   "tekst": ["Тысяча девятьсотъ шестого го-|да февраля девятнадцатаго|дня въ Городокскомъ Римско Ка-|толическомъ приходскомъ ко-|стелѣ окрещено дитя по име-|ни Анеля[?] Ксендзомъ Эразмомъ|Чачковскимъ настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Австрійскихъ подданыхъ|Павла и Маріанны[?] изъ|Марцинышиныхъ[?] Сацюковъ[?]|законныхъ супруговъ дочь|родившаяся сего года и м-ца|четырнадцатаго дня въ с.|Скипче сего прихода.", "Воспріемниками были:|Иванъ Савицкій[?]|съ Маріею Николая|Бедриковскаго су-|пругой."],
+   "data": "1906-02-14",
+   "data_aktu": "1906-02-19",
+   "miejsce": "Skipcze",
+   "osoby": [
+    ["dziecko", "Aniela", "Saciuk", "", "", "", ""],
+    ["ojciec", "Paweł", "Saciuk", "", "", "poddany austriacki", ""],
+    ["matka", "Marianna", "Saciuk", "Marcinyszyn", "", "poddana austriacka", ""],
+    ["chrzestny", "Jan", "Sawicki", "", "", "", ""],
+    ["chrzestna", "Maria", "Bedrykowska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko Saciuk (możliwe Saciak), imię dziecka (Aniela), imię i nazwisko panieńskie matki (Marianna, Marcinyszyn), nazwisko chrzestnego (Sawicki)."
+  },
+  {
+   "typ": "U",
+   "nr": "74",
+   "str": [31, 32],
+   "margines": "Овчарżовъ[?]",
+   "kolumny": ["39.", "", "17.", "20."],
+   "tekst": ["Тысяча девятьсотъ шестого года|февраля двадцатаго дня въ Горо-|докскомъ Римско Католическомъ|приходскомъ костелѣ окрещено|дитя по имени Іосифъ Ксен-|дзомъ Эразмомъ Чачковскимъ|настоятелемъ онаго костела съ|совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Купинской волости|Якова и Феклы[?] изъ Куш-[?]|нировъ[?] Овчаровъ[?] закон-|ныхъ супруговъ сынъ родив-|шійся сего года и м-ца сем-|надцатаго дня въ м. Купи-|нѣ сего прихода.", "Воспріемниками были:|Михаилъ Кушниръ[?]|съ Марьянною|Юліяна Заіонца|супругой."],
+   "data": "1906-02-17",
+   "data_aktu": "1906-02-20",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Józef", "Owczar", "", "", "", ""],
+    ["ojciec", "Jakub", "Owczar", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Tekla", "Owczar", "Kusznir", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Michał", "Kusznir", "", "", "", ""],
+    ["chrzestna", "Marianna", "Zając", "", "", "żona Juliana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko dziecka i ojca (Owczar; końcówka niewyraźna, możliwe Owczaruk lub Owczarek), imię matki (Tekla), nazwisko Kusznir u matki i chrzestnego. Dziura w karcie przy słowie „семнадцатаго”."
+  },
+  {
+   "typ": "U",
+   "nr": "75",
+   "str": [31, 32],
+   "margines": "Глуховскихъ.[?]",
+   "kolumny": ["40.", "", "19.", "26."],
+   "tekst": ["Тысяча девятьсотъ шестого года|февраля двадцать шестого дня въ Го-|родокскомъ Римско Католическомъ|приходскомъ костелѣ окрещено ди-|тя по имени Брониславъ Ксен-|дзомъ Эразмомъ Чачковскимъ насто-|ятелемъ онаго костела съ со-|вершеніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Ярмолинецкой воло-|сти Іосифа и Екатерины[?] изъ|Врублевскихъ[?] Глуховскихъ[?]|законныхъ супруговъ сынъ ро-|дившійся сего года и м-ца девя-|тнадцатаго дня въ с. Олѣховцѣ[?]|Подлѣсномъ[?] сего прихода.", "Воспріемниками были:|Антонъ Глуховскій[?]|съ Эмиліею Ивана|Попеля[?] супругой."],
+   "data": "1906-02-19",
+   "data_aktu": "1906-02-26",
+   "miejsce": "Olechowiec Podleśny",
+   "osoby": [
+    ["dziecko", "Bronisław", "Głuchowski", "", "", "", ""],
+    ["ojciec", "Józef", "Głuchowski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Katarzyna", "Głuchowska", "Wróblewska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Antoni", "Głuchowski", "", "", "", ""],
+    ["chrzestna", "Emilia", "Popiel", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko Głuchowski, imię i nazwisko panieńskie matki (Katarzyna, Wróblewska; dziura w karcie na początku nazwiska), nazwisko chrzestnej (Popiel) oraz nazwa miejscowości (Olechowiec Podleśny)."
+  }
+ ],
+ "inne": ""
+}

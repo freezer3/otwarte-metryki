@@ -1,0 +1,192 @@
+{
+ "strony": [262, 263],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "221",
+   "str": [262],
+   "margines": "Баныцвѣцкихъ [?]",
+   "kolumny": ["24.", "5."],
+   "tekst": ["Тысяча девятьсотъ|шестого года сентября|двадцать четвертаго|дня въ м. Городкѣ умерла|отъ обжоговъ дѣвочка|по имени Марьянна", "Крестьянъ Городок|ской волости Іоси-|фа и Агнешки изъ|Рудницкихъ Баныцвѣ[?]|цкихъ [?] зак. суп. дочь|жившая отъ роду|пять лѣтъ.", "Тѣло ея Кс. Доми|никомъ Кузьмин|скимъ похоронено|на Городокскомъ|Рк. приходскомъ кла|дбищѣ сего года|сентября двадцать|шестого дня.-"],
+   "data": "1906-09-24",
+   "data_aktu": "1906-09-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Marianna", "Banycwiecka [?]", "", "5 lat", "", ""],
+    ["ojciec", "Józef", "Banycwiecki [?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Banycwiecka [?]", "Rudnicka", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Nazwisko zmarłej odczytane niepewnie, zarówno na marginesie, jak i w tekście. Przyczyna śmierci: oparzenia."
+  },
+  {
+   "typ": "Z",
+   "nr": "222",
+   "str": [262],
+   "margines": "Симоневичъ",
+   "kolumny": ["25.", "60."],
+   "tekst": ["Тысяча девятьсотъ|шестого года сентября|двадцать пятаго дня|въ с. Вербичкѣ [?] умерла|отъ старости Анто|нина Симоневичъ бывъ|причащена Св. таинъ", "Крестьянка жив|шая отъ роду шесть|десятъ лѣтъ, вдова|оставила сыновей|Антона, Павла|и Ѳеодора [?], дочерей|Марію", "Тѣло ея Кс. Стани|славомъ Даманев|скимъ [?] похоронено|на Городокскомъ|Рк. приходскомъ кла|дбищѣ сего года|сентября двадцать|седьмого дня.-"],
+   "data": "1906-09-25",
+   "data_aktu": "1906-09-27",
+   "miejsce": "Werbiczka [?]",
+   "osoby": [
+    ["zmarły", "Antonina", "Symoniewicz", "", "60 lat", "włościanka, wdowa", ""],
+    ["syn", "Antoni", "Symoniewicz", "", "", "", ""],
+    ["syn", "Paweł", "Symoniewicz", "", "", "", ""],
+    ["syn", "Teodor [?]", "Symoniewicz", "", "", "", ""],
+    ["córka", "Maria", "Symoniewicz", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwy wsi oraz imienia trzeciego syna. Nazwisko dzieci przyjęte po matce, w tekście nie podane."
+  },
+  {
+   "typ": "Z",
+   "nr": "223",
+   "str": [262],
+   "margines": "Вронова [?]",
+   "kolumny": ["25.", "3 м."],
+   "tekst": ["Тысяча девятьсотъ|шестого года сентября|двадцать пятаго дня|въ с. Жищинцахъ умер|ла отъ коклюша дѣ-|вочка по имени Марь|янна.-", "Крестьянъ Павла|и Маріи изъ Ян-|ковскихъ Вроновы[?]|зак. суп. дочь жив|шая отъ роду|три мѣсяца", "Тѣло ея Кс. Доми|никомъ Кузьмин|скимъ похоронено на|Городокскомъ Рк. при|ходскомъ кладби|щѣ сего года сен|тября двадцать|седьмого дня"],
+   "data": "1906-09-25",
+   "data_aktu": "1906-09-27",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Marianna", "Wronowa [?]", "", "3 miesiące", "", ""],
+    ["ojciec", "Paweł", "Wronow [?]", "", "", "włościanin", ""],
+    ["matka", "Maria", "Wronowa [?]", "Jankowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko odczytane niepewnie (możliwe Wronow lub Wrona). Przyczyna śmierci: koklusz."
+  },
+  {
+   "typ": "Z",
+   "nr": "224",
+   "str": [262],
+   "margines": "Марчукова [?]",
+   "kolumny": ["30", "2."],
+   "tekst": ["Тысяча девятьсотъ|шестого года сентября|тридцатаго дня въ с.|Бедриковцахъ умерла|отъ коклюша дѣвоч|ка по имени Бронисла|ва.", "Крестьянъ Адама|и Доротіи [?] изъ Сѣчин|цкихъ [?] Марчуковъ [?]|зак. суп. дочь жив|шая отъ роду|два года.", "Тѣло ея Кс. Доми|никомъ Кузьмин|скимъ похоронено|на Городокскомъ|Рк. приходскомъ кла|дбищѣ сего года сен|тября тридцатаго [?] д[...]"],
+   "data": "1906-09-30",
+   "data_aktu": "1906-09-30",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["zmarły", "Bronisława", "Marczuk [?]", "", "2 lata", "", ""],
+    ["ojciec", "Adam", "Marczuk [?]", "", "", "włościanin", ""],
+    ["matka", "Dorota [?]", "Marczuk [?]", "Sieczyńska [?]", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska zmarłej oraz imienia i nazwiska panieńskiego matki. Data pogrzebu niepewna, koniec wiersza ukryty w zszyciu. Przyczyna śmierci: koklusz."
+  },
+  {
+   "typ": "Z",
+   "nr": "225",
+   "str": [262],
+   "margines": "Рачинская.-",
+   "kolumny": ["30.", "67."],
+   "tekst": ["Тысяча девятьсотъ|шестого года сентя|бря тридцатаго дня|въ м. Городкѣ умерла|отъ простуды Фекла [?]|изъ Свитановъ [?] Ра-|чинская бывъ прича|щена Св. таинъ", "Крестьянка вдова|по Рачинскомъ оста|вила сына Пе-|тра, дочерей Анну,|Марцелину [?], Ната-|лію и Антонину|жившая отъ роду|шестьдесятъ семь|лѣтъ", "Тѣло ея Кс. Стани|славомъ Дама|невскимъ [?] похоро|нено на Горо|докскомъ Рк.|приходскомъ кла|дбищѣ сего года|октября пер|ваго дня."],
+   "data": "1906-09-30",
+   "data_aktu": "1906-10-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Tekla [?]", "Raczyńska", "Świtan [?]", "67 lat", "włościanka, wdowa", ""],
+    ["mąż", "", "Raczyński", "", "", "", ""],
+    ["syn", "Piotr", "Raczyński", "", "", "", ""],
+    ["córka", "Anna", "Raczyńska", "", "", "", ""],
+    ["córka", "Marcelina [?]", "Raczyńska", "", "", "", ""],
+    ["córka", "Natalia", "Raczyńska", "", "", "", ""],
+    ["córka", "Antonina", "Raczyńska", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie imienia i nazwiska panieńskiego zmarłej oraz imienia córki Marceliny. Imienia męża nie podano; nazwisko dzieci przyjęte po rodzicach. Otwory w karcie w kolumnie trzeciej."
+  },
+  {
+   "typ": "Z",
+   "nr": "226",
+   "str": [263],
+   "margines": "Врублевскихъ [?]",
+   "kolumny": ["30.", "13."],
+   "tekst": ["Тысяча девятьсотъ|шестого года сентября|тридцатаго дня въ|м. Городкѣ умерла отъ|горячки дѣвочка по|имени Антонина бывъ|причащена Св. таинъ", "Крестьянъ Городок|ской волости Ивана|и Екатерины изъ За|ковъ [?] Врублевскихъ|зак. суп. дочь жив|шая отъ роду|тринадцать лѣтъ", "Тѣло ея Кс. Станисла|вомъ Даманев|скимъ [?] похоронено|на Городокскомъ|Рк. приходскомъ|кладбищѣ сего года|октября второго [?] дня."],
+   "data": "1906-09-30",
+   "data_aktu": "1906-10-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Antonina", "Wróblewska", "", "13 lat", "", ""],
+    ["ojciec", "Jan", "Wróblewski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Wróblewska", "Zak [?]", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki oraz dnia pogrzebu. Przyczyna śmierci: gorączka."
+  },
+  {
+   "typ": "Z",
+   "nr": "227",
+   "str": [263],
+   "margines": "Горицовъ [?]",
+   "kolumny": ["1.", "4."],
+   "tekst": ["Тысяча девятьсотъ|шестого года октября|перваго дня въ м. Горо-|дкѣ умеръ отъ скар-|латины мальчикъ|по имени Павелъ.", "Крестьянъ Петра|и Розаліи изъ Ба-|домскихъ [?] Гори-|цовъ [?] зак. суп. сынъ|жившій отъ роду|четыре года.", "Тѣло его Кс. Стани|славомъ Даманев|скимъ [?] похоронено|на Городокскомъ Рк.|приходскомъ кла|дбищѣ сего года ок|тября третьяго [?] дня."],
+   "data": "1906-10-01",
+   "data_aktu": "1906-10-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Paweł", "Goryc [?]", "", "4 lata", "", ""],
+    ["ojciec", "Piotr", "Goryc [?]", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Goryc [?]", "Badomska [?]", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska zmarłego (możliwe Horyc lub Goryń), nazwiska panieńskiego matki oraz dnia pogrzebu. Przyczyna śmierci: szkarlatyna."
+  },
+  {
+   "typ": "Z",
+   "nr": "228",
+   "str": [263],
+   "margines": "Слободзянъ",
+   "kolumny": ["4.", "46."],
+   "tekst": ["Тысяча девятьсотъ|шестого года октя|бря четвертаго дня въ|м. Городкѣ умеръ отъ|воспаленія легкихъ|Иванъ Слободзянъ бывъ|причащенъ Св. таинъ", "Крестьянинъ вдовъ|жившій отъ роду|сорокъ шесть лѣтъ|оставилъ сыновей|Юліяна [?], Станисла|ва и Бронислава|дочерей Юзефу [?] и|Мартину [?].-", "Тѣло его Кс. Стани|славомъ Даманев|скимъ [?] похороне|но на Городокскомъ|Рк. приходскомъ кла|дбищѣ сего года|октября шестого|дня.-"],
+   "data": "1906-10-04",
+   "data_aktu": "1906-10-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Jan", "Słobodzian", "", "46 lat", "włościanin, wdowiec", ""],
+    ["syn", "Julian [?]", "Słobodzian", "", "", "", ""],
+    ["syn", "Stanisław", "Słobodzian", "", "", "", ""],
+    ["syn", "Bronisław", "Słobodzian", "", "", "", ""],
+    ["córka", "Józefa [?]", "Słobodzian", "", "", "", ""],
+    ["córka", "Martyna [?]", "Słobodzian", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie imion syna Juliana oraz córek. Nazwisko dzieci przyjęte po ojcu. Przyczyna śmierci: zapalenie płuc."
+  },
+  {
+   "typ": "Z",
+   "nr": "229",
+   "str": [263],
+   "margines": "Визга [?]",
+   "kolumny": ["4.", "60."],
+   "tekst": ["Тысяча девятьсотъ|шестого года октя|бря четвертаго дня|въ м. Купинѣ умерла|отъ старости Ма-|рія Визга [?] бывъ при|чащена Св. таинъ", "Мѣщанка города|Гродка [?], жившая|отъ роду шестьде-|сятъ лѣтъ, остави|ла мужа Николая [?]|сыновей Алексан|дра, Ивана и дочь|Марію.-", "Тѣло ея Кс. Доми|никомъ Кузьмин|скимъ похоронено|на Городок) Купин|скомъ Рк. клад|бищѣ сего года|октября шесто|го дня.-"],
+   "data": "1906-10-04",
+   "data_aktu": "1906-10-06",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Maria", "Wizga [?]", "", "60 lat", "mieszczanka", "Gródek [?]"],
+    ["mąż", "Mikołaj [?]", "Wizga [?]", "", "", "", ""],
+    ["syn", "Aleksander", "Wizga [?]", "", "", "", ""],
+    ["syn", "Jan", "Wizga [?]", "", "", "", ""],
+    ["córka", "Maria", "Wizga [?]", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska, imienia męża i nazwy miasta, do którego zmarła była zapisana. Pochowana na cmentarzu w Kupinie; słowo „Городок” przed „Купинскомъ” zapewne wpisane omyłkowo. Nazwisko męża i dzieci przyjęte po zmarłej."
+  },
+  {
+   "typ": "Z",
+   "nr": "230",
+   "str": [263],
+   "margines": "Орловскій [?]",
+   "kolumny": ["6.", "36."],
+   "tekst": ["Тысяча девятьсотъ|шестого года октя|бря шестого дня|въ м. Городкѣ умеръ|отъ чахотки [?] скоро-|постижно Антонъ|Орловскій", "Крестьянъ Николая [?]|и Антонины изъ|Кровчинскихъ [?]|Орловскихъ зак.|суп. сынъ жив|шій отъ роду|тридцать шесть|лѣтъ", "Тѣло его Кс. Ста|ниславомъ Дама|невскимъ [?] похоро|нено на Городок|скомъ Рк. приход|скомъ кладби-|щѣ сего года|октября восьмо|го дня.-"],
+   "data": "1906-10-06",
+   "data_aktu": "1906-10-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Antoni", "Orłowski", "", "36 lat", "", ""],
+    ["ojciec", "Mikołaj [?]", "Orłowski", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Orłowska", "Krowczyńska [?]", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie imienia ojca, nazwiska panieńskiego matki i przyczyny śmierci (zgon nagły). Margines częściowo uszkodzony przez otwór w karcie."
+  }
+ ],
+ "inne": ""
+}

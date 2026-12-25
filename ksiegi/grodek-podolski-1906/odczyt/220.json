@@ -1,0 +1,188 @@
+{
+ "strony": [220, 221],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "11",
+   "str": [220],
+   "margines": "Водзянскихъ[?]",
+   "kolumny": ["19", "8 м"],
+   "tekst": ["Тысяча девятьсотъ|шестого года Янва|ря девятнадцатаго|дня въ Кузьминской|Слободкѣ умерла отъ|тифа[?] дитя по име|ни Вѣроника. –", "Крестьянъ Миха|ила и Анели|изъ Юрковскихъ[?]|Водзянскихъ[?] закон|ныхъ супруговъ|дочь жившая|отъ роду восемь|мѣсяцевъ. –", "Тѣло ея Кс. Боле|славомъ Савиц|кимъ похороне|но на Городокскомъ|Рк. приходскомъ|кладбищѣ сего|года Января|двадцать перваго дня"],
+   "data": "1906-01-19",
+   "data_aktu": "1906-01-21",
+   "miejsce": "Słobódka Kuźmińska",
+   "osoby": [
+    ["zmarły", "Weronika", "Wodziańska", "", "8 miesięcy", "córka Michała", "Słobódka Kuźmińska"],
+    ["ojciec", "Michał", "Wodziański", "", "", "włościanin", ""],
+    ["matka", "Aniela", "Wodziańska", "Jurkowska", "", "włościanka", ""],
+    ["ksiądz", "Bolesław", "Sawicki", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zmarłej (Wodziańska) i panieńskie matki (Jurkowska) – odczyt niepewny."
+  },
+  {
+   "typ": "Z",
+   "nr": "12",
+   "str": [220],
+   "margines": "Бялковскихъ[?]",
+   "kolumny": ["21.", "2 м."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Янва|ря двадцать перваго|дня въ с. Новомъ По-|рѣчьѣ умеръ отъ|[...] болѣзни|младенецъ по име|ни Станиславъ", "Крестьянъ Діони|сія и Юзефы изъ|Сикорскихъ Бял-|ковскихъ[?] законныхъ|супруговъ сынъ|жившій отъ|роду два м-ца.", "Тѣло его Кс. Фаз-|момъ[?] Чачковскимъ[?]|похоронено на Го|родокскомъ Рк|приходскомъ кла|дбищѣ сего года|Января двадцать|третьяго дня"],
+   "data": "1906-01-21",
+   "data_aktu": "1906-01-23",
+   "miejsce": "Nowe Porzecze",
+   "osoby": [
+    ["zmarły", "Stanisław", "Białkowski", "", "2 miesiące", "syn Dionizego", "Nowe Porzecze"],
+    ["ojciec", "Dionizy", "Białkowski", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Białkowska", "Sikorska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko Białkowski – odczyt niepewny. Nazwa choroby nieczytelna. Imię i nazwisko księdza grzebiącego odczytane niepewnie. Dzień pogrzebu odczytany jako 23."
+  },
+  {
+   "typ": "Z",
+   "nr": "13",
+   "str": [220],
+   "margines": "Лщишиныхъ[?]",
+   "kolumny": ["21.", "16"],
+   "tekst": ["Тысяча девятьсотъ|шестого года Янва|ря двадцать перваго|дня въ [...] умерла отъ|чахотки дѣвица по|имени Франциска|бывъ пріобщена Св.|таинъ. – [...]", "Крестьянъ Антона|и Екатерины изъ|Бондратковъ[?] Лщи|шиныхъ[?] закон-|ныхъ супруговъ|дочь жившая|отъ роду шест|надцать лѣтъ", "Тѣло ея Кс. Фаз|момъ[?] Чачковскимъ[?]|похоронено на|Городокскомъ Рк|приходскомъ кла|дбищѣ сего года|Января двадцать|третьяго дня"],
+   "data": "1906-01-21",
+   "data_aktu": "1906-01-23",
+   "miejsce": "",
+   "osoby": [
+    ["zmarły", "Franciszka", "Łszczyszyn", "", "16 lat", "panna, córka Antoniego", ""],
+    ["ojciec", "Antoni", "Łszczyszyn", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Łszczyszyn", "Bondratek", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko zmarłej bardzo niepewne (początek nieczytelny, możliwe Jaszczyszyn lub podobne); nazwisko panieńskie matki niepewne. Miejsce zgonu w tekście nieczytelne lub pominięte; na końcu pierwszej kolumny drobny dopisek, nieodczytany, być może uzupełniający miejsce zgonu."
+  },
+  {
+   "typ": "Z",
+   "nr": "14",
+   "str": [220],
+   "margines": "Мазяковъ[?]",
+   "kolumny": ["21.", "1 г. 6 м."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Ян|варя двадцать пер|ваго дня въ м. Горо|дкѣ умеръ отъ внут|ренней болѣзни|младенецъ по име|ни Станиславъ", "Крестьянъ Мат|вѣя и Розаліи изъ|Великихъ[?] Яковъ[?] Мазя|ковъ[?] законныхъ|супруговъ сынъ|жившій отъ|роду одинъ годъ|шесть мѣсяцевъ", "Тѣло его Кс. Боле|славомъ Савиц|кимъ похороне|но на Городок|скомъ Рк прихо|дскомъ кладби|щѣ сего года Ян|варя двадцать|третьяго дня"],
+   "data": "1906-01-21",
+   "data_aktu": "1906-01-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Stanisław", "Maziak", "", "1 rok 6 miesięcy", "syn Mateusza", "Gródek"],
+    ["ojciec", "Mateusz", "Maziak", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Maziak", "", "", "włościanka", ""],
+    ["ksiądz", "Bolesław", "Sawicki", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko Maziak – odczyt niepewny (możliwe Mazurków lub podobne). Nazwisko panieńskie matki nie odczytane pewnie, zaczyna się od „Вели…”."
+  },
+  {
+   "typ": "Z",
+   "nr": "15",
+   "str": [220],
+   "margines": "Захревскихъ[?]",
+   "kolumny": ["23.", "10."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Янва|ря двадцать тре-|тьяго дня въ м. Горо|дкѣ умеръ отъ ти|фа[?] юноша по име|ни Викентій бывъ|пріобщенъ Св. таинъ", "Крестьянъ Фран|циска и Антонины[?]|изъ Орловскихъ|Захревскихъ[?] закон|ныхъ супруговъ|сынъ жившій|отъ роду десять|лѣтъ.", "Тѣло его Кс. Фаз|момъ[?] Чачковскимъ[?]|похоронено на Го|родокскомъ Рк|приходскомъ кла|дбищѣ сего года|Января двад|цать пятаго дня"],
+   "data": "1906-01-23",
+   "data_aktu": "1906-01-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Wincenty", "Zachrewski", "", "10 lat", "syn Franciszka", "Gródek"],
+    ["ojciec", "Franciszek", "Zachrewski", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Zachrewska", "Orłowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko Zachrewski (możliwe Zakrzewski) oraz imię matki – odczyt niepewny."
+  },
+  {
+   "typ": "Z",
+   "nr": "16",
+   "str": [221],
+   "margines": "Игнатьевъ",
+   "kolumny": ["25.", "83."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Ян|варя двадцать пя|таго дня въ с. Оле|синѣ[?] Подлѣсномъ[?]|умеръ отъ старости|солдатъ Стефанъ|Игнатьевъ бывъ прі|общенъ Св. таинъ. –", "Крестьянинъ Сте|фанъ Игнатьевъ|вдовъ по Антонинѣ|изъ Сливинскихъ[?]|оставилъ сыновей|Антона, Франци|ска, и Станисла|ва; жившій отъ|роду восемьдесятъ|три года –", "Тѣло его Кс. Фаз|момъ[?] Чачковскимъ[?]|похоронено на|Городокскомъ Рк|приходскомъ кла|дбищѣ сего года|Января двад|цать седьмого|дня. –"],
+   "data": "1906-01-25",
+   "data_aktu": "1906-01-27",
+   "miejsce": "",
+   "osoby": [
+    ["zmarły", "Szczepan", "Ignatiew", "", "83 lata", "żołnierz, wdowiec", ""],
+    ["żona", "Antonina", "Ignatiew", "Śliwińska", "", "", ""],
+    ["syn", "Antoni", "Ignatiew", "", "", "", ""],
+    ["syn", "Franciszek", "Ignatiew", "", "", "", ""],
+    ["syn", "Stanisław", "Ignatiew", "", "", "", ""]
+   ],
+   "uwagi": "Nazwa wsi niepewna (dwuczłonowa, zapewne ta sama co we wpisie 19). Nazwisko panieńskie żony niepewne. W tekście nazwany żołnierzem i włościaninem."
+  },
+  {
+   "typ": "Z",
+   "nr": "17",
+   "str": [221],
+   "margines": "Бельскихъ[?]",
+   "kolumny": ["25.", "2."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Ян-|варя двадцать пя|таго дня въ м. Го|родкѣ умерла отъ|чахотки дитя по|имени Анна. –", "Крестьянъ Антона|и Магдалины изъ|Баласовъ[?] Бель-|скихъ[?] законныхъ|супруговъ дочь|жившая отъ|роду два года", "Тѣло ея Кс. Фаз-|момъ[?] Чачковскимъ[?]|похоронено на|Городокскомъ Рк|приходскомъ кла-|дбищѣ сего года|Января двадцать|седьмого дня."],
+   "data": "1906-01-25",
+   "data_aktu": "1906-01-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Anna", "Bielska", "", "2 lata", "córka Antoniego", "Gródek"],
+    ["ojciec", "Antoni", "Bielski", "", "", "włościanin", ""],
+    ["matka", "Magdalena", "Bielska", "Bałas", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko Bielski i panieńskie matki (Bałas) – odczyt niepewny."
+  },
+  {
+   "typ": "Z",
+   "nr": "18",
+   "str": [221],
+   "margines": "Замбицкихъ[?]",
+   "kolumny": ["25.", "11."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Янва|ря двадцать пятаго|дня въ м. Городкѣ умеръ|отъ воспаленія мозго|выхъ оболочекъ юно-|ша по имени Фран|цискъ. –", "Крестьянъ Антона|и Розаліи изъ Ма|линовскихъ Зем-|бицкихъ[?] закон-|ныхъ супруговъ|сынъ жившій|отъ роду одинад|цать лѣтъ.", "Тѣло его Кс. Фаз-|момъ[?] Чачковскимъ[?]|похоронено на|Городокскомъ Рк.|приходскомъ кла|дбищѣ сего года|Января двадцать|седьмого дня."],
+   "data": "1906-01-25",
+   "data_aktu": "1906-01-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Franciszek", "Zembicki", "", "11 lat", "syn Antoniego", "Gródek"],
+    ["ojciec", "Antoni", "Zembicki", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Zembicka", "Malinowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie jakby „Замбицкихъ”, w tekście „Зембицкихъ”."
+  },
+  {
+   "typ": "Z",
+   "nr": "19",
+   "str": [221],
+   "margines": "Пентковскій[?]",
+   "kolumny": ["26", "71."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Января|двадцать шестого|дня въ с. Олесинѣ[?]|Подлѣсномъ[?] умеръ|отъ старости Ста|ниславъ Пентковскій[?]|бывъ пріобщенъ Св. таинъ", "Крестьянинъ вдовъ|по Юзефѣ[?] изъ Рид-|кивскихъ[?], оставилъ|сына Николая[?]|дочерей: Розалію,|Екатерину и Эми|лію[?], живъ отъ ро|ду семьдесятъ одинъ годъ", "Тѣло его Кс. Фаз-|момъ[?] Чачковскимъ[?]|похоронено на Горо|докскомъ Рк приход|скомъ кладбищѣ|сего года Января|двадцать вось|мого дня. –"],
+   "data": "1906-01-26",
+   "data_aktu": "1906-01-28",
+   "miejsce": "",
+   "osoby": [
+    ["zmarły", "Stanisław", "Pentkowski", "", "71 lat", "włościanin, wdowiec", ""],
+    ["żona", "Józefa", "Pentkowska", "Rydkiwska", "", "", ""],
+    ["syn", "Mikołaj", "Pentkowski", "", "", "", ""],
+    ["córka", "Rozalia", "", "", "", "", ""],
+    ["córka", "Katarzyna", "", "", "", "", ""],
+    ["córka", "Emilia", "", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zmarłego niepewne (Pentkowski lub podobne; margines częściowo uszkodzony dziurą). Niepewne także: nazwa wsi, imię i nazwisko panieńskie żony, imiona syna Mikołaja i córki Emilii."
+  },
+  {
+   "typ": "Z",
+   "nr": "20",
+   "str": [221],
+   "margines": "Бачковскихъ[?]",
+   "kolumny": ["26.", "2."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Января|двадцать шестого дня|въ м. Городкѣ умеръ|отъ внутренней болѣзни|младенецъ по имени|Юліанъ –", "Крестьянъ Петра|и Каролины изъ|Прокупскихъ[?] Бач|ковскихъ[?] законныхъ|супруговъ сынъ|жившій отъ роду|два года.", "Тѣло его Кс. Фаз-|момъ[?] Чачковскимъ[?]|похоронено на|Городокскомъ Рк|приходскомъ кладбищѣ|сего года Января|двадцать восьмого|дня. –"],
+   "data": "1906-01-26",
+   "data_aktu": "1906-01-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Julian", "Baczkowski", "", "2 lata", "syn Piotra", "Gródek"],
+    ["ojciec", "Piotr", "Baczkowski", "", "", "włościanin", ""],
+    ["matka", "Karolina", "Baczkowska", "Prokupska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko Baczkowski niepewne (pierwsza litera na marginesie uszkodzona dziurą); nazwisko panieńskie matki niepewne."
+  }
+ ],
+ "inne": ""
+}

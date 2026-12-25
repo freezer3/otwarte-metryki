@@ -1,0 +1,106 @@
+{
+ "strony": [128, 129],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "311",
+   "str": [128, 129],
+   "margines": "Зилинскихъ",
+   "kolumny": ["", "147.", "18 Сентября.", "24."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Сентября двадцать четвертаго дня|въ Городокскомъ Рк. приходскомъ ко-|стелѣ окрещено дитя по имени|Францишка[?] кс. Станиславомъ|Доманевскимъ викаріемъ онаго ко|стела съ совершеніемъ всѣхъ обрядовъ|таинства.-", "Крестьянъ Ярмолинецкой[?] во|лости Ивана и Розаліи[?] изъ|Подгрохтловъ[?] Зилинскихъ|зак. суп. дочь родившаяся сего|года и м-ца восемьнадцата|го дня въ с. Остринцѣ[?] Подлѣсномъ[?]", "Воспріемниками были|Ѳома Зилинскій съ|Людвикою Стани-|слава Врублевскаго[?]|супругой.-"],
+   "data": "1906-09-18",
+   "data_aktu": "1906-09-24",
+   "miejsce": "Ostryniec Podleśny[?]",
+   "osoby": [
+    ["dziecko", "Franciszka", "Zilińska", "", "", "", ""],
+    ["ojciec", "Jan", "Ziliński", "", "", "włościanin", "gmina Jarmolińce[?]"],
+    ["matka", "Rozalia[?]", "Zilińska", "Podgrochtło[?]", "", "włościanka", "gmina Jarmolińce[?]"],
+    ["chrzestny", "Tomasz", "Ziliński", "", "", "", ""],
+    ["chrzestna", "Ludwika", "Wróblewska[?]", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imię dziecka, imię i nazwisko panieńskie matki, nazwisko chrzestnej, nazwa gminy oraz miejsce urodzenia."
+  },
+  {
+   "typ": "U",
+   "nr": "312",
+   "str": [128, 129],
+   "margines": "Свидерскихъ",
+   "kolumny": ["165.", "", "20 сентября", "24."],
+   "tekst": ["Тысяча девятьсотъ шестого года|сентября двадцать четвертаго|дня въ Городокскомъ Рк. приходскомъ|костелѣ окрещено дитя по имени|Марьянъ кс. Станиславомъ|Доманевскимъ викаріемъ онаго|костела съ совершеніемъ всѣхъ обря|довъ таинства.-", "Крестьянъ Кузьминской волости|Іосифа и Каролины изъ Протаси[?]|невичъ[?] Свидерскихъ зак. суп.|сынъ родившійся сего года и|м-ца двадцатаго дня въ м.|Кузьминѣ", "Воспріемниками были|Карлъ Люшновскій[?]|съ Маріей Андрея|Полянскаго[?] супру|гой.-"],
+   "data": "1906-09-20",
+   "data_aktu": "1906-09-24",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Marian", "Swiderski", "", "", "", ""],
+    ["ojciec", "Józef", "Swiderski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Karolina", "Swiderska", "Protasiniewicz[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Karol", "Lusznowski[?]", "", "", "", ""],
+    ["chrzestna", "Maria", "Polańska[?]", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki oraz nazwisk obojga chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "313",
+   "str": [128, 129],
+   "margines": "Марчуковъ",
+   "kolumny": ["", "148", "16 сентября.", "24."],
+   "tekst": ["Тысяча девятьсотъ шестого года|сентября двадцать четвертаго|дня въ Городокскомъ Рк. приходскомъ|костелѣ окрещено дитя по имени|Эмилія[?] кс. Станиславомъ Дома|невскимъ викаріемъ онаго костела|съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Казимира и Марцелины[?] изъ Со-|подковскихъ[?] Марчуковъ зак. суп.|дочь родившаяся сего года и м-ца|шестнадцатаго дня въ м. Городкѣ", "Воспріемниками были|Францишекъ Ленга[?]|съ Юзефою Феликса[?]|Мацѣрина[?] супругой"],
+   "data": "1906-09-16",
+   "data_aktu": "1906-09-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Emilia[?]", "Marczuk", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Marczuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marcelina[?]", "Marczuk", "Sopodkowska[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Lenga[?]", "", "", "", ""],
+    ["chrzestna", "Józefa", "Macieryn[?]", "", "", "żona Feliksa[?]", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imię dziecka, imię i nazwisko panieńskie matki, nazwiska chrzestnych oraz imię męża chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "314",
+   "str": [128, 129],
+   "margines": "Пташниковъ[?]",
+   "kolumny": ["", "149.", "14. Сентября", "24."],
+   "tekst": ["Тысяча девятьсотъ шестого года|сентября двадцать четвертаго дня|въ Городокскомъ Рк. приходскомъ ко-|стелѣ окрещено дитя по имени|Теофиля[?] кс. Станиславомъ Дома|невскимъ викаріемъ онаго костела|съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Антона и Юзефы изъ Мар|оквовъ[?] Пташниковъ[?] зак. суп.|дочь родившаяся сего года и|м-ца четвернадцатаго дня|въ м. Городкѣ.-", "Воспріемниками бы-|ли Петръ Мироква[?]|съ Юзефою Стани-|слава Мироквы[?] су|пругой.-"],
+   "data": "1906-09-14",
+   "data_aktu": "1906-09-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teofila[?]", "Ptasznik[?]", "", "", "", ""],
+    ["ojciec", "Antoni", "Ptasznik[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Ptasznik[?]", "Marokwa[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Mirokwa[?]", "", "", "", ""],
+    ["chrzestna", "Józefa", "Mirokwa[?]", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Imię dziecka podkreślone czerwoną kredką; odczytanie niepewne (Teofila lub Zofia). Niepewne nazwisko rodziny oraz nazwisko panieńskie matki, być może to samo co nazwisko chrzestnych (Mirokwa)."
+  },
+  {
+   "typ": "U",
+   "nr": "315",
+   "str": [128, 129],
+   "margines": "Залуцкихъ[?].",
+   "kolumny": ["166.", "", "17. сентября", "24."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Сентября двадцать четвертаго дня|въ Городокскомъ Рк. приходскомъ косте[?]|лѣ окрещено дитя по имени|Петръ кс. Станиславомъ Дома|невскимъ викаріемъ онаго костела|съ совершеніемъ всѣхъ обрядовъ[?]|таинства.-", "Крестьянъ Городокской волости|Викентія[?] и Теофили[?] изъ|Заложецкихъ[?] Залуцкихъ[?] зак.|суп. сынъ родившійся сего го-|да и м-ца семьнадцатаго|дня въ м. Городкѣ", "Воспріемниками были|Антонъ Закровскій[?]|съ Марцелиною[?] Бур|ликовою[?] дѣвицею"],
+   "data": "1906-09-17",
+   "data_aktu": "1906-09-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Piotr", "Załucki[?]", "", "", "", ""],
+    ["ojciec", "Wincenty[?]", "Załucki[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Teofila[?]", "Załucka[?]", "Założecka[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Zakrowski[?]", "", "", "", ""],
+    ["chrzestna", "Marcelina[?]", "Burlik[?]", "", "", "panna", ""]
+   ],
+   "uwagi": "Karta uszkodzona (dziury i plamy) przy imieniu ojca i w tekście chrztu. Niepewne odczytanie: nazwisko rodziny, imiona rodziców, nazwisko panieńskie matki, nazwiska chrzestnych i imię chrzestnej."
+  }
+ ],
+ "inne": ""
+}

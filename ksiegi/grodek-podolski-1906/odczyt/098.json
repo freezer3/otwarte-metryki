@@ -1,0 +1,106 @@
+{
+ "strony": [98, 99],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "236",
+   "str": [98, 99],
+   "margines": "Квятковскихъ.",
+   "kolumny": ["115.", "", "24. Іюля", "29."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Іюля двадцать девятаго дня въ|Городокскомъ Римско Католи-|ческомъ приходскомъ костелѣ|окрещено дитя по имени Стани|славъ ксендзомъ Доминикомъ|Кузьминскимъ настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Городокской волости|Игнатія и Юзефы изъ Кор-|чаковъ[?] Квятковскихъ закон-|ныхъ супруговъ сынъ родив-|шійся сего года и м-ца двад-|цать четвертаго дня въ м.|Городкѣ", "Воспріемниками были|Францискъ Ганец-|кій[?] съ Марьянною|Петра Ковальска-|го супругой."],
+   "data": "1906-07-24",
+   "data_aktu": "1906-07-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Kwiatkowski", "", "", "", ""],
+    ["ojciec", "Ignacy", "Kwiatkowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Kwiatkowska", "Korczak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Ganecki", "", "", "", ""],
+    ["chrzestna", "Marianna", "Kowalska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Korczak, może Kozak) i nazwiska chrzestnego (Ganecki, może Ganicki lub Galecki)."
+  },
+  {
+   "typ": "U",
+   "nr": "237",
+   "str": [98, 99],
+   "margines": "Гаевскихъ",
+   "kolumny": ["116.", "", "27. Іюля", "30"],
+   "tekst": ["Тысяча девятьсотъ шестого го|да Іюля тридцатаго дня въ Городокскомъ|Римско Католическомъ приходскомъ ко-|стелѣ окрещено дитя по имени Бро-|ниславъ ксендзомъ Доминикомъ Кузь|минскимъ настоятелемъ онаго костела|съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Антона и Марьяны изъ|Круцевъ[?] Гаевскихъ закон-|ныхъ супруговъ сынъ родив-|шійся сего года и м-ца двад|цать седьмого дня въ с. Людвиповкѣ[?]", "Воспріемниками были:|Мартинъ Раевскій[?]|съ Терезою Ивана|Бурлика[?] супру-|гой."],
+   "data": "1906-07-27",
+   "data_aktu": "1906-07-30",
+   "miejsce": "Ludwipówka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Gajewski", "", "", "", ""],
+    ["ojciec", "Antoni", "Gajewski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Gajewska", "Kruc", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Marcin", "Rajewski", "", "", "", ""],
+    ["chrzestna", "Teresa", "Burlik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko panieńskie matki (Kruc, może Krul), chrzestny (Rajewski, może Gajewski), nazwisko chrzestnej (Burlik lub Burlika) oraz nazwa wsi, której koniec jest ściśnięty przy linii (może Ludwikówka lub Ludwinówka)."
+  },
+  {
+   "typ": "U",
+   "nr": "238",
+   "str": [98, 99],
+   "margines": "Мазуровъ.",
+   "kolumny": ["117.", "", "22.", "30."],
+   "tekst": ["Тысяча девятьсотъ шестого года Ію-|ля тридцатаго дня въ Городокскомъ|Римско Католическомъ приходскомъ ко-|стелѣ окрещено дитя по имени Апо-|линарій ксендзомъ Доминикомъ|Кузьминскимъ настоятелемъ онаго косте|ла съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской воло-|сти Антона и Марьянны|изъ Гонсьоровъ[?] Мазуровъ|законныхъ супруговъ сынъ|родившійся сего года и м-ца|двадцать второго дня въ м. Городкѣ", "Воспріемниками были:|Николай Рыщакъ[?]|съ Юліею Іосифа|Малиновскаго|супругой."],
+   "data": "1906-07-22",
+   "data_aktu": "1906-07-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Apolinary", "Mazur", "", "", "", ""],
+    ["ojciec", "Antoni", "Mazur", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Mazur", "Gąsior", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Ryszczak", "", "", "", ""],
+    ["chrzestna", "Julia", "Malinowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Gąsior; środek słowa nieczytelny) i nazwiska chrzestnego (Ryszczak, może Rycak)."
+  },
+  {
+   "typ": "U",
+   "nr": "239",
+   "str": [98, 99],
+   "margines": "Чарнецкихъ.",
+   "kolumny": ["", "122.", "29.", "30."],
+   "tekst": ["Тысяча девятьсотъ шестого года Іюля|тридцатаго дня въ Городокскомъ|Римско Католическомъ приходскомъ|костелѣ окрещено дитя по имени|Цецилія ксендзомъ Доминикомъ|Кузьминскимъ настоятелемъ онаго костела|съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Франциска и Маріянны|изъ Гульковъ Чарнецкихъ|законныхъ супруговъ дочь ро-|дившаяся сего года и м-ца|двадцать девятаго дня въ м. Городкѣ.", "Воспріемниками были:|Матвѣй Слободзянъ|съ Аполоніею Нико-|лая Гульки су-|пругой"],
+   "data": "1906-07-29",
+   "data_aktu": "1906-07-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Cecylia", "Czarnecka", "", "", "", ""],
+    ["ojciec", "Franciszek", "Czarnecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Czarnecka", "Gulka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mateusz", "Słobodzian", "", "", "", ""],
+    ["chrzestna", "Apolonia", "Gulka", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Druga cyfra numeru w kolumnie dziewcząt (122) zapisana niewyraźnie."
+  },
+  {
+   "typ": "U",
+   "nr": "240",
+   "str": [98, 99],
+   "margines": "Сингурскихъ.",
+   "kolumny": ["118.", "", "27. Іюля", "30."],
+   "tekst": ["Тысяча девятьсотъ шестого года Ію|ля тридцатаго дня въ Городокскомъ|Римско Католическомъ при-|ходскомъ костелѣ окрещено|дитя по имени Брониславъ|ксендзомъ Доминикомъ Кузь|минскимъ настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Городокской волости|Ивана и Екатерины изъ|Цзеньковъ[?] Сингурскихъ за-|конныхъ супруговъ сынъ ро-|дившійся сего года и м-ца|двадцать седьмого дня въ м.|Городкѣ", "Воспріемниками были|Станиславъ Мар-|чукъ[?] съ Екатери-|ною Франциска|Грановскаго[?] супру-|гой."],
+   "data": "1906-07-27",
+   "data_aktu": "1906-07-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Singurski", "", "", "", ""],
+    ["ojciec", "Jan", "Singurski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Singurska", "Dzieńko", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Marczuk", "", "", "", ""],
+    ["chrzestna", "Katarzyna", "Granowska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (pierwsze litery niejasne: Цзеньковъ, może Дзеньковъ) oraz nazwisk chrzestnych (Marczuk, Granowska). Dziury w karcie przy brzegu, tekst w tych miejscach lekko uszkodzony."
+  }
+ ],
+ "inne": ""
+}

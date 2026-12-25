@@ -1,0 +1,99 @@
+{
+ "strony": [178, 179],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "13",
+   "str": [178],
+   "margines": "",
+   "kolumny": ["29"],
+   "tekst": ["… всотъ | шестого … Января | двадцать девятаго | … Городокскомъ | … Ксендзъ | Эразмъ Чачковскій[?] | настоятель онаго | Костела | … 15 Января | … 22 Января … | 29 Января … | … 1906 года …", "Даміана Рыбака | вдовца тридцати | трехъ лѣтъ съ Ма | ріанною Ржецицкой[?] | дѣвицей двадцати | трехъ лѣтъ обоихъ | жителей с. Чорныводы[?] | Городокскаго Косте- | ла.- | …", "Крестьянъ Ивана | и Констанціи изъ | Димитовъ[?] Рыба | ковъ … | … Крестьянъ | Александра и Ро- | заліи изъ Огродниковъ | Ржецицкихъ[?] | … | Крестьянъ Фран- | циска Ржецицка[?] | го, Людвика Кир[?] | ка | …"],
+   "data": "1906-01-29",
+   "data_aktu": "1906-01-29",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["pan młody", "Damian", "Rybak", "", "33 lata", "wdowiec", "Czarnowody"],
+    ["panna młoda", "Marianna", "Rzecicka", "", "23 lata", "panna", "Czarnowody"],
+    ["ojciec pana młodego", "Jan", "Rybak", "", "", "włościanin", ""],
+    ["matka pana młodego", "Konstancja", "Rybak", "Dymit", "", "włościanka", ""],
+    ["ojciec panny młodej", "Aleksander", "Rzecicki", "", "", "włościanin", ""],
+    ["matka panny młodej", "Rozalia", "Rzecicka", "Ogrodnik", "", "włościanka", ""],
+    ["świadek", "Franciszek", "Rzecicki", "", "", "włościanin", ""],
+    ["świadek", "Ludwik", "Kirka", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panny młodej, jej ojca i świadka (Rzecicka/Rzecicki, może Rożycka lub Rzeszycka), nazwisko panieńskie matki pana młodego (Dymit, może Dumit), nazwisko świadka Ludwika (Kirka, może Kurka) oraz nazwa wsi (Czarnowody)."
+  },
+  {
+   "typ": "M",
+   "nr": "14",
+   "str": [178],
+   "margines": "",
+   "kolumny": ["5"],
+   "tekst": ["… всотъ | шестого … Февраля | пятаго | … Городокскомъ | … Ксендзъ | Эразмъ Чачковскій[?] | настоятель онаго | Костела | … 8 Января | … 15 Января … | 22 Января … | … 1906 года …", "Матвѣя Комар- | скаго[?] холоста двад- | цати четырехъ лѣтъ | съ Розаліею Бана | совою[?] дѣвицею два | дцати двухъ лѣтъ | жителя м. Городка | съ жительницей | с. Кременной Горо | докскаго Костела | …", "Крестьянъ Франци | ска и Анны изъ | Загурскихъ[?] Комар[?] | скихъ … | … Крестьянъ | Павла и Юзефы[?] | изъ Олировъ[?] Ба | насовъ[?].- | … | Крестьянъ | Юліяна Горчи- | цы[?], Войцеха | Пташника[?] | …"],
+   "data": "1906-02-05",
+   "data_aktu": "1906-02-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Maciej", "Komarski", "", "24 lata", "kawaler", "Gródek"],
+    ["panna młoda", "Rozalia", "Banas", "", "22 lata", "panna", "Kremenna"],
+    ["ojciec pana młodego", "Franciszek", "Komarski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Anna", "Komarska", "Zagórska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Paweł", "Banas", "", "", "włościanin", ""],
+    ["matka panny młodej", "Józefa", "Banas", "Olir", "", "włościanka", ""],
+    ["świadek", "Julian", "Gorczyca", "", "", "włościanin", ""],
+    ["świadek", "Wojciech", "Ptasznik", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Pan młody z Gródka, panna młoda ze wsi Kremenna. Niepewne odczyty: nazwisko pana młodego (Komarski, może Komorski lub Kotarski), nazwisko panny młodej (Banas), nazwiska panieńskie matek (Zagórska; Olir, może Oler lub Omer), imię matki panny młodej (Józefa) oraz nazwiska świadków (Gorczyca, Ptasznik)."
+  },
+  {
+   "typ": "M",
+   "nr": "15",
+   "str": [179],
+   "margines": "",
+   "kolumny": ["5"],
+   "tekst": ["… всотъ | шестого … Февраля | пятаго | … Городокскомъ | … Ксендзъ | Эразмъ Чачков- | скій[?] настоятель | онаго Костела | … 15 Января | … 22 Января … | 29 Января … | … 1906 года …", "Игнатія Мосто- | вого[?] вдовца двад- | цати восьми лѣтъ | жителя с. Патри[?] | ни[?] съ Розаліей Сив- | цовою[?] дѣвицею | двадцати одного | года жительницею | м. Городка Горо | докскаго Костела | …", "Крестьянъ Петра | и Марьянны изъ | Чирковъ[?] Мосто- | выхъ[?] … | … Крестьянъ | Григорія и Мар- | целины изъ Бы- | чковъ[?] Сивцовъ[?] | … | Крестьянъ | Ивана Яцка[?], | Ивана Думита[?] | …"],
+   "data": "1906-02-05",
+   "data_aktu": "1906-02-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Ignacy", "Mostowy", "", "28 lat", "wdowiec", "Patryni [?]"],
+    ["panna młoda", "Rozalia", "Siwiec", "", "21 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Piotr", "Mostowy", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Mostowa", "Czyrek", "", "włościanka", ""],
+    ["ojciec panny młodej", "Grzegorz", "Siwiec", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marcelina", "Siwiec", "Byczek", "", "włościanka", ""],
+    ["świadek", "Jan", "Jacek", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Dumit", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Panna młoda z Gródka, pan młody ze wsi o niepewnej nazwie (Патри-ни). Niepewne odczyty: nazwiska Mostowy i Siwiec (może Siwc), nazwiska panieńskie matek (Czyrek, Byczek) oraz nazwiska świadków (Jacek, może Jacko; Dumit, może Dulita)."
+  },
+  {
+   "typ": "M",
+   "nr": "16",
+   "str": [179],
+   "margines": "",
+   "kolumny": ["5"],
+   "tekst": ["… всотъ | шестого … Февраля | пятаго | … Городокскомъ | … Ксендзъ | Эразмъ Чачковскій[?] | настоятель она | го Костела | … 15 Января | … 22 Января … | 29 Января … | … 1906 года …", "Петра Буков- | скаго[?] холоста | двадцати трехъ | лѣтъ жителя м.[?] | Городка съ Викто | ріей Милецкой[?] | дѣвицей двадцати | четырехъ лѣтъ | жительницей с. | Бедриковецъ[?] Горо | докскаго Костела | …", "Крестьянъ Ива- | на и Анны изъ | Загурскихъ[?] Бу | ковскихъ[?] … | … Крестьянъ | Петра и Елены[?] | изъ Собковыхъ[?] | Милецкихъ[?] | … | Крестьянъ | Николая Ми- | лецкаго[?], Ивана | Боньека[?] | …"],
+   "data": "1906-02-05",
+   "data_aktu": "1906-02-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Piotr", "Bukowski", "", "23 lata", "kawaler", "Gródek"],
+    ["panna młoda", "Wiktoria", "Milecka", "", "24 lata", "panna", "Bedrykowce"],
+    ["ojciec pana młodego", "Jan", "Bukowski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Anna", "Bukowska", "Zagórska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Piotr", "Milecki", "", "", "włościanin", ""],
+    ["matka panny młodej", "Helena", "Milecka", "Sobkowa", "", "włościanka", ""],
+    ["świadek", "Mikołaj", "Milecki", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Boniek", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Pan młody z Gródka, panna młoda ze wsi Bedrykowce (odczyt niepewny). Niepewne odczyty: nazwisko pana młodego (Bukowski, może Burkowski), nazwisko panny młodej (Milecka, może Milewska lub Misiecka), imię matki panny młodej (Helena) i jej nazwisko panieńskie (Sobkowa, w tekście „изъ Собковыхъ”), nazwiska Zagórska i Boniek."
+  }
+ ],
+ "inne": ""
+}

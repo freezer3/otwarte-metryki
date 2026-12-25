@@ -1,0 +1,106 @@
+{
+ "strony": [65, 66],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "156",
+   "str": [65, 66],
+   "margines": "Свидерскихъ[?]",
+   "kolumny": ["77.", "", "23", "7."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Мая седьмого дня въ Городокскомъ|Римско-Католическомъ приходскомъ|костелѣ окрещено дитя по имени|Брониславъ ксендзомъ Эразмомъ|Чачковскимъ настоятелемъ онаго|костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Кузьминской волости|Петра и Анны изъ Градов-[?]|скихъ Свидзскихъ[?] законныхъ|супруговъ сынъ родившійся|сего года Апрѣля двадцать|третьяго дня въ м. Кузьминѣ|сего прихода.", "Воспріемниками были:|Иванъ Станислав-|скій съ Францишкою|Ивана Лисковскаго[?]|супругой."],
+   "data": "1906-04-23",
+   "data_aktu": "1906-05-07",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Bronisław", "Świderski", "", "", "", ""],
+    ["ojciec", "Piotr", "Świderski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Świderska", "Gradowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Stanisławski", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Liskowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie „Свидерскихъ”, w kolumnie rodziców czytelne raczej jako „Свидзскихъ”. Niepewne także nazwisko panieńskie matki (Gradowska) i nazwisko chrzestnej (Liskowska)."
+  },
+  {
+   "typ": "U",
+   "nr": "157",
+   "str": [65, 66],
+   "margines": "Галецкихъ.[?]",
+   "kolumny": ["", "80", "30 Апрѣля", "7. Мая."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Мая седьмого дня въ Городокскомъ|Римско-Католическомъ приходскомъ|костелѣ окрещено дитя по имени|Фелиція[?] ксендзомъ Эразмомъ|Чачковскимъ настоятелемъ онаго|костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Городокской волости|Петра и Валентины[?]|изъ Люшневскихъ[?] Галецкихъ[?]|законныхъ супруговъ дочь ро-|дившаяся сего года Апрѣля|тридцатаго дня въ м. Городкѣ|сего прихода.", "Воспріемниками были:|Иванъ Балицкій[?]|съ Францишкою|Франциска Ми-|лецкаго[?] супругой."],
+   "data": "1906-04-30",
+   "data_aktu": "1906-05-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Felicja", "Galecka", "", "", "", ""],
+    ["ojciec", "Piotr", "Galecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Walentyna", "Galecka", "Luszniewska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Balicki", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Milecka", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Późniejsze dopiski fioletowym atramentem. Lewa strona: pod datami „13/V” i „20/V” (daty nowego stylu) oraz „Выд. спр. о рожд. № 373 18/V-66г.” z podpisem (wydano zaświadczenie o urodzeniu). Prawa strona: przed imieniem ojca dopisano „Антона”[?], a w ostatniej kolumnie „исправлено на основании а/з. о рожд. сестры за 1904г. № 107 зав. ЗАГС [podpis] 18/V-66г.”, czyli poprawka na podstawie aktu urodzenia siostry z 1904 r. nr 107; imię ojca według poprawki: Antoni. Imię dziecka podkreślone na czerwono. Niepewne odczyty: imię dziecka, nazwisko Galecki, imię i nazwisko panieńskie matki, nazwiska chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "158",
+   "str": [65, 66],
+   "margines": "Малецкихъ.",
+   "kolumny": ["", "81.", "5.", "7."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Мая седьмого дня въ Городокскомъ|Римско Католическомъ приход-|скомъ костелѣ окрещено дитя|по имени Станислава ксен-|дзомъ Эразмомъ Чачковскимъ|настоятелемъ онаго костела съ|совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Антона и Эмиліи изъ Кор-|чаковскихъ[?] Малецкихъ за-|конныхъ супруговъ дочь ро-|дившаяся сего года и м-ца|пятаго дня въ м. Городкѣ|сего прихода.", "Воспріемниками были:|Викентій Ленга[?]|съ Марьяною|Станислава Копы-[?]|цяка[?] супругой."],
+   "data": "1906-05-05",
+   "data_aktu": "1906-05-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisława", "Malecka", "", "", "", ""],
+    ["ojciec", "Antoni", "Malecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Emilia", "Malecka", "Korczakowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Lenga", "", "", "", ""],
+    ["chrzestna", "Marianna", "Kopyciak", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Korczakowska), nazwiska chrzestnych (Lenga, Kopyciak)."
+  },
+  {
+   "typ": "U",
+   "nr": "159",
+   "str": [65, 66],
+   "margines": "Перцовъ",
+   "kolumny": ["78.", "", "29.", "7."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Мая седьмого дня въ Городокскомъ|Римско-Католическомъ приход-|скомъ костелѣ окрещено дитя|по имени Иванъ ксендзомъ|Эразмомъ Чачковскимъ настоя-|телемъ онаго костела съ совер-|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской волости|Григорія и Францишки изъ|Перцовъ Перцовъ законныхъ|супруговъ сынъ родившійся|сего года Апрѣля двадцать|девятаго дня въ с. Ветрików-[?]|цахъ сего прихода.", "Воспріемниками были:|Войцехъ Перецъ съ|Марцеллиною Ни-|колая Перца су-|пругой."],
+   "data": "1906-04-29",
+   "data_aktu": "1906-05-07",
+   "miejsce": "Wetrykowce",
+   "osoby": [
+    ["dziecko", "Jan", "Perec", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Perec", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Perec", "Perec", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Wojciech", "Perec", "", "", "", ""],
+    ["chrzestna", "Marcelina", "Perec", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwa miejscowości urodzenia niepewna. Nazwisko panieńskie matki takie samo jak nazwisko męża."
+  },
+  {
+   "typ": "U",
+   "nr": "160",
+   "str": [65, 66],
+   "margines": "Гладкихъ.",
+   "kolumny": ["79.", "", "2.", "7."],
+   "tekst": ["Тысяча девятьсотъ шестого|года Мая седьмого дня въ Горо-|докскомъ Римско-Католическомъ|приходскомъ костелѣ окрещено|дитя по имени Сигизмундъ[?]|ксендзомъ Эразмомъ Чачковскимъ|настоятелемъ онаго костела съ со-|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Антона и Марьянны|изъ Монастырскихъ Глад-|кихъ законныхъ супруговъ|сынъ родившійся сего года и|м-ца второго дня въ м. Го-|родкѣ сего прихода", "Воспріемниками были:|Александръ Ранта-[?]|ровскій[?] съ Анто-|ниною Михаила|Вивчурки[?] супругой"],
+   "data": "1906-05-02",
+   "data_aktu": "1906-05-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Zygmunt", "Gładki", "", "", "", ""],
+    ["ojciec", "Antoni", "Gładki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Gładka", "Monasterska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Aleksander", "Rantarowski", "", "", "", ""],
+    ["chrzestna", "Antonina", "Wiwczurka", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Koniec imienia dziecka uszkodzony przez dziurę w karcie, odczyt niepewny. Niepewne także nazwiska chrzestnych (Rantarowski, Wiwczurka)."
+  }
+ ],
+ "inne": ""
+}

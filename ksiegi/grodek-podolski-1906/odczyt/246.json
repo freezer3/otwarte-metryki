@@ -1,0 +1,183 @@
+{
+ "strony": [246, 247],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "141",
+   "str": [246],
+   "margines": "Петровскій",
+   "kolumny": ["3.", "25."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Іюня[?]|третьяго дня въ с.|Жищинцахъ[?] умеръ|отъ простуды Фран-|цишекъ Петровскій|бывъ причащенъ св. таинъ", "Крестьянинъ Ша|ровецкой волости|Викентія и Аполо|ніи изъ Мушинскихъ[?]|Петровскихъ зак.|суп. сынъ жив|шій отъ роду два|дцать и пять лѣтъ", "Тѣло его Кс. Домини|комъ Кузьминскимъ|похоронено на Горо|докскомъ Р.К. при|ходскомъ кладби|щѣ сего года Іюня[?]|пятаго дня.-"],
+   "data": "1906-06-03",
+   "data_aktu": "1906-06-05",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Franciszek", "Piotrowski", "", "25 lat", "włościanin", "Żyszczyńce"],
+    ["ojciec", "Wincenty", "Piotrowski", "", "", "włościanin", ""],
+    ["matka", "Apolonia", "Piotrowska", "Muszyńska", "", "włościanka", ""]
+   ],
+   "uwagi": "Miesiąc niepewny: czerwiec (Іюня) czy lipiec (Іюля), dotyczy wszystkich wpisów na obu stronach. Nazwisko panieńskie matki i nazwa wsi odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "142",
+   "str": [246],
+   "margines": "Ковбаковъ[?]",
+   "kolumny": ["4.", "6м."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Іюня[?]|четвертаго дня въ|с. Людвиковкѣ[?] умеръ|отъ коклюша мла|денецъ по имени|Іосифъ.", "Крестьянъ Антона|и Юзефы изъ Си-|мочуковъ[?] Ковба|ковъ[?] зак. суп. сынъ|жившій отъ ро|ду шесть мѣся-|цевъ.-", "Тѣло его Кс. Домини|комъ Кузьминскимъ|похоронено на Горо|докскомъ Р.К. приход|скомъ кладбищѣ|сего года Іюня[?]|шестого дня.-"],
+   "data": "1906-06-04",
+   "data_aktu": "1906-06-06",
+   "miejsce": "Ludwikówka",
+   "osoby": [
+    ["zmarły", "Józef", "Kowbak", "", "6 miesięcy", "", ""],
+    ["ojciec", "Antoni", "Kowbak", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Kowbak", "Simoczuk", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko Kowbak niepewne (możliwe też Kowgak lub podobne); nazwisko panieńskie matki i nazwa wsi niepewne. Miesiąc niepewny: czerwiec czy lipiec."
+  },
+  {
+   "typ": "Z",
+   "nr": "143",
+   "str": [246],
+   "margines": "Шидловскихъ[?]",
+   "kolumny": ["5.", "6м."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Іюня[?]|пятаго дня въ с. Жи-|щинцахъ[?] умерла отъ|падучей болѣзни ди-|тя по имени Каро-|лина.", "Крестьянъ Григорія|и Домитиллы[?]|изъ Дыковъ[?] Шид-|ловскихъ[?] зак. суп.|дочь жившая|отъ роду шесть|мѣсяцевъ.-", "Тѣло ея Кс. Доми|никомъ Кузьмин|скимъ похоронено|на Городокскомъ|Р.К. приходскомъ клад|бищѣ сего года|Іюня[?] седьмого дня"],
+   "data": "1906-06-05",
+   "data_aktu": "1906-06-07",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Karolina", "Szydłowska", "", "6 miesięcy", "", ""],
+    ["ojciec", "Grzegorz", "Szydłowski", "", "", "włościanin", ""],
+    ["matka", "Domicela", "Szydłowska", "Dyk", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko Szydłowska, imię matki (zapis podobny do „Домитиллы”) i jej nazwisko panieńskie odczytane niepewnie; nazwa wsi niepewna. Miesiąc niepewny: czerwiec czy lipiec."
+  },
+  {
+   "typ": "Z",
+   "nr": "144",
+   "str": [246],
+   "margines": "Гапонскихъ[?]",
+   "kolumny": ["6.", "1г 6м."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Іюня[?]|шестого дня въ с.|Лысоводахъ умеръ|отъ скарлатины|младенецъ по имени|Казимиръ.-", "Дворянъ Подольской|губ. Каменецкаго|уѣзда Николая и|Михалины[?] изъ|Машковскихъ[?] Гапон|скихъ[?] зак. суп.|сынъ жившій|отъ роду одинъ годъ|шесть мѣсяцевъ", "Тѣло его Кс. Доми|никомъ Кузьмин|скимъ похоронено|на Городокскомъ|Р.К. приходскомъ|кладбищѣ сего|года Іюня[?] вось|мого дня."],
+   "data": "1906-06-06",
+   "data_aktu": "1906-06-08",
+   "miejsce": "Lisowody",
+   "osoby": [
+    ["zmarły", "Kazimierz", "Gapoński", "", "1 rok 6 miesięcy", "szlachcic", ""],
+    ["ojciec", "Mikołaj", "Gapoński", "", "", "szlachcic", "powiat kamieniecki"],
+    ["matka", "Michalina", "Gapońska", "Maszkowska", "", "szlachcianka", "powiat kamieniecki"]
+   ],
+   "uwagi": "Nazwisko Gapoński (możliwe Goponski), imię matki i jej nazwisko panieńskie odczytane niepewnie. Miesiąc niepewny: czerwiec czy lipiec."
+  },
+  {
+   "typ": "Z",
+   "nr": "145",
+   "str": [246],
+   "margines": "Каминскихъ[?]",
+   "kolumny": ["7.", "5м.[?]"],
+   "tekst": ["Тысяча девятьсотъ|шестого года Іюня[?]|седьмого дня въ м.|Городкѣ умеръ отъ|падучей болѣзни|младенецъ по име-|ни Брониславъ", "Крестьянъ Купин-[?]|ской волости|Людвика и Юліи|изъ Кохорезовъ[?]|Каминскихъ[?]|зак. суп. сынъ|жившій отъ|роду семь[?] мѣ-|сяцевъ.-", "Тѣло его Кс. Доми|никомъ Кузьмин|скимъ похоронено|на Городокскомъ|Р.К. приходскомъ|кладбищѣ сего|года Іюня[?] девя-|таго дня.-"],
+   "data": "1906-06-07",
+   "data_aktu": "1906-06-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Bronisław", "Kamiński", "", "7 miesięcy", "", ""],
+    ["ojciec", "Ludwik", "Kamiński", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Julia", "Kamińska", "Kochorez", "", "włościanka", "gmina Kupin"]
+   ],
+   "uwagi": "Wiek niepewny: w kolumnie jakby 5 miesięcy, w tekście jakby siedem. Nazwisko Kamiński, nazwisko panieńskie matki i nazwa gminy odczytane niepewnie. Miesiąc niepewny: czerwiec czy lipiec."
+  },
+  {
+   "typ": "Z",
+   "nr": "146",
+   "str": [247],
+   "margines": "Кинтировъ[?]",
+   "kolumny": ["9.", "1."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Іюня[?]|девятаго дня въ м.|Городкѣ умеръ отъ|коклюша младе-|нецъ по имени|Антонъ[?]", "Крестьянъ Петра|и Юліи[?] изъ Жиго-[?]|вскихъ[?] Кинтировъ[?]|зак. суп. сынъ жив|шій отъ роду|одинъ годъ.-", "Тѣло его Кс. Доми|никомъ Кузьмин|скимъ похоронено|на Городокскомъ|Р.К. приходскомъ|кладбищѣ сего года|Іюня[?] одинадцатаго дня."],
+   "data": "1906-06-09",
+   "data_aktu": "1906-06-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Antoni", "Kintir", "", "1 rok", "", ""],
+    ["ojciec", "Piotr", "Kintir", "", "", "włościanin", ""],
+    ["matka", "Julia", "Kintir", "Żygowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko Kintir bardzo niepewne (możliwe Kingir, Knigir lub podobne); imię i nazwisko panieńskie matki niepewne. Miesiąc niepewny: czerwiec czy lipiec."
+  },
+  {
+   "typ": "Z",
+   "nr": "147",
+   "str": [247],
+   "margines": "Горбанюковъ[?]",
+   "kolumny": ["10.", "1."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Іюня[?]|десятаго дня въ м.|Городкѣ умеръ отъ|коклюша младе-|нецъ по имени Іо-|сифъ.", "Крестьянъ Стани|слава и Маріи[?]|изъ Баницкихъ[?]|Горбанюковъ зак.|суп. сынъ жив|шій отъ роду одинъ|годъ.-", "Тѣло его Кс. Доми|никомъ Кузьмин|скимъ похоронено|на Городокскомъ|Р.К. приходскомъ клад|бищѣ сего года|Іюня[?] двѣнадцатаго|дня.-"],
+   "data": "1906-06-10",
+   "data_aktu": "1906-06-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Józef", "Horbaniuk", "", "1 rok", "", ""],
+    ["ojciec", "Stanisław", "Horbaniuk", "", "", "włościanin", ""],
+    ["matka", "Maria", "Horbaniuk", "Banicka", "", "włościanka", ""]
+   ],
+   "uwagi": "Imię matki i jej nazwisko panieńskie odczytane niepewnie. Miesiąc niepewny: czerwiec czy lipiec."
+  },
+  {
+   "typ": "Z",
+   "nr": "148",
+   "str": [247],
+   "margines": "Слободзянъ",
+   "kolumny": ["11.", "66."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Іюня[?]|одинадцатаго дня въ|м. Городкѣ умерла|отъ апоплексіи Кас-[?]|перина[?] изъ Земблиц-[?]|кихъ[?] Слободзянъ.", "Крестьянка вдова|по Николаѣ Сло-|бодзянъ жившая|отъ роду шесть|десятъ шесть|лѣтъ; оставила|сына Викентія|и дочь Антонину[?].-", "Тѣло ея Кс. Доми|никомъ Кузьмин|скимъ похоронено|на Городокскомъ|Р.К. приходскомъ клад|бищѣ сего года|Іюня[?] тринад-|цатаго дня.-"],
+   "data": "1906-06-11",
+   "data_aktu": "1906-06-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Kasperyna", "Słobodzian", "Zemblicka", "66 lat", "włościanka, wdowa", "Gródek"],
+    ["mąż", "Mikołaj", "Słobodzian", "", "", "", ""],
+    ["syn", "Wincenty", "Słobodzian", "", "", "", ""],
+    ["córka", "Antonina", "Słobodzian", "", "", "", ""]
+   ],
+   "uwagi": "Imię zmarłej niepewne: zapis podobny do „Касперина”, możliwe też „Катерина” (Katarzyna). Nazwisko panieńskie i imię córki niepewne. Miesiąc niepewny: czerwiec czy lipiec."
+  },
+  {
+   "typ": "Z",
+   "nr": "149",
+   "str": [247],
+   "margines": "Янсекъ[?]",
+   "kolumny": ["12", "70."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Іюня[?]|двѣнадцатаго дня|въ Кузьминской Сло|бодкѣ умерла отъ|старости Магда-|лена Янсекъ[?] бывъ|причащена Св таинъ", "Крестьянка жив|шая отъ роду семь|десятъ лѣтъ|оставила сыно-|вей Михаила|Александра и|дочь Юстину[?].-", "Тѣло ея Кс. Домини|комъ Кузьминскимъ|похоронено на Го|родокскомъ Р.К. при|ходскомъ клад|бищѣ сего года|Іюня[?] четырнад|цатаго дня.-"],
+   "data": "1906-06-12",
+   "data_aktu": "1906-06-14",
+   "miejsce": "Słobódka Kuźmińska",
+   "osoby": [
+    ["zmarły", "Magdalena", "Jansek", "", "70 lat", "włościanka", "Słobódka Kuźmińska"],
+    ["syn", "Michał", "Jansek", "", "", "", ""],
+    ["syn", "Aleksander", "Jansek", "", "", "", ""],
+    ["córka", "Justyna", "Jansek", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko niepewne (możliwe Janczek lub podobne); imię córki niepewne. Miesiąc niepewny: czerwiec czy lipiec."
+  },
+  {
+   "typ": "Z",
+   "nr": "150",
+   "str": [247],
+   "margines": "Мизевичъ[?]",
+   "kolumny": ["12", "37."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Іюня[?]|двѣнадцатаго дня|въ Кузьминской|Слободкѣ м. Город-|ка умерла отъ па|дучей болѣзни дѣви|ца по имени|Юзефа", "Крестьянъ Миха-|ила и Антони-|ны изъ Гонсіо-[?]|ровскихъ[?] Мизе-[?]|вичовъ зак. суп.|дочь жившая|отъ роду три-|дцать семь|лѣтъ.", "Тѣло ея Кс. Доми|никомъ Кузьмин|скимъ похороне-|но на Городокскомъ|Р.К. приходскомъ|кладбищѣ сего|года Іюня[?] че-|тырнадцатаго|дня.-"],
+   "data": "1906-06-12",
+   "data_aktu": "1906-06-14",
+   "miejsce": "Słobódka Kuźmińska",
+   "osoby": [
+    ["zmarły", "Józefa", "Mizewicz", "", "37 lat", "włościanka, panna", "Słobódka Kuźmińska"],
+    ["ojciec", "Michał", "Mizewicz", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Mizewicz", "Gąsiorowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne (możliwe Mazewicz); nazwisko panieńskie matki niepewne. Na marginesie dziura w papierze przy nazwisku. Miesiąc niepewny: czerwiec czy lipiec."
+  }
+ ],
+ "inne": ""
+}

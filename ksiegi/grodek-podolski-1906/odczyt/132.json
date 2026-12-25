@@ -1,0 +1,105 @@
+{
+ "strony": [132, 133],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "321",
+   "str": [132, 133],
+   "margines": "Венгнеровъ[?]",
+   "kolumny": ["", "151", "27. Сентября", "1. Октября"],
+   "tekst": ["Тысяча девятьсотъ шестого года | Октября перваго дня въ Городокском[?] | Р.К. приходскомъ костелѣ окрещено ди | тя по имени Іоанна Кс. Стани | славомъ Доманевскимъ викаріемъ | онаго костела съ совершеніемъ | всѣхъ обрядовъ таинства.", "Крестьянъ Ярмолинецкой воло | сти Ивана и Михалины изъ | Тылинскихъ[?] Венгнеровъ[?] зак | суп. дочь родившаяся сего года | сентября двадцать седьмого | дня въ с. Жищинцахъ[?]", "Воспріемниками были | Ѳома Зилинскій[?] съ | Викторіею Емили | яна Ястржемб- | скаго супругой."],
+   "data": "1906-09-27",
+   "data_aktu": "1906-10-01",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Joanna", "Wengner", "", "", "", ""],
+    ["ojciec", "Jan", "Wengner", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Michalina", "Wengner", "Tylińska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Tomasz", "Zieliński", "", "", "", ""],
+    ["chrzestna", "Wiktoria", "Jastrzębska", "", "", "żona Emiliana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Венгнеровъ, możliwe też Венгеровъ lub Венгржновъ. Niepewne także nazwisko panieńskie matki (Тылинскихъ), nazwisko chrzestnego (Зилинскій) i nazwa wsi (Жищинцахъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "322",
+   "str": [132, 133],
+   "margines": "Семовой[?]",
+   "kolumny": ["", "152.", "22. Сентября", "1. Октября"],
+   "tekst": ["Тысяча девятьсотъ шестого года | Октября перваго дня въ Городок | скомъ Р.К. приходскомъ костелѣ окре | щено дитя по имени Марьяна[?] | Кс. Станиславомъ Доманевскимъ | викаріемъ онаго костела съ совер- | шеніемъ всѣхъ обрядовъ таинства", "Крестьянки Кузьминской во- | лости Юстины Семовой[?] не- | законнорожденная дочь ро- | дившаяся сего года сентя- | бря двадцать второго дня | въ м. Городкѣ", "Воспріемниками были | Доминикъ Пташ- | никъ съ Еленою | Піонтковою[?]."],
+   "data": "1906-09-22",
+   "data_aktu": "1906-10-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Semowa", "", "", "", ""],
+    ["matka", "Justyna", "Semowa", "", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Dominik", "Ptasznik", "", "", "", ""],
+    ["chrzestna", "Helena", "Piontkowa", "", "", "", ""]
+   ],
+   "uwagi": "Dziecko nieślubne, ojca nie podano. Nazwisko matki i dziecka niepewne: Семовой, możliwe też Сомовой; forma podstawowa może brzmieć Sem lub Semow. Niepewne imię dziecka (Марьяна) i nazwisko chrzestnej (Піонтковою)."
+  },
+  {
+   "typ": "U",
+   "nr": "323",
+   "str": [132, 133],
+   "margines": "Михальскихъ[?]",
+   "kolumny": ["", "153.", "23. Сентября", "1. Октября"],
+   "tekst": ["Тысяча девятьсотъ шестого года | Октября перваго дня въ Городок | скомъ Р.К. приходскомъ костелѣ | окрещено дитя по имени Миха | лина Кс. Станиславомъ До | маневскимъ викаріемъ онаго | костела съ совершеніемъ всѣхъ | обрядовъ таинства.", "Крестьянъ Городокской волости | Іосифа и Викторіи изъ | Щуцкихъ[?] Михальскихъ зак | суп. дочь родившаяся сего | года сентября двадцать | третьяго дня въ м. Городкѣ", "Воспріемниками были | Юліянъ Крочакъ[?] | съ Никелиною[?] Іо- | сифа Щуцкаго[?] | супругой."],
+   "data": "1906-09-23",
+   "data_aktu": "1906-10-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Michalina", "Michalska", "", "", "", ""],
+    ["ojciec", "Józef", "Michalski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Wiktoria", "Michalska", "Szczucka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Julian", "Kroczak", "", "", "", ""],
+    ["chrzestna", "", "Szczucka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Imię chrzestnej nieczytelne na pewno (Никелиною?), dlatego pominięte w wykazie osób. Niepewne nazwisko panieńskie matki i nazwisko chrzestnej (Щуцкихъ / Щуцкаго) oraz nazwisko chrzestnego (Крочакъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "324",
+   "str": [132, 133],
+   "margines": "Ѳедоровичовъ[?]",
+   "kolumny": ["171.", "", "29. Сентября", "1. Октября"],
+   "tekst": ["Тысяча девятьсотъ шестого года | Октября перваго дня въ Городок | скомъ Р.К. приходскомъ костелѣ | окрещено дитя по имени | Вацлавъ Кс. Станиславомъ | Доманевскимъ викаріемъ она | го костела, съ совершеніемъ | всѣхъ обрядовъ таинства.", "Крестьянъ Городокской воло | сти Антона и Анны[?] изъ | Горбанюковъ[?] Ѳедоровичовъ | зак. суп. сынъ родившійся | сего года сентября двадцать | девятаго дня въ с. Людви | ковкѣ[?]", "Воспріемниками были | Леонардъ Карбъ[?] | съ Эмиліею Федо | ровичъ дѣвицею."],
+   "data": "1906-09-29",
+   "data_aktu": "1906-10-01",
+   "miejsce": "Ludwikówka",
+   "osoby": [
+    ["dziecko", "Wacław", "Fedorowicz", "", "", "", ""],
+    ["ojciec", "Antoni", "Fedorowicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Fedorowicz", "Horbaniuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Leonard", "Karb", "", "", "", ""],
+    ["chrzestna", "Emilia", "Fedorowicz", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewne: imię matki (Анны), jej nazwisko panieńskie (Горбанюковъ), nazwisko chrzestnego (Карбъ) i nazwa wsi (Людвиковкѣ, możliwe też Людвигова)."
+  },
+  {
+   "typ": "U",
+   "nr": "325",
+   "str": [132, 133],
+   "margines": "Чуловскихъ[?]",
+   "kolumny": ["172.", "", "23 Іюля[?]", "1. Октября"],
+   "tekst": ["Тысяча девятьсотъ шестого го- | да Октября перваго дня въ Го- | родокскомъ Р.К. приходскомъ ([...] | [...] сего года) костелѣ окре- | щено дитя по имени Вла | диславъ Кс. Станиславомъ | Доманевскимъ викаріемъ она | го костела съ совершеніемъ | всѣхъ обрядовъ таинства.", "Крестьянъ Купельской[?] волости | Николая и Брониславы | изъ Винскихъ[?] Чуловскихъ[?] | зак. суп. сынъ родившійся | сего года Іюля[?] двадцать | третьяго дня въ с. Людви | ковкѣ[?].", "Воспріемниками были | Евстафій Тарнов- | скій[?] съ Антониною | Валерія Добов[?] | скаго супругой."],
+   "data": "1906-07-23",
+   "data_aktu": "1906-10-01",
+   "miejsce": "Ludwikówka",
+   "osoby": [
+    ["dziecko", "Władysław", "Czułowski", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Czułowski", "", "", "włościanin", "gmina Kupiel"],
+    ["matka", "Bronisława", "Czułowska", "Wińska", "", "włościanka", "gmina Kupiel"],
+    ["chrzestny", "Eustachy", "Tarnowski", "", "", "", ""],
+    ["chrzestna", "Antonina", "Dobowska", "", "", "żona Walerego", ""]
+   ],
+   "uwagi": "Miesiąc urodzenia niepewny: Іюля, możliwe też Іюня (czerwiec). Nazwisko dziecka niepewne: Чуловскихъ, możliwe też Чуновскихъ lub Чудовскихъ. Niepewne także nazwisko panieńskie matki (Винскихъ), nazwiska chrzestnych (Тарновскій, Добовскаго), gmina (Купельской) i nazwa wsi. Dopisek w nawiasie w tekście chrztu odczytany częściowo. Drobne uszkodzenia papieru."
+  }
+ ],
+ "inne": ""
+}

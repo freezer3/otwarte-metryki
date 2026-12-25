@@ -1,0 +1,100 @@
+{
+ "strony": [172, 173],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "1",
+   "str": [172],
+   "margines": "Мазуровичова[?]",
+   "kolumny": ["8"],
+   "tekst": ["… всотъ | шестого … Января | восьмого | … Городокскомъ | … Ксендзъ | Эразмъ Чачковскій[?] | настоятель онаго | Костела | … 26 Декабря | … 1 Января … | 6 Января … | … 1906 года …", "Францискъ Мазу | ровичъ вдовца сорока[?] | [...] шесть лѣтъ съ | Юліею[?] Матусьевичовою[?] | вдовою тридцати | восьми лѣтъ обо | ихъ жителей м. | Городка и Городок | скаго костела | …", "Крестьянъ Никола[?] | и Маріянны изъ | Рудницкихъ[?] Мазу | ровичей[?] … | … Крестьянъ | Матвѣя[?] и Юзефы[?] | изъ Піотрови[?] | Запревича[?] | … | Крестьянъ Ник- | тая[?] Тхензоры[?] | Ивана Литвиц[?] | каго | …"],
+   "data": "1906-01-08",
+   "data_aktu": "1906-01-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Franciszek", "Mazurowicz", "", "46 lat", "wdowiec", ""],
+    ["panna młoda", "Julia", "Matusiewicz", "", "38 lat", "wdowa", ""],
+    ["ojciec pana młodego", "Mikołaj", "Mazurowicz", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Mazurowicz", "Rudnicka", "", "włościanka", ""],
+    ["ojciec panny młodej", "Mateusz", "Zaprewicz", "", "", "włościanin", ""],
+    ["matka panny młodej", "Józefa", "Zaprewicz", "Piotrowi", "", "włościanka", ""],
+    ["świadek", "Mikołaj", "Tchenzora", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Litwicki", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Odczyt niepewny: imię panny młodej (Julia lub inne) i jej nazwisko po pierwszym mężu (Matusiewicz), nazwisko rodowe matki pana młodego (Rudnicka), imiona i nazwiska rodziców panny młodej (Mateusz i Józefa, Zaprewicz, z domu Piotrowi), imię ojca pana młodego oraz nazwiska świadków (Tchenzora, Litwicki). Wiek pana młodego (46 lat) częściowo nieczytelny. Koniec wierszy trzeciej kolumny przy szyciu księgi."
+  },
+  {
+   "typ": "M",
+   "nr": "2",
+   "str": [172],
+   "margines": "",
+   "kolumny": ["15."],
+   "tekst": ["… всотъ | шестого … Января | пятнадцатаго | … Городокскомъ | … Ксендзъ | Эразмъ Чачковскій[?] | настоятелемъ она | го Костела | … 1 Января | … 6 Января … | 8 Января … | … 1906 года …", "Рафаила Бурвика[?] | холоста двадцати | шесть лѣтъ съ Го- | норатою[?] Врублевъ[?] | дѣвицею двадца- | ти двухъ лѣтъ | обоихъ жителей | м. Городка и Горо- | докскаго костела | …", "Крестьянъ Лаврен | тія и Петронел | лы изъ Денисюковъ[?] | Бурвиковъ[?] … | … Крестьянъ | Григорія и Елены[?] | изъ Колесниковъ[?] | Врублевъ | … | Крестьянъ: | Франциска | Пташинскаго[?] | Луки Сукман[?] | скаго | …"],
+   "data": "1906-01-15",
+   "data_aktu": "1906-01-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Rafał", "Burwik", "", "26 lat", "kawaler", ""],
+    ["panna młoda", "Honorata", "Wrublew", "", "22 lata", "panna", ""],
+    ["ojciec pana młodego", "Wawrzyniec", "Burwik", "", "", "włościanin", ""],
+    ["matka pana młodego", "Petronela", "Burwik", "Denisiuk", "", "włościanka", ""],
+    ["ojciec panny młodej", "Grzegorz", "Wrublew", "", "", "włościanin", ""],
+    ["matka panny młodej", "Helena", "Wrublew", "Kolesnik", "", "włościanka", ""],
+    ["świadek", "Franciszek", "Ptaszyński", "", "", "włościanin", ""],
+    ["świadek", "Łukasz", "Sukmański", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Brak nazwiska na marginesie. Odczyt niepewny: nazwisko pana młodego (Burwik, może Burbik lub Burtik), nazwisko panny młodej (Wrublew, może Wróbel), nazwiska rodowe matek (Denisiuk, Kolesnik), imię matki panny młodej oraz nazwiska świadków (Ptaszyński, Sukmański)."
+  },
+  {
+   "typ": "M",
+   "nr": "3",
+   "str": [173],
+   "margines": "",
+   "kolumny": ["15."],
+   "tekst": ["… всотъ | шестого … Января | пятнадцатаго | … Городокскомъ | … Ксендзъ | Эразмъ Чачковскій[?] | настоятель она- | го Костела | … 1 Января | … 6 Января … | 8 Января … | … 1906 года …", "Франциска Ру- | дого холоста два | дцати шесть лѣтъ | съ Францискою | Гранатовъ[?] дѣви- | цей двадцати лѣтъ | обоихъ жителей с. | Завадынецъ Горо | докскаго костела | …", "Крестьянъ Войце- | ха и Екатерины | изъ Музыковъ[?] | Рудыхъ … | … Крестьянъ | Казимира и Юліи | изъ Слободяновъ | Гранатовъ[?] - | … | Крестьянъ: | Франциска Про | зорскаго[?], Стани- | слава Рудого | …"],
+   "data": "1906-01-15",
+   "data_aktu": "1906-01-15",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["pan młody", "Franciszek", "Rudy", "", "26 lat", "kawaler", "Zawadyńce"],
+    ["panna młoda", "Franciszka", "Granat", "", "20 lat", "panna", "Zawadyńce"],
+    ["ojciec pana młodego", "Wojciech", "Rudy", "", "", "włościanin", ""],
+    ["matka pana młodego", "Katarzyna", "Rudy", "Muzyka", "", "włościanka", ""],
+    ["ojciec panny młodej", "Kazimierz", "Granat", "", "", "włościanin", ""],
+    ["matka panny młodej", "Julia", "Granat", "Słobodzian", "", "włościanka", ""],
+    ["świadek", "Franciszek", "Prozorski", "", "", "włościanin", ""],
+    ["świadek", "Stanisław", "Rudy", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Brak nazwiska na marginesie. Odczyt niepewny: nazwisko panny młodej (Granat), nazwisko rodowe matki pana młodego (Muzyka, może Muzyczuk lub podobne), nazwisko świadka (Prozorski)."
+  },
+  {
+   "typ": "M",
+   "nr": "4",
+   "str": [173],
+   "margines": "",
+   "kolumny": ["15."],
+   "tekst": ["… всотъ | шестого … Января | пятнадцатаго | … Городокскомъ | … Ксендзъ | Болеславъ Савиц[?] | кій викарный | онаго Костела | … 26 Декабря | … 1 Января … | 6 Января … | … 1906 года …", "Валерія-Граціана[?] | Радзишовскаго[?] хо | лоста двадцати | шесть лѣтъ съ Ма- | ріей Мельхертъ[?] | дѣвицей двадцати | одного года вѣроиспо | вѣданія Евангеличе- | скаго обоихъ жите | лей м. Городка Горо | докскаго костела | …", "Крестьянъ Мечисла- | ва и Камиллы[?] | изъ Глинскихъ[?] | Радзишовскихъ[?] | … | … Мѣщанъ[?] | Феодора и Юліи | изъ Іостъ[?] | Мельхертъ[?]. - | … | Дворянина Анто- | на Липкови- | ча[?], А. Ф. Мель | херта[?] | …"],
+   "data": "1906-01-15",
+   "data_aktu": "1906-01-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Walery Gracjan", "Radziszowski", "", "26 lat", "kawaler", ""],
+    ["panna młoda", "Maria", "Melchert", "", "21 lat", "panna, ewangeliczka", ""],
+    ["ojciec pana młodego", "Mieczysław", "Radziszowski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Kamila", "Radziszowska", "Glińska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Teodor", "Melchert", "", "", "mieszczanin", ""],
+    ["matka panny młodej", "Julia", "Melchert", "Jost", "", "mieszczanka", ""],
+    ["świadek", "Antoni", "Lipkowicz", "", "", "szlachcic", ""],
+    ["świadek", "A. F.", "Melchert", "", "", "", ""],
+    ["ksiądz", "Bolesław", "Sawicki", "", "", "wikary", "Gródek"]
+   ],
+   "uwagi": "Panna młoda wyznania ewangelickiego. Brak nazwiska na marginesie. Odczyt niepewny: nazwisko pana młodego (Radziszowski lub Radziszewski), drugie imię Gracjan, nazwisko panny młodej (Melchert), imię matki pana młodego i jej nazwisko rodowe (Kamila Glińska), nazwisko rodowe matki panny młodej (Jost), stan rodziców panny młodej, nazwisko świadka (Lipkowicz) i wikarego (Sawicki)."
+  }
+ ],
+ "inne": ""
+}

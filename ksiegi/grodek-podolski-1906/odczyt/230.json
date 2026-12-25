@@ -1,0 +1,195 @@
+{
+ "strony": [230, 231],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "61",
+   "str": [230],
+   "margines": "Бутковскій [?]",
+   "kolumny": ["14", "12"],
+   "tekst": ["Тысяча девятьсотъ|шестого года мар|та четырнадцатаго|дня въ м. Городкѣ|умеръ отъ чахотки|юноша по имени|Петръ.", "Крестьянъ Павла|и Варвары изъ|Чарнецкихъ [?] Бут|ковскихъ [?] зак. суп.|сынъ жившій|отъ роду двѣнад|цать лѣтъ", "Тѣло его Кс. Ераз|момъ Чачков|скимъ похороне|но на Городокскомъ|Р.К. приходскомъ|кладбищѣ сего|года марта|шестнадцатаго|дня"],
+   "data": "1906-03-14",
+   "data_aktu": "1906-03-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Piotr", "Butkowski", "", "12 lat", "włościanin", "Gródek"],
+    ["ojciec", "Paweł", "Butkowski", "", "", "włościanin", ""],
+    ["matka", "Barbara", "Butkowska", "Czarnecka", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko zmarłego (Butkowski) i nazwisko panieńskie matki (Czarnecka) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "62",
+   "str": [230],
+   "margines": "Глуневская [?]",
+   "kolumny": ["15.", "40."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Марта|пятнадцатаго дня въ|с. Жищинцахъ умерла|отъ родовъ Домицелла [?]|изъ Быховъ [?] Глуневская [?]|бывъ пріобщена Св. таинъ", "Крестьянка жив|шая отъ роду сорокъ|лѣтъ, оставила му|жа Григорія Глунев|скаго [?] сыновей Ан-|дрея, Франциска|и Николая, дочерей Ма|рію [?] Юлію [?] Каролину", "Тѣло ея Кс. Ераз|момъ Чачковскимъ|похоронено на|Городокскомъ Р.К.|приходскомъ клад|бищѣ сего года|марта семь|надцатаго дня"],
+   "data": "1906-03-15",
+   "data_aktu": "1906-03-17",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Domicela", "Głuniewska", "Bych", "40 lat", "włościanka", "Żyszczyńce"],
+    ["mąż", "Grzegorz", "Głuniewski", "", "", "", ""],
+    ["syn", "Andrzej", "Głuniewski", "", "", "", ""],
+    ["syn", "Franciszek", "Głuniewski", "", "", "", ""],
+    ["syn", "Mikołaj", "Głuniewski", "", "", "", ""],
+    ["córka", "Maria", "Głuniewska", "", "", "", ""],
+    ["córka", "Julia", "Głuniewska", "", "", "", ""],
+    ["córka", "Karolina", "Głuniewska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko (Głuniewska), imię zmarłej (Domicela), nazwisko panieńskie (Bych) oraz imiona córek Marii i Julii odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "63",
+   "str": [230],
+   "margines": "Гонгерусъ [?]",
+   "kolumny": ["18.", "24."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Марта|восемьнадцатаго дня|въ м. Кузьминѣ умеръ|отъ чахотки Иванъ|Гонгерусъ [?] бывъ пріо-|бщенъ св. таинъ", "Крестьянъ Фран|циска и Анто|нины изъ Полуке|вичовъ [?] Гонгерусовъ [?]|зак. суп. сынъ жи|вшій отъ роду два|дцать четыре года", "Тѣло его Кс. Ераз|момъ Чачковскимъ|похоронено на Го|родокскомъ Р.К. при|ходскомъ кладби|щѣ сего года мар|та двадцатаго дня"],
+   "data": "1906-03-18",
+   "data_aktu": "1906-03-20",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["zmarły", "Jan", "Gongerus", "", "24 lata", "włościanin", "Kuźmin"],
+    ["ojciec", "Franciszek", "Gongerus", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Gongerus", "Połukiewicz", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko zmarłego (Gongerus) i nazwisko panieńskie matki (Połukiewicz) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "64",
+   "str": [230],
+   "margines": "Кованьчукъ",
+   "kolumny": ["22", "22"],
+   "tekst": ["Тысяча девятьсотъ|шестого года мар|та двадцать вто|рого дня въ с. Яро-|миркѣ умеръ отъ|чахотки Михаилъ|Кованьчукъ бывъ|пріобщенъ св. таинъ", "Крестьянъ Симо|на и Анны изъ|Каспровъ [?] Кована|чуковъ [?] зак. суп.|сынъ жившій|отъ роду двадцать|два года.", "Тѣло его Кс. Ераз|момъ Чачковскимъ|похоронено на Го|родокскомъ Р.К.|приходскомъ кла|дбищѣ сего года|Марта двад|цать четвертаго дня"],
+   "data": "1906-03-22",
+   "data_aktu": "1906-03-24",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["zmarły", "Michał", "Kowańczuk", "", "22 lata", "włościanin", "Jaromirka"],
+    ["ojciec", "Szymon", "Kowańczuk", "", "", "włościanin", ""],
+    ["matka", "Anna", "Kowańczuk", "Kasper", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki odczytane niepewnie (Каспровъ [?]), jego forma podstawowa niepewna."
+  },
+  {
+   "typ": "Z",
+   "nr": "65",
+   "str": [230],
+   "margines": "Парацъ [?]",
+   "kolumny": ["23.", "88"],
+   "tekst": ["Тысяча девятьсотъ|шестого года Мар|та двадцать тре|тьяго дня въ с. Бе-|дриковцахъ [?] умеръ отъ|старости Петръ|Парацъ [?] бывъ пріобщенъ|св. таинъ", "Крестьянинъ жи|вшій отъ роду во|семьдесятъ восемь|лѣтъ; вдовый по|женѣ изъ Грабов|скихъ [?]; оставилъ|дочерей; Маріанну|Магдалину и|Марцеллину [?]", "Тѣло его Кс. Ераз|момъ Чачковскимъ|похоронено на Го|родокскомъ Р.К.|приходскомъ кла|дбищѣ сего го|да Марта|двадцать пя|таго дня"],
+   "data": "1906-03-23",
+   "data_aktu": "1906-03-25",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["zmarły", "Piotr", "Parac", "", "88 lat", "włościanin, wdowiec", "Bedrykowce"],
+    ["żona", "", "Parac", "Grabowska", "", "", ""],
+    ["córka", "Marianna", "Parac", "", "", "", ""],
+    ["córka", "Magdalena", "Parac", "", "", "", ""],
+    ["córka", "Marcelina", "Parac", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zmarłego (Parac), nazwisko panieńskie żony (Grabowska), imię córki Marceliny i nazwa wsi odczytane niepewnie. Imienia żony nie podano."
+  },
+  {
+   "typ": "Z",
+   "nr": "66",
+   "str": [231],
+   "margines": "Восоновская [?]",
+   "kolumny": ["24.", "16."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Мар-|та двадцать че-|твертаго дня въ м.|Кузьминѣ умерла|отъ чахотки дѣвица|по имени Адель|бывъ пріобщена св. таинъ", "Крестьянъ Антона|и Юзефы изъ Ула|новскихъ [?] Восонов|скихъ [?] зак. суп.|дочь жившая|отъ роду шестна|дцать лѣтъ", "Тѣло ея Кс. Ераз|момъ Чачковскимъ|похоронено на|Городокскомъ Р.К.|приходскомъ кла|дбищѣ сего го|да Марта два|дцать шестого дня"],
+   "data": "1906-03-24",
+   "data_aktu": "1906-03-26",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["zmarły", "Adela", "Wosonowska", "", "16 lat", "panna, włościanka", "Kuźmin"],
+    ["ojciec", "Antoni", "Wosonowski", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Wosonowska", "Ułanowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko zmarłej (Wosonowska) i nazwisko panieńskie matki (Ułanowska) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "67",
+   "str": [231],
+   "margines": "Касправишинъ [?]",
+   "kolumny": ["25", "7 м."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Марта|двадцать пятаго|дня въ с. Лѣшневкѣ [?]|умеръ отъ падучей|болѣзни младенецъ|по имени Іосифъ.", "Крестьянъ Фели|кса и Пауляны [?]|изъ Слюсар|чуковъ [?] Касправиши|ныхъ [?] зак. суп. сынъ|жившій отъ|роду семь мѣсяцевъ", "Тѣло его Кс. Ераз|момъ Чачков|скимъ похороне|но на Городок|скомъ Р.К. приход|скомъ кладби|щѣ сего года мар|та двадцать седьмого дня"],
+   "data": "1906-03-25",
+   "data_aktu": "1906-03-27",
+   "miejsce": "Leśniówka",
+   "osoby": [
+    ["zmarły", "Józef", "Kasprawiszyn", "", "7 miesięcy", "włościanin", "Leśniówka"],
+    ["ojciec", "Feliks", "Kasprawiszyn", "", "", "włościanin", ""],
+    ["matka", "Paulina", "Kasprawiszyn", "Ślusarczuk", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko (Kasprawiszyn), imię i nazwisko panieńskie matki (Paulina Ślusarczuk) oraz nazwa wsi odczytane niepewnie. Cyfra dnia zgonu w kolumnie poprawiana."
+  },
+  {
+   "typ": "Z",
+   "nr": "68",
+   "str": [231],
+   "margines": "Пагосицъ [?]",
+   "kolumny": ["31.", "55."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Мар|та тридцать|перваго дня въ м.|Городкѣ умеръ отъ|водянки Лука Па|госицъ [?] бывъ пріобщенъ|св. таинъ.-", "Крестьянинъ жи|вшій отъ роду|пятьдесятъ пять|лѣтъ; оставилъ|жену Маріянну|изъ Паплинске-|вичовъ [?] сыновей Лав|рентія и Ивана", "Тѣло его Кс. Ераз|момъ Чачковскимъ|похоронено на Го|родокскомъ Р.К.|приходскомъ кла|дбищѣ сего года|Апрѣля второ|го дня.-"],
+   "data": "1906-03-31",
+   "data_aktu": "1906-04-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Łukasz", "Pagosic", "", "55 lat", "włościanin", "Gródek"],
+    ["żona", "Marianna", "Pagosic", "Paplinskiewicz", "", "", ""],
+    ["syn", "Wawrzyniec", "Pagosic", "", "", "", ""],
+    ["syn", "Jan", "Pagosic", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zmarłego (Pagosic) i nazwisko panieńskie żony (Paplinskiewicz) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "69",
+   "str": [231],
+   "margines": "Войцѣховская [?]",
+   "kolumny": ["31.", "1 1/м. [?]"],
+   "tekst": ["Тысяча девятьсотъ|шестого года мар|та тридцать|перваго дня въ м.|Городкѣ умерла отъ|падучей болѣзни ди|тя по имени Ванда|Кватрина [?].", "Австрійскихъ Под|данныхъ Игнатія|и Софіи изъ Сме-|дриницкихъ [?] Вой|цѣховскихъ [?] зак. суп.|дочь жившая отъ|роду одинъ годъ|и одинъ мѣсяцъ", "Тѣло ея Кс. Еразмомъ|Чачковскимъ по|хоронено на Го|родокскомъ Р.К.|приходскомъ кла|дбищѣ сего года|Апрѣля второ|го дня-"],
+   "data": "1906-03-31",
+   "data_aktu": "1906-04-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Wanda", "Wojciechowska", "", "1 rok i 1 miesiąc", "", "Gródek"],
+    ["ojciec", "Ignacy", "Wojciechowski", "", "", "poddany austriacki", ""],
+    ["matka", "Zofia", "Wojciechowska", "Smedrynicka", "", "poddana austriacka", ""]
+   ],
+   "uwagi": "Nazwisko (Wojciechowska) i nazwisko panieńskie matki (Smedrynicka) odczytane niepewnie. Drugie imię zmarłej (Кватрина [?]) nieczytelne, nie ujęte w wykazie osób."
+  },
+  {
+   "typ": "Z",
+   "nr": "70",
+   "str": [231],
+   "margines": "Мароха [?]",
+   "kolumny": ["3.", "63."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Апрѣ|ля третьяго дня въ|м. Городкѣ умеръ|отъ водянки Андрей|Мароха [?] бывъ прі-|общенъ св. таинъ", "Крестьянинъ жи|вшій отъ роду|шестьдесятъ три|года, оставилъ же|ну Софію изъ Укра|инцовъ [?], сыновей Ни|колая, Антона до-|черей Анну, Юзефу [?]|Маріянну и Юстіи|ну [?].-", "Тѣло его Кс. Бере|зою [?] похоронено|на Городокскомъ|Р.К. приходскомъ|кладбищѣ сего|года Апрѣля|пятаго дня."],
+   "data": "1906-04-03",
+   "data_aktu": "1906-04-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Andrzej", "Marocha", "", "63 lata", "włościanin", "Gródek"],
+    ["żona", "Zofia", "Marocha", "Ukrainiec", "", "", ""],
+    ["syn", "Mikołaj", "Marocha", "", "", "", ""],
+    ["syn", "Antoni", "Marocha", "", "", "", ""],
+    ["córka", "Anna", "Marocha", "", "", "", ""],
+    ["córka", "Józefa", "Marocha", "", "", "", ""],
+    ["córka", "Marianna", "Marocha", "", "", "", ""],
+    ["córka", "Justyna", "Marocha", "", "", "", ""],
+    ["ksiądz", "", "Bereza", "", "", "ksiądz", ""]
+   ],
+   "uwagi": "Nazwisko zmarłego (Marocha), nazwisko panieńskie żony (Ukrainiec), imiona córek Józefy i Justyny oraz nazwisko księdza (Bereza) odczytane niepewnie."
+  }
+ ],
+ "inne": ""
+}

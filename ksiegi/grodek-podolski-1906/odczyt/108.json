@@ -1,0 +1,106 @@
+{
+ "strony": [108, 109],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "261",
+   "str": [108, 109],
+   "margines": "Квасневскій[?]",
+   "kolumny": ["134", "", "13. Августа", "16."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Августа шеснадцатаго дня|въ Городокскомъ Римско Католическомъ|приходскомъ костелѣ окрещено дитя|по имени Францискъ ксендзомъ|Доминикомъ Кузьминскимъ на-|стоятелемъ онаго костела съ со-|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Петра и Марьяны изъ За-|луцкихъ Квасневскихъ за-|конныхъ супруговъ сынъ роди-|вшійся сего года и м-ца три-|надцатаго дня въ м. Городкѣ", "Воспріемниками были|Матвѣй Залуцкій|съ Марьяною|Франциска За-|луцкаго супругой"],
+   "data": "1906-08-13",
+   "data_aktu": "1906-08-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Kwasniewski", "", "", "", ""],
+    ["ojciec", "Piotr", "Kwasniewski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Kwasniewska", "Załucka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mateusz", "Załucki", "", "", "", ""],
+    ["chrzestna", "Marianna", "Załucka", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Końcówka nazwiska na marginesie niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "262",
+   "str": [108, 109],
+   "margines": "Цепеницкая[?]",
+   "kolumny": ["", "128.", "10. Августа", "16."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Августа шеснадцатаго дня въ Го-|родокскомъ Римско-Католическомъ|приходскомъ костелѣ окрещено|дитя по имени Адель ксендзомъ|Доминикомъ Кузьминскимъ насто-|ятелемъ онаго костела съ совер-|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Ярмолинецкой воло-|сти Антона и Антонины|изъ Трокцинскихъ[?] Цепе-|ницкихъ[?] законныхъ супру-|говъ дочь родившаяся сего|года и м-ца десятаго дня|въ с. Олексинцѣ Подлѣсномъ[?]", "Воспріемниками|были: Карлъ Надо-|ховскій[?] съ Агнесою|Михаила Трокцин-|скаго[?] супругой."],
+   "data": "1906-08-10",
+   "data_aktu": "1906-08-16",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Adela", "Cepenicka", "", "", "", ""],
+    ["ojciec", "Antoni", "Cepenicki", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Antonina", "Cepenicka", "Trokcińska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Karol", "Nadochowski", "", "", "", ""],
+    ["chrzestna", "Agnieszka", "Trokcińska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: Cepenicki (margines i kolumna rodziców trudno czytelne), Trokciński, Nadochowski. Niepewny także drugi człon nazwy wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "263",
+   "str": [108, 109],
+   "margines": "Доброгорскій[?]",
+   "kolumny": ["135.", "", "8. Августа", "16."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Августа шеснадцатаго дня въ Го-|родокскомъ Римско-Католичес-|комъ приходскомъ костелѣ окре-|щено дитя по имени Иванъ|ксендзомъ Станиславомъ Доманев-|скимъ викаріемъ онаго костела съ совер-|шеніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Городокской волости|Мартина и Агнесы изъ|Казимируковъ[?] Доброгор-|скихъ[?] законныхъ супруговъ|сынъ родившійся сего года|и м-ца восьмого дня въ м.|Городкѣ", "Воспріемниками были|Францискъ Ци-|сельскій[?] съ Анною|Антона Юци-|шина[?] супругой."],
+   "data": "1906-08-08",
+   "data_aktu": "1906-08-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Dobrogorski", "", "", "", ""],
+    ["ojciec", "Marcin", "Dobrogorski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Dobrogorska", "Kazimiruk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Cisielski", "", "", "", ""],
+    ["chrzestna", "Anna", "Juciszyn", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: Dobrogorski, Kazimiruk, Cisielski, Juciszyn."
+  },
+  {
+   "typ": "U",
+   "nr": "264",
+   "str": [108, 109],
+   "margines": "Колюда[?]",
+   "kolumny": ["", "129.", "12. Августа", "20."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Августа двадцатаго дня въ Горо-|докскомъ Римско-Католическомъ при-|ходскомъ костелѣ окрещено дитя|по имени Розалія ксендзомъ Ста-|ниславомъ Доманевскимъ викаріемъ|онаго костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Кузьминской воло-|сти Казимира и Марьяны|изъ Бѣлоусовъ[?] Колюдовъ[?]|законныхъ супруговъ дочь|родившаяся сего года и м-ца|двѣнадцатаго дня въ с.|Бебриховцахъ[?].", "Воспріемниками были|Матвѣй Колюда[?]|съ Марьяною|Игнатія Колю-|ды[?] супругой."],
+   "data": "1906-08-12",
+   "data_aktu": "1906-08-20",
+   "miejsce": "Bebrychowce",
+   "osoby": [
+    ["dziecko", "Rozalia", "Koluda", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Koluda", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Koluda", "Biłous", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mateusz", "Koluda", "", "", "", ""],
+    ["chrzestna", "Marianna", "Koluda", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem w kolumnach liczbowych: „Выдано 25 2/IX | спр. о рожд. | № 26 | 25/I 66 г.[?]” (wydano zaświadczenie o urodzeniu; rok niepewny). Nazwisko na marginesie trudno czytelne, być może zapisane inaczej niż w kolumnie rodziców. Niepewny odczyt nazwisk Koluda i Biłous oraz nazwy wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "265",
+   "str": [108, 109],
+   "margines": "Житовскій[?]",
+   "kolumny": ["136.", "", "13. Августа", "20."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Августа двадцатаго дня въ Горо-|докскомъ Римско-Католическомъ|приходскомъ костелѣ окрещено|дитя по имени Петръ ксендзомъ|Станиславомъ Доманевскимъ|викаріемъ онаго костела съ совер-|шеніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Городокской волости|Андрея и Марьяны изъ|Солодковскихъ Житовскихъ[?]|законныхъ супруговъ сынъ|родившійся сего года и м-ца|тринадцатаго дня въ м.|Городкѣ", "Воспріемниками бы-|ли: Николай Ган-|щакъ[?] съ Магда-|леною Антона|Сокальскаго су-|пругой."],
+   "data": "1906-08-13",
+   "data_aktu": "1906-08-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Piotr", "Żytowski", "", "", "", ""],
+    ["ojciec", "Andrzej", "Żytowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Żytowska", "Sołodkowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Hanszczak", "", "", "", ""],
+    ["chrzestna", "Magdalena", "Sokalska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: Żytowski (możliwe też Żychowski lub Żyłowski) i Hanszczak. Karta przedziurawiona przy tym wpisie, tekst czytelny."
+  }
+ ],
+ "inne": ""
+}

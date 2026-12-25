@@ -1,0 +1,106 @@
+{
+ "strony": [152, 153],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "371",
+   "str": [152, 153],
+   "margines": "Трокемцовъ[?]",
+   "kolumny": ["", "176", "8 Ноября", "12."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Ноября двѣнадцатаго дня въ Горо-|докскомъ Рк. приходскомъ Костелѣ|окрещено дитя по имени Адель[?]|Кс. Станиславомъ Доманевскимъ|викарнымъ онаго Костела съ совер-|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской воло|сти Матвѣя[?] и Юліи[?] изъ|Крподовъ[?] Трокемцовъ[?] зак.|суп. дочь родившаяся сего|года и м-ца восьмого дня|въ с. Бебриковцахъ[?].-", "Воспріемниками были|Тимовей Троке-|вичъ[?] съ Марьянною|Казимира Господа[?]|супругой.-", ""],
+   "data": "1906-11-08",
+   "data_aktu": "1906-11-12",
+   "miejsce": "Bebrykowce",
+   "osoby": [
+    ["dziecko", "Adela", "Trokiemiec", "", "", "", ""],
+    ["ojciec", "Mateusz", "Trokiemiec", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Julia", "Trokiemiec", "Krpod", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Tymoteusz", "Trokiewicz", "", "", "", ""],
+    ["chrzestna", "Marianna", "Gospoda", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Odczyt nazwisk niepewny: nazwisko rodziny (Трокемцовъ), nazwisko panieńskie matki (Крподовъ, może Господовъ), nazwiska chrzestnych; chrzestny może nosić to samo nazwisko co ojciec dziecka. Niepewne także imię dziecka, imiona rodziców i nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "372",
+   "str": [152, 153],
+   "margines": "Симарчукова[?]",
+   "kolumny": ["196.", "", "8. Ноября", "12."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Ноября двѣнадцатаго дня въ Го-|родокскомъ Рк. приходскомъ Косте-|лѣ окрещено дитя по имени|Николай Кс. Станиславомъ|Доманевскимъ викарнымъ она|го Костела съ совершеніемъ|всѣхъ обрядовъ Таинства-", "Крестьянъ Городокской волости|Александра и Анны изъ|Денесюковъ Симарчуковъ[?]|зак. суп. сынъ родившійся сего|года и м-ца восьмого дня|въ с. Людвиповкѣ[?].-", "Воспріемниками были|Казимиръ Денесюкъ|съ Агнесою[?] Люд-|вика Симарчука[?]|супругой.-", ""],
+   "data": "1906-11-08",
+   "data_aktu": "1906-11-12",
+   "miejsce": "Ludwikówka",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Simarczuk", "", "", "", ""],
+    ["ojciec", "Aleksander", "Simarczuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Simarczuk", "Denesiuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Kazimierz", "Denesiuk", "", "", "", ""],
+    ["chrzestna", "Agnieszka", "Simarczuk", "", "", "żona Ludwika", ""]
+   ],
+   "uwagi": "Nazwisko Симарчукъ odczytane niepewnie (może Симащукъ); na marginesie z końcówką -ова mimo płci męskiej dziecka. Nazwa wsi niepewna: Людвиповка lub Людвиковка."
+  },
+  {
+   "typ": "U",
+   "nr": "373",
+   "str": [152, 153],
+   "margines": "Кривцуковъ[?]",
+   "kolumny": ["", "177.", "7. Ноября", "12"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Ноября двѣнадцатаго дня въ Го-|родокскомъ Рк. приходскомъ Косте-|лѣ окрещено дитя по имени|Адель[?] Кс. Станиславомъ|Доманевскимъ викарнымъ|онаго Костела со совершеніемъ|всѣхъ обрядовъ таинства.-", "Крестьянъ Городокской воло-|сти Петра и Марaьянны[?]|изъ Малецкихъ[?] Кривцуковъ[?]|зак. суп. дочь родившаяся|сего года и м-ца седьмого|дня въ с. Людвиповкѣ[?].-", "Воспріемниками были:|Лука Федоровичъ|съ Антониною|Антона Рудого[?]|супругой.", ""],
+   "data": "1906-11-07",
+   "data_aktu": "1906-11-12",
+   "miejsce": "Ludwikówka",
+   "osoby": [
+    ["dziecko", "Adela", "Krywcuk", "", "", "", ""],
+    ["ojciec", "Piotr", "Krywcuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Krywcuk", "Malecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Łukasz", "Fedorowicz", "", "", "", ""],
+    ["chrzestna", "Antonina", "Rudy", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny (Кривцуковъ, może Кривещуковъ lub Кривицковъ), nazwiska panieńskiego matki (Малецкихъ), imienia dziecka i nazwiska męża chrzestnej. Nazwa wsi niepewna: Людвиповка lub Людвиковка."
+  },
+  {
+   "typ": "U",
+   "nr": "374",
+   "str": [152, 153],
+   "margines": "Ясикова[?]",
+   "kolumny": ["", "178.", "7. Ноября", "12."],
+   "tekst": ["Тысяча девятьсотъ шестого|года Ноября двѣнадцатаго|дня въ Городокскомъ Рк. приход-|скомъ Костелѣ окрещено дитя|по имени Елисавета Кс. Ста|ниславомъ Доманевскимъ ви-|карнымъ онаго Костела съ совер|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Ивана и Елены[?] изъ Павлов|скихъ Ясиковъ зак. суп. дочь|родившаяся сего года и м-ца|седьмого дня въ с. Панурка[?]", "Воспріемниками были:|Иванъ Мандзій[?] съ|Марьянною Павла|Фіялковскаго супру|гой.-", ""],
+   "data": "1906-11-07",
+   "data_aktu": "1906-11-12",
+   "miejsce": "Panurka",
+   "osoby": [
+    ["dziecko", "Elżbieta", "Jasik", "", "", "", ""],
+    ["ojciec", "Jan", "Jasik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Helena", "Jasik", "Pawłowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Mandzij", "", "", "", ""],
+    ["chrzestna", "Marianna", "Fijałkowska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Niepewny odczyt: zapis na marginesie, imię matki, nazwisko chrzestnego (Мандзій) i nazwa wsi (Панурка)."
+  },
+  {
+   "typ": "U",
+   "nr": "375",
+   "str": [152, 153],
+   "margines": "Мазуровичова[?]",
+   "kolumny": ["197.", "", "9 Ноября.", "12"],
+   "tekst": ["Тысяча девятьсотъ шестого го-|да Ноября двѣнадцатаго дня|въ Городокскомъ Рк. приходскомъ|Костелѣ окрещено дитя по|имени Адольфъ Кс. Ста-|ниславомъ Доманевскимъ|викарнымъ онаго Костела|со совершеніемъ всѣхъ обрядовъ|таинства.-", "Крестьянъ Городокской воло-|сти Франца и Юліи[?] изъ|Загурскихъ Мазуровичовъ[?]|зак. суп. сынъ родившійся|сего года и м-ца девятаго|дня въ м. Городкѣ", "Воспріемниками были|Каспаръ Сидлшев-|скій[?] съ Марьянною|Григорія Садов-|скаго супругой.-", ""],
+   "data": "1906-11-09",
+   "data_aktu": "1906-11-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adolf", "Mazurowicz", "", "", "", ""],
+    ["ojciec", "Franciszek", "Mazurowicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Mazurowicz", "Zagórska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Kasper", "Sidlszewski", "", "", "", ""],
+    ["chrzestna", "Marianna", "Sadowska", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego bardzo niepewne (Сидлшевскій, może Сидришевскій). Niepewne także imię matki i końcówka nazwiska na marginesie. Dziury w papierze przy krawędzi, tekst czytelny."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,184 @@
+{
+ "strony": [270, 271],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "261",
+   "str": [270],
+   "margines": "Жушкихъ[?]",
+   "kolumny": ["19.", "3."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Нояб-|бря девятнадцатаго|дня въ с. Чорныводахъ[?]|умерла отъ коклюша|дѣвочка по имени|Вероника.-", "Крестьянъ Городок-|ской волости Фран-|цишка Ѳеклы[?] изъ|Дидуровъ[?] Жедлу[?]|кихъ[?] зак. суп. дочь|жившая отъ|роду три года.", "Тѣло ея Кс. Стани-|славомъ Дома-|невскимъ похоро-|нено на Городок-|скомъ Р.К. приход-|скомъ кладбищѣ|сего года и м-ца|двадцать перваго д[...]"],
+   "data": "1906-11-19",
+   "data_aktu": "1906-11-21",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["zmarły", "Weronika", "Żedlukich[?]", "", "3 lata", "córka Franciszka", ""],
+    ["ojciec", "Franciszek", "Żedlukich[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Tekla[?]", "Żedlukich[?]", "Didur[?]", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Nazwisko bardzo niepewne: na marginesie jakby „Жушкихъ”, w tekście jakby „Жедлукихъ”; formy podano tak, jak odczytano, do sprawdzenia w oryginale. Niepewne także imię i nazwisko panieńskie matki oraz nazwa wsi. Koniec ostatniej kolumny ukryty w grzbiecie księgi."
+  },
+  {
+   "typ": "Z",
+   "nr": "262",
+   "str": [270],
+   "margines": "Мушинский",
+   "kolumny": ["19.", "60."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Нояб-|бря девятнадцата-|го дня въ с. Кремен-|ной умерла отъ ста-|рости Ѳеофила изъ|Митрашевскихъ[?] Му-|шинская[?] была прича-|щена Св. таинъ.-", "Крестьянка Горо-|докской волости|жившая отъ|роду шестьдесятъ|лѣтъ, оставила|сына Антона|дочерей Юзефу и|Антонину-", "Тѣло ея Кс. Ста-|ниславомъ Дома-|невскимъ похоро-|нено на Городок-|скомъ Р.К. приход-|скомъ кладбищѣ|сего года и м-ца|двадцать перва-|го дня.-"],
+   "data": "1906-11-19",
+   "data_aktu": "1906-11-21",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["zmarły", "Teofila", "Muszyńska", "Mitraszewska[?]", "60 lat", "włościanka", "Krzemienna"],
+    ["syn", "Antoni", "Muszyński", "", "", "", ""],
+    ["córka", "Józefa", "Muszyńska", "", "", "", ""],
+    ["córka", "Antonina", "Muszyńska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie zmarłej niepewne. Nazwisk dzieci nie zapisano, podano po matce."
+  },
+  {
+   "typ": "Z",
+   "nr": "263",
+   "str": [270],
+   "margines": "Гранатовъ[?]",
+   "kolumny": ["20.", "6 н."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Нояб-|бря двадцатаго дня|въ с. Завадынцахъ|умеръ отъ чахотки|младенецъ по имени|Антонъ.-", "Крестьянъ Ку-|пинской волости|Казимира и Анто-|нины[?] изъ Дыксю-|ковъ[?] Гранатовъ[?]|зак. суп. сынъ жив-|шій отъ роду шесть|недѣль", "Тѣло его Кс. Стани-|славомъ Доманев-|скимъ похоронено|на Городокскомъ|Р.К. приходскомъ|кладбищѣ сего|года и м-ца|двадцать перваго д[...]"],
+   "data": "1906-11-20",
+   "data_aktu": "1906-11-21",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["zmarły", "Antoni", "Granat[?]", "", "6 tygodni", "syn Kazimierza", "Zawadyńce"],
+    ["ojciec", "Kazimierz", "Granat[?]", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Antonina[?]", "Granat[?]", "Dyksiuk[?]", "", "włościanka", "gmina Kupin"]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko rodziny, imię matki i jej nazwisko panieńskie. Koniec ostatniej kolumny ukryty w grzbiecie księgi."
+  },
+  {
+   "typ": "Z",
+   "nr": "264",
+   "str": [270],
+   "margines": "Мичнеровскій[?]",
+   "kolumny": ["20", "22."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Нояб-|бря двадцатаго дня|въ с. Людвиповкѣ[?] умеръ|отъ чахотки юноша|по имени Степанъ[?]|былъ причащенъ Св. таинъ", "Крестьянъ Городок-|ской волости Ан-|тона и Анели|изъ Гоцуцевичовъ[?]|Мичнаровскихъ[?] зак.|суп. сынъ жившій|отъ роду двадцать|два года.-", "Тѣло его Кс. Стани-|славомъ Дома-|невскимъ похоро-|нено на Городок-|скомъ Р.К. приход-|скомъ кладбищѣ|сего года и м-ца|двадцать [...]|[...]аго дня-"],
+   "data": "1906-11-20",
+   "data_aktu": "",
+   "miejsce": "Ludwipówka[?]",
+   "osoby": [
+    ["zmarły", "Szczepan[?]", "Micznarowski[?]", "", "22 lata", "syn Antoniego", "Ludwipówka[?]"],
+    ["ojciec", "Antoni", "Micznarowski[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Aniela", "Micznarowska[?]", "Gocucewicz[?]", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie jakby „Мичнеровскій”, w tekście „Мичнаровскихъ”. Niepewne imię zmarłego, nazwisko panieńskie matki i nazwa wsi. Dzień pogrzebu (21 lub 22 listopada) nieczytelny z powodu dziury w karcie i grzbietu księgi."
+  },
+  {
+   "typ": "Z",
+   "nr": "265",
+   "str": [270],
+   "margines": "Березовъ",
+   "kolumny": ["20", "3."],
+   "tekst": ["Тысяча девятьсотъ ше-|стого года Ноября два-|дцатаго дня въ с. Бедри-|ковцахъ умерла отъ ко-|клюша дѣвочка по име-|ни Антонина.-", "Кр. Кузьминской волости|Людовика[?] и Агнесы|изъ Перцовъ[?] Бере-|зовъ зак. суп. дочь|жившая отъ ро-|ду три года.-", "Тѣло ея Кс. Стани-|славомъ Доманев-|скимъ похоронено|на Городокскомъ|Р.К. приходскомъ кла-|дбищѣ сего года и|м-ца двадцать|втораго дня."],
+   "data": "1906-11-20",
+   "data_aktu": "1906-11-22",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["zmarły", "Antonina", "Berezow[?]", "", "3 lata", "córka Ludwika[?]", "Bedrykowce"],
+    ["ojciec", "Ludwik[?]", "Berezow[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Agnieszka", "Berezow[?]", "Perc[?]", "", "włościanka", "gmina Kuźmin"]
+   ],
+   "uwagi": "Imię ojca i nazwisko panieńskie matki niepewne. Forma „Березовъ” może być dopełniaczem liczby mnogiej od Bereza."
+  },
+  {
+   "typ": "Z",
+   "nr": "266",
+   "str": [271],
+   "margines": "Сморжинскій[?]",
+   "kolumny": ["24.", "4 м."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Нояб-|бря двадцать чет-|вертаго дня въ м.|Купинѣ умеръ отъ|коклюша младе-|нецъ по имени Яковъ[?]", "Крестьянъ Купин-|ской волости Іоси-|фа и Антонины|изъ Вильчинскихъ[?]|Сморжинскихъ[?]|зак. суп. сынъ жив-|шій отъ роду че-|тыре мѣсяца", "Тѣло его Кс. Ста-|ниславомъ Дома-|невскимъ похоро-|нено на Городок-|скомъ Р.К. приход-|скомъ кладбищѣ|сего года и м-ца|двадцать шеста-|го дня.-"],
+   "data": "1906-11-24",
+   "data_aktu": "1906-11-26",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Jakub[?]", "Smorzyński[?]", "", "4 miesiące", "syn Józefa", "Kupin"],
+    ["ojciec", "Józef", "Smorzyński[?]", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Antonina", "Smorzyńska[?]", "Wilczyńska[?]", "", "włościanka", "gmina Kupin"]
+   ],
+   "uwagi": "Niepewne odczyty: imię dziecka, nazwisko rodziny (możliwe też „Смаржинскій”) i nazwisko panieńskie matki."
+  },
+  {
+   "typ": "Z",
+   "nr": "267",
+   "str": [271],
+   "margines": "Березовъ[?]",
+   "kolumny": ["26", "6."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Нояб-|бря двадцать шесто-|го дня въ с. Бедри-|ковцахъ умерла|отъ чахотки дѣвоч-|ка по имени Агнесса", "Крестьянъ Кузьмин-|ской волости Ива-|на и Марьянны|изъ Перцовъ[?] Бе-|резовъ зак. суп.|дочь жившая|отъ роду шесть|лѣтъ.", "Тѣло ея Кс. Доми-|никомъ Кузьмин-|скимъ похороне-|но на Городокскомъ|Р.К. приходскомъ|кладбищѣ сего|года и м-ца два-|дцать восьмого дня."],
+   "data": "1906-11-26",
+   "data_aktu": "1906-11-28",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["zmarły", "Agnieszka", "Berezow[?]", "", "6 lat", "córka Jana", "Bedrykowce"],
+    ["ojciec", "Jan", "Berezow[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Berezow[?]", "Perc[?]", "", "włościanka", "gmina Kuźmin"],
+    ["ksiądz", "Dominik", "Kuźmiński[?]", "", "", "ksiądz", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki i nazwisko księdza niepewne. Forma „Березовъ” może być dopełniaczem liczby mnogiej od Bereza."
+  },
+  {
+   "typ": "Z",
+   "nr": "268",
+   "str": [271],
+   "margines": "Галька[?]",
+   "kolumny": ["28.", "38."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Нояб-|бря двадцать вось-|мого дня въ м. Горо-|дкѣ умерла отъ|родовъ Марьянна|изъ Закурскихъ[?] Галька[?]|была причащена Св. таинъ", "Крестьянка Горо-|докской волости|жившая отъ роду|тридцать восемь|лѣтъ, оставила|мужа Франциска|и дочь Анну[?].-", "Тѣло ея Кс. Стани-|славомъ Доманев-|скимъ похороне-|но на Городокскомъ|Р.К. приходскомъ|кладбищѣ сего|года и м-ца|тридцатаго дня"],
+   "data": "1906-11-28",
+   "data_aktu": "1906-11-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Marianna", "Galka[?]", "Zakurska[?]", "38 lat", "włościanka", "Gródek"],
+    ["mąż", "Franciszek", "Galka[?]", "", "", "", ""],
+    ["córka", "Anna[?]", "Galka[?]", "", "", "", ""]
+   ],
+   "uwagi": "Zmarła przy porodzie. Niepewne odczyty: nazwisko (możliwe też „Ганька”), nazwisko panieńskie i imię córki."
+  },
+  {
+   "typ": "Z",
+   "nr": "269",
+   "str": [271],
+   "margines": "Свитаковъ[?]",
+   "kolumny": ["28.", "2."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Ноября|двадцать восьмого|дня въ м. Городкѣ|умеръ отъ скарла-|тины мальчикъ по|имени Антонъ[?]", "Крестьянъ Городок-|ской волости|Мартина и Аг-|нессы изъ Буков-|скихъ[?] Свинтаковъ[?]|зак. суп. сынъ жив-|шій отъ роду два года", "Тѣло его Кс. Стани-|славомъ Доманев-|скимъ похоронено|на Городокскомъ|Р.К. приходскомъ|кладбищѣ сего|года и м-ца три-|дцатаго дня.-"],
+   "data": "1906-11-28",
+   "data_aktu": "1906-11-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Antoni[?]", "Swintak[?]", "", "2 lata", "syn Marcina", "Gródek"],
+    ["ojciec", "Marcin", "Swintak[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Swintak[?]", "Bukowska[?]", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Nazwisko bardzo niepewne: na marginesie jakby „Свитаковъ”, w tekście jakby „Свинтаковъ”; do sprawdzenia w oryginale. Niepewne też imię dziecka i nazwisko panieńskie matki."
+  },
+  {
+   "typ": "Z",
+   "nr": "270",
+   "str": [271],
+   "margines": "Мацишинъ[?]",
+   "kolumny": ["28.", "60."],
+   "tekst": ["Тысяча девятьсотъ|шестого года Ноября|двадцать восьмого дня|въ м. Городкѣ умерла отъ|старости Магдалена|изъ Малиновскихъ Маци-|шинъ[?] была причащена|Св. таинъ", "Крестьянка Городок-|ской волости жив-|шая отъ роду шесть-|десятъ лѣтъ, оста-|вила сыновей|Луку[?] Викентія|и Антона.-", "Тѣло ея Кс. Стани-|славомъ Дома-|невскимъ похоронено|на Городокскомъ Р.К.|приходскомъ кладби-|щѣ сего года и м-ца|тридцатаго дня-"],
+   "data": "1906-11-28",
+   "data_aktu": "1906-11-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Magdalena", "Maciszyn[?]", "Malinowska", "60 lat", "włościanka", "Gródek"],
+    ["syn", "Łukasz[?]", "Maciszyn[?]", "", "", "", ""],
+    ["syn", "Wincenty", "Maciszyn[?]", "", "", "", ""],
+    ["syn", "Antoni", "Maciszyn[?]", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zmarłej i imię pierwszego syna niepewne. Nazwisk synów nie zapisano, podano po matce."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [59, 60],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "141",
+   "str": [59, 60],
+   "margines": "Здровѣцкихъ[?]",
+   "kolumny": ["", "74", "9", "11"],
+   "tekst": ["Тысяча девятьсотъ шестого|года Апрѣля одинадцатаго|дня въ Городокскомъ Римско Ка-|толическомъ приходскомъ ко-|стелѣ окрещено дитя по име-|ни Франциска Ксендзомъ Кса-|веріемъ Брезою съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Купинской волости|Станислава и Маріи изъ|Воробьевъ Здровѣцкихъ[?]|законныхъ супруговъ дочь роди-|вшаяся сего года и м-ца|девятаго дня въ с. Лронифки[?]|сего прихода.", "Воспріемниками были:|Григорій Кевпацкій[?]|съ Францискою Стат-|ковою[?] вдовою."],
+   "data": "1906-04-09",
+   "data_aktu": "1906-04-11",
+   "miejsce": "",
+   "osoby": [
+    ["dziecko", "Franciszka", "Zdrowiecka", "", "", "", ""],
+    ["ojciec", "Stanisław", "Zdrowiecki", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Maria", "Zdrowiecka", "Worobiew", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Grzegorz", "Kewpacki", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Statkowa", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko rodziny (Zdrowiecki), nazwisko chrzestnego (Kewpacki?) i chrzestnej (Statkowa?). Nazwa wsi urodzenia nieczytelna, odczyt w tekście wątpliwy. Nazwisko panieńskie matki zapisane w dopełniaczu l. mn. „Воробьевъ”, możliwa też forma Worobiej."
+  },
+  {
+   "typ": "U",
+   "nr": "142",
+   "str": [59, 60],
+   "margines": "Федоровичовъ",
+   "kolumny": ["", "75", "9", "16"],
+   "tekst": ["Тысяча девятьсотъ шестого|года Апрѣля шеснадцатаго|дня въ Городокскомъ Римско Ка-|толическомъ приходскомъ ко-|стелѣ окрещено дитя по име-|ни Марьяна Ксендзомъ Кса-|веріемъ Брезою съ соверше-|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Іосифа и Варвары изъ Си-|тарчуковъ[?] Федоровичовъ|законныхъ супруговъ дочь ро-|дившаяся сего года и м-ца|девятаго дня въ с. Людвиковкѣ[?]|сего прихода.", "Воспріемниками были:|Людовикъ Ситарчукъ[?]|съ Каролиною Ива-|на Левандовскаго|супругой"],
+   "data": "1906-04-09",
+   "data_aktu": "1906-04-16",
+   "miejsce": "Ludwikówka",
+   "osoby": [
+    ["dziecko", "Marianna", "Fedorowicz", "", "", "", ""],
+    ["ojciec", "Józef", "Fedorowicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Barbara", "Fedorowicz", "Sitarczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Ludwik", "Sitarczuk", "", "", "", ""],
+    ["chrzestna", "Karolina", "Lewandowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki i nazwisko chrzestnego (Sitarczuk) oraz nazwa wsi (Ludwikówka) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "143",
+   "str": [59, 60],
+   "margines": "Гасцкихъ[?].",
+   "kolumny": ["68", "", "12", "16"],
+   "tekst": ["Тысяча девятьсотъ шестого|года Апрѣля шеснадцатаго|дня въ Городокскомъ Римско-|Католическомъ приходскомъ|костелѣ окрещено дитя по|имени Іосифъ Ксендзомъ|Ксаверіемъ Брезою съ совер-|шеніемъ всѣхъ обрядовъ таин-|ства.", "Крестьянъ Купинской волости|Николая и Розаліи изъ Куха-|рюковъ[?] Гасцкихъ[?] законныхъ|супруговъ сынъ родившійся|сего года и м-ца двѣнадца-|таго дня въ с. Завадынцахъ|сего прихода.–", "Воспріемниками были|Иванъ Оздоба съ|Феклою Ивана|Шараварскаго су-|пругой."],
+   "data": "1906-04-12",
+   "data_aktu": "1906-04-16",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Józef", "Gascki", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Gascki", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Rozalia", "Gascka", "Kucharuk", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Jan", "Ozdoba", "", "", "", ""],
+    ["chrzestna", "Tekla", "Szarawarska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko rodziny odczytane niepewnie (Gascki, może Gasicki lub Gaszczki). Nazwisko panieńskie matki niepewne (Kucharuk, może Kucharek)."
+  },
+  {
+   "typ": "U",
+   "nr": "144",
+   "str": [59, 60],
+   "margines": "Билепькихъ[?]",
+   "kolumny": ["69", "", "15", "16"],
+   "tekst": ["Тысяча девятьсотъ шестого|года Апрѣля шеснадцатаго дня|въ Городокскомъ Римско-Католи-|ческомъ приходскомъ костелѣ|окрещено дитя по имени Ан-|тонъ Ксендзомъ Ксаверіемъ|Брезою съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Городокской волости|Франциска и Франциски|изъ Бурликовъ[?] Биленькихъ[?]|законныхъ супруговъ сынъ|родившійся сего года и м-ца|пятнадцатаго дня въ с.|[...]ринѣ[?] сего прихода.", "Воспріемниками были:|Симонъ Сорокатый|съ Марьяною Луки|Шеметки[?] супругой."],
+   "data": "1906-04-15",
+   "data_aktu": "1906-04-16",
+   "miejsce": "",
+   "osoby": [
+    ["dziecko", "Antoni", "Bileńki", "", "", "", ""],
+    ["ojciec", "Franciszek", "Bileńki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Bileńka", "Burlik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Szymon", "Sorokaty", "", "", "", ""],
+    ["chrzestna", "Marianna", "Szemetka", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Nazwisko rodziny (Bileńki) niepewne; na marginesie litera przed „к” podobna do „п”. Nazwisko panieńskie matki (Burlik?) i nazwisko chrzestnej (Szemetka?) niepewne. Początek nazwy wsi uszkodzony otworem po zszyciu, miejscowość nieodczytana."
+  },
+  {
+   "typ": "U",
+   "nr": "145",
+   "str": [59, 60],
+   "margines": "Шеметковъ[?].",
+   "kolumny": ["70", "", "11", "16"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Апрѣля шеснадцатаго дня въ|Городокскомъ Римско-Католи-|ческомъ приходскомъ костелѣ|окрещено дитя по имени Ан-|тонъ Ксендзомъ Ксаверіемъ Б-|резою съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Городокской волости|Николая и Марьяны изъ|Врублевъ[?] Шеметковъ[?] закон-|ныхъ супруговъ сынъ родившій-|ся сего года и м-ца одинадца-|таго дня въ с. Чернываодахъ[?] сего|прихода.", "Воспріемниками были:|Иванъ Чирка[?] съ|Розаліею Якова|Стульскаго[?] су-|пругой."],
+   "data": "1906-04-11",
+   "data_aktu": "1906-04-16",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Antoni", "Szemetka", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Szemetka", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Szemetka", "Wróbel", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Czirka", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Stulska", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "W numerze wpisu poprawka: po „145” przekreślona cyfra. Niepewne odczyty: nazwisko rodziny (Szemetka, może Szemetko), nazwisko panieńskie matki (Wróbel, w tekście „Врублевъ”), nazwiska chrzestnych (Czirka, Stulska) oraz nazwa wsi (Czarnowody)."
+  }
+ ],
+ "inne": ""
+}

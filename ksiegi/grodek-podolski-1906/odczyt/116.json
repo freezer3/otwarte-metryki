@@ -1,0 +1,105 @@
+{
+ "strony": [116, 117],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "281",
+   "str": [116, 117],
+   "margines": "Копыцяковъ",
+   "kolumny": ["115", "", "28. Августа", "3. Сентября"],
+   "tekst": ["Тысяча девятьсотъ шестого года|сентября третьяго дня въ Городок-|скомъ Римско-Католическомъ при-|ходскомъ костелѣ окрещено дитя|по имени Августинъ ксендзомъ|Доминикомъ Кузьминскимъ на-|стоятелемъ онаго костела съ со-|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Игнатія и Франциски изъ|Войтовичовъ Копыцяковъ|законныхъ супруговъ сынъ родив|шійся сего года Августа|двадцать восьмого дня въ|м. Городкѣ.", "Воспріемниками были|Викентій Слободзянъ[?]|съ Агнесою Зим-|бицкою.", ""],
+   "data": "1906-08-28",
+   "data_aktu": "1906-09-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Augustyn", "Kopyciak", "", "", "", ""],
+    ["ojciec", "Ignacy", "Kopyciak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Kopyciak", "Wojtowicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Słobodzian", "", "", "", ""],
+    ["chrzestna", "Agnieszka", "Zimbicka", "", "", "", ""]
+   ],
+   "uwagi": "Odczyt nazwiska Kopyciak (Копыцяковъ) niepewny w środkowych literach; nazwisko chrzestnej Zimbicka niepewne; końcówka nazwiska chrzestnego przy krawędzi kolumny nieczytelna."
+  },
+  {
+   "typ": "U",
+   "nr": "282",
+   "str": [116, 117],
+   "margines": "Павликовскій",
+   "kolumny": ["116.", "", "27. Августа", "3 Сентября"],
+   "tekst": ["Тысяча девятьсотъ шестого года|сентября третьяго дня въ Горо|докскомъ Римско Католическомъ|приходскомъ костелѣ окрещено|дитя по имени Іосифъ ксен|дзомъ Доминикомъ Кузьмин-|скимъ настоятелемъ онаго костела|съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Франциска и Марьянны|изъ Яворскихъ[?] Павликовскихъ|зак. суп. сынъ родившійся сего|года Августа двадцать седь|мого дня въ с. Папирнѣ[?]", "Воспріемниками|были: Шимонъ Со-|рокатый[?] съ Марь|янною Фомы[?] Юза-|шина[?] супругой", ""],
+   "data": "1906-08-27",
+   "data_aktu": "1906-09-03",
+   "miejsce": "Papiernia",
+   "osoby": [
+    ["dziecko", "Józef", "Pawlikowski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Pawlikowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Pawlikowska", "Jaworska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Szymon", "Sorokaty", "", "", "", ""],
+    ["chrzestna", "Marianna", "Juzaszyn", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Яворскихъ lub Дворскихъ), nazwisko chrzestnego Sorokaty, imię męża chrzestnej (Фомы?) i nazwisko chrzestnej (Юзашина?), nazwa wsi (Папирнѣ?)."
+  },
+  {
+   "typ": "U",
+   "nr": "283",
+   "str": [116, 117],
+   "margines": "Радомскій[?]",
+   "kolumny": ["117.", "", "3. Сентября", "3."],
+   "tekst": ["Тысяча девятьсотъ шестого года|сентября третьяго дня въ Горо-|докскомъ Римско-Католическомъ|приходскомъ костелѣ окрещено|дитя по имени Болеславъ|кс. Доминикомъ Кузьминскимъ|настоятелемъ онаго костела съ со|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянки Городокской волости|Юліи Станиславовой Ра-|домской незаконнорожден-|ный сынъ родившійся сего|года и м-ца третьяго дня|въ м. Городкѣ", "Воспріемниками были|Андрей Сивецъ[?] съ|Марьянною Доми|ника Пташника|супругой.", ""],
+   "data": "1906-09-03",
+   "data_aktu": "1906-09-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Radomski", "", "", "", ""],
+    ["matka", "Julia", "Radomska", "", "", "włościanka, córka Stanisława", "gmina Gródek"],
+    ["chrzestny", "Andrzej", "Siwiec", "", "", "", ""],
+    ["chrzestna", "Marianna", "Ptasznik", "", "", "żona Dominika", ""]
+   ],
+   "uwagi": "Dziecko nieślubne. Końcówka nazwiska na marginesie niepewna; nazwisko chrzestnego (Сивецъ) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "284",
+   "str": [116, 117],
+   "margines": "Кичиковъ[?]",
+   "kolumny": ["118.", "", "28. Августа", "3. Сентября"],
+   "tekst": ["Тысяча девятьсотъ шестого года|сентября третьяго дня въ Городок|скомъ Римско Католическомъ при-|ходскомъ костелѣ окрещено дитя|по имени Августинъ кс. Доми|никомъ Кузьминскимъ настоя-|телемъ онаго костела съ совер|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Ивана и Франциски изъ|Горецкихъ Кичиковъ[?] зак.|суп. сынъ родившійся сего года|Августа двадцать восьмо|го дня въ м. Городкѣ", "Воспріемниками были|Юліянъ Гера[?] съ|Антониною Стани|слава Горецкаго|супругой.", ""],
+   "data": "1906-08-28",
+   "data_aktu": "1906-09-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Augustyn", "Kiczik", "", "", "", ""],
+    ["ojciec", "Jan", "Kiczik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Kiczik", "Gorecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Julian", "Gera", "", "", "", ""],
+    ["chrzestna", "Antonina", "Gorecka", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne (Кичиковъ, może Кинчиковъ lub Княчиковъ); nazwisko chrzestnego Gera niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "285",
+   "str": [116, 117],
+   "margines": "Гнаповъ[?]",
+   "kolumny": ["119.", "", "15. Августа", "3. Сентября"],
+   "tekst": ["Тысяча девятьсотъ шестого года|сентября третьяго дня въ Горо|докскомъ Р.К. приходскомъ костелѣ|окрещено дитя по имени|Аполинарій кс. Доминикомъ|Кузьминскимъ настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Купинской волости|Викентія и Марцелины|изъ Носковскихъ[?] Гнаповъ[?]|зак. суп. сынъ родившійся|сего года Августа пят-|надцатаго дня въ м. Купи-|нѣ", "Воспріемниками были:|Антонъ Рудницкій[?]|съ Марьянною|Юліяна Литвин-|скаго[?] супругой.", ""],
+   "data": "1906-08-15",
+   "data_aktu": "1906-09-03",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Apolinary", "Gnap", "", "", "", ""],
+    ["ojciec", "Wincenty", "Gnap", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Marcelina", "Gnap", "Noskowska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Antoni", "Rudnicki", "", "", "", ""],
+    ["chrzestna", "Marianna", "Litwińska", "", "", "żona Juliana", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko Gnap (Гнаповъ, może Гнатовъ), nazwisko panieńskie matki (Носковскихъ, może Косковскихъ lub Островскихъ), nazwiska chrzestnych Rudnicki i Litwińska. Karta przedziurawiona przy grzbiecie, pojedyncze litery uszkodzone."
+  }
+ ],
+ "inne": ""
+}

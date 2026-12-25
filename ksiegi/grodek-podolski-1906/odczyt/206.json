@@ -1,0 +1,99 @@
+{
+ "strony": [206, 207],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "69",
+   "str": [206],
+   "margines": "Овсяковъ",
+   "kolumny": ["29."],
+   "tekst": ["…всотъ|шестого … сентября|двадцать девятаго|… Городокскомъ|… Ксендзъ|Доминикъ Кузь-|минскій настоя-|тель онаго костела|… 17[?] сентября|… 24 сентября …|1 октября …|… 1906 года. …", "Ивана Овсяка хо-|лоста двадцати|семи лѣтъ съ Агне[?]|сою[?] Мазоровичовою[?]|дѣвицею двадца-|ти двухъ лѣтъ|обоихъ жителей|м Городка Городок|скаго костела|…", "Крестьянъ Іосифа|и Франциски изъ|Горбанюковъ Овся|ковъ …|… Крестьянъ|Николая и Маріи|изъ Гудзицкихъ[?]|Мазуровъ.|…|Юліана Гор-|чицы[?] Францис|ка Овсяка.|…"],
+   "data": "1906-09-29",
+   "data_aktu": "1906-09-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Owsiak", "", "27 lat", "kawaler", "Gródek"],
+    ["panna młoda", "Agnieszka", "Mazurowicz", "", "22 lata", "panna", "Gródek"],
+    ["ojciec pana młodego", "Józef", "Owsiak", "", "", "włościanin", ""],
+    ["matka pana młodego", "Franciszka", "Owsiak", "Horbaniuk", "", "włościanka", ""],
+    ["ojciec panny młodej", "Mikołaj", "Mazur", "", "", "włościanin", ""],
+    ["matka panny młodej", "Maria", "Mazur", "Gudzicka", "", "włościanka", ""],
+    ["świadek", "Julian", "Horczyca", "", "", "", ""],
+    ["świadek", "Franciszek", "Owsiak", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panny młodej w kolumnie nowożeńców „Мазоровичовою” (odczyt niepewny), u rodziców „Мазуровъ”. Imię panny młodej (Agnieszka), nazwisko panieńskie jej matki (Gudzicka) i nazwisko świadka Horczyca – odczyt niepewny. Trzecia zapowiedź zapisana pod datą 1 października, późniejszą niż data ślubu (29 września); data pierwszej zapowiedzi niewyraźna."
+  },
+  {
+   "typ": "M",
+   "nr": "70",
+   "str": [206],
+   "margines": "Каспрышиныхъ",
+   "kolumny": ["29."],
+   "tekst": ["…всотъ|шестого … сентября|двадцать девятаго|… Городокскомъ|… Ксендзъ|Доминикъ Кузь-|минскій настоя-|тель онаго костела|… 10 сентября|… 17 сентября …|24 сентября …|… 1906 года. …", "Іосифа Каспры-|шина холоста|двадцати одного|года жителя с|Яромирки съ Фран|циской Крышчи-[?]|шиною[?] дѣвицей де-|вятнадцати лѣтъ жи|тельницей с Завадынец|Городокскаго костела|…", "Крестьянъ Анто|на и Антонины|изъ Хаецкихъ[?] Касп-|рышиныхъ …|… Крестьянъ|Франциска и Ма-|ріянны изъ Лучковъ[?]|Крышчишиныхъ[?]|…|Петра Гранацк[?]|Франциска|Дударя.|…"],
+   "data": "1906-09-29",
+   "data_aktu": "1906-09-29",
+   "miejsce": "Jaromirka; Zawadyńce",
+   "osoby": [
+    ["pan młody", "Józef", "Kaspryszyn", "", "21 lat", "kawaler", "Jaromirka"],
+    ["panna młoda", "Franciszka", "Kryszczyszyn", "", "19 lat", "panna", "Zawadyńce"],
+    ["ojciec pana młodego", "Antoni", "Kaspryszyn", "", "", "włościanin", ""],
+    ["matka pana młodego", "Antonina", "Kaspryszyn", "Chajecka", "", "włościanka", ""],
+    ["ojciec panny młodej", "Franciszek", "Kryszczyszyn", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marianna", "Kryszczyszyn", "Łuczko", "", "włościanka", ""],
+    ["świadek", "Piotr", "Granacki", "", "", "", ""],
+    ["świadek", "Franciszek", "Dudar", "", "", "", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko panny młodej (Kryszczyszyn), nazwiska panieńskie matek (Chajecka, Łuczko) oraz nazwisko świadka Piotra (Granacki?), którego koniec ginie w zszyciu księgi."
+  },
+  {
+   "typ": "M",
+   "nr": "71",
+   "str": [207],
+   "margines": "Лысаковскихъ",
+   "kolumny": ["29."],
+   "tekst": ["…всотъ|шестого … сентября|двадцать девятаго|… Городокскомъ|… Ксендзъ|Доминикъ Кузь-|минскій настоя|тель онаго костела|… 10 сентября|… 17 сентября …|24 сентября …|… 1906 года …", "Франциска Лыса|ковскаго холоста|двадцати четырехъ|лѣтъ жителя с Яро|мирки съ Даріей|Мусіевой дѣвицей|девятнадцати лѣтъ|жительницей с. За-|вадынецъ Городокскаго|костела.|…", "Крестьянъ Анто|на и Марьяны|изъ Огродниковъ Лы|саковскихъ …|… Крестьянъ|Юатыма[?] и Тать|яны изъ Денскихъ[?]|Мусіевъ|…|Якова Мазура|Ивана Лысаковс-|каго.|…"],
+   "data": "1906-09-29",
+   "data_aktu": "1906-09-29",
+   "miejsce": "Jaromirka; Zawadyńce",
+   "osoby": [
+    ["pan młody", "Franciszek", "Łysakowski", "", "24 lata", "kawaler", "Jaromirka"],
+    ["panna młoda", "Daria", "Musij", "", "19 lat", "panna", "Zawadyńce"],
+    ["ojciec pana młodego", "Antoni", "Łysakowski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Łysakowska", "Ogrodnik", "", "włościanka", ""],
+    ["ojciec panny młodej", "Joachim", "Musij", "", "", "włościanin", ""],
+    ["matka panny młodej", "Tatiana", "Musij", "Denska", "", "włościanka", ""],
+    ["świadek", "Jakub", "Mazur", "", "", "", ""],
+    ["świadek", "Jan", "Łysakowski", "", "", "", ""]
+   ],
+   "uwagi": "Imię ojca panny młodej niepewne: zapis wygląda na „Юатыма” (może Joachim). Nazwisko panieńskie matki panny młodej (Denska) – odczyt niepewny. Nazwisko panny młodej zapisane „Мусіевой”, „Мусіевъ”; forma podstawowa Musij lub Musiej."
+  },
+  {
+   "typ": "M",
+   "nr": "72",
+   "str": [207],
+   "margines": "Цисельскихъ",
+   "kolumny": ["8."],
+   "tekst": ["…всотъ|шестого … Октября|восьмого|… Городокскомъ|… Ксендзъ|Доминикъ Кузь-|минскій настоя|тель онаго костела.|… 8 сентября|… 10 сентября …|17 сентября …|… 1906 года. …", "Якова Цисельскаго|холоста двадцати|шести лѣтъ съ Фран|циской Мѣдзвѣдзкой[?]|дѣвицей семьнад-|цати лѣтъ обоихъ|жителей м Городка|Городокскаго косте-|ла.|…", "Крестьянъ Ивана|и Франциски изъ|Зембицкихъ[?] Цисель|скихъ …|… Крестьянъ|Николая и Павли-|ны изъ Барановъ|Мѣдзвѣдзкихъ|…|Николая Слобод-|зяна Іосифа|Могилевскаго[?].|…"],
+   "data": "1906-10-08",
+   "data_aktu": "1906-10-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jakub", "Cisielski", "", "26 lat", "kawaler", "Gródek"],
+    ["panna młoda", "Franciszka", "Miedźwiedzka", "", "17 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Jan", "Cisielski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Franciszka", "Cisielska", "Zembicka", "", "włościanka", ""],
+    ["ojciec panny młodej", "Mikołaj", "Miedźwiedzki", "", "", "włościanin", ""],
+    ["matka panny młodej", "Paulina", "Miedźwiedzka", "Baran", "", "włościanka", ""],
+    ["świadek", "Mikołaj", "Słobodzian", "", "", "", ""],
+    ["świadek", "Józef", "Mogilewski", "", "", "", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko panieńskie matki pana młodego (Zembicka) i nazwisko świadka Józefa (Mogilewski?)."
+  }
+ ],
+ "inne": ""
+}

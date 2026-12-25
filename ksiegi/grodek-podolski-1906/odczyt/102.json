@@ -1,0 +1,107 @@
+{
+ "strony": [102, 103],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "246",
+   "str": [102, 103],
+   "margines": "Лонговъ[?]",
+   "kolumny": ["124", "", "3 Августа", "6"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Августа шестого дня въ Горо-|докскомъ Римско-Католическомъ|приходскомъ костелѣ окрещено|дитя по имени Антонъ ксен-|дзомъ Викаріемъ онаго костела Ста-|ниславомъ Домановскимъ съ со-|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Іосифа и Анны изъ Ба-|насовъ Лонговъ[?] законныхъ|супруговъ сынъ родившійся|сего года и м-ца третяго[?]|дня въ въ м. Городкѣ.", "Воспріемниками были|Викентій Котыляк[?]|съ Анною Якова|Банаса супругой"],
+   "data": "1906-08-03",
+   "data_aktu": "1906-08-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Long", "", "", "", ""],
+    ["ojciec", "Józef", "Long", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Long", "Banas", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Kotylak", "", "", "", ""],
+    ["chrzestna", "Anna", "Banas", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Лонговъ lub Ленговъ (Long / Leng). Nazwisko chrzestnego niepewne (Kotylak?). Dzień urodzenia słowem w kolumnie rodziców słabo czytelny, przyjęto 3 z kolumny liczbowej."
+  },
+  {
+   "typ": "U",
+   "nr": "247",
+   "str": [102, 103],
+   "margines": "Сторожинскій[?]",
+   "kolumny": ["125", "", "28 Іюля", "6 Августа"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Августа шестого дня въ Горо-|докскомъ Римско-Католическомъ|костелѣ окрещено дитя по имени|Яковъ ксендзомъ Станиславомъ|Домановскимъ викаріемъ онаго|костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Купинской волости|Іосифа и Антонины изъ|Рубинскихъ[?] Сторожинскихъ[?]|законныхъ супруговъ сынъ|родившійся сего года Іюля|двадцать восьмого дня въ м.|Купинѣ", "Воспріемниками были|Михаилъ Галка|съ Оскилою[?] Каэта-|на Сикурки[?] су-|пругой."],
+   "data": "1906-07-28",
+   "data_aktu": "1906-08-06",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Jakub", "Storożyński", "", "", "", ""],
+    ["ojciec", "Józef", "Storożyński", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Antonina", "Storożyńska", "Rubińska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Michał", "Gałka", "", "", "", ""],
+    ["chrzestna", "", "Sikurka", "", "", "żona Kajetana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Storożyński?), pisownia na marginesie i w kolumnie rodziców trudna do odczytania. Nazwisko panieńskie matki niepewne (Rubińska?). Imię chrzestnej nieodczytane pewnie (Оскилою?), nazwisko jej męża niepewne (Sikurka?)."
+  },
+  {
+   "typ": "U",
+   "nr": "248",
+   "str": [102, 103],
+   "margines": "Миколаевыхъ[?]",
+   "kolumny": ["", "123", "30 Іюля", "6 Августа"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Августа шестого дня въ Горо-|докскомъ Римско-Католическомъ|приходскомъ костелѣ окрещено|дитя по имени Маріянна|ксендзомъ Станиславомъ Доманов-|скимъ викаріемъ онаго костела съ со-|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской воло-|сти Якова и Розаліи[?] изъ Ов-|сяковъ[?] Миколаевыхъ закон-|ныхъ супруговъ дочь родивша-|яся сего года Іюля тридца-|таго дня въ м. Городкѣ.", "Воспріемниками были|Василій Запрскій[?]|съ Юліею Овсяко-|вою дѣвицею."],
+   "data": "1906-07-30",
+   "data_aktu": "1906-08-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Mikołajew", "", "", "", ""],
+    ["ojciec", "Jakub", "Mikołajew", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Mikołajew", "Owsiak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Bazyli", "Zaprski", "", "", "", ""],
+    ["chrzestna", "Julia", "Owsiak", "", "", "panna", ""]
+   ],
+   "uwagi": "Forma nazwiska dziecka niepewna (Миколаевыхъ: Mikołajew lub Mikołajów). Imię matki zapisane niewyraźnie (Rozalia?). Nazwisko chrzestnego niepewne (Запрскій? Загурскій?). Nazwisko Owsiak odczytane z wątpliwością."
+  },
+  {
+   "typ": "U",
+   "nr": "249",
+   "str": [102, 103],
+   "margines": "Богныковъ[?]",
+   "kolumny": ["126", "", "3 Августа", "6"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Августа шестого дня въ Городок-|скомъ Римско-Католическомъ|приходскомъ костелѣ окрещено|дитя по имени Альфредъ|ксендзомъ Станиславомъ Дома-|новскимъ викаріемъ онаго костела съ|совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Ивана и Юліи изъ Буков-|скихъ Богныковъ[?] законныхъ|супруговъ сынъ родившійся|сего года и м-ца третьяго|дня въ м. Городкѣ.", "Воспріемниками были|Иванъ Внуков-|скій[?] съ Юліею Ива-|на Буковскаго су-|пругой."],
+   "data": "1906-08-03",
+   "data_aktu": "1906-08-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Alfred", "Bognyk", "", "", "", ""],
+    ["ojciec", "Jan", "Bognyk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Bognyk", "Bukowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Wnukowski", "", "", "", ""],
+    ["chrzestna", "Julia", "Bukowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Богныковъ? Бочныковъ?). Nazwisko chrzestnego niepewne (Wnukowski?). Dziura w karcie przy końcu tekstu chrztu."
+  },
+  {
+   "typ": "U",
+   "nr": "250",
+   "str": [102, 103],
+   "margines": "Заобурныхъ[?]",
+   "kolumny": ["", "124", "2 Августа", "11"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Августа одинадцатаго дня въ|Городокскомъ Римско-Католи-|ческомъ приходскомъ костелѣ|окрещено дитя по имени|Марыянна ксендзомъ Домини-|комъ Кузьминскимъ настоятелемъ онаго|костела съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Григорія и Антонины изъ|Бурлаковъ[?] Заобурныхъ[?]|законныхъ супруговъ дочь|родившаяся сего года и м-ца|второго дня въ м. Городкѣ", "Воспріемниками были|Матвѣй Зимбиц-|кій[?] съ Екатериною|Викентія Зим-|бицкаго[?] супругой."],
+   "data": "1906-08-02",
+   "data_aktu": "1906-08-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Zaoburna", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Zaoburny", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Zaoburna", "Burlak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mateusz", "Zimbicki", "", "", "", ""],
+    ["chrzestna", "Katarzyna", "Zimbicka", "", "", "żona Wincentego", ""],
+    ["ksiądz", "Dominik", "Kuźmiński", "", "", "proboszcz", "Gródek"]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Заобурныхъ?). Nazwisko panieńskie matki niepewne (Burlak? Burtnik?). Nazwisko chrzestnych niepewne (Zimbicki?). Chrztu udzielił proboszcz, a nie wikary jak w poprzednich wpisach. Dziury w karcie."
+  }
+ ],
+ "inne": ""
+}

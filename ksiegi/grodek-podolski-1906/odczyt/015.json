@@ -1,0 +1,106 @@
+{
+ "strony": [15, 16],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "30",
+   "str": [15, 16],
+   "margines": "Ляховецкита[?].",
+   "kolumny": ["", "15.", "24", "26."],
+   "tekst": ["Тысяча девятьсотъ шестого года|января двадцать шестого дня|въ Городокскомъ Римско-Католиче-|скомъ приходскомъ костелѣ окреще-|но дитя по имени Ядвига ксен-|дзомъ Фразмомъ[?] Чачковскимъ[?] насто-|ятелемъ онаго костела съ совер-|шеніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Городокской волости|Лаврентія и Анны изъ Ша-|турскихъ Ляховецкихъ за-|конныхъ супруговъ дочь родив-|шаяся сего года и м-ца двад-|цать четвертаго дня въ м.|Городкѣ сего прихода.", "Воспріемниками были|Францъ Галец-|кій[?] съ Уршулею Ни-|колая Шатурскаго|супругой."],
+   "data": "1906-01-24",
+   "data_aktu": "1906-01-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jadwiga", "Lachowiecka", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Lachowiecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Lachowiecka", "Szaturska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Galecki", "", "", "", ""],
+    ["chrzestna", "Urszula", "Szaturska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Końcówka nazwiska na marginesie niepewna. Nazwisko chrzestnego niepewne: Galecki lub Palecki/Malecki. Nazwisko panieńskie matki: Szaturska, odczyt prawdopodobny."
+  },
+  {
+   "typ": "U",
+   "nr": "31",
+   "str": [15, 16],
+   "margines": "Пташниковъ.",
+   "kolumny": ["16.", "", "22.", "26."],
+   "tekst": ["Тысяча девятьсотъ шестого года|января двадцать шестого дня въ|Городокскомъ Римско-Католическомъ|приходскомъ костелѣ окрещено ди-|тя по имени Антонъ ксендзомъ|Фразмомъ[?] Чачковскимъ[?] настоя-|телемъ онаго костела съ совер-|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Ивана и Францишки изъ Ма-|цѣяшковъ[?] Пташниковъ за-|конныхъ супруговъ сынъ родив-|шійся сего года и м-ца въ м.|Городкѣ сего прихода.", "Воспріемниками были|Феликсъ Маціяш-|ко[?] съ Розаліею Ни-|колая Малецкаго|супругой."],
+   "data": "1906-01-22",
+   "data_aktu": "1906-01-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Ptasznik", "", "", "", ""],
+    ["ojciec", "Jan", "Ptasznik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Ptasznik", "Maciaszek", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Feliks", "Maciaszko", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Malecka", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Dzień urodzenia tylko w kolumnie liczbowej, w tekście pominięty. Nazwisko panieńskie matki (Maciaszek/Maciaszko) i nazwisko chrzestnego niepewne, być może to samo nazwisko."
+  },
+  {
+   "typ": "U",
+   "nr": "32",
+   "str": [15, 16],
+   "margines": "Малецкитъ[?].",
+   "kolumny": ["17.", "", "24", "29."],
+   "tekst": ["Тысяча девятьсотъ шестого года|января двадцать девятаго дня|въ Городокскомъ Римско-Католиче-|скомъ приходскомъ костелѣ окреще-|но дитя по имени Станиславъ|ксендзомъ Фразмомъ[?] Чачковскимъ[?]|настоятелемъ онаго костела съ со-|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Ивана и Доминики изъ Га-|новъ[?] Малецкихъ законныхъ|супруговъ сынъ родившійся сего|года и м-ца двадцать чет-|вертаго дня въ м. Городкѣ сего|прихода.", "Воспріемниками|были: Доминикъ|Ганъ[?] съ Варварою|Іосифа Гана[?] су-|пругой."],
+   "data": "1906-01-24",
+   "data_aktu": "1906-01-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Malecki", "", "", "", ""],
+    ["ojciec", "Jan", "Malecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Dominika", "Malecka", "Gan", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Dominik", "Gan", "", "", "", ""],
+    ["chrzestna", "Barbara", "Gan", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki i nazwisko chrzestnych niepewne: Gan lub Gap/Pan. Końcówka nazwiska na marginesie niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "33",
+   "str": [15, 16],
+   "margines": "Березовъ.",
+   "kolumny": ["18.", "", "24.", "29."],
+   "tekst": ["Тысяча девятьсотъ шестого года|января двадцать девятаго дня|въ Городокскомъ Римско-Католи-|ческомъ приходскомъ костелѣ окре-|щено дитя по имени Станиславъ|ксендзомъ Фразмомъ[?] Чачковскимъ[?]|настоятелемъ онаго костела съ|совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской волости|Викентія[?] и Юзефы изъ Бо-|рытовъ[?] Березовъ законныхъ|супруговъ сынъ родившійся се-|го года и м-ца двадцать|четвертаго дня въ м. Городкѣ|сего прихода.", "Воспріемниками были|Викентій Залуц-|кій[?] съ Анною|Павла Войтови-|ча супругой."],
+   "data": "1906-01-24",
+   "data_aktu": "1906-01-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Bereza", "", "", "", ""],
+    ["ojciec", "Wincenty", "Bereza", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Józefa", "Bereza", "Boryt", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Wincenty", "Załucki", "", "", "", ""],
+    ["chrzestna", "Anna", "Wojtowicz", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Forma podstawowa nazwiska niepewna: Bereza lub Berezow (w księdze „Березовъ”). Niepewne: imię ojca (Wincenty, może Wawrzyniec), nazwisko panieńskie matki (Boryt) i nazwisko chrzestnego (Załucki). Uszkodzenie papieru przy końcu tekstu chrztu."
+  },
+  {
+   "typ": "U",
+   "nr": "34",
+   "str": [15, 16],
+   "margines": "Зембицкита[?].",
+   "kolumny": ["", "16.", "15.", "29."],
+   "tekst": ["Тысяча девятьсотъ шестого го-|да января двадцать девятаго дня|въ Городокскомъ Римско-Католиче-|скомъ приходскомъ костелѣ окре-|щено дитя по имени Юлія|ксендзомъ Фразмомъ[?] Чачковскимъ[?]|настоятелемъ онаго костела съ|совершеніемъ всѣхъ обрядовъ та-|инства.", "Крестьянъ Городокской волости|Симона и Францишки изъ|Лютнѣвскихъ[?] Зембицкихъ|законныхъ супруговъ дочь ро-|дившаяся сего года и м-ца|пятнадцатаго дня въ м.|Городкѣ сего прихода.", "Воспріемниками были:|Викентій Лют-|невскій[?] съ Кароли-|ною[?] Людовика Лю-|тневскаго[?] супру-|гой."],
+   "data": "1906-01-15",
+   "data_aktu": "1906-01-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Zembicka", "", "", "", ""],
+    ["ojciec", "Szymon", "Zembicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Zembicka", "Lutniewska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Lutniewski", "", "", "", ""],
+    ["chrzestna", "Karolina", "Lutniewska", "", "", "żona Ludwika", ""]
+   ],
+   "uwagi": "Nazwisko Lutniewski/Lutniewska niepewne (możliwe też Luszniewski); imię chrzestnej niepewne. Końcówka nazwiska na marginesie niepewna. Papier uszkodzony (dziury) przy imieniu dziecka i na początku słowa „законныхъ”."
+  }
+ ],
+ "inne": ""
+}

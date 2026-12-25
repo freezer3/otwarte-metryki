@@ -1,0 +1,106 @@
+{
+ "strony": [33, 34],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "76",
+   "str": [33, 34],
+   "margines": "Гуменюкова[?]",
+   "kolumny": ["", "36", "21", "26"],
+   "tekst": ["Тысяча девятьсотъ шестого года|февраля двадцать шестого дня въ|Городокскомъ Римско Католическомъ|приходскомъ костелѣ окрещено ди-|тя по имени Станислава ксен-|дзомъ Эразмомъ Чачковскимъ на-|стоятелемъ онаго костела съ со-|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской воло-|сти Григорія и Маріянны изъ|Юрковскихъ[?] Гуменюковъ закон-|ныхъ супруговъ дочь родившая-|ся сего года и м-ца двадцать|перваго дня въ м. Кузьминѣ|сего прихода.", "Воспріемниками были|Михаилъ Войцехов-|скій съ Эмиліею Діо-|нисія Городыскаго[?]|супругой."],
+   "data": "1906-02-21",
+   "data_aktu": "1906-02-26",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Stanisława", "Gumeniuk", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Gumeniuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Gumeniuk", "Jurkowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Wojciechowski", "", "", "", ""],
+    ["chrzestna", "Emilia", "Horodyska", "", "", "żona Dionizego", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko panieńskie matki (Юрковскихъ) oraz nazwisko chrzestnej (Городыскаго); zapis nazwiska na marginesie niewyraźny."
+  },
+  {
+   "typ": "U",
+   "nr": "77",
+   "str": [33, 34],
+   "margines": "Коммндрчуковъ[?]",
+   "kolumny": ["", "37", "18", "26"],
+   "tekst": ["Тысяча девятьсотъ шестого года|февраля двадцать шестого дня|въ Городокскомъ Римско-Католиче-|скомъ приходскомъ костелѣ окрещено|дитя по имени Леонтина ксен-|дзомъ Эразмомъ Чачковскимъ на-|стоятелемъ онаго костела съ со-|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Іосифа и Франтишки изъ|Сивцовъ[?] Коммндрчуковъ[?] за-|конныхъ супруговъ дочь родив-|шаяся сего года и м-ца во-|семьнадцатаго дня въ м.|Городкѣ сего прихода.", "Воспріемниками были|Станиславъ Сивецъ[?]|съ Юзефою Сивцовою[?]|дѣвицою."],
+   "data": "1906-02-18",
+   "data_aktu": "1906-02-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Leontyna", "Komendarczuk[?]", "", "", "", ""],
+    ["ojciec", "Józef", "Komendarczuk[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Komendarczuk[?]", "Siwiec[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Siwiec[?]", "", "", "", ""],
+    ["chrzestna", "Józefa", "Siwiec[?]", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: środkowe litery nieczytelne (Komendarczuk, Kominiarczuk lub podobne). Niepewne także nazwisko panieńskie matki i chrzestnych (Siwiec)."
+  },
+  {
+   "typ": "U",
+   "nr": "78",
+   "str": [33, 34],
+   "margines": "Денесюковъ[?]",
+   "kolumny": ["", "38", "24", "26"],
+   "tekst": ["Тысяча девятьсотъ шестого года|февраля двадцать шестого дня въ|Городокскомъ Римско Католиче-|скомъ приходскомъ костелѣ окре-|щено дитя по имени Эмилія|ксендзомъ Эразмомъ Чачковскимъ|настоятелемъ онаго костела съ со-|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Андрея и Екатерины изъ|Гнаповъ[?] Денесюковъ закон-|ныхъ супруговъ дочь родивша-|яся сего года и м-ца двадцать|четвертаго дня въ с. Людви-|полѣ[?] сего прихода.", "Воспріемниками были|Станиславъ Бля-|харскій съ Екате-|риною Антона|Гнапа[?] супругой."],
+   "data": "1906-02-24",
+   "data_aktu": "1906-02-26",
+   "miejsce": "Ludwipol[?]",
+   "osoby": [
+    ["dziecko", "Emilia", "Denesiuk", "", "", "", ""],
+    ["ojciec", "Andrzej", "Denesiuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Denesiuk", "Gnap[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Blacharski", "", "", "", ""],
+    ["chrzestna", "Katarzyna", "Gnap[?]", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko panieńskie matki i nazwisko chrzestnej (Гнапъ, być może Гпапъ lub podobne) oraz nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "79",
+   "str": [33, 34],
+   "margines": "Замбицкихъ[?]",
+   "kolumny": ["41", "", "19", "26"],
+   "tekst": ["Тысяча девятьсотъ шестого года|февраля двадцать шестого дня въ|Городокскомъ Римско Католическомъ|приходскомъ костелѣ окрещено|дитя по имени Болеславъ|ксендзомъ Эразмомъ Чачковскимъ|настоятелемъ онаго костела съ|совершеніемъ всѣхъ обрядовъ таин[...]", "Крестьянъ Городокской волости|Петра и Екатерины изъ Загу-|ровскихъ[?] Зембицкихъ[?] закон-|ныхъ супруговъ сынъ родив-|шійся сего года и м-ца де-|вятнадцатаго дня въ м. Город-|кѣ сего прихода.", "Воспріемниками были|Марцель[?] Баранъ|съ Юліею Стани-|слава Загуровскаго[?]|супругой."],
+   "data": "1906-02-19",
+   "data_aktu": "1906-02-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Zembicki[?]", "", "", "", ""],
+    ["ojciec", "Piotr", "Zembicki[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Zembicka[?]", "Zagórowska[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Marceli[?]", "Baran", "", "", "", ""],
+    ["chrzestna", "Julia", "Zagórowska[?]", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie odczytane jako Замбицкихъ, w kolumnie rodziców Зембицкихъ (pierwsze litery poprawiane). Niepewne także nazwisko panieńskie matki i chrzestnej (Zagórowska lub Zazurowska). Koniec tekstu o chrzcie uszkodzony przez dziurę w papierze."
+  },
+  {
+   "typ": "U",
+   "nr": "80",
+   "str": [33, 34],
+   "margines": "Перцовъ[?]",
+   "kolumny": ["", "39", "24", "26"],
+   "tekst": ["Тысяча девятьсотъ шестого года|февраля двадцать шестого дня въ|Городокскомъ Римско Католиче-|скомъ приходскомъ костелѣ окре-|щено дитя по имени Брони-[?]|слава ксендзомъ Эразмомъ Чач-|ковскимъ настоятелемъ онаго|костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Городокской волости|Викентія и Анны изъ Боро-|вскихъ[?] Перцовъ законныхъ|супруговъ дочь родившаяся|сего года и м-ца двадцать|четвертаго дня въ с. Бебри-[?]|ковцахъ[?] сего прихода.", "Воспріемниками были|Иванъ Перецъ съ|Юзефою Матвѣя|Перца супругой."],
+   "data": "1906-02-24",
+   "data_aktu": "1906-02-26",
+   "miejsce": "Bebrykowce[?]",
+   "osoby": [
+    ["dziecko", "Bronisława[?]", "Perec", "", "", "", ""],
+    ["ojciec", "Wincenty", "Perec", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Perec", "Borowska[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Perec", "", "", "", ""],
+    ["chrzestna", "Józefa", "Perec", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Imię dziecka częściowo uszkodzone przez dziurę w papierze (Брон...слава). Niepewny odczyt nazwiska panieńskiego matki i nazwy wsi."
+  }
+ ],
+ "inne": ""
+}

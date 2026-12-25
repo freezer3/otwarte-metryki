@@ -1,0 +1,106 @@
+{
+ "strony": [67, 68],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "161",
+   "str": [67, 68],
+   "margines": "Грецкихъ.",
+   "kolumny": ["", "82.", "2.", "8. Мая."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Мая восьмого дня въ Городокскомъ|Римско Католическомъ Приход-|скомъ костелѣ окрещено дитя по|имени Станислава Ксендзомъ|Эразмомъ Чачковскимъ настояте-|лемъ оного костела съ соверше-|ніемъ всѣхъ обрядовъ таинства", "Дворянъ Антона Григорь-[?]|ева и Юзефы изъ Окуль-[?]|скихъ Грецкихъ законныхъ|супруговъ дочь родившаяся|сего года и м-ца второго|дня въ с. Кременной сего|прихода.", "Воспріемниками были:|Николай Машин-[?]|скій съ Эмиліею|Лазаря Винар-|скаго супругой.", ""],
+   "data": "1906-05-02",
+   "data_aktu": "1906-05-08",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Stanisława", "Grecka", "", "", "", ""],
+    ["ojciec", "Antoni", "Grecki", "", "", "szlachcic, syn Grzegorza", ""],
+    ["matka", "Józefa", "Grecka", "Okulska", "", "szlachcianka", ""],
+    ["chrzestny", "Mikołaj", "Maszyński", "", "", "", ""],
+    ["chrzestna", "Emilia", "Winarska", "", "", "żona Łazarza", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: patronimik ojca (Григорьева), nazwisko panieńskie matki (Окульскихъ, możliwe też Скульскихъ) i nazwisko chrzestnego (Машинскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "162",
+   "str": [67, 68],
+   "margines": "Билоусовъ.",
+   "kolumny": ["", "83.", "4.", "11. Мая."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Мая одинадцатаго дня въ Городок-|скомъ Римско Католическомъ При-|ходскомъ костелѣ окрещено дитя|по имени Адель Ксендзомъ Эраз-|момъ Чачковскимъ настоятелемъ|оного костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Кузьминской волости|Андрея и Анели изъ Ку-[?]|лиховъ[?] Билоусовъ закон-|ныхъ супруговъ дочь родив-|шаяся сего года и м-ца че-|твертаго дня въ с. Бебриков-[?]|цахъ сего прихода.", "Воспріемниками были|Казимиръ Колода[?]|съ Марцелиною|Николая Перца[?]|супругой.", ""],
+   "data": "1906-05-04",
+   "data_aktu": "1906-05-11",
+   "miejsce": "Bebrykowce",
+   "osoby": [
+    ["dziecko", "Adela", "Biłous", "", "", "", ""],
+    ["ojciec", "Andrzej", "Biłous", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Aniela", "Biłous", "Kulich", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kazimierz", "Kołoda", "", "", "", ""],
+    ["chrzestna", "Marcelina", "Perec", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem w kolumnach liczbowych: pod datami „17” i „24” (daty według nowego stylu) oraz „Выдано спр. о рожд. № 25 25/I 66г.” (wydano zaświadczenie o urodzeniu). Niepewne odczytanie: nazwisko panieńskie matki (Кулиховъ), nazwiska chrzestnych (Колода, Перца) i nazwa wsi (Бебриковцахъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "163",
+   "str": [67, 68],
+   "margines": "Антончуковъ.",
+   "kolumny": ["80.", "", "12.", "14."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Мая четырнадцатаго дня въ Го-|родокскомъ Римско Католическомъ|Приходскомъ костелѣ окрещено|дитя по имени Иванъ Ксен-|дзомъ Эразмомъ Чачковскимъ|настоятелемъ оного костела|съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Купинской волости|Каспара и Анели изъ Дроз-|довъ Антончуковъ закон-|ныхъ супруговъ сынъ родив-|шійся сего года и м-ца|двѣнадцатаго дня въ м. Ку-|пинѣ сего прихода.", "Воспріемниками были:|Францискъ Ан-|тончукъ съ Анелью|Радюковою[?] дѣви-|цею.", ""],
+   "data": "1906-05-12",
+   "data_aktu": "1906-05-14",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Jan", "Antończuk", "", "", "", ""],
+    ["ojciec", "Kasper", "Antończuk", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Aniela", "Antończuk", "Drozd", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Franciszek", "Antończuk", "", "", "", ""],
+    ["chrzestna", "Aniela", "Radiuk", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska chrzestnej (Радюковою)."
+  },
+  {
+   "typ": "U",
+   "nr": "164",
+   "str": [67, 68],
+   "margines": "Юзишиныхъ.[?]",
+   "kolumny": ["", "84.", "7.", "14."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Мая четырнадцатаго дня въ Го-|родокскомъ Римско Католиче-|скомъ Приходскомъ костелѣ|окрещено дитя по имени Анто-|нина Ксендзомъ Эразмомъ Чач-|ковскимъ настоятелемъ оного|костела съ совершеніемъ всѣхъ обрядовъ таин[...]", "Крестьянъ Городокской волости|Фомы[?] и Марьянны изъ Бо-|гуневичовъ[?] Юзишиныхъ[?]|законныхъ супруговъ дочь ро-|дившаяся сего года и м-ца|седьмого дня въ с. Патрин[?]|сего прихода.", "Воспріемниками были|Симонъ Сорокатый|съ Францискою|Луки Биленька-|го супругой.", ""],
+   "data": "1906-05-07",
+   "data_aktu": "1906-05-14",
+   "miejsce": "Patryn",
+   "osoby": [
+    ["dziecko", "Antonina", "Juzyszyn", "", "", "", ""],
+    ["ojciec", "Tomasz", "Juzyszyn", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Juzyszyn", "Boguniewicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Szymon", "Sorokaty", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Bileńka", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko rodziny (Юзишиныхъ, możliwe też Юрчишиныхъ lub podobne), imię ojca (Фомы), nazwisko panieńskie matki (Богуневичовъ) i nazwa wsi (Патрин). Koniec tekstu o chrzcie uszkodzony przez dziurę w karcie."
+  },
+  {
+   "typ": "U",
+   "nr": "165",
+   "str": [67, 68],
+   "margines": "Сокальскихъ.",
+   "kolumny": ["81.", "", "6.", "14."],
+   "tekst": ["Тысяча девятьсотъ шестого го-|да Мая четырнадцатаго дня|въ Городокскомъ Римско-Католи-|ческомъ приходскомъ костелѣ|окрещено дитя по имени Ив[...]|Ксендзомъ Эразмомъ Чачков-|скимъ настоятелемъ оного костела|съ совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Городокской волости|Фомы[?] и Петронели изъ|Рувинскихъ[?] Сокальскихъ|законныхъ супруговъ сынъ|родившійся сего года и м-ца|шестого дня въ м. Городкѣ|сего прихода.", "Воспріемниками были|Антонъ Рувин-[?]|скій съ Францис-|кою Ганков-[?]|скою.", ""],
+   "data": "1906-05-06",
+   "data_aktu": "1906-05-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Sokalski", "", "", "", ""],
+    ["ojciec", "Tomasz", "Sokalski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Petronela", "Sokalska", "Ruwińska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Ruwiński", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Gankowska", "", "", "", ""]
+   ],
+   "uwagi": "Imię dziecka uszkodzone przez dziurę w karcie: widoczne „Ив…”, zapewne Иванъ (Jan). Niepewne odczytanie: imię ojca (Фомы), nazwisko panieńskie matki i nazwisko chrzestnego (Рувинскій, możliwe też Рувинскій/Гувинскій), nazwisko chrzestnej (Ганковскою, możliwe też Панковскою)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [160, 161],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "391",
+   "str": [160, 161],
+   "margines": "Капюдовъ[?]",
+   "kolumny": ["", "184", "4 Декабря", "10 Декабря"],
+   "tekst": ["Тысяча девятьсотъ шестого|года Декабря десятаго дня въ Го-|родокскомъ Рк. приходскомъ ко-|стелѣ окрещено дитя по имени|Михалина Кс. Станиславомъ|Доманевскимъ викарнымъ она-|го костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Кузьминской воло-|сти Карла и Марцелины|изъ Милецкихъ[?] Капюдовъ[?]|зак. суп. дочь родившаяся сего|года и м-ца четвертаго дня|въ с. Бедриковцахъ.", "Воспріемниками были|Ѳома Червакъ[?] съ|Екатериною Фран-|циска Марчука|супругой."],
+   "data": "1906-12-04",
+   "data_aktu": "1906-12-10",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Michalina", "Kapiud", "", "", "", ""],
+    ["ojciec", "Karol", "Kapiud", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marcelina", "Kapiud", "Milecka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Tomasz", "Czerwak", "", "", "", ""],
+    ["chrzestna", "Katarzyna", "Marczuk", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka (Капюдовъ, na marginesie może Каньдовъ), nazwiska panieńskiego matki (Милецкихъ) i nazwiska chrzestnego (Червакъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "392",
+   "str": [160, 161],
+   "margines": "Козыровъ[?]",
+   "kolumny": ["208", "", "4 Декабря", "10 Декабря"],
+   "tekst": ["Тысяча девятьсотъ шестого го-|да Декабря десятаго дня въ Горо-|докскомъ Рк. приходскомъ костелѣ|окрещено дитя по имени Нико-|лай Кс. Станиславомъ Доманев-|скимъ викарнымъ онаго костела|съ совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Кузьминской волости|Луки и Анны изъ Соколь-|скихъ[?] Козыровъ[?] зак. суп. сынъ|родившійся сего года и м-ца|четвертаго дня въ м. Кузь-|минѣ.", "Воспріемниками были|Иванъ Мандзій съ|Марьянною Ѳомы|Ющишина[?] супру-|гой."],
+   "data": "1906-12-04",
+   "data_aktu": "1906-12-10",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Kozyr", "", "", "", ""],
+    ["ojciec", "Łukasz", "Kozyr", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Kozyr", "Sokolska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Mandzij", "", "", "", ""],
+    ["chrzestna", "Marianna", "Juszczyszyn", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka (Козыровъ, może Козьеровъ), nazwiska panieńskiego matki (Сокольскихъ) i nazwiska chrzestnej (Ющишина)."
+  },
+  {
+   "typ": "U",
+   "nr": "393",
+   "str": [160, 161],
+   "margines": "Рокошовъ[?]",
+   "kolumny": ["", "185", "5 Декабря", "10 Декабря"],
+   "tekst": ["Тысяча девятьсотъ шестого го-|да Декабря десятаго дня въ Горо-|докскомъ Рк. приходскомъ костелѣ|окрещено дитя по имени Марь-|янна Кс. Станиславомъ До-|маневскимъ викарнымъ онаго|костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Городокской волости|Карла и Людвики изъ Воро-|бьевъ[?] Рокошовъ[?] зак. суп. дочь|родившаяся сего года и м-ца|пятаго дня въ с. Папирни[?].", "Воспріемниками были:|Иванъ Мандзій съ|Марьянною Ѳомы|Ющишина[?] супру-|гой."],
+   "data": "1906-12-05",
+   "data_aktu": "1906-12-10",
+   "miejsce": "Papiernia",
+   "osoby": [
+    ["dziecko", "Marianna", "Rokosz", "", "", "", ""],
+    ["ojciec", "Karol", "Rokosz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Ludwika", "Rokosz", "Worobiej", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Mandzij", "", "", "", ""],
+    ["chrzestna", "Marianna", "Juszczyszyn", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka (Рокошовъ, może Рокомовъ), nazwiska panieńskiego matki (Воробьевъ), nazwiska chrzestnej (Ющишина) i miejsca urodzenia (Папирни)."
+  },
+  {
+   "typ": "U",
+   "nr": "394",
+   "str": [160, 161],
+   "margines": "Шапурскихъ[?]",
+   "kolumny": ["209", "", "6 Декабря", "10 Декабря"],
+   "tekst": ["Тысяча девятьсотъ шестого го-|да Декабря десятаго дня въ Горо-|докскомъ Рк. приходскомъ ко-|стелѣ окрещено дитя по име-|ни Николай Кс. Станиславомъ|Доманевскимъ викарнымъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Городокской волости|Ивана и Агнесы изъ Загур-|скихъ[?] Шапурскихъ[?] зак. суп.|сынъ родившійся сего года и|м-ца шестого дня въ м. Го-|родкѣ.", "Воспріемниками были:|Петръ[?] Мироква[?]|съ Марьянною Мат-|вѣя Котлярчука[?]|супругой."],
+   "data": "1906-12-06",
+   "data_aktu": "1906-12-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Szapurski", "", "", "", ""],
+    ["ojciec", "Jan", "Szapurski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Szapurska", "Zagórska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Mirokwa", "", "", "", ""],
+    ["chrzestna", "Marianna", "Kotlarczuk", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka (Шапурскихъ, może Шапирскихъ), nazwiska panieńskiego matki (Загурскихъ), imienia i nazwiska chrzestnego (Петръ Мироква) oraz nazwiska chrzestnej (Котлярчука). Dziura w papierze przy końcu wpisu."
+  },
+  {
+   "typ": "U",
+   "nr": "395",
+   "str": [160, 161],
+   "margines": "Височинскихъ",
+   "kolumny": ["210", "", "9 Декабря", "10 Декабря"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Декабря десятаго дня въ Городок-|скомъ Рк. приходскомъ костелѣ|окрещено дитя по имени Ста-|ниславъ Кс. Станиславомъ До-|маневскимъ викарнымъ онаго|костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Кузьминской воло-|сти Михаила и Юзефы изъ|Войтовичовъ Височинскихъ|зак. суп. сынъ родившійся|сего года и м-ца девятаго|дня въ м. Городкѣ.", "Воспріемниками были:|Антонъ Руджицкій[?]|съ Юліей Алексан-|дра Височинскаго|супругой."],
+   "data": "1906-12-09",
+   "data_aktu": "1906-12-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Wysoczyński", "", "", "", ""],
+    ["ojciec", "Michał", "Wysoczyński", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Józefa", "Wysoczyńska", "Wojtowicz", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Rudzicki", "", "", "", ""],
+    ["chrzestna", "Julia", "Wysoczyńska", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska chrzestnego (Руджицкій). Dziury w papierze, tekst nieznacznie uszkodzony."
+  }
+ ],
+ "inne": ""
+}

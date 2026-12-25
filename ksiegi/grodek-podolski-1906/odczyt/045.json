@@ -1,0 +1,106 @@
+{
+ "strony": [45, 46],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "106",
+   "str": [45, 46],
+   "margines": "Запаскій[?]",
+   "kolumny": ["52", "", "14", "19"],
+   "tekst": ["Тысяча девятьсотъ шестого|года марта девятнадцатаго|дня въ Городокскомъ Римско-Ка=|толическомъ приходскомъ костелѣ|окрещено дитя по имени Петръ|ксендзомъ Ксаверіемъ Березою|съ совершеніемъ всѣхъ обрядовъ|таинства.", "Дворянъ Подольской губ.|Михаила и Юліи изъ Под=|городецкихъ Запаскихъ[?] закон=|ныхъ супруговъ сынъ родив=|шійся сего года и м-ца четырнад|цатаго дня въ с. Яромирке[?]|сего прихода.", "Воспріемниками были:|Юліянъ Слободзянъ|съ Антониною Ми=|хаила Горвата|супругой."],
+   "data": "1906-03-14",
+   "data_aktu": "1906-03-19",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Piotr", "Zapaski", "", "", "", ""],
+    ["ojciec", "Michał", "Zapaski", "", "", "szlachcic", ""],
+    ["matka", "Julia", "Zapaska", "Podgorodecka", "", "szlachcianka", ""],
+    ["chrzestny", "Julian", "Słobodzian", "", "", "", ""],
+    ["chrzestna", "Antonina", "Horwat", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko Zapaski odczytane niepewnie (na marginesie i w kolumnie rodziców); możliwe Zaleski lub podobne. Nazwa wsi niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "107",
+   "str": [45, 46],
+   "margines": "Ярышевскій[?]",
+   "kolumny": ["53", "", "19", "20"],
+   "tekst": ["Тысяча девятьсотъ шестого|года марта двадцатаго дня|въ Городокскомъ Римско-Католи|ческомъ приходскомъ костелѣ|окрещено дитя по имени|Іосифъ ксендзомъ Ксаверіемъ|Березою съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Городокской волости|Петра и Анны изъ Драч=|ковскихъ[?] Ярышевскихъ[?] за=|конныхъ супруговъ сынъ ро=|дившійся сего года и м-ца|девятнадцатаго дня въ м.|Городкѣ сего прихода.", "Воспріемниками были:|Ѳома Жиловскій[?]|съ Марьянною Ивана|Собковича[?] супругой."],
+   "data": "1906-03-19",
+   "data_aktu": "1906-03-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Jaryszewski", "", "", "", ""],
+    ["ojciec", "Piotr", "Jaryszewski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Jaryszewska", "Draczkowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Tomasz", "Żyłowski", "", "", "", ""],
+    ["chrzestna", "Marianna", "Sobkowicz", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: Jaryszewski, Draczkowska, Żyłowski, Sobkowicz."
+  },
+  {
+   "typ": "U",
+   "nr": "108",
+   "str": [45, 46],
+   "margines": "Огродниковъ",
+   "kolumny": ["54", "", "21", "23"],
+   "tekst": ["Тысяча девятьсотъ шестого|года марта двадцать тре=|тьяго дня въ Городокскомъ|Римско-Католическомъ при=|ходскомъ костелѣ окрещено|дитя по имени Павелъ ксен=|дзомъ Ксаверіемъ Березою|съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Ѳеодора и Розаліи изъ Лен=|говъ[?] Огродниковъ законныхъ|супруговъ сынъ родившійся|сего года и м-ца двадцать|перваго дня въ м. Городкѣ|сего прихода.", "Воспріемниками были:|Антонъ Сагодинъ[?]|съ Юліею Антона|Слободзяна супру|гой."],
+   "data": "1906-03-21",
+   "data_aktu": "1906-03-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Paweł", "Ogrodnik", "", "", "", ""],
+    ["ojciec", "Teodor", "Ogrodnik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Ogrodnik", "Leng", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Sagodin", "", "", "", ""],
+    ["chrzestna", "Julia", "Słobodzian", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Leng) i nazwiska chrzestnego (Sagodin)."
+  },
+  {
+   "typ": "U",
+   "nr": "109",
+   "str": [45, 46],
+   "margines": "Радюковъ.",
+   "kolumny": ["", "55", "21", "23"],
+   "tekst": ["Тысяча девятьсотъ шестого|года марта двадцать тре=|тьяго дня въ Городокскомъ Рим|ско-Католическомъ приходскомъ|костелѣ окрещено дитя по|имени Адель ксендзомъ|Ксаверіемъ Березою съ совер=|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Городокской волости|Леона[?] и Розаліи изъ Марчу=|ковъ Радюковъ законныхъ|супруговъ дочь родившаяся|сего года и м-ца двадцать|перваго дня въ с. Новоселкѣ[?]|сего прихода.", "Воспріемниками были|Петръ Овсяръ[?] съ|Доминикою Ивана|Навойскаго[?] супру=|гой."],
+   "data": "1906-03-21",
+   "data_aktu": "1906-03-23",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Adela", "Radiuk", "", "", "", ""],
+    ["ojciec", "Leon", "Radiuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Radiuk", "Marczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Owsiar", "", "", "", ""],
+    ["chrzestna", "Dominika", "Nawojska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imię ojca (Leon), nazwiska chrzestnych (Owsiar, Nawojska), nazwa wsi. Ci sami chrzestni prawdopodobnie we wpisie 110."
+  },
+  {
+   "typ": "U",
+   "nr": "110",
+   "str": [45, 46],
+   "margines": "Шафранская[?]",
+   "kolumny": ["", "56", "21", "25"],
+   "tekst": ["Тысяча девятьсотъ шестого|года марта двадцать пятаго|дня въ Городокскомъ Римско-Ка=|толическомъ приходскомъ ко=|стелѣ окрещено дитя по име[?]|ни Вероника ксендзомъ|Ксаверіемъ Березою съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Городокской волости|Каспра[?] и Викторіи изъ|Внуковскихъ Шафранскихъ|законныхъ супруговъ дочь|родившаяся сего года и м-ца|двадцать перваго дня въ м. Город=|кѣ сего прихода.", "Воспріемниками были:|Петръ Овсяръ[?] съ|Доминикою Ивана|Навойскаго[?] супругой."],
+   "data": "1906-03-21",
+   "data_aktu": "1906-03-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Weronika", "Szafrańska", "", "", "", ""],
+    ["ojciec", "Kasper", "Szafrański", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Wiktoria", "Szafrańska", "Wnukowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Owsiar", "", "", "", ""],
+    ["chrzestna", "Dominika", "Nawojska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imię ojca (Kasper), nazwiska chrzestnych (Owsiar, Nawojska), końcówka nazwiska na marginesie. Karta uszkodzona (dziury przy krawędzi), ubytek w słowie „имени”."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [130, 131],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "316",
+   "str": [130, 131],
+   "margines": "Закурскихъ[?]",
+   "kolumny": ["", "150", "19. Сентября", "24."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Сентября двадцать четвертаго дня|въ Городокскомъ Рк. приходскомъ|костелѣ окрещено дитя по имени|Констанція[?] кс. Станиславомъ|Доманевскимъ викаріемъ онаго ко|стела съ совершеніемъ всѣхъ|обрядовъ таинства.–", "Крестьянъ Городокской воло|сти Францишка и Екатерины[?]|изъ Буковскихъ Закурскихъ|зак. суп. дочь родившаяся се-|го года и м-ца девятнадца|таго дня.–въ м. Городкѣ", "Воспріемниками были|Францискъ Мар-|ковскій съ Маріею[?]|ною Антона За-|курскаго супругой."],
+   "data": "1906-09-19",
+   "data_aktu": "1906-09-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Konstancja", "Zakurska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Zakurski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Zakurska", "Bukowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Markowski", "", "", "", ""],
+    ["chrzestna", "Marianna", "Zakurska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko Zakurski, imię dziecka (Konstancja), imię matki (Katarzyna) i imię chrzestnej (Marianna)."
+  },
+  {
+   "typ": "U",
+   "nr": "317",
+   "str": [130, 131],
+   "margines": "Венгриковъ[?]",
+   "kolumny": ["167", "", "19. Сентября.", "24."],
+   "tekst": ["Тысяча девятьсотъ шестого года|сентября двадцать четвертаго дня|въ Городокскомъ Рк. приходскомъ|костелѣ окрещено дитя по име-|ни Болеславъ[?] кс. Станисла|вомъ Доманевскимъ викаріемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Ярмолинецкой воло|сти Ивана и Марціянны[?] изъ|Биньковскихъ[?] Венгриковъ[?] зак.|суп. сынъ родившійся сего года|и м-ца девятнадцатаго дня|въ с. Жищинцахъ", "Воспріемниками были|Ѳома[?] Бурликъ[?] съ|Еленою[?] Куприяно[?]|вою.–"],
+   "data": "1906-09-19",
+   "data_aktu": "1906-09-24",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Bolesław", "Wengrik", "", "", "", ""],
+    ["ojciec", "Jan", "Wengrik", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Marcjanna", "Wengrik", "Bińkowska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Tomasz", "Burlik", "", "", "", ""],
+    ["chrzestna", "Helena", "Kuprianowa", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko dziecka i rodziców (Wengrik), imię dziecka (Bolesław), imię i nazwisko panieńskie matki (Marcjanna Bińkowska) oraz imiona i nazwiska obojga chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "318",
+   "str": [130, 131],
+   "margines": "Фирматовъ[?]",
+   "kolumny": ["168", "", "13 Сентября.", "24."],
+   "tekst": ["Тысяча девятьсотъ шестого года|сентября двадцать четвертаго дня|въ Городокскомъ Рк. приходскомъ ко-|стелѣ окрещено дитя по имени|Брониславъ кс. Станиславомъ|Доманевскимъ викаріемъ онаго ко-|стела съ совершеніемъ всѣхъ обря-|довъ таинства.–", "Крестьянъ Ярмолинецкой воло-|сти Ивана и Францишки|изъ Трошбовъ[?] Фирмато-[?]|ровъ[?] зак. суп. сынъ родившій-|ся сего года и м-ца тринад|цатаго дня въ с. Жищин-|цахъ.–", "Воспріемниками были|Матвѣй Мостовой[?]|съ Марціянною[?] Стани|слава Фирматора[?]|супругой."],
+   "data": "1906-09-13",
+   "data_aktu": "1906-09-24",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Firmator", "", "", "", ""],
+    ["ojciec", "Jan", "Firmator", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Franciszka", "Firmator", "Troszb", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Mateusz", "Mostowy", "", "", "", ""],
+    ["chrzestna", "Marcjanna", "Firmator", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie jakby Фирматовъ, w rubryce rodziców Фирматоровъ, u chrzestnej Фирматора. Niepewne także nazwisko panieńskie matki (Troszb), nazwisko chrzestnego (Mostowy) i imię chrzestnej (Marcjanna)."
+  },
+  {
+   "typ": "U",
+   "nr": "319",
+   "str": [130, 131],
+   "margines": "Бенскихъ[?]",
+   "kolumny": ["169.", "", "17. Сентября", "24"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Сентября двадцать четвертаго дня|въ Городокскомъ Рк. приходскомъ ко-|стелѣ окрещено дитя по имени|Станиславъ кс. Станиславомъ|Доманевскимъ викаріемъ онаго ко|стела съ совершеніемъ всѣхъ обря|довъ таинства", "Крестьянъ Кузьминской волости|Ивана и Анны изъ Радюковъ|Бенскихъ[?] зак. суп. сынъ родив|шійся сего года и м-ца сем|надцатаго дня въ с. Новосел-|кѣ.", "Воспріемниками были|Иванъ Радюкъ съ Ана-|стасіей[?] Николая|Гитона[?] супругой."],
+   "data": "1906-09-17",
+   "data_aktu": "1906-09-24",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Benski", "", "", "", ""],
+    ["ojciec", "Jan", "Benski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Benska", "Radiuk", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Radiuk", "", "", "", ""],
+    ["chrzestna", "Anastazja", "Giton", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko Benski (możliwe też Belski) oraz imię i nazwisko chrzestnej (Anastazja Giton)."
+  },
+  {
+   "typ": "U",
+   "nr": "320",
+   "str": [130, 131],
+   "margines": "Радюковъ",
+   "kolumny": ["170.", "", "18 Сентября", "24."],
+   "tekst": ["Тысяча девятьсотъ шестого|года сентября двадцать четверта|го дня въ Городокскомъ Рк. приход-|скомъ костелѣ окрещено дитя|по имени Станиславъ кс. Ста|ниславомъ Доманевскимъ ви|каріемъ онаго костела съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской воло|сти Василія и Францишки|изъ Бенскихъ[?] Радюковъ зак.|суп. сынъ родившійся сего|года и м-ца восемнад-|цатаго дня въ с. Новосел-|кѣ.–", "Воспріемниками были:|Каетанъ[?] Бен-[?]|скій съ Розаліею[?]|Василія Радюка|супругой.–"],
+   "data": "1906-09-18",
+   "data_aktu": "1906-09-24",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Radiuk", "", "", "", ""],
+    ["ojciec", "Bazyli", "Radiuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Radiuk", "Benska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kajetan", "Benski", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Radiuk", "", "", "żona Bazylego", ""]
+   ],
+   "uwagi": "Karta przedziurawiona przy tym wpisie, pojedyncze litery uszkodzone. Niepewne odczytanie: nazwisko Benski (możliwe też Belski), imiona chrzestnych (Kajetan, Rozalia)."
+  }
+ ],
+ "inne": ""
+}

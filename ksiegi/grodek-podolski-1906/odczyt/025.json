@@ -1,0 +1,106 @@
+{
+ "strony": [25, 26],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "56",
+   "str": [25, 26],
+   "margines": "Лисніовскихъ[?]",
+   "kolumny": ["30.", "", "9.", "10."],
+   "tekst": ["Тысяча девятьсотъ шестого года|февраля десятаго дня въ Городок-|скомъ Римско-Католическомъ костелѣ|окрещено дитя по имени Иванъ ксен-|дзомъ Эразмомъ Чачковскимъ настоя-|ятелемъ онаго костела съ соверше-|ніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Кузьминской воло-|сти Петра и Терезы изъ Го-|родыскихъ[?] Лисніовскихъ[?] закон-|ныхъ супруговъ сынъ родившійся|сего года и м-ца девятаго дня|въ Кузьминской Слободкѣ сего при-|хода.", "Воспріемниками были:|Иванъ Чайковскій съ|Каролиною Ивана|Садновскаго[?] супру-|гой."],
+   "data": "1906-02-09",
+   "data_aktu": "1906-02-10",
+   "miejsce": "Słobódka Kuźmińska",
+   "osoby": [
+    ["dziecko", "Jan", "Lisniowski", "", "", "", ""],
+    ["ojciec", "Piotr", "Lisniowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Teresa", "Lisniowska", "Gorodyska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Czajkowski", "", "", "", ""],
+    ["chrzestna", "Karolina", "Sadnowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: dziecka (Lisniowski), panieńskiego matki (Gorodyska) i chrzestnej (Sadnowska, być może Sarnowska)."
+  },
+  {
+   "typ": "U",
+   "nr": "57",
+   "str": [25, 26],
+   "margines": "Квасневскихъ",
+   "kolumny": ["", "27.", "11.", "12."],
+   "tekst": ["Тысяча девятьсотъ шестого года|февраля двѣнадцатаго дня въ Горо-|докскомъ Римско-Католическомъ ко-|стелѣ окрещено дитя по имени Эми-|лія[?] ксендзомъ Эразмомъ Чачковскимъ|настоятелемъ онаго костела съ совер-|шеніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Городокской волости|Викентія и Розаліи изъ Кур-|ковъ[?] Квасневскихъ законныхъ|супруговъ дочь родившаяся сего|года и м-ца одинадцатаго дня|въ м. Городкѣ сего прихода.", "Воспріемниками были:|Францискъ Мель-|ничукъ съ Розаліею|Люшневскою[?] вдовою."],
+   "data": "1906-02-11",
+   "data_aktu": "1906-02-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Emilia", "Kwasniewska", "", "", "", ""],
+    ["ojciec", "Wincenty", "Kwasniewski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Kwasniewska", "Kurek", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Melniczuk", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Luszniewska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Niepewny odczyt imienia dziecka (Emilia), nazwiska panieńskiego matki (z Kurków: Kurek lub Kurka) i nazwiska chrzestnej (Luszniewska)."
+  },
+  {
+   "typ": "U",
+   "nr": "58",
+   "str": [25, 26],
+   "margines": "Гвоздякевичовъ[?]",
+   "kolumny": ["", "28.", "8.", "12."],
+   "tekst": ["Тысяча девятьсотъ шестого года|февраля двѣнадцатаго дня въ Горо-|докскомъ Римско-Католическомъ при-|ходскомъ костелѣ окрещено дитя|по имени Сусанна ксендзомъ|Эразмомъ Чачковскимъ настоя-|телемъ онаго костела съ соверше-|ніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Городокской волости|Михаила и Юзефы изъ Рогуж-|скихъ[?] Гвоздякевичовъ[?] закон-|ныхъ супруговъ дочь родившаяся|сего года и м-ца восьмого дня|въ с. Яромиркѣ сего прихода.", "Воспріемниками были:|Францискъ Мель-|ничукъ съ Антони-|ною Якова Мельни-|чука супругой."],
+   "data": "1906-02-08",
+   "data_aktu": "1906-02-12",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Zuzanna", "Gwozdiakiewicz", "", "", "", ""],
+    ["ojciec", "Michał", "Gwozdiakiewicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Gwozdiakiewicz", "Roguska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Melniczuk", "", "", "", ""],
+    ["chrzestna", "Antonina", "Melniczuk", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Gwozdiakiewicz) oraz nazwiska panieńskiego matki (Roguska lub Rogużska; koniec wiersza niewyraźny)."
+  },
+  {
+   "typ": "U",
+   "nr": "59",
+   "str": [25, 26],
+   "margines": "Сулевскихъ.",
+   "kolumny": ["31.", "", "8.", "12."],
+   "tekst": ["Тысяча девятьсотъ шестого года|февраля двѣнадцатаго дня въ Го-|родокскомъ Римско-Католическомъ|приходскомъ костелѣ окрещено ди-|тя по имени Іосифъ ксендзомъ|Эразмомъ Чачковскимъ настояте-|лемъ онаго костела съ соверше-|ніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Городокской воло-|сти Ивана и Юліи изъ Яры-|шевскихъ[?] Сулевскихъ закон-|ныхъ супруговъ сынъ родив-|шійся сего года и м-ца вось-|мого дня въ м. Городкѣ сего|прихода.", "Воспріемниками были|Иванъ Загурскій|съ Антониною Су-|левскою дѣвицей"],
+   "data": "1906-02-08",
+   "data_aktu": "1906-02-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Sulewski", "", "", "", ""],
+    ["ojciec", "Jan", "Sulewski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Sulewska", "Jaryszewska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Zagurski", "", "", "", ""],
+    ["chrzestna", "Antonina", "Sulewska", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Jaryszewska)."
+  },
+  {
+   "typ": "U",
+   "nr": "60",
+   "str": [25, 26],
+   "margines": "Атамановъ.",
+   "kolumny": ["32.", "", "7.", "12."],
+   "tekst": ["Тысяча девятьсотъ шестого года|февраля двѣнадцатаго дня въ|Городокскомъ Римско-Католиче-|скомъ приходскомъ костелѣ|окрещено дитя по имени|Антонъ ксендзомъ Эраз-|момъ Чачковскимъ насто-|ятелемъ онаго костела съ|совершеніемъ всѣхъ обрядовъ та-|инства.", "Крестьянъ Кузьминской воло-|сти Евстафія[?] и Розаліи изъ|Мацюровъ[?] Атамановъ|законныхъ супруговъ сынъ|родившійся сего года и м-ца|седьмого дня въ с. Новосел-|кѣ сего прихода.", "Воспріемниками были|Иванъ Радюкъ[?] съ|Магдаленою Ан-|тона Бѣлска-|го[?] супругой."],
+   "data": "1906-02-07",
+   "data_aktu": "1906-02-12",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Antoni", "Ataman", "", "", "", ""],
+    ["ojciec", "Eustachy", "Ataman", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Ataman", "Maciura", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Radiuk", "", "", "", ""],
+    ["chrzestna", "Magdalena", "Bielska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Karta przedziurawiona, uszkodzone pojedyncze litery. Niepewny odczyt imienia ojca (Eustachy), nazwiska panieńskiego matki (z Maciurów: Maciura lub Maciur) oraz nazwisk chrzestnych (Radiuk, Bielska)."
+  }
+ ],
+ "inne": ""
+}
