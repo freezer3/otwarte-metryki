@@ -1,0 +1,99 @@
+{
+ "strony": [174, 175],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "57",
+   "str": [174],
+   "margines": "Загурскихъ",
+   "kolumny": ["9."],
+   "tekst": ["…сотъ трина-|надцатаго … Іюня|девятаго|… Городокскомъ|… Ксендзъ|Антоній Словиковскій[?]|викарный онаго Костела|… 19го|… 26го мая …|2го Іюня …|… года …", "Крестьянъ Людвика|Загурскаго холоста|двадцати трехъ лѣтъ|съ Гоноратою Плюта[?]|дѣвицею восемнадцати|лѣтъ, обоихъ изъ м. Го-|родка сего Костела|…", "Казиміра и Марі-|анны изъ Газонец-[?]|кихъ[?] Загурскихъ|… Ивана и|Юліи изъ Слободзяновъ|Плютовъ[?]|…|Казиміра Грин-[?]|вилюка[?] Ивана|Свитана[?]|…"],
+   "data": "1913-06-09",
+   "data_aktu": "1913-06-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Ludwik", "Zagórski", "", "23 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Honorata", "Pluta", "", "18 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Kazimierz", "Zagórski", "", "", "", ""],
+    ["matka pana młodego", "Marianna", "Zagórska", "Gazonecka", "", "", ""],
+    ["ojciec panny młodej", "Jan", "Pluta", "", "", "", ""],
+    ["matka panny młodej", "Julia", "Pluta", "Słobodzian", "", "", ""],
+    ["świadek", "Kazimierz", "Grynwiluk", "", "", "", ""],
+    ["świadek", "Jan", "Switan", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panny młodej (Pluta), nazwisko panieńskie matki pana młodego (Gazonecka), nazwiska świadków (Grynwiluk, Switan) oraz nazwisko wikarego (Словиковскій)."
+  },
+  {
+   "typ": "M",
+   "nr": "58",
+   "str": [174],
+   "margines": "Солодковски.",
+   "kolumny": ["19"],
+   "tekst": ["…сотъ трина-|надцатаго … Іюня|девятнадцатаго|… Городокскомъ|… Ксендзъ|Антоній Словиковскій[?]|викарный онаго Костела|… 2го|… 3го …|9го Іюня …|… года …", "Крестьянъ Бронисла-|ва Солодковскаго холо-|ста двадцати трехъ[?]|лѣтъ съ Домицеліею|Кошачковою[?] дѣвицею|двадцати лѣтъ обоихъ|изъ м. Городка сего Ко-|стела|…", "Мартина и Евы|изъ Сокальскихъ[?] Солод-|ковскихъ …|… Ивана и|Юзефы изъ Овсяковъ[?]|Кошачковъ[?]|…|Антонія Со-|кальскаго[?] Доми-|ника Мисьвскаго[?]|…"],
+   "data": "1913-06-19",
+   "data_aktu": "1913-06-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Bronisław", "Sołodkowski", "", "23 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Domicela", "Koszaczek", "", "20 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Marcin", "Sołodkowski", "", "", "", ""],
+    ["matka pana młodego", "Ewa", "Sołodkowska", "Sokalska", "", "", ""],
+    ["ojciec panny młodej", "Jan", "Koszaczek", "", "", "", ""],
+    ["matka panny młodej", "Józefa", "Koszaczek", "Owsiak", "", "", ""],
+    ["świadek", "Antoni", "Sokalski", "", "", "", ""],
+    ["świadek", "Dominik", "Miśwski", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panny młodej (Koszaczek), nazwiska panieńskie matek (Sokalska, Owsiak), nazwiska świadków (Sokalski, Miśwski) oraz wiek pana młodego. Data drugiej zapowiedzi zapisana jako 3 czerwca."
+  },
+  {
+   "typ": "M",
+   "nr": "59",
+   "str": [175],
+   "margines": "Внуковскихъ",
+   "kolumny": ["19"],
+   "tekst": ["…сотъ трина-|надцатаго … Іюня|девятнадцатаго|… Городокскомъ|… Ксендзъ|Антоній Словиковскій[?] ви-|карный онаго Костела|… 26 мая|… 2го …|9го Іюня …|… года …", "Крестьянъ Тита Вну-|ковскаго вдовца шести-|десяти лѣтъ изъ с. Ле-[?]|двитыя[?] съ Гоноратою|изъ Островскихъ Зали-[?]|повою[?] вдовою ше-|стидесяти лѣтъ изъ м.|Городка обоихъ сего Костела|…", "Іосифа и Маріанны|изъ Островскихъ Внуков-|скихъ …|… Доминика|и Маріи изъ Гвоздов-[?]|скихъ Островскихъ|…|Шимона Зелинс-[?]|каго Петра Гуза-[?]|люка[?]|…"],
+   "data": "1913-06-19",
+   "data_aktu": "1913-06-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Tytus", "Wnukowski", "", "60 lat", "włościanin, wdowiec", ""],
+    ["panna młoda", "Honorata", "Zalipa", "Ostrowska", "60 lat", "włościanka, wdowa", "Gródek"],
+    ["ojciec pana młodego", "Józef", "Wnukowski", "", "", "", ""],
+    ["matka pana młodego", "Marianna", "Wnukowska", "Ostrowska", "", "", ""],
+    ["ojciec panny młodej", "Dominik", "Ostrowski", "", "", "", ""],
+    ["matka panny młodej", "Maria", "Ostrowska", "Gwozdowska", "", "", ""],
+    ["świadek", "Szymon", "Zieliński", "", "", "", ""],
+    ["świadek", "Piotr", "Guzaluk", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczyty: wieś pana młodego (Ледвитыя?), nazwisko panny młodej po pierwszym mężu (Zalipa), nazwisko panieńskie jej matki (Gwozdowska), nazwiska świadków (Zieliński, Guzaluk)."
+  },
+  {
+   "typ": "M",
+   "nr": "60",
+   "str": [175],
+   "margines": "Шейнеровъ",
+   "kolumny": ["23."],
+   "tekst": ["…сотъ трина-|надцатаго … Іюня|двадцать третьяго|… Городокскомъ|… Ксендзъ|Антоній Словиковскій[?]|викарный онаго Костела|… 2го|… 9го …|16го Іюня …|… года …", "Крестьянъ Михаила|Шейнера холоста двад-|цати семи лѣтъ съ Фран-|цишкою Паньковою[?]|дѣвицею двадцати лѣтъ|обоихъ изъ м. Городка|сего Костела|…", "Маурикія и Камиллы[?]|изъ Гулавскихъ[?] Шей-|неровъ …|… Франца|и Юліи изъ Витковъ[?]|Паньковъ[?]|…|Іосифа Колиды[?]|Франца Грабов-|скаго|…"],
+   "data": "1913-06-23",
+   "data_aktu": "1913-06-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Michał", "Szejner", "", "27 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Franciszka", "Pańków", "", "20 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Maurycy", "Szejner", "", "", "", ""],
+    ["matka pana młodego", "Kamila", "Szejner", "Gulawska", "", "", ""],
+    ["ojciec panny młodej", "Franciszek", "Pańków", "", "", "", ""],
+    ["matka panny młodej", "Julia", "Pańków", "Witek", "", "", ""],
+    ["świadek", "Józef", "Kolida", "", "", "", ""],
+    ["świadek", "Franciszek", "Grabowski", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panny młodej (Pańków), imię i nazwisko panieńskie matki pana młodego (Kamila Gulawska), nazwisko panieńskie matki panny młodej (Witek), nazwisko świadka (Kolida)."
+  }
+ ],
+ "inne": ""
+}

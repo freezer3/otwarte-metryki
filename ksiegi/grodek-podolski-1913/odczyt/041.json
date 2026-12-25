@@ -1,0 +1,106 @@
+{
+ "strony": [41, 42],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "91",
+   "str": [41, 42],
+   "margines": "Жуковская",
+   "kolumny": ["", "40", "14", "19"],
+   "tekst": ["Тысяча девятьсот тринадцатого года марта де-|вятнадцатого дня, въ Городокскомъ Римско Католи-|ческомъ приходскомъ Костелѣ окрещено дитя|по имени Геновефа, Ксендзомъ Антоніемъ|Словиковскимъ викарнымъ онаго Костела|съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости, Карла|Каэтанова и Малгоржаты рожден-|ной Свидерской Жуковскихъ закон-|ныхъ супруговъ дочь, родившаяся сего|года и м-ца четырнадцатого дня,|въ м. Кузьминѣ Городокскаго Прихода", "Воспріемниками были:|Иванъ Жуковскій съ Ми-|халиною Викентія Жу-|ковскаго супругою"],
+   "data": "1913-03-14",
+   "data_aktu": "1913-03-19",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Genowefa", "Żukowska", "", "", "", ""],
+    ["ojciec", "Karol", "Żukowski", "", "", "włościanin, syn Kajetana", "gmina Kuźmin"],
+    ["matka", "Małgorzata", "Żukowska", "Świderska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Żukowski", "", "", "", ""],
+    ["chrzestna", "Michalina", "Żukowska", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "92",
+   "str": [41, 42],
+   "margines": "Сырота[?]",
+   "kolumny": ["", "41", "17", "24"],
+   "tekst": ["Тысяча девятьсот тринадцатого года марта|двадцать четвертаго дня, въ Городокскомъ|Римско Католическомъ приходскомъ Костелѣ|окрещено дитя по имени Маріянна, Ксен-|дзомъ Антоніемъ Словиковскимъ викар-|нымъ онаго Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Ярмолинской волости,|Антона Станиславова и Антонины|рожденной Шулевской[?] Сыротовъ[?]|законныхъ супруговъ дочь, родившаяся|сего года и м-ца семнадцатого дня, въ|с. Жищинцахъ Городокскаго Прихода", "Воспріемниками были:|Францъ Зиньковскій съ|Юзефою Павла Піотров-|скаго супругою"],
+   "data": "1913-03-17",
+   "data_aktu": "1913-03-24",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Marianna", "Syrota", "", "", "", ""],
+    ["ojciec", "Antoni", "Syrota", "", "", "włościanin, syn Stanisława", "gmina Jarmolińce"],
+    ["matka", "Antonina", "Syrota", "Szulewska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Franciszek", "Zińkowski", "", "", "", ""],
+    ["chrzestna", "Józefa", "Piotrowska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny (Syrota, możliwe Skrota lub Sirota) oraz nazwiska panieńskiego matki (Szulewska)."
+  },
+  {
+   "typ": "U",
+   "nr": "93",
+   "str": [41, 42],
+   "margines": "Дыхова[?]",
+   "kolumny": ["", "42", "15", "24"],
+   "tekst": ["Тысяча девятьсот тринадцатого года марта двад-|цать четвертаго дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ окрещено|дитя по имени Михалина, Ксендзомъ Іосифомъ|Садовскимъ Настоятелемъ онаго Костела съ|совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Ярмолинецкой волости,|Николая Варфоломеева и Маріянны|рожденной Летовой[?] Дыховъ[?] за-|конныхъ супруговъ дочь родившаяся се-|го года и м-ца пятнадцатого дня, въ|с. Жищинцахъ Городокскаго Прихода", "Воспріемниками были:|Андрей Яцышинъ[?] съ|Юліею Ивана Вальчука[?]|супругою"],
+   "data": "1913-03-15",
+   "data_aktu": "1913-03-24",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Michalina", "Dych", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Dych", "", "", "włościanin, syn Bartłomieja", "gmina Jarmolińce"],
+    ["matka", "Marianna", "Dych", "Letowa", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Andrzej", "Jacyszyn", "", "", "", ""],
+    ["chrzestna", "Julia", "Walczuk", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: rodziny (Dych), panieńskiego matki (Letowa, możliwe Let lub Leta) i chrzestnych (Jacyszyn, Walczuk)."
+  },
+  {
+   "typ": "U",
+   "nr": "94",
+   "str": [41, 42],
+   "margines": "Тромба[?]",
+   "kolumny": ["52", "", "20", "24"],
+   "tekst": ["Тысяча девятьсот тринадцатого года марта двад-|цать четвертаго дня, въ Городокскомъ Римско Ка-|толическомъ приходскомъ Костелѣ окрещенъ мла-|денецъ по имени Лонгинъ, Ксендзомъ Іоси-|фомъ Садовскимъ Настоятелемъ онаго Ко-|стела, съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Ярмолинецкой волости, Але-|ксандра Матвѣева и Юзефы рожденной|Вальчиковой[?] Тромбовъ[?] законныхъ су-|пруговъ сынъ, родившійся сего года и м-ца|двадцатого дня, въ с. Жищинцахъ Горо-|докскаго Прихода", "Воспріемниками были:|Іосифъ Бендеревичъ[?]|съ Анною Викентія Бен-|деревича[?] супругою"],
+   "data": "1913-03-20",
+   "data_aktu": "1913-03-24",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Longin", "Tromba", "", "", "", ""],
+    ["ojciec", "Aleksander", "Tromba", "", "", "włościanin, syn Mateusza", "gmina Jarmolińce"],
+    ["matka", "Józefa", "Tromba", "Walczik", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Józef", "Benderewicz", "", "", "", ""],
+    ["chrzestna", "Anna", "Benderewicz", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: rodziny (Tromba), panieńskiego matki (Вальчиковой, możliwe Вальчуковой) i chrzestnych (Benderewicz). Plama na słowie z datą urodzenia; dzień potwierdza kolumna liczbowa."
+  },
+  {
+   "typ": "U",
+   "nr": "95",
+   "str": [41, 42],
+   "margines": "Мазурова",
+   "kolumny": ["", "43", "24", "24"],
+   "tekst": ["Тысяча девятьсот тринадцатого года марта двад-|цать четвертаго дня, въ Городокскомъ Римско Ка-|толическомъ приходскомъ Костелѣ окрещено|дитя по имени Каролина, Ксендзомъ Іо-|сифомъ Садовскимъ Настоятелемъ онаго Ко-|стела, съ совершеніемъ всѣхъ обрядовъ Та-|инства", "Крестьянъ Купинской[?] волости, Іосифа|Антонова и Анны рожденной Огродни-|ковой[?] Мазуровъ законныхъ супруговъ|дочь родившаяся сего года и м-ца двад-|цать четвертаго дня, въ с. Завадин-|цахъ Городокскаго Прихода", "Воспріемниками были:|Иванъ Огродникъ съ Ма-|ріянною Ковальчуковою[?]"],
+   "data": "1913-03-24",
+   "data_aktu": "1913-03-24",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Karolina", "Mazur", "", "", "", ""],
+    ["ojciec", "Józef", "Mazur", "", "", "włościanin, syn Antoniego", "gmina Kupin"],
+    ["matka", "Anna", "Mazur", "Ogrodnik", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Jan", "Ogrodnik", "", "", "", ""],
+    ["chrzestna", "Marianna", "Kowalczuk", "", "", "", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem w kolumnach liczbowych: «Выдано | спр. о рожд.[?] №1001[?] | 12 XI-68 г.[?]»; pod datą urodzenia dopisane «13 | ~~24~~[?] | 7 IV» (zapewne przeliczenie na nowy styl). Imię Каролина i nazwisko Огродни- podkreślone. Końcówka nazwiska panieńskiego matki zatarta; niepewny odczyt nazwy gminy (Kupin) i nazwiska chrzestnej (Kowalczuk)."
+  }
+ ],
+ "inne": ""
+}

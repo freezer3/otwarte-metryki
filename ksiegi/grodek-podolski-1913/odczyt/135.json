@@ -1,0 +1,106 @@
+{
+ "strony": [135, 136],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "326",
+   "str": [135, 136],
+   "margines": "Сатурская[?]",
+   "kolumny": ["", "156", "1", "8"],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года декабря|восьмого дня, въ Городокскомъ Римско Католиче|скомъ приходскомъ Костелѣ окрещено дитя|по имени Эмилія[?], Ксендзомъ Іосифомъ|Садовскимъ Настоятелемъ онаго Косте|ла съ совершеніемъ всѣхъ обрядовъ Та|инства", "Крестьянъ Городокской волости, Іосифа|Варфоломеева и Каролины рожден|ной Лысаковской[?] Сатурскихъ[?]|законныхъ супруговъ дочь, родившая|ся сего года и мѣсяца перваго дня, въ с.|Людвиполѣ[?] Городокскаго Прихода", "Воспріемниками были|Антоній Личкаровскій[?]|съ Петрунеліею Юліана|Доброгорскаго супругою"],
+   "data": "1913-12-01",
+   "data_aktu": "1913-12-08",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Emilia", "Saturska", "", "", "", ""],
+    ["ojciec", "Józef", "Saturski", "", "", "włościanin, syn Bartłomieja", "gmina Gródek"],
+    ["matka", "Karolina", "Saturska", "Łysakowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Liczkarowski", "", "", "", ""],
+    ["chrzestna", "Petronela", "Dobrogorska", "", "", "żona Juliana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko Saturski/Saturska (margines i kolumna rodziców), nazwisko panieńskie matki Łysakowska, nazwisko chrzestnego Liczkarowski, imię dziecka Emilia, nazwa wsi Ludwipol."
+  },
+  {
+   "typ": "U",
+   "nr": "327",
+   "str": [135, 136],
+   "margines": "Новосельскій",
+   "kolumny": ["", "157", "3", "8"],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года декабря|восьмого дня, въ Городокскомъ Римско Католиче|скомъ приходскомъ Костелѣ окрещено дитя|по имени Антонина, Ксендзомъ Іосифомъ|Садовскимъ Настоятелемъ онаго Костела|съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Фе|ликса Іосифова и Юліи рожденной|Заремба Новосельскихъ законныхъ|супруговъ дочь, родившаяся сего года|и мѣсяца третьяго дня, въ м. Городкѣ|сего Прихода", "Воспріемниками были|Щепанъ Богатыръ[?] съ|Маріанною Петра Ко|вальскаго[?] супругою"],
+   "data": "1913-12-03",
+   "data_aktu": "1913-12-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antonina", "Nowosielska", "", "", "", ""],
+    ["ojciec", "Feliks", "Nowosielski", "", "", "włościanin, syn Józefa", "gmina Gródek"],
+    ["matka", "Julia", "Nowosielska", "Zaremba", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Szczepan", "Bogatyr", "", "", "", ""],
+    ["chrzestna", "Marianna", "Kowalska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Na marginesie nazwisko w formie męskiej (Новосельскій), choć dziecko jest płci żeńskiej. Niepewne odczytanie nazwisk chrzestnych: Bogatyr, Kowalska."
+  },
+  {
+   "typ": "U",
+   "nr": "328",
+   "str": [135, 136],
+   "margines": "Островская",
+   "kolumny": ["", "158", "10", "12"],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года декабря двѣ|надцатого дня, въ Городокскомъ Римско Католиче|скомъ приходскомъ Костелѣ окрещено дитя|по имени Теодозія[?], Ксендзомъ Іосифомъ|Садовскимъ Настоятелемъ онаго Костела|съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Ивана|Антонова и Аделіи рожденной|Лоповой[?] Островскихъ законныхъ|супруговъ дочь, родившаяся сего года и|мѣсяца десятаго дня, въ м. Городкѣ се|го Прихода", "Воспріемниками были|Павелъ Бажанъ[?] съ Аде|ліею Закурскою[?] дѣвицею"],
+   "data": "1913-12-10",
+   "data_aktu": "1913-12-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teodozja", "Ostrowska", "", "", "", ""],
+    ["ojciec", "Jan", "Ostrowski", "", "", "włościanin, syn Antoniego", "gmina Gródek"],
+    ["matka", "Adela", "Ostrowska", "Łopowa", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Paweł", "Bażan", "", "", "", ""],
+    ["chrzestna", "Adela", "Zakurska", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imię dziecka (Teodozja lub Teodora), nazwisko panieńskie matki (Лоповой[?], forma podstawowa niepewna), nazwiska chrzestnych Bażan i Zakurska."
+  },
+  {
+   "typ": "U",
+   "nr": "329",
+   "str": [135, 136],
+   "margines": "Богатыровъ[?]",
+   "kolumny": ["171[?]", "", "10", "12"],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года декабря|двѣнадцатого дня, въ Городокскомъ Римско Ка|толическомъ приходскомъ Костелѣ окрещенъ|младенецъ по имени Францъ, Ксендзомъ|Іосифомъ Садовскимъ Настояте[?] [...] она|го Костела, съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Городокской волости, Щепа|на Антонова и Анны рожденной За|рембовой[?] Богатыровъ[?] законныхъ су|пруговъ сынъ, родившійся сего года и мѣсяца|десятаго дня, въ с. Людвиполѣ[?] Городок|скаго Прихода", "Воспріемниками были|Іосифъ Галка[?] съ Стефа|ніею Константина|Галки[?] супругою"],
+   "data": "1913-12-10",
+   "data_aktu": "1913-12-12",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Franciszek", "Bogatyr", "", "", "", ""],
+    ["ojciec", "Szczepan", "Bogatyr", "", "", "włościanin, syn Antoniego", "gmina Gródek"],
+    ["matka", "Anna", "Bogatyr", "Zaremba", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Galka", "", "", "", ""],
+    ["chrzestna", "Stefania", "Galka", "", "", "żona Konstantego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko Bogatyr (margines i kolumna rodziców), nazwisko panieńskie matki Zaremba, nazwisko chrzestnych Galka, nazwa wsi Ludwipol, numer w kolumnie płci męskiej (171). Po słowie «Настояте» miejsce zamazane."
+  },
+  {
+   "typ": "U",
+   "nr": "330",
+   "str": [135, 136],
+   "margines": "Драчковска[?]",
+   "kolumny": ["", "159", "5", "13"],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года декабря|тринадцатого дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ окре|щено дитя по имени Олена[?], Ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ она|го Костела, съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Городокской волости,|Петра Войцѣхова и Каролины|рожденной Тржецинской[?] Драч|ковскихъ[?] законныхъ супруговъ дочь,|родившаяся сего года и мѣсяца пята|го дня, въ м. Городкѣ сего Прихода", "Воспріемниками были|Иванъ Босникъ[?] съ Ви|кторіею Іосифа Кур|на[?] супругою"],
+   "data": "1913-12-05",
+   "data_aktu": "1913-12-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Helena", "Draczkowska", "", "", "", ""],
+    ["ojciec", "Piotr", "Draczkowski", "", "", "włościanin, syn Wojciecha", "gmina Gródek"],
+    ["matka", "Karolina", "Draczkowska", "Trzecińska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Bosnik", "", "", "", ""],
+    ["chrzestna", "Wiktoria", "Kurn", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko Draczkowska (możliwe też Draczkowska/Draginowska/Drankowska), imię dziecka (Олена[?]), nazwisko panieńskie matki Trzecińska, nazwiska chrzestnych Bosnik i Kurn. Numer wpisu poprawiany. Nad początkiem kolumny rodziców nieczytelny dopisek."
+  }
+ ],
+ "inne": ""
+}

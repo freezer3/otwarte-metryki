@@ -1,0 +1,106 @@
+{
+ "strony": [17, 18],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "31",
+   "str": [17, 18],
+   "margines": "Капитанчукъ",
+   "kolumny": ["14", "", "22", "24"],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года января|двадцать четвертаго дня, въ Городокскомъ Рим-|ско-Католическомъ приходскомъ Костелѣ окре|щенъ младенецъ по имени Антоній, Ксен-|дзомъ Антоніемъ Словиковскимъ Викар-|нымъ онаго Костела, съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Городокской волости, Матвѣя|Андреева и Маріанны рожденной За|гурской Капитанчуковъ законныхъ|супруговъ сынъ, родившійся сего года и|м-ца двадцать втораго дня, въ м. Город-|кѣ сего Прихода", "Воспріемниками были:|Антоній Загурскій съ|Екатериною Михаила|Турчанскаго[?] супругою"],
+   "data": "1913-01-22",
+   "data_aktu": "1913-01-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Kapitańczuk", "", "", "", ""],
+    ["ojciec", "Mateusz", "Kapitańczuk", "", "", "włościanin, syn Andrzeja", "gmina Gródek"],
+    ["matka", "Marianna", "Kapitańczuk", "Zagórska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Zagórski", "", "", "", ""],
+    ["chrzestna", "Katarzyna", "Turczańska[?]", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Турчанскаго) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "32",
+   "str": [17, 18],
+   "margines": "Кохманевичъ[?]",
+   "kolumny": ["15", "", "23", "24"],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года января|двадцать четвертаго дня, въ Городокскомъ Рим-|ско-Католическомъ приходскомъ Костелѣ|окрещенъ младенецъ по имени Брониславъ|Ксендзомъ Антоніемъ Словиковскимъ Викар-|нымъ онаго Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Нико-|лая Варфоломеева и Екатерины|рожденной Ярышевской Кохма|невичовъ[?] законныхъ супруговъ сынъ|родившійся сего года и м-ца двад-|цать третьяго дня, въ м. Городкѣ сего|Прихода", "Воспріемниками были:|Францъ Баранъ, съ Ан-|ною Ярышевскою дѣвицею"],
+   "data": "1913-01-23",
+   "data_aktu": "1913-01-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Kochmaniewicz[?]", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Kochmaniewicz[?]", "", "", "włościanin, syn Bartłomieja", "gmina Gródek"],
+    ["matka", "Katarzyna", "Kochmaniewicz[?]", "Jaryszewska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Baran", "", "", "", ""],
+    ["chrzestna", "Anna", "Jaryszewska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka odczytane niepewnie: zapis na marginesie jest niewyraźny, w kolumnie rodziców „Кохма|невичовъ”, możliwe też Kochmanowicz."
+  },
+  {
+   "typ": "U",
+   "nr": "33",
+   "str": [17, 18],
+   "margines": "Файка",
+   "kolumny": ["16", "", "20", "27"],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года января|двадцать седмаго дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ|окрещенъ младенецъ по имени Антоній|Ксендзомъ Іосифомъ Садовскимъ Настоя-|телемъ онаго Костела, съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Городокской волости, Тома|ша Андреева и Анны рожденной|Внуковской Файковъ законныхъ|супруговъ сынъ, родившійся сего года|и м-ца двадцатаго дня, въ м. Городкѣ|сего Прихода", "Воспріемниками были:|Іосифъ Курекъ[?] съ Пе-|трунелею Павла Вну|ковскаго супругою"],
+   "data": "1913-01-20",
+   "data_aktu": "1913-01-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Fajka", "", "", "", ""],
+    ["ojciec", "Tomasz", "Fajka", "", "", "włościanin, syn Andrzeja", "gmina Gródek"],
+    ["matka", "Anna", "Fajka", "Wnukowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Kurek[?]", "", "", "", ""],
+    ["chrzestna", "Petronela", "Wnukowska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Курекъ) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "34",
+   "str": [17, 18],
+   "margines": "Яцышина[?]",
+   "kolumny": ["", "18", "25", "27"],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года января|двадцать седмаго дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ|окрещено дитя по имени Янина, Ксен-|дзомъ Іосифомъ Садовскимъ Настояте|лемъ онаго Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Ярмолинецкой волости, Ан-|дрея Матвѣева и Магдалены рож-|денной Копацкой[?] Яцышиныхъ[?]|законныхъ супруговъ дочь, родившаяся|сего года и м-ца двадцать пятаго дня,|въ с. Жищинцахъ Городокскаго При-|хода", "Воспріемниками были:|Николай Дняхъ[?] съ Юліею[?]|Якова Яцышина супру-|гою"],
+   "data": "1913-01-25",
+   "data_aktu": "1913-01-27",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Janina", "Jacyszyn[?]", "", "", "", ""],
+    ["ojciec", "Andrzej", "Jacyszyn[?]", "", "", "włościanin, syn Mateusza", "gmina Jarmolińce"],
+    ["matka", "Magdalena", "Jacyszyn[?]", "Kopacka[?]", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Mikołaj", "Dniach[?]", "", "", "", ""],
+    ["chrzestna", "Julia[?]", "Jacyszyn", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Niepewne odczytanie końcówki nazwiska dziecka na marginesie i w kolumnie rodziców, nazwiska panieńskiego matki, nazwiska chrzestnego oraz imienia chrzestnej. Karta uszkodzona (plama lub naklejka) przy słowie „Настояте|лемъ”."
+  },
+  {
+   "typ": "U",
+   "nr": "35",
+   "str": [17, 18],
+   "margines": "Валигурка[?]",
+   "kolumny": ["17", "", "26", "27"],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года января|двадцать седмаго дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ [...]|щенъ младенецъ по имени Іосифъ Ксен-|дзомъ Іосифомъ Садовскимъ Настояте-|лемъ онаго Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Ярмолинецкой волости,|Антона Казимирова и Викторіи|рожденной Шулевской[?] Валиковъ[?] за|конныхъ супруговъ сынъ, родившійся сего|года и м-ца двадцатьцать шестаго дня,|въ с. Жищинцахъ Городокскаго При-|хода", "Воспріемниками были:|Войцехъ Шулевскій[?]|съ [...] Ивана Огро-|дника супругою"],
+   "data": "1913-01-26",
+   "data_aktu": "1913-01-27",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Józef", "Walik[?]", "", "", "", ""],
+    ["ojciec", "Antoni", "Walik[?]", "", "", "włościanin, syn Kazimierza", "gmina Jarmolińce"],
+    ["matka", "Wiktoria", "Walik[?]", "Szulewska[?]", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Wojciech", "Szulewski[?]", "", "", "", ""],
+    ["chrzestna", "", "Ogrodnik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka bardzo niepewne: margines i kolumna rodziców zdają się różnić (margines „Валигурка[?]”, u rodziców „Валиковъ[?]”); należy sprawdzić w oryginale. Nazwisko panieńskie matki i nazwisko chrzestnego niepewne. W miejscu imienia chrzestnej pozostawiono w księdze puste miejsce. Karta uszkodzona przy końcu 3. wiersza tekstu chrztu."
+  }
+ ],
+ "inne": ""
+}

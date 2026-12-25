@@ -1,0 +1,106 @@
+{
+ "strony": [101, 102],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "241",
+   "str": [101, 102],
+   "margines": "Лаба",
+   "kolumny": ["125.", "", "28", "1."],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года сентяб-|бря ~~дв~~[?] перваго дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ окре-|щенъ младенецъ по имени Казимъ[?], Ксен-|дзомъ Іосифомъ Сѣдовскимъ[?] Настоя-|телемъ онаго Костела, съ соверше-|ніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Ярмолинецкой волости|Михаила Казимирова и Павли-|ны рожденной Яндышиной[?] Ла-|бовъ законныхъ супруговъ сынъ, ро-|дившійся сего года августа двад-|цать восьмого дня, въ с. Жищин-|цахъ Городокскаго Прихода", "Воспріемниками были|Антонъ Яндышинъ[?]|съ Эмиліею[?] Ивана|Огродника супруго[ю]"],
+   "data": "1913-08-28",
+   "data_aktu": "1913-09-01",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Kazimierz", "Łaba", "", "", "", ""],
+    ["ojciec", "Michał", "Łaba", "", "", "włościanin, syn Kazimierza", "gmina Jarmolińce"],
+    ["matka", "Paulina", "Łaba", "Jandyszyn", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Antoni", "Jandyszyn", "", "", "", ""],
+    ["chrzestna", "Emilia", "Ogrodnik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię dziecka zapisane niewyraźnie, w skrócie (Казимъ?), odczytane jako Kazimierz – niepewne. Niepewne odczytanie nazwiska panieńskiego matki i chrzestnego (Яндышин-), imienia chrzestnej (Emilia?) oraz nazwiska księdza."
+  },
+  {
+   "typ": "U",
+   "nr": "242.",
+   "str": [101, 102],
+   "margines": "Медынская",
+   "kolumny": ["", "117.", "28", "1."],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года сентя-|бря перваго дня, въ Городокскомъ Римско Ка-|толическомъ приходскомъ Костелѣ окре-|щено дитя по имени Корнелія[?], Ксен-|дзомъ Антоніемъ Словиковскимъ викар-|нымъ онаго Костела, съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Ярмолинецкой волости|Станислава Францева и Эмиліи[?] рож-|денной Тхоржовской[?] Медынскихъ|законныхъ супруговъ дочь, родивша-|яся сего года августа двадцать восьма-|го дня, въ с. Олексинцѣ Подлесномъ[?]|Городокскаго Прихода", "Воспріемниками были|Иванъ Медынскій съ|Петрунелею Брони-|слава Тхоржовскаго су-|пругою"],
+   "data": "1913-08-28",
+   "data_aktu": "1913-09-01",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Kornelia", "Medyńska", "", "", "", ""],
+    ["ojciec", "Stanisław", "Medyński", "", "", "włościanin, syn Franciszka", "gmina Jarmolińce"],
+    ["matka", "Emilia", "Medyńska", "Tchorzowska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Medyński", "", "", "", ""],
+    ["chrzestna", "Petronela", "Tchorzowska", "", "", "żona Bronisława", ""]
+   ],
+   "uwagi": "Imię dziecka poprawiane w zapisie, odczytane jako Kornelia – niepewne. Niepewne imię matki (Emilia lub Otylia), jej nazwisko panieńskie (Тхоржовская?) i drugi człon nazwy wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "243.",
+   "str": [101, 102],
+   "margines": "Зѣлбицкій[?]",
+   "kolumny": ["126.", "", "14.", "1."],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года сентября|перваго дня, въ Городокскомъ Римско Католи-|ческомъ приходскомъ Костелѣ окрещенъ младе-|нецъ по имени Іосифъ, Ксендзомъ Анто-|ніемъ Словиковскимъ викарнымъ онаго|Костела, со совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Городокской волости, Матѣ-|уша[?] Томашева и Маріянны рожден-|ной Лемовой[?] Зѣлбицкихъ[?] закон-|ныхъ супруговъ сынъ, родившійся сего го-|да августа четырнадцатого дня, въ|м. Городкѣ сего Прихода", "Воспріемниками были|Александръ Слободзянъ|съ Юліею Франца Па-|славскаго[?] супругою"],
+   "data": "1913-08-14",
+   "data_aktu": "1913-09-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Zielbicki", "", "", "", ""],
+    ["ojciec", "Mateusz", "Zielbicki", "", "", "włościanin, syn Tomasza", "gmina Gródek"],
+    ["matka", "Marianna", "Zielbicka", "Lemowa", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Aleksander", "Słobodzian", "", "", "", ""],
+    ["chrzestna", "Julia", "Pasławska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Зѣлбицкій lub Жолбицкій (Zielbicki / Żołbicki). Niepewne nazwisko panieńskie matki (Лемовой / Летовой / Леховой?; podano w formie zapisu), imię ojca i nazwisko chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "244.",
+   "str": [101, 102],
+   "margines": "Колюда",
+   "kolumny": ["127.", "", "4.", "8."],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года сентября|восьмого дня, въ Городокскомъ Римско Ка-|толическомъ приходскомъ Костелѣ окре-|щенъ младенецъ по имени Брониславъ,|Ксендзомъ Антоніемъ Словиковск[имъ ви-][?]|карнымъ онаго Костела, со совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости Ива-|на Григорьева и Агнѣшки рожден-|ной Банасовой[?] Колюдовъ законныхъ|супруговъ сынъ, родившійся сего года|и м[ѣсяца][?] четвертого дня, въ с. Кремен-|ной Городокскаго Прихода", "Воспріемниками были|Григорій Мазуръ[?] съ|Маріянною Франца Ка-|зюра[?] супругою"],
+   "data": "1913-09-04",
+   "data_aktu": "1913-09-08",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Bronisław", "Koluda", "", "", "", ""],
+    ["ojciec", "Jan", "Koluda", "", "", "włościanin, syn Grzegorza", "gmina Kuźmin"],
+    ["matka", "Agnieszka", "Koluda", "Banas", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Grzegorz", "Mazur", "", "", "", ""],
+    ["chrzestna", "Marianna", "Kaziura", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Plamy zasłaniają część tekstu na obu stronach (nazwisko księdza, słowo „miesiąca”). Niepewne nazwisko panieńskie matki (Банасовой) oraz nazwiska chrzestnych (Мазуръ, Казюра)."
+  },
+  {
+   "typ": "U",
+   "nr": "245.",
+   "str": [101, 102],
+   "margines": "Колюда",
+   "kolumny": ["128.", "", "4.", "8."],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года сентя-|бря восьмого дня, въ Городокскомъ Римско Ка-|толическомъ приходскомъ Костелѣ окрещенъ|младенецъ по имени Іосифъ, Ксендзомъ|Антоніемъ Словиковскимъ викарнымъ|онаго Костела ~~со~~[?] съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости|Войцѣха Казимирова и Елены[?]|рожденной Трокевиковой[?] Колю-|довъ законныхъ супруговъ сынъ, ро-|дившійся сего года и м-ца[?] четвер-|того дня, въ с. Ведриковцахъ[?]|Городокскаго Прихода", "Воспріемниками были|Казимиръ Колюда[?] съ|Маріянною Гульковою[?]|дѣвицею"],
+   "data": "1913-09-04",
+   "data_aktu": "1913-09-08",
+   "miejsce": "Wedrykowce",
+   "osoby": [
+    ["dziecko", "Józef", "Koluda", "", "", "", ""],
+    ["ojciec", "Wojciech", "Koluda", "", "", "włościanin, syn Kazimierza", "gmina Kuźmin"],
+    ["matka", "Helena", "Koluda", "Trokiewik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kazimierz", "Koluda", "", "", "", ""],
+    ["chrzestna", "Marianna", "Gulkowa", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewne: imię matki i jej nazwisko panieńskie (Трокевиковой?), nazwisko chrzestnego (Колюда lub Канюда?), nazwisko chrzestnej (Гульковою; podano w formie zapisu), nazwa wsi (Ведриковцахъ?). Plama na wpisie."
+  }
+ ],
+ "inne": ""
+}

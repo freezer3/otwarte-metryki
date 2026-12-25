@@ -1,0 +1,106 @@
+{
+ "strony": [107, 108],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "256",
+   "str": [107, 108],
+   "margines": "Перцова[?]",
+   "kolumny": ["", "122.", "21.", "22."],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года сентя-|бря двадцать второго дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ окрещено|дитя по имени Михалина, Ксендзомъ|Садовскимъ Настоятелемъ онаго Костела|съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской[?] волости,|Матоуша Казимирова и Юзефы[?]|рожденной Витасовой[?] Перцовъ|законныхъ супруговъ дочь, родив-|шаяся сего года и мѣсяца двадцать|перваго дня, въ с. Бедриковцахъ[?]|Городокскаго Прихода", "Воспріемниками были|Іосифъ Перецъ съ Ека|териною Войцѣха|Перца супругою"],
+   "data": "1913-09-21",
+   "data_aktu": "1913-09-22",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Michalina", "Perec", "", "", "", ""],
+    ["ojciec", "Mateusz", "Perec", "", "", "włościanin, syn Kazimierza", "gmina Kuźmin"],
+    ["matka", "Józefa", "Perec", "Witas", "", "włościanka", ""],
+    ["chrzestny", "Józef", "Perec", "", "", "", ""],
+    ["chrzestna", "Katarzyna", "Perec", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Późniejsze dopiski: „Выдано спр. о рожд. № 974 25/IX 68 г.”; „выд. ІОВ[?] № 037628 07.10.96”; pod datami przeliczenie na nowy styl: 4/X i 5/X. Imię dziecka podkreślone na czerwono. Niepewny odczyt nazwiska na marginesie, imienia matki (Józefa), jej nazwiska panieńskiego (Witas), gminy i miejscowości."
+  },
+  {
+   "typ": "U",
+   "nr": "257",
+   "str": [107, 108],
+   "margines": "Малиновская[?]",
+   "kolumny": ["", "123.", "15.", "22."],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года сентября|двадцать второго дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ окре-|щено дитя по имени Маріянна, Ксен-|дзомъ Іосифомъ Садовскимъ Настояте-|лемъ онаго Костела, съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Городокской волости,|Антона Войцѣхова и Екатерины|рожденной Залуцкой Малинов|скихъ законныхъ супруговъ дочь, ро-|дившаяся сего года и мѣсяца пятнад|цатаго дня, въ м. Городкѣ сего При|хода", "Воспріемниками были|Викентій Залуцкій|съ Маріянною Марці-[?]|на Пагосика[?] супругою"],
+   "data": "1913-09-15",
+   "data_aktu": "1913-09-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Malinowska", "", "", "", ""],
+    ["ojciec", "Antoni", "Malinowski", "", "", "włościanin, syn Wojciecha", "gmina Gródek"],
+    ["matka", "Katarzyna", "Malinowska", "Załucka", "", "włościanka", ""],
+    ["chrzestny", "Wincenty", "Załucki", "", "", "", ""],
+    ["chrzestna", "Marianna", "Pagosik", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Zapis nazwiska na marginesie niewyraźny, może odbiegać od „Малиновскихъ” w tekście. Niepewny odczyt nazwiska chrzestnej (Pagosik) i imienia jej męża (Marcin)."
+  },
+  {
+   "typ": "U",
+   "nr": "258",
+   "str": [107, 108],
+   "margines": "Деда[?]",
+   "kolumny": ["135.", "~~13~~[?]", "16", "22."],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года сентя-|бря двадцать второго дня, въ Городокскомъ|Римско Католическомъ приходскомъ Ко-|стелѣ окрещенъ младенецъ по имени Вла|диславъ, Ксендзомъ Іосифомъ Садовскимъ|Настоятелемъ онаго Костела, съ соверше-|ніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости,|Карла[?] Иванова и Антонины|рожденной Барановой Дедовъ[?]|законныхъ супруговъ сынъ, родив-|шійся сего года и мѣсяца шестнад|цатаго дня, въ м. Городкѣ сего|Прихода", "Воспріемниками были|Антоній Собковичъ[?]|съ Викторіею Бара|новою дѣвицею"],
+   "data": "1913-09-16",
+   "data_aktu": "1913-09-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław", "Deda", "", "", "", ""],
+    ["ojciec", "Karol", "Deda", "", "", "włościanin, syn Jana", "gmina Gródek"],
+    ["matka", "Antonina", "Deda", "Baran", "", "włościanka", ""],
+    ["chrzestny", "Antoni", "Sobkowicz", "", "", "", ""],
+    ["chrzestna", "Wiktoria", "Baran", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Deda), imienia ojca (Karol) i nazwiska chrzestnego (Sobkowicz). W kolumnie płci żeńskiej liczba wpisana omyłkowo, prawdopodobnie przekreślona."
+  },
+  {
+   "typ": "U",
+   "nr": "259",
+   "str": [107, 108],
+   "margines": "Пшонка[?]",
+   "kolumny": ["136.", "1[?]", "18", "22"],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года сен-|тября двадцать второго дня, въ Городокскомъ|Римско Католическомъ приходскомъ Ко-|стелѣ окрещенъ младенецъ по имени|Михаилъ, Ксендзомъ Іосифомъ Са|довскимъ Настоятелемъ онаго Косте-|ла съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Лю-|двика Иванова и Маріянны рож-|денной Огродниковой Пшонковъ[?]|законныхъ супруговъ сынъ, родив-|шійся сего года и мѣсяца восемнадца|таго дня, въ с. Чарноводахъ Городок|скаго Прихода", "Воспріемниками были|Доминикъ Рыбакъ[?]|съ Аделіею Каэта[?]|на Огродника супругою"],
+   "data": "1913-09-18",
+   "data_aktu": "1913-09-22",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Michał", "Pszonka", "", "", "", ""],
+    ["ojciec", "Ludwik", "Pszonka", "", "", "włościanin, syn Jana", "gmina Gródek"],
+    ["matka", "Marianna", "Pszonka", "Ogrodnik", "", "włościanka", ""],
+    ["chrzestny", "Dominik", "Rybak", "", "", "", ""],
+    ["chrzestna", "Adela", "Ogrodnik", "", "", "żona Kajetana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Pszonka), nazwiska chrzestnego (Rybak) i imienia męża chrzestnej (Kajetan). Plamy atramentu na obu stronach."
+  },
+  {
+   "typ": "U",
+   "nr": "260",
+   "str": [107, 108],
+   "margines": "Матковскій[?]",
+   "kolumny": ["137.", "", "16", "29."],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года сентября|двадцать девятаго дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ|окрещенъ младенецъ по имени Влади|славъ, Ксендзомъ Іосифомъ Садовскимъ|Настоятелемъ онаго Костела, съ совер|шеніемъ всѣхъ обрядовъ Таинства", "Мѣщанъ Проскуровскаго общества|Франца Иванова и Юліи рожден|ной [...]исневичовой[?] Матковскихъ|законныхъ супруговъ сынъ, родив-|шійся сего года и мѣсяца шестнад|цатаго дня, въ м. Городкѣ сего При|хода", "Воспріемниками были|Карлъ Лоренсъ[?] съ Ма|ріянною Дубасовою[?]|дѣвицею"],
+   "data": "1913-09-16",
+   "data_aktu": "1913-09-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław", "Matkowski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Matkowski", "", "", "mieszczanin, syn Jana", "Płoskirów"],
+    ["matka", "Julia", "Matkowska", "[...]isniewicz", "", "mieszczanka", ""],
+    ["chrzestny", "Karol", "Lorens", "", "", "", ""],
+    ["chrzestna", "Marianna", "Dubas", "", "", "panna", ""]
+   ],
+   "uwagi": "Początek nazwiska panieńskiego matki zakryty plamą atramentu, reszta niepewna (być może Wiśniewicz). Niepewny odczyt nazwisk chrzestnych (Lorens, Dubas)."
+  }
+ ],
+ "inne": ""
+}

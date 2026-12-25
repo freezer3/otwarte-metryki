@@ -1,0 +1,106 @@
+{
+ "strony": [23, 24],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "46",
+   "str": [23, 24],
+   "margines": "Калитовичъ",
+   "kolumny": ["25", "", "1", "8"],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года февраля|восьмаго дня, въ Городокскомъ Римско Католи|ческомъ приходскомъ Костелѣ окрещенъ мла|денецъ по имени Владиславъ, Ксендзомъ|Антоніемъ Сливинскимъ[?] викарнымъ онаго|Костела, съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Сатановской[?] волости, Людвика|и Францишки рожденной Жиловской[?]|Калитовичей[?] законныхъ супруговъ, сынъ|родившійся сего года и мѣсяца перваго дня,|въ м. Городкѣ сего Прихода", "Воспріемниками были Ан|дрей Олешковскій съ Ма|ріянною Ивана Перепе|чаева[?] супругою"],
+   "data": "1913-02-01",
+   "data_aktu": "1913-02-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław", "Kalitowicz", "", "", "", ""],
+    ["ojciec", "Ludwik", "Kalitowicz", "", "", "włościanin", "gmina Satanów"],
+    ["matka", "Franciszka", "Kalitowicz", "Żyłowska", "", "włościanka", "gmina Satanów"],
+    ["chrzestny", "Andrzej", "Oleszkowski", "", "", "", ""],
+    ["chrzestna", "Marianna", "Perepeczaj", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka i rodziców (Kalitowicz), nazwisko panieńskie matki (Żyłowska), nazwisko chrzestnej (Perepeczaj), nazwa gminy oraz nazwisko wikarego."
+  },
+  {
+   "typ": "U",
+   "nr": "47",
+   "str": [23, 24],
+   "margines": "Зиньковскій",
+   "kolumny": ["26", "", "9", "10"],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года февраля|десятаго дня, въ Городокскомъ Римско Католиче|скомъ приходскомъ Костелѣ окрещенъ мла|денецъ по имени Францискъ[?] Ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ онаго|Костела, съ совершеніемъ всѣхъ обрядовъ Та|инства", "Крестьянъ Ярмолинецкой волости, Ми|хаила Яковлева и Брониславы рож|денной Гоньчиковой[?] Зиньковскихъ закон|ныхъ супруговъ сынъ, родившійся сего года|и мѣсяца девятаго дня, въ с. Жищинцахъ Го|родокскаго Прихода", "Воспріемниками были|Станиславъ Ваньчкъ[?] съ|Францишкою Теодора|Радовца[?] супругою"],
+   "data": "1913-02-09",
+   "data_aktu": "1913-02-10",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Franciszek", "Zińkowski", "", "", "", ""],
+    ["ojciec", "Michał", "Zińkowski", "", "", "włościanin, syn Jakuba", "gmina Jarmolińce"],
+    ["matka", "Bronisława", "Zińkowska", "Gończyk", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Stanisław", "Wańczyk", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Radowiec", "", "", "żona Teodora", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Gończyk), nazwiska chrzestnych (Wańczyk, Radowiec)."
+  },
+  {
+   "typ": "U",
+   "nr": "48",
+   "str": [23, 24],
+   "margines": "Сучкова[?]",
+   "kolumny": ["", "22", "2", "10"],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года февраля|десятаго дня, въ Городокскомъ Римско Католиче|скомъ приходскомъ Костелѣ окрещено дитя|по имени Аделія, Ксендзомъ Іосифомъ|Садовскимъ Настоятелемъ онаго Косте|ла, съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Іосифа Ла|врентіева и Викторіи рожденной Ми|хальской Сучковъ[?] законныхъ супруговъ|дочь родившаяся сего года и мѣсяца вто-|рого дня, въ м. Городкѣ сего Прихода", "Воспріемниками были|Іосифъ Михальскій съ|Юліею Ивана Копыця[?]|ка[?] супругою"],
+   "data": "1913-02-02",
+   "data_aktu": "1913-02-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Suczków", "", "", "", ""],
+    ["ojciec", "Józef", "Suczków", "", "", "włościanin, syn Wawrzyńca", "gmina Gródek"],
+    ["matka", "Wiktoria", "Suczków", "Michalska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Michalski", "", "", "", ""],
+    ["chrzestna", "Julia", "Kopyciak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka i rodziców (Suczków; możliwe też Suczek lub Surków), nazwisko chrzestnej (Kopyciak)."
+  },
+  {
+   "typ": "U",
+   "nr": "49",
+   "str": [23, 24],
+   "margines": "Скочилясова[?]",
+   "kolumny": ["27", "", "5", "10"],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года февраля|десятаго дня, въ Городокскомъ Римско Католиче|скомъ приходскомъ Костелѣ окрещенъ младе|нецъ по имени Брониславъ, Ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ онаго|Костела, съ совершеніемъ всѣхъ обрядовъ Таин|ства", "Крестьянъ Ярмолинецкой волости, Ле|она Лаврентіева и Анны рожденной|Шулевской[?] Скочилясовъ[?] законныхъ|супруговъ сынъ родившійся сего года|и [...] пятаго дня, въ с. Жищинцахъ|Городокскаго Прихода", "Воспріемниками были|Иванъ Кастрошинъ[?],|съ Анною Андрея Шу|левскаго[?] супругою"],
+   "data": "1913-02-05",
+   "data_aktu": "1913-02-10",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Skoczylas", "", "", "", ""],
+    ["ojciec", "Leon", "Skoczylas", "", "", "włościanin, syn Wawrzyńca", "gmina Jarmolińce"],
+    ["matka", "Anna", "Skoczylas", "Szulewska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Kastroszyn", "", "", "", ""],
+    ["chrzestna", "Anna", "Szulewska", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Na marginesie nazwisko, jak się wydaje, w formie żeńskiej (Скочилясова), choć dziecko jest płci męskiej. Niepewne odczyty: Szulewska, nazwisko chrzestnego (Kastroszyn). Karta uszkodzona i podklejona, słowo oznaczające miesiąc w kolumnie rodziców nieczytelne; miesiąc urodzenia przyjęto według daty chrztu."
+  },
+  {
+   "typ": "U",
+   "nr": "50",
+   "str": [23, 24],
+   "margines": "Мошинскій[?]",
+   "kolumny": ["28", "", "7", "10"],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года февраля|десятаго дня, въ Городокскомъ Римско Католиче|скомъ приходскомъ Костелѣ окрещенъ младе[?]|нецъ по имени Владиславъ, Ксендзомъ Іоси|фомъ Садовскимъ Настоятелемъ онаго Ко|стела, съ совершеніемъ всѣхъ обрядовъ Таин|ства", "Крестьянъ Кузьминской[?] волости, Ан|тона Іосифова и Анны рожденной|Винницкой[?] Мошинскихъ[?] за|конныхъ супруговъ сынъ, родившійся се|го года и мѣсяца седьмаго дня, въ с. Кре|менной Городокскаго Прихода", "Воспріемниками были|Антонъ Гродскій[?] съ До|мицеліею[?] Ивана Грод-|скаго[?] супругою"],
+   "data": "1913-02-07",
+   "data_aktu": "1913-02-10",
+   "miejsce": "Kremienna",
+   "osoby": [
+    ["dziecko", "Władysław", "Moszyński", "", "", "", ""],
+    ["ojciec", "Antoni", "Moszyński", "", "", "włościanin, syn Józefa", "gmina Kuźmin"],
+    ["matka", "Anna", "Moszyńska", "Winnicka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Grodzki", "", "", "", ""],
+    ["chrzestna", "Domicela", "Grodzka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka i rodziców (Moszyński; na marginesie zapis mało wyraźny, możliwa inna samogłoska w pierwszej sylabie), nazwisko panieńskie matki (Winnicka; początek słowa uszkodzony), nazwisko chrzestnych (Grodzki), imię chrzestnej (Domicela), nazwa gminy. Karta uszkodzona i podklejona."
+  }
+ ],
+ "inne": ""
+}

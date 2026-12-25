@@ -1,0 +1,106 @@
+{
+ "strony": [69, 70],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "161",
+   "str": [69, 70],
+   "margines": "Лысаковскій",
+   "kolumny": ["84.", "", "28", "30."],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года мая|тридцатаго дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ окре|щенъ младенецъ по имени Эдуардъ, Ксен|дзомъ Іосифомъ Садовскимъ Настоятелемъ|онаго Костела, съ совершеніемъ всѣхъ обря|довъ Таинства", "Крестьянъ Кузминской волости Фели|кса и Анны рожденной Гоцкой[?] Лы|саковскихъ законныхъ супруговъ сынъ,|родившійся сего года и мѣсяца двадцать|восьмаго дня, въ с. Яромиркѣ Горо|докскаго Прихода", "Воспріемниками были|Александръ Лысаков|скій съ Екатериною Лы|саковскою дѣвицею"],
+   "data": "1913-05-28",
+   "data_aktu": "1913-05-30",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Edward", "Łysakowski", "", "", "", ""],
+    ["ojciec", "Feliks", "Łysakowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Łysakowska", "Gocka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Aleksander", "Łysakowski", "", "", "", ""],
+    ["chrzestna", "Katarzyna", "Łysakowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Gocka) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "162",
+   "str": [69, 70],
+   "margines": "Радюкъ",
+   "kolumny": ["85.", "", "27", "2."],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года|Іюня втораго дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ окре|щенъ младенецъ по имени Антоній|Ксендзомъ Іосифомъ Садовскимъ Настояте|лемъ онаго Костела съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Кузьминской волости, Ильи[?]|Павлова и Констанціи рожденной|Вроньской[?] Радюковъ законныхъ|супруговъ сынъ, родившійся сего года|мая двадцать седьмаго дня, въ с. Но|воселкѣ[?] Городокскаго Прихода", "Воспріемниками были:|Антоній Мацюкъ[?] съ|Теклею супругою Васи|лія Радюка"],
+   "data": "1913-05-27",
+   "data_aktu": "1913-06-02",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Antoni", "Radiuk", "", "", "", ""],
+    ["ojciec", "Eliasz", "Radiuk", "", "", "włościanin, syn Pawła", "gmina Kuźmin"],
+    ["matka", "Konstancja", "Radiuk", "Wrońska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Maciuk", "", "", "", ""],
+    ["chrzestna", "Tekla", "Radiuk", "", "", "żona Wasyla", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imię ojca (Ильи), nazwisko panieńskie matki (Вроньской), nazwisko chrzestnego (Мацюкъ) i nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "163",
+   "str": [69, 70],
+   "margines": "Паславская",
+   "kolumny": ["", "78.", "13 марта", "2."],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года Іюня|втораго дня, въ Городокскомъ Римско Католиче|скомъ приходскомъ Костелѣ окрещено дитя|по имени Марія, Ксендзомъ Іосифомъ|Садовскимъ Настоятелемъ онаго Костела|съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Кузминской волости Бро|нислава Климентіева[?] и Брониславы|рожденной Варжицкой[?] Паслав|скихъ законныхъ супруговъ дочь, ро|дившаяся сего года и мѣсяца марта|тринадцатаго дня въ с. Жищин|цахъ Городокскаго Прихода", "Воспріемниками были:|Іосифъ Варжицкій[?] съ|Станиславою Андрея|Михальскаго супругою"],
+   "data": "1913-03-13",
+   "data_aktu": "1913-06-02",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Maria", "Pasławska", "", "", "", ""],
+    ["ojciec", "Bronisław", "Pasławski", "", "", "włościanin, syn Klemensa", "gmina Kuźmin"],
+    ["matka", "Bronisława", "Pasławska", "Warzycka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Warzycki", "", "", "", ""],
+    ["chrzestna", "Stanisława", "Michalska", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Pod dniem urodzenia dopisany miesiąc: marzec; chrzest w czerwcu. Niepewne odczytanie: imię ojca i jego patronimik, nazwisko panieńskie matki i nazwisko chrzestnego (Варжицк-)."
+  },
+  {
+   "typ": "U",
+   "nr": "164",
+   "str": [69, 70],
+   "margines": "Величенкова[?]",
+   "kolumny": ["", "79.", "1", "2."],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года Іюня|втораго дня, въ Городокскомъ Римско Католи|ческомъ приходскомъ Костелѣ окрещено|дитя по имени Вероника, Ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ онаго|Костела, съ совершеніемъ всѣхъ обрядовъ Та|инства", "Крестьянъ Ярмолинецкой волости,|Франца Матвѣева и Терезы рож|денной Скочилясовой[?] Велиц[?]ковъ[?]|законныхъ супруговъ дочь, родившая|ся сего года и мѣсяца перваго дня, въ с.|Жищинцахъ Городокскаго Прихода", "Воспріемниками были:|Іосифъ Лабасъ[?] Анто|ниною Станислава|Скочиляса супругою"],
+   "data": "1913-06-01",
+   "data_aktu": "1913-06-02",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Weronika", "Wieliczenko [?]", "", "", "", ""],
+    ["ojciec", "Franciszek", "Wieliczenko [?]", "", "", "włościanin, syn Mateusza", "gmina Jarmolińce"],
+    ["matka", "Teresa", "Wieliczenko [?]", "Skoczylas", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Józef", "Łabas [?]", "", "", "", ""],
+    ["chrzestna", "Antonina", "Skoczylas", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko rodziny bardzo niepewne: na marginesie jakby «Величенкова» lub «Величенкова/Велнянкова», w rubryce rodziców krótsza forma, jakby «Велицковъ» lub «Велняковъ»; sprawdzić w oryginale. Niepewne nazwisko chrzestnego. Prawdopodobnie bliźnięta z nr 165 (ci sami rodzice, ta sama data urodzenia), choć księga tego nie zaznacza."
+  },
+  {
+   "typ": "U",
+   "nr": "165",
+   "str": [69, 70],
+   "margines": "Величенкова[?]",
+   "kolumny": ["", "80", "1", "2."],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года Іюня|втораго дня, въ Городокскомъ Римско Католи|ческомъ приходскомъ Костелѣ окрещено ди|тя по имени Анна, Ксендзомъ Іосифомъ Са|довскимъ Настоятелемъ онаго Костела съ со|вершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Ярмолинецкой волости|Франца Матвѣева и Терезы рож|денной Скочилясовой[?] Велиц[?]ковъ[?]|законныхъ супруговъ дочь, родившаяся|сего года и мѣсяца перваго дня, въ с. Жи|щинцахъ Городокскаго Прихода", "Воспріемниками были,|Антоній Шклярскій[?] съ|Анною Николая Коваль|чука супругою"],
+   "data": "1913-06-01",
+   "data_aktu": "1913-06-02",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Anna", "Wieliczenko [?]", "", "", "", ""],
+    ["ojciec", "Franciszek", "Wieliczenko [?]", "", "", "włościanin, syn Mateusza", "gmina Jarmolińce"],
+    ["matka", "Teresa", "Wieliczenko [?]", "Skoczylas", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Antoni", "Szklarski [?]", "", "", "", ""],
+    ["chrzestna", "Anna", "Kowalczuk", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko rodziny bardzo niepewne, jak w nr 164: zapis na marginesie dłuższy niż w rubryce rodziców; sprawdzić w oryginale. Niepewne nazwisko chrzestnego. Prawdopodobnie bliźnięta z nr 164 (ci sami rodzice, ta sama data urodzenia), choć księga tego nie zaznacza."
+  }
+ ],
+ "inne": ""
+}

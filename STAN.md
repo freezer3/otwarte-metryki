@@ -20,7 +20,7 @@
 | [Gródek Podolski, rzymskokatolicka, 1910](ksiegi/grodek-podolski-1910/) | 700 | 129 z 129 |
 | [Gródek Podolski, rzymskokatolicka, 1911](ksiegi/grodek-podolski-1911/) | 655 | 114 z 114 |
 | [Gródek Podolski, rzymskokatolicka, 1912](ksiegi/grodek-podolski-1912/) | 704 | 128 z 128 |
-| [Gródek Podolski, rzymskokatolicka, 1913](ksiegi/grodek-podolski-1913/) | 0 | 0 z 126 |
+| [Gródek Podolski, rzymskokatolicka, 1913](ksiegi/grodek-podolski-1913/) | 705 | 126 z 126 |
 | [Gródek Podolski, rzymskokatolicka, 1915](ksiegi/grodek-podolski-1915/) | 0 | 0 z 120 |
 | [Satanów, rzymskokatolicka, 1881](ksiegi/satanow-1881/) | 0 | 0 z 68 |
 | [Satanów, rzymskokatolicka, 1882](ksiegi/satanow-1882/) | 0 | 0 z 101 |

@@ -1,0 +1,107 @@
+{
+ "strony": [49, 50],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "111",
+   "str": [49, 50],
+   "margines": "Зарѣницкая[?]",
+   "kolumny": ["", "50", "1", "16"],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года апрѣля|шестнадцатого дня, въ Городокскомъ Римско-|Католическомъ приходскомъ Костелѣ окре-|щено дитя по имени Янина, Ксендзомъ Іо-|сифомъ Садовскимъ Настоятелемъ онаго Ко-|стела, съ совершеніемъ всѣхъ обрядовъ Та-|инства", "Крестьянъ Городокской волости|Викентія Іосифова и Адольфины рожден-|ной Голынской[?] Зарѣницкихъ[?] законныхъ|супруговъ дочь, родившаяся сего года и мѣсяца|перваго дня въ м. Городкѣ сего Прихода", "Воспріемниками были:|Маріянъ Врона[?] съ Анто-|ниною Загурскою"],
+   "data": "1913-04-01",
+   "data_aktu": "1913-04-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Janina", "Zarenicka", "", "", "", ""],
+    ["ojciec", "Wincenty", "Zarenicki", "", "", "włościanin, syn Józefa", "gmina Gródek"],
+    ["matka", "Adolfina", "Zarenicka", "Hołyńska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Marian", "Wrona", "", "", "", ""],
+    ["chrzestna", "Antonina", "Zagórska", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Зарѣницкая, może Заржицкая), nazwiska panieńskiego matki (Голынской) i nazwiska chrzestnego (Врона)."
+  },
+  {
+   "typ": "U",
+   "nr": "112",
+   "str": [49, 50],
+   "margines": "Гранатова",
+   "kolumny": ["", "51", "1", "16"],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года апрѣля|шестнадцатого дня, въ Городокскомъ Римско-Ка-|толическомъ приходскомъ Костелѣ окрещено|дитя по имени Зузанна, Ксендзомъ Іосифомъ|Садовскимъ Настоятелемъ онаго Костела|съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Куминской[?] волости, Ивана Кар-|лова[?] и Маріанны рожденной Мазуро-|вой Гранатовъ законныхъ супруговъ|дочь, родившаяся сего года и мѣсяца|перваго дня, въ с. Завадинцахъ[?] Горо-|докскаго Прихода", "Воспріемниками были:|Іосифъ Мазуръ съ А-|гнишкою[?] Павла Голу-|ба супругою"],
+   "data": "1913-04-01",
+   "data_aktu": "1913-04-16",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Zuzanna", "Granat", "", "", "", ""],
+    ["ojciec", "Jan", "Granat", "", "", "włościanin, syn Karola", "gmina Kumińska"],
+    ["matka", "Marianna", "Granat", "Mazur", "", "włościanka", "gmina Kumińska"],
+    ["chrzestny", "Józef", "Mazur", "", "", "", ""],
+    ["chrzestna", "Agnieszka", "Gołub", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Niepewny odczyt: imię ojca ojca (Карлова), nazwa gminy (Куминской), miejsce urodzenia (Завадинцахъ), imię chrzestnej (Агнишкою)."
+  },
+  {
+   "typ": "U",
+   "nr": "113",
+   "str": [49, 50],
+   "margines": "Внуковская",
+   "kolumny": ["", "52", "16", "18"],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года апрѣля|восемнадцатого дня, въ Городокскомъ Римско-Ка-|толическомъ приходскомъ Костелѣ окрещено|дитя по имени Адалія[?], Ксендзомъ Іоси-|фомъ Садовскимъ Настоятелемъ онаго Ко-|стела, съ совершеніемъ всѣхъ обрядовъ Та-|инства", "Крестьянъ Городокской волости, Ивана|Михаилова и Маріанны рожденной|Богниковой[?] Внуковскихъ закон-|ныхъ супруговъ дочь, родившаяся се-|го года и мѣсяца шестнадцатого дня,|въ м. Городкѣ сего Прихода", "Воспріемниками были:|Иванъ Богникъ[?] съ Ан-|ною Антона Самулов-[?]|скаго супругою"],
+   "data": "1913-04-16",
+   "data_aktu": "1913-04-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adalia", "Wnukowska", "", "", "", ""],
+    ["ojciec", "Jan", "Wnukowski", "", "", "włościanin, syn Michała", "gmina Gródek"],
+    ["matka", "Marianna", "Wnukowska", "Bognik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Bognik", "", "", "", ""],
+    ["chrzestna", "Anna", "Samułowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewny odczyt: imię dziecka (Адалія), nazwisko panieńskie matki i chrzestnego (Богникъ, może Бочникъ), nazwisko chrzestnej (Самуловскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "114",
+   "str": [49, 50],
+   "margines": "Жиловскій[?]",
+   "kolumny": ["62", "", "16", "19"],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года апрѣля де-|вятнадцатого дня, въ Городокскомъ Римско-Като-|лическомъ приходскомъ Костелѣ окрещенъ|младенецъ по имени Эдуардъ, Ксендзомъ|Антоніемъ Сковчиковскимъ[?] викаріемъ онаго[?]|Костела, съ совершеніемъ всѣхъ обрядовъ Та-|инства", "Крестьянъ Городокской волости, Кас-|пра Францева и Анеліи[?] рожденной|Загурской Жиловскихъ[?] законныхъ|супруговъ сынъ родившійся сего года|и мѣсяца[?] шестнадцатого дня, въ м. Го-|родкѣ сего Прихода", "Воспріемниками были:|Антоній Сокальскій съ|Маріанною Петра Ко-|вальскаго[?] супругою"],
+   "data": "1913-04-16",
+   "data_aktu": "1913-04-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Edward", "Żyłowski", "", "", "", ""],
+    ["ojciec", "Kasper", "Żyłowski", "", "", "włościanin, syn Franciszka", "gmina Gródek"],
+    ["matka", "Aniela", "Żyłowska", "Zagórska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Sokalski", "", "", "", ""],
+    ["chrzestna", "Marianna", "Kowalska", "", "", "żona Piotra", ""],
+    ["ksiądz", "Antoni", "Skowczykowski", "", "", "wikariusz", "Gródek"]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka: na marginesie Жиловскій, w kolumnie rodziców może Жыловскихъ. Niepewne także imię matki (Анеліи), nazwisko chrzestnej (Ковальскаго) i nazwisko księdza. Tekst miejscami zatarty."
+  },
+  {
+   "typ": "U",
+   "nr": "115",
+   "str": [49, 50],
+   "margines": "Вачкова[?]",
+   "kolumny": ["", "53", "15", "20"],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года апрѣля|двадцатого дня, въ Городокскомъ Римско-Като-|лическомъ приходскомъ Костелѣ окрещено ди-[?]|тя по имени Вероника, Ксендзомъ Іоси-|фомъ Садовскимъ Настоятелемъ онаго|Костела, съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Городокской волости, Антона|Варфоломеева и Францишки рожден-|ной Личнаровской[?] Вычковъ[?] закон-|ныхъ супруговъ дочь, родившаяся сего го-|да и мѣсяца пятнадцатого[?] дня, въ с. Чер-[?]|новодахъ[?] Городокскаго Прихода", "Воспріемниками были:|Іосифъ Личнаровскій[?] съ|Антониною Войцѣха|Мостоваго[?] супругою"],
+   "data": "1913-04-15",
+   "data_aktu": "1913-04-20",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Weronika", "Waczków", "", "", "", ""],
+    ["ojciec", "Antoni", "Wyczków", "", "", "włościanin, syn Bartłomieja", "gmina Gródek"],
+    ["matka", "Franciszka", "Wyczków", "Licznarowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Licznarowski", "", "", "", ""],
+    ["chrzestna", "Antonina", "Mostowa", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie Вачкова, w kolumnie rodziców Вычковъ (forma podstawowa może Waczek, Wyczek lub Byczek). Niepewne także nazwisko panieńskie matki i chrzestnego (Личнаровск-), nazwisko chrzestnej (Мостоваго) oraz miejsce urodzenia (Черноводахъ; karta w tym miejscu uszkodzona). Dzień urodzenia słownie słabo czytelny, w kolumnie liczbowej 15."
+  }
+ ],
+ "inne": ""
+}

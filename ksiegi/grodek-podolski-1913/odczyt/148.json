@@ -1,0 +1,99 @@
+{
+ "strony": [148, 149],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "5",
+   "str": [148],
+   "margines": "Кульповъ",
+   "kolumny": ["20."],
+   "tekst": ["…сотъ три-|надцатаго … января|двадцатаго|… Городокскомъ|… Ксендзъ|Антоній Словиковскій [?]|викарный сего Костела|… 6го|… 13го …|20го января …|… года …", "Крестьянъ Виктора|Кульпы холостаго|осмнадцати лѣтъ съ|Антониною Колюдо-|вою дѣвицею восем-|надцати лѣтъ обоихъ изъ|с. Бедриковецъ Городок-|скаго Костела|…", "Ивана и Францишки|изъ Сокальскихъ [?] Куль-|повъ …|… Матвѣя|и Францишки изъ Бѣ-|лоусовъ [?] Колюдовъ|…|Францѣ Куль-|пѣ [?] Теодорѣ [?]|Мазурукѣ [?]|…"],
+   "data": "1913-01-20",
+   "data_aktu": "1913-01-20",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["pan młody", "Wiktor", "Kulpa", "", "18 lat", "włościanin, kawaler", "Bedrykowce"],
+    ["panna młoda", "Antonina", "Koluda", "", "18 lat", "włościanka, panna", "Bedrykowce"],
+    ["ojciec pana młodego", "Jan", "Kulpa", "", "", "", ""],
+    ["matka pana młodego", "Franciszka", "Kulpa", "Sokalska", "", "", ""],
+    ["ojciec panny młodej", "Mateusz", "Koluda", "", "", "", ""],
+    ["matka panny młodej", "Franciszka", "Koluda", "Biłous", "", "", ""],
+    ["świadek", "Franciszek", "Kulpa", "", "", "", ""],
+    ["świadek", "Teodor", "Mazuruk", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko panieńskie matki pana młodego (Sokalska), nazwisko panieńskie matki panny młodej (Biłous), świadek Teodor Mazuruk (może Mazur lub Marczuk). Ślubu udzielił wikary Antoni Słowikowski (odczyt nazwiska niepewny)."
+  },
+  {
+   "typ": "M",
+   "nr": "6",
+   "str": [148],
+   "margines": "Луцкевичевъ",
+   "kolumny": ["20."],
+   "tekst": ["…сотъ три-|надцатаго … января|двадцатаго|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій На-|стоятель сего Костела|… 6го|… 13го …|20го января …|… года …", "Крестьянъ Владислава|Луцкевича холостаго|двадцати четырехъ лѣтъ|изъ м. Рыбницы, Рыб-|ницкаго Костела прихо-|жанина, съ Вероникою [?]|Калиновскою дѣвицею|восемнадцати лѣтъ изъ|м. Городка сего Костела|…", "Ципріяна и Кароли-|ны изъ Сорочинскихъ|Луцкевичевъ|…|… Франца|и Юліи изъ Войцѣхов-|скихъ Калиновскихъ|…|Францѣ Цѣсель-|скомъ [?], Антонѣ|Загурскомъ|…"],
+   "data": "1913-01-20",
+   "data_aktu": "1913-01-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Władysław", "Łuckiewicz", "", "24 lata", "włościanin, kawaler", "Rybnica"],
+    ["panna młoda", "Weronika", "Kalinowska", "", "18 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Cyprian", "Łuckiewicz", "", "", "", ""],
+    ["matka pana młodego", "Karolina", "Łuckiewicz", "Soroczyńska", "", "", ""],
+    ["ojciec panny młodej", "Franciszek", "Kalinowski", "", "", "", ""],
+    ["matka panny młodej", "Julia", "Kalinowska", "Wojciechowska", "", "", ""],
+    ["świadek", "Franciszek", "Ciesielski", "", "", "", ""],
+    ["świadek", "Antoni", "Zagórski", "", "", "", ""]
+   ],
+   "uwagi": "Pan młody z parafii Rybnica. Niepewny odczyt: imię panny młodej (Weronika) i nazwisko świadka Ciesielski. Ślubu udzielił proboszcz Józef Sadowski."
+  },
+  {
+   "typ": "M",
+   "nr": "9",
+   "str": [149],
+   "margines": "Савичевскихъ",
+   "kolumny": ["27"],
+   "tekst": ["…сотъ три-|надцатаго … января|двадцать седмаго|… Городокскомъ|… Ксендзъ|Антоній Словиковскій [?]|викарный сего Костела|… 13го|… 20го …|27 января …|… года …", "Крестьянъ Карла Са-|вичевскаго холостаго|двадцати трехъ лѣтъ|съ Анною Дроздовою|дѣвицею двадцати двухъ|лѣтъ, обоихъ изъ м. Ку-|пина, Городокскаго|Костела|…", "Матвѣя и Паули-|ны изъ Пагосюковъ [?] Сави-|чевскихъ …|… Франца|и Юзефы изъ Си-|кирковъ [?] Дроздовъ|…|Викентіи Ко-|струбскомъ [?], Ан-|тонѣ Сикиркѣ [?]|…"],
+   "data": "1913-01-27",
+   "data_aktu": "1913-01-27",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["pan młody", "Karol", "Sawiczewski", "", "23 lata", "włościanin, kawaler", "Kupin"],
+    ["panna młoda", "Anna", "Drozd", "", "22 lata", "włościanka, panna", "Kupin"],
+    ["ojciec pana młodego", "Mateusz", "Sawiczewski", "", "", "", ""],
+    ["matka pana młodego", "Paulina", "Sawiczewska", "Pagosiuk", "", "", ""],
+    ["ojciec panny młodej", "Franciszek", "Drozd", "", "", "", ""],
+    ["matka panny młodej", "Józefa", "Drozd", "Sikirka", "", "", ""],
+    ["świadek", "Wincenty", "Kostrubski", "", "", "", ""],
+    ["świadek", "Antoni", "Sikirka", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko panieńskie matki pana młodego (Pagosiuk), nazwisko panieńskie matki panny młodej (Sikirka), świadkowie Kostrubski i Sikirka. Nazwisko panny młodej może brzmieć Drozd lub Drozdów. Między stronami 148 i 149 brak wpisów nr 7 i 8. Ślubu udzielił wikary Antoni Słowikowski (odczyt nazwiska niepewny)."
+  },
+  {
+   "typ": "M",
+   "nr": "10",
+   "str": [149],
+   "margines": "Тжевиковъ [?]",
+   "kolumny": ["27"],
+   "tekst": ["…сотъ три-|надцатаго … января|двадцать седмаго|… Городокскомъ|… Ксендзъ|Антоній Словиковскій [?]|викарный сего Костела|… 13го|… 20го …|27го января …|… года …", "Крестьянъ Ивана Трже-|вика [?] холостаго двадца-|ти двухъ лѣтъ изъ с.|Бедриковецъ съ Розаліею [?]|Гызоскою [?] дѣвицею|девятнадцати лѣтъ|изъ м. Городка, обоихъ|сего Костела|…", "Игнатія и Петру-|нели изъ Дидовъ [?] Трже-|виковъ [?] …|… Петра и|Юзефы изъ Пташ-|никовъ [?] Гызоскихъ [?]|…|Казимирѣ Ко-|людѣ и Юліанѣ|Хоптынскомъ [?]|…"],
+   "data": "1913-01-27",
+   "data_aktu": "1913-01-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Trzewik", "", "22 lata", "włościanin, kawaler", "Bedrykowce"],
+    ["panna młoda", "Rozalia", "Gyzoska", "", "19 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Ignacy", "Trzewik", "", "", "", ""],
+    ["matka pana młodego", "Petronela", "Trzewik", "Did", "", "", ""],
+    ["ojciec panny młodej", "Piotr", "Gyzoski", "", "", "", ""],
+    ["matka panny młodej", "Józefa", "Gyzoska", "Ptasznik", "", "", ""],
+    ["świadek", "Kazimierz", "Koluda", "", "", "", ""],
+    ["świadek", "Julian", "Choptyński", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko pana młodego na marginesie odczytane jako Тжевиковъ, w tekście jako Тржевикъ (odczyt niepewny). Bardzo niepewny odczyt nazwiska panny młodej (Gyzoska). Niepewne także: imię Rozalia, nazwiska panieńskie matek (Did, Ptasznik) i świadek Choptyński. Ślubu udzielił wikary Antoni Słowikowski (odczyt nazwiska niepewny)."
+  }
+ ],
+ "inne": ""
+}

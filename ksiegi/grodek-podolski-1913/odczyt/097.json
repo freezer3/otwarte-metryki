@@ -1,0 +1,107 @@
+{
+ "strony": [97, 98],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "231",
+   "str": [97, 98],
+   "margines": "Шлага[?]",
+   "kolumny": ["120", "", "23", "25"],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года августа|двадцать пятого дня, въ Городокскомъ Римско-|Католическомъ приходскомъ Костелѣ окре|щенъ младенецъ по имени Людвикъ|Ксендзомъ Антоніемъ Славиковскимъ[?] ви|карнымъ[?] этого Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Австрійскихъ подданныхъ Стани|слава Яковлева и Екатерины рожд|денной Мазуровой[?] Шлаговъ[?] за|конныхъ супруговъ сынъ, родившійся|сего года и мѣсяца двадцать третьяго|дня, въ м. Городкѣ сего Прихода", "Воспріемниками были|Антоній Маздръ[?] съ|Юзефою Касира[?] Гулька[?]|супругою"],
+   "data": "1913-08-23",
+   "data_aktu": "1913-08-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Ludwik", "Szlaga", "", "", "", ""],
+    ["ojciec", "Stanisław", "Szlaga", "", "", "syn Jakuba, poddany austriacki", ""],
+    ["matka", "Katarzyna", "Szlaga", "Mazur", "", "poddana austriacka", ""],
+    ["chrzestny", "Antoni", "Mazdr", "", "", "", ""],
+    ["chrzestna", "Józefa", "Gulka", "", "", "żona Kaspra", ""],
+    ["ksiądz", "Antoni", "Sławikowski", "", "", "wikary", "Gródek"]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka (Szlaga), nazwiska rodowego matki (Mazur), nazwisk chrzestnych (Mazdr, Gulka), imienia męża chrzestnej (Kasper) oraz nazwiska księdza (Sławikowski)."
+  },
+  {
+   "typ": "U",
+   "nr": "232",
+   "str": [97, 98],
+   "margines": "Чорный[?]",
+   "kolumny": ["121", "", "23", "25"],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года авгу|ста двадцать пятого дня, въ Городокскомъ|Римско-Католическомъ приходскомъ Косте|лѣ окрещенъ младенецъ по имени Иванъ|Ксендзомъ Іосифомъ Садовскимъ Настоя|телемъ этого Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости, Ни|колая Казимирова и Францишки|рожденной Гамонъ[?] Чорныхъ за|конныхъ супруговъ сынъ, родившійся|сего года и мѣсяца двадцать третьяго|дня, въ с. Новоселкѣ Городокскаго|Прихода", "Воспріемниками были|Иванъ Радюкъ[?] съ Мар|целиною Каэтана|Марцука[?] супругою"],
+   "data": "1913-08-23",
+   "data_aktu": "1913-08-25",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Jan", "Czorny", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Czorny", "", "", "syn Kazimierza, włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Czorny", "Hamon", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Radiuk", "", "", "", ""],
+    ["chrzestna", "Marcelina", "Marcuk", "", "", "żona Kajetana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska rodowego matki (Hamon) oraz nazwisk chrzestnych (Radiuk, Marcuk). Nazwisko na marginesie słabo czytelne, odczytane w zestawieniu z kolumną rodziców."
+  },
+  {
+   "typ": "U",
+   "nr": "233",
+   "str": [97, 98],
+   "margines": "Кржижановская",
+   "kolumny": ["", "112", "18", "25"],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года августа|двадцать пятого дня, въ Городокскомъ Римско-|Католическомъ приходскомъ Костелѣ окре|щено дитя по имени Софія, Ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ этого|Костела, съ совершеніемъ всѣхъ обрядовъ|Таинства", "Дворянъ Ивана Клементіева|и Петрунели рожденной Мирон|човой[?] Кржижановскихъ закон|ныхъ супруговъ дочь, родившаяся|сего года и мѣсяца восемнадцатого|дня, въ м. Городкѣ сего Прихода", "Воспріемниками были|Александръ Гоневичъ[?]|съ Маріанною Ивана|Низевича[?] супругою"],
+   "data": "1913-08-18",
+   "data_aktu": "1913-08-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Zofia", "Krzyżanowska", "", "", "", ""],
+    ["ojciec", "Jan", "Krzyżanowski", "", "", "syn Klemensa, szlachcic", ""],
+    ["matka", "Petronela", "Krzyżanowska", "Mironcz", "", "szlachcianka", ""],
+    ["chrzestny", "Aleksander", "Goniewicz", "", "", "", ""],
+    ["chrzestna", "Marianna", "Nizewicz", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska rodowego matki (Mironcz, możliwe też Miron lub Mirok) oraz nazwisk chrzestnych (Goniewicz, Nizewicz)."
+  },
+  {
+   "typ": "U",
+   "nr": "234",
+   "str": [97, 98],
+   "margines": "Яроцкая",
+   "kolumny": ["", "113", "17", "25"],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года августа|двадцать пятого дня, въ Городокскомъ Римско-Ка|толическомъ приходскомъ Костелѣ окре|щено дитя по имени Маріанна, Ксен|дзомъ Іосифомъ Садовскимъ Насто[...]|этого Костела, съ совершеніемъ всѣхъ обря|довъ Таинства", "Крестьянъ Купинской волости,|Игнатія Іосифова и Маріанны|рожденной Рудницкой Яроцкихъ|законныхъ супруговъ дочь, родивша|яся [...] года и мѣсяца семнадцатого дня,|въ м. Купинѣ Городокскаго Прихода", "Воспріемниками были|Мартинъ Кроль съ|Марцелиною Викен|тія Гнапа[?] супругою"],
+   "data": "1913-08-17",
+   "data_aktu": "1913-08-25",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Marianna", "Jarocka", "", "", "", ""],
+    ["ojciec", "Ignacy", "Jarocki", "", "", "syn Józefa, włościanin", "gmina Kupin"],
+    ["matka", "Marianna", "Jarocka", "Rudnicka", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Marcin", "Król", "", "", "", ""],
+    ["chrzestna", "Marcelina", "Gnap", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska chrzestnej (Gnap). Papier uszkodzony, pojedyncze słowa zatarte na obu stronach."
+  },
+  {
+   "typ": "U",
+   "nr": "235",
+   "str": [97, 98],
+   "margines": "Перецъ[?]",
+   "kolumny": ["122", "", "24", "25"],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года августа|двадцать пятого дня, въ Городокскомъ Римско-|Католическомъ приходскомъ Костелѣ окре|щенъ младенецъ по имени Іосифъ|Ксендзомъ Іосифомъ Садовскимъ Настоя|телемъ этого Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости, Ива|на Войцѣхова[?] и Маріанны рожден|ной Мисовой[?] Перцовъ[?] законныхъ|супруговъ сынъ, родившійся сего года|и мѣсяца двадцать четвертаго дня, въ с.|Бедриковцахъ Городокскаго При|хода", "Воспріемниками были|Станиславъ Перецъ[?] съ|Агнѣшкою Станислава|Трошевича[?] супругою"],
+   "data": "1913-08-24",
+   "data_aktu": "1913-08-25",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Józef", "Perec", "", "", "", ""],
+    ["ojciec", "Jan", "Perec", "", "", "syn Wojciecha, włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Perec", "Mis", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Stanisław", "Perec", "", "", "", ""],
+    ["chrzestna", "Agnieszka", "Troszewicz", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka (Perec), imienia dziadka (Wojciech), nazwiska rodowego matki (Mis) i nazwiska chrzestnej (Troszewicz). Papier uszkodzony przy nazwisku rodowym matki."
+  }
+ ],
+ "inne": ""
+}

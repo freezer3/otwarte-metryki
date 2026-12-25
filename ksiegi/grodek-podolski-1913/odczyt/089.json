@@ -1,0 +1,106 @@
+{
+ "strony": [89, 90],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "211",
+   "str": [89, 90],
+   "margines": "Добровольская",
+   "kolumny": ["", "130.", "17", "28."],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года Іюля двад-|цать восьмого дня, въ Городокскомъ Римско Ка-|толическомъ приходскомъ Костелѣ окрещено|дитя по имени Розалія, Ксендзомъ Іоси-|фомъ Садовскимъ Настоятелемъ онаго Ко-|стела, съ совершеніемъ всѣхъ обрядовъ Та-|инства", "Дворянъ Марцелія[?] Сигизмундова|и Теофили рожденной Калинской[?]|Добровольскихъ законныхъ супру-|говъ дочь, родившаяся сего года Іюля|семнадцатого дня, въ с. Завадинцахъ[?]|Городокского Прихода", "Воспріемниками были:|Антоній Мазуръ съ|Еленою Милентина[?] Па-|влюковского[?] супругою"],
+   "data": "1913-07-17",
+   "data_aktu": "1913-07-28",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Rozalia", "Dobrowolska", "", "", "", ""],
+    ["ojciec", "Marceli", "Dobrowolski", "", "", "szlachcic, syn Zygmunta", ""],
+    ["matka", "Teofila", "Dobrowolska", "Kalińska", "", "szlachcianka", ""],
+    ["chrzestny", "Antoni", "Mazur", "", "", "", ""],
+    ["chrzestna", "Helena", "Pawlukowska", "", "", "żona Milentina[?] Pawlukowskiego", ""]
+   ],
+   "uwagi": "W rubryce płci żeńskiej wpisano 130, choć następny wpis ma 101 (zapewne pomyłka zamiast 100). Niepewny odczyt: imię ojca (Marceli), nazwisko panieńskie matki (Kalińska), nazwa wsi (Zawadyńce) oraz imię i nazwisko męża chrzestnej (Pawlukowski)."
+  },
+  {
+   "typ": "U",
+   "nr": "212",
+   "str": [89, 90],
+   "margines": "Мисова[?]",
+   "kolumny": ["", "101.", "28", "29."],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года Іюля|двадцать девятого дня, въ Городокскомъ|Римско Католическомъ приходскомъ Косте-|лѣ окрещено дитя по имени Аделія,|Ксендзомъ Іосифомъ Садовскимъ Настоятелемъ|онаго Костела, съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Кузьминской волости,|Ивана Петрова[?] и Петрунели|рожденной Билоусовой[?] Мисовъ[?]|законныхъ супруговъ дочь, родив-|шаяся сего года и мѣсяца двадцать|восьмого дня, въ с. Бедриковцахъ,|сего Прихода", "Воспріемниками были|Николай Перецъ[?] съ|Францишкою Іосифа|Коматы[?] супругою"],
+   "data": "1913-07-28",
+   "data_aktu": "1913-07-29",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Adela", "Mis", "", "", "", ""],
+    ["ojciec", "Jan", "Mis", "", "", "włościanin, syn Piotra[?]", "gmina Kuźmin"],
+    ["matka", "Petronela", "Mis", "Biłous", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Perec", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Komata", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko dziecka i rodziców (Mis), imię dziadka (Piotr), nazwisko panieńskie matki (Biłous), nazwiska chrzestnych (Perec, Komata)."
+  },
+  {
+   "typ": "U",
+   "nr": "213",
+   "str": [89, 90],
+   "margines": "Малецкій",
+   "kolumny": ["112.", "", "27", "1."],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года августа|перваго дня, въ Городокскомъ Римско Католиче-|скомъ приходскомъ Костелѣ окрещенъ мла-|денецъ по имени Эдуардъ, Ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго Костела, съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Городокской волости, То-|маша Іосифова и Теофили рож-|денной Барановой Малецкихъ,|законныхъ супруговъ сынъ, родив-|шійся сего года Іюля двадцать|седьмого дня, въ м. Городкѣ сего|Прихода", "Воспріемниками были|Юліянъ Баранъ, съ До-|миціею[?] Яроцевскою[?]|вдовою"],
+   "data": "1913-07-27",
+   "data_aktu": "1913-08-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Edward", "Malecki", "", "", "", ""],
+    ["ojciec", "Tomasz", "Malecki", "", "", "włościanin, syn Józefa", "gmina Gródek"],
+    ["matka", "Teofila", "Malecka", "Baran", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Julian", "Baran", "", "", "", ""],
+    ["chrzestna", "Domicja", "Jarocewska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Niepewny odczyt imienia i nazwiska chrzestnej (Domicja Jarocewska)."
+  },
+  {
+   "typ": "U",
+   "nr": "214",
+   "str": [89, 90],
+   "margines": "Плазинская[?]",
+   "kolumny": ["", "102.", "21.", "4."],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года августа|четвертаго дня, въ Городокскомъ Римско Като-|лическомъ приходскомъ Костелѣ окреще-|но дитя по имени Маріянна, Ксен[...]|Іосифомъ Садовскимъ Настоятелемъ [...]|Костела, съ совершеніемъ всѣхъ обрядовъ Та-|инства", "Крестьянъ Городокской волости, Петра|Матвѣева и Магдалены рожден-|ной Бискупской Плазинскихъ[?] за-|конныхъ супруговъ дочь, родившаяся|сего года и мѣсяца Іюля двадцать пер-|ваго дня, въ м. Городкѣ сего Прихода", "Воспріемниками были:|Николай Пинцуж[?] съ|Францишкою Антона|Калиновского супругою"],
+   "data": "1913-07-21",
+   "data_aktu": "1913-08-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Plazińska", "", "", "", ""],
+    ["ojciec", "Piotr", "Plaziński", "", "", "włościanin, syn Mateusza", "gmina Gródek"],
+    ["matka", "Magdalena", "Plazińska", "Biskupska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Pincuż", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Kalinowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka i rodziców (Plaziński) oraz chrzestnego (Pincuż). Plamy na obu stronach zasłaniają pojedyncze słowa."
+  },
+  {
+   "typ": "U",
+   "nr": "215",
+   "str": [89, 90],
+   "margines": "Антончукъ[?]",
+   "kolumny": ["113.", "", "1", "4."],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года августа|четвертаго дня, въ Городокскомъ Римско Ка-|толическомъ приходскомъ Костелѣ окре-|щенъ младенецъ по имени Францишекъ|Ксендзомъ Іосифомъ Садовскимъ На-|стоятелемъ онаго Костела, съ соверше-|ніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Купинской волости, Іосифа|Казимирова и Адели законныхъ|супруговъ сынъ, родившійся сего года|и мѣсяца перваго дня, въ м. Купинѣ|Городокского Прихода", "Воспріемниками были|Иванъ Мандзій[?] съ|Маріянною Андрея|Гнапа[?] супругою"],
+   "data": "1913-08-01",
+   "data_aktu": "1913-08-04",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Franciszek", "Antończuk", "", "", "", ""],
+    ["ojciec", "Józef", "Antończuk", "", "", "włościanin, syn Kazimierza", "gmina Kupin"],
+    ["matka", "Adela", "Antończuk", "", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Jan", "Mandzij", "", "", "", ""],
+    ["chrzestna", "Marianna", "Gnap", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "W rubryce rodziców brak nazwiska rodziców i nazwiska panieńskiego matki; nazwisko tylko z marginesu, odczyt niepewny (Antończuk). Niepewny odczyt nazwisk chrzestnych (Mandzij, Gnap). Plamy na obu stronach."
+  }
+ ],
+ "inne": ""
+}

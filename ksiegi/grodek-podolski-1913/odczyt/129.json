@@ -1,0 +1,106 @@
+{
+ "strony": [129, 130],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "311",
+   "str": [129, 130],
+   "margines": "Мазуръ",
+   "kolumny": ["163.", "", "23", "27."],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года ноября|двадцать седьмого дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ окре|щенъ младенецъ по имени Францъ, Ксен-|дзомъ Іосифомъ Садовскимъ [?] Настояте|лемъ онаго Костела, со совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Купинской волости,|Николая Томашева [?] и Маріянны|рожденной Кострубской [?], Мазу|ровъ законныхъ супруговъ сынъ, ро|дившійся сего года и м-ца двад-|цать третьяго дня, въ м. Купи|нѣ Городокскаго Прихода", "Воспріемниками были|Антоній Сикирка [?] съ|Анелею Владислава|Мазура супругою"],
+   "data": "1913-11-23",
+   "data_aktu": "1913-11-27",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Franciszek", "Mazur", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Mazur", "", "", "włościanin, syn Tomasza", "gmina Kupin"],
+    ["matka", "Marianna", "Mazur", "Kostrubska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Antoni", "Sikirka", "", "", "", ""],
+    ["chrzestna", "Aniela", "Mazur", "", "", "żona Władysława", ""]
+   ],
+   "uwagi": "Niepewny odczyt: imię ojca Mikołaja (Томашева), nazwisko panieńskie matki (Кострубской), nazwisko chrzestnego (Сикирка)."
+  },
+  {
+   "typ": "U",
+   "nr": "312",
+   "str": [129, 130],
+   "margines": "Пѣвецъ [?]",
+   "kolumny": ["", "149.", "8", "1."],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года декабря|перваго дня, въ Городокскомъ Римско Като|лическомъ приходскомъ Костелѣ окре|щено дитя по имени Ромуальда|Ксендзомъ Антоніемъ Словиковскимъ|викарнымъ онаго Костела, съ соверше|ніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Вой|цѣха Францева и Павлины рож|денной Внуковской [?]|законныхъ супруговъ дочь, родившая|ся сего года м-ца октября восьмого|дня, въ м. Городкѣ сего Прихода", "Воспріемниками были|Иванъ Залуцкій [?] съ Ека|териною Михаила|Турчинскаго [?] супру|гою"],
+   "data": "1913-10-08",
+   "data_aktu": "1913-12-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Romualda", "Piewiec", "", "", "", ""],
+    ["ojciec", "Wojciech", "Piewiec", "", "", "włościanin, syn Franciszka", "gmina Gródek"],
+    ["matka", "Paulina", "Piewiec", "Wnukowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Załucki", "", "", "", ""],
+    ["chrzestna", "Katarzyna", "Turczyńska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko rodziny tylko na marginesie (w tekście o rodzicach pominięte), odczyt niepewny: Пѣвецъ lub Рѣвецъ. Niepewne także nazwisko panieńskie matki (Внуковской) oraz nazwiska chrzestnych (Залуцкій, Турчинскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "313",
+   "str": [129, 130],
+   "margines": "Чиркова [?]",
+   "kolumny": ["164.", "", "29.", "1."],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года декабря|перваго дня, въ Городокскомъ Римско Католи|ческомъ приходскомъ Костелѣ окрещенъ|младенецъ по имени Флоріянъ, Ксен-|дзомъ Антоніемъ Словиковскимъ викар|нымъ онаго Костела, со совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости,|Станислава Антонова и Антони|ны рожденной Сокальской Пер|цевъ законныхъ супруговъ сынъ, ро|дившійся сего года ноября двадцать|девятаго дня, въ с. Бедриковцахъ Го|родокскаго Прихода", "Воспріемниками были|Станиславъ Троке|вичъ [?] съ Маріянною|Ивана Перца супру|гою"],
+   "data": "1913-11-29",
+   "data_aktu": "1913-12-01",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Florian", "Perec", "", "", "", ""],
+    ["ojciec", "Stanisław", "Perec", "", "", "włościanin, syn Antoniego", "gmina Kuźmin"],
+    ["matka", "Antonina", "Perec", "Sokalska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Stanisław", "Trokiewicz", "", "", "", ""],
+    ["chrzestna", "Marianna", "Perec", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Margines i tekst się różnią: na marginesie Чиркова [?] (to samo nazwisko co przy nr 314, forma żeńska przy chłopcu, zapewne pomyłka pisarza), w tekście rodzice Перцевъ. Przyjęto nazwisko z tekstu; mianownik Perec lub Perc. Nazwisko chrzestnego niepewne (Трокевичъ lub Прокевичъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "314",
+   "str": [129, 130],
+   "margines": "Чиркова [?]",
+   "kolumny": ["", "150.", "29.", "1."],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года декабря|перваго дня, въ Городокскомъ Римско Католиче|скомъ приходскомъ Костелѣ окрещено ди|тя по имени Михалина, Ксендзомъ|Антоніемъ Словиковскимъ викарнымъ|онаго Костела, съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Городокской волости,|Антона Михаилова и Гонора|ты рожденной Мандзіевой [?] ~~[...]~~|Чирковъ [?] законныхъ супруговъ дочь,|родившаяся сего года ноября двадцать|девятаго дня, въ.", "Воспріемниками были|Симонъ [?] Сорокатый [?]|съ Юліею Ивана Вру|бля супругою"],
+   "data": "1913-11-29",
+   "data_aktu": "1913-12-01",
+   "miejsce": "",
+   "osoby": [
+    ["dziecko", "Michalina", "Czyrko", "", "", "", ""],
+    ["ojciec", "Antoni", "Czyrko", "", "", "włościanin, syn Michała", "gmina Gródek"],
+    ["matka", "Honorata", "Czyrko", "Mandziej", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Szymon", "Sorokaty", "", "", "", ""],
+    ["chrzestna", "Julia", "Wróbel", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Miejsce urodzenia nie wpisane (tekst urywa się na \"въ.\"). Nazwisko rodziny niepewne: Чирковъ, być może Цырковъ; mianownik Czyrko lub Czyrek. Niepewne nazwisko panieńskie matki (Мандзіевой) i dane chrzestnego. Po nazwisku panieńskim matki słowo zamazane."
+  },
+  {
+   "typ": "U",
+   "nr": "315",
+   "str": [129, 130],
+   "margines": "Сокальская",
+   "kolumny": ["", "151.", "27", "1."],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года декабря|перваго дня, въ Городокскомъ Римско Като|лическомъ приходскомъ Костелѣ окре|щено дитя по имени Францишка|Ксендзомъ Антоніемъ Словиковскимъ|викарнымъ онаго Костела, съ соверше|ніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости,|Лукаша [?] Иванова и Розаліи рож|денной Черной Сокальскихъ закон|ныхъ супруговъ дочь, родившаяся|сего года, ноября двадцать седьма|го дня, въ с. Бедриковцахъ Городок|скаго Прихода", "Воспріемниками были|Николай Черный съ|Маріянною Герасима|Каптонистаго [?] супру|гою"],
+   "data": "1913-11-27",
+   "data_aktu": "1913-12-01",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Franciszka", "Sokalska", "", "", "", ""],
+    ["ojciec", "Łukasz", "Sokalski", "", "", "włościanin, syn Jana", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Sokalska", "Czerna", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Czerny", "", "", "", ""],
+    ["chrzestna", "Marianna", "Kaptonista", "", "", "żona Herazyma", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej bardzo niepewne (Каптонистаго [?]). Imię ojca (Лукаша) niepewne."
+  }
+ ],
+ "inne": ""
+}

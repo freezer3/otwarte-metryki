@@ -1,0 +1,106 @@
+{
+ "strony": [127, 128],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "306",
+   "str": [127, 128],
+   "margines": "Кульпа[?]",
+   "kolumny": ["159", "", "22", "24"],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года ноя|бря двадцать четвертаго дня, въ Городокскомъ|Римско Католическомъ приходскомъ Косте|лѣ окрещенъ младенецъ по имени Адольфъ|Ксендзомъ Іосифомъ Садовскимъ Настоя|телемъ онаго Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости,|Іосифа Игнатіева и Антонины|рожденной Рудницкой Кульповъ[?] за|конныхъ супруговъ сынъ, родившійся|сего года и мѣс̃яца двадцать второго дня|въ с. Бедриковцахъ Городокскаго При|хода", "Воспріемниками были|Николай Бѣльскій съ|Розаліею Адама Мар|цука[?] супругою"],
+   "data": "1913-11-22",
+   "data_aktu": "1913-11-24",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Adolf", "Kulpa", "", "", "", ""],
+    ["ojciec", "Józef", "Kulpa", "", "", "włościanin, syn Ignacego", "gmina Kuźmin"],
+    ["matka", "Antonina", "Kulpa", "Rudnicka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Bielski", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Marcuk", "", "", "żona Adama", ""]
+   ],
+   "uwagi": "Nazwisko dziecka (Kulpa) odczytane niepewnie; nazwisko chrzestnej niepewne (Marcuk lub Marczuk)."
+  },
+  {
+   "typ": "U",
+   "nr": "307",
+   "str": [127, 128],
+   "margines": "Мацюра[?]",
+   "kolumny": ["160", "", "18", "24"],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года ноября|двадцать четвертаго дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ окре|щенъ младенецъ по имени Францъ, Ксен|дзомъ Іосифомъ Садовскимъ Настоятелемъ|онаго Костела, съ совершеніемъ всѣхъ обря|довъ Таинства", "Крестьянъ Кузьминской волости,|Іосифа Петрова и Розаліи рожденной|Фельштинской[?] Мацюровъ[?] законныхъ|супруговъ сынъ, родившійся сего года|и мѣсяца восемнадцатаго дня, въ с. Но|воселкѣ[?] Городокскаго Прихода", "Воспріемниками были|Войцехъ Мацюра[?] съ|Розаліею Томаша Бѣль|скаго супругою"],
+   "data": "1913-11-18",
+   "data_aktu": "1913-11-24",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Maciura", "", "", "", ""],
+    ["ojciec", "Józef", "Maciura", "", "", "włościanin, syn Piotra", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Maciura", "Felsztyńska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Wojciech", "Maciura", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Bielska", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Nazwisko dziecka (Maciura) niepewne, zapis na marginesie nieczytelny w końcówce; niepewne też nazwisko panieńskie matki i nazwa wsi (Nowosiółka)."
+  },
+  {
+   "typ": "U",
+   "nr": "308",
+   "str": [127, 128],
+   "margines": "Загурскій",
+   "kolumny": ["161", "", "19", "24"],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года ноября|двадцать четвертаго дня, въ Городокскомъ Рим|ско Католическомъ приходскомъ Костелѣ|окрещенъ младенецъ по имени Генрихъ|Ксендзомъ Іосифомъ Садовскимъ На|стоятелемъ онаго Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Іосифа|Антонова и Анны рожденной Жи|ловской[?] Загурскихъ законныхъ супру|говъ сынъ, родившійся сего года и мѣсяца|девятнадцатаго дня, въ м. Городкѣ сего|Прихода", "Воспріемниками были|Петръ Сагадинъ[?], съ Ан|ною Франца Сатур|скаго[?] супругою"],
+   "data": "1913-11-19",
+   "data_aktu": "1913-11-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Henryk", "Zagórski", "", "", "", ""],
+    ["ojciec", "Józef", "Zagórski", "", "", "włościanin, syn Antoniego", "gmina Gródek"],
+    ["matka", "Anna", "Zagórska", "Żyłowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Sagadin", "", "", "", ""],
+    ["chrzestna", "Anna", "Saturska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Żyłowska, może Kiłowska) oraz nazwisk chrzestnych (Sagadin, Saturska)."
+  },
+  {
+   "typ": "U",
+   "nr": "309",
+   "str": [127, 128],
+   "margines": "Крамарикъ[?]",
+   "kolumny": ["162", "", "21", "24"],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года ноября|двадцать четвертаго дня, въ Городокскомъ Рим|ско Католическомъ приходскомъ Костелѣ|окрещенъ младенецъ по имени Іосифъ|Ксендзомъ Іосифомъ Садовскимъ На|стоятелемъ онаго Костела, съ соверше|ніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Ан|тона Матвѣева и Антонины рож|денной Загурской Крамариковъ[?]|законныхъ супруговъ сынъ, родив|шійся сего года и мѣсяца двадцать пер|ваго дня, въ м. Городкѣ сего Прихода", "Воспріемниками были|Яковъ Николаевъ[?] съ Пе|тронелею Франца|Мазура супругою"],
+   "data": "1913-11-21",
+   "data_aktu": "1913-11-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Kramarik", "", "", "", ""],
+    ["ojciec", "Antoni", "Kramarik", "", "", "włościanin, syn Mateusza", "gmina Gródek"],
+    ["matka", "Antonina", "Kramarik", "Zagórska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jakub", "Nikołajew", "", "", "", ""],
+    ["chrzestna", "Petronela", "Mazur", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Kramarik lub Kramar). Nazwisko chrzestnego niepewne: „Николаевъ” może być nazwiskiem albo patronimikiem (syn Mikołaja). Plama na tekście."
+  },
+  {
+   "typ": "U",
+   "nr": "310",
+   "str": [127, 128],
+   "margines": "Филиповичъ[?]",
+   "kolumny": ["", "148", "23", "26"],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года ноя|бря двадцать шестого дня, въ Городокскомъ|Римско Католическомъ приходскомъ Ко|стелѣ окрещена дочь по имени Генове|фа, Ксендзомъ Іосифомъ Садовскимъ На|стоятелемъ онаго Костела, съ соверше|ніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Па|вла Іосифова и Павлины рожден|ной Вовчуковой[?] Филипови|чевъ законныхъ супруговъ дочь, родив|шаяся сего года и мѣсяца двадцать|третьяго дня, въ м. Городкѣ сего|Прихода", "Воспріемниками были|Петръ Горицкій[?] съ[?] Ан|ною Теодора Вишнев|скаго[?] супругою"],
+   "data": "1913-11-23",
+   "data_aktu": "1913-11-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Genowefa", "Filipowicz", "", "", "", ""],
+    ["ojciec", "Paweł", "Filipowicz", "", "", "włościanin, syn Józefa", "gmina Gródek"],
+    ["matka", "Paulina", "Filipowicz", "Wowczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Horycki", "", "", "", ""],
+    ["chrzestna", "Anna", "Wiszniewska", "", "", "żona Teodora", ""]
+   ],
+   "uwagi": "Końcówka nazwiska na marginesie słabo czytelna. Niepewne: nazwisko panieńskie matki (Wowczuk, plama przy początku nazwiska) oraz nazwiska chrzestnych (Horycki lub Gorycki, Wiszniewska)."
+  }
+ ],
+ "inne": ""
+}

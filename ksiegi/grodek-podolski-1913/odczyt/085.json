@@ -1,0 +1,106 @@
+{
+ "strony": [85, 86],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "201",
+   "str": [85, 86],
+   "margines": "Баранова",
+   "kolumny": ["", "95", "1", "21."],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года Іюля|двадцать перваго дня, въ Городокскомъ Римско-|Католическомъ приходскомъ Костелѣ|окрещено дитя по имени Геновефа[?], Ксен|дзомъ Іосифомъ Садовскимъ Настояте-|лемъ онаго Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Лю-|двика Адамова и Станиславы рож-|денной Рациборжинской[?] Барановъ|законныхъ супруговъ дочь, родившаяся|сего года и м-ца перваго дня, въ м. Город-|кѣ сего Прихода", "Воспріемниками были|Феликсъ Федорцукъ[?]|съ Мартиною[?] Онуфрія|Цисельскаго[?] супругою"],
+   "data": "1913-07-01",
+   "data_aktu": "1913-07-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Genowefa", "Baranow", "", "", "", ""],
+    ["ojciec", "Ludwik", "Baranow", "", "", "włościanin, syn Adama", "gmina Gródek"],
+    ["matka", "Stanisława", "Baranow", "Raciborzyńska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Feliks", "Fedorcuk", "", "", "", ""],
+    ["chrzestna", "Martyna", "Cisielska", "", "", "żona Onufrego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imię dziecka (Геновефа), nazwisko panieńskie matki (Рациборжинской), nazwisko chrzestnego (Федорцукъ), imię i nazwisko chrzestnej (Мартиною, Цисельскаго). Nazwisko dziecka może mieć formę Baran (Баранова / Барановъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "202",
+   "str": [85, 86],
+   "margines": "Кукурудза",
+   "kolumny": ["108.", "", "14.", "21."],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года Іюля|двадцать перваго дня, въ Городокскомъ Римско-|Католическомъ приходскомъ Костелѣ|окрещенъ младенецъ по имени Леонъ|Ксендзомъ Іосифомъ Садовскимъ Настоя-|телемъ онаго Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости Нико-|лая Симонова и Екатерины рожден-|ной Сивцовой[?] Кукурудзовъ закон-|ныхъ супруговъ сынъ, родившійся сего|года и м-ца четырнадцатаго дня въ|м. Городкѣ сего Прихода", "Воспріемниками были|Титъ[?] Пѣтухъ[?] съ|Францишкою Петра|Будуся[?] супругою"],
+   "data": "1913-07-14",
+   "data_aktu": "1913-07-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Leon", "Kukurudza", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Kukurudza", "", "", "włościanin, syn Szymona", "gmina Gródek"],
+    ["matka", "Katarzyna", "Kukurudza", "Siwiec", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Tytus", "Pietuch", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Buduś", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Сивцовой), imię i nazwisko chrzestnego (Титъ Пѣтухъ), nazwisko chrzestnej (Будуся). Numer 108 w rubryce płci męskiej powtarza się przy wpisie 205."
+  },
+  {
+   "typ": "U",
+   "nr": "203",
+   "str": [85, 86],
+   "margines": "Ситарчукъ[?]",
+   "kolumny": ["", "96.", "14.", "21."],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года Іюля|двадцать перваго дня, въ Городокскомъ Рим-|ско Католическомъ приходскомъ Косте-|лѣ окрещено дитя по имени Владисла-|ва, Ксендзомъ Іосифомъ Садовскимъ На-|стоятелемъ онаго Костела съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Лю-|двика Матвѣева и Агнешки[?] рож-|денной Мирзовой[?] Ситарчуковъ[?]|законныхъ супруговъ дочь, родившая-|ся сего года и м-ца четырнадцатаго|дня, въ с. Лядвинкѣ[?] Городокскаго|Прихода", "Воспріемниками были|Касперъ[?] Мирзова[?] съ|Юліею Мандзіевскою[?] дѣ-|вицею"],
+   "data": "1913-07-14",
+   "data_aktu": "1913-07-21",
+   "miejsce": "Ladwinka",
+   "osoby": [
+    ["dziecko", "Władysława", "Sitarczuk", "", "", "", ""],
+    ["ojciec", "Ludwik", "Sitarczuk", "", "", "włościanin, syn Mateusza", "gmina Gródek"],
+    ["matka", "Agnieszka", "Sitarczuk", "Mirzowa", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Kasper", "Mirzowa", "", "", "", ""],
+    ["chrzestna", "Julia", "Mandziewska", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko dziecka (Ситарчукъ), imię matki (Агнешки) i jej nazwisko panieńskie (Мирзовой), imię i nazwisko chrzestnego, nazwisko chrzestnej (Мандзіевскою) oraz nazwa wsi (Лядвинкѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "204",
+   "str": [85, 86],
+   "margines": "Загурская",
+   "kolumny": ["", "97", "16", "21."],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года Іюля|двадцать перваго дня, въ Городокскомъ Римско-|Католическомъ приходскомъ Костелѣ окре-|щено дитя по имени Бронислава|Ксендзомъ Іосифомъ Садовскимъ Н[...]те-|лемъ онаго Костела, съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Городокской волости, Ива-|на Иванова и Францишки рожден-|ной Радомской Загурской[?] закон-|ныхъ супруговъ дочь, родившаяся|сего [...] и м-ца шестнадцатаго дня,|въ м. Городкѣ сего Прихода", "Воспріемниками были|Игнатій[?] Деда[?] съ До-|мицеліею супругою Ан-|тона Галецкаго[?]"],
+   "data": "1913-07-16",
+   "data_aktu": "1913-07-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisława", "Zagurska", "", "", "", ""],
+    ["ojciec", "Jan", "Zagurski", "", "", "włościanin, syn Jana", "gmina Gródek"],
+    ["matka", "Franciszka", "Zagurska", "Radomska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Ignacy", "Deda", "", "", "", ""],
+    ["chrzestna", "Domicela", "Galecka", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Plama i uszkodzenie papieru zakrywają część słów na obu stronach. Niepewne odczytanie: imię i nazwisko chrzestnego (Игнатій Деда), nazwisko chrzestnej (Галецкаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "205",
+   "str": [85, 86],
+   "margines": "Мирзова[?]",
+   "kolumny": ["108.", "", "19", "21."],
+   "tekst": ["Тысяча девятьсотъ тринадцатого года Іюля|двадцать перваго дня, въ Городокскомъ Римско-|Католическомъ приходскомъ Костелѣ окре-|щенъ младенецъ по имени Иванъ, Ксен-|дзомъ Іосифомъ Садовскимъ Настоятелемъ|онаго Костела сего года и м-ца съ совер-|шеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Мар-|тина Петрова[?] и Вероники|рожденной Сивцовой[?] Мирзововъ[?]|законныхъ супруговъ сынъ родившій-|ся сего года и м-ца девятнадцата-|го дня, въ м. Городкѣ сего Прихода", "Воспріемниками были|Лукашъ Сивецъ съ Пе-|трунелею Іосифа Сив-|ца супругою"],
+   "data": "1913-07-19",
+   "data_aktu": "1913-07-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Mirzowa", "", "", "", ""],
+    ["ojciec", "Marcin", "Mirzowa", "", "", "włościanin, syn Piotra", "gmina Gródek"],
+    ["matka", "Weronika", "Mirzowa", "Siwiec", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Łukasz", "Siwiec", "", "", "", ""],
+    ["chrzestna", "Petronela", "Siwiec", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka i rodziców (Мирзова) oraz imienia dziadka (Петрова). Numer 108 w rubryce płci męskiej jest taki sam jak przy wpisie 202."
+  }
+ ],
+ "inne": ""
+}

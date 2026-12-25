@@ -1,0 +1,108 @@
+{
+ "strony": [21, 22],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "41",
+   "str": [21, 22],
+   "margines": "Вольскій",
+   "kolumny": ["20", "", "27", "3."],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года февраля|третьяго дня, въ Городокскомъ Римско Католи-|ческомъ приходскомъ Костелѣ окрещенъ младе-|нецъ по имени Станиславъ, Ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ онаго|Костела, съ совершеніемъ всѣхъ обрядовъ Та-|инства", "Крестьянъ Купинской волости, Бла|жея и Анны рожденной Мапа[?]|стырской[?] Вольскихъ законныхъ|супруговъ сынъ, родившійся сего года|января двадцать седьмаго дня, въ с.|Взрѣбачной[?] Городокскаго Прихода", "Воспріемниками были|Томашъ Стржельбицкій|съ Маріею Юліана Под-|бережскаго[?] супругою"],
+   "data": "1913-01-27",
+   "data_aktu": "1913-02-03",
+   "miejsce": "Wzrębaczna [?]",
+   "osoby": [
+    ["dziecko", "Stanisław", "Wolski", "", "", "", ""],
+    ["ojciec", "Błażej", "Wolski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Anna", "Wolska", "Mapastyrska [?]", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Tomasz", "Strzelbicki", "", "", "", ""],
+    ["chrzestna", "Maria", "Podbereska [?]", "", "", "żona Juliana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (może Manastyrska), nazwy wsi i nazwiska chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "42",
+   "str": [21, 22],
+   "margines": "Ситарчукъ",
+   "kolumny": ["21.", "", "27", "3"],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года февраля|третьяго дня, въ Городокскомъ Римско Като-|лическомъ приходскомъ Костелѣ окрещенъ|младенецъ по имени Іосифъ, Ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ она-|го Костела, съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Городокской волости, Ан-|тона Иванова и Маріанны рожден|ной Сатурской[?] Ситарчуковъ закон|ныхъ супруговъ сынъ, родившійся сего го|да января двадцать седьмаго дня, въ с.|Людвиполь[?] Городокскаго Прихода", "Воспріемниками были|Щепанъ Богатюкъ[?] съ Ма-|ріянною Блажея Си-|тарчука супругою"],
+   "data": "1913-01-27",
+   "data_aktu": "1913-02-03",
+   "miejsce": "Ludwipol [?]",
+   "osoby": [
+    ["dziecko", "Józef", "Sitarczuk", "", "", "", ""],
+    ["ojciec", "Antoni", "Sitarczuk", "", "", "włościanin, syn Jana", "gmina Gródek"],
+    ["matka", "Marianna", "Sitarczuk", "Saturska [?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Szczepan", "Bogatiuk [?]", "", "", "", ""],
+    ["chrzestna", "Marianna", "Sitarczuk", "", "", "żona Błażeja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki, nazwiska chrzestnego i nazwy wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "43",
+   "str": [21, 22],
+   "margines": "Медынскій",
+   "kolumny": ["22.", "", "28", "3."],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года февра-|ля третьяго дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ окре-|щенъ младенецъ по имени Францискъ|Ксендзомъ Іосифомъ Садовскимъ Настоя-|телемъ онаго Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Ярмолинецкой волости,|Игнатія Францова и Марцелины[?]|рожденной Вѣржбицкой[?] Медын-|скихъ законныхъ супруговъ сынъ, ро-|дившійся сего года Января двадцать|восьмаго дня, въ с. Олексинцѣ Под-|лесномъ Городокскаго Прихода", "Воспріемниками были|Станиславъ Сцелестин-|скій[?] съ Анелею Ивана|Надаховскаго[?] супругою"],
+   "data": "1913-01-28",
+   "data_aktu": "1913-02-03",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Franciszek", "Medyński", "", "", "", ""],
+    ["ojciec", "Ignacy", "Medyński", "", "", "włościanin, syn Franciszka", "gmina Jarmolińce"],
+    ["matka", "Marcelina [?]", "Medyńska", "Wierzbicka [?]", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Stanisław", "Scelestyński [?]", "", "", "", ""],
+    ["chrzestna", "Aniela", "Nadachowska [?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie imienia i nazwiska panieńskiego matki oraz nazwisk chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "44",
+   "str": [21, 22],
+   "margines": "Мерва[?]",
+   "kolumny": ["23.", "", "14.", "15."],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года февраля|пятнадцатаго дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ|окрещенъ младенецъ по имени Альбинъ[?]|Ксендзомъ Антоніемъ Словиковскимъ[?] ви-|карнымъ онаго Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Ива-|на и Анны рожденной Гольниковой[?]|Мирововъ[?] законныхъ супруговъ|сынъ, родившійся сего года и м-ца|четырнадцатаго[?] дня, въ м. Городкѣ|сего Прихода", "Воспріемниками были|Іосифъ Драла[?] съ Те-|ресою Іосифа Юхи[?]|супругою"],
+   "data": "1913-02-14",
+   "data_aktu": "1913-02-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Albin [?]", "Merwa [?]", "", "", "", ""],
+    ["ojciec", "Jan", "Merwa [?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Merwa [?]", "Golnik [?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Drala [?]", "", "", "", ""],
+    ["chrzestna", "Teresa", "Jucha [?]", "", "", "żona Józefa", ""],
+    ["ksiądz", "Antoni", "Słowikowski [?]", "", "", "wikary", "Gródek"]
+   ],
+   "uwagi": "Nazwisko różni się: na marginesie „Мерва”[?], w kolumnie rodziców jakby „Мирововъ”[?]. Niepewne odczytanie imienia dziecka, nazwiska panieńskiego matki, nazwisk chrzestnych i księdza. Zapis dnia urodzenia częściowo zasłonięty naprawą papieru; data według kolumny liczbowej."
+  },
+  {
+   "typ": "U",
+   "nr": "45",
+   "str": [21, 22],
+   "margines": "Калиновскій",
+   "kolumny": ["24.", "", "10", "15."],
+   "tekst": ["Тысяча девятьсотъ тринадцатаго года февраля|пятнадцатаго дня, въ Городокскомъ Римско Ка-|толическомъ приходскомъ Костелѣ окрещенъ[?]|младенецъ по имени Петръ, Ксендзомъ|Антоніемъ Словиковскимъ[?] викарнымъ|онаго Костела, съ совершеніемъ всѣхъ обря-|довъ Таинства", "Крестьянъ Городокской волости,|Шимона Петрова и Юліи рожден|ной[?] Липчиковой[?] Калиновскихъ|законныхъ супруговъ сынъ, родившійся|сего года и м-ца десятаго дня, въ м. Го-|родкѣ сего Прихода", "Воспріемниками были|Щепанъ Тютюнникъ[?]|съ Викторіею Петра|Бурковскаго[?] супругою"],
+   "data": "1913-02-10",
+   "data_aktu": "1913-02-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Piotr", "Kalinowski", "", "", "", ""],
+    ["ojciec", "Szymon", "Kalinowski", "", "", "włościanin, syn Piotra", "gmina Gródek"],
+    ["matka", "Julia", "Kalinowska", "Lipczyk [?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Szczepan", "Tiutiunnik [?]", "", "", "", ""],
+    ["chrzestna", "Wiktoria", "Burkowska [?]", "", "", "żona Piotra", ""],
+    ["ksiądz", "Antoni", "Słowikowski [?]", "", "", "wikary", "Gródek"]
+   ],
+   "uwagi": "Początek nazwiska panieńskiego matki uszkodzony (naprawa papieru), odczytanie niepewne. Niepewne także nazwiska chrzestnych i księdza."
+  }
+ ],
+ "inne": ""
+}
