@@ -61,7 +61,7 @@ ENDINGS = {
 
 # Words people ask with, whole, so that the towns Słubice and Żydowo stay towns, and how the archives' words begin.
 KINDS = {
-    r"ur|(u|na)rodz(iny|in|en|enia|eni|onych)|chrz(est|ty|tu|tow|ciny)": (
+    r"ur|(u|na)rodz(iny|in|en|enia|eni|enie|onych)|chrz(est|ty|tu|tow|ciny)": (
         *("urodz", "chrzt", "chrzc", "chrzest", "nator", "natus", "bapti", "gebur", "tauf", "rozd", "urozd", "rodivs"),
         *("narodz",),
     ),
@@ -81,9 +81,15 @@ CONFESSIONS = {
 }
 # Words that say nothing about the place: "parafia Turek" is Turek.
 GENERIC = re.compile(
-    r"parafi\w*|gmin(a|y|ie)|ksieg(a|i|e|ach)?|ksiag|metryk\w*|akt\w*|rejestr\w*|spis\w*|duplikat\w*|miejscowosc\w*|stanu?|cywiln\w*|rzymsko|kosciol(a|y)?|powiat(u)?|usc"
-    r"|rok(u)?|lat(a|ach)?|we|ze|od|do|nad|pod|par|pow|gm|woj|dla|skan\w*|[^\W\d]"  # the last one: "r." after a year
+    r"parafi\w*|gmin(a|y|ie)|ksieg(a|i|e|ach)?|ksiag|metryk\w*|akt\w*|rejestr\w*|spis(y|ow)?|duplikat\w*|miejscowosc\w*|stanu?|cywiln\w*|rzymsko|kosciol(a|y)?|powiat(u)?|usc"
+    r"|rok(u)?|lat(a|ach)?|we|ze|od|do|po|przed|okolo|ok|nad|pod|par|pow|gm|woj|dla|skan(y|ow)?"
+    r"|[^\W\d]"  # "r." after a year
 )
+# Said of many places: alone they do not say which one is meant.
+VAGUE = re.compile(r"(now|star|wielk|mal|gorn|doln)(y|a|e|i|ie)|katedr\w*|kolegiat\w*")
+# Words of the names of parishes and offices that are not the name of a town.
+_OFFICES = r"urzad|okreg\w*|bozni\w*|augsbur\w*|zbior\w*|zbor(u)?|swiet(y|a|ego|ej|ych)|nmp"
+OFFICE = re.compile("|".join([GENERIC.pattern, *CONFESSIONS, _OFFICES]))
 _ANY_KIND = tuple(start for starts in KINDS.values() for start in starts)
 
 
@@ -117,6 +123,8 @@ def _pytanie(asked: str) -> list[str]:
     words = re.findall(r"\b1[5-9]\d\d ?[-\u2013\u2014] ?1[5-9]\d\d\b|\w+", bez_ogonkow(asked))
     words = [word for word in words if not GENERIC.fullmatch(word)] or words
     years = sorted(year for word in words if YEAR.match(word) for year in YEAR.findall(word))
+    if len(years) == 1 and (side := re.search(rf"\b(po|od|przed|do) (roku )?{years[0]}\b", bez_ogonkow(asked))):
+        years = [years[0], "1999"] if side[1] in ("po", "od") else ["1500", years[0]]
     if len(years) < 2:
         return words
     return [*(word for word in words if not YEAR.match(word)), f"{years[0]}-{years[-1]}"]
@@ -156,7 +164,7 @@ def pasuje(asked: str, text: str, years: str = "", title: str = "", podobne: boo
         for pattern, starts in CONFESSIONS.items():
             if re.fullmatch(pattern, word):
                 return any(other.startswith(starts) for other in words)
-        return podobne and any(other.startswith(word) for other in words)
+        return podobne and len(word) > 2 and any(other.startswith(word) for other in words)
 
     return all(fits(word) for word in _pytanie(asked))
 
@@ -197,13 +205,15 @@ def _lata(row: dict[str, str]) -> str:
 
 
 def _nazwy_miejsc(rows: list[dict[str, str]]) -> set[str]:
-    """Words of the names of towns: what follows "w" in the name of a parish or office, else its last word."""
+    """Words of the names of towns: what follows "w" in the name of a parish or office, else its own name there."""
     towns: set[str] = set()
-    for fond in {bez_ogonkow(row.get("zespol", "")) for row in rows}:
-        towns.update(word for pair in re.findall(r"\bwe? (\w+)(?:[ -](\w+))?", fond) for word in pair)
-        if not re.search(r"\bwe? ", fond):
-            towns.update(re.findall(r"\w+", fond)[-1:])
-    return towns
+    for fond in {row.get("zespol", "") for row in rows}:
+        name = re.sub(r"[(/].*?[)/]|,? pow(\.|iat).*| - (obw|par|gmi).*|\b[śŚ]w\. \w+", " ", fond)
+        if after := re.findall(r"\b[wW]e? (\w+)(?:[ -](\w+))?", name):
+            towns.update(bez_ogonkow(word) for pair in after for word in pair)
+        else:
+            towns.update(bez_ogonkow(word) for word in re.findall(r"\w+", name) if word[0].isupper())
+    return {word for word in towns if not OFFICE.fullmatch(word)}
 
 
 def _zespoly(rows: list[dict[str, str]]) -> list[str]:
@@ -267,13 +277,13 @@ def pokaz(asked: str) -> None:
             }
             town = _krocej([word for index, word in enumerate(words) if index not in saints])
             single = [word for word in _miejsca(town) if len(word) > 2]
+            town = [word for index, word in enumerate(town) if word != "kolo" or not index]  # "near"
+            single = [word for word in single if word in town]
             named = _nazwy_miejsc(rows)
-            single = [
-                word for word in single if not re.match("now|star|wielk|mal|gorn|doln|katedr|kolegiat", word)
-            ] or single
+            single = [word for word in single if not VAGUE.fullmatch(word)] or single
             towns = [word for word in single if not named.isdisjoint(odmiany(word))]
             places = [" ".join(word for word in town if word not in years), *(towns or single)]
-            tries = [" ".join([place, *rest]) for place in places for rest in (years, [])]
+            tries = [" ".join([place, *rest]) for rest in (years, []) for place in places]
             if question := next((one for one in tries if one != asked and szukaj(one)), ""):
                 asked, found = question, szukaj(question)
                 others = [word for word in towns if word not in _slowa(asked)]
