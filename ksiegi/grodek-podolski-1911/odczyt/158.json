@@ -1,0 +1,99 @@
+{
+ "strony": [158, 159],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "13",
+   "str": [158],
+   "margines": "Značныхъ[?]",
+   "kolumny": ["30"],
+   "tekst": ["…бсотъ оди-|надцатого … января|тридцатого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 16го|… 23го …|30го …|… января …", "Крестьянъ Павла|Значнаго[?] холостаго|24 лѣтъ изъ с. Чарны-|водъ съ Аделіею Мирок-[?]|вовою дѣвицею 17 лѣтъ|изъ м. Городка Городок-|скаго Прихода|…", "Доминика и Аполло-|ніи изъ Вжезицкихъ[?]|Значныхъ[?] …|… Викентія|и Петронилли изъ Ко-|людовъ[?] Мироквовъ[?]|…|Яковъ Вжезицкій[?]|Григорій Жан-|жакъ[?]|…"],
+   "data": "1911-01-30",
+   "data_aktu": "1911-01-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Paweł", "Znaczny", "", "24 lata", "włościanin, kawaler", "Czarnowody"],
+    ["panna młoda", "Adela", "Mirokw", "", "17 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Dominik", "Znaczny", "", "", "", ""],
+    ["matka pana młodego", "Apolonia", "Znaczna", "Wrzezicka", "", "", ""],
+    ["ojciec panny młodej", "Wincenty", "Mirokw", "", "", "", ""],
+    ["matka panny młodej", "Petronela", "Mirokw", "Koluda", "", "", ""],
+    ["świadek", "Jakub", "Wrzezicki", "", "", "", ""],
+    ["świadek", "Grzegorz", "Żanżak", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczyty nazwisk: Znaczny (na marginesie zapis niewyraźny), Mirokw (może Miroków lub Mirków), Wrzezicki/Wrzezicka (może Brzezicki), Koluda, Żanżak (może Żanżar)."
+  },
+  {
+   "typ": "M",
+   "nr": "14",
+   "str": [158],
+   "margines": "Борытовъ",
+   "kolumny": ["30"],
+   "tekst": ["…бсотъ одинад-|цатого … января|тридцатого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 9го|… 16го …|23го …|… января …", "Крестьянъ Франциска|Борыту холостаго,|23 лѣтъ съ Верони-|кою Малецкою дѣви-|цею 20 лѣтъ обоихъ|изъ м. Городка Городок-|скаго Прихода|…", "Ивана и Маріи изъ|Цихонскихъ[?] Боры-|товъ …|… Іосифа|и Юліи изъ Сагадиновъ[?]|Малецкихъ|…|Антоній Морс[?]|Войцѣхъ Цихон-[?]|скій|…"],
+   "data": "1911-01-30",
+   "data_aktu": "1911-01-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Franciszek", "Boryta", "", "23 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Weronika", "Malecka", "", "20 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Jan", "Boryta", "", "", "", ""],
+    ["matka pana młodego", "Maria", "Boryta", "Cichońska", "", "", ""],
+    ["ojciec panny młodej", "Józef", "Malecki", "", "", "", ""],
+    ["matka panny młodej", "Julia", "Malecka", "Sagadin", "", "", ""],
+    ["świadek", "Antoni", "Mors", "", "", "", ""],
+    ["świadek", "Wojciech", "Cichoński", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczyty nazwisk: Cichońska/Cichoński (może Cichowski), Sagadin, Mors (może Morc)."
+  },
+  {
+   "typ": "M",
+   "nr": "15",
+   "str": [159],
+   "margines": "Гонгаловъ",
+   "kolumny": ["30"],
+   "tekst": ["…бсотъ одинад-|цатого … января|тридцатого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 16го|… 23го …|30го …|… января …", "Крестьянъ Іосифа|Гонгалу холостаго|19 лѣтъ изъ с. Мондро-|головъ[?] Сказинецкаго[?] При-|хода, съ Анною Огродни-|ковою[?] дѣвицею 17 лѣтъ|изъ с. Чарныводъ Городок-|скаго Прихода|…", "Пантелемона[?] и Сте-|фаниіи[?] изъ Прися-|жныхъ Гонга-|ловъ …|… Николая|и Агнесы изъ Мандзѣ-[?]|евъ[?] Огродниковъ|…|Игнатій Корнац-[?]|кій Григорій Мель-|никовъ[?]|…"],
+   "data": "1911-01-30",
+   "data_aktu": "1911-01-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Józef", "Gongała", "", "19 lat", "włościanin, kawaler", "Mondrogłowy"],
+    ["panna młoda", "Anna", "Ogrodnik", "", "17 lat", "włościanka, panna", "Czarnowody"],
+    ["ojciec pana młodego", "Pantaleon", "Gongała", "", "", "", ""],
+    ["matka pana młodego", "Stefania", "Gongała", "Prysiażna", "", "", ""],
+    ["ojciec panny młodej", "Mikołaj", "Ogrodnik", "", "", "", ""],
+    ["matka panny młodej", "Agnieszka", "Ogrodnik", "Mandziej", "", "", ""],
+    ["świadek", "Ignacy", "Kornacki", "", "", "", ""],
+    ["świadek", "Grzegorz", "Mielnikow", "", "", "", ""]
+   ],
+   "uwagi": "Pan młody z parafii Skazińce (odczyt niepewny). Niepewne odczyty: Mandziej (nazwisko panieńskie matki panny młodej), Kornacki (może Górnacki), Mielnikow (może Mielnik), imię Pantaleon, miejscowość Mondrogłowy."
+  },
+  {
+   "typ": "M",
+   "nr": "16",
+   "str": [159],
+   "margines": "Скубскихъ",
+   "kolumny": ["30"],
+   "tekst": ["…бсотъ оди-|надцатого … января|тридцатого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 16го|… 23го …|30го …|… января …", "Мѣщанина Іосифа|Скубскаго холостаго|30 лѣтъ изъ с. Немечинецъ[?]|Фельштинскаго Прихо-|да съ Вероникою Му-|нинскою[?] дѣвицею 20 лѣтъ|изъ с. Кременной Горо-|докскаго Прихода|…", "Казимира и Анели|изъ Шитенскихъ[?] Скуб-|скихъ …|… Михаила|и Іоанны изъ Сикор-|скихъ Мунинскихъ[?]|…|Антоній Горец-[?]|кій, Альбинъ Чер-|полёвскій[?]|…"],
+   "data": "1911-01-30",
+   "data_aktu": "1911-01-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Józef", "Skubski", "", "30 lat", "mieszczanin, kawaler", "Niemieczyńce"],
+    ["panna młoda", "Weronika", "Munińska", "", "20 lat", "panna", "Krzemienna"],
+    ["ojciec pana młodego", "Kazimierz", "Skubski", "", "", "", ""],
+    ["matka pana młodego", "Aniela", "Skubska", "Szyteńska", "", "", ""],
+    ["ojciec panny młodej", "Michał", "Muniński", "", "", "", ""],
+    ["matka panny młodej", "Joanna", "Munińska", "Sikorska", "", "", ""],
+    ["świadek", "Antoni", "Gorecki", "", "", "", ""],
+    ["świadek", "Albin", "Czerpolewski", "", "", "", ""]
+   ],
+   "uwagi": "Pan młody z parafii Felsztyn. Niepewne odczyty: Munińska/Muniński (może Mupińska lub Muszyńska), Szyteńska, Gorecki, Czerpolewski (może Czopolewski), miejscowość Niemieczyńce."
+  }
+ ],
+ "inne": ""
+}

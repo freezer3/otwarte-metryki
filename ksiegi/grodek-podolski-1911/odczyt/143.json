@@ -1,0 +1,106 @@
+{
+ "strony": [143, 144],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "346",
+   "str": [143, 144],
+   "margines": "Загурскихъ",
+   "kolumny": ["175", "", "6 декабря", "8 декабря"],
+   "tekst": ["… одинадцатого … | декабря восьмого … | … | … | … Николай. … Іоси|фомъ Садовскимъ Настоятелемъ … | …", "… Городокской волости, Ивана | и Юліи изъ Янгуровъ[?] Загурскихъ | … сынъ | …ійся … | … декабря шестого | … м. Городкѣ | …", "… | … Станиславъ | Малецкій съ Цецыліей | Загурской дѣвицей"],
+   "data": "1911-12-06",
+   "data_aktu": "1911-12-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Zagurski", "", "", "", ""],
+    ["ojciec", "Jan", "Zagurski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Zagurska", "Jangur", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Malecki", "", "", "włościanin", ""],
+    ["chrzestna", "Cecylia", "Zagurska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki odczytane niepewnie: Янгуровъ (Jangur)."
+  },
+  {
+   "typ": "U",
+   "nr": "347",
+   "str": [143, 144],
+   "margines": "Жиловскихъ[?]",
+   "kolumny": ["176", "", "2 декабря", "8 декабря"],
+   "tekst": ["… одинадцатого … | декабря восьмого … | … | … | … Цезарій … Іоси|фомъ Садовскимъ Настоятелемъ … | …", "… Городокской волости, Юлія|на и Розаліи изъ Шостаковъ Жы-|ловскихъ … сынъ | …ійся … | … декабря второго | … м. Городкѣ | …", "… | … Григорій Ку-|бай[?] съ Теофилей же-|ною Михаловского[?] Фран|циска"],
+   "data": "1911-12-02",
+   "data_aktu": "1911-12-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Cezary", "Żyłowski", "", "", "", ""],
+    ["ojciec", "Julian", "Żyłowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Żyłowska", "Szostak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Grzegorz", "Kubaj", "", "", "włościanin", ""],
+    ["chrzestna", "Teofila", "Michałowska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie: Жиловскихъ (odczyt niepewny), w tekście: Жыловскихъ. Nazwiska chrzestnych (Кубай, Михаловского) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "348",
+   "str": [143, 144],
+   "margines": "Значныхъ",
+   "kolumny": ["", "172", "4 декабря", "11 декабря"],
+   "tekst": ["… одинадцатого … | декабря одинадцатого … | … | … | … Елена … Іоси|фомъ Садовскимъ Настоятелемъ … | …", "… Городокской волости, Па|вла и Адели изъ Мервовъ[?] Значныхъ | … дочь | …аяся … | … декабря четвертого | … м. Городкѣ | …", "… | … Доминикъ | Мерва[?] съ Юліей Жы|ловской женою Доми|ника"],
+   "data": "1911-12-04",
+   "data_aktu": "1911-12-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Helena", "Znaczna", "", "", "", ""],
+    ["ojciec", "Paweł", "Znaczny", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Adela", "Znaczna", "Merwa", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Dominik", "Merwa", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Żyłowska", "", "", "żona Dominika", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki i nazwisko chrzestnego odczytane niepewnie: Мервовъ / Мерва (możliwe też Мерзва lub Мазва)."
+  },
+  {
+   "typ": "U",
+   "nr": "349",
+   "str": [143, 144],
+   "margines": "Ганчолова[?]",
+   "kolumny": ["", "173", "6 декабря", "11 декабря"],
+   "tekst": ["… одинадцатого … | декабря одинадцатого … | … | … | … Вероника … Іоси|фомъ Садовскимъ Настоятелемъ … | …", "… Куявской волости, Іоси|фа и Анны изъ Огородниковъ Ган-|чоловъ[?] … дочь | …аяся … | … декабря шестого | … селѣ Черноводахъ | …", "… | … Іосифъ Огро|дникъ съ Агнѣшкой | Карвацкой женой | Игнатія."],
+   "data": "1911-12-06",
+   "data_aktu": "1911-12-11",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Weronika", "Ganczoł", "", "", "", ""],
+    ["ojciec", "Józef", "Ganczoł", "", "", "włościanin", "gmina Kujawy"],
+    ["matka", "Anna", "Ganczoł", "Ogrodnik", "", "włościanka", "gmina Kujawy"],
+    ["chrzestny", "Józef", "Ogrodnik", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Karwacka", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców odczytane niepewnie: na marginesie Ганчолова (?), w tekście Ганчоловъ (?); możliwe też Ганполъ lub Гануполъ. Nazwisko panieńskie matki zapisane Огородниковъ, nazwisko chrzestnego Огродникъ."
+  },
+  {
+   "typ": "U",
+   "nr": "350",
+   "str": [143, 144],
+   "margines": "Глуховскихъ[?]",
+   "kolumny": ["", "174", "5 декабря", "11 декабря"],
+   "tekst": ["… одинадцатого … | декабря одинадцатого … | … | … | … Маріянна … Іоси|фомъ Садовскимъ Настоятелемъ … | …", "… Ярмолинецкой волости | Адольфа и Емиліи изъ Брушковскихъ[?] | Глуховскихъ … дочь. | …аяся … | … декабря пятого | … селѣ Олексинцѣ Подлѣсномъ[?] | …", "… | … Иванъ Попель[?] | съ Екатериной Глухов|ской женою Іосифа"],
+   "data": "1911-12-05",
+   "data_aktu": "1911-12-11",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Marianna", "Głuchowska", "", "", "", ""],
+    ["ojciec", "Adolf", "Głuchowski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Emilia", "Głuchowska", "Bruszkowska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Popel", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Głuchowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki odczytane niepewnie: Брушковскихъ (możliwe też Брушновскихъ lub Бруштовскихъ). Nazwisko chrzestnego niepewne: Попель. Końcówka nazwiska na marginesie niewyraźna."
+  }
+ ],
+ "inne": ""
+}

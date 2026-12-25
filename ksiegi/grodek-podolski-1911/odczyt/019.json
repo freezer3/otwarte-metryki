@@ -1,0 +1,106 @@
+{
+ "strony": [19, 20],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "36",
+   "str": [19, 20],
+   "margines": "Бѣлскихъ",
+   "kolumny": ["", "18", "27 Января", "30 Января"],
+   "tekst": ["… одинадцатого … | Января тридцатого … | … | … | … Ѳеофила … Іосифомъ[?] | Садовскимъ Настоятелемъ … | …", "… Кузьминской волости Ада- | ма и Розаліи изъ Радзіюковъ Бѣл- | скихъ … дочь | … аяся … | … Января двадцать седмого | … Новоселкѣ | …", "… | Иллія Радзіюкъ | съ Маріанною Ма | цюра женою Анто- | на."],
+   "data": "1911-01-27",
+   "data_aktu": "1911-01-30",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Teofila", "Bielska", "", "", "", ""],
+    ["ojciec", "Adam", "Bielski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Bielska", "Radziuk", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Eliasz", "Radziuk", "", "", "", ""],
+    ["chrzestna", "Marianna", "Maciura", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Imię chrzestnego napisane na wydrukowanym słowie."
+  },
+  {
+   "typ": "U",
+   "nr": "37",
+   "str": [19, 20],
+   "margines": "Трощинскихъ[?]",
+   "kolumny": ["", "19", "23 Января", "30 Января"],
+   "tekst": ["… одинадцатого … | Января тридцатого … | … | … | … Бронислава … Іосифомъ[?] | Садовскимъ Настоятелемъ … | …", "… Ярмолинецкой волости | Петра и Анели изъ Горецкихъ | Трощинскихъ[?] … дочь | … аяся … | … Января двадцать третьяго | … Олексинцѣ Подлѣсномъ | …", "… | Станиславъ Сце- | лесцинскій[?] съ Ан- | тониною Водзян- | скою женою Петра."],
+   "data": "1911-01-23",
+   "data_aktu": "1911-01-30",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Bronisława", "Troszczyńska", "", "", "", ""],
+    ["ojciec", "Piotr", "Troszczyński", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Aniela", "Troszczyńska", "Gorecka", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Stanisław", "Scelesciński", "", "", "", ""],
+    ["chrzestna", "Antonina", "Wodziańska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Трощинскихъ, możliwe też Тросцинскихъ (Trościński). Nazwisko chrzestnego (Сцелесцинскій) odczytane niepewnie. Imię chrzestnego napisane na wydrukowanym słowie."
+  },
+  {
+   "typ": "U",
+   "nr": "38",
+   "str": [19, 20],
+   "margines": "Гуменюковъ",
+   "kolumny": ["", "20", "24 Янв", "1 Февр."],
+   "tekst": ["… одинадцатого … | Февраля первого … | … | … | … Геновефа … Іосифомъ[?] | Садовскимъ Настоятелемъ … | …", "… Кузьминской волости Ви- | ктора и Эмиліи изъ Плавинскихъ | Гуменюковъ … дочь | … аяся … | … Января двадцать четвертого | … м. Кузьминѣ | …", "… | Михаилъ Войцѣ- | ховскій съ Маріан | ною Виницкою | женою Ивана."],
+   "data": "1911-01-24",
+   "data_aktu": "1911-02-01",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Genowefa", "Humeniuk", "", "", "", ""],
+    ["ojciec", "Wiktor", "Humeniuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Emilia", "Humeniuk", "Pławińska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Wojciechowski", "", "", "", ""],
+    ["chrzestna", "Marianna", "Winicka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię chrzestnego napisane na wydrukowanym słowie."
+  },
+  {
+   "typ": "U",
+   "nr": "39",
+   "str": [19, 20],
+   "margines": "Жедицкихъ[?]",
+   "kolumny": ["19", "", "1 Февраля", "2 Февраля"],
+   "tekst": ["… одинадцатого … | Февраля второго … | … | … | … Францискъ … Іосифомъ[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | Игнатія и Домитиллы изъ Коковскихъ[?] | Жедицкихъ[?] … сынъ | … ійся … | … Февраля первого | … Чарныводахъ | …", "… | Людовикъ Куку- | рикъ съ Эмиліею | Жедицкою[?] женою | Войтѣха."],
+   "data": "1911-02-01",
+   "data_aktu": "1911-02-02",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Franciszek", "Żedicki", "", "", "", ""],
+    ["ojciec", "Ignacy", "Żedicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Domicela", "Żedicka", "Kokowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Ludwik", "Kukuryk", "", "", "", ""],
+    ["chrzestna", "Emilia", "Żedicka", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwisko Жедицкихъ niepewne (trzecia litera może być д lub з: Żedicki / Żezicki). Nazwisko panieńskie matki (Коковскихъ) niepewne. Imię matki w oryginale: Домитилла (Domitylla). Imię chrzestnego napisane na wydrukowanym słowie."
+  },
+  {
+   "typ": "U",
+   "nr": "40",
+   "str": [19, 20],
+   "margines": "Жуковскихъ",
+   "kolumny": ["", "21", "25 Янв.", "2 Февр."],
+   "tekst": ["… одинадцатого … | Февраля второго … | … | … | … Бронислава … Іосифомъ[?] | Садовскимъ Настоятелемъ … | …", "… Кузьминской волости | Викентія и Михалины изъ Водзянскихъ | Жуковскихъ … дочь | … аяся … | … Января двадцать пятого | … м. Кузьминѣ | …", "… | Иванъ Жуковскій | съ Юзефою Хоптын | скою[?] женою Іосифа."],
+   "data": "1911-01-25",
+   "data_aktu": "1911-02-02",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Bronisława", "Żukowska", "", "", "", ""],
+    ["ojciec", "Wincenty", "Żukowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Michalina", "Żukowska", "Wodziańska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Żukowski", "", "", "", ""],
+    ["chrzestna", "Józefa", "Choptyńska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem pod numerem: «Выдано | VI УР[?] № 917645[?] | 3/III 66 г.» i podpis nieczytelny (wydano dokument w 1966 r.). Imię dziecka podkreślone na czerwono. Nazwisko chrzestnej (Хоптынскою) niepewne. Imię chrzestnego napisane na wydrukowanym słowie."
+  }
+ ],
+ "inne": ""
+}

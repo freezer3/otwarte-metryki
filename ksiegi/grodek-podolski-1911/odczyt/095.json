@@ -1,0 +1,106 @@
+{
+ "strony": [95, 96],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "226",
+   "str": [95, 96],
+   "margines": "Сцелесцинскихъ",
+   "kolumny": ["", "113", "21 Августа", "28 Августа"],
+   "tekst": ["… одинадцатого … | Августа двадцать восьмого … | … | … | … Адель … Іосифо[?] | Садовскимъ Настоятелемъ … | …", "… Ярмолинецкой волости | Николая и Маріанны изъ Петров- | скихъ Сцелесцинскихъ | … дочь | … аяся … | … Августа двадцать перваго | … Олексинцѣ Подлѣсномъ[?] | …", "… | Антонъ Глуховскій | съ Анелею Тржцин-[?] | скою женою Петра", ""],
+   "data": "1911-08-21",
+   "data_aktu": "1911-08-28",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Adela", "Scelescińska", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Scelesciński", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Marianna", "Scelescińska", "Piotrowska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Antoni", "Głuchowski", "", "", "", ""],
+    ["chrzestna", "Aniela", "Trzcińska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko rodziców zapisane „Сцелесцинскихъ” (możliwe Strzeleściński/Szczeleściński – pozostawiono jak w księdze). Niepewny odczyt nazwiska chrzestnej (Тржцинскою) oraz drugiego członu nazwy wsi. Nazwisko panieńskie matki „Петровскихъ” podzielone między wiersze."
+  },
+  {
+   "typ": "U",
+   "nr": "227",
+   "str": [95, 96],
+   "margines": "Шевчуковъ",
+   "kolumny": ["114", "", "18 Августа", "28 Августа"],
+   "tekst": ["… одинадцатого … | Августа двадцать восьмого … | … | … | … Юліанъ … Іосифо[?] | Садовскимъ Настоятелемъ … | …", "… Куявской волости Кар- | ла и Тересы изъ Барановъ Шев- | чуковъ … сынъ | … ійся … | … Августа восемнадцатого | … Новомъ Порѣчьѣ | …", "… | Ѳеофилъ Чубовичъ | съ Викторіею Ор- | ловскою женою | Николая.", ""],
+   "data": "1911-08-18",
+   "data_aktu": "1911-08-28",
+   "miejsce": "Nowe Porzecze",
+   "osoby": [
+    ["dziecko", "Julian", "Szewczuk", "", "", "", ""],
+    ["ojciec", "Karol", "Szewczuk", "", "", "włościanin", "gmina Kujawy"],
+    ["matka", "Teresa", "Szewczuk", "Baran", "", "włościanka", "gmina Kujawy"],
+    ["chrzestny", "Teofil", "Czubowicz", "", "", "", ""],
+    ["chrzestna", "Wiktoria", "Orłowska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "228",
+   "str": [95, 96],
+   "margines": "Горбанюковъ",
+   "kolumny": ["", "114", "17", "28"],
+   "tekst": ["… одинадцатого … | Августа двадцать восьмого … | … | … | … Петронилла … Іосифо[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Ста- | нислава и Маріанны изъ Балицкихъ | Горбанюковъ … дочь | … аяся … | … Августа семнадцатого | … м. Городкѣ | …", "… | Іосифъ Ленга съ | Юліею Ленговою | дѣвицею.", ""],
+   "data": "1911-08-17",
+   "data_aktu": "1911-08-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Petronela", "Horbaniuk", "", "", "", ""],
+    ["ojciec", "Stanisław", "Horbaniuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Horbaniuk", "Balicka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Lenga", "", "", "", ""],
+    ["chrzestna", "Julia", "Lenga", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko „Горбанюковъ” można oddać też jako Gorbaniuk."
+  },
+  {
+   "typ": "U",
+   "nr": "229",
+   "str": [95, 96],
+   "margines": "Козеевъ",
+   "kolumny": ["115", "", "28 Августа", "29 Августа"],
+   "tekst": ["… одинадцатого … | Августа двадцать девятого … | … | … | … Иванъ … Іосифо[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Ка- | спра[?] и Агнесы изъ Люсневскихъ Ко- | зеевъ … сынъ | … ійся … | … Августа двадцать восьмого | … м. Городкѣ | …", "… | Францискъ Орлов- | скій съ Анною Вой- | товичъ женою Пав- | ла.", ""],
+   "data": "1911-08-28",
+   "data_aktu": "1911-08-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Koziej", "", "", "", ""],
+    ["ojciec", "Kacper", "Koziej", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Koziej", "Luśniewska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Orłowski", "", "", "", ""],
+    ["chrzestna", "Anna", "Wojtowicz", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Imię ojca podzielone między wiersze, początek drugiego wiersza przy zszyciu słabo czytelny; odczyt Kacper (Каспра) prawdopodobny."
+  },
+  {
+   "typ": "U",
+   "nr": "230",
+   "str": [95, 96],
+   "margines": "Сучковъ",
+   "kolumny": ["", "115", "21 Августа", "30 Августа"],
+   "tekst": ["… одинадцатого … | Августа тридцатого … | … | … | … Маріанна … Іосифо[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Іоси- | фа и Викторіи изъ Михальскихъ | Сучковъ … дочь | … аяся … | … Августа двадцать перваго | … м. Городкѣ | …", "… | Андрей Жиловскій | съ Маріанною Ки- | ліанчуковою женою | Антона.", ""],
+   "data": "1911-08-21",
+   "data_aktu": "1911-08-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Suczek", "", "", "", ""],
+    ["ojciec", "Józef", "Suczek", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Wiktoria", "Suczek", "Michalska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Andrzej", "Żyłowski", "", "", "", ""],
+    ["chrzestna", "Marianna", "Kilianczuk", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Forma podstawowa nazwiska „Сучковъ” niepewna: Suczek lub Suczko/Suczkow. Nazwisko chrzestnego „Жиловскій” (Żyłowski lub Żiłowski)."
+  }
+ ],
+ "inne": ""
+}

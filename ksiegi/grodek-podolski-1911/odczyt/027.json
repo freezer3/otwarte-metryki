@@ -1,0 +1,106 @@
+{
+ "strony": [27, 28],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "56",
+   "str": [27, 28],
+   "margines": "Шипорковъ",
+   "kolumny": ["", "30", "12 Февраля", "15 Февраля"],
+   "tekst": ["Тысяча девятьсотъ одинадцатого|года Февраля пятнадцатого дня въ|Городокскомъ Римско Католическомъ при|ходскомъ Костелѣ окрещенъ младенецъ|по имени Антонина Ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго Костела съ совершеніемъ всѣхъ|обрядовъ Таинства.", "… Ярмолинецкой волости Ада|ма и Маріанны изъ Кашталяновъ|Шипорковъ … дочь|…аяся …|… Февраля двѣнадцатого|… Жищинцахъ|…", "…|Карпъ[?] Каспришинъ|съ Анною Коцюба|женою Николая", ""],
+   "data": "1911-02-12",
+   "data_aktu": "1911-02-15",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Antonina", "Szyporek", "", "", "", ""],
+    ["ojciec", "Adam", "Szyporek", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Marianna", "Szyporek", "Kasztalan", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Karp", "Kaspryszyn", "", "", "", ""],
+    ["chrzestna", "Anna", "Kociuba", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Imię chrzestnego napisane na drukowanym słowie, odczyt niepewny (Карпъ?). Nazwisko w księdze w dopełniaczu liczby mnogiej (Шипорковъ); forma podstawowa Szyporek lub Szyporko."
+  },
+  {
+   "typ": "U",
+   "nr": "57",
+   "str": [27, 28],
+   "margines": "Пачосиковъ",
+   "kolumny": ["", "31", "6 Февраля", "17 Февраля"],
+   "tekst": ["Тысяча девятьсотъ одинадцатого го|да Февраля семнадцатого дня въ Горо|докскомъ Римско-Католическомъ при-|ходскомъ Костелѣ окрещенъ младенецъ|по имени Цецилія Ксендзомъ Іоси|фомъ Садовскимъ Настоятелемъ онаго|Костела съ совершеніемъ всѣхъ обря|довъ Таинства.", "… Городокской волости Ла-|врентія и Анели изъ Якубовскихъ|Пачосиковъ … дочь|…аяся …|… Февраля шестого|… Новомъ порѣчьѣ|…", "…|Антоній Чарнецкій|съ Францишкою Марков[?]|ва женою Ивана.", ""],
+   "data": "1911-02-06",
+   "data_aktu": "1911-02-17",
+   "miejsce": "Nowe Porzecze",
+   "osoby": [
+    ["dziecko", "Cecylia", "Paczosik", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Paczosik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Aniela", "Paczosik", "Jakubowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Czarnecki", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Markowa", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem w kolumnach liczbowych: «Выдано | с про[?] рожд №774 | 17 IV 68[?] г.»; pod datami dopisano «19» i «13/2 III»[?]. Imię dziecka podkreślone na czerwono. Nazwisko chrzestnej niepewne (koniec wiersza nieczytelny: Марков-ва?)."
+  },
+  {
+   "typ": "U",
+   "nr": "58",
+   "str": [27, 28],
+   "margines": "Островскихъ",
+   "kolumny": ["", "32.", "3 Февраля", "20 Февраля"],
+   "tekst": ["Тысяча девятьсотъ одинадцатого года|Февраля двадцатого дня въ Городокскомъ|Римско Католическомъ приходскомъ Костелѣ|окрещенъ младенецъ по имени Камил-|ла Ксендзомъ Іосифомъ Садовскимъ Настоя|телемъ онаго Костела съ совершеніемъ|всѣхъ обрядовъ Таинства.", "… Городокской волости Пе-|тра и Юзефы изъ Велнянковъ[?] Остров-|скихъ … дочь|…аяся …|… Февраля третьяго|… м. Городкѣ|…", "…|Францискъ Бу-|ковскій съ Брони-|славою Велнянка[?]|женою Іосифа", ""],
+   "data": "1911-02-03",
+   "data_aktu": "1911-02-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Kamila", "Ostrowska", "", "", "", ""],
+    ["ojciec", "Piotr", "Ostrowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Ostrowska", "Wełnianka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Bukowski", "", "", "", ""],
+    ["chrzestna", "Bronisława", "Wełnianka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki i nazwisko chrzestnej (Велнянка) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "59",
+   "str": [27, 28],
+   "margines": "Цихонскихъ",
+   "kolumny": ["27", "", "19 Февраля", "20 Февраля"],
+   "tekst": ["Тысяча девятьсотъ одинадцатого года Фев-|рая двадцатого дня въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ окре|щенъ младенецъ по имени Брониславъ|Ксендзомъ Іосифомъ Садовскимъ Настоятелемъ|онаго Костела съ совершеніемъ всѣхъ обря|довъ Таинства", "… Городокской волости Нико|лая и Франциски изъ Личкаровскихъ[?]|Цихонскихъ … сынъ|…ійся …|… Февраля девятнадцатого|… м. Городкѣ|…", "…|Викентій Личкаров-[?]|скій съ Юзефою Ци-|хонскою женою|Антона.", ""],
+   "data": "1911-02-19",
+   "data_aktu": "1911-02-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Cichoński", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Cichoński", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Cichońska", "Liczkarowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Liczkarowski", "", "", "", ""],
+    ["chrzestna", "Józefa", "Cichońska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki i nazwisko chrzestnego (Личкаровскій) – odczyt niepewny, możliwe też Личнаровскій (Licznarowski)."
+  },
+  {
+   "typ": "U",
+   "nr": "60",
+   "str": [27, 28],
+   "margines": "Калюдовъ[?]",
+   "kolumny": ["28", "", "18 Февраля", "20 Февраля"],
+   "tekst": ["Тысяча девятьсотъ одинадцатого года Фев-|раля двадцатого дня въ Городокскомъ|Римско Католическомъ приходскомъ Костелѣ|окрещенъ младенецъ по имени Ста-|ниславъ, Ксендзомъ Іосифомъ Садов-|скимъ Настоятелемъ онаго Костела съ|совершеніемъ всѣхъ обрядовъ Таин|ства.", "… Кузьминской волости Мат-|ѳія[?] и Франциски изъ Бялоусовъ|Калюдовъ[?] … сынъ|…ійся …|… Февраля восемнадцатого|… Бедриковцахъ|…", "…|Андрей Бялоусъ|съ Петрониллою|Мига женою Ивана.", ""],
+   "data": "1911-02-18",
+   "data_aktu": "1911-02-20",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Kaluda", "", "", "", ""],
+    ["ojciec", "Maciej", "Kaluda", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Kaluda", "Białous", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Andrzej", "Białous", "", "", "", ""],
+    ["chrzestna", "Petronela", "Miga", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: Калюдовъ lub Колюдовъ (Kaluda / Koluda). Imię ojca (Матѳій lub Матсій) – odczyt niepewny."
+  }
+ ],
+ "inne": ""
+}

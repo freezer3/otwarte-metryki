@@ -1,0 +1,108 @@
+{
+ "strony": [103, 104],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "246",
+   "str": [103, 104],
+   "margines": "Ткачукъ | внѣбрачный",
+   "kolumny": ["123", "", "22 Февраля 1907 года", "23 Февраля 1907 года"],
+   "tekst": ["… седмого … | Февраля двадцать третьяго … | … Иванъ … І[?] | …", "… Фельштинской волости | Анны Іосифовой Ткачуковой | дѣвицы … сынъ | …ійся ~~того-жъ упомянутаго выше~~ тысяча девятьсотъ седмого | … Февраля двадцать второго | … Олексинцѣ Подлѣскомъ | …", "… | ~~крестьяне~~ Іосифъ Петровскій | съ Маріею Кот-|линского."],
+   "data": "1907-02-22",
+   "data_aktu": "1907-02-23",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Jan", "Tkaczuk", "", "", "", ""],
+    ["matka", "Anna", "Tkaczuk", "", "", "panna, córka Józefa", "gmina Felsztyn"],
+    ["chrzestny", "Józef", "Piotrowski", "", "", "", ""],
+    ["chrzestna", "Maria", "Kotlińska", "", "", "", ""]
+   ],
+   "uwagi": "Dziecko nieślubne (na marginesie dopisek „внѣбрачный”). Chrzest z 1907 r. wpisany do księgi z 1911 r. Miejsce na nazwisko księdza niewypełnione, widać tylko początkową literę. Nazwisko chrzestnego zapisane „Петровскій” (możliwe też Petrowski)."
+  },
+  {
+   "typ": "U",
+   "nr": "247",
+   "str": [103, 104],
+   "margines": "Якубовскихъ",
+   "kolumny": ["124", "", "23 Авг.", "11 Сент."],
+   "tekst": ["… одинадцатого … | Сентября одинадцатого … | … Іосифъ … Іосиф[...] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | Войтѣха и Магдалины изъ Гуменюковъ[?] | Якубовскихъ … сынъ | …ійся … | … Августа двадцать третьяго | … Новомъ Порѣчьѣ | …", "… | ~~крестьяне~~ Францискъ Лю-|сневскій[?] съ Пав-|линою Войцѣхов-|скою женою Миха-|ила."],
+   "data": "1911-08-23",
+   "data_aktu": "1911-09-11",
+   "miejsce": "Nowe Porzecze",
+   "osoby": [
+    ["dziecko", "Józef", "Jakubowski", "", "", "", ""],
+    ["ojciec", "Wojciech", "Jakubowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Magdalena", "Jakubowska", "Humeniuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Luśniewski", "", "", "", ""],
+    ["chrzestna", "Paulina", "Wojciechowska", "", "", "żona Michała", ""],
+    ["mąż", "Michał", "Wojciechowski", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Гуменюковъ) i nazwiska chrzestnego (Люсневскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "248",
+   "str": [103, 104],
+   "margines": "Загуровскихъ",
+   "kolumny": ["", "124", "3 Сентября", "11 Сентября"],
+   "tekst": ["… одинадцатого … | Сентября одинадцатого … | … Констанція … Іосиф[...] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | Лаврентія и Юліи изъ Пшонковъ[?] | Загуровскихъ … дочь | …аяся … | … Сентября третьяго | … м. Городкѣ | …", "… | ~~крестьяне~~ Михаилъ Орлов-|скій съ Юліею Зем-|бицкою дѣвицею."],
+   "data": "1911-09-03",
+   "data_aktu": "1911-09-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Konstancja", "Zagurowska", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Zagurowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Zagurowska", "Pszonka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Michał", "Orłowski", "", "", "", ""],
+    ["chrzestna", "Julia", "Zembicka", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Пшонковъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "249",
+   "str": [103, 104],
+   "margines": "Улашкевичевъ",
+   "kolumny": ["", "125", "9 Сентября", "15 Сентября"],
+   "tekst": ["… одинадцатого … | Сентября пятнадцатого … | … Елена … Іосифом[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Яко-|ва и Евгеніи изъ Заобурныхъ[?] Улаш-|кевичевъ … дочь | …аяся … | … Сентября девятого | … м. Городкѣ | …", "… | ~~крестьяне~~ Антонъ Бурликъ[?] | съ Антониною Збо-|ровскою женою | Павла."],
+   "data": "1911-09-09",
+   "data_aktu": "1911-09-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Helena", "Ułaszkiewicz", "", "", "", ""],
+    ["ojciec", "Jakub", "Ułaszkiewicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Eugenia", "Ułaszkiewicz", "Zaoburna", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Burlik", "", "", "", ""],
+    ["chrzestna", "Antonina", "Zborowska", "", "", "żona Pawła", ""],
+    ["mąż", "Paweł", "Zborowski", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Заобурныхъ) i nazwiska chrzestnego (Бурликъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "250",
+   "str": [103, 104],
+   "margines": "Дедовъ",
+   "kolumny": ["125", "", "12 Сентября", "15 Сентября"],
+   "tekst": ["… одинадцатого … | Сентября пятнадцатого … | … Владиславъ … Іосифом[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Ни-|колая и Юліи изъ Войтовичевъ Де-|довъ … сынъ | …ійся … | … Сентября двѣнадцатого | … м. Городкѣ | …", "… | ~~крестьяне~~ Антонъ[?] Войтовичъ | съ Маріанною | Деда женою Игна-|тія."],
+   "data": "1911-09-12",
+   "data_aktu": "1911-09-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław", "Deda", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Deda", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Deda", "Wojtowicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Wojtowicz", "", "", "", ""],
+    ["chrzestna", "Marianna", "Deda", "", "", "żona Ignacego", ""],
+    ["mąż", "Ignacy", "Deda", "", "", "", ""]
+   ],
+   "uwagi": "Imię chrzestnego niepewne, napisane na skreślonym druku (Антонъ). Nazwisko dziecka i rodziców w księdze w formie „Дедовъ”; forma Deda przyjęta według zapisu chrzestnej („Деда”)."
+  }
+ ],
+ "inne": ""
+}

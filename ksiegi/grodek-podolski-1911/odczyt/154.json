@@ -1,0 +1,99 @@
+{
+ "strony": [154, 155],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "5",
+   "str": [154],
+   "margines": "Ленговъ[?]",
+   "kolumny": ["16"],
+   "tekst": ["… сотъ оди-|надцатого … января|шестнадцатого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 2 го|… 9.го …|16 го …|… января …", "Крестьянъ Франциска|Ленгу[?] холостаго 24 лѣтъ|съ Анною Крочакъ[?] дѣ-|вицею 17 лѣтъ обоихъ|изъ м. Городка Городок|скаго Костела|…", "Доминика и Ага-|тіи изъ Слободзяновъ|Ленговъ[?] … Варѳоломея|и Франциски изъ Галец[?]|кихъ Крочаковъ[?]|…|Степанъ Чарнец|кій Карлъ Си|вецъ|…"],
+   "data": "1911-01-16",
+   "data_aktu": "1911-01-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Franciszek", "Lenga", "", "24 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Anna", "Kroczak", "", "17 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Dominik", "Lenga", "", "", "", ""],
+    ["matka pana młodego", "Agata", "Lenga", "Słobodzian", "", "", ""],
+    ["ojciec panny młodej", "Bartłomiej", "Kroczak", "", "", "", ""],
+    ["matka panny młodej", "Franciszka", "Kroczak", "Galecka", "", "", ""],
+    ["świadek", "Szczepan", "Czarnecki", "", "", "", ""],
+    ["świadek", "Karol", "Siwiec", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: Lenga (Ленга), Kroczak (Крочакъ, może Kruczak), Galecka (Галецкихъ, może Halecka)."
+  },
+  {
+   "typ": "M",
+   "nr": "6",
+   "str": [154],
+   "margines": "Миговъ",
+   "kolumny": ["23"],
+   "tekst": ["… сотъ оди-|надцатого … января|двадцать третьяго|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій На|стоятель|… 9 го|… 16 го …|23 го …|… января …", "Крестьянъ Антонія|Мигу холостаго|23 лѣтъ изъ с. Бедри|ковецъ съ Юліею Гуль-|ковою дѣвицею 18 лѣтъ|изъ м. Городка Городок|скаго Костела|…", "Петра и Дороты|изъ Навроцкихъ Ми|говъ … Франци|ска и Розаліи изъ Овся|ковъ Гульковъ|…|Іосифъ Колода[?]|Николай Гуль|ка|…"],
+   "data": "1911-01-23",
+   "data_aktu": "1911-01-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Antoni", "Miga", "", "23 lata", "włościanin, kawaler", "Bedrykowce"],
+    ["panna młoda", "Julia", "Gulka", "", "18 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Piotr", "Miga", "", "", "", ""],
+    ["matka pana młodego", "Dorota", "Miga", "Nawrocka", "", "", ""],
+    ["ojciec panny młodej", "Franciszek", "Gulka", "", "", "", ""],
+    ["matka panny młodej", "Rozalia", "Gulka", "Owsiak", "", "", ""],
+    ["świadek", "Józef", "Kołoda", "", "", "", ""],
+    ["świadek", "Mikołaj", "Gulka", "", "", "", ""]
+   ],
+   "uwagi": "Pan młody z Bedrykowiec, panna młoda z Gródka. Niepewny odczyt nazwiska świadka: Колода. Nazwisko Гулька może odpowiadać polskiemu Hulka."
+  },
+  {
+   "typ": "M",
+   "nr": "7",
+   "str": [155],
+   "margines": "Дедовъ",
+   "kolumny": ["23"],
+   "tekst": ["… сотъ оди-|надцатого … января|двадцать третьяго|… Городокскомъ|… Іосифъ|Садовскій Настоя|тель|… 9.го|… 16.го …|23 го …|… января …", "Крестьянъ Мартина|Деду холостаго 25 лѣтъ|съ Юліею Тютюнико|вою дѣвицею 16 лѣтъ|обоихъ изъ м. Городка|Городокскаго Косте|ла|…", "Антонія и Марцели|ны изъ Буковскихъ|Дедовъ … Казимира|и Петрониллы изъ Бо[?]|ковскихъ Тютюниковъ|…|Іосифъ Мазуровичъ[?]|Григорій Овсякъ|…"],
+   "data": "1911-01-23",
+   "data_aktu": "1911-01-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Marcin", "Deda", "", "25 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Julia", "Tiutiunik", "", "16 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Antoni", "Deda", "", "", "", ""],
+    ["matka pana młodego", "Marcelina", "Deda", "Bukowska", "", "", ""],
+    ["ojciec panny młodej", "Kazimierz", "Tiutiunik", "", "", "", ""],
+    ["matka panny młodej", "Petronela", "Tiutiunik", "Bokowska", "", "", ""],
+    ["świadek", "Józef", "Mazurowicz", "", "", "", ""],
+    ["świadek", "Grzegorz", "Owsiak", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki panny młodej: Боковскихъ (może Буковскихъ) oraz nazwiska świadka: Мазуровичъ."
+  },
+  {
+   "typ": "M",
+   "nr": "8",
+   "str": [155],
+   "margines": "Мостовыхъ",
+   "kolumny": ["23"],
+   "tekst": ["… сотъ оди-|надцатого … января|двадцать третьяго|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 9 го|… 16 го …|23 го …|… января …", "Крестьянъ Пантелемо|на Мостового холо|стаго 19 лѣтъ съ Але|ксандрою Лысою дѣви|цею 17 лѣтъ обоихъ изъ|с. Жищинецъ Городок|скаго Прихода|…", "Якова и Маріянны|изъ Стаховъ[?] Мосто|выхъ … Варѳоломея|и Маріянны изъ Колец[?]|кихъ Лысыхъ|…|Станиславъ Ско|чилясъ[?] Францишекъ[?]|Крещишинъ[?]|…"],
+   "data": "1911-01-23",
+   "data_aktu": "1911-01-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Pantaleon", "Mostowy", "", "19 lat", "włościanin, kawaler", "Żyszczyńce"],
+    ["panna młoda", "Aleksandra", "Łysa", "", "17 lat", "włościanka, panna", "Żyszczyńce"],
+    ["ojciec pana młodego", "Jakub", "Mostowy", "", "", "", ""],
+    ["matka pana młodego", "Marianna", "Mostowa", "Stach", "", "", ""],
+    ["ojciec panny młodej", "Bartłomiej", "Łysy", "", "", "", ""],
+    ["matka panny młodej", "Marianna", "Łysa", "Kolecka", "", "", ""],
+    ["świadek", "Stanisław", "Skoczylas", "", "", "", ""],
+    ["świadek", "Franciszek", "Kreszczyszyn", "", "", "", ""]
+   ],
+   "uwagi": "Oboje młodzi ze wsi Żyszczyńce; ślub w kościele w Gródku. Niepewny odczyt nazwisk: Stach (Стаховъ), Kolecka (Колецкихъ, może Polecka), świadkowie Skoczylas i Kreszczyszyn (Крещишинъ)."
+  }
+ ],
+ "inne": ""
+}

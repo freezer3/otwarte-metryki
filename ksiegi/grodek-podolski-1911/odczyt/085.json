@@ -1,0 +1,108 @@
+{
+ "strony": [85, 86],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "201",
+   "str": [85, 86],
+   "margines": "Геровъ",
+   "kolumny": ["", "96", "3 Августа", "4 Августа"],
+   "tekst": ["… одинадцатого … | Августа четвертого … | … | … | … Антонина … Іосифомъ[?] | Садовскимъ Настоятелемъ …", "… Городокской волости | Іосифа и Анны изъ Шостаковъ | Геровъ … дочь | … аяся … | … Августа третьяго | … м. Городкѣ | …", "… | Иванъ Мацышинъ[?] | съ Антониною Савиц-[?] | женою Станислава"],
+   "data": "1911-08-03",
+   "data_aktu": "1911-08-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antonina", "Gera", "", "", "", ""],
+    ["ojciec", "Józef", "Gera", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Gera", "Szostak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Macyszyn", "", "", "", ""],
+    ["chrzestna", "Antonina", "Sawicka", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko w księdze tylko w formie „Геровъ” (możliwe Gera lub Ger). Nazwiska chrzestnych niepewne: „Мацышинъ”, „Савиц-” (koniec wiersza nieczytelny, Sawicka to odczyt przypuszczalny)."
+  },
+  {
+   "typ": "U",
+   "nr": "202",
+   "str": [85, 86],
+   "margines": "Слободзяновъ",
+   "kolumny": ["\"", "97", "1 Августа", "7 Августа"],
+   "tekst": ["… одинадцатого … | Августа седмого … | … | … | … Елена … Іосифомъ[?] | Садовскимъ Настоятелемъ …", "… Городокской волости Фран- | циска и Маріанны изъ Порытовъ[?] Сло- | бодяновъ … дочь | … аяся … | … Августа перваго | … м. Городкѣ | …", "… | Викентій Радом- | скій съ Екатериною | Трясцинскою[?] женою | Ивана."],
+   "data": "1911-08-01",
+   "data_aktu": "1911-08-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Helena", "Słobodzian", "", "", "", ""],
+    ["ojciec", "Franciszek", "Słobodzian", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Słobodzian", "Poryta", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Radomski", "", "", "", ""],
+    ["chrzestna", "Katarzyna", "Triascińska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Na marginesie „Слободзяновъ”, w kolumnie rodziców „Слободяновъ”. Nazwisko panieńskie matki niepewne: „Порытовъ” (możliwe też „Борытовъ”). Nazwisko chrzestnej niepewne: „Трясцинскою”."
+  },
+  {
+   "typ": "U",
+   "nr": "203",
+   "str": [85, 86],
+   "margines": "Свитановъ",
+   "kolumny": ["", "98", "6 Августа", "7 Августа"],
+   "tekst": ["… одинадцатого … | Августа седмого … | … | … | … Ѳеофила … Іосифомъ[?] | Садовскимъ Настоятелемъ …", "… Городокской волости Фран- | циска и Юзефы изъ Киньчиковъ[?] Сви- | тановъ … дочь | … аяся … | … Августа шестого | … м. Городкѣ | …", "… | Марцелъ[?] Свитана[?] | съ Маріанною Чар- | нецкою женою Петра"],
+   "data": "1911-08-06",
+   "data_aktu": "1911-08-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teofila", "Świtana", "", "", "", ""],
+    ["ojciec", "Franciszek", "Świtana", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Świtana", "Kińczyk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Marceli", "Świtana", "", "", "", ""],
+    ["chrzestna", "Marianna", "Czarnecka", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: „Киньчиковъ” (możliwe też „Каньчиковъ”). Nazwisko rodziny „Свитановъ”, u chrzestnego „Свитана” (końcówka niepewna)."
+  },
+  {
+   "typ": "U",
+   "nr": "204",
+   "str": [85, 86],
+   "margines": "Думиховъ[?]",
+   "kolumny": ["", "99.", "2 Августа", "7 Августа"],
+   "tekst": ["… одинадцатого … | Августа седмого … | … | … | … Маріанна … Іосифомъ[?] | Садовскимъ Настоятелемъ …", "… Городокской волости Лю- | довика и Анны изъ | Думиховъ[?] … дочь | … аяся … | … Августа второго | … д. Папирной | …", "… | Иванъ Мандзій съ | Францискою Ман- | дзіевою женою Ѳо- | мы."],
+   "data": "1911-08-02",
+   "data_aktu": "1911-08-07",
+   "miejsce": "Papiernia",
+   "osoby": [
+    ["dziecko", "Marianna", "Dumich", "", "", "", ""],
+    ["ojciec", "Ludwik", "Dumich", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Dumich", "", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Mandzij", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Mandzij", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: „Думиховъ” (możliwe też „Душиховъ” lub „Димиховъ”). Nazwiska panieńskiego matki nie wpisano, po „изъ” puste miejsce. Późniejszy dopisek fioletowym atramentem: „выдано спр. о рожд. № 24 4/I 68г.” (dzień niepewny) oraz daty nowego stylu „15/VIII 20/VIII”. Imię dziecka podkreślone na czerwono."
+  },
+  {
+   "typ": "U",
+   "nr": "205",
+   "str": [85, 86],
+   "margines": "Шиндеровъ",
+   "kolumny": ["106", "", "4 Августа", "7 Августа"],
+   "tekst": ["… одинадцатого … | Августа седмого … | … | … | … Іосифъ … Іосифомъ[?] | Садовскимъ Настоятелемъ …", "… Кузьминской волости Ла- | врентія и Анны изъ Галецкихъ[?] Шин- | деровъ … сынъ | … ійся … | … Августа четвертого | … с. Бедриковцахъ | …", "… | Оома[?] Трясевикъ[?] | съ Анною Чайков- | скою женою Ивана, | Степанъ Марчукъ[?] | съ Маріанною На- | вроцкою."],
+   "data": "1911-08-04",
+   "data_aktu": "1911-08-07",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Józef", "Szynder", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Szynder", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Szynder", "Galecka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Tomasz", "Triasewik", "", "", "", ""],
+    ["chrzestna", "Anna", "Czajkowska", "", "", "żona Jana", ""],
+    ["asysta", "Szczepan", "Marczuk", "", "", "", ""],
+    ["asysta", "Marianna", "Nawrocka", "", "", "", ""]
+   ],
+   "uwagi": "Imię pierwszego chrzestnego napisane na druku, odczyt „Ѳома” (Tomasz) bardzo niepewny. Niepewne nazwiska: „Трясевикъ”, „Марчукъ” (możliwe też „Маргукъ”), panieńskie matki „Галецкихъ”."
+  }
+ ],
+ "inne": ""
+}

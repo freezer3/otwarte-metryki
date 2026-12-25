@@ -1,0 +1,106 @@
+{
+ "strony": [107, 108],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "256",
+   "str": [107, 108],
+   "margines": "Кульковъ[?]",
+   "kolumny": ["", "126", "15 Сентября", "18 Сентября"],
+   "tekst": ["… одинадцатого …|Сентября восемнадцатого …|…|…|… Юлія … Іосиф[?]|Садовскимъ Настоятелемъ …|…", "… Кузьминской волости|Франциска и Марцеллины изъ Трже-|цковъ[?] Кульковъ[?] … дочь|…аяся …|… Сентября пятнадцатого|… Бедриковцахъ|…", "…|Антонъ Перецъ|съ Маріанною Бел-|ского[?] женою Каетана", ""],
+   "data": "1911-09-15",
+   "data_aktu": "1911-09-18",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Julia", "Kulków", "", "", "", ""],
+    ["ojciec", "Franciszek", "Kulków", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marcelina", "Kulków", "Trzecków", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Perec", "", "", "", ""],
+    ["chrzestna", "Marianna", "Bielska", "", "", "żona Kajetana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka na marginesie i w tekście niepewne (Кульковъ, może Кельковъ; możliwa forma Kulek/Kulka). Nazwisko panieńskie matki niepewne (Тржецковъ lub podobne), początek wiersza przy zszyciu. Nazwisko chrzestnej niepewne (Белского)."
+  },
+  {
+   "typ": "U",
+   "nr": "257",
+   "str": [107, 108],
+   "margines": "Крижановскій[?]",
+   "kolumny": ["131", "", "25 Авг.", "18 Сент."],
+   "tekst": ["… одинадцатого …|Сентября восемнадцатого …|…|…|… Цезарій … Іосиф[?]|Садовскимъ Настоятелемъ …|…", "Дворянъ Подольской губерніи|Яна[?] и Петрониллы изъ Мирововъ[?]|Крижановскихъ[?] … сынъ|…ійся …|… Августа двадцать пятого|… м. Городкѣ|…", "…|Иванъ Ковальскій|съ Антониною Загурскою|женою Ивана.", ""],
+   "data": "1911-08-25",
+   "data_aktu": "1911-09-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Cezary", "Krzyżanowski", "", "", "", ""],
+    ["ojciec", "Jan", "Krzyżanowski", "", "", "szlachcic", "gubernia podolska"],
+    ["matka", "Petronela", "Krzyżanowska", "Mirow", "", "szlachcianka", "gubernia podolska"],
+    ["chrzestny", "Jan", "Kowalski", "", "", "", ""],
+    ["chrzestna", "Antonina", "Zagórska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie zapis dłuższy, może Кришижановскій lub Климжановскій; w kolumnie rodziców ściśnięte przy zszyciu. Nazwisko panieńskie matki niepewne (Мирововъ lub Мироговъ). Imię ojca częściowo zasłonięte (Яна lub Ивана). Drukowane „Крестьянъ” zastąpione przez „Дворянъ”."
+  },
+  {
+   "typ": "U",
+   "nr": "258",
+   "str": [107, 108],
+   "margines": "Марковскій",
+   "kolumny": ["132", "", "17 Сентября", "20 Сентября"],
+   "tekst": ["… одинадцатого …|Сентября двадцатого …|…|…|… Францискъ … Іосиф[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Франциска и Маріанны изъ Сивцовъ|Марковскихъ … сынъ|…ійся …|… Сентября семнадцатого|… м. Городкѣ|…", "…|Іосифъ Ленга съ|Юліею Сивцовою|дѣвицею.", ""],
+   "data": "1911-09-17",
+   "data_aktu": "1911-09-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Markowski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Markowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Markowska", "Siwiec", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Lenga", "", "", "", ""],
+    ["chrzestna", "Julia", "Siwiec", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko matki i chrzestnej zapisane Сивцовъ, Сивцовою; forma podstawowa Siwiec przyjęta z odmiany."
+  },
+  {
+   "typ": "U",
+   "nr": "259",
+   "str": [107, 108],
+   "margines": "Свитликовскій",
+   "kolumny": ["", "127", "20 Сентября", "22 Сентября"],
+   "tekst": ["… одинадцатого …|Сентября двадцать второго …|…|…|… Леонарда … Іосиф[?]|Садовскимъ Настоятелемъ …|…", "… Кузьминской волости Іо-|сифа и Маріанны изъ Дедовъ Сви-|тликовскихъ … дочь|…аяся …|… Сентября двадцатого|… Бедриковцахъ|…", "…|Петръ[?] Деда съ|Францискою Сви-|тликовского женою|Ивана", ""],
+   "data": "1911-09-20",
+   "data_aktu": "1911-09-22",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Leonarda", "Świtlikowska", "", "", "", ""],
+    ["ojciec", "Józef", "Świtlikowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Świtlikowska", "Deda", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Piotr", "Deda", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Świtlikowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię chrzestnego niepewne, wpisane na drukowanym słowie (Петръ, może Іосифъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "260",
+   "str": [107, 108],
+   "margines": "Бурликовъ",
+   "kolumny": ["133", "", "21 Сентября", "22 Сентября"],
+   "tekst": ["… одинадцатого …|Сентября двадцать второго …|…|…|… Іосифъ … Іосиф[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости Гри-|горія и Гонораты изъ Ситарчуковъ|Бурликовъ … сынъ|…ійся …|… Сентября двадцать первого|… д. Людвиполѣ[?]|…", "…|Александръ Бога-|тыръ съ Еленою|Бурликъ женою|Франциска.", ""],
+   "data": "1911-09-21",
+   "data_aktu": "1911-09-22",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Józef", "Burlik", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Burlik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Honorata", "Burlik", "Sitarczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Aleksander", "Bogatyr", "", "", "", ""],
+    ["chrzestna", "Helena", "Burlik", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwa miejscowości niepewna w zakończeniu (Людвиполѣ lub Людвинолѣ). Nazwisko panieńskie matki: Ситарчуковъ, druga litera może być „а”."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [41, 42],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "91",
+   "str": [41, 42],
+   "margines": "Ліоренсовъ",
+   "kolumny": ["46", "", "28 Марта", "4 Апр."],
+   "tekst": ["… одинадцатого … | Апрѣля четвертого … | … | … | … Іосифъ … Іосиф[?] | Садовскимъ Настоятелемъ … | …", "… Куявской волости Карла | и Маріанны изъ Поликевичевъ[?] Ліо- | ренсовъ … сынъ | …ійся … | … Марта двадцать восьмого | … м. Городкѣ | …", "… | Александръ Скуль- | скій съ Юліею Ко- | струбского женою | Ѳомы."],
+   "data": "1911-03-28",
+   "data_aktu": "1911-04-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Liorens", "", "", "", ""],
+    ["ojciec", "Karol", "Liorens", "", "", "włościanin", "gmina Kujawska"],
+    ["matka", "Marianna", "Liorens", "Polikiewicz", "", "włościanka", "gmina Kujawska"],
+    ["chrzestny", "Aleksander", "Skulski", "", "", "", ""],
+    ["chrzestna", "Julia", "Kostrubska", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki odczytane niepewnie (Поликевичевъ). Imię księdza na końcu wiersza częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "92",
+   "str": [41, 42],
+   "margines": "Сокальскихъ",
+   "kolumny": ["", "46", "28 Март.", "11 Апр."],
+   "tekst": ["… одинадцатого … | Апрѣля одинадцатого … | … | … | … Юлія … Іосиф[?] | Садовскимъ Настоятелемъ[?] … | …", "… Городокской волости Ива- | на и Маріанны изъ Ленговъ Сокаль- | скихъ … дочь | …аяся … | … Марта двадцать восьмого | … м. Городкѣ | …", "… | Иванъ Лысаковскій | съ Марцеллиною | Надворною женою | Ивана."],
+   "data": "1911-03-28",
+   "data_aktu": "1911-04-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Sokalska", "", "", "", ""],
+    ["ojciec", "Jan", "Sokalski", "", "", "włościanin", "gmina Gródecka"],
+    ["matka", "Marianna", "Sokalska", "Leng", "", "włościanka", "gmina Gródecka"],
+    ["chrzestny", "Jan", "Łysakowski", "", "", "", ""],
+    ["chrzestna", "Marcelina", "Nadworna", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki zapisane w dopełniaczu l. mn. (Ленговъ); forma podstawowa Leng lub Lenga. Imię księdza na końcu wiersza częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "93",
+   "str": [41, 42],
+   "margines": "Черныхъ",
+   "kolumny": ["47", "\"", "4 Апрѣля", "11 Апрѣля"],
+   "tekst": ["… одинадцатого … | Апрѣля одинадцатого … | … | … | … Феликсъ … Іосиф[?] | Садовскимъ Настоятелемъ … | …", "… Кузьминской волости | Николая и Франциски изъ Гымоновъ[?] | Черныхъ … сынъ | …ійся … | … Апрѣля четвертого | … д. Новоселкѣ | …", "… | Иванъ Гымонъ[?] | съ Марцеллиною | Марчуковою же | ною Каетана."],
+   "data": "1911-04-04",
+   "data_aktu": "1911-04-11",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Feliks", "Czerny", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Czerny", "", "", "włościanin", "gmina Kuźmińska"],
+    ["matka", "Franciszka", "Czerna", "Gymon", "", "włościanka", "gmina Kuźmińska"],
+    ["chrzestny", "Jan", "Gymon", "", "", "", ""],
+    ["chrzestna", "Marcelina", "Marczuk", "", "", "żona Kajetana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki i nazwisko chrzestnego odczytane niepewnie (Гымонъ; możliwe Hymon). Słowo Апрѣля wpisane raz, wspólnie dla obu kolumn dat. Imię księdza na końcu wiersza częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "94",
+   "str": [41, 42],
+   "margines": "Тромбовъ",
+   "kolumny": ["48", "\"", "4 Апрѣля", "11 Апрѣля"],
+   "tekst": ["… одинадцатого … | Апрѣля одинадцатого … | … | … | … Брониславъ … Іосиф[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | Антона и Викторіи изъ Шулевскихъ[?] | Тромбовъ … сынъ | …ійся … | … Апрѣля четвертого | … с. Жищинцахъ | …", "… | Иванъ Огродникъ | съ Анелею Зинков- | ского женою Фран | циска."],
+   "data": "1911-04-04",
+   "data_aktu": "1911-04-11",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Tromb", "", "", "", ""],
+    ["ojciec", "Antoni", "Tromb", "", "", "włościanin", "gmina Gródecka"],
+    ["matka", "Wiktoria", "Tromb", "Szulewska", "", "włościanka", "gmina Gródecka"],
+    ["chrzestny", "Jan", "Ogrodnik", "", "", "", ""],
+    ["chrzestna", "Aniela", "Zinkowska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki odczytane niepewnie (Шулевскихъ). Nazwisko rodziny zapisane w dopełniaczu l. mn. (Тромбовъ); forma podstawowa Tromb lub Tromba (Trąba). Słowo Апрѣля wpisane raz, wspólnie dla obu kolumn dat. Imię księdza na końcu wiersza częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "95",
+   "str": [41, 42],
+   "margines": "Корнацкихъ",
+   "kolumny": ["", "47", "4 Апрѣля 17", "11 Апрѣля"],
+   "tekst": ["… одинадцатого … | Апрѣля одинадцатого … | … | … | … Адель … Іосиф[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | Игнатія и Агнесы изъ Гонгаловъ[?] | Корнацкихъ … дочь | …аяся … | … Апрѣля четвертого | … с. Чарныводахъ | …", "… | Іосифъ Огродникъ | съ Маріанною Со- | рокатою женою | Павла."],
+   "data": "1911-04-04",
+   "data_aktu": "1911-04-11",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Adela", "Kornacka", "", "", "", ""],
+    ["ojciec", "Ignacy", "Kornacki", "", "", "włościanin", "gmina Gródecka"],
+    ["matka", "Agnieszka", "Kornacka", "Gongal", "", "włościanka", "gmina Gródecka"],
+    ["chrzestny", "Józef", "Ogrodnik", "", "", "", ""],
+    ["chrzestna", "Marianna", "Sorokata", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem pod numerem: „Выдано спр. о рожд.[?] №454[?] 14 II-68 г.” (wydano zaświadczenie o urodzeniu); tą samą ręką dopisane „17” pod datą urodzenia (data według nowego stylu). Imię dziecka podkreślone czerwoną kredką. Nazwisko panieńskie matki odczytane niepewnie (Гонгаловъ); forma podstawowa Gongal lub Gongało. Słowo Апрѣля wpisane raz, wspólnie dla obu kolumn dat. Imię księdza na końcu wiersza częściowo ukryte w zszyciu."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [7, 8],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "6",
+   "str": [7, 8],
+   "margines": "Боашховскихъ[?]",
+   "kolumny": ["3", "\"", "26 Декаб 1910 г.", "6 Янв."],
+   "tekst": ["… одинадцатого … | Января шестого … | … | … | … Иванъ … Іос.[?] | Садовскимъ Настоятелемъ … | …", "… Купинской волости Фе | ликса и Викторіи изъ Шейнеровъ | Боашховскихъ[?] … сынъ | … ійся тысяча девятьсотъ десятого ~~…~~ | … Декабря двадцать шестого | … м. Городкѣ | …", "… | Антонъ Рувинскій[?] | съ Маріанною Кот- | линскою женою | Юліана."],
+   "data": "1910-12-26",
+   "data_aktu": "1911-01-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Boaszchowski", "", "", "", ""],
+    ["ojciec", "Feliks", "Boaszchowski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Wiktoria", "Boaszchowska", "Szejner", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Antoni", "Ruwiński", "", "", "", ""],
+    ["chrzestna", "Marianna", "Kotlińska", "", "", "żona Juliana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: środkowe litery nieczytelne (Боашховскихъ, może Богалиховскихъ lub Бомиховскихъ). Nazwisko chrzestnego niepewne (Рувинскій lub Руванскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "7",
+   "str": [7, 8],
+   "margines": "Зембицкихъ",
+   "kolumny": ["4", "", "21 Декаб 1910 г.", "6 Янв"],
+   "tekst": ["… одинадцатого … | Января шестого … | … | … | … Иванъ … Іос.[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Петра | и Аполоніи изъ Синковскихъ Зем- | бицкихъ … сынъ | … ійся тысяча девятьсотъ десятого ~~…~~ | … Декабря двадцать первого | … м. Городкѣ | …", "… | Іосифъ Зембицкій | съ Анною Ильниц- | кою дѣвицею."],
+   "data": "1910-12-21",
+   "data_aktu": "1911-01-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Zembicki", "", "", "", ""],
+    ["ojciec", "Piotr", "Zembicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Apolonia", "Zembicka", "Sinkowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Zembicki", "", "", "", ""],
+    ["chrzestna", "Anna", "Ilnicka", "", "", "panna", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "8",
+   "str": [7, 8],
+   "margines": "Окуньскихъ",
+   "kolumny": ["5", "\"", "3 Января", "6 Января"],
+   "tekst": ["… одинадцатого … | Января шестого … | … | … | … Адольфъ … Іос.[?] | Садовскимъ Настоятелемъ … | …", "… Кузьминской волости | Мартина и Ѳеклы изъ Янковскихъ | Окунскихъ … сынъ | … ійся тысяча девятьсотъ одинадцатого ~~…~~ | … Января третьяго | … м. Кузьминѣ | …", "… | Николай Мушинскій[?] | съ Елизаветою | Поплавскою же- | ною Александра"],
+   "data": "1911-01-03",
+   "data_aktu": "1911-01-06",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Adolf", "Okuński", "", "", "", ""],
+    ["ojciec", "Marcin", "Okuński", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Tekla", "Okuńska", "Jankowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Muszyński", "", "", "", ""],
+    ["chrzestna", "Elżbieta", "Popławska", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie: Окуньскихъ, w tekście: Окунскихъ. Nazwisko chrzestnego niepewne (Мушинскій lub Мдшинскій, druga litera niewyraźna)."
+  },
+  {
+   "typ": "U",
+   "nr": "9",
+   "str": [7, 8],
+   "margines": "Винарскихъ",
+   "kolumny": ["", "4", "31 Декаб 1910 г.", "8 Янв."],
+   "tekst": ["… одинадцатого … | Января восьмого … | … | … | … Каролина … Іос.[?] | Садовскимъ Настоятелемъ … | …", "… Бережанской волости Гри- | горія и Маріанны изъ Сокальскихъ | Винарскихъ … дочь | … аяся тысяча девятьсотъ десятого ~~…~~ | … Декабря тридцать первого | … м. Городкѣ | …", "… | Иванъ Сокальскій | съ Марцеллиною | Пташниковою же | ною Франциска."],
+   "data": "1910-12-31",
+   "data_aktu": "1911-01-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Karolina", "Winarska", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Winarski", "", "", "włościanin", "gmina Bereżanka"],
+    ["matka", "Marianna", "Winarska", "Sokalska", "", "włościanka", "gmina Bereżanka"],
+    ["chrzestny", "Jan", "Sokalski", "", "", "", ""],
+    ["chrzestna", "Marcelina", "Ptasznik", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej zapisane w formie Пташниковою; forma podstawowa Ptasznik lub Ptasznikow."
+  },
+  {
+   "typ": "U",
+   "nr": "10",
+   "str": [7, 8],
+   "margines": "Зборовскихъ",
+   "kolumny": ["", "5", "1 Января", "9 Января"],
+   "tekst": ["… одинадцатого … | Января девятого | … | … | … Цецилія … [...] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Па- | вла и Антонины изъ Ровинскихъ | Зборовскихъ … дочь | … аяся … | … Января первого | … м. Городкѣ | …", "… | Иванъ Улашкевичъ | съ Маріанною Улаш- | кевичъ дѣвицею."],
+   "data": "1911-01-01",
+   "data_aktu": "1911-01-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Cecylia", "Zborowska", "", "", "", ""],
+    ["ojciec", "Paweł", "Zborowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Zborowska", "Rowińska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Ułaszkiewicz", "", "", "", ""],
+    ["chrzestna", "Marianna", "Ułaszkiewicz", "", "", "panna", ""]
+   ],
+   "uwagi": "Skrót imienia księdza niewidoczny w zagięciu karty."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,110 @@
+{
+ "strony": [121, 122],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "291",
+   "str": [121, 122],
+   "margines": "Курковъ",
+   "kolumny": ["149", "", "13", "16"],
+   "tekst": ["… одинадцатого … | октября шеснадцатого … | … | … | … Иванъ … Іоси|фомъ Садовскимъ Настоятелемъ … | …", "… Городокской волости, | Франциска и Маріянны изъ Свитановъ Кур|ковъ … сынъ | …ійся … | … октября тринадцатого | … м. Городкѣ | …", "… | … Францискъ Сви|тана съ Тересой Гуль|ковой женой Томаша."],
+   "data": "1911-10-13",
+   "data_aktu": "1911-10-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Kurek", "", "", "", ""],
+    ["ojciec", "Franciszek", "Kurek", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Kurek", "Switana", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Switana", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Gulka", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Nazwisko w księdze tylko w formie „Курковъ”; mianownik Kurek lub Kurka/Kurków niepewny. Nazwisko chrzestnej „Гульковой”: mianownik Gulka lub Gulko niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "292",
+   "str": [121, 122],
+   "margines": "Калиновскихъ",
+   "kolumny": ["150", "", "2 октября", "16"],
+   "tekst": ["… одинадцатого … | октября шеснадцатого … | … | … | … Цезарій … Іоси|фомъ Садовскимъ Настоятелемъ … | …", "… Городокской волости, Іоси|фа и Елены изъ Бурликовъ Кали|новскихъ … сынъ | …ійся … | … октября второго | … м. Городкѣ | …", "… | … Антонъ Бур|ликъ съ Анастасіей Ни|зевичъ[?] женой Антона"],
+   "data": "1911-10-02",
+   "data_aktu": "1911-10-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Cezary", "Kalinowski", "", "", "", ""],
+    ["ojciec", "Józef", "Kalinowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Helena", "Kalinowska", "Burlik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Burlik", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Niziewicz", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej „Низевичъ” – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "293",
+   "str": [121, 122],
+   "margines": "Гуменюкова",
+   "kolumny": ["", "143", "9 октября", "16"],
+   "tekst": ["… одинадцатого … | октября шеснадцатого … | … | … | … Альбина … Іоси|фомъ Садовскимъ Настоятелемъ … | …", "… Кузьминской волости, Але|ксандра и Викторіи изъ Голецкихъ Гуме|нюковъ … дочь. | …аяся … | … октября девятого | … м. Кузьминѣ | …", "… | … Доминикъ Руд|ницкій[?] съ Юзефой Бо|гинской[?] женой Антона | Антонъ Голецкій съ Ма|ріянной Гуменюкъ"],
+   "data": "1911-10-09",
+   "data_aktu": "1911-10-16",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Albina", "Humeniuk", "", "", "", ""],
+    ["ojciec", "Aleksander", "Humeniuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Wiktoria", "Humeniuk", "Golecka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Dominik", "Rudnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Bogińska", "", "", "żona Antoniego", ""],
+    ["asysta", "Antoni", "Golecki", "", "", "", ""],
+    ["asysta", "Marianna", "Humeniuk", "", "", "", ""]
+   ],
+   "uwagi": "Nazwiska chrzestnych „Рудницкій” i „Богинской” – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "294",
+   "str": [121, 122],
+   "margines": "Пташникова",
+   "kolumny": ["", "144", "1 октября", "16"],
+   "tekst": ["… одинадцатого … | октября шеснадцатого … | … | … | … Елена … Іоси|фомъ Садовскимъ Настоятелемъ … | …", "… Городокской волости, Вар|фоломея и Маріянны изъ Жиловскихъ[?] Пта|шниковъ … дочь. | …аяся … | … октября перваго | … м. Городкѣ | …", "… | … Иванъ Чирскій[?] | съ Викторіей Сивецъ | женой Ивана"],
+   "data": "1911-10-01",
+   "data_aktu": "1911-10-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Helena", "Ptasznik", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Ptasznik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Ptasznik", "Żyłowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Czyrski", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Siwiec", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki „Жиловскихъ” i nazwisko chrzestnego „Чирскій” – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "295",
+   "str": [121, 122],
+   "margines": "Федощукова",
+   "kolumny": ["", "145", "1 октября", "16"],
+   "tekst": ["… одинадцатого … | октября шеснадцатого … | … | … | … Аделя … Іоси|фомъ Садовскимъ Настоятелемъ … | …", "… Городокской волости, Ан|тона и Елены изъ Пташниковъ Фе|дощуковъ … дочь | …аяся … | … перваго дня октября | … м. Городкѣ | …", "… | … Антонъ За|гурскій съ Вероникой | Пташниковой дѣвицей | Брониславъ Колода[?] съ | Вероникой Калиновской"],
+   "data": "1911-10-01",
+   "data_aktu": "1911-10-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Fedoszczuk", "", "", "", ""],
+    ["ojciec", "Antoni", "Fedoszczuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Helena", "Fedoszczuk", "Ptasznik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Zagórski", "", "", "włościanin", ""],
+    ["chrzestna", "Weronika", "Ptasznik", "", "", "panna", ""],
+    ["asysta", "Bronisław", "Kołoda", "", "", "", ""],
+    ["asysta", "Weronika", "Kalinowska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko „Колода” w drugiej parze – odczyt niepewny."
+  }
+ ],
+ "inne": ""
+}

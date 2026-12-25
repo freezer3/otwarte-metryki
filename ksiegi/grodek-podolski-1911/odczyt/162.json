@@ -1,0 +1,99 @@
+{
+ "strony": [162, 163],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "21",
+   "str": [162],
+   "margines": "Овсяковъ",
+   "kolumny": ["13."],
+   "tekst": ["…ьсотъ оди-|надцатого … февра|ля тринадцатого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 30 января|… 2 го … |6 го …|… февраля …", "Крестьянъ Ивана|Овсяка холостого 26|лѣтъ съ Юліею Кох|маневичъ дѣвицею|19 лѣтъ обоихъ изъ|м. Городка Городок|скаго Прихода|…", "Мартина и Анны|изъ Смульскихъ[?] Овся|ковъ …|… Франци|ска и Каролины изъ|Кучаковъ[?] Кохмановичовъ[?]|…|Власій Овсякъ|Александръ Явор|скій|…"],
+   "data": "1911-02-13",
+   "data_aktu": "1911-02-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Owsiak", "", "26 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Julia", "Kochmaniewicz", "", "19 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Marcin", "Owsiak", "", "", "", ""],
+    ["matka pana młodego", "Anna", "Owsiak", "Smulska", "", "", ""],
+    ["ojciec panny młodej", "Franciszek", "Kochmaniewicz", "", "", "", ""],
+    ["matka panny młodej", "Karolina", "Kochmaniewicz", "Kuczak", "", "", ""],
+    ["świadek", "Błażej", "Owsiak", "", "", "", ""],
+    ["świadek", "Aleksander", "Jaworski", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk panieńskich matek: Smulska (Смульскихъ) i Kuczak (Кучаковъ). Nazwisko panny młodej zapisane jako Кохманевичъ, u rodziców końcówka niewyraźna (Кохмановичовъ?)."
+  },
+  {
+   "typ": "M",
+   "nr": "22",
+   "str": [162],
+   "margines": "Мазуровъ",
+   "kolumny": ["13"],
+   "tekst": ["…ьсотъ одинад|цатого … февра|ля тринадцатого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 30 января|… 2 го …|6. го …|… февраля …", "Крестьянъ Іосифа|Мазура холостого|24. лѣтъ съ Анною Огро|дниковою дѣвицею 21.|годъ обоихъ изъ м. Го|родка, Городокскаго|Прихода|…", "Антонія и Петро|нилли изъ Новскихъ[?] Ма|зуровъ …|… Михаила|и Екатерины изъ Грана|товъ[?] Огродниковъ|…|Иванъ Варшавскій|Михаилъ Про|зорскій[?]|…"],
+   "data": "1911-02-13",
+   "data_aktu": "1911-02-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Józef", "Mazur", "", "24 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Anna", "Ogrodnik", "", "21 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Antoni", "Mazur", "", "", "", ""],
+    ["matka pana młodego", "Petronela", "Mazur", "Nowska", "", "", ""],
+    ["ojciec panny młodej", "Michał", "Ogrodnik", "", "", "", ""],
+    ["matka panny młodej", "Katarzyna", "Ogrodnik", "Granat", "", "", ""],
+    ["świadek", "Jan", "Warszawski", "", "", "", ""],
+    ["świadek", "Michał", "Prozorski", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk panieńskich matek: Nowska (Новскихъ) i Granat (Гранатовъ) oraz nazwiska świadka Prozorski (Прозорскій)."
+  },
+  {
+   "typ": "M",
+   "nr": "23",
+   "str": [163],
+   "margines": "Крымскихъ",
+   "kolumny": ["13."],
+   "tekst": ["…ьсотъ одинад|цатого … февраля|тринадцатого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 2 го|… 6 го …|13 го …|… февраля …", "Крестьянъ Григорія|Крымскаго холостого|24 лѣтъ изъ Новаго села|Ярмолинецкаго Прихода|съ Анною Піотровскою|вдовою 21. годъ изъ Ко|марной[?] Городокскаго Прихода|…", "Николая и Юліи|изъ Янковскихъ Крым|скихъ …|… Викентія|и Розаліи изъ Вармин|скихъ[?] Голавскихъ[?]|…|Фортунатъ Бор-[?]|ковскій[?] Іосифъ|Врублевскій|…"],
+   "data": "1911-02-13",
+   "data_aktu": "1911-02-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Grzegorz", "Krymski", "", "24 lata", "włościanin, kawaler", "Nowe Sioło, parafia Jarmolińce"],
+    ["panna młoda", "Anna", "Piotrowska", "Goławska", "21 lat", "włościanka, wdowa", "Komarna, parafia Gródek"],
+    ["ojciec pana młodego", "Mikołaj", "Krymski", "", "", "", ""],
+    ["matka pana młodego", "Julia", "Krymska", "Jankowska", "", "", ""],
+    ["ojciec panny młodej", "Wincenty", "Goławski", "", "", "", ""],
+    ["matka panny młodej", "Rozalia", "Goławska", "Warmińska", "", "", ""],
+    ["świadek", "Fortunat", "Borkowski", "", "", "", ""],
+    ["świadek", "Józef", "Wróblewski", "", "", "", ""]
+   ],
+   "uwagi": "Miejsce ślubu: Gródek; miejscowości młodych podano przy osobach. Panna młoda jest wdową, Piotrowska to nazwisko po pierwszym mężu. Niepewny odczyt: nazwisko rodziców panny młodej Goławski (Голавскихъ), nazwisko panieńskie matki Warmińska (Варминскихъ), świadek Borkowski (pierwsza sylaba niewyraźna), miejscowość panny młodej (Комарной lub Кошарной)."
+  },
+  {
+   "typ": "M",
+   "nr": "24",
+   "str": [163],
+   "margines": "Пташниковъ",
+   "kolumny": ["17"],
+   "tekst": ["…ьсотъ одинад|цатого … февраля|семнадцатого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 2 го|… 6 го …|13 го …|… февраля …", "Крестьянъ Варѳоломея|Пташника вдового|60 лѣтъ съ Маріанною|Казимирчукъ вдо-|вою 34 лѣтъ обоихъ|изъ м. Городка|…", "Матѳея и Маріанны|изъ Лентовъ[?] Пташни|ковъ …|… Николая|и Розаліи изъ Грабов-|скихъ Жиловскихъ[?]|…|Станиславъ Пта|шникъ Илія Улья[?]|новичъ[?]|…"],
+   "data": "1911-02-17",
+   "data_aktu": "1911-02-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Bartłomiej", "Ptasznik", "", "60 lat", "włościanin, wdowiec", "Gródek"],
+    ["panna młoda", "Marianna", "Kazimirczuk", "Żyłowska", "34 lata", "włościanka, wdowa", "Gródek"],
+    ["ojciec pana młodego", "Mateusz", "Ptasznik", "", "", "", ""],
+    ["matka pana młodego", "Marianna", "Ptasznik", "Lent", "", "", ""],
+    ["ojciec panny młodej", "Mikołaj", "Żyłowski", "", "", "", ""],
+    ["matka panny młodej", "Rozalia", "Żyłowska", "Grabowska", "", "", ""],
+    ["świadek", "Stanisław", "Ptasznik", "", "", "", ""],
+    ["świadek", "Eliasz", "Uljanowicz", "", "", "", ""]
+   ],
+   "uwagi": "Panna młoda jest wdową, Kazimirczuk to nazwisko po pierwszym mężu. Niepewny odczyt: nazwisko panieńskie matki pana młodego Lent (Лентовъ), nazwisko rodziców panny młodej Żyłowski (Жиловскихъ), nazwisko świadka Uljanowicz."
+  }
+ ],
+ "inne": ""
+}

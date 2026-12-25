@@ -1,0 +1,108 @@
+{
+ "strony": [99, 100],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "236",
+   "str": [99, 100],
+   "margines": "Рудницкихъ",
+   "kolumny": ["", "118", "28 Авг.", "4 Сент."],
+   "tekst": ["… одинадцатого … | Сентября четвертого … | … Антонина … Госп.[?] | Садовскимъ Настоятелемъ …", "… Кузьминской волости Си-|мона и Анны изъ Колюдовъ[?] Руд-|ницкихъ … дочь | … аяся … | … Августа двадцать восьмого | … Бедриковцахъ | …", "… | Францискъ Трже-[?]|викъ[?] съ Викторіею | Радзіюковою женою | Ивана."],
+   "data": "1911-08-28",
+   "data_aktu": "1911-09-04",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Antonina", "Rudnicka", "", "", "", ""],
+    ["ojciec", "Szymon", "Rudnicki", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Rudnicka", "Koluda", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Franciszek", "Trzewik", "", "", "", ""],
+    ["chrzestna", "Wiktoria", "Radziuk", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Колюдовъ) i nazwiska chrzestnego (Тржевикъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "237",
+   "str": [99, 100],
+   "margines": "Миговъ",
+   "kolumny": ["119", "", "31 Авг.", "4 Сент."],
+   "tekst": ["… одинадцатого … | Сентября четвертого … | … Иванъ … Госп.[?] | Садовскимъ Настоятелемъ …", "… Кузьминской волости | Лаврентія и Елизаветы изъ Солод-|ковскихъ[?] Миговъ … сынъ | … ійся … | … Августа тридцать первого | … Бедриковцахъ | …", "… | Иванъ Тодорокъ[?] | съ Антониною Пе-|рецъ женою Ста-|нислава."],
+   "data": "1911-08-31",
+   "data_aktu": "1911-09-04",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Jan", "Mig", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Mig", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Elżbieta", "Mig", "Sołodkowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Todorok", "", "", "", ""],
+    ["chrzestna", "Antonina", "Perec", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Солодковскихъ, początek drugiego wiersza przy zszyciu) i nazwiska chrzestnego (Тодорокъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "238",
+   "str": [99, 100],
+   "margines": "Собковъ",
+   "kolumny": ["120", "", "28 Авг.", "4 Сент."],
+   "tekst": ["… одинадцатого … | Сентября четвертого … | … Лонгинъ … Госп.[?] | Садовскимъ Настоятелемъ …", "… Ярмолинецкой волости | Викентія и Анны изъ Ткачуковъ | Собковъ … сынъ | … ійся … | … Августа двадцать восьмого | … Олексинцѣ Подлѣсномъ[?] | …", "… | Іосифъ Петровскій | съ Маріанною Моро-|зовичъ вдовою."],
+   "data": "1911-08-28",
+   "data_aktu": "1911-09-04",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Longin", "Sobków", "", "", "", ""],
+    ["ojciec", "Wincenty", "Sobków", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Anna", "Sobków", "Tkaczuk", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Józef", "Piotrowski", "", "", "", ""],
+    ["chrzestna", "Marianna", "Morozowicz", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwisko zapisane tylko w dopełniaczu l. mn. (Собковъ): możliwa forma Sobków albo Sobek/Sobko. Nazwisko chrzestnego w zapisie Петровскій."
+  },
+  {
+   "typ": "U",
+   "nr": "239",
+   "str": [99, 100],
+   "margines": "Кинчиковъ",
+   "kolumny": ["121", "", "28 Авг.", "4 Сент."],
+   "tekst": ["… одинадцатого … | Сентября четвертого … | … Августинъ … Госпо[?] | Садовскимъ Настоятелемъ …", "… Городокской волости Па-|вла и Франциски изъ Загурскихъ | Кинчиковъ … сынъ | … ійся … | … Августа двадцать восьмого | … м. Городкѣ | …", "… | Іосифъ Паёнкъ съ | Еленою Кинчиковою | дѣвицею, Матѳій | Свитана[?] съ Анто-|ниною Войницкою"],
+   "data": "1911-08-28",
+   "data_aktu": "1911-09-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Augustyn", "Kinczyk", "", "", "", ""],
+    ["ojciec", "Paweł", "Kinczyk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Kinczyk", "Zagórska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Pająk", "", "", "", ""],
+    ["chrzestna", "Helena", "Kinczyk", "", "", "panna", ""],
+    ["asysta", "Maciej", "Switana", "", "", "", ""],
+    ["asysta", "Antonina", "Wojnicka", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego zapisane Паёнкъ (Pająk / Pajonk). Niepewny odczyt nazwiska Свитана."
+  },
+  {
+   "typ": "U",
+   "nr": "240",
+   "str": [99, 100],
+   "margines": "Чарнецкихъ",
+   "kolumny": ["", "119", "1 Сентабра", "4 Сентабра"],
+   "tekst": ["… одинадцатого … | Сентября четвертого … | … Елена … Госпо[?] | Садовскимъ Настоятелемъ …", "… Городокской волости Ан-|тонія и Тересы изъ Пачосиковъ Чар-|нецкихъ … дочь | … аяся … | … Сентабра первого | … м. Городкѣ | …", "… | Иванъ Пачосикъ | съ Петрониллою | Сивецъ женою Іо-|сифа."],
+   "data": "1911-09-01",
+   "data_aktu": "1911-09-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Helena", "Czarnecka", "", "", "", ""],
+    ["ojciec", "Antoni", "Czarnecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Teresa", "Czarnecka", "Pacosik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Pacosik", "", "", "", ""],
+    ["chrzestna", "Petronela", "Siwiec", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko Пачосикъ zapisane przez ч (możliwa także forma Paczosik). Nazwa miesiąca wpisana raz, wspólnie dla obu kolumn dat."
+  }
+ ],
+ "inne": ""
+}

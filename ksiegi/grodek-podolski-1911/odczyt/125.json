@@ -1,0 +1,106 @@
+{
+ "strony": [125, 126],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "301",
+   "str": [125, 126],
+   "margines": "Пташниковъ",
+   "kolumny": ["\"", "148", "22 октября", "23 октября"],
+   "tekst": ["… одинадцатого …|октября двадцать третьяго …|… Вероника … Іоси|фомъ Садовскимъ Настоятелемъ …", "… Городокской волости, Нико|лая и Юзефы изъ Бѣльскихъ Пта|шниковъ … дочь,|родившаяся …|… октября двадцать второго|… селѣ Кременной|…", "…|… Андрей Сви|жакъ[?] съ Анной Бона|совой[?] женой Якова"],
+   "data": "1911-10-22",
+   "data_aktu": "1911-10-23",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Weronika", "Ptasznik", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Ptasznik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Ptasznik", "Bielska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Andrzej", "Świżak", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Bonas", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Późniejsza adnotacja niebieskim atramentem: «Выдано | спр. о рож №122 | 16 I-68г.». Nazwisko dziecka może brzmieć Ptasznik lub Ptasznikow. Niepewny odczyt nazwisk chrzestnych (Свижакъ, Бонасова)."
+  },
+  {
+   "typ": "U",
+   "nr": "302",
+   "str": [125, 126],
+   "margines": "Сокальскихъ[?]",
+   "kolumny": ["\"", "149.", "14 октября", "23 октября"],
+   "tekst": ["… одинадцатого …|октября двадцать третьяго …|… Анна … Іоси|фомъ Садовскимъ Настоятелемъ …", "… Кузьминской волости,|Фарфоломея и Юліи изъ Кружевскихъ[?]|Сокальскихъ[?] … дочь,|родившаяся …|… октября четырнадцатого|… м. Кузьминѣ|…", "…|… Иванъ Соль|скій[?] съ Маріянной Вой|наровской[?] женой Аль|бина"],
+   "data": "1911-10-14",
+   "data_aktu": "1911-10-23",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Anna", "Sokalska", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Sokalski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Julia", "Sokalska", "Krużewska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Solski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Wojnarowska", "", "", "żona Albina", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka i rodziców (Сокальскихъ), początek słowa na prawej stronie ukryty w zszyciu. Niepewne także nazwisko panieńskie matki (Кружевскихъ) oraz nazwiska chrzestnych (Сольскій, Войнаровская)."
+  },
+  {
+   "typ": "U",
+   "nr": "303",
+   "str": [125, 126],
+   "margines": "Шулевскихъ[?]",
+   "kolumny": ["\"", "150", "16 октября", "23 октября"],
+   "tekst": ["… одинадцатого …|октября двадцать третьяго …|… Юлія. … Іоси|фомъ Садовскимъ Настоятелемъ …", "… Ярмолинецкой волости|Михаила и Емиліи изъ Ровинскихъ|Шулевскихъ[?] … дочь,|родившаяся …|… октября шеснадцатого|… селѣ Жищинцахъ|…", "…|… Іосифъ Стар|жинскій[?] съ Тересой|Значной[?] женой Лю|двика"],
+   "data": "1911-10-16",
+   "data_aktu": "1911-10-23",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Julia", "Szulewska", "", "", "", ""],
+    ["ojciec", "Michał", "Szulewski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Emilia", "Szulewska", "Rowińska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Józef", "Starzyński", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Znaczna", "", "", "żona Ludwika", ""]
+   ],
+   "uwagi": "Niepewna pierwsza litera nazwiska dziecka i rodziców (Шулевскихъ lub Щулевскихъ). Niepewny odczyt nazwisk chrzestnych (Старжинскій, Значная)."
+  },
+  {
+   "typ": "U",
+   "nr": "304",
+   "str": [125, 126],
+   "margines": "Цебринскихъ[?]",
+   "kolumny": ["154.", "\"", "19 октября", "25 октября"],
+   "tekst": ["… одинадцатого …|октября двадцать пятого …|… Иванъ … Іоси|фомъ Садовскимъ Настоятелемъ …", "… Фельштинской волости|Іосифа и Анны изъ Бендажевскихъ[?] Це|бринскихъ[?] … сынъ|родившійся …|… октября девятнадцатого|… м. Купинѣ|…", "…|… Иванъ Дидоръ[?]|съ Анной Носковской|женой Михаила"],
+   "data": "1911-10-19",
+   "data_aktu": "1911-10-25",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Jan", "Cebryński", "", "", "", ""],
+    ["ojciec", "Józef", "Cebryński", "", "", "włościanin", "gmina Felsztyn"],
+    ["matka", "Anna", "Cebryńska", "Bendażewska", "", "włościanka", "gmina Felsztyn"],
+    ["chrzestny", "Jan", "Didor", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Noskowska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka i rodziców (Цебринскихъ), nazwiska panieńskiego matki (Бендажевскихъ) oraz nazwiska chrzestnego (Дидоръ)."
+  },
+  {
+   "typ": "U",
+   "nr": "305",
+   "str": [125, 126],
+   "margines": "Башковъ[?]",
+   "kolumny": ["\"", "151", "23 октября", "30 октября"],
+   "tekst": ["… одинадцатого …|октября тридцатого …|… Анна … Іоси|фомъ Садовскимъ Настоятелемъ …", "… Купинской волости|Людвика и Домицеліи изъ Денесюковъ|Башковъ[?] … дочь,|родившаяся …|… октября двадцать третьяго|… селѣ Яромиркѣ|…", "…|… Антонъ Бур|ликъ[?] съ Юліей Горчи|цей[?] женой Ивана"],
+   "data": "1911-10-23",
+   "data_aktu": "1911-10-30",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Anna", "Baszko", "", "", "", ""],
+    ["ojciec", "Ludwik", "Baszko", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Domicela", "Baszko", "Denesiuk", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Antoni", "Burlik", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Gorczyca", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka i rodziców: Башковъ lub Бошковъ, forma podstawowa może brzmieć Baszko, Boszko lub Baszków. Niepewne nazwiska chrzestnych (Бурликъ, Горчица)."
+  }
+ ],
+ "inne": ""
+}

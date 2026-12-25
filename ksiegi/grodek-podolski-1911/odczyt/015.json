@@ -1,0 +1,106 @@
+{
+ "strony": [15, 16],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "26",
+   "str": [15, 16],
+   "margines": "Казимирчуковъ",
+   "kolumny": ["13", "", "24 Декаб 1910 г.", "23 Янв."],
+   "tekst": ["… одинадцатого …|Января двадцать третьяго …|… Чеславъ … Іосиф[?]|Садовскимъ Настоятелем …", "… Городокской волости Ан-|тона и Маріи изъ Маевскихъ Ка-|зимирчуковъ … сынъ|… ійся ~~того-жъ упомянутаго выше~~ тысяча девятьсотъ десятого|… Декабря двадцать четвертого|… м. Городкѣ …", "… Николай Лиспа[?]|ровскій съ Миха-|линою Казимирчукъ|женою Антона", ""],
+   "data": "1910-12-24",
+   "data_aktu": "1911-01-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Czesław", "Kazimirczuk", "", "", "", ""],
+    ["ojciec", "Antoni", "Kazimirczuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Maria", "Kazimirczuk", "Majewska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Lisparowski", "", "", "", ""],
+    ["chrzestna", "Michalina", "Kazimirczuk", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne: Лиспаровскій lub Лиснаровскій (Lisparowski / Lisnarowski). Urodzony w grudniu 1910, druk „того-жъ упомянутаго выше” skreślony i poprawiony."
+  },
+  {
+   "typ": "U",
+   "nr": "27",
+   "str": [15, 16],
+   "margines": "Собковичевъ",
+   "kolumny": ["", "14.", "22 Января", "24 Января"],
+   "tekst": ["… одинадцатого …|Января двадцать четвертого …|… Людовика … Іосиф[?]|Садовскимъ Настоятелемъ …", "… Городокской волости|Франциска и Маріанны изъ Цисельскихъ|Собковичевъ … дочь|… аяся …|… Января двадцать второго|… м. Городкѣ …", "… Викентій Милец-|кій съ Агнесою|Загурскою женою|Франциска", ""],
+   "data": "1911-01-22",
+   "data_aktu": "1911-01-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Ludwika", "Sobkowicz", "", "", "", ""],
+    ["ojciec", "Franciszek", "Sobkowicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Sobkowicz", "Cisielska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Milecki", "", "", "", ""],
+    ["chrzestna", "Agnieszka", "Zagórska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "28",
+   "str": [15, 16],
+   "margines": "Зинковскихъ",
+   "kolumny": ["14", "", "23 Января", "24 Января"],
+   "tekst": ["… одинадцатого …|Января двадцать четвертого …|… Брониславъ … Іосиф[?]|Садовскимъ Настоятелемъ …", "… Ярмолинецкой волости|Франциска и Викторіи изъ Шулевскихъ[?]|Зинковскихъ … сынъ|… ійся …|… Января двадцать третьяго|… Жищинцахъ …", "… Антоній Сирота|съ Анною Бендера|женою Франциска", ""],
+   "data": "1911-01-23",
+   "data_aktu": "1911-01-24",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Zinkowski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Zinkowski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Wiktoria", "Zinkowska", "Szulewska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Antoni", "Sirota", "", "", "", ""],
+    ["chrzestna", "Anna", "Bendera", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: Шулевскихъ lub Жулевскихъ (Szulewska / Żulewska)."
+  },
+  {
+   "typ": "U",
+   "nr": "29",
+   "str": [15, 16],
+   "margines": "Ясинскихъ[?]",
+   "kolumny": ["15", "", "16 Января", "24 Января"],
+   "tekst": ["… одинадцатого …|Января двадцать четвертого …|… Іосифъ … Іосиф[?]|Садовскимъ Настоятелемъ …", "… Ярмолинецкой волости|Бронислава и Маріанны изъ Сцелесцин-|скихъ Ясинскихъ[?] … сынъ|… ійся …|… Января шестнадцатого|… Олексинцѣ Подлѣсномъ[?]|…", "… Францискъ Андруш-|кевичъ съ Магдали|ною Сцелесцинскою|женою Станислава", ""],
+   "data": "1911-01-16",
+   "data_aktu": "1911-01-24",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Józef", "Jasiński", "", "", "", ""],
+    ["ojciec", "Bronisław", "Jasiński", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Marianna", "Jasińska", "Scelescińska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Franciszek", "Andruszkiewicz", "", "", "", ""],
+    ["chrzestna", "Magdalena", "Scelescińska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Ясинскихъ, możliwe też Лоинскихъ / Яоинскихъ (na marginesie i w kolumnie rodziców pierwsze litery niejasne)."
+  },
+  {
+   "typ": "U",
+   "nr": "30",
+   "str": [15, 16],
+   "margines": "Бендеревичовъ[?]",
+   "kolumny": ["", "15", "23 Января", "27 Января"],
+   "tekst": ["… одинадцатого …|Января двадцать седмого …|… Вероника … Іосиф[?]|Садовскимъ Настоятелемъ …", "… Ярмолинецкой волости|Викентія и Анны изъ Маньчуровъ[?]|Бендеревичевъ … дочь|… аяся …|… Января двадцать третьяго|… Жищинцахъ …", "… Иванъ Шклярскій|съ Юзефою Велнян-|ковою[?].", ""],
+   "data": "1911-01-23",
+   "data_aktu": "1911-01-27",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Weronika", "Benderewicz", "", "", "", ""],
+    ["ojciec", "Wincenty", "Benderewicz", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Anna", "Benderewicz", "Mańczur", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Szklarski", "", "", "", ""],
+    ["chrzestna", "Józefa", "Welniankowa", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne: Велнянковою, możliwe też Велканковою / Велнанковою. Nazwisko panieńskie matki niepewne: Маньчуровъ. Końcówka nazwiska na marginesie (-овъ) wydaje się inna niż w kolumnie rodziców (-евъ)."
+  }
+ ],
+ "inne": ""
+}

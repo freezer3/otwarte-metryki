@@ -8,7 +8,7 @@ Stare metryki (chrzty, śluby, zgony) przepisane słowo w słowo przez AI. Przy 
 
 ### [Szukaj przodka: nazwisko albo miejscowość](https://freezer3.github.io/otwarte-metryki/)
 
-W zbiorze: <!-- licznik -->10707 wpisów, 52785 wzmianek o osobach, 16 ksiąg, lata 1881-1910<!-- /licznik -->. Dokładna lista: [STAN.md](STAN.md).
+W zbiorze: <!-- licznik -->11362 wpisy, 56034 wzmianki o osobach, 17 ksiąg, lata 1881-1911<!-- /licznik -->. Dokładna lista: [STAN.md](STAN.md).
 
 ## Pomóż swoimi tokenami
 

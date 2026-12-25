@@ -1,0 +1,99 @@
+{
+ "strony": [152, 153],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "1",
+   "str": [152],
+   "margines": "Ющишиныхъ",
+   "kolumny": ["9."],
+   "tekst": ["…сотъ одинад|цатого … января|девятого|… Городокскомъ|… Іосифъ|Садовскій Садовскій|Настоятель|… 1 го|… 2 го …|9 го …|… января …", "Крестьянъ Антонія|Ющишина холоста|31. годъ съ Еленою Паго|сиковою[?] дѣвицею девят|надцати лѣтъ обоихъ|изъ м. Городка сего|Прихода|…", "Ивана и Магдалины|изъ Малиновскихъ Ющи|шиныхъ …|… Ивана и|Елены изъ Загурскихъ|Пагосиковъ[?]|…|Петръ Горчица|Антоній Жи[?]|ловскій|…"],
+   "data": "1911-01-09",
+   "data_aktu": "1911-01-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Antoni", "Juszczyszyn", "", "31 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Helena", "Pagosik", "", "19 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Jan", "Juszczyszyn", "", "", "", ""],
+    ["matka pana młodego", "Magdalena", "Juszczyszyn", "Malinowska", "", "", ""],
+    ["ojciec panny młodej", "Jan", "Pagosik", "", "", "", ""],
+    ["matka panny młodej", "Helena", "Pagosik", "Zagórska", "", "", ""],
+    ["świadek", "Piotr", "Gorczyca", "", "", "", ""],
+    ["świadek", "Antoni", "Żyłowski", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko pana młodego zapisane jako Ющишинъ (dosłownie Juszczyszyn/Juszczyszin). Nazwisko panny młodej niepewne: Pagosik, możliwe też Paczosik. Nazwisko świadka Antoniego niepewne: Żyłowski, początek przy zszyciu karty słabo czytelny. Nazwisko księdza Садовскій zapisane dwukrotnie."
+  },
+  {
+   "typ": "M",
+   "nr": "2",
+   "str": [152],
+   "margines": "Гвоздякевичевы[?]",
+   "kolumny": ["9."],
+   "tekst": ["…сотъ одинад|цатого … января|девятого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 2 го|… 6 го …|9 го …|… января …", "Крестьянъ Купинской|волости, Ивана Гвоздя|кевича холоста 23 го|да съ Аделью Стахо|вою дѣвицею 16 лѣтъ,|обоихъ изъ села Яромир|ки, Городокского прихода|…", "Михаила и Анны[?]|изъ Лысаковскихъ[?] Гвоздя|кевичевъ …|… Антона и|Терезы изъ Морцюновъ[?]|Стаховыхъ|…|Іосифъ Мазуръ|Гржегоржъ[?] Ро-|гальскій[?]|…"],
+   "data": "1911-01-09",
+   "data_aktu": "1911-01-09",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["pan młody", "Jan", "Gwoździakiewicz", "", "23 lata", "włościanin, kawaler", "Jaromirka"],
+    ["panna młoda", "Adela", "Stach", "", "16 lat", "włościanka, panna", "Jaromirka"],
+    ["ojciec pana młodego", "Michał", "Gwoździakiewicz", "", "", "", ""],
+    ["matka pana młodego", "Anna", "Gwoździakiewicz", "Łysakowska", "", "", ""],
+    ["ojciec panny młodej", "Antoni", "Stach", "", "", "", ""],
+    ["matka panny młodej", "Teresa", "Stach", "Morciun", "", "", ""],
+    ["świadek", "Józef", "Mazur", "", "", "", ""],
+    ["świadek", "Grzegorz", "Rogalski", "", "", "", ""]
+   ],
+   "uwagi": "Gmina kupińska. Odczyt niepewny: imię matki pana młodego (Anna, możliwe Aniela) i jej nazwisko panieńskie (Łysakowska), nazwisko panieńskie matki panny młodej (Morciun), imię i nazwisko drugiego świadka (Grzegorz Rogalski). Nazwisko panny młodej w formie Стаховою, możliwe Stach lub Stachow."
+  },
+  {
+   "typ": "M",
+   "nr": "3",
+   "str": [153],
+   "margines": "Огродниковъ",
+   "kolumny": ["16"],
+   "tekst": ["…сотъ оди|надцатого … января|шестнадцатого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій На|стоятель|… 1 го|… 2 го …|9 го …|… января …", "Крестьянъ Іосифа|Огродника холоста|двадцати четырехъ лѣтъ|съ Францишкою Мосто[?]|вою дѣвицею 26 лѣтъ|обоихъ изъ села Чарно|водъ Городокского Прихода|…", "Игнатія и Розаліи|изъ Срокатыхъ[?] Огро|дниковъ …|… Матвѣя и|Анны изъ Чирковъ[?]|Мостовыхъ[?]|…|Іосифъ Огродникъ|Аполинарій Вав-|ржинецъ|…"],
+   "data": "1911-01-16",
+   "data_aktu": "1911-01-16",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["pan młody", "Józef", "Ogrodnik", "", "24 lata", "włościanin, kawaler", "Czarnowody"],
+    ["panna młoda", "Franciszka", "Mostowa", "", "26 lat", "włościanka, panna", "Czarnowody"],
+    ["ojciec pana młodego", "Ignacy", "Ogrodnik", "", "", "", ""],
+    ["matka pana młodego", "Rozalia", "Ogrodnik", "Srokata", "", "", ""],
+    ["ojciec panny młodej", "Mateusz", "Mostowy", "", "", "", ""],
+    ["matka panny młodej", "Anna", "Mostowa", "Czyrko", "", "", ""],
+    ["świadek", "Józef", "Ogrodnik", "", "", "", ""],
+    ["świadek", "Apolinary", "Wawrzyniec", "", "", "", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko panny młodej (Мостовою, możliwe Most, Mostowa lub Motowa), nazwiska panieńskie matek (Srokata; Czyrko, możliwe Czyrek)."
+  },
+  {
+   "typ": "M",
+   "nr": "4",
+   "str": [153],
+   "margines": "Тхоржевскихъ",
+   "kolumny": ["11."],
+   "tekst": ["…сотъ одинад|цатого … января|одинадцатого|… Городокскомъ|… Іосифъ|Садовскій На|стоятель|~~…~~|На основаніи ди-|спенсаціи|…", "Крестьянъ Іосифа|Тхоржевского вдовца|36 лѣтъ съ Еленою Оста|повою дѣвицею 23 лѣтъ[?]|обоихъ изъ с. Нового По|рѣчья Городокского|Прихода|…", "Ивана и Маріи изъ|Варжбицкихъ[?] Тхоржев|скихъ …|… Ѳеодора|и Анастасіи|Остаповъ|…|Викторъ Тра-[?]|цинскому[?], Людви|къ Тракцинскому[?]|…"],
+   "data": "1911-01-11",
+   "data_aktu": "1911-01-11",
+   "miejsce": "Nowe Porzecze",
+   "osoby": [
+    ["pan młody", "Józef", "Tchorzewski", "", "36 lat", "włościanin, wdowiec", "Nowe Porzecze"],
+    ["panna młoda", "Helena", "Ostap", "", "23 lata", "włościanka, panna", "Nowe Porzecze"],
+    ["ojciec pana młodego", "Jan", "Tchorzewski", "", "", "", ""],
+    ["matka pana młodego", "Maria", "Tchorzewska", "Warzbicka", "", "", ""],
+    ["ojciec panny młodej", "Teodor", "Ostap", "", "", "", ""],
+    ["matka panny młodej", "Anastazja", "Ostap", "", "", "", ""],
+    ["świadek", "Wiktor", "Trakciński", "", "", "", ""],
+    ["świadek", "Ludwik", "Trakciński", "", "", "", ""]
+   ],
+   "uwagi": "Ślub na podstawie dyspensy od zapowiedzi; drukowany tekst o zapowiedziach częściowo skreślony. Odczyt niepewny: nazwisko świadków (Trakciński, możliwe Trzciński), nazwisko panieńskie matki pana młodego (Warzbicka, możliwe Wierzbicka), wiek panny młodej (23). Nazwiska panieńskiego matki panny młodej nie podano. Imiona i nazwisko rodziców panny młodej wpisane innym charakterem pisma."
+  }
+ ],
+ "inne": ""
+}

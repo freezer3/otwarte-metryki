@@ -1,0 +1,106 @@
+{
+ "strony": [87, 88],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "206",
+   "str": [87, 88],
+   "margines": "Каспрышиныхъ",
+   "kolumny": ["107", "", "2", "7"],
+   "tekst": ["… одинадцатого …|Августа седмого …|…|…|имени Михаилъ … Іосифомъ|Садовскимъ Настоятелемъ …|…", "… Ярмолинецкой волости|Карла и Екатерины изъ Колацкихъ[?]|Каспрышиныхъ … сынъ|… ійся …|… Августа второго|… Жищинцахъ|…", "…|~~крестьяне~~ Андрей Бендера[?] съ|Аполлоніею Корба|женою Петра.", ""],
+   "data": "1911-08-02",
+   "data_aktu": "1911-08-07",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Michał", "Kaspryszyn", "", "", "", ""],
+    ["ojciec", "Karol", "Kaspryszyn", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Katarzyna", "Kaspryszyn", "Kolacka", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Andrzej", "Bendera", "", "", "", ""],
+    ["chrzestna", "Apolonia", "Korba", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Колацкихъ) i nazwisko chrzestnego (Бендера, może Гендера) – odczyt niepewny. Imię chrzestnego napisane na drukowanym słowie."
+  },
+  {
+   "typ": "U",
+   "nr": "207",
+   "str": [87, 88],
+   "margines": "Жуковскихъ",
+   "kolumny": ["", "100", "6", "7"],
+   "tekst": ["… одинадцатого …|Августа седмого …|…|…|имени Адольфина … Іосифомъ|Садовскимъ Настоятелемъ …|…", "… Кузьминской волости Кар-|ла и Маргариты изъ Свидерскихъ|Жуковскихъ … дочь|… аяся …|… Августа шестого|… м. Кузьминѣ|…", "…|~~крестьяне~~ Викентій Жуков-|скій съ Анною Сви-|дерскою женою Пе-|тра.", ""],
+   "data": "1911-08-06",
+   "data_aktu": "1911-08-07",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Adolfina", "Żukowska", "", "", "", ""],
+    ["ojciec", "Karol", "Żukowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Małgorzata", "Żukowska", "Świderska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Wincenty", "Żukowski", "", "", "", ""],
+    ["chrzestna", "Anna", "Świderska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "208",
+   "str": [87, 88],
+   "margines": "Овсяковъ",
+   "kolumny": ["", "101", "8", "11"],
+   "tekst": ["… одинадцатого …|Августа одинадцатого …|…|…|имени Аполлонія … Іосифомъ|Садовскимъ Настоятелемъ …|…", "… Городокской волости Вой-|тѣха и Екатерины изъ Марковскихъ|Овсяковъ … дочь|… аяся …|… Августа восьмого|… м. Городкѣ|…", "…|~~крестьяне~~ Власій[?] Цѣбень|съ Маріанною Цѣ-|беневою женою|Александра.", ""],
+   "data": "1911-08-08",
+   "data_aktu": "1911-08-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Apolonia", "Owsiak", "", "", "", ""],
+    ["ojciec", "Wojciech", "Owsiak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Owsiak", "Markowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Błażej", "Cebeń", "", "", "", ""],
+    ["chrzestna", "Marianna", "Cebeń", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Imię chrzestnego (Власій) napisane na drukowanym słowie, odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "209",
+   "str": [87, 88],
+   "margines": "Оржеховскихъ",
+   "kolumny": ["108", "", "12", "12"],
+   "tekst": ["… одинадцатого …|Августа двѣнадцатого …|…|…|имени Брониславъ … Іосифомъ|Садовскимъ Настоятелемъ …|…", "… Куявской волости Іоси-|фа и Антонины изъ Сулевскихъ[?] Орже-|ховскихъ … сынъ|… ійся …|… Августа двѣнадцатого|… м. Городкѣ|…", "…|~~крестьяне~~ Іосифъ[?] Мирзева[?] съ|Маріанною Рыща-|ковою[?] женою Нико-|лая.", ""],
+   "data": "1911-08-12",
+   "data_aktu": "1911-08-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Orzechowski", "", "", "", ""],
+    ["ojciec", "Józef", "Orzechowski", "", "", "włościanin", "gmina Kujawy"],
+    ["matka", "Antonina", "Orzechowska", "Sulewska", "", "włościanka", "gmina Kujawy"],
+    ["chrzestny", "Józef", "Mirzewa", "", "", "", ""],
+    ["chrzestna", "Marianna", "Ryszczak", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko panieńskie matki (Сулевскихъ), imię i nazwisko chrzestnego (Іосифъ Мирзева, może Миржва; imię napisane na drukowanym słowie), nazwisko chrzestnej (Рыщакова)."
+  },
+  {
+   "typ": "U",
+   "nr": "210",
+   "str": [87, 88],
+   "margines": "Михальскихъ",
+   "kolumny": ["", "102", "10", "14"],
+   "tekst": ["… одинадцатого …|Августа четырнадцатого …|…|…|имени Людовика … Іосифомъ|Садовскимъ Настоятелемъ …|…", "… Городокской волости Ива|на и Марцеллины изъ Мирзевовъ[?]|Михальскихъ … дочь|… аяся …|… Августа десятого|… м. Городкѣ|…", "…|~~крестьяне~~ Матвій[?] Свитана[?]|съ Петрониллою|Мазуровою женою|Франциска.", ""],
+   "data": "1911-08-10",
+   "data_aktu": "1911-08-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Ludwika", "Michalska", "", "", "", ""],
+    ["ojciec", "Jan", "Michalski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marcelina", "Michalska", "Mirzewa", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mateusz", "Switana", "", "", "", ""],
+    ["chrzestna", "Petronela", "Mazur", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko panieńskie matki (Мирзевовъ, może Миржвовъ), imię chrzestnego (napisane na drukowanym słowie, Матвій lub Алексій) i jego nazwisko (Свитана)."
+  }
+ ],
+ "inne": ""
+}

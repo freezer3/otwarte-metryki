@@ -1,0 +1,108 @@
+{
+ "strony": [43, 44],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "96",
+   "str": [43, 44],
+   "margines": "Боровскихъ",
+   "kolumny": ["\"", "48", "1 Апрѣля", "11 Апрѣля"],
+   "tekst": ["… одинадцатого …|Апрѣля одинадцатого …|…|…|… Юзефа … Іосиф[?]|Садовскимъ Настоятелемъ …|…", "… Купинской волости Нико-|лая и Маріанны изъ Ильницкихъ Бо|ровскихъ … дочь|…аяся …|… Апрѣля первого|… м. Купинѣ|…", "…|Іосифъ Горецкій|съ Марцеллиною|Ткановою[?] женою|Станислава"],
+   "data": "1911-04-01",
+   "data_aktu": "1911-04-11",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Józefa", "Borowska", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Borowski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Marianna", "Borowska", "Ilnicka", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Józef", "Horecki", "", "", "", ""],
+    ["chrzestna", "Marcelina", "Tkan", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne: Ткановою (Tkan / Tkanowa) lub Гкановою. Nazwisko chrzestnego Горецкій: Horecki lub Gorecki. Koniec imienia księdza ukryty w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "97",
+   "str": [43, 44],
+   "margines": "Гуменюковъ",
+   "kolumny": ["", "49", "22 Март.", "11 Апр."],
+   "tekst": ["… одинадцатого …|Апрѣля одинадцатого …|…|…|… Каролина … Іосиф[?]|Садовскимъ Настоятелемъ …|…", "… Кузьминской волости|Григорія и Маріанны изъ Юрковскихъ|Гуменюковъ … дочь|…аяся …|… Марта двадцать второго|… м. Кузьминѣ|…", "…|Николай Подго-|родецкій съ Маріан-|ною Гуменюковою|Войтѣхъ Якубовскій|съ Павлиною Вой-|цѣховскою."],
+   "data": "1911-03-22",
+   "data_aktu": "1911-04-11",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Karolina", "Humeniuk", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Humeniuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Humeniuk", "Jurkowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Podhorodecki", "", "", "", ""],
+    ["chrzestna", "Marianna", "Humeniuk", "", "", "", ""],
+    ["asysta", "Wojciech", "Jakubowski", "", "", "", ""],
+    ["asysta", "Paulina", "Wojciechowska", "", "", "", ""]
+   ],
+   "uwagi": "Koniec imienia księdza ukryty w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "98",
+   "str": [43, 44],
+   "margines": "Чижевскихъ",
+   "kolumny": ["49", "\"", "19 Март.", "11 Апр."],
+   "tekst": ["… одинадцатого …|Апрѣля одинадцатого …|…|…|… Іосифъ … Іосифом[?]|Садовскимъ Настоятелемъ …|…", "Дворянъ Подольской губерніи Брони|слава и Юліи изъ Стефанскихъ Чи|жевскихъ … сынъ|…ійся …|… Марта девятнадцатого|… Жищинцахъ|…", "…|Маріанъ Чижев-|скій съ Маріанною|Явною[?] женою|Александра"],
+   "data": "1911-03-19",
+   "data_aktu": "1911-04-11",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Józef", "Czyżewski", "", "", "", ""],
+    ["ojciec", "Bronisław", "Czyżewski", "", "", "szlachcic", "gubernia podolska"],
+    ["matka", "Julia", "Czyżewska", "Stefańska", "", "szlachcianka", "gubernia podolska"],
+    ["chrzestny", "Marian", "Czyżewski", "", "", "", ""],
+    ["chrzestna", "Marianna", "Jawna", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne: Явною. Drukowane słowo „Крестьянъ” zastąpione odręcznym „Дворянъ”. Koniec imienia księdza słabo widoczny w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "99",
+   "str": [43, 44],
+   "margines": "Мазуровъ",
+   "kolumny": ["50", "\"", "31 Марта", "12 Апр."],
+   "tekst": ["… одинадцатого …|Апрѣля двѣнадцатого …|…|…|… Сигизмундъ … Іосифом[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости Ка-|спра и Юліи изъ Орловскихъ Ма-|зуровъ … сынъ|…ійся …|… Марта тридцать первого|… м. Городкѣ|…", "…|Іосифъ Роговскій|съ Эмиліею Грон-|скою дѣвицею."],
+   "data": "1911-03-31",
+   "data_aktu": "1911-04-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Zygmunt", "Mazur", "", "", "", ""],
+    ["ojciec", "Kasper", "Mazur", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Mazur", "Orłowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Rogowski", "", "", "", ""],
+    ["chrzestna", "Emilia", "Grońska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej Гронскою: Grońska lub Hrońska. Koniec imienia księdza słabo widoczny w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "100",
+   "str": [43, 44],
+   "margines": "Гымоновъ[?]",
+   "kolumny": ["\"", "50", "11 Апрѣля", "12 Апрѣля"],
+   "tekst": ["… одинадцатого …|Апрѣля двѣнадцатого …|…|…|… Бронислава … Іосиф[?]|Садовскимъ Настоятелемъ …|…", "… Кузьминской волости|Петра и Екатерины изъ Якубовскихъ|Гымоновъ[?] … дочь|…аяся …|… Апрѣля одинадцатого|… Новоселкѣ|…", "…|Каетанъ Мар-|чукъ[?] съ Анною|Радзіюкъ[?] женою|Ивана."],
+   "data": "1911-04-11",
+   "data_aktu": "1911-04-12",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Bronisława", "Hymon", "", "", "", ""],
+    ["ojciec", "Piotr", "Hymon", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Katarzyna", "Hymon", "Jakubowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kajetan", "Marczuk", "", "", "", ""],
+    ["chrzestna", "Anna", "Radziuk", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: Гымоновъ (Hymon / Gymon) lub Тымоновъ (Tymon). Nazwiska chrzestnych niepewne: Марчукъ (możliwe też Марцунъ), Радзіюкъ (możliwe też Радзіонъ). Koniec imienia księdza ukryty w zszyciu."
+  }
+ ],
+ "inne": ""
+}

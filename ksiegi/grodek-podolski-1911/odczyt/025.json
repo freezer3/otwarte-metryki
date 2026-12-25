@@ -1,0 +1,108 @@
+{
+ "strony": [25, 26],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "51",
+   "str": [25, 26],
+   "margines": "Бляхарскихъ",
+   "kolumny": ["", "27", "7 Февраля", "13 Февраля"],
+   "tekst": ["… одинадцатого …|Февраля тридцатого …|… Аполонія … Гонор[?]|Садовскимъ Настоятелемъ …", "Крестьянъ Купинской волости Миха-|ила и Каролины изъ Фіалковскихъ|Бляхарскихъ законныхъ супру-|говъ дочь родившаяся тысяча девять|сотъ одинадцатого года Февраля|седмого дня въ м. Купинѣ, Горо-|докскаго прихода.", "Воспріемниками были|Викентій Коковскій|съ Маріанною Бля-|харскою женою Ан-|тона."],
+   "data": "1911-02-07",
+   "data_aktu": "1911-02-13",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Apolonia", "Blacharska", "", "", "", ""],
+    ["ojciec", "Michał", "Blacharski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Karolina", "Blacharska", "Fiałkowska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Wincenty", "Kokowski", "", "", "", ""],
+    ["chrzestna", "Marianna", "Blacharska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "W tekście dzień chrztu zapisany jako „тридцатого” (30), zapewne pomyłka zamiast „тринадцатого”; w kolumnie dat 13 lutego. Imię księdza przy zszyciu częściowo nieczytelne."
+  },
+  {
+   "typ": "U",
+   "nr": "52",
+   "str": [25, 26],
+   "margines": "Малецкихъ",
+   "kolumny": ["\"", "28", "10 Февраля", "13 Февраля"],
+   "tekst": ["… одинадцатого …|Февраля тринадцатого …|… Цецилія … Гонор[?]|Садовскимъ Настоятелемъ …", "Крестьянъ Городокской волости|Антона и Маріанны изъ Денесюковъ[?]|Малецкихъ законныхъ супруговъ|дочь родившаяся тысяча девять-|сотъ одинадцатого года Фев-|раля десятого дня въ д. Людви|полѣ Городокскаго прихода.", "Воспріемниками бы|ли: Іосифъ Шатур-|скій съ Кларою|Шатурскою вдовою."],
+   "data": "1911-02-10",
+   "data_aktu": "1911-02-13",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Cecylia", "Malecka", "", "", "", ""],
+    ["ojciec", "Antoni", "Malecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Malecka", "Denesiuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Szaturski", "", "", "", ""],
+    ["chrzestna", "Klara", "Szaturska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki odczytane niepewnie (Денесюковъ). Imię księdza przy zszyciu częściowo nieczytelne."
+  },
+  {
+   "typ": "U",
+   "nr": "53",
+   "str": [25, 26],
+   "margines": "Личкяровскихъ[?]",
+   "kolumny": ["", "29", "10 Февраля", "13 Февраля"],
+   "tekst": ["… одинадцатого …|Февраля тринадцатого …|… Антонина … Гонор[?]|Садовскимъ Настоятелемъ …", "Крестьянъ Городокской волости|Антона и Павлины изъ Галецкихъ[?]|Личкяровскихъ[?] законныхъ су-|пруговъ дочь родившаяся тысяча|девятьсотъ одинадцатого года|Февраля десятого дня въ д. Лю-|двиполѣ, Городокскаго прихода", "Воспріемниками бы-|ли: Войтѣхъ Ситар-|чукъ съ Каролиною|Шатурскою женою|Юзефа."],
+   "data": "1911-02-10",
+   "data_aktu": "1911-02-13",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Antonina", "Liczkiarowska", "", "", "", ""],
+    ["ojciec", "Antoni", "Liczkiarowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Paulina", "Liczkiarowska", "Galecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wojciech", "Sitarczuk", "", "", "", ""],
+    ["chrzestna", "Karolina", "Szaturska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców odczytane niepewnie (Личкяровскихъ lub Личняровскихъ); niepewne także nazwisko panieńskie matki (Галецкихъ, może Малецкихъ). Imię księdza przy zszyciu częściowo nieczytelne."
+  },
+  {
+   "typ": "U",
+   "nr": "54",
+   "str": [25, 26],
+   "margines": "Паранюковъ",
+   "kolumny": ["25", "\"", "7 Февраля", "13 Февраля"],
+   "tekst": ["… одинадцатого …|Февраля тринадцатого …|… Францискъ … Гонор[?]|Садовскимъ Настоятелемъ …", "Крестьянъ Купинской волости|Алексѣя и Юліи изъ Горчицовъ[?]|Паранюковъ законныхъ супруговъ|сынъ родившійся тысяча девять|сотъ одинадцатого года Февра-|ля седмого дня въ м. Купинѣ|Городокскаго прихода.", "Воспріемниками бы-|ли: Антоній Руд-|ницкій съ Марцелли-|ною Заёнцовою же-|ною Ивана."],
+   "data": "1911-02-07",
+   "data_aktu": "1911-02-13",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Franciszek", "Paraniuk", "", "", "", ""],
+    ["ojciec", "Aleksy", "Paraniuk", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Julia", "Paraniuk", "Gorczyca", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Antoni", "Rudnicki", "", "", "", ""],
+    ["chrzestna", "Marcelina", "Zając", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki odczytane niepewnie (Горчицовъ). Nazwisko chrzestnej w oryginale „Заёнцовою”. Imię księdza przy zszyciu częściowo nieczytelne."
+  },
+  {
+   "typ": "U",
+   "nr": "55",
+   "str": [25, 26],
+   "margines": "Внуковскихъ",
+   "kolumny": ["26", "\"", "7 Февраля", "13 Февраля"],
+   "tekst": ["… одинадцатого …|Февраля тринадцатого …|… Іосифъ … Гонор[?]|Садовскимъ Настоятелемъ …", "Крестьянъ Городокской волости|Станислава и Маріанны изъ Загур-|скихъ Внуковскихъ законныхъ|супруговъ сынъ родившійся тыся-|ча девятьсотъ одинадцатого|года Февраля седмого дня въ|м. Городкѣ, Городокскаго при-|хода.", "Воспріемниками бы|ли: Доминикъ Жи-|ловскій[?] съ Анною|Загурскою женою|Ивана; Иванъ Орже|ховскій съ Юліею|Загурскою."],
+   "data": "1911-02-07",
+   "data_aktu": "1911-02-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Wnukowski", "", "", "", ""],
+    ["ojciec", "Stanisław", "Wnukowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Wnukowska", "Zagórska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Dominik", "Żyłowski", "", "", "", ""],
+    ["chrzestna", "Anna", "Zagórska", "", "", "żona Jana", ""],
+    ["asysta", "Jan", "Orzechowski", "", "", "", ""],
+    ["asysta", "Julia", "Zagórska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego odczytane niepewnie (Жиловскій). Imię księdza przy zszyciu częściowo nieczytelne."
+  }
+ ],
+ "inne": ""
+}

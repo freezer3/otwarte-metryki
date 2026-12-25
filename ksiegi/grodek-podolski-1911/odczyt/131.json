@@ -1,0 +1,106 @@
+{
+ "strony": [131, 132],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "316",
+   "str": [131, 132],
+   "margines": "Пташниковъ",
+   "kolumny": ["158", "\"", "29 октябр.", "13 ноября"],
+   "tekst": ["… одинадцатого … | ноября тринадцатого … | … | … | … Маріянъ … Іоси|фомъ Садовскимъ Настоятелемъ … | …", "… Городокской волости, Анто|на и Юзефы изъ Мервовъ Пташниковъ | … сынъ | …ійся … | … октября двадцать девятого | … м. Городкѣ | …", "… | … Людвикъ Мер|ва съ Юзефой Мервовой | женой Станислава", ""],
+   "data": "1911-10-29",
+   "data_aktu": "1911-11-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marian", "Ptasznik", "", "", "", ""],
+    ["ojciec", "Antoni", "Ptasznik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Ptasznik", "Merwa", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Ludwik", "Merwa", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Merwa", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko w księdze w formie „Пташниковъ”; mianownik Ptasznik lub Ptasznikow. Dzień urodzenia w kolumnie liczbowej niewyraźny (28 lub 29), w tekście słownie: dwudziesty dziewiąty."
+  },
+  {
+   "typ": "U",
+   "nr": "317",
+   "str": [131, 132],
+   "margines": "Радомскихъ",
+   "kolumny": ["159", "", "12 ноября", "14 ноября"],
+   "tekst": ["… одинадцатого … | ноября четырнадцатого … | … | … | … Болеславъ … Іоси|фомъ Садовскимъ Настоятелемъ … | …", "… Городокской волости, Ан|дрея и Вероники изъ Гановичовъ[?] Ра|домскихъ … сынъ | …ійся … | … ноября двѣнадцатого | … м. Городкѣ | …", "… | … Іосифъ Радом|скій съ Антониной Бу|ковской[?] женою Викен|тія", ""],
+   "data": "1911-11-12",
+   "data_aktu": "1911-11-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Radomski", "", "", "", ""],
+    ["ojciec", "Andrzej", "Radomski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Weronika", "Radomska", "Ganowicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Radomski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Bukowska", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Ganowicz) oraz nazwiska chrzestnej (Bukowska, może Gukowska)."
+  },
+  {
+   "typ": "U",
+   "nr": "318",
+   "str": [131, 132],
+   "margines": "Малецкихъ",
+   "kolumny": ["160", "\"", "15 ноября", "17 ноября"],
+   "tekst": ["… одинадцатого … | ноября семнадцатого … | … | … | … Михаилъ … Іоси|фомъ Садовскимъ Настоятелемъ … | …", "… Городокской волости, Ма|твѣя и Малгожаты изъ Котлярчуковъ | Малецкихъ … сынъ | …ійся … | … ноября пятнадцатого | … селѣ Людвиполѣ | …", "… | … Варфоломей | Котлярчукъ съ Фран|цишкой Денесюковой | женой Казимира", ""],
+   "data": "1911-11-15",
+   "data_aktu": "1911-11-17",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Michał", "Malecki", "", "", "", ""],
+    ["ojciec", "Mateusz", "Malecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Małgorzata", "Malecka", "Kotlarczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Bartłomiej", "Kotlarczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Denesiuk", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Imię ojca w księdze „Матвѣй”: Mateusz, możliwe też Maciej."
+  },
+  {
+   "typ": "U",
+   "nr": "319",
+   "str": [131, 132],
+   "margines": "Гульковъ",
+   "kolumny": ["161", "\"", "18 ноября", "20 ноября"],
+   "tekst": ["… одинадцатого … | ноября двадцатого … | … | … | … Феликсъ … Іоси|фомъ Садовскимъ Настоятелемъ … | …", "… Городокской волости, Ка|спра и Юзефы изъ Шлаговъ Гульковъ | … сынъ | …ійся … | … ноября восемнадцатого | … м. Городкѣ | …", "… | … Кароль Шла|га съ Вероникой Гулько|вой дѣвицей", ""],
+   "data": "1911-11-18",
+   "data_aktu": "1911-11-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Feliks", "Gulka", "", "", "", ""],
+    ["ojciec", "Kasper", "Gulka", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Gulka", "Szlaga", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Karol", "Szlaga", "", "", "włościanin", ""],
+    ["chrzestna", "Weronika", "Gulka", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko w księdze tylko w formach „Гульковъ”, „Гульковой”; mianownik niepewny: Gulka lub Gulko."
+  },
+  {
+   "typ": "U",
+   "nr": "320",
+   "str": [131, 132],
+   "margines": "Сельскихъ[?]",
+   "kolumny": ["\"", "159", "18 ноября", "20 ноября"],
+   "tekst": ["… одинадцатого … | ноября двадцатого … | … | … | … Янина … Іоси|фомъ Садовскимъ Настоятелемъ … | …", "… Кузьминской волости, | Людвика и Павлины изъ Станиславскихъ | Сельскихъ[?] … дочь | …аяся … | … ноября восемнадцатого | … м. Городкѣ | …", "… | … Иванъ Стани|славскій съ Михалиной | Жуковской[?] женой Ви|кентія.", ""],
+   "data": "1911-11-18",
+   "data_aktu": "1911-11-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Janina", "Sielska", "", "", "", ""],
+    ["ojciec", "Ludwik", "Sielski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Paulina", "Sielska", "Stanisławska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Stanisławski", "", "", "włościanin", ""],
+    ["chrzestna", "Michalina", "Żukowska", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka i rodziców: „Сельскихъ”, na marginesie możliwe też „Сальскихъ” (Salski). Niepewne nazwisko chrzestnej (Żukowska)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,107 @@
+{
+ "strony": [35, 36],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "76",
+   "str": [35, 36],
+   "margines": "Огродниковъ",
+   "kolumny": ["", "39", "15", "20"],
+   "tekst": ["… одинадцатого …|Марта двадцатого …|…|…|… Вероника … Іосиф.[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости Кон-[?]|стана[?] и Адели[?] изъ Сенгелевичевъ[?]|Огродниковъ … дочь|… аяся …|… Марта пятнадцатого|… Чаркыводахъ|…", "…|Филиппъ[?] Яровы[?]|съ Брониславою|Пшонковою женою|Іосифа."],
+   "data": "1911-03-15",
+   "data_aktu": "1911-03-20",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Weronika", "Ogrodnik", "", "", "", ""],
+    ["ojciec", "Konstanty", "Ogrodnik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Adela", "Ogrodnik", "Sengielewicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Filip", "Jarowy", "", "", "", ""],
+    ["chrzestna", "Bronisława", "Pszonka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Imię ojca niepewne (początek w zgięciu karty, odczyt „Кон-|стана”); niepewne też nazwisko panieńskie matki (Сенгелевичевъ) oraz imię i nazwisko chrzestnego (napisane na druku). Miejscowość w zapisie „Чаркыводахъ”, utożsamienie z Czarnowodami niepewne. Nazwisko dziecka może brzmieć Ogrodnik lub Ogrodników."
+  },
+  {
+   "typ": "U",
+   "nr": "77",
+   "str": [35, 36],
+   "margines": "Лиснёвскихъ",
+   "kolumny": ["", "40", "2 Марта", "13 Марта"],
+   "tekst": ["… одинадцатого …|Марта тринадцатого …|… Кузьминскомъ …|…|… Викторія …|Петкевичемъ[?] Настоятелемъ|Кумановскаго …|…", "… Кузьминской волости|Карла и Елены изъ Ратовскихъ[?]|Лиснёвскихъ … дочь|… аяся …|… Марта второго|… Кузьминской Слободкѣ|…", "…|Станиславъ Чайков-|скій съ Юзефою Ця-|стусевою[?] женою|Адольфа"],
+   "data": "1911-03-02",
+   "data_aktu": "1911-03-13",
+   "miejsce": "Słobódka Kuźmińska",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Liśniewska", "", "", "", ""],
+    ["ojciec", "Karol", "Liśniewski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Helena", "Liśniewska", "Ratowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Stanisław", "Czajkowski", "", "", "", ""],
+    ["chrzestna", "Józefa", "Ciastuś", "", "", "żona Adolfa", ""],
+    ["ksiądz", "", "Pietkiewicz", "", "", "proboszcz", "Kumanów"]
+   ],
+   "uwagi": "Chrzest w kościele w Kuźminie (wpisane na druku „Городокскомъ”), udzielił proboszcz kumanowski; odczyt jego nazwiska niepewny. Niepewne nazwisko panieńskie matki (Ратовскихъ) i nazwisko chrzestnej (Цястусевою)."
+  },
+  {
+   "typ": "U",
+   "nr": "78",
+   "str": [35, 36],
+   "margines": "Свитликовскихъ[?]",
+   "kolumny": ["", "41", "20 Марта", "23 Марта"],
+   "tekst": ["… одинадцатого …|Марта двадцать третьяго …|…|…|… Бронислава … Іосифом[?]|Садовскимъ Настоятелемъ …|…", "… Кузьминской волости|Ивана и Франциски изъ Загурскихъ|Свитликовскихъ[?] … дочь|… аяся …|… Марта двадцатого|… Бедриковцахъ|…", "…|Иванъ Загурскій|съ Маріанною Куль-|па[?] женою Антона"],
+   "data": "1911-03-20",
+   "data_aktu": "1911-03-23",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Bronisława", "Switlikowska", "", "", "", ""],
+    ["ojciec", "Jan", "Switlikowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Switlikowska", "Zagórska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Zagórski", "", "", "", ""],
+    ["chrzestna", "Marianna", "Kulpa", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Свитликовскихъ lub Свитишковскихъ. Nazwisko chrzestnej niepewne (Кульпа lub Кульна)."
+  },
+  {
+   "typ": "U",
+   "nr": "79",
+   "str": [35, 36],
+   "margines": "Курковъ",
+   "kolumny": ["38", "", "20 Марта", "25 Марта"],
+   "tekst": ["… одинадцатого …|Марта двадцать пятого …|…|…|… Іосифъ … Іосифом[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Ивана и Ѳеклы изъ Садовскихъ|Курковъ … сынъ|… ійся …|… Марта двадцатого|… м. Городкѣ|…", "…|Викентій Кваснев-|скій съ Юліею Пе-|тровскою женою|Альбина"],
+   "data": "1911-03-20",
+   "data_aktu": "1911-03-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Kurek", "", "", "", ""],
+    ["ojciec", "Jan", "Kurek", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Tekla", "Kurek", "Sadowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Kwaśniewski", "", "", "", ""],
+    ["chrzestna", "Julia", "Piotrowska", "", "", "żona Albina", ""]
+   ],
+   "uwagi": "Nazwisko zapisane tylko w dopełniaczu l. mn. „Курковъ”; forma podstawowa może brzmieć Kurek, Kurko lub Kurków."
+  },
+  {
+   "typ": "U",
+   "nr": "80",
+   "str": [35, 36],
+   "margines": "Заоборныхъ",
+   "kolumny": ["39", "", "16 Марта", "27 Марта"],
+   "tekst": ["… одинадцатого …|Марта двадцать седмого …|…|…|… Цыріакъ … Іосиф.[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Григорія и Антонины изъ Бурликовъ[?]|Заоборныхъ … сынъ|… ійся …|… Марта шестнадцатого|… м. Городкѣ|…", "…|Викентій Навой-|скій[?] съ Францискою|Улашкевичъ[?] женою|Онуфрія"],
+   "data": "1911-03-16",
+   "data_aktu": "1911-03-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Cyriak", "Zaoborny", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Zaoborny", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Zaoborna", "Burlik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Nawojski", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Ułaszkiewicz", "", "", "żona Onufrego", ""]
+   ],
+   "uwagi": "Niepewne nazwisko panieńskie matki (Бурликовъ), nazwisko chrzestnego (Навойскій) i chrzestnej (Улашкевичъ lub Злашкевичъ)."
+  }
+ ],
+ "inne": ""
+}

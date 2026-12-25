@@ -1,0 +1,106 @@
+{
+ "strony": [65, 66],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "151",
+   "str": [65, 66],
+   "margines": "Корчаковъ",
+   "kolumny": ["", "77", "3 Іюня", "12 Іюня"],
+   "tekst": ["… одинадцатого … | Іюня двѣнадцатого … | … Юзефа … Іосиф[?] | Садовскимъ Настоятелемъ …", "… Городокской волости | Власія и Маріанны изъ Ситарчуковъ | Корчаковъ … дочь | … аяся … | … Іюня третьяго | … д Людвиполѣ | …", "… | Иванъ Ситарчукъ | съ Маріанною Липко- | вого женою Антона", ""],
+   "data": "1911-06-03",
+   "data_aktu": "1911-06-12",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Józefa", "Korczak", "", "", "", ""],
+    ["ojciec", "Błażej", "Korczak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Korczak", "Sitarczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Sitarczuk", "", "", "", ""],
+    ["chrzestna", "Marianna", "Lipkowa", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej zapisane „Липковою/Липкового”, może to być forma żeńska od Lipka lub Lipko; odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "152",
+   "str": [65, 66],
+   "margines": "Надаховскихъ",
+   "kolumny": ["", "78", "9 Іюня", "12 Іюня"],
+   "tekst": ["… одинадцатого … | Іюня двѣнадцатого … | … Маріанна … Іосиф[?] | Садовскимъ Настоятелемъ …", "… Армолинецкой волости | Франциска и Михалины изъ Горецкихъ | Надаховскихъ … дочь | … аяся … | … Іюня девятого | … Олексинцѣ Подлѣсномъ[?] | …", "… | Иванъ Морозовичъ | съ Маріанною Ромов-[?] | ского женою Ивана", ""],
+   "data": "1911-06-09",
+   "data_aktu": "1911-06-12",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Marianna", "Nadachowska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Nadachowski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Michalina", "Nadachowska", "Gorecka", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Morozowicz", "", "", "", ""],
+    ["chrzestna", "Marianna", "Romowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Romowska) – odczyt niepewny. Drugi człon nazwy miejscowości odczytany niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "153",
+   "str": [65, 66],
+   "margines": "Гаворскихъ",
+   "kolumny": ["75", "", "6 Іюня", "12 Іюня"],
+   "tekst": ["… одинадцатого … | Іюня двѣнадцатого … | … Маріанъ … Іосиф[?] | Садовскимъ Настоятелемъ …", "… Сарковской[?] волости Ива | на и Анели изъ Чарнецкихъ Гавор- | скихъ … сынъ | … ійся … | … Іюня шестого | … Бедриковцахъ | …", "… | Владиславъ Фіял- | ковскій съ Эмиліею | Одынецкою женою | Сигизмунда.", ""],
+   "data": "1911-06-06",
+   "data_aktu": "1911-06-12",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Marian", "Gaworski", "", "", "", ""],
+    ["ojciec", "Jan", "Gaworski", "", "", "włościanin", "gmina Sarkowska[?]"],
+    ["matka", "Aniela", "Gaworska", "Czarnecka", "", "włościanka", "gmina Sarkowska[?]"],
+    ["chrzestny", "Władysław", "Fiałkowski", "", "", "", ""],
+    ["chrzestna", "Emilia", "Odyniecka", "", "", "żona Zygmunta", ""]
+   ],
+   "uwagi": "Nazwa gminy rodziców („Сарковской”) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "154",
+   "str": [65, 66],
+   "margines": "Слободзяновъ",
+   "kolumny": ["76", "", "13 Іюня", "19 Іюня"],
+   "tekst": ["… одинадцатого … | Іюня девятнадцатого … | … Антонъ … Іосиф[?] | Садовскимъ Настоятелемъ …", "… Городокской волости | Николая и Розаліи изъ Калиновскихъ | Слободзяновъ … сынъ | … ійся … | … Іюня тринадцатого | … м. Городкѣ | …", "… | Иванъ Борыта[?] | съ Вероникою Ка- | линовскою дѣви- | цею.", ""],
+   "data": "1911-06-13",
+   "data_aktu": "1911-06-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Słobodzian", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Słobodzian", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Słobodzian", "Kalinowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Boryta", "", "", "", ""],
+    ["chrzestna", "Weronika", "Kalinowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Boryta) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "155",
+   "str": [65, 66],
+   "margines": "Пагосиковъ[?]",
+   "kolumny": ["77", "", "13 Іюня", "19 Іюня"],
+   "tekst": ["… одинадцатого … | Іюня девятнадцатого … | … Антонъ … Іосиф[?] | Садовскимъ Настоятелемъ …", "… Городокской волости | Антона и Ѳеклы изъ Ленговъ | Пагосиковъ[?] … сынъ | … ійся … | … Іюня тринадцатого | … м. Городкѣ | …", "… | Іосифъ Ленга | съ Маріанною | Саламоновского[?] | дѣвицею.", ""],
+   "data": "1911-06-13",
+   "data_aktu": "1911-06-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Pagosik", "", "", "", ""],
+    ["ojciec", "Antoni", "Pagosik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Tekla", "Pagosik", "Lenga", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Lenga", "", "", "", ""],
+    ["chrzestna", "Marianna", "Salamonowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko rodziny odczytane niepewnie: Pagosik lub Paczosik (Пагосиковъ / Пачосиковъ). Nazwisko Lenga może odpowiadać polskiemu Łęga. Nazwisko chrzestnej (Salamonowska) – odczyt niepewny."
+  }
+ ],
+ "inne": ""
+}

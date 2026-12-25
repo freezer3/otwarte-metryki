@@ -1,0 +1,106 @@
+{
+ "strony": [127, 128],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "306",
+   "str": [127, 128],
+   "margines": "Коковскихъ[?]",
+   "kolumny": ["155", "\"", "30", "1"],
+   "tekst": ["… одинадцатого … | ноября первого … | … Вацлавъ … Іоси | фомъ Садовскимъ Настоятелемъ … | …", "… Городокской волости, | Петра и Маріанны изъ Жыловскихъ Ко | ковскихъ … сынъ | …ійся … | … октября двадцатого дня, | … м. Городкѣ | …", "… | … Иванъ Коков- | скій съ Юліей Жылов- | ской дѣвицей"],
+   "data": "1911-10-20",
+   "data_aktu": "1911-11-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Wacław", "Kokowski", "", "", "", ""],
+    ["ojciec", "Piotr", "Kokowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Kokowska", "Żyłowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Kokowski", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Żyłowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Rozbieżna data urodzenia: w rubryce liczbowej 30, w tekście słownie 20 października (dwudziestego); w polu daty podano datę z tekstu. Odczyt nazwiska Kokowski na marginesie niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "307",
+   "str": [127, 128],
+   "margines": "Линковъ",
+   "kolumny": ["\"", "152.", "30 октяб.", "1 ноябр."],
+   "tekst": ["… одинадцатого … | ноября первого … | … Каролина … Іоси | фомъ Садовскимъ Настоятелемъ … | …", "… Городокской волости, | Марцина и Агнѣшки изъ Овсяковъ Лин | ковъ … дочь, | …аяся … | … октября тритцатого | … селѣ Людвиполѣ | …", "… | … Антонъ Ша | дурскій съ Агнѣшкой | Вурликъ[?] женой Гри | горія."],
+   "data": "1911-10-30",
+   "data_aktu": "1911-11-01",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Karolina", "Link", "", "", "", ""],
+    ["ojciec", "Marcin", "Link", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Link", "Owsiak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Szadurski", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Wurlik", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Nazwisko rodziców zapisane tylko w dopełniaczu l. mn. (Линковъ); forma podstawowa niepewna: Link, Linek lub Linko. Nazwisko chrzestnej niepewne: Wurlik lub Burlik."
+  },
+  {
+   "typ": "U",
+   "nr": "308",
+   "str": [127, 128],
+   "margines": "Пташниковъ",
+   "kolumny": ["\"", "153", "27 октяб.", "1 нояб."],
+   "tekst": ["… одинадцатого … | ноября первого … | … Бронислава … Іоси | фомъ Садовскимъ Настоятелемъ … | …", "… Городокской волости, Фран | цишка и Марцелины изъ Яськовъ Пта | шниковъ … дочь, | …аяся … | … октября двадцать седьмого | … м. Городкѣ | …", "… | … Григорій Ви | нярскій съ Людвикой Вой | новской вдовой"],
+   "data": "1911-10-27",
+   "data_aktu": "1911-11-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisława", "Ptasznik", "", "", "", ""],
+    ["ojciec", "Franciszek", "Ptasznik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marcelina", "Ptasznik", "Jaśko", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Grzegorz", "Winiarski", "", "", "włościanin", ""],
+    ["chrzestna", "Ludwika", "Wojnowska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki zapisane w dopełniaczu l. mn. (Яськовъ); forma podstawowa niepewna: Jaśko lub Jasiek."
+  },
+  {
+   "typ": "U",
+   "nr": "309",
+   "str": [127, 128],
+   "margines": "Жиловскихъ",
+   "kolumny": ["156", "~~153~~", "26 октяб.", "2 ноябр."],
+   "tekst": ["… одинадцатого … | ноября второго … | … Иванъ … Іоси | фомъ Садовскимъ Настоятелемъ … | …", "… Городокской волости, Анто | на и Софіи изъ Пагосиковъ[?] Жылов- | скихъ … сынъ | …ійся … | … октября двадцать шестого | … м. Городкѣ | …", "… | … Антонъ Су- | левскій съ Анной Сни | гурской женой Викен | тія."],
+   "data": "1911-10-26",
+   "data_aktu": "1911-11-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Żyłowski", "", "", "", ""],
+    ["ojciec", "Antoni", "Żyłowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Zofia", "Żyłowska", "Pagosik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Sulewski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Śnigurska", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie: Жиловскихъ, w rubryce rodziców: Жыловскихъ. Nazwisko panieńskie matki (Pagosik) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "310",
+   "str": [127, 128],
+   "margines": "Лысаковскихъ",
+   "kolumny": ["\"", "154.", "1 ноября", "6 ноября"],
+   "tekst": ["… одинадцатого … | ноября шестого … | … Стефанина … Іоси | фомъ Садовскимъ Настоятелемъ … | …", "… Купинской волости, | Александра и Тересы изъ Гранатовъ Лы | саковскихъ … дочь | …аяся … | … ноября первого | … селѣ Яромиркѣ | …", "… | … Томашъ Лы | саковскій съ Юліей Ко | вальчуковой женой Ни | колая."],
+   "data": "1911-11-01",
+   "data_aktu": "1911-11-06",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Stefania", "Łysakowska", "", "", "", ""],
+    ["ojciec", "Aleksander", "Łysakowski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Teresa", "Łysakowska", "Granat", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Tomasz", "Łysakowski", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Kowalczuk", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Imię dziecka zapisane jako Стефанина (Stefanina). W rubrykach dat słowo „ноября” wpisane raz, wspólnie dla urodzenia i chrztu."
+  }
+ ],
+ "inne": ""
+}

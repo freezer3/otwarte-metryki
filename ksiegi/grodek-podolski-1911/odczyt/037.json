@@ -1,0 +1,106 @@
+{
+ "strony": [37, 38],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "81",
+   "str": [37, 38],
+   "margines": "Радзіюковъ",
+   "kolumny": ["", "42", "20 Марта", "27 Марта"],
+   "tekst": ["… одинадцатого …|Марта двадцать седмого …|…|…|… Вероника … Іосиф[?]|Садовскимъ Настоятелемъ …|…", "… Кузьминской волости Васи-|лія и Франциски изъ Бельскихъ[?] Ра-|дзіюковъ … дочь|… аяся …|… Марта двадцатого|… д. Новоселкѣ|…", "…|Каэтанъ[?] Марчукъ|съ Розаліею Радзію-|ковою женою Ѳомы"],
+   "data": "1911-03-20",
+   "data_aktu": "1911-03-27",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Weronika", "Radziuk", "", "", "", ""],
+    ["ojciec", "Wasyl", "Radziuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Radziuk", "Bielska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kajetan", "Marczuk", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Radziuk", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Бельскихъ) – odczyt niepewny. Imię chrzestnego napisane na przekreślonym druku, odczyt niepewny (Kajetan?)."
+  },
+  {
+   "typ": "U",
+   "nr": "82",
+   "str": [37, 38],
+   "margines": "Мостовыхъ",
+   "kolumny": ["40", "\"", "24 Марта", "27 Марта"],
+   "tekst": ["… одинадцатого …|Марта двадцать седмого …|…|…|… Францискъ … Іоси[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости Ан-|тона и Петрониллы изъ Чирковъ[?]|Мостовыхъ … сынъ|… ійся …|… Марта двадцать четвертого|… Чарныводахъ|…", "…|Лука Пшонка съ|Анною Чирскою[?] же-|ною Франциска"],
+   "data": "1911-03-24",
+   "data_aktu": "1911-03-27",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Franciszek", "Mostowy", "", "", "", ""],
+    ["ojciec", "Antoni", "Mostowy", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Petronela", "Mostowy", "Czirko", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Łukasz", "Pszonka", "", "", "", ""],
+    ["chrzestna", "Anna", "Czirska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Чирковъ; możliwe Czirko lub Czirek) i nazwisko chrzestnej (Чирскою) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "83",
+   "str": [37, 38],
+   "margines": "Вроновъ",
+   "kolumny": ["41", "\"", "16 Марта", "27 Марта"],
+   "tekst": ["… одинадцатого …|Марта двадцать седмого …|…|…|… Іосифъ … Іосиф[?]|Садовскимъ Настоятелемъ …|…", "… Ярмолинецкой волости|Іосифа и Антонины изъ Весоловскихъ|Вроновъ … сынъ|… ійся …|… Марта шестнадцатого|… Жищинцахъ|…", "…|Антоній Врона|съ Камиллою Трж-[?]|цинскою[?] женою|Франциска."],
+   "data": "1911-03-16",
+   "data_aktu": "1911-03-27",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Józef", "Wrona", "", "", "", ""],
+    ["ojciec", "Józef", "Wrona", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Antonina", "Wrona", "Wesołowska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Antoni", "Wrona", "", "", "", ""],
+    ["chrzestna", "Kamila", "Trzcińska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Тржцинскою) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "84",
+   "str": [37, 38],
+   "margines": "Ницевичевъ[?]",
+   "kolumny": ["42", "", "27 Марта", "27 Марта"],
+   "tekst": ["… одинадцатого …|Марта двадцать седмого …|…|…|… Иванъ … Іосифо[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Франциска и Анны изъ Садловъ|Ницевичевъ[?] … сынъ|… ійся …|… Марта двадцать седмого|… м. Городкѣ|…", "…|Валеріанъ Садло|съ Терезіею Ка-|линовскою дѣви-|цею."],
+   "data": "1911-03-27",
+   "data_aktu": "1911-03-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Nicewicz", "", "", "", ""],
+    ["ojciec", "Franciszek", "Nicewicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Nicewicz", "Sadło", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Walerian", "Sadło", "", "", "", ""],
+    ["chrzestna", "Teresa", "Kalinowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka – odczyt niepewny: Ницевичевъ lub Низевичевъ (Nicewicz / Niziewicz)."
+  },
+  {
+   "typ": "U",
+   "nr": "85",
+   "str": [37, 38],
+   "margines": "Мирожвовъ[?]",
+   "kolumny": ["", "43", "19 Марта", "29 Марта"],
+   "tekst": ["… одинадцатого …|Марта двадцать девятого …|…|…|… Цецилія … Іосиф[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Юліана и Доминики изъ Богныковъ[?]|Мирожвовъ[?] … дочь|… аяся …|… Марта девятнадцатого|… м. Городкѣ|…", "…|Степанъ Леван-|довскій съ Маріан-|ною Ленговою[?]|дѣвицею."],
+   "data": "1911-03-19",
+   "data_aktu": "1911-03-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Cecylia", "Mirożwa", "", "", "", ""],
+    ["ojciec", "Julian", "Mirożwa", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Dominika", "Mirożwa", "Bognyk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Szczepan", "Lewandowski", "", "", "", ""],
+    ["chrzestna", "Marianna", "Lengowa", "", "", "panna", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko dziecka (Мирожвовъ), nazwisko panieńskie matki (Богныковъ) i nazwisko chrzestnej (Ленговою; możliwa forma podstawowa Lenga lub Lengowa)."
+  }
+ ],
+ "inne": ""
+}

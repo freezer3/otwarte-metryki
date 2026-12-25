@@ -1,0 +1,191 @@
+{
+ "strony": [192, 193],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "21",
+   "str": [192],
+   "margines": "Огродниковъ",
+   "kolumny": ["29", "4 мѣсяц[?]"],
+   "tekst": ["… одинадцатого … | … января … двадцать | девятого … | … с. Завадынцахъ | скончалось отъ черной болѣ- | зни дитя по имени Сусан- | ~~отъ~~ на", "Крестьянъ Іосифа и | Павлины изъ Грана- | товъ[?] Огродниковъ | законныхъ супруговъ | дочь имѣвшая отъ | роду четыре мѣсяца", "… ея … | Іосифъ Садовскій | … Настоятель | текущаго года января | тридцать перваго … | … Купин … | …"],
+   "data": "1911-01-29",
+   "data_aktu": "1911-01-31",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["zmarły", "Zuzanna", "Ogrodnik", "", "4 miesiące", "córka Józefa", "Zawadyńce"],
+    ["ojciec", "Józef", "Ogrodnik", "", "", "włościanin", ""],
+    ["matka", "Paulina", "Ogrodnik", "Granat", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Granat) odczytane niepewnie. Pochowana na cmentarzu w Kupinie."
+  },
+  {
+   "typ": "Z",
+   "nr": "22",
+   "str": [192],
+   "margines": "Мельничукові[?]",
+   "kolumny": ["30", "7"],
+   "tekst": ["… одинадцатого … | … января … тридца- | того … | … с. Яромирка | скончалось отъ неизвѣстной | болѣзни по имени Аделя | …", "Крестьянъ Лаврентія | и Анны изъ Огродниковъ | Мельничуковъ законныхъ | супруговъ дочь имѣв- | шая отъ роду семь | лѣтъ Городокскаго | Прихода", "… ея … | Іосифъ Садовскій | … Настоятель | текущаго года января | тридцать перваго … | … Купин … | …"],
+   "data": "1911-01-30",
+   "data_aktu": "1911-01-31",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["zmarły", "Adela", "Mielniczuk", "", "7 lat", "córka Wawrzyńca", "Jaromirka"],
+    ["ojciec", "Wawrzyniec", "Mielniczuk", "", "", "włościanin", ""],
+    ["matka", "Anna", "Mielniczuk", "Ogrodnik", "", "włościanka", ""]
+   ],
+   "uwagi": "Końcówka nazwiska na marginesie niepewna. Pochowana na cmentarzu w Kupinie."
+  },
+  {
+   "typ": "Z",
+   "nr": "23",
+   "str": [192],
+   "margines": "Ющишинъ[?]",
+   "kolumny": ["29", "80"],
+   "tekst": ["… одинадцатого … | … января … двадцать | девятого … | … м. Городкѣ | скончался отъ старости кре- | стьянинъ Іосифъ Ющишинъ[?] | былъ пріобщенъ св. Таинъ", "Вдовъ по умершей Юзефѣ | изъ Улашкевичей[?] имѣв- | шій отъ роду восемде- | сять лѣтъ, оставилъ | дѣтей: Ивана, Франци- | ска Власія, Антона, Лю- | довику Анастасію, Юлію, | Юзефу, Маріянну, Горо- | докскаго Прихода", "… его … | Іосифъ Садовскій | … Настоятель | текущаго года января | тридцать перваго … | …"],
+   "data": "1911-01-29",
+   "data_aktu": "1911-01-31",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Józef", "Juszczyszyn", "", "80 lat", "włościanin, wdowiec", "Gródek"],
+    ["żona", "Józefa", "Juszczyszyn", "Ułaszkiewicz", "", "zmarła wcześniej", ""],
+    ["syn", "Jan", "Juszczyszyn", "", "", "", ""],
+    ["syn", "Franciszek", "Juszczyszyn", "", "", "", ""],
+    ["syn", "Błażej", "Juszczyszyn", "", "", "", ""],
+    ["syn", "Antoni", "Juszczyszyn", "", "", "", ""],
+    ["córka", "Ludwika", "Juszczyszyn", "", "", "", ""],
+    ["córka", "Anastazja", "Juszczyszyn", "", "", "", ""],
+    ["córka", "Julia", "Juszczyszyn", "", "", "", ""],
+    ["córka", "Józefa", "Juszczyszyn", "", "", "", ""],
+    ["córka", "Marianna", "Juszczyszyn", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zmarłego (Ющишинъ, możliwe też Ющининъ) oraz nazwisko panieńskie żony (Улашкевичъ) odczytane niepewnie. Między imionami Franciszek i Błażej brak przecinka."
+  },
+  {
+   "typ": "Z",
+   "nr": "24",
+   "str": [192],
+   "margines": "Низевичъ",
+   "kolumny": ["1 февраля[?]", "15"],
+   "tekst": ["… одинадцатого … | … февраля … перва- | го … | … м. Городкѣ | скончался отъ неизвѣстной | болѣзни Эдуардъ Низевичъ | былъ пріобщенъ св. Таинъ", "Крестьянъ Станислава | и Екатерины изъ Бара- | новъ Низевичевъ закон- | ныхъ супруговъ сынъ | имѣвшій отъ роду | пятнадцать лѣтъ | Городокскаго Прихода", "… его … | Іосифъ Садовскій | … Настоятель | текущаго года февра- | ля третьяго … | …"],
+   "data": "1911-02-01",
+   "data_aktu": "1911-02-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Edward", "Niziewicz", "", "15 lat", "syn Stanisława", "Gródek"],
+    ["ojciec", "Stanisław", "Niziewicz", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Niziewicz", "Baran", "", "włościanka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "Z",
+   "nr": "25",
+   "str": [192],
+   "margines": "Салямовскій[?]",
+   "kolumny": ["2", "2"],
+   "tekst": ["… одинадцатого … | … февраля … второ- | го … | … м. Городкѣ | скончалось отъ скарлатины | дитя по имени Петръ | …", "Крестьянъ Антона | и Анны изъ Внуков- | скихъ Салямовскихъ[?] | законныхъ супруговъ | сынъ имѣвшій отъ | роду два года Горо- | докскаго Прихода", "… его … | Іосифъ Садовскій | … Настоятель | текущаго года февра- | ля четвертаго … | …"],
+   "data": "1911-02-02",
+   "data_aktu": "1911-02-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Piotr", "Salamowski", "", "2 lata", "syn Antoniego", "Gródek"],
+    ["ojciec", "Antoni", "Salamowski", "", "", "włościanin", ""],
+    ["matka", "Anna", "Salamowska", "Wnukowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko Салямовскій odczytane niepewnie; końcówka na marginesie słabo czytelna."
+  },
+  {
+   "typ": "Z",
+   "nr": "26",
+   "str": [193],
+   "margines": "Смульскій",
+   "kolumny": ["3", "60"],
+   "tekst": ["… одинадцатого … | … февраля … третья- | го … | … м. Городкѣ | скончался отъ старости Ла- | врентій Смульскій былъ | пріобщенъ св. Таинъ", "Крестьянъ (Антона и | Анны изъ) вдовъ имѣв- | шій отъ роду шесть- | десять лѣтъ Горо- | докскаго Прихода", "… его … | Іосифъ Садовскій | … Настоятель | текущаго года февра- | ля пятого … | …"],
+   "data": "1911-02-03",
+   "data_aktu": "1911-02-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Wawrzyniec", "Smulski", "", "60 lat", "wdowiec, syn Antoniego", "Gródek"],
+    ["ojciec", "Antoni", "Smulski", "", "", "włościanin", ""],
+    ["matka", "Anna", "Smulska", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Słowa „Антона и Анны изъ” ujęte w księdze w nawias, być może jako omyłkowe; nazwiska panieńskiego matki nie wpisano, więc imiona rodziców są niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "27",
+   "str": [193],
+   "margines": "Реформатова[?]",
+   "kolumny": ["4", "76"],
+   "tekst": ["… одинадцатого … | … февраля … четвер- | того … | … с. Жищинцахъ | скончалась отъ старости | Маріянна изъ Колацкихъ[?] Ре- | форматова была пріобщена | св. Таинъ", "Оставшагося вдовымъ | Якова Реформата, же- | на имѣвшая отъ роду | семдесятъ шесть лѣтъ | оставила дѣтей Ива- | на, Доминика, Стани- | слава, и Маріянну, Го- | родокскаго Прихода", "… ея … | Іосифъ Садовскій | … Настоятель | текущаго года февра- | ля шестого … | …"],
+   "data": "1911-02-04",
+   "data_aktu": "1911-02-06",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Marianna", "Reformat", "Kołacka", "76 lat", "żona Jakuba", "Żyszczyńce"],
+    ["mąż", "Jakub", "Reformat", "", "", "wdowiec", ""],
+    ["syn", "Jan", "Reformat", "", "", "", ""],
+    ["syn", "Dominik", "Reformat", "", "", "", ""],
+    ["syn", "Stanisław", "Reformat", "", "", "", ""],
+    ["córka", "Marianna", "Reformat", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie zmarłej (Колацкая, możliwe też Полацкая lubНогацкая) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "28",
+   "str": [193],
+   "margines": "Рудницкихъ[?]",
+   "kolumny": ["4", "3"],
+   "tekst": ["… одинадцатого … | … февраля … четвер- | того … | … м. Купинѣ | скончалось отъ неизвѣстной | болѣзни дитя по имени | … Антоній", "Крестьянъ Николая и | Павлины изъ Гнаповъ[?] | Рудницкихъ закон- | ныхъ супруговъ сынъ | имѣвшій отъ роду | три года, Городокска- | го Прихода", "… его … | Іосифъ Садовскій | … Настоятель | текущаго года февра- | ля шестого … | … Купин … | …"],
+   "data": "1911-02-04",
+   "data_aktu": "1911-02-06",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Antoni", "Rudnicki", "", "3 lata", "syn Mikołaja", "Kupin"],
+    ["ojciec", "Mikołaj", "Rudnicki", "", "", "włościanin", ""],
+    ["matka", "Paulina", "Rudnicka", "Gnap", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Гнапъ) odczytane niepewnie. Pochowany na cmentarzu w Kupinie."
+  },
+  {
+   "typ": "Z",
+   "nr": "29",
+   "str": [193],
+   "margines": "Слободзянъ",
+   "kolumny": ["6", "27"],
+   "tekst": ["… одинадцатого … | … февраля … шесто- | го … | … с. Кременной | скончался отъ неизвѣстной | болѣзни Станиславъ Пе- | тровъ Слободзянъ былъ | пріобщенъ св. Таинъ", "Крестьянинъ холостъ | имѣвшій отъ роду | двадцать семь лѣтъ | Городокскаго Прихо- | да", "… его … | Іосифъ Садовскій | … Настоятель | текущаго года февра- | ля восьмого … | …"],
+   "data": "1911-02-06",
+   "data_aktu": "1911-02-08",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["zmarły", "Stanisław", "Słobodzian", "", "27 lat", "włościanin, kawaler, syn Piotra", "Krzemienna"],
+    ["ojciec", "Piotr", "Słobodzian", "", "", "", ""]
+   ],
+   "uwagi": "Imię ojca z patronimiku „Петровъ”."
+  },
+  {
+   "typ": "Z",
+   "nr": "30",
+   "str": [193],
+   "margines": "Поплавская[?]",
+   "kolumny": ["7", "3 мѣсяца[?]"],
+   "tekst": ["… одинадцатого … да | февраля … седмо- | го … | … с. Кременной | скончалось отъ черной болѣ- | зни дитя по имени Елена | …", "Крестьянъ Алексан- | дра и Елисаветы изъ | Рачковъ[?] Поплавскихъ | законныхъ супруговъ | дочь имѣвшая отъ | роду три мѣсяца | Городокскаго Прихода", "… ея … | Іосифъ Садовскій | … Настоятель | текущаго года фе- | враля девятого … | …"],
+   "data": "1911-02-07",
+   "data_aktu": "1911-02-09",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["zmarły", "Helena", "Popławska", "", "3 miesiące", "córka Aleksandra", "Krzemienna"],
+    ["ojciec", "Aleksander", "Popławski", "", "", "włościanin", ""],
+    ["matka", "Elżbieta", "Popławska", "Raczek", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Рачковъ: Raczek lub Raczko) odczytane niepewnie; zapis na marginesie słabo czytelny."
+  }
+ ],
+ "inne": ""
+}

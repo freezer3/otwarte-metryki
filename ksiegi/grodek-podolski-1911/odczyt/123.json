@@ -1,0 +1,105 @@
+{
+ "strony": [123, 124],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "296",
+   "str": [123, 124],
+   "margines": "Колодзинская[?]",
+   "kolumny": ["151.", "", "14 октября", "16 октября"],
+   "tekst": ["… одинадцатого … | октября шестнадцатого … | … | … | … Болеславъ … Іо[...] | фомъ Садовскимъ Настоятелемъ … | …", "…ки Сатановской волости, | Цецыліи Лаврентіевной Колодзин[?] | ской … сынъ | …ійся … | … октября четырнадцатого | … м. Городкѣ | …", "… | … Петръ Рачин[?] | скій съ Антониной Вог[?] | нянковой[?] женой Степа | на"],
+   "data": "1911-10-14",
+   "data_aktu": "1911-10-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Kołodzińska[?]", "", "", "", ""],
+    ["matka", "Cecylia", "Kołodzińska[?]", "", "", "włościanka, córka Wawrzyńca", "gmina Satanów"],
+    ["chrzestny", "Piotr", "Raczyński[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Wogniankowa[?]", "", "", "włościanka, żona Szczepana", ""]
+   ],
+   "uwagi": "Ojca nie podano, wpisana tylko matka z patronimikiem (zapewne dziecko nieślubne, choć druk formularza „законныхъ супруговъ” nie jest skreślony). Nazwisko na marginesie w formie żeńskiej. Odczyt nazwiska matki niepewny (Колодзинская / Колодзійская); niepewne też nazwiska chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "297",
+   "str": [123, 124],
+   "margines": "Загурскіе",
+   "kolumny": ["152.", "\"", "19 октября", "19 октября"],
+   "tekst": ["… одинадцатого … | октября девятнадцатого … | … | … | … Болеславъ … Іос[...] | фомъ Садовскимъ Настоятелемъ … | …", "… Городокской волости, Фран | циска и Антонины изъ Левандовскихъ За | гурскихъ … сынъ. | …ійся … | … октября девятнадцатого дня, | … м. Городкѣ | …", "… | … Францискъ Ша | турскій съ Маріянной | Ковальской женой Пе | тра"],
+   "data": "1911-10-19",
+   "data_aktu": "1911-10-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Zagórski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Zagórski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Zagórska", "Lewandowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Szaturski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kowalska", "", "", "włościanka, żona Piotra", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "298",
+   "str": [123, 124],
+   "margines": "Шатурскіе",
+   "kolumny": ["153.", "", "19 октября", "23 октября"],
+   "tekst": ["… одинадцатого … | октября двадцать третьяго … | … | … | … Владиславъ … Іос[...] | фомъ Садовскимъ Настоятелемъ … | …", "… Городокской волости Фран | циска и Анны изъ Загурскихъ Шатур | скихъ … сынъ | …ійся … | … октября девятнадцатого | … м. Городкѣ | …", "… | … Томашъ Ква[?] | невскій[?] съ Вероникой | Загурской дѣвицей"],
+   "data": "1911-10-19",
+   "data_aktu": "1911-10-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław", "Szaturski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Szaturski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Szaturska", "Zagórska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Tomasz", "Kwaniewski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Weronika", "Zagórska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne (Кваневскій / Кашевскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "299",
+   "str": [123, 124],
+   "margines": "Бедротые[?]",
+   "kolumny": ["\"", "146", "7 октября", "23 октября"],
+   "tekst": ["… одинадцатого … | октября двадцать третьяго … | … | … | … Маріянна … Іос[...] | фомъ Садовскимъ Настоятелемъ … | …", "… Ярмолинецкой волости, | Стефана и Каролины изъ Краговецкихъ[?] | Бедротыхъ[?] … дочь | …аяся … | … октября седмаго | … Жищинцахъ | …", "… | … Григорій Шу | лёвскій[?] съ Антониной | Ксендзиковой[?] женой | Войцѣха"],
+   "data": "1911-10-07",
+   "data_aktu": "1911-10-23",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Marianna", "Bedroty[?]", "", "", "", ""],
+    ["ojciec", "Stefan", "Bedroty[?]", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Karolina", "Bedroty[?]", "Kragowiecka[?]", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Grzegorz", "Szulewski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Ksiendzikowa[?]", "", "", "włościanka, żona Wojciecha", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny (Бедротые / Бедратые), nazwiska panieńskiego matki (Краговецкая / Краковецкая) oraz nazwisk chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "300",
+   "str": [123, 124],
+   "margines": "Котлярчуковы",
+   "kolumny": ["\"", "147", "17 октября", "23 октября"],
+   "tekst": ["… одинадцатого … | октября двадцать третьяго … | … | … | … Юлія. … Іос[...] | фомъ Садовскимъ Настоятелемъ … | …", "… Городокской волости, | Іосифа и Анны изъ Загурскихъ Ко | тлярчуковъ … дочь | …аяся … | … октября одинадцатого[?] | … м. Городкѣ | …", "… | … Яковъ Нико | лаевъ[?] съ Франциской | Николаевъ[?] женой Іосифа"],
+   "data": "1911-10-17",
+   "data_aktu": "1911-10-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Kotlarczuk", "", "", "", ""],
+    ["ojciec", "Józef", "Kotlarczuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Kotlarczuk", "Zagórska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jakub", "Nikołajew[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Nikołajew[?]", "", "", "włościanka, żona Józefa", ""]
+   ],
+   "uwagi": "Rozbieżność daty urodzenia: w kolumnie liczbowej 17 października, w tekście słownie raczej „одинадцатого” (11); w polu data przyjęto datę z kolumny. Nazwisko chrzestnych niepewne."
+  }
+ ],
+ "inne": ""
+}

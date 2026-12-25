@@ -1,0 +1,106 @@
+{
+ "strony": [139, 140],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "336",
+   "str": [139, 140],
+   "margines": "Гвоздовскихъ",
+   "kolumny": ["170", "\"", "21 ноября", "27 ноября"],
+   "tekst": ["… одинадцатого …|ноября двадцать седмого …|…|…|… Іосифъ … Іоси|фомъ Садовскимъ Настоятелемъ …|…", "… Крестьянъ Городокской волости|Доминика и Аполоніи изъ Зайцовъ Гво|здовскихъ … сынъ|…ійся …|… ноября двадцать перваго|… селѣ Людвиполѣ[?]|…", "…|… Іосифъ Шенгур|скій[?] съ Юліей Горчи|цой[?] женою Юліяна"],
+   "data": "1911-11-21",
+   "data_aktu": "1911-11-27",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Józef", "Gwozdowski", "", "", "", ""],
+    ["ojciec", "Dominik", "Gwozdowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Apolonia", "Gwozdowska", "Zajec", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Szengurski", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Gorczyca", "", "", "żona Juliana", ""]
+   ],
+   "uwagi": "Wątpliwe odczytanie nazwisk chrzestnych (Шенгурскій, Горчица) i nazwy wsi (Людвиполѣ). Nazwisko panieńskie matki zapisane w dopełniaczu l. mn. „Зайцовъ” (Zajec lub Zajcow)."
+  },
+  {
+   "typ": "U",
+   "nr": "337",
+   "str": [139, 140],
+   "margines": "Тржсцинскихъ[?]",
+   "kolumny": ["171.", "\"", "24 ноября", "27 ноября"],
+   "tekst": ["… одинадцатого …|ноября двадцать седмого …|…|…|… Альбинъ … Іоси|фомъ Садовскимъ Настоятелемъ …|…", "… Ярмолинецкой волости,|Михаила и Агнешки[?] изъ Брушновскихъ[?]|Тржсцинскихъ[?] … сынъ|…ійся, …|… ноября двадцать четвертаго|… селѣ Олексинцѣ-Подлесномъ|…", "…|… Антонъ Глухов-|скій съ Марцелиной Трж|сцинской[?] вдовой"],
+   "data": "1911-11-24",
+   "data_aktu": "1911-11-27",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Albin", "Trzciński", "", "", "", ""],
+    ["ojciec", "Michał", "Trzciński", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Agnieszka", "Trzcińska", "Brusznowska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Antoni", "Głuchowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Trzcińska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Wątpliwe odczytanie nazwiska rodziny (Тржсцинскихъ, może Trzciński lub Trzeciński), imienia matki i jej nazwiska panieńskiego (Брушновскихъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "338",
+   "str": [139, 140],
+   "margines": "Снигурскихъ[?]",
+   "kolumny": ["\"", "167", "27 ноября", "27 ноября"],
+   "tekst": ["… одинадцатого …|ноября двадцать седмого …|…|…|… Елена … Іоси|фомъ Садовскимъ Настоятелемъ …|…", "… Городокской волости, Бар|тломея и Мартины изъ Загурскихъ|Снигурскихъ[?] … дочь,|…аяся …|… ноября двадцать седмаго|… м. Городкѣ|…", "…|… Иванъ Загур|скій съ Антониной Кин|чиковой[?] женою Шымо|на"],
+   "data": "1911-11-27",
+   "data_aktu": "1911-11-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Helena", "Snigurska", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Snigurski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Martyna", "Snigurska", "Zagórska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Zagórski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Kinczyk", "", "", "żona Szymona", ""]
+   ],
+   "uwagi": "Wątpliwe odczytanie nazwiska rodziny (Снигурскихъ) oraz nazwiska chrzestnej (Кинчиковой)."
+  },
+  {
+   "typ": "U",
+   "nr": "339",
+   "str": [139, 140],
+   "margines": "Мазуровъ",
+   "kolumny": ["\"", "168", "18 ноября", "27 ноября"],
+   "tekst": ["… одинадцатого …|ноября двадцать седмого …|…|…|… Цецылія … Іоси|фомъ Садовскимъ Настоятелемъ …|…", "… Купинской волости Іоси|фа и Маріянны изъ Антончуковъ Ма|зуровъ … дочь,|…аяся, …|… ноября восемнадцатаго|… селѣ Завадынцахъ|…", "…|… Станиславъ|Копейка[?] съ Аполоніей|Мазуровой женой|Михаила"],
+   "data": "1911-11-18",
+   "data_aktu": "1911-11-27",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Cecylia", "Mazur", "", "", "", ""],
+    ["ojciec", "Józef", "Mazur", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Marianna", "Mazur", "Antończuk", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Stanisław", "Kopejka", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Mazur", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Wątpliwe odczytanie nazwiska chrzestnego (Копейка)."
+  },
+  {
+   "typ": "U",
+   "nr": "340",
+   "str": [139, 140],
+   "margines": "Крочакова[?]",
+   "kolumny": ["\"", "169.", "28 ноября", "29 ноября"],
+   "tekst": ["… одинадцатого …|ноября двадцать девятого …|…|…|… Викторія … Іоси|фомъ Садовскимъ Настоятелемъ …|…", "… Городокской волости, Бар|тломея и Анны изъ Сагадыновъ[?] Кро|чаковъ[?] … дочь,|…аяся …|… ноября двадцать восьмаго|… м. Городкѣ|…", "…|… Іосифъ Котлин|скій[?] съ Маріянной Ци|бень[?] женою Александра"],
+   "data": "1911-11-28",
+   "data_aktu": "1911-11-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Kroczak", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Kroczak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Kroczak", "Sagadyn", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Kotliński", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Cybeń", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Wątpliwe odczytanie nazwiska rodziny (Крочакова / Крочаковъ), nazwiska panieńskiego matki (Сагадыновъ) oraz nazwisk chrzestnych (Котлинскій, Цибень)."
+  }
+ ],
+ "inne": ""
+}

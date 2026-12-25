@@ -1,0 +1,99 @@
+{
+ "strony": [160, 161],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "17",
+   "str": [160],
+   "margines": "Чирскіе[?]",
+   "kolumny": ["30"],
+   "tekst": ["… сотъ Оди-|надцатого … января|тридцатого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 16го|… 23го …|30го …|… января …", "Крестьянъ Іосифа|Чипурнаго[?] холостаго|20 лѣтъ изъ с. Мон-|фрылевъ[?] Сказинец-|каго Прихода съ Ма-|ріяною Валищковою[?]|дѣвицею 20 лѣтъ изъ с.|Жищинецъ Городокска-|го Прихода|…", "Викентія и Маріяны[?]|изъ Буднарчуковъ[?] Чипур-|ныхъ[?] …|… Іосифа и|Екатерины изъ Вал-|ищковъ[?]|…|Станиславъ Чи-|пурный[?], Нико-|лай Карвацкій|…"],
+   "data": "1911-01-30",
+   "data_aktu": "1911-01-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Józef", "Czypurny", "", "20 lat", "włościanin, kawaler", "Monfryłów"],
+    ["panna młoda", "Marianna", "Waliszczków", "", "20 lat", "włościanka, panna", "Żyszczyńce"],
+    ["ojciec pana młodego", "Wincenty", "Czypurny", "", "", "", ""],
+    ["matka pana młodego", "Marianna", "Czypurna", "Budnarczuk", "", "", ""],
+    ["ojciec panny młodej", "Józef", "Waliszczków", "", "", "", ""],
+    ["matka panny młodej", "Katarzyna", "Waliszczków", "", "", "", ""],
+    ["świadek", "Stanisław", "Czypurny", "", "", "", ""],
+    ["świadek", "Mikołaj", "Karwacki", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie (Чирскіе[?]) różni się od nazwiska w tekście (Чипурный[?]); oba odczyty niepewne. Niepewne także: nazwisko panny młodej (Валищкова[?]), nazwisko panieńskie matki pana młodego (Буднарчукъ[?]) i nazwa wsi pana młodego (Монфрылевъ[?], parafia Skazińce). Nazwisko panieńskie matki panny młodej nie jest odrębnie podane."
+  },
+  {
+   "typ": "M",
+   "nr": "18",
+   "str": [160],
+   "margines": "Ржезицкихъ[?]",
+   "kolumny": ["6"],
+   "tekst": ["… сотъ Оди-|надцатого … февра-|ля шестого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 16го|… 23го …|30 января …|… года …", "Крестьянъ Антонія|Ржезицкаго холоста-|го 25 лѣтъ съ Юліею|Лещинскою вдовою|25 лѣтъ обоихъ изъ|м. Городка Городок-|скаго Прихода|…", "Луки и Аполлоніи|изъ Дроздовъ[?] Ржезиц-|кихъ …|… Ивана и|Екатерины изъ Чир-|скихъ[?] Витковскихъ[?]|…|Филиппъ Дидо-|ра[?], Иванъ Филь-|ковъ[?]|…"],
+   "data": "1911-02-06",
+   "data_aktu": "1911-02-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Antoni", "Rzezicki", "", "25 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Julia", "Leszczyńska", "Witkowska", "25 lat", "włościanka, wdowa", "Gródek"],
+    ["ojciec pana młodego", "Łukasz", "Rzezicki", "", "", "", ""],
+    ["matka pana młodego", "Apolonia", "Rzezicka", "Drozd", "", "", ""],
+    ["ojciec panny młodej", "Jan", "Witkowski", "", "", "", ""],
+    ["matka panny młodej", "Katarzyna", "Witkowska", "Czyrska", "", "", ""],
+    ["świadek", "Filip", "Didora", "", "", "", ""],
+    ["świadek", "Jan", "Filków", "", "", "", ""]
+   ],
+   "uwagi": "Panna młoda jest wdową: Leszczyńska to zapewne nazwisko po pierwszym mężu, nazwisko panieńskie podano według rodziców. Niepewne odczyty: Витковскихъ[?], Чирскихъ[?], Дроздовъ[?], świadkowie Дидора[?] i Фильковъ[?]."
+  },
+  {
+   "typ": "M",
+   "nr": "19",
+   "str": [161],
+   "margines": "Горчицовъ",
+   "kolumny": ["6."],
+   "tekst": ["… сотъ Одинад-|цатого … февра-|ля шестого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 23го|… 30 января …|6го февраля …|… года …", "Крестьянъ Ивана Гор-|чицу холостаго 24[?] лѣтъ|съ Аполлоніею Сага-|диновою[?] дѣвицею во-|семнадцать лѣтъ обо-|ихъ изъ м. Городка, Го-|родокскаго Прихода|…", "Матвія и Розаліи изъ|Горбанюковъ Горчи-|цовъ …|… Антона|и Анны изъ Огродни-|ковъ[?] Сагадиновъ[?]|…|Францискъ Ма-|лецкій, Стани-|славъ Горбанюкъ|…"],
+   "data": "1911-02-06",
+   "data_aktu": "1911-02-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Horczyca", "", "24 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Apolonia", "Sagadin", "", "18 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Mateusz", "Horczyca", "", "", "", ""],
+    ["matka pana młodego", "Rozalia", "Horczyca", "Horbaniuk", "", "", ""],
+    ["ojciec panny młodej", "Antoni", "Sagadin", "", "", "", ""],
+    ["matka panny młodej", "Anna", "Sagadin", "Ogrodnik", "", "", ""],
+    ["świadek", "Franciszek", "Malecki", "", "", "", ""],
+    ["świadek", "Stanisław", "Horbaniuk", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panny młodej (Сагадинова[?]), nazwisko panieńskie jej matki (Огродникъ[?]) oraz wiek pana młodego (24[?])."
+  },
+  {
+   "typ": "M",
+   "nr": "20",
+   "str": [161],
+   "margines": "Грабовскихъ",
+   "kolumny": ["6"],
+   "tekst": ["… сотъ оди-|надцатого … февра-|ля шестого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 16го|… 23 января …|30 января …|… года …", "Крестьянъ Франциска|Грабовскаго холоста-|го 30 лѣтъ съ Юліею|Загурскою дѣвицею|19. лѣтъ обоихъ изъ|м. Городка Городок-|скаго Прихода|…", "Николая и Елены[?] изъ|Горбанюковъ Грабов-|скихъ …|… Викентія|и Екатерины изъ Вой-|товичовъ[?] Загурскихъ|…|Ѳома Шендеръ[?]|Францискъ За-|гурскій|…"],
+   "data": "1911-02-06",
+   "data_aktu": "1911-02-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Franciszek", "Grabowski", "", "30 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Julia", "Zagurska", "", "19 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Mikołaj", "Grabowski", "", "", "", ""],
+    ["matka pana młodego", "Helena", "Grabowska", "Horbaniuk", "", "", ""],
+    ["ojciec panny młodej", "Wincenty", "Zagurski", "", "", "", ""],
+    ["matka panny młodej", "Katarzyna", "Zagurska", "Wojtowicz", "", "", ""],
+    ["świadek", "Tomasz", "Szender", "", "", "", ""],
+    ["świadek", "Franciszek", "Zagurski", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczyty: imię matki pana młodego (Елены[?]), nazwisko panieńskie matki panny młodej (Войтовичовъ[?]) i nazwisko świadka (Шендеръ[?])."
+  }
+ ],
+ "inne": ""
+}

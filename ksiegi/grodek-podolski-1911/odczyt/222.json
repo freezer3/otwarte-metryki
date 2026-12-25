@@ -1,0 +1,184 @@
+{
+ "strony": [222, 223],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "171",
+   "str": [222],
+   "margines": "Жиловскихъ",
+   "kolumny": ["1", "4."],
+   "tekst": ["… одинадцатого … | да ноября … перваго | … | … м. Городкѣ | скончалось отъ скарлатины | дитя по имени Янина | …", "Крестьянъ Антона и | Софіи изъ Пачосиковъ[?] | Жиловскихъ закон- | ныхъ супруговъ дочь | имѣвшая отъ роду | четыре года Городок | скаго Прихода", "… ея … | Іосифъ Садовскій | … Настоятель | текущаго года ноября | третьяго … | …"],
+   "data": "1911-11-01",
+   "data_aktu": "1911-11-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Janina", "Żyłowska", "", "4 lata", "włościanka", "Gródek"],
+    ["ojciec", "Antoni", "Żyłowski", "", "", "włościanin", ""],
+    ["matka", "Zofia", "Żyłowska", "Paczosik", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: tu jakby „Пачосиковъ”, we wpisie 177 „Пачосиковъ” lub „Пачосиньковъ”. Nazwisko w księdze pisane „Жиловскихъ” (Żyłowski lub Żiłowski)."
+  },
+  {
+   "typ": "Z",
+   "nr": "172",
+   "str": [222],
+   "margines": "Улашкевичъ[?]",
+   "kolumny": ["3", "9 | мцв"],
+   "tekst": ["… одинадцатого … | да ноября … третья- | го … | … м. Городкѣ | скончалось отъ неизвѣстной бо- | лѣзни дитя по имени | ~~отъ~~ Брониславъ", "Крестьянъ Петра и | Маріянны изъ Ква | жевскихъ[?] Улашке- | вичевъ законныхъ су | пруговъ сынъ имѣв | шій отъ роду де | вять мѣсяцевъ Го- | родокскаго Прихода", "… его … | Іосифъ Садовскій | … Настоятель | текущаго года ноября | пятаго … | …"],
+   "data": "1911-11-03",
+   "data_aktu": "1911-11-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Bronisław", "Ułaszkiewicz", "", "9 miesięcy", "włościanin", "Gródek"],
+    ["ojciec", "Piotr", "Ułaszkiewicz", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Ułaszkiewicz", "Kwarzewska[?]", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne („Ква|жевскихъ”). Końcówka nazwiska na marginesie niewyraźna."
+  },
+  {
+   "typ": "Z",
+   "nr": "173",
+   "str": [222],
+   "margines": "Ковальскій",
+   "kolumny": ["5", "78"],
+   "tekst": ["… одинадцатого … | да ноября … пятаго | … | … м. Городкѣ | скончался Николай Ко- | вальскій отъ старости | былъ пріобщенъ св. Таинъ", "Крестьянинъ имѣв- | шій отъ роду семьде | сятъ восемь лѣтъ | Городокскаго Прихода | оставилъ жену Ѳёклу | изъ Балицкихъ[?] сына | Петра, и дочерей Фран | циску, и Анелю", "… его … | Іосифъ Садовскій | … Настоятель | текущаго года ноября | седмого … | …"],
+   "data": "1911-11-05",
+   "data_aktu": "1911-11-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Mikołaj", "Kowalski", "", "78 lat", "włościanin", "Gródek"],
+    ["żona", "Tekla", "Kowalska", "Balicka[?]", "", "", ""],
+    ["syn", "Piotr", "Kowalski", "", "", "", ""],
+    ["córka", "Franciszka", "Kowalska", "", "", "", ""],
+    ["córka", "Aniela", "Kowalska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie żony niepewne. Nazwiska dzieci podano za ojcem; w tekście tylko imiona."
+  },
+  {
+   "typ": "Z",
+   "nr": "174",
+   "str": [222],
+   "margines": "Чайкова",
+   "kolumny": ["6", "80"],
+   "tekst": ["… одинадцатого … | да ноября … шестого | … | … Бедриковцахъ | скончалась отъ старости | Софія изъ Козыровъ Чай | ~~отъ~~кова, была пріобщена св. | Таинъ", "Крестьянка вдова имѣв | шая отъ роду восем | десятъ лѣтъ Городок | скаго Прихода", "… ея … | Іосифъ Садовскій | … Настоятель | текущаго года ноября | восьмого … | …"],
+   "data": "1911-11-06",
+   "data_aktu": "1911-11-08",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["zmarły", "Zofia", "Czajka", "Kozyra", "80 lat", "włościanka, wdowa", "Bedrykowce"]
+   ],
+   "uwagi": "Forma „Чайкова” może odpowiadać nazwisku Czajka lub Czajko; „изъ Козыровъ”: Kozyra lub Kozyr."
+  },
+  {
+   "typ": "Z",
+   "nr": "175",
+   "str": [222],
+   "margines": "Цебржинскій",
+   "kolumny": ["6", "3."],
+   "tekst": ["… одинадцатого … | да ноября … шестого | … | … м. Купинѣ | скончалось отъ неизвѣстной | болѣзни дитя по имени | ~~отъ~~ Францискъ", "Крестьянъ Іосифа и | Анны изъ Бондар | жевскихъ[?] Цебржин | скихъ законныхъ су | пруговъ сынъ имѣв | шій отъ роду три | года, Городокскаго | Прихода", "… его … | Іосифъ Садовскій | … Настоятель | текущаго года ноября | восьмого … | … Купин … | …"],
+   "data": "1911-11-06",
+   "data_aktu": "1911-11-08",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Franciszek", "Cebrzyński", "", "3 lata", "włościanin", "Kupin"],
+    ["ojciec", "Józef", "Cebrzyński", "", "", "włościanin", ""],
+    ["matka", "Anna", "Cebrzyńska", "Bondarzewska[?]", "", "włościanka", ""]
+   ],
+   "uwagi": "Pochowany na cmentarzu w Kupinie (drukowana nazwa cmentarza gródeckiego poprawiona ręcznie). Nazwisko panieńskie matki niepewne: Bondarzewska lub Bendarzewska."
+  },
+  {
+   "typ": "Z",
+   "nr": "176",
+   "str": [223],
+   "margines": "Мазурова",
+   "kolumny": ["7", "1 годъ | 6 мцв[?]"],
+   "tekst": ["… одинадцатого … | да ноября … седмого | … | … м. Городкѣ | скончалось отъ скарлатины ди | тя по имени Сервацій | …", "Крестьянъ Петра и | Маріянны изъ Гоневи | чевъ[?] Мазуровъ закон- | ныхъ супруговъ сынъ | имѣвшій отъ роду | одинъ годъ и шесть | мѣсяцевъ Городокска | го Прихода", "… его … | Іосифъ Садовскій | … Настоятель | текущаго года ноября | одинадцатого … | …"],
+   "data": "1911-11-07",
+   "data_aktu": "1911-11-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Serwacy", "Mazur", "", "1 rok 6 miesięcy", "włościanin", "Gródek"],
+    ["ojciec", "Piotr", "Mazur", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Mazur", "Goniewicz[?]", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne w pierwszej literze (por. wpis 179, ci sami rodzice według imion i nazwiska). Na marginesie „Мазурова”, w tekście „Мазуровъ”."
+  },
+  {
+   "typ": "Z",
+   "nr": "177",
+   "str": [223],
+   "margines": "Жиловскихъ",
+   "kolumny": ["9", "2"],
+   "tekst": ["… одинадцатого … | да ноября … девятого | … | … м. Городкѣ | скончалось отъ скарлатины | дитя по имени Мечиславъ | …", "Крестьянъ Антона и | Софіи изъ Пачосиковъ[?] | Жиловскихъ закон | ныхъ супруговъ сынъ | имѣвшій отъ роду | два года Городокскаго | Прихода", "… его … | Іосифъ Садовскій | … Настоятель | текущаго года ноября | одинадцатого … | …"],
+   "data": "1911-11-09",
+   "data_aktu": "1911-11-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Mieczysław", "Żyłowski", "", "2 lata", "włościanin", "Gródek"],
+    ["ojciec", "Antoni", "Żyłowski", "", "", "włościanin", ""],
+    ["matka", "Zofia", "Żyłowska", "Paczosik[?]", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (por. wpis 171). Nazwisko w księdze pisane „Жиловскихъ” (Żyłowski lub Żiłowski)."
+  },
+  {
+   "typ": "Z",
+   "nr": "178",
+   "str": [223],
+   "margines": "Перцова",
+   "kolumny": ["9", "1."],
+   "tekst": ["… одинадцатого … | да ноября … девятого | … | … Бедриковцахъ | скончалось дитя по име- | ни Феликсъ | … скарлатины", "Крестьянъ Матвея и | Юзефы изъ Банасовъ | Перцовъ законныхъ | супруговъ сынъ, имѣв | шій отъ роду одинъ | годъ, Городокскаго | Прихода", "… его … | Іосифъ Садовскій | … Настоятель | текущаго года ноября | одинадцатого … | …"],
+   "data": "1911-11-09",
+   "data_aktu": "1911-11-11",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["zmarły", "Feliks", "Perec[?]", "", "1 rok", "włościanin", "Bedrykowce"],
+    ["ojciec", "Mateusz", "Perec[?]", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Perec[?]", "Banas", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko zapisane tylko w formach „Перцова” (margines) i „Перцовъ” (tekst); forma podstawowa niepewna: Perec, Perc lub Pertz. „Изъ Банасовъ”: Banas lub Banaś. Imię ojca „Матвея” oddano jako Mateusz (możliwe też Maciej)."
+  },
+  {
+   "typ": "Z",
+   "nr": "179",
+   "str": [223],
+   "margines": "Мазурова",
+   "kolumny": ["10", "10"],
+   "tekst": ["… одинадцатого … | да ноября … десято | го … | … м. Городкѣ | скончалось отъ скарлатины | дитя по имени Юлія | …", "Крестьянъ Петра и | Маріянны изъ Гоне | вичевъ[?] Мазуровъ | законныхъ супру | говъ дочь имѣвшая | отъ роду десять | лѣтъ Городокскаго | Прихода", "… ея … | Іосифъ Садовскій | … Настоятель | текущаго года ноября | одинадцатого … | …"],
+   "data": "1911-11-10",
+   "data_aktu": "1911-11-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Julia", "Mazur", "", "10 lat", "włościanka", "Gródek"],
+    ["ojciec", "Piotr", "Mazur", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Mazur", "Goniewicz[?]", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne w pierwszej literze (por. wpis 176)."
+  },
+  {
+   "typ": "Z",
+   "nr": "180",
+   "str": [223],
+   "margines": "Чайкова",
+   "kolumny": ["12", "78"],
+   "tekst": ["… одинадцатого … | да ноября … двѣнад- | цатого … | … д. Людвиполѣ[?] | скончалась отъ старости | Юзефа изъ Галковъ[?] Чай | ~~отъ~~кова была пріобщена св. | Таинъ", "Крестьянка вдова имѣв | шая отъ роду семьде | сятъ восемь лѣтъ Го | родокскаго Прихода | оставила сыновей | Власія, Войтѣха, | Тита, и дочерей Ан- | ну, и Елену.", "… ея … | Іосифъ Садовскій | … Настоятель | текущаго года ноября | четырнадцатого … | …"],
+   "data": "1911-11-12",
+   "data_aktu": "1911-11-14",
+   "miejsce": "Ludwipol[?]",
+   "osoby": [
+    ["zmarły", "Józefa", "Czajka", "Galk[?]", "78 lat", "włościanka, wdowa", "Ludwipol[?]"],
+    ["syn", "Błażej", "Czajka", "", "", "", ""],
+    ["syn", "Wojciech", "Czajka", "", "", "", ""],
+    ["syn", "Tytus", "Czajka", "", "", "", ""],
+    ["córka", "Anna", "Czajka", "", "", "", ""],
+    ["córka", "Helena", "Czajka", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie niepewne: „изъ Галковъ” (Gałka, Gałek lub podobne). Nazwa wsi niepewna: Ludwipol lub Ludwikom[?]. Forma „Чайкова” może odpowiadać nazwisku Czajka lub Czajko. Nazwiska dzieci podano za matką; w tekście tylko imiona."
+  }
+ ],
+ "inne": ""
+}

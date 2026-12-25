@@ -1,0 +1,193 @@
+{
+ "strony": [210, 211],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "111",
+   "str": [210],
+   "margines": "Бурликова",
+   "kolumny": ["9", "70"],
+   "tekst": ["… одинадцатого …|… Юля … девято-|го …|… д. Людвиполъ|скончалась отъ старости Еле-|на изъ Смяловскихъ[?] Бур-|~~отъ~~ ликова была пріобщена|св. Таинъ", "Крестьянка имѣвшая|отъ роду семьдесятъ лѣтъ|вдова, оставила дѣтей|Франциска, Григорія|и Анну, Городокскаго|Прихода", "… ея …|Іосифъ Садовскій|… Настоятель|текущаго года Юля|одинадцатого …|…"],
+   "data": "1911-07-09",
+   "data_aktu": "1911-07-11",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["zmarły", "Helena", "Burlikowa", "Smiałowska", "70 lat", "włościanka, wdowa", "Ludwipol"],
+    ["syn", "Franciszek", "Burlikow", "", "", "", ""],
+    ["syn", "Grzegorz", "Burlikow", "", "", "", ""],
+    ["córka", "Anna", "Burlikowa", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie zmarłej odczytane niepewnie (Смяловскихъ). Nazwisko w księdze w formie Бурликова; forma podstawowa może brzmieć Burlik lub Burlikow."
+  },
+  {
+   "typ": "Z",
+   "nr": "112",
+   "str": [210],
+   "margines": "Цѣсельска",
+   "kolumny": ["15", "70"],
+   "tekst": ["… одинадцатого …|… Юля … пятнадца-|того …|… м. Городкѣ|скончалась отъ старости Ека|терина Цѣсельская была|пріобщена св. Таинъ", "Крестьянка вдова имѣв-|ша отъ роду семьдесятъ|лѣтъ, Городокскаго|Прихода", "… ея …|Іосифъ Садовскій|… Настоятель|текущаго года Юля|семнадцатого …|…"],
+   "data": "1911-07-15",
+   "data_aktu": "1911-07-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Katarzyna", "Ciesielska", "", "70 lat", "włościanka, wdowa", "Gródek"]
+   ],
+   "uwagi": "Na marginesie Цѣсельска, w tekście Цѣсельская."
+  },
+  {
+   "typ": "Z",
+   "nr": "113",
+   "str": [210],
+   "margines": "Мостовыхъ[?]",
+   "kolumny": ["15", "6 мѣсяц.[?]"],
+   "tekst": ["… одинадцатого …|… Юля … пятнад-|цатого …|… с. Чарныводахъ|скончалось отъ черной болѣзни|дитя по имени Адольфъ|…", "Крестьянъ Викентія|и Антонины изъ Вру-|блевъ[?] Мостовыхъ[?]|законныхъ супруговъ|сынъ имѣвшій отъ|роду шесть мѣсяцевъ|Городокскаго Прихода", "… его …|Іосифъ Садовскій|… Настоятель|текущаго года Юля|семнадцатого …|…"],
+   "data": "1911-07-15",
+   "data_aktu": "1911-07-17",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["zmarły", "Adolf", "Mostowy", "", "6 miesięcy", "syn Wincentego", ""],
+    ["ojciec", "Wincenty", "Mostowy", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Mostowa", "Wróbel", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko rodziny odczytane niepewnie: Мостовыхъ (Mostowy), możliwe też Мостовскихъ (Mostowski). Nazwisko panieńskie matki niepewne (Врублевъ)."
+  },
+  {
+   "typ": "Z",
+   "nr": "114",
+   "str": [210],
+   "margines": "Гвоздякевичъ",
+   "kolumny": ["15", "85"],
+   "tekst": ["… одинадцатого …|… Юля … пятнад-|цатого …|… м. Купинѣ|скончался отъ старости|Иванъ Гвоздякевичъ, былъ|пріобщенъ св. Таинъ", "Крестьянинъ, оставшей|ся вдовою Анны Гвоздяке-|вичъ мужъ имѣвшій|отъ роду восемдесятъ|пять лѣтъ оставилъ|послѣ себя сыновей Ива-|на, Іосифа, и Викен-|тія, Городокскаго При-|хода", "… его …|Іосифъ Садовскій|… Настоятель|текущаго года Юля|семнадцатого …|… Купин …|…"],
+   "data": "1911-07-15",
+   "data_aktu": "1911-07-17",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Jan", "Gwoździakiewicz", "", "85 lat", "włościanin", "Kupin"],
+    ["żona", "Anna", "Gwoździakiewicz", "", "", "wdowa", ""],
+    ["syn", "Jan", "Gwoździakiewicz", "", "", "", ""],
+    ["syn", "Józef", "Gwoździakiewicz", "", "", "", ""],
+    ["syn", "Wincenty", "Gwoździakiewicz", "", "", "", ""]
+   ],
+   "uwagi": "Pochowany na cmentarzu w Kupinie: w druku nazwa Городок- poprawiona ręcznie na Купин-."
+  },
+  {
+   "typ": "Z",
+   "nr": "115",
+   "str": [210],
+   "margines": "Бильскій",
+   "kolumny": ["20", "43"],
+   "tekst": ["… одинадцатого …|… Юля … двадца-|того …|… м. Городкѣ скоропости-|жно|скончался Николай Ми-|хаиловъ Бильскій|…", "Крестьянинъ остав-|шейся вдовою Маріян-|ны изъ Скотовскихъ[?]|супругъ имѣвшій|отъ роду сорокъ три|года, оставилъ дочерей|Юлію, Елену, и Петро-|ниллу, Городокскаго|Прихода", "… его …|Іосифъ Садовскій|… Настоятель|текущаго года Юля двадцать|второго дня, по свидѣтельству[?]|Г. Пристава, [...] Каме-|нецкаго уѣзда за № 3994[?] ~~дня~~|…"],
+   "data": "1911-07-20",
+   "data_aktu": "1911-07-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Mikołaj", "Bilski", "", "43 lata", "włościanin, syn Michała", "Gródek"],
+    ["żona", "Marianna", "Bilska", "Skotowska", "", "wdowa", ""],
+    ["córka", "Julia", "Bilska", "", "", "", ""],
+    ["córka", "Helena", "Bilska", "", "", "", ""],
+    ["córka", "Petronela", "Bilska", "", "", "", ""]
+   ],
+   "uwagi": "Zmarł nagle; pochowany na podstawie pisma prystawa powiatu kamienieckiego (numer pisma niepewny, dopisek drobnym pismem częściowo nieczytelny). Nazwisko panieńskie żony niepewne (Скотовскихъ). Ostatni wiersz drugiej kolumny ucięty u dołu strony."
+  },
+  {
+   "typ": "Z",
+   "nr": "116",
+   "str": [211],
+   "margines": "Верхбицкихъ[?]",
+   "kolumny": ["22", "1."],
+   "tekst": ["… одинадцатого …|… Юля … двадцать|второго …|… м. Городкѣ|скончалось отъ неизвѣстной бо-|лѣзни дитя по имени Янина|…", "Крестьянъ Викентія и|Маріянны изъ Зембиц-|кихъ[?] Верхбицкихъ[?]|законныхъ супруговъ дочь|имѣвшая отъ роду|одинъ годъ Городокска-|го Прихода", "… ея …|Іосифъ Садовскій|… Настоятель|текущаго года Юля|двадцать четвертаго …|…"],
+   "data": "1911-07-22",
+   "data_aktu": "1911-07-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Janina", "Wierzchbicka", "", "1 rok", "córka Wincentego", "Gródek"],
+    ["ojciec", "Wincenty", "Wierzchbicki", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Wierzchbicka", "Zembicka", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko rodziny odczytane niepewnie: Верхбицкихъ, możliwe też Вержбицкихъ (Wierzbicki). Nazwisko panieńskie matki niepewne (Зембицкихъ)."
+  },
+  {
+   "typ": "Z",
+   "nr": "117",
+   "str": [211],
+   "margines": "Стругсовска[?]",
+   "kolumny": ["25", "74"],
+   "tekst": ["… одинадцатого …|… Юля … двадцать|пятого …|… м. Городкѣ|скончалась отъ старости|Юзефа изъ Крочаковъ[?] Струу-[?]|~~отъ~~ совска была пріобщена|св. Таинъ", "Крестьянка вдова имѣв-|шая отъ роду семдесятъ|четыре года, оставила|дочерей: Елизавету,|Марцелину, Маріян-|ну, и Францишку, Горо-|докскаго Прихода", "… ея …|Іосифъ Садовскій|… Настоятель|текущаго года Юля|двадцать седмаго …|…"],
+   "data": "1911-07-25",
+   "data_aktu": "1911-07-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Józefa", "Strusowska", "Kroczak", "74 lata", "włościanka, wdowa", "Gródek"],
+    ["córka", "Elżbieta", "", "", "", "", ""],
+    ["córka", "Marcelina", "", "", "", "", ""],
+    ["córka", "Marianna", "", "", "", "", ""],
+    ["córka", "Franciszka", "", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zmarłej odczytane niepewnie, zarówno na marginesie, jak i w tekście: końcówka -совска pewna, początek (Стру-, Стругу-) wątpliwy. Nazwisko panieńskie niepewne (Крочаковъ). Nazwisk córek nie podano."
+  },
+  {
+   "typ": "Z",
+   "nr": "118",
+   "str": [211],
+   "margines": "Житловска[?]",
+   "kolumny": ["26", "64."],
+   "tekst": ["… одинадцатого …|… Юля … двадцать|шестого …|… м. Городкѣ|скончалась отъ старости Ека-|терина изъ Піонтковъ[?] Жи-|~~отъ~~ ловская[?] была пріобщена|св. Таинъ", "Крестьянка вдова имѣв-|шая отъ роду шесть-|десятъ четыре года,|оставила дѣтей: Ан-|тона, Доминика, Лео-|нарда, Болеслава, Аде-|лю и Розалію Горо-|докскаго Прихода", "… ея …|Іосифъ Садовскій|… Настоятель|текущаго года Юля|двадцать восьмаго …|…"],
+   "data": "1911-07-26",
+   "data_aktu": "1911-07-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Katarzyna", "Żyłowska", "Piontek", "64 lata", "włościanka, wdowa", "Gródek"],
+    ["syn", "Antoni", "", "", "", "", ""],
+    ["syn", "Dominik", "", "", "", "", ""],
+    ["syn", "Leonard", "", "", "", "", ""],
+    ["syn", "Bolesław", "", "", "", "", ""],
+    ["córka", "Adela", "", "", "", "", ""],
+    ["córka", "Rozalia", "", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zmarłej niepewne: w tekście Жиловская, na marginesie być może Житловска. Nazwisko panieńskie niepewne (Піонтковъ). Nazwisk dzieci nie podano."
+  },
+  {
+   "typ": "Z",
+   "nr": "119",
+   "str": [211],
+   "margines": "Мельникова",
+   "kolumny": ["28", "40"],
+   "tekst": ["… одинадцатого …|… Юля … двадцать|восьмого …|… д. Новоселкѣ|скончалась отъ неизвѣстной бо-|лѣзни Павлина изъ Радюковъ[?]|~~отъ~~ Мельникова была пріоб-|щена св. Таинъ", "Крестьянка оставшагося|вдовымъ Василія Мель-|ника супруга имѣвшая|отъ роду сорокъ лѣтъ|оставила дѣтей Ивана|Евдокію, Маріянну, и|Доминику, Городокска-|го Прихода", "… ея …|Іосифъ Садовскій|… Настоятель|текущаго года Юля|тридцатого …|…"],
+   "data": "1911-07-28",
+   "data_aktu": "1911-07-30",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["zmarły", "Paulina", "Melnik", "Radiuk", "40 lat", "włościanka", "Nowosiółka"],
+    ["mąż", "Bazyli", "Melnik", "", "", "wdowiec", ""],
+    ["syn", "Jan", "Melnik", "", "", "", ""],
+    ["córka", "Eudokia", "Melnik", "", "", "", ""],
+    ["córka", "Marianna", "Melnik", "", "", "", ""],
+    ["córka", "Dominika", "Melnik", "", "", "", ""]
+   ],
+   "uwagi": "Zmarła zapisana jako Мельникова, mąż jako Мельникъ. Nazwisko panieńskie niepewne (Радюковъ)."
+  },
+  {
+   "typ": "Z",
+   "nr": "120",
+   "str": [211],
+   "margines": "Бапасова[?]",
+   "kolumny": ["28", "2 мѣсяц.[?]"],
+   "tekst": ["… одинадцатого …|… Юля … двадцать|восьмого …|… с. Кременной[?]|скончалось отъ черной болѣзни|дитя по имени Елена|…", "Крестьянъ Іосифа и|Анны изъ Мацеди-|новъ[?] Бапасовъ[?] закон-|ныхъ супруговъ дочь|имѣвшая отъ роду|два мѣсяца Горо-|докскаго Прихода", "… ея …|Іосифъ Садовскій|… Настоятель|текущаго года Юля|тридцатого …|…"],
+   "data": "1911-07-28",
+   "data_aktu": "1911-07-30",
+   "miejsce": "Kremienna",
+   "osoby": [
+    ["zmarły", "Helena", "Bapas", "", "2 miesiące", "córka Józefa", "Kremienna"],
+    ["ojciec", "Józef", "Bapas", "", "", "włościanin", ""],
+    ["matka", "Anna", "Bapas", "Macedin", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko rodziny odczytane niepewnie (Бапасовъ); na marginesie częściowo zasłonięte przez otwór lub plamę. Nazwisko panieńskie matki niepewne (Мацединовъ)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [147, 148],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "356",
+   "str": [147, 148],
+   "margines": "Тржевиковъ",
+   "kolumny": ["179.", "", "23 декабря", "26 декабря"],
+   "tekst": ["… одинадцатого …|декабря двадцать шестого …|…|…|… Іосифъ … Іоси|фомъ Садовскимъ Настоятелемъ …|…", "… Кузьминской волости,|Станислава и Агнѣшки изъ Кубиковъ[?]|Тржевиковъ … сынъ|…ійся …|… декабря двадцать третьяго|… Бедриковцахъ|…", "…|… Томашъ Трже|викъ съ Марцелиной Куль|кой[?] женою Франциска"],
+   "data": "1911-12-23",
+   "data_aktu": "1911-12-26",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Józef", "Trzewik", "", "", "", ""],
+    ["ojciec", "Stanisław", "Trzewik", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Agnieszka", "Trzewik", "Kubik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Tomasz", "Trzewik", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Kulka", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Кубиковъ lub Кубиновъ) oraz nazwiska chrzestnej (Кулькой lub Кульной)."
+  },
+  {
+   "typ": "U",
+   "nr": "357",
+   "str": [147, 148],
+   "margines": "Ситаруковъ[?]",
+   "kolumny": ["180", "", "23 декабря", "26 декабря"],
+   "tekst": ["… одинадцатого …|декабря двадцать шестого …|…|…|… Владиславъ … Іоси|фомъ Садовскимъ Настоятелемъ …|…", "… Городокской волости, Людви|ка и Агнѣшки изъ Марвовъ[?] Ситаргу|ковъ[?] … сынъ|…ійся …|… декабря двадцать третьяго|… Людвиполѣ|…", "…|… Николай Марва[?]|съ Варварой Федоровичъ[?]|женою Іосифа"],
+   "data": "1911-12-23",
+   "data_aktu": "1911-12-26",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Władysław", "Sitarguk", "", "", "", ""],
+    ["ojciec", "Ludwik", "Sitarguk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Sitarguk", "Marwa", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Marwa", "", "", "włościanin", ""],
+    ["chrzestna", "Barbara", "Fedorowicz", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka: w tekście Ситаргуковъ, na marginesie raczej Ситаруковъ (Sitarguk lub Sitaruk). Nazwisko panieńskie matki i nazwisko chrzestnego niepewne: Марва lub Мерва. Nazwisko chrzestnej niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "358",
+   "str": [147, 148],
+   "margines": "Овсяковъ[?]",
+   "kolumny": ["181.", "", "20 декабря", "26 декабря"],
+   "tekst": ["… одинадцатого …|декабря двадцать шестого …|…|…|… Станиславъ … Іоси|фомъ Садовскимъ Настоятелемъ …|…", "… Городокской волости, Ивана|и Розаліи изъ Пацановъ[?] Овсяковъ[?]|… сынъ|…ійся …|… декабря двадцатого дня|… м. Городкѣ|…", "…|… Іосифъ Сорко[?]|съ Емиліей Михальской[?]|женою Іосифа"],
+   "data": "1911-12-20",
+   "data_aktu": "1911-12-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Owsiak", "", "", "", ""],
+    ["ojciec", "Jan", "Owsiak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Owsiak", "Pacan", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Sorko", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia", "Michalska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Овсяковъ lub Овсяновъ, Овязковъ), nazwiska panieńskiego matki (Пацановъ lub Пацаковъ) oraz nazwisk chrzestnych (Сорко, Михальской). Słowo «дня» powtórzone: raz ręcznie, raz w druku."
+  },
+  {
+   "typ": "U",
+   "nr": "359",
+   "str": [147, 148],
+   "margines": "Шимонюковъ[?]",
+   "kolumny": ["", "178", "22", "26"],
+   "tekst": ["… одинадцатого …|декабря двадцать шестого …|…|…|… Цецилія … Іоси|фомъ Садовскимъ Настоятелемъ …|…", "… Ярмолинецкой волости|Ивана и Тересы изъ Цихонскихъ[?] Ши|монюковъ[?] … дочь,|…аяся …|… декабря двадцать второго|… м Городкѣ|…", "…|… Антоній Ци|хонскій[?] съ Людвикой|Мервовой[?] женой Николая"],
+   "data": "1911-12-22",
+   "data_aktu": "1911-12-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Cecylia", "Szymoniuk", "", "", "", ""],
+    ["ojciec", "Jan", "Szymoniuk", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Teresa", "Szymoniuk", "Cichońska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Antoni", "Cichoński", "", "", "włościanin", ""],
+    ["chrzestna", "Ludwika", "Merwa", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Шимонюковъ lub Шимоноковъ), nazwiska panieńskiego matki i chrzestnego (Цихонскій lub podobne) oraz nazwiska chrzestnej (Мервовой lub Марвовой; por. Марва we wpisie 357)."
+  },
+  {
+   "typ": "U",
+   "nr": "360",
+   "str": [147, 148],
+   "margines": "Атамановъ",
+   "kolumny": ["182", "", "24 декабря", "27 декабря"],
+   "tekst": ["… одинадцатого …|декабря двадцать седмаго …|…|…|… Іосифъ … Іоси|фомъ Садовскимъ Настоятелемъ …|…", "… Кузьминской волости,|Станислава и Розаліи изъ Мацюровъ Ата|мановъ … сынъ|…ійся …|… декабря двадцать четвертаго|… Новоселкѣ|…", "…|… Антоній Ма|цюра съ Франциской|Черной[?] женой Николая"],
+   "data": "1911-12-24",
+   "data_aktu": "1911-12-27",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Józef", "Ataman", "", "", "", ""],
+    ["ojciec", "Stanisław", "Ataman", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Ataman", "Maciura", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Maciura", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Czerna", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska chrzestnej (Черной lub Горной)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [73, 74],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "171",
+   "str": [73, 74],
+   "margines": "Сивцовъ",
+   "kolumny": ["84", "„", "1 Іюля", "3 Іюля"],
+   "tekst": ["… одинадцатого … | Іюля третьяго … | … Марцеллъ … Іос[?] | Садовскимъ Настоятелемъ …", "… Городокской волости Ста- | нислава и Ольги изъ Зачипыловъ[?] Сив- | цовъ … сынъ | … ійся … | … Іюля первого | … м. Городкѣ | …", "… | Іосифъ Миколаевъ | съ Анастасіею Бу- | ковскою женою | Мартина."],
+   "data": "1911-07-01",
+   "data_aktu": "1911-07-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marceli", "Siwców", "", "", "", ""],
+    ["ojciec", "Stanisław", "Siwców", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Olga", "Siwców", "Zaczypyło", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Mikołajew", "", "", "", ""],
+    ["chrzestna", "Anastazja", "Bukowska", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki odczytane niepewnie (Зачипыловъ). Nazwisko Сивцовъ może odpowiadać formie Siwiec; nazwisko chrzestnego zapisane Миколаевъ."
+  },
+  {
+   "typ": "U",
+   "nr": "172",
+   "str": [73, 74],
+   "margines": "Филиповшевъ[?]",
+   "kolumny": ["", "88", "28 Іюня", "3 Іюля"],
+   "tekst": ["… одинадцатого … | Іюля третьяго … | … Анна … Іосиф[?] | Садовскимъ Настоятелемъ …", "… Городокской волости Па- | вла и Павлины изъ Вивчурковъ[?] Фи- | липовшевъ[?] … дочь | … аяся … | … Іюня двадцать восьмого | … м. Городкѣ | …", "… | Доминикъ Вну- | ковскій съ Анною | Внуковскою женою | Ѳеодора."],
+   "data": "1911-06-28",
+   "data_aktu": "1911-07-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Anna", "Filipowszew", "", "", "", ""],
+    ["ojciec", "Paweł", "Filipowszew", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Paulina", "Filipowszew", "Wiwczurek", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Dominik", "Wnukowski", "", "", "", ""],
+    ["chrzestna", "Anna", "Wnukowska", "", "", "żona Teodora", ""]
+   ],
+   "uwagi": "Odczyt nazwiska dziecka niepewny (Филиповшевъ lub Филиповичевъ); nazwisko panieńskie matki również niepewne (Вивчурковъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "173",
+   "str": [73, 74],
+   "margines": "Ленговъ",
+   "kolumny": ["85", "„", "22 Іюня", "3 Іюля"],
+   "tekst": ["… одинадцатого … | Іюля третьяго … | … Эмиліанъ … Іосиф[?] | Садовскимъ Настоятелемъ …", "… Городокской волости | Ѳомы и Маріанны изъ Жиловскихъ | Ленговъ … сынъ | … ійся … | … Іюня двадцать второго | … м. Городкѣ | …", "… | Францискъ Фай- | ка съ Маріанною | Жиловскою женою | Андрея."],
+   "data": "1911-06-22",
+   "data_aktu": "1911-07-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Emilian", "Lengów", "", "", "", ""],
+    ["ojciec", "Tomasz", "Lengów", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Lengów", "Żyłowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Fajka", "", "", "", ""],
+    ["chrzestna", "Marianna", "Żyłowska", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Nazwisko Ленговъ może być dopełniaczem liczby mnogiej (Lenga / Leng); forma podstawowa niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "174",
+   "str": [73, 74],
+   "margines": "Кошалковъ",
+   "kolumny": ["86", "„", "6 Іюня", "4 Іюля"],
+   "tekst": ["… одинадцатого … | Іюля четвертого … | … Мечиславъ … Іосифо[?] | Садовскимъ Настоятелемъ …", "… Городокской волости | Ивана и Франциски изъ Сивцовъ | Кошалковъ … сынъ | … ійся … | … Іюня шестого | … м. Городкѣ | …", "… | Францискъ Кошал- | ка съ Юліею Сив- | цовою женою Кар- | ла."],
+   "data": "1911-06-06",
+   "data_aktu": "1911-07-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Mieczysław", "Koszałka", "", "", "", ""],
+    ["ojciec", "Jan", "Koszałka", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Koszałka", "Siwców", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Koszałka", "", "", "", ""],
+    ["chrzestna", "Julia", "Siwców", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Nazwisko Сивцовъ może odpowiadać formie Siwiec."
+  },
+  {
+   "typ": "U",
+   "nr": "175",
+   "str": [73, 74],
+   "margines": "Хмѣльницкихъ",
+   "kolumny": ["87", "„", "17 Мая", "9 Іюля"],
+   "tekst": ["… одинадцатого … | Іюля девятого … | … двумя | … ами Феликсъ Дзержиславъ … Іосифомъ | Садовскимъ Настоятелемъ …", "Дворянъ Подольской губерніи | Зинона и Юзефы изъ Бялковскихъ | Хмѣльницкихъ … сынъ | … ійся … | … Мая семнадцатого | … м. Городкѣ | …", "… | Валеріанъ Ды- | бовскій съ Эмиліею | Добруховскою[?] | вдовою."],
+   "data": "1911-05-17",
+   "data_aktu": "1911-07-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Feliks Dzierżysław", "Chmielnicki", "", "", "", ""],
+    ["ojciec", "Zenon", "Chmielnicki", "", "", "szlachcic", "gubernia podolska"],
+    ["matka", "Józefa", "Chmielnicka", "Białkowska", "", "szlachcianka", "gubernia podolska"],
+    ["chrzestny", "Walerian", "Dybowski", "", "", "", ""],
+    ["chrzestna", "Emilia", "Dobruchowska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Dziecko ochrzczone dwoma imionami. Nazwisko chrzestnej odczytane niepewnie (Добруховскою)."
+  }
+ ],
+ "inne": ""
+}

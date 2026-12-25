@@ -1,0 +1,106 @@
+{
+ "strony": [79, 80],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "186",
+   "str": [79, 80],
+   "margines": "Чайковскихъ",
+   "kolumny": ["96", "\"", "9", "17"],
+   "tekst": ["… одинадцатого … | Іюля семнадцатого … | … Казимиръ … Іосифомъ[?] | Садовскимъ Настоятелемъ …", "… Кузьминской волости Ивана | и Вероники изъ Мироввовъ[?] Чайковскихъ | … сынъ | … ійся … | … Іюля девятого | … Бедриковцахъ | …", "… | ~~крестьяне~~ Павелъ Колюда | съ Петрониллою | Марчуковою женою | Іосифа."],
+   "data": "1911-07-09",
+   "data_aktu": "1911-07-17",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Kazimierz", "Czajkowski", "", "", "", ""],
+    ["ojciec", "Jan", "Czajkowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Weronika", "Czajkowska", "Mirowów [?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Paweł", "Koluda", "", "", "", ""],
+    ["chrzestna", "Petronela", "Marczuk", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Мироввовъ, może Мирововъ lub Мироевовъ). Imię księdza (Іосифомъ) częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "187",
+   "str": [79, 80],
+   "margines": "Бѣлскихъ[?]",
+   "kolumny": ["\"", "91.", "9", "17"],
+   "tekst": ["… одинадцатого … | Іюля семнадцатого … | … Адель … Іосифомъ[?] | Садовскимъ Настоятелемъ …", "… Кузьминской волости До- | миника и Анны изъ Белскихъ | Белскихъ … дочь | … аяся … | … Іюля девятого | … Новоселкѣ | …", "… | ~~крестьяне~~ Іосифъ Мацюра | съ Розаліею Радзіюкъ[?] | женою Ѳомы."],
+   "data": "1911-07-09",
+   "data_aktu": "1911-07-17",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Adela", "Bielska", "", "", "", ""],
+    ["ojciec", "Dominik", "Bielski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Bielska", "Bielska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Maciura", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Radziuk [?]", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki takie samo jak nazwisko męża. Druga litera nazwiska na marginesie niepewna (ѣ lub е). Nazwisko chrzestnej niepewne. Imię księdza (Іосифомъ) częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "188",
+   "str": [79, 80],
+   "margines": "Бурликовъ",
+   "kolumny": ["", "92", "14", "17"],
+   "tekst": ["… одинадцатого … | Іюля семнадцатого … | … Домитилла … Іосифомъ[?] | Садовскимъ Настоятелемъ …", "… Городокской волости Григорія | и Агнесы изъ Линковъ Бурликовъ | … дочь | … аяся … | … Іюля четырнадцатого | … д. Людвиполѣ | …", "… | ~~крестьяне~~ Мартинъ Линекъ | съ Анною Ситарчу- | ковою женою Каэта[?] | на."],
+   "data": "1911-07-14",
+   "data_aktu": "1911-07-17",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Domicela", "Burlik", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Burlik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Burlik", "Linek", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Marcin", "Linek", "", "", "", ""],
+    ["chrzestna", "Anna", "Sitarczuk", "", "", "żona Kajetana", ""]
+   ],
+   "uwagi": "Imię dziecka w oryginale: Домитилла (Domitylla). Imię księdza (Іосифомъ) częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "189",
+   "str": [79, 80],
+   "margines": "Лысыхъ",
+   "kolumny": ["97", "\"", "16", "20"],
+   "tekst": ["… одинадцатого … | Іюля двадцатого … | … Владиславъ … Іосифомъ[?] | Садовскимъ Настоятелемъ …", "… Ярмолинецкой волости Си- | мона и Юзефы изъ Рожедицкихъ[?] Лы- | сыхъ … сынъ | … ійся … | … Іюля шестнадцатого | … Жищинцахъ | …", "… | ~~крестьяне~~ Антонъ Рожедиц- | кій[?] съ Эмиліею Глу | ховскою дѣвицею"],
+   "data": "1911-07-16",
+   "data_aktu": "1911-07-20",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Władysław", "Łysy", "", "", "", ""],
+    ["ojciec", "Szymon", "Łysy", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Józefa", "Łysa", "Rożedicka [?]", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Antoni", "Rożedicki [?]", "", "", "", ""],
+    ["chrzestna", "Emilia", "Głuchowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki i nazwisko chrzestnego niepewne (Рожедицкій, może Рожецицкій lub Рожезицкій). Imię księdza (Іосифомъ) częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "190",
+   "str": [79, 80],
+   "margines": "Цѣсельскихъ",
+   "kolumny": ["98", "\"", "20", "21"],
+   "tekst": ["… одинадцатого … | Іюля двадцать первого … | … Іосифъ … Іосифомъ | Садовскимъ Настоятелемъ …", "… Городокской волости | Онуфрія и Мартины изъ Менчинскихъ[?] | Цѣсельскихъ … сынъ | … ійся … | … Іюля двадцатого | … м. Городкѣ | …", "… | ~~крестьяне~~ Францискъ Цѣ- | сельскій съ Екате | риною Буковскою | женою Луки."],
+   "data": "1911-07-20",
+   "data_aktu": "1911-07-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Ciesielski", "", "", "", ""],
+    ["ojciec", "Onufry", "Ciesielski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Martyna", "Ciesielska", "Menczyńska [?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Ciesielski", "", "", "", ""],
+    ["chrzestna", "Katarzyna", "Bukowska", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Nazwisko w oryginale: Цѣсельскій (Cieselski). Nazwisko panieńskie matki niepewne (Менчинскихъ)."
+  }
+ ],
+ "inne": ""
+}

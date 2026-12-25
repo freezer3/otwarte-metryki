@@ -1,0 +1,106 @@
+{
+ "strony": [17, 18],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "31",
+   "str": [17, 18],
+   "margines": "Шиндеровъ",
+   "kolumny": ["31", "16[?]", "", "21", "30"],
+   "tekst": ["… одинадцатого …|Января тридцатого …|…|…|… Станиславъ … Госпор[?]|Садовскимъ Настоятелемъ …|…", "… Кузьминской волости Вар-|ѳоломея и Екатерины изъ Водовскихъ[?]|Шиндеровъ … сынъ|… ійся …|… Января двадцать первого|… Бедриковцахъ|…", "…|Симонъ[?] Шиндера|съ Розаліею Марчукъ|женою Франциска"],
+   "data": "1911-01-21",
+   "data_aktu": "1911-01-30",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Szyndera", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Szyndera", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Katarzyna", "Szyndera", "Wodowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Szymon", "Szyndera", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Marczuk", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Późniejsza adnotacja fioletowym atramentem w kolumnach liczby urodzonych: „Выдано свид.[?] о рожд. II-АВ[?] №348496[?] 13.I.1970 г.”; zasłania numer w kolumnie płci męskiej (16 wynika z kolejności). Pod datami dopisano daty nowego stylu: 3.II i 14.II (30 stycznia st. st. odpowiada 12 lutego). Nazwisko panieńskie matki niepewne (Водовскихъ, możliwe też Бодовскихъ). Imię chrzestnego poprawiane lub pisane po druku, odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "32",
+   "str": [17, 18],
+   "margines": "Шиндеровъ",
+   "kolumny": ["32", "17", "", "29", "30"],
+   "tekst": ["… одинадцатого …|Января тридцатого …|…|…|… Иванъ … Госпор[?]|Садовскимъ Настоятелемъ …|…", "… Кузьминской волости|Матѳея и Агнесы изъ Перцевъ|Шиндеровъ … сынъ|… ійся …|… Января двадцать девятого|… Бедриковцахъ|…", "…|Антоній Перецъ|съ Юліею Трасевичъ[?]|женою Матѳія"],
+   "data": "1911-01-29",
+   "data_aktu": "1911-01-30",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Jan", "Szyndera", "", "", "", ""],
+    ["ojciec", "Mateusz", "Szyndera", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Agnieszka", "Szyndera", "Perec", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Perec", "", "", "", ""],
+    ["chrzestna", "Julia", "Trasewicz", "", "", "żona Macieja", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne (Трасевичъ, możliwe też Тражевикъ lub podobne)."
+  },
+  {
+   "typ": "U",
+   "nr": "33",
+   "str": [17, 18],
+   "margines": "Мостовыхъ",
+   "kolumny": ["33", "18", "", "26", "30"],
+   "tekst": ["… одинадцатого …|Января тридцатого …|…|…|… Адамъ … Госпор[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Викентія и Антонины изъ Врублевъ|Мостовыхъ … сынъ|… ійся …|… Января двадцать шестого|… Чарныводахъ|…", "…|Антоній Мосто-|вый съ Петронил-|лою Задорожною|женою Ѳомы."],
+   "data": "1911-01-26",
+   "data_aktu": "1911-01-30",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Adam", "Mostowy", "", "", "", ""],
+    ["ojciec", "Wincenty", "Mostowy", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Mostowa", "Wróbel", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Mostowy", "", "", "", ""],
+    ["chrzestna", "Petronela", "Zadorożna", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki zapisane jako „изъ Врублевъ” (Wróbel lub Wrubel)."
+  },
+  {
+   "typ": "U",
+   "nr": "34",
+   "str": [17, 18],
+   "margines": "Яцишиныхъ",
+   "kolumny": ["34", "", "16", "25", "30"],
+   "tekst": ["… одинадцатого …|Января тридцатого …|…|…|… Маріанна … Госпор[?]|Садовскимъ Настоятелемъ …|…", "… Ярмолинецкой волости|Михаила и Эввы[?] изъ Бедратыхъ|Яцишиныхъ … дочь|… аяся …|… Января двадцать пятого|… Жищинцахъ|…", "…|Петръ[?] Бедраты[?]|съ Антониною Ксен-|дзыкъ женою Вой-|тѣха."],
+   "data": "1911-01-25",
+   "data_aktu": "1911-01-30",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Marianna", "Jacyszyn", "", "", "", ""],
+    ["ojciec", "Michał", "Jacyszyn", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Ewa", "Jacyszyn", "Bedrata", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Piotr", "Bedraty", "", "", "", ""],
+    ["chrzestna", "Antonina", "Ksendzyk", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Imię chrzestnego pisane po druku, odczyt niepewny. Dziury w papierze w dolnej części wpisu, uszkodzony tylko tekst drukowany."
+  },
+  {
+   "typ": "U",
+   "nr": "35",
+   "str": [17, 18],
+   "margines": "Марчуковъ",
+   "kolumny": ["35", "\"", "17", "28", "30"],
+   "tekst": ["… одинадцатого …|Января тридцатого …|…|…|… Анна … Госпоромъ[?]|Садовскимъ Настоятелемъ …|…", "… Кузьминской волости|Степана и Юліи изъ Перцевъ|Марчуковъ … дочь|… аяся …|… Января двадцать восьмого|… Бедриковцахъ|…", "…|Александръ Со-|кальскій съ Маріан-|ною Шиндера же-|ною Ѳомы."],
+   "data": "1911-01-28",
+   "data_aktu": "1911-01-30",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Anna", "Marczuk", "", "", "", ""],
+    ["ojciec", "Szczepan", "Marczuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Julia", "Marczuk", "Perec", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Aleksander", "Sokalski", "", "", "", ""],
+    ["chrzestna", "Marianna", "Szyndera", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Dziury w papierze, uszkodzony głównie tekst drukowany. Imię księdza (proboszcza Sadowskiego) wpisane ciasno przy zszyciu, odczyt niepewny we wszystkich wpisach na tych stronach."
+  }
+ ],
+ "inne": ""
+}

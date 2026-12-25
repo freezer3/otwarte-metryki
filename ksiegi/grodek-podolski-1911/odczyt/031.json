@@ -1,0 +1,107 @@
+{
+ "strony": [31, 32],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "66",
+   "str": [31, 32],
+   "margines": "Перцевъ",
+   "kolumny": ["", "35", "8", "9"],
+   "tekst": ["… одинадцатого … | Марта девятого … Юлія … Іосиф[?] | Садовскимъ Настоятелемъ …", "… Кузьминской волости | Антона и Агнесы изъ Мрожевиковъ | Перцевъ … дочь | …аяся … | … Марта восьмого | … Бедриковцахъ | …", "… | Францискъ Куль- | па съ Антониною | Перецъ; Станиславъ | Трожевикъ[?] съ Юліею | Березовою."],
+   "data": "1911-03-08",
+   "data_aktu": "1911-03-09",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Julia", "Perec", "", "", "", ""],
+    ["ojciec", "Antoni", "Perec", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Agnieszka", "Perec", "Mrożewik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Franciszek", "Kulpa", "", "", "", ""],
+    ["chrzestna", "Antonina", "Perec", "", "", "", ""],
+    ["asysta", "Stanisław", "Trożewik", "", "", "", ""],
+    ["asysta", "Julia", "Brzoza", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko Stanisława z drugiej pary wygląda na „Трожевикъ”, może to być „Мрожевикъ” (Mrożewik), jak nazwisko panieńskie matki. Nazwisko Julii zapisano „Березовою”; forma podstawowa niepewna (Brzoza, Bereza lub Berezowa)."
+  },
+  {
+   "typ": "U",
+   "nr": "67",
+   "str": [31, 32],
+   "margines": "Врублевъ",
+   "kolumny": ["", "36", "10", "13"],
+   "tekst": ["… одинадцатого … | Марта тринадцатого … Юлія … Іосиф[?] | Садовскимъ Настоятелемъ …", "… Городокской волости | Марка и Антонины изъ Бондарчуковъ | Врублевъ … дочь | …аяся … | … Марта десятого | … Чарныводахъ | …", "… | Антонъ Бычекъ[?] | съ Ѳеклою Гнаповою[?] | женою Станислава"],
+   "data": "1911-03-10",
+   "data_aktu": "1911-03-13",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Julia", "Wróbel", "", "", "", ""],
+    ["ojciec", "Marek", "Wróbel", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Wróbel", "Bondarczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Byczek", "", "", "", ""],
+    ["chrzestna", "Tekla", "Gnap", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk chrzestnych: „Бычекъ” (może „Пычекъ”) i „Гнаповою”. Imię chrzestnego wpisane na przekreślonym druku."
+  },
+  {
+   "typ": "U",
+   "nr": "68",
+   "str": [31, 32],
+   "margines": "Шушваровъ",
+   "kolumny": ["32", "\"", "1", "13"],
+   "tekst": ["… одинадцатого … | Марта тринадцатого … Людовикъ … Іосиф[?] | Садовскимъ Настоятелемъ …", "… Фельштинской волости Ан- | тона и Екатерины изъ Яренчуковъ | Шушваровъ … сынъ | …ійся … | … Марта первого | … м. Городкѣ | …", "… | Иванъ Муравскій | съ Маріанною Загур- | скою женою Василія"],
+   "data": "1911-03-01",
+   "data_aktu": "1911-03-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Ludwik", "Szuszwar", "", "", "", ""],
+    ["ojciec", "Antoni", "Szuszwar", "", "", "włościanin", "gmina Felsztyn"],
+    ["matka", "Katarzyna", "Szuszwar", "Jarenczuk", "", "włościanka", "gmina Felsztyn"],
+    ["chrzestny", "Jan", "Murawski", "", "", "", ""],
+    ["chrzestna", "Marianna", "Zagórska", "", "", "żona Bazylego", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "69",
+   "str": [31, 32],
+   "margines": "Буковскихъ",
+   "kolumny": ["33", "", "13", "14"],
+   "tekst": ["… одинадцатого … | Марта четырнадцатого … Лонгинъ … Іосиф[?] | Садовскимъ Настоятелемъ …", "… Городокской волости | Ѳомы и Маріанны изъ Гульковъ | Буковскихъ … сынъ | …ійся … | … Марта тринадцатого | … м. Городкѣ | …", "… | Людовикъ Снигур- | скій съ Юліею Буков- | скою дѣвицею"],
+   "data": "1911-03-13",
+   "data_aktu": "1911-03-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Longin", "Bukowski", "", "", "", ""],
+    ["ojciec", "Tomasz", "Bukowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Bukowska", "Gulko", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Ludwik", "Snigurski", "", "", "", ""],
+    ["chrzestna", "Julia", "Bukowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki zapisano tylko w dopełniaczu „изъ Гульковъ”; forma podstawowa niepewna (Gulko lub Gulka)."
+  },
+  {
+   "typ": "U",
+   "nr": "70",
+   "str": [31, 32],
+   "margines": "Старжинской | внѣбрачная.",
+   "kolumny": ["", "37", "13", "15"],
+   "tekst": ["… одинадцатого … | Марта пятнадцатого … Адель … Іосиф[?] | Садовскимъ Настоятелемъ …", "…ки Купинской волости | Маріанны изъ Козачинскихъ Ста- | рожинской[?] внѣбрачная[?] дочь | …аяся … | … Марта тринадцатого | … м. Городкѣ | …", "… | Михаилъ Внуков- | скій съ Ѳеклою | Будусевою[?] женою | Варѳоломея"],
+   "data": "1911-03-13",
+   "data_aktu": "1911-03-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Starzyńska", "", "", "", ""],
+    ["matka", "Marianna", "Starzyńska", "Kozaczyńska", "", "włościanka", "gmina Kupiń"],
+    ["chrzestny", "Michał", "Wnukowski", "", "", "", ""],
+    ["chrzestna", "Tekla", "Buduś", "", "", "żona Bartłomieja", ""]
+   ],
+   "uwagi": "Dziecko nieślubne (dopisek na marginesie „внѣбрачная”); ojca nie podano. Nazwisko na marginesie „Старжинской”, w kolumnie rodziców wygląda na „Старожинской”. Słowo „внѣбрачная” w kolumnie rodziców wpisane na przekreślonym druku, słabo czytelne. Nazwisko chrzestnej („Будусевою”) niepewne."
+  }
+ ],
+ "inne": ""
+}

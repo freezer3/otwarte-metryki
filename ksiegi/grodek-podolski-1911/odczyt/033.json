@@ -1,0 +1,106 @@
+{
+ "strony": [33, 34],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "71",
+   "str": [33, 34],
+   "margines": "Карчмаржовъ",
+   "kolumny": ["34", "", "14", "16"],
+   "tekst": ["… одинадцатого … | Марта шестнадцатого … | … Антоній … Іосифомъ[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Іосифа | и Наталіи изъ Цисельскихъ Карч- | маржовъ … сынъ | …ійся … | … Марта четырнадцатого | … м. Городкѣ | …", "… | Павелъ Смяловскій[?] | съ Анною Ляховецкою | женою Лаврентія"],
+   "data": "1911-03-14",
+   "data_aktu": "1911-03-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Karczmarz", "", "", "", ""],
+    ["ojciec", "Józef", "Karczmarz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Natalia", "Karczmarz", "Cisielska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Paweł", "Smiałowski", "", "", "", ""],
+    ["chrzestna", "Anna", "Lachowiecka", "", "", "żona Wawrzyńca", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne: Смяловскій lub Смиловскій. Imię księdza częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "72",
+   "str": [33, 34],
+   "margines": "Улашкевичевъ",
+   "kolumny": ["35", "", "3", "19"],
+   "tekst": ["… одинадцатого … | Марта девятнадцатого … | … Брониславъ … Іосифомъ[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | Петра и Маріанны изъ Квасневскихъ | Улашкевичевъ … сынъ | …ійся … | … Марта третьяго | … м. Городкѣ | …", "… | Андрей Пшонка[?] | съ Анною Годымо-[?] | вою вдовою."],
+   "data": "1911-03-03",
+   "data_aktu": "1911-03-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Ułaszkiewicz", "", "", "", ""],
+    ["ojciec", "Piotr", "Ułaszkiewicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Ułaszkiewicz", "Kwaśniewska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Andrzej", "Pszonka", "", "", "", ""],
+    ["chrzestna", "Anna", "Godym", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwiska chrzestnych niepewne: Пшонка (może Піонка), Годымовою. Imię księdza częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "73",
+   "str": [33, 34],
+   "margines": "Опольскихъ",
+   "kolumny": ["36", "", "7", "19"],
+   "tekst": ["… одинадцатого … | Марта девятнадцатого … | … Іосифъ … Іосифомъ[?] | Садовскимъ Настоятелемъ … | …", "… Кузьминской волости | Антона и Маріанны изъ Корженіовскихъ | Опольскихъ … сынъ | …ійся … | … Марта седмого | … Кременной | …", "… | Антоній Мушин-[?] | скій съ Домитиллою | Грацкою[?] женою | Ивана"],
+   "data": "1911-03-07",
+   "data_aktu": "1911-03-19",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Józef", "Opolski", "", "", "", ""],
+    ["ojciec", "Antoni", "Opolski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Opolska", "Korzeniowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Muszyński", "", "", "", ""],
+    ["chrzestna", "Domicela", "Gracka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne: Грацкою lub Троцкою; jej imię w zapisie: Домитилла (Domitylla). Nazwisko chrzestnego Мушинскій niepewne. Imię księdza częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "74",
+   "str": [33, 34],
+   "margines": "Федощуковъ",
+   "kolumny": ["", "38", "17", "20"],
+   "tekst": ["… одинадцатого … | Марта двадцатого … | … Гертруда … Іосифомъ[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | Франциска и Юліи изъ Крочаковъ | Федощуковъ … дочь | …аяся … | … Марта семнадцатого | … м. Городкѣ | …", "… | Викентій Крочакъ | съ Анною Чирскою[?] | дѣвицею."],
+   "data": "1911-03-17",
+   "data_aktu": "1911-03-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Gertruda", "Fedoszczuk", "", "", "", ""],
+    ["ojciec", "Franciszek", "Fedoszczuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Fedoszczuk", "Kroczak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Kroczak", "", "", "", ""],
+    ["chrzestna", "Anna", "Czyrska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne: Чирскою lub Гирскою. Imię księdza częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "75",
+   "str": [33, 34],
+   "margines": "Цѣсельскихъ[?]",
+   "kolumny": ["37", "", "19", "20"],
+   "tekst": ["… одинадцатого … | Марта двадцатого … | … Францискъ … Іосифомъ[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | Ивана и Екатерины изъ Коковскихъ[?] | Цесельскихъ … сынъ | …ійся … | … Марта девятнадцатого | … Городкѣ | …", "… | Іосифъ[?] Цисельскій | съ Антониною Мель- | никовою женою | Димитрія"],
+   "data": "1911-03-19",
+   "data_aktu": "1911-03-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Ciesielski", "", "", "", ""],
+    ["ojciec", "Jan", "Ciesielski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Ciesielska", "Kokowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Cisielski", "", "", "", ""],
+    ["chrzestna", "Antonina", "Melnik", "", "", "żona Dymitra", ""]
+   ],
+   "uwagi": "Nazwisko w różnej pisowni: margines Цѣсельскихъ (druga litera niepewna), rodzice Цесельскихъ, chrzestny Цисельскій. Nazwisko panieńskie matki niepewne: Коковскихъ. Imię chrzestnego niepewne, napisane na druku. Imię księdza częściowo ukryte w zszyciu."
+  }
+ ],
+ "inne": ""
+}

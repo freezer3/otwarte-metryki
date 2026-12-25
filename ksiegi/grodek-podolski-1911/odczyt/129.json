@@ -1,0 +1,105 @@
+{
+ "strony": [129, 130],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "311",
+   "str": [129, 130],
+   "margines": "Птюнковъ",
+   "kolumny": ["", "155", "23 октяб.", "6 ноябр."],
+   "tekst": ["… одинадцатого …|ноября шестого …|… Констанція … Іо[?]|фомъ Садовскимъ Настоятелемъ …", "… Городокской волости, Ан|дрея и Вероники изъ Квасніовскихъ Птюн|ковъ … сынъ|…ійся …|… октября двадцать третьяго|… м. Городкѣ|…", "…|… Антонъ Па|цанъ[?] съ Вероникой Птюн|ковой дѣвицей"],
+   "data": "1911-10-23",
+   "data_aktu": "1911-11-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Konstancja", "Ptiunków", "", "", "", ""],
+    ["ojciec", "Andrzej", "Ptiunków", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Weronika", "Ptiunków", "Kwaśniowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Pacan", "", "", "włościanin", ""],
+    ["chrzestna", "Weronika", "Ptiunków", "", "", "panna", ""]
+   ],
+   "uwagi": "Sprzeczność w księdze: imię Констанція i numer w rubryce żeńskiej (155), lecz w kolumnie rodziców zapisano „сынъ” i „родившійся”. Nazwisko Птюнковъ może odpowiadać formie Ptiunek lub Ptiunka. Odczyt nazwiska chrzestnego (Пацанъ) niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "312",
+   "str": [129, 130],
+   "margines": "Рудницкихъ",
+   "kolumny": ["157.", "", "3 ноября", "6 ноября"],
+   "tekst": ["… одинадцатого …|ноября шестого …|… Иванъ … Іос[?]|фомъ Садовскимъ Настоятелемъ …", "… Городокской волости, До|миника и Юзефы изъ Рудницкихъ Ру|дницкихъ … сынъ,|…ійся …|… ноября третьяго|… м. Городкѣ|…", "…|… Францискъ Ру|дницкій съ Франциской|Свитатой[?] женой Мар|целя"],
+   "data": "1911-11-03",
+   "data_aktu": "1911-11-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Rudnicki", "", "", "", ""],
+    ["ojciec", "Dominik", "Rudnicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Rudnicka", "Rudnicka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Rudnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Świtata", "", "", "żona Marcela", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Свитатой) odczytane niepewnie, możliwe też Свитской lub podobne."
+  },
+  {
+   "typ": "U",
+   "nr": "313",
+   "str": [129, 130],
+   "margines": "Кузиновой",
+   "kolumny": ["", "156", "9 ноября", "12 ноября"],
+   "tekst": ["… одинадцатого …|ноября двѣнадцатого …|… Аделя … Іос[?]|фомъ Садовскимъ Настоятелемъ …", "…ки Купинской волости, Ан|тонины Антоновной Кузино|вой ~~…~~ дочь,|…аяся …|… ноября девятого|… м. Городкѣ|…", "…|… Петръ Яры|шевскій[?] съ Петронелей|Русецкой женою Нико|лая."],
+   "data": "1911-11-09",
+   "data_aktu": "1911-11-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Kuzin", "", "", "", ""],
+    ["matka", "Antonina", "Kuzin", "", "", "włościanka, córka Antoniego", "gmina Kupin"],
+    ["chrzestny", "Piotr", "Jaryszewski", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Rusecka", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Dziecko nieślubne: ojca nie podano, druk „законныхъ супруговъ” skreślony. Nazwisko matki zapisane w formie Кузиновой, podstawa może brzmieć Kuzin lub Kuzinow. Odczyt nazwiska chrzestnego (Ярышевскій) niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "314",
+   "str": [129, 130],
+   "margines": "Зембицкихъ",
+   "kolumny": ["", "157", "8 ноября", "13 ноября"],
+   "tekst": ["… одинадцатого …|ноября тринадцатого …|… Теофиля … Іоса[?]|фомъ Садовскимъ Настоятелемъ …", "… Городокской волости Петра|и Екатерины изъ Загурскихъ Зембиц|кихъ … дочь,|…аяся …|… ноября восьмого|… м. Городкѣ|…", "…|… Викентій|Вержбицкій съ Юліей|Сокальской женою Мар|целія."],
+   "data": "1911-11-08",
+   "data_aktu": "1911-11-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teofila", "Zembicka", "", "", "", ""],
+    ["ojciec", "Piotr", "Zembicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Zembicka", "Zagórska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Wierzbicki", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Sokalska", "", "", "żona Marcelego", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "315",
+   "str": [129, 130],
+   "margines": "Поплавскихъ",
+   "kolumny": ["", "158", "8 ноября", "13 ноября"],
+   "tekst": ["… одинадцатого …|ноября тринадцатого …|… Вероника … Іоса[?]|фомъ Садовскимъ Настоятелемъ …", "… Куявской[?] волости, Але|ксандра и Ельжбеты изъ Рачковъ По|плавскихъ … дочь,|…аяся …|… ноября восьмого|… с. Кременной|…", "…|… Казимиръ|Огородникъ съ Юзефой|Шаварской[?] женою То|маша"],
+   "data": "1911-11-08",
+   "data_aktu": "1911-11-13",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Weronika", "Popławska", "", "", "", ""],
+    ["ojciec", "Aleksander", "Popławski", "", "", "włościanin", "gmina Kujawy"],
+    ["matka", "Elżbieta", "Popławska", "Raczek", "", "włościanka", "gmina Kujawy"],
+    ["chrzestny", "Kazimierz", "Ogrodnik", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Szawarska", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki zapisane jako „изъ Рачковъ”, podstawa może brzmieć Raczek lub Raczko. Nazwisko chrzestnego w oryginale Огородникъ. Niepewny odczyt nazwiska chrzestnej (Шаварской) i nazwy gminy (Куявской)."
+  }
+ ],
+ "inne": ""
+}

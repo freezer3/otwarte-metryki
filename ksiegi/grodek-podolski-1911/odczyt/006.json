@@ -1,0 +1,106 @@
+{
+ "strony": [6],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "",
+   "str": [6],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["… Купинской волости Іосифа | [...] Маріанны изъ Цисаровъ Прозор- | скихъ … | …аяся тысяча девятьсотъ десятого ~~…~~ | … Декабря двадцать третьяго | … Завадыньцахъ | …", "… | Яковъ Мазуръ | съ Маріанною За- | рычною женою | Григорія.", ""],
+   "data": "1910-12-23",
+   "data_aktu": "",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "", "Prozorska", "", "", "", ""],
+    ["ojciec", "Józef", "Prozorski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Marianna", "Prozorska", "Cisar", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Jakub", "Mazur", "", "", "", ""],
+    ["chrzestna", "Marianna", "Zaryczna", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Tylko prawa strona wpisu; numer, imię dziecka i data chrztu są na lewej stronie, której nie dostarczono. Płeć żeńska według końcówki „-аяся”; słowa „дочь” brak. Początki wierszy zasłonięte przy grzbiecie."
+  },
+  {
+   "typ": "U",
+   "nr": "",
+   "str": [6],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["… Купинской волости Каспра | [...] Анны изъ Гранатовъ Антончу- | ковъ … сынъ | …ійся тысяча девятьсотъ десятого ~~…~~ | … Декабря тридцатого | … м. Купинѣ | …", "… | Іосифъ Мазуръ | съ Эмиліею Антон- | чуковою женою | Іосифа", ""],
+   "data": "1910-12-30",
+   "data_aktu": "",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "", "Antończuk", "", "", "", ""],
+    ["ojciec", "Kasper", "Antończuk", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Anna", "Antończuk", "Granat", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Józef", "Mazur", "", "", "", ""],
+    ["chrzestna", "Emilia", "Antończuk", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Tylko prawa strona wpisu; numer, imię dziecka (syn) i data chrztu są na lewej stronie, której nie dostarczono. Początki wierszy zasłonięte przy grzbiecie."
+  },
+  {
+   "typ": "U",
+   "nr": "",
+   "str": [6],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["… Ярмолинецкой волости | [...]ана и Розаліи изъ Перхоловыхъ[?] | [...]шинскихъ[?] … сынъ | …ійся тысяча девятьсотъ десятого ~~…~~ | … Декабря двадцать восьмого | … Олексинцѣ Подлѣсномъ | …", "… Ѳома Зелин- | скій съ Анною | Тржещинскою[?] женою | Ивана", ""],
+   "data": "1910-12-28",
+   "data_aktu": "",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "", "", "", "", "", ""],
+    ["ojciec", "", "", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Rozalia", "", "Perchoł", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Tomasz", "Zieliński", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Trzeszczyńska", "", "", "włościanka, żona Jana", ""]
+   ],
+   "uwagi": "Tylko prawa strona wpisu; numer, imię dziecka (syn) i data chrztu są na lewej stronie, której nie dostarczono; na widocznym skrawku lewej strony przy tym wierszu czytelne imię „Феликсъ” (Feliks). Początek nazwiska rodziców zasłonięty przy grzbiecie, widać tylko „-шинскихъ” (może „-щинскихъ”); z imienia ojca widać tylko „-ана” (może Ивана, Jan). Nazwisko panieńskie matki (Перхоловыхъ) i nazwisko chrzestnej (może też Trzcińska lub Trzecińska) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "",
+   "str": [6],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["… Городокской волости | [...]мы и Анны изъ Гульковъ Шка- | [...]оновъ … дочь | …аяся тысяча девятьсотъ десятого ~~…~~ | … Декабря двадцать седмого | … м. Городкѣ | …", "… | Станиславъ Гуль- | ка съ Магдалиною | Кваснёвскою[?] женою | Станислава", ""],
+   "data": "1910-12-27",
+   "data_aktu": "",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "", "Szka[...]on", "", "", "", ""],
+    ["ojciec", "", "Szka[...]on", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Szka[...]on", "Gulka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Gulka", "", "", "", ""],
+    ["chrzestna", "Magdalena", "Kwaśniewska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Tylko prawa strona wpisu; numer, imię dziecka (córka) i data chrztu są na lewej stronie, której nie dostarczono; na widocznym skrawku lewej strony przy tym wierszu czytelne imię „Маріанна” (Marianna). Środek nazwiska rodziców zasłonięty przy grzbiecie: „Шка-|[...]оновъ”; z imienia ojca widać tylko „-мы” (może Ѳомы, Tomasz). Nazwisko chrzestnej odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "",
+   "str": [6],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["[...]ворянъ Каменецкаго уѣзда По- | [...]ьской губерніи Виктора и Ели- | [...]веты изъ Гродзкихъ Гродз- | [...]ихъ … дочь | …аяся тысяча девятьсотъ одинадца- | [...]го … Января первого | … Тростанцѣ | …", "… | Феликсъ Грдов-[?] | скій съ Софіею Ку- | лишъ[?] дѣвицею.", ""],
+   "data": "1911-01-01",
+   "data_aktu": "",
+   "miejsce": "Trościaniec",
+   "osoby": [
+    ["dziecko", "", "Grodzka", "", "", "", ""],
+    ["ojciec", "Wiktor", "Grodzki", "", "", "szlachcic", "powiat kamieniecki, gubernia podolska"],
+    ["matka", "Elżbieta", "Grodzka", "Grodzka", "", "szlachcianka", "powiat kamieniecki, gubernia podolska"],
+    ["chrzestny", "Feliks", "Gr[...]dowski", "", "", "", ""],
+    ["chrzestna", "Zofia", "Kulisz", "", "", "panna", ""]
+   ],
+   "uwagi": "Tylko prawa strona wpisu; numer, imię dziecka (córka) i data chrztu są na lewej stronie, której nie dostarczono. Początki wierszy zasłonięte przy grzbiecie. Nazwisko panieńskie matki takie samo jak nazwisko ojca (Гродзкихъ). Nazwisko chrzestnego niepewne: zapis wygląda na „Грдовскій” (może Gradowski lub Grodowski); nazwisko chrzestnej (Кулишъ) także niepewne."
+  }
+ ],
+ "inne": ""
+}

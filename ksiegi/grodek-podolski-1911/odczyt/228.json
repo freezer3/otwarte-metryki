@@ -1,0 +1,186 @@
+{
+ "strony": [228, 229],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "201",
+   "str": [228],
+   "margines": "Мацышинъ[?]",
+   "kolumny": ["1", "4."],
+   "tekst": ["…одинадцатого…|да декабря … перваго|…|… м. Городкѣ|скончалось отъ дефтерита|дитя по имени Камилія|…", "Крестьянъ Фельштин-|ской волости Кароля и|Екатерины изъ Шафран[?]|скихъ Мацышиныхъ[?]|законныхъ супруговъ|дочь жившая отъ ро-|ду четыре года Го-|родокскаго Прихода", "… ея …|Іосифъ Садовскій|… Настоятель|текущаго года декабря|второго …|…"],
+   "data": "1911-12-01",
+   "data_aktu": "1911-12-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Kamila", "Macyszyn", "", "4 lata", "włościanka", "Gródek"],
+    ["ojciec", "Karol", "Macyszyn", "", "", "włościanin", "gmina Felsztyn"],
+    ["matka", "Katarzyna", "Macyszyn", "Szafrańska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko Macyszyn (Мацышинъ) i nazwisko panieńskie matki (Шафранскихъ) – odczyt niepewny. Numer na marginesie słabo czytelny, 201 według kolejności wpisów."
+  },
+  {
+   "typ": "Z",
+   "nr": "202",
+   "str": [228],
+   "margines": "Врублевскій",
+   "kolumny": ["2", "76"],
+   "tekst": ["…одинадцатого…|да декабря … второго|…|… селѣ Людвиполѣ|скончался отъ старости|Иванъ Врублевскій былъ|пріобщенъ св. Таинъ", "Крестьянинъ Городок-|ской волости, жив-|шій отъ роду семдесятъ|шесть лѣтъ оставилъ|жену Теклю изъ Бурли-[?]|ковъ[?] сына Войцѣха|и дочь Маріянну, Горо-|докскаго Прихода", "… его …|Іосифъ Садовскій|… Настоятель|текущаго года дека-|бря третьяго …|…"],
+   "data": "1911-12-02",
+   "data_aktu": "1911-12-03",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["zmarły", "Jan", "Wróblewski", "", "76 lat", "włościanin", "Ludwipol"],
+    ["żona", "Tekla", "Wróblewska", "Burlik", "", "", ""],
+    ["syn", "Wojciech", "Wróblewski", "", "", "", ""],
+    ["córka", "Marianna", "Wróblewska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie żony niepewne: Бурликовъ lub Бурлиновъ."
+  },
+  {
+   "typ": "Z",
+   "nr": "203",
+   "str": [228],
+   "margines": "Марчукова",
+   "kolumny": ["3", "4."],
+   "tekst": ["…одинадцатого…|да декабря … третья-|го …|… селѣ Бедриковцахъ|скончалось отъ неизвѣстной|болѣзни дитя по имени|~~отъ~~ Емилія", "Крестьянъ Кузьминской|волости Щепана и|Юліи изъ Перцовъ[?]|Марчуковъ закон|ныхъ супруговъ дочь|жившая отъ роду|четыре года Городок|скаго Прихода", "… ея …|Іосифъ Садовскій|… Настоятель|текущаго года декабря|третьяго …|…"],
+   "data": "1911-12-03",
+   "data_aktu": "1911-12-03",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["zmarły", "Emilia", "Marczuk", "", "4 lata", "włościanka", "Bedrykowce"],
+    ["ojciec", "Szczepan", "Marczuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Julia", "Marczuk", "Perc", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Перцовъ) niepewne. Dzień pogrzebu zapisany ten sam co dzień śmierci. Ci sami rodzice i to samo imię dziecka we wpisie 209 (wiek 14 lat)."
+  },
+  {
+   "typ": "Z",
+   "nr": "204",
+   "str": [228],
+   "margines": "Гавришковая[?]",
+   "kolumny": ["3", "60"],
+   "tekst": ["…одинадцатого…|да декабря … третья-|го …|… селѣ Олексинцѣ Подлѣсномъ[?]|скончалась отъ старости Ан|на изъ Процеровскихъ[?] Гаври|~~отъ~~шковая[?] была пріобщена|св. Таинъ", "Крестьянка Ярмоли-|нецкой волости вдова|жившая отъ роду|шестьдесятъ лѣтъ|оставила сына|Стефана", "… ея …|Іосифъ Садовскій|… Настоятель|текущаго года декабря|четвертаго …|…"],
+   "data": "1911-12-03",
+   "data_aktu": "1911-12-04",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["zmarły", "Anna", "Gawryszkowa", "Procerowska", "60 lat", "włościanka, wdowa", "Oleksiniec Podleśny"],
+    ["syn", "Stefan", "Gawryszkowy", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zmarłej (Гавришковая, może Гавриликовая) i panieńskie (Процеровскихъ, może Проскуровскихъ) – odczyt niepewny. Forma -овая może być żeńską formą nazwiska Gawryszko/Gawryszek; nazwisko syna wyprowadzone z nazwiska matki, w tekście niepodane."
+  },
+  {
+   "typ": "Z",
+   "nr": "205",
+   "str": [228],
+   "margines": "Гасицкая[?]",
+   "kolumny": ["4.", "45"],
+   "tekst": ["…одинадцатого…|да декабря … четвер|таго …|… с. Завадынцахъ|скончалась отъ порока серд-|ца Маріянна изъ Шаравар-[?]|скихъ Гасицкая[?], была прі-|общена св. Таинъ", "Крестьянка Купин-|ской волости жив-|шая отъ роду сорокъ|пять лѣтъ остави|ла мужа Томаша|и дочь Терезу, Горо|докскаго Прихода", "… ея …|Іосифъ Садовскій|… Настоятель|текущаго года де[...]бря|пятого …|… Купин…"],
+   "data": "1911-12-04",
+   "data_aktu": "1911-12-05",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["zmarły", "Marianna", "Gasicka", "Szarawarska", "45 lat", "włościanka", "Zawadyńce"],
+    ["mąż", "Tomasz", "Gasicki", "", "", "", ""],
+    ["córka", "Teresa", "Gasicka", "", "", "", ""]
+   ],
+   "uwagi": "Pochowana na cmentarzu w Kupinie (nazwa wpisana na druku „Городокскомъ”). Nazwiska Гасицкая i Шараварскихъ – odczyt niepewny. Ubytek (dziurka) w kolumnie pogrzebu."
+  },
+  {
+   "typ": "Z",
+   "nr": "206",
+   "str": [229],
+   "margines": "Бордеровая[?]",
+   "kolumny": ["9.", "74."],
+   "tekst": ["…одинадцатого…|да декабря … девятого|…|… селѣ Олексинцѣ Подлѣсномъ|скончалась отъ старости Юзе|фа изъ Бачинскихъ Борде|~~отъ~~ровая[?], была пріобщена св.|Таинъ", "Крестьянка Фельш-|тинской волости, жив|шая отъ роду семде-|сятъ четыре года оста|вила мужа Карла сы-|на Густина[?], дочерей|Елену, Анну, и Тере-|зу, Городокскаго Прихода", "… ея …|Францишекъ[?] Топольницкій[?]|… Викарій|текущаго года декабря|десятого …|…"],
+   "data": "1911-12-09",
+   "data_aktu": "1911-12-10",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["zmarły", "Józefa", "Borderowa", "Baczyńska", "74 lata", "włościanka", "Oleksiniec Podleśny"],
+    ["mąż", "Karol", "Border", "", "", "", ""],
+    ["syn", "Justyn", "Border", "", "", "", ""],
+    ["córka", "Helena", "Border", "", "", "", ""],
+    ["córka", "Anna", "Border", "", "", "", ""],
+    ["córka", "Teresa", "Border", "", "", "", ""],
+    ["ksiądz", "Franciszek", "Topolnicki", "", "", "wikariusz", "Gródek"]
+   ],
+   "uwagi": "Nazwisko zmarłej niepewne: Бордеровая lub Бордефовая. Imię syna niepewne: Густина (Augustyn) lub Юстина (Justyn). Nazwisko wikariusza niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "207",
+   "str": [229],
+   "margines": "Жыловскій[?]",
+   "kolumny": ["11", "4."],
+   "tekst": ["…одинадцатого…|да декабря … одинадца-|того …|… м. Городкѣ|скончалось отъ неизвѣстной бо-|лѣзни дитя по имени Іо-|~~отъ~~ сифъ", "Крестьянъ Городокской|волости Вавжентія[?] и|Агнешки[?] изъ Пеньков-[?]|скихъ Жыловскихъ[?] за|конныхъ супруговъ сынъ,|жившій отъ роду че-|тыре года Городокска|го Прихода", "… его …|Іосифъ Садовскій|… Настоятель|текущаго года декабря|двѣнадцатого …|…"],
+   "data": "1911-12-11",
+   "data_aktu": "1911-12-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Józef", "Żyłowski", "", "4 lata", "włościanin", "Gródek"],
+    ["ojciec", "Wawrzyniec", "Żyłowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Żyłowska", "Pieńkowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Numer częściowo zasłonięty, 207 według kolejności. Nazwisko niepewne: Жыловскихъ lub Жытовскихъ (Kiłowski niewykluczone); niepewne także nazwisko panieńskie matki (Пеньковскихъ lub Пиньковскихъ) oraz imiona rodziców."
+  },
+  {
+   "typ": "Z",
+   "nr": "208",
+   "str": [229],
+   "margines": "Биндеровичова[?]",
+   "kolumny": ["14", "1"],
+   "tekst": ["…одинадцатого…|да декабря … четырнад-|цатого …|… селѣ Жищинцахъ|скончалось дитя по имени|Вероника|…", "Крестьянъ Ярмолинец-|кой волости Винцен-|таго и Анны изъ Ман-[?]|чуровъ[?] ~~Бид~~[?] Бинде|ровичовъ[?] законныхъ|супруговъ дочь жив-|шая отъ роду одинъ|годъ Городокскаго При|хода", "… ея …|Іосифъ Садовскій|… Настоятель|текущаго года декабря|пятнадцатого …|…"],
+   "data": "1911-12-14",
+   "data_aktu": "1911-12-15",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Weronika", "Binderowicz", "", "1 rok", "włościanka", "Żyszczyńce"],
+    ["ojciec", "Wincenty", "Binderowicz", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Anna", "Binderowicz", "Manczur", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko Binderowicz i nazwisko panieńskie matki (Манчуровъ, może Мончуровъ) – odczyt niepewny. Przyczyny śmierci nie podano."
+  },
+  {
+   "typ": "Z",
+   "nr": "209",
+   "str": [229],
+   "margines": "Марчукова",
+   "kolumny": ["14", "14."],
+   "tekst": ["…одинадцатого…|да декабря … четыр-|надцатого …|… с. Бедриковцахъ|скончалось отъ тифа ди-|тя по имени Емилія бы-|ла пріобщена св. Таинъ", "Крестьянъ Кузьмин-|ской волости Щепана|и Юліи изъ Перцовъ[?]|Марчуковъ закон-|ныхъ супруговъ дочь|жившая отъ роду|четырнадцать лѣтъ", "… ея …|Іосифъ Садовскій|… Настоятель|текущаго года декабря|пятнадцатого …|…"],
+   "data": "1911-12-14",
+   "data_aktu": "1911-12-15",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["zmarły", "Emilia", "Marczuk", "", "14 lat", "włościanka", "Bedrykowce"],
+    ["ojciec", "Szczepan", "Marczuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Julia", "Marczuk", "Perc", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Перцовъ) niepewne. Ci sami rodzice i to samo imię dziecka we wpisie 203 (wiek 4 lata); tak w księdze."
+  },
+  {
+   "typ": "Z",
+   "nr": "210",
+   "str": [229],
+   "margines": "Снигурскій[?]",
+   "kolumny": ["16", "85"],
+   "tekst": ["…одинадцатого…|да декабря … шестнад-|цатого …|… м. Городкѣ|скончался отъ старости|Иванъ Снигурскій[?] былъ|пріобщенъ св. Таинъ", "Крестьянинъ Городок-|ской волости, жив-|шій отъ роду восемде-|сятъ пять лѣтъ вдовъ|по Евѣ изъ Личняров-[?]|скихъ оставилъ сы-|новей Луку, и Іосифа|Городокскаго Прихода", "… его …|Іосифъ Садовскій|… Настоятель|текущаго года декабря|семнадцатого …|…"],
+   "data": "1911-12-16",
+   "data_aktu": "1911-12-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Jan", "Śnigurski", "", "85 lat", "włościanin, wdowiec", "Gródek"],
+    ["żona", "Ewa", "Śnigurska", "Liczniarowska", "", "zmarła wcześniej", ""],
+    ["syn", "Łukasz", "Śnigurski", "", "", "", ""],
+    ["syn", "Józef", "Śnigurski", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zmarłego (Снигурскій) i nazwisko panieńskie żony (Личняровскихъ) – odczyt niepewny."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,108 @@
+{
+ "strony": [105, 106],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "251",
+   "str": [105, 106],
+   "margines": "Милецкихъ",
+   "kolumny": ["126", "", "15", "18"],
+   "tekst": ["… одинадцатого …|Сентября восемнадцатого …|…|…|… Владиславъ … Іосиф[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости Ан-|тона и Викторіи изъ Мичняровскихъ[?]|Милецкихъ … сынъ|… ійся …|… Сентября пятнадцатого|… д. Людвиполѣ|…", "…|~~…~~ Людовикъ Сатар-|чукъ съ Розаліею|Копыцяковою[?] же-|ною Іосифа."],
+   "data": "1911-09-15",
+   "data_aktu": "1911-09-18",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Władysław", "Milecki", "", "", "", ""],
+    ["ojciec", "Antoni", "Milecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Wiktoria", "Milecka", "Miczniarowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Ludwik", "Satarczuk", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Kopyciak", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Мичняровскихъ) i nazwiska chrzestnej (Копыцяковою)."
+  },
+  {
+   "typ": "U",
+   "nr": "252",
+   "str": [105, 106],
+   "margines": "Сцелещинскихъ[?]",
+   "kolumny": ["127", "", "11", "18"],
+   "tekst": ["… одинадцатого …|Сентября восемнадцатого …|…|…|… Петръ … Іосиф[?]|Садовскимъ Настоятелемъ …|…", "… Ярмолинецкой волости|Станислава и Магдалины изъ Попелевъ[?]|Сцелещинскихъ[?] … сынъ|… ійся …|… Сентября одинадцатого|… Олексинцѣ Подлѣсномъ|…", "…|~~…~~ Иванъ Зелинскій|съ Анелею Зелинскою|женою Петра."],
+   "data": "1911-09-11",
+   "data_aktu": "1911-09-18",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Piotr", "Sceleszczyński", "", "", "", ""],
+    ["ojciec", "Stanisław", "Sceleszczyński", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Magdalena", "Sceleszczyńska", "Popiel", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Zieliński", "", "", "", ""],
+    ["chrzestna", "Aniela", "Zielińska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka i rodziców (Сцелещинскихъ) oraz nazwiska panieńskiego matki (Попелевъ; możliwe Popiel lub Popielów)."
+  },
+  {
+   "typ": "U",
+   "nr": "253",
+   "str": [105, 106],
+   "margines": "Пшонковъ[?]",
+   "kolumny": ["128", "", "11", "18"],
+   "tekst": ["… одинадцатого …|Сентября восемнадцатого …|…|…|… Николай … Іосиф[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости Лю-|довика и Маріанны изъ Огродниковъ|Пшонковъ[?] … сынъ|… ійся …|… Сентября одинадцатого|… Чарныводахъ|…", "…|~~…~~ Даміанъ[?] Рыбакъ|съ Адельею Огродни|ковою женою Кае|тана."],
+   "data": "1911-09-11",
+   "data_aktu": "1911-09-18",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Pszonka", "", "", "", ""],
+    ["ojciec", "Ludwik", "Pszonka", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Pszonka", "Ogrodnik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Damian", "Rybak", "", "", "", ""],
+    ["chrzestna", "Adela", "Ogrodnik", "", "", "żona Kajetana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka i rodziców (Пшонковъ; możliwe też Пионковъ – Pionek / Pionka). Imię chrzestnego napisane na druku, odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "254",
+   "str": [105, 106],
+   "margines": "Кинчиковъ[?]",
+   "kolumny": ["129", "", "11", "18"],
+   "tekst": ["… одинадцатого …|Сентября восемнадцатого …|…|…|… Вацлавъ … Іосиф[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости Петра|и Юліи изъ Жиловскихъ Кинчи-|ковъ … сынъ|… ійся …|… Сентября одинадцатого|… м. Городкѣ|…", "…|~~…~~ Григорій Кубай съ|Ѳеофилою Михаль-|скою женою Фран|циска"],
+   "data": "1911-09-11",
+   "data_aktu": "1911-09-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Wacław", "Kinczyk", "", "", "", ""],
+    ["ojciec", "Piotr", "Kinczyk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Kinczyk", "Żyłowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Grzegorz", "Kubaj", "", "", "", ""],
+    ["chrzestna", "Teofila", "Michalska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie mniej wyraźne; w kolumnie rodziców Кинчиковъ. Imię chrzestnego napisane na druku."
+  },
+  {
+   "typ": "U",
+   "nr": "255",
+   "str": [105, 106],
+   "margines": "Ржедицкихъ[?]",
+   "kolumny": ["130", "", "13", "18"],
+   "tekst": ["… одинадцатого …|Сентября восемнадцатого …|…|…|… Феликсъ … Іосиф[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Войтѣха и Эмиліи изъ Колюдовъ[?]|Ржедицкихъ[?] … сынъ|… ійся …|… Сентября тринадцатого|… Чарныводахъ|…", "…|~~…~~ Людовикъ Магуръ[?]|съ Розаліею Рже-|дицкою; Павелъ|Значный съ Анною|Ржедицкою."],
+   "data": "1911-09-13",
+   "data_aktu": "1911-09-18",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Feliks", "Rzedzicki", "", "", "", ""],
+    ["ojciec", "Wojciech", "Rzedzicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Emilia", "Rzedzicka", "Koluda", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Ludwik", "Magur", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Rzedzicka", "", "", "", ""],
+    ["asysta", "Paweł", "Znaczny", "", "", "", ""],
+    ["asysta", "Anna", "Rzedzicka", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska Ржедицкихъ (Rzedzicki / Rzedycki), nazwiska panieńskiego matki (Колюдовъ) i nazwiska chrzestnego (Магуръ)."
+  }
+ ],
+ "inne": ""
+}

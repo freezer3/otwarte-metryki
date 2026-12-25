@@ -1,0 +1,191 @@
+{
+ "strony": [212, 213],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "121",
+   "str": [212],
+   "margines": "Марцинишинъ",
+   "kolumny": ["29", "1."],
+   "tekst": ["… Одинадцатого … | да Юля … двадцать | девятого … | … Завадынцахъ | … отъ коклюша дитя | по имени Юлія. | …", "Крестьянъ Стефана и | Франциски изъ Дудковъ | Марцинышиныхъ за | конныхъ супруговъ дочь | имѣвшая отъ роду одинъ | годъ Городокского При | хода", "… ея … | Іосифъ Садовскій | … Настоятель | текущаго года Юля | тридцать первого … | на Купин[?] … | …"],
+   "data": "1911-07-29",
+   "data_aktu": "1911-07-31",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["zmarły", "Julia", "Marcyniszyn", "", "1 rok", "córka Stefana", ""],
+    ["ojciec", "Stefan", "Marcyniszyn", "", "", "włościanin", ""],
+    ["matka", "Franciszka", "Marcyniszyn", "Dudek", "", "włościanka", ""]
+   ],
+   "uwagi": "Miejsce pochówku poprawione na druku, odczyt niepewny (cmentarz w Kupinie?). Nazwisko panieńskie matki w dopełniaczu „Дудковъ” (Dudek lub Dudko)."
+  },
+  {
+   "typ": "Z",
+   "nr": "122",
+   "str": [212],
+   "margines": "Корнацкій",
+   "kolumny": ["30", "67."],
+   "tekst": ["… Одинадцатого … | да Юля … тридца | того … | … Чарныводахъ | … отъ неизвѣстной болѣзни | Викентій Корнацкій былъ | пріобщенъ св. Таинъ | …", "Оставшейся вдовою Агне | сы изъ Присяжныхъ | мужъ имѣвшій отъ | роду шестьдесятъ семь | лѣтъ Городокского При | хода оставилъ сыновей | Каспра, Іосифа, Игна | тія, и Ивана,", "… его … | Іосифъ Садовскій | … Настоятель | текущаго года Юля | тридцать первого … | …"],
+   "data": "1911-07-30",
+   "data_aktu": "1911-07-31",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["zmarły", "Wincenty", "Kornacki", "", "67 lat", "", ""],
+    ["żona", "Agnieszka", "Kornacka", "Prysiażna", "", "wdowa", ""],
+    ["syn", "Kasper", "Kornacki", "", "", "", ""],
+    ["syn", "Józef", "Kornacki", "", "", "", ""],
+    ["syn", "Ignacy", "Kornacki", "", "", "", ""],
+    ["syn", "Jan", "Kornacki", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie żony zapisane w dopełniaczu „Присяжныхъ”."
+  },
+  {
+   "typ": "Z",
+   "nr": "123",
+   "str": [212],
+   "margines": "Зелинскихъ[?]",
+   "kolumny": ["1 августа", "7 мѣсяц."],
+   "tekst": ["… Одинадцатого … | да августа … первого | … | … Олексинцѣ Подлесномъ[?] | … дитя по имени | Феликсъ отъ неизвѣстной | болѣзни", "Крестьянъ Ивана и | Розаліи изъ Пержха | ловъ[?] Зелинскихъ[?] за | конныхъ супруговъ | сынъ имѣвшій отъ | роду семь мѣсяцевъ | Городокского Прихода", "… его … | Іосифъ Садовскій | … Настоятель | текущаго года августа | третьяго … | …"],
+   "data": "1911-08-01",
+   "data_aktu": "1911-08-03",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["zmarły", "Feliks", "Zieliński", "", "7 miesięcy", "syn Jana", ""],
+    ["ojciec", "Jan", "Zieliński", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Zielińska", "Pierzchała", "", "włościanka", ""]
+   ],
+   "uwagi": "Odczyt nazwiska niepewny: Zieliński lub Zaliński / Zimiński. Nazwisko panieńskie matki („Пержхаловъ”) niepewne. Przydomek miejscowości niepewny."
+  },
+  {
+   "typ": "Z",
+   "nr": "124",
+   "str": [212],
+   "margines": "Бялковскихъ",
+   "kolumny": ["5", "4. мѣсяц."],
+   "tekst": ["… Одинадцатого … | да августа … пятого | … | … Новомъ Порѣчьѣ | … отъ черной болѣ | зни дитя по имени Боле | ~~отъ~~ славъ", "Крестьянъ Діонисія | и Юзефы изъ Сикор | скихъ Бялковскихъ | законныхъ супруговъ | сынъ имѣвшій отъ | роду четыре мѣсяца | Городокского Прихода", "… его … | Іосифъ Садовскій | … Настоятель | текущаго года августа | седмого … | …"],
+   "data": "1911-08-05",
+   "data_aktu": "1911-08-07",
+   "miejsce": "Nowe Porzecze",
+   "osoby": [
+    ["zmarły", "Bolesław", "Białkowski", "", "4 miesiące", "syn Dionizego", ""],
+    ["ojciec", "Dionizy", "Białkowski", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Białkowska", "Sikorska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki („Сикорскихъ”) – pierwsza litera niewyraźna."
+  },
+  {
+   "typ": "Z",
+   "nr": "125",
+   "str": [212],
+   "margines": "Пташниковъ",
+   "kolumny": ["6 август.", "2. мѣсяца"],
+   "tekst": ["… Одинадцатого … | да августа … шесто | го … | въ м. Городкѣ | … отъ черной болѣзни | дитя по имени Петръ | …", "Крестьянъ Петра и | Маріянны изъ Конов | скихъ[?] Пташниковъ | законныхъ супруговъ | сынъ имѣвшій отъ | роду два мѣсяца Го | родокского Прихода", "… его … | Іосифъ Садовскій | … Настоятель | текущаго года августа | восьмого … | …"],
+   "data": "1911-08-06",
+   "data_aktu": "1911-08-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Piotr", "Ptasznik", "", "2 miesiące", "syn Piotra", ""],
+    ["ojciec", "Piotr", "Ptasznik", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Ptasznik", "Konowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne („Коновскихъ” lub „Коковскихъ”)."
+  },
+  {
+   "typ": "Z",
+   "nr": "126",
+   "str": [213],
+   "margines": "Зембицкій[?]",
+   "kolumny": ["6", "60"],
+   "tekst": ["… Одинадцатого … | да августа … шестого | … | въ м. Городкѣ скоропостижно | … Бенедиктъ Зем | бицкій[?] | …", "Оставшейся вдовою | Юліи изъ Залуцкихъ[?] | законный супругъ имѣв | шій отъ роду шесть | десятъ лѣтъ оставилъ | дѣтей Адама, Нико | лая, Доминика, Людви | ка[?] Маріянну, Аполонію | и Агнесу, Городокского При | хода", "… его … | Іосифъ Садовскій | … Настоятель | текущаго года августа | восьмого … | …"],
+   "data": "1911-08-06",
+   "data_aktu": "1911-08-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Benedykt", "Zembicki", "", "60 lat", "", ""],
+    ["żona", "Julia", "Zembicka", "Załucka", "", "wdowa", ""],
+    ["syn", "Adam", "Zembicki", "", "", "", ""],
+    ["syn", "Mikołaj", "Zembicki", "", "", "", ""],
+    ["syn", "Dominik", "Zembicki", "", "", "", ""],
+    ["syn", "Ludwik", "Zembicki", "", "", "", ""],
+    ["córka", "Marianna", "Zembicka", "", "", "", ""],
+    ["córka", "Apolonia", "Zembicka", "", "", "", ""],
+    ["córka", "Agnieszka", "Zembicka", "", "", "", ""]
+   ],
+   "uwagi": "Zmarł nagle. Odczyt nazwiska niepewny: Zembicki lub Zombicki / Zambicki. Nazwisko panieńskie żony (Załucka) i imię Ludwik niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "127",
+   "str": [213],
+   "margines": "Буковскихъ[?]",
+   "kolumny": ["2 январ.", "8 мѣсяц."],
+   "tekst": ["… Одинадцатого … | да января … второго | … | въ м. Городкѣ | … отъ скарлатины | дитя по имени Сигизмундъ | …", "Крестьянъ Викентія и | Антонины изъ Пагоси | ковъ[?] Буковскихъ[?] закон | ныхъ супруговъ сынъ | имѣвшій отъ роду | восемь мѣсяцевъ Горо | докского Прихода", "… его … | Іосифъ Садовскій | … Настоятель | текущаго года января | четвертого … | …"],
+   "data": "1911-01-02",
+   "data_aktu": "1911-01-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Zygmunt", "Bukowski", "", "8 miesięcy", "syn Wincentego", ""],
+    ["ojciec", "Wincenty", "Bukowski", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Bukowska", "Pagosik", "", "włościanka", ""]
+   ],
+   "uwagi": "Zgon styczniowy wpisany między wpisami sierpniowymi. Odczyt nazwiska niepewny: Bukowski lub Butowski. Nazwisko panieńskie matki („Пагосиковъ”) bardzo niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "128",
+   "str": [213],
+   "margines": "Яцишиныхъ[?]",
+   "kolumny": ["7 август.", "1 ½"],
+   "tekst": ["… Одинадцатого … | да августа … седмого | … | … Жищинцахъ | … отъ черной бо | лѣзни дитя по имени Ан | ~~отъ~~ тонъ", "Крестьянъ Франциска | и Анны[?] изъ Ватян | ковъ[?] Яцишиныхъ[?] | законныхъ супруговъ | сынъ имѣвшій отъ | роду полтора года | Городокского Прихода", "… его … | Іосифъ Садовскій | … Настоятель | текущаго года авгу | ста девятого … | …"],
+   "data": "1911-08-07",
+   "data_aktu": "1911-08-09",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Antoni", "Jacyszyn", "", "1,5 roku", "syn Franciszka", ""],
+    ["ojciec", "Franciszek", "Jacyszyn", "", "", "włościanin", ""],
+    ["matka", "Anna", "Jacyszyn", "Watianek", "", "włościanka", ""]
+   ],
+   "uwagi": "Odczyt nazwiska niepewny (Jacyszyn lub podobne, np. Janiszyn). Imię matki i jej nazwisko panieńskie („Ватянковъ”) niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "129",
+   "str": [213],
+   "margines": "Милецкихъ[?]",
+   "kolumny": ["10", "22"],
+   "tekst": ["… Одинадцатого … | да августа … десятого | … | … Бедриковцахъ | … отъ тифа Еле | на Милецка[?], была при | общена св. Таинъ", "Крестьянъ Петра | и Елены изъ Собкови | чевъ[?] Милецкихъ[?] за | конныхъ супруговъ дочь | имѣвшая отъ роду | двадцать два года | Городокского Прихода | оставила дочь Це | цилію", "… ея … | Іосифъ Садовскій | … Настоятель | текущаго года августа | двѣнадцатого … | …"],
+   "data": "1911-08-10",
+   "data_aktu": "1911-08-12",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["zmarły", "Helena", "Milecka", "", "22 lata", "córka Piotra", ""],
+    ["ojciec", "Piotr", "Milecki", "", "", "włościanin", ""],
+    ["matka", "Helena", "Milecka", "Sobkowicz", "", "włościanka", ""],
+    ["córka", "Cecylia", "", "", "", "", ""]
+   ],
+   "uwagi": "Odczyt nazwiska niepewny: Milecka lub Miłocka. Imię i nazwisko panieńskie matki (Helena, „Собковичевъ”) niepewne. Zmarła zostawiła córkę Cecylię; męża nie podano."
+  },
+  {
+   "typ": "Z",
+   "nr": "130",
+   "str": [213],
+   "margines": "Вроновъ[?]",
+   "kolumny": ["10", "3 мѣсяца"],
+   "tekst": ["… Одинадцатого … | да Августа … десятого | … | … Жищинцахъ | … отъ черной болѣзни | дитя по имени Елена | …", "Крестьянъ Павла и | Маріи изъ Янковскихъ[?] | Вроновъ[?] законныхъ | супруговъ дочь имѣв | шая отъ роду три мѣ | сяца Городокского | Прихода", "… ея … | Іосифъ Садовскій | … Настоятель | текущаго года августа | двѣнадцатого … | …"],
+   "data": "1911-08-10",
+   "data_aktu": "1911-08-12",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Helena", "Wrona", "", "3 miesiące", "córka Pawła", ""],
+    ["ojciec", "Paweł", "Wrona", "", "", "włościanin", ""],
+    ["matka", "Maria", "Wrona", "Jankowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko zapisane w dopełniaczu „Вроновъ” (Wrona lub Wron), na marginesie częściowo zasłonięte plamą. Nazwisko panieńskie matki niepewne."
+  }
+ ],
+ "inne": ""
+}

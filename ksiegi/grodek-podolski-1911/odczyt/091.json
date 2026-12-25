@@ -1,0 +1,107 @@
+{
+ "strony": [91, 92],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "216",
+   "str": [91, 92],
+   "margines": "Нидевичевъ[?]",
+   "kolumny": ["", "105", "30 Мая", "21 Авг."],
+   "tekst": ["… одинадцатого …|Августа двадцать первого дня въ Сатанов|скомъ ~~въ Городокскомъ~~ …|…|… Леонарда … Госк[...][?]|Ладыго[?] Настоятелемъ …|…", "… Городокской волости Ан-|тона и Домитиллы изъ Сивцовъ|Нидевичевъ[?] … дочь|… аяся …|… Мая тридцатого|… Сатановскомъ приходѣ|~~Городокскаго прихода.~~", "…|Леокольдъ[?] Купер-|скій съ Павлиною|Грудзинскою же-|ною Ивана."],
+   "data": "1911-05-30",
+   "data_aktu": "1911-08-21",
+   "miejsce": "Satanów (parafia)",
+   "osoby": [
+    ["dziecko", "Leonarda", "Nidewicz", "", "", "", ""],
+    ["ojciec", "Antoni", "Nidewicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Domicela", "Nidewicz", "Siwiec", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Leopold", "Kuperski", "", "", "", ""],
+    ["chrzestna", "Paulina", "Grudzińska", "", "", "żona Jana", ""],
+    ["ksiądz", "", "Ładygo", "", "", "proboszcz", "Satanów"]
+   ],
+   "uwagi": "Chrzest w kościele w Satanowie (druk „въ Городокскомъ” skreślony). Nazwisko rodziny niepewne: na marginesie Нидевичевъ, w kolumnie rodziców początek słowa przy zszyciu, możliwe też Надевичевъ lub Нидзевичевъ. Nazwisko panieńskie matki zapisane „изъ Сивцовъ”, forma podstawowa niepewna (Siwiec lub Siwców). Imię chrzestnego niepewne, zapisane jakby Леокольдъ, zapewne Leopold. Imię księdza wchodzi w zszycie, nieczytelne; nazwisko niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "217",
+   "str": [91, 92],
+   "margines": "Питуховъ",
+   "kolumny": ["112", "\"", "14 Августа", "21 Августа"],
+   "tekst": ["… одинадцатого …|Августа двадцать первого …|…|…|… Іосифъ … Іосифомъ|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Николая и Розаліи изъ Скомпскихъ[?]|Питуховъ … сынъ|… ійся …|… Августа четырнадцатого|… м. Городкѣ|…", "…|Антонъ Вжезиц-[?]|кій съ Франциского|Шимонюковою же-|ною Войтѣха."],
+   "data": "1911-08-14",
+   "data_aktu": "1911-08-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Pituch", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Pituch", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Pituch", "Skompska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Wrzezicki", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Szymoniuk", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Скомпскихъ, możliwe Skąpska) i nazwisko chrzestnego (Вжезицкій, możliwe Вжезинскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "218",
+   "str": [91, 92],
+   "margines": "Тенторобовъ[?]",
+   "kolumny": ["\"", "106", "18 Августа", "21 Августа"],
+   "tekst": ["… одинадцатого …|Августа двадцать первого …|…|…|… Анна … Іосифомъ|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Ивана и Софіи изъ Кенцёвъ[?] Тен-|торобовъ[?] … дочь|… аяся …|… Августа восемнадцатого|… м. Городкѣ|…", "…|Матвій[?] Капитан-|чукъ съ Розаліею|Ющишиновою[?] же-|ною Ивана."],
+   "data": "1911-08-18",
+   "data_aktu": "1911-08-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Anna", "Tentorob", "", "", "", ""],
+    ["ojciec", "Jan", "Tentorob", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Zofia", "Tentorob", "Kenc", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mateusz", "Kapitańczuk", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Juszczyszyn", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem w kolumnach liczbowych: „выдано I БЗ[?]. 289863 19 III 74” z parafą (wydano dokument 19.03.1974); tym samym atramentem pod datą urodzenia dopisane „13”[?]. Niepewne odczyty: nazwisko rodziny (Тенторобовъ), nazwisko panieńskie matki (Кенцёвъ), imię chrzestnego (Матвій, możliwe też Maciej) i nazwisko chrzestnej (Ющишиновою)."
+  },
+  {
+   "typ": "U",
+   "nr": "219",
+   "str": [91, 92],
+   "margines": "Городыскихъ",
+   "kolumny": ["\"", "107", "20 Августа", "21 Августа"],
+   "tekst": ["… одинадцатого …|Августа двадцать первого …|…|…|… Юзефа … Іосифомъ|Садовскимъ Настоятелемъ …|…", "… Кузьминской волости Вой-|тѣха и Юзефы изъ Люснёвскихъ[?]|Городыскихъ … дочь|… аяся …|… Августа двадцатого дня|… м. Кузьминѣ|…", "…|Марцинъ[?] Городыс-|кій съ Франциского|Весоловскою женою|Карла."],
+   "data": "1911-08-20",
+   "data_aktu": "1911-08-21",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Józefa", "Gorodyska", "", "", "", ""],
+    ["ojciec", "Wojciech", "Gorodyski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Józefa", "Gorodyska", "Lusniowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Marcin", "Gorodyski", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Wesołowska", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Nazwisko Городыскій może odpowiadać polskiemu Horodyski. Nazwisko panieńskie matki niepewne (Люснёвскихъ). Imię chrzestnego napisane na druku, odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "220",
+   "str": [91, 92],
+   "margines": "Чайковъ",
+   "kolumny": ["\"", "108", "19 Августа", "21 Августа"],
+   "tekst": ["… одинадцатого …|Августа двадцать первого …|…|…|… Вероника … Іосифомъ|Садовскимъ Настоятелемъ …|…", "… Городокской волости Вой-|тѣха и Анны изъ Мандзіевъ[?] Чай-|ковъ … дочь|… аяся …|… Августа девятнадцатого|… д. Людвинолѣ[?]|…", "…|Іосифъ Задорожный|съ Петронилліою Задо-|рожною женою|Власія"],
+   "data": "1911-08-19",
+   "data_aktu": "1911-08-21",
+   "miejsce": "Ludwinol[?]",
+   "osoby": [
+    ["dziecko", "Weronika", "Czajka", "", "", "", ""],
+    ["ojciec", "Wojciech", "Czajka", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Czajka", "Mandzij", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Zadorożny", "", "", "", ""],
+    ["chrzestna", "Petronela", "Zadorożna", "", "", "żona Błażeja", ""]
+   ],
+   "uwagi": "Nazwisko zapisane tylko w dopełniaczu liczby mnogiej „Чайковъ”: forma podstawowa Czajka lub Czajko. Nazwisko panieńskie matki niepewne (Мандзіевъ, Mandzij lub Mandziej). Nazwa wsi niepewna: Людвинолѣ, możliwe Людвиполѣ lub Людвинкѣ. Imię męża chrzestnej Власій oddane jako Błażej."
+  }
+ ],
+ "inne": ""
+}

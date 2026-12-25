@@ -1,0 +1,106 @@
+{
+ "strony": [75, 76],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "176",
+   "str": [75, 76],
+   "margines": "Пасиковъ",
+   "kolumny": ["88", "~~3~~", "3 Іюля", "10 Іюля"],
+   "tekst": ["… одинадцатого … | Іюля десятого … | … Валентъ … Іоси[?] | Садовскимъ Настоятелемъ …", "… Сарновской[?] волости Ксаверія | и Каролины изъ Бинецкихъ[?] Пасиковъ | … сынъ | … ійся … | … Іюля третьяго | … м. Городкѣ | …", "… | Петръ[?] Войтовичъ | съ Антониною Водниц- | кою женою Валеріана"],
+   "data": "1911-07-03",
+   "data_aktu": "1911-07-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Walenty", "Pasik", "", "", "", ""],
+    ["ojciec", "Ksawery", "Pasik", "", "", "włościanin", "gmina Sarnów[?]"],
+    ["matka", "Karolina", "Pasik", "Biniecka[?]", "", "włościanka", "gmina Sarnów[?]"],
+    ["chrzestny", "Piotr[?]", "Wojtowicz", "", "", "", ""],
+    ["chrzestna", "Antonina", "Wodnicka", "", "", "żona Waleriana", ""]
+   ],
+   "uwagi": "Imię dziecka zapisane „Валентъ” (Walenty lub Walens). Niepewne: nazwisko panieńskie matki, nazwa gminy oraz imię chrzestnego, wpisane na drukowanym słowie „крестьяне”."
+  },
+  {
+   "typ": "U",
+   "nr": "177",
+   "str": [75, 76],
+   "margines": "Мазуровъ",
+   "kolumny": ["89", "", "3 Іюля", "10 Іюля"],
+   "tekst": ["… одинадцатого … | Іюля десятого … | … Михаилъ … Іоси[?] | Садовскимъ Настоятелемъ …", "… Купинской волости Кази- | мира и Домитиллы изъ Орловскихъ | Мазуровъ … сынъ | … ійся … | … Іюля третьяго | … Завадыньцахъ | …", "… | Францискъ Гранатъ | съ Анною Гранатовою | женою Антона"],
+   "data": "1911-07-03",
+   "data_aktu": "1911-07-10",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Michał", "Mazur", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Mazur", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Domicela", "Mazur", "Orłowska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Franciszek", "Granat", "", "", "", ""],
+    ["chrzestna", "Anna", "Granat", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Imię matki w oryginale „Домитилла” (Domitylla)."
+  },
+  {
+   "typ": "U",
+   "nr": "178",
+   "str": [75, 76],
+   "margines": "Ленговъ",
+   "kolumny": ["90", "", "6 Іюля", "10 Іюля"],
+   "tekst": ["… одинадцатого … | Іюля десятого … | … Іосифъ … Іосиф[?] | Садовскимъ Настоятелемъ …", "… Городокской волости Іо- | сифа и Анны изъ Бакасовъ[?] Ленговъ | … сынъ | … ійся … | … Іюля шестого | … м. Городкѣ | …", "… | Іосифъ Ленга | съ Вероникою Ци- | сельскою[?] дѣвицею"],
+   "data": "1911-07-06",
+   "data_aktu": "1911-07-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Lenga", "", "", "", ""],
+    ["ojciec", "Józef", "Lenga", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Lenga", "Bakas[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Lenga", "", "", "", ""],
+    ["chrzestna", "Weronika", "Cisielska[?]", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko panieńskie matki i nazwisko chrzestnej. Imię chrzestnego wpisane na drukowanym słowie „крестьяне”."
+  },
+  {
+   "typ": "U",
+   "nr": "179",
+   "str": [75, 76],
+   "margines": "Хирошинскихъ[?]",
+   "kolumny": ["91", "", "2 Іюля", "10 Іюля"],
+   "tekst": ["… одинадцатого … | Іюля десятого … | … Алоизій … Іосиф[?] | Садовскимъ Настоятелемъ …", "… Городокской волости Вой- | тѣха и Екатерины изъ Чирскихъ Хи- | рошинскихъ[?] … сынъ | … ійся … | … Іюля второго | … м. Городкѣ | …", "… | Антонъ[?] Рфсезицкій[?] | съ Розаліею Балец- | кою женою Антона"],
+   "data": "1911-07-02",
+   "data_aktu": "1911-07-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Alojzy", "Chiroszyński[?]", "", "", "", ""],
+    ["ojciec", "Wojciech", "Chiroszyński[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Chiroszyńska[?]", "Czyrska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni[?]", "Rzezicki[?]", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Balecka", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Środek nazwiska rodziny niepewny na marginesie i w kolumnie rodziców. Niepewne imię i nazwisko chrzestnego; imię wpisane na drukowanym słowie „крестьяне”."
+  },
+  {
+   "typ": "U",
+   "nr": "180",
+   "str": [75, 76],
+   "margines": "Гржебенюковъ",
+   "kolumny": ["", "89", "8 Іюля", "10 Іюля"],
+   "tekst": ["… одинадцатого … | Іюля десятого … | … Маріанна … Іосиф[?] | Садовскимъ Настоятелемъ …", "… Городокской волости Іосифа | и Домитиллы изъ Борытовъ[?] Гржебе- | нюковъ … дочь | … аяся … | … Іюля восьмого | … м. Городкѣ | …", "… | Викентій Казимир- | чукъ съ Францискою | Личнаровскою[?] же- | ною Іосифа"],
+   "data": "1911-07-08",
+   "data_aktu": "1911-07-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Grzebieniuk", "", "", "", ""],
+    ["ojciec", "Józef", "Grzebieniuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Domicela", "Grzebieniuk", "Boryta[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Kazimierczuk", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Licznarowska[?]", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Imię matki w oryginale „Домитилла” (Domitylla). Niepewne: nazwisko panieńskie matki i nazwisko chrzestnej."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [49, 50],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "111",
+   "str": [49, 50],
+   "margines": "Шляговъ",
+   "kolumny": ["55", "", "17", ""],
+   "tekst": ["… одинадцатого …|Апрѣля двадцать четвертого …|… Феликсъ … Іосиф[?]|Садовскимъ Настоятелемъ …", "Австрійскихъ подданныхъ Ста-|нислава и Екатерины изъ Мазуровъ[?]|Шляговъ … сынъ|…ійся …|… Апрѣля семнадцатого|… м. Городкѣ|…", "…|Станиславъ Гуль-|ка съ Юліею Паго-|сикъ[?] женою Ивана", ""],
+   "data": "1911-04-17",
+   "data_aktu": "1911-04-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Feliks", "Szlag", "", "", "", ""],
+    ["ojciec", "Stanisław", "Szlag", "", "", "poddany austriacki", ""],
+    ["matka", "Katarzyna", "Szlag", "Mazur", "", "poddana austriacka", ""],
+    ["chrzestny", "Stanisław", "Gulka", "", "", "", ""],
+    ["chrzestna", "Julia", "Pagosik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Rubryka dnia chrztu pusta, data chrztu z tekstu. Niepewne odczytanie nazwiska panieńskiego matki (Мазуровъ lub Магуровъ) i nazwiska chrzestnej (Пагосикъ lub Пачосикъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "112",
+   "str": [49, 50],
+   "margines": "Зборовскихъ",
+   "kolumny": ["56", "", "20 Апрѣля", "24 Апрѣля"],
+   "tekst": ["… одинадцатого …|Апрѣля двадцать четвертого …|… Эдуардъ … Іосиф[?]|Садовскимъ Настоятелемъ …", "… Городокской волости|Петра и Анны изъ Шатурскихъ Збо-|ровскихъ … сынъ|…ійся …|… Апрѣля двадцатого|… м. Городкѣ|…", "…|Александръ Сло-|бодзянъ съ Юзефою|Слободзяновою же|ною Франциска.", ""],
+   "data": "1911-04-20",
+   "data_aktu": "1911-04-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Edward", "Zborowski", "", "", "", ""],
+    ["ojciec", "Piotr", "Zborowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Zborowska", "Szaturska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Aleksander", "Słobodzian", "", "", "", ""],
+    ["chrzestna", "Józefa", "Słobodzian", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "113",
+   "str": [49, 50],
+   "margines": "Цѣсельскихъ",
+   "kolumny": ["", "57", "22 Апрѣля", "24 Апрѣля"],
+   "tekst": ["… одинадцатого …|Апрѣля двадцать четвертого …|… Цецилія … Іосиф[?]|Садовскимъ Настоятелемъ …", "… Городокской волости|Каспра и Антонины изъ Слободзяновъ|Цѣсельскихъ … дочь|…аяся …|… Апрѣля двадцать второго|… м. Городкѣ|…", "…|Мартинъ Цѣсель-|скій съ Викторіею|Годымовою[?] же-|ною Казимира.", ""],
+   "data": "1911-04-22",
+   "data_aktu": "1911-04-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Cecylia", "Ciesielska", "", "", "", ""],
+    ["ojciec", "Kasper", "Ciesielski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Ciesielska", "Słobodzian", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Marcin", "Ciesielski", "", "", "", ""],
+    ["chrzestna", "Wiktoria", "Godym", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne (Годымовою), forma podstawowa Godym lub Godyma."
+  },
+  {
+   "typ": "U",
+   "nr": "114",
+   "str": [49, 50],
+   "margines": "Скочилясовъ",
+   "kolumny": ["57", "", "20 Апрѣля", "24 Апрѣля"],
+   "tekst": ["… одинадцатого …|Апрѣля двадцать четвертого …|… Іосифъ … Іосиф[?]|Садовскимъ Настоятелемъ …", "… Ярмолинецкой волости|Марка и Петрониллы изъ Бедратыхъ|Скочилясовъ … сынъ|…ійся …|… Апрѣля двадцатого|… Жищинцахъ|…", "…|Матѳей Бедра-|тый съ Анаста-|сіею Скочилясовою|женою Михаила", ""],
+   "data": "1911-04-20",
+   "data_aktu": "1911-04-24",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Józef", "Skoczylas", "", "", "", ""],
+    ["ojciec", "Marek", "Skoczylas", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Petronela", "Skoczylas", "Bedraty", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Mateusz", "Bedraty", "", "", "", ""],
+    ["chrzestna", "Anastazja", "Skoczylas", "", "", "żona Michała", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "",
+   "str": [49, 50],
+   "margines": "Тхоржевскихъ",
+   "kolumny": ["", "", "", ""],
+   "tekst": ["… одинадцатого …|Апрѣля двадцать четвертого …|… Юзефа … Іосиф[?]|Садовскимъ Настоятелемъ …", "… Сарновской[?] волости|Феликса и Маріанны изъ Крымскихъ|Тхоржевскихъ … дочь|…аяся …|… Апрѣля двадцать второго|… Олексинцѣ Подлѣсномъ[?]|~~…~~", "…|Войтѣхъ Бузя-|новскій[?] съ Михали|ною Фіялковскою|женою Павла", ""],
+   "data": "1911-04-22",
+   "data_aktu": "1911-04-24",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Józefa", "Tchorzewska", "", "", "", ""],
+    ["ojciec", "Feliks", "Tchorzewski", "", "", "włościanin", "gmina Sarnów[?]"],
+    ["matka", "Marianna", "Tchorzewska", "Krymska", "", "włościanka", "gmina Sarnów[?]"],
+    ["chrzestny", "Wojciech", "Buzianowski", "", "", "", ""],
+    ["chrzestna", "Michalina", "Fiałkowska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Wpis bez numeru, rubryki liczbowe puste; daty z tekstu. Drukowane słowa „Городокскаго прихода” są wyblakłe lub wytarte, być może celowo (dziecko z innej parafii). Niepewne odczytanie nazwy gminy (Сарновской), drugiego członu nazwy wsi (Подлѣсномъ) i nazwiska chrzestnego (Бузяновскій)."
+  }
+ ],
+ "inne": ""
+}

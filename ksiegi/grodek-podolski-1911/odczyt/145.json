@@ -1,0 +1,106 @@
+{
+ "strony": [145, 146],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "351",
+   "str": [145, 146],
+   "margines": "Чарнецкихъ",
+   "kolumny": ["177.", "\"", "26 ноября", "11 декабря"],
+   "tekst": ["… одинадцатого …|декабря одинадцатого …|… Болеславъ … Іоси|фомъ Садовскимъ Настоятелемъ …", "… Городокской волости, Тома|ша и Юзефы изъ Пташниковъ[?] Чар-|нецкихъ … сынъ|…ійся …|… ноября двадцать шестого|… м. Городкѣ|…", "… Иванъ Боры-|та[?] съ Доминикой Овся-|ковой женою Піотра"],
+   "data": "1911-11-26",
+   "data_aktu": "1911-12-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Czarnecki", "", "", "", ""],
+    ["ojciec", "Tomasz", "Czarnecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Czarnecka", "Ptasznik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Boryta", "", "", "włościanin", ""],
+    ["chrzestna", "Dominika", "Owsiak", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Пташниковъ) i nazwiska chrzestnego (Борыта)."
+  },
+  {
+   "typ": "U",
+   "nr": "352",
+   "str": [145, 146],
+   "margines": "Горецкихъ[?]",
+   "kolumny": ["\"", "175", "12 декабря", "18 декабря"],
+   "tekst": ["… одинадцатого …|декабря восемнадцатого …|… Викторія … Іоси|фомъ Садовскимъ Настоятелемъ …", "… Городокской волости|Антона и Павлины изъ Пачосиковъ[?]|Горецкихъ[?] … дочь,|…аяся …|… декабря двѣнадцатого|… м. Городкѣ|…", "… Иванъ Буков-|скій съ Антониной Бу-|ковской женой Викентія"],
+   "data": "1911-12-12",
+   "data_aktu": "1911-12-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Gorecka", "", "", "", ""],
+    ["ojciec", "Antoni", "Gorecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Paulina", "Gorecka", "Paczosik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Bukowski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Bukowska", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny (Горецкихъ, możliwe też Городецкихъ lub Гороцкихъ) i nazwiska panieńskiego matki (Пачосиковъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "353",
+   "str": [145, 146],
+   "margines": "Ловандовскихъ[?]",
+   "kolumny": ["178", "\"", "13 декабря", "18 декабря"],
+   "tekst": ["… одинадцатого …|декабря восемнадцатого …|… Болеславъ … Іоси|фомъ Садовскимъ Настоятелемъ …", "… Городокской волости|Марцеля и Евы изъ Мазуровичовъ[?]|Ловандовскихъ[?] … сынъ|…ійся …|… декабря тринадцатого|… м. Городкѣ|…", "… Викентій Ра-|домскій съ Агнѣшкой[?]|Овсяковой женой Ивана"],
+   "data": "1911-12-13",
+   "data_aktu": "1911-12-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Lowandowski", "", "", "", ""],
+    ["ojciec", "Marceli", "Lowandowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Ewa", "Lowandowska", "Mazurowicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Radomski", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Owsiak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: Ловандовскихъ lub Левандовскихъ (Lewandowski). Niepewne także imię chrzestnej (Агнѣшка)."
+  },
+  {
+   "typ": "U",
+   "nr": "354",
+   "str": [145, 146],
+   "margines": "Овсякова",
+   "kolumny": ["\"", "176.", "14 декабря", "18 декабря"],
+   "tekst": ["… восемнад …|декабря восемнадцатого …|… Леонтына … Іоси|фомъ Садовскимъ Настоятелемъ …", "… Городокской волости, Ива|на и Маріянны изъ Роговскихъ[?] Овся-|ковъ … дочь,|…аяся …|… декабря четырнадцатого|… м. Городкѣ|…", "… Иванъ Овсякъ|съ Юліей Овсяковой же-|ной Виктора"],
+   "data": "1911-12-14",
+   "data_aktu": "1911-12-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Leontyna", "Owsiak", "", "", "", ""],
+    ["ojciec", "Jan", "Owsiak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Owsiak", "Rogowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Owsiak", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Owsiak", "", "", "żona Wiktora", ""]
+   ],
+   "uwagi": "W miejscu roku wpisano omyłkowo „восемнад” zamiast „одинадцатого”; rok 1911 przyjęto według księgi i sąsiednich wpisów. Niepewny odczyt nazwiska panieńskiego matki (Роговскихъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "355",
+   "str": [145, 146],
+   "margines": "Яцышиныхъ[?]",
+   "kolumny": ["\"", "177.", "22 декабря", "23 декабря"],
+   "tekst": ["… одинадцатого …|декабря двадцать третьяго …|… Викторія … Іоси|фомъ Садовскимъ Настоятелемъ …", "… Ярмолинецкой волости,|Якова и Елены изъ Шымонюковъ[?]|Яцышиныхъ[?] … дочь,|…аяся …|… декабря двадцать второго|… с. Жищинцахъ|…", "… Константинъ|Яцышынъ съ Анною|Каштеляновой женой|Якова"],
+   "data": "1911-12-22",
+   "data_aktu": "1911-12-23",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Jacyszyn", "", "", "", ""],
+    ["ojciec", "Jakub", "Jacyszyn", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Helena", "Jacyszyn", "Szymoniuk", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Konstanty", "Jacyszyn", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Kasztelan", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Шымонюковъ) oraz końcówki nazwiska rodziny na marginesie i w kolumnie rodziców; koniec zapisu na marginesie przy krawędzi strony."
+  }
+ ],
+ "inne": ""
+}

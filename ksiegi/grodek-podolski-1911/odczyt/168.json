@@ -1,0 +1,98 @@
+{
+ "strony": [168, 169],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "33",
+   "str": [168],
+   "margines": "Марчуковъ",
+   "kolumny": ["30"],
+   "tekst": ["… всотъ Одинад-|цатого … мая|тридцатого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 8го|… 15го …|22го …|… мая …", "Крестьянъ Іосифа|Марчука холостаго|27 лѣтъ съ Розаліею|Перцовою дѣвицею|19 лѣтъ, обоихъ изъ с.|Бедриковецъ Городок-|скаго Прихода|…", "Станислава и Пе-|трониллы изъ Цысенковъ[?]|Марчуковъ …|… Осипа[?] и|Юліи изъ Загурскихъ|Перцовъ|…|Андрей Цысенко[?]|Францискъ Крыцъ[?]|…"],
+   "data": "1911-05-30",
+   "data_aktu": "1911-05-30",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["pan młody", "Józef", "Marczuk", "", "27 lat", "włościanin, kawaler", "Bedrykowce"],
+    ["panna młoda", "Rozalia", "Perc", "", "19 lat", "włościanka, panna", "Bedrykowce"],
+    ["ojciec pana młodego", "Stanisław", "Marczuk", "", "", "", ""],
+    ["matka pana młodego", "Petronela", "Marczuk", "Cysenko", "", "", ""],
+    ["ojciec panny młodej", "Józef", "Perc", "", "", "", ""],
+    ["matka panny młodej", "Julia", "Perc", "Zagórska", "", "", ""],
+    ["świadek", "Andrzej", "Cysenko", "", "", "", ""],
+    ["świadek", "Franciszek", "Kryc", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko panieńskie matki pana młodego i świadka (Цысенко, może Цысепко lub Цыгенко), imię ojca panny młodej (Осипа, może Ѳомы), nazwisko świadka Крыцъ. Nazwisko panny młodej w księdze: Перцовою / Перцовъ (Perc lub Percow)."
+  },
+  {
+   "typ": "M",
+   "nr": "34",
+   "str": [168],
+   "margines": "Мацюровъ",
+   "kolumny": ["30"],
+   "tekst": ["… всотъ Одинад-|цатого … мая|тридцатого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 15го|… 22го …|29го …|… мая …", "Крестьянъ Михаила|Мацюру холостаго|18 лѣтъ изъ д. Ново|селки съ Анелею На|вроцкою дѣвицею 18|лѣтъ изъ с. Бедриковецъ|Городокскаго Прихода|…", "Викентія и Агнесы[?]|изъ Кантонистовъ[?] Ма|цюровъ …|… Станислава|и Клары изъ Шенде|ровъ Навроцкихъ|…|Станиславъ Мель|никъ Доминикъ|Бельскій|…"],
+   "data": "1911-05-30",
+   "data_aktu": "1911-05-30",
+   "miejsce": "Nowosiółka; Bedrykowce",
+   "osoby": [
+    ["pan młody", "Michał", "Maciura", "", "18 lat", "włościanin, kawaler", "Nowosiółka"],
+    ["panna młoda", "Aniela", "Nawrocka", "", "18 lat", "włościanka, panna", "Bedrykowce"],
+    ["ojciec pana młodego", "Wincenty", "Maciura", "", "", "", ""],
+    ["matka pana młodego", "Agnieszka", "Maciura", "Kantonista", "", "", ""],
+    ["ojciec panny młodej", "Stanisław", "Nawrocki", "", "", "", ""],
+    ["matka panny młodej", "Klara", "Nawrocka", "Szender", "", "", ""],
+    ["świadek", "Stanisław", "Mielnik", "", "", "", ""],
+    ["świadek", "Dominik", "Bielski", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt imienia (Агнесы) i nazwiska panieńskiego (Кантонистовъ) matki pana młodego."
+  },
+  {
+   "typ": "M",
+   "nr": "35",
+   "str": [169],
+   "margines": "Слигурскихъ[?]",
+   "kolumny": ["30"],
+   "tekst": ["… всотъ Одинад|цатого … мая|тридцатого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 24 апрѣля|… 1го …|8го …|… мая …", "Крестьянъ Юліяна Сли|гурскаго[?] холостаго 24|лѣтъ съ Маріянною|Беднарскою дѣвицею|16 лѣтъ обоихъ изъ м.|Городка, Городок-|скаго прихода|…", "Екатерины Сли|гурской[?] внѣбрачна|го ~~законныхъ супру-|говъ~~ … Варѳоломея|и Антонины изъ Смі|ловскихъ[?] Беднарскихъ|…|Павелъ Ба|ранъ[?] Иванъ|Гранатъ|…"],
+   "data": "1911-05-30",
+   "data_aktu": "1911-05-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Julian", "Śligurski", "", "24 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Marianna", "Bednarska", "", "16 lat", "włościanka, panna", "Gródek"],
+    ["matka pana młodego", "Katarzyna", "Śligurska", "", "", "", ""],
+    ["ojciec panny młodej", "Bartłomiej", "Bednarski", "", "", "", ""],
+    ["matka panny młodej", "Antonina", "Bednarska", "Śmiłowska", "", "", ""],
+    ["świadek", "Paweł", "Baran", "", "", "", ""],
+    ["świadek", "Jan", "Granat", "", "", "", ""]
+   ],
+   "uwagi": "Pan młody nieślubny syn Katarzyny; drukowane słowa „законныхъ супруговъ” przekreślone. Niepewny odczyt nazwiska pana młodego (Слигурскій, może Снигурскій – Śnigurski), nazwiska panieńskiego matki panny młodej (Сміловскихъ) i świadka Баранъ."
+  },
+  {
+   "typ": "M",
+   "nr": "36",
+   "str": [169],
+   "margines": "Задорожныхъ",
+   "kolumny": ["30"],
+   "tekst": ["… всотъ Одинад|цатого … мая|тридцатого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 8го|… 15го …|22го …|… мая …", "Крестьянъ Ивана За|дорожнаго холостаго|21 годъ съ Анною Гаев-|скою дѣвицею 20 лѣтъ|обоихъ изъ д. Людви|поля Городокскаго|Прихода|…", "Людовика и Фран|циски изъ Котлярчуковъ[?]|Задорожныхъ|…|… Ивана и|Франциски Бурликовъ[?]|Гаевскихъ|…|Викентій Дидо|ра[?] Іосифъ За|дорожный|…"],
+   "data": "1911-05-30",
+   "data_aktu": "1911-05-30",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["pan młody", "Jan", "Zadorożny", "", "21 lat", "włościanin, kawaler", "Ludwipol"],
+    ["panna młoda", "Anna", "Gajewska", "", "20 lat", "włościanka, panna", "Ludwipol"],
+    ["ojciec pana młodego", "Ludwik", "Zadorożny", "", "", "", ""],
+    ["matka pana młodego", "Franciszka", "Zadorożna", "Kotlarczuk", "", "", ""],
+    ["ojciec panny młodej", "Jan", "Gajewski", "", "", "", ""],
+    ["matka panny młodej", "Franciszka", "Gajewska", "Burlik", "", "", ""],
+    ["świadek", "Wincenty", "Didora", "", "", "", ""],
+    ["świadek", "Józef", "Zadorożny", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk panieńskich matek (Котлярчуковъ, Бурликовъ) oraz świadka Дидора; po jego nazwisku skreślony lub zamazany znak."
+  }
+ ],
+ "inne": ""
+}

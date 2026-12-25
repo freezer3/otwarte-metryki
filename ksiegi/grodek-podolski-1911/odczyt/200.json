@@ -1,0 +1,187 @@
+{
+ "strony": [200, 201],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "61",
+   "str": [200],
+   "margines": "Куркова[?]",
+   "kolumny": ["25", "11."],
+   "tekst": ["… Одинадцатого … | … марта … двадцать | пятого … | … м. Городкѣ | …ось дитя отъ скарла | тины по имени Иванъ | …", "Крестьянъ Франциска | и Маріянны изъ Сви | тановъ[?] Курковъ[?] | законныхъ супруговъ | сынъ имѣвшій отъ | роду одинадцать лѣтъ | Городокскаго прихода", "… его … | Іосифъ Садовскій | … Настоятель | текущаго года марта | двадцать седьмого … | …"],
+   "data": "1911-03-25",
+   "data_aktu": "1911-03-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Jan", "Kurków", "", "11 lat", "włościanin", "Gródek"],
+    ["ojciec", "Franciszek", "Kurków", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Kurków", "Switan", "", "włościanka", ""]
+   ],
+   "uwagi": "Przyczyna śmierci: szkarlatyna. Nazwisko zmarłego (Kurków / Kurek) i nazwisko panieńskie matki (Switan) – odczyt niepewny."
+  },
+  {
+   "typ": "Z",
+   "nr": "62",
+   "str": [200],
+   "margines": "Стасишина[?]",
+   "kolumny": ["25", "60"],
+   "tekst": ["… Одинадцатого … | … марта … двадцать | пятого … | … с. Чарныводахъ | …ась отъ старости | Саломея изъ Гнатовъ[?] Ста | сишина[?] была пріобщена | св. Таинъ", "Крестьянка, оставша | гося вдовымъ Матвѣя | жена имѣвшая отъ | роду шестьдесятъ | лѣтъ, оставила дѣ | тей: Іосифа, Ивана | и Анну, Городокска | го Прихода", "… ея … | Іосифъ Садовскій | … Настоятель | текущаго года марта | двадцать седьмого … | …"],
+   "data": "1911-03-25",
+   "data_aktu": "1911-03-27",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["zmarły", "Salomea", "Stasiszyna", "Gnat", "60 lat", "włościanka", "Czarnowody"],
+    ["mąż", "Mateusz", "Stasiszyn", "", "", "wdowiec", ""],
+    ["syn", "Józef", "Stasiszyn", "", "", "", ""],
+    ["syn", "Jan", "Stasiszyn", "", "", "", ""],
+    ["córka", "Anna", "Stasiszyn", "", "", "", ""]
+   ],
+   "uwagi": "Przyczyna śmierci: starość. Nazwisko zmarłej (Stasiszyna) poprawiane w tekście, odczyt niepewny; nazwisko panieńskie (Gnat) niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "63",
+   "str": [200],
+   "margines": "Ленговъ[?]",
+   "kolumny": ["26", "7 | мцвъ"],
+   "tekst": ["… Одинадцатого … | … марта … двадцать | шестого … | … м. Городкѣ | …ось отъ скарлатины | дитя по имени Владиславъ | …", "Крестьянъ Франциска | и Викторіи изъ Михал | скихъ Ленговъ[?] закон | ныхъ супруговъ сынъ | имѣвшій отъ роду семь | ~~[...]~~ мѣсяцевъ, Го | родокскаго Прихода", "… его … | Іосифъ Садовскій | … Настоятель | текущаго года марта | двадцать восьмого … | …"],
+   "data": "1911-03-26",
+   "data_aktu": "1911-03-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Władysław", "Leng", "", "7 miesięcy", "włościanin", "Gródek"],
+    ["ojciec", "Franciszek", "Leng", "", "", "włościanin", ""],
+    ["matka", "Wiktoria", "Leng", "Michalska", "", "włościanka", ""]
+   ],
+   "uwagi": "Przyczyna śmierci: szkarlatyna. Nazwisko Leng (Ленговъ) – odczyt niepewny, możliwe też Lęg / Lengow."
+  },
+  {
+   "typ": "Z",
+   "nr": "64",
+   "str": [200],
+   "margines": "Денесюкова",
+   "kolumny": ["27", "61."],
+   "tekst": ["… Одинадцатого … | … марта … двадцать | седьмого … | … д. Людвиполь сконча | …ась отъ старости | Антонина, изъ Горчицовъ[?] | Денесюкова, была пріоб | щена св. Таинъ", "Оставшагося вдовымъ | крестьянина Стани | слава Денесюка закон | ная жена имѣвшая | отъ роду шестьдесятъ | одинъ годъ оставила | дочь Маріянну, Горо | докскаго Прихода", "… ея … | Іосифъ Садовскій | … Настоятель | текущаго марта | двадцать девятого … | …"],
+   "data": "1911-03-27",
+   "data_aktu": "1911-03-29",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["zmarły", "Antonina", "Denesiuk", "Gorczyca", "61 lat", "włościanka", "Ludwipol"],
+    ["mąż", "Stanisław", "Denesiuk", "", "", "włościanin, wdowiec", ""],
+    ["córka", "Marianna", "Denesiuk", "", "", "", ""]
+   ],
+   "uwagi": "Przyczyna śmierci: starość. Nazwisko panieńskie (Gorczyca) – odczyt niepewny."
+  },
+  {
+   "typ": "Z",
+   "nr": "65",
+   "str": [200],
+   "margines": "Зинковская[?]",
+   "kolumny": ["29", "75"],
+   "tekst": ["… Одинадцатого … | … марта … двадцать | девятого … | … с. Клищицахъ[?] | …ась отъ старости | Екатерина изъ Тромбовъ[?] Зин | ковская[?] была пріобще | на св. Таинъ", "Крестьянка вдова | по умершемъ Кази | мирѣ имѣвшая | отъ роду семдесятъ | пять лѣтъ, остави | ла дѣтей Казимира | Михаила, и Стани | слава, Агату, и Ма | ріянну, Городокска | го Прихода", "… ея … | Іосифъ Садовскій | … Настоятель | текущаго года м[...]та | тридцать перваго … | …"],
+   "data": "1911-03-29",
+   "data_aktu": "1911-03-31",
+   "miejsce": "Kliszczyce",
+   "osoby": [
+    ["zmarły", "Katarzyna", "Zinkowska", "Tromb", "75 lat", "włościanka, wdowa", "Kliszczyce"],
+    ["mąż", "Kazimierz", "Zinkowski", "", "", "zmarły wcześniej", ""],
+    ["syn", "Kazimierz", "Zinkowski", "", "", "", ""],
+    ["syn", "Michał", "Zinkowski", "", "", "", ""],
+    ["syn", "Stanisław", "Zinkowski", "", "", "", ""],
+    ["córka", "Agata", "Zinkowska", "", "", "", ""],
+    ["córka", "Marianna", "Zinkowska", "", "", "", ""]
+   ],
+   "uwagi": "Przyczyna śmierci: starość. Nazwisko Zinkowska, nazwisko panieńskie (Tromb) i nazwa wsi (Клищицахъ) – odczyt niepewny. Plama w kolumnie pochówku na nazwie miesiąca."
+  },
+  {
+   "typ": "Z",
+   "nr": "66",
+   "str": [201],
+   "margines": "Кульпа",
+   "kolumny": ["30", "60"],
+   "tekst": ["… Одинадцатого … | … марта … тридца | того … | … с. Кременной | …ся отъ старости Ма | тѳей[?] Кульпа былъ пріобщенъ | св. Таинъ", "Крестьянинъ Кузьминь | ской волости, имѣвшій | отъ роду шестьдесятъ | лѣтъ вдовъ, Городок | скаго Прихода", "… его … | Іосифъ Садовскій | … Настоятель | текущаго года апрѣ | ля перваго … | …"],
+   "data": "1911-03-30",
+   "data_aktu": "1911-04-01",
+   "miejsce": "Kremienna",
+   "osoby": [
+    ["zmarły", "Mateusz", "Kulpa", "", "60 lat", "włościanin, wdowiec", "Kremienna"]
+   ],
+   "uwagi": "Przyczyna śmierci: starość. Włościanin gminy (wołości) kuźmińskiej."
+  },
+  {
+   "typ": "Z",
+   "nr": "67",
+   "str": [201],
+   "margines": "Марчукъ[?]",
+   "kolumny": ["30", "18"],
+   "tekst": ["… Одинадцатого … | … марта … тридца | того … | … с. Бедриковцахъ | …ась отъ чахотки дѣ | вица Михалина Марчукъ[?] | была пріобщена св. Таинъ", "Крестьянъ Франциска | и Розаліи изъ Борцовъ[?] | Марчуковъ[?] законныхъ | супруговъ дочь имѣв | шая отъ роду восем | надцать лѣтъ Горо | докскаго Прихода", "… ея … | Іосифъ Садовскій | … Настоятель | текущаго года апрѣ | ля перваго … | …"],
+   "data": "1911-03-30",
+   "data_aktu": "1911-04-01",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["zmarły", "Michalina", "Marczuk", "", "18 lat", "włościanka, panna", "Bedrykowce"],
+    ["ojciec", "Franciszek", "Marczuk", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Marczuk", "Borc", "", "włościanka", ""]
+   ],
+   "uwagi": "Przyczyna śmierci: suchoty (gruźlica). Nazwisko Marczuk (możliwe Marcuk) i nazwisko panieńskie matki (Borc / Gorc) – odczyt niepewny."
+  },
+  {
+   "typ": "Z",
+   "nr": "68",
+   "str": [201],
+   "margines": "Шараварская",
+   "kolumny": ["30", "77."],
+   "tekst": ["… Одинадцатого … | … марта … тридца | того … | … с. Завадынцахъ | …ась отъ старости | Ѳекла изъ Прозорскихъ[?] Ша | раварская была пріобщена | св. Таинъ", "Крестьянка вдова по | умершимъ Лукѣ | Шараварскомъ имѣв | шая отъ роду семде | сятъ семь лѣтъ Горо | докскаго Прихода, оста | вила дѣтей Ивана | Степана, и Франци | ску.", "… ея … | Іосифъ Садовскій | … Настоятель | текущаго года апрѣ | ля перваго … | … Купин[?] …"],
+   "data": "1911-03-30",
+   "data_aktu": "1911-04-01",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["zmarły", "Tekla", "Szarawarska", "Prozorska", "77 lat", "włościanka, wdowa", "Zawadyńce"],
+    ["mąż", "Łukasz", "Szarawarski", "", "", "zmarły wcześniej", ""],
+    ["syn", "Jan", "Szarawarski", "", "", "", ""],
+    ["syn", "Szczepan", "Szarawarski", "", "", "", ""],
+    ["córka", "Franciszka", "Szarawarska", "", "", "", ""]
+   ],
+   "uwagi": "Przyczyna śmierci: starość. Pochowana na innym cmentarzu niż pozostali: drukowaną nazwę „Городокскомъ” poprawiono ręcznie, prawdopodobnie na „Купинскомъ” (Kupin) – odczyt niepewny. Nazwisko panieńskie (Prozorska) niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "69",
+   "str": [201],
+   "margines": "Шкавронова[?]",
+   "kolumny": ["1 | апрѣ", "1"],
+   "tekst": ["… Одинадцатого … | … апрѣля … перва | го … | … м. Городкѣ | …ось отъ неизвѣстной | болѣзни дитя по имени | ~~отъ~~ Иванъ", "Крестьянъ Матѳія[?] и | Каролины изъ Роза | ловъ[?] Шкавроновъ | законныхъ супруговъ | сынъ имѣвшій отъ | роду одинъ годъ Горо | докскаго Прихода", "… его … | Іосифъ Садовскій | … Настоятель | текущаго года апрѣ | ля третьяго … | …"],
+   "data": "1911-04-01",
+   "data_aktu": "1911-04-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Jan", "Szkawron", "", "1 rok", "włościanin", "Gródek"],
+    ["ojciec", "Maciej", "Szkawron", "", "", "włościanin", ""],
+    ["matka", "Karolina", "Szkawron", "Rozal", "", "włościanka", ""]
+   ],
+   "uwagi": "Przyczyna śmierci: nieznana choroba. Nazwisko panieńskie matki (Rozal) i imię ojca (Maciej / Mateusz) – odczyt niepewny."
+  },
+  {
+   "typ": "Z",
+   "nr": "70",
+   "str": [201],
+   "margines": "Лю[...]невскій[?]",
+   "kolumny": ["2", "8"],
+   "tekst": ["… Одинадцатого … | … апрѣля … второ | го … | … м. Городкѣ | …ось отъ дифтерита | дитя по имени Юліянъ | ~~отъ~~", "Крестьянъ Григорія | и Маріянны изъ Ов | сяковъ[?] Люшневскихъ[?] | законныхъ супруговъ | сынъ имѣвшій отъ | роду восемь лѣтъ | Городокскаго Прихо | да", "… его … | Іосифъ Садовскій | … Настоятель | текущаго года апрѣ | ля четвертаго … | …"],
+   "data": "1911-04-02",
+   "data_aktu": "1911-04-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Julian", "Luszniewski", "", "8 lat", "włościanin", "Gródek"],
+    ["ojciec", "Grzegorz", "Luszniewski", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Luszniewska", "Owsiak", "", "włościanka", ""]
+   ],
+   "uwagi": "Przyczyna śmierci: dyfteryt (błonica). Nazwisko Luszniewski – odczyt niepewny; na marginesie częściowo zakryte plamą. Nazwisko panieńskie matki (Owsiak) niepewne."
+  }
+ ],
+ "inne": ""
+}

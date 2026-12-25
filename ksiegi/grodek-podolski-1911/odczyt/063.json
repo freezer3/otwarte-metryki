@@ -1,0 +1,106 @@
+{
+ "strony": [63, 64],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "146",
+   "str": [63, 64],
+   "margines": "Мацышиныхъ",
+   "kolumny": ["", "75", "25 Мая", "30 Мая"],
+   "tekst": ["… одинадцатого … | Мая тридцатого … | … Елена … Іосиф[...] | Садовскимъ Настоятелемъ …", "… Купинской волости | Каетана и Анели изъ Каспрышиныхъ[?] | Мацышиныхъ … дочь | … аяся … | … Мая двадцать пятого | … Яромиркѣ | …", "… | Іосифъ Каспры- | шинъ съ Маріан- | ною Лысаковскою | женою Стефана."],
+   "data": "1911-05-25",
+   "data_aktu": "1911-05-30",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Helena", "Macyszyn", "", "", "", ""],
+    ["ojciec", "Kajetan", "Macyszyn", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Aniela", "Macyszyn", "Kaspryszyn", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Józef", "Kaspryszyn", "", "", "", ""],
+    ["chrzestna", "Marianna", "Łysakowska", "", "", "żona Stefana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki ściśnięte na końcu wiersza, odczyt końcówki niepewny (Каспрышиныхъ?); chrzestny zapisany jako Каспрышинъ."
+  },
+  {
+   "typ": "U",
+   "nr": "147",
+   "str": [63, 64],
+   "margines": "Банасовъ[?]",
+   "kolumny": ["", "76", "25 Мая", "30 Мая"],
+   "tekst": ["… одинадцатого … | Мая тридцатого … | … Елена … Іосиф[...] | Садовскимъ Настоятелемъ …", "… Кузьминской волости Іо- | сифа и Анны изъ Мацидыновъ[?] | Банасовъ[?] … дочь | … аяся … | … Мая двадцать пятого | … Кременной | …", "… | Ѳома Шаварскій | съ Юстиною Огрод- | никовою женою | Казимира."],
+   "data": "1911-05-25",
+   "data_aktu": "1911-05-30",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Helena", "Banas", "", "", "", ""],
+    ["ojciec", "Józef", "Banas", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Banas", "Macydyn", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Tomasz", "Szawarski", "", "", "", ""],
+    ["chrzestna", "Justyna", "Ogrodnik", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Nazwisko dziecka: pierwsza litera niepewna, Банасовъ lub Панасовъ (Banas / Panas). Nazwisko panieńskie matki (Мацидыновъ) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "148",
+   "str": [63, 64],
+   "margines": "Пташниковъ",
+   "kolumny": ["72", "\"", "26 Мая", "2 Іюня"],
+   "tekst": ["… одинадцатого … | Іюня второго … | … Петръ … Іосифом[...] | Садовскимъ Настоятелемъ …", "… Городокской волости | Петра и Маріанны изъ Косовскихъ | Пташниковъ … сынъ | … ійся … | … Мая двадцать шестого | … м. Городкѣ | …", "… | Феликсъ Маціа- | шекъ съ Цециліею | Кубаевою женою | Петра."],
+   "data": "1911-05-26",
+   "data_aktu": "1911-06-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Piotr", "Ptasznik", "", "", "", ""],
+    ["ojciec", "Piotr", "Ptasznik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Ptasznik", "Kosowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Feliks", "Maciaszek", "", "", "", ""],
+    ["chrzestna", "Cecylia", "Kubaj", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej w formie Кубаевою; forma podstawowa Kubaj lub Kubaja niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "149",
+   "str": [63, 64],
+   "margines": "Балицкихъ",
+   "kolumny": ["73", "", "6 Іюня", "7 Іюня"],
+   "tekst": ["… одинадцатого … | Іюня седмого …", "… Городокской волости Ива | на и Розаліи изъ Тенторобовъ[?] Ба- | лицкихъ … сынъ | … ійся … | … Іюня шестого | … м. Городкѣ | …", "… | Иванъ Лекга[?] съ | Юліею Грановскою | дѣвицею."],
+   "data": "1911-06-06",
+   "data_aktu": "1911-06-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "", "Balicki", "", "", "", ""],
+    ["ojciec", "Jan", "Balicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Balicka", "Tentorob", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Lekga", "", "", "", ""],
+    ["chrzestna", "Julia", "Granowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Imię dziecka (syn) i nazwisko księdza niewpisane, miejsca w formularzu puste. Nazwisko panieńskie matki (Тенторобовъ) i nazwisko chrzestnego (Лекга) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "150",
+   "str": [63, 64],
+   "margines": "Бурликовъ",
+   "kolumny": ["74", "\"", "8 Іюня", "8 Іюня"],
+   "tekst": ["… одинадцатого … | Іюня восьмого … | … Іосифъ … Іосифом[...] | Садовскимъ Настоятелемъ …", "… Городокской волости Ра- | фаила и Анели изъ Перцевъ Бур | ликовъ … сынъ | … ійся … | … Іюня восьмого | … д Людвиполѣ | …", "… | Эдуардъ Залуцкій | съ Анною Галко- | вою женою Ивана"],
+   "data": "1911-06-08",
+   "data_aktu": "1911-06-08",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Józef", "Burlik", "", "", "", ""],
+    ["ojciec", "Rafał", "Burlik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Aniela", "Burlik", "Perc", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Edward", "Załucki", "", "", "", ""],
+    ["chrzestna", "Anna", "Galka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Formy podstawowe nazwisk niepewne: matka z domu Перцевъ (Perc lub Perec), chrzestna Галковою (Galka, Gałka lub Galko)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [113, 114],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "271",
+   "str": [113, 114],
+   "margines": "Шаварскихъ",
+   "kolumny": ["", "132", "30 Сент.", "1 Октяб."],
+   "tekst": ["… одинадцатого …|Октября первого …|… Елена … Іоси[?]|Садовскимъ Настоятелемъ …", "… Кузьминской волости|Ѳомы и Юзефы изъ Рачковъ Шавар-|скихъ … дочь|…аяся …|… Сентября тридцатого|… Кременной|…", "… ~~крестьяне~~ Иванъ Банасъ|съ Анною Банасо-|вою женою Іосифа"],
+   "data": "1911-09-30",
+   "data_aktu": "1911-10-01",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Helena", "Szawarska", "", "", "", ""],
+    ["ojciec", "Tomasz", "Szawarski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Józefa", "Szawarska", "Raczek", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Banas", "", "", "", ""],
+    ["chrzestna", "Anna", "Banas", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „Выдано спр. о рож. N 121 16 I-68 г.” W miesiącu urodzenia w tekście początek słowa niewyraźny (Сентября / Октября); kolumna dat ma wrzesień. Imię księdza na końcu wiersza częściowo zakryte w zszyciu. Słowo „Иванъ” napisane na drukowanym „крестьяне”."
+  },
+  {
+   "typ": "U",
+   "nr": "272",
+   "str": [113, 114],
+   "margines": "Островскихъ",
+   "kolumny": ["140", "", "1 Октября", "2 Октября"],
+   "tekst": ["… одинадцатого …|Октября второго …|… Францискъ … Іоси[?]|Садовскимъ Настоятелемъ …", "… Городокской волости|Людовика и Вероники изъ Барановъ|Островскихъ … сынъ|…ійся …|… Октября первого|… м. Городкѣ|…", "… ~~крестьяне~~ Антонъ Бурликъ[?]|съ Маріанною Гано-[?]|вичъ женою Ивана"],
+   "data": "1911-10-01",
+   "data_aktu": "1911-10-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Ostrowski", "", "", "", ""],
+    ["ojciec", "Ludwik", "Ostrowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Weronika", "Ostrowska", "Baran", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Burlik", "", "", "", ""],
+    ["chrzestna", "Marianna", "Ganowicz", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwiska chrzestnych niepewne: Бурликъ (może Бурминъ), Гановичъ (pierwsza litera Г lub П). Nazwisko panieńskie matki: Барановъ, forma podstawowa Baran lub Baranów. Imię księdza na końcu wiersza częściowo zakryte w zszyciu. Słowo „Антонъ” napisane na drukowanym „крестьяне”."
+  },
+  {
+   "typ": "U",
+   "nr": "273",
+   "str": [113, 114],
+   "margines": "Музыкова[?]",
+   "kolumny": ["141", "", "26 сентяб.", "2 октяб."],
+   "tekst": ["… одинадцатого …|октября второго …|… Михаилъ … Іоси-|фомъ Садовскимъ Настоятелемъ …", "… Городокской волости, Войцѣ-|ха и Терессы изъ Мостовыхъ Му-|зыковъ … сынъ|…ійся …|… сентября двадцать шестого|… селѣ Чарныводахъ|…", "… Антонъ Мо-|стовый съ Юзефой Гна-[?]|ковой[?] вдовой"],
+   "data": "1911-09-26",
+   "data_aktu": "1911-10-02",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Michał", "Muzyka", "", "", "", ""],
+    ["ojciec", "Wojciech", "Muzyka", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Teresa", "Muzyka", "Mostowa", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Mostowy", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Gnak", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwisko rodziny w księdze: na marginesie „Музыкова” (odczyt niepewny), w tekście „Музыковъ”; forma podstawowa Muzyka lub Muzyk. Nazwisko chrzestnej niepewne: Гнаковой lub Гнатовой."
+  },
+  {
+   "typ": "U",
+   "nr": "274",
+   "str": [113, 114],
+   "margines": "Мацюровъ",
+   "kolumny": ["", "133", "26 сентяб.", "2 октяб."],
+   "tekst": ["… одинадцатого …|октября второго …|… Юзефа … Іоси-|фомъ Садовскимъ Настоятелемъ …", "… Кузьминской волости,|Войцѣха и Розаліи изъ Бельскихъ Ма-|цюровъ … дочь,|…аяся …|… сентября двадцать шестого|… селѣ Новоселкѣ[?]|…", "… Войцѣхъ Ма-|цюра съ Анастасіей|Бѣлской[?] вдовой"],
+   "data": "1911-09-26",
+   "data_aktu": "1911-10-02",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Józefa", "Maciura", "", "", "", ""],
+    ["ojciec", "Wojciech", "Maciura", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Maciura", "Bielska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Wojciech", "Maciura", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Bielska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Późniejsze dopiski niebieskim atramentem: „Выдано спр. о рожд. N 266[?] 26/III 69[?] г.” oraz pod datami urodzenia i chrztu przeliczenie na nowy styl „9/X” i „15/X”. Imię dziecka podkreślone na czerwono. Nazwisko chrzestnej niepewne (Бѣлской lub Великой). Końcówka nazwy wsi niewyraźna."
+  },
+  {
+   "typ": "U",
+   "nr": "275",
+   "str": [113, 114],
+   "margines": "Овсякова[?]",
+   "kolumny": ["", "134", "26 сентяб.", "2 октяб."],
+   "tekst": ["… одинадцатого …|октября второго …|… Юлія … Іоси-|фомъ Садовскимъ Настоятелемъ …", "… Городокской волости,|Ивана и Аннишки[?] изъ Мазуровичевъ[?]|Овсяковъ … дочь,|…аяся …|… сентября двадцать шестого|… м. Городкѣ|…", "… Ромъ[?] Овсякъ|съ Екатериной Шопо-[?]|валъ[?] женою Антона"],
+   "data": "1911-09-26",
+   "data_aktu": "1911-10-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Owsiak", "", "", "", ""],
+    ["ojciec", "Jan", "Owsiak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Owsiak", "Mazurowicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Roch", "Owsiak", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Szopował", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Odczyty niepewne: imię matki (Аннишки, może Агнѣшки, czyli Agnieszka, lub Anna), jej nazwisko panieńskie (Мазуровичевъ), imię chrzestnego (Ромъ lub Рохъ; Roch albo Roman), nazwisko chrzestnej (Шоповалъ)."
+  }
+ ],
+ "inne": ""
+}

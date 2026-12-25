@@ -1,0 +1,106 @@
+{
+ "strony": [71, 72],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "166",
+   "str": [71, 72],
+   "margines": "Цебѣневъ",
+   "kolumny": ["82", "", "20 Іюня", "26 Іюня"],
+   "tekst": ["… одинадцатого … | Іюня двадцать шестого … | … | … | … Иванъ … Іос[...] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | Александра и Маріанны изъ Будусевъ[?] | Цебѣневъ … сынъ | …ійся … | … Іюня двадцатого | … м. Городкѣ | …", "… | Власій Цебѣнь | съ Маріанною Кот- | линскою женою | Іосифа."],
+   "data": "1911-06-20",
+   "data_aktu": "1911-06-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Cebeń", "", "", "", ""],
+    ["ojciec", "Aleksander", "Cebeń", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Cebeń", "Budus", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Błażej", "Cebeń", "", "", "", ""],
+    ["chrzestna", "Marianna", "Kotlińska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: „Будусевъ” (Budus lub Budusew). Imię księdza częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "167",
+   "str": [71, 72],
+   "margines": "Драчковскихъ",
+   "kolumny": ["", "85", "26 Іюня", "29 Іюня"],
+   "tekst": ["… одинадцатого … | Іюня двадцать девятого … | … | … | … Адель … Іоси[...] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | Франциска и Марцеллины изъ Овсяковъ | Драчковскихъ … дочь | …аяся … | … Іюня двадцать шестого | … м. Городкѣ | …", "… | Иванъ Сулевскій | съ Антониною | Драчковскою же | ною Симона."],
+   "data": "1911-06-26",
+   "data_aktu": "1911-06-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Draczkowska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Draczkowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marcelina", "Draczkowska", "Owsiak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Sulewski", "", "", "", ""],
+    ["chrzestna", "Antonina", "Draczkowska", "", "", "żona Szymona", ""]
+   ],
+   "uwagi": "Imię księdza częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "168",
+   "str": [71, 72],
+   "margines": "Загурскихъ",
+   "kolumny": ["83", "", "26 Іюня", "29 Іюня"],
+   "tekst": ["… одинадцатого … | Іюня двадцать девятого … | … | … | … Петръ … Іосиф[...] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | Ивана и Франциски изъ Радомскихъ | Загурскихъ … сынъ | …ійся … | … Іюня двадцать шестого | … м. Городкѣ | …", "… | Петръ Деда | съ Агатою Гуль- | ковою женою | Франциска."],
+   "data": "1911-06-26",
+   "data_aktu": "1911-06-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Piotr", "Zagurski", "", "", "", ""],
+    ["ojciec", "Jan", "Zagurski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Zagurska", "Radomska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Deda", "", "", "", ""],
+    ["chrzestna", "Agata", "Gulko", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej w narzędniku „Гульковою”; forma podstawowa niepewna (Gulko, Gulka lub Gulkowa). Imię księdza częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "169",
+   "str": [71, 72],
+   "margines": "Юрковскихъ",
+   "kolumny": ["", "86", "8 Іюня", "12 Іюня"],
+   "tekst": ["… одинадцатого … | Іюня двѣнадцатого … | … | … | … Янина … Іосиф[...] | Садовскимъ Настоятелемъ … | …", "… Николая и Маргариты изъ | Туржанскихъ Юрковскихъ | … дочь | …аяся … | … Іюня восьмого | … Кузьминской Слободкѣ | …", "… | Михаилъ Водзян | скій съ Маріею | Войнаровскою | женою Альбина."],
+   "data": "1911-06-08",
+   "data_aktu": "1911-06-12",
+   "miejsce": "Słobódka Kuźmińska",
+   "osoby": [
+    ["dziecko", "Janina", "Jurkowska", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Jurkowski", "", "", "włościanin", ""],
+    ["matka", "Małgorzata", "Jurkowska", "Turżańska", "", "włościanka", ""],
+    ["chrzestny", "Michał", "Wodziański", "", "", "", ""],
+    ["chrzestna", "Maria", "Wojnarowska", "", "", "żona Albina", ""]
+   ],
+   "uwagi": "Imię księdza częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "170",
+   "str": [71, 72],
+   "margines": "Берскихъ",
+   "kolumny": ["", "87", "19 Мая", "12 Іюня"],
+   "tekst": ["… одинадцатого … | Іюня двѣнадцатого … | … | … | … Марія … Іосифом[...] | Садовскимъ Настоятелемъ … | …", "… Ивана и Анны изъ Скобе- | лянскихъ[?] Берскихъ | … дочь | …аяся … | … Мая девятнадцатого | … м. Кузьминѣ | …", "… | Францискъ Буяль- | скій съ Юліею За- | клицкою вдовою."],
+   "data": "1911-05-19",
+   "data_aktu": "1911-06-12",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Maria", "Berska", "", "", "", ""],
+    ["ojciec", "Jan", "Berski", "", "", "włościanin", ""],
+    ["matka", "Anna", "Berska", "Skobelańska", "", "włościanka", ""],
+    ["chrzestny", "Franciszek", "Bujalski", "", "", "", ""],
+    ["chrzestna", "Julia", "Zaklicka", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: „Скобелянскихъ”. Imię księdza częściowo ukryte w zszyciu."
+  }
+ ],
+ "inne": ""
+}

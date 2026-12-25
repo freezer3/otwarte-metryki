@@ -1,0 +1,188 @@
+{
+ "strony": [230, 231],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "211",
+   "str": [230],
+   "margines": "Кузминовой[?]",
+   "kolumny": ["18", "5 недѣль"],
+   "tekst": ["… одинадцатого … | да декабря … восемнад- | цатого … | … м. Городкѣ | … дитя по имени | Аделя | …", "Крестьянки Куявской | волости Антонины | Антоновной Кузмино[?] | вой дочь имѣвшая отъ | роду пять недѣль | Городокского Прихода", "… ея … | Іосифъ Садовскій | … Настоятель | текущаго года дека | бря восемнадцатого … | …"],
+   "data": "1911-12-18",
+   "data_aktu": "1911-12-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Adela", "Kuźmin", "", "5 tygodni", "", ""],
+    ["matka", "Antonina", "Kuźmin", "", "", "włościanka, córka Antoniego", "gmina kujawska"]
+   ],
+   "uwagi": "Ojca nie podano, prawdopodobnie dziecko nieślubne. Nazwisko matki (Кузминова) odczytane niepewnie. Przyczyny śmierci nie wpisano."
+  },
+  {
+   "typ": "Z",
+   "nr": "212",
+   "str": [230],
+   "margines": "Слободзяновъ",
+   "kolumny": ["20", "4 мѣсяц."],
+   "tekst": ["… одинадцатого … | да декабря … двадца | того … | … м. Городкѣ | … отъ черной болѣз | ни дитя по имени Елена | ~~отъ~~ Слободзяновая", "Крестьянъ Городокской | волости Франциска | и Маріянны изъ | Слободзя- | новъ законныхъ су- | пруговъ дочь имѣв- | шая отъ роду четы | ре мѣсяца Городокского | Прихода", "… ея … | Іосифъ Садовскій | … Настоятель | текущаго года декабря | двадцать первого … | …"],
+   "data": "1911-12-20",
+   "data_aktu": "1911-12-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Helena", "Słobodzian", "", "4 miesiące", "", ""],
+    ["ojciec", "Franciszek", "Słobodzian", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Marianna", "Słobodzian", "", "", "włościanka", "gmina gródecka"]
+   ],
+   "uwagi": "Po słowie „изъ” zostawiono puste miejsce: nazwiska panieńskiego matki nie wpisano. Przyczyna śmierci: „черная болѣзнь”."
+  },
+  {
+   "typ": "Z",
+   "nr": "213",
+   "str": [230],
+   "margines": "Сагадинова[?]",
+   "kolumny": ["20", "18"],
+   "tekst": ["… одинадцатого … | да декабря … двадцато- | го … | … м. Городкѣ | скончалась отъ чехотки | Франциска | …", "Крестьянъ Городокской | волости Франциска | и Юліи изъ Ленговъ[?] | Сагадыновъ[?] закон | ныхъ супруговъ дочь | имѣвшая отъ роду | восемнадцать лѣтъ | Городокского Прихода", "… ея … | Іосифъ Садовскій | … Настоятель | текущаго года декабря | двадцать первого … | …"],
+   "data": "1911-12-20",
+   "data_aktu": "1911-12-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Franciszka", "Sagadyn", "", "18 lat", "", ""],
+    ["ojciec", "Franciszek", "Sagadyn", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Julia", "Sagadyn", "Lęg", "", "włościanka", "gmina gródecka"]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie „Сагадинова”, w tekście „Сагадыновъ”. Nazwisko panieńskie matki (Ленговъ) odczytane niepewnie. Przyczyna śmierci: suchoty."
+  },
+  {
+   "typ": "Z",
+   "nr": "214",
+   "str": [230],
+   "margines": "Баранъ",
+   "kolumny": ["21.", "28"],
+   "tekst": ["… одинадцатого … | да декабря … двадцать | первого … | … м. Городкѣ | скончался отъ воспаленія лег | кихъ Іосифъ Баранъ былъ | пріобщенъ св. Таинъ", "Крестьянинъ Городок- | ской волости имѣв- | шій отъ роду двадцать | восемь лѣтъ оставилъ | жену Домицелю изъ | Горобцовъ[?] и дѣтей | Алоизія и Брони- | слава сыновей", "… его … | Францискъ Топольницкій[?] | … Викарный | текущаго года декабря | двадцать второго … | …"],
+   "data": "1911-12-21",
+   "data_aktu": "1911-12-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Józef", "Baran", "", "28 lat", "włościanin", "gmina gródecka"],
+    ["żona", "Domicela", "Baran", "Horobiec", "", "", ""],
+    ["syn", "Alojzy", "Baran", "", "", "", ""],
+    ["syn", "Bronisław", "Baran", "", "", "", ""],
+    ["ksiądz", "Franciszek", "Topolnicki", "", "", "wikariusz", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie żony (Горобцовъ) i nazwisko wikariusza odczytane niepewnie. Przyczyna śmierci: zapalenie płuc."
+  },
+  {
+   "typ": "Z",
+   "nr": "215",
+   "str": [230],
+   "margines": "Пташникова[?]",
+   "kolumny": ["21.", "2 мѣсяц."],
+   "tekst": ["… одинадцатого … | да декабря … двадцать | первого … | … м. Городкѣ | … отъ черной болѣзни | дитя по имени Бронислава | …", "Крестьянъ Городокской | волости Франци- | ска и Марцелины | изъ Яськовъ[?] Пта- | шниковъ законныхъ | супруговъ дочь имѣв- | шая отъ роду два | мѣсяца Городокского | [...]", "… его … | Іосифъ Садовскій | … Настоятель | текущаго года декабря[?] | двадцать второго … | …"],
+   "data": "1911-12-21",
+   "data_aktu": "1911-12-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Bronisława", "Ptasznik", "", "2 miesiące", "", ""],
+    ["ojciec", "Franciszek", "Ptasznik", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Marcelina", "Ptasznik", "Jaśków", "", "włościanka", "gmina gródecka"]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Яськовъ) odczytane niepewnie, możliwa też forma Jasiek. W kolumnie pochówku „его”, choć zmarła to córka. Ostatni wiersz środkowej kolumny ucięty na dole strony. Przyczyna śmierci: „черная болѣзнь”."
+  },
+  {
+   "typ": "Z",
+   "nr": "216",
+   "str": [231],
+   "margines": "Пагосиковъ[?]",
+   "kolumny": ["22", "3 не дѣли"],
+   "tekst": ["… одинадцатого … | да декабря … двадцать | второго … | … м. Городкѣ | … отъ черной болѣзни | дитя по имени Владиславъ | …", "Крестьянъ Городокской | волости Маріяна и Ма- | ріянны изъ Рембицкихъ[?] | Пагосиковъ[?] законныхъ | супруговъ сынъ имѣв- | шій отъ роду три | недѣли Городокска- | го Прихода", "… его … | Іосифъ Садовскій | … Настоятель | текущаго года декабря | двадцать второго … | …"],
+   "data": "1911-12-22",
+   "data_aktu": "1911-12-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Władysław", "Pagosik", "", "3 tygodnie", "", ""],
+    ["ojciec", "Marian", "Pagosik", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Marianna", "Pagosik", "Rembicka", "", "włościanka", "gmina gródecka"]
+   ],
+   "uwagi": "Nazwisko Пагосиковъ niepewne (pierwsza litera i środek słabo czytelne), nazwisko panieńskie matki (Рембицкихъ) także niepewne. Przyczyna śmierci: „черная болѣзнь”."
+  },
+  {
+   "typ": "Z",
+   "nr": "217",
+   "str": [231],
+   "margines": "Гульковъ[?]",
+   "kolumny": ["23", "1 мѣсяц."],
+   "tekst": ["… одинадцатого … | да декабря … двадцать | третьяго … | … м. Городкѣ | … отъ черной болѣзни | дитя по имени Феликсъ | …", "Крестьянъ Городокской | волости Каспра и Юзе | фы изъ Шлаговъ[?] Гуль- | ковъ[?] законныхъ супру | говъ сынъ имѣвшій | отъ роду одинъ мѣсяцъ | Городокского Прихода", "… его … | Іосифъ Садовскій | … Настоятель | текущаго года декабря | двадцать третьяго … | …"],
+   "data": "1911-12-23",
+   "data_aktu": "1911-12-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Feliks", "Gulko", "", "1 miesiąc", "", ""],
+    ["ojciec", "Kasper", "Gulko", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Józefa", "Gulko", "Szlag", "", "włościanka", "gmina gródecka"]
+   ],
+   "uwagi": "Nazwisko niepewne: Гульковъ lub Гульновъ, forma podstawowa możliwa też Gulka lub Hulko. Nazwisko panieńskie matki (Шлаговъ) odczytane niepewnie. Przyczyna śmierci: „черная болѣзнь”."
+  },
+  {
+   "typ": "Z",
+   "nr": "218",
+   "str": [231],
+   "margines": "Пржицинская[?]",
+   "kolumny": ["24.", "4."],
+   "tekst": ["… одинадцатого … | да декабря … двадцать | четвертаго … | … м. Городкѣ | … отъ скарлатины | дитя по имени Маріянна | …", "Крестьянъ Городокской | волости Викентія и | Антонины изъ Слобо- | дзяновъ Пржицин[?] | скихъ законныхъ су | пруговъ дочь имѣв- | шая отъ роду четы | ре года Городокского При | хода", "… ея … | Іосифъ Садовскій | … Настоятель | текущаго года декабря | двадцать четвертаго … | …"],
+   "data": "1911-12-24",
+   "data_aktu": "1911-12-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Marianna", "Przycińska", "", "4 lata", "", ""],
+    ["ojciec", "Wincenty", "Przyciński", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Antonina", "Przycińska", "Słobodzian", "", "włościanka", "gmina gródecka"]
+   ],
+   "uwagi": "Nazwisko rodziny odczytane niepewnie (Пржицинскихъ). Przyczyna śmierci: szkarlatyna."
+  },
+  {
+   "typ": "Z",
+   "nr": "219",
+   "str": [231],
+   "margines": "Гранатъ",
+   "kolumny": ["26", "76."],
+   "tekst": ["… одинадцатого … | да декабря … двадцать | шестого … | … селѣ Завадынцахъ | скончался отъ старости | Казимиръ Гранатъ | былъ пріобщенъ св. Таинъ", "Крестьянинъ Куминской[?] | волости имѣвшій отъ | роду семдесятъ шесть | лѣтъ вдовъ по Юліи | изъ Слободзяновъ оста | вилъ сыновей Войцѣха | Михаила, и Павла, до- | черей Францишку, Ро- | залію и Анелю", "… ея … | Францискъ Топольницкій[?] | … Викарный | текущаго года декабря | двадцать седмого … | … Кумин[?] …"],
+   "data": "1911-12-26",
+   "data_aktu": "1911-12-27",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["zmarły", "Kazimierz", "Granat", "", "76 lat", "włościanin, wdowiec", "Zawadyńce"],
+    ["żona", "Julia", "Granat", "Słobodzian", "", "", ""],
+    ["syn", "Wojciech", "Granat", "", "", "", ""],
+    ["syn", "Michał", "Granat", "", "", "", ""],
+    ["syn", "Paweł", "Granat", "", "", "", ""],
+    ["córka", "Franciszka", "Granat", "", "", "", ""],
+    ["córka", "Rozalia", "Granat", "", "", "", ""],
+    ["córka", "Aniela", "Granat", "", "", "", ""],
+    ["ksiądz", "Franciszek", "Topolnicki", "", "", "wikariusz", ""]
+   ],
+   "uwagi": "Żona Julia zmarła wcześniej. Pochowany na innym cmentarzu niż gródecki: nazwa wpisana na druku, odczyt niepewny (Куминскомъ, zapewne Kumin). W kolumnie pochówku „ея”, choć zmarły to mężczyzna. Nazwisko wikariusza odczytane niepewnie. Przyczyna śmierci: starość."
+  },
+  {
+   "typ": "Z",
+   "nr": "220",
+   "str": [231],
+   "margines": "Шушваровъ[?]",
+   "kolumny": ["27", "1."],
+   "tekst": ["… одинадцатого … | да декабря … двадцать | седмого … | … м. Городкѣ | … отъ черной болѣзни | дитя по имени Людвикъ | …", "Крестьянъ Фельштин- | ской волости Антона | и Екатерины изъ Яре- | мчуковъ[?] Шушваровъ[?] | законныхъ супруговъ | сынъ имѣвшій отъ | роду одинъ годъ Горо- | докского Прихода", "… его … | Іосифъ Садовскій | … Настоятель | текущаго года декабря | двадцать восмого … | …"],
+   "data": "1911-12-27",
+   "data_aktu": "1911-12-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Ludwik", "Szuszwar", "", "1 rok", "", ""],
+    ["ojciec", "Antoni", "Szuszwar", "", "", "włościanin", "gmina felsztyńska"],
+    ["matka", "Katarzyna", "Szuszwar", "Jaremczuk", "", "włościanka", "gmina felsztyńska"]
+   ],
+   "uwagi": "Nazwisko rodziny odczytane niepewnie (Шушваровъ), margines częściowo nieczytelny. Nazwisko panieńskie matki (Яремчуковъ) także niepewne. Przyczyna śmierci: „черная болѣзнь”."
+  }
+ ],
+ "inne": "№ 92[?] Вѣрно съ подлинными записями[?] [...] Садовскій[?]"
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [45, 46],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "101",
+   "str": [45, 46],
+   "margines": "Яроцкихъ",
+   "kolumny": ["", "51", "31 Марта", "12 Апр."],
+   "tekst": ["… одинадцатого … | Апрѣля двѣнадцатого … | … Адель … Іосифо[?] | Садовскимъ Настоятель …", "… Купинской волости Игна | тія и Маріанны изъ Рудницкихъ | Яроцкихъ … дочь | … аяся … | … Марта тридцать перваго | … м. Купинѣ | …", "… | Мартинъ Крель[?] | съ Анною Заіонцо- | вою женою Нико- | лая Заіонца."],
+   "data": "1911-03-31",
+   "data_aktu": "1911-04-12",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Adela", "Jarocka", "", "", "", ""],
+    ["ojciec", "Ignacy", "Jarocki", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Marianna", "Jarocka", "Rudnicka", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Marcin", "Krel", "", "", "", ""],
+    ["chrzestna", "Anna", "Zając", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Крель) niepewne. Nazwisko chrzestnej w oryginale: Заіонцъ (Zaionc)."
+  },
+  {
+   "typ": "U",
+   "nr": "102",
+   "str": [45, 46],
+   "margines": "Марчуковъ",
+   "kolumny": ["", "52", "12 Апрѣля", "13 Апрѣля"],
+   "tekst": ["… одинадцатого … | Апрѣля тринадцатого … | … Марцеллина … Іосиф[?] | Садовскимъ Настоятелемъ …", "… Кузьминской волости Ада- | ма и Розаліи изъ Сошицкихъ[?] | Марчуковъ … дочь | … аяся … | … Апрѣля двѣнадцатого | … Бедриковцахъ | …", "… | Матвей[?] Шиндера[?] | съ Антониною | женою Іосифа | Кульпы"],
+   "data": "1911-04-12",
+   "data_aktu": "1911-04-13",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Marcelina", "Marczuk", "", "", "", ""],
+    ["ojciec", "Adam", "Marczuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Marczuk", "Soszycka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mateusz", "Szyndera", "", "", "", ""],
+    ["chrzestna", "Antonina", "Kulpa", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Сошицкихъ, może Сошницкихъ) oraz imię i nazwisko chrzestnego (początek imienia napisany na druku)."
+  },
+  {
+   "typ": "U",
+   "nr": "103",
+   "str": [45, 46],
+   "margines": "Ленговъ",
+   "kolumny": ["", "53", "13 Апрѣля", "17 Апрѣля"],
+   "tekst": ["… одинадцатого … | Апрѣля семнадцатого … | … Ѳеофила … Іосифо[?] | Садовскимъ Настоятелемъ …", "… Городокской волости Ива- | на и Маріанны изъ Калиновскихъ[?] | Ленговъ … дочь | … аяся … | … Апрѣля тринадцатого | … м. Городкѣ | …", "… | Антоній Федо- | ровичъ съ Анною | Кинчиковою[?] женою | Адама."],
+   "data": "1911-04-13",
+   "data_aktu": "1911-04-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teofila", "Leng", "", "", "", ""],
+    ["ojciec", "Jan", "Leng", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Leng", "Kalinowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Fedorowicz", "", "", "", ""],
+    ["chrzestna", "Anna", "Kinczyk", "", "", "żona Adama", ""]
+   ],
+   "uwagi": "Nazwisko w formie Ленговъ; mianownik może brzmieć Leng, Lenga lub Lęga. Niepewne odczytanie nazwiska panieńskiego matki (Калиновскихъ) i nazwiska chrzestnej (Кинчикова)."
+  },
+  {
+   "typ": "U",
+   "nr": "104",
+   "str": [45, 46],
+   "margines": "Велнянковъ[?]",
+   "kolumny": ["\"", "54", "28 Март.", "17 Апр."],
+   "tekst": ["… одинадцатого … | Апрѣля семнадцатого … | … Викентина … Іосифо[?] | Садовскимъ Настоятелемъ …", "… Ярмолинецкой волости | Ивана и Михалины изъ Телитскихъ[?] | Велнянковъ[?] … дочь | … аяся … | … Марта двадцать восьмого | … Жищинцахъ | …", "… | Ѳома[?] Зелин- | скій съ Викторіею | Ястржембскою | женою Іосифа."],
+   "data": "1911-03-28",
+   "data_aktu": "1911-04-17",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Wincentyna", "Wełnianek", "", "", "", ""],
+    ["ojciec", "Jan", "Wełnianek", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Michalina", "Wełnianek", "Telicka", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Tomasz", "Zieliński", "", "", "", ""],
+    ["chrzestna", "Wiktoria", "Jastrzembska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska rodziny (Велнянковъ, może Велиянковъ; mianownik niepewny), nazwiska panieńskiego matki (Телитскихъ) i imienia chrzestnego (Ѳома, napisane na druku)."
+  },
+  {
+   "typ": "U",
+   "nr": "105",
+   "str": [45, 46],
+   "margines": "Зинковскихъ",
+   "kolumny": ["", "55", "15 Апрѣля", "17 Апрѣля"],
+   "tekst": ["… одинадцатого … | Апрѣля семнадцатого … | … Маріанна … Іосифо[?] | Садовскимъ Настоятелемъ …", "… Ярмолинецкой волости | Станислава и Анны изъ Корнеевъ[?] | Зинковскихъ … дочь | … аяся … | … Апрѣля пятнадцатого | … Жищинцахъ | …", "… | Михаилъ Шкляр- | скій съ Анною | Бендеревичъ[?] женою | Викентія."],
+   "data": "1911-04-15",
+   "data_aktu": "1911-04-17",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Marianna", "Zinkowska", "", "", "", ""],
+    ["ojciec", "Stanisław", "Zinkowski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Anna", "Zinkowska", "Kornej", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Michał", "Szklarski", "", "", "", ""],
+    ["chrzestna", "Anna", "Benderewicz", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Корнеевъ; mianownik może brzmieć Kornej lub Korniej) i nazwiska chrzestnej (Бендеревичъ)."
+  }
+ ],
+ "inne": ""
+}

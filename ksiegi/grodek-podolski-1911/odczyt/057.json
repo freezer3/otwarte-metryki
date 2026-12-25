@@ -1,0 +1,106 @@
+{
+ "strony": [57, 58],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "131",
+   "str": [57, 58],
+   "margines": "Балковскихъ",
+   "kolumny": ["63", "\"", "20 Апр.", "8 Мая"],
+   "tekst": ["… одинадцатого …|Мая восьмого …|… Болеславъ … Іосиф[?]|Садовскимъ Настоятелемъ …", "… Цыковской волости Діо-|нисія и Юзефы изъ Сикорскихъ|Балковскихъ … сынъ|…ійся …|… Апрѣля двадцатого|… Новомъ Порѣчьѣ|…", "…|Викторъ Трасцин-[?]|скій съ Павлиною|Трасцинскою[?] же|ною Людовика."],
+   "data": "1911-04-20",
+   "data_aktu": "1911-05-08",
+   "miejsce": "Nowe Porzecze",
+   "osoby": [
+    ["dziecko", "Bolesław", "Balkowski", "", "", "", ""],
+    ["ojciec", "Dionizy", "Balkowski", "", "", "włościanin", "gmina Cykowa"],
+    ["matka", "Józefa", "Balkowska", "Sikorska", "", "włościanka", "gmina Cykowa"],
+    ["chrzestny", "Wiktor", "Trascinski", "", "", "", ""],
+    ["chrzestna", "Paulina", "Trascinska", "", "", "żona Ludwika", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnych niepewne: Трасцинскій lub Трощинскій (Troszczyński)."
+  },
+  {
+   "typ": "U",
+   "nr": "132",
+   "str": [57, 58],
+   "margines": "Чайковскихъ",
+   "kolumny": ["64.", "\"", "6 Мая", "8 Мая"],
+   "tekst": ["… одинадцатого …|Мая восьмого …|… Болеславъ … Іосиф[?]|Садовскимъ Настоятелемъ …", "… Кузьминской волости|Александра и Маріанны изъ Вой-|девичевъ Чайковскихъ … сынъ|…ійся …|… Мая шестого|… Кузьминской Слободкѣ|…", "…|Андрей Винарскій|съ Павлиною Лип-|чанскою[?] женою|Леона."],
+   "data": "1911-05-06",
+   "data_aktu": "1911-05-08",
+   "miejsce": "Słobódka Kuźmińska",
+   "osoby": [
+    ["dziecko", "Bolesław", "Czajkowski", "", "", "", ""],
+    ["ojciec", "Aleksander", "Czajkowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Czajkowska", "Wojdewicz", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Andrzej", "Winarski", "", "", "", ""],
+    ["chrzestna", "Paulina", "Lipczańska", "", "", "żona Leona", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne: Липчанскою lub Линчанскою. Nazwisko rodowe matki czytane Войдевичевъ."
+  },
+  {
+   "typ": "U",
+   "nr": "133",
+   "str": [57, 58],
+   "margines": "Нидевичевъ[?]",
+   "kolumny": ["65", "", "9 Мая", "9 Мая"],
+   "tekst": ["… одинадцатого …|Мая девятого …|… Эдуардъ … Іосиф[?]|Садовскимъ Настоятелемъ …", "… Городокской волости|Станислава и Екатерины изъ Барановъ|Нидевичевъ[?] … сынъ|…ійся …|… Мая девятого|… м. Городкѣ|…", "…|Антоній Ленга съ|Францискою Балицкою|женою Петра."],
+   "data": "1911-05-09",
+   "data_aktu": "1911-05-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Edward", "Nidewicz", "", "", "", ""],
+    ["ojciec", "Stanisław", "Nidewicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Nidewicz", "Baran", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Lenga", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Balicka", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Нидевичевъ lub Низевичевъ (Nidewicz / Niziewicz)."
+  },
+  {
+   "typ": "U",
+   "nr": "134",
+   "str": [57, 58],
+   "margines": "Сивцовъ",
+   "kolumny": ["66", "", "5 Мая", "9 Мая"],
+   "tekst": ["… одинадцатого …|Мая девятого …|… Сигизмундъ … Іосиф[?]|Садовскимъ Настоятелемъ …", "… Городокской волости|Карла и Юліи изъ Долинскихъ|Сивцовъ … сынъ|…ійся …|… Мая пятого|… м. Городкѣ|…", "…|Петръ Кубай|съ Юліею Сивцовою|дѣвицею."],
+   "data": "1911-05-05",
+   "data_aktu": "1911-05-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Zygmunt", "Siwiec", "", "", "", ""],
+    ["ojciec", "Karol", "Siwiec", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Siwiec", "Dolińska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Kubaj", "", "", "", ""],
+    ["chrzestna", "Julia", "Siwiec", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko zapisane w formie Сивцовъ; mianownik Siwiec (możliwe też Siwcow)."
+  },
+  {
+   "typ": "U",
+   "nr": "135",
+   "str": [57, 58],
+   "margines": "Белскихъ",
+   "kolumny": ["", "69", "10 Мая", "15 Мая"],
+   "tekst": ["… одинадцатого …|Мая пятнадцатого …|… Антонина … Іосиф[?]|Садовскимъ Настоятелемъ …", "… Кузьминской волости|Каетана и Маріанны изъ Кульповъ[?]|Белскихъ … дочь|…аяся …|… Мая десятого|… д. Новоселкѣ|…", "…|Иванъ Кульпа|съ Францискою|Белскою женою|Леона."],
+   "data": "1911-05-10",
+   "data_aktu": "1911-05-15",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Antonina", "Bielska", "", "", "", ""],
+    ["ojciec", "Kajetan", "Bielski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Bielska", "Kulpa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Kulpa", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Bielska", "", "", "żona Leona", ""]
+   ],
+   "uwagi": "Nazwisko rodowe matki niepewne: Кульповъ lub Кульковъ (Kulpa / Kulka)."
+  }
+ ],
+ "inne": ""
+}

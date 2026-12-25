@@ -1,0 +1,106 @@
+{
+ "strony": [23, 24],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "46",
+   "str": [23, 24],
+   "margines": "Хирожинскихъ[?]",
+   "kolumny": ["", "24", "6 Февраля", "8 Февраля"],
+   "tekst": ["… одинадцатого … |Февраля восьмого … |… |… |… Ѳеофила … Іосифом[?]|Садовскимъ Настоятелемъ … |…", "… Городокской волости Ла-|врентія и Эмиліи изъ Задорожныхъ|Хирожинскихъ[?] … дочь|… аяся … |… Февраля шестого|… м. Городкѣ|…", "… |Станиславъ Шла-|га съ Юзефою Сло-|бодзяновою женою|Франциска"],
+   "data": "1911-02-06",
+   "data_aktu": "1911-02-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teofila", "Chyrożyńska", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Chyrożyński", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Emilia", "Chyrożyńska", "Zadorożna", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Szlaga", "", "", "", ""],
+    ["chrzestna", "Józefa", "Słobodzian", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców odczytane niepewnie (Хирожинскихъ, może Хирошинскихъ). Imię księdza przy zszyciu słabo czytelne."
+  },
+  {
+   "typ": "U",
+   "nr": "47",
+   "str": [23, 24],
+   "margines": "Перцевъ",
+   "kolumny": ["23", "", "8 Февраля", "8 Февраля"],
+   "tekst": ["… одинадцатого … |Февраля восьмого … |… |… |… Людовикъ … Іосифом[?]|Садовскимъ Настоятелемъ … |…", "… Кузьминской волости Викен-|тія и Анны изъ Боровскихъ Пер-|цевъ … сынъ|… ійся … |… Февраля восьмого|… Бедриковцахъ|…", "… |Матѳей Шендера|съ Анною Перецъ|женою Антона"],
+   "data": "1911-02-08",
+   "data_aktu": "1911-02-08",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Ludwik", "Perec", "", "", "", ""],
+    ["ojciec", "Wincenty", "Perec", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Perec", "Borowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mateusz", "Szendera", "", "", "", ""],
+    ["chrzestna", "Anna", "Perec", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko w formie podstawowej (Перецъ) według zapisu chrzestnej; na marginesie i u rodziców Перцевъ. Imię księdza przy zszyciu słabo czytelne."
+  },
+  {
+   "typ": "U",
+   "nr": "48",
+   "str": [23, 24],
+   "margines": "Рыбакъ",
+   "kolumny": ["24", "\"", "7 Февраля", "8 Февраля"],
+   "tekst": ["… одинадцатого … |Февраля восьмого … |… |… |… Михаилъ … Іосифом[?]|Садовскимъ Настоятелемъ … |…", "… Городокской волости Да-|міана и Маріанны изъ Жедицкихъ[?]|Рыбаковъ … сынъ|… ійся … |… Февраля седмого|… Чарныводахъ|…", "… |Людовикъ Куку-|рикъ съ Анною|Чирка[?] женою|Франциска"],
+   "data": "1911-02-07",
+   "data_aktu": "1911-02-08",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Michał", "Rybak", "", "", "", ""],
+    ["ojciec", "Damian", "Rybak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Rybak", "Żedicka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Ludwik", "Kukuryk", "", "", "", ""],
+    ["chrzestna", "Anna", "Czyrka", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Жедицкихъ) i nazwisko chrzestnej (Чирка) odczytane niepewnie. Imię księdza przy zszyciu słabo czytelne."
+  },
+  {
+   "typ": "U",
+   "nr": "49",
+   "str": [23, 24],
+   "margines": "Тхоржевскихъ",
+   "kolumny": ["\"", "25", "18 Янв", "9 Февр."],
+   "tekst": ["… одинадцатого … |Февраля девятого … |… |… |… Юзефа … Іосифом[?]|Садовскимъ Настоятелемъ … |…", "… Сарновской волости Іосифа|и Елены изъ Остаповъ Тхоржев-|скихъ … дочь|… аяся … |… Января восемнадцатого|… Новомъ Порѣчьѣ|…", "… |Діонисій Бялков-|скій съ Эмиліею|Корчаковскою|женою Антона"],
+   "data": "1911-01-18",
+   "data_aktu": "1911-02-09",
+   "miejsce": "Nowe Porzecze",
+   "osoby": [
+    ["dziecko", "Józefa", "Tchorzewska", "", "", "", ""],
+    ["ojciec", "Józef", "Tchorzewski", "", "", "włościanin", "gmina Sarnów"],
+    ["matka", "Helena", "Tchorzewska", "Ostap", "", "włościanka", "gmina Sarnów"],
+    ["chrzestny", "Dionizy", "Białkowski", "", "", "", ""],
+    ["chrzestna", "Emilia", "Korczakowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Imię księdza przy zszyciu słabo czytelne."
+  },
+  {
+   "typ": "U",
+   "nr": "50",
+   "str": [23, 24],
+   "margines": "Галковъ",
+   "kolumny": ["", "26", "9 Февраля", "10 Февраля"],
+   "tekst": ["… одинадцатого … |Февраля десятого … |… |… |… Адель … Іосифом[?]|Садовскимъ Настоятелемъ … |…", "… Городокской волости|Ивана и Анны изъ Бурликовъ[?]|Галковъ … дочь|… аяся … |… Февраля девятого|… д. Людвиполѣ|…", "… |Рафаилъ Бур-|ликъ[?] съ Франци-|скою Галка же|ною Франциска"],
+   "data": "1911-02-09",
+   "data_aktu": "1911-02-10",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Adela", "Gałka", "", "", "", ""],
+    ["ojciec", "Jan", "Gałka", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Gałka", "Burlik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Rafał", "Burlik", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Gałka", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki i nazwisko chrzestnego (Бурликъ) odczytane niepewnie, może Бурмикъ. Imię księdza przy zszyciu słabo czytelne."
+  }
+ ],
+ "inne": ""
+}
