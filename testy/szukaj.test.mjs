@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { formy } from "../strona/pisownia.js";
-import { daty, ocena, PODOBNA, POCZATEK, przygotuj, RAZEM, roznica, szukaj, TA_SAMA } from "../strona/szukaj.js";
+import { daty, ocena, PODOBNA, POCZATEK, PARAFIA, przygotuj, RAZEM, roznica, szukaj, TA_SAMA } from "../strona/szukaj.js";
 
 const books = [{ parafia: "Gródek Podolski, rzymskokatolicka" }, { parafia: "Satanów, rzymskokatolicka" }];
 const entries = [
@@ -40,7 +40,9 @@ test("one name in Polish, Russian, Ukrainian and English letters", () => {
   same("Barbara", "Варвара");
   same("Katarzyna", "Екатерина", "Catherine");
   same("Anna", "Ганна");
-  same("Zając", "Zajonc", "Заіонцовъ");
+  same("Zając", "Zajonc", "Заіонцовъ", "Заєць");
+  same("Król", "Krul", "Круль");
+  same("Krzemienna", "Кремінна", "Кременная");
   same("Dąbrowski", "Dombrowski", "Домбровскихъ");
 });
 test("every beginning of a name finds it", () => {
@@ -105,6 +107,19 @@ test("years and dates", () => {
   assert.deepEqual(keys("Słobodzian 1889\u20131891"), ["z12-4"]);
   assert.deepEqual(keys("1880"), ["m7-1"]);
   assert.deepEqual(daty("Baran 5.3.1887").spans, [["1887-03-05", "1887-03-05"]]);
+});
+test("the village comes before the rest of its parish", () => {
+  const [town, village] = ["Gródek", "Kupin"].map((place, index) =>
+    [0, `z${index}-1`, `188${index}-01-01`, "", place, "", [["zmarły", "Jan", "Mazur", "", ""]]]); // prettier-ignore
+  const parish = przygotuj([village, town], books);
+  const found = (query) => szukaj(parish, query).map(({ wpis, ocena: rank }) => [wpis[4], rank]);
+  assert.deepEqual(found("Mazur Gródek"), [["Gródek", TA_SAMA], ["Kupin", PARAFIA]]);
+  assert.deepEqual(found("Mazur Gródek Podolski"), [["Gródek", TA_SAMA], ["Kupin", PARAFIA]]);
+  assert.deepEqual(found("Mazur Kupin"), [["Kupin", TA_SAMA]]);
+});
+test("words for the kind of entry work as a filter", () => {
+  assert.deepEqual(keys("Słobodzian zgon"), ["z12-4"]);
+  assert.deepEqual(keys("Gulka ślub wieś Kupin"), ["m7-1"]);
 });
 test("filters, also without any word", () => {
   assert.deepEqual(keys("Słobodzian", { typ: "z" }), ["z12-4"]);

@@ -1,4 +1,4 @@
-import { GLOWNI, OSOBA, PODOBNA, przygotuj, RAZEM, szukaj, WPIS } from "./szukaj.js";
+import { GLOWNI, OSOBA, PARAFIA, PODOBNA, przygotuj, RAZEM, szukaj, WPIS } from "./szukaj.js";
 
 const REPO = "https://github.com/freezer3/otwarte-metryki";
 const PAGE = 50;
@@ -96,8 +96,9 @@ function result({ wpis, osoby }) {
   const main = people.filter((person) => GLOWNI.includes(person[OSOBA.rola]));
   const others = osoby.filter((person) => !main.includes(person));
   const when = wpis[WPIS.data].length > 4 ? date(wpis[WPIS.data]) : wpis[WPIS.data];
+  const born = key[0] === "u" && when !== wpis[WPIS.data] && wpis[WPIS.data] !== wpis[WPIS.dataAktu]; // else the day of baptism
   const homes = new Set([wpis[WPIS.miejsce], ...osoby.map((person) => person[OSOBA.miejsce])].filter(Boolean));
-  const about = [`${KINDS[key[0].toUpperCase()]} ${when}`, [...homes].join(", "), book.parafia].filter(Boolean).join(" · ");
+  const about = [`${KINDS[key[0].toUpperCase()]}${born ? ", ur." : ""} ${when}`, [...homes].join(", "), book.parafia].filter(Boolean).join(" · ");
   const details = node("details", {},
     node("summary", {},
       node("span", { class: "kto" }, (main.length ? main : people.slice(0, 1)).map(personName).join(" i ") || "bez nazwiska"),
@@ -107,7 +108,7 @@ function result({ wpis, osoby }) {
   return node("li", {}, details);
 }
 
-const HEADINGS = { [RAZEM]: "Słowa pasują do różnych osób z jednego wpisu", [PODOBNA]: "Podobna pisownia" };
+const HEADINGS = { [PARAFIA]: "Inne miejscowości tej parafii", [RAZEM]: "Słowa pasują do różnych osób z jednego wpisu", [PODOBNA]: "Podobna pisownia" };
 
 function more() {
   const next = state.wyniki.slice(state.pokazane, state.pokazane + PAGE);

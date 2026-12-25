@@ -32,7 +32,8 @@ const SAME_NAMES = [
   ["Marianna", "Маріанна", "Marianne"], ["Elżbieta", "Елисавета", "Elizabeth"], ["Helena", "Елена", "Гелена", "Helen", "Ellen"], ["Barbara", "Варвара"],
   ["Agnieszka", "Агнія", "Agnes"], ["Małgorzata", "Маргарита", "Margaret"], ["Zofia", "Софія", "Sophie", "Sophia"], ["Ewa", "Eve"], ["Agata", "Агафія"],
   ["Tekla", "Фекла", "Thecla"], ["Teofila", "Феофила"], ["Dorota", "Дорофея", "Dorothy"], ["Justyna", "Устина", "Justine"], ["Weronika", "Veronica"],
-  ["Gródek", "Городок", "Horodok"],
+  ["Zając", "Заєць", "Заяц"],
+  ["Gródek", "Городок", "Horodok"], ["Krzemienna", "Кремінна", "Кременная", "Кременной"], ["Porzecze", "Поріччя", "Порѣчье"],
 ]; // prettier-ignore
 
 // The registers name a family in the genitive: "Слободзяновъ", "of the Słobodzians".
@@ -60,7 +61,7 @@ export function formy(word) {
   const lower = word.toLowerCase().replace(OLD_GENITIVE, "");
   const nasal = lower.replace(/ą(?=[bp])/g, "om").replace(/ę(?=[bp])/g, "em").replace(/ą/g, "on").replace(/ę/g, "en");
   const spelled = litery(lower);
-  const sounds = new Set([dzwieki(spelled), dzwieki(litery(nasal))]);
+  const sounds = new Set([dzwieki(spelled), dzwieki(litery(nasal)), dzwieki(litery(lower.replace(/ó/g, "u")))]);
   for (const sound of [...sounds]) if (POLISH.has(sound)) sounds.add(POLISH.get(sound));
   // Baranówna, Baranowa, Baranowie and Баранова belong to the Baran family, which the lists give as Baran.
   const family = spelled.match(/^(.{3,}?)(?:owna|ownej|owa|owej|owie|ow)$/);
