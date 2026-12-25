@@ -906,7 +906,7 @@ Gródek · ur. 6.09.1887, chrzest 16.09.1887 · [skan, str. 83](https://commons.
 
 ojciec: Jan Zawacki (szlachcic); matka: Genowefa Zawacka z d. Siaknicka (szlachcianka); chrzestny: Wincenty Rogowski (żołnierz dymisjonowany); chrzestna: Waleria Opacka (szlachcianka, żona Marcelego)
 
-*Uwaga: Nazwisko panieńskie matki niepewne (Ся-|кницкихъ\[?\]).*
+*Uwaga: Nazwisko panieńskie matki niepewne (Ся-\|кницкихъ\[?\]).*
 
 > Завацкихъ. ¶ Тысяча восемсотъ восемдесятъ Седмого Года Сентября Шестнадцатого дня, въ Грудецкомъ Римско-Католическомъ Приходскомъ Костелѣ окрещено дитя по имени Марія Ксендзомъ Алоизіемъ Матковскимъ Настоятелемъ оного Костела съ совершеніемъ всѣхъ обрядовъ Таинства. ¶ Дворянъ, Ивана и Геновефы изъ Сякницкихъ\[?\] Завацкихъ законныхъ Супруговъ дочь, родившаяся сего Года и Мѣсяца Сентября Шестого дня, сего Прихода въ М. Грудкѣ. ¶ Воспріемниками были Отставной Салдатъ Викентій Роговскій съ Дворянкою Валеріею Супругою Марцелія Опацкого.
 
@@ -916,7 +916,7 @@ Gródek · ur. 17.09.1887, chrzest 20.09.1887 · [skan, str. 83](https://commons
 
 ojciec: Wojciech Kilianczuk (włościanin, gmina Gródek); matka: Marianna Kilianczuk z d. Kołoda (włościanka, gmina Gródek); chrzestny: Franciszek Ptasznik (włościanin); chrzestna: Katarzyna Smulska (żona Franciszka)
 
-*Uwaga: Niepewny odczyt nazwiska panieńskiego matki (Колодовъ\[?\]) oraz nazwisk chrzestnych (Пташ-|никъ\[?\], Смульского\[?\]).*
+*Uwaga: Niepewny odczyt nazwiska panieńskiego matki (Колодовъ\[?\]) oraz nazwisk chrzestnych (Пташ-\|никъ\[?\], Смульского\[?\]).*
 
 > Киліянчуковъ. ¶ Тысяча восемсотъ восемдесятъ Седмого Года Сентября двадцатого дня, въ Грудецкомъ Римско-Католическомъ Приходскомъ Костелѣ окрещено дитя по имени Францъ, Ксендзомъ Алоизіемъ Матковскимъ Настоятелемъ оного Костела съ совершеніемъ всѣхъ обрядовъ Таинства. ¶ Крестьянъ Грудецкой Волости Войцеха и Маріянны изъ Колодовъ\[?\] Киліянчуковъ законныхъ Супруговъ Сынъ родившійся сего Года и Мѣсяца Семнадцатого дня сего Прихода въ М. Грудкѣ. ¶ Воспріемниками были Кр: Францъ Пташникъ\[?\] съ Екатериною Супругою Франца Смульского\[?\].
 
@@ -934,7 +934,7 @@ Gródek · ur. 19.09.1887, chrzest 20.09.1887 · [skan, str. 83](https://commons
 
 ojciec: Józef Buderacki (jednodworzec, gmina Kuźmin); matka: Marianna Buderacka z d. Kowalska (jednodworzec, gmina Kuźmin); chrzestny: Marcin Ciespus (jednodworzec); chrzestna: Anna Korzeniowska (żona Józefa)
 
-*Uwaga: Nazwisko chrzestnego niepewne (Цѣ-|спусъ\[?\]).*
+*Uwaga: Nazwisko chrzestnego niepewne (Цѣ-\|спусъ\[?\]).*
 
 > Будерацкихъ. ¶ Тысяча восемсотъ восемдесятъ Седмого Года Сентября двадцатого дня, въ Грудецкомъ Римско-Католическомъ Приходскомъ Костелѣ окрещено дитя по имени Доминикъ, Ксендзомъ Алоизіемъ Матковскимъ Настоятелемъ оного Костела съ совершеніемъ всѣхъ обрядовъ Таинства. ¶ Однодворцевъ, Кузьминской Волости Іосифа и Маріянны изъ Ковальскихъ Будерацкихъ, законныхъ Супруговъ Сынъ родившійся сего Года и Мѣсяца девятнадцатого дня, сего Грудецкого Прихода въ М. Грудкѣ. ¶ Воспріемниками были Однодвор: Мартинъ Цѣспусъ\[?\], съ Анною Супругою Іосифа Корженіовского.
 
@@ -944,7 +944,7 @@ Nowosiółka · ur. 12.09.1887, chrzest 21.09.1887 · [skan, str. 83](https://co
 
 ojciec: Jan Ataman (włościanin); matka: Karolina Ataman z d. Piłoszek (włościanka); chrzestny: Franciszek Radiuk (włościanin); chrzestna: Marianna Bondar (wdowa)
 
-*Uwaga: W rubryce rodziców przed nazwiskiem panieńskim matki wpisano w nawiasie „(Ата-|мановъ)”. Niepewny odczyt nazwiska panieńskiego matki (Пилошковъ\[?\]), nazwiska chrzestnego (Радюкъ\[?\]) i nazwy wsi (Новосѣлкѣ\[?\]).*
+*Uwaga: W rubryce rodziców przed nazwiskiem panieńskim matki wpisano w nawiasie „(Ата-\|мановъ)”. Niepewny odczyt nazwiska panieńskiego matki (Пилошковъ\[?\]), nazwiska chrzestnego (Радюкъ\[?\]) i nazwy wsi (Новосѣлкѣ\[?\]).*
 
 > Атамановъ. ¶ Тысяча восемсотъ восемдесятъ Седмого Года Сентября двадцать Первого дня, въ Грудецкомъ Римско-Католическомъ Приходскомъ Костелѣ окрещено дитя по имени Маріянна Ксендзомъ Алоизіемъ Матковскимъ Настоятелемъ оного Костела съ совершеніемъ всѣхъ обрядовъ Таинства. ¶ Крестьянъ, Ивана и Каролины изъ (Атамановъ) Пилошковъ\[?\] Атамановъ законныхъ Супруговъ дочь, родившаяся сего Года и Мѣсяца двѣнадцатого дня сего Грудецкого Прихода въ Д. Новосѣлкѣ\[?\]. ¶ Воспріемниками были Крест: Францъ Радюкъ\[?\] съ Маріянною Бондаровою вдовою.
 
@@ -954,7 +954,7 @@ Gródek · ur. 5.09.1887, chrzest 21.09.1887 · [skan, str. 83](https://commons.
 
 ojciec: Marcin Żyłowski (włościanin); matka: Katarzyna Żyłowska z d. Piłonek (włościanka); chrzestny: Karol Dubiecki (jednodworzec); chrzestna: Teofila Grabowska (żona Jana)
 
-*Uwaga: Niepewny odczyt nazwiska panieńskiego matki (Пилонковъ\[?\]) i nazwiska chrzestnego (Дубѣц-|кій\[?\]). Karta uszkodzona przy szyciu, tekst czytelny.*
+*Uwaga: Niepewny odczyt nazwiska panieńskiego matki (Пилонковъ\[?\]) i nazwiska chrzestnego (Дубѣц-\|кій\[?\]). Karta uszkodzona przy szyciu, tekst czytelny.*
 
 > Жыловскихъ. ¶ Тысяча восемсотъ восемдесятъ Седмого Года Сентября двадцать Первого дня, въ Грудецкомъ Римско-Католическомъ Приходскомъ Костелѣ окрещено дитя по имени Аделія Ксендзомъ Алоизіемъ Матковскимъ Настоятелемъ оного Костела съ совершеніемъ всѣхъ обрядовъ Таинства. ¶ Крестьянъ, Мартина и Екатерины изъ Пилонковъ\[?\] Жыловскихъ, законныхъ Супруговъ дочь, родившаяся сего Года и Мѣсяца Пятого дня, сего Прихода въ М. Грудкѣ. ¶ Воспріемниками были Однодвор: Карлъ Дубѣцкій\[?\] съ Теофиліею Супругою Ивана Грабовского.
 
@@ -1382,7 +1382,7 @@ Gródek · ur. 8.11.1887, chrzest 11.11.1887 · szlachcic · [skan, str. 100](ht
 
 ojciec: Dionizy Gliwiński (szlachcic, powiat płoskirowski, gubernia podolska); matka: Maria Gliwińska z d. Koparska (szlachcianka, powiat płoskirowski, gubernia podolska); chrzestny: Piotr Nizwis (włościanin); chrzestna: Franciszka Hanowicz (wdowa)
 
-*Uwaga: Karta przedarta, ubytek liter w słowach Се[дм]ого i Дв[ор]янъ. Niepewne odczyty: nazwisko panieńskie matki Копарскихъ (możliwe też Конарскихъ), nazwiska chrzestnych Низъвисъ i Гановичовою.*
+*Uwaga: Karta przedarta, ubytek liter w słowach Се\[дм\]ого i Дв\[ор\]янъ. Niepewne odczyty: nazwisko panieńskie matki Копарскихъ (możliwe też Конарскихъ), nazwiska chrzestnych Низъвисъ i Гановичовою.*
 
 > Гливинскихъ. ¶ Тысяча восемьсотъ восемьдесятъ Се\[...\]ого Года Ноября одинадцатого дня, въ Грудецкомъ Римско-Католическомъ Приходскомъ Костелѣ окрещено дитя по имени Францъ Ксендзомъ Станиславомъ Бржостовскимъ Викарнымъ оного Костела съ совершеніемъ всѣхъ обрядовъ Таинства.— ¶ Дв\[...\]янъ Подольской Губерніи Проскуровского Уѣзда Діонизія и Маріи изъ Копарскихъ\[?\] Гливинскихъ законныхъ Супруговъ Сынъ, родившійся сего Года и Мѣсяца восьмого дня, сего Прихода въ М. Грудкѣ.— ¶ Воспріемниками были Кресть: Петръ Низъвисъ\[?\] съ Францишкою Гановичовою\[?\] вдовою.—
 

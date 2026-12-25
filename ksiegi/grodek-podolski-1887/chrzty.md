@@ -26,7 +26,7 @@ Gródek · ur. 2.01.1887, chrzest 3.01.1887 · [skan, str. 3](https://commons.wi
 
 ojciec: Ignacy Wojtowicz (włościanin); matka: Małgorzata Wojtowicz z d. Ptasznik; chrzestny: Dominik Kowalonka (włościanin); chrzestna: Petronela Kołoda (żona Błażeja)
 
-*Uwaga: Niepewny odczyt nazwiska chrzestnego: „Ковалі­онка” (Kowalonka).*
+*Uwaga: Niepewny odczyt nazwiska chrzestnego: „Коваліонка” (Kowalonka).*
 
 > Войтовичовъ. ¶ Тысяча восемсотъ восемдесятъ Седмого Года Января Третьяго дня, въ Грудецкомъ Римско-Католическомъ Приходскомъ Костелѣ окрещено дитя по имени Антонина, Ксендзомъ Алоизіемъ Матковскимъ Настоятелемъ оного Костела съ совершеніемъ всѣхъ обрядовъ Таинства. ¶ Крестьянъ, Игнатія и Малгоржаты съ Пташниковъ Войтовичовъ законныхъ Супруговъ дочь, родившаяся сего Года и Мѣсяца Января второго дня сего Прихода въ М. Грудкѣ.— ¶ Воспріемниками были Крестьяне: Доминикъ Коваліонка\[?\] съ Петронелією супругою Блажея Колоды.—
 
@@ -1024,7 +1024,7 @@ Oleszyn Podleśny \[?\] · ur. 15.03.1887, chrzest 25.03.1887 · [skan, str. 37]
 
 ojciec: Karol Gorecki (żołnierz urlopowany, gmina Jarmolińce); matka: Karolina Gorecka z d. Celestyńska \[?\]; chrzestny: Marcin Gorecki (włościanin); chrzestna: Marianna Morozowicz (żona Aleksandra)
 
-*Uwaga: Nazwisko panieńskie matki niepewne (Цѣлѣстин-|скихъ). Nazwa wsi niepewna, w księdze ok. „Олехницѣ Подлесномъ”; forma polska przypuszczalna.*
+*Uwaga: Nazwisko panieńskie matki niepewne (Цѣлѣстин-\|скихъ). Nazwa wsi niepewna, w księdze ok. „Олехницѣ Подлесномъ”; forma polska przypuszczalna.*
 
 > Горецкихъ. ¶ Тысяча восемьсотъ восемдесятъ Седмого Года Марта двадцать Пятого дня, въ Грудецкомъ Римско-Католическомъ Приходскомъ Костелѣ окрещено дитя по имени Лонгинъ Ксендзомъ Алоизіемъ Матковскимъ Настоятелемъ оного Костела съ совершеніемъ всѣхъ обрядовъ таинства. ¶ Побилетного Солд: Ярмолинецкой Волости Карла и Каролины съ Цѣлѣстин\[?\] скихъ Горецкихъ законныхъ Супруговъ Сынъ, родившійся сего Года и Мѣсяца Марта Пятнадцатого дня, сего Грудецкого Прихода въ С. Олехницѣ\[?\] Подлесномъ. ¶ Воспріемниками были Кр: Мартинъ Горецкій съ Маріянною Супругою Александра Морозовича.
 
@@ -1144,7 +1144,7 @@ Czarnowody · ur. 5.04.1887, chrzest 6.04.1887 · [skan, str. 41](https://common
 
 ojciec: Wincenty Karwacki (włościanin); matka: Agnieszka Karwacka z d. Proszstienna \[?\] (włościanka); chrzestny: Mateusz Stasyszyn \[?\] (włościanin); chrzestna: Anastazja Sorokata \[?\] (żona Jana Sorokatego)
 
-*Uwaga: Nazwisko panieńskie matki niepewne (zapis na przełomie wierszy: „Прош|стѣнныхъ”). Nazwisko chrzestnego niepewne.*
+*Uwaga: Nazwisko panieńskie matki niepewne (zapis na przełomie wierszy: „Прош\|стѣнныхъ”). Nazwisko chrzestnego niepewne.*
 
 > Карвацкихъ. ¶ Тысяча восемьсотъ восемдесятъ Седмого Года Апрѣля Шестого дня, въ Грудецкомъ Римско-Католическомъ Приходскомъ Костелѣ окрещено дитя по имени Анна Ксендзомъ Алоизіемъ Матковскимъ Настоятелемъ оного Костела съ совершеніемъ всѣхъ обрядовъ таинства. ¶ Крестьянъ Викентія и Агнѣшки съ Прош\[?\] стѣнныхъ\[?\] Карвацкихъ, законныхъ Супруговъ дочь, родившаяся сего Года и Мѣсяца Апрѣля Пятого дня, сего Грудецкого Прихода въ С. Чарныводахъ. ¶ Воспріемниками были Крест: Матеушъ Стасышинъ\[?\] съ Анастазіею Супругою Ивана Сорокатого
 

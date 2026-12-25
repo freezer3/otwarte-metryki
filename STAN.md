@@ -11,13 +11,13 @@
 | [Gródek Podolski, rzymskokatolicka, 1888](ksiegi/grodek-podolski-1888/) | 0 | 0 z 103 |
 | [Gródek Podolski, rzymskokatolicka, 1890](ksiegi/grodek-podolski-1890/) | 0 | 0 z 97 |
 | [Gródek Podolski, rzymskokatolicka, 1892](ksiegi/grodek-podolski-1892/) | 0 | 0 z 96 |
-| [Gródek Podolski, rzymskokatolicka, 1893](ksiegi/grodek-podolski-1893/) | 0 | czeka na mapę stron |
-| [Gródek Podolski, rzymskokatolicka, 1894](ksiegi/grodek-podolski-1894/) | 0 | czeka na mapę stron |
-| [Gródek Podolski, rzymskokatolicka, 1906](ksiegi/grodek-podolski-1906/) | 0 | czeka na mapę stron |
-| [Gródek Podolski, rzymskokatolicka, 1907](ksiegi/grodek-podolski-1907/) | 0 | czeka na mapę stron |
-| [Gródek Podolski, rzymskokatolicka, 1908](ksiegi/grodek-podolski-1908/) | 0 | czeka na mapę stron |
+| [Gródek Podolski, rzymskokatolicka, 1893](ksiegi/grodek-podolski-1893/) | 0 | 0 z 97 |
+| [Gródek Podolski, rzymskokatolicka, 1894](ksiegi/grodek-podolski-1894/) | 0 | 0 z 104 |
+| [Gródek Podolski, rzymskokatolicka, 1906](ksiegi/grodek-podolski-1906/) | 0 | 0 z 136 |
+| [Gródek Podolski, rzymskokatolicka, 1907](ksiegi/grodek-podolski-1907/) | 0 | 0 z 121 |
+| [Gródek Podolski, rzymskokatolicka, 1908](ksiegi/grodek-podolski-1908/) | 0 | 0 z 134 |
 | [Gródek Podolski, rzymskokatolicka, 1909](ksiegi/grodek-podolski-1909/) | 0 | 0 z 133 |
-| [Gródek Podolski, rzymskokatolicka, 1910](ksiegi/grodek-podolski-1910/) | 0 | czeka na mapę stron |
+| [Gródek Podolski, rzymskokatolicka, 1910](ksiegi/grodek-podolski-1910/) | 0 | 0 z 129 |
 | [Gródek Podolski, rzymskokatolicka, 1911](ksiegi/grodek-podolski-1911/) | 0 | czeka na mapę stron |
 | [Gródek Podolski, rzymskokatolicka, 1912](ksiegi/grodek-podolski-1912/) | 0 | 0 z 128 |
 | [Gródek Podolski, rzymskokatolicka, 1913](ksiegi/grodek-podolski-1913/) | 0 | czeka na mapę stron |

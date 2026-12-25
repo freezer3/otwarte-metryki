@@ -472,7 +472,7 @@ Słobódka Olechniecka · zm. 10.03.1887, pogrzeb 12.03.1887 · 60 lat, włości
 
 *Uwaga: Nazwisko panieńskie żony odczytane niepewnie (Яськавыхъ?). Nazwa miejscowości (Олехнецкой Слободкѣ) niepewna. Koniec słowa „оставилъ” przy krawędzi kolumny nieczytelny.*
 
-> Заворотный. ¶ Тысяча восемсотъ восем десятъ Седмого Года Марта десятого дня въ Олехнецкой\[?\] Сло бодкѣ скончался Крестьянинъ Мартинъ Заворотный отъ пухлины былъ Пріобщенъ Св. Тайнами. ¶ Оставшейся вдовы Маріянны съ Яська-\[?\] выхъ\[?\] Мужъ имѣв шій отъ роду Шесть десятъ лѣтъ Грудецкого Костела При хожанинъ оста[вилъ]\[?\] Сыновей Павла и Станислава, дочерей Магдалену и Маріян ну. ¶ Тѣло его Ксендзъ Ало изій Матковскій На стоятель оного Костела сего Года Мар та двѣнадцатого дня, на Грудецкомъ Р.К. Приходскомъ Кладбищѣ публично похоронилъ.
+> Заворотный. ¶ Тысяча восемсотъ восем десятъ Седмого Года Марта десятого дня въ Олехнецкой\[?\] Сло бодкѣ скончался Крестьянинъ Мартинъ Заворотный отъ пухлины былъ Пріобщенъ Св. Тайнами. ¶ Оставшейся вдовы Маріянны съ Яська-\[?\] выхъ\[?\] Мужъ имѣв шій отъ роду Шесть десятъ лѣтъ Грудецкого Костела При хожанинъ оста\[вилъ\]\[?\] Сыновей Павла и Станислава, дочерей Магдалену и Маріян ну. ¶ Тѣло его Ксендзъ Ало изій Матковскій На стоятель оного Костела сего Года Мар та двѣнадцатого дня, на Грудецкомъ Р.К. Приходскомъ Кладбищѣ публично похоронилъ.
 
 ### 49. Edward Baran
 
@@ -668,7 +668,7 @@ Gródek · zm. 19.04.1887, pogrzeb 21.04.1887 · 1 rok, Gródek · [skan, str. 1
 
 ojciec: Samuel Starik (poddany austriacki); matka: Dominika Starik z d. Cichońska (poddana austriacka)
 
-*Uwaga: Nazwisko rodziny niepewne: na marginesie widać możliwe dodatkowe litery (Стар..ковъ), w tekście Ста|риковъ\[?\]. Imię ojca (Самуеля) i nazwisko panieńskie matki (Цихонскихъ) także niepewne. W oryginale przy dziewczynce omyłkowo Прихожанинъ.*
+*Uwaga: Nazwisko rodziny niepewne: na marginesie widać możliwe dodatkowe litery (Стар..ковъ), w tekście Ста\|риковъ\[?\]. Imię ojca (Самуеля) i nazwisko panieńskie matki (Цихонскихъ) także niepewne. W oryginale przy dziewczynce omyłkowo Прихожанинъ.*
 
 > Стариковъ\[?\] ¶ Тысяча восемьсотъ восемь десятъ Седмого Года Апрѣ ля девятнадцатого дня въ М. Грудкѣ скон чалось дитя по имени Зофія, отъ падучей болѣзни. — ¶ Австрійскихъ Поддан: Самуеля\[?\] и Доминики съ Цихонскихъ\[?\] Ста риковъ\[?\] законныхъ Супруговъ дочь, имѣв шая отъ роду одинъ годъ Грудецкого Косте ла Прихожанинъ. — ¶ Тѣло ея Ксендзъ Алоизій Матковскій Настоятель оного Костела сего Года Апрѣля двадцать первого дня, на Грудецкомъ Р.К. Приходскомъ кладбищѣ публично похоронилъ. —
 
@@ -896,7 +896,7 @@ Gródek · zm. 27.06.1887, pogrzeb 29.06.1887 · 2 lata, jednodworzec · [skan, 
 
 ojciec: Karol Biliński (jednodworzec); matka: Franciszka Bilińska z d. Bogatyr
 
-*Uwaga: Nazwisko niepewne: na marginesie „Билинъцкихъ”, w tekście „Билин|кихъ” (Biliński / Bilinecki?). Nazwisko panieńskie matki: „съ Богатыровъ”. Przyczyna zgonu: tyfus.*
+*Uwaga: Nazwisko niepewne: na marginesie „Билинъцкихъ”, w tekście „Билин\|кихъ” (Biliński / Bilinecki?). Nazwisko panieńskie matki: „съ Богатыровъ”. Przyczyna zgonu: tyfus.*
 
 > Билинъцкихъ.\[?\] ¶ Тысяча восемсотъ во семдесятъ Седмого года Іюня двадцать Седмого дня въ М. Груд кѣ скончалось дитя по имени Иванъ отъ тифа.— ¶ Однодвор. Карла и Францишки съ Богатыровъ Билин\[?\] кихъ законныхъ Супруговъ Сынъ и мѣвшій отъ роду лѣтъ два Грудецкого Костела При хожанинъ.— ¶ Тѣло его Ксендзъ Алоизій Матковскій Настоятель оно го Костела сего Года Іюня двадцать девятого дня на Грудецкомъ Р. К. При ходскомъ Кладбищѣ публичномъ\[?\] похоронилъ.
 
@@ -906,7 +906,7 @@ Gródek · zm. 29.06.1887, pogrzeb 1.07.1887 · 2 lata, włościanka · [skan, s
 
 ojciec: Błażej Guńków (włościanin); matka: Józefa Guńków z d. Kołodów
 
-*Uwaga: Nazwisko niepewne: „Гуньковъ” (możliwe też Гурьковъ; forma podstawowa Guńko / Guńka?). Nazwisko panieńskie matki „съ Коло|довъ” niepewne. Przyczyna zgonu: tyfus.*
+*Uwaga: Nazwisko niepewne: „Гуньковъ” (możliwe też Гурьковъ; forma podstawowa Guńko / Guńka?). Nazwisko panieńskie matki „съ Коло\|довъ” niepewne. Przyczyna zgonu: tyfus.*
 
 > Гуńковъ.\[?\] ¶ Тысяча восемсотъ восемдесятъ Седмого Года Іюня двадцать девя того дня въ М. Грудкѣ скончалось дитя по имени Розалія отъ тифа.— ¶ Крестьянъ Блажея и Юзефы съ Коло\[?\] довъ\[?\] Гуньковъ\[?\], за конныхъ Супруговъ дочь имѣвшая отъ роду лѣтъ два Гру децкого Костела При хожанка.— ¶ Тѣло ея Ксендзъ Алоизій Матковскій Настоятель оного Костела сего Года Іюля первого дня на Грудецкомъ Р. К. Приходскомъ Кладбищѣ публично похоронилъ.—
 
@@ -916,7 +916,7 @@ Gródek · zm. 29.06.1887, pogrzeb 1.07.1887 · 2 lata, włościanin · [skan, s
 
 ojciec: Jan Wnukowski (włościanin); matka: Katarzyna Wnukowska z d. Czerska
 
-*Uwaga: Nazwisko panieńskie matki „съ Чер|скихъ” niepewne. Przyczyna zgonu: padaczka („падучая болѣзнь”).*
+*Uwaga: Nazwisko panieńskie matki „съ Чер\|скихъ” niepewne. Przyczyna zgonu: padaczka („падучая болѣзнь”).*
 
 > Внуковскихъ. ¶ Тысяча восемсотъ восемдесятъ Седмого Года Іюня двадцать девя того дня, въ М. Грудкѣ скончалось дитя по имени Іосифъ отъ падучей болѣзни. ¶ Крестьянъ Ивана и Екатерины съ Чер\[?\] скихъ\[?\] Внуковскихъ законныхъ Супруговъ Сынъ имѣвшій отъ роду лѣтъ два Грудецкого Костела При хожанинъ.— ¶ Тѣло его Ксендзъ Алоизій Матковскій Настоятель оного Костела сего Года Іюля Первого дня на Грудецкомъ Р. К. Приходскомъ Кладбищѣ публично похоронилъ.—
 
@@ -936,7 +936,7 @@ Gródek · zm. 30.06.1887, pogrzeb 2.07.1887 · 1 rok 2 miesiące, włościanin 
 
 ojciec: Jan Paczosik (włościanin); matka: Helena Paczosik z d. Zagórska
 
-*Uwaga: Imię dziecka bardzo niepewne („Викентъ”? lub „Вичиеръ/Зигмунтъ”?). Nazwisko „Пачосиковъ” i nazwisko panieńskie matki „съ Загур|скихъ” niepewne. Przyczyna zgonu: padaczka („падучая болѣзнь”).*
+*Uwaga: Imię dziecka bardzo niepewne („Викентъ”? lub „Вичиеръ/Зигмунтъ”?). Nazwisko „Пачосиковъ” i nazwisko panieńskie matki „съ Загур\|скихъ” niepewne. Przyczyna zgonu: padaczka („падучая болѣзнь”).*
 
 > Пачосиковъ.\[?\]— ¶ Тысяча восемсотъ во семдесятъ Седмого Года Іюня тридцатого дня въ М. Грудкѣ скон чалось дитя по име ни Викентъ\[?\] отъ падучей болѣзни.— ¶ Крестьянъ Ивана и Гелены съ Загур-\[?\] скихъ\[?\] Пачосиковъ\[?\] законныхъ Супруговъ Сынъ имѣвшій отъ роду одинъ годъ и два Мѣсяцевъ\[?\] Грудецкого Костела прихожанинъ.— ¶ Тѣло его Ксендзъ Ало изій Матковскій Настоятель оного Костела сего Года Іюля второго дня, на Грудецкомъ Р. К. Приходскомъ Клад бищѣ публично похоронилъ.—
 
@@ -946,7 +946,7 @@ Czarnowody · zm. 1.07.1887, pogrzeb 3.07.1887 · 3 lata 6 miesięcy, włościan
 
 ojciec: Antoni Byczków (włościanin); matka: Marianna Byczków z d. Malinowska
 
-*Uwaga: Nazwisko w tekście „Бычковъ” (forma podstawowa może brzmieć Byczek / Byczko); na marginesie możliwe też „Бысковъ”. Nazwisko panieńskie matki niepewne (słabo czytelne „...|новскихъ”). Przyczyna zgonu: padaczka („падучая болѣзнь”).*
+*Uwaga: Nazwisko w tekście „Бычковъ” (forma podstawowa może brzmieć Byczek / Byczko); na marginesie możliwe też „Бысковъ”. Nazwisko panieńskie matki niepewne (słabo czytelne „...\|новскихъ”). Przyczyna zgonu: padaczka („падучая болѣзнь”).*
 
 > Бычковъ\[?\] ¶ Тысяча восемсотъ во семдесятъ Седмого Го да Іюля первого дня въ С. Чарныводахъ скончалось дитя по имени Маріянна отъ падучей болѣзни. ¶ Крестьянъ Антона и Маріянны съ Мали-\[?\] новскихъ\[?\] Бычковъ законныхъ Супруговъ дочь имѣвшая отъ роду три Года и шесть Мѣсяцевъ Грудецкого Костела При хожанка.— ¶ Тѣло ея Ксендзъ Ало изій Матковскій На стоятель оного Костела сего Года Іюля третьяго дня на Грудецкомъ Р. К. Приходскомъ Кла дбищѣ публично похоронилъ.—
 
@@ -966,7 +966,7 @@ Słobódka Kuźmińska · zm. 3.07.1887, pogrzeb 5.07.1887 · 1 rok, jednodworze
 
 ojciec: Józef Cybulski (jednodworzec); matka: Wiktoria Cybulska z d. Bystrzycka
 
-*Uwaga: Imię ojca („Осипа”?) i nazwisko panieńskie matki („съ Быст|рыицкихъ”) niepewne. Przyczyna zgonu: kaszel.*
+*Uwaga: Imię ojca („Осипа”?) i nazwisko panieńskie matki („съ Быст\|рыицкихъ”) niepewne. Przyczyna zgonu: kaszel.*
 
 > Цыбульскихъ ¶ Тысяча восемсотъ во семдесятъ Седмого Го да Іюля третьяго дня въ Кузьминской слобод кѣ скончалось дитя по имени Маріянна отъ Кашлю.— ¶ Однодворцевъ Осипа\[?\] и Викторіи съ Быстрыицкихъ\[?\] Цыбульскихъ законныхъ Супруговъ дочь имѣв шая отъ роду одинъ Годъ Грудецкого Косте ла Прихожанка.— ¶ Тѣло ея Ксендзъ Ало изій Матковскій На стоятель оного Костела сего Года Іюля Пятого дня на Грудецкомъ Р. К. При ходскомъ Кладбищѣ публично похоронилъ.—
 
