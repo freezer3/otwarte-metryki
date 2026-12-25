@@ -6,6 +6,7 @@ import base64
 import json
 import os
 import re
+import shutil
 import subprocess
 import tempfile
 import time
@@ -58,15 +59,20 @@ def zapytaj(instruction: str, pages: list[tuple[int, Path]], model: str, effort:
     command += ["--input-format", "stream-json", "--output-format", "stream-json", "--verbose"]
     question = json.dumps({"type": "user", "message": {"role": "user", "content": _content(pages)}}) + "\n"
     start = time.time()
-    done = subprocess.run(
-        command,
-        input=question,
-        capture_output=True,
-        encoding="utf-8",
-        cwd=tempfile.gettempdir(),
-        env=os.environ | {"DISABLE_PROMPT_CACHING": "1"},  # every page is sent once, a cache would only cost
-        timeout=1200,
-    )
+    # Claude Code lists every file of its folder at start, so it gets an empty one
+    empty = tempfile.mkdtemp(prefix="metryki-")
+    try:
+        done = subprocess.run(
+            command,
+            input=question,
+            capture_output=True,
+            encoding="utf-8",
+            cwd=empty,
+            env=os.environ | {"DISABLE_PROMPT_CACHING": "1"},  # every page is sent once, a cache would only cost
+            timeout=1200,
+        )
+    finally:
+        shutil.rmtree(empty, ignore_errors=True)
     events = [json.loads(line) for line in done.stdout.splitlines() if line.startswith("{")]
     results = [event for event in events if event.get("type") == "result"]
     text = results[-1].get("result", "") if results else done.stdout[-500:] + done.stderr[-500:]
