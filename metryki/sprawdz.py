@@ -208,7 +208,7 @@ def bledy(folder: Path) -> list[str]:
         or path.name not in known
         and not re.fullmatch(r"(chrzty|sluby|zgony)(-\d+)?\.md", path.name)
     ]
-    return problems
+    return [" ".join(problem.split()) for problem in problems]  # also for names of files
 
 
 def powtorzone(books: list[Ksiega]) -> list[str]:

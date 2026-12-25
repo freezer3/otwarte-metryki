@@ -99,7 +99,8 @@ SAINT = r"sw|swiet(y|a|ego|ej|ych)|swieci"
 VAGUE = re.compile(r"(now|star|wielk|mal|gorn|doln)(y|a|e|i|ie|ego|ej|ym)|katedr\w*|kolegiat\w*|koscieln\w*")
 # Words of the names of parishes and offices that are not the name of a town.
 _OFFICES = r"urzad|okreg\w*|bozni\w*|augsbur\w*|zbior\w*|zbor(u)?|nmp"
-OFFICE = re.compile("|".join([GENERIC.pattern, *CONFESSIONS, _OFFICES, SAINT]))
+_PATRONS = r"wniebowzieci\w*|najswietsz\w*|chrystus\w*|malgorzat\w*|niepokalan\w*|narodzeni\w*"
+OFFICE = re.compile("|".join([GENERIC.pattern, *CONFESSIONS, _OFFICES, _PATRONS, SAINT]))
 _ANY_KIND = tuple(start for starts in KINDS.values() for start in starts)
 
 
@@ -176,6 +177,8 @@ def pasuje(asked: str, text: str, years: str = "", title: str = "", podobne: boo
     def fits(word: str) -> bool:
         if span := YEAR.findall(word):
             return _lata_pasuja(int(span[0]), int(span[-1]), years) or word in words
+        if re.fullmatch(SAINT, word) and any(re.fullmatch(SAINT, other) for other in words):
+            return True
         if not words.isdisjoint(odmiany(word)):
             return True
         for pattern, starts in KINDS.items():
@@ -267,7 +270,7 @@ def _miejscowosci(words: list[str], rows: list[dict[str, str]]) -> list[list[str
             towns.append([before, word])
             before = ""
         else:
-            if not VAGUE.fullmatch(word) and not kind_of_place and first & odmiany(word):
+            if not VAGUE.fullmatch(word) and not OFFICE.fullmatch(word) and not kind_of_place and first & odmiany(word):
                 towns.append([word])
             before = word
     return towns or patrons
