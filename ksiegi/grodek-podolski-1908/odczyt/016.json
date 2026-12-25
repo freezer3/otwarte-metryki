@@ -1,0 +1,109 @@
+{
+ "strony": [16, 17],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "31",
+   "str": [16, 17],
+   "margines": "Мацюровъ[?]",
+   "kolumny": ["", "12", "25 Января", "27 Января"],
+   "tekst": ["…восьмого…|Января двадцать седьмого…|…|…|…Вероника…Іоан.[?]|Садовскимъ Настоятел.…|…", "…Кр. Кузьминской волости|Антона и Маріянны ур. Радзюкъ[?]|Мацюровъ[?]…дочь|…аяся…|…Января двадцать пятаго|…Новоселкѣ[?]|…", "…|…Матвѣй|Радзюкъ[?] съ Анной|супругою Ивана|Радзюка[?]"],
+   "data": "1908-01-25",
+   "data_aktu": "1908-01-27",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Weronika", "Maciur", "", "", "", ""],
+    ["ojciec", "Antoni", "Maciur", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Maciur", "Radziuk", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mateusz", "Radziuk", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Radziuk", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk Мацюровъ (Maciur) i Радзюкъ (Radziuk) oraz nazwy wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "32",
+   "str": [16, 17],
+   "margines": "Надворныхъ",
+   "kolumny": ["20", "", "20 Января", "27 Января"],
+   "tekst": ["…восьмого…|Января двадцать седьмаго…|…|…|…Николай…Стани|славомъ Доманевскимъ[?] Вика|ріемъ Настоятеля[?]…|…", "…Городокской волости|Николая и Маріянны урожд.|Коповой[?] Надворныхъ|…сынъ|…ійся…|…Января двадцатаго|…м. Городкѣ.|…", "…|…Антонъ|Рицинскій[?] съ Ро|заліей Ивана Во|лянскаго[?] супру|гой."],
+   "data": "1908-01-20",
+   "data_aktu": "1908-01-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Nadworny", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Nadworny", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Nadworna", "Kopowa", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Rycyński", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Wolańska", "", "", "żona Jana", ""],
+    ["ksiądz", "Stanisław", "Domaniewski", "", "", "wikariusz", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Коповой) oraz nazwisk chrzestnych (Рицинскій, Волянскаго) i księdza."
+  },
+  {
+   "typ": "U",
+   "nr": "33",
+   "str": [16, 17],
+   "margines": "Лонговъ",
+   "kolumny": ["", "13", "25 Января", "29 Января"],
+   "tekst": ["…восьмого…|Января двадцать девятаго…|…|…|…Мартинъ[?]…Іоан.[?]|Садовскимъ, Настоят.…|…", "…Городокск. волости Гиля|ра[?] и Маріянны урожд. Коляда[?]|Лонговъ…дочь|…аяся…|…Января двадцать пятаго|…м. Городкѣ|…", "…|…Александръ|Высочанскій[?] съ Доми|целей[?] Петра Кубиня[?]|супругой."],
+   "data": "1908-01-25",
+   "data_aktu": "1908-01-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marcin", "Long", "", "", "", ""],
+    ["ojciec", "Hilary", "Long", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Long", "Kolada", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Aleksander", "Wysoczański", "", "", "włościanin", ""],
+    ["chrzestna", "Domicela", "Kubiń", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Sprzeczność co do płci: imię wygląda na męskie (Мартинъ, być może Мартина), lecz dziecko wpisano w rubryce żeńskiej i nazwano córką (дочь). Niepewne odczytanie imienia ojca, nazwiska panieńskiego matki (Коляда) oraz nazwisk chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "34",
+   "str": [16, 17],
+   "margines": "Хайновскихъ[?]",
+   "kolumny": ["", "14", "26 Января", "31 Января"],
+   "tekst": ["…восьмого…|Января тридцать перваго…|…|…|…Каролина…Ста|славомъ[?] Доманевскимъ[?] Викар|нымъ[?] Настоятеля[?]…|…", "…Кузьминской волости|Ивана и Эмиліи[?] урожд. Врублевской|[...]йновскихъ…дочь|…аяся…|…Января двадцать шестаго|…Кузьминской Слободкѣ|…", "…|…Станиславъ[?]|Гайновскій[?] и Маріа[?]|нна[?] Петра Линев|скаго[?] супруга."],
+   "data": "1908-01-26",
+   "data_aktu": "1908-01-31",
+   "miejsce": "Słobódka Kuźmińska",
+   "osoby": [
+    ["dziecko", "Karolina", "Chajnowska", "", "", "", ""],
+    ["ojciec", "Jan", "Chajnowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Emilia", "Chajnowska", "Wróblewska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Stanisław", "Hajnowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Liniewska", "", "", "żona Piotra", ""],
+    ["ksiądz", "Stanisław", "Domaniewski", "", "", "wikariusz", ""]
+   ],
+   "uwagi": "Początek nazwiska w rubryce rodziców ukryty w zszyciu; na marginesie pierwsza litera niepewna (Хайновскихъ lub Гайновскихъ), u chrzestnego odczytano Гайновскій. Niepewne imiona matki i chrzestnych oraz nazwisko Линевскаго."
+  },
+  {
+   "typ": "U",
+   "nr": "35",
+   "str": [16, 17],
+   "margines": "Сивцовъ[?]",
+   "kolumny": ["", "15", "25 Января", "31 Января"],
+   "tekst": ["…восьмого…|Января тридцать перваго…|…|…|…Эмилія[?]…С[...]|славомъ Доманевскимъ[?] [...]|нымъ[?] Настоятеля[?]…|…", "…Городокской волости|Андрея[?] и Анны урожд. Оржеховской[?]|[...]вцовъ[?]…дочь|…аяся…|…Января двадцать пятаго|…м. Городкѣ.|…", "…|…Юліянъ|Ясиловскій[?] съ Вик|торіей Антона|Мальчинскаго[?] суп|ругой."],
+   "data": "1908-01-25",
+   "data_aktu": "1908-01-31",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Emilia", "Siwiec", "", "", "", ""],
+    ["ojciec", "Andrzej", "Siwiec", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Siwiec", "Orzechowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Julian", "Jasiłowski", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Malczyńska", "", "", "żona Antoniego", ""],
+    ["ksiądz", "Stanisław", "Domaniewski", "", "", "wikariusz", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne (Сивцовъ, może Сѣвцовъ lub Стевцовъ); jego początek w rubryce rodziców ukryty w zszyciu. Niepewne także imię dziecka i ojca, nazwisko panieńskie matki oraz nazwiska chrzestnych. Karta uszkodzona i zaplamiona przy zszyciu."
+  }
+ ],
+ "inne": ""
+}

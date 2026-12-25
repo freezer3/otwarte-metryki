@@ -1,0 +1,106 @@
+{
+ "strony": [26, 27],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "56",
+   "str": [26, 27],
+   "margines": "Ребицкая[?]",
+   "kolumny": ["", "26", "7", "14 Февраля"],
+   "tekst": ["… восьмого …|Февраля четырнадцатаго …|…|…|… Янина … Ста-|ниславомъ Домашевскимъ[?], Викар-|нымъ настоятеля …|…", "… Кунивецкой[?] волости|Викентія и Екатерины ур. Гловинской[?]|Ребицкихъ[?] … дочь|… аяся …|… Февраля седьмого|… Жищинцахъ[?]|…", "…|… Иванъ Рацибар-[?]|жинскій[?] съ Каролиной[?]|Франца Тржецин-[?]|скаго супругой."],
+   "data": "1908-02-07",
+   "data_aktu": "1908-02-14",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Janina", "Rebicka", "", "", "", ""],
+    ["ojciec", "Wincenty", "Rebicki", "", "", "włościanin", "gmina Kuniowiecka[?]"],
+    ["matka", "Katarzyna", "Rebicka", "Głowińska", "", "włościanka", "gmina Kuniowiecka[?]"],
+    ["chrzestny", "Jan", "Raciborzyński", "", "", "włościanin", ""],
+    ["chrzestna", "Karolina", "Trzecińska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka i rodziców (Rebicki, możliwe Dębicki lub Żebicki), nazwisko panieńskie matki, nazwiska chrzestnych, imię chrzestnej, nazwa gminy i wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "57",
+   "str": [26, 27],
+   "margines": "Ющишинъ[?]",
+   "kolumny": ["31", "", "15", "16 Февраля"],
+   "tekst": ["… восьмого …|Февраля шестнадцатаго …|…|…|… Иванъ … Ста-|ниславомъ Домашевскимъ[?], Викар-|нымъ настоятеля …|…", "… Городокской волости|Станислава и Марьянны ур. Слободянъ[?]|Ющишиныхъ[?] … сынъ|… ійся …|… Февраля пятнадцатаго|… м. Городкѣ.|…", "…|… Иванъ Копы-|цянъ[?] съ Францишкой|Іосифа Никеитова[?]|супругой."],
+   "data": "1908-02-15",
+   "data_aktu": "1908-02-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Juszczyszyn", "", "", "", ""],
+    ["ojciec", "Stanisław", "Juszczyszyn", "", "", "włościanin", "gmina Gródecka"],
+    ["matka", "Marianna", "Juszczyszyn", "Słobodzian", "", "włościanka", "gmina Gródecka"],
+    ["chrzestny", "Jan", "Kopycian", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Nikeitow", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka i rodziców (Juszczyszyn), nazwisko panieńskie matki, nazwiska chrzestnych (Kopycian; nazwisko chrzestnej bardzo niepewne)."
+  },
+  {
+   "typ": "U",
+   "nr": "58",
+   "str": [26, 27],
+   "margines": "Грабовскій",
+   "kolumny": ["32", "", "16", "17 Февраля"],
+   "tekst": ["… восьмого …|Февраля семнадцатаго …|…|…|… Фаустинъ … Ста-|ниславомъ Домашевскимъ[?] Викар-|нымъ настоят. …|…", "… Городокской волости|Станислава и Екатерины ур. Загурской|Грабовскихъ … сынъ|… ійся …|… Февраля шестнадцатаго|… м. Городкѣ.|…", "…|… Матвѣй[?]|Горицкій[?] съ Юліей[?]|Келиндовой[?] вдовой."],
+   "data": "1908-02-16",
+   "data_aktu": "1908-02-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Faustyn", "Grabowski", "", "", "", ""],
+    ["ojciec", "Stanisław", "Grabowski", "", "", "włościanin", "gmina Gródecka"],
+    ["matka", "Katarzyna", "Grabowska", "Zagórska", "", "włościanka", "gmina Gródecka"],
+    ["chrzestny", "Mateusz", "Gorycki", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Kelinda", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Niepewne odczyty: imię i nazwisko chrzestnego (Mateusz Gorycki), imię i nazwisko chrzestnej (Julia Kelinda)."
+  },
+  {
+   "typ": "U",
+   "nr": "59",
+   "str": [26, 27],
+   "margines": "Лазовскій[?]",
+   "kolumny": ["33", "", "14", "19 Февраля"],
+   "tekst": ["… восьмого …|Февраля девятнадцатаго …|…|…|… Иванъ … Іоси[?]|Садовскимъ настоят. …|…", "… Сатановской волости|Михаила и Францишки ур. Якубовской|Лазовскихъ[?] … сынъ|… ійся …|… Февраля четырнадцатаго|… Новомъ Порѣчьѣ[?]|…", "…|… Казиміръ|Снигурскій и Магда-|лина Войцѣха|Якубовскаго|супруга."],
+   "data": "1908-02-14",
+   "data_aktu": "1908-02-19",
+   "miejsce": "Nowe Porzecze",
+   "osoby": [
+    ["dziecko", "Jan", "Łazowski", "", "", "", ""],
+    ["ojciec", "Michał", "Łazowski", "", "", "włościanin", "gmina Satanowska"],
+    ["matka", "Franciszka", "Łazowska", "Jakubowska", "", "włościanka", "gmina Satanowska"],
+    ["chrzestny", "Kazimierz", "Śnigurski", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Jakubowska", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka i rodziców (Łazowski, możliwe Łozowski); początek nazwiska w kolumnie rodziców ukryty w zszyciu. Niepewna nazwa wsi. Imię księdza Sadowskiego częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "60",
+   "str": [26, 27],
+   "margines": "Войтовичъ[?]",
+   "kolumny": ["34", "", "14", "19 Февраля"],
+   "tekst": ["… восьмого …|Февраля девятнадцатаго …|…|…|… Фаустинъ … Іоси[?]|Садовскимъ, настоят. …|…", "… Городокской волости|Іосифа и Агнешки[?] ур. Сивцовой[?]|Войтовичей … сынъ|… ійся …|… Февраля четырнадцатаго|… м. Городкѣ.|…", "…|… Игнатій|Копыцянъ[?] и Анеля[?]|Петра Войтовича|супруга."],
+   "data": "1908-02-14",
+   "data_aktu": "1908-02-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Faustyn", "Wojtowicz", "", "", "", ""],
+    ["ojciec", "Józef", "Wojtowicz", "", "", "włościanin", "gmina Gródecka"],
+    ["matka", "Agnieszka", "Wojtowicz", "Siwiec", "", "włościanka", "gmina Gródecka"],
+    ["chrzestny", "Ignacy", "Kopycian", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Wojtowicz", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Siwiec, zapis Сивцовой), imię matki, nazwisko chrzestnego (Kopycian), imię chrzestnej. Zapis na marginesie niewyraźny; początek nazwiska w kolumnie rodziców ukryty w zszyciu. Imię księdza Sadowskiego częściowo ukryte w zszyciu."
+  }
+ ],
+ "inne": ""
+}

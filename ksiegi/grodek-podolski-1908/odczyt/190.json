@@ -1,0 +1,30 @@
+{
+ "strony": [190, 191],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "466",
+   "str": [190, 191],
+   "margines": "Русецкихъ[?]",
+   "kolumny": ["237", "", "16 Декабря", "29 Декабря"],
+   "tekst": ["… восьмого …|Декабря двадцать девятого …|…|…|… Болеславъ … [...]|Садовскимъ Наст. …|…", "… Бержманской[?] вол. Нико|[...] и Петронишур.[?] Кубай[?] Ру|[...]кихъ … сынъ|…шiйся …|… Декабря шестнадцатаго|… м. Городкѣ.|…", "… Касперъ|Смертюкъ[?] [...] съ|Анной Антона|Сулевскаго[?] супру|гой.—"],
+   "data": "1908-12-16",
+   "data_aktu": "1908-12-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Rusecki[?]", "", "", "", ""],
+    ["ojciec", "Mikołaj[?]", "Rusecki[?]", "", "", "włościanin", "gmina Bierżmańska[?]"],
+    ["matka", "Petronela[?]", "Rusecka[?]", "Kubaj[?]", "", "włościanka", "gmina Bierżmańska[?]"],
+    ["chrzestny", "Kasper", "Smertiuk[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Sulewska[?]", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka na marginesie i w kolumnie rodziców odczytane niepewnie (Русецкихъ[?]); w kolumnie rodziców część nazwiska ukryta w zszyciu księgi. Imię ojca zapisane jako „Нико[...]”, koniec niewidoczny, odczyt Mikołaj jest domysłem. Imię matki, jej nazwisko panieńskie, nazwa gminy oraz nazwiska chrzestnych niepewne. Imię księdza Sadowskiego przy chrzcie nieczytelne w zszyciu."
+  }
+ ],
+ "inne": "Вѣрно:|Настоятель Город[...]аго|Р. К. прихода [...]|Ксендзъ Іосифъ Садовскi[й]|№ 319|Метрическiй экстрактъ о родившихся|завѣряю.[?] Октября 9 дня 1909 г.|Деканъ Кс. Вышинскiй[?]|[печать:] SIGILLUM ECCLAESIAE PAROCHIALIS GRODECENSIS[?]"
+}

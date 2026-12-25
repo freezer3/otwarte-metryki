@@ -1,0 +1,106 @@
+{
+ "strony": [8, 9],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "11",
+   "str": [8, 9],
+   "margines": "Барановъ",
+   "kolumny": ["6", "", "10", "13"],
+   "tekst": ["10 13 | Января", "… восьмаго … | Января тринадцатаго … | … | … | … Алоизій … Іоан.[?] | Садовскимъ, Настоятел. … | …", "… Городокской волости Іосифа[?] | и Домицеліи, урожден. Гарбуз[?]овой | Барановъ … сынъ | …ійся … | … Января десятаго | … м. Городокъ. | …", "… Матвѣй | Гулько[?] и Елена | Ясаткова[?] вдова."],
+   "data": "1908-01-10",
+   "data_aktu": "1908-01-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Alojzy", "Baranow", "", "", "", ""],
+    ["ojciec", "Józef", "Baranow", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Domicela", "Baranow", "Garbuz", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Mateusz", "Gulko", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Jasatkow", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Niepewne odczyty: imię ojca (Іосифа), nazwisko panieńskie matki (Гарбузовой?), nazwiska chrzestnych (Гулько?, Ясаткова?)."
+  },
+  {
+   "typ": "U",
+   "nr": "12",
+   "str": [8, 9],
+   "margines": "Миленькихъ[?]",
+   "kolumny": ["7", "", "1", "13"],
+   "tekst": ["1 13 | Января", "… восьмаго … | Января тринадцатаго … | … | … | … Іеронимъ … Іоан.[?] | Садовскимъ, Настоятелемъ … | …", "… Кузьминской волости | Михаила[?] и Аксеніи[?], урожд. Быковой[?] | Миленькихъ[?] … сынъ | …ійся … | … Января перваго | … Бедриковцахъ. | …", "… Францъ | Тржовикъ[?] съ Юліей | Ивана Богмана[?] | супругою."],
+   "data": "1908-01-01",
+   "data_aktu": "1908-01-13",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Hieronim", "Mileńki", "", "", "", ""],
+    ["ojciec", "Michał", "Mileńki", "", "", "włościanin", "gmina kuźmińska"],
+    ["matka", "Ksenia", "Mileńka", "Byk", "", "włościanka", "gmina kuźmińska"],
+    ["chrzestny", "Franciszek", "Trzowik", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Bogman", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko rodziny (Миленькихъ?), imiona rodziców (Михаила?, Аксеніи?), nazwisko panieńskie matki (Быковой?), nazwiska chrzestnych (Тржовикъ?, Богмана?)."
+  },
+  {
+   "typ": "U",
+   "nr": "13",
+   "str": [8, 9],
+   "margines": "Орловскихъ[?]",
+   "kolumny": ["8", "", "8", "13"],
+   "tekst": ["8 13 | Января", "… восьмаго … | Января тринадцатаго … | … | … | … Брониславъ … Іоан.[?] | Садовскимъ, Настоятелемъ … | …", "… Городокской волости Доми | ника[?] и Анастасіи урожд. Литвинской[?] | [...]ловскихъ[?] … сынъ | …ійся … | … Января восьмаго | … м. Городокъ | …", "… Іосифъ Ко | пыдловъ[?] съ Петру | нелей Іосифа | Кручевскаго[?] супру | гою."],
+   "data": "1908-01-08",
+   "data_aktu": "1908-01-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Orłowski", "", "", "", ""],
+    ["ojciec", "Dominik", "Orłowski", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Anastazja", "Orłowska", "Litwińska", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Józef", "Kopydłow", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Kruczewska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie Орловскихъ?, w kolumnie rodziców początek nazwiska ukryty w zszyciu. Niepewne także: imię ojca (Доминика?), nazwisko panieńskie matki (Литвинской?), nazwiska chrzestnych (Копыдловъ?, Кручевскаго?)."
+  },
+  {
+   "typ": "U",
+   "nr": "14",
+   "str": [8, 9],
+   "margines": "Маргуновъ[?]",
+   "kolumny": ["9", "", "9", "13"],
+   "tekst": ["9 13 | Января", "… восьмаго … | Января тринадцатаго … | … | … | … Владиславъ … Іоан.[?] | Садовскимъ, Настоятелемъ … | …", "… Кузьминской волости | Ѳеодора[?] и Анны урожден. Кульба[?] | Маргуновъ[?] … сынъ | …ійся … | … Января девятаго | … Бедриковцахъ. | …", "… Францъ | Кульба[?] съ Агнѣш | кой[?] Антона | Перца[?] супругой."],
+   "data": "1908-01-09",
+   "data_aktu": "1908-01-13",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Władysław", "Margunow", "", "", "", ""],
+    ["ojciec", "Teodor", "Margunow", "", "", "włościanin", "gmina kuźmińska"],
+    ["matka", "Anna", "Margunow", "Kulba", "", "włościanka", "gmina kuźmińska"],
+    ["chrzestny", "Franciszek", "Kulba", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Perec", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem: «Выдано спр.о рожд. № 753 22/XII 67 г.» oraz daty według nowego stylu «22/I» i «26/I»; imię dziecka podkreślone na czerwono. Niepewne odczyty: nazwisko rodziny (Маргуновъ?), imię ojca (Ѳеодора?), nazwisko Кульба?, imię i nazwisko chrzestnej (Агнѣшкой?, Перца?)."
+  },
+  {
+   "typ": "U",
+   "nr": "15",
+   "str": [8, 9],
+   "margines": "Галянтовъ[?]",
+   "kolumny": ["10", "", "5", "13"],
+   "tekst": ["5 13 | Января", "… восьмаго … | Января тринадцатаго … | … | … | … Юліянъ … [...] | Садовскимъ, Настоятел. … | …", "… Купинской волости Нико | лая[?] и Агнѣшки[?] урожд. Ограйчико[?] | Галянтовъ[?] … сынъ | …ійся … | … Января пятаго | … Ярошеркѣ[?] | …", "… Іосифъ Каспр | жовикъ[?] съ Марь | яной Лаврентія | Мельничука[?] супру | гой."],
+   "data": "1908-01-05",
+   "data_aktu": "1908-01-13",
+   "miejsce": "Jaroszerka",
+   "osoby": [
+    ["dziecko", "Julian", "Galantow", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Galantow", "", "", "włościanin", "gmina kupińska"],
+    ["matka", "Agnieszka", "Galantow", "Ograjczyk", "", "włościanka", "gmina kupińska"],
+    ["chrzestny", "Józef", "Kasprzowik", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Melniczuk", "", "", "żona Wawrzyńca", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko rodziny (Галянтовъ?), imiona rodziców (Николая?, Агнѣшки?), nazwisko panieńskie matki (Ограйчико?), miejscowość (Ярошеркѣ?), nazwiska chrzestnych (Каспржовикъ?, Мельничука?). Papier uszkodzony i podklejony przy zszyciu."
+  }
+ ],
+ "inne": ""
+}

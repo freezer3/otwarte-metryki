@@ -1,0 +1,106 @@
+{
+ "strony": [98, 99],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "236",
+   "str": [98, 99],
+   "margines": "Пацановъ",
+   "kolumny": ["118", "", "28", "29"],
+   "tekst": ["… восьмого …|Іюня двадцать девятого …|…|…|… Петръ … І[...]|Садовскимъ, Настоят. …|…", "… Городокской вол. Ивана|[...]нессы ур. Коковской[?] Па|цановъ … сынъ|…ійся …|… Іюня двадцать восьмого|… м. Городкѣ.|…", "…|… Николай Сло|бодзянъ съ Маріан|ной Петра Коваль|скаго супругой"],
+   "data": "1908-06-28",
+   "data_aktu": "1908-06-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Piotr", "Pacan", "", "", "", ""],
+    ["ojciec", "Jan", "Pacan", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Pacan", "Kokowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Słobodzian", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kowalska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Początki wierszy na stronie 99 ukryte w zgięciu; imię matki widoczne jako „[...]нессы”, odczytane jako Agnieszka. Nazwisko panieńskie matki (Kokowska) niepewne. Nazwisko Пацановъ może być formą dopełniacza (Pacan) lub brzmieć Pacanow."
+  },
+  {
+   "typ": "U",
+   "nr": "237",
+   "str": [98, 99],
+   "margines": "Чарнецкихъ[?]",
+   "kolumny": ["", "119", "29", "30"],
+   "tekst": ["… восьмого …|Іюня тридцатого …|…|…|… Агнесса … [...]|Садовскимъ, Настоят. …|…", "… Городокской вол. Стани|[...]ва и Антонины ур Гарбанюкъ[?]|[...]нецкихъ … дочь|…аяся …|… Іюня двадцать девятого|… м Городкѣ.|…", "…|… Иванъ Ниц[?]е|вичъ съ Анной, Анто|на Сольскаго[?] супру|гой."],
+   "data": "1908-06-29",
+   "data_aktu": "1908-06-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Czarnecka", "", "", "", ""],
+    ["ojciec", "Stanisław", "Czarnecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Czarnecka", "Garbaniuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Nicewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Solska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Pierwsza litera nazwiska na marginesie niepewna: Czarnecki lub Garnecki; w kolumnie rodziców początek nazwiska ukryty w zgięciu. Niepewne także nazwiska: Garbaniuk, Nicewicz, Solska."
+  },
+  {
+   "typ": "U",
+   "nr": "238",
+   "str": [98, 99],
+   "margines": "Крулевскихъ[?]",
+   "kolumny": ["", "120", "2", "7"],
+   "tekst": ["… восьмого …|Іюля седьмого …|…|…|… Станислава … [...]|Садовскимъ Настоят. …|…", "… Кузьминской вол. Карла[?]|[...] Маріанны ур. Тхоржевской|[...]левскихъ[?] … дочь|…аяся …|… Іюля второго|… м Кузьминѣ.|…", "…|… Казиміръ|Сельскій[?] съ Анто|ниной Михаила|Веселовскаго|супругой."],
+   "data": "1908-07-02",
+   "data_aktu": "1908-07-07",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Stanisława", "Królewska", "", "", "", ""],
+    ["ojciec", "Karol", "Królewski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Królewska", "Tchórzewska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kazimierz", "Sielski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Wesołowska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Królewska (Крулевскихъ) lub podobne, np. Krupowska, Królikowska; w kolumnie rodziców początek ukryty w zgięciu. Niepewne imię ojca (Карла) i nazwisko chrzestnego (Sielski lub Solski). Późniejsze dopiski fioletowym atramentem: daty nowego stylu „15 20” oraz „Выдано спр. о рож. №140[?] 18 I-68” (wydano świadectwo urodzenia)."
+  },
+  {
+   "typ": "U",
+   "nr": "239",
+   "str": [98, 99],
+   "margines": "Левандовскихъ",
+   "kolumny": ["119", "", "1", "7"],
+   "tekst": ["… восьмого …|Іюля седьмого …|…|…|… Антонъ … [...]|Садовскимъ Настоят. …|…", "… Городокской вол. Якова|[...]заліи[?] ур. Овсянъ Леван|[...]скихъ … сынъ|…ійся …|… Іюля перваго|… д. Людвикахъ[?]|…", "…|… Иванъ Ов|сянъ со Юзефой|Антонія[?] Каргаля[?]|супругой."],
+   "data": "1908-07-01",
+   "data_aktu": "1908-07-07",
+   "miejsce": "Ludwiki [?]",
+   "osoby": [
+    ["dziecko", "Antoni", "Lewandowski", "", "", "", ""],
+    ["ojciec", "Jakub", "Lewandowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Lewandowska", "Owsian", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Owsian", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Kargal", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwa wsi niepewna (Людвикахъ?). Imię matki częściowo ukryte w zgięciu, widoczne „[...]заліи”, odczytane jako Rozalia. Imię i nazwisko męża chrzestnej (Антонія Каргаля) bardzo niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "240",
+   "str": [98, 99],
+   "margines": "Копацкихъ[?]",
+   "kolumny": ["", "121", "5", "7"],
+   "tekst": ["… восьмого …|Іюля седьмого …|…|…|… Антонина … [...]|Садовскимъ Настоят. …|…", "… Ярмолинецкой вол. Анто|[...] Францишки ур. Бендеревичъ[?]|[...]ацкихъ[?] … дочь|…аяся …|… Іюля пятаго|… с. Жищинцахъ.|…", "…|… Іосифъ|Бендеровскій[?] съ|Павлиной Іосифа|Марцишина[?] супру|гой."],
+   "data": "1908-07-05",
+   "data_aktu": "1908-07-07",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Antonina", "Kopacka", "", "", "", ""],
+    ["ojciec", "Antoni", "Kopacki", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Franciszka", "Kopacka", "Benderewicz", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Józef", "Benderowski", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Marciszyn", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Kopacka lub Komacka; w kolumnie rodziców początek ukryty w zgięciu. Niepewne nazwiska: Benderewicz (matka), Benderowski (chrzestny), Marciszyn (chrzestna; nad nim nieczytelny fioletowy dopisek). Późniejsze dopiski fioletowym atramentem: daty nowego stylu „18/VII 20/VII” oraz „Выдано спр. о рожд. №297 13/IX[?] 66” (wydano świadectwo urodzenia)."
+  }
+ ],
+ "inne": ""
+}

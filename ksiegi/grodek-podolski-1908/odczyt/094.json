@@ -1,0 +1,106 @@
+{
+ "strony": [94, 95],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "226",
+   "str": [94, 95],
+   "margines": "Сташишиныхъ[?]",
+   "kolumny": ["\"", "114", "18 Іюня", "19"],
+   "tekst": ["… восьмаго …|Іюня девятнадцатаго …|… Антонина … Іо[...]|Садовскимъ, настоят. …|…", "… Городокской вол. Іосифа|[...]ціи ур. Башко[?] Сташи-|шиныхъ[?] … дочь|…шаяся …|… Іюня восемнадцатаго|… Черноводахъ[?]. —|…", "…|… Францискъ|Шелипко[?] съ Юзе|фой Михаила|Оградника[?] супру|гой. —"],
+   "data": "1908-06-18",
+   "data_aktu": "1908-06-19",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Antonina", "Staszyszyn", "", "", "", ""],
+    ["ojciec", "Józef", "Staszyszyn", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "", "Staszyszyn", "Baszko", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Szelipko", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Ogrodnik", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Początek imienia matki ukryty w zszyciu, widoczna tylko końcówka „-ціи” lub podobna. Niepewny odczyt nazwisk: Staszyszyn, Baszko (nazwisko panieńskie matki), Szelipko i Ogrodnik (chrzestni). Niepewna też nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "227",
+   "str": [94, 95],
+   "margines": "Сивдовъ[?]",
+   "kolumny": ["113", "\"", "16 Іюня", "19"],
+   "tekst": ["… восьмаго …|Іюня девятнадцатаго …|… Владиславъ … Іо[...]|Садовскимъ настоят. …|…", "… Городокской вол. Карла|[...]ліи[?] ур. Долинской[?] Сив-|довъ[?] … сынъ|…шійся …|… Іюня шестнадцатаго|… Городкѣ. —|…", "…|… Іосифъ|Войтовичъ съ Ан|ной Ивана Долин|скаго[?] супругой."],
+   "data": "1908-06-16",
+   "data_aktu": "1908-06-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław", "Siwd", "", "", "", ""],
+    ["ojciec", "Karol", "Siwd", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "", "Siwd", "Dolińska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Wojtowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Dolińska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Początek imienia matki ukryty w zszyciu. Nazwisko dziecka i rodziców bardzo niepewne (na marginesie „Сивдовъ” lub podobnie, w kolumnie rodziców „Сив-|[...]въ”). Niepewny odczyt nazwiska Dolińska (matka i chrzestna)."
+  },
+  {
+   "typ": "U",
+   "nr": "228",
+   "str": [94, 95],
+   "margines": "Квасневскихъ",
+   "kolumny": ["114", "\"", "16 Іюня", "22"],
+   "tekst": ["… восьмаго …|Іюня двадцать втораго …|… Антонъ … Іо[...]|Садовскимъ Наст. …|…", "… Городокской вол. Петра|[...] Маріанны ур. Залуцкой Квас-|невскихъ … сынъ|…шійся …|… Іюня шестнадцатаго|… Городкѣ. —|…", "…|… Варфоломей|Залуцкій съ Петро|неллой[?] Павла Где|сельскаго[?] супругой."],
+   "data": "1908-06-16",
+   "data_aktu": "1908-06-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Kwasniewski", "", "", "", ""],
+    ["ojciec", "Piotr", "Kwasniewski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Kwasniewska", "Załucka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Bartłomiej", "Załucki", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Gdesielska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska chrzestnej („Где|сельскаго”)."
+  },
+  {
+   "typ": "U",
+   "nr": "229",
+   "str": [94, 95],
+   "margines": "Тентаровъ[?]",
+   "kolumny": ["115", "—", "18 Іюня", "22"],
+   "tekst": ["… восьмаго …|Іюня двадцать втораго …|… Альбинъ … Іо[...]|Садовскимъ, настоят. …|…", "… Городокской вол. Ивана|[...]дріи[?] ур. Клица[?] Тентаро|въ[?] … сынъ|…шійся …|… Іюня восемнадцатаго|… Городкѣ —|…", "…|… Иванъ Юзиш|шинъ[?] съ Агнессой|Ивана Сивца[?] суп|ругой. —"],
+   "data": "1908-06-18",
+   "data_aktu": "1908-06-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Albin", "Tentar", "", "", "", ""],
+    ["ojciec", "Jan", "Tentar", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "", "Tentar", "Klica", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Juziszyn", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Siwca", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Początek imienia matki ukryty w zszyciu, widoczna końcówka „-дріи” lub podobna. Niepewny odczyt nazwisk: Tentar (możliwe też Pentar), Klica (panieńskie matki), Juziszyn i Siwca (chrzestni; „Сивца” może być też dopełniaczem od Siwiec)."
+  },
+  {
+   "typ": "U",
+   "nr": "230",
+   "str": [94, 95],
+   "margines": "Шараварскихъ[?]",
+   "kolumny": ["116", "—", "18 Іюня", "22"],
+   "tekst": ["… восьмаго …|Іюня двадцать втораго …|… Иванъ … Іо[...]|Садовскимъ, Настоят. …|…", "… Куминской[?] вол. Михаи|[...] и Анны[?] ур. Лисановской[?]|[...]варскихъ[?] … сынъ|…шійся …|… Іюня восемнадцатаго|… Завадинцахъ. —|…", "…|… Іосифъ Ша|турскій[?] съ Фран|циской Рубаго[?] супру|гой. —"],
+   "data": "1908-06-18",
+   "data_aktu": "1908-06-22",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Jan", "Szarawarski", "", "", "", ""],
+    ["ojciec", "Michał", "Szarawarski", "", "", "włościanin", "gmina Kumińska"],
+    ["matka", "Anna", "Szarawarska", "Lisanowska", "", "włościanka", "gmina Kumińska"],
+    ["chrzestny", "Józef", "Szaturski", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Rubago", "", "", "mężatka", ""]
+   ],
+   "uwagi": "Początek nazwiska rodziców ukryty w zszyciu, uzupełniony z marginesu. Niepewny odczyt: Szarawarski, imię matki Anna, Lisanowska (panieńskie matki), Szaturski i Rubago (chrzestni), nazwa gminy. Imienia męża chrzestnej nie widać w zapisie. Plamy na papierze."
+  }
+ ],
+ "inne": ""
+}

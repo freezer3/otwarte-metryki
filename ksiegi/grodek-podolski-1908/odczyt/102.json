@@ -1,0 +1,106 @@
+{
+ "strony": [102, 103],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "246",
+   "str": [102, 103],
+   "margines": "Гвоздановичей[?]",
+   "kolumny": ["123", "-", "3 Іюля", "7 Іюля"],
+   "tekst": ["… восьмаго …|Іюля седьмаго …|…|…|… Владиславъ … [...]|Садовскимъ, Настоят. …|…", "… Кузминской вол. Іосифа|[...]ли[?] ур. Сикирко Гвоздя|[...]ичей … сынъ|…шійся …|… Іюля третьяго|… м. Кузминѣ.|…", "…|… Иванъ|Заіонцъ съ Люд|викой, Войтѣха|Сикирки супругой."],
+   "data": "1908-07-03",
+   "data_aktu": "1908-07-07",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Władysław", "Gwozdanowicz", "", "", "", ""],
+    ["ojciec", "Józef", "Gwozdanowicz", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "", "Gwozdanowicz", "Sikirko", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Zając", "", "", "włościanin", ""],
+    ["chrzestna", "Ludwika", "Sikirka", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Imię matki częściowo ukryte w zszyciu, widoczna tylko końcówka, zapewne „-ліи”. Nazwisko: na marginesie „Гвоздановичей”, w kolumnie rodziców „Гвоздя[...]ичей” (możliwe Gwoździanowicz). Chrzestny zapisany „Заіонцъ”. Nazwisko matki „Сикирко”, męża chrzestnej „Сикирки”. Początki wierszy kolumny rodziców i inicjał księdza ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "247",
+   "str": [102, 103],
+   "margines": "Барантовъ[?]",
+   "kolumny": ["124", "-", "20 Іюня", "7 Іюля"],
+   "tekst": ["… восьмаго …|Іюля седьмаго …|…|…|… Сильвестръ … [...]|Садовскимъ, Настоят. …|…", "… Городокской вол. Іосифа|[...] ур. Чайковской Бо[?]|[...]нговъ[?] … сынъ|…шійся …|… Іюня двадцатаго|… м. Городкѣ.|…", "…|… Яковъ Гранов|скій[?] съ Анеліей|Альбина Марчука|супругой."],
+   "data": "1908-06-20",
+   "data_aktu": "1908-07-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Sylwester", "Barant", "", "", "", ""],
+    ["ojciec", "Józef", "Barant", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "", "Barant", "Czajkowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jakub", "Granowski", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Marczuk", "", "", "żona Albina", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie „Барантовъ”, w kolumnie rodziców raczej „Бо[...]нговъ” (możliwe Barang lub Borang). Imię matki ukryte w zszyciu, nieczytelne. Nazwisko chrzestnego (Granowski) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "248",
+   "str": [102, 103],
+   "margines": "Березовъ",
+   "kolumny": ["125", "-", "7 Іюля", "7 Іюля"],
+   "tekst": ["… восьмаго …|Іюля седьмаго …|…|…|… Августинъ … [...]|Садовскимъ, Настоят. …|…", "… Кузьминской[?] вол. Ви|[...]нтія и Юзефы ур. Борыта[?]|[...]езовъ … сынъ|…шійся …|… Іюля седьмаго|… м. Городкѣ.|…", "…|… Иванъ Бѣ|ладзъ[?] съ Анной|Казимира Бѣлоуза[?]|супругой."],
+   "data": "1908-07-07",
+   "data_aktu": "1908-07-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Augustyn", "Berez", "", "", "", ""],
+    ["ojciec", "Wincenty", "Berez", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Józefa", "Berez", "Boryta", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Biładz", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Biłouz", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Nazwisko w dopełniaczu „Березовъ”, forma podstawowa niepewna (Berez, Bereza lub Berezow). Niepewne odczyty: nazwisko panieńskie matki (Boryta), nazwiska chrzestnego („Бѣладзъ”) i męża chrzestnej („Бѣлоуза”) oraz nazwa gminy."
+  },
+  {
+   "typ": "U",
+   "nr": "249",
+   "str": [102, 103],
+   "margines": "Гаргицовъ[?].",
+   "kolumny": ["-", "124", "9 Іюля", "10 Іюля"],
+   "tekst": ["… восьмаго …|Іюля десятаго …|…|…|… Вероника … [...]|Садовскимъ, Наст …|…", "… Городокской вол. Никола[?]|[...]и Юліи ур. Федоровичъ Гар-|[...]овъ … дочь|…шаяся …|… Іюля девятаго|… д. [...]|…", "…|… Іосифъ Фе|доровичъ съ Викто|ріей Петра Павлю[?]|ка супругой."],
+   "data": "1908-07-09",
+   "data_aktu": "1908-07-10",
+   "miejsce": "",
+   "osoby": [
+    ["dziecko", "Weronika", "Gargic", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Gargic", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Gargic", "Fedorowicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Fedorowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Pawluk", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie „Гаргицовъ” (możliwe też „Гарницовъ”), w kolumnie rodziców widoczne tylko „Гар-[...]овъ”. Imię ojca (Mikołaj) niepewne. Nazwa wsi urodzenia nieodczytana, zaczyna się prawdopodobnie na „Ли-” lub „Лю-”. Nazwisko męża chrzestnej niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "250",
+   "str": [102, 103],
+   "margines": "Вигуровских[?][...]",
+   "kolumny": ["126", "-", "12 Іюля", "13 Іюля"],
+   "tekst": ["… восьмаго …|Іюля тринадцатаго …|…|…|… Марцелль[?] … [...]|Садовскимъ, Настоят. …|…", "… Городокской вол. Стани|[...]лава и Маріанны ур. Загурской[?]|[...]ровскихъ[?] … сынъ|…шійся …|… Іюля двѣнадцатаго|… м. Городкѣ.|…", "…|… Петръ|Миркова[?] съ|Францишкой, Игна|тія Копецкена[?] суп|ругой."],
+   "data": "1908-07-12",
+   "data_aktu": "1908-07-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marceli", "Wigurowski", "", "", "", ""],
+    ["ojciec", "Stanisław", "Wigurowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Wigurowska", "Zagórska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Mirkowa", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: koniec zapisu na marginesie ucięty, początek w kolumnie rodziców ukryty w zszyciu. Niepewne także: nazwisko panieńskie matki (Zagórska), nazwisko chrzestnego („Миркова”, możliwe „Мирнова”) i nazwisko męża chrzestnej („Копецкена”, może Kopecki), dlatego nazwisko chrzestnej pozostawiono puste."
+  }
+ ],
+ "inne": ""
+}

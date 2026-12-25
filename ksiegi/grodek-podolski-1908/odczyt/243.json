@@ -1,0 +1,186 @@
+{
+ "strony": [243, 244],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "71",
+   "str": [243],
+   "margines": "Гаверская[?]",
+   "kolumny": ["13", "38"],
+   "tekst": ["… восьмого … | Мая … тринад | цатаго … | … м. Купинѣ | … отъ воспаленія | легкихъ Марцелина ур. | ~~отъ~~ Бѣлуновская[?] Гавер | ская[?] бывъ пріобщена | св. таинъ", "Кр. Купинской | волости, жив | шая отъ роду | тридцать восемь | лѣтъ. оставила | мужа Ивана, сы | новей: Николая | и Антона, доче | рей Евдокію и | Антонину.", "… ея … | Іосифъ Садовскій | … Наст. | текущаго года | мая пятнад | цатаго … | … ~~…~~ Купинском[?] … | ~~…~~ … | …"],
+   "data": "1908-05-13",
+   "data_aktu": "1908-05-15",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Marcelina", "Gawerska", "Biłunowska", "38 lat", "włościanka", "Kupin"],
+    ["mąż", "Jan", "Gawerski", "", "", "", ""],
+    ["syn", "Mikołaj", "Gawerski", "", "", "", ""],
+    ["syn", "Antoni", "Gawerski", "", "", "", ""],
+    ["córka", "Eudokia", "Gawerska", "", "", "", ""],
+    ["córka", "Antonina", "Gawerska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zmarłej (Гаверская) i nazwisko panieńskie (Бѣлуновская) odczytane niepewnie. Pochowana na cmentarzu w Kupinie: drukowane „Городокскомъ” i „приходскомъ” skreślone, nad wierszem dopisano nazwę."
+  },
+  {
+   "typ": "Z",
+   "nr": "72",
+   "str": [243],
+   "margines": "Янковская",
+   "kolumny": ["19", "20"],
+   "tekst": ["… восьмого … | Мая … девят | надцатаго … | … м. Кузьминѣ | … Аделя | Янковская | … тифа, бывъ пріоб | щена св. таинъ", "Крестьянъ Кузь | минской волости | Ивана и Екатери | ны ур. Кориатов | ской[?] Янковскихъ, | законныхъ супруговъ | дочь дѣвица, жив | шая отъ роду | двадцать лѣтъ", "… ея … | Іосифъ Садовскій | … Наст. | текущаго года | мая двадцать | перваго … | … | … | …"],
+   "data": "1908-05-19",
+   "data_aktu": "1908-05-21",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["zmarły", "Adela", "Jankowska", "", "20 lat", "panna, włościanka", "Kuźmin"],
+    ["ojciec", "Jan", "Jankowski", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Jankowska", "Koriatowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Кориатовская) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "73",
+   "str": [243],
+   "margines": "Котляруковъ[?]",
+   "kolumny": ["23", "1"],
+   "tekst": ["… восьмого | Мая … двадцать | третьяго … | … д. Людвиполѣ[?] | … дитя по | имени Станиславъ | … конвульсіи", "Крестьянъ Городок | ской волости Вар | фоломея и Анны | ур. Стельмахъ[?] | Котлярчуковъ[?], | законныхъ супру | говъ сынъ, жив | шій отъ роду | одинъ годъ.", "… его … | Іосифъ Садовскій | … Наст. | текущаго года | мая двадцать | пятаго … | … | … | …"],
+   "data": "1908-05-23",
+   "data_aktu": "1908-05-25",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["zmarły", "Stanisław", "Kotlarczuk", "", "1 rok", "", "Ludwipol"],
+    ["ojciec", "Bartłomiej", "Kotlarczuk", "", "", "włościanin", ""],
+    ["matka", "Anna", "Kotlarczuk", "Stelmach", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie jakby Котляруковъ, w tekście Котлярчуковъ. Nazwisko panieńskie matki (Стельмахъ) i nazwa wsi (Людвиполь) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "74",
+   "str": [243],
+   "margines": "Овсяковъ",
+   "kolumny": ["1", "1½ года"],
+   "tekst": ["… восьмого … | Іюня … перва | го … | … м. Городкѣ | … дитя по име | ни Адольфъ | … конвульсіи.", "Крестьянъ Горо | докской волости | Луки и Анаста | сіи ур. Перцовой[?] | Овсяковъ, закон | ныхъ супруговъ | сынъ жившій | отъ роду полто | ра года.", "… его … | Іосифъ Садовскій | … Наст. | текущаго года | Іюня третья | го. … | … | … | …"],
+   "data": "1908-06-01",
+   "data_aktu": "1908-06-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Adolf", "Owsiak", "", "1,5 roku", "", "Gródek"],
+    ["ojciec", "Łukasz", "Owsiak", "", "", "włościanin", ""],
+    ["matka", "Anastazja", "Owsiak", "Perc", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Перцовой) odczytane niepewnie; forma podstawowa może brzmieć Perc lub Percow."
+  },
+  {
+   "typ": "Z",
+   "nr": "75",
+   "str": [243],
+   "margines": "Войтовичъ",
+   "kolumny": ["2", "68"],
+   "tekst": ["… восьмого … | Іюня … второ | го … | … м. Городкѣ | … Гонората ур. | Цесельская Войтовичъ | … старости бывъ пріоб | щена св. таинъ", "Кр. Городокской | вол., жившая | отъ роду шесть | десятъ восемь | лѣтъ. остави | ла мужа Ви | кентія и дочь | Франциску.", "… ея … | Іосифъ Садовскій | … Наст. | текущаго года | Іюня четвер | таго … | … | … | …"],
+   "data": "1908-06-02",
+   "data_aktu": "1908-06-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Honorata", "Wojtowicz", "Cesielska", "68 lat", "włościanka", "Gródek"],
+    ["mąż", "Wincenty", "Wojtowicz", "", "", "", ""],
+    ["córka", "Franciszka", "", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie zapisane Цесельская (może odpowiadać formie Ciesielska)."
+  },
+  {
+   "typ": "Z",
+   "nr": "76",
+   "str": [244],
+   "margines": "Рудницкій",
+   "kolumny": ["3", "44"],
+   "tekst": ["… восьмого … | Іюня … третья | го … | … Бебриковцахъ[?] | … отъ тифа | Каетанъ Рудницкій | ~~отъ~~ бывъ пріобщенъ | св. таинъ.", "Крестьянинъ Кузь | минской волости, | жившій отъ роду | сорокъ четыре | года. оставилъ же | ну Екатерину | ур. Савковичъ[?] сына | Франциска, доче | рей: Марію и | Аделю.", "… его … | Іосифъ Садовскій | … Наст. | текущаго года | Іюня пята | го. … | … | … | …"],
+   "data": "1908-06-03",
+   "data_aktu": "1908-06-05",
+   "miejsce": "Bebrykowce",
+   "osoby": [
+    ["zmarły", "Kajetan", "Rudnicki", "", "44 lata", "włościanin", "Bebrykowce"],
+    ["żona", "Katarzyna", "Rudnicka", "Sawkowicz", "", "", ""],
+    ["syn", "Franciszek", "Rudnicki", "", "", "", ""],
+    ["córka", "Maria", "Rudnicka", "", "", "", ""],
+    ["córka", "Adela", "Rudnicka", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie żony (Савковичъ lub Сабковичъ) oraz nazwa wsi (Бебриковцы) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "77",
+   "str": [244],
+   "margines": "Овсяковъ",
+   "kolumny": ["5", "7 мѣс"],
+   "tekst": ["… восьмого … | Іюня … пята | го … | … м. Городкѣ | … дитя по име | ни Юлія | … конвульсіи", "Крестьянъ Городок | ской волости Ива | на и Каролины | ур. Мидуръ[?] Овся | ковъ, законныхъ | супруговъ дочь | жившая отъ | роду семь мѣ | сяцевъ.", "… ея … | Іосифъ Садовскій | … Наст. | текущаго года | Іюня седьмо | го. … | … | … | …"],
+   "data": "1908-06-05",
+   "data_aktu": "1908-06-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Julia", "Owsiak", "", "7 miesięcy", "", "Gródek"],
+    ["ojciec", "Jan", "Owsiak", "", "", "włościanin", ""],
+    ["matka", "Karolina", "Owsiak", "Midur", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Мидуръ) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "78",
+   "str": [244],
+   "margines": "Слободзяновъ",
+   "kolumny": ["15", "10 мѣс"],
+   "tekst": ["… восьмого … | Іюня … пят | надцатаго … | … м. Городкѣ | … дитя по име | ни Маріанна | … конвульсіи", "Крестьянъ Городок | ской волости | Франциска и Ма | рианны ур. Бара | товой[?] Слободзя | новъ законныхъ | супруговъ дочь, | жившая отъ | роду десять мѣ | сяцевъ.", "… ея … | Іосифъ Садовскій | … Наст. | текущаго года | Іюня семнад | цатаго … | … | … | …"],
+   "data": "1908-06-15",
+   "data_aktu": "1908-06-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Marianna", "Słobodzian", "", "10 miesięcy", "", "Gródek"],
+    ["ojciec", "Franciszek", "Słobodzian", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Słobodzian", "Barat", "", "włościanka", ""]
+   ],
+   "uwagi": "Imię matki (Марианна) oraz jej nazwisko panieńskie (Баратовой) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "79",
+   "str": [244],
+   "margines": "Островскихъ",
+   "kolumny": ["15", "1 годъ"],
+   "tekst": ["… восьмого … | Іюня … пят | надцатаго … | … м. Городкѣ | … дитя по име | ни Ѳеофила | … конвульсіи", "Крестьянъ Городок | ской волости Ан | тона и Антонины | ур. Бѣлоусъ[?] Ост | ровскихъ, закон | ныхъ супруговъ | дочь, жившая | отъ роду одинъ | годъ.", "… ея … | Іосифъ Садовскій | … Наст. | текущаго года | Іюня семнад | цатаго … | … | … | …"],
+   "data": "1908-06-15",
+   "data_aktu": "1908-06-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Teofila", "Ostrowska", "", "1 rok", "", "Gródek"],
+    ["ojciec", "Antoni", "Ostrowski", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Ostrowska", "Biłous", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Бѣлоусъ) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "80",
+   "str": [244],
+   "margines": "Чарнецкихъ",
+   "kolumny": ["16", "3"],
+   "tekst": ["… восьмого … | Іюня … шест | надцатаго … | … м. Городкѣ | … дитя по име | ни Стефанъ | … кора.", "Крестьянъ Городок | ской волости | Ивана и Ѳеклы[?] | ур. Галовичъ[?] | Чарнецкихъ, | законныхъ супру | говъ, сынъ жив | шій отъ роду | три года.", "… его … | Іосифъ Садовскій | … Наст. | текущаго года | Іюня восем | надцатаго … | … | … | …"],
+   "data": "1908-06-16",
+   "data_aktu": "1908-06-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Szczepan", "Czarnecki", "", "3 lata", "", "Gródek"],
+    ["ojciec", "Jan", "Czarnecki", "", "", "włościanin", ""],
+    ["matka", "Tekla", "Czarnecka", "Hałowicz", "", "włościanka", ""]
+   ],
+   "uwagi": "Imię zmarłego w oryginale Стефанъ (Stefan/Szczepan). Imię matki (Ѳекла) i jej nazwisko panieńskie (Галовичъ) odczytane niepewnie. Przyczyna śmierci: odra (кора)."
+  }
+ ],
+ "inne": ""
+}

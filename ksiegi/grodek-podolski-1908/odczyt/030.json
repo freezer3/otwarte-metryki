@@ -1,0 +1,106 @@
+{
+ "strony": [30, 31],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "66",
+   "str": [30, 31],
+   "margines": "Бурлинговъ[?] — немцы[?] —",
+   "kolumny": ["", "30", "23 февраля", "23"],
+   "tekst": ["… восьмаго … | февраля двадцать третьяго … | … | … | … Анна … Іосиф[?] | Садовскимъ настоят. … | …", "… Городокской волости | Франца и Вильг.[?] ур. Бурлинг[?] | Бурлинговъ[?] … дочь | … алась … | … февраля двадцать третьяго | … д. Людвиполь[?]. — | …", "… | … Каетанъ | Ситарчукъ[?] съ Гоно | ратой Григорія | Бурлинга[?] супругой"],
+   "data": "1908-02-23",
+   "data_aktu": "1908-02-23",
+   "miejsce": "Ludwipol[?]",
+   "osoby": [
+    ["dziecko", "Anna", "Burling[?]", "", "", "", ""],
+    ["ojciec", "Franciszek", "Burling[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "[?]", "Burling[?]", "Burling[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Kajetan", "Sitarczuk[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Honorata", "Burling[?]", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Burling / Burlinga; na marginesie forma odczytana jako Бурлинговъ. Pod nazwiskiem na marginesie dopisek, być może «немцы». Imię matki niepewne (Вильг.? / Винц.?). Nazwa miejscowości niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "67",
+   "str": [30, 31],
+   "margines": "Малецкихъ[?]",
+   "kolumny": ["", "31", "20 февраля", "24"],
+   "tekst": ["… восьмаго … | февраля двадцать четвертаго … | … | … | … Анна … Іосиф[?] | Садовскимъ настоят. … | …", "… Городокской волости | Антона и Эмиліи ур. Каргановской[?] | Малецкихъ[?] … дочь | … алась … | … февраля двадцатаго | … м. Городкѣ. | …", "… | … Станиславъ | Копыцянъ[?] и Елена[?] | Станислава Копы | цяна[?] супругой."],
+   "data": "1908-02-20",
+   "data_aktu": "1908-02-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Anna", "Malecka[?]", "", "", "", ""],
+    ["ojciec", "Antoni", "Malecki[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Emilia", "Malecka[?]", "Karganowska[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Kopycian[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Helena[?]", "Kopycian[?]", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Początek nazwiska w kolumnie rodziców zasłonięty w zszyciu; nazwisko Malecki odczytane głównie z marginesu, niepewne. Niepewne także nazwisko panieńskie matki oraz imię chrzestnej i nazwisko chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "68",
+   "str": [30, 31],
+   "margines": "Врублевскихъ",
+   "kolumny": ["37", "", "12 февраля", "24"],
+   "tekst": ["… восьмаго … | февраля двадцать четвертаго … | … | … | … Феликсъ … Іосиф[?] | Садовскимъ, настоят. … | …", "… Городокской волости | Бронислава и Антонины ур. Громской[?] | Врублевскихъ … сынъ | … ійся … | … февраля двѣнадцатаго | … м. Городокъ | …", "… | … Андрей Рыпа[?] | вый[?] съ Марьяной | Карла Мацишина[?] | супругой."],
+   "data": "1908-02-12",
+   "data_aktu": "1908-02-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Feliks", "Wróblewski", "", "", "", ""],
+    ["ojciec", "Bronisław", "Wróblewski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Wróblewska", "Gromska[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Andrzej", "Rypawy[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Maciszyn[?]", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Niepewne nazwisko panieńskie matki oraz nazwiska obojga chrzestnych. Dzień urodzenia w kolumnie liczbowej pisany niewyraźnie (12 lub 19), słownie «двѣнадцатаго»."
+  },
+  {
+   "typ": "U",
+   "nr": "69",
+   "str": [30, 31],
+   "margines": "Гарецкихъ[?]",
+   "kolumny": ["38", "", "13 февраля", "24"],
+   "tekst": ["… восьмаго … | февраля двадцать четвертаго … | … | … | … Болеславъ … Іосиф[?] | Садовскимъ, настоят. … | …", "… Городокской волости | Мартина и Юзефы ур. Тремба[?] | Гарецкихъ[?] … сынъ | … ійся … | … февраля тринадцатаго | … Жищинцахъ. — | …", "… | … Войцехъ | Войтовскій[?] и | Юзефа Станислава | Фіялковскаго[?] | супругою. —"],
+   "data": "1908-02-13",
+   "data_aktu": "1908-02-24",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Bolesław", "Garecki[?]", "", "", "", ""],
+    ["ojciec", "Marcin", "Garecki[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Garecka[?]", "Tremba[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wojciech", "Wojtowski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Fijałkowska[?]", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Garecki lub Zarecki (pierwsza litera Г / З). Początek nazwiska panieńskiego matki poprawiany, odczyt Tremba niepewny. Niepewne nazwiska chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "70",
+   "str": [30, 31],
+   "margines": "Гранатовъ",
+   "kolumny": ["", "32", "20 февраля", "24"],
+   "tekst": ["… восьмаго … | февраля двадцать четвертаго … | … | … | … Анна … Іосиф[?] | Садовскимъ, настоят. … | …", "… Кунинской[?] волости | Казиміра и Антонины ур. Демьян[?] | ой[?] Гранатовъ … дочь | … алась … | … февраля двадцатаго | … Завадинцахъ. | …", "… | … Мартинъ | Гранатъ съ Аполо | ніей Николая Гра | ната супругой."],
+   "data": "1908-02-20",
+   "data_aktu": "1908-02-24",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Anna", "Granat", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Granat", "", "", "włościanin", "gmina Kunin[?]"],
+    ["matka", "Antonina", "Granat", "[?]", "", "włościanka", "gmina Kunin[?]"],
+    ["chrzestny", "Marcin", "Granat", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Granat", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki nieczytelne na końcu wiersza (Демьян…? / Денис…?), dokończone w następnym wierszu. Nazwa gminy niepewna (Кунинская? / Купинская?)."
+  }
+ ],
+ "inne": ""
+}

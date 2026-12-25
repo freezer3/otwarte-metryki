@@ -1,0 +1,106 @@
+{
+ "strony": [46, 47],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "106",
+   "str": [46, 47],
+   "margines": "Пташниковъ",
+   "kolumny": ["", "50", "17 Марта", "23 Марта"],
+   "tekst": ["… восьмого … | Марта двадцать третьяго … Викторія … Іо[...] | Садовскимъ, настоят. …", "… Городокской волости | Ивана и Франциски ур Маціяшекъ[?] | Пташниковъ … дочь | … аяся … | … Марта семнадцатаго | … м. Городкѣ. …", "… Феликсъ | Маціяшекъ[?] съ Петро | нелей Антона Ма | ціяшки[?] супругой."],
+   "data": "1908-03-17",
+   "data_aktu": "1908-03-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Ptasznik", "", "", "", ""],
+    ["ojciec", "Jan", "Ptasznik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Ptasznik", "Maciaszek", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Feliks", "Maciaszek", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Maciaszek", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko Maciaszek (panieńskie matki i chrzestnych) niepewne: litera „ц” wygląda jak „д”, możliwe też Madziaszek."
+  },
+  {
+   "typ": "U",
+   "nr": "107",
+   "str": [46, 47],
+   "margines": "Мазуровъ",
+   "kolumny": ["", "51", "19 Марта", "23 Марта"],
+   "tekst": ["… восьмого … | Марта двадцать третьяго … Юзефа … Іо[...] | Садовскимъ настоят. …", "… Городокской волости | Петра и Марьянны[?] ур. Галовичъ[?] | Мазуровъ … дочь | … аяся … | … Марта девятнадцатаго | … м. Городкѣ. …", "… Лука Ющи[?] | шинъ[?] съ Марьянной | Антона Островска | го супругой."],
+   "data": "1908-03-19",
+   "data_aktu": "1908-03-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józefa", "Mazur", "", "", "", ""],
+    ["ojciec", "Piotr", "Mazur", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Mazur", "Gałowicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Łukasz", "Juszczyszyn", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Ostrowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewne odczyty: imię matki (Marianna), jej nazwisko panieńskie (Галовичъ, może Гановичъ lub Гаповичъ) oraz nazwisko chrzestnego (Ющишинъ, może Ющишенъ lub Кищишанъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "108",
+   "str": [46, 47],
+   "margines": "Сѣкирковъ[?]",
+   "kolumny": ["57", "", "18 Марта", "23 Марта"],
+   "tekst": ["… восьмого … | Марта двадцать третьяго … Антонъ … Іо[...] | Садовскимъ, настоят. …", "… Купинской волости | Игнатія и Теофили ур Старжин[?] | ской Сѣкирковъ … сынъ | … ійся … | … Марта восемнадцатаго | … м. Купинѣ. …", "… Иванъ | Заіонцъ съ Тек | лей Каетана | Сѣкирки супругою."],
+   "data": "1908-03-18",
+   "data_aktu": "1908-03-23",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Antoni", "Siekirka", "", "", "", ""],
+    ["ojciec", "Ignacy", "Siekirka", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Teofila", "Siekirka", "Starzyńska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Jan", "Zając", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Siekirka", "", "", "żona Kajetana", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie mało czytelne, odczytane przy pomocy kolumny rodziców (Сѣкирковъ). Nazwisko panieńskie matki niepewne (Старжинская)."
+  },
+  {
+   "typ": "U",
+   "nr": "109",
+   "str": [46, 47],
+   "margines": "Гвоздяневичей[?]",
+   "kolumny": ["", "52", "19 Марта", "23 Марта"],
+   "tekst": ["… восьмого … | Марта двадцать третьяго … Юзефа … Іо[...] | Садовскимъ, настоят. …", "… Купинской волости | Ивана и Марьянны ур Старжин[?] | ской Гвоздяневичей[?] … дочь | … аяся … | … Марта девятнадцатаго | … м. Купинѣ. …", "… Иванъ Гвоздя | невичъ[?] съ Маргаритой | Феликса Заіонца | супругой."],
+   "data": "1908-03-19",
+   "data_aktu": "1908-03-23",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Józefa", "Gwoździaniewicz", "", "", "", ""],
+    ["ojciec", "Jan", "Gwoździaniewicz", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Marianna", "Gwoździaniewicz", "Starzyńska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Jan", "Gwoździaniewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Zając", "", "", "żona Feliksa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne w środku: Гвоздяневичъ, możliwe też Гвоздяновичъ lub Гвоздякевичъ. Nazwisko panieńskie matki niepewne (Старжинская)."
+  },
+  {
+   "typ": "U",
+   "nr": "110",
+   "str": [46, 47],
+   "margines": "Карпаневскихъ[?]",
+   "kolumny": ["58", "", "15 Марта", "23 Марта"],
+   "tekst": ["… восьмого … | Марта двадцать третьяго … Казимiръ … Іо[...] | Садовскимъ, настоят. …", "… Тарноруцкой[?] волости | Михаила и Елены[?] ур. Ясинской | [...]паневскихъ[?] … сынъ | … ійся … | … Марта пятнадцатаго | … д Новоселкѣ. …", "… Іосифъ | Радюкъ[?] съ Варва | рой Михаила | Комарницкаго | супругой."],
+   "data": "1908-03-15",
+   "data_aktu": "1908-03-23",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Kazimierz", "Karpaniewski", "", "", "", ""],
+    ["ojciec", "Michał", "Karpaniewski", "", "", "włościanin", "gmina Tarnoruda"],
+    ["matka", "Helena", "Karpaniewska", "Jasińska", "", "włościanka", "gmina Tarnoruda"],
+    ["chrzestny", "Józef", "Radiuk", "", "", "włościanin", ""],
+    ["chrzestna", "Barbara", "Komarnicka", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie Карпаневскихъ (może Карпачевскихъ), w kolumnie rodziców początek ukryty w zszyciu. Niepewne także: imię matki (Елены), nazwisko chrzestnego (Радюкъ lub Радюнъ) i nazwa gminy (Тарноруцкой)."
+  }
+ ],
+ "inne": ""
+}

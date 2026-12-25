@@ -1,0 +1,106 @@
+{
+ "strony": [18, 19],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "36",
+   "str": [18, 19],
+   "margines": "Жиловскихъ[?]",
+   "kolumny": ["21", "\"", "29 января", "31 января"],
+   "tekst": ["… восьмаго …|Января тридцать перваго …|… Эдуардъ … Ста-[?]|ниславомъ Домановскимъ[?] Вика-|ріемъ Настоятеля …", "… Городокской волости|Юліана[?] и Розаліи урожд Шостаковой[?]|Жиловскихъ[?] … сынъ|…ійся …|… Января двадцать девятаго|… м. Городкѣ. …", "… Андрей|Жиловскій[?] съ Ан-|гелиной[?] Лаврен-|тія Жиловскаго[?]|супругой."],
+   "data": "1908-01-29",
+   "data_aktu": "1908-01-31",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Edward", "Żyłowski", "", "", "", ""],
+    ["ojciec", "Julian", "Żyłowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Żyłowska", "Szostak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Andrzej", "Żyłowski", "", "", "włościanin", ""],
+    ["chrzestna", "Angelina", "Żyłowska", "", "", "żona Wawrzyńca", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne (Жиловскій, może Жилковскій lub podobne). Niepewne także: imię ojca (Юліанъ), nazwisko panieńskie matki (Шостакова lub podobne), imię chrzestnej. Chrzcił wikariusz, imię i nazwisko słabo czytelne (Станиславъ Домановскій?)."
+  },
+  {
+   "typ": "U",
+   "nr": "37",
+   "str": [18, 19],
+   "margines": "Михальскихъ[?]",
+   "kolumny": ["22", "\"", "23 января", "3 февраля"],
+   "tekst": ["… восьмаго …|Февраля третьяго …|… Брониславъ … Іоси-[?]|Садовскимъ, Настоятел. …", "… Городокской волости|Іосифа и Дометіи[?] урожд Корчинск[?]|Михальскихъ[?] … сынъ|…ійся …|… Января двадцать третьяго|… м. Городкѣ.", "… Юліанъ|Кроганъ[?] съ Еленой|Скаповской[?] дѣ-|вицей"],
+   "data": "1908-01-23",
+   "data_aktu": "1908-02-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Michalski", "", "", "", ""],
+    ["ojciec", "Józef", "Michalski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Domicela", "Michalska", "Korczyńska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Julian", "Krohan", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Skapowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne (Михальскихъ lub podobne). Niepewne także: imię matki (Дометія?) i jej nazwisko panieńskie (Корчинск..?), nazwiska chrzestnych (Кроганъ?, Скаповская?)."
+  },
+  {
+   "typ": "U",
+   "nr": "38",
+   "str": [18, 19],
+   "margines": "Думиковъ[?]",
+   "kolumny": ["\"", "16", "26 января", "3 февраля"],
+   "tekst": ["… восьмаго …|Февраля третьяго …|… Анна … Іоси-[?]|Садовскимъ, Настоят. …", "… Купинской волости|Ѳеодора и Гонораты ур. Сорокаты[?]|Думиковъ[?] … дочь|…аяся …|… Января двадцать шестаго|… д. Папирной[?]", "… Семенъ Со-|рокатый[?] съ Анной|Мартина[?] Дусинка[?]|супругой."],
+   "data": "1908-01-26",
+   "data_aktu": "1908-02-03",
+   "miejsce": "Papiernia",
+   "osoby": [
+    ["dziecko", "Anna", "Dumik", "", "", "", ""],
+    ["ojciec", "Teodor", "Dumik", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Honorata", "Dumik", "Sorokaty", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Szymon", "Sorokaty", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Dusinek", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne (Думиковъ, może Дуниковъ, Думинковъ lub podobne). Niepewne także: nazwisko panieńskie matki i chrzestnego (Сорокатый?), imię męża chrzestnej i jej nazwisko (Дусинка?), nazwa wsi (Папирная?). Numer w rubryce płci żeńskiej poprawiany, odczytany jako 16 z kolejności (następny 17). Pod datami późniejszy dopisek niebieskim atramentem: \"9/II 16/II [...] 27/II 65[?]\" (daty według nowego stylu i zapewne adnotacja o wydaniu odpisu), podkreślenie czerwoną kredką."
+  },
+  {
+   "typ": "U",
+   "nr": "39",
+   "str": [18, 19],
+   "margines": "Весоловскихъ[?]",
+   "kolumny": ["\"", "17", "4 февраля", "4 февраля"],
+   "tekst": ["… восьмаго …|Февраля четвертаго …|… Елена … Іоси-[?]|Садовскимъ, Настояте. …", "… Кузьминской волости|Франца и Маріанны ур. Баранъ[?]|Весоловскихъ[?] … дочь|…аяся …|… Февраля четвертаго|… м. Кузьминѣ.", "… Антонъ|Баранъ съ Маріан-|ной Сысоя[?] Вой-|товича супругою"],
+   "data": "1908-02-04",
+   "data_aktu": "1908-02-04",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Helena", "Wesołowska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Wesołowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Wesołowska", "Baran", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Wojtowicz", "", "", "mężatka", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne w szczegółach (Весоловскихъ). Niepewne nazwisko panieńskie matki (Баранъ?) oraz imię męża chrzestnej (Сысой?, może Сильвестръ lub inne)."
+  },
+  {
+   "typ": "U",
+   "nr": "40",
+   "str": [18, 19],
+   "margines": "Суловскихъ[?]",
+   "kolumny": ["23", "-", "30 января", "5 февраля"],
+   "tekst": ["… восьмаго …|Февраля пятаго …|… Альфредъ … С[та]-[?]|ниславомъ Домановски[мъ][?] [Ви]-|каріемъ Настоятеля …", "… Городокской волости|Антона[?] и Анны ур. Жиловской[?]|[Су]ловскихъ[?] … сынъ|…ійся …|… Января тридцатаго|… м. Городкѣ.", "… Антонъ|Яцковскій[?] съ Адо-|лей[?] Баранъ дѣ-|вицей."],
+   "data": "1908-01-30",
+   "data_aktu": "1908-02-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Alfred", "Sułowski", "", "", "", ""],
+    ["ojciec", "Antoni", "Sułowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Sułowska", "Żyłowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Jackowski", "", "", "włościanin", ""],
+    ["chrzestna", "Adela", "Baran", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne (na marginesie Суловскихъ, może Суловскихъ/Судловскихъ; w kolumnie rodziców początek ukryty w zszyciu). Niepewne także: imię ojca (Антонъ?), nazwisko panieńskie matki (Жиловская?), nazwisko chrzestnego (Яцковскій?) i imię chrzestnej (Адоля?). Plamy i uszkodzenie papieru przy zszyciu. Chrzcił wikariusz, nazwisko słabo czytelne (Домановскій?)."
+  }
+ ],
+ "inne": ""
+}

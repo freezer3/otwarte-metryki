@@ -1,0 +1,106 @@
+{
+ "strony": [136, 137],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "331",
+   "str": [136, 137],
+   "margines": "Лонговъ[?]",
+   "kolumny": ["", "165", "31 Авг.", "7 Сент."],
+   "tekst": ["… восьмого … | Сентября седьмого … Маріанна … | Садовскимъ, Наст. …", "… Городокской вол. Григо | [...]ія и Франциски ур. Куляшовой[?] | [...]нговъ … дочь | … аяся … | … Августа тридцать перваго | … м Городкѣ. …", "… Петръ | Вембицкій[?] съ Ма | ріанной, Антона | Курка супругой."],
+   "data": "1908-08-31",
+   "data_aktu": "1908-09-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Long", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Long", "", "", "włościanin", "wołość gródecka"],
+    ["matka", "Franciszka", "Long", "Kulasz", "", "włościanka", "wołość gródecka"],
+    ["chrzestny", "Piotr", "Wembicki", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kurek", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Лонговъ lub Ланговъ); w kolumnie rodziców początek nazwiska ukryty w zszyciu. Nazwisko panieńskie matki niepewne (Куляшовой lub Куняшовой). Nazwisko chrzestnego niepewne (Вембицкій lub Вешбицкій). Forma podstawowa nazwiska Курка niepewna (Kurek lub Kurka)."
+  },
+  {
+   "typ": "U",
+   "nr": "332",
+   "str": [136, 137],
+   "margines": "Заржицкихъ[?]",
+   "kolumny": ["", "166", "22 Іюля", "7 Сент."],
+   "tekst": ["… восьмого … | Сентября седьмого … Янина … | Садовскимъ, Наст. …", "… Бережанской[?] вол. Стани | [...]ва и Антонины ур. Брусневской[?] | [...]жицкихъ[?] … дочь | … аяся … | … Іюля двадцать второго | … м Городкѣ. …", "… Викентій | Залуцкій[?] съ Аделей[?] | Викентія Зар | жицкаго супругой."],
+   "data": "1908-07-22",
+   "data_aktu": "1908-09-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Janina", "Zarzycka", "", "", "", ""],
+    ["ojciec", "Stanisław", "Zarzycki", "", "", "włościanin", "wołość bereżańska"],
+    ["matka", "Antonina", "Zarzycka", "Brusniewska", "", "włościanka", "wołość bereżańska"],
+    ["chrzestny", "Wincenty", "Załucki", "", "", "włościanin", ""],
+    ["chrzestna", "Adela", "Zarzycka", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie niewyraźne w środku, odczytane jako Заржицкихъ z pomocą nazwiska męża chrzestnej; w kolumnie rodziców początek ukryty w zszyciu. Niepewne: nazwisko panieńskie matki (Брусневской lub Бруневской), nazwisko chrzestnego (Залуцкій lub Замуцкій), nazwa wołości."
+  },
+  {
+   "typ": "U",
+   "nr": "333",
+   "str": [136, 137],
+   "margines": "Овсяковъ[?]",
+   "kolumny": ["", "167", "5 Сентября", "7 Сентября"],
+   "tekst": ["… восьмого … | Сентября седьмого … Эмилія … | Садовскимъ, Наст. …", "… Городокской вол. Викто | [...] и Юліи ур. Пискаржъ[?] Овся | [...]овъ … дочь | … аяся … | … Сентября пятаго | … м Городкѣ. …", "… Иванъ | Овсякъ[?] съ Ма | ріанной, Андрея | Чернодами[?] супругой"],
+   "data": "1908-09-05",
+   "data_aktu": "1908-09-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Emilia", "Owsiak", "", "", "", ""],
+    ["ojciec", "Wiktor", "Owsiak", "", "", "włościanin", "wołość gródecka"],
+    ["matka", "Julia", "Owsiak", "Piskarz", "", "włościanka", "wołość gródecka"],
+    ["chrzestny", "Jan", "Owsiak", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Czernodama", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Овсяковъ lub Овсянковъ (Owsiak lub Owsianek/Owsianko); nazwisko chrzestnego Овсякъ lub Овсянъ. Nazwisko panieńskie matki niepewne. Nazwisko męża chrzestnej bardzo niepewne (Чернодами?), forma polska przypuszczalna."
+  },
+  {
+   "typ": "U",
+   "nr": "334",
+   "str": [136, 137],
+   "margines": "Савіновичей[?]",
+   "kolumny": ["", "168", "6 Сентября", "8 Сентября"],
+   "tekst": ["… восьмого … | Сентября восьмого … Веронина[?] … | Садовскимъ, Наст. …", "… Городокской вол Стани | [...]ва и Анны ур. Осташовской[?] | [...]новичей … дочь | … аяся … | … Сентября шестого | … м Городкѣ …", "… Викентій | Слободзянъ съ Ан | ной Петра Гар | чицы[?] супругой."],
+   "data": "1908-09-06",
+   "data_aktu": "1908-09-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Weronika", "Sawinowicz", "", "", "", ""],
+    ["ojciec", "Stanisław", "Sawinowicz", "", "", "włościanin", "wołość gródecka"],
+    ["matka", "Anna", "Sawinowicz", "Ostaszowska", "", "włościanka", "wołość gródecka"],
+    ["chrzestny", "Wincenty", "Słobodzian", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Harczyca", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: środek nazwiska na marginesie niewyraźny (Савіновичей, Савѣновичей lub Савяновичей), w kolumnie rodziców początek ukryty w zszyciu. Imię dziecka wygląda na Веронина, zapewne Вероника. Niepewne: nazwisko panieńskie matki (Осташовской lub Отаиловской) i nazwisko męża chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "335",
+   "str": [136, 137],
+   "margines": "Весняковъ[?]",
+   "kolumny": ["", "169", "26 Авг.", "8 Сент."],
+   "tekst": ["… восьмого … | Сентября восьмого … Валерія … | Садовскимъ, Наст. …", "… Городокской вол. Іосифа | [...]ониславы[?] ур Мычинской[?] | [...]няковъ[?] … дочь | … аяся … | … Августа двадцать шестаго | … м Городкѣ. …", "… Иванъ Ба[?] | ранъ съ Марти | ной Василія | Бурлика[?] супру | гой."],
+   "data": "1908-08-26",
+   "data_aktu": "1908-09-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Waleria", "Wiesniak", "", "", "", ""],
+    ["ojciec", "Józef", "Wiesniak", "", "", "włościanin", "wołość gródecka"],
+    ["matka", "Bronisława", "Wiesniak", "Myczyńska", "", "włościanka", "wołość gródecka"],
+    ["chrzestny", "Jan", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Martyna", "Burlik", "", "", "żona Bazylego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka bardzo niepewne: początek na marginesie niewyraźny (Весняковъ, Вресняковъ lub podobnie), w kolumnie rodziców widoczna tylko końcówka. Początek imienia matki ukryty w zszyciu (Bronisława przypuszczalnie). Niepewne: nazwisko panieńskie matki, nazwisko chrzestnego (Баранъ lub Саранъ) i nazwisko męża chrzestnej (Бурлика?)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [52, 53],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "121",
+   "str": [52, 53],
+   "margines": "Банасовъ",
+   "kolumny": ["64", "", "26 марта", "30 марта"],
+   "tekst": ["… восьмаго … | Марта тридцатаго … | … | … | … Брониславъ … Іо[...] | Садовскимъ, Настоят. … | …", "… Кузьминской волости | Антона[?] и Елены ур. Левандовской | Банасовъ … сынъ | …ійся … | … Марта двадцать шестаго | … Кременной | …", "… | … Андрей | Зыкивый[?] съ Марти|ной Андрея Квас|невскаго супругой"],
+   "data": "1908-03-26",
+   "data_aktu": "1908-03-30",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Bronisław", "Banas", "", "", "", ""],
+    ["ojciec", "Antoni", "Banas", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Helena", "Banas", "Lewandowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Andrzej", "Zykiwy", "", "", "włościanin", ""],
+    ["chrzestna", "Marcina", "Kwaśniewska", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Imię ojca częściowo ukryte w zszyciu, odczyt „Антона” niepewny. Nazwisko chrzestnego (Зыкивый) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "122",
+   "str": [52, 53],
+   "margines": "Капитыляновъ[?]",
+   "kolumny": ["", "58", "24 марта", "30 марта"],
+   "tekst": ["… восьмаго … | Марта тридцатаго … | … | … | … Бронислава … Іо[...] | Садовскимъ Настоят. … | …", "… Ярмолинецкой вол. | Павла и Анны ур. Бедратa[?] | [...]тыляновъ … дочь | …аяся … | … Марта двадцать четвертаго | … Жищинцахъ. | …", "… | … Михаилъ | Скачилясъ[?] съ Анной | Викентія Бендеро|ва супругой"],
+   "data": "1908-03-24",
+   "data_aktu": "1908-03-30",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Bronisława", "Kapitylan", "", "", "", ""],
+    ["ojciec", "Paweł", "Kapitylan", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Anna", "Kapitylan", "Bedrata", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Michał", "Skaczylas", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Bender", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie „Капитыляновъ”, w kolumnie rodziców początek ukryty w zszyciu, widoczne „...тыляновъ” („новъ” dopisane pod wierszem). Nazwisko panieńskie matki (Бедрата) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "123",
+   "str": [52, 53],
+   "margines": "Ющишиныхъ[?]",
+   "kolumny": ["", "59", "26 марта", "30 марта"],
+   "tekst": ["… восьмаго … | Марта тридцатаго … | … | … | … Аделя … Іо[...] | Садовскимъ, Настоят. … | …", "… Городокской волости | Луки и Анна ур Кисельской | [...]шиныхъ[?] … дочь | …аяся … | … Марта двадцать шестаго | … м Городкѣ. | …", "… | … Іосифъ | смалиновскій[?] съ | Геновефой Варфо|ломея Слободзяна | супругой."],
+   "data": "1908-03-26",
+   "data_aktu": "1908-03-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Juszczyszyn", "", "", "", ""],
+    ["ojciec", "Łukasz", "Juszczyszyn", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Juszczyszyn", "Kisielska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Smalinowski", "", "", "włościanin", ""],
+    ["chrzestna", "Genowefa", "Słobodzian", "", "", "żona Bartłomieja", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie odczyt „Ющишиныхъ” wątpliwy, w kolumnie rodziców początek ukryty w zszyciu. Nazwisko chrzestnego (Smalinowski) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "124",
+   "str": [52, 53],
+   "margines": "Веселовскихъ",
+   "kolumny": ["", "60", "27 марта", "30 марта"],
+   "tekst": ["… восьмаго … | Марта тридцатаго … | … | … | … Софія … Іо[...] | Садовскимъ, Настоят. … | …", "… Кузьминской вол. | Карпа[?] и Франциски ур Вод|инской[?] Веселовскихъ | … дочь | …аяся … | … Марта двадцать седьмаго | … м. Кузьминѣ | …", "… | … Николай | Веселовскій съ | Антониной Ми|хаила Веселовскаго | супругой."],
+   "data": "1908-03-27",
+   "data_aktu": "1908-03-30",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Zofia", "Wesołowska", "", "", "", ""],
+    ["ojciec", "Karp", "Wesołowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Wesołowska", "Wodyńska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Wesołowski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Wesołowska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Początek imienia ojca ukryty w zszyciu, widoczne „...арпа” lub „...арна”, odczyt „Карпа” niepewny. Nazwisko panieńskie matki (Вод|инской) niepewne, środek ukryty w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "125",
+   "str": [52, 53],
+   "margines": "Нидзвичей[?]",
+   "kolumny": ["", "61", "29 марта", "30 марта"],
+   "tekst": ["… восьмаго … | Марта тридцатаго … | … | … | … Викторія … Іо[...] | Садовскимъ, Настоят. … | …", "… Городокской волости | Станислава и Екатерины ур. | Баранъ[?] Нидзвичей[?] | … дочь | …аяся … | … Марта двадцать девятаго | … м Городкѣ. | …", "… | … Антонъ | Загурскій съ | Марьяной Ива|на Слаца[?] супругой"],
+   "data": "1908-03-29",
+   "data_aktu": "1908-03-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Nidzwicz", "", "", "", ""],
+    ["ojciec", "Stanisław", "Nidzwicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Nidzwicz", "Baran", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Zagórski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Słaca", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne na marginesie i w kolumnie rodziców (Нидзвичей lub podobnie). Nazwisko panieńskie matki (Баранъ) niepewne, początek ukryty w zszyciu. Nazwisko chrzestnej (Слаца) niepewne. Plamy i uszkodzenie papieru przy zszyciu."
+  }
+ ],
+ "inne": ""
+}

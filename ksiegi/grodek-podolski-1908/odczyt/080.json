@@ -1,0 +1,106 @@
+{
+ "strony": [80, 81],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "191",
+   "str": [80, 81],
+   "margines": "Бялицкихъ[?]",
+   "kolumny": ["93", "", "27 мая", "29 мая"],
+   "tekst": ["… восьмого … | мая двадцать девятаго … | … | … | … Антонъ … Iос.[?] | Садовскимъ Настоят. … | …", "… Городокской вол. Петра | [и] Францишки ур. Харисцкой[?] Бя-[?]|лицкихъ[?] … сынъ | …шійся … | … мая двадцать седьмого | … м. Городкѣ. | …", "… | … Иванъ Бялиц[?]|кій съ Анастасіей | Антона Кирсанга[?] | супругой."],
+   "data": "1908-05-27",
+   "data_aktu": "1908-05-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Bialicki", "", "", "", ""],
+    ["ojciec", "Piotr", "Bialicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Bialicka", "Charyscka[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Bialicki[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Kirsanga[?]", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka na marginesie i w tekście niepewne (Bialicki / Balicki / Bilicki). Niepewne nazwisko panieńskie matki i nazwisko męża chrzestnej. Początki wierszy prawej strony częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "192",
+   "str": [80, 81],
+   "margines": "Буряковъ[?]",
+   "kolumny": ["", "99", "24 мая", "29 мая"],
+   "tekst": ["… восьмого … | мая двадцать девятаго … | … | … | … Юлія … Iос.[?] | Садовскимъ Настоят. … | …", "… Городокской вол. Анто|[на] и Маріанны ур. Заобарной[?] | [...]ликовъ[?] … дочь | …шаяся … | … мая двадцать четвертаго | … м. Городкѣ. | …", "… | … Яковъ Улаш[?]|кевичъ съ Магда|линой Станислава | Гарбанюка супругой."],
+   "data": "1908-05-24",
+   "data_aktu": "1908-05-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Buriak[?]", "", "", "", ""],
+    ["ojciec", "Antoni", "Buriak[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Buriak[?]", "Zaobarna[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jakub", "Ułaszkiewicz[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Garbaniuk", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko dziecka bardzo niepewne: margines czytany jako Буряковъ (możliwe też Бурликовъ), w kolumnie rodziców początek nazwiska ukryty w zszyciu, widoczne zakończenie „-ликовъ” lub „-яковъ”. Niepewne nazwisko panieńskie matki i nazwisko chrzestnego."
+  },
+  {
+   "typ": "U",
+   "nr": "193",
+   "str": [80, 81],
+   "margines": "Сандерскихъ[?]",
+   "kolumny": ["94", "", "5 Декабря 1907 г.", "29 мая 1908 г."],
+   "tekst": ["… восьмого … | Мая двадцать девятаго … | … | … | … Збигнѣвъ-Николай … Iос.[?] | Садовскимъ Настоят. … | …", "(…) Дворянъ Подольской губ. | [...]тольда[?] и Маріи ур. Стржембошъ | [Сан]дерскихъ … сынъ | …шійся (…) тысяча девятьсотъ седьмо[го] | … Декабря пятаго | … с. Жищинцахъ. | …", "… | … Аполинарій | Стржембошъ съ | Софіей Сандерской | дѣвицей."],
+   "data": "1907-12-05",
+   "data_aktu": "1908-05-29",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Zbigniew Mikołaj", "Sanderski[?]", "", "", "", ""],
+    ["ojciec", "Witold[?]", "Sanderski[?]", "", "", "szlachcic", "gubernia podolska"],
+    ["matka", "Maria", "Sanderska[?]", "Strzembosz", "", "szlachcianka", "gubernia podolska"],
+    ["chrzestny", "Apolinary", "Strzembosz", "", "", "", ""],
+    ["chrzestna", "Zofia", "Sanderska[?]", "", "", "panna", ""]
+   ],
+   "uwagi": "Urodzony w grudniu 1907, ochrzczony w maju 1908. Drukowane słowa „Крестьянъ” oraz „того-жъ упомянутаго выше” ujęto w nawias i zastąpiono dopiskiem. Początek imienia ojca ukryty w zszyciu, widoczne „-тольда” (Witold[?]). Nazwisko Sanderski możliwe też jako Senderski."
+  },
+  {
+   "typ": "U",
+   "nr": "194",
+   "str": [80, 81],
+   "margines": "Левандовскихъ",
+   "kolumny": ["95", "", "28 мая", "29 мая"],
+   "tekst": ["… восьмого … | Мая двадцать девятаго … | … | … | … Брониславъ … Iос.[?] | Садовскимъ Наст. … | …", "… Городокской вол. Марце|[л]я[?] и Еввы ур. Мазуровичъ Леван|[до]вскихъ … сынъ | …шійся … | … Мая двадцать восьмого | … м. Городкѣ | …", "… | … Иванъ | Кинзысъ[?] съ Маріан|ной Викентія | Радомскаго[?] супругой"],
+   "data": "1908-05-28",
+   "data_aktu": "1908-05-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Lewandowski", "", "", "", ""],
+    ["ojciec", "Marceli[?]", "Lewandowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Ewa", "Lewandowska", "Mazurowicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Kinzys[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Radomska[?]", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Końcówka imienia ojca ukryta w zszyciu (Marceli[?]). Niepewne nazwisko chrzestnego oraz nazwisko chrzestnej (Radomska / Radoszka)."
+  },
+  {
+   "typ": "U",
+   "nr": "195",
+   "str": [80, 81],
+   "margines": "Пѣтуховъ[?]",
+   "kolumny": ["", "100", "22 Мая", "29 Мая"],
+   "tekst": ["… восьмого … | Мая двадцать девятаго … | … | … | … Вероника … Iос.[?] | Садовскимъ Настоят. … | …", "… Городокской вол. Ивана | [и] Антонины ур. Гарбанюкъ Пѣ|[т]уховъ … дочь | …шаяся … | … Мая двадцать второго | … м. Городкѣ. | …", "… | … Ѳеодоръ | Внуковскій[?] съ Анто|ниной Адольфа | Раковскаго[?] супругой."],
+   "data": "1908-05-22",
+   "data_aktu": "1908-05-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Weronika", "Pietuch[?]", "", "", "", ""],
+    ["ojciec", "Jan", "Pietuch[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Pietuch[?]", "Garbaniuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Teodor", "Wnukowski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Rakowska[?]", "", "", "żona Adolfa", ""]
+   ],
+   "uwagi": "Nazwisko zapisane w dopełniaczu liczby mnogiej (Пѣтуховъ): forma podstawowa Pietuch lub Pietuchow. Niepewne nazwiska chrzestnych (Wnukowski / Wiukowski; Rakowska / Kakowska). Plama i ubytek papieru przy zszyciu."
+  }
+ ],
+ "inne": ""
+}

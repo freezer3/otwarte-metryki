@@ -1,0 +1,105 @@
+{
+ "strony": [36, 37],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "81",
+   "str": [36, 37],
+   "margines": "Коллюдовъ[?]",
+   "kolumny": ["45", "\"", "24 февр", "2 март"],
+   "tekst": ["… восьмого … | Марта второго … | … Болеславъ … Іоан[?] | Садовскимъ, настоят. …", "… Городокской волости | Ивана и Петрунели ур. Гановъ[?] | Колюдовъ[?] … сынъ | …ійся … | … февраля двадцать четвертаго | … м Городкѣ. …", "… Станиславъ | Горецкій[?] съ Верони | кой Гановичевой[?] | дѣвицей."],
+   "data": "1908-02-24",
+   "data_aktu": "1908-03-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Koludow", "", "", "", ""],
+    ["ojciec", "Jan", "Koludow", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Petronela", "Koludow", "Gan", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Gorecki", "", "", "włościanin", ""],
+    ["chrzestna", "Weronika", "Ganowicz", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie Коллюдовъ[?], w kolumnie rodziców Колюдовъ[?]; możliwa forma Koluda. Niepewne też nazwisko panieńskie matki (Гановъ[?]) oraz nazwiska chrzestnych Горецкій[?] i Гановичева[?]."
+  },
+  {
+   "typ": "U",
+   "nr": "82",
+   "str": [36, 37],
+   "margines": "Коцюбовъ[?]",
+   "kolumny": ["\"", "37", "24 февр", "2 март"],
+   "tekst": ["… восьмого … | Марта второго … | … Антонина … Іоан[?] | Садовскимъ, настоят. …", "… Ярмолинецкой волости | Михаила и Апрессы[?] ур. Шулевской[?] | Коцюбовъ[?] … дочь | …аяся … | … февраля двадцать четвертаго | … Жищинцахъ. …", "… Станиславъ | Ченурной[?] съ Юсти[?] | ной Ивана Шулев[?] | скаго супругой."],
+   "data": "1908-02-24",
+   "data_aktu": "1908-03-02",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Antonina", "Kociuba", "", "", "", ""],
+    ["ojciec", "Michał", "Kociuba", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Apresa", "Kociuba", "Szulewska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Stanisław", "Czenurny", "", "", "włościanin", ""],
+    ["chrzestna", "Justyna", "Szulewska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Коцюбовъ[?], początek w kolumnie rodziców ukryty w zszyciu. Niepewne imię matki (Апресса[?]), jej nazwisko panieńskie Шулевская[?], nazwisko chrzestnego Ченурной[?] i imię chrzestnej Юстина[?]."
+  },
+  {
+   "typ": "U",
+   "nr": "83",
+   "str": [36, 37],
+   "margines": "Дозорцовъ",
+   "kolumny": ["46", "\"", "25 фер.", "2 март."],
+   "tekst": ["… восьмого … | Марта второго … | … Николай … Іоан[?] | Садовскимъ, настоят. …", "… Городокской волости | Франца и Текли ур. Банась[?] | Дозорцовъ … сынъ | …ійся … | … февраля двадцать пятаго | … Кременной. …", "… Иванъ | Дозорцъ[?] съ Марь | яной Цисель[?] | ской дѣвицей."],
+   "data": "1908-02-25",
+   "data_aktu": "1908-03-02",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Dozorec", "", "", "", ""],
+    ["ojciec", "Franciszek", "Dozorec", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Tekla", "Dozorec", "Banaś", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Dozorec", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Cisielska", "", "", "panna", ""]
+   ],
+   "uwagi": "Forma podstawowa nazwiska niepewna (Дозорцовъ: Dozorec lub Dozorca). Niepewne nazwisko panieńskie matki (Банась[?]) i nazwisko chrzestnej (Цисельская[?])."
+  },
+  {
+   "typ": "U",
+   "nr": "84",
+   "str": [36, 37],
+   "margines": "Бѣлинской[?] | незаконный сынъ",
+   "kolumny": ["47", "\"", "26 февр", "2 март"],
+   "tekst": ["… восьмого … | Марта второго … | … Иванъ … Іоан[?] | Садовскимъ, настоят. …", "… Черно-островской вол. | Екатерины Павловны[?] Бѣлинской[?] | дѣвицы … сынъ | …ійся … | … февраля двадцать шестого | … Завадинцахъ …", "… Иванъ | Галецкій[?] съ Алек | сандрой Стефана | Бойки[?] супругой."],
+   "data": "1908-02-26",
+   "data_aktu": "1908-03-02",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Jan", "Bieliński", "", "", "", ""],
+    ["matka", "Katarzyna", "Bielińska", "", "", "panna, córka Pawła", "gmina Czarny Ostrów"],
+    ["chrzestny", "Jan", "Galecki", "", "", "włościanin", ""],
+    ["chrzestna", "Aleksandra", "Bojko", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Dziecko nieślubne (na marginesie: незаконный сынъ), ojca nie podano. Niepewne odczytanie nazwiska Бѣлинская[?], patronimiku matki Павловны[?] oraz nazwisk chrzestnych Галецкій[?] i Бойки[?]."
+  },
+  {
+   "typ": "U",
+   "nr": "85",
+   "str": [36, 37],
+   "margines": "Пелютовъ[?]",
+   "kolumny": ["\"", "38", "25 февр 10/III", "3 март 16/III"],
+   "tekst": ["… восьмого … | марта третьяго … | … Антонина … Іоан[?] | Садовскимъ настоят. …", "… Городокской волости | Франца и Марцелины урож. | Дударь[?] Пелютовъ[?] | … дочь | …аяся … | … февраля двадцать пятаго | … м. Городкѣ. …", "… Францъ | Гулька[?] и Фран | циска Власія[?] | Дударя[?] супруга"],
+   "data": "1908-02-25",
+   "data_aktu": "1908-03-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antonina", "Peluta", "", "", "", ""],
+    ["ojciec", "Franciszek", "Peluta", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marcelina", "Peluta", "Dudar", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Gulka", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Dudar", "", "", "żona Błażeja", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Пелютовъ[?] (możliwe Peluta, Pelut lub podobne). Niepewne też Дударь[?] (nazwisko panieńskie matki i nazwisko chrzestnej), Гулька[?] i Власія[?]. Późniejsze dopiski: daty nowego stylu 10/III i 16/III; «выд. спр. о рожд. № 518[?] 27/VIII 66 г.»; «Выдано справку о рожд. № 60[?] [...] 12.79», dół ucięty. Imię dziecka podkreślone na czerwono."
+  }
+ ],
+ "inne": ""
+}

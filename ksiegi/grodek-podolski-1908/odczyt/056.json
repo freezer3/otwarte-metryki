@@ -1,0 +1,106 @@
+{
+ "strony": [56, 57],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "131",
+   "str": [56, 57],
+   "margines": "Шендеровъ[?]",
+   "kolumny": ["", "63", "2 Апрѣля", "6 Апрѣля"],
+   "tekst": ["… восьмого … | Апрѣля шестого … | … | … | … Бронислава … Іоан[?] | Садовскимъ, настоят. … | …", "… Кузьминской волости | Матвѣя и Агнесы ур. Переда[?] | Шендеровъ[?] … дочь | …аяся … | … Апрѣля второго | … Бедриковцахъ | …", "… | … Иванъ Переда[?] | съ Маріанной Андрея | Переды[?] супругой.", ""],
+   "data": "1908-04-02",
+   "data_aktu": "1908-04-06",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Bronisława", "Szender", "", "", "", ""],
+    ["ojciec", "Maciej", "Szender", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Agnieszka", "Szender", "Pereda", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Pereda", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Pereda", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Nazwisko dziecka na marginesie niepewne (Шендеровъ lub Шендровъ); w kolumnie rodziców początek nazwiska częściowo ukryty w zszyciu. Nazwisko panieńskie matki i nazwisko chrzestnych niepewne (Переда?)."
+  },
+  {
+   "typ": "U",
+   "nr": "132",
+   "str": [56, 57],
+   "margines": "Моргуновъ[?]",
+   "kolumny": ["", "64", "3 Апрѣля", "6 Апрѣля"],
+   "tekst": ["… восьмого … | Апрѣля шестого … | … | … | … Марія … Іоан[?] | Садовскимъ, настоят. … | …", "… Кузьминской волости | Франца и Екатерины ур. Кучько[?] | Моргуновъ[?] … дочь | …аяся … | … Апрѣля третьяго | … Бедриковцахъ | …", "… | … Карлъ Ма | лецкій[?] съ Маріею | Степана Цегельны[?] | супругой.", ""],
+   "data": "1908-04-03",
+   "data_aktu": "1908-04-06",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Maria", "Morgun", "", "", "", ""],
+    ["ojciec", "Franciszek", "Morgun", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Katarzyna", "Morgun", "Kuczko", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Karol", "Malecki", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Cegielna", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Моргуновъ lub Маргуновъ), w kolumnie rodziców początek ukryty w zszyciu. Niepewne także nazwisko panieńskie matki (Кучько?) oraz nazwiska chrzestnych (Малецкій lub Маицкій?; Цегельны lub Цегеньки?)."
+  },
+  {
+   "typ": "U",
+   "nr": "133",
+   "str": [56, 57],
+   "margines": "Сивцовъ[?]",
+   "kolumny": ["69", "", "3 Апрѣля", "6 Апрѣля"],
+   "tekst": ["… восьмого … | Апрѣля шестого … | … | … | … Станиславъ … Іоан[?] | Садовскимъ, настоят. … | …", "… Городокской волости | [...]мира[?] и Петронишы[?] ур. Пирто[?] | вой[?] Сивцовъ[?] … сынъ | …ійся … | … Апрѣля третьяго | … м. Городкѣ. | …", "… | … Ѳома Чар | нецкій[?] съ Агнесой | Ивана Сивца[?] | супругой.", ""],
+   "data": "1908-04-03",
+   "data_aktu": "1908-04-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Siwiec", "", "", "", ""],
+    ["ojciec", "", "Siwiec", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Petronela", "Siwiec", "", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Tomasz", "Czarnecki", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Siwiec", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Początek imienia ojca ukryty w zszyciu, widoczne tylko zakończenie „-мира” lub „-сифа” (może Kazimierz, Włodzimierz albo Józef). Nazwisko panieńskie matki nieczytelne (Пирто...вой?). Nazwisko dziecka niepewne (Сивцовъ lub Спѣвцовъ?), w kolumnie rodziców dopisane nad wierszem. Nazwisko chrzestnego niepewne (Чарнецкій lub Чарлецкій?)."
+  },
+  {
+   "typ": "U",
+   "nr": "134",
+   "str": [56, 57],
+   "margines": "Гульковъ[?]",
+   "kolumny": ["", "65", "6 Апрѣля", "8 Апрѣля"],
+   "tekst": ["… восьмого … | Апрѣля восьмого … | … | … | … Вероника … Іоан[?] | Садовскимъ, настоят. … | …", "… Городокской волости | Войцѣха[?] и Франциски ур. Котляр | ъ[?] Гульковъ[?] … дочь | …аяся … | … Апрѣля шестого | … м. Городкѣ. | …", "… | … Иванъ | Мирнева[?] съ Анто | ниной[?] Игнатія | Гульки[?] супругой.", ""],
+   "data": "1908-04-06",
+   "data_aktu": "1908-04-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Weronika", "Gulka", "", "", "", ""],
+    ["ojciec", "Wojciech", "Gulka", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Gulka", "Kotlar", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Mirniewa", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Gulka", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Гульковъ lub Губковъ?), w kolumnie rodziców początek ukryty w zszyciu; formę Gulka przyjęto za zapisem przy chrzestnej, też niepewnym. Imię ojca niepewne (Войцѣха?), początek ukryty. Niepewna końcówka nazwiska panieńskiego matki, nazwisko chrzestnego (Мирнева?) i imię chrzestnej (Антонина lub Антолина?)."
+  },
+  {
+   "typ": "U",
+   "nr": "135",
+   "str": [56, 57],
+   "margines": "Михальскихъ[?]",
+   "kolumny": ["70", "", "7 Апрѣля", "8 Апрѣля"],
+   "tekst": ["… восьмого … | Апрѣля восьмого … | … | … | … Антонъ … [...] | Садовскимъ настоят. … | …", "… Ярмолинецкой волости | Юліяна[?] и Вероники ур. Цвѣлинской[?] | Михальскихъ[?] … сынъ | …ійся … | … Апрѣля седьмого | … м. Городкѣ. | …", "… | … Романъ | Пастушикъ[?] съ | Варварой Іосифа | Гана[?] супругой.", ""],
+   "data": "1908-04-07",
+   "data_aktu": "1908-04-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Michalski", "", "", "", ""],
+    ["ojciec", "Julian", "Michalski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Weronika", "Michalska", "Cwielińska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Roman", "Pastuszyk", "", "", "włościanin", ""],
+    ["chrzestna", "Barbara", "Gan", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: koniec zapisu na marginesie przy krawędzi karty, a w kolumnie rodziców początek ukryty w zszyciu. Niepewne imię ojca (Юліяна?), nazwisko panieńskie matki (Цвѣлинская?) i nazwiska chrzestnych (Пастушикъ?; Гана?). Imię księdza na str. 56 zasłonięte plamą."
+  }
+ ],
+ "inne": ""
+}

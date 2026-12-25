@@ -1,0 +1,99 @@
+{
+ "strony": [215, 216],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "45",
+   "str": [215],
+   "margines": "Шостаковъ.[?]",
+   "kolumny": ["8"],
+   "tekst": ["…ьсотъ|восьмого … Іюня|восьмого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|онаго Костела|… 25 мая|… 1го …|8 Іюня …|… 1908 года. …", "Крестьянъ Іосифа|Шостака, холоста-|го двадцати двухъ|лѣтъ и Вероники|Сладовой[?], дѣви|цы, восемнадца|ти лѣтъ, обоихъ|изъ м. Городка|Городокскаго|Костела. —|…", "Павла и Клары[?]|изъ Сагадиновъ[?]|Шостаковъ|— …|… Роха|и Францишки|изъ Барановъ|Сладовъ[?]. —|…|Флоріанъ Сага|динъ[?], Николай[?]|Жолобицкомъ[?]|…"],
+   "data": "1908-06-08",
+   "data_aktu": "1908-06-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Józef", "Szostak", "", "22 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Weronika", "Sład", "", "18 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Paweł", "Szostak", "", "", "", ""],
+    ["matka pana młodego", "Klara", "Szostak", "Sagadin", "", "", ""],
+    ["ojciec panny młodej", "Roch", "Sład", "", "", "", ""],
+    ["matka panny młodej", "Franciszka", "Sład", "Baran", "", "", ""],
+    ["świadek", "Florian", "Sagadin", "", "", "", ""],
+    ["świadek", "Mikołaj", "Żołobicki", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panny młodej (Sład), nazwisko rodowe matki pana młodego i świadka (Sagadin), imię Klara oraz imię i nazwisko drugiego świadka (Mikołaj Żołobicki)."
+  },
+  {
+   "typ": "M",
+   "nr": "46",
+   "str": [215],
+   "margines": "Мандзюова[?]",
+   "kolumny": ["8"],
+   "tekst": ["…ьсотъ|восьмого … Іюня|восьмого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|онаго Костела|… 18го|… 25 Мая …|1 Іюня …|… 1908 года …", "Крестьянъ Игнатія|Мандзея[?], вдовца,|тридцати четы|рехъ лѣтъ и Юзефы|Пачосиковой[?], дѣ|вицы, девятнад|цати лѣтъ, обоихъ|изъ м. Городка|Городокскаго|Костела —|…", "Войцѣха и Ма|ріанны изъ Кушни-[?]|ковъ[?] Манд-|зеевъ[?] …|… Петра|и Анеліи изъ То|машевскихъ|Пачосиковъ[?]. —|…|Викентій Ко|посдянъ[?] Викен|тій Лихняров|скомъ[?]. —|…"],
+   "data": "1908-06-08",
+   "data_aktu": "1908-06-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Ignacy", "Mandziej", "", "34 lata", "włościanin, wdowiec", "Gródek"],
+    ["panna młoda", "Józefa", "Paczosik", "", "19 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Wojciech", "Mandziej", "", "", "", ""],
+    ["matka pana młodego", "Marianna", "Mandziej", "Kusznik", "", "", ""],
+    ["ojciec panny młodej", "Piotr", "Paczosik", "", "", "", ""],
+    ["matka panny młodej", "Aniela", "Paczosik", "Tomaszewska", "", "", ""],
+    ["świadek", "Wincenty", "Koposdian", "", "", "", ""],
+    ["świadek", "Wincenty", "Lichniarowski", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko pana młodego niepewne; na marginesie odczytano Мандзюова[?], w tekście Мандзея[?]. Niepewne także: Paczosik, nazwisko rodowe matki pana młodego (Kusznik) oraz nazwiska obu świadków (Koposdian, Lichniarowski). Plamy przy świadkach."
+  },
+  {
+   "typ": "M",
+   "nr": "47",
+   "str": [216],
+   "margines": "Овсяковъ[?]",
+   "kolumny": ["8"],
+   "tekst": ["…ьсотъ|восьмого … Іюня|восьмого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|онаго Костела|… 27 Апрѣля|… 4го …|11 Мая …|… 1908 года. …", "Крестьянъ Павла|Овсяка, вдовца|тридцати двухъ|лѣтъ и Викто|ріи изъ Миржвовъ[?]|Казалинской[?], вдо|вы, двадцати де|вяти лѣтъ,|обоихъ изъ м. Город|ка Городокскаго|Костела. —|…", "Мартина и Ан|ны изъ Сикорс[?]|скихъ Овся|ковъ. …|… Мартина|и Юзефы изъ Овся|ковъ Миржвовъ[?]|…|Фома Рудыкъ[?]|Рохъ Лихня|ровскомъ[?]. —|…"],
+   "data": "1908-06-08",
+   "data_aktu": "1908-06-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Paweł", "Owsiak", "", "32 lata", "włościanin, wdowiec", "Gródek"],
+    ["panna młoda", "Wiktoria", "Kazalińska", "Mirżwa", "29 lat", "włościanka, wdowa", "Gródek"],
+    ["ojciec pana młodego", "Marcin", "Owsiak", "", "", "", ""],
+    ["matka pana młodego", "Anna", "Owsiak", "Sikorska", "", "", ""],
+    ["ojciec panny młodej", "Marcin", "Mirżwa", "", "", "", ""],
+    ["matka panny młodej", "Józefa", "Mirżwa", "Owsiak", "", "", ""],
+    ["świadek", "Tomasz", "Rudyk", "", "", "", ""],
+    ["świadek", "Roch", "Lichniarowski", "", "", "", ""]
+   ],
+   "uwagi": "Margines częściowo zasłonięty w zszyciu. Niepewne odczyty: nazwisko rodowe panny młodej (Mirżwa), nazwisko po pierwszym mężu (Kazalińska), nazwisko rodowe matki pana młodego (Sikorska), nazwiska świadków (Rudyk, Lichniarowski)."
+  },
+  {
+   "typ": "M",
+   "nr": "48",
+   "str": [216],
+   "margines": "Ясинскихъ[?]",
+   "kolumny": ["8"],
+   "tekst": ["…ьсотъ|восьмого … Іюня|восьмого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|онаго Костела|… 18го|… 25 мая …|1го Іюня …|… 1908 года. …", "Крестьянъ: Брони|слава Ясинскаго,|холостаго, двад-|цати трехъ лѣтъ|и Маріанны Здоле[?]|цинской[?] дѣвицы,|двадцати лѣтъ,|обоихъ изъ околи|цы[?] Лядянскаго[?]|Городокскаго Ко|стела.|…", "Луки и Маріан|ны изъ Крентов|скихъ[?] Ясин-|скихъ …|… Ивана|и Каролины изъ|Заминскихъ[?] Здо|лецинскихъ[?].|…|Михаилъ Сули[?]|скомъ[?], Іосифъ|Петровскомъ|…"],
+   "data": "1908-06-08",
+   "data_aktu": "1908-06-08",
+   "miejsce": "",
+   "osoby": [
+    ["pan młody", "Bronisław", "Jasiński", "", "23 lata", "włościanin, kawaler", ""],
+    ["panna młoda", "Marianna", "Zdolecińska", "", "20 lat", "włościanka, panna", ""],
+    ["ojciec pana młodego", "Łukasz", "Jasiński", "", "", "", ""],
+    ["matka pana młodego", "Marianna", "Jasińska", "Krentowska", "", "", ""],
+    ["ojciec panny młodej", "Jan", "Zdoleciński", "", "", "", ""],
+    ["matka panny młodej", "Karolina", "Zdolecińska", "Zamińska", "", "", ""],
+    ["świadek", "Michał", "Suliski", "", "", "", ""],
+    ["świadek", "Józef", "Piotrowski", "", "", "", ""]
+   ],
+   "uwagi": "Margines częściowo zasłonięty w zszyciu. Niepewne odczyty: nazwisko panny młodej (Zdolecińska), nazwiska rodowe matek (Krentowska, Zamińska), nazwisko świadka Michała (Suliski). Nazwa miejscowości nieczytelna z pewnością: околицы[?] Лядянскаго[?], parafia Gródek. Nazwisko świadka w księdze: Петровскомъ."
+  }
+ ],
+ "inne": ""
+}

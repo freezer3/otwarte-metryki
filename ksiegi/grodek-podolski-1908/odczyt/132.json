@@ -1,0 +1,106 @@
+{
+ "strony": [132, 133],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "321",
+   "str": [132, 133],
+   "margines": "Загурскихъ",
+   "kolumny": ["-", "159", "18 Августа", "24 Августа"],
+   "tekst": ["… восьмого …|Августа двадцать четвертаго …|…|…|… Людовика … І.[?]|Садовскимъ, наст. …|…", "… Городокской вол. Ивана|[...]атерины ур. Кизевичъ За|[...]кихъ … дочь|[...]вшаяся …|Августа восемнадцатаго|… м. Городкѣ|…", "…|… Ѳома Над|ворный[?] съ Ана|стасіей, Антона|Кизевича супру|гой."],
+   "data": "1908-08-18",
+   "data_aktu": "1908-08-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Ludwika", "Zagórska", "", "", "", ""],
+    ["ojciec", "Jan", "Zagórski", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Katarzyna", "Zagórska", "Kizewicz", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Tomasz", "Nadworny", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Kizewicz", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców ukryte w zszyciu; nazwisko uzupełnione z marginesu. Nazwisko chrzestnego (Nadworny) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "322",
+   "str": [132, 133],
+   "margines": "Тхоржевскихъ",
+   "kolumny": ["-", "160", "24 Августа", "25 Августа"],
+   "tekst": ["… восьмого …|Августа двадцать пятаго …|…|…|… Станислава … І.[?]|Садовскимъ, наст. …|…", "… Сарновецкой[?] вол. Іосифа|[...]вины[?] ур. Майко Тхоржев|[...]ихъ … дочь|[...]шаяся …|Августа двадцать четвертаго|… с. Порѣчьѣ[?]|…", "…|… Феликсъ|Федощукъ съ Вик|торіей Гарнецкой[?]|вдовой."],
+   "data": "1908-08-24",
+   "data_aktu": "1908-08-25",
+   "miejsce": "Porzecze",
+   "osoby": [
+    ["dziecko", "Stanisława", "Tchorzewska", "", "", "", ""],
+    ["ojciec", "Józef", "Tchorzewski", "", "", "włościanin", "gmina sarnowiecka (?)"],
+    ["matka", "", "Tchorzewska", "Majko", "", "włościanka", "gmina sarnowiecka (?)"],
+    ["chrzestny", "Feliks", "Fedoszczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Garnecka", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Imię matki częściowo ukryte w zszyciu, widoczna tylko końcówka „-вины” (niepewna). Niepewny odczyt nazwy wsi (Porzecze), nazwy gminy i nazwiska chrzestnej (Garnecka)."
+  },
+  {
+   "typ": "U",
+   "nr": "323",
+   "str": [132, 133],
+   "margines": "Шудзинскихъ[?]",
+   "kolumny": ["163", "-", "5 Апрѣля", "30 Авг."],
+   "tekst": ["… восьмого …|Августа тридцатаго …|…|…|… Іосифъ … І.[?]|Садовскимъ, наст. …|…", "… Городокской вол. Николая|[...]кторіи ур. Пташникъ Шу|[...]скихъ … сынъ|[...]вшійся …|Апрѣля пятаго|… м. Городкѣ|…", "…|… Ѳома Гар|нецкій[?] съ Еленой[?]|Антона Федощу|ка супругой."],
+   "data": "1908-04-05",
+   "data_aktu": "1908-08-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Szudziński", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Szudziński", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Wiktoria", "Szudzińska", "Ptasznik", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Tomasz", "Garnecki", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Fedoszczuk", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie Шудзинскихъ lub Шудинскихъ, w kolumnie rodziców widoczne tylko „Шу-” i „-скихъ” (środek ukryty w zszyciu). Niepewny odczyt nazwiska chrzestnego (Garnecki) i imienia chrzestnej (Helena). Chrzest prawie pięć miesięcy po urodzeniu."
+  },
+  {
+   "typ": "U",
+   "nr": "324",
+   "str": [132, 133],
+   "margines": "Рудницкихъ",
+   "kolumny": ["-", "161", "26 Августа", "31 Августа"],
+   "tekst": ["… восьмого …|Августа тридцать перваго …|…|…|… Вероника … І.[?]|Садовскимъ, наст. …|…", "… Городокской вол. Ѳомы|[...]лоніи[?] ур. Курень[?] Рудниц|[...]ихъ … дочь|[...]вшаяся …|Августа двадцать шестого|… м. Городкѣ|…", "…|… Антонъ|Слободзянъ съ Юзе|фой Іоакима[?]|Рудницкаго супру|гой."],
+   "data": "1908-08-26",
+   "data_aktu": "1908-08-31",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Weronika", "Rudnicka", "", "", "", ""],
+    ["ojciec", "Tomasz", "Rudnicki", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Apolonia", "Rudnicka", "Kureń", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Antoni", "Słobodzian", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Rudnicka", "", "", "żona Joachima", ""]
+   ],
+   "uwagi": "Początek imienia matki ukryty w zszyciu, widoczne „-лоніи”; Apolonia to odczyt domyślny. Niepewne nazwisko panieńskie matki (Kureń) i imię męża chrzestnej (Joachim)."
+  },
+  {
+   "typ": "U",
+   "nr": "325",
+   "str": [132, 133],
+   "margines": "Кизевичей[?]",
+   "kolumny": ["164", "-", "25 Августа", "31 Августа"],
+   "tekst": ["… восьмого …|Августа тридцать перваго …|…|…|… Людовикъ … І.[?]|Садовскимъ, наст. …|…", "… Городокской вол. Фе|[...] и Юзефы ур. Войтовичъ|[...]чей[?] … сынъ|[...]шійся …|Августа двадцать пятаго|… м. Городкѣ|…", "…|… Петръ Бу|ковскій[?] съ Петро|ниллой Войто|вичъ дѣвицей."],
+   "data": "1908-08-25",
+   "data_aktu": "1908-08-31",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Ludwik", "Kizewicz", "", "", "", ""],
+    ["ojciec", "Feliks", "Kizewicz", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Józefa", "Kizewicz", "Wojtowicz", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Piotr", "Bukowski", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Wojtowicz", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie niepewne (Кизевичей), w kolumnie rodziców widoczna tylko końcówka. Imię ojca częściowo ukryte w zszyciu: pewne tylko „Фе-”, Feliks to odczyt domyślny. Nazwisko chrzestnego Bukowski, możliwe też Bunowski."
+  }
+ ],
+ "inne": ""
+}

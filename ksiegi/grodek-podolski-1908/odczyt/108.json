@@ -1,0 +1,106 @@
+{
+ "strony": [108, 109],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "261",
+   "str": [108, 109],
+   "margines": "Ткачуковъ [?]",
+   "kolumny": ["131", "", "15", "20"],
+   "tekst": ["… восьмого … | Іюля двадцатаго … Брониславъ … [...] | Садовскимъ Наст. …", "… Ярмолинецкой вол. Іосифа | [...]анциски ур. Вильчинской Тка|[...]ковъ … сынъ | …ійся … | Іюля пятнадцатаго | … с. Олексинцѣ Подлѣсномъ …", "… Станиславъ | Медынскій [?] съ Юліей | Николая Петров|скаго супругой."],
+   "data": "1908-07-15",
+   "data_aktu": "1908-07-20",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Bronisław", "Tkaczuk", "", "", "", ""],
+    ["ojciec", "Józef", "Tkaczuk", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Franciszka", "Tkaczuk", "Wilczyńska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Stanisław", "Medyński", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Petrowska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców ukryte w zszyciu. Nazwisko dziecka na marginesie: Ткачуковъ, możliwe też Ткачуровъ; w kolumnie rodziców widoczne tylko „Тка|...ковъ”. Nazwisko chrzestnego niepewne (Медынскій lub Модынскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "262",
+   "str": [108, 109],
+   "margines": "Лещинскихъ [?]",
+   "kolumny": ["132", "", "21", "23"],
+   "tekst": ["… восьмого … | Іюля двадцать третьяго … Маріанъ … [...] | Садовскимъ Наст. …", "… Городокской вол. Николая | [...]ліи [?] ур. Внуковской Лещин|[...]ихъ … сынъ | …ійся … | Іюля двадцать перваго | … м. Городкѣ. …", "… Войцѣхъ | Пташникъ [?] съ | Антониной Ива|на Буковскаго | супругой"],
+   "data": "1908-07-21",
+   "data_aktu": "1908-07-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marian", "Leszczyński", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Leszczyński", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "", "Leszczyńska", "Wnukowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wojciech", "Ptasznik", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Bukowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię matki częściowo ukryte w zszyciu, widoczna tylko końcówka „-ліи” lub „-ніи” (możliwe np. Julia, Emilia). Nazwisko chrzestnego niepewne (Пташникъ lub Птачникъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "263",
+   "str": [108, 109],
+   "margines": "Нидевичей [?]",
+   "kolumny": ["133", "", "22", "24"],
+   "tekst": ["… восьмого … | Іюля двадцать четвертаго … Брониславъ … [...] | Садовскимъ Наст. …", "… Городокской вол. Ивана | [...]икторіи ур. Свитанъ [?] Ниде[?]|[...]чей … сынъ | …ійся … | Іюля двадцать второго | … м. Городкѣ. …", "… Иванъ Сви|танъ [?] съ Маріанной | Улашкевичъ дѣви|цей."],
+   "data": "1908-07-22",
+   "data_aktu": "1908-07-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Nidewicz", "", "", "", ""],
+    ["ojciec", "Jan", "Nidewicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Wiktoria", "Nidewicz", "Switan", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Switan", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Ułaszkiewicz", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka bardzo niepewne: możliwe Нидевичей, Нидзевичей, Индевичей lub Кидевичей; w kolumnie rodziców nad końcówką „-чей” dopisany mały znak, być może „з”. Niepewne też nazwisko Свитанъ (matka i chrzestny). Początki wierszy ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "264",
+   "str": [108, 109],
+   "margines": "Сливцовъ [?]",
+   "kolumny": ["134", "", "20", "24"],
+   "tekst": ["… восьмого … | Іюля двадцать четвертаго … Брониславъ … [...] | Садовскимъ Наст. …", "… Городокской вол. Стани|[...]ва и Ольги ур. Засыпало [?] Слив[?]|[...]въ … сынъ | …ійся … | Іюля двадцатаго | … м. Городкѣ. …", "… Михаилъ | Вацакъ [?] съ Анной, | Франциска Дуды [?] | супругой."],
+   "data": "1908-07-20",
+   "data_aktu": "1908-07-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Śliwiec", "", "", "", ""],
+    ["ojciec", "Stanisław", "Śliwiec", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Olga", "Śliwiec", "Zasypało", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Michał", "Wacak", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Duda", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Сливцовъ lub Сливзовъ; forma Śliwiec odtworzona z Сливцовъ. Niepewne także nazwisko panieńskie matki (Засыпало) oraz nazwiska chrzestnych: Вацакъ (możliwe Вадакъ) i Дуды (możliwe Дубас). Początki wierszy w kolumnie rodziców ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "265",
+   "str": [108, 109],
+   "margines": "Юзинскихъ [?]",
+   "kolumny": ["", "131", "24", "24"],
+   "tekst": ["… восьмого … | Іюля двадцать четвертаго … Вероника … [...] | Садовскимъ Наст. …", "… Городокской вол. Ѳомы | [...]аріанны ур. Баконевичъ [?] Юзи[?]|[...]ихъ … дочь | …аяся … | Іюля двадцать четвертаго | [...] Папирной [?]. …", "… Михаилъ | Внуковскій съ | Франциской, Фран|циска Билецкаго | супругой."],
+   "data": "1908-07-24",
+   "data_aktu": "1908-07-24",
+   "miejsce": "Papiernia",
+   "osoby": [
+    ["dziecko", "Weronika", "Juzińska", "", "", "", ""],
+    ["ojciec", "Tomasz", "Juziński", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Juzińska", "Bakoniewicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Michał", "Wnukowski", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Bilecka", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka bardzo niepewne: możliwe Юзинскихъ, Юзвинскихъ, Юндинскихъ lub Ющинскихъ. Niepewne nazwisko panieńskie matki (Баконевичъ lub Богоневичъ) i nazwa miejscowości (Папирной). Początki wierszy w kolumnie rodziców ukryte w zszyciu."
+  }
+ ],
+ "inne": ""
+}

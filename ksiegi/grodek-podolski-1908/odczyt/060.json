@@ -1,0 +1,106 @@
+{
+ "strony": [60, 61],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "141",
+   "str": [60, 61],
+   "margines": "Цыбульскихъ",
+   "kolumny": ["74", "", "23 Марта", "14 Апр"],
+   "tekst": ["… восьмого … | Апрѣля четырнадцатаго … Доминикъ … Іоан[?] | Садовскимъ, настоят …", "… Кузьминской волости | Симона[?] и Валеріи ур. Кржиков[?] | скихъ[?] Цыбульскихъ … сынъ | … ійся … | … Марта двадцать третьяго | … д. Кузьминской Слободкѣ | …", "… | … Иванъ Сар | новскій и Екатери | на супруга Фран | циска Піотров | скаго."],
+   "data": "1908-03-23",
+   "data_aktu": "1908-04-14",
+   "miejsce": "Słobódka Kuźmińska",
+   "osoby": [
+    ["dziecko", "Dominik", "Cybulski", "", "", "", ""],
+    ["ojciec", "Szymon", "Cybulski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Waleria", "Cybulska", "Krzykowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Sarnowski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Piotrowska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Krzykowska) bardzo niepewne; imię ojca (Szymon) częściowo ukryte w zszyciu, odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "142",
+   "str": [60, 61],
+   "margines": "Шкавронов",
+   "kolumny": ["75", "", "13 Апрѣля", "14 Апрѣля"],
+   "tekst": ["… восьмого … | Апрѣля четырнадцатаго … Юліянъ … Іоан[?] | Садовскимъ, настоят …", "… Городокской волости | Ѳомы и Розаліи ур. Остаповой[?] | Шкавроновъ … сынъ | … ійся … | … Апрѣля тринадцатаго | … м Городкѣ | …", "… | … Брониславъ | Лисневскій съ Фран | циской Остаповой[?] | дѣвицей."],
+   "data": "1908-04-13",
+   "data_aktu": "1908-04-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julian", "Szkawron", "", "", "", ""],
+    ["ojciec", "Tomasz", "Szkawron", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Szkawron", "Ostap", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Bronisław", "Lisniewski", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Ostap", "", "", "panna", ""]
+   ],
+   "uwagi": "Początek imienia ojca i nazwiska w kolumnie rodziców ukryty w zszyciu. Nazwisko matki i chrzestnej zapisane w formie „Остаповой” (Ostap lub Ostapowa), odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "143",
+   "str": [60, 61],
+   "margines": "Заржицких[?]",
+   "kolumny": ["76", "", "4 Апрѣля", "14 Апрѣля"],
+   "tekst": ["… восьмого … | Апрѣля четырнадцатаго … Исидоръ … Іоан[?] | Садовскимъ настоят …", "… Городокской волости | Викентія и Адольфины ур Зо[?] | линской[?] Заржицкихъ[?] … сынъ | … ійся … | … Апрѣля четвертаго | … м Городкѣ. | …", "… | … Варфоломей | Залуцкій съ Анной | Ильницкой дѣви | цей."],
+   "data": "1908-04-04",
+   "data_aktu": "1908-04-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Izydor", "Zarzycki", "", "", "", ""],
+    ["ojciec", "Wincenty", "Zarzycki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Adolfina", "Zarzycka", "Zolińska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Bartłomiej", "Załucki", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Ilnicka", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: Zarzycki, możliwe też Zarzecki. Nazwisko panieńskie matki niepewne (Zolińska lub Zielińska), początek drugiego wiersza ukryty w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "144",
+   "str": [60, 61],
+   "margines": "Сокальских",
+   "kolumny": ["", "68", "2 Апрѣля", "14 Апрѣля"],
+   "tekst": ["… восьмого … | Апрѣля четырнадцатаго … Франциска … Іоан[?] | Садовскимъ, настоят. …", "… Городокской волости | Луки[?] и Анели[?] ур. Денисюкъ | Сокальскихъ … дочь | … аяся … | … Апрѣля второго | … д Людвиполѣ[?] | …", "… | … Францискъ | Буринкъ[?] съ Ека | териной Андрея | Денисюка супругой"],
+   "data": "1908-04-02",
+   "data_aktu": "1908-04-14",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Franciszka", "Sokalska", "", "", "", ""],
+    ["ojciec", "Łukasz", "Sokalski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Aniela", "Sokalska", "Denisiuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Burink", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Denisiuk", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Niepewne odczyty: imię ojca (początek ukryty w zszyciu), imię matki (Aniela lub Anna), nazwisko chrzestnego (Burink) oraz nazwa wsi (Ludwipol)."
+  },
+  {
+   "typ": "U",
+   "nr": "145",
+   "str": [60, 61],
+   "margines": "Крыщишиныхъ[?]",
+   "kolumny": ["77", "", "30 Март", "14 Апр."],
+   "tekst": ["… восьмого … | Апрѣля четырнадцатаго … Витольдъ[?] … Іоан[?] | Садовскимъ настоят …", "… Ярмолинецкой вол. | Франциска и Анели ур. Марци[?] | [...] Крыщишиныхъ … сынъ | … ійся … | … Марта тридцатаго | … Жищинцахъ[?]. | …", "… | … Матѳей | Себратый[?] съ Анной | Павла Каштеля[?] | на супругой."],
+   "data": "1908-03-30",
+   "data_aktu": "1908-04-14",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Witold", "Kryszczyszyn", "", "", "", ""],
+    ["ojciec", "Franciszek", "Kryszczyszyn", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Aniela", "Kryszczyszyn", "Marci[...]", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Mateusz", "Sebraty", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Kasztelan", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki odczytane tylko w części (Marci...), dalszy ciąg nieczytelny. Niepewne: imię dziecka (Witold), nazwisko chrzestnego (Sebraty), nazwisko chrzestnej (Kasztelan) i nazwa wsi (Żyszczyńce). Koniec nazwiska na marginesie przy krawędzi zdjęcia."
+  }
+ ],
+ "inne": ""
+}

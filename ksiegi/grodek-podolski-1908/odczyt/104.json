@@ -1,0 +1,106 @@
+{
+ "strony": [104, 105],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "251",
+   "str": [104, 105],
+   "margines": "Остаповъ",
+   "kolumny": ["", "125", "12 Іюля", "13 Іюля"],
+   "tekst": ["… восьмаго … | Іюля тринадцатаго … Ѳеофила … [...] | Садовскимъ, настоят. …", "… Городокской вол Игнатія | [...] Агнессы ур. Ленга Оста | повъ … дочь | … аяся … | Іюля двѣнадцатаго | … м Городкѣ. …", "… Матвѣй | Ленга съ Антони | ной Іосифа Рогов | скаго супругой"],
+   "data": "1908-07-12",
+   "data_aktu": "1908-07-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teofila", "Ostap", "", "", "", ""],
+    ["ojciec", "Ignacy", "Ostap", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Ostap", "Lenga", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mateusz", "Lenga", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Rogowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców częściowo ukryte w grzbiecie księgi."
+  },
+  {
+   "typ": "U",
+   "nr": "252",
+   "str": [104, 105],
+   "margines": "Музыковъ[?]",
+   "kolumny": ["127", "", "8 Іюля", "13 Іюля"],
+   "tekst": ["… восьмаго … | Іюля тринадцатаго … Николай … [...] | Садовскимъ, настоят. …", "… Городокской вол. Іосифа | [...] Юзефы[?] ур. Бурчикъ[?] Музы[?] | ковъ … сынъ | … ійся … | Іюля восьмаго | … д Людвиковкѣ. …", "… Иванъ Гор | лица[?] съ Юліей | Власія Сицинскаго[?] | супругой."],
+   "data": "1908-07-08",
+   "data_aktu": "1908-07-13",
+   "miejsce": "Ludwikówka",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Muzyka", "", "", "", ""],
+    ["ojciec", "Józef", "Muzyka", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Muzyka", "Burczyk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Horlica", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Sicińska", "", "", "żona Błażeja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko dziecka (Музыковъ, Muzyka), imię matki (początek ukryty w grzbiecie), nazwisko panieńskie matki (Бурчикъ lub Бурликъ), nazwiska chrzestnych Horlica i Sicińska."
+  },
+  {
+   "typ": "U",
+   "nr": "253",
+   "str": [104, 105],
+   "margines": "Сицинскихъ[?]",
+   "kolumny": ["", "126", "5 Іюля", "13 Іюля"],
+   "tekst": ["… восьмаго … | Іюля тринадцатаго … Камилла … [...] | Садовскимъ, наст. …", "… Ярмолинецкой вол Вой | цѣха[?] и Розаліи ур. Піотровской | [...]нскихъ … дочь | … аяся … | Іюля пятаго | … Олексинцѣ Кадыевскомъ[?] …", "… Николай | Глуховскій съ Эми | ліей Станислава | Мадынскаго[?] супругой"],
+   "data": "1908-07-05",
+   "data_aktu": "1908-07-13",
+   "miejsce": "Oleksiniec",
+   "osoby": [
+    ["dziecko", "Kamila", "Sicińska", "", "", "", ""],
+    ["ojciec", "Wojciech", "Siciński", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Rozalia", "Sicińska", "Piotrowska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Mikołaj", "Głuchowski", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia", "Madyńska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko dziecka na marginesie (Сицинскихъ lub Сцинскихъ; w kolumnie rodziców widoczna tylko końcówka), imię ojca (część ukryta w grzbiecie), nazwisko chrzestnej (Мадынскаго), drugi człon nazwy wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "254",
+   "str": [104, 105],
+   "margines": "Навроцкихъ",
+   "kolumny": ["", "127", "15 Іюля", "16 Іюля"],
+   "tekst": ["… восьмаго … | Іюля шестнадцатаго … Анна … [...] | Садовскимъ, настоят. …", "… Кузьминской[?] вол. Петра | [...] Люціи ур. (Навроцкой) Бѣльской[?] | [...]роцкихъ … дочь | … аяся … | Іюля пятнадцатаго | … Бедриковцахъ. …", "… Антонъ | Гулька[?] съ Фран- | циской, Іосифа | Календы супругой."],
+   "data": "1908-07-15",
+   "data_aktu": "1908-07-16",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Anna", "Nawrocka", "", "", "", ""],
+    ["ojciec", "Piotr", "Nawrocki", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Łucja", "Nawrocka", "Bielska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Hulka", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Kalenda", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Po „ур.” wpisano w nawiasie „Навроцкой”, a dalej „Бѣльской[?]”; nazwisko panieńskie matki (Bielska) niepewne. Niepewne także nazwisko chrzestnego (Гулька) i nazwa gminy."
+  },
+  {
+   "typ": "U",
+   "nr": "255",
+   "str": [104, 105],
+   "margines": "Корнацкихъ[?]",
+   "kolumny": ["", "128", "3 Іюля", "16 Іюля 16/VII"],
+   "tekst": ["… восьмаго … | Іюля третьяго … Юзефа … [...] | Садовскимъ, настоят. …", "… Купинской[?] вол Николая | [...] Александры ур. Хаецкой[?] Кор- | нацкихъ … дочь | … аяся … | Іюля третьяго | … Завадинцахъ. …", "… Иванъ | Галецкій[?] съ Кароли | ной Степана | Квасницкаго[?] суп | ругой."],
+   "data": "1908-07-03",
+   "data_aktu": "1908-07-16",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Józefa", "Kornacka", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Kornacki", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Aleksandra", "Kornacka", "Chajecka", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Jan", "Galecki", "", "", "włościanin", ""],
+    ["chrzestna", "Karolina", "Kwaśnicka", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Data chrztu: w kolumnie 16 lipca (powtórzone późniejszym dopiskiem „16/VII”), w tekście aktu „третьяго” (3 lipca). Późniejszy dopisek niebieskim atramentem: „Выдано спр. о рожд. № 586 11/XI 67г.” (numer i data niepewne). Imię dziecka podkreślone. Niepewne odczytanie: Корнацкихъ lub Карнацкихъ na marginesie, nazwisko panieńskie matki (Хаецкой lub Хасцкой), nazwiska chrzestnych."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [180, 181],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "441",
+   "str": [180, 181],
+   "margines": "Собковичой[?]",
+   "kolumny": ["225", "", "16 Ноября", "30 Ноября"],
+   "tekst": ["… восьмого … | Ноября тридцатаго … | … | … | … Эдуардъ … [...] | Садовскимъ, Наст. … | …", "… Городокской вол. Франци[...] | и Розаліи ур. Сагадинъ[?] Собко | [...]чей[?] … сынъ | …шійся … | … Ноября шестнадцатаго | … м. Городкѣ. | …", "… | … Иванъ Манд | зій[?] съ Анной Соб | ковичъ дѣвицей"],
+   "data": "1908-11-16",
+   "data_aktu": "1908-11-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Edward", "Sobkowicz", "", "", "", ""],
+    ["ojciec", "Franciszek", "Sobkowicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Sobkowicz", "Sagadin", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Mandzij", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Sobkowicz", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Сагадинъ), nazwisko chrzestnego (Мандзій) i końcówka nazwiska na marginesie. Początki wierszy na str. 181 ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "442",
+   "str": [180, 181],
+   "margines": "Шараварскихъ[?]",
+   "kolumny": ["", "217", "29 Ноября", "30 Ноября"],
+   "tekst": ["… восьмого … | Ноября тридцатаго … | … | … | … Маріанна … [...] | Садовскимъ, Наст. … | …", "… Кузьминской вол. Ѳомы | [...]зефы ур. Рачко[?] Шаравар | [...]скихъ[?] … дочь | …шаяся … | … Ноября двадцать девятаго | … Кременной | …", "… | … Яковъ Ба | насъ[?] съ Антони | ной Ивана Бана | са[?] супругой."],
+   "data": "1908-11-29",
+   "data_aktu": "1908-11-30",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Marianna", "Szarawarska", "", "", "", ""],
+    ["ojciec", "Tomasz", "Szarawarski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Józefa", "Szarawarska", "Raczko", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jakub", "Banas", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Banas", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „Выдано спр. о рожд №399 3/VI-66г”, pod datami „12/XII” i „13/XII” (daty nowego stylu). Imię dziecka podkreślone na czerwono. Niepewne odczytanie: końcówka nazwiska rodziny (Шаравар...), nazwisko panieńskie matki (Рачко, może Зачко) i nazwisko chrzestnych (Банасъ). Początki wierszy na str. 181 ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "443",
+   "str": [180, 181],
+   "margines": "Капистынскихъ[?]",
+   "kolumny": ["226", "", "30 Нояб.", "2 Дек."],
+   "tekst": ["… восьмого … | Декабря второго … | … | … | … Брониславъ … [...] | Садовскимъ, Наст. … | …", "… Купинской вол. Марти[...] | [...] Станиславы ур. Стржембицкой | [...]стынскихъ[?] … сынъ | …шійся … | … Ноября тридцатаго | … Скипчѣ. | …", "… | … Ѳома Стр | жембицкій съ Ма | ріей Ивана Крым[?] | скаго супругой."],
+   "data": "1908-11-30",
+   "data_aktu": "1908-12-02",
+   "miejsce": "Skipcze",
+   "osoby": [
+    ["dziecko", "Bronisław", "Kapistyński", "", "", "", ""],
+    ["ojciec", "Marcin", "Kapistyński", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Stanisława", "Kapistyńska", "Strzembicka", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Tomasz", "Strzembicki", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Krymska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko rodziny (margines Капистынскихъ[?], w kolumnie rodziców widoczna tylko końcówka) i nazwisko chrzestnej (Крымскаго). Początki wierszy na str. 181 ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "444",
+   "str": [180, 181],
+   "margines": "Загурскихъ[?]",
+   "kolumny": ["227", "", "2 Декабря", "4 Декабря"],
+   "tekst": ["… восьмого … | Декабря четвертаго … | … | … | … Францискъ … [...] | Садовскимъ, Наст. … | …", "… Городокской вол. Варфоло | [...]я и Елены ур. Малиновской За | [...]рскихъ[?] … сынъ | …шійся … | … Декабря второго | … м. Городкѣ. | …", "… | … Антонъ | Гарецкій[?] съ Агнес | сой, Викентія | Слободзяна супру | гой. –"],
+   "data": "1908-12-02",
+   "data_aktu": "1908-12-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Zagurski", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Zagurski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Helena", "Zagurska", "Malinowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Harecki", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Słobodzian", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko rodziny (Загурскихъ, może Загурекихъ lub podobnie) i nazwisko chrzestnego (Гарецкій; możliwe też Garecki lub Górecki). Początki wierszy na str. 181 ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "445",
+   "str": [180, 181],
+   "margines": "Маляновскихъ[?]",
+   "kolumny": ["", "218", "4 Декабря", "5 Декабря"],
+   "tekst": ["… восьмого … | Декабря пятаго … | … | … | … Варвара … [...] | Садовскимъ Наст. … | …", "… Мѣщанъ г. Хотина Бес- | сарабской губерніи Ивана и Ка[?] | [...]ины[?] ур. Хржановской Ма | [...]новскихъ … дочь | …шаяся … | … Декабря четвертаго | … Жищинцахъ. | …", "… | … Мечиславъ | Карабъевскій[?] съ | Еленой Ивана | Зарнецкаго[?] супру | гой. –"],
+   "data": "1908-12-04",
+   "data_aktu": "1908-12-05",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Barbara", "Malanowska", "", "", "", ""],
+    ["ojciec", "Jan", "Malanowski", "", "", "mieszczanin", "Chocim, gubernia besarabska"],
+    ["matka", "", "Malanowska", "Chrzanowska", "", "mieszczanka", "Chocim, gubernia besarabska"],
+    ["chrzestny", "Mieczysław", "Karabiewski", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Zarnecka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię matki częściowo ukryte w zszyciu: Ка[...]ины[?], może Karolina lub Katarzyna. Niepewne odczytanie: nazwisko rodziny (Маляновскихъ, może Малиновскихъ), nazwisko chrzestnego (Карабъевскій) i chrzestnej (Зарнецкаго). Początki wierszy na str. 181 ukryte w zszyciu, plama przy wpisie."
+  }
+ ],
+ "inne": ""
+}

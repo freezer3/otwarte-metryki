@@ -1,0 +1,106 @@
+{
+ "strony": [20, 21],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "41",
+   "str": [20, 21],
+   "margines": "Ленговъ[?]",
+   "kolumny": ["24", "", "2 февраля", "6 февраля"],
+   "tekst": ["… восьмого …|февраля шестаго …|… Станиславъ … Ста|ниславомъ Домановскимъ[?], Викар|нымъ Настоятеля …", "… Городокской волости|Ѳомы[?] и Анны урожд. Сикульской[?]|Ленговъ … сынъ|… ійся …|… февраля втораго|… м. Городкѣ. …", "… Викентій|Ленга съ Петру[?]|нелой[?] Павла|Цесельскаго[?] супругой"],
+   "data": "1908-02-02",
+   "data_aktu": "1908-02-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Lenga", "", "", "", ""],
+    ["ojciec", "Tomasz", "Lenga", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Lenga", "Sikulska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Lenga", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Ciesielska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Niepewne odczyty: imię ojca (Ѳомы), nazwisko panieńskie matki (Сикульской), imię i nazwisko chrzestnej (Петронелой, Цесельскаго). Na marginesie druga litera nazwiska wygląda na о lub е; forma Lenga według zapisu chrzestnego."
+  },
+  {
+   "typ": "U",
+   "nr": "42",
+   "str": [20, 21],
+   "margines": "Шкавроновъ",
+   "kolumny": ["25", "", "5 февраля", "7 февраля"],
+   "tekst": ["… восьмого …|февраля седьмаго …|… Антонъ … Ста|ниславомъ Домановскимъ[?], Викар|нымъ Настоятеля …", "… Городокской волости|Матвѣя и Каролины ур. Рытмано[?]|Шкавроновъ … сынъ|… ійся …|… февраля пятаго|… м. Городкѣ. …", "… Станиславъ|Собковичъ съ Роза|ліей Ѳеодора Огород|ника супругой"],
+   "data": "1908-02-05",
+   "data_aktu": "1908-02-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Szkawron", "", "", "", ""],
+    ["ojciec", "Mateusz", "Szkawron", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Karolina", "Szkawron", "Rytman", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Sobkowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Ogrodnik", "", "", "żona Teodora", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki bardzo niepewne (Рытмано?, być może Рытманъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "43",
+   "str": [20, 21],
+   "margines": "Гнѣздицкая[?]",
+   "kolumny": ["", "18", "3 февраля", "7 февраля"],
+   "tekst": ["… восьмого …|февраля седьмаго …|… Анна … Ста|ниславомъ Домановскимъ[?], Викар|нымъ Настоятеля …", "… Городокской волости|Франциска[?] и Розаліи ур. Гранатъ[?]|Гнезницкихъ[?] … дочь|… аяся …|… февраля третьяго|… Черноводахъ. …", "… Михаилъ|Огородникъ съ|Маріей Каспра[?]|Огродника супругою"],
+   "data": "1908-02-03",
+   "data_aktu": "1908-02-07",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Anna", "Gniezdycka", "", "", "", ""],
+    ["ojciec", "Franciszek", "Gniezdycki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Gniezdycka", "Granat", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Michał", "Ogrodnik", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Ogrodnik", "", "", "żona Kaspra", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie Гнѣздицкая (?), w kolumnie rodziców raczej Гнезницкихъ (?), początek słowa przy zszyciu. Niepewne także imię ojca, nazwisko panieńskie matki (Гранатъ) i imię męża chrzestnej (Каспра)."
+  },
+  {
+   "typ": "U",
+   "nr": "44",
+   "str": [20, 21],
+   "margines": "Свитановъ[?]",
+   "kolumny": ["26.", "", "22. января", "10 февраля"],
+   "tekst": ["… восьмого …|февраля десятаго …|… Болеславъ … Ста|ниславомъ Домановскимъ[?], Викар|нымъ Настоятеля …", "… Городокской волости|Юліяна и Маріянны ур. Мазуръ|[...]итановъ[?] … сынъ|… ійся …|… Января двадцать втораго|… м. Городкѣ. …", "… Францъ[?]|Мазуръ съ Екате|риной Станислава|[...] женою[?]"],
+   "data": "1908-01-22",
+   "data_aktu": "1908-02-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Switan", "", "", "", ""],
+    ["ojciec", "Julian", "Switan", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Switan", "Mazur", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Mazur", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko rodziny bardzo niepewne: pewna jest tylko część -итановъ, początek na marginesie niejasny (Свитановъ? Квитановъ? Литановъ?), w kolumnie rodziców zasłonięty przy zszyciu. Nazwisko chrzestnej nieczytelne (zaczyna się może na Ш lub И). Imię chrzestnego niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "45",
+   "str": [20, 21],
+   "margines": "Загурскихъ[?]",
+   "kolumny": ["", "19", "9 февраля", "10 февраля"],
+   "tekst": ["… восьмого …|февраля десятаго …|… Михалина … [...]|Садовскимъ, Настоят …", "… Городокской волости|Ивана и Юліи урожд. Янчуръ|Загурскихъ … дочь|… аяся …|… февраля девятаго|… м. Городкѣ. …", "… Петръ|Католикъ[?] съ Марты[?]|ной[?] Янчуръ дѣви|ца."],
+   "data": "1908-02-09",
+   "data_aktu": "1908-02-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Michalina", "Zagurska", "", "", "", ""],
+    ["ojciec", "Jan", "Zagurski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Zagurska", "Janczur", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Katolik", "", "", "włościanin", ""],
+    ["chrzestna", "Martyna", "Janczur", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko chrzestnego (Католикъ) i imię chrzestnej (Мартыной). Imię lub inicjał księdza Sadowskiego nieczytelne z powodu uszkodzenia papieru przy zszyciu."
+  }
+ ],
+ "inne": ""
+}

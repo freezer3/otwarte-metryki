@@ -1,0 +1,106 @@
+{
+ "strony": [50, 51],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "116",
+   "str": [50, 51],
+   "margines": "Косовскихъ[?]",
+   "kolumny": ["", "55", "17 марта", "25 марта"],
+   "tekst": ["… восьмого … | Марта двадцать пятаго … | … Франциска … [...] | Садовскимъ, Настоят. … | …", "… Купинской волости | [...]омы и Анны[?] ур. Маньковской[?] | [...]овскихъ … дочь | …аяся … | … Марта семнадцатаго[?] | … д. Купинской Левадѣ | …", "… Михаилъ | Косовскій съ Брони|славой Петра Криж[?]|новскаго[?] супругой"],
+   "data": "1908-03-17",
+   "data_aktu": "1908-03-25",
+   "miejsce": "Lewada Kupińska",
+   "osoby": [
+    ["dziecko", "Franciszka", "Kosowska", "", "", "", ""],
+    ["ojciec", "Tomasz", "Kosowski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Anna[?]", "Kosowska", "Mańkowska[?]", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Michał", "Kosowski", "", "", "włościanin", ""],
+    ["chrzestna", "Bronisława", "Kryżnowska[?]", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców ukryte w zszyciu. Niepewne: imię matki (Anna lub Agapa), jej nazwisko panieńskie (Mańkowska lub Makowska) i nazwisko chrzestnej (może Krzyżanowska). Dzień urodzenia w kolumnie liczbowej 17; zapis słowny mniej wyraźny, możliwe też „осемнадцатаго” (18)."
+  },
+  {
+   "typ": "U",
+   "nr": "117",
+   "str": [50, 51],
+   "margines": "Нигевичей[?]",
+   "kolumny": ["62", "", "25 марта", "25 марта"],
+   "tekst": ["… восьмого … | Марта двадцать пятаго … | … Станиславъ … [...] | Садовскимъ, Настоят. … | …", "… Городокской волости | [...]анца и Франциски ур Вержбиц[?]|[...]вичей[?] … сынъ | …ійся … | … Марта двадцать пятаго | … м. Городкѣ. | …", "… Петръ Ба|лицкій[?] съ Франци|ской Марціна[?] Сви|тала[?] супругой."],
+   "data": "1908-03-25",
+   "data_aktu": "1908-03-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Nigiewicz[?]", "", "", "", ""],
+    ["ojciec", "Franciszek", "Nigiewicz[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Nigiewicz[?]", "Wierzbicka[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Balicki[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Świtała[?]", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko rodziny bardzo niepewne: na marginesie czytelne słabo, w kolumnie rodziców początek ukryty w zszyciu, widać tylko końcówkę „-вичей”. Niepewne też nazwisko panieńskie matki (Wierzbicka lub Werniewicka) oraz nazwiska chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "118",
+   "str": [50, 51],
+   "margines": "Скитневской[?]",
+   "kolumny": ["", "56", "22 марта", "28 марта"],
+   "tekst": ["… восьмого … | Марта двадцать восьмого … | … Екатерина … [...] | Садовскимъ, Настоят. … | …", "… Купинской волости | [...]львестра и Михалины ур. Ста|[...]иславской[?] Скипичевой[?] | [...]ей … дочь | …аяся … | … Марта двадцать втораго | … с. Скипчѣ. | …", "… Иванъ | Крисовицкій[?] съ | Марьянной Ивана | Крымскаго[?] супругой."],
+   "data": "1908-03-22",
+   "data_aktu": "1908-03-28",
+   "miejsce": "Skipcze",
+   "osoby": [
+    ["dziecko", "Katarzyna", "[?]", "", "", "", ""],
+    ["ojciec", "Sylwester", "[?]", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Michalina", "[?]", "Stanisławska[?]", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Jan", "Krisowicki[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Krymska[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko rodziny nieustalone: margines wygląda na „Скитневской”, a dopisek nad wierszem w kolumnie rodziców na „Скипичевой”; oba odczyty niepewne i niezgodne ze sobą. Początki wierszy w kolumnie rodziców ukryte w zszyciu. Nazwiska chrzestnych niepewne (chrzestny może Krasowicki)."
+  },
+  {
+   "typ": "U",
+   "nr": "119",
+   "str": [50, 51],
+   "margines": "Цовениковъ[?]",
+   "kolumny": ["", "57", "27 марта", "29 марта"],
+   "tekst": ["… восьмого … | Марта двадцать девятаго … | … Антонина … [...] | Садовскимъ, Настоят. … | …", "… Городокской волости | [...]кова и Юліи ур. Гарнецкой[?] | [...]никовъ … дочь | …аяся … | … Марта двадцать седьмаго | … м. Городкѣ | …", "… Варфоломей | Бубусь[?] съ Марьянной | Щепана Гарнецкаго[?] | супругой."],
+   "data": "1908-03-27",
+   "data_aktu": "1908-03-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antonina", "Cowenik[?]", "", "", "", ""],
+    ["ojciec", "Jakub[?]", "Cowenik[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Cowenik[?]", "Garnecka[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Bartłomiej", "Bubuś[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Garnecka[?]", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne (Cowenik lub Cobenik); w kolumnie rodziców widać tylko końcówkę „-никовъ”, początek ukryty w zszyciu. Imię ojca widoczne częściowo („-кова”). Niepewne też nazwisko Garnecka (może Garnicka) i nazwisko chrzestnego."
+  },
+  {
+   "typ": "U",
+   "nr": "120",
+   "str": [50, 51],
+   "margines": "Зинковскихъ",
+   "kolumny": ["63", "", "29 марта", "30 марта"],
+   "tekst": ["… восьмого … | Марта тридцатаго … | … Алоизій … [...] | Садовскимъ, Настоят. … | …", "… Ярмолинецкой вол. | [...]нислава и Анны ур Парнюкъ[?] | [...]нковскихъ … сынъ | …ійся … | … Марта двадцать девятаго | … с. Жищинцахъ. | …", "… Максимъ | Шклярскій[?] съ Марь|янной Николая | Зинковскаго супру|гой."],
+   "data": "1908-03-29",
+   "data_aktu": "1908-03-30",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Alojzy", "Zinkowski", "", "", "", ""],
+    ["ojciec", "Stanisław", "Zinkowski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Anna", "Zinkowska", "Parniuk[?]", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Maksym", "Szklarski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Zinkowska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców ukryte w zszyciu, plama przy dolnym brzegu. Nazwisko panieńskie matki i nazwisko chrzestnego niepewne."
+  }
+ ],
+ "inne": ""
+}

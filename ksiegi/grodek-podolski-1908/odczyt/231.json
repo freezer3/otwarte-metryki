@@ -1,0 +1,192 @@
+{
+ "strony": [231, 232],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "11",
+   "str": [231],
+   "margines": "Котлярчуковая[?]",
+   "kolumny": ["24", "29"],
+   "tekst": ["… восьмого … | Января … двадцать | четвертаго … | … м. Городокъ | … лась Франциска | урож. Савцова[?] Котляр | чукова | … апоплексіи[?] бывъ пріоб | щена Св. Таинъ.", "Крестьянка Горо | докской волости | имѣвшая отъ | роду двадцать | девять лѣтъ. | оставила мужа | Іосифа и сына | Маріана[?]", "… ея … | Станиславъ До | маневскій[?] | … Викарный | текущаго года Ян | варя двадцать | шестого … | …"],
+   "data": "1908-01-24",
+   "data_aktu": "1908-01-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Franciszka", "Kotlarczuk", "Sawców", "29 lat", "włościanka", "Gródek"],
+    ["mąż", "Józef", "Kotlarczuk", "", "", "", ""],
+    ["syn", "Marian", "Kotlarczuk", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie (Савцова) oraz imię syna (Маріана) – odczyt niepewny. Na marginesie forma Котлярчуковая, w tekście Котлярчукова."
+  },
+  {
+   "typ": "Z",
+   "nr": "12",
+   "str": [231],
+   "margines": "Колюда",
+   "kolumny": ["25", "27."],
+   "tekst": ["… восьмого … | Января … двадцать | пятаго … | … с. Бедриковцахъ | … ся Ѳома | Колюда | … тифа, бывъ пріоб | щенъ Св. Таинъ", "Крестьянинъ Кузь | минской волости, | имѣвшій отъ | роду двадцать | семь лѣтъ. оста | вилъ жену Агнес | су урожденную | Кулапа[?].", "… его … | Станиславъ До | маневскій[?] | … Викарный | текущаго года Ян | варя двадцать | седьмого … | …"],
+   "data": "1908-01-25",
+   "data_aktu": "1908-01-27",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["zmarły", "Tomasz", "Koluda", "", "27 lat", "włościanin", "Bedrykowce"],
+    ["żona", "Agnieszka", "Koluda", "Kułapa", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie żony (Кулапа) – odczyt niepewny."
+  },
+  {
+   "typ": "Z",
+   "nr": "13.",
+   "str": [231],
+   "margines": "Олѣйникъ[?]",
+   "kolumny": ["27", "57"],
+   "tekst": ["… восьмого … | Января … двадцать | седьмого … | … м. Купинѣ[?] | … лась Розалія ур. | Паранюкъ[?] Олейникъ | … старости, бывъ пріоб | щена Св. Таинъ.", "Крестьянка Купин | ской волости, имѣв | шая отъ роду | пятьдесятъ | семь лѣтъ. Вдова | оставила сыновей | Аксентія, Ѳеодо | ра и Ивана", "… ея … | Іосифъ Садовскій | … Настоят[...] | текущаго года | Января двадцать | девятаго … | …"],
+   "data": "1908-01-27",
+   "data_aktu": "1908-01-29",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Rozalia", "Olejnik", "Paraniuk", "57 lat", "włościanka, wdowa", "Kupin"],
+    ["syn", "Auksencjusz", "Olejnik", "", "", "", ""],
+    ["syn", "Teodor", "Olejnik", "", "", "", ""],
+    ["syn", "Jan", "Olejnik", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie (Паранюкъ) – odczyt niepewny. Pisownia nazwiska na marginesie niepewna."
+  },
+  {
+   "typ": "Z",
+   "nr": "14",
+   "str": [231],
+   "margines": "Балицкихъ[?]",
+   "kolumny": ["30", "4 | года"],
+   "tekst": ["… восьмого … | Января … трид | цатаго … | … м. Городкѣ. | … лась отъ простуды | дитя по имени Анто | ~~отъ~~ нина.", "Крестьянъ Городок | ской волости Пет | ра и Франциски | ур. Чарнецкой[?] Ба | лицкихъ, закон | ныхъ супруговъ | дочь, имѣвшая | отъ роду четыре | года.", "… ея … | Станиславъ До | маневскій[?] | … Викарный | текущаго года Фев | раля перваго … | …"],
+   "data": "1908-01-30",
+   "data_aktu": "1908-02-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Antonina", "Balicka", "", "4 lata", "włościanka", "Gródek"],
+    ["ojciec", "Piotr", "Balicki", "", "", "włościanin", ""],
+    ["matka", "Franciszka", "Balicka", "Czarnecka", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Чарнецкой) – odczyt niepewny; możliwe też Чарницкой (Czarnicka)."
+  },
+  {
+   "typ": "Z",
+   "nr": "15",
+   "str": [231],
+   "margines": "Бурликовъ[?]",
+   "kolumny": ["30", "20"],
+   "tekst": ["… восьмого … | Января … трид | цатаго … | … д. Людвиполѣ[?] | … ся Карлъ | Бурликъ[?] | … простуды, бывъ пріоб | щенъ Св. Таинъ.", "Крестьянинъ Горо | докской волости | Степана и Маріан | ны ур. Снѣирка[?] | Бурликовъ, за | конныхъ супруговъ | сынъ, холостъ, | имѣвшій отъ роду | двадцать лѣтъ.", "… его … | Станиславъ До | маневскій[?] | … Викарный | текущаго года | Февраля пер | ваго … | …"],
+   "data": "1908-01-30",
+   "data_aktu": "1908-02-01",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["zmarły", "Karol", "Burlik", "", "20 lat", "włościanin, kawaler", "Ludwipol"],
+    ["ojciec", "Szczepan", "Burlik", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Burlik", "Śnieirka", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Снѣирка?) – odczyt bardzo niepewny. Nazwisko Бурликъ i nazwa miejscowości – odczyt niepewny. Dolny brzeg strony zagięty i naddarty."
+  },
+  {
+   "typ": "Z",
+   "nr": "16",
+   "str": [232],
+   "margines": "[...]",
+   "kolumny": ["7", "74"],
+   "tekst": ["… восьмого … | Февраля … седьмо | го … | … м. Городокъ | … лась Елисавета | урожд. Перпеханова[?] | Бѣлоусова | … старости.", "Крестьянка Горо | докской волости, | имѣвшая отъ ро | ду семьдесятъ | четыре года, вдо | ва. оставила | сыновей: Казиміра | и Ивана, дочь Агнес | су.", "… ея … | Станиславъ До | маневскій[?] | … Викарный | текущаго года | Февраля девя | таго … | …"],
+   "data": "1908-02-07",
+   "data_aktu": "1908-02-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Elżbieta", "Biełous", "Perpechan", "74 lata", "włościanka, wdowa", "Gródek"],
+    ["syn", "Kazimierz", "Biełous", "", "", "", ""],
+    ["syn", "Jan", "Biełous", "", "", "", ""],
+    ["córka", "Agnieszka", "Biełous", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie (Перпеханова) – odczyt niepewny. Margines ukryty w zszyciu, nieczytelny; numer wpisu widoczny tylko częściowo, ustalony z kolejności."
+  },
+  {
+   "typ": "Z",
+   "nr": "17",
+   "str": [232],
+   "margines": "[...]",
+   "kolumny": ["9", "54"],
+   "tekst": ["… восьмого … | Февраля … девя | таго … | … с. Бедриковцахъ | … ся Иванъ | Колюда | … тифа, бывъ пріоб | щенъ Св. Таинъ.", "Крест. Кузьминской | вол. имѣвшій отъ | роду пятьдесятъ | четыре года. оста | вилъ вторую[?] жену | Кляру ур. Березовой[?] | и дочь отъ нея Ека | терину. Съ первой | женой сыновей: Іоси- | фа и Юліана, доче | рей: Розалія, Анну | и Антонину.", "… его … | Іосифъ Садовскій | … Настоятел[...] | текущаго года | Февраля оди- | надцатаго … | …"],
+   "data": "1908-02-09",
+   "data_aktu": "1908-02-11",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["zmarły", "Jan", "Koluda", "", "54 lata", "włościanin", "Bedrykowce"],
+    ["żona", "Klara", "Koluda", "Berezowa", "", "druga żona", ""],
+    ["córka", "Katarzyna", "Koluda", "", "", "z drugiego małżeństwa", ""],
+    ["syn", "Józef", "Koluda", "", "", "z pierwszego małżeństwa", ""],
+    ["syn", "Julian", "Koluda", "", "", "z pierwszego małżeństwa", ""],
+    ["córka", "Rozalia", "Koluda", "", "", "z pierwszego małżeństwa", ""],
+    ["córka", "Anna", "Koluda", "", "", "z pierwszego małżeństwa", ""],
+    ["córka", "Antonina", "Koluda", "", "", "z pierwszego małżeństwa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie żony (Березовой) – odczyt niepewny. Imię pierwszej żony nie podane. Margines ukryty w zszyciu, nieczytelny."
+  },
+  {
+   "typ": "Z",
+   "nr": "18",
+   "str": [232],
+   "margines": "[...]",
+   "kolumny": ["9", "46."],
+   "tekst": ["… восьмого … | Февраля … девя | таго … | … с. Бедриковцахъ | … ся Карлъ | Колюда | … простуды, бывъ пріоб | щенъ Св. Таинъ.", "Крестьян. имѣв- | шій отъ роду со | рокъ шесть лѣтъ | оставилъ жену | Марцелину ур. | Милецкую[?], сына | Ивана, дочери: | Екатерину, Ма- | ріанну и Ми | халину.", "… его … | Іосифъ Садовскій | … Настоятел[...] | текущаго года | Февраля одинад | цатаго … | …"],
+   "data": "1908-02-09",
+   "data_aktu": "1908-02-11",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["zmarły", "Karol", "Koluda", "", "46 lat", "włościanin", "Bedrykowce"],
+    ["żona", "Marcelina", "Koluda", "Milecka", "", "", ""],
+    ["syn", "Jan", "Koluda", "", "", "", ""],
+    ["córka", "Katarzyna", "Koluda", "", "", "", ""],
+    ["córka", "Marianna", "Koluda", "", "", "", ""],
+    ["córka", "Michalina", "Koluda", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie żony (Милецкую) – odczyt niepewny. Margines ukryty w zszyciu, nieczytelny."
+  },
+  {
+   "typ": "Z",
+   "nr": "19",
+   "str": [232],
+   "margines": "[...]",
+   "kolumny": ["10", "29"],
+   "tekst": ["… восьмого … | Февраля … деся | таго … | … м. Городкѣ. | … ся Иванъ | Козачинскій | … простуды, бывъ пріоб | щенъ Св. Таинъ.", "Крестьянинъ имѣв | шій отъ роду | двадцать девять | лѣтъ, оставилъ | жену Викторію | ур. Маркова[?], сыно | вей: Іосифа, Аль | бина и Болеслава[?] | и дочь Веронику.", "… его … | Іосифъ Садовскій | … Настоятел[...] | текущаго года | Февраля двѣнад | цатаго … | …"],
+   "data": "1908-02-10",
+   "data_aktu": "1908-02-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Jan", "Kozaczyński", "", "29 lat", "włościanin", "Gródek"],
+    ["żona", "Wiktoria", "Kozaczyńska", "Markowa", "", "", ""],
+    ["syn", "Józef", "Kozaczyński", "", "", "", ""],
+    ["syn", "Albin", "Kozaczyński", "", "", "", ""],
+    ["syn", "Bolesław", "Kozaczyński", "", "", "", ""],
+    ["córka", "Weronika", "Kozaczyńska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie żony (Маркова) i imię syna Bolesława – odczyt niepewny. Margines ukryty w zszyciu, nieczytelny."
+  },
+  {
+   "typ": "Z",
+   "nr": "20",
+   "str": [232],
+   "margines": "[...]",
+   "kolumny": ["10", "76"],
+   "tekst": ["… восьмого … | Февраля … деся | таго … | … м. Городкѣ | … лась Анна ур. Ра | домская[?] Ляховецкая | … старости бывъ пріоб | щена Св. Таинъ.", "Крестьянка Горо | докской волости, | имѣвшая отъ | роду семьдесятъ | шесть лѣтъ. Вдо | ва. оставила | сына Лаврен- | тія.", "… ея … | Станиславъ До | маневскій[?] | … Викарный | текущаго года | Февраля двѣ | надцатаго … | …"],
+   "data": "1908-02-10",
+   "data_aktu": "1908-02-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Anna", "Lachowiecka", "Radomska", "76 lat", "włościanka, wdowa", "Gródek"],
+    ["syn", "Wawrzyniec", "Lachowiecki", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie (Радомская) – odczyt niepewny. Margines ukryty w zszyciu i uszkodzony, nieczytelny."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [106, 107],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "256",
+   "str": [106, 107],
+   "margines": "Гуракъ[?]",
+   "kolumny": ["128", "-", "1 Іюля", "16"],
+   "tekst": ["… восьмого … | Іюля шестнадцатаго … | … | … | … Казиміръ … [...] | Садовскимъ, Настоят. … | …", "… Купинской вол. Адольфа | [...] Анны[?] ур. Орловской Гур-|[...]ковъ[?] … сынъ | …шійся … | … Іюля перваго | … сн Кужинѣ[?] | …", "… | … Николай | Бобровскій съ Феофи|лой, Антона | Карчинскаго | супругой. —", ""],
+   "data": "1908-07-01",
+   "data_aktu": "1908-07-16",
+   "miejsce": "Kużyn",
+   "osoby": [
+    ["dziecko", "Kazimierz", "Gurak", "", "", "", ""],
+    ["ojciec", "Adolf", "Gurak", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Anna", "Gurak", "Orłowska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Mikołaj", "Bobrowski", "", "", "włościanin", ""],
+    ["chrzestna", "Teofila", "Karczyńska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie Гуракъ lub podobnie (możliwe też Туракъ, Буракъ), w kolumnie rodziców podzielone między wiersze i częściowo ukryte w zszyciu. Imię matki (Anna) i nazwa wsi (Кужинъ) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "257",
+   "str": [106, 107],
+   "margines": "Надворнякъ[?]",
+   "kolumny": ["129", "-", "17 Іюля", "17"],
+   "tekst": ["… восьмого … | Іюля семнадцатаго … | … | … | … Пасхалій … [...] | Садовскимъ, Настоят. … | …", "… Городокской вол. Ѳомы | [...]ніи[?] ур. Загурской Надвор|[...]овъ[?] … сынъ | …шійся … | … Іюля семнадцатаго | … сн Городкѣ. | …", "… | … Иванъ За|гурскій съ Маріан|ной Загурской вдо|вой. —", ""],
+   "data": "1908-07-17",
+   "data_aktu": "1908-07-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Paschalis", "Nadworniak", "", "", "", ""],
+    ["ojciec", "Tomasz", "Nadworniak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "", "Nadworniak", "Zagórska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Zagórski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Zagórska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Końcówka nazwiska dziecka niepewna (Надворнякъ / Надворныхъ); w kolumnie rodziców częściowo ukryta w zszyciu. Imię matki nieczytelne, początek w zszyciu, widoczna tylko końcówka."
+  },
+  {
+   "typ": "U",
+   "nr": "258",
+   "str": [106, 107],
+   "margines": "Голиваxъ[?]",
+   "kolumny": ["130", "-", "12 Іюля", "20"],
+   "tekst": ["… восьмого … | Іюля двадцатаго … | … | … | … Брониславъ … [...] | Садовскимъ, Настоят. … | …", "… Сарновской[?] вол. Андрея | [...]арцелины[?] ур. Личкаровской[?] | [...]ваxъ[?] … сынъ | …шійся … | … Іюля двѣнадцатаго | … сн Городкѣ. — | …", "… | … Войтѣхъ[?] | Личкаровскій[?] съ | Еленой[?] Матвѣя | Банаса[?] супругой.", ""],
+   "data": "1908-07-12",
+   "data_aktu": "1908-07-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Goliwach", "", "", "", ""],
+    ["ojciec", "Andrzej", "Goliwach", "", "", "włościanin", "gmina Sarnów[?]"],
+    ["matka", "Marcelina", "Goliwach", "Liczkarowska", "", "włościanka", "gmina Sarnów[?]"],
+    ["chrzestny", "Wojciech", "Liczkarowski", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Banas", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko dziecka bardzo niepewne (na marginesie Голиваxъ lub podobnie, możliwe też Поливахъ, Рокивахъ); w kolumnie rodziców początek ukryty w zszyciu. Niepewne także: nazwisko Личкаровская/Личкаровскій (możliwe Лискаровская), imię matki, imiona obojga chrzestnych, nazwisko Банасъ i nazwa gminy."
+  },
+  {
+   "typ": "U",
+   "nr": "259",
+   "str": [106, 107],
+   "margines": "Свитановъ[?]",
+   "kolumny": ["-", "129", "15 Іюля", "20"],
+   "tekst": ["… восьмого … | Іюля двадцатаго … | … | … | … Вероника … [...] | Садовскимъ, Настоят. … | …", "… Городокской вол. Матв[?]|[...]я и Антонины ур. Барыта[?] | [...]тановъ[?] … дочь | …шаяся … | … Іюля пятнадцатаго | … сн Городкѣ. | …", "… | … Юліанъ Кро|вакъ[?] съ Домити|лой[?] Сатарской[?] | дѣвицей. —", ""],
+   "data": "1908-07-15",
+   "data_aktu": "1908-07-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Weronika", "Switan", "", "", "", ""],
+    ["ojciec", "Mateusz", "Switan", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Switan", "Baryta", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Julian", "Krowak", "", "", "włościanin", ""],
+    ["chrzestna", "Domicela", "Satarska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Свитановъ, forma podstawowa Switan lub Switanow; w kolumnie rodziców początek ukryty w zszyciu. Imię ojca częściowo w zszyciu (Матвѣй). Niepewne także: nazwisko panieńskie matki (Барыта / Борыта), nazwisko chrzestnego (Кровакъ / Крочакъ / Крогакъ) oraz imię i nazwisko chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "260",
+   "str": [106, 107],
+   "margines": "Пташниковъ[?]",
+   "kolumny": ["-", "130", "17 Іюля", "20"],
+   "tekst": ["… восьмого … | Іюля двадцатаго … | … | … | … Михалина … [...] | Садовскимъ, Настоят. … | …", "… Городокской вол. Фран|[...]ка[?] и Марцелины ур. Винтончукъ[?] | [...]шниковъ[?] … дочь | …шаяся … | … Іюля семьнадцатаго | … сн Городкѣ. — | …", "… | … Филиппъ | Яровой[?] съ Ѳеофи|лой, Ѳомы Ма|нецкаго[?] супругой", ""],
+   "data": "1908-07-17",
+   "data_aktu": "1908-07-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Michalina", "Ptasznik", "", "", "", ""],
+    ["ojciec", "Franciszek", "Ptasznik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marcelina", "Ptasznik", "Wintonczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Filip", "Jarowy", "", "", "włościanin", ""],
+    ["chrzestna", "Teofila", "Manecka", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie Пташниковъ lub Птащиниковъ, forma podstawowa Ptasznik lub Ptasznikow; w kolumnie rodziców początek ukryty w zszyciu. Niepewne także: nazwisko panieńskie matki (Винтончукъ / Антончукъ), nazwisko chrzestnego (Яровой) i nazwisko chrzestnej (Манецкій / Милецкій)."
+  }
+ ],
+ "inne": ""
+}

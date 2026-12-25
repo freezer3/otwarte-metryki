@@ -1,0 +1,106 @@
+{
+ "strony": [74, 75],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "176",
+   "str": [74, 75],
+   "margines": "Хоптынцовъ[?]",
+   "kolumny": ["", "91", "24 Апр.", "4 мая"],
+   "tekst": ["… восьмого … | Мая четвертаго … | … | … | … Эмилія … Іоан[?] | Садовскимъ Наст. … | …", "… Кузьминской вол. Гаспра[?] | Юзефы ур. Зелинской Хоптын[?] | цовъ … дочь | …аяся … | … Апрѣля двадцать четвертаго | … м. Кузьминѣ. | …", "… | … Антонъ Ве | селовскій съ Анто | ниной Михаила | Веселовскаго | супругой."],
+   "data": "1908-04-24",
+   "data_aktu": "1908-05-04",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Emilia", "Choptyniec", "", "", "", ""],
+    ["ojciec", "Kasper", "Choptyniec", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Józefa", "Choptyniec", "Zielińska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Wesołowski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Wesołowska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: na marginesie Хоптынцовъ[?], w kolumnie rodziców Хоптын|цовъ; możliwa forma Choptyniec lub Choptyńców. Imię ojca zapisane Гаспра[?], odczytane jako Kasper."
+  },
+  {
+   "typ": "U",
+   "nr": "177",
+   "str": [74, 75],
+   "margines": "Яцишиныхъ[?]",
+   "kolumny": ["86", "", "1", "4 мая"],
+   "tekst": ["… восьмого … | Мая четвертаго … | … | … | … Станиславъ … Іоан[?] | Садовскимъ Наст. … | …", "… Ярмолинецкой вол. Якова | Маріанны ур. Кутрыша[?] Яци[?] | шиныхъ[?] … сынъ | …ійся … | … Мая перваго | … Жищинцахъ | …", "… | … Михаилъ | Яцишинъ съ Ма | ріанной Луки | Кутрыша[?] супру | гой."],
+   "data": "1908-05-01",
+   "data_aktu": "1908-05-04",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Jacyszyn", "", "", "", ""],
+    ["ojciec", "Jakub", "Jacyszyn", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Marianna", "Jacyszyn", "Kutrysz", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Michał", "Jacyszyn", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kutrysz", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Odczyt nazwiska Jacyszyn niepewny (margines: Яцишиныхъ[?]). Nazwisko Кутрыша niepewne: możliwa forma Kutrysz lub Kutrysza."
+  },
+  {
+   "typ": "U",
+   "nr": "178",
+   "str": [74, 75],
+   "margines": "Піонковъ[?]",
+   "kolumny": ["87", "", "28 Апр.", "4 мая"],
+   "tekst": ["… восьмого … | Мая четвертаго … | … | … | … Альфредъ … Іоан[?] | Садовскимъ Наст. … | …", "… Городокской вол. Юліана | Юліи ур. Билецкой Піон[?] | ковъ … сынъ | …ійся … | … Апрѣля двадцать восьмого | … м. Городкѣ | …", "… | … Карлъ Бѣ[?] | лецкій съ Верони | кой Кліонко[?] дѣ | вицей."],
+   "data": "1908-04-28",
+   "data_aktu": "1908-05-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Alfred", "Pionek", "", "", "", ""],
+    ["ojciec", "Julian", "Pionek", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Pionek", "Bilecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Karol", "Bielecki", "", "", "włościanin", ""],
+    ["chrzestna", "Weronika", "Klionko", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Піонковъ[?] (możliwe Pionek, Pionko lub Pląnek). Nazwisko chrzestnej niepewne: Кліонко[?]. Nazwisko matki zapisane Билецкой, chrzestnego Бѣ[?]лецкій."
+  },
+  {
+   "typ": "U",
+   "nr": "179",
+   "str": [74, 75],
+   "margines": "Маркуновъ[?]",
+   "kolumny": ["", "92", "6", "8 мая"],
+   "tekst": ["… восьмого … | Мая восьмого … | … | … | … Домитилла … Іоан[?] | Садовскимъ Наст. … | …", "… Ярмолинецкой вол. Исидора[?] | Татьяны ур. Текшиловой[?] Мар | куновъ[?] … дочь | …аяся … | … Мая шестого | … Жищинцахъ | …", "… | … Францискъ | Зиньковскій съ | Анной Франциска | Яцишина[?] супругой"],
+   "data": "1908-05-06",
+   "data_aktu": "1908-05-08",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Domicela", "Markun", "", "", "", ""],
+    ["ojciec", "Izydor", "Markun", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Tatiana", "Markun", "Tekszyłowa", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Franciszek", "Zińkowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Jacyszyn", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Imię dziecka w księdze: Домитилла (Domitylla), podkreślone czerwoną kredką. Późniejszy dopisek fioletowym atramentem: „Выдано | спр о рожд.[?] № 638[?] | 24/XI-67г.” oraz pod datami „19/V”. Nazwisko Markun niepewne; nazwisko panieńskie matki bardzo niepewne: Текшиловой[?]."
+  },
+  {
+   "typ": "U",
+   "nr": "180",
+   "str": [74, 75],
+   "margines": "Кузьковъ[?]",
+   "kolumny": ["", "93", "8", "10 мая"],
+   "tekst": ["… восьмого … | Мая десятаго … | … | … | … Адель … Іоан[?] | Садовскимъ Наст. … | …", "… Кузьминской вол. Ивана | Франциски ур. Сокальской[?] | [...]ьковъ[?] … дочь | …аяся … | … Мая восьмого | … Бедриковцахъ. | …", "… | … Каетанъ | Билавскій[?] съ Вар | варой Ксаверія | Велнянки[?] супру | гой."],
+   "data": "1908-05-08",
+   "data_aktu": "1908-05-10",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Adela", "Kuzek", "", "", "", ""],
+    ["ojciec", "Jan", "Kuzek", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Kuzek", "Sokalska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kajetan", "Bilawski", "", "", "włościanin", ""],
+    ["chrzestna", "Barbara", "Welnianka", "", "", "żona Ksawerego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców bardzo niepewne: margines Кузьковъ[?], w kolumnie rodziców początek ukryty w zszyciu, widać [...]ьковъ[?]. Niepewne także nazwiska: matki z domu Сокальской[?], chrzestnego Билавскій[?], chrzestnej Велнянки[?]."
+  }
+ ],
+ "inne": ""
+}

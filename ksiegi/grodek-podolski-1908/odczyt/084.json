@@ -1,0 +1,106 @@
+{
+ "strony": [84, 85],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "201",
+   "str": [84, 85],
+   "margines": "Тултановскихъ[?]",
+   "kolumny": ["\"", "103", "1 Мая", "1 Іюня"],
+   "tekst": ["… восьмого … | Іюня перваго … | … | … | … Юлія … Іоан[?] | Садовскимъ Настоят. … | …", "… Купинской вол. Войтѣ|ха и Юзефы ур. Залуцкой Тул[?]|[...]ановскихъ … дочь | …аяся … | … Мая перваго | … м. Городкѣ | …", "… | … Михаилъ | Пржеврацкій[?] съ | Францишкой супру|гой Петра Мержвы[?]", ""],
+   "data": "1908-05-01",
+   "data_aktu": "1908-06-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Tułtanowska", "", "", "", ""],
+    ["ojciec", "Wojciech", "Tułtanowski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Józefa", "Tułtanowska", "Załucka", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Michał", "Przewracki", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Mierzwa", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie Тултановскихъ[?], w kolumnie rodziców środek nazwiska ukryty w zszyciu (Ту...ановскихъ); możliwe też Tustanowski. Niepewne nazwiska chrzestnych: Пржеврацкій[?], Мержвы[?]."
+  },
+  {
+   "typ": "U",
+   "nr": "202",
+   "str": [84, 85],
+   "margines": "Оржеховскихъ[?]",
+   "kolumny": ["99", "\"", "4 Апрѣл.", "1 Іюня"],
+   "tekst": ["… восьмого … | Іюня перваго … | … | … | … Альбинъ … Іоан[?] | Садовскимъ настоят. … | …", "(…) Дворянъ Подольской губ. | Виктора[?] и Анны[?] ур. Раднюкъ[?] Ор|[...]ховскихъ … сынъ | …ійся … | … Апрѣля четвертаго | … м. Городкѣ. | …", "… | … Степанъ | Банась съ Павлиной | Ивана Майдана | супругой.", ""],
+   "data": "1908-04-04",
+   "data_aktu": "1908-06-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Albin", "Orzechowski", "", "", "szlachcic", ""],
+    ["ojciec", "Wiktor", "Orzechowski", "", "", "szlachcic", "gubernia podolska"],
+    ["matka", "Anna", "Orzechowska", "Radniuk", "", "szlachcianka", "gubernia podolska"],
+    ["chrzestny", "Szczepan", "Banaś", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Majdan", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Drukowane słowo „Крестьянъ” ujęte w nawias, wpisano „Дворянъ”. Niepewne: imię ojca (początek w zszyciu, Виктора[?]), imię matki (Анны[?], możliwe Алины), nazwisko panieńskie matki (Раднюкъ[?]) oraz nazwisko rodziny (Оржеховскихъ[?])."
+  },
+  {
+   "typ": "U",
+   "nr": "203",
+   "str": [84, 85],
+   "margines": "Піотравскихъ[?]",
+   "kolumny": ["\"", "104.", "30 Мая", "4 Іюня"],
+   "tekst": ["… восьмого … | Іюня четвертаго … | … | … | … Янина … Іоан[?] | Садовскимъ настоят. … | …", "… Шаравской вол. Іосифа | [...] Анны[?] ур. Гловацкой Піот|[...]вскихъ … дочь | …аяся … | … Мая тридцатаго | … Жищинцахъ | …", "… | … Войтѣхъ | Войтовскій съ | Маріанной Лав|рентія Вавдзин[?]|скаго супругой.", ""],
+   "data": "1908-05-30",
+   "data_aktu": "1908-06-04",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Janina", "Piotrowska", "", "", "", ""],
+    ["ojciec", "Józef", "Piotrowski", "", "", "włościanin", "gmina Szarawka"],
+    ["matka", "Anna", "Piotrowska", "Głowacka", "", "włościanka", "gmina Szarawka"],
+    ["chrzestny", "Wojciech", "Wojtowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Wawdzińska", "", "", "żona Wawrzyńca", ""]
+   ],
+   "uwagi": "Nazwisko rodziny na marginesie zapisane jakby Піотравскихъ[?], w kolumnie rodziców część ukryta w zszyciu. Niepewne: imię matki (Анны[?], możliwe Алины) i nazwisko chrzestnej (Вавдзинскаго[?])."
+  },
+  {
+   "typ": "U",
+   "nr": "204",
+   "str": [84, 85],
+   "margines": "Кржевиковъ[?]",
+   "kolumny": ["100", "\"", "4 Іюня", "7 Іюня"],
+   "tekst": ["… восьмаго … | Іюня седьмого … | … | … | … Юліянъ … Іоан[?] | Садовскимъ настоят. … | …", "… Кузьминской вол. Стани|слава и Агнессы[?] ур. Кубиновой[?] | [...]жевиковъ[?] … сынъ | …ійся … | … Іюня четвертаго | … Бедриковцахъ | …", "… | … Францискъ | Кулопа[?] съ Антони|ной Станислава | Перци[?] супругой", ""],
+   "data": "1908-06-04",
+   "data_aktu": "1908-06-07",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Julian", "Krzewik", "", "", "", ""],
+    ["ojciec", "Stanisław", "Krzewik", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Agnieszka", "Krzewik", "Kubina", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Franciszek", "Kulopa", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Perc", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko rodziny (margines Кржевиковъ[?], w kolumnie rodziców początek ukryty w zszyciu), imię matki (Агнессы[?]), jej nazwisko panieńskie (Кубиновой[?], możliwe Kubin lub Kubinow) oraz nazwiska chrzestnych (Кулопа[?], Перци[?])."
+  },
+  {
+   "typ": "U",
+   "nr": "205",
+   "str": [84, 85],
+   "margines": "Голинскихъ[?]",
+   "kolumny": ["101", "\"", "13 Апрѣл.", "7 Іюня"],
+   "tekst": ["… восьмого[?] … | Іюня седьмого … | … | … | … Сигизмундъ … Іоан[?] | Садовскимъ настоят. … | …", "(…) дворянъ гор. Варшавы | [...]ліяна[?] и Янины ур. Прусановской[?] | [...]инскихъ … сынъ | …ійся … | … Апрѣля тринадцатаго | [...] Купинской Левадѣ | …", "… | … Витольдъ | Клеповицкій[?] съ Со|фіею Беранекъ[?].", ""],
+   "data": "1908-04-13",
+   "data_aktu": "1908-06-07",
+   "miejsce": "Lewada Kupińska",
+   "osoby": [
+    ["dziecko", "Zygmunt", "Goliński", "", "", "szlachcic", ""],
+    ["ojciec", "Julian", "Goliński", "", "", "szlachcic", "Warszawa"],
+    ["matka", "Janina", "Golińska", "Prusanowska", "", "szlachcianka", "Warszawa"],
+    ["chrzestny", "Witold", "Klepowicki", "", "", "", ""],
+    ["chrzestna", "Zofia", "Beranek", "", "", "", ""]
+   ],
+   "uwagi": "Drukowane słowo „Крестьянъ” ujęte w nawias, wpisano „дворянъ”. Karta uszkodzona i zaklejona przy zszyciu. Niepewne: nazwisko rodziny (margines Голинскихъ[?], w kolumnie rodziców widoczne tylko ...инскихъ), imię ojca (początek ukryty, ...ліяна[?]), nazwisko panieńskie matki (Прусановской[?]) oraz nazwiska chrzestnych (Клеповицкій[?], Беранекъ[?])."
+  }
+ ],
+ "inne": ""
+}

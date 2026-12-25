@@ -1,0 +1,107 @@
+{
+ "strony": [24, 25],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "51",
+   "str": [24, 25],
+   "margines": "Солоднованихъ[?]",
+   "kolumny": ["29", "\"", "1 января", "10 фев|раля"],
+   "tekst": ["… восьмого …|февраля десятаго …|…|…|… Юліянъ … Іосиф[?]|Садовскимъ Настоятел. …|…", "… Городокской волости|Войтеха и Каролины[?] ур. Бинанов[?]|ской[?] Солоднованихъ[?] … сынъ|… ійся …|… января перваго|… м. Купинъ.|…", "…|… Николай|Личкаровскій[?] съ|Анастасіей Ивана|Янька[?] Пашкова[?]|супругой."],
+   "data": "1908-01-01",
+   "data_aktu": "1908-02-10",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Julian", "Sołodnowany[?]", "", "", "", ""],
+    ["ojciec", "Wojciech", "Sołodnowany[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Karolina[?]", "Sołodnowany[?]", "Binanowska[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Liczkarowski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Paszkow[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie i w kolumnie rodziców możliwe też Сологдованихъ / Солодкованихъ. Niepewne imię i nazwisko panieńskie matki oraz nazwiska chrzestnych; przy mężu chrzestnej po imieniu Ивана stoi drugi wyraz, być może Янька."
+  },
+  {
+   "typ": "U",
+   "nr": "52",
+   "str": [24, 25],
+   "margines": "Врановъ",
+   "kolumny": ["\"", "23", "4 февраля", "10 февраля"],
+   "tekst": ["… восьмого …|февраля десятаго …|…|…|… Юлія … Іосиф[?]|Садовскимъ Настоят. …|…", "… Кузьминской волости|Антона и Софіи ур. Синявской[?]|Врановъ … дочь|… аяся …|… февраля четвертаго|… Немиринцахъ[?]|…", "…|… Иванъ Вранъ|съ Марьянной Врана|супругой Карла"],
+   "data": "1908-02-04",
+   "data_aktu": "1908-02-10",
+   "miejsce": "Niemirzyńce[?]",
+   "osoby": [
+    ["dziecko", "Julia", "Wran", "", "", "", ""],
+    ["ojciec", "Antoni", "Wran", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Zofia", "Wran", "Siniawska[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Wran", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Wran", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki i nazwa miejscowości niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "53",
+   "str": [24, 25],
+   "margines": "Городыскихъ[?]",
+   "kolumny": ["\"", "24", "24 января", "10 фев|раля"],
+   "tekst": ["… восьмого …|февраля десятаго …|…|…|… Франциска … Іосиф[?]|Садовскимъ, Настоят. …|…", "… Кузьминской волости|Викентія[?] и Антонины ур Комуцкой[?]|Городыскихъ … дочь|… аяся …|… января двадцать четверта|го … м Кузьминѣ|…", "…|… Николай|Гольскій[?] и Фран|циска Ивана|Грабовскаго супруга."],
+   "data": "1908-01-24",
+   "data_aktu": "1908-02-10",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Franciszka", "Horodyska", "", "", "", ""],
+    ["ojciec", "Wincenty[?]", "Horodyski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Antonina", "Horodyska", "Komucka[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Holski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Grabowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię ojca niepewne (możliwe też Каетана, Kajetan). Niepewne nazwisko panieńskie matki i nazwisko chrzestnego. Pisownia nazwiska na marginesie niewyraźna."
+  },
+  {
+   "typ": "U",
+   "nr": "54",
+   "str": [24, 25],
+   "margines": "Зембицкихъ[?]",
+   "kolumny": ["\"", "25", "1 февраля", "10 февраля"],
+   "tekst": ["… восьмого …|февраля десятаго …|…|…|… Аделя … Іосиф[?]|Садовскимъ, Настоят. …|…", "… Городокской волости Се|мена и Франциски ур. Лисневской[?]|Зембицкихъ[?] … дочь|… аяся …|… февраля перваго|… м. Городкѣ.|…", "…|… Брониславъ|Лисневскій[?] съ Анто|ниной Лисневской[?]|дѣвицей."],
+   "data": "1908-02-01",
+   "data_aktu": "1908-02-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Zembicka[?]", "", "", "", ""],
+    ["ojciec", "Szymon", "Zembicki[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Zembicka[?]", "Lisniewska[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Bronisław", "Lisniewski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Lisniewska[?]", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne; początek w kolumnie rodziców zasłonięty zszyciem. Nazwisko panieńskie matki i chrzestnych niepewne (możliwe też Люсневская / Лясневская)."
+  },
+  {
+   "typ": "U",
+   "nr": "55",
+   "str": [24, 25],
+   "margines": "Маковецкихъ[?]",
+   "kolumny": ["30", "\"", "20 января", "10 фев|раля"],
+   "tekst": ["… восьмого …|февраля десятаго …|…|…|… Антонъ … Ста|ниславомъ[?] Домановскимъ[?]|[...] Настоятеля[?] …|…", "… Берекзянской[?] волости|Ивана и Михалины ур Голембіовской[?]|Маковецкихъ[?] … сынъ|… ійся …|… января двадцатаго|… с. Яроширкѣ[?].|…", "…|… Александръ|Билецкій[?] съ Екатери|ной Казимира Мазу|ра супругой."],
+   "data": "1908-01-20",
+   "data_aktu": "1908-02-10",
+   "miejsce": "Jaroszirka[?]",
+   "osoby": [
+    ["dziecko", "Antoni", "Makowiecki[?]", "", "", "", ""],
+    ["ojciec", "Jan", "Makowiecki[?]", "", "", "włościanin", "gmina Berekzianska[?]"],
+    ["matka", "Michalina", "Makowiecka[?]", "Gołembiowska[?]", "", "włościanka", "gmina Berekzianska[?]"],
+    ["chrzestny", "Aleksander", "Bielecki[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Mazur", "", "", "żona Kazimierza", ""],
+    ["ksiądz", "Stanisław[?]", "Domanowski[?]", "", "", "", ""]
+   ],
+   "uwagi": "Chrztu udzielił inny ksiądz niż w pozostałych wpisach; jego imię, nazwisko i funkcja niepewne. Niepewne nazwisko rodziny, nazwisko panieńskie matki, nazwisko chrzestnego oraz nazwy gminy i wsi. Karta przybrudzona i uszkodzona przy zszyciu."
+  }
+ ],
+ "inne": ""
+}

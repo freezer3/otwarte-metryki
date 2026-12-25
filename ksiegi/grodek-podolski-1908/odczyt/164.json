@@ -1,0 +1,106 @@
+{
+ "strony": [164, 165],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "401",
+   "str": [164, 165],
+   "margines": "Щуцкихъ[?]",
+   "kolumny": ["", "197", "30 окт.", "2 нояб"],
+   "tekst": ["… восьмаго … | Ноября втораго … | … | … | … Елена … Іоси[?] | Садовскимъ, Наст. … | …", "… Городокской вол. Іосифа | Викторіи[?] ур. Михальской | [...]уцкихъ … дочь | …шаяся … | … Октября тридцатаго | … см Городкѣ. | …", "… | … Иванъ Ко | пыцякъ[?] съ Еми | ліей Іосифа Ми | хальскаго супругой"],
+   "data": "1908-10-30",
+   "data_aktu": "1908-11-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Helena", "Szczucka", "", "", "", ""],
+    ["ojciec", "Józef", "Szczucki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Wiktoria", "Szczucka", "Michalska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Kopyciak", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia", "Michalska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie Щуцкихъ lub Цуцкихъ (Szczucki / Cucki), w kolumnie rodziców początek ukryty w zszyciu. Niepewne także imię matki (Викторіи) i nazwisko chrzestnego (Копыцякъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "402",
+   "str": [164, 165],
+   "margines": "Вольчинскихъ[?]",
+   "kolumny": ["205", "", "1 ноября", "2 ноября"],
+   "tekst": ["… восьмаго … | Ноября втораго … | … | … | … Иванъ … Іос[?] | Садовскимъ, Наст. … | …", "… Купинской вол. Михаила | Екатерины ур Кржижановской | [...]ьчинскихъ … сынъ | …шійся … | … Ноября перваго | … д Вербечной[?]. | …", "… | … Матвѣй | Кржижановскій | съ Корнеліей Ада | ма Ляментовскаго[?] | супругой."],
+   "data": "1908-11-01",
+   "data_aktu": "1908-11-02",
+   "miejsce": "Wierzbiczna",
+   "osoby": [
+    ["dziecko", "Jan", "Wolczyński", "", "", "", ""],
+    ["ojciec", "Michał", "Wolczyński", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Katarzyna", "Wolczyńska", "Krzyżanowska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Mateusz", "Krzyżanowski", "", "", "włościanin", ""],
+    ["chrzestna", "Kornelia", "Lamentowska", "", "", "żona Adama", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: początek w kolumnie rodziców ukryty w zszyciu, na marginesie Вольчинскихъ (?). Niepewne nazwisko chrzestnej (Ляментовскаго) i nazwa wsi (Вербечной)."
+  },
+  {
+   "typ": "U",
+   "nr": "403",
+   "str": [164, 165],
+   "margines": "Личнаровскихъ[?]",
+   "kolumny": ["206", "", "10 окт.", "2 нояб"],
+   "tekst": ["… восьмаго … | Ноября втораго … | … | … | … Болеславъ … Іо[?] | Садовскимъ, Наст … | …", "… Городокской вол. Николая | Марцелины ур Марчакъ Лич- | [...]ровскихъ … сынъ | …шійся … | … Октября десятаго | … см Городкѣ. | …", "… | … Иванъ До | минскій[?] съ Павли | ной, Войтѣха | Цехольскаго[?] супру | гой."],
+   "data": "1908-10-10",
+   "data_aktu": "1908-11-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Licznarowski", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Licznarowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marcelina", "Licznarowska", "Marczak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Domiński", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Cecholska", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Личнаровскихъ), w kolumnie rodziców środek ukryty w zszyciu. Niepewne nazwiska chrzestnych (Доминскій, Цехольскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "404",
+   "str": [164, 165],
+   "margines": "Пацановъ",
+   "kolumny": ["", "198", "1 ноября", "2 ноября"],
+   "tekst": ["… восьмаго … | Ноября втораго … | … | … | … Аделя … Іо[?] | Садовскимъ, Наст. … | …", "… Городокской вол. Якова | Маріанны ур. Сокальской Па | [...]ановъ … дочь | …шаяся … | … Ноября перваго | … см Городкѣ. | …", "… | … Петръ | Сокальскій съ На | таліей, Антона | Гольскскаго[?] супру | гой."],
+   "data": "1908-11-01",
+   "data_aktu": "1908-11-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Pacan", "", "", "", ""],
+    ["ojciec", "Jakub", "Pacan", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Pacan", "Sokalska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Sokalski", "", "", "włościanin", ""],
+    ["chrzestna", "Natalia", "Golska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne (Гольскскаго? – Golska lub podobne). W kolumnie rodziców litera nazwiska ukryta w zszyciu, uzupełniona z marginesu."
+  },
+  {
+   "typ": "U",
+   "nr": "405",
+   "str": [164, 165],
+   "margines": "Пташниковъ[?]",
+   "kolumny": ["", "199", "2 ноября", "3 ноября"],
+   "tekst": ["… восьмаго … | Ноября третьяго … | … | … | … Леонтина … Іо[?] | Садовскимъ, Наст. … | …", "… Городокской вол. Фран | [...]ска и Марцелины ур Смеревской[?] | [...]шниковъ[?] … дочь | …шаяся … | … Ноября втораго | … см Городкѣ | …", "… | … Николай | Гнатъ[?] съ Магдали | ной, Ивана Снигур | скаго супругой."],
+   "data": "1908-11-02",
+   "data_aktu": "1908-11-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Leontyna", "Ptasznik", "", "", "", ""],
+    ["ojciec", "Franciszek", "Ptasznik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marcelina", "Ptasznik", "Smerewska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Gnat", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Śnigurska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie Пташниковъ (?), możliwe też Пташинковъ; w kolumnie rodziców początek ukryty w zszyciu. Niepewne nazwisko panieńskie matki (Смеревской) i nazwisko chrzestnego (Гнатъ)."
+  }
+ ],
+ "inne": ""
+}

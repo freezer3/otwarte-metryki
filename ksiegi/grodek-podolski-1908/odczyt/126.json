@@ -1,0 +1,105 @@
+{
+ "strony": [126, 127],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "306",
+   "str": [126, 127],
+   "margines": "Козоевъ[?]",
+   "kolumny": ["", "152", "15", "17"],
+   "tekst": ["… восьмого … | Августа семнадцатаго … Бронислава … [...] | Садовскимъ, Наст. …", "… Городокской вол. Якова и | [...]ріанны ур. Гортынской[?] | [...]евъ … дочь | … шаяся … | Августа пятнадцатаго | … м. Городкѣ …", "… Станиславъ | Витковскій съ Ека | териной, Франциска | Жиловскаго[?] супру | гой. —"],
+   "data": "1908-08-15",
+   "data_aktu": "1908-08-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisława", "Kozoj", "", "", "", ""],
+    ["ojciec", "Jakub", "Kozoj", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Kozoj", "Gortyńska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Witkowski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Żyłowska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka na marginesie niepewne (Козоевъ, może Козревъ lub Козуевъ); w kolumnie rodziców początek nazwiska ukryty w grzbiecie, widać tylko końcówkę. Forma Kozoj jest domysłem z dopełniacza. Niepewne także nazwisko panieńskie matki (Гортынской) i nazwisko chrzestnej (Жиловскаго, może Псиловскаго). Początek imienia matki w grzbiecie."
+  },
+  {
+   "typ": "U",
+   "nr": "307",
+   "str": [126, 127],
+   "margines": "Шкавроновъ",
+   "kolumny": ["155", "", "11", "17"],
+   "tekst": ["… восьмого … | Августа семнадцатаго … Брониславъ … [...] | Садовскимъ, Наст. …", "… Городокской вол. Ѳомы[?] | [...]ины ур. Гулько Шкавро | [...]въ … сынъ | … шійся … | Августа одинадцатаго | … м. Городкѣ …", "… Валеріанъ | Шкавронъ съ Юліей[?] | Гулько дѣвицей."],
+   "data": "1908-08-11",
+   "data_aktu": "1908-08-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Szkawron", "", "", "", ""],
+    ["ojciec", "Tomasz", "Szkawron", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "", "Szkawron", "Gulko", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Walerian", "Szkawron", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Gulko", "", "", "panna", ""]
+   ],
+   "uwagi": "Imię matki częściowo ukryte w grzbiecie, widać tylko końcówkę „-ины”. Imię ojca (Ѳомы) i imię chrzestnej (Юліей) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "308",
+   "str": [126, 127],
+   "margines": "Яроцкихъ[?]",
+   "kolumny": ["156", "", "12", "17"],
+   "tekst": ["… восьмого … | Августа семнадцатаго … Николай … [...] | Садовскимъ, Наст. …", "… Купинской вол. Ивана и | [...]анцишки ур. Галковой[?] Яроц | [...]ихъ[?] … сынъ | … шійся … | Августа двѣнадцатаго | … м. Купинѣ. …", "… Андрей | Радзюкъ[?] съ Ели | заветой, Михаила | Галки супругой."],
+   "data": "1908-08-12",
+   "data_aktu": "1908-08-17",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Jarocki", "", "", "", ""],
+    ["ojciec", "Jan", "Jarocki", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Franciszka", "Jarocka", "Gałka", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Andrzej", "Radziuk", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Gałka", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko dziecka (Яроцкихъ) niepewne, jego druga część w kolumnie rodziców wchodzi w grzbiet. Początek imienia matki ukryty w grzbiecie. Niepewne nazwisko panieńskie matki (Галковой) i nazwisko chrzestnego (Радзюкъ, może Радзюнъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "309",
+   "str": [126, 127],
+   "margines": "Лозинской незаконноприжитое[?]",
+   "kolumny": ["157", "", "12", "17"],
+   "tekst": ["… восьмого … | Августа семнадцатаго … Николай … [...] | Садовскимъ, Наст. …", "… Ярмолинецкой вол. Юзе | [...] Францисковой Лозинской | незаконноприжитый[?] | (…) сынъ | … шійся … | Августа двѣнадцатаго | … Олексинцѣ-Подлѣсномъ[?] …", "… Антонъ | Глуховскій[?] съ Ан | тониной Ивана | Берниковскаго[?] | супругой. —"],
+   "data": "1908-08-12",
+   "data_aktu": "1908-08-17",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Łoziński", "", "", "", ""],
+    ["matka", "Józefa", "Łozińska", "", "", "włościanka, córka Franciszka", "gmina Jarmolińce"],
+    ["chrzestny", "Antoni", "Głuchowski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Bernikowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Dziecko nieślubne, ojca nie podano; drukowane słowa „законныхъ супруговъ” ujęte ręcznie w nawias, nad nimi dopisek o nieślubnym pochodzeniu. Końcówka imienia matki ukryta w grzbiecie. Nazwiska chrzestnych (Глуховскій, Берниковскаго) i nazwa miejscowości niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "310",
+   "str": [126, 127],
+   "margines": "Рудыхъ[?]",
+   "kolumny": ["", "153", "16", "17"],
+   "tekst": ["… восьмого … | Августа семнадцатаго … Михалина … [...] | Садовскимъ, Наст. …", "… Купинской вол. Антона | [...]аріанны[?] ур. Хаецкой[?] | [...]ыхъ … дочь | … шаяся … | Августа шестнадцатаго | … Завадинцахъ …", "… Варфоломей | Лосаковскій[?] съ | Франциской, Фран | циска Рудаго супру | гой. —"],
+   "data": "1908-08-16",
+   "data_aktu": "1908-08-17",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Michalina", "Rudy", "", "", "", ""],
+    ["ojciec", "Antoni", "Rudy", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Marianna", "Rudy", "Chajecka", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Bartłomiej", "Łosakowski", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Rudy", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka na marginesie niepewne (Рудыхъ), w kolumnie rodziców widać tylko końcówkę, reszta w grzbiecie; nazwisko Рудаго występuje też przy chrzestnej. Niepewne imię matki (początek w grzbiecie), jej nazwisko panieńskie (Хаецкой, może Халуцкой) i nazwisko chrzestnego (Лосаковскій)."
+  }
+ ],
+ "inne": ""
+}

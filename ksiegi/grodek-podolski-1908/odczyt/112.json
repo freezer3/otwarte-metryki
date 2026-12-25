@@ -1,0 +1,106 @@
+{
+ "strony": [112, 113],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "271",
+   "str": [112, 113],
+   "margines": "Цебеневъ[?]",
+   "kolumny": ["137", "-", "26 Іюля", "27 Іюля"],
+   "tekst": ["… восьмого …|Іюля двадцать седьмого …|…|…|… Болеславъ …|Садовскимъ, наст. …|…", "… Городокской вол. Алексѣя[?]|и Маріанны ур. Бабусь[?] Цебе|[...]евъ[?] … сынъ|…шійся …|… Іюля двадцать шестаго|… м Городкѣ.|…", "…|… Павелъ|Бубусь[?] съ Екатери|ной Войтѣха|Овсяка[?] супругой."],
+   "data": "1908-07-26",
+   "data_aktu": "1908-07-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Cebeń", "", "", "", ""],
+    ["ojciec", "Aleksy", "Cebeń", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Cebeń", "Babuś", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Paweł", "Bubuś", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Owsiak", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie „Цебеневъ”, w kolumnie rodziców „Цебе|[...]евъ”, środek ukryty w zszyciu. Niepewne imię ojca (Алексѣя?), nazwisko panieńskie matki (Бабусь / Бадусь?) i chrzestnego (Бубусь / Бабусь?), być może to samo nazwisko; niepewne też Овсяка."
+  },
+  {
+   "typ": "U",
+   "nr": "272",
+   "str": [112, 113],
+   "margines": "Слободзяновъ",
+   "kolumny": ["138", "-", "24 Іюля", "27 Іюля"],
+   "tekst": ["… восьмого …|Іюля двадцать седьмого …|…|…|… Эдуардъ …|Садовскимъ наст …|…", "… Городокской вол. Алек-[?]|[...]ра и Елизаветы ур. Малецкой[?]|[...]одзяновъ … сынъ|…шійся …|… Іюля двадцать четвертаго|… м Городкѣ|…", "…|… Касперъ|Цисельскій[?] съ|Марцелиной Тита[?]|Пѣтуха[?] супругой"],
+   "data": "1908-07-24",
+   "data_aktu": "1908-07-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Edward", "Słobodzian", "", "", "", ""],
+    ["ojciec", "Aleksander", "Słobodzian", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Elżbieta", "Słobodzian", "Malecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Kasper", "Cisielski", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Pietuch", "", "", "żona Tytusa", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców częściowo ukryte w zszyciu. Imię ojca niepewne (Алек-|[...]ра, zapewne Александра). Niepewne nazwisko panieńskie matki (Малецкой?), nazwisko chrzestnego (Цисельскій?) oraz imię i nazwisko męża chrzestnej (Тита Пѣтуха?)."
+  },
+  {
+   "typ": "U",
+   "nr": "273",
+   "str": [112, 113],
+   "margines": "Порцовъ[?]",
+   "kolumny": ["\"", "135", "21 Іюля", "27 Іюля"],
+   "tekst": ["… восьмого …|Іюля двадцать седьмого …|…|…|… Маріанна …|Садовскимъ, наст …|…", "… Кузьминской вол. Войтѣха|[...]атерины ур. Вельнянко[?]|[...]цовъ … дочь|…шаяся …|… Іюля двадцать перваго|… Бедриковцахъ.|…", "…|… Юліянъ|Вельнянко[?] съ Мар|целиной Миркова[?]|дѣвицей."],
+   "data": "1908-07-21",
+   "data_aktu": "1908-07-27",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Marianna", "Porc", "", "", "", ""],
+    ["ojciec", "Wojciech", "Porc", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Katarzyna", "Porc", "Wielnianko", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Julian", "Wielnianko", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Mirkowa", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie „Порцовъ” (może Парцовъ), w kolumnie rodziców widać tylko końcówkę „[...]цовъ”, początek ukryty w zszyciu. Niepewne nazwisko panieńskie matki i chrzestnego (Вельнянко?) oraz nazwisko chrzestnej (Миркова?)."
+  },
+  {
+   "typ": "U",
+   "nr": "274",
+   "str": [112, 113],
+   "margines": "Ястржембскій",
+   "kolumny": ["139", "-", "22 Іюля", "27 Іюля"],
+   "tekst": ["… восьмого …|Іюля двадцать седьмого …|…|…|… Іосифъ …|Садовскимъ, наст. …|…", "… Фельштинской вол. Ми|[...]ла[?] и Михалины ур. Гайковской[?]|[...]жембскихъ … сынъ|…шійся …|… Іюля двадцать втораго|… Новомъ Порѣчьи|…", "…|… Людовикъ|Могельскій[?] съ|Юзефой, Доминика|Ястржембскаго|супругой."],
+   "data": "1908-07-22",
+   "data_aktu": "1908-07-27",
+   "miejsce": "Nowe Porzecze",
+   "osoby": [
+    ["dziecko", "Józef", "Jastrzębski", "", "", "", ""],
+    ["ojciec", "Michał", "Jastrzębski", "", "", "włościanin", "gmina Felsztyn"],
+    ["matka", "Michalina", "Jastrzębska", "Gajkowska", "", "włościanka", "gmina Felsztyn"],
+    ["chrzestny", "Ludwik", "Mogielski", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Jastrzębska", "", "", "żona Dominika", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców częściowo ukryte w zszyciu; imię ojca niepewne (Ми|[...]ла, zapewne Михаила). Niepewne nazwisko panieńskie matki (Гайковской / Чайковской?) i nazwisko chrzestnego (Могельскій?)."
+  },
+  {
+   "typ": "U",
+   "nr": "275",
+   "str": [112, 113],
+   "margines": "Рольскій[?]",
+   "kolumny": ["140", "-", "20 Іюля", "27 Іюля"],
+   "tekst": ["… восьмого …|Іюля двадцать седьмого …|…|…|… Іосифъ …|Садовскимъ, наст …|…", "… Купинской вол. Григорія|[...] Маріанны[?] ур. Лысаковской[?]|[...]льскихъ[?] … сынъ|…шійся …|… Іюля двадцатаго|… Яромиркѣ|…", "…|… Іосифъ Са|тарскій[?] съ Анелей|Михаила Шира|варскаго[?] супругой."],
+   "data": "1908-07-20",
+   "data_aktu": "1908-07-27",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Józef", "Rolski", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Rolski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Marianna", "Rolska", "Łysakowska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Józef", "Satarski", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Szyrawarska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko dziecka bardzo niepewne: margines trudno czytelny (Рольскій? Рогульскій? Рольховскій?), w kolumnie rodziców widać tylko końcówkę, początek ukryty w zszyciu. Niepewne także: imię matki (Маріанны?), jej nazwisko panieńskie (Лысаковской?), nazwiska chrzestnych (Сатарскій?, Ширaварскаго?)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [68, 69],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "161",
+   "str": [68, 69],
+   "margines": "Аташановъ[?]",
+   "kolumny": ["\"", "80", "17 Апрѣля", "20 Апрѣля"],
+   "tekst": ["… восьмого …|Апрѣля двадцатаго …|…|…|… Маріанна … Іосиф[?]|Садовскимъ Настоят. …|…", "… Кузьминской вол.|Станислава и Розаліи ур. Мацюръ[?]|Аташановыхъ[?] … дочь|… аяся …|… Апрѣля семнадцатаго|… д. Новосилкѣ.|…", "…|… Антонъ|Мацюра съ Анной|Ивана Радюка[?]|супругой."],
+   "data": "1908-04-17",
+   "data_aktu": "1908-04-20",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Marianna", "Ataszan", "", "", "", ""],
+    ["ojciec", "Stanisław", "Ataszan", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Ataszan", "Maciura", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Maciura", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Radiuk", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie Аташановъ lub Аташоновъ, w kolumnie rodziców początek ukryty w zszyciu. Nazwisko chrzestnej niepewne (Радюка lub Раднюка). Nazwisko panieńskie matki zapisane na końcu wiersza, odczyt niepewny (Мацюръ lub Мазюръ). Późniejszy dopisek fioletowym atramentem: \"Выдана|спр. о рож[?] N 817[?]|17 V[?]-68\"."
+  },
+  {
+   "typ": "U",
+   "nr": "162",
+   "str": [68, 69],
+   "margines": "Сагадиновъ[?]",
+   "kolumny": ["\"", "81", "21 Апрѣля", "24 Апрѣля"],
+   "tekst": ["… восьмого …|Апрѣля двадцать четвертаго …|…|…|… Франциска … Іосиф[?]|Садовскимъ Настоят. …|…", "… Городокской вол.|Антона и Анны ур. Огродникъ|Сагадиновъ[?] … дочь|… аяся …|… Апрѣля двадцать перваго|… м. Городкѣ|…", "…|… Ѳеодоръ|Огродникъ съ Пав|линой Викентія|Чырскаго[?] супругой"],
+   "data": "1908-04-21",
+   "data_aktu": "1908-04-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszka", "Sagadin", "", "", "", ""],
+    ["ojciec", "Antoni", "Sagadin", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Sagadin", "Ogrodnik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Teodor", "Ogrodnik", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Czyrska", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Сагадиновъ lub Сагодиновъ, w kolumnie rodziców początek ukryty w zszyciu. Nazwisko chrzestnej niepewne (Чырскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "163",
+   "str": [68, 69],
+   "margines": "Горчицовъ[?]",
+   "kolumny": ["\"", "82", "22 Апрѣля", "24 Апрѣля"],
+   "tekst": ["… восьмого …|Апрѣля двадцать четвертаго …|…|…|… Юлія … Іосиф[?]|Садовскимъ Наст. …|…", "… Городокской вол.|Петра и Анны ур. Юзишинъ[?]|Горчицовъ[?] … дочь|… аяся …|… Апрѣля двадцать второго|… м. Городкѣ|…", "…|… Станиславъ|Козачинскій[?] съ|Юліей Лаврентія|Заторскаго[?] супру|гой."],
+   "data": "1908-04-22",
+   "data_aktu": "1908-04-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Gorczyca", "", "", "", ""],
+    ["ojciec", "Piotr", "Gorczyca", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Gorczyca", "Juziszyn", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Kozaczyński", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Zatorska", "", "", "żona Wawrzyńca", ""]
+   ],
+   "uwagi": "Niepewne odczyty nazwisk: dziecka (Горчицовъ), panieńskiego matki (Юзишинъ lub Юндишинъ), chrzestnego (Козачинскій) i chrzestnej (Заторскаго lub Заурскаго). Początek nazwiska w kolumnie rodziców ukryty w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "164",
+   "str": [68, 69],
+   "margines": "Тржецинскихъ[?]",
+   "kolumny": ["\"", "83", "22 Апрѣля", "27 Апрѣля"],
+   "tekst": ["… восьмого …|Апрѣля двадцать седьмого …|…|…|… Адольфина … Іосиф[?]|Садовскимъ Настоят. …|…", "… Фельштинской вол.|Виктора и Анны ур. Науковской[?]|[...]ецинскихъ[?] … дочь|… аяся …|… Апрѣля двадцать второго|… с. Старомъ Поричьи[?]|…", "…|… Людовикъ|Трж[...]инскій[?] съ|Юліей Науковской[?]|дѣвицей."],
+   "data": "1908-04-22",
+   "data_aktu": "1908-04-27",
+   "miejsce": "Stare Porzecze",
+   "osoby": [
+    ["dziecko", "Adolfina", "Trzecińska", "", "", "", ""],
+    ["ojciec", "Wiktor", "Trzeciński", "", "", "włościanin", "gmina Felsztyn"],
+    ["matka", "Anna", "Trzecińska", "Naukowska", "", "włościanka", "gmina Felsztyn"],
+    ["chrzestny", "Ludwik", "Trzeciński", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Naukowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Тржецинскихъ na marginesie, w kolumnie rodziców początek ukryty w zszyciu. Nazwisko chrzestnego nieczytelne w środku, forma Trzeciński tylko przypuszczalna. Nazwisko panieńskie matki i nazwisko chrzestnej niepewne (Науковской lub Пауковской). Nazwa miejscowości niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "165",
+   "str": [68, 69],
+   "margines": "Перцовъ[?]",
+   "kolumny": ["\"", "84", "25 Апрѣля", "27 Апрѣля"],
+   "tekst": ["… восьмого …|Апрѣля двадцать седьмого …|…|…|… Ѳеофила … Іосиф[?]|Садовскимъ Настоят. …|…", "… Кузьминской вол.|Григорія и Франциски ур. Перецъ[?]|Перцовъ[?] … дочь|… аяся …|… Апрѣля двадцать пятаго|… с. Бебриховцахъ[?]|…", "…|… Иванъ Бе|реза съ Марцели|ной Николая[?]|Перца[?] супругой."],
+   "data": "1908-04-25",
+   "data_aktu": "1908-04-27",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Teofila", "Perec", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Perec", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Perec", "Perec", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Bereza", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Perec", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Перцовъ lub Герцовъ. Nazwisko panieńskie matki niepewne (Перецъ), wygląda na takie samo jak nazwisko męża. Imię męża chrzestnej niepewne. Nazwa miejscowości niepewna, forma Bedrykowce przypuszczalna."
+  }
+ ],
+ "inne": ""
+}

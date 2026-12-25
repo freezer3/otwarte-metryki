@@ -1,0 +1,106 @@
+{
+ "strony": [154, 155],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "376",
+   "str": [154, 155],
+   "margines": "Гукальскихъ[?]",
+   "kolumny": ["", "183", "5 Октября", "12 Октября"],
+   "tekst": ["… восьмого … | Октября двѣнадцатого … | … | … | … Франциска … | Садовскимъ, Наст. … | …", "… Городокской вол. Ан|[...]она и Магдалины, ур. Марчевской[?] | [...]альскихъ … дочь | …аяся … | … Октября пятаго | … м. Городкѣ. | …", "… | … Каспаръ[?] | Смертельный[?] | съ Маріанной | Григорія Пацана[?] | супругой", ""],
+   "data": "1908-10-05",
+   "data_aktu": "1908-10-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszka", "Gukalski[?]", "", "", "", ""],
+    ["ojciec", "Antoni[?]", "Gukalski[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Magdalena", "Gukalska[?]", "Marczewska[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Kasper[?]", "Śmiertelny[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Pacan[?]", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie odczyt wątpliwy, w kolumnie rodziców początek nazwiska ukryty w zszyciu (widoczne „...альскихъ”). Imię ojca częściowo w zszyciu. Nazwisko panieńskie matki i nazwiska chrzestnych niepewne; nazwisko męża chrzestnej wyblakłe."
+  },
+  {
+   "typ": "U",
+   "nr": "377",
+   "str": [154, 155],
+   "margines": "Радзюковъ",
+   "kolumny": ["", "184", "6 Октября", "12 Октября"],
+   "tekst": ["… восьмого … | Октября двѣнадцатого … | … | … | … Маріанна … | Садовскимъ, Наст. … | …", "… Кузьминской вол. Васи|лія[?] и Розаліи ур. Радзюкъ Рад|зюковъ … дочь | …аяся … | … Октября шестаго | … Новоселкѣ[?]. | …", "… | … Иванъ Рад|зюкъ съ Розаліей | Льва[?] Радзюка | супругой.", ""],
+   "data": "1908-10-06",
+   "data_aktu": "1908-10-12",
+   "miejsce": "Nowosiółka[?]",
+   "osoby": [
+    ["dziecko", "Marianna", "Radziuk", "", "", "", ""],
+    ["ojciec", "Bazyli[?]", "Radziuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Radziuk", "Radziuk", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Radziuk", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Radziuk", "", "", "żona Lwa[?]", ""]
+   ],
+   "uwagi": "Matka z domu także Radziuk. Koniec imienia ojca częściowo ukryty w zszyciu. Imię męża chrzestnej i nazwa wsi niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "378",
+   "str": [154, 155],
+   "margines": "Жиловскихъ[?]",
+   "kolumny": ["", "185", "13 Октября", "13 Октября"],
+   "tekst": ["… восьмого … | Октября тринадцатаго … | … | … | … Юлія … | Садовскимъ, Наст. … | …", "… Городокской вол. Андрея | [...] Маріанны ур. Солодковской | [...]ловскихъ … дочь | …аяся … | … Октября тринадцатаго | … м. Городкѣ | …", "… | … Брониславъ | Солодковскій съ | Анной, Ивана До|минскаго[?] супругой.", ""],
+   "data": "1908-10-13",
+   "data_aktu": "1908-10-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Żyłowska[?]", "", "", "", ""],
+    ["ojciec", "Andrzej", "Żyłowski[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Żyłowska[?]", "Sołodkowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Bronisław", "Sołodkowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Domińska[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie „Жиловскихъ[?]”, w kolumnie rodziców początek ukryty w zszyciu. Nazwisko chrzestnej niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "379",
+   "str": [154, 155],
+   "margines": "Войцѣховскихъ[?]",
+   "kolumny": ["", "186", "13 Октября", "16 Октября"],
+   "tekst": ["… восьмого … | Октября шестнадцатаго … | … | … | … Бронислава … | Садовскимъ, Наст. … | …", "… Кузьминской вол. Ми|хаила[?] и Павлины ур. Гуменюкъ Вой|[...]ховскихъ[?] … дочь | …аяся … | … Октября тринадцатаго | … м. Кузьминѣ | …", "… | … Григорій | Гуменюкъ съ | Домкой[?], Виктора | Гуменюка супру|гой.", ""],
+   "data": "1908-10-13",
+   "data_aktu": "1908-10-16",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Bronisława", "Wojciechowska[?]", "", "", "", ""],
+    ["ojciec", "Michał[?]", "Wojciechowski[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Paulina", "Wojciechowska[?]", "Humeniuk", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Grzegorz", "Humeniuk", "", "", "włościanin", ""],
+    ["chrzestna", "Domka[?]", "Humeniuk", "", "", "żona Wiktora", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne w środkowej części; w kolumnie rodziców częściowo ukryte w zszyciu. Imię ojca częściowo w zszyciu, imię chrzestnej niepewne. Dzień urodzenia w rubryce poprawiany lub niewyraźny, w tekście słownie „тринадцатаго”."
+  },
+  {
+   "typ": "U",
+   "nr": "380",
+   "str": [154, 155],
+   "margines": "Гребенюковъ[?]",
+   "kolumny": ["", "187", "11 Октября", "17 Октября"],
+   "tekst": ["… восьмого … | Октября семнадцатаго … | … | … | … Маріанна … | Садовскимъ, Наст. … | …", "… Городокской вол. Іосифа | [...] Домицеліи[?] ур. Барыта[?] Гре|[...]нюковъ … дочь | …аяся … | … Октября одинадцатаго | … м. Городкѣ. | …", "… | … Антонъ | Коляда[?] съ Ели|заветой, Іосифа | Казимирчука | супругой.", ""],
+   "data": "1908-10-11",
+   "data_aktu": "1908-10-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Hrebeniuk[?]", "", "", "", ""],
+    ["ojciec", "Józef", "Hrebeniuk[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Domicela[?]", "Hrebeniuk[?]", "Baryta[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Kolada[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Kazimirczuk", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: margines czytany „Гребенюковъ[?]”, w kolumnie rodziców „Гре|[...]нюковъ”, środek ukryty w zszyciu. Imię i nazwisko panieńskie matki oraz nazwisko chrzestnego niepewne. Karta przy zszyciu uszkodzona."
+  }
+ ],
+ "inne": ""
+}

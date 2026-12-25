@@ -1,0 +1,184 @@
+{
+ "strony": [269, 270],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "202",
+   "str": [269],
+   "margines": "Малиновская",
+   "kolumny": ["12", "7 дней"],
+   "tekst": ["… восьмого …|Декабря … двѣнад|цатаго …|… с. Пойзицизахъ[?]|скончалось дитя по име|ни Варвара|… неопред. болѣзни", "Мѣщанъ г. Хотина|Бессарабской губ.|Ивана и Калин|ши[?] ур. Хржа|новской Мали|новскихъ, закон|ныхъ супруговъ,|дочь, имѣвшая|отъ роду семь|дней.", "… ея …|Іосифъ Садовскій|… Наст.|текущаго года|Декабря четыр|надцатаго …|…"],
+   "data": "1908-12-12",
+   "data_aktu": "1908-12-14",
+   "miejsce": "",
+   "osoby": [
+    ["zmarły", "Barbara", "Malinowska", "", "7 dni", "córka Jana", ""],
+    ["ojciec", "Jan", "Malinowski", "", "", "mieszczanin", "Chocim"],
+    ["matka", "Kalina", "Malinowska", "Chrzanowska", "", "mieszczanka", "Chocim"]
+   ],
+   "uwagi": "Nazwa wsi zgonu niepewna (Пойзицизахъ?), dlatego miejsce pozostawiono puste. Imię matki niepewne (Калинши?)."
+  },
+  {
+   "typ": "Z",
+   "nr": "203",
+   "str": [269],
+   "margines": "Годыновъ[?]",
+   "kolumny": ["14", "5"],
+   "tekst": ["… восьмого …|Декабря … четыр|надцатаго …|… м. Городкѣ|скончалось дитя по име|ни Цецилія|… конвульсіи.", "Крестьянъ Городок|ской волости Ива|на и Петронилли|ур. Пиржханъ[?]|Годыновъ[?], за|конныхъ супруговъ|дочь, имѣвшая|отъ роду пять|лѣтъ.", "… ея …|Іосифъ Садовскій|… Наст.|текущаго года|Декабря шест|надцатаго …|…"],
+   "data": "1908-12-14",
+   "data_aktu": "1908-12-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Cecylia", "Godyn", "", "5 lat", "córka Jana", ""],
+    ["ojciec", "Jan", "Godyn", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Petronela", "Godyn", "Pirżchan", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Nazwisko Godyn (Годыновъ) niepewne, możliwe też Godys lub podobne. Nazwisko panieńskie matki niepewne (Пиржханъ?)."
+  },
+  {
+   "typ": "Z",
+   "nr": "204",
+   "str": [269],
+   "margines": "Тютюнниковъ",
+   "kolumny": ["18", "40"],
+   "tekst": ["… восьмого …|Декабря … восем|надцатаго …|… м. Городкѣ|скончался Казиміръ|Тютюнниковъ|… воспаленія печени|бывъ пріобщенъ Св. Таинъ", "Крестьянинъ Горо|докской волости|имѣвшій отъ|роду сорокъ лѣтъ|Оставилъ жену|Петронилу ур.|Буковскую, сына|Болеслава и доче|рей: Юлію и|Мартину.", "… его …|Іосифъ Садовскій|… Наст.|текущаго года|Декабря двад|цатаго …|…"],
+   "data": "1908-12-18",
+   "data_aktu": "1908-12-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Kazimierz", "Tiutiunnik", "", "40 lat", "włościanin", "gmina Gródek"],
+    ["żona", "Petronela", "Tiutiunnik", "Bukowska", "", "", ""],
+    ["syn", "Bolesław", "Tiutiunnik", "", "", "", ""],
+    ["córka", "Julia", "Tiutiunnik", "", "", "", ""],
+    ["córka", "Martyna", "Tiutiunnik", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie żony niepewne (Буковскую?)."
+  },
+  {
+   "typ": "Z",
+   "nr": "205",
+   "str": [269],
+   "margines": "Гуськовъ[?]",
+   "kolumny": ["19", "3"],
+   "tekst": ["… восьмого …|Декабря … девят|надцатаго …|… м. Городкѣ|скончалось дитя по име|ни Брониславъ|… конвульсіи", "Крестьянъ Городок|ской волости Ста|нислава и Агнессы|ур. Заборожной[?]|Гуськовъ[?], закон|ныхъ супруговъ|сынъ, имѣвшій|отъ роду три|года.", "… его …|Іосифъ Садовскій|… Наст.|текущаго года|Декабря двад-|цать перваго …|…"],
+   "data": "1908-12-19",
+   "data_aktu": "1908-12-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Bronisław", "Guśków", "", "3 lata", "syn Stanisława", ""],
+    ["ojciec", "Stanisław", "Guśków", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Guśków", "Zaborożna", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Nazwisko niepewne: Гуськовъ, możliwe też Гулькoвъ lub Гучковъ; forma podstawowa może brzmieć Guśko. Nazwisko panieńskie matki niepewne (Заборожной lub Задорожной)."
+  },
+  {
+   "typ": "Z",
+   "nr": "206",
+   "str": [269],
+   "margines": "Снитарчуковъ[?]",
+   "kolumny": ["19", "4"],
+   "tekst": ["… восьмого …|Декабря … девят|надцатаго …|… д. Людвиковкѣ[?]|скончалось дитя по име|ни Михаилъ|… конвульсіи.", "Крестьянъ Городок|ской волости|Ивана и Елены|ур. Милецкой[?]|Снтарчуковъ[?],|законныхъ супру|говъ сынъ, имѣв|шій отъ роду|четыре года", "… его …|Іосифъ Садовскій|… Наст.|текущаго года|Декабря двад-|цать перваго …|…"],
+   "data": "1908-12-19",
+   "data_aktu": "1908-12-21",
+   "miejsce": "Ludwikówka",
+   "osoby": [
+    ["zmarły", "Michał", "Snitarczuk", "", "4 lata", "syn Jana", ""],
+    ["ojciec", "Jan", "Snitarczuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Helena", "Snitarczuk", "Milecka", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie Снитарчуковъ(?), w tekście jakby Снтарчуковъ. Niepewne także nazwisko panieńskie matki (Милецкой?) i nazwa wsi (Людвиковкѣ?)."
+  },
+  {
+   "typ": "Z",
+   "nr": "207",
+   "str": [270],
+   "margines": "Дембицкая[?]",
+   "kolumny": ["20", "75"],
+   "tekst": ["… восьмого …|Декабря … двад|цатаго …|… с. Ярошеркѣ[?]|скончалась Маріанна ур|Кастровая[?], Дембицкая|… старости, бывъ пріоб|щена Св. Таинъ", "Крестьянка Купин|ской волости,|имѣвшая отъ|роду семьде|сятъ пять|лѣтъ. Вдова|по Карлу. Оста|вила дочь Пав|лину.", "… ея …|Іосифъ Садовскій|… Наст.|текущаго года|Декабря двадцать|втораго …|… ~~Городокскомъ~~ Купинскомъ[?] … ~~приходскомъ~~ …"],
+   "data": "1908-12-20",
+   "data_aktu": "1908-12-22",
+   "miejsce": "Jaroszerka",
+   "osoby": [
+    ["zmarły", "Marianna", "Dembicka", "Kastrowa", "75 lat", "wdowa, włościanka", "gmina Kupin"],
+    ["mąż", "Karol", "Dembicki", "", "", "", ""],
+    ["córka", "Paulina", "Dembicka", "", "", "", ""]
+   ],
+   "uwagi": "Numer i nazwisko na marginesie częściowo zakryte i wyblakłe. Nazwisko panieńskie niepewne (Кастровая?), nazwa wsi niepewna (Ярошеркѣ?). W druku skreślono «Городокскомъ» i «приходскомъ», nad wierszem dopisano «Купинскомъ»(?): pochowana na cmentarzu w Kupinie. Nazwisko córki przyjęto po ojcu, w akcie podano samo imię."
+  },
+  {
+   "typ": "Z",
+   "nr": "208",
+   "str": [270],
+   "margines": "Тентелевбоимъ[?]",
+   "kolumny": ["21", "1½ мѣс."],
+   "tekst": ["… восьмого …|Декабря … двадцать|перваго …|… м. Городкѣ|скончалось дитя по име|ни Августинъ|… конвульсіи.", "Мѣщанки м. Го|родка Чарны[?]|Тентельбоимъ[?],|незаконнопри|житый, сынъ,|имѣвшій отъ|роду полтора|мѣсяца", "… его …|Іосифъ Садовскій|… Наст.|текущаго года|Декабря двадцать|третьяго …|…"],
+   "data": "1908-12-21",
+   "data_aktu": "1908-12-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Augustyn", "Tentelboim", "", "1,5 miesiąca", "", ""],
+    ["matka", "Czarna", "Tentelboim", "", "", "mieszczanka", "Gródek"]
+   ],
+   "uwagi": "Dziecko nieślubne. Nazwisko niepewne: w tekście Тентельбоимъ(?), na marginesie słabo czytelne. Imię matki niepewne (Чарны?). Numer na marginesie częściowo zakryty."
+  },
+  {
+   "typ": "Z",
+   "nr": "209",
+   "str": [270],
+   "margines": "Франковичъ[?]",
+   "kolumny": ["22", "40"],
+   "tekst": ["… восьмого …|Декабря … двадцать|втораго …|… м. Городкѣ|скончалась Розалія ур.|Загурская, Франовичъ[?]|… родовъ, бывъ пріоб|щена Св. Таинъ", "Крестьянка Горо|докской волости|имѣвшая отъ|роду сорокъ лѣтъ|оставила мужа|Ивана, сына Людо|вика, дочерей:|Юлію, Цецилію|и Петрониллу.", "… ея …|Іосифъ Садовскій|… Наст.|текущаго года|Декабря двадцать|четвертаго …|…"],
+   "data": "1908-12-22",
+   "data_aktu": "1908-12-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Rozalia", "Franowicz", "Zagórska", "40 lat", "włościanka", "gmina Gródek"],
+    ["mąż", "Jan", "Franowicz", "", "", "", ""],
+    ["syn", "Ludwik", "Franowicz", "", "", "", ""],
+    ["córka", "Julia", "Franowicz", "", "", "", ""],
+    ["córka", "Cecylia", "Franowicz", "", "", "", ""],
+    ["córka", "Petronela", "Franowicz", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: w tekście Франовичъ(?), na marginesie raczej Франковичъ(?). Zmarła przy porodzie."
+  },
+  {
+   "typ": "Z",
+   "nr": "210",
+   "str": [270],
+   "margines": "Мазуръ",
+   "kolumny": ["22", "22"],
+   "tekst": ["… восьмого …|Декабря … двадцать|втораго …|… м. Городкѣ|скончался Іосифъ Ма|зуръ, отъ чахотки, бывъ|~~…~~ пріобщенъ Св. Таинъ", "Крестьянъ Горо|докской волости|Ивана и Магда|лины ур. Козачин|ской[?], Мазуровъ,|законныхъ супру|говъ сынъ, имѣв|шій двадцать|два года. Холостъ", "… его …|Іосифъ Садовскій|… Наст.|текущаго года|Декабря двадцать|четвертаго …|…"],
+   "data": "1908-12-22",
+   "data_aktu": "1908-12-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Józef", "Mazur", "", "22 lata", "kawaler, syn Jana", ""],
+    ["ojciec", "Jan", "Mazur", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Magdalena", "Mazur", "Kozaczyńska", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Козачинской?)."
+  },
+  {
+   "typ": "Z",
+   "nr": "211",
+   "str": [270],
+   "margines": "Свиржакова[?]",
+   "kolumny": ["22", "20"],
+   "tekst": ["… восьмого …|Декабря … двадцать|втораго …|… с. Кременномъ[?]|скончалась Петронилла|ур Шимчишина[?] Свир|жаковая[?].|… чахотки бывъ пріоб|щена Св. Таинъ", "Крестьянка|имѣвшая отъ роду|двадцать лѣтъ, оста|вила мужа Андрея", "… ея …|Іосифъ Садовскій|… Наст.|текущаго года|Декабря двадцать|четвертаго …|…"],
+   "data": "1908-12-22",
+   "data_aktu": "1908-12-24",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["zmarły", "Petronela", "Świrżak", "Szymczyszyn", "20 lat", "włościanka", ""],
+    ["mąż", "Andrzej", "Świrżak", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: w tekście Свиржаковая(?), na marginesie Свиржакова(?). Niepewne także nazwisko panieńskie (Шимчишина?), nazwa wsi (Кременномъ?) i imię męża (Андрея?)."
+  }
+ ],
+ "inne": ""
+}

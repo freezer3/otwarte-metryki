@@ -1,0 +1,106 @@
+{
+ "strony": [72, 73],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "171",
+   "str": [72, 73],
+   "margines": "Сельскихъ[?]",
+   "kolumny": ["83", "", "29 Апр", "4 мая"],
+   "tekst": ["… восьмого …|Мая четвертаго …|… Іосифъ … Іо[...]|Садовскимъ Наст. …", "… Кузьминской вол.|Людовика и Павлины ур. Ста|ниславской Сельскихъ|… сынъ|…шійся …|… Апрѣля двадцать девятаго|… м. Кузьминѣ|…", "…|… Николай[?]|Сельскій съ Маріан|ной Альбина|Войнаровскаго[?]|супругой."],
+   "data": "1908-04-29",
+   "data_aktu": "1908-05-04",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Józef", "Sielski", "", "", "", ""],
+    ["ojciec", "Ludwik", "Sielski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Paulina", "Sielska", "Stanisławska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Sielski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Wojnarowska", "", "", "żona Albina", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie niewyraźne, zapis może różnić się od kolumny rodziców (Сельскихъ). Imię chrzestnego i nazwisko chrzestnej (Войнаровскаго lub Вайнаровскаго) niepewne. Imię księdza ucięte przy grzbiecie."
+  },
+  {
+   "typ": "U",
+   "nr": "172",
+   "str": [72, 73],
+   "margines": "Бѣльскихъ[?]",
+   "kolumny": ["84", "", "29 Апр", "4 мая"],
+   "tekst": ["… восьмого …|Мая четвертаго …|… Госперъ[?] … Іо[...]|Садовскимъ Наст. …", "… Кузьминской волости|[...]стина[?] и Маріанны ур. Кульпа|[...]льскихъ … сынъ|…шійся …|… Апрѣля двадцать девятаго|… д Новоселкѣ.|…", "…|… Францишекъ[?]|Кульпа съ Варва|рой Ксаверія|Велнянки[?] супру|гой."],
+   "data": "1908-04-29",
+   "data_aktu": "1908-05-04",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Kasper", "Bielski", "", "", "", ""],
+    ["ojciec", "Justyn", "Bielski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Bielska", "Kulpa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Franciszek", "Kulpa", "", "", "włościanin", ""],
+    ["chrzestna", "Barbara", "Welnianka", "", "", "żona Ksawerego", ""]
+   ],
+   "uwagi": "Imię dziecka niepewne (Госперъ, zapewne Kasper). Imię ojca niepewne: początek ucięty przy grzbiecie, może Justyn lub Faustyn. Nazwisko Bielski niepewne: na marginesie niewyraźne, w kolumnie rodziców początek nieczytelny. Nazwisko chrzestnej niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "173",
+   "str": [72, 73],
+   "margines": "Тржецинскихъ[?]",
+   "kolumny": ["", "89", "3 мая", "4 мая"],
+   "tekst": ["… восьмого …|Мая четвертаго …|… Анна … Іо[...]|Садовскимъ Наст. …", "… Ярмолинецкой вол|Петра и Эмиліи[?] ур. Андрушковичъ[?]|[...]ецинскихъ[?] … дочь|…шаяся …|… Мая третьяго|… с. Подлѣсномъ[?] Олексинцѣ|…", "…|… Максимъ|Медомскій[?] съ Ан|тониной Петра|Водзяновскаго[?]|супругой."],
+   "data": "1908-05-03",
+   "data_aktu": "1908-05-04",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Anna", "Trzecińska", "", "", "", ""],
+    ["ojciec", "Piotr", "Trzeciński", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Emilia", "Trzecińska", "Andruszkowicz", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Maksym", "Medomski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Wodzianowska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie Тржецинскихъ lub Трпецинскихъ, w kolumnie rodziców początek ucięty. Imię matki, jej nazwisko panieńskie oraz nazwiska chrzestnych niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "174",
+   "str": [72, 73],
+   "margines": "Новосельскихъ",
+   "kolumny": ["", "90", "1 мая", "4 мая"],
+   "tekst": ["… восьмого …|Мая четвертаго …|… Адель … Іо[...]|Садовскимъ Наст. …", "… Городокской волости|Мартина и Франциски ур Пташ|никъ[?] Новосельскихъ|… дочь|…шаяся …|… Мая перваго|… м. Городкѣ.|…", "…|… Антонъ|Пташникъ съ|Екатериной|Войтѣха Овсяни[?]|супругой."],
+   "data": "1908-05-01",
+   "data_aktu": "1908-05-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Nowosielska", "", "", "", ""],
+    ["ojciec", "Marcin", "Nowosielski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Nowosielska", "Ptasznik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Ptasznik", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Owsiani", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne, końcówka niewyraźna (Овсяни...). Koniec nazwiska panieńskiego matki częściowo ukryty przy grzbiecie."
+  },
+  {
+   "typ": "U",
+   "nr": "175",
+   "str": [72, 73],
+   "margines": "Калиновских[...]",
+   "kolumny": ["85", "", "1 мая", "4 мая"],
+   "tekst": ["… восьмого …|Мая четвертаго …|… Августинъ … [...]|Садовскимъ Наст. …", "… Городокской вол. Госпера[?]|[...], ур Бурлинъ[?] Кали|новскихъ … сынъ|…шійся …|… Мая перваго|… м. Городкѣ.|…", "…|… Василій|Бурлинъ[?] съ Ма|ріанной Степана|[...] супру|гой."],
+   "data": "1908-05-01",
+   "data_aktu": "1908-05-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Augustyn", "Kalinowski", "", "", "", ""],
+    ["ojciec", "Kasper", "Kalinowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "", "Kalinowska", "Burlin", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Bazyli", "Burlin", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Imię ojca niepewne (Госпера, czyli Kasper, lub Іосифа, czyli Józef). Imię matki częściowo ukryte przy grzbiecie, nieodczytane. Nazwisko Burlin niepewne. Nazwisko chrzestnej nieodczytane, kończy się zapewne na -ина. Koniec nazwiska na marginesie ucięty."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [100, 101],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "241",
+   "str": [100, 101],
+   "margines": "Линковъ",
+   "kolumny": ["120", "-", "1 Іюля", "7 Іюля"],
+   "tekst": ["… восьмого … | Іюля седьмого … | … | … | … Николай … І.[?] | Садовскимъ Настоят. … | …", "… Городокской вол. Антона | [и] Маріанны ур. Гвоздикевичъ[?] | [Ли]нковъ … сынъ | …шійся … | … Іюля перваго | … д. Людвиполѣ. | …", "… | … Григорій Бур|чикъ[?] съ Павлиной | Антона Билецкаго[?] | супругой"],
+   "data": "1908-07-01",
+   "data_aktu": "1908-07-07",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Linek", "", "", "", ""],
+    ["ojciec", "Antoni", "Linek", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Linek", "Gwoździkiewicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Grzegorz", "Burczyk", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Bielecka", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka w formie dopełniacza („Линковъ”), mianownik Linek lub Linko niepewny. Niepewny odczyt nazwiska panieńskiego matki (Гвоздикевичъ?) oraz nazwisk chrzestnych (Бурчикъ? – może Бурликъ; Билецкаго?). Początki wierszy prawej strony ukryte w zszyciu, częściowo uzupełnione z lewego zdjęcia."
+  },
+  {
+   "typ": "U",
+   "nr": "242",
+   "str": [100, 101],
+   "margines": "Радзюковъ",
+   "kolumny": ["-", "122", "2 Іюля", "7 Іюля"],
+   "tekst": ["… восьмого … | Іюля седьмого. … | … | … | … Франциска … І.[?] | Садовскимъ Настоят. … | …", "… Кузьминской вол. Исаіи[?] | [и] Агнессы ур. Собковичъ[?] Рад|[зю]ковъ … дочь | …шаяся … | … Іюля второго | … с. Новосвѣтѣ[?]. | …", "… | … Василій Рад|зюкъ съ Маріанной | Іосифа Радзюка | супругой."],
+   "data": "1908-07-02",
+   "data_aktu": "1908-07-07",
+   "miejsce": "Nowosiółka [?]",
+   "osoby": [
+    ["dziecko", "Franciszka", "Radziuk", "", "", "", ""],
+    ["ojciec", "Izajasz [?]", "Radziuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Agnieszka", "Radziuk", "Sobkowicz", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Bazyli", "Radziuk", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Radziuk", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt imienia ojca (Исаіи? – koniec wyrazu niewyraźny), nazwiska panieńskiego matki (Собковичъ?) i nazwy wsi (Новосвѣтѣ? / Новоселкѣ?). Początki wierszy prawej strony ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "243",
+   "str": [100, 101],
+   "margines": "Бурликовъ[?]",
+   "kolumny": ["-", "123", "2 Іюля", "7 Іюля"],
+   "tekst": ["… восьмого … | Іюля седьмого … | … | … | … Антонина … І.[?] | Садовскимъ Настоят. … | …", "… Городокской вол. Ро|мана[?] [и] Гонораты[?] ур. Врубель | [Бур]ликовъ[?] … дочь | …шаяся … | … Іюля второго | … д. Людвиполѣ | …", "… | … Францискъ | Билекъ[?] съ Антониной[?] | Ѳомы[?] Бурлика[?] | супругой."],
+   "data": "1908-07-02",
+   "data_aktu": "1908-07-07",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Antonina", "Burlik", "", "", "", ""],
+    ["ojciec", "Roman [?]", "Burlik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Honorata", "Burlik", "Wróbel", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Bilek", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina [?]", "Burlik", "", "", "żona Tomasza [?]", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Бурликовъ? – może Бурчиковъ), imienia ojca (Романа? – może Рафаила), nazwiska chrzestnego (Билекъ?), imienia chrzestnej i imienia jej męża. Początki wierszy prawej strony ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "244",
+   "str": [100, 101],
+   "margines": "Торжевскихъ[?]",
+   "kolumny": ["121", "-", "2 Іюля", "7 Іюля"],
+   "tekst": ["… восьмого … | Іюля седьмого … | … | … | … Станиславъ … І.[?] | Садовскимъ Настоят. … | …", "… Ярмолинецкой вол. Бро|нислава и Петрониллы ур. Ку|цкой[?] Торжевскихъ[?] | … сынъ | …шійся … | … Іюля второго | … с. Олеховцѣ[?] Кадіевскомъ[?] | …", "… | … Иванъ Медын|скій[?] съ Эмиліей[?] | Станислава Ме|дынскаго[?] супругой."],
+   "data": "1908-07-02",
+   "data_aktu": "1908-07-07",
+   "miejsce": "Olechowiec [?]",
+   "osoby": [
+    ["dziecko", "Stanisław", "Torżewski", "", "", "", ""],
+    ["ojciec", "Bronisław", "Torżewski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Petronela", "Torżewska", "Kucka [?]", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Medyński", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia [?]", "Medyńska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Торжевскихъ?), nazwiska panieńskiego matki (Куцкой?), nazwiska chrzestnych (Медынскій?), imienia chrzestnej oraz nazwy wsi z określeniem (Олеховцѣ Кадіевскомъ?). Nazwisko rodziców dopisane nad wierszem druku."
+  },
+  {
+   "typ": "U",
+   "nr": "245",
+   "str": [100, 101],
+   "margines": "Нахрацкихъ[?]",
+   "kolumny": ["122", "-", "4 Іюля", "7 Іюля"],
+   "tekst": ["… восьмого … | Іюля седьмого … | … | … | … Станиславъ … [...] | Садовскимъ, Настоят. … | …", "… Кузьминской вол. Ива|[на] и Маріанны ур. Марчукъ[?] | [На]храцкихъ[?] … сынъ | …шійся … | … Іюля четвертаго | … с. Бедриковцахъ. | …", "… | … Николай | Береза съ Францис|кой Іосифа Кантор[?] | супругой."],
+   "data": "1908-07-04",
+   "data_aktu": "1908-07-07",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Nachracki", "", "", "", ""],
+    ["ojciec", "Jan", "Nachracki", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Nachracka", "Marczuk [?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Bereza", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Kantor [?]", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Нахрацкихъ? – na marginesie litery środkowe niewyraźne, w kolumnie rodziców początek ukryty w zszyciu), nazwiska panieńskiego matki (Марчукъ? / Маргукъ?) i nazwiska chrzestnej (Кантор…?). Plama przy zszyciu zasłania część tekstu."
+  }
+ ],
+ "inne": ""
+}

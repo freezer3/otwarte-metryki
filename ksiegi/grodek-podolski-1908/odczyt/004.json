@@ -1,0 +1,106 @@
+{
+ "strony": [4, 5],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "1",
+   "str": [4, 5],
+   "margines": "Чарнацкихъ[?]",
+   "kolumny": ["1", "", "30 декабря 1907 г.", "1 Января 1908 г."],
+   "tekst": ["… восьмого … | Января перваго … | … | … | … Петръ … Іосифомъ[?] | Садовскимъ Настоятел. … | …", "… Городокской волости Ѳо-[?] | мы и Юзефы урожденной Пилипенко[?] | Чарнацкихъ[?] … сынъ | …ійся ~~того-жъ упомянутаго выше~~ тысяча девятьсотъ седьмого | … декабря тридцатаго | … м. Городкѣ | …", "… | … Іосифъ Сковцъ[?] | съ Еленой Антона | Федощука[?] супру | гой."],
+   "data": "1907-12-30",
+   "data_aktu": "1908-01-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Piotr", "Czarnacki", "", "", "", ""],
+    ["ojciec", "Tomasz", "Czarnacki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Czarnacka", "Pilipenko", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Skowc", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Fedoszczuk", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko dziecka i rodziców (Czarnacki), imię ojca (Tomasz), nazwisko panieńskie matki (Pilipenko), nazwiska chrzestnych (Skowc, Fedoszczuk)."
+  },
+  {
+   "typ": "U",
+   "nr": "2",
+   "str": [4, 5],
+   "margines": "Лысыхъ",
+   "kolumny": ["2", "", "26 декабря 1907 г.", "1 Января 1908 г."],
+   "tekst": ["… восьмого … | Января перваго … | … | … | … Михаилъ … Іосиф.[?] | Садовскимъ, Настоятелемъ … | …", "… Купинской волости Се-[?] | мена[?] и Маріанны[?] урожденной Гуцал[?] | [...] Лысыхъ … сынъ | …ійся ~~того-жъ упомянутого выше~~ тысяча девятьсотъ седьмого | … декабря двадцать шестаго | … Завадинцахъ | …", "… | … Лука Лы- | сый съ Марьяной | Степана Шаравар- | скаго супругой."],
+   "data": "1907-12-26",
+   "data_aktu": "1908-01-01",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Michał", "Łysy", "", "", "", ""],
+    ["ojciec", "Szymon", "Łysy", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Marianna", "Łysa", "Gucał", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Łukasz", "Łysy", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Szarawarska", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Niepewny odczyt: imię ojca (Szymon, plama na początku wiersza), imię matki (Marianna) i jej nazwisko panieńskie (Gucał)."
+  },
+  {
+   "typ": "U",
+   "nr": "3",
+   "str": [4, 5],
+   "margines": "Островскихъ[?]",
+   "kolumny": ["", "1", "1 Января", "3 Января"],
+   "tekst": ["… восьмого … | Января третьяго … | … | … | … Юлія. … Іосиф.[?] | Садовскимъ, Настоятелемъ … | …", "… Городокской волости Петра | Юзефы, урожденной Вольнянко[?] Остров[?] | скихъ. … дочь | …аяся … | … Января перваго | … м. Городкѣ | …", "… | … Антонъ | Трачинскій[?] съ | Анной Фомы Фай[?] | ко супругой."],
+   "data": "1908-01-01",
+   "data_aktu": "1908-01-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Ostrowska", "", "", "", ""],
+    ["ojciec", "Piotr", "Ostrowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Ostrowska", "Wolnianko", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Traczyński", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Fajko", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko dziecka i rodziców (Ostrowski), nazwisko panieńskie matki (Wolnianko), nazwiska chrzestnych (Traczyński, Fajko)."
+  },
+  {
+   "typ": "U",
+   "nr": "4",
+   "str": [4, 5],
+   "margines": "Бѣльскихъ[?]",
+   "kolumny": ["3", "", "3 Января", "6 Января"],
+   "tekst": ["… восьмого … | Января шестого … | … | … | … Антонъ … Іосиф.[?] | Садовскимъ, Настоятелемъ … | …", "… Кузьминской волости Леона[?] | Францишки урожд. Бѣлоусъ[?] Бѣль- | скихъ … сынъ | …ійся … | … Января третьяго | … Бедриковцахъ | …", "… | … Іосифъ Бѣль | скій съ Магдаленою | Игнатія Бѣльскаго | супругою."],
+   "data": "1908-01-03",
+   "data_aktu": "1908-01-06",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Antoni", "Bielski", "", "", "", ""],
+    ["ojciec", "Leon", "Bielski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Bielska", "Biełous", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Bielski", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Bielska", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem: «Выдано | спр. о рож. № 689[?] | 6.XII-67 г.» oraz daty «16 I» i «19 I» (nowy styl) pod datami urodzenia i chrztu. Niepewny odczyt: imię ojca (Leon), nazwisko panieńskie matki (Biełous); zapis nazwiska na marginesie niewyraźny."
+  },
+  {
+   "typ": "U",
+   "nr": "5",
+   "str": [4, 5],
+   "margines": "Собковичей[?]",
+   "kolumny": ["4", "", "6 Января", "7 Января"],
+   "tekst": ["… восьмого … | Января седьмого … | … | … | … Феликсъ … [...] | Садовскимъ, Настоятелемъ … | …", "… Кузьминской волости Ива | на[?] Анеліи, урожд. Концуковой[?] Соб | ковичей[?] … сынъ | …ійся … | … Января шестого | … Бедриковцахъ | …", "… | … Доминикъ | Галецкій[?] съ Юзефою | Собковичъ[?] дѣвицей."],
+   "data": "1908-01-06",
+   "data_aktu": "1908-01-07",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Feliks", "Sobkowicz", "", "", "", ""],
+    ["ojciec", "Jan", "Sobkowicz", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Aniela", "Sobkowicz", "Koncukowa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Dominik", "Galecki", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Sobkowicz", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko dziecka i rodziców (Sobkowicz), nazwisko panieńskie matki (Koncukowa), nazwiska chrzestnych (Galecki, Sobkowicz). Brzeg strony przy szyciu uszkodzony."
+  }
+ ],
+ "inne": ""
+}

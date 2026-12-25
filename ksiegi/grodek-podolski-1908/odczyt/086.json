@@ -1,0 +1,106 @@
+{
+ "strony": [86, 87],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "206",
+   "str": [86, 87],
+   "margines": "Вонтровскихъ[?]",
+   "kolumny": ["\"", "105", "7 Іюня", "8 Іюня"],
+   "tekst": ["… восьмого … | Іюня восьмого … | … | … | … Аделя … [...] | Садовскимъ, настоят. … | …", "… Городокской вол. Викен|тія и Маріанны ур. Шляховской[?] | [...]тровскихъ … дочь | …шаяся … | … Іюня седьмаго | … см Городкѣ | …", "… | … Казиміръ | Бѣлоусъ[?] съ Роза|ліей Антонія | Бобуся[?] супругой", ""],
+   "data": "1908-06-07",
+   "data_aktu": "1908-06-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Wątrowska", "", "", "", ""],
+    ["ojciec", "Wincenty", "Wątrowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Wątrowska", "Szlachowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Kazimierz", "Biełous", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Bobuś", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka na marginesie niepewne (Вонтровскихъ lub Вит-/Вотровскихъ), w kolumnie rodziców początek nazwiska ukryty w zszyciu. Niepewne także nazwisko panieńskie matki (Шляховской / Шляковской) oraz nazwiska chrzestnych (Бѣлоусъ, Бобуся)."
+  },
+  {
+   "typ": "U",
+   "nr": "207",
+   "str": [86, 87],
+   "margines": "Драчковскимъ[?]",
+   "kolumny": ["102", "\"", "5 Іюня", "8 Іюня"],
+   "tekst": ["… восьмого … | Іюня восьмого … | … | … | … Болеславъ … [...] | Садовскимъ, настоят. … | …", "… Городокской вол. Петра | [...] Каролины ур. Тржецинской[?] | [...]ковскихъ … сынъ | …шійся … | … Іюня пятаго | … см Городкѣ. | …", "… | … Адамъ | Киначикъ[?] съ Вик|торіей Петра | Ковальскаго супру|гой.", ""],
+   "data": "1908-06-05",
+   "data_aktu": "1908-06-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Draczkowski", "", "", "", ""],
+    ["ojciec", "Piotr", "Draczkowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Karolina", "Draczkowska", "Trzecińska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Adam", "Kinaczyk", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Kowalska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko dziecka na marginesie niepewne (Драчковскимъ / Дранковскимъ), w kolumnie rodziców początek nazwiska ukryty w zszyciu. Niepewne nazwisko panieńskie matki (Тржецинской / Тржещинской) i nazwisko chrzestnego (Киначикъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "208",
+   "str": [86, 87],
+   "margines": "Гранатовъ",
+   "kolumny": ["103", "\"", "7 Іюня", "8 Іюня"],
+   "tekst": ["… восьмого … | Іюня восьмого … | … | … | … Брониславъ … [...] | Садовскимъ, настоят. … | …", "… Купинской вол. Іосифа | [...] Анеліи[?] ур. Мазуръ Грана|товъ … сынъ | …шійся … | … Іюня седьмого | … Завадинцахъ[?] | …", "… | … Фабіянъ | Лысый[?] съ Агнессой | Франциска Мазу|ра супругой.", ""],
+   "data": "1908-06-07",
+   "data_aktu": "1908-06-08",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Granat", "", "", "", ""],
+    ["ojciec", "Józef", "Granat", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Aniela", "Granat", "Mazur", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Fabian", "Łysy", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Mazur", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Początek imienia matki ukryty w zszyciu, odczyt Aniela niepewny. Niepewna nazwa wsi (Завадинцахъ / Засадинцахъ) i nazwisko chrzestnego (Лысый)."
+  },
+  {
+   "typ": "U",
+   "nr": "209",
+   "str": [86, 87],
+   "margines": "Городыскихъ[?]",
+   "kolumny": ["104", "\"", "5 Іюня", "8 Іюня"],
+   "tekst": ["… восьмого … | Іюня восьмого … | … | … | … Лазарь … [...] | Садовскимъ, настоят. … | …", "… Кузминской вол. Льва | [...] Аполоніи[?] ур. Жуковской Го|[...]ыскихъ … сынъ | …шійся … | … Іюня пятаго | … см Кузьминѣ. | …", "… | … Петръ | Ольшевскій[?] съ | Юзефой Антона | Воссоловскаго[?] | супругой.", ""],
+   "data": "1908-06-05",
+   "data_aktu": "1908-06-08",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Łazarz", "Horodyski", "", "", "", ""],
+    ["ojciec", "Lew", "Horodyski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Apolonia", "Horodyska", "Żukowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Piotr", "Olszewski", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Wossołowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie Городыскихъ[?], w kolumnie rodziców środek nazwiska ukryty w zszyciu. Początek imienia matki słabo widoczny. Niepewne nazwiska chrzestnych (Ольшевскій; Воссоловскаго, może Весоловскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "210",
+   "str": [86, 87],
+   "margines": "Огродниковъ",
+   "kolumny": ["105", "\"", "7 Іюня", "8 Іюня"],
+   "tekst": ["… восьмого … | Іюня восьмого … | … | … | … Францискъ … [...] | Садовскимъ настоят. … | …", "… Городокской вол. Михаи|[...] и Юзефы ур. Мостовой Оград|никовъ … сынъ | …шійся … | … Іюня седьмого | … Черноводахъ. | …", "… | … Викентій | Сикора[?] съ Маріан|ной Антона Оград|ника супругой.", ""],
+   "data": "1908-06-07",
+   "data_aktu": "1908-06-08",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Franciszek", "Ogrodnik", "", "", "", ""],
+    ["ojciec", "Michał", "Ogrodnik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Ogrodnik", "Mostowa", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Sikora", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Ogrodnik", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie odczytane jako Огродниковъ, w kolumnie rodziców Оградниковъ. Nazwisko chrzestnego niepewne (Сикора / Сидора). Plamy i ślady kleju przy zszyciu."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [88, 89],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "211",
+   "str": [88, 89],
+   "margines": "Захевскихъ[?]",
+   "kolumny": ["106", "", "10", "12 Іюня"],
+   "tekst": ["… восьмого …|Іюня двѣнадцатаго …|…|…|… Іосифъ … Іо[...]|Садовскимъ настоят. …|…", "… Дворян[?] Подольской губ.|[...]ланія[?] и Юліи ур. Погородынской[?]|[...]евскихъ … сына|…ійся …|… Іюня десятаго|… Яромиркѣ.|…", "…|… Владиславъ|Водзицкій[?] съ Антони|ной Михаила Гарва|та супругой."],
+   "data": "1908-06-10",
+   "data_aktu": "1908-06-12",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Józef", "Zachewski", "", "", "", ""],
+    ["ojciec", "", "Zachewski", "", "", "szlachcic", ""],
+    ["matka", "Julia", "Zachewska", "Pogorodyńska", "", "szlachcianka", ""],
+    ["chrzestny", "Władysław", "Wodzicki", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Harwat", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Początek wierszy prawej strony ukryty w zszyciu: imię ojca nieczytelne (widać tylko końcówkę, ok. „-ланія”). Nazwisko dziecka z marginesu, odczyt niepewny (Захевскихъ lub Заневскихъ); w tekście widać tylko „-евскихъ”. Niepewne także nazwisko panieńskie matki i nazwisko chrzestnego. Po drukowanym „Крестьянъ” dopisano „Дворян”."
+  },
+  {
+   "typ": "U",
+   "nr": "212",
+   "str": [88, 89],
+   "margines": "Колюдровъ[?]",
+   "kolumny": ["", "106", "8", "12 Іюня"],
+   "tekst": ["… восьмого …|Іюня двѣнадцатаго …|…|…|… Антонина … Іо[...]|Садовскимъ наст. …|…", "… Кузьминской вол. Іосифа|[...] Франциски ур. Гулько Колю|[...]овъ … дочь|…аяся …|… Іюня восьмого|… Бедриковцахъ.|…", "…|… Касперъ Гло|вацкій съ Петроне|лей Ивана Миге[?]|супругой."],
+   "data": "1908-06-08",
+   "data_aktu": "1908-06-12",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Antonina", "Koludr", "", "", "", ""],
+    ["ojciec", "Józef", "Koludr", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Koludr", "Hulko", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kasper", "Głowacki", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Mige", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: margines Колюдровъ lub Колюдовъ (Koludr / Koluda); w tekście „Колю|[...]овъ”, środek ukryty w zszyciu. Nazwisko chrzestnej niepewne (Миге lub Миче)."
+  },
+  {
+   "typ": "U",
+   "nr": "213",
+   "str": [88, 89],
+   "margines": "Кухътовъ[?]",
+   "kolumny": ["", "107", "10", "12 Іюня"],
+   "tekst": ["… восьмого …|Іюня двѣнадцатаго …|…|…|… Анна … Іо[...]|Садовскимъ настоят. …|…", "… Кузьминской вол. Іосифа|[...] Антонины ур Рудницкой Кухъ[?]|[...]овъ … дочь|…аяся …|… Іюня десятаго|… Бедриковцахъ|…", "…|… Іосифъ Мар|чукъ съ Розаліей|Адама Марчука|супругой."],
+   "data": "1908-06-10",
+   "data_aktu": "1908-06-12",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Anna", "Kuchta", "", "", "", ""],
+    ["ojciec", "Józef", "Kuchta", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Antonina", "Kuchta", "Rudnicka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Marczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Marczuk", "", "", "żona Adama", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: margines Кухътовъ[?], w tekście „Кухъ[?]|[...]овъ”, część ukryta w zszyciu; forma Kuchta jest przypuszczalna."
+  },
+  {
+   "typ": "U",
+   "nr": "214",
+   "str": [88, 89],
+   "margines": "Лабовъ[?]",
+   "kolumny": ["", "108", "8", "12 Іюня"],
+   "tekst": ["… восьмого …|Іюня двѣнадцатаго …|…|…|… Аделя … Іо[...]|Садовскимъ настоят. …|…", "… Ярмолинецкой вол. Мико|[...] и Павлины ур. Ящишинъ[?] Ла|[...]въ … дочь|…аяся …|… Іюня восьмого|… Жищинцахъ[?].|…", "…|… Михаилъ|Ящишинъ[?] съ|Марцелиной|Іосифа Лабы|супругой."],
+   "data": "1908-06-08",
+   "data_aktu": "1908-06-12",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Adela", "Łaba", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Łaba", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Paulina", "Łaba", "Jaszczyszyn", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Michał", "Jaszczyszyn", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Łaba", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie: Лабовъ lub Лазовъ; przyjęto Łaba, bo chrzestna jest żoną Józefa Łaby. W tekście „Ла|[...]въ”, środek ukryty w zszyciu, podobnie końcówka imienia ojca (Мико[...]). Nazwisko Jaszczyszyn niepewne (możliwe Янцишинъ). Nazwa wsi słabo czytelna."
+  },
+  {
+   "typ": "U",
+   "nr": "215",
+   "str": [88, 89],
+   "margines": "Доброгорскихъ",
+   "kolumny": ["107", "", "2", "12 Іюня"],
+   "tekst": ["… восьмого …|Іюня двѣнадцатаго …|…|…|… Станиславъ … Іо[...]|Садовскимъ настоят. …|…", "… Городокской вол. Марти|[...] и Агнессы ур. Казимерчукъ|[...]горскихъ … сынъ|…ійся …|… Іюня второго|… м. Городкѣ.|…", "…|… Петръ Бе|знента[?] съ Маріан|ной Матвѣя Зе|линского супругой."],
+   "data": "1908-06-02",
+   "data_aktu": "1908-06-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Dobrogorski", "", "", "", ""],
+    ["ojciec", "Marcin", "Dobrogorski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Dobrogorska", "Kazimierczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Bezpięta", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Zielińska", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne: „Бе|знента[?]”, możliwe też Безпента (Bezpięta). Początek nazwiska rodziców w tekście ukryty w zszyciu, uzupełniony z marginesu; końcówka imienia ojca (Марти[...]) również niewidoczna."
+  }
+ ],
+ "inne": ""
+}

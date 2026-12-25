@@ -1,0 +1,106 @@
+{
+ "strony": [6, 7],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "6",
+   "str": [6, 7],
+   "margines": "Богатеранки[?]",
+   "kolumny": ["-", "2", "5 Января", "7"],
+   "tekst": ["… восьмаго … | Января седьмаго … | … Цецилія … Іоси-[?] | Садовскимъ, Настоятелемъ[?] …", "… Городокской волости | Александръ[?] и Розаліи[?] урожд. Вѣнцков-[?] | ской[?] Богатеранковъ[?] … дочь | …аяся … | … Января пятаго | … д. Людвиковка[?] | …", "… | … Еліасъ[?] | Бугаръ[?] съ Павли- | ной Антона | Лихнаровскаго[?] | супругой."],
+   "data": "1908-01-05",
+   "data_aktu": "1908-01-07",
+   "miejsce": "Ludwikówka",
+   "osoby": [
+    ["dziecko", "Cecylia", "Bogateranka", "", "", "", ""],
+    ["ojciec", "Aleksander", "Bogateranka", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Bogateranka", "Wienckowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Eliasz", "Bugar", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Lichnarowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko dziecka (margines i kolumna rodziców niewyraźne), imiona rodziców, nazwisko panieńskie matki, imię i nazwisko chrzestnego, nazwisko chrzestnej, nazwa wsi (Людвиковка?)."
+  },
+  {
+   "typ": "U",
+   "nr": "7",
+   "str": [6, 7],
+   "margines": "Михальчукъ[?]",
+   "kolumny": ["-", "3", "26 Декабря 1907", "8 Января"],
+   "tekst": ["… восьмаго … | Января восьмаго … | … Александра … Іоси-[?] | Садовскимъ, Настоятелемъ[?] …", "… Дунаевецкой[?] волости Анд- | рея и Станиславы урожд. Бентковской[?] | Михальчуковъ[?] … дочь | …аяся ~~…~~ тысяча девятьсотъ седьмаго[?] | … Декабря двадцать шестаго | … м. Городокъ | …", "… | … Брониславъ | Пасловскій[?] съ Ев- | геніею Михаль- | ской[?] дѣвицей."],
+   "data": "1907-12-26",
+   "data_aktu": "1908-01-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Aleksandra", "Michalczuk", "", "", "", ""],
+    ["ojciec", "Andrzej", "Michalczuk", "", "", "włościanin", "gmina Dunajowce"],
+    ["matka", "Stanisława", "Michalczuk", "Bentkowska", "", "włościanka", "gmina Dunajowce"],
+    ["chrzestny", "Bronisław", "Pasłowski", "", "", "włościanin", ""],
+    ["chrzestna", "Eugenia", "Michalska", "", "", "panna", ""]
+   ],
+   "uwagi": "Urodzona w grudniu 1907, ochrzczona w styczniu 1908; druk „того-жъ упомянутого выше” skreślony, nad nim dopisany rok. Odczyt niepewny: nazwisko dziecka i rodziców, nazwisko panieńskie matki, nazwiska chrzestnych, nazwa gminy."
+  },
+  {
+   "typ": "U",
+   "nr": "8",
+   "str": [6, 7],
+   "margines": "Сагадинова[?]",
+   "kolumny": ["-", "4", "3 Января", "8"],
+   "tekst": ["… восьмаго … | Января восьмаго … | … Доминика … Іоси-[?] | Садовскимъ, Настоятелемъ[?] …", "… Городокской волости | Франца и Юліи урожд. Лонга[?] Са- | гадиновъ[?] … дочь | …аяся … | … Января третьяго | … м. Городокъ | …", "… | … Станиславъ | Лонга[?] съ Антони- | ной Петра Ва- | [...]скаго[?] супругой"],
+   "data": "1908-01-03",
+   "data_aktu": "1908-01-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Dominika", "Sagadin", "", "", "", ""],
+    ["ojciec", "Franciszek", "Sagadin", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Sagadin", "Longa", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Longa", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Wa[...]ska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko dziecka (Сагадинъ / Сагадиновъ), nazwisko panieńskie matki i nazwisko chrzestnego (Лонга?); nazwisko chrzestnej odczytane tylko częściowo."
+  },
+  {
+   "typ": "U",
+   "nr": "9",
+   "str": [6, 7],
+   "margines": "Зеленицкая[?]",
+   "kolumny": ["-", "5", "6 Января", "10"],
+   "tekst": ["… восьмаго … | Января десятаго … | … Вероника … Іоси-[?] | Садовскимъ, Настоятелемъ[?] …", "… Городокской волости Казим-[?] | и Агнишки[?] урожденной Сагадиновой[?] | [...]ницкихъ[?] … дочь | …аяся … | … Января шестаго | … м. Городокъ | …", "… | … Варфоломей | Зембицкій[?] съ Фран- | циской Игнатія | Копыцяка[?] супру- | гой."],
+   "data": "1908-01-06",
+   "data_aktu": "1908-01-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Weronika", "Zielenicka", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Zielenicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Zielenicka", "Sagadin", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Bartłomiej", "Zembicki", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Kopyciak", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka bardzo niepewne: margines niewyraźny, a w kolumnie rodziców początek nazwiska ginie w zszyciu. Niepewne także: imię ojca (ucięte przy brzegu kolumny), imię i nazwisko panieńskie matki, nazwiska chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "10",
+   "str": [6, 7],
+   "margines": "Мацурскій[?]",
+   "kolumny": ["5", "", "12 Января", "13"],
+   "tekst": ["… восьмаго … | Января тринадцатаго … | … Іосифъ … Іоси-[?] | Садовскимъ, Настоятелемъ[?] …", "… Городокской волости Ивана[?] | и Агнишки[?] урожденной Загурской[?] | [...]турскихъ[?] … сынъ | …ійся … | … Января двѣнадцатаго | … м. Городокъ | …", "… | … Францъ | Грабовскій[?] съ Це- | циліею[?] Загурской[?] | дѣвицей."],
+   "data": "1908-01-12",
+   "data_aktu": "1908-01-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Macurski", "", "", "", ""],
+    ["ojciec", "Jan", "Macurski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Macurska", "Zagurska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Grabowski", "", "", "włościanin", ""],
+    ["chrzestna", "Cecylia", "Zagurska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka bardzo niepewne: margines wyblakły, a w kolumnie rodziców początek nazwiska ginie w zszyciu (końcówka -турскихъ lub -цурскихъ). Niepewne także: imię matki i jej nazwisko panieńskie, nazwisko chrzestnego, imię i nazwisko chrzestnej. Plamy na papierze."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [70, 71],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "166",
+   "str": [70, 71],
+   "margines": "Ситаргуковъ[?]",
+   "kolumny": ["\"", "85", "20 Апрѣля", "27 Апрѣля"],
+   "tekst": ["… восьмаго … | Апрѣля двадцать седьмаго … | … | … | … Анна … Іоан[?] | Садовскимъ наст. … | …", "… Городокской волости | Антона и Маріанны ур Слуцьской[?] | Ситаргуковъ[?] … дочь | … аяся … | … Апрѣля двадцатаго | … д Людвиполь[?]. | …", "… | … Францискъ | Веретельникъ съ | Маріанной Викен[?] | Крочака[?] супругой", ""],
+   "data": "1908-04-20",
+   "data_aktu": "1908-04-27",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Anna", "Sitarguk", "", "", "", ""],
+    ["ojciec", "Antoni", "Sitarguk", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Marianna", "Sitarguk", "Słucka", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Franciszek", "Weretelnik", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kroczak", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Ситаргуковъ, początek w kolumnie rodziców ukryty w zszyciu), nazwiska panieńskiego matki (Слуцьской?) oraz imienia i nazwiska męża chrzestnej (Викен… Крочака?). Niepewna też nazwa wsi (Людвиполь?)."
+  },
+  {
+   "typ": "U",
+   "nr": "167",
+   "str": [70, 71],
+   "margines": "Милецкихъ[?]",
+   "kolumny": ["\"", "86", "21 Апрѣля", "27 Апрѣля"],
+   "tekst": ["… восьмаго … | Апрѣля двадцать седьмаго … | … | … | … Анна … Іоан[?] | Садовскимъ наст. … | …", "… Городокской волости | Николая и Маріанны ур Дени | сюкъ[?] Милецкихъ[?] | … дочь | … аяся … | … Апрѣля двадцать перваго | … д. Людвиполь[?]. | …", "… | … Викентій[?] Кор | чакъ[?] съ Екатери | ной Андрея | Денисюка супру | гой.", ""],
+   "data": "1908-04-21",
+   "data_aktu": "1908-04-27",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Anna", "Milecka", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Milecki", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Marianna", "Milecka", "Denisiuk", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Wincenty", "Korczak", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Denisiuk", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Милецкихъ, możliwe też Минецкихъ), imienia i nazwiska chrzestnego (Викентій? Корчакъ, możliwe Корганъ) oraz nazwy wsi (Людвиполь?)."
+  },
+  {
+   "typ": "U",
+   "nr": "168",
+   "str": [70, 71],
+   "margines": "Хвецкихъ[?]",
+   "kolumny": ["\"", "87", "18 Апрѣля", "27 Апрѣля"],
+   "tekst": ["… восьмаго … | Апрѣля двадцать седьмаго … | … | … | … Аполонія … Іоан[?] | Садовскимъ, настоят … | …", "… Кулевской[?] волости | Ивана и Анны ур. Пазинской[?] | Хвецкихъ[?] … дочь | … аяся … | … Апрѣля восемнадцатаго | … д Купинской[?] Левадѣ | …", "… | … Ѳома Ко | совскій[?] съ Брони | славой Петра | Крыжчковскаго[?] | супругой.", ""],
+   "data": "1908-04-18",
+   "data_aktu": "1908-04-27",
+   "miejsce": "Kupińska Lewada",
+   "osoby": [
+    ["dziecko", "Apolonia", "Chwecka", "", "", "", ""],
+    ["ojciec", "Jan", "Chwecki", "", "", "włościanin", "gmina kulewska"],
+    ["matka", "Anna", "Chwecka", "Pazińska", "", "włościanka", "gmina kulewska"],
+    ["chrzestny", "Tomasz", "Kosowski", "", "", "włościanin", ""],
+    ["chrzestna", "Bronisława", "Kryżczkowska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Хвецкихъ? możliwe Хоецкихъ lub Хаецкихъ; początek w kolumnie rodziców ukryty w zszyciu), nazwiska panieńskiego matki (Пазинской?), nazwisk chrzestnych (Косовскій?, Крыжчковскаго?) oraz nazw gminy (Кулевской?) i wsi (Купинской Левадѣ?)."
+  },
+  {
+   "typ": "U",
+   "nr": "169",
+   "str": [70, 71],
+   "margines": "Рыщаковъ[?]",
+   "kolumny": ["82", "\"", "30 Апр.", "1 мая"],
+   "tekst": ["… восьмаго … | Мая перваго … | … | … | … Станиславъ … Іоан[?] | Садовскимъ настоят … | …", "… Городокской вол. | Николая и Маріанны ур Улашке | вичъ[?] Рыщаковъ[?] | … сынъ | … ійся … | … Апрѣля тридцатаго | … сл Городкѣ[?] | …", "… | … Петръ | Улашкевичъ съ | Антониной Пав | ла Зборовскаго | супругой.", ""],
+   "data": "1908-04-30",
+   "data_aktu": "1908-05-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Ryszczak", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Ryszczak", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Marianna", "Ryszczak", "Ułaszkiewicz", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Piotr", "Ułaszkiewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Zborowska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Рыщаковъ? możliwe Рыцаковъ lub Рыцановъ). Miejsce urodzenia zapisane jako „сл Городкѣ” (słoboda?), odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "170",
+   "str": [70, 71],
+   "margines": "Снигурскихъ[?]",
+   "kolumny": ["\"", "88", "2 Мая", "3 Мая"],
+   "tekst": ["… восьмаго … | Мая третьяго … | … | … | … Маріанна … Іоан[?] | Садовскимъ наст. … | …", "… Городокской волости | [...]ана[?] и Францишки ур. Драчков | ской Снигурскихъ[?] | … дочь | … аяся … | … Мая втораго | … сл Городкѣ[?] | …", "… | … Петръ | Драчковскій съ | Аделею[?] Феликса | Ѳедищука[?] супру | гой. —", ""],
+   "data": "1908-05-02",
+   "data_aktu": "1908-05-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Śnigurska", "", "", "", ""],
+    ["ojciec", "", "Śnigurski", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Franciszka", "Śnigurska", "Draczkowska", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Piotr", "Draczkowski", "", "", "włościanin", ""],
+    ["chrzestna", "Adela", "Fediszczuk", "", "", "żona Feliksa", ""]
+   ],
+   "uwagi": "Początek imienia ojca ukryty w zszyciu, widoczne tylko zakończenie „-ана” (może Ивана lub Степана). Niepewny odczyt nazwiska dziecka (Снигурскихъ, możliwe Снигуренскихъ), imienia chrzestnej (Аделею?) i nazwiska jej męża (Ѳедищука?). Miejsce urodzenia zapisane jako „сл Городкѣ” (słoboda?), odczyt niepewny."
+  }
+ ],
+ "inne": ""
+}

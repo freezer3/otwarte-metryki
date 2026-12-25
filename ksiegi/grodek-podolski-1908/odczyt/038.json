@@ -1,0 +1,106 @@
+{
+ "strony": [38, 39],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "86",
+   "str": [38, 39],
+   "margines": "Рудницкая[?]",
+   "kolumny": ["", "39", "1", "4"],
+   "tekst": ["… восьмого …|Марта четвертаго …|… Юлія … Іоси[?]|Садовскимъ настоят. …", "… Городокской волости|Юсіяна[?] и Юстины ур. Ленга[?]|[...]тницкихъ[?] … дочь|… аяся …|… Марта перваго|… м Городкѣ|…", "… Антонъ|Бронскій[?] съ Фран|цискій[?] Марцина|Свитана[?] супругой"],
+   "data": "1908-03-01",
+   "data_aktu": "1908-03-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Rudnicka", "", "", "", ""],
+    ["ojciec", "Józef [?]", "Rudnicki", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Justyna", "Rudnicka", "Lenga [?]", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Antoni", "Broński [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Switan [?]", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko dziecka na marginesie i początek nazwiska rodziców (ukryty w zszyciu) odczytane niepewnie. Imię ojca niepewne (zapis jak „Юсіяна” lub „Осіяна”). Niepewne także nazwisko panieńskie matki i nazwiska chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "87",
+   "str": [38, 39],
+   "margines": "Ленговъ",
+   "kolumny": ["48", "", "3", "6"],
+   "tekst": ["… восьмого …|Марта шестого …|… Станиславъ … Іоси[?]|Садовскимъ настоят. …", "… Городокской волости|Іосифа и Анны ур. Банасъ|Ленговъ … сынъ|… ійся …|… Марта третьяго|… м Городкѣ|…", "… Викентій|Копыцякъ[?] съ Фран|циской Якова|Цѣсельскаго[?] супру|гой."],
+   "data": "1908-03-03",
+   "data_aktu": "1908-03-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Leng [?]", "", "", "", ""],
+    ["ojciec", "Józef", "Leng [?]", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Anna", "Leng [?]", "Banaś", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Wincenty", "Kopyciak [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Ciesielska [?]", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Nazwisko w formie „Ленговъ”; forma podstawowa może brzmieć Leng lub Lenga. Nazwiska chrzestnych odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "88",
+   "str": [38, 39],
+   "margines": "Костюдовъ[?]",
+   "kolumny": ["49", "", "3", "6"],
+   "tekst": ["… восьмого …|Марта шестого …|… Брониславъ … Іоси[?]|Садовскимъ, настоят. …", "… Кузьминской волости|Фомы[?] и Анѣели[?] ур Кульпа[?]|[...]слюдовъ[?] … сынъ|… ійся …|… Марта третьяго|… Бердиховцахъ[?]|…", "… Фома Шен|дера[?] съ Марьяной|Каспра Гловац|каго супругой."],
+   "data": "1908-03-03",
+   "data_aktu": "1908-03-06",
+   "miejsce": "Berdychowce [?]",
+   "osoby": [
+    ["dziecko", "Bronisław", "Kostiud [?]", "", "", "", ""],
+    ["ojciec", "Tomasz [?]", "Kostiud [?]", "", "", "włościanin", "gmina kuźmińska"],
+    ["matka", "Aniela [?]", "Kostiud [?]", "Kulpa [?]", "", "włościanka", "gmina kuźmińska"],
+    ["chrzestny", "Tomasz", "Szendera [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Głowacka", "", "", "żona Kacpra", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie jak „Костюдовъ”, w kolumnie rodziców początek ukryty w zszyciu, widoczne jak „-слюдовъ” lub „-стюдовъ”. Imiona rodziców, nazwisko panieńskie matki, nazwisko chrzestnego i nazwa wsi odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "89",
+   "str": [38, 39],
+   "margines": "Горецкихъ[?]",
+   "kolumny": ["50", "", "8", "8"],
+   "tekst": ["… восьмого …|Марта восьмого …|… Иванъ … Іоси[?]|Садовскимъ настоят. …", "… Ярмолинецкой волости|Станислава и Юзефы ур. Орловской|Горецкихъ … сынъ|… ійся …|… Марта восьмого|… м Купинѣ.|…", "… Иванъ Гвоздз[?]|кевичъ[?] съ Анной|Якова Шулинскаго[?]|супругой."],
+   "data": "1908-03-08",
+   "data_aktu": "1908-03-08",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Jan", "Gorecki", "", "", "", ""],
+    ["ojciec", "Stanisław", "Gorecki", "", "", "włościanin", "gmina jarmoliniecka"],
+    ["matka", "Józefa", "Gorecka", "Orłowska", "", "włościanka", "gmina jarmoliniecka"],
+    ["chrzestny", "Jan", "Gwoździkiewicz [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Szulińska [?]", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Początek nazwiska rodziców częściowo ukryty w zszyciu; końcówka nazwiska na marginesie niepewna. Nazwiska chrzestnych odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "90",
+   "str": [38, 39],
+   "margines": "Гульковъ[?]",
+   "kolumny": ["", "40", "6", "9"],
+   "tekst": ["… восьмого …|Марта девятаго …|… Францишка[?] … Іоси[?]|Садовскимъ, настоят. …", "… Городокской волости|Игнатія и Антонины ур. Шкавронъ[?]|Гульковъ[?] … дочь|… аяся …|… Марта шестого|… м Городкѣ.|…", "… Фома|Шкавронъ[?] съ|Вероникой Іосифа|Орлеховскаго[?]|супругой."],
+   "data": "1908-03-06",
+   "data_aktu": "1908-03-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszka", "Gulk [?]", "", "", "", ""],
+    ["ojciec", "Ignacy", "Gulk [?]", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Antonina", "Gulk [?]", "Szkawron [?]", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Tomasz", "Szkawron [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Weronika", "Orlechowska [?]", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne („Гульковъ”; forma podstawowa może brzmieć Gulk, Gulka lub Gulko). Nazwisko panieńskie matki i nazwisko chrzestnego wyglądają na to samo, możliwe też odczytanie Skawron. Nazwisko chrzestnej niepewne (może Orzechowska). Karta uszkodzona i podklejona przy zszyciu."
+  }
+ ],
+ "inne": ""
+}

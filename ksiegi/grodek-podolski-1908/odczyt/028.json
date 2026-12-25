@@ -1,0 +1,107 @@
+{
+ "strony": [28, 29],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "61",
+   "str": [28, 29],
+   "margines": "Снигурскихъ[?]",
+   "kolumny": ["35", "\"", "13 февраля", "19 февраля"],
+   "tekst": ["… восьмого … | февраля девятнадцатаго … | … | … | … Лонгинъ … Іосиф[?] | Садовскимъ, настоят. … | …", "… Городокской волости | Станислава и Анны[?] ур. Ситаргукъ[?] | Снигурскихъ … сынъ | …ійся … | … февраля тринадцатаго | … м. Городкѣ | …", "… | … Иванъ Сни | гурскій съ Антони | ной, Адольфа Ра | ковского супругой", ""],
+   "data": "1908-02-13",
+   "data_aktu": "1908-02-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Longin", "Snigurski", "", "", "", ""],
+    ["ojciec", "Stanisław", "Snigurski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Snigurska", "Sitarguk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Snigurski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Rakowska", "", "", "żona Adolfa", ""]
+   ],
+   "uwagi": "Niepewne: imię matki (Anna?) i jej nazwisko panieńskie (Ситаргукъ?). Zapis nazwiska na marginesie słabo czytelny, w rubryce rodziców Снигурскихъ."
+  },
+  {
+   "typ": "U",
+   "nr": "62",
+   "str": [28, 29],
+   "margines": "Гарнецкихъ",
+   "kolumny": ["\"", "27", "11 февраля", "19 февраля"],
+   "tekst": ["… восьмого … | февраля девятнадцатаго … | … | … | … Феликса … Ста | славомъ[?] Домановскимъ[?] Вика | нымъ[?] настоятеля … | …", "… Городокской волости | Степана и Марьянны ур. Врошевской[?] | Гарнецкихъ … дочь | …аяся … | … февраля одинадцатаго | … м. Городкѣ | …", "… | … Филипъ[?] | Гарнецкій съ Еленой[?] | Варфоломея Будуса[?] | супругой.", ""],
+   "data": "1908-02-11",
+   "data_aktu": "1908-02-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Feliksa", "Garnecka", "", "", "", ""],
+    ["ojciec", "Szczepan", "Garnecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Garnecka", "Wroszewska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Filip", "Garnecki", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Budus", "", "", "żona Bartłomieja", ""],
+    ["ksiądz", "Stanisław", "Domanowski", "", "", "wikary", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko panieńskie matki (Врошевская?), imię chrzestnego (Филипъ?), imię i nazwisko chrzestnej (Елена? Будуса?), nazwisko księdza (Домановскій?)."
+  },
+  {
+   "typ": "U",
+   "nr": "63",
+   "str": [28, 29],
+   "margines": "Денисюковъ[?]",
+   "kolumny": ["\"", "28", "9 февраля", "19 февраля"],
+   "tekst": ["… восьмого … | февраля девятнадцатаго … | … | … | … Каролина … Іосиф[?] | Садовскимъ, настоят. … | …", "… Городокской волости | Андрея и Екатерины ур. Гнатъ[?] | Денисюковъ[?] … дочь | …аяся … | … февраля девятаго | … д. Людвиполѣ[?]. | …", "… | … Николай[?] Кар | пинскій[?] съ Анной | Андрея Бѣлокар[?] | скаго[?] супругой.", ""],
+   "data": "1908-02-09",
+   "data_aktu": "1908-02-19",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Karolina", "Denisiuk", "", "", "", ""],
+    ["ojciec", "Andrzej", "Denisiuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Denisiuk", "Gnat", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Karpiński", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Białokarska", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko dziecka (Денисюковъ, możliwe też Денисковъ lub podobne), nazwisko panieńskie matki (Гнатъ?), imię i nazwisko chrzestnego (Николай Карпинскій?), nazwisko chrzestnej (Бѣлокарскаго?), nazwa wsi (Людвиполь?)."
+  },
+  {
+   "typ": "U",
+   "nr": "64",
+   "str": [28, 29],
+   "margines": "Гроскихъ[?]",
+   "kolumny": ["\"", "29", "10 февраля", "19 февраля"],
+   "tekst": ["… восьмого … | февраля девятнадцатаго … | … | … | … Маріанна … Іосиф[?] | Садовскимъ, настоят. … | …", "(…) Дворянъ Лаврентія и | Софіи ур. Влохъ[?] Грос- | кихъ[?] … дочь | …аяся … | … февраля десятаго | … Кременной. | …", "… | … Станиславъ | Ковальскій съ | Кларой Влохъ[?] | дѣвицей.", ""],
+   "data": "1908-02-10",
+   "data_aktu": "1908-02-19",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Marianna", "Groska", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Groski", "", "", "szlachcic", ""],
+    ["matka", "Zofia", "Groska", "Włoch", "", "szlachcianka", ""],
+    ["chrzestny", "Stanisław", "Kowalski", "", "", "włościanin", ""],
+    ["chrzestna", "Klara", "Włoch", "", "", "panna", ""]
+   ],
+   "uwagi": "Drukowane słowo «Крестьянъ» ujęto w nawias i wpisano «Дворянъ». Niepewne: nazwisko dziecka (Гроскихъ?, możliwe Гронскихъ) oraz nazwisko panieńskie matki i chrzestnej (Влохъ?)."
+  },
+  {
+   "typ": "U",
+   "nr": "65",
+   "str": [28, 29],
+   "margines": "Бурлыковъ[?]",
+   "kolumny": ["36", "\"", "23 февраля", "23 февраля"],
+   "tekst": ["… восьмого … | февраля двадцать третьяго … | … | … | … Іосифъ … Іосиф[?] | Садовскимъ, настоят. … | …", "… Городокской волости | Франца и Анны[?], ур. Бурликъ[?] | Бурликовъ[?] … сынъ | …ійся … | … февраля двадцать третьяго | … д. Людвиполѣ[?]. | …", "… | … Іосифъ Фе | доровичъ[?] съ Доми | никой[?] Луки Федо | ровича[?] супругой.", ""],
+   "data": "1908-02-23",
+   "data_aktu": "1908-02-23",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Józef", "Burlik", "", "", "", ""],
+    ["ojciec", "Franciszek", "Burlik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Burlik", "Burlik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Fedorowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Dominika", "Fedorowicz", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko dziecka i panieńskie matki (Бурликъ?, możliwe Бурлякъ lub Бурминъ), imię matki (Анна?), imię chrzestnej (Доминика?), nazwisko chrzestnych (Федоровичъ?), nazwa wsi (Людвиполь?). Na dolnym marginesie s. 28 blady dopisek ołówkiem, nieczytelny."
+  }
+ ],
+ "inne": ""
+}

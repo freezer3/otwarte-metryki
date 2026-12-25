@@ -1,0 +1,106 @@
+{
+ "strony": [188, 189],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "461",
+   "str": [188, 189],
+   "margines": "Шоповаловъ",
+   "kolumny": ["234", "", "23 Декабря", "26 Декабря"],
+   "tekst": ["… восьмого …|Декабря двадцать шестого …|…|…|… Брониславъ … [...]|Садовскимъ, Наст. …|…", "… Городокской вол. Анто[?]|нія[?] и Екатерины ур. Овсяковъ[?] Шо|поваловъ … сынъ|… шійся …|… Декабря двадцать третьяго|… с.[?] Городкѣ|…", "…|… Станиславъ|Овсякъ[?] съ Агнеш[?]|кой Ивана Овсяка[?]|супругой."],
+   "data": "1908-12-23",
+   "data_aktu": "1908-12-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Szopował", "", "", "", ""],
+    ["ojciec", "Antoni", "Szopował", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Szopował", "Owsiak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Owsiak", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Owsiak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczyty: imię ojca (Antoni), nazwisko Owsiak (możliwe też Owsian), imię chrzestnej (Agnieszka). Nazwisko dziecka zapisane w formie Шоповаловъ, może też brzmieć Szopowałow. Inicjał księdza niewidoczny w zgięciu."
+  },
+  {
+   "typ": "U",
+   "nr": "462",
+   "str": [188, 189],
+   "margines": "Яроцкихъ",
+   "kolumny": ["235", "", "24 Декабря", "27 Декабря"],
+   "tekst": ["… восьмого …|Декабря двадцать седьмого …|…|…|… Кароль … [...]|Садовскимъ, Наст. …|…", "… Купинской вол. Игнатія|[...] Маріанны ур. Рудницкой Яроц|кихъ … сынъ|… шійся …|… Декабря двадцать четвертаго|… с.[?] Купинѣ|…", "…|… Мартинъ|Криль съ Анной|Юліана Заіонца[?]|супругой."],
+   "data": "1908-12-24",
+   "data_aktu": "1908-12-27",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Karol", "Jarocki", "", "", "", ""],
+    ["ojciec", "Ignacy", "Jarocki", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Marianna", "Jarocka", "Rudnicka", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Marcin", "Kryl", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Zajonc", "", "", "żona Juliana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska chrzestnej (Заіонца). Początki wierszy na prawej stronie ukryte w zgięciu."
+  },
+  {
+   "typ": "U",
+   "nr": "463",
+   "str": [188, 189],
+   "margines": "Герова",
+   "kolumny": ["", "228", "23 Декабря", "28 Декабря"],
+   "tekst": ["… восьмого …|Декабря двадцать восьмого …|…|…|… Аделя … [...]|Садовскимъ, Наст. …|…", "… Городокской вол. Доми|ника и Антонины[?] ур. Пержхаловъ[?]|Геровъ … дочь|… шаяся …|… Декабря двадцать третьяго|… с.[?] Городкѣ|…", "…|… Викентій|Ленчи[?] съ Маріанной|Станислава Копы[?]|цяка[?] супругой."],
+   "data": "1908-12-23",
+   "data_aktu": "1908-12-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Ger", "", "", "", ""],
+    ["ojciec", "Dominik", "Ger", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Ger", "Pierzchał", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Lenczy", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kopyciak", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewne odczyty: imię matki (Antonina), jej nazwisko panieńskie (Пержхаловъ lub Пержхановъ), nazwisko chrzestnego (Ленчи lub Ленги) i chrzestnej (Копыцяка). Nazwisko dziecka tylko w formie Герова/Геровъ; polska postać może brzmieć Ger, Gera lub Gerow."
+  },
+  {
+   "typ": "U",
+   "nr": "464",
+   "str": [188, 189],
+   "margines": "Внуковскихъ",
+   "kolumny": ["236", "", "17 Декабря", "28 Декабря"],
+   "tekst": ["… восьмого …|Декабря двадцать восьмого …|…|…|… Францишекъ … [...]|Садовскимъ, Наст. …|…", "… Городокской вол. Ѳеодо|[...] и Анны ур. Туржанской Вну|ковскихъ … сынъ|… шійся …|… Декабря семнадцатаго[?]|… с.[?] Городкѣ|…", "…|… Николай|Туржанскій съ|Магдалиной Загу|ровскою дѣвицею"],
+   "data": "1908-12-17",
+   "data_aktu": "1908-12-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Wnukowski", "", "", "", ""],
+    ["ojciec", "Teodor", "Wnukowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Wnukowska", "Turżańska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Turżański", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Zagurowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Końcówka imienia ojca ukryta w zgięciu (Ѳеодо...): Teodor niepewne, możliwe też Teodozy. Dzień urodzenia w kolumnie liczbowej 17; zapis słowny niewyraźny."
+  },
+  {
+   "typ": "U",
+   "nr": "465",
+   "str": [188, 189],
+   "margines": "Зембицкихъ",
+   "kolumny": ["", "229", "20 Декабря", "28 Декабря"],
+   "tekst": ["… восьмого …|Декабря двадцать восьмого …|…|…|… Констанція … [...]|Садовскимъ, Наст. …|…", "… Городокской волости|[...]рфоломея[?] и Маргоржаты ур. Зброницкой[?]|[...]бицкихъ … дочь|… шаяся …|… Декабря двадцатаго|… с.[?] Городкѣ|…", "…|… Петръ|Зембицкій съ Вик|торіей Іосифа|Слободзяна|супругой."],
+   "data": "1908-12-20",
+   "data_aktu": "1908-12-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Konstancja", "Zembicka", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Zembicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Małgorzata", "Zembicka", "Zbronicka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Zembicki", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Słobodzian", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Зброницкой, możliwe też Зброжицкой). Początek imienia ojca i nazwiska rodziców ukryty w zgięciu; nazwisko uzupełnione według marginesu."
+  }
+ ],
+ "inne": ""
+}

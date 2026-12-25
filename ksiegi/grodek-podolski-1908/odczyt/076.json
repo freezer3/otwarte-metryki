@@ -1,0 +1,106 @@
+{
+ "strony": [76, 77],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "181",
+   "str": [76, 77],
+   "margines": "Слободзяновъ",
+   "kolumny": ["88", "", "9 мая", "11 мая"],
+   "tekst": ["… восьмого … | Мая одинадцатого … | … | … | … Станиславъ … Іос[?] | Садовскимъ Наст. … | …", "… Городокской вол Юліяна | [и] Анны ур. Монастырской Сло | [бо]дзяновъ … сынъ | … ійся … | … мая девятаго | … м Городкѣ | …", "… | … Іосифъ Па | нія[?] съ Маріанной | Франциска Каков[?] | скаго супругой"],
+   "data": "1908-05-09",
+   "data_aktu": "1908-05-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Słobodzian", "", "", "", ""],
+    ["ojciec", "Julian", "Słobodzian", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Słobodzian", "Monastyrska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Pania[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kakowska[?]", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk chrzestnych: Па|нія (Pania?) i Каков|скаго (Kakowski? Kokowski?). Początki wierszy prawej strony ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "182",
+   "str": [76, 77],
+   "margines": "Вержбицкихъ[?]",
+   "kolumny": ["", "94", "6 мая", "11 мая"],
+   "tekst": ["… восьмого … | Мая одинадцатого … | … | … | … Маріанна … Іос[?] | Садовскимъ Наст. … | …", "… Городокской вол Викен | [т]ія и Маріанны ур. Зембицкой[?] | [Вер]жбицкихъ[?] … дочь | … аяся … | … мая шестого | … м Городкѣ | …", "… | … Петръ | Зембицкій съ Эми[?] | ліей[?] Антона Верж | бицкаго супругой"],
+   "data": "1908-05-06",
+   "data_aktu": "1908-05-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Wierzbicka[?]", "", "", "", ""],
+    ["ojciec", "Wincenty", "Wierzbicki[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Wierzbicka[?]", "Zembicka[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Zembicki", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia[?]", "Wierzbicka[?]", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie odczytane jako Вержбицкихъ, litery w środku niepewne; w kolumnie rodziców początek nazwiska ukryty w zszyciu. Niepewne imię chrzestnej (Emilia?) i nazwisko panieńskie matki (Zembicka?)."
+  },
+  {
+   "typ": "U",
+   "nr": "183",
+   "str": [76, 77],
+   "margines": "Горчицовъ[?]",
+   "kolumny": ["89", "", "9 мая", "12 мая"],
+   "tekst": ["… восьмого … | Мая двѣнадцатаго … | … | … | … Станиславъ … Іос[?] | Садовскимъ Наст. … | …", "… Городокской вол Матвѣя | [и] Розаліи ур Горбанюкъ Горчи[?] | цовъ … сынъ | … ійся … | … Мая девятаго | … м Городкѣ | …", "… | … Францискъ | Бѣлодаръ[?] съ Ма | ріанной[?] Доми | ника Пташника | супругой."],
+   "data": "1908-05-09",
+   "data_aktu": "1908-05-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Horczyca[?]", "", "", "", ""],
+    ["ojciec", "Mateusz", "Horczyca[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Horczyca[?]", "Horbaniuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Białodar[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna[?]", "Ptasznik", "", "", "żona Dominika", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: Горчицовъ (Horczyca? Gorczyca?). Niepewne nazwisko chrzestnego (Бѣлодаръ?) i imię chrzestnej (Marianna?)."
+  },
+  {
+   "typ": "U",
+   "nr": "184",
+   "str": [76, 77],
+   "margines": "Горчицовъ[?]",
+   "kolumny": ["", "95", "13 мая", "15 мая"],
+   "tekst": ["… восьмого … | Мая пятнадцатаго … | … | … | … Вероника … Іос[?] | Садовскимъ Наст. … | …", "… Городокской вол Ивана | [и] Брониславы ур. Янковской[?] | [Го]рчицовъ[?] … дочь | … аяся … | … мая тринадцатаго | … м Городкѣ | …", "… | … Кастръ[?] Шаф | ранскій[?] съ Доми | никой Петра Ов | сяка[?] супругой."],
+   "data": "1908-05-13",
+   "data_aktu": "1908-05-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Weronika", "Horczyca[?]", "", "", "", ""],
+    ["ojciec", "Jan", "Horczyca[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Bronisława", "Horczyca[?]", "Jankowska[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Kasper[?]", "Szafrański[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Dominika", "Owsiak[?]", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: Горчицовъ (Horczyca? Gorczyca?), jego początek w kolumnie rodziców ukryty w zszyciu. Nazwisko panieńskie matki niepewne (Янковской? Януковской? Внуковской?). Niepewne imię i nazwisko chrzestnego (Кастръ[?] Шафранскій?) oraz nazwisko chrzestnej (Овсякъ?)."
+  },
+  {
+   "typ": "U",
+   "nr": "185",
+   "str": [76, 77],
+   "margines": "Цесельская[?]",
+   "kolumny": ["", "96", "15 мая", "18 мая"],
+   "tekst": ["… восьмого … | Мая восемнадцатаго … | … | … | … Викторія … Іос[?] | Садовскимъ Наст. … | …", "… Городокской волости | [Ан]тона[?] и Анны ур. Зембицкой | [Це]сельскихъ[?] … дочь | … аяся … | … Мая пятнадцатаго | … м Городкѣ | …", "… | … Матвѣй | Зембицкій съ | Францишкой[?] Ивана | Кинчика[?] супругой"],
+   "data": "1908-05-15",
+   "data_aktu": "1908-05-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Cesielska[?]", "", "", "", ""],
+    ["ojciec", "Antoni[?]", "Cesielski[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Cesielska[?]", "Zembicka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mateusz", "Zembicki", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Kinczyk[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne (Цесельская?); w kolumnie rodziców jego początek oraz początek imienia ojca (Антона? Степана?) ukryte w zszyciu. Nazwisko chrzestnej niepewne (Кинчикъ? Кинчина?). Plamy na stronie."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [128, 129],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "311",
+   "str": [128, 129],
+   "margines": "Богоневской[?]",
+   "kolumny": ["158", "-", "17 Августа", "18 Августа"],
+   "tekst": ["… восьмого … | Августа восемнадцатаго … | … Брониславъ … Са[?] | садовскимъ, наст. …", "… Городокской вол. Ивана | [...]аріанны ур. Береда Богоне | [...]кой … сынъ | …шійся … | Августа семнадцатаго | … м. Городкѣ. — | …", "… Николай | Денисюкъ[?] съ Юзе | фой Станислава | Мисальскаго[?] супру | гой —"],
+   "data": "1908-08-17",
+   "data_aktu": "1908-08-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Bogoniewski", "", "", "", ""],
+    ["ojciec", "Jan", "Bogoniewski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Bogoniewska", "Bereda", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Denisiuk", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Misalska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Początki wierszy na stronie 129 ukryte w grzbiecie, częściowo widoczne na brzegu strony 128. Niepewne odczyty: nazwisko dziecka (Bogoniewski), nazwiska chrzestnych (Denisiuk, Misalski)."
+  },
+  {
+   "typ": "U",
+   "nr": "312",
+   "str": [128, 129],
+   "margines": "Мазуровичой[?]",
+   "kolumny": ["-", "154", "10 Августа", "18 Августа"],
+   "tekst": ["… восьмого … | Августа восемнадцатаго … | … Аделя … Са[?] | садовскимъ, наст. …", "… Городокской вол. Іосифа | [...] Розаліи[?] ур. Гаворъ[?] Мазуро | [...]чей … дочь | …шаяся … | Августа десятаго | … м. Городкѣ. | …", "… Андрей | Мазуровичъ съ | Петронелей | Казиміра Костю | ника[?] супругой. —"],
+   "data": "1908-08-10",
+   "data_aktu": "1908-08-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Mazurowicz", "", "", "", ""],
+    ["ojciec", "Józef", "Mazurowicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Mazurowicz", "Gawor", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Andrzej", "Mazurowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Kostiunik", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Początki wierszy na stronie 129 ukryte w grzbiecie. Niepewne odczyty: imię matki (Rozalia), nazwisko panieńskie matki (Gawor), nazwisko chrzestnej (Kostiunik)."
+  },
+  {
+   "typ": "U",
+   "nr": "313",
+   "str": [128, 129],
+   "margines": "Войтовичой[?]",
+   "kolumny": ["159", "-", "17 Августа", "18 Августа"],
+   "tekst": ["… восьмого … | Августа восемнадцатаго … | … Мартинъ … Са[?] | садовскимъ, наст. …", "… Городокской вол. Анто | [...] Агнессы ур. Загурской Вой | [...]ичей … сынъ | …шійся … | Августа семнадцатаго | … м. Городкѣ. — | …", "… Іосифъ Ша | турскій[?] съ Урсу | лой, Николая | Шатурскаго[?] супру | гой. —"],
+   "data": "1908-08-17",
+   "data_aktu": "1908-08-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marcin", "Wojtowicz", "", "", "", ""],
+    ["ojciec", "Antoni", "Wojtowicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Wojtowicz", "Zagurska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Szaturski", "", "", "włościanin", ""],
+    ["chrzestna", "Urszula", "Szaturska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Początki wierszy na stronie 129 ukryte w grzbiecie; końcówka imienia ojca (Анто...) niewidoczna. Nazwisko chrzestnych (Szaturski) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "314",
+   "str": [128, 129],
+   "margines": "Шостаковъ[?]",
+   "kolumny": ["160", "-", "15 Августа", "19 Августа"],
+   "tekst": ["… восьмого … | Августа девятнадцатаго … | … Иванъ … Са[?] | садовскимъ, наст. …", "… Городокской вол. Викен | [...] и Людовики ур. Мазярской | [...]ановъ[?] … сынъ | …шійся … | Августа пятнадцатаго | … м. Городкѣ. — | …", "… Феликсъ | Шостакъ[?] съ Юліей[?] | Станислава | Шостака[?] супру | гой. —"],
+   "data": "1908-08-15",
+   "data_aktu": "1908-08-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Szostak", "", "", "", ""],
+    ["ojciec", "Wincenty", "Szostak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Ludwika", "Szostak", "Maziarska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Feliks", "Szostak", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Szostak", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Początki wierszy na stronie 129 ukryte w grzbiecie. Nazwisko niepewne: Szostak lub Szostan (na marginesie Шостаковъ albo Шостановъ, w kolumnie rodziców widoczne tylko zakończenie). Imię chrzestnej (Julia) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "315",
+   "str": [128, 129],
+   "margines": "Огородниковъ[?]",
+   "kolumny": ["161", "-", "14 Августа", "24 Августа"],
+   "tekst": ["… восьмого … | Августа двадцать четвертаго … | … Михаилъ … [...] | садовскимъ, наст. …", "… Городокской вол. Каэта | на Аделіи[?] ур. Сенгеловичъ[?] Огрод | [...]овъ … сынъ | …шійся … | Августа четырнадцатаго | … [...] Черноводахъ. — | …", "… Петръ | Крисачковскій[?] | съ Доминцелей[?] | Василія Олейника[?] | супругой. —"],
+   "data": "1908-08-14",
+   "data_aktu": "1908-08-24",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Michał", "Ogrodnik", "", "", "", ""],
+    ["ojciec", "Kajetan", "Ogrodnik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Adela", "Ogrodnik", "Sengelowicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Krysaczkowski", "", "", "włościanin", ""],
+    ["chrzestna", "Domicela", "Olejnik", "", "", "żona Bazylego", ""]
+   ],
+   "uwagi": "Początki wierszy na stronie 129 ukryte w grzbiecie, papier przy grzbiecie uszkodzony. Niepewne odczyty: nazwisko dziecka (na marginesie Огородниковъ lub Оградниковъ, w kolumnie rodziców Огрод...), imię matki (Adela), jej nazwisko panieńskie (Sengelowicz), nazwiska chrzestnych (Krysaczkowski, Olejnik)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [12, 13],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "21",
+   "str": [12, 13],
+   "margines": "Овсяновъ",
+   "kolumny": ["", "7", "18 Января", "20 Января"],
+   "tekst": ["… восьмаго … | Января двадцатаго … | … Марьянна … Іоан.[?] | Садовскимъ, Настоятелемъ …", "… Городокской волости | Ивана и Агнѣшки урожд. Мазуровны[?] | Овсяновъ … дочь | …аяся … | … Января восемнадцатаго | … м. Городкѣ. | …", "… | … Касперъ | Гульва[?] съ Домини | кой Петра Овсяка[?] | супругой."],
+   "data": "1908-01-18",
+   "data_aktu": "1908-01-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Owsianow", "", "", "", ""],
+    ["ojciec", "Jan", "Owsianow", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Owsianow", "Mazur", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Kasper", "Gulwa", "", "", "włościanin", ""],
+    ["chrzestna", "Dominika", "Owsiak", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko rodziny w dopełniaczu l.mn. (Овсяновъ), możliwa forma podstawowa Owsian; niepewne odczyty: nazwisko panieńskie matki (Mazur), nazwiska chrzestnych (Gulwa, Owsiak)."
+  },
+  {
+   "typ": "U",
+   "nr": "22",
+   "str": [12, 13],
+   "margines": "Линковъ",
+   "kolumny": ["15", "", "16 Января", "20 Января"],
+   "tekst": ["… восьмаго … | Января двадцатаго … | … Антонъ … Іоан.[?] | Садовскимъ, Настоятел. …", "… Городокской волости | Мартина и Агнѣшки урож | денной Овсякъ[?] Лин | ковъ … сынъ | …ійся … | … Января шестнадцатаго | … д. Людвиковкѣ[?]. | …", "… | … Андрей | Мандзій[?] съ Агнѣш | кой Григорія | Сурмика[?] супру | гой."],
+   "data": "1908-01-16",
+   "data_aktu": "1908-01-20",
+   "miejsce": "Ludwikówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Linkow", "", "", "", ""],
+    ["ojciec", "Marcin", "Linkow", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Linkow", "Owsiak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Andrzej", "Mandzij", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Surmik", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Nazwisko rodziny w dopełniaczu l.mn. (Линковъ), możliwa forma podstawowa Linek lub Linko; niepewne odczyty: nazwisko panieńskie matki (Owsiak), nazwiska chrzestnych (Mandzij, Surmik) i nazwa miejscowości."
+  },
+  {
+   "typ": "U",
+   "nr": "23",
+   "str": [12, 13],
+   "margines": "Шатурскихъ[?]",
+   "kolumny": ["", "8", "17 Января", "20 Января"],
+   "tekst": ["… восьмаго … | Января двадцатаго … | … Вероника … Іоан.[?] | Садовскимъ, Настоятел. …", "… Городокской волости Ан | тона[?] и Марьянны урожд. Бѣлоус[?] | Шатурскихъ[?] … дочь | …аяся … | … Января семнадцатаго | … д. Людвиковкѣ[?] | …", "… | … Лаврентій | Симарчукъ[?] съ | Анастасіей[?] Ѳомы | Сурмика[?] супругой"],
+   "data": "1908-01-17",
+   "data_aktu": "1908-01-20",
+   "miejsce": "Ludwikówka",
+   "osoby": [
+    ["dziecko", "Weronika", "Szaturska", "", "", "", ""],
+    ["ojciec", "Antoni", "Szaturski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Szaturska", "Biełous", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wawrzyniec", "Simarczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Surmik", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne, zarówno na marginesie, jak i w kolumnie rodziców (Szaturski lub podobne, np. Szapurski); niepewne także: imię ojca (początek słowa w zszyciu), nazwisko panieńskie matki, nazwisko chrzestnego, imię i nazwisko chrzestnej oraz nazwa miejscowości."
+  },
+  {
+   "typ": "U",
+   "nr": "24",
+   "str": [12, 13],
+   "margines": "Кукуриковъ[?]",
+   "kolumny": ["16", "", "18 Января", "20 Января"],
+   "tekst": ["… восьмаго … | Января двадцатаго … | … Михаилъ … Іоан.[?] | Садовскимъ, Настоятел. …", "… Городокской волости | Людвика и Агнѣшки урожд. Огородник[?] | и[?] Кукуриковъ[?] … сынъ | …ійся … | … Января восемнадцатаго | … Черноводахъ. | …", "… | … Димитрій | Рыбакъ[?] съ Марь | яной Павла | Жизицкаго[?] супру | гой."],
+   "data": "1908-01-18",
+   "data_aktu": "1908-01-20",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Michał", "Kukurik", "", "", "", ""],
+    ["ojciec", "Ludwik", "Kukurik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Kukurik", "Ogrodnik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Dymitr", "Rybak", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Żyzicka", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko rodziny w dopełniaczu l.mn., odczyt niepewny (Кукуриковъ, Kukurik lub Kukuryk); niepewne także: nazwisko panieńskie matki (Ogrodnik) i nazwiska chrzestnych (Rybak, Żyzicka)."
+  },
+  {
+   "typ": "U",
+   "nr": "25",
+   "str": [12, 13],
+   "margines": "Огродниковъ",
+   "kolumny": ["17", "", "18 Января", "23 Января"],
+   "tekst": ["… восьмаго … | Января двадцать третьяго … | … Петръ … І[...] | Садовскимъ, Настоятел. …", "… Кузьминской волости | Казимира и Юстины[?] урожд.Канто | [...]ской[?] Огродниковъ | … сынъ | …ійся … | … Января восемнадцатаго | … Кременной. | …", "… | … Илія | Саласъ[?] съ Петроне | лей Ѳомы Раво | ли[?] супругой"],
+   "data": "1908-01-18",
+   "data_aktu": "1908-01-23",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Piotr", "Ogrodnik", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Ogrodnik", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Justyna", "Ogrodnik", "Kanto[...]ska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Eliasz", "Salas", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Rawola", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców częściowo ukryte w zszyciu; niepewne: imię matki (Justyna) i jej nazwisko panieńskie (czytelny tylko początek Канто-), nazwiska chrzestnych (Salas, Rawola); ostatni wiersz kolumny chrzestnych wyblakły."
+  }
+ ],
+ "inne": ""
+}

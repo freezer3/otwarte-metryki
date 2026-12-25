@@ -1,0 +1,108 @@
+{
+ "strony": [44, 45],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "101",
+   "str": [44, 45],
+   "margines": "Дыховъ[?]",
+   "kolumny": ["", "48", "8", "16"],
+   "tekst": ["8 16|марта", "… восьмаго …|Марта шестнадцатаго …|… Марьянна … Іоан[?]|Садовскимъ, Настоят. …|…", "… Ярмолинецкой волости|Ивана и Тересы ур. Скочилясъ[?]|Дыховъ[?] … дочь|… аяся …|… Марта восьмаго|… Пемщинцахъ[?]|…", "… Войцѣхъ|Ворнобицкій[?] съ|Антониной Гри|горія Шулевскаго[?]|супругой. —"],
+   "data": "1908-03-08",
+   "data_aktu": "1908-03-16",
+   "miejsce": "Pemszczyńce [?]",
+   "osoby": [
+    ["dziecko", "Marianna", "Dych", "", "", "", ""],
+    ["ojciec", "Jan", "Dych", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Teresa", "Dych", "Skoczylas", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Wojciech", "Wornobicki", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Szulewska", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Nazwisko rodziny (Dych) odczytane niepewnie: początek w kolumnie rodziców ukryty w zszyciu. Niepewne także: nazwisko panieńskie matki (Skoczylas), nazwiska chrzestnych (Wornobicki, Szulewska) i nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "102",
+   "str": [44, 45],
+   "margines": "Содловичей[?]",
+   "kolumny": ["54", "", "15", "18"],
+   "tekst": ["15 18|марта", "… восьмаго …|Марта восемнадцатаго …|… Юліянъ … Іоан[?]|Садовскимъ, Настоят. …|…", "… Городокской волости|Франца и Марьянны ур Цесельской[?]|[...]ловичей … сынъ|… ійся …|… Марта пятнадцатаго|… м. Городкѣ|…", "… Григорій|Овсянъ[?] съ Екате|риною Петра|Дѣдова[?] супругой"],
+   "data": "1908-03-15",
+   "data_aktu": "1908-03-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julian", "Sodłowicz", "", "", "", ""],
+    ["ojciec", "Franciszek", "Sodłowicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Sodłowicz", "Cesielska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Grzegorz", "Owsian", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Dziedow", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko rodziny (Sodłowicz) niepewne: na marginesie środkowe litery niejasne, w kolumnie rodziców początek ukryty w zszyciu. Niepewne także: nazwisko panieńskie matki (Cesielska) i nazwiska chrzestnych (Owsian, Dziedow)."
+  },
+  {
+   "typ": "U",
+   "nr": "103",
+   "str": [44, 45],
+   "margines": "Слободянова[?]",
+   "kolumny": ["55", "", "17", "19"],
+   "tekst": ["17 19|марта", "… восьмаго …|Марта девятнадцатаго …|… Августинъ … Стани|славомъ Домашевскимъ[?] Викар|нымъ Настоятеля …|…", "… Городокской волости|Викентія и Домицеліи ур Ленга|Слободяновъ … сынъ|… ійся …|… Марта семнадцатаго|… м. Городкѣ. —|…", "… Станиславъ|Загуровскій[?] съ|Францишкой Іосифа|Ющишина[?] супругой."],
+   "data": "1908-03-17",
+   "data_aktu": "1908-03-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Augustyn", "Słobodzian", "", "", "", ""],
+    ["ojciec", "Wincenty", "Słobodzian", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Domicela", "Słobodzian", "Lenga", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Zagurowski", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Juszczyszyn", "", "", "żona Józefa", ""],
+    ["ksiądz", "Stanisław", "Domaszewski", "", "", "wikariusz", ""]
+   ],
+   "uwagi": "Margines: Слободянова[?], w kolumnie rodziców: Слободяновъ (początek częściowo ukryty w zszyciu). Niepewne nazwiska chrzestnych (Zagurowski, Juszczyszyn) i księdza (Domaszewski)."
+  },
+  {
+   "typ": "U",
+   "nr": "104",
+   "str": [44, 45],
+   "margines": "Михальская[?]",
+   "kolumny": ["", "49", "18", "19"],
+   "tekst": ["18 19|марта", "… восьмаго …|Марта девятнадцатаго …|… Юзефа … Стани|славомъ Домашевскимъ[?] Викар|нымъ Настоятеля …|…", "… Городокской волости|Ивана и Марцелины[?] ур. Миржва[?]|Михальскихъ[?] … дочь|… аяся …|… Марта восемнадцатаго|… м Городкѣ. —|…", "… Войцѣхъ|Смяловскій[?] съ|Екатериной Стани|слава Велянки[?]|супругой. —"],
+   "data": "1908-03-18",
+   "data_aktu": "1908-03-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józefa", "Michalska", "", "", "", ""],
+    ["ojciec", "Jan", "Michalski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marcelina", "Michalska", "Mirzwa", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wojciech", "Śmiałowski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Welanka", "", "", "żona Stanisława", ""],
+    ["ksiądz", "Stanisław", "Domaszewski", "", "", "wikariusz", ""]
+   ],
+   "uwagi": "Nazwisko rodziny (Michalski) niepewne: początek w kolumnie rodziców ukryty w zszyciu. Niepewne także: imię matki (Marcelina), jej nazwisko panieńskie (Mirzwa), nazwiska chrzestnych (Śmiałowski, Welanka) i księdza (Domaszewski)."
+  },
+  {
+   "typ": "U",
+   "nr": "105",
+   "str": [44, 45],
+   "margines": "Лонгова[?]",
+   "kolumny": ["56", "", "18", "19"],
+   "tekst": ["18 19|марта", "… восьмаго …|Марта девятнадцатаго …|… Іосифъ … Іоан[?]|Садовскимъ, Настоят. …|…", "… Городокской волости|Ивана и Марянны ур. Банасъ|Ленговъ … сынъ|… ійся …|… Марта восемнадцатаго|… м. Городкѣ|…", "… Петръ|Ленга съ Францѝ|ской Сивидовой[?]|дѣвицей[?]. —"],
+   "data": "1908-03-18",
+   "data_aktu": "1908-03-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Lenga", "", "", "", ""],
+    ["ojciec", "Jan", "Lenga", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Lenga", "Banas", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Lenga", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Siwid", "", "", "panna", ""]
+   ],
+   "uwagi": "Margines: Лонгова[?], w kolumnie rodziców: Ленговъ; przyjęto Lenga, jak u chrzestnego. Niepewne nazwisko chrzestnej (Siwid) i jej stan (panna). Strona uszkodzona przy zszyciu."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [14, 15],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "26",
+   "str": [14, 15],
+   "margines": "Водзяновскій[?]",
+   "kolumny": ["18", "-", "18 Января", "23 Января"],
+   "tekst": ["… восьмого … | Января двадцать третьяго … | … | … | … Станиславъ … Іосиф.[?] | Садовскимъ, Настоятел. … | …", "… Ярмолинецкой волости | Лаврентія[?] и Маріанны урожд. Тр[...]- | цинской[?] Водзяновскихъ[?] … сынъ | …ійся … | … Января восемнадцатаго | … Пищинцахъ[?]. | …", "… | … Францъ | Трпосцинскій[?] съ Вик- | торіей Іосифа Ястр- | цембскаго[?] супругой"],
+   "data": "1908-01-18",
+   "data_aktu": "1908-01-23",
+   "miejsce": "Piszczyńce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Wodzianowski", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Wodzianowski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Marianna", "Wodzianowska", "", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Franciszek", "Trposciński", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Jastrzembska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców odczytane niepewnie (Водзяновскій / Водяновскій). Imię ojca (Лаврентій) niepewne. Nazwisko panieńskie matki nieczytelne w środku, zakończone na „-цинской”, może to samo co nazwisko chrzestnego. Nazwiska chrzestnych i nazwa wsi niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "27",
+   "str": [14, 15],
+   "margines": "Лонговъ[?]",
+   "kolumny": ["", "9", "22 Января", "24 Января"],
+   "tekst": ["… восьмого … | Января двадцать четвертаго … | … | … | … Юлія … Іосиф.[?] | Садовскимъ, Настоятелемъ … | …", "… Городокской волости | Петра и Юзефы урожд. Ленга[?] | Ленговъ[?] … дочь | …аяся … | … Января двадцать втораго | … им. Городкѣ. | …", "… | … Филиппъ[?] | Битревичъ[?] съ Фран- | цишкой Петра | Ленги[?] супругой."],
+   "data": "1908-01-22",
+   "data_aktu": "1908-01-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Lenga", "", "", "", ""],
+    ["ojciec", "Piotr", "Lenga", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Lenga", "Lenga", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Filip", "Bitrewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Lenga", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Na marginesie nazwisko wygląda na „Лонговъ”, w kolumnie rodziców na „Ленговъ”; odczyt niepewny (Lenga / Longa). Nazwisko panieńskie matki zapisane tak samo jak nazwisko ojca. Imię i nazwisko chrzestnego niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "28",
+   "str": [14, 15],
+   "margines": "Голинскій[?]",
+   "kolumny": ["19", "\"", "24 Января", "27 Января"],
+   "tekst": ["… восьмого … | Января двадцать седьмого … | … | … | … Брониславъ … Іосиф.[?] | Садовскимъ Настоят. … | …", "… Городокской волости Ан-[?] | тона[?] и Наталіи урожд. Мирпова[?] | Голинскихъ[?] … сынъ | …ійся … | … Января двадцать четвертаго | … им. Городкѣ. | …", "… | … Иванъ | Пацанъ[?] съ Маріан- | ной Якова Пацана[?] | супругой."],
+   "data": "1908-01-24",
+   "data_aktu": "1908-01-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Goliński", "", "", "", ""],
+    ["ojciec", "Antoni", "Goliński", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Natalia", "Golińska", "Mirpowa", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Pacan", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Pacan", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie wygląda na dłuższe niż w kolumnie rodziców (może „Гольчинскій”), odczyt Goliński niepewny. Imię ojca niepewne, początek słowa przy krawędzi strony. Nazwisko panieńskie matki i nazwisko chrzestnych (Pacan) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "29",
+   "str": [14, 15],
+   "margines": "Овсянковъ[?].",
+   "kolumny": ["\"", "10", "21 Января", "27 Января"],
+   "tekst": ["… восьмого … | Января двадцать седьмого … | … | … | … Цецилія … Іосиф.[?] | Садовскимъ, Настоятел. … | …", "… Городокской волости | Войцѣха и Екатерины урожд. Марковской[?] | Овсянковъ[?] … дочь | …аяся … | … Января двадцать перваго | … им. Городкѣ. | …", "… | … Мартинъ | Овсянкъ[?] съ Маріанной | Андрея Овсянка[?] | супругой."],
+   "data": "1908-01-21",
+   "data_aktu": "1908-01-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Cecylia", "Owsianek", "", "", "", ""],
+    ["ojciec", "Wojciech", "Owsianek", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Owsianek", "Markowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Marcin", "Owsianek", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Owsianek", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: Owsianek, możliwe też Owsianko lub Swojak (Своякъ). Nazwisko panieńskie matki (Марковской / Марсовской) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "30",
+   "str": [14, 15],
+   "margines": "Голубовъ[?]",
+   "kolumny": ["\"", "11", "20 Января", "27 Января"],
+   "tekst": ["… восьмого … | Января двадцать седьмого … | … | … | … Аделя … Іос.[?] | Садовскимъ, Настоятел. … | …", "… Купинской[?] волости | Павла[?] и Агнешки урожд. Гранатъ[?] | Голубовъ … дочь | …аяся … | … Января двадцатаго | … Завадинцахъ[?]. | …", "… | … Антонъ | Мазуръ[?] съ Людвикой | Ивана Бучка[?] суп- | ругой"],
+   "data": "1908-01-20",
+   "data_aktu": "1908-01-27",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Adela", "Gołub", "", "", "", ""],
+    ["ojciec", "Paweł", "Gołub", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Agnieszka", "Gołub", "Granat", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Antoni", "Mazur", "", "", "włościanin", ""],
+    ["chrzestna", "Ludwika", "Buczek", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie wygląda na „Голубовъ” lub „Голембовъ”, w kolumnie rodziców „Голубовъ”. Imię ojca, nazwisko panieńskie matki oraz nazwiska chrzestnych niepewne; pismo blade, plamy przy krawędzi strony."
+  }
+ ],
+ "inne": ""
+}

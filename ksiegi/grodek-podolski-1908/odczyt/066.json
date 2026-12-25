@@ -1,0 +1,105 @@
+{
+ "strony": [66, 67],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "156",
+   "str": [66, 67],
+   "margines": "Колюдовъ",
+   "kolumny": ["\"", "77", "13 | Апрѣля", "15"],
+   "tekst": ["… восьмого … | Апрѣля пятнадцатаго … Цецилія … Іоси[...] | Садовскимъ Настоят. …", "… Городокской волости | Францишка и Анны ур Сагадино[...] | Колюдовъ … дочь | … аяся … | … Апрѣля тринадцатаго | … м. Городкѣ. …", "… Антонъ | Сагадинъ съ Фран | цишкой Семена | Бисяжа[?] супругой."],
+   "data": "1908-04-13",
+   "data_aktu": "1908-04-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Cecylia", "Koluda", "", "", "", ""],
+    ["ojciec", "Franciszek", "Koluda", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Koluda", "Sagadyn", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Sagadyn", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Bisiaż[?]", "", "", "żona Szymona", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne (Бисяжа, może Бисяка). Końcówka nazwiska panieńskiego matki niewyraźna przy krawędzi kolumny."
+  },
+  {
+   "typ": "U",
+   "nr": "157",
+   "str": [66, 67],
+   "margines": "Стопневичъ | незаконно прижитой",
+   "kolumny": ["80", "\"", "6 | Апрѣля", "16"],
+   "tekst": ["… восьмого … | Апрѣля шестнадцатаго … Іосифъ … Іоси[...] | Садовскимъ Настоят. …", "… Купинской волости | Францишки Владимировны ур. | Віонтковской[?] Стопневичъ | … незаконноприжитый сынъ | … ійся … | … Апрѣля шестаго | … д Вербычной …", "… Варфоломей | Янкевичъ[?] съ Евой | Вольской вдовой."],
+   "data": "1908-04-06",
+   "data_aktu": "1908-04-16",
+   "miejsce": "Werbiczna",
+   "osoby": [
+    ["dziecko", "Józef", "Stopniewicz", "", "", "", ""],
+    ["matka", "Franciszka", "Stopniewicz", "Wiontkowska[?]", "", "włościanka, córka Włodzimierza", "gmina Kupin"],
+    ["chrzestny", "Bartłomiej", "Jankiewicz[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Ewa", "Wolska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Dziecko nieślubne (na marginesie i w tekście: незаконно прижитой); ojca nie podano. Niepewne odczyty: nazwisko panieńskie matki (początek przy zszyciu) i nazwisko chrzestnego (pierwsza litera Я lub А)."
+  },
+  {
+   "typ": "U",
+   "nr": "158",
+   "str": [66, 67],
+   "margines": "Новайскихъ[?]",
+   "kolumny": ["\"", "78", "17 | Апрѣля", "20"],
+   "tekst": ["… восьмого … | Апрѣля двадцатаго … Елена … Іоси[...] | Садовскимъ Настоят. …", "… Городокской волости | Францишка и Марцелины ур. | [...]инчковой[?] Навайскихъ[?] | … дочь | … аяся … | … Апрѣля семнадцатаго | … м. Городкѣ. …", "… Францишекъ | Бялозоръ[?] съ Ма | ріанной Матвѣя | Капитанчука | супругой."],
+   "data": "1908-04-17",
+   "data_aktu": "1908-04-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Helena", "Nawajska[?]", "", "", "", ""],
+    ["ojciec", "Franciszek", "Nawajski[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marcelina", "Nawajska[?]", "[...]inczkowa[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Białozor[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kapitańczuk", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko rodziny: na marginesie raczej Новайскихъ, w kolumnie rodziców raczej Навайскихъ. Początek nazwiska panieńskiego matki ukryty w zszyciu, odczyt niepewny. Nazwisko chrzestnego niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "159",
+   "str": [66, 67],
+   "margines": "Ксендзовъ[?]",
+   "kolumny": ["\"", "79", "17 | Апрѣля", "20"],
+   "tekst": ["… восьмого … | Апрѣля двадцатаго … Маріанна … Іоси[...] | Садовскимъ, Настоят. …", "… Ярмолинецкой вол. | Михаила и Анны[?] ур Слободзяновой | [...]ендзовъ[?] … дочь | … аяся … | … Апрѣля семнадцатаго | … Жищинцахъ …", "… Матвѣй | Себратый[?] съ Фран | цишкой Льва | Скочыляса[?] супругой"],
+   "data": "1908-04-17",
+   "data_aktu": "1908-04-20",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Marianna", "Ksendz[?]", "", "", "", ""],
+    ["ojciec", "Michał", "Ksendz[?]", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Anna[?]", "Ksendz[?]", "Słobodzian", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Mateusz", "Sebraty[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Skoczylas[?]", "", "", "żona Leona", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: margines niewyraźny, a w kolumnie rodziców początek ukryty w zszyciu. Niepewne także imię matki oraz nazwiska chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "160",
+   "str": [66, 67],
+   "margines": "Роговскихъ",
+   "kolumny": ["81", "\"", "17 | Апрѣля", "20"],
+   "tekst": ["… восьмого … | Апрѣля двадцатаго … Феликсъ … Іоси[...] | Садовскимъ Настоят. …", "… Городокской вол. | Павла и Юліи ур. Рудницкой | Роговскихъ … сынъ | … ійся … | … Апрѣля семнадцатаго | … м Городкѣ. …", "… Францишекъ | Баранъ съ Юзефой | Каспра[?] Жиловскаго[?] | супругой."],
+   "data": "1908-04-17",
+   "data_aktu": "1908-04-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Feliks", "Rogowski", "", "", "", ""],
+    ["ojciec", "Paweł", "Rogowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Rogowska", "Rudnicka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Żyłowska[?]", "", "", "żona Kaspra[?]", ""]
+   ],
+   "uwagi": "Późniejszy dopisek pod datami, inną ręką: \"В. N 572[?] / 1916 г.[?]\", zapewne numer wydanego odpisu. Imię i nazwisko męża chrzestnej niepewne (Жиловскаго lub Жимовскаго)."
+  }
+ ],
+ "inne": ""
+}

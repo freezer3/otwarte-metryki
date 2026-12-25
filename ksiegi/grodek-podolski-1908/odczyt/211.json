@@ -1,0 +1,99 @@
+{
+ "strony": [211, 212],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "37",
+   "str": [211],
+   "margines": "Сидлевскихъ",
+   "kolumny": ["25"],
+   "tekst": ["…ьсотъ|восьмого … Мая|двадцать пя|таго|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій,|Настоятель|онаго Костела|… — … — … — … — …|На основаніи разрѣ|шенія Его Преосвя|щенства Епископа|Луцко-Житомир|ской Епархіи, вы-|даннаго въ 1908 году.", "Крестьянъ Франца|Сидлевскаго, холо|стаго, двадцати|одного года съ Ека|териною Вознян|ко[?], дѣвицей двад|цати двухъ лѣтъ|отъ роду, обоихъ|изъ м. Городка|Городокскаго Ко|стела. —|…", "Ивана и Маріан|ны изъ Гронов[?]|скихъ Сидлев|скихъ …|… Войтѣ[?]|ха и Агнессы|изъ Цюхновскихъ[?]|Вознянковъ[?].|…|Юліанъ[?] Тон[?]|тарабъ[?] Стани|славъ Вознянъ[?]|…"],
+   "data": "1908-05-25",
+   "data_aktu": "1908-05-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Franciszek", "Sidlewski", "", "21 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Katarzyna", "Woznianko", "", "22 lata", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Jan", "Sidlewski", "", "", "", ""],
+    ["matka pana młodego", "Marianna", "Sidlewska", "Gronowska", "", "", ""],
+    ["ojciec panny młodej", "Wojciech", "Woznianko", "", "", "", ""],
+    ["matka panny młodej", "Agnieszka", "Woznianko", "Ciuchnowska", "", "", ""],
+    ["świadek", "Julian", "Tontarab", "", "", "", ""],
+    ["świadek", "Stanisław", "Woznian", "", "", "", ""]
+   ],
+   "uwagi": "Zapowiedzi nie wpisano (kreski); ślub na podstawie zezwolenia biskupa łucko-żytomierskiego z 1908 r. Niepewne odczyty: nazwisko panny młodej (Woznianko, może Woźniak), imię jej ojca, nazwiska panieńskie obu matek (Gronowska, Ciuchnowska), świadek Julian Tontarab i nazwisko świadka Stanisława. Końce wierszy prawej kolumny ukryte w zszyciu."
+  },
+  {
+   "typ": "M",
+   "nr": "38",
+   "str": [211],
+   "margines": "Гаргицовъ[?]",
+   "kolumny": ["25"],
+   "tekst": ["…ьсотъ|восьмого … Мая|двадцать пя|таго|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|онаго Костела|… 4го|… 11го …|18 Мая …|… 1908 года. …", "Крестьянъ Марти|на Гаргица[?], холо|стаго, двадцати|одного года, съ Ека|териной Рогуль|ской, дѣвицей двад|цати двухъ лѣтъ,|обоихъ изъ с. Яро|мирки Городок|скаго Костела.|…", "Ѳадея и Маргари|ты изъ Мазуров[?]|Гаргицовъ[?]|— …|… Павла|и Францишки|изъ Паламновских[?]|Рогульскихъ.|…|Михаилъ Ста|ховъ и Иванъ|Стаховъ|…"],
+   "data": "1908-05-25",
+   "data_aktu": "1908-05-25",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["pan młody", "Marcin", "Gargic", "", "21 lat", "włościanin, kawaler", "Jaromirka"],
+    ["panna młoda", "Katarzyna", "Rogulska", "", "22 lata", "włościanka, panna", "Jaromirka"],
+    ["ojciec pana młodego", "Tadeusz", "Gargic", "", "", "", ""],
+    ["matka pana młodego", "Małgorzata", "Gargic", "Mazur", "", "", ""],
+    ["ojciec panny młodej", "Paweł", "Rogulski", "", "", "", ""],
+    ["matka panny młodej", "Franciszka", "Rogulska", "Palamnowska", "", "", ""],
+    ["świadek", "Michał", "Stachow", "", "", "", ""],
+    ["świadek", "Jan", "Stachow", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko pana młodego (Gargic) oraz nazwiska panieńskie matek (Mazur, Palamnowska). Nazwisko świadków zapisane „Стаховъ”, może Stach. Końce wierszy prawej kolumny ukryte w zszyciu."
+  },
+  {
+   "typ": "M",
+   "nr": "39",
+   "str": [212],
+   "margines": "[...]",
+   "kolumny": ["25"],
+   "tekst": ["…ьсотъ|восьмого … Мая|двадцать пя|таго.|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|онаго Костела|… 4го|… 11го …|18 Мая …|… 1908 года. …", "Крестьянъ Ивана|Зембицкаго, холо|стаго, двадцати|трехъ лѣтъ, съ Бро|ниславой Цебене|вой[?], дѣвицей двад|цати лѣтъ, обоихъ|изъ м. Городка|Городокскаго Ко|стела|…", "Степана и Фран|цишки изъ Пирожа[?]|ковъ Зембиц-|кихъ …|… Варфо|ломея и Маріанны|изъ Гандзицкихъ[?]|Цебеневъ[?]. —|…|Францишкъ|Ленгъ[?], Станисла|въ Защеполъ[?]|…"],
+   "data": "1908-05-25",
+   "data_aktu": "1908-05-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Zembicki", "", "23 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Bronisława", "Cebeń", "", "20 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Szczepan", "Zembicki", "", "", "", ""],
+    ["matka pana młodego", "Franciszka", "Zembicka", "Pirożak", "", "", ""],
+    ["ojciec panny młodej", "Bartłomiej", "Cebeń", "", "", "", ""],
+    ["matka panny młodej", "Marianna", "Cebeń", "Gandzicka", "", "", ""],
+    ["świadek", "Franciszek", "Leng", "", "", "", ""],
+    ["świadek", "Stanisław", "Zaszczepol", "", "", "", ""]
+   ],
+   "uwagi": "Z numeru widoczna tylko cyfra 9, numer 39 przyjęto z kolejności; nazwisko na marginesie ukryte w zszyciu. Niepewne odczyty: nazwisko panny młodej (Cebeń), nazwiska panieńskie matek (Pirożak, Gandzicka) oraz nazwiska obu świadków."
+  },
+  {
+   "typ": "M",
+   "nr": "40",
+   "str": [212],
+   "margines": "[...]",
+   "kolumny": ["25"],
+   "tekst": ["…ьсотъ|восьмого … Мая|двадцать пя|таго.|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|онаго Костела|… 11го|… 18го …|25 Мая …|… 1908 года. …", "Крестьянъ Лаврен|тія Шиндера[?], холо|стаго, двадцати|трехъ лѣтъ изъ с.|Бедриковецъ съ Ан|ной Галецкой[?] дѣ|вицей, девятнад|цати лѣтъ, изъ|м. Городка, Горо|докскаго Костела|…", "Симана и Франци|шки изъ Пташни[?]|ковъ Шинде|ровъ …|… Ивана|и Викторіи изъ|Урбанюковъ Га|лецкихъ[?]. —|…|Антонъ Перигъ[?],|Францишкъ|Косшинскъ[?]|…"],
+   "data": "1908-05-25",
+   "data_aktu": "1908-05-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Wawrzyniec", "Szynder", "", "23 lata", "włościanin, kawaler", "Bedrykowce"],
+    ["panna młoda", "Anna", "Galecka", "", "19 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Szymon", "Szynder", "", "", "", ""],
+    ["matka pana młodego", "Franciszka", "Szynder", "Ptasznik", "", "", ""],
+    ["ojciec panny młodej", "Jan", "Galecki", "", "", "", ""],
+    ["matka panny młodej", "Wiktoria", "Galecka", "Urbaniuk", "", "", ""],
+    ["świadek", "Antoni", "Peryg", "", "", "", ""],
+    ["świadek", "Franciszek", "Kosszyński", "", "", "", ""]
+   ],
+   "uwagi": "Z numeru widoczna tylko cyfra 0, numer 40 przyjęto z kolejności; nazwisko na marginesie w większości ukryte w zszyciu. Pan młody z Bedrykowiec, panna młoda z Gródka; jako miejsce podano Gródek (miejsce ślubu). Niepewne odczyty: nazwiska Szynder i Galecka, nazwisko panieńskie Ptasznik oraz nazwiska obu świadków."
+  }
+ ],
+ "inne": ""
+}

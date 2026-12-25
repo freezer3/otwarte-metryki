@@ -1,0 +1,107 @@
+{
+ "strony": [32, 33],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "71",
+   "str": [32, 33],
+   "margines": "Шулевскихъ[?]",
+   "kolumny": ["39", "\"", "21 Февраля", "24 Февраля"],
+   "tekst": ["… восьмого … | Февраля двадцать четвертаго … | … | … Петръ … Iоан- | Садовскимъ, настоят. … | …", "… Ярмолинецкой волости | Антона и Марьянны ур. Шулевской[?] | Шулевскихъ[?] … сынъ | …ійся … | … Февраля двадцать перваго | … Немшинцахъ[?]. | …", "… | … Иванъ Шулев- | скій[?] съ Марьянной | Луки Кутрика[?] | супругой."],
+   "data": "1908-02-21",
+   "data_aktu": "1908-02-24",
+   "miejsce": "Niemszyńce[?]",
+   "osoby": [
+    ["dziecko", "Piotr", "Szulewski", "", "", "", ""],
+    ["ojciec", "Antoni", "Szulewski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Marianna", "Szulewska", "Szulewska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Szulewski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kutryk", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska Szulewski (margines, rodzice, chrzestny), nazwiska chrzestnej (Кутрика) oraz nazwy wsi (Немшинцахъ). Nazwisko panieńskie matki wygląda tak samo jak nazwisko męża."
+  },
+  {
+   "typ": "U",
+   "nr": "72",
+   "str": [32, 33],
+   "margines": "Николаевъ[?]",
+   "kolumny": ["\"", "33", "24 Февраля", "24 Февраля"],
+   "tekst": ["… восьмого … | Февраля двадцать четвертаго … | … | … Теофиля … Iоан- | Садовскимъ, настоят. … | …", "… Городокской волости | Якова и Розаліи[?] ур. Свояковой[?] | Николаевъ[?] … дочь | …аяся … | … февраля двадцать четвертаго | … м. Городкѣ. | …", "… | … Iосифъ Гера[?] | съ Агнешкой Андрея | Войтовича супругой."],
+   "data": "1908-02-24",
+   "data_aktu": "1908-02-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teofila", "Nikołajew", "", "", "", ""],
+    ["ojciec", "Jakub", "Nikołajew", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Nikołajew", "Swojak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Gera", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Wojtowicz", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny (Николаевъ; początek w kolumnie rodziców ukryty w zszyciu), imienia matki (Розаліи), jej nazwiska panieńskiego (Свояковой) oraz nazwiska chrzestnego (Гера)."
+  },
+  {
+   "typ": "U",
+   "nr": "73",
+   "str": [32, 33],
+   "margines": "Гнездицкихъ[?]",
+   "kolumny": ["40", "\"", "24 Февраля", "25 Февраля"],
+   "tekst": ["… восьмого … | Февраля двадцать пятаго … | … | … Адольфъ … Iоан- | Садовскимъ настоят. … | …", "… Городокской волости | Игнатія и Домицеліи ур. Каковской[?] | [...]ездицкихъ[?] … сынъ | …ійся … | … Февраля двадцать четвертаго | … Черноводы | …", "… | … Матвѣй | Пшшка[?] съ Юзефой | Семена[?] Гнездицкаго[?] | супругой."],
+   "data": "1908-02-24",
+   "data_aktu": "1908-02-25",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Adolf", "Gniezdzicki", "", "", "", ""],
+    ["ojciec", "Ignacy", "Gniezdzicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Domicela", "Gniezdzicka", "Kakowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mateusz", "Pszyszka", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Gniezdzicka", "", "", "żona Szymona", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny (Гнездицкихъ; początek w kolumnie rodziców ukryty w zszyciu), nazwiska panieńskiego matki (Каковской), nazwiska chrzestnego (Пшшка) oraz imienia męża chrzestnej (Семена)."
+  },
+  {
+   "typ": "U",
+   "nr": "74",
+   "str": [32, 33],
+   "margines": "Антончуковъ[?]",
+   "kolumny": ["\"", "34", "24 Февраля", "25 Февраля"],
+   "tekst": ["… восьмого … | Февраля двадцать пятаго … | … | … Сусанна … Iоан- | Садовскимъ, настоят. … | …", "… Купинской волости | Якова и Антонины ур. Кодимской[?] | [...]тончуковъ[?] … дочь | …аяся … | … Февраля двадцать четвертаго | … Яроширкѣ[?]. | …", "… | … Михаилъ Гвозд- | кевичъ[?] съ Марьянной | Михаила Коваля | супругой."],
+   "data": "1908-02-24",
+   "data_aktu": "1908-02-25",
+   "miejsce": "Jaroszyrka[?]",
+   "osoby": [
+    ["dziecko", "Zuzanna", "Antończuk", "", "", "", ""],
+    ["ojciec", "Jakub", "Antończuk", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Antonina", "Antończuk", "Kodymska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Michał", "Gwozdkiewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kowal", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny (Антончуковъ; początek w kolumnie rodziców ukryty w zszyciu), nazwiska panieńskiego matki (Кодимской), nazwiska chrzestnego (Гвоздкевичъ) oraz nazwy wsi (Яроширкѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "75",
+   "str": [32, 33],
+   "margines": "Ленговъ[?]",
+   "kolumny": ["41", "\"", "24 Февраля", "25 Февраля"],
+   "tekst": ["… восьмаго … | Февраля двадцать пятаго … | … | … Викторъ … Ста- | славомъ Домаперскимъ[?], Ви[...]- | нымъ[?] настоятеля … | …", "… Городокской волости | Ивана и Марьянны ур. Калиновской[?] | Ленговъ[?] … сынъ | …ійся … | … Февраля двадцать четвертаго | … м. Городкѣ. | …", "… | … Феликсъ | Низевичъ[?] съ Юзе- | фой Луки Ленги[?] | супругой."],
+   "data": "1908-02-24",
+   "data_aktu": "1908-02-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Wiktor", "Lenga", "", "", "", ""],
+    ["ojciec", "Jan", "Lenga", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Lenga", "Kalinowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Feliks", "Nizewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Lenga", "", "", "żona Łukasza", ""],
+    ["ksiądz", "Stanisław", "Domaperski", "", "", "wikariusz", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny (Ленговъ), nazwiska panieńskiego matki (Калиновской), nazwiska chrzestnego (Низевичъ) i nazwiska księdza (Домаперскимъ). Plama i uszkodzenie papieru zasłaniają część określenia funkcji księdza; odczyt „wikariusz” domyślny."
+  }
+ ],
+ "inne": ""
+}

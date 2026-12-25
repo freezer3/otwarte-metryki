@@ -1,0 +1,106 @@
+{
+ "strony": [186, 187],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "456",
+   "str": [186, 187],
+   "margines": "Овсяновъ[?]",
+   "kolumny": ["232", "", "18 Декабря", "21 Декабря"],
+   "tekst": ["… восьмого …|Декабря двадцать перваго …|…|…|… Алоизій … Са[?]|садовскимъ, Наст. …|…", "… Городокской вол. Григорія|[...] Марсанны[?] ур. Змелецкихъ[?] Овся|новъ … сынъ|… шійся …|… Декабря восемнадцатаго|… м. Городкѣ|…", "…|… Францискъ|Савковичъ[?] съ Роза|ліей Николая|Бѣльскаго супру|гой."],
+   "data": "1908-12-18",
+   "data_aktu": "1908-12-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Alojzy", "Owsian", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Owsian", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marcjanna", "Owsian", "Zmielecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Sawkowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Bielska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka i rodziców (Овсяновъ), imię matki (Марсанна), nazwisko panieńskie matki (Змелецкихъ) i nazwisko chrzestnego (Савковичъ). Początki wierszy na prawej stronie częściowo zasłonięte."
+  },
+  {
+   "typ": "U",
+   "nr": "457",
+   "str": [186, 187],
+   "margines": "Антиповъ[?]",
+   "kolumny": ["", "225", "18 Декабря", "21 Декабря"],
+   "tekst": ["… восьмого …|Декабря двадцать перваго …|…|…|… Теофиля … [...]|садовскимъ, Наст. …|…", "… Купинской вол. Викен|тія и Марцелины[?] ур. Носковскихъ[?] [...]|[...]новъ … дочь|… шаяся …|… Декабря восемнадцатаго|… м. Купинѣ.|…", "…|… Антонъ|Рудницкій съ Анной|Якова[?] Шеминскаго[?]|супругой"],
+   "data": "1908-12-18",
+   "data_aktu": "1908-12-21",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Teofila", "Antyp", "", "", "", ""],
+    ["ojciec", "Wincenty", "Antyp", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Marcelina", "Antyp", "Noskowska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Antoni", "Rudnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Szemińska", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Nazwisko dziecka bardzo niepewne: na marginesie jakby Антиповъ, w kolumnie rodziców widoczna tylko końcówka, jakby -ановъ; oba zapisy mogą się różnić. Niepewne także nazwisko panieńskie matki (Носковскихъ) oraz imię męża i nazwisko chrzestnej (Якова Шеминскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "458",
+   "str": [186, 187],
+   "margines": "Пташниковъ[?]",
+   "kolumny": ["", "226", "17 Декабря", "21 Декабря"],
+   "tekst": ["… восьмого …|Декабря двадцать перваго …|…|…|… Алоиза … [...]|садовскимъ, Наст. …|…", "… Городокской вол. Нико|лая и Юзефы ур. Обѣльскихъ[?] Пташ[?]|никовъ[?] … дочь|… шаяся …|… Декабря семнадцатаго|… Кременной|…", "…|… Андрей Сли|пей[?] съ Петронел|лой Бѣльской|вдовой."],
+   "data": "1908-12-17",
+   "data_aktu": "1908-12-21",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Aloiza", "Ptasznik", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Ptasznik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Ptasznik", "Obielska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Andrzej", "Slipej", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Bielska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka i rodziców (Пташниковъ, możliwe też Птасинниковъ lub podobne), nazwisko panieńskie matki (Обѣльскихъ) i nazwisko chrzestnego (Слипей)."
+  },
+  {
+   "typ": "U",
+   "nr": "459",
+   "str": [186, 187],
+   "margines": "Рабановъ[?]",
+   "kolumny": ["233", "", "16 Декабря", "21 Декабря"],
+   "tekst": ["… восьмого …|Декабря двадцать перваго …|…|…|… Владиславъ … [...]|садовскимъ, Наст. …|…", "… Городокской вол. Демя|на[?] и Марсанны[?] ур. Жедицкой[?]|[...]бановъ … сынъ|… шійся …|… Декабря шестнадцатаго|… Черноводахъ|…", "…|… Людвикъ|Кукурикъ[?] съ Те|ресой Людвика|Значного[?] супругой"],
+   "data": "1908-12-16",
+   "data_aktu": "1908-12-21",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Władysław", "Raban", "", "", "", ""],
+    ["ojciec", "Damian", "Raban", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marcjanna", "Raban", "Żedicka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Ludwik", "Kukuryk", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Znaczna", "", "", "żona Ludwika", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka i rodziców (Рабановъ, pierwsza litera niejasna), imię ojca (Демяна), imię matki (Марсанна) i jej nazwisko panieńskie (Жедицкой), nazwiska chrzestnych (Кукурикъ, Значного)."
+  },
+  {
+   "typ": "U",
+   "nr": "460",
+   "str": [186, 187],
+   "margines": "Олеяровъ[?]",
+   "kolumny": ["", "227", "22 Декабря", "23 Декабря"],
+   "tekst": ["… восьмого …|Декабря двадцать третьяго …|…|…|… Теофиля … [...]|садовскимъ, Наст. …|…", "… Городокской вол. Ивана|[...] Францишки ур. Почолыкъ[?] Олея|ровъ … дочь|… шаяся …|… Декабря двадцать второго|… м. Городкѣ|…", "…|… Станиславъ|Веселовскій съ Аде|лей[?] Филиппа[?]|Федандука[?] супру|гой."],
+   "data": "1908-12-22",
+   "data_aktu": "1908-12-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teofila", "Olejar", "", "", "", ""],
+    ["ojciec", "Jan", "Olejar", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Olejar", "Poczołyk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Wesełowski", "", "", "włościanin", ""],
+    ["chrzestna", "Adela", "Fedanduk", "", "", "żona Filipa", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka i rodziców (Олеяровъ), nazwisko panieńskie matki (Почолыкъ), imię chrzestnej (Аделя) oraz imię i nazwisko jej męża (Филиппа Федандука). Papier uszkodzony i zaplamiony na początku wierszy."
+  }
+ ],
+ "inne": ""
+}

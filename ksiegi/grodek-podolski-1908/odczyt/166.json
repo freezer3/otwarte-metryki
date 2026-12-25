@@ -1,0 +1,106 @@
+{
+ "strony": [166, 167],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "406",
+   "str": [166, 167],
+   "margines": "Коссовскихъ",
+   "kolumny": ["\"", "200", "4 Ноября", "4 Ноября"],
+   "tekst": ["… восьмого … | Ноября четвертаго … | … | … | … Вероника … [...] | Садовскимъ Наст. … | …", "… Купинской вол. Рафаи|[ла] и Маріанны ур. Гнапинской[?] | [Косс]овскихъ … дочь | …шаяся … | … Ноября четвертаго | … с. Купинѣ. | …", "… | … Андрей | Раунинъ[?] съ Апо|лоніей Крыжи[?]|ской дѣвицей"],
+   "data": "1908-11-04",
+   "data_aktu": "1908-11-04",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Weronika", "Kossowska", "", "", "", ""],
+    ["ojciec", "Rafał", "Kossowski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Marianna", "Kossowska", "Gnapińska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Andrzej", "Raunin", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Kryżyska", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Гнапинская, może Ткапинская), nazwiska chrzestnych (Раунинъ, Крыжиская). Początki wierszy prawej strony ukryte w zszyciu, uzupełnione w nawiasach."
+  },
+  {
+   "typ": "U",
+   "nr": "407",
+   "str": [166, 167],
+   "margines": "Заіонцовъ",
+   "kolumny": ["207", "\"", "31 Окт.", "4 Нояб."],
+   "tekst": ["… восьмого … | Ноября четвертаго … | … | … | … Ѳома … [...] | Садовскимъ, Наст. … | …", "… Купинской вол. Викен|[т]ія и Аполоніи ур. Малачатюкъ[?] | [Заі]онцовъ … сынъ | …шійся … | … Октября тридцать перваго | … с. Купинѣ. | …", "… | … Михаилъ | Ситарчукъ[?] съ Апо|лоньей Сиганикова[?] | Бенедикта супру|гой"],
+   "data": "1908-10-31",
+   "data_aktu": "1908-11-04",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Tomasz", "Zając", "", "", "", ""],
+    ["ojciec", "Wincenty", "Zając", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Apolonia", "Zając", "Małaczatiuk", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Michał", "Sitarczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Siganikow", "", "", "żona Benedykta", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Малачатюкъ), nazwiska chrzestnych (Ситарчукъ, Сиганикова). Nazwisko rodziny zapisane w formie Заіонцовъ (Zając / Zajonc)."
+  },
+  {
+   "typ": "U",
+   "nr": "408",
+   "str": [166, 167],
+   "margines": "Шатурскихъ[?]",
+   "kolumny": ["208", "\"", "2 Ноября", "6 Ноября"],
+   "tekst": ["… восьмого … | Ноября шестого … | … | … | … Владиславъ … [...] | Садовскимъ, Наст. … | …", "… Городокской вол. Петра | [и] Юліи ур. Моудзицкой[?] Шатур|[с]кихъ[?] … сынъ | …шійся … | … Ноября второго | … с. Городкѣ. | …", "… | … Иванъ | Пташникъ[?] съ Ма|ріанной, Францишка[?] | Пташника[?] суп|ругой."],
+   "data": "1908-11-02",
+   "data_aktu": "1908-11-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław", "Szaturski", "", "", "", ""],
+    ["ojciec", "Piotr", "Szaturski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Szaturska", "Moudzicka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Ptasznik", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Ptasznik", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko rodziny (Шатурскихъ, możliwe Шатурскихъ / Матурскихъ), nazwisko panieńskie matki (Моудзицкая), nazwisko chrzestnych (Пташникъ, może Птачиникъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "409",
+   "str": [166, 167],
+   "margines": "Пржеврадскихъ[?]",
+   "kolumny": ["\"", "201", "29 Окт.", "6 Нояб."],
+   "tekst": ["… восьмого … | Ноября шестого … | … | … | … Маріанна … [...] | Садовскимъ Наст. … | …", "… Австрійскихъ подданныхъ | [...]оанна[?] и Васны[?] ур. Кубай[?] Прже|[вра]дскихъ[?] … дочь | …шаяся … | … Октября двадцать девятаго | … с. Городкѣ. | …", "… | … Брониславъ | Гурскій съ Юліей | Петра Мандзя[?] | супругой"],
+   "data": "1908-10-29",
+   "data_aktu": "1908-11-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Przewradzka", "", "", "", ""],
+    ["ojciec", "Jan", "Przewradzki", "", "", "poddany austriacki", ""],
+    ["matka", "[?]", "Przewradzka", "Kubaj", "", "poddana austriacka", ""],
+    ["chrzestny", "Bronisław", "Górski", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Mandzia", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko rodziny (Пржеврадскихъ), imię ojca (początek ukryty w zszyciu), imię matki (zapis podobny do Васны), jej nazwisko panieńskie (Кубай) i nazwisko chrzestnej (Мандзя)."
+  },
+  {
+   "typ": "U",
+   "nr": "410",
+   "str": [166, 167],
+   "margines": "Марцуковъ[?]",
+   "kolumny": ["\"", "202", "2 Ноября", "6 Ноября"],
+   "tekst": ["… восьмого … | Ноября шестого … | … | … | … Цецилія … [...] | Садовскимъ, Наст. … | …", "… Кудашинской[?] вол. Сте|[ф]ана[?] и Юліи ур. Перецъ[?] Мар|[ц]уковъ[?] … дочь | …шаяся … | … Ноября второго | … с. Бедрихоацарь[?] | …", "… | … Иванъ | Кульпа[?] съ Луціей | Антона Ольшака[?] | супругой. –"],
+   "data": "1908-11-02",
+   "data_aktu": "1908-11-06",
+   "miejsce": "Bedrychoacar",
+   "osoby": [
+    ["dziecko", "Cecylia", "Marcuk", "", "", "", ""],
+    ["ojciec", "Stefan", "Marcuk", "", "", "włościanin", "gmina Kudaszyn"],
+    ["matka", "Julia", "Marcuk", "Perec", "", "włościanka", "gmina Kudaszyn"],
+    ["chrzestny", "Jan", "Kulpa", "", "", "włościanin", ""],
+    ["chrzestna", "Łucja", "Olszak", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko rodziny (Марцуковъ, może Марчуковъ), imię ojca (Стефанъ lub Степанъ), nazwisko panieńskie matki (Перецъ), nazwiska chrzestnych (Кульпа, Ольшакъ), nazwa gminy i miejscowości (Бедрихоацарь)."
+  }
+ ],
+ "inne": ""
+}

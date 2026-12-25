@@ -1,0 +1,106 @@
+{
+ "strony": [170, 171],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "416",
+   "str": [170, 171],
+   "margines": "Семеновичей[?]",
+   "kolumny": ["213", "-", "3 окт", "10 ноябр"],
+   "tekst": ["… восьмого …|Ноября десятаго …|…|…|… Эдуардъ … [...]|Садовскимъ, наст. …|…", "…/Дворянъ Подольской губ.|[...]гизмунда[?] и Маріанны ур. Вержбицкой|[...]еоновичей[?] … сынъ|…ійся …|… Октября третьяго|… Лисоводы|…", "…|… Титъ Куд|левскій[?] съ Алек|сандрой Вержбиц|кой дѣвицей.", ""],
+   "data": "1908-10-03",
+   "data_aktu": "1908-11-10",
+   "miejsce": "Lisowody",
+   "osoby": [
+    ["dziecko", "Edward", "Siemionowicz", "", "", "", ""],
+    ["ojciec", "Zygmunt", "Siemionowicz", "", "", "szlachcic", ""],
+    ["matka", "Marianna", "Siemionowicz", "Wierzbicka", "", "szlachcianka", ""],
+    ["chrzestny", "Tytus", "Kudlewski", "", "", "włościanin", ""],
+    ["chrzestna", "Aleksandra", "Wierzbicka", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie Семеновичей lub Симоновичей, w tekście początek słowa ukryty w zszyciu (…еоновичей lub …моновичей). Początek imienia ojca ukryty w zszyciu, odczytany jako Zygmunt (Сигизмундъ). Nazwisko chrzestnego Kudlewski niepewne. Słowo drukowane „Крестьянъ” ujęte w nawias, zastąpione przez „Дворянъ”."
+  },
+  {
+   "typ": "U",
+   "nr": "417",
+   "str": [170, 171],
+   "margines": "Шараварскихъ близнецы",
+   "kolumny": ["214", "\"", "13 ноября", "13 ноября"],
+   "tekst": ["… восьмого …|Ноября тринадцатаго …|…|…|… Симонъ … [...]|Садовскимъ, наст. …|…", "… Купинской вол. Павла и|[...]аніи[?] ур. Шараварской Шаравар|скихъ … сынъ|…ійся …|… Ноября тринадцатаго|… Завадинцахъ|…", "…|… Францискъ|Рудой съ Алексей[?]|Михаила Шаравар|скаго супругой.", ""],
+   "data": "1908-11-13",
+   "data_aktu": "1908-11-13",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Szymon", "Szarawarski", "", "", "", ""],
+    ["ojciec", "Paweł", "Szarawarski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "[...]", "Szarawarska", "Szarawarska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Franciszek", "Rudy", "", "", "włościanin", ""],
+    ["chrzestna", "Aleksa[?]", "Szarawarska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Bliźnięta z nr 418 (Tomasz); dopisek „близнецы” na marginesie wspólny dla obu wpisów. Początek imienia matki ukryty w zszyciu, widoczne tylko zakończenie „…аніи” lub „…ніи”. Imię chrzestnej niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "418",
+   "str": [170, 171],
+   "margines": "Шараварскихъ близнецы",
+   "kolumny": ["215", "-", "13 ноября", "13 ноября"],
+   "tekst": ["… восьмого …|Ноября тринадцатаго …|…|…|… Хома … [...]|Садовскимъ, наст. …|…", "… Купинской вол. Павла и|[...]ніи[?] ур. Шараварской Шаравар|скихъ … сынъ|…ійся …|… Ноября тринадцатаго|… Завадинцахъ|…", "…|… Петръ|Гранатъ[?] съ Фран|циской, Франциска|Рудого супругой.", ""],
+   "data": "1908-11-13",
+   "data_aktu": "1908-11-13",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Tomasz", "Szarawarski", "", "", "", ""],
+    ["ojciec", "Paweł", "Szarawarski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "[...]", "Szarawarska", "Szarawarska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Piotr", "Granat[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Rudy", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Bliźnięta z nr 417 (Szymon); nazwisko i dopisek „близнецы” na marginesie wspólne dla obu wpisów. Początek imienia matki ukryty w zszyciu. Nazwisko chrzestnego niepewne: Гранатъ lub Граматъ."
+  },
+  {
+   "typ": "U",
+   "nr": "419",
+   "str": [170, 171],
+   "margines": "Жиловскихъ",
+   "kolumny": ["-", "204", "12 ноября", "13 ноября"],
+   "tekst": ["… восьмого …|Ноября тринадцатаго …|…|…|… Ѳеофила … [...]|Садовскимъ, наст …|…", "… Городокской вол. Ивана|[...] Терессы ур. Пиржхала[?] Жилов|скихъ … дочь|…аяся …|… Ноября двѣнадцатаго|… м. Городкѣ.|…", "…|… Іосифъ|Сивецъ[?] съ Анной|Франциска Жи|ловскаго супру|гой.", ""],
+   "data": "1908-11-12",
+   "data_aktu": "1908-11-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teofila", "Żyłowska", "", "", "", ""],
+    ["ojciec", "Jan", "Żyłowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Teresa", "Żyłowska", "Pirzchała[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Siwiec[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Żyłowska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: Пиржхала lub Пиртхала. Nazwisko chrzestnego niepewne: Сивецъ lub Швецъ."
+  },
+  {
+   "typ": "U",
+   "nr": "420",
+   "str": [170, 171],
+   "margines": "Шиндеровъ[?]",
+   "kolumny": ["216", "\"", "6 ноября", "16 ноября"],
+   "tekst": ["… восьмого …|Ноября шестнадцатаго …|…|…|… Феликсъ … [...]|Садовскимъ, наст. …|…", "… Кузьминской вол. Осипа|[...] Маріанны ур. Грабовской|[...]ндеровъ … сынъ|…ійся …|… Ноября шестого|… Бебриковцахъ[?]|…", "…|… Степанъ|Марчукъ съ Маріан|ною Андрея Перца[?]|супругой.", ""],
+   "data": "1908-11-06",
+   "data_aktu": "1908-11-16",
+   "miejsce": "Bebrykowce[?]",
+   "osoby": [
+    ["dziecko", "Feliks", "Szynder[?]", "", "", "", ""],
+    ["ojciec", "Józef", "Szynder[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Szynder[?]", "Grabowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Szczepan", "Marczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Perc[?]", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: pierwsza litera na marginesie Ш lub Ж (Шиндеровъ / Жиндеровъ), w tekście początek ukryty w zszyciu. Nazwa miejscowości niepewna: Бебриковцахъ lub Бедриковцахъ. Nazwisko męża chrzestnej (Перца) niepewne; możliwe też Perec."
+  }
+ ],
+ "inne": ""
+}

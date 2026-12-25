@@ -1,0 +1,99 @@
+{
+ "strony": [199, 200],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "13",
+   "str": [199],
+   "margines": "Менчинскихъ",
+   "kolumny": ["3"],
+   "tekst": ["… сотъ|восьмого … фев|раля третьяго|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|онаго Костела|… 20го|… 27 январ. …|3 февраля …|… 1908 года …", "Крестьянина Матвѣя|Менчинскаго, холо|стого, девятнадца|ти лѣтъ и Анто|нины Шостаповой[?],|дѣвицы семнад-|цати лѣтъ, обоихъ|изъ м. Городка,|Городокскаго Ко|стела …", "Валентія и Ма|ріанны, урожден|ной Стецовой[?] Мен|чинскихъ …|… Францы|ска и Анелии[?] изъ|Ортеховскихъ[?]|Шостаповыхъ[?]|…|Антонъ Косты[?]|рвенчукъ[?], Ануф|рій Цислевскій[?]|…"],
+   "data": "1908-02-03",
+   "data_aktu": "1908-02-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Mateusz", "Menczyński", "", "19 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Antonina", "Szostap", "", "17 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Walenty", "Menczyński", "", "", "", ""],
+    ["matka pana młodego", "Marianna", "Menczyńska", "Stec", "", "", ""],
+    ["ojciec panny młodej", "Franciszek", "Szostap", "", "", "", ""],
+    ["matka panny młodej", "Aniela", "Szostap", "Ortechowska", "", "", ""],
+    ["świadek", "Antoni", "Kostyrwenczuk", "", "", "", ""],
+    ["świadek", "Onufry", "Cislewski", "", "", "", ""]
+   ],
+   "uwagi": "Wątpliwy odczyt: nazwisko panny młodej (Szostap / Szostapow), nazwiska panieńskie obu matek (Stec, Ortechowska), imię matki panny młodej oraz nazwiska obu świadków. Końce wierszy ostatniej kolumny giną w zgięciu księgi."
+  },
+  {
+   "typ": "M",
+   "nr": "14",
+   "str": [199],
+   "margines": "Мацюляшковъ[?]",
+   "kolumny": ["3"],
+   "tekst": ["… сотъ|восьмого … февра|ля третьяго|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|онаго Костела|… 13го|… 20го …|27 января …|… 1908 года …", "Крестьянина Анто[?]|на Мацюляшко[?], хо|лостого, двадцати|семи лѣтъ съ кре|стьянкой Петро|нилой Войтовичъ,|дѣвицей, двадцати|лѣтъ, обоихъ изъ|м. Городка, Городок|скаго Костела …", "Власія и Соломеи[?]|изъ Копыцяков[?]|Мацюляшекъ[?]|…|… Ивана|и Розаліи изъ|Сагидиковъ[?] Вой|товичей.|…|Антонъ Ку|рекъ[?], Иванъ|Пташинскій[?]|…"],
+   "data": "1908-02-03",
+   "data_aktu": "1908-02-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Antoni", "Maciulaszko", "", "27 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Petronela", "Wojtowicz", "", "20 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Błażej", "Maciulaszko", "", "", "", ""],
+    ["matka pana młodego", "Salomea", "Maciulaszko", "Kopyciak", "", "", ""],
+    ["ojciec panny młodej", "Jan", "Wojtowicz", "", "", "", ""],
+    ["matka panny młodej", "Rozalia", "Wojtowicz", "Sagidik", "", "", ""],
+    ["świadek", "Antoni", "Kurek", "", "", "", ""],
+    ["świadek", "Jan", "Ptaszyński", "", "", "", ""]
+   ],
+   "uwagi": "Wątpliwy odczyt: imię pana młodego (Antoni?) i jego nazwisko (Maciulaszko / Maciulaszek / Maciaszek), imię jego matki, nazwiska panieńskie obu matek (Kopyciak, Sagidik) oraz nazwiska świadków. Końce wierszy ostatniej kolumny giną w zgięciu księgi."
+  },
+  {
+   "typ": "M",
+   "nr": "15",
+   "str": [200],
+   "margines": "Калиновскихъ[?]",
+   "kolumny": ["3"],
+   "tekst": ["… сотъ|восьмого … фев|раля третьяго|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|онаго Костела|… 13го|… 20го …|27 января …|… 1908 года …", "Крестьянина Кипріана[?]|Калиновскаго, холо|стого, двадцати|лѣтъ, изъ м. Купина[?]|съ крестьянкой Аг|нессой Павлюковой,|дѣвицей, двадцати|лѣтъ изъ д. Людви[?]|поля, обоихъ Горо|докскаго Костела. …", "Войтѣха и Гоно|раты изъ Гла[?]|повъ Калинов-|скихъ …|… Іосифа|и Маріанны изъ|Гоженскихъ[?] Пав|люковъ.|…|Андрей Дени|сюкъ, Сабинъ|Дунчукъ[?].|…"],
+   "data": "1908-02-03",
+   "data_aktu": "1908-02-03",
+   "miejsce": "",
+   "osoby": [
+    ["pan młody", "Cyprian", "Kalinowski", "", "20 lat", "włościanin, kawaler", "Kupin"],
+    ["panna młoda", "Agnieszka", "Pawluk", "", "20 lat", "włościanka, panna", "Ludwipol"],
+    ["ojciec pana młodego", "Wojciech", "Kalinowski", "", "", "", ""],
+    ["matka pana młodego", "Honorata", "Kalinowska", "Głap", "", "", ""],
+    ["ojciec panny młodej", "Józef", "Pawluk", "", "", "", ""],
+    ["matka panny młodej", "Marianna", "Pawluk", "Gożeńska", "", "", ""],
+    ["świadek", "Andrzej", "Denisiuk", "", "", "", ""],
+    ["świadek", "Sabin", "Dunczuk", "", "", "", ""]
+   ],
+   "uwagi": "Numer częściowo ukryty w zgięciu (widoczne „5”), uzupełniony z kolejności wpisów. Margines słabo widoczny. Wątpliwy odczyt: imię pana młodego (Cyprian?), miejscowości Kupin i Ludwipol, nazwiska panieńskie obu matek (Głap, Gożeńska) oraz nazwisko świadka Dunczuk. Państwo młodzi z różnych miejscowości, dlatego pole miejsca jest puste."
+  },
+  {
+   "typ": "M",
+   "nr": "16",
+   "str": [200],
+   "margines": "Мандзюковъ[?]",
+   "kolumny": ["3"],
+   "tekst": ["… сотъ|восьмого … фев|раля третьяго|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|онаго Костела|… 20го|… 27 январ. …|3 февраля …|… 1908 года …", "Крестьянина Фран|циска Мандзія[?], холо|стого, двадцати|четырехъ лѣтъ,|изъ д. Папирной[?] съ|Викторіей Конов[?]|ской, дѣвицей, двад|цати лѣтъ изъ м.|Городка, обоихъ|Городокскаго Ко|стела …", "Варфоломея и Евы[?]|изъ Карачинскихъ[?]|Мандзіевъ[?]|…|… Войтѣха[?]|и Францишки|Фрасковичей[?] Ко|новскихъ[?].|…|Иванъ Манд|зій[?], Петръ|Рыбакъ[?].|…"],
+   "data": "1908-02-03",
+   "data_aktu": "1908-02-03",
+   "miejsce": "",
+   "osoby": [
+    ["pan młody", "Franciszek", "Mandzij", "", "24 lata", "włościanin, kawaler", "Papiernia"],
+    ["panna młoda", "Wiktoria", "Konowska", "", "20 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Bartłomiej", "Mandzij", "", "", "", ""],
+    ["matka pana młodego", "Ewa", "Mandzij", "Karaczyńska", "", "", ""],
+    ["ojciec panny młodej", "Wojciech", "Konowski", "", "", "", ""],
+    ["matka panny młodej", "Franciszka", "Konowska", "Fraskowicz", "", "", ""],
+    ["świadek", "Jan", "Mandzij", "", "", "", ""],
+    ["świadek", "Piotr", "Rybak", "", "", "", ""]
+   ],
+   "uwagi": "Numer częściowo ukryty w zgięciu (widoczne „6”), uzupełniony z kolejności wpisów. Margines w większej części niewidoczny, odczyt niepewny. Wątpliwy odczyt: nazwisko pana młodego (Mandzij / Mandziej), nazwisko panny młodej (Konowska / Kokowska), imiona Ewa i Wojciech, nazwiska panieńskie obu matek (Karaczyńska, Fraskowicz), miejscowość Papiernia oraz nazwisko świadka Rybak. Państwo młodzi z różnych miejscowości, dlatego pole miejsca jest puste."
+  }
+ ],
+ "inne": ""
+}

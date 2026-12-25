@@ -1,0 +1,106 @@
+{
+ "strony": [78, 79],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "186",
+   "str": [78, 79],
+   "margines": "Сцелестинскихъ[?]",
+   "kolumny": ["90", "", "16 мая", "18 мая"],
+   "tekst": ["… восьмого …|Мая восемнадцатаго …|… Карлъ … Іоан[?]|Садовскимъ Наст. …", "… Ярмолинецкой вол. Ивана|[и] Анны ур. Пепель[?] Сцелестин|скихъ … сынъ|…ійся …|… мая шестнадцатаго|… с. Слисинцахъ[?] Подлѣсныхъ[?]|…", "… Карлъ Нада|ховскій[?] съ Юзефой|Михаила Меданскаго[?]|супругой.", ""],
+   "data": "1908-05-16",
+   "data_aktu": "1908-05-18",
+   "miejsce": "Olesińce Podleśne [?]",
+   "osoby": [
+    ["dziecko", "Karol", "Scelestyński [?]", "", "", "", ""],
+    ["ojciec", "Jan", "Scelestyński [?]", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Anna", "Scelestyńska [?]", "Pepel [?]", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Karol", "Nadachowski [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Medańska [?]", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska rodziców (Сцелестинскихъ), nazwiska panieńskiego matki, nazwisk chrzestnych oraz nazwy miejscowości."
+  },
+  {
+   "typ": "U",
+   "nr": "187",
+   "str": [78, 79],
+   "margines": "Лысаковскихъ[?]",
+   "kolumny": ["", "97", "16 мая", "18 мая"],
+   "tekst": ["… восьмого …|Мая восемнадцатаго …|… Анна … Іоан[?]|Садовскимъ Настоят. …", "… Купинской вол. Андрея|[и] Екатерины ур. Кушниръ Лыса|[ко]вскихъ … дочь|…аяся …|… мая шестнадцатаго|… с. Яромиркѣ|…", "… Касперъ Ко|валь съ Маріанной|Франциска Лысаков|скаго супругой", ""],
+   "data": "1908-05-16",
+   "data_aktu": "1908-05-18",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Anna", "Łysakowska", "", "", "", ""],
+    ["ojciec", "Andrzej", "Łysakowski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Katarzyna", "Łysakowska", "Kusznir", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Kasper", "Kowal", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Łysakowska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Zapis nazwiska na marginesie niewyraźny. W kolumnie rodziców początek wiersza z dalszym ciągiem nazwiska ukryty w zszyciu; nazwisko odczytano też z zapisu chrzestnej (Лысаковскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "188",
+   "str": [78, 79],
+   "margines": "Шумовскихъ[?]",
+   "kolumny": ["", "98", "18 мая", "22 мая"],
+   "tekst": ["… восьмого …|Мая двадцать второго …|… Брониславa … Іоан[?]|Садовскимъ Настоят …", "… Ярмолинецкой вол. Петра|[и] Викенціи[?] ур. Савковой[?] Шу|[мо]вскихъ[?] … дочь|…аяся …|… мая восемнадцатаго|… с. Жищинцахъ|…", "… Андрей Яцы|шинъ[?] съ Варварой|Григорія Гарниц|каго[?] супругой.", ""],
+   "data": "1908-05-18",
+   "data_aktu": "1908-05-22",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Bronisława", "Szumowska [?]", "", "", "", ""],
+    ["ojciec", "Piotr", "Szumowski [?]", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Wincenta [?]", "Szumowska [?]", "Sawkowa [?]", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Andrzej", "Jacyszyn [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Barbara", "Garnicka [?]", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska rodziców (część ukryta w zszyciu), imienia i nazwiska panieńskiego matki oraz nazwisk chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "189",
+   "str": [78, 79],
+   "margines": "Бодусювъ[?]",
+   "kolumny": ["91", "", "22 мая", "25 мая"],
+   "tekst": ["… восьмаго …|мая двадцать пятаго …|… Флоріянъ … Іоан[?]|Садовскимъ Настоят. …", "… Городокской вол. Павла[?]|[и] Францишки ур. Сивцовой[?] Бо|[ду]сювъ[?] … сынъ|…ійся …|… мая двадцать второго|… м. Городкѣ|…", "… Іосифъ Буков|скій[?] съ Антониной|Будусъ[?] дѣвицей.", ""],
+   "data": "1908-05-22",
+   "data_aktu": "1908-05-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Florian", "Bodus [?]", "", "", "", ""],
+    ["ojciec", "Paweł [?]", "Bodus [?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Bodus [?]", "Siwcowa [?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Bukowski [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Budus [?]", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko rodziców niepewne: na marginesie Бодусювъ[?], w kolumnie rodziców część ukryta w zszyciu, u chrzestnej Будусъ[?]. Niepewne także imię ojca i nazwisko panieńskie matki."
+  },
+  {
+   "typ": "U",
+   "nr": "190",
+   "str": [78, 79],
+   "margines": "Бильскихъ[?]",
+   "kolumny": ["92", "", "17 мая", "25 мая"],
+   "tekst": ["… восьмого …|мая двадцать пятаго …|… Николай … Іоан[?]|Садовскимъ Настоят. …", "… Городокской вол. Франциска|и Францишки ур. Бурлинъ[?] Би|льскихъ[?] … сынъ|…ійся …|… Мая семнадцатаго|… д. Папирной|…", "… Симонъ|Сорокатый съ|Маріанной Луки|Шимонки[?] супру|гой.", ""],
+   "data": "1908-05-17",
+   "data_aktu": "1908-05-25",
+   "miejsce": "Papiernia [?]",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Bilski [?]", "", "", "", ""],
+    ["ojciec", "Franciszek", "Bilski [?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Bilska [?]", "Burlin [?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Szymon", "Sorokaty", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Szymonka [?]", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska rodziców: zapis na marginesie wydaje się dłuższy niż w kolumnie rodziców (możliwe Билянскихъ). Niepewne także nazwisko panieńskie matki i nazwisko chrzestnej. Plamy i uszkodzenie papieru przy zszyciu."
+  }
+ ],
+ "inne": ""
+}

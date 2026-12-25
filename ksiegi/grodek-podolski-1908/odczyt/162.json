@@ -1,0 +1,105 @@
+{
+ "strony": [162, 163],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "396",
+   "str": [162, 163],
+   "margines": "Цесельской незаконнорожденное[?]",
+   "kolumny": ["201", "", "1 Ноября", "1 Ноября"],
+   "tekst": ["… восьмого … | Ноября перваго … | … | … | … Іосифъ … Іоан.[?] | Садовскимъ, Наст. … | …", "… Городокской вол. Веро|ники Казимировны Цесельской | незаконнорожденный[?] … сынъ | …ійся … | … Ноября перваго | … м. Городкѣ. | …", "… | … Иванъ Ба|ранъ съ Маріан|ной Казимира | Хоциновскаго[?] | супругой.", ""],
+   "data": "1908-11-01",
+   "data_aktu": "1908-11-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Cesielska", "", "", "nieślubny", ""],
+    ["matka", "Weronika", "Cesielska", "", "", "włościanka, córka Kazimierza", "gmina Gródek"],
+    ["chrzestny", "Jan", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Chocinowska", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Dziecko nieślubne; ojca nie podano. Nazwisko dziecka podano w formie żeńskiej, jak zapisano nazwisko matki. Nazwisko chrzestnej niepewne (Хоциновскаго, może Хоцимовскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "397",
+   "str": [162, 163],
+   "margines": "Галчинчикъ[?]",
+   "kolumny": ["202", "", "24 Окт.", "2 Нояб."],
+   "tekst": ["… восьмого … | Ноября второго … | … | … | … Владиславъ … Іоан.[?] | Садовскимъ, Наст. … | …", "… Смотричской вол. Ста|нислава и Саломіи ур. Коновской[?] | [...]чиковъ[?] … сынъ | …шійся … | … Октября двадцать четвертаго | … м. Городкѣ. | …", "… | … Иванъ Конов|скій[?] съ Маріанной | Петра Коновскаго[?] | супругой.", ""],
+   "data": "1908-10-24",
+   "data_aktu": "1908-11-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław", "Galczynczyk", "", "", "", ""],
+    ["ojciec", "Stanisław", "Galczynczyk", "", "", "włościanin", "gmina Smotrycz"],
+    ["matka", "Salomea", "Galczynczyk", "Konowska", "", "włościanka", "gmina Smotrycz"],
+    ["chrzestny", "Jan", "Konowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Konowska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie Галчинчикъ[?], w kolumnie rodziców początek ukryty w zszyciu, widoczne tylko zakończenie. Nazwisko matki i chrzestnych niepewne (Коновск- lub Каковск-)."
+  },
+  {
+   "typ": "U",
+   "nr": "398",
+   "str": [162, 163],
+   "margines": "Яртоевиковъ[?]",
+   "kolumny": ["203", "", "29 Окт.", "2 Нояб."],
+   "tekst": ["… восьмого … | Ноября второго … | … | … | … Іосифъ … Іоан.[?] | Садовскимъ, Наст. … | …", "… Кузьминской вол. Фран|цка[?] и Екатерины ур. Марчакъ[?] | [...]тоевиковъ[?] … сынъ | …шійся … | … Октября двадцать девятаго | … Бедриковцахъ. | …", "… | … Іосифъ Пе|рецъ[?] съ Анелей[?] | Михаила Минц|каго[?] супругой.", ""],
+   "data": "1908-10-29",
+   "data_aktu": "1908-11-02",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Józef", "Jartojewik", "", "", "", ""],
+    ["ojciec", "Franciszek", "Jartojewik", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Katarzyna", "Jartojewik", "Marczak", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Perec", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Mincka", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko rodziny bardzo niepewne: początek na marginesie nieczytelny (Яртоевиковъ[?]), w kolumnie rodziców początek ukryty w zszyciu. Niepewne także nazwisko panieńskie matki (Марчакъ lub Марчанъ), nazwiska chrzestnych i imię chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "399",
+   "str": [162, 163],
+   "margines": "Зборовскихъ",
+   "kolumny": ["204", "", "29 Окт.", "2 Нояб."],
+   "tekst": ["… восьмого … | Ноября второго … | … | … | … Брониславъ … Іоан.[?] | Садовскимъ, Наст. … | …", "… Городокской вол. Петра | [...] Анны[?] ур. Шатурской[?] Зборов|скихъ … сынъ | …шійся … | … Октября двадцать девятаго | … м. Городкѣ. | …", "… | … Николай | Слободзянъ съ Юліей[?] | Павла Голуба | супругой.", ""],
+   "data": "1908-10-29",
+   "data_aktu": "1908-11-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Zborowski", "", "", "", ""],
+    ["ojciec", "Piotr", "Zborowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Zborowska", "Szaturska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Słobodzian", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Gołub", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Imię matki niepewne, początek wiersza ukryty w zszyciu (Анны[?], może Янины lub Іоанны). Niepewne nazwisko panieńskie matki (Шатурской[?]) i imię chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "400",
+   "str": [162, 163],
+   "margines": "Садковичей[?]",
+   "kolumny": ["", "196", "31 Окт.", "2 Нояб."],
+   "tekst": ["… восьмого … | Ноября второго … | … | … | … Аделя … [...] | Садовскимъ, Наст. … | …", "… Городокской вол. Варфо|ломея и Маріанны ур. Геровъ[?] | [...]ковичей … дочь | …шаяся … | … Октября тридцать перваго | … м. Городкѣ. | …", "… | … Рохъ[?] Личка|ровскій[?] съ Фран|циской Іосифа | Личкаровскаго[?] | супругой.", ""],
+   "data": "1908-10-31",
+   "data_aktu": "1908-11-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Sadkowicz", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Sadkowicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Sadkowicz", "Gerow", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Roch", "Liczkarowski", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Liczkarowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne (Садковичей[?], może Сойковичей); w kolumnie rodziców początek ukryty w zszyciu. Niepewne nazwisko panieńskie matki (Геровъ[?]) oraz imię chrzestnego i nazwisko chrzestnych. Karta uszkodzona przy zszyciu, imię księdza nieczytelne."
+  }
+ ],
+ "inne": ""
+}

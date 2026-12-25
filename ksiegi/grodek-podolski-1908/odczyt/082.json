@@ -1,0 +1,106 @@
+{
+ "strony": [82, 83],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "196",
+   "str": [82, 83],
+   "margines": "Сатуранчакъ[?]",
+   "kolumny": ["96", "", "28 Мая", "29 Мая"],
+   "tekst": ["… восьмого … | Мая двадцать девятаго … | … Болеславъ … [...] | Садовскимъ Настоят. …", "… Городокской вол. Нико|лая и Урсулы ур. Крыловской[?] Са|туренчакъ[?] … сынъ | … ийся … | … Мая двадцать восьмого | … см. Городкѣ. …", "… Антонъ | Войтовичъ съ Агнес|сой Іосифа Войто|вича супругой."],
+   "data": "1908-05-28",
+   "data_aktu": "1908-05-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Saturanczak", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Saturanczak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Urszula", "Saturanczak", "Kryłowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Wojtowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Wojtowicz", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie raczej Сатуранчакъ, w kolumnie rodziców raczej Сатуренчакъ (początek wiersza częściowo zasłonięty w zszyciu). Nazwisko panieńskie matki (Kryłowska) niepewne. Miesiąc zapisany raz pod obiema datami. Inicjał księdza nieczytelny w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "197",
+   "str": [82, 83],
+   "margines": "Янковскихъ[?]",
+   "kolumny": ["97", "", "29 мая", "1 Іюня"],
+   "tekst": ["… восьмого … | Іюня перваго … | … Іосифъ … [...] | Садовскимъ Настоят. …", "… Городокской вол. Лаврен|тія и Агнессы ур. Пинковской[?] | [...]ковскихъ[?] … сынъ | … ийся … | … Мая двадцать девятаго | … см. Городкѣ. …", "… Григорій Ку|бай[?] съ Юліей Петра | Кинчика[?] супругой"],
+   "data": "1908-05-29",
+   "data_aktu": "1908-06-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Jankowski", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Jankowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Jankowska", "Pinkowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Grzegorz", "Kubaj", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Kinczyk", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko dziecka bardzo niepewne: początek na marginesie trudny do odczytania, a w kolumnie rodziców ukryty w zszyciu (widoczne tylko -ковскихъ); odczyt Jankowski jest przypuszczalny, sprawdzić w oryginale. Niepewne także nazwiska: Pinkowska, Kubaj, Kinczyk. Inicjał księdza nieczytelny w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "198",
+   "str": [82, 83],
+   "margines": "Мацюровъ",
+   "kolumny": ["", "101", "29 мая", "1 Іюня"],
+   "tekst": ["… восьмого … | Іюня перваго … | … Анеля … [...] | Садовскимъ Настоят. …", "… Кузьминской вол. Войтѣ|ха и Юліи ур. Войновичъ Мацю|ровъ … дочь | … алася … | … Мая двадцать девятаго | … д. Новоселкѣ. …", "… Каетанъ | Радзюкъ[?] съ Розаліей | Войтѣха Мацюры | супругой."],
+   "data": "1908-05-29",
+   "data_aktu": "1908-06-01",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Aniela", "Maciura", "", "", "", ""],
+    ["ojciec", "Wojciech", "Maciura", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Julia", "Maciura", "Wojnowicz", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kajetan", "Radziuk", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Maciura", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Radziuk) niepewne. Inicjał księdza nieczytelny w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "199",
+   "str": [82, 83],
+   "margines": "Федоровичей",
+   "kolumny": ["", "102", "28 мая", "1 Іюня"],
+   "tekst": ["… восьмого … | Іюня перваго … | … Доминика … [...] | Садовскимъ Настоят. …", "… Городокской вол. Іосифа | [...] Варвары ур. Ситарчукъ Федо|ровичей … дочь | … алася … | … Мая двадцать восьмого | … д. Людвиковцѣ[?]. …", "… Людовикъ | Ситарчукъ съ До|миникой Луки | Федоровича супругой"],
+   "data": "1908-05-28",
+   "data_aktu": "1908-06-01",
+   "miejsce": "Ludwikowce",
+   "osoby": [
+    ["dziecko", "Dominika", "Fedorowicz", "", "", "", ""],
+    ["ojciec", "Józef", "Fedorowicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Barbara", "Fedorowicz", "Sitarczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Ludwik", "Sitarczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Dominika", "Fedorowicz", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Końcówka nazwy miejscowości niepewna. Inicjał księdza nieczytelny w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "200",
+   "str": [82, 83],
+   "margines": "Мирковъ[?]",
+   "kolumny": ["98", "", "12 мая", "1 Іюня"],
+   "tekst": ["… восьмого … | Іюня перваго … | … Станиславъ … [...] | Садовскимъ Настоят. …", "… Городокской вол. Ивана | [...] Анели ур. Сокальской[?] Мирке[?]|[...]овъ … сынъ | … ийся … | … Мая двѣнадцатаго | … см. Городкѣ. …", "… Войтѣхъ | Губка[?] съ Антони|ной Войтѣха | Паіонка супругой."],
+   "data": "1908-05-12",
+   "data_aktu": "1908-06-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Mirków", "", "", "", ""],
+    ["ojciec", "Jan", "Mirków", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Aniela", "Mirków", "Sokalska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wojciech", "Gubka", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Pająk", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwisko dziecka bardzo niepewne: środkowe litery na marginesie niejasne, a w kolumnie rodziców nazwisko jest podzielone między wiersze (Мирке[?]- / -овъ) i może być dłuższe niż Mirków; sprawdzić w oryginale. Niepewne także nazwiska Sokalska i Gubka. Nazwisko chrzestnej zapisane po mężu jako Паіонка (dopełniacz). Plamy lub uszkodzenia papieru przy zszyciu. Inicjał księdza nieczytelny."
+  }
+ ],
+ "inne": ""
+}

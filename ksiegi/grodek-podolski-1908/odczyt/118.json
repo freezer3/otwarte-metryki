@@ -1,0 +1,106 @@
+{
+ "strony": [118, 119],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "286",
+   "str": [118, 119],
+   "margines": "Бѣльчинскихъ[?]",
+   "kolumny": ["145", "", "1 Августа", "3 Августа"],
+   "tekst": ["… восьмого … | Августа третьяго … Брониславъ … | Садовскимъ Наст. …", "… Кузьминской вол. Николая | [...]заліи ур. Малецкой[?] Бѣльч[?] | [...]ихъ … сынъ | … ійся … | Августа перваго | … Новоселкѣ. | …", "… Григорій | Овсянъ съ Роза | ліей[?] Ивана Бѣль | скаго[?] супругой.", ""],
+   "data": "1908-08-01",
+   "data_aktu": "1908-08-03",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Bielczyński", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Bielczyński", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Bielczyńska", "Malecka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Grzegorz", "Owsian", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Bielska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Bielczyński?): środek nazwiska na marginesie słabo czytelny, w kolumnie rodziców część ukryta w zszyciu. Imię matki częściowo ukryte (widoczne „-заліи”), odczytane jako Rozalia. Niepewne także: nazwisko panieńskie matki oraz imię i nazwisko chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "287",
+   "str": [118, 119],
+   "margines": "Форроматовъ[?]",
+   "kolumny": ["146", "", "1 Августа", "3 Августа"],
+   "tekst": ["… восьмого … | Августа третьяго … Станиславъ … | Садовскимъ Наст. …", "… Ярмолинецкой вол. До | миника и Гонораты ур. Мостовой | [...]оматовъ … сынъ | … ійся … | Августа перваго | … Жищинцахъ. | …", "… Иванъ | Вельямина[?] съ | Маріей[?], Михаила | Копацкаго[?] супру | гой.", ""],
+   "data": "1908-08-01",
+   "data_aktu": "1908-08-03",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Forromat", "", "", "", ""],
+    ["ojciec", "Dominik", "Forromat", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Honorata", "Forromat", "Mostowa", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Weliamina", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Kopacka", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko dziecka bardzo niepewne: pewna jest tylko końcówka „-оматовъ”, początek na marginesie nieczytelny (Forromat?), w kolumnie rodziców ukryty w zszyciu. Niepewne nazwiska chrzestnych (Weliamina?, Kopacka lub Konacka?) i imię chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "288",
+   "str": [118, 119],
+   "margines": "Яцушиныхъ[?]",
+   "kolumny": ["", "142", "24 Іюля", "3 Авг."],
+   "tekst": ["… восьмого … | Августа третьяго … Анна … | Садовскимъ, Наст. …", "… Ярмолинецкой вол. Ми | [...]ла и Еввы ур. Бюдратой[?] Яцу[?] | [...]ныхъ … дочь | … аяся … | Іюля двадцать четвертаго | … Жищинцахъ. | …", "… Иванъ Костры | шинъ[?] съ Антониной | Войтѣха Коляда[?] | супругой.", ""],
+   "data": "1908-07-24",
+   "data_aktu": "1908-08-03",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Anna", "Jacuszyn", "", "", "", ""],
+    ["ojciec", "Michał", "Jacuszyn", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Ewa", "Jacuszyn", "Biudrata", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Kostryszyn", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Kolada", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Jacuszyn lub Jacyszyn?), w kolumnie rodziców część ukryta w zszyciu. Imię ojca częściowo ukryte (widoczne „Ми-” i „-ла”), odczytane jako Michał. Niepewne: nazwisko panieńskie matki (Biudrata?) oraz nazwiska chrzestnych (Kostryszyn?, Kolada?)."
+  },
+  {
+   "typ": "U",
+   "nr": "289",
+   "str": [118, 119],
+   "margines": "Овсяніовъ[?]",
+   "kolumny": ["147", "", "3 Августа", "4 Августа"],
+   "tekst": ["… восьмого … | Августа четвертаго … Иванъ … | Садовскимъ, Наст. …", "… Городокской вол. Ивана | [...]аріанны ур. Роговской Овся | [...]овъ … сынъ | … ійся … | Августа третьяго | … м. Городкѣ. | …", "… Войтѣхъ | Шиманскій съ | Петронилей | Викентія Рогов | скаго супругой.", ""],
+   "data": "1908-08-03",
+   "data_aktu": "1908-08-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Owsian", "", "", "", ""],
+    ["ojciec", "Jan", "Owsian", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Owsian", "Rogowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wojciech", "Szymański", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Rogowska", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie w dopełniaczu liczby mnogiej, „Овсяніовъ”[?]; forma podstawowa niepewna (Owsian lub Owsiani?). W kolumnie rodziców część nazwiska ukryta w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "290",
+   "str": [118, 119],
+   "margines": "Граніовскихъ[?]",
+   "kolumny": ["", "143", "3 Августа", "7 Августа"],
+   "tekst": ["… восьмого … | Августа седьмого … Юлія … | Садовскимъ Наст. …", "… Городокской вол. Симона | [...] Анны ур. Квасніовской Гра | [...]вскихъ … дочь | … аяся … | Августа третьяго | … м. Городкѣ. | …", "… Яковъ | Улашкевичъ[?] съ | Францишкой Онуф | рія Улашкевича[?] | супругой.", ""],
+   "data": "1908-08-03",
+   "data_aktu": "1908-08-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Graniowska", "", "", "", ""],
+    ["ojciec", "Szymon", "Graniowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Graniowska", "Kwaśniowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jakub", "Ułaszkiewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Ułaszkiewicz", "", "", "żona Onufrego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Graniowska, Granowska lub Grabowska?), w kolumnie rodziców część ukryta w zszyciu. Nazwisko chrzestnych niepewne (Ułaszkiewicz lub Ułasiewicz?). Plama przy zszyciu."
+  }
+ ],
+ "inne": ""
+}

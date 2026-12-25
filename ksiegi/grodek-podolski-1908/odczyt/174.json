@@ -1,0 +1,105 @@
+{
+ "strony": [174, 175],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "426",
+   "str": [174, 175],
+   "margines": "Пасловскихъ[?]",
+   "kolumny": ["218", "-", "13 Ноября", "20 Ноября"],
+   "tekst": ["… восьмого …|Ноября двадцатого …|…|…|… Павелъ … Іос.[?]|Садовскимъ, наст. …|…", "… Городокской вол. Франциска|и Юліи ур. Пиапоржъ[?] Пас-|ловскихъ[?] … сынъ|…шійся …|… Ноября тринадцатаго|… см Городкѣ|…", "… Петръ До|минскій[?] съ Терес|сой, Антона Гор|пецкаго[?] супругой."],
+   "data": "1908-11-13",
+   "data_aktu": "1908-11-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Paweł", "Pasłowski[?]", "", "", "", ""],
+    ["ojciec", "Franciszek", "Pasłowski[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Pasłowska[?]", "Piaporz[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Domiński[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Gorpecka[?]", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny (margines i kolumna rodziców), nazwiska panieńskiego matki oraz nazwisk chrzestnych. Początki wierszy kolumny rodziców częściowo ukryte w grzbiecie księgi."
+  },
+  {
+   "typ": "U",
+   "nr": "427",
+   "str": [174, 175],
+   "margines": "Квасневской|незаконнопритжитая[?]",
+   "kolumny": ["-", "209", "21 Ноября", "22 Ноября"],
+   "tekst": ["… восьмого …|Ноября двадцать втораго …|…|…|… Маріанна … Іос.[?]|Садовскимъ, наст. …|…", "… Городокской вол. Анто|нины Петровой Квасиев-[?]|ской ~~…~~ незаконно прижитая дочь|…шаяся …|… Ноября двадцать перваго|… см Городкѣ.|…", "… Михаилъ|Внуковскій[?] съ Ве|роникой, Андрея|Пшонки[?] супругой"],
+   "data": "1908-11-21",
+   "data_aktu": "1908-11-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Kwaśniewska", "", "", "nieślubna", ""],
+    ["matka", "Antonina", "Kwaśniewska", "", "", "włościanka, córka Piotra", "gmina Gródek"],
+    ["chrzestny", "Michał", "Wnukowski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Weronika", "Pszonka[?]", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Dziecko nieślubne; ojca nie podano. Drukowane słowa „законныхъ супруговъ” ujęte w nawias lub skreślone, nad nimi dopisano „незаконно прижитая”. Niepewny odczyt nazwisk chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "428",
+   "str": [174, 175],
+   "margines": "Запуровскихъ[?]",
+   "kolumny": ["-", "210", "13 Ноября", "23 Ноября"],
+   "tekst": ["… восьмого …|Ноября двадцать третьяго …|…|…|… Эмилія … Іос.[?]|Садовскимъ, наст. …|…", "… Городокской вол. Ста|нислава и Марты ур. Крочакъ[?] За|пуровскихъ[?] … дочь|…шаяся …|… Ноября тринадцатаго|… см Городкѣ|…", "… Юльянъ|Пшонка[?] съ Юліей|Петра Горчицы[?]|супругой.-"],
+   "data": "1908-11-13",
+   "data_aktu": "1908-11-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Emilia", "Zapurowska[?]", "", "", "", ""],
+    ["ojciec", "Stanisław", "Zapurowski[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marta", "Zapurowska[?]", "Kroczak[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Julian", "Pszonka[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Gorczyca[?]", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny; w kolumnie rodziców środek nazwiska ukryty w grzbiecie księgi. Niepewne także nazwisko panieńskie matki i nazwiska chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "429",
+   "str": [174, 175],
+   "margines": "Хмѣлинскихъ[?]",
+   "kolumny": ["219", "-", "16 Ноября", "23 Ноября"],
+   "tekst": ["… восьмого …|Ноября двадцать третьяго …|…|…|… Станиславъ … Іос.[?]|Садовскимъ, наст. …|…", "… Городокской вол. Войтѣ|[...] и Екатерины ур. Чирской[?] Хм|[...]инскихъ[?] … сынъ|…шійся …|… Ноября шестнадцатаго|… см Городкѣ.|…", "… Иванъ Ба|лицкій[?] съ Фран|циской, Григорія|Ленги[?] супругой."],
+   "data": "1908-11-16",
+   "data_aktu": "1908-11-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Chmieliński[?]", "", "", "", ""],
+    ["ojciec", "Wojciech", "Chmieliński[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Chmielińska[?]", "Czyrska[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Balicki[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Lenga[?]", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny; w kolumnie rodziców część nazwiska ukryta w grzbiecie księgi. Niepewne także nazwisko panieńskie matki i nazwiska chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "430",
+   "str": [174, 175],
+   "margines": "Котлярчуковъ",
+   "kolumny": ["-", "211", "18 Ноября", "23 Ноября"],
+   "tekst": ["… восьмого …|Ноября двадцать третьяго …|…|…|… Бронислава … Іос.[?]|Садовскимъ, наст. …|…", "… Городокской вол. Луки и|Анны[?] ур. Шиндера[?] Котляр|чуковъ … дочь|…шаяся …|… Ноября восемнадцатаго|… д. Людвиковцѣ[?].|…", "… Сома[?] Шен|дера[?] съ Францис|ской, Казимира|Денисюка[?] супру|гой.-"],
+   "data": "1908-11-18",
+   "data_aktu": "1908-11-23",
+   "miejsce": "Ludwikowce[?]",
+   "osoby": [
+    ["dziecko", "Bronisława", "Kotlarczuk", "", "", "", ""],
+    ["ojciec", "Łukasz", "Kotlarczuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna[?]", "Kotlarczuk", "Szyndera[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Soma[?]", "Szendera[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Denisiuk[?]", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Początek imienia matki ukryty w grzbiecie księgi (widoczne „-нны”). Niepewny odczyt nazwiska panieńskiego matki, imienia i nazwiska chrzestnego, nazwiska chrzestnej oraz nazwy wsi. Nazwisko panieńskie matki i nazwisko chrzestnego mogą być tym samym nazwiskiem."
+  }
+ ],
+ "inne": ""
+}

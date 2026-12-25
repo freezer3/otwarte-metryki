@@ -1,0 +1,106 @@
+{
+ "strony": [92, 93],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "221",
+   "str": [92, 93],
+   "margines": "Загуронихъ[?]",
+   "kolumny": ["", "110", "10 Іюня", "15 Іюня"],
+   "tekst": ["… восьмаго …|Іюня пятнадцатаго …|… Антонина … [...]|Садовскимъ Настоят. …", "… Городокской вол. Фран|[...]ка и Екатерины ур. Балицкой|[...]уренихъ[?] … дочь|… аяся …|… Іюня десятаго|… м. Городкѣ.|…", "… Станиславъ|Гарбанюкъ съ Каро|линой, Ѳомы Прже[?]|врацкаго[?] супругой.", ""],
+   "data": "1908-06-10",
+   "data_aktu": "1908-06-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antonina", "Zaguron [?]", "", "", "", ""],
+    ["ojciec", "Franciszek", "Zaguron [?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Zaguron [?]", "Balicka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Garbaniuk", "", "", "włościanin", ""],
+    ["chrzestna", "Karolina", "Przewracka [?]", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie „Загуронихъ”, w kolumnie rodziców widoczna tylko końcówka „-уренихъ” (początek w zszyciu); możliwa też forma Zagurny. Nazwisko męża chrzestnej niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "222",
+   "str": [92, 93],
+   "margines": "Внуковскихъ",
+   "kolumny": ["", "111", "11 Іюня", "15 Іюня"],
+   "tekst": ["… восьмаго …|Іюня пятнадцатаго …|… Бронислава … [...]|Садовскимъ, Наст. …", "… Городокской вол. Ивана|[...]ліи[?] ур. Пиржехаль[?] Внуков|скихъ … дочь|… аяся …|… Іюня одинадцатаго|… м. Городкѣ.|…", "… Иванъ Баз[?]|нынъ[?] съ Маріанной|Ивана Ленги|супругой", ""],
+   "data": "1908-06-11",
+   "data_aktu": "1908-06-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisława", "Wnukowska", "", "", "", ""],
+    ["ojciec", "Jan", "Wnukowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia [?]", "Wnukowska", "Pirzechal [?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Baznyn [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Lenga", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Początek imienia matki ukryty w zszyciu, prawdopodobnie Julia. Niepewne nazwisko panieńskie matki oraz nazwisko chrzestnego."
+  },
+  {
+   "typ": "U",
+   "nr": "223",
+   "str": [92, 93],
+   "margines": "Надворныхъ",
+   "kolumny": ["112", "", "15 Іюня", "15 Іюня"],
+   "tekst": ["… восьмаго …|Іюня пятнадцатаго …|… Брониславъ … [...]|Садовскимъ Наст. …", "… Городокской вол. Антона|[...] Агнессы ур. Сокальской[?] Над|[...]рныхъ … сынъ|… ійся …|… Іюня пятнадцатаго|… м. Городкѣ.|…", "… Ѳома Надвор|ный съ Маріанной|Владислава Быстр|жицкаго супругой.", ""],
+   "data": "1908-06-15",
+   "data_aktu": "1908-06-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Nadworny", "", "", "", ""],
+    ["ojciec", "Antoni", "Nadworny", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Nadworny", "Sokalska [?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Tomasz", "Nadworny", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Bystrzycka", "", "", "żona Władysława", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: Sokalska lub Sokolska."
+  },
+  {
+   "typ": "U",
+   "nr": "224",
+   "str": [92, 93],
+   "margines": "Баносова[?] близнецы",
+   "kolumny": ["", "112", "17 Іюня", "18 Іюня"],
+   "tekst": ["… восьмаго …|Іюня восемнадцатаго …|… Францишка[?] … [...]|Садовскимъ Наст. …", "… Кузьминской вол. Яко|[...] и Анны ур. Ленговой Ба|[...]совъ … дочь|… аяся …|… Іюня семнадцатаго|… Кременной.|…", "… Викентій|Капаидякъ[?] съ Ма|ріанной, Ивана|Ленги супругой", ""],
+   "data": "1908-06-17",
+   "data_aktu": "1908-06-18",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Franciszka", "Banos [?]", "", "", "", ""],
+    ["ojciec", "Jakub", "Banos [?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Banos [?]", "Lenga", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Wincenty", "Kapaidiak [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Lenga", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Bliźnięta z wpisem nr 225 (wspólny dopisek na marginesie „близнецы”). Nazwisko dziecka niepewne: środek w kolumnie rodziców ukryty w zszyciu, na marginesie możliwe też „Банюсова”. Nazwisko panieńskie matki zapisane w formie „Ленговой”. Nazwisko chrzestnego niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "225",
+   "str": [92, 93],
+   "margines": "Баносова[?] близнецы",
+   "kolumny": ["", "113", "17 Іюня", "18 Іюня"],
+   "tekst": ["… восьмаго …|Іюня восемнадцатаго …|… Маріанна … [...]|Садовскимъ Наст. …", "… Кузьминской вол. Яко|[...] и Анны ур. Ленговой Ба|[...]совъ … дочь|… аяся …|… Іюня семнадцатаго|… Кременной.|…", "… Іосифъ Ленга|съ Ѳеклой, Іосифа|Шаварскаго[?] суп|ругой.", ""],
+   "data": "1908-06-17",
+   "data_aktu": "1908-06-18",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Marianna", "Banos [?]", "", "", "", ""],
+    ["ojciec", "Jakub", "Banos [?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Banos [?]", "Lenga", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Lenga", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Szawarska [?]", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Bliźnięta z wpisem nr 224; nazwisko na marginesie wspólne dla obu wpisów. Nazwisko dziecka niepewne: środek w kolumnie rodziców ukryty w zszyciu, na marginesie możliwe też „Банюсова”. Nazwisko męża chrzestnej niepewne."
+  }
+ ],
+ "inne": ""
+}

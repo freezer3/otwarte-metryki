@@ -1,0 +1,106 @@
+{
+ "strony": [124, 125],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "301",
+   "str": [124, 125],
+   "margines": "Цесельскихъ",
+   "kolumny": ["", "148", "13", "14"],
+   "tekst": ["… восьмого …|Августа четырнадцатаго …|…|…|… Юлія …|Садовскимъ, наст. …|…", "… Городокской вол. Марти[...]|и Розаліи ур. Слободзяновой|[...]льскихъ … дочь|… аяся …|… Августа тринадцатаго|… м Городкѣ.|…", "…|… Александръ|Слободзянъ съ Юліей|Антона Слободзя|на супругой."],
+   "data": "1908-08-13",
+   "data_aktu": "1908-08-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Cesielska", "", "", "", ""],
+    ["ojciec", "Marcin", "Cesielski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Cesielska", "Słobodzian", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Aleksander", "Słobodzian", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Słobodzian", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców ukryte w grzbiecie księgi; nazwisko dziecka uzupełnione z marginesu. Ostatnia cyfra liczby 148 poprawiana."
+  },
+  {
+   "typ": "U",
+   "nr": "302",
+   "str": [124, 125],
+   "margines": "Доленскихъ[?]",
+   "kolumny": ["", "149", "6", "17"],
+   "tekst": ["… восьмого …|Августа семнадцатаго …|…|…|… Эмилія …|Садовскимъ, наст. …|…", "… Городокской вол. Петра|[...]ріанны ур. Голинской[?] Долин[?]|[...]ихъ … дочь|… аяся …|… Августа шестого|… м Городкѣ.|…", "…|… Францискъ|Павловскій съ Еле[?]|ной Власія Ор|жеховскаго супру|гой."],
+   "data": "1908-08-06",
+   "data_aktu": "1908-08-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Emilia", "Doleńska", "", "", "", ""],
+    ["ojciec", "Piotr", "Doleński", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Doleńska", "Golińska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Pawłowski", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Orzechowska", "", "", "żona Błażeja", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie raczej Доленскихъ, w kolumnie rodziców raczej Долин[...]ихъ (Doleński lub Doliński). Niepewne także nazwisko panieńskie matki (Golińska?) i imię chrzestnej (Helena?). Początki wierszy ukryte w grzbiecie."
+  },
+  {
+   "typ": "U",
+   "nr": "303",
+   "str": [124, 125],
+   "margines": "Паліовъ[?]",
+   "kolumny": ["154", "", "14", "17"],
+   "tekst": ["… восьмого …|Августа семнадцатаго …|…|…|… Францискъ …|Садовскимъ, наст. …|…", "… Австрійскихъ подданныхъ|[...]фа[?] и Ѳеклы[?] ур. Слободзянъ|[...]іовъ[?] … сынъ|… ійся …|… Августа четырнадцатаго|… м Городкѣ|…", "…|… Иванъ Кар|чинъ[?] съ Анной|Юліяна Слобод|зяна супругой."],
+   "data": "1908-08-14",
+   "data_aktu": "1908-08-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Palij", "", "", "", ""],
+    ["ojciec", "", "Palij", "", "", "poddany austriacki", ""],
+    ["matka", "Tekla", "Palij", "Słobodzian", "", "poddana austriacka", ""],
+    ["chrzestny", "Jan", "Karczyn", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Słobodzian", "", "", "żona Juliana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka bardzo niepewne (Паліовъ lub Пасховъ?), w kolumnie rodziców widać tylko końcówkę. Imię ojca częściowo ukryte w grzbiecie, widoczna końcówka prawdopodobnie -фа (może Józef). Niepewne imię matki (Tekla?) i nazwisko chrzestnego (Karczyn, Karpin lub Kargin?)."
+  },
+  {
+   "typ": "U",
+   "nr": "304",
+   "str": [124, 125],
+   "margines": "Антончуковъ",
+   "kolumny": ["", "150", "14", "17"],
+   "tekst": ["… восьмого …|Августа семнадцатаго …|…|…|… Аделя …|Садовскимъ, наст. …|…", "… Купинской вол. Станисла[...]|и Аполоніи ур. Каспрышинъ Ан|[...]уковъ … дочь|… аяся …|… Августа четырнадцатаго|… м Купинѣ.|…", "…|… Касперъ|Антончукъ съ|Екатериной Ан|тона Гнапа[?]|супругой."],
+   "data": "1908-08-14",
+   "data_aktu": "1908-08-17",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Adela", "Antończuk", "", "", "", ""],
+    ["ojciec", "Stanisław", "Antończuk", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Apolonia", "Antończuk", "Kaspryszyn", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Kasper", "Antończuk", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Gnap", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne (Gnap?). Początki wierszy w kolumnie rodziców ukryte w grzbiecie."
+  },
+  {
+   "typ": "U",
+   "nr": "305",
+   "str": [124, 125],
+   "margines": "Мельничуковъ[?]",
+   "kolumny": ["", "151", "14", "17"],
+   "tekst": ["… восьмого …|Августа семнадцатаго …|…|…|… Маріанна …|Садовскимъ наст. …|…", "… Купинской вол. Лаврен|[...] и Маріанны ур. Огродникъ[?] Мель[?]|[...]уковъ … дочь|… аяся …|… Августа четырнадцатаго|… Яромиркѣ|…", "…|… Іосифъ|Оградникъ съ|Агнессой Николая|Галянта[?] супругой."],
+   "data": "1908-08-14",
+   "data_aktu": "1908-08-17",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Marianna", "Melniczuk", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Melniczuk", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Marianna", "Melniczuk", "Ogrodnik", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Józef", "Ogrodnik", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Galant", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Środek nazwiska dziecka na marginesie niewyraźny (Melniczuk?), w kolumnie rodziców część ukryta w grzbiecie. Niepewne nazwisko panieńskie matki (Ogrodnik?) i nazwisko chrzestnej (Галянта?). Nazwisko chrzestnego zapisane Оградникъ."
+  }
+ ],
+ "inne": ""
+}

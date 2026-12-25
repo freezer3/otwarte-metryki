@@ -1,0 +1,107 @@
+{
+ "strony": [168, 169],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "411",
+   "str": [168, 169],
+   "margines": "Кольодовъ[?]",
+   "kolumny": ["209", "", "8 ноября", "9 ноября"],
+   "tekst": ["… восьмого …|Ноября девятаго …|…|…|… Алоизій … Іоан[?]|Садовскимъ, наст. …|…", "… Кузьминской вол. Павла[?]|[...]онораты ур. Мильдзкой[?] Ко|[...]одовъ … сынъ|…ійся …|… Ноября восьмого|… Бебриковцахъ[?]|…", "…|… Николай|Шиндера[?] съ Фран|цишкой Іосифа|Колюда[?] супругой", ""],
+   "data": "1908-11-08",
+   "data_aktu": "1908-11-09",
+   "miejsce": "Bebrykowce[?]",
+   "osoby": [
+    ["dziecko", "Alojzy", "Koljod[?]", "", "", "", ""],
+    ["ojciec", "Paweł[?]", "Koljod[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Honorata", "Koljod[?]", "Mildzka[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Szyndera[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Koluda[?]", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie „Кольодовъ”[?], w kolumnie rodziców „Ко|[...]одовъ” (początek wiersza w zgięciu karty). Niepewne także: imię ojca, nazwisko panieńskie matki, nazwiska chrzestnych i nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "412",
+   "str": [168, 169],
+   "margines": "Люсневскихъ[?]",
+   "kolumny": ["210", "-", "1 ноября", "9 ноября"],
+   "tekst": ["… восьмого …|Ноября девятаго …|…|…|… Болеславъ … Іоан[?]|Садовскимъ, наст. …|…", "… Городокской вол. Іосифа|Маріанны ур. Баранъ Люс-|[...]вскихъ … сынъ|…ійся …|… Ноября перваго|… м Городкѣ|…", "…|… Марцелль[?]|Баранъ съ Маріан|ной Петра Копов|скаго[?] супругой", ""],
+   "data": "1908-11-01",
+   "data_aktu": "1908-11-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Lusniewski[?]", "", "", "", ""],
+    ["ojciec", "Józef", "Lusniewski[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Lusniewska[?]", "Baran", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Marceli[?]", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kopowska[?]", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne w środkowej części („Люсневскихъ”[?]); w kolumnie rodziców początek wiersza ukryty w zgięciu karty. Nazwisko chrzestnej niepewne (Kopowska lub Konowska)."
+  },
+  {
+   "typ": "U",
+   "nr": "413",
+   "str": [168, 169],
+   "margines": "Бялковскихъ[?]",
+   "kolumny": ["211", "-", "5 ноября", "9 ноября"],
+   "tekst": ["… восьмого …|Ноября девятаго …|…|…|… Станиславъ … Іоан[?]|Садовскимъ, наст. …|…", "… Циковской вол. Діонисія[?]|Юзефы ур. Сикорской БЯл|[...]овскихъ … сынъ|…ійся …|… Ноября пятаго|… Новомъ Порѣчьѣ[?]|…", "…|… Людовикъ|Кгржесцинскій[?]|съ Анной, Викто|ра Чезинскаго[?]|супругой. —", ""],
+   "data": "1908-11-05",
+   "data_aktu": "1908-11-09",
+   "miejsce": "Nowe Porzecze[?]",
+   "osoby": [
+    ["dziecko", "Stanisław", "Białkowski[?]", "", "", "", ""],
+    ["ojciec", "Dionizy[?]", "Białkowski[?]", "", "", "włościanin", "gmina Cyków[?]"],
+    ["matka", "Józefa", "Białkowska[?]", "Sikorska", "", "włościanka", "gmina Cyków[?]"],
+    ["chrzestny", "Ludwik", "Krzesciński[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Czezińska[?]", "", "", "żona Wiktora", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Białkowski lub Błaskowski; początek wiersza w kolumnie rodziców ukryty w zgięciu karty. Niepewne: imię ojca, nazwiska chrzestnych i nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "414",
+   "str": [168, 169],
+   "margines": "Тетельбоймъ[?] незаконноприжитый",
+   "kolumny": ["212", "-", "5 ноября", "9 ноября"],
+   "tekst": ["… восьмого …|Ноября девятаго …|…|…|… Августинъ … Іоан[?]|Садовскимъ, наст. …|…", "… мѣщанки м. Городка|[...]арны[?] Тетельбоймъ[?]|незаконноприжитый[?] (…) сынъ|…ійся …|… Ноября пятаго|… м Городкѣ|…", "…|… Антонъ|Беднарчукъ[?] и Ана|стасія Климковая[?]|вдова. Свидѣтели|Дмитрій Страти|ло[?] и Никита|Мардзинишенъ[?].", ""],
+   "data": "1908-11-05",
+   "data_aktu": "1908-11-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Augustyn", "Tetelbojm[?]", "", "", "", ""],
+    ["matka", "[...]arna[?]", "Tetelbojm[?]", "", "", "mieszczanka", "Gródek"],
+    ["chrzestny", "Antoni", "Bednarczuk[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Klimkowa[?]", "", "", "wdowa", ""],
+    ["świadek", "Dymitr", "Stratiło[?]", "", "", "", ""],
+    ["świadek", "Nikita", "Mardziniszen[?]", "", "", "", ""]
+   ],
+   "uwagi": "Dziecko nieślubne, ojca nie podano; na marginesie dopisek „незаконноприжитый”, druk „законныхъ супруговъ” ujęty w nawias. Początek imienia matki ukryty w zgięciu karty (może Maryna lub Darna). Nazwisko matki oraz nazwiska chrzestnych i świadków niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "415",
+   "str": [168, 169],
+   "margines": "Лясневскихъ[?]",
+   "kolumny": ["-", "203", "9 ноября", "11 ноября"],
+   "tekst": ["… восьмого …|Ноября одинадцатого …|…|…|… Маріанна … Іоан[?]|Садовскимъ, наст. …|…", "… Кузьминской вол. Си|гизмунда[?] и Анели ур. Жуковской[?]|[...]сневскихъ … дочь|…аяся …|… Ноября девятаго|… Лисоводахъ[?]|…", "…|… Петръ|Лясневскій[?] съ|Маріанной, Іосифа|Лясневскаго[?] супру|гой. —", ""],
+   "data": "1908-11-09",
+   "data_aktu": "1908-11-11",
+   "miejsce": "Lisowody[?]",
+   "osoby": [
+    ["dziecko", "Marianna", "Laśniewska[?]", "", "", "", ""],
+    ["ojciec", "Zygmunt[?]", "Laśniewski[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Aniela", "Laśniewska[?]", "Żukowska[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Piotr", "Laśniewski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Laśniewska[?]", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne w pierwszej sylabie (Laśniewska, Lusniewska lub Lisniewska); w kolumnie rodziców początek wiersza ukryty w zgięciu karty. Niepewne: imię ojca, nazwisko panieńskie matki i nazwa wsi. Plamy na karcie."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,193 @@
+{
+ "strony": [259, 260],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "151",
+   "str": [259],
+   "margines": "Веретильникъ",
+   "kolumny": ["9", "24"],
+   "tekst": ["… восьмого … | Октября … девя | таго … | … д Людвиполь[?] | … ся Францискъ | Веретильникъ | … тифа бывъ пріоб | щенъ св. таинъ.", "крестьянинъ Го | родокской вол., | имѣвшій отъ ро | ду двадцать че | тыре года, оста | вилъ жену Ека | терину ур. Лин | ко[?] и дочь Веро | нику.", "… его … | Іосифъ садовскій | … Наст. | текущаго года | октября одинад | цатаго … | …"],
+   "data": "1908-10-09",
+   "data_aktu": "1908-10-11",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["zmarły", "Franciszek", "Weretylnik", "", "24 lata", "włościanin", "Ludwipol"],
+    ["żona", "Katarzyna", "Weretylnik", "Linko", "", "", ""],
+    ["córka", "Weronika", "Weretylnik", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie żony (Линко) i nazwa miejscowości odczytane niepewnie. Przyczyna śmierci: tyfus."
+  },
+  {
+   "typ": "Z",
+   "nr": "152",
+   "str": [259],
+   "margines": "Мѣдзвецкая",
+   "kolumny": ["9", "25"],
+   "tekst": ["… восьмого … | Октября … девято | го … | … м Городкѣ | … ась Агнесса, ур. | Шатурская[?]-Мѣдзв- | вецкая. | … горячки бывъ пріоб | щена св. таинъ.", "крестьянка Горо | докской волости, | имѣвшая отъ | роду двадцать | пять лѣтъ. | Оставила мужа | Петра и сына | Цезаря.", "… ея … | Іосифъ садовскій | … Наст. | текущаго года | октября одинад | цатаго … | …"],
+   "data": "1908-10-09",
+   "data_aktu": "1908-10-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Agnieszka", "Miedzwiecka", "Szaturska", "25 lat", "włościanka", "Gródek"],
+    ["mąż", "Piotr", "Miedzwiecki", "", "", "", ""],
+    ["syn", "Cezary", "Miedzwiecki", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie (Шатурская) odczytane niepewnie. Przyczyna śmierci: gorączka."
+  },
+  {
+   "typ": "Z",
+   "nr": "153",
+   "str": [259],
+   "margines": "Лещинскихъ[?]",
+   "kolumny": ["11", "3 | мѣс."],
+   "tekst": ["… восьмого … | Октября … одинад | цатаго … | … м Городкѣ | … ось дитя по име | ни Маріанъ | … конвульсіи.", "крестьянъ Горо | докской волости | Николая и Юліи | ур. Внуковской[?] | Лещинскихъ | законныхъ супру | говъ сынъ, имѣв | шій отъ роду | три мѣсяца.", "… его … | Іосифъ садовскій | … Наст. | текущаго года | октября три | надцатаго … | …"],
+   "data": "1908-10-11",
+   "data_aktu": "1908-10-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Marian", "Leszczyński", "", "3 miesiące", "", "Gródek"],
+    ["ojciec", "Mikołaj", "Leszczyński", "", "", "włościanin", ""],
+    ["matka", "Julia", "Leszczyńska", "Wnukowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Внуковской) odczytane niepewnie. Końcówka nazwiska na marginesie niepewna. Przyczyna śmierci: konwulsje."
+  },
+  {
+   "typ": "Z",
+   "nr": "154",
+   "str": [259],
+   "margines": "Радзюковая",
+   "kolumny": ["11", "34"],
+   "tekst": ["… восьмого … | Октября … одинад | цатаго … | … с. Новоселкѣ[?] | … ась Маргарита ур | Рудницкая Радзюкова | … лихорадки, бывъ | пріобщена св. таинъ", "крестьянка Кузь | минской волости | имѣвшая отъ | роду тридцать | четыре года, оста | вила мужа Ивана, | сына Илію[?] доче | рей: Анну и | Маріанну", "… ея … | Іосифъ садовскій | … Наст. | текущаго года | октября три | надцатаго … | …"],
+   "data": "1908-10-11",
+   "data_aktu": "1908-10-13",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["zmarły", "Małgorzata", "Radziuk", "Rudnicka", "34 lata", "włościanka", "Nowosiółka"],
+    ["mąż", "Jan", "Radziuk", "", "", "", ""],
+    ["syn", "Eliasz", "Radziuk", "", "", "", ""],
+    ["córka", "Anna", "Radziuk", "", "", "", ""],
+    ["córka", "Marianna", "Radziuk", "", "", "", ""]
+   ],
+   "uwagi": "Na marginesie Радзюковая, w tekście Радзюкова; możliwa forma nazwiska: Radziuk lub Radziukow. Imię syna (Илію) i nazwa miejscowości odczytane niepewnie. Przyczyna śmierci: febra."
+  },
+  {
+   "typ": "Z",
+   "nr": "155",
+   "str": [259],
+   "margines": "Бурчиковъ[?]",
+   "kolumny": ["12", "7 | мѣс."],
+   "tekst": ["… восьмого … | Октября … двѣнад | цатаго … | … д Людвиполь[?] | … ось дитя по | имени Анна | … конвульсіи", "крестьянъ Горо | докской волости | Франциска и | Елены ур Бурлакъ[?] | Бурчиковъ[?], | законныхъ супру | говъ дочь, имѣв | шая отъ роду | семь мѣсяцевъ.", "… ея … | Іосифъ садовскій | … Наст. | текущаго года | октября четыр | надцатаго … | …"],
+   "data": "1908-10-12",
+   "data_aktu": "1908-10-14",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["zmarły", "Anna", "Burczyk", "", "7 miesięcy", "", "Ludwipol"],
+    ["ojciec", "Franciszek", "Burczyk", "", "", "włościanin", ""],
+    ["matka", "Helena", "Burczyk", "Burlak", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko Бурчиковъ (Burczyk lub Burczykow) oraz nazwisko panieńskie matki (Бурлакъ) odczytane niepewnie; nazwa miejscowości niepewna. Przyczyna śmierci: konwulsje."
+  },
+  {
+   "typ": "Z",
+   "nr": "156",
+   "str": [260],
+   "margines": "Франкевичъ[?]",
+   "kolumny": ["13", "41"],
+   "tekst": ["… восьмого … | Октября … тринад | цатаго … | … м Городкѣ | … ась Елена ур. Кро | шинская[?], Франкевичъ[?], | … родовъ, бывъ пріоб | щена св. таинъ.", "Мѣщанка м. Анно | поля, острожскаго | уѣзда Волынской | губ., имѣвшая | отъ роду сорокъ | одинъ годъ, оста | вила мужа Вла | дислава, сыновей | Петра, Іосифа, Ген | риха, Ричарда и | Альфреда и дочь | Ядвигу.", "… ея … | Іосифъ садовскій | … Наст. | текущаго года | октября пят | надцатаго … | …"],
+   "data": "1908-10-13",
+   "data_aktu": "1908-10-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Helena", "Frankiewicz", "Kroszyńska", "41 lat", "mieszczanka", "Annopol"],
+    ["mąż", "Władysław", "Frankiewicz", "", "", "", ""],
+    ["syn", "Piotr", "Frankiewicz", "", "", "", ""],
+    ["syn", "Józef", "Frankiewicz", "", "", "", ""],
+    ["syn", "Henryk", "Frankiewicz", "", "", "", ""],
+    ["syn", "Ryszard", "Frankiewicz", "", "", "", ""],
+    ["syn", "Alfred", "Frankiewicz", "", "", "", ""],
+    ["córka", "Jadwiga", "Frankiewicz", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko odczytane niepewnie: Франкевичъ lub Франскевичъ (Franskiewicz). Nazwisko panieńskie (Крошинская) niepewne. Mieszczanka z Annopola, pow. ostrogski, gub. wołyńska. Przyczyna śmierci: poród."
+  },
+  {
+   "typ": "Z",
+   "nr": "157",
+   "str": [260],
+   "margines": "Буковскихъ[?]",
+   "kolumny": ["16", "1 г. | и 2 | мѣс."],
+   "tekst": ["… восьмого … | Октября … шест | надцатаго … | … м. Городкѣ | … ось дитя по имени | Ѳеофила | … черной болѣзни", "крестьянъ Горо | докской волости | Луки и Екатери | ны ур. Мончин | ской[?], Буковскихъ, | законныхъ супру | говъ дочь, имѣв | шая отъ роду | одинъ годъ и два | мѣсяца.", "… ея … | Іосифъ садовскій | … Наст. | текущаго года | октября восем | надцатаго … | …"],
+   "data": "1908-10-16",
+   "data_aktu": "1908-10-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Teofila", "Bukowska", "", "1 rok i 2 miesiące", "", "Gródek"],
+    ["ojciec", "Łukasz", "Bukowski", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Bukowska", "Mączyńska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Мончинской: Mączyńska lub Monczyńska) odczytane niepewnie; końcówka nazwiska na marginesie niepewna. Przyczyna śmierci: „czarna choroba”."
+  },
+  {
+   "typ": "Z",
+   "nr": "158",
+   "str": [260],
+   "margines": "Стржельбицкая[?]",
+   "kolumny": ["16", "78"],
+   "tekst": ["… восьмого … | Октября … шест | надцатаго … | … м Городкѣ | … ась Ѳеофила ур | Греза[?], Стржельбицкая | … старости, бывъ | пріобщена св. таинъ", "Дворянка Подоль | ской губерніи, | имѣвшая отъ | роду семьдесятъ | восемь лѣтъ, вдо | ва, послѣ мужа | Эразма, оставила | сыновей: Эдмунда, | Антонина[?], Ивана | дочерей: Маріанну | Антонину[?] и | Марцеллину.", "… ея … | Іосифъ садовскій | … Наст. | текущаго года | октября восем | надцатаго … | …"],
+   "data": "1908-10-16",
+   "data_aktu": "1908-10-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Teofila", "Strzelbicka", "Greza", "78 lat", "szlachcianka, wdowa", "Gródek"],
+    ["mąż", "Erazm", "Strzelbicki", "", "", "", ""],
+    ["syn", "Edmund", "Strzelbicki", "", "", "", ""],
+    ["syn", "Antonin", "Strzelbicki", "", "", "", ""],
+    ["syn", "Jan", "Strzelbicki", "", "", "", ""],
+    ["córka", "Marianna", "Strzelbicka", "", "", "", ""],
+    ["córka", "Antonina", "Strzelbicka", "", "", "", ""],
+    ["córka", "Marcelina", "Strzelbicka", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie (Греза) oraz imiona syna (Антонина) i córki (Антонину) odczytane niepewnie. Mąż Erazm wcześniej zmarły. Przyczyna śmierci: starość."
+  },
+  {
+   "typ": "Z",
+   "nr": "159",
+   "str": [260],
+   "margines": "Колюдовъ[?]",
+   "kolumny": ["21", "7 | мѣс."],
+   "tekst": ["… восьмого … | Октября … двад | цать перваго … | … с. Бедриковцахъ | … ось дитя по име | ни Брониславъ | … черной болѣзни", "крестьянъ Кузь | минской волости | Ѳомы и Агнессы, | ур. Кульна[?] Ко | людовъ[?], закон | ныхъ супруговъ | сынъ, имѣвшій | отъ роду семь | мѣсяцевъ. —", "… его … | Іосифъ садовскій | … Наст. | текущаго года | октября двадцать | третьяго … | …"],
+   "data": "1908-10-21",
+   "data_aktu": "1908-10-23",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["zmarły", "Bronisław", "Koluda", "", "7 miesięcy", "", "Bedrykowce"],
+    ["ojciec", "Tomasz", "Koluda", "", "", "włościanin", ""],
+    ["matka", "Agnieszka", "Koluda", "Kulna", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko Колюдовъ odczytane niepewnie (Koluda, Kolud lub Koludow), podobnie nazwisko panieńskie matki (Кульна). Pierwsza cyfra numeru częściowo zasłonięta w grzbiecie. Przyczyna śmierci: „czarna choroba”."
+  },
+  {
+   "typ": "Z",
+   "nr": "160",
+   "str": [260],
+   "margines": "Ушакевичей[?]",
+   "kolumny": ["23", "1 | годъ | 2 м."],
+   "tekst": ["… восьмого … | Октября … двадцать | третьяго … | … м Городкѣ | … ось дитя по имен | ни Доницелла[?] | … дифтерита", "крестьянъ Городок | ской волости | Петра и Маріан | ны ур. Квасков- | ской[?], Ушакеви | чей[?], законныхъ | супруговъ дочь | имѣвшая отъ | роду одинъ годъ | и два мѣсяца.", "… ея … | Іосифъ садовскій | … Наст. | текущаго года | октября двад | цать пятаго … | …"],
+   "data": "1908-10-23",
+   "data_aktu": "1908-10-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Domicela", "Uszakiewicz", "", "1 rok i 2 miesiące", "", "Gródek"],
+    ["ojciec", "Piotr", "Uszakiewicz", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Uszakiewicz", "Kwaskowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko odczytane niepewnie: Ушакевичей, możliwe też Улашкевичей (Ułaszkiewicz). Imię dziecka (zapewne Domicela) i nazwisko panieńskie matki (Квасковской) niepewne. Przyczyna śmierci: dyfteryt."
+  }
+ ],
+ "inne": ""
+}

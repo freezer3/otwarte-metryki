@@ -1,0 +1,106 @@
+{
+ "strony": [58, 59],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "136",
+   "str": [58, 59],
+   "margines": "Марковскихъ[?]",
+   "kolumny": ["71", "\"", "8 Апрѣля", "9 Апрѣля"],
+   "tekst": ["… восьмого …|Апрѣля девятаго …|…|…|… Іосифъ … Іоан[?]|Садовскимъ, настоят. …|…", "… Городокской волости|Францишка и Маріанны ур. Си|ць[?] Марковскихъ … сынъ|…ійся …|… Апрѣля восьмого|… м. Городкѣ.|…", "…|… Юліянъ|Кшашка[?] съ Маріан|ной Ивана Марков|скаго супругой."],
+   "data": "1908-04-08",
+   "data_aktu": "1908-04-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Markowski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Markowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Markowska", "Sić[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Julian", "Kszaszka[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Markowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Си|ць) częściowo ukryte w zszyciu, odczyt niepewny. Nazwisko chrzestnego niepewne. Końcówka nazwiska na marginesie niewyraźna."
+  },
+  {
+   "typ": "U",
+   "nr": "137",
+   "str": [58, 59],
+   "margines": "Быстржицкая",
+   "kolumny": ["\"", "66", "2 Апрѣля", "10 Апрѣля"],
+   "tekst": ["… восьмого …|Апрѣля десятаго …|…|…|… Юзефа … Іоан[?]|Садовскимъ настоят. …|…", "… Городокской волости|Маріана и Маріанна ур Ляренсъ[?]|Быстржицкихъ … дочь|…аяся …|… Апрѣля второго|… Олександрѣ[?] Кодинской[?]|…", "…|… Иванъ Го|ленскій[?] съ Каро|линой Карла|Горецкаго супругой."],
+   "data": "1908-04-02",
+   "data_aktu": "1908-04-10",
+   "miejsce": "Oleksandra Kodyńska[?]",
+   "osoby": [
+    ["dziecko", "Józefa", "Bystrzycka", "", "", "", ""],
+    ["ojciec", "Marian", "Bystrzycki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Bystrzycka", "Larens[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Goleński[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Karolina", "Gorecka", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko panieńskie matki (Ляренсъ lub Перенсъ), nazwisko chrzestnego oraz nazwa wsi urodzenia."
+  },
+  {
+   "typ": "U",
+   "nr": "138",
+   "str": [58, 59],
+   "margines": "Значная[?]",
+   "kolumny": ["\"", "67", "10 Апрѣля", "11 Апрѣля"],
+   "tekst": ["… восьмого …|Апрѣля одинадцатаго …|…|…|… Адель … Іоан[?]|Садовскимъ настоят. …|…", "… Городокской волости|Людовика и Тересы ур Шулевской[?]|Значныхъ … дочь|…аяся …|… Апрѣля десятого|… Черныводахъ|…", "…|… Павелъ|Олейникъ съ Фран|циской Николая|Значнаго супругой."],
+   "data": "1908-04-10",
+   "data_aktu": "1908-04-11",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Adela", "Znaczna", "", "", "", ""],
+    ["ojciec", "Ludwik", "Znaczny", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Teresa", "Znaczna", "Szulewska[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Paweł", "Olejnik", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Znaczna", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne. Początek nazwiska rodziców ukryty w zszyciu, uzupełniony według marginesu i kolumny chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "139",
+   "str": [58, 59],
+   "margines": "Радомскій[?]",
+   "kolumny": ["72", "\"", "30 март.", "11 Апр."],
+   "tekst": ["… восьмого …|Апрѣля одинадцатаго …|…|…|… Алоизій … Іоан[?]|Садовскимъ настоят. …|…", "… Городокской волости|Викентія и Екатерины ур Кын-|икъ[?] - Радомскихъ … сынъ|…ійся …|… Марта тридцатаго|… м Городкѣ.|…", "…|… Михаилъ|Катацкій[?] съ Роза|ліей, Викентія|Квасневскаго супру|гой."],
+   "data": "1908-03-30",
+   "data_aktu": "1908-04-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Alojzy", "Radomski", "", "", "", ""],
+    ["ojciec", "Wincenty", "Radomski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Radomska", "Kynik[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Michał", "Katacki[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Kwaśniewska", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwisko rodziny może też brzmieć Радоменскій (Radomeński), odczyt niepewny. Nazwisko panieńskie matki częściowo ukryte w zszyciu, niepewne. Nazwisko chrzestnego niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "140",
+   "str": [58, 59],
+   "margines": "Геровъ.",
+   "kolumny": ["73", "\"", "13 ~~март~~ апрѣля", "14 Апр."],
+   "tekst": ["… восьмого …|Апрѣля четырнадцатаго …|…|…|… Алоизій … Іоан[?]|Садовскимъ настоят. …|…", "… Городокской волости|Якова[?] и Елены[?] ур Ленга|Геровъ … сынъ|…ійся …|… ~~Марта~~ Апрѣля[?] тринадцатаго|… м Городкѣ.|…", "…|… Иванъ Смѣ|тана[?] съ Петро|нелей[?] Іосифа|Крулевскаго[?]|супругой."],
+   "data": "1908-04-13",
+   "data_aktu": "1908-04-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Alojzy", "Ger[?]", "", "", "", ""],
+    ["ojciec", "Jakub[?]", "Ger[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Helena[?]", "Ger[?]", "Lenga", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Śmietana[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela[?]", "Królewska[?]", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Miesiąc urodzenia poprawiony ołówkiem z marca na kwiecień na obu stronach. Nazwisko zapisane jako Геровъ: może to być dopełniacz liczby mnogiej od Ger/Gera albo forma Gerow. Imiona rodziców częściowo ukryte w zszyciu lub niewyraźne, niepewne. Nazwiska chrzestnych niepewne."
+  }
+ ],
+ "inne": ""
+}

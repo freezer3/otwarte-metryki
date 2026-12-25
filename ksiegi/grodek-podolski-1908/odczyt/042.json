@@ -1,0 +1,106 @@
+{
+ "strony": [42, 43],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "96",
+   "str": [42, 43],
+   "margines": "Пташникова[?]",
+   "kolumny": ["", "43", "11", "14"],
+   "tekst": ["… восьмого … | Марта четырнадцатаго … | … | … | … Теофиля … Іоан[...] | Садовскимъ, Настоят. … | …", "… Городокской волости | Доминика[?] и Марьянны ур. Гарбанюкъ | Пташниковъ[?] … дочь | …аяся … | … Марта одинадцатаго | … м. Городкѣ. | …", "… | … Станиславъ | Гарлицкій[?] съ Магда|леной Михаила | Гарбанюка супругой."],
+   "data": "1908-03-11",
+   "data_aktu": "1908-03-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teofila", "Ptasznik", "", "", "", ""],
+    ["ojciec", "Dominik", "Ptasznik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Ptasznik", "Garbaniuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Garlicki", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Garbaniuk", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „Спр. выд. 7/VI[?] получении пенсии”. Niepewne odczyty: nazwisko rodziny (Пташниковъ; może też Ptasznikow), imię ojca (początek słowa w zszyciu), nazwisko chrzestnego (Garlicki lub Garnicki)."
+  },
+  {
+   "typ": "U",
+   "nr": "97",
+   "str": [42, 43],
+   "margines": "Піотровскихъ",
+   "kolumny": ["", "44", "14", "14"],
+   "tekst": ["… восьмого … | Марта четырнадцатаго … | … | … | … Аделя … Іоан[...] | Садовскимъ, Настоят. … | …", "… Ярмолинецкой волости | Николая и Юліи ур. Мудинской[?] | Піотровскихъ … дочь | …аяся … | … Марта четырнадцатаго | … Олексинцахъ Подлѣсн.[?] | …", "… | … Адольфъ[?] | Глуховскій съ Эми|ліею[?] Ивана Войсна[?] | супругой."],
+   "data": "1908-03-14",
+   "data_aktu": "1908-03-14",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Adela", "Piotrowska", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Piotrowski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Julia", "Piotrowska", "Mudyńska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Adolf", "Głuchowski", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia", "Wojsna", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem pod datami, przeliczenie na nowy styl: 27/III i 27/III. Bardzo niepewne: nazwisko panieńskie matki (Мудинской lub Мундинской), imię i nazwisko chrzestnej; niepewne imię chrzestnego. Drugi człon nazwy wsi dopisany innym atramentem, odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "98",
+   "str": [42, 43],
+   "margines": "Пржеврацкихъ[?]",
+   "kolumny": ["", "45", "14", "15"],
+   "tekst": ["… восьмого … | Марта пятнадцатаго … | … | … | … Юзефа … Іоан[...] | Садовскимъ, Настоят. … | …", "(…) Австрійскихъ поддан|ныхъ Ѳомы[?] и Каролины[?] урожд. | Куперской[?], Пржеврацкихъ[?] | … дочь | …аяся … | … Марта четырнадцатаго | … м Городкѣ | …", "… | … Францъ За|гурскій съ Юзефой | Франца Канопки[?] | супругой."],
+   "data": "1908-03-14",
+   "data_aktu": "1908-03-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józefa", "Przewracka", "", "", "", ""],
+    ["ojciec", "Tomasz", "Przewracki", "", "", "poddany austriacki", ""],
+    ["matka", "Karolina", "Przewracka", "Kuperska", "", "poddana austriacka", ""],
+    ["chrzestny", "Franciszek", "Zagurski", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Kanopka", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Późniejsze dopiski niebieskim atramentem: „св-о v-УР[?] № 1120645[?] 8-II-1963 г.” oraz pod datami przeliczenie na nowy styl: 27/III i 28/III. Drukowane słowo „Крестьянъ” ujęte w nawias, rodzice są poddanymi austriackimi. Niepewne odczyty: nazwisko rodziny, imiona rodziców, nazwisko panieńskie matki, nazwisko chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "99",
+   "str": [42, 43],
+   "margines": "Долинскихъ[?]",
+   "kolumny": ["", "46", "27 февр.", "16 март."],
+   "tekst": ["… восьмого … | Марта шестнадцатаго … | … | … | … Михалина … Іоан[...] | Садовскимъ, Настоят. … | …", "… Городокской волости | Ивана и Анны[?] ур. Сѣдлецкой[?] | [...]инскихъ … дочь | …аяся … | … февраля двадцать седьмого | … м Городкѣ | …", "… | … Францъ | Грабовскій съ Вар|варой Іосифа[?] Гана[?] | супругой."],
+   "data": "1908-02-27",
+   "data_aktu": "1908-03-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Michalina", "Dolińska", "", "", "", ""],
+    ["ojciec", "Jan", "Doliński", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Dolińska", "Siedlecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Grabowski", "", "", "włościanin", ""],
+    ["chrzestna", "Barbara", "Gan", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Początek nazwiska rodziców niewidoczny w zszyciu, nazwisko przyjęto z marginesu, odczyt niepewny. Niepewne także: imię i nazwisko panieńskie matki, nazwisko chrzestnej i imię jej męża."
+  },
+  {
+   "typ": "U",
+   "nr": "100",
+   "str": [42, 43],
+   "margines": "Андрункевича[?]",
+   "kolumny": ["", "47", "8", "16"],
+   "tekst": ["… восьмого … | Марта шестнадцатаго … | … | … | … Корнелія … Іоан[...] | Садовскимъ, Настоят. … | …", "… Ярмолинецкой волости | Франца и Антонины[?] ур Целестин|ской Андрункевичей[?] | … дочь | …аяся … | … Марта восьмого | … Олексинцахъ Подлѣсныхъ[?] | …", "… | … Петръ | Тржасинскій[?] съ | Магдаленою Ста|нислава Целестин|скаго супругой"],
+   "data": "1908-03-08",
+   "data_aktu": "1908-03-16",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Kornelia", "Andrunkiewicz", "", "", "", ""],
+    ["ojciec", "Franciszek", "Andrunkiewicz", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Antonina", "Andrunkiewicz", "Celestyńska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Piotr", "Trzasiński", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Celestyńska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: Andrunkiewicz lub Andruszkiewicz. Niepewne także: imię matki, nazwisko chrzestnego, drugi człon nazwy wsi. Drobne uszkodzenia papieru przy zszyciu."
+  }
+ ],
+ "inne": ""
+}

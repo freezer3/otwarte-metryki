@@ -1,0 +1,99 @@
+{
+ "strony": [203, 204],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "21",
+   "str": [203],
+   "margines": "Буримова[?]",
+   "kolumny": ["10"],
+   "tekst": ["…сотъ|восьмого … февра|ля десятаго|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|онаго Костела|… 27 Января|… 3го …|10 февраля …|… 1908 года …", "Крестьянина Васи-|лія Буримa[?], холо|стого, двадцати|восьми лѣтъ, съ|Марьяной Загур-|ской, дѣвицей, сем|надцати лѣтъ,|обоихъ изъ м. Город|ка, Городокскаго|Костела|…", "Игнатія и Алек|сандры изъ Гра|новскихъ[?] Бур|имовъ[?] … Павла|и Маріанны|изъ Калиновскихъ|Загурскихъ|… Іосифъ Калин|скимъ[?], Иваномъ[?]|Баранъ[?].|…"],
+   "data": "1908-02-10",
+   "data_aktu": "1908-02-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Bazyli", "Burima[?]", "", "28 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Marianna", "Zagórska", "", "17 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Ignacy", "Burima[?]", "", "", "", ""],
+    ["matka pana młodego", "Aleksandra", "Burima[?]", "Granowska[?]", "", "", ""],
+    ["ojciec panny młodej", "Paweł", "Zagórski", "", "", "", ""],
+    ["matka panny młodej", "Marianna", "Zagórska", "Kalinowska", "", "", ""],
+    ["świadek", "Józef", "Kaliński[?]", "", "", "", ""],
+    ["świadek", "Jan", "Baran[?]", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko pana młodego niepewne (Burima, Burim lub podobne), także na marginesie. Nazwisko rodowe matki pana młodego i nazwiska świadków niepewne; końce wierszy prawej kolumny giną w grzbiecie księgi."
+  },
+  {
+   "typ": "M",
+   "nr": "22",
+   "str": [203],
+   "margines": "Ленгова[?]",
+   "kolumny": ["10"],
+   "tekst": ["…сотъ|восьмого … февра|ля десятаго|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|онаго Костела|… 27 Января|… 3го …|10 февраля …|… 1908 года …", "Крестьянина Юліана|Ленги[?], холостаго,|девятнадцати|лѣтъ съ крестьян|кой Агнесой[?]|Слободзянъ, дѣвицей|семнадцати лѣтъ,|обоихъ изъ м. Го|родка, Городок-|скаго Костела|…", "Антона и Ека|терины изъ Ж[?][...]|ловскихъ Лен|говъ[?] … Якова|и Маріанны изъ[?]|Явныхъ[?] Сло|бодзяновъ.|… Иваномъ[?] Ленга[?]|Григоріемъ[?] Ку[?]|Запъ[?].|…"],
+   "data": "1908-02-10",
+   "data_aktu": "1908-02-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Julian", "Lenga[?]", "", "19 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Agnieszka[?]", "Słobodzian", "", "17 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Antoni", "Lenga[?]", "", "", "", ""],
+    ["matka pana młodego", "Katarzyna", "Lenga[?]", "[...]łowska[?]", "", "", ""],
+    ["ojciec panny młodej", "Jakub", "Słobodzian", "", "", "", ""],
+    ["matka panny młodej", "Marianna", "Słobodzian", "Jawna[?]", "", "", ""],
+    ["świadek", "Jan", "Lenga[?]", "", "", "", ""],
+    ["świadek", "Grzegorz", "Ku[...]zap[?]", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko pana młodego niepewne (Lenga lub podobne). Początek nazwiska rodowego jego matki ginie w grzbiecie księgi; nazwisko rodowe matki panny młodej i nazwisko drugiego świadka niepewne."
+  },
+  {
+   "typ": "M",
+   "nr": "[...]",
+   "str": [204],
+   "margines": "[...]",
+   "kolumny": ["10"],
+   "tekst": ["…сотъ|восьмого … февра|ля десятаго|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|онаго Костела|… 27 Январ|… 3го …|10 февраля …|… 1908 года …", "Крестьянина Ви-|кентія Заіонца,|холостаго, двадца|ти семи[?] лѣтъ съ|Апо[?]лоніей Магала|тюковой[?], дѣвицей,|двадцати двухъ|лѣтъ, обоихъ изъ м.[?]|Кузмина[?], Городок-|скаго Костела.|…", "Ивана и Екатери|ны изъ Рудницкихъ|Заіонцовъ|… кр Кондра|та и Маріи изъ Ан|тонгуковъ[?] Мага|латюковъ[?].|… Юліаномъ Заіон|цъ, Николаемъ[?]|Заіонцъ.|…"],
+   "data": "1908-02-10",
+   "data_aktu": "1908-02-10",
+   "miejsce": "Kuźmin[?]",
+   "osoby": [
+    ["pan młody", "Wincenty", "Zając", "", "27 lat[?]", "włościanin, kawaler", "Kuźmin[?]"],
+    ["panna młoda", "Apolonia[?]", "Magalatiuk[?]", "", "22 lata", "panna", "Kuźmin[?]"],
+    ["ojciec pana młodego", "Jan", "Zając", "", "", "", ""],
+    ["matka pana młodego", "Katarzyna", "Zając", "Rudnicka", "", "", ""],
+    ["ojciec panny młodej", "Kondrat", "Magalatiuk[?]", "", "", "włościanin", ""],
+    ["matka panny młodej", "Maria", "Magalatiuk[?]", "Antonguk[?]", "", "", ""],
+    ["świadek", "Julian", "Zając", "", "", "", ""],
+    ["świadek", "Mikołaj[?]", "Zając", "", "", "", ""]
+   ],
+   "uwagi": "Numer wpisu i margines zasłonięte w grzbiecie księgi (z kolejności powinien to być nr 23). Nazwisko w księdze: Заіонцъ (Zając, Zajonc). Niepewne: imię i nazwisko panny młodej, nazwisko rodowe jej matki, wiek pana młodego oraz nazwa miejscowości."
+  },
+  {
+   "typ": "M",
+   "nr": "[...]4[?]",
+   "str": [204],
+   "margines": "[...]",
+   "kolumny": ["10"],
+   "tekst": ["…сотъ|восьмого … февра|ля десятаго|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій,|Настоятель|онаго Костела|… 27 Январ|… 3го …|10 февраля …|… 1908 года …", "Крестьянина Алек|сандра Сакальскаго[?],|холостаго двадцати|пяти лѣтъ съ Ро|заліей[?] Березовской,|дѣвицей, двадцати|лѣтъ, обоихъ изъ|с Бедриковецъ, Го|родокскаго Ко|стела|…", "Павла и Еввы изъ|Копыцяковъ[?], Со|кальскихъ|… кр Карла[?]|и Петронеллы[?]|изъ Кулаковъ[?] Бе|резовскихъ.|… Францемъ[?]|Керханъ[?], Іоси|фъ Копыцякъ[?]|…"],
+   "data": "1908-02-10",
+   "data_aktu": "1908-02-10",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["pan młody", "Aleksander", "Sokalski[?]", "", "25 lat", "włościanin, kawaler", "Bedrykowce"],
+    ["panna młoda", "Rozalia[?]", "Berezowska", "", "20 lat", "panna", "Bedrykowce"],
+    ["ojciec pana młodego", "Paweł", "Sokalski[?]", "", "", "", ""],
+    ["matka pana młodego", "Ewa", "Sokalska[?]", "Kopyciak[?]", "", "", ""],
+    ["ojciec panny młodej", "Karol[?]", "Berezowski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Petronela[?]", "Berezowska", "Kulak[?]", "", "", ""],
+    ["świadek", "Franciszek[?]", "Kerchan[?]", "", "", "", ""],
+    ["świadek", "Józef", "Kopyciak[?]", "", "", "", ""]
+   ],
+   "uwagi": "Numer wpisu i margines w większości zasłonięte w grzbiecie księgi (z kolejności powinien to być nr 24). Nazwisko pana młodego zapisane raz jako Сакальск-, raz jako Сокальск-; odczyt niepewny. Niepewne także: imię panny młodej, imiona jej rodziców, nazwiska rodowe matek i nazwiska świadków."
+  }
+ ],
+ "inne": ""
+}

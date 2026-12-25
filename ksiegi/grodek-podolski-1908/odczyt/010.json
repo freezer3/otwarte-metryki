@@ -1,0 +1,106 @@
+{
+ "strony": [10, 11],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "16",
+   "str": [10, 11],
+   "margines": "Бѣльскихъ[?]",
+   "kolumny": ["11", "", "3 Января", "13 Января"],
+   "tekst": ["… восьмаго …|Января тринадцатаго …|…|…|… Николай … Іосиф.[?]|Садовскимъ, Настоятелемъ …|…", "… Кузьминской волости Іосифа[?]|и Маріанны урожденной Слободзянъ|Бѣльскихъ … сынъ|…ійся …|… Января третьяго|… Новоселкѣ[?].|…", "…|… Леонъ Бѣль[?]|скій съ Маріанной|Іосифа Слободзя|нова супругой."],
+   "data": "1908-01-03",
+   "data_aktu": "1908-01-13",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Bielski", "", "", "", ""],
+    ["ojciec", "Józef", "Bielski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Bielska", "Słobodzian", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Leon", "Bielski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Słobodzian", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Imię ojca (Józef) stoi przy zszyciu, odczyt niepewny. Nazwisko na marginesie i nazwisko chrzestnego (Bielski) odczytane niepewnie. Nazwa wsi niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "17",
+   "str": [10, 11],
+   "margines": "Янковскихъ[?]",
+   "kolumny": ["12", "", "17 Декабря 1907 г.", "13 Января"],
+   "tekst": ["… восьмаго …|Января тринадцатаго …|…|…|… Владиславъ … Іосиф.[?]|Садовскимъ, Настоятелемъ …|…", "… Куявской[?] волости Игнат[?]|ія и Маріи урожден. Горевичъ[?] Ян|ковскихъ[?] … сынъ|…ійся ~~того-жъ упомянутаго выше~~ тысяча девятьсотъ седьмого|… Декабря семнадцатаго|… ст. Купина[?]|…", "…|… Владиславъ|Махановскій[?] съ Анной|Андрея Беднарка[?]|супругой."],
+   "data": "1907-12-17",
+   "data_aktu": "1908-01-13",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Władysław", "Jankowski", "", "", "", ""],
+    ["ojciec", "Ignacy", "Jankowski", "", "", "włościanin", ""],
+    ["matka", "Maria", "Jankowska", "Gorewicz", "", "włościanka", ""],
+    ["chrzestny", "Władysław", "Machanowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Bednarek", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Urodzony w grudniu 1907, ochrzczony w styczniu 1908. Niepewny odczyt: nazwisko rodziny (Jankowski), imię ojca (Ignacy), nazwisko panieńskie matki (Gorewicz), nazwiska chrzestnych (Machanowski, Bednarek), nazwa gminy oraz miejsce urodzenia."
+  },
+  {
+   "typ": "U",
+   "nr": "18",
+   "str": [10, 11],
+   "margines": "Лысыхъ[?]",
+   "kolumny": ["13", "", "14 Января", "15 Января"],
+   "tekst": ["… восьмаго …|Января пятнадцатаго …|…|…|… Станиславъ … Іосиф.[?]|Садовскимъ, Настоятелемъ …|…", "… Ярмолинецкой волости|Семена и Юзефы урожд. Гноедицкой[?]|Лысыхъ[?] … сынъ|…ійся …|… Января четырнадцатаго|… Жищинцахъ[?].|…", "…|… Францъ|Пинасевичъ[?] съ Ма|ріей Франца|Шпича[?] супругой."],
+   "data": "1908-01-14",
+   "data_aktu": "1908-01-15",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Łysy", "", "", "", ""],
+    ["ojciec", "Szymon", "Łysy", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Józefa", "Łysa", "Gnojedycka", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Franciszek", "Pinasewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Szpicz", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko rodziny (Łysy), nazwisko panieńskie matki (Gnojedycka), nazwiska chrzestnych (Pinasewicz, Szpicz) i nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "19",
+   "str": [10, 11],
+   "margines": "Шаркевичей[?]",
+   "kolumny": ["14", "", "4 Января", "17 Января"],
+   "tekst": ["… восьмаго …|Января семнадцатаго …|…|…|… Эдуардъ … Іосиф.[?]|Садовскимъ, Настоятелемъ …|…", "… Мѣщ. г. Каменца Нико|лая и Павлины Лидіи[?] урожденной|Гаринской[?] Шаркеви[?]|чей … сынъ|…ійся …|… Января четвертаго|… ст. Городкѣ.|…", "…|… Петръ|Баранъ и Аделія[?]|Жиловская[?]|дѣвица."],
+   "data": "1908-01-04",
+   "data_aktu": "1908-01-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Edward", "Szarkiewicz", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Szarkiewicz", "", "", "mieszczanin", "Kamieniec Podolski"],
+    ["matka", "Paulina Lidia", "Szarkiewicz", "Garyńska", "", "mieszczanka", "Kamieniec Podolski"],
+    ["chrzestny", "Piotr", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Adela", "Żyłowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko rodziny (Szarkiewicz, na marginesie może Шарневичей), drugie imię matki (Lidia), jej nazwisko panieńskie (Garyńska) oraz imię i nazwisko chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "20",
+   "str": [10, 11],
+   "margines": "Загурскихъ[?]",
+   "kolumny": ["", "6", "18 Января", "20 Января"],
+   "tekst": ["… восьмаго …|Января двадцатаго …|…|…|… Леонарда … Іосиф.[?]|Садовскимъ, Настоятелемъ …|…", "… Городокской волости|[...] и Маріанны урожд. Пташ[?]|[...] Загурскихъ[?] … дочь|…аяся …|… Января восемнадцатаго|… ст. Городкѣ.|…", "…|… Войцехъ|Пташникъ[?] съ Мар|іаной[?] Петра Пташ[?]|ника[?] супругой"],
+   "data": "1908-01-18",
+   "data_aktu": "1908-01-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Leonarda", "Zagurska", "", "", "", ""],
+    ["ojciec", "", "Zagurski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Zagurska", "Ptasznik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wojciech", "Ptasznik", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Ptasznik", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Imię ojca nieczytelne przy zszyciu (widoczne tylko zakończenie). Niepewny odczyt: nazwisko rodziny (Zagurski), nazwisko panieńskie matki (Ptasznik, koniec słowa przy zszyciu) oraz nazwiska chrzestnych; końcówka zapisu o chrzestnych wyblakła."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [122, 123],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "296",
+   "str": [122, 123],
+   "margines": "Сокальскихъ",
+   "kolumny": ["150", "-", "7", "10"],
+   "tekst": ["… восьмого … | Августа десятаго … | … | … | … Іосифъ … К.[?] | Садовскимъ, Наст. … | …", "… Городокской вол. Петра | [...]ріанны ур. Загурской Соколь | [...]ихъ … сынъ | …шійся … | Августа седьмого | … м. Городкѣ. | …", "… | … Марцель | Баранъ съ Брани | славой, Ивана | Гаргица[?] супругой."],
+   "data": "1908-08-07",
+   "data_aktu": "1908-08-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Sokalski", "", "", "", ""],
+    ["ojciec", "Piotr", "Sokalski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Sokalska", "Zagórska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Marceli", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Bronisława", "Gargica", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka: na marginesie odczytane „Сокальскихъ”, w kolumnie rodziców „Соколь|[...]ихъ” (możliwe też Sokolski); środek nazwiska zasłonięty w zszyciu. Nazwisko chrzestnej (Gargica) niepewne. Początki wierszy prawej strony zasłonięte."
+  },
+  {
+   "typ": "U",
+   "nr": "297",
+   "str": [122, 123],
+   "margines": "Малецкихъ",
+   "kolumny": ["151", "-", "2", "10"],
+   "tekst": ["… восьмого … | Августа десятаго … | … | … | … Петръ … К.[?] | Садовскимъ, Наст. … | …", "… Городокской вол. Ивана | [...]аріанны ур. Шпавранъ[?] Ма | [...]кихъ … сынъ | …шійся … | Августа второго | … м. Городкѣ. | …", "… | … Матвѣй | Ленга съ Розаліей | Николая Малец | каго супругой."],
+   "data": "1908-08-02",
+   "data_aktu": "1908-08-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Piotr", "Malecki", "", "", "", ""],
+    ["ojciec", "Jan", "Malecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Malecka", "Szpawran", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mateusz", "Lenga", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Malecka", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim długopisem w kolumnach liczbowych: „Выслано: | II-БВ[?] № 437748[?] | 05.12.1986г.” (wysłano odpis; seria, numer i ostatnia cyfra roku niepewne). Nazwisko panieńskie matki (Szpawran) niepewne. Początki wierszy prawej strony zasłonięte."
+  },
+  {
+   "typ": "U",
+   "nr": "298",
+   "str": [122, 123],
+   "margines": "Кицшиныхъ[?]",
+   "kolumny": ["-", "147", "7", "10"],
+   "tekst": ["… восьмого … | Августа десятаго … | … | … | … Анна … К.[?] | Садовскимъ, Наст. … | …", "… Ярмолинецкой вол. Нико | [...]я и Петронелы ур. Зиньковской[?] | [...]шиныхъ[?] … дочь | …шаяся … | Августа седьмого | … Жищинцахъ. | …", "… | … Войтѣхъ | Войтовскій съ | Еленой[?] Кутрыше[?] | вой вдовой."],
+   "data": "1908-08-07",
+   "data_aktu": "1908-08-10",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Anna", "Kicszyn[?]", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Kicszyn[?]", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Petronela", "Kicszyn[?]", "Zińkowska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Wojciech", "Wojtowski", "", "", "włościanin", ""],
+    ["chrzestna", "Helena[?]", "Kutrysz[?]", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka bardzo niepewne: margines odczytany „Кицшиныхъ”, w kolumnie rodziców widoczna tylko końcówka „[...]шиныхъ”, początek zasłonięty w zszyciu. Niepewne także nazwisko panieńskie matki (Zińkowska) oraz imię i nazwisko chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "299",
+   "str": [122, 123],
+   "margines": "Снигурскихъ",
+   "kolumny": ["152", "-", "9", "10"],
+   "tekst": ["… восьмого … | Августа десятаго … | … | … | … Цезарій … К.[?] | Садовскимъ, Наст. … | …", "… Городокской вол. Ивана | [...]ранциски ур. Буковской Сни | [...]скихъ … сынъ | …шійся … | Августа девятаго | … м. Городкѣ | …", "… | … Антонъ | Загуровскій съ | Юліей[?] Буковской | дѣвицей."],
+   "data": "1908-08-09",
+   "data_aktu": "1908-08-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Cezary", "Snigurski", "", "", "", ""],
+    ["ojciec", "Jan", "Snigurski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Snigurska", "Bukowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Zagurowski", "", "", "włościanin", ""],
+    ["chrzestna", "Julia[?]", "Bukowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Imię chrzestnej (Julia) niepewne. Początki wierszy prawej strony zasłonięte."
+  },
+  {
+   "typ": "U",
+   "nr": "300",
+   "str": [122, 123],
+   "margines": "Дыховъ[?]",
+   "kolumny": ["153", "-", "10", "12"],
+   "tekst": ["… восьмого … | Августа двѣнадцатого … | … | … | … Карлъ … [...] | Садовскимъ, Наст. … | …", "… Ярмолинецкой вол. Ни | [...]лая и Маріанны ур. Ленга | [...]ховъ … сынъ | …шійся … | Августа десятаго | … Жищинцахъ | …", "… | … Андрей | Ящишинъ[?] съ Анто | ниной Григорія | Шулевскаго[?] супру | гой."],
+   "data": "1908-08-10",
+   "data_aktu": "1908-08-12",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Karol", "Dych[?]", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Dych[?]", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Marianna", "Dych[?]", "Lenga", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Andrzej", "Jaszczyszyn[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Szulewska[?]", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: margines odczytany „Дыховъ” (możliwe też „Дьяховъ” lub „Дацковъ”), w kolumnie rodziców widoczna tylko końcówka „[...]ховъ”. Nazwiska chrzestnych niepewne. Początki wierszy prawej strony zasłonięte."
+  }
+ ],
+ "inne": ""
+}

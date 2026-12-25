@@ -1,0 +1,106 @@
+{
+ "strony": [48, 49],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "111",
+   "str": [48, 49],
+   "margines": "Пѣтуховъ",
+   "kolumny": ["", "53", "19", "25"],
+   "tekst": ["… восьмого … | Марта двадцать пятаго … | … Домицелла … Іо[...] | Садовскимъ настоят. … | …", "… Городокской волости | Тита[?] и Марцелины ур Малецкой | Пѣтуховъ … дочь | … аяся … | … Марта девятнадцатаго | … м Городкѣ | …", "… | … Юліянъ Ро | говскій съ Марцели | ной Пацановой[?] | дѣвицей."],
+   "data": "1908-03-19",
+   "data_aktu": "1908-03-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Domicela", "Pietuch", "", "", "", ""],
+    ["ojciec", "Tytus", "Pietuch", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marcelina", "Pietuch", "Malecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Julian", "Rogowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Pacan", "", "", "panna", ""]
+   ],
+   "uwagi": "Imię ojca (Тита) częściowo ukryte w zszyciu, odczyt niepewny. Nazwisko chrzestnej (Пацановой) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "112",
+   "str": [48, 49],
+   "margines": "Панюковъ[?]",
+   "kolumny": ["59", "", "23", "25"],
+   "tekst": ["… восьмого … | Марта двадцать пятаго … | … Эдуардъ … Іо[...] | Садовскимъ, настоят. … | …", "… Городокской волости | Андрея и Вероники ур. Квасневской | [...]анюковъ … сынъ | … ійся … | … Марта двадцать третьяго | … м. Городкѣ. | …", "… | … Маріянъ | Пшонка[?] съ Марьян | ной Горецкой | дѣвицей."],
+   "data": "1908-03-23",
+   "data_aktu": "1908-03-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Edward", "Paniuk", "", "", "", ""],
+    ["ojciec", "Andrzej", "Paniuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Weronika", "Paniuk", "Kwaśniewska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Marian", "Pszonka", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Gorecka", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie odczytane jako Панюковъ[?], w kolumnie rodziców początek ukryty w zszyciu, widoczne tylko -анюковъ; możliwe inne nazwisko na -aniuk. Nazwisko chrzestnego (Пшонка) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "113",
+   "str": [48, 49],
+   "margines": "Малецкихъ",
+   "kolumny": ["", "54", "22", "25"],
+   "tekst": ["… восьмого … | Марта двадцать пятаго … | … Екатерина … Іо[...] | Садовскимъ настоят. … | …", "… Городокской волости | Антона и Маріянны ур Денисюкъ[?] | Малецкихъ … дочь | … аяся … | … Марта двадцать второго | … д. Людвиполѣ[?] | …", "… | … Іосифъ Ша[?] | турскій[?] съ Анаста | сіею Мартина | Чайки супругою"],
+   "data": "1908-03-22",
+   "data_aktu": "1908-03-25",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Malecka", "", "", "", ""],
+    ["ojciec", "Antoni", "Malecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Malecka", "Denisiuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Szaturski", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Czajka", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne: Шатурскій lub Мотурскій. Nazwisko panieńskie matki (Денисюкъ, możliwe też Денюсюкъ) i nazwa wsi (Людвиполѣ) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "114",
+   "str": [48, 49],
+   "margines": "Миговъ[?]",
+   "kolumny": ["60", "", "22", "25"],
+   "tekst": ["… восьмого … | Марта двадцать пятаго … | … Іосифъ … Іо[...] | Садовскимъ настоят. … | …", "… Кузьминской волости | Ивана и Петронеліи ур. Бѣлоусъ | Миговъ[?] … сынъ | … ійся … | … Марта двадцать второго | … с. Бедриховцахъ | …", "… | … Викентій | Перецъ[?] съ Юзефой | Карла Чарнецкаго | супругой."],
+   "data": "1908-03-22",
+   "data_aktu": "1908-03-25",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Józef", "Mig", "", "", "", ""],
+    ["ojciec", "Jan", "Mig", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Petronela", "Mig", "Biełous", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Wincenty", "Perec", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Czarnecka", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Nazwisko dziecka (Миговъ) niepewne, w kolumnie rodziców początek ukryty w zszyciu. Nazwisko chrzestnego (Перецъ) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "115",
+   "str": [48, 49],
+   "margines": "Гуменюковъ",
+   "kolumny": ["61", "", "13", "25"],
+   "tekst": ["… восьмого … | Марта двадцать пятаго … | … Іосифъ … Іо[...] | Садовскимъ настоят. … | …", "… Кузьминской волости | Виктора и Эмиліи ур Плавинской[?] | [...]менюковъ … сынъ | … ійся … | … Марта тринадцатаго | … м. Кузьминѣ. | …", "… | … Карлъ Юр | ковскій съ Марьян | ной Викентія | Винницкаго супру | гой."],
+   "data": "1908-03-13",
+   "data_aktu": "1908-03-25",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Józef", "Humeniuk", "", "", "", ""],
+    ["ojciec", "Wiktor", "Humeniuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Emilia", "Humeniuk", "Pławińska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Karol", "Jurkowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Winnicka", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Początek nazwiska w kolumnie rodziców ukryty w zszyciu, uzupełniony w wykazie osób według marginesu. Nazwisko panieńskie matki (Плавинской) niepewne."
+  }
+ ],
+ "inne": ""
+}

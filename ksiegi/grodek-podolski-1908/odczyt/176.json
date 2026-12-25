@@ -1,0 +1,106 @@
+{
+ "strony": [176, 177],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "431",
+   "str": [176, 177],
+   "margines": "Мандзіевъ",
+   "kolumny": ["", "212", "17 ноября", "23 ноября"],
+   "tekst": ["… восьмого … | Ноября двадцать третьяго … | … Цецилія … Іо[?] | Садовскимъ, Наст. …", "… Городокской вол. Фран|[...]ска и Викторіи ур. Каковской[?] | [...]ндзіевъ … дочь | … аяся … | … Ноября семнадцатаго | … м Городкѣ | …", "… Петръ Манд|зій съ Юзефой, Ива|на Мандзія супру|гой."],
+   "data": "1908-11-17",
+   "data_aktu": "1908-11-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Cecylia", "Mandzij", "", "", "", ""],
+    ["ojciec", "Franciszek", "Mandzij", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Wiktoria", "Mandzij", "Kakowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Mandzij", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Mandzij", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Каковская lub Коковская). Początki wierszy prawej strony częściowo ukryte w zszyciu; imię księdza przy zszyciu nieczytelne."
+  },
+  {
+   "typ": "U",
+   "nr": "432",
+   "str": [176, 177],
+   "margines": "Голукованнаъ[?]",
+   "kolumny": ["220", "", "17 ноября", "23 ноября"],
+   "tekst": ["… восьмого … | Ноября двадцать третьяго … | … Николай … [...] | Садовскимъ, Наст. …", "… Ярмолинецкой вол. Нико|[...]я и Елены[?] ур. Кучеровичъ Голу[?]|[...]анныхъ[?] … сынъ | … шійся … | … Ноября семнадцатаго | … Олексинцѣ Надильномъ[?] | …", "… Иванъ По|пель[?] съ Маріанной, | Антона Глухов|скаго[?] супругой."],
+   "data": "1908-11-17",
+   "data_aktu": "1908-11-23",
+   "miejsce": "Oleksiniec Nadilny",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Golukowanny[?]", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Golukowanny[?]", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Helena[?]", "Golukowanna[?]", "Kuczerowicz", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Popel[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Głuchowska[?]", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców bardzo niepewne: na marginesie i w kolumnie rodziców czytelne tylko częściowo, środek ukryty w zszyciu. Niepewne także imię matki, nazwiska chrzestnych i drugi człon nazwy wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "433",
+   "str": [176, 177],
+   "margines": "Гнаповъ[?]",
+   "kolumny": ["221", "", "21 ноября", "23 ноября"],
+   "tekst": ["… восьмого … | Ноября двадцать третьяго … | … Францискъ … [...] | Садовскимъ, Наст. …", "… Купинской вол. Ивана | [...]иліи[?] ур. Суговской[?] Гна|[...]овъ … сынъ | … шійся … | … Ноября двадцать перваго | … м Купинѣ | …", "… Мартинъ | Краль[?] съ Розаліею | Викентія Яков|скаго[?] супругой"],
+   "data": "1908-11-21",
+   "data_aktu": "1908-11-23",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Franciszek", "Gnap[?]", "", "", "", ""],
+    ["ojciec", "Jan", "Gnap[?]", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "[...]", "Gnap[?]", "Sugowska[?]", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Marcin", "Kral[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Jakowska[?]", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Гнаповъ lub Гнатовъ). Początek imienia matki ukryty w zszyciu, widoczna tylko końcówka. Niepewne nazwisko panieńskie matki (Суговская lub Суховская) i nazwiska chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "434",
+   "str": [176, 177],
+   "margines": "Дударовъ[?]",
+   "kolumny": ["", "213", "22 ноября", "25 ноября"],
+   "tekst": ["… восьмого … | Ноября двадцать пятаго … | … Цецилія … [...] | Садовскимъ, Наст. …", "… Городокской вол. Викен|[...]я и Маріанны ур. Козѣевъ[?] Ду|[...]ровъ … дочь | … аяся … | … Ноября двадцать второго | … д Людолинацъ[?] | …", "… Іосифъ[?] | Шиманскій[?] съ | Маріанной Ярем|чуковой[?] вдовой"],
+   "data": "1908-11-22",
+   "data_aktu": "1908-11-25",
+   "miejsce": "Ludolinac[?]",
+   "osoby": [
+    ["dziecko", "Cecylia", "Dudar[?]", "", "", "", ""],
+    ["ojciec", "Wincenty", "Dudar[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Dudar[?]", "Koziej[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef[?]", "Szymański[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Jaremczuk[?]", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Дударовъ lub Дугаровъ), środek w kolumnie rodziców ukryty w zszyciu. Niepewne nazwisko panieńskie matki, imię i nazwisko chrzestnego, nazwisko chrzestnej oraz nazwa miejscowości."
+  },
+  {
+   "typ": "U",
+   "nr": "435",
+   "str": [176, 177],
+   "margines": "Снигурскій[?]",
+   "kolumny": ["222", "", "20 ноября", "25 ноября"],
+   "tekst": ["… восьмого … | Ноября двадцать пятаго … | … Эдуардъ … [...] | Садовскимъ, Наст. …", "… Городокской вол. Вар-|[...]омея[?] и Антонины ур. Загурской | [...]гурскихъ … сынъ | … шійся … | … Ноября двадцатаго | … м Городкѣ | …", "… Викентій | Снигурскій съ Маг|далиной Ивана | Снигурскаго супру|гой. -"],
+   "data": "1908-11-20",
+   "data_aktu": "1908-11-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Edward", "Snigurski", "", "", "", ""],
+    ["ojciec", "Bartłomiej[?]", "Snigurski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Snigurska", "Zagurska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Snigurski", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Snigurska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Końcówka nazwiska na marginesie niepewna. Początki wierszy w kolumnie rodziców ukryte w zszyciu; imię ojca odczytane z części liter (Вар-[...]омея)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [40, 41],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "91",
+   "str": [40, 41],
+   "margines": "Янечковъ[?]",
+   "kolumny": ["51", "", "2 Марта", "9 Марта"],
+   "tekst": ["… восьмаго … | Марта девятаго … | … | … | … Брониславъ … Іо[...] | Садовскимъ настоят. … | …", "… Кузьминской волости | Александра и Франциски ур. Внуков[?] | ской Янечковъ[?] … сынъ | … ійся … | … Марта втораго | … Кузьминской слободкѣ | …", "… | … Николай | Лащинскій[?] съ Юсти[?] | ной Григорія Лисо | водскаго[?] супругой"],
+   "data": "1908-03-02",
+   "data_aktu": "1908-03-09",
+   "miejsce": "Słobódka Kuźmińska",
+   "osoby": [
+    ["dziecko", "Bronisław", "Janeczków", "", "", "", ""],
+    ["ojciec", "Aleksander", "Janeczków", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Janeczków", "Wnukowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Łaszczyński", "", "", "włościanin", ""],
+    ["chrzestna", "Justyna", "Lisowodzka", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka i rodziców (Янечковъ, być może Яночковъ), nazwiska panieńskiego matki (Внуковская), nazwisk chrzestnych oraz imienia chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "92",
+   "str": [40, 41],
+   "margines": "Роговскихъ[?]",
+   "kolumny": ["52", "", "26 февр.", "9 март."],
+   "tekst": ["… восьмаго … | Марта девятаго … | … | … | … Владиславъ … Іо[...] | Садовскимъ настоят … | …", "… Городокской волости | Викентія и Петронеліи ур. Рудниц[?] | Роговскихъ[?] … сынъ | … ійся … | … февраля двадцать шестого | … м. Городкѣ. | …", "… | … Іосифъ Ма | лецкій[?] съ Юліей[?] | Доминика Ксинов[?] | скаго супругой."],
+   "data": "1908-02-26",
+   "data_aktu": "1908-03-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław", "Rogowski", "", "", "", ""],
+    ["ojciec", "Wincenty", "Rogowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Petronela", "Rogowska", "Rudnicka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Malecki", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Ksinowska", "", "", "żona Dominika", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka i rodziców (Роговскихъ). Nazwisko panieńskie matki urwane na brzegu kolumny (Рудниц...). Niepewne nazwiska chrzestnych (Малецкій, Ксиновскаго) i imię chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "93",
+   "str": [40, 41],
+   "margines": "Козачинскихъ[?]",
+   "kolumny": ["", "41", "8 марта", "11 марта"],
+   "tekst": ["… восьмаго … | Марта одинадцатаго … | … | … | … Вероника … Іо[...] | Садовскимъ, настоят … | …", "… Городокской волости | Матвѣя и Розаліи ур. Шкавронской[?] | [...]зачинскихъ[?] … дочь | … аяся … | … Марта восьмого | … м. Городкѣ. | …", "… | … Николай | Сагадинъ[?] съ Марьян | ной Франца Гуль[?] | ки[?] супругой."],
+   "data": "1908-03-08",
+   "data_aktu": "1908-03-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Weronika", "Kozaczyńska", "", "", "", ""],
+    ["ojciec", "Mateusz", "Kozaczyński", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Kozaczyńska", "Szkawrońska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Sagadin", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Gulka", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Początek nazwiska w kolumnie rodziców ukryty w zszyciu; nazwisko Козачинскихъ według marginesu, odczyt niepewny. Niepewne nazwisko panieńskie matki (Шкавронская) i nazwiska chrzestnych (Сагадинъ, Гулька)."
+  },
+  {
+   "typ": "U",
+   "nr": "94",
+   "str": [40, 41],
+   "margines": "Радюковъ[?]",
+   "kolumny": ["", "42", "8 марта", "12 марта"],
+   "tekst": ["… восьмаго … | Марта двѣнадцатаго … | … | … | … Франциска … Іо[...] | Садовскимъ настоят. … | …", "… Кузьминской волости | Іосифа и Марьянны ур. Ольшевской[?] | Радюковъ[?] … дочь | … аяся … | … Марта восьмого | … Новоселкѣ[?]. | …", "… | … Иванъ Го | манъ[?] съ Марьянной | Ивана Радюка | супругой."],
+   "data": "1908-03-08",
+   "data_aktu": "1908-03-12",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Franciszka", "Radiuk", "", "", "", ""],
+    ["ojciec", "Józef", "Radiuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Radiuk", "Olszewska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Homan", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Radiuk", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska na marginesie (Радюковъ), nazwiska panieńskiego matki (Ольшевская), nazwiska chrzestnego (Гоманъ) i nazwy wsi (Новоселка)."
+  },
+  {
+   "typ": "U",
+   "nr": "95",
+   "str": [40, 41],
+   "margines": "Тиганковъ[?]",
+   "kolumny": ["53", "", "11 Марта", "14 Марта"],
+   "tekst": ["… восьмаго … | Марта четырнадцатаго … | … | … | … Болеславъ … Іо[...] | Садовскимъ настоят … | …", "… Городокской волости | Петра и Агнесы[?] ур. Загуровской[?] | Тиганковъ[?] … сынъ | … ійся … | … Марта одинадцатаго | … м. Городкѣ. | …", "… | … Матвѣй[?] | Гарицкій[?] съ Ека | териной Петра | Зембицкаго[?] супру | гой."],
+   "data": "1908-03-11",
+   "data_aktu": "1908-03-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Tyganków", "", "", "", ""],
+    ["ojciec", "Piotr", "Tyganków", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Tyganków", "Zagurowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mateusz", "Garycki", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Zembicka", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców bardzo niepewne (Тиганковъ, być może Пиганковъ, Биланковъ lub podobne). Niepewne także imię i nazwisko panieńskie matki, imię i nazwisko chrzestnego oraz nazwisko chrzestnej. Plamy i uszkodzenia papieru przy zszyciu."
+  }
+ ],
+ "inne": ""
+}
