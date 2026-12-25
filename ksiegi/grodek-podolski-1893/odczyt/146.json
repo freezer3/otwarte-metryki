@@ -1,0 +1,103 @@
+{
+ "strony": [146, 147],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "53",
+   "str": [146],
+   "margines": "Барановъ",
+   "kolumny": ["17"],
+   "tekst": ["… третьяго … Ок|тября Семнадцатого| … Грудецкомъ| … Ксендзъ Ан|тоній Ведегисъ[?]|Викарный оно|го костела| … 19. Сентября,| … 26. Сентяб … |29. Сентября … 1893 года …", "Ивана холостого|двадцати семи лѣтъ|съ Домицелію Загур|скою вдовою двадцати|четырехъ лѣтъ обоихъ|жителей М.|Грудка и Гру|децкого Кос|тела| …", "Крестьянъ Адама и|Маріянны изъ Крочо[?]|ковъ Бара-|новъ … Крестьянъ|Матвѣя и Юзефы|изъ Пилючковъ[?]|Загурскихъ| … Крестьянъ|Ѳомы Шиманско|го, Ивана Гана|вича, Ста|нислава Ба|рана| …"],
+   "data": "1893-10-17",
+   "data_aktu": "1893-10-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Baran", "", "27 lat", "kawaler", "Gródek"],
+    ["panna młoda", "Domicela", "Zagórska", "", "24 lata", "wdowa", "Gródek"],
+    ["ojciec pana młodego", "Adam", "Baran", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Baran", "Kroczok[?]", "", "włościanka", ""],
+    ["ojciec panny młodej", "Mateusz", "Zagórski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Józefa", "Zagórska", "Piluczek[?]", "", "włościanka", ""],
+    ["świadek", "Tomasz", "Szymański", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Hanawicz", "", "", "włościanin", ""],
+    ["świadek", "Stanisław", "Baran", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Panna młoda jest wdową; nazwiska po pierwszym mężu nie podano. Niepewny odczyt nazwisk panieńskich matek: „Крочоковъ” i „Пилючковъ”. Nazwisko wikarego (Ведегисъ) niepewne."
+  },
+  {
+   "typ": "M",
+   "nr": "54",
+   "str": [146],
+   "margines": "Хмурковскихъ",
+   "kolumny": ["17"],
+   "tekst": ["… третьяго … Ок|тября Семнадцатого| … Грудецкомъ| … Ксендзъ Ан|тоній Ведегисъ[?]|Викарный оно|го костела| … 3. Октября,| … 10. Октябр … |17 Октября, … 1893. года …", "Виктора холосто|го двадцати четырехъ|лѣтъ жителя М. Смо|трича и Смотрицкого|костела прихожанина|съ Францишкою дѣви|цею двадцати лѣтъ|жительною М. Грудка|и Грудецкого костела|прихожанкою, обоихъ| …", "Крестьянъ Варфоломея|и Варвары изъ Пекар|скихъ Хмурков-|скихъ … Крестьянъ|Ивана и Екатери|ны изъ Буковскихъ|Надворныхъ| … Крестьянъ|Іосифа Сироцин|ского, Петра Ле[?]|вицкого, Ѳомы|Пѣкарско-|го| …"],
+   "data": "1893-10-17",
+   "data_aktu": "1893-10-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Wiktor", "Chmurkowski", "", "24 lata", "kawaler", "Smotrycz"],
+    ["panna młoda", "Franciszka", "Nadworna", "", "20 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Bartłomiej", "Chmurkowski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Barbara", "Chmurkowska", "Pekarska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Jan", "Nadworny", "", "", "włościanin", ""],
+    ["matka panny młodej", "Katarzyna", "Nadworna", "Bukowska", "", "włościanka", ""],
+    ["świadek", "Józef", "Sirociński", "", "", "włościanin", ""],
+    ["świadek", "Piotr", "Lewicki[?]", "", "", "włościanin", ""],
+    ["świadek", "Tomasz", "Piekarski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Początek nazwiska świadka Piotra (Левицкого) niepewny, koniec wiersza przy zszyciu. Nazwisko panieńskie matki pana młodego zapisano „Пекарскихъ”, a nazwisko świadka „Пѣкарского”."
+  },
+  {
+   "typ": "M",
+   "nr": "55",
+   "str": [147],
+   "margines": "Телятыцкихъ[?]",
+   "kolumny": ["17"],
+   "tekst": ["… третьяго … Ок|тября Семнадцатого| … Грудецкомъ| … Ксендзъ Ан|тоній Ведегисъ[?]|Викарный оно-|го костела| … 3. Октября| … 10. Октябр … |17. Октября … 1893. года …", "Франца холостого|двадцати семи лѣтъ|жителя С. Цыковой|Смотрицкого косте|ла прихожанина,|съ Екатериною дѣвицею|девятнадцати лѣтъ жи|тельною С. Кременной|Грудецкого костела при|хожанкою|обоихъ|~~прихожанъ~~, …", "Крестьянъ Антона|и Каролины изъ Ново|шицкихъ[?] Телятыц-[?]|кихъ … Крестьянъ|Якова и Маріян|ны изъ Окуневскихъ[?]|Чайковскихъ| … Крестьянъ|Николая Доб-|романского[?], Ада|ма Тушинского,|Кароля Рачин|ского| …"],
+   "data": "1893-10-17",
+   "data_aktu": "1893-10-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Franciszek", "Telatycki[?]", "", "27 lat", "kawaler", "Cykowa"],
+    ["panna młoda", "Katarzyna", "Czajkowska", "", "19 lat", "panna", "Krzemienna"],
+    ["ojciec pana młodego", "Antoni", "Telatycki[?]", "", "", "włościanin", ""],
+    ["matka pana młodego", "Karolina", "Telatycka[?]", "Nowoszycka[?]", "", "włościanka", ""],
+    ["ojciec panny młodej", "Jakub", "Czajkowski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marianna", "Czajkowska", "Okuniewska[?]", "", "włościanka", ""],
+    ["świadek", "Mikołaj", "Dobromański[?]", "", "", "włościanin", ""],
+    ["świadek", "Adam", "Tuszyński", "", "", "włościanin", ""],
+    ["świadek", "Karol", "Raczyński", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Nazwisko pana młodego niepewne, zarówno na marginesie, jak i w kolumnie rodziców (Телятыцкихъ / Телятицкихъ?). Niepewne też nazwiska panieńskie matek oraz nazwisko świadka Mikołaja."
+  },
+  {
+   "typ": "M",
+   "nr": "56",
+   "str": [147],
+   "margines": "Радецкихъ",
+   "kolumny": ["17"],
+   "tekst": ["… третьяго … Ок|тября Семнадцатого| … Грудецкомъ| … Ксендзъ Ан|тоній Ведегисъ[?]|Викарный оно|го костела| … 3. Октября| … 10. Октябр … |17. Октября … 1893. года …", "Іосифа холостого|двадцати лѣтъ жи|теля М. Ярмоли|нецъ и Ярмолинец-|кого костела прихожа|нина, съ Теклію дѣви|цею двадцати восьми лѣтъ|жительною Олексинецкой|Слободки Грудецкого Костела|прихожанкою, обоихъ|~~прихожанъ~~, …", "Крестьянъ Войцѣха и|Маріянны изъ Діяман-[?]|товскихъ Радец-|кихъ … Крестьянъ|Николая и Юзефы|изъ Беднаржовъ[?]|Безрукихъ| … Крестьянъ|Венедикта Радец|кого, Казимира|Гурского, Людви|ка Радецкого| …"],
+   "data": "1893-10-17",
+   "data_aktu": "1893-10-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Józef", "Radecki", "", "20 lat", "kawaler", "Jarmolińce"],
+    ["panna młoda", "Tekla", "Bezruka", "", "28 lat", "panna", "Słobódka Oleksiniecka"],
+    ["ojciec pana młodego", "Wojciech", "Radecki", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Radecka", "Diamantowska[?]", "", "włościanka", ""],
+    ["ojciec panny młodej", "Mikołaj", "Bezruki", "", "", "włościanin", ""],
+    ["matka panny młodej", "Józefa", "Bezruka", "Bednarz[?]", "", "włościanka", ""],
+    ["świadek", "Benedykt", "Radecki", "", "", "włościanin", ""],
+    ["świadek", "Kazimierz", "Górski", "", "", "włościanin", ""],
+    ["świadek", "Ludwik", "Radecki", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk panieńskich matek: „Діямантовскихъ” i „Беднаржовъ”."
+  }
+ ],
+ "inne": ""
+}

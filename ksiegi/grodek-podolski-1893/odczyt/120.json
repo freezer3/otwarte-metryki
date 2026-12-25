@@ -1,0 +1,103 @@
+{
+ "strony": [120, 121],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "1",
+   "str": [120],
+   "margines": "Курковъ.",
+   "kolumny": ["17"],
+   "tekst": ["… третьяго … Ян|варя Семнадцатого|… Грудецкомъ|… Ксендзъ Ан|тоній Ведегисъ[?] Викар|ный оного Костела|… 3. Января|… 6. Января …|10. Января …|… 1893 года …", "Франца холостого|двадцати пяти|лѣтъ, съ Маріянною|дѣвицею восемнад|цати лѣтъ обоихъ|жителей М. Грудка|и Грудецкого Костела|…", "Крестьянъ, Іосифа|и Евы изъ Казьмир|чуковъ Кур-|ковъ …|… Крестьянъ|Станислава и Юзе|фы изъ Миржвовъ[?]|Свитановъ[?]|… Крестьянъ|Ивана Гульки[?],|Петра Вышинского|Антона Миржвы[?]|…"],
+   "data": "1893-01-17",
+   "data_aktu": "1893-01-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Franciszek", "Kurek", "", "25 lat", "kawaler", "Gródek"],
+    ["panna młoda", "Marianna", "Switan", "", "18 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Józef", "Kurek", "", "", "włościanin", ""],
+    ["matka pana młodego", "Ewa", "Kurek", "Kaźmirczuk", "", "włościanka", ""],
+    ["ojciec panny młodej", "Stanisław", "Switan", "", "", "włościanin", ""],
+    ["matka panny młodej", "Józefa", "Switan", "Mirżwa", "", "włościanka", ""],
+    ["świadek", "Jan", "Gulka", "", "", "włościanin", ""],
+    ["świadek", "Piotr", "Wyszyński", "", "", "włościanin", ""],
+    ["świadek", "Antoni", "Mirżwa", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Nazwisko pana młodego zapisane tylko w dopełniaczu l. mn. (Курковъ): możliwe Kurek lub Kurko. Niepewne odczyty: nazwisko panny młodej (Свитановъ), nazwisko panieńskie jej matki i świadka (Миржвовъ, Миржвы), świadek Gulka."
+  },
+  {
+   "typ": "M",
+   "nr": "2",
+   "str": [120],
+   "margines": "Рокошовъ.",
+   "kolumny": ["17."],
+   "tekst": ["… третьяго … Ян|варя Семнадцатого|… Грудецкомъ|… Ксендзъ Ан|тоній Ведегисъ[?] Ви|карный оного Костела|… 3. Января|… 6. Января …|10. Января …|… 1893 года …", "Карла холостого|двадцати пяти|лѣтъ жителя|Д. Паперни, и Ека-|териною дѣвицею|двадцати восьми|лѣтъ жительского|М. Грудка обоихъ|Грудецкого Костела|…", "Крестьянъ Ивана|и Юзефы изъ Чвер-[?]|ковъ Роко-|шовъ …|… Крестьянъ|Станислава и Ека|терины изъ Овсяковъ|Ющишиновъ[?]|… Крестьянъ|Леона Чвирки[?]|Петра Мостового,|Ивана Овсяка|…"],
+   "data": "1893-01-17",
+   "data_aktu": "1893-01-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Karol", "Rokosz", "", "25 lat", "kawaler", "Papiernia"],
+    ["panna młoda", "Katarzyna", "Juszczyszyn", "", "28 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Jan", "Rokosz", "", "", "włościanin", ""],
+    ["matka pana młodego", "Józefa", "Rokosz", "Ćwirko", "", "włościanka", ""],
+    ["ojciec panny młodej", "Stanisław", "Juszczyszyn", "", "", "włościanin", ""],
+    ["matka panny młodej", "Katarzyna", "Juszczyszyn", "Owsiak", "", "włościanka", ""],
+    ["świadek", "Leon", "Ćwirko", "", "", "włościanin", ""],
+    ["świadek", "Piotr", "Mostowy", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Owsiak", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panny młodej (Ющишиновъ), nazwisko panieńskie matki pana młodego (Чверковъ) i świadka Leona (Чвирки, koniec przy szyciu księgi)."
+  },
+  {
+   "typ": "M",
+   "nr": "3",
+   "str": [121],
+   "margines": "Блонскихъ",
+   "kolumny": ["17."],
+   "tekst": ["… третьяго … Ян|варя Семнадцатого|… Грудецкомъ|… Ксендзъ Ан|тоній Ведегисъ[?]|Викарный оного Костела|… 1. Января|… 3. Января …|6. Января …|… 1893 года …", "Іосифа холостого двад|цати Семи лѣтъ, жи|теля С. Андреевки[?]|Збрижского[?] Костела|прихожанина, съ|Аполоніею дѣвицею|двадцати трехъ лѣтъ,|жителькою С. Лы|соводъ Грудецкого|костела прихо|жанкою Обоихъ|~~прихожанъ~~, …", "Крестьянъ, Ивана и|Маріянны изъ Гра|бовскихъ Блон-|скихъ …|… Отстав: Солд.[?]|Якова и Анастасіи|изъ Гроцкихъ[?]|Сикорскихъ|… Крестьянъ|Сыверина Мона|стырского, Гри|горія Мверон[?]|ки, Антона|Блонского|…"],
+   "data": "1893-01-17",
+   "data_aktu": "1893-01-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Józef", "Błoński", "", "27 lat", "kawaler", "Andrejewka"],
+    ["panna młoda", "Apolonia", "Sikorska", "", "23 lata", "panna", "Łysowody"],
+    ["ojciec pana młodego", "Jan", "Błoński", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Błońska", "Grabowska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Jakub", "Sikorski", "", "", "żołnierz dymisjonowany", ""],
+    ["matka panny młodej", "Anastazja", "Sikorska", "Grocka", "", "", ""],
+    ["świadek", "Seweryn", "Monastyrski", "", "", "włościanin", ""],
+    ["świadek", "Grzegorz", "Mweronka", "", "", "włościanin", ""],
+    ["świadek", "Antoni", "Błoński", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Pan młody z innej parafii (Збрижского Костела, odczyt niepewny, zapewne Zbrzyż). Niepewne odczyty: wieś pana młodego (Андреевки), nazwisko panieńskie matki panny młodej (Гроцкихъ), świadek Grzegorz (Мверонки), stan ojca panny młodej (Отстав: Солд.). Drukowane słowo „прихожанъ” skreślone."
+  },
+  {
+   "typ": "M",
+   "nr": "4",
+   "str": [121],
+   "margines": "Радомскихъ",
+   "kolumny": ["24."],
+   "tekst": ["… третьяго … Ян|варя двадцать Че|твертого|… Грудецкомъ|… Ксендзъ Ан|тоній Ведегисъ[?]|Викарный оного|Костела.|… 10. Января|… 17 Января …|24. Января …|… 1893 года …", "Викентія холостого|двадцати двухъ лѣтъ|съ Маріянною дѣви|цею двадцати одного|года, обоихъ жи|телей М. Груд|ка и Грудец|кого Кос|тела.|~~прихожанъ~~, …", "Крестьянъ Якова|и Францишки изъ|Дозорцовъ[?] Радом|скихъ …|… Крестьянъ|Франца и Юзефы|изъ Трящинскихъ[?]|Левандовскихъ|… Крестьянъ|Викентія Трящин[?]|ского, Станислава|Граната|Франца|Барыты[?]|…"],
+   "data": "1893-01-24",
+   "data_aktu": "1893-01-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Wincenty", "Radomski", "", "22 lata", "kawaler", "Gródek"],
+    ["panna młoda", "Marianna", "Lewandowska", "", "21 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Jakub", "Radomski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Franciszka", "Radomska", "Dozorca", "", "włościanka", ""],
+    ["ojciec panny młodej", "Franciszek", "Lewandowski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Józefa", "Lewandowska", "Triaszczyńska", "", "włościanka", ""],
+    ["świadek", "Wincenty", "Triaszczyński", "", "", "włościanin", ""],
+    ["świadek", "Stanisław", "Granat", "", "", "włościanin", ""],
+    ["świadek", "Franciszek", "Baryta", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki pana młodego (Дозорцовъ), nazwisko panieńskie matki panny młodej i świadka Wincentego (Трящинскихъ, Трящинского), świadek Franciszek (Барыты, możliwe Борыты). Drukowane słowo „прихожанъ” skreślone."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,103 @@
+{
+ "strony": [126, 127],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "13",
+   "str": [126],
+   "margines": "Шостаковъ",
+   "kolumny": ["31"],
+   "tekst": ["… третьяго … Ян|варя тридцать перваго|… Грудецкомъ|… Ксендзъ Ан|тоній Ведегисъ[?] Ви|карный оного|Костела|… 17 Января|… 24 Января …|31. Января …|… 1893. года …", "Феликса холостого|двадцати двухъ лѣтъ|съ Екатериною дѣ|вицею двадцати|двухъ лѣтъ, обоихъ|жителей М. Груд-|ка и Грудецкого|Костела|…", "Крестьянъ Франца|и Анѣліи изъ Орли[?]|ховскихъ Шоста|ковъ …|… Крестьянъ|Станислава и Апо|лоніи изъ Барановъ|Горбанюковъ|… Крестьянъ|Павла Шостака|Станислава За|луцкого, Фран|ца Барана|…"],
+   "data": "1893-01-31",
+   "data_aktu": "1893-01-31",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Feliks", "Szostak", "", "22 lata", "kawaler", "Gródek"],
+    ["panna młoda", "Katarzyna", "Horbaniuk", "", "22 lata", "panna", "Gródek"],
+    ["ojciec pana młodego", "Franciszek", "Szostak", "", "", "włościanin", ""],
+    ["matka pana młodego", "Aniela", "Szostak", "Orlichowska[?]", "", "włościanka", ""],
+    ["ojciec panny młodej", "Stanisław", "Horbaniuk", "", "", "włościanin", ""],
+    ["matka panny młodej", "Apolonia", "Horbaniuk", "Baran", "", "włościanka", ""],
+    ["świadek", "Paweł", "Szostak", "", "", "włościanin", ""],
+    ["świadek", "Stanisław", "Załucki", "", "", "włościanin", ""],
+    ["świadek", "Franciszek", "Baran", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki pana młodego niepewne (Орли?ховскихъ), koniec wiersza przy zszyciu. Nazwisko księdza (Ведегисъ) niepewne."
+  },
+  {
+   "typ": "M",
+   "nr": "14",
+   "str": [126],
+   "margines": "Слободзяновъ",
+   "kolumny": ["31"],
+   "tekst": ["… третьяго … Ян|варя тридцать перваго|… Грудецкомъ|… Ксендзъ Ан|тоній Ведегисъ[?]|Викарный оного|Костела|… 17 Января|… 24 Января …|31. Января …|… 1893. года …", "Франца холостого|двадцати восьми|лѣтъ съ Маріянною|дѣвицею Семнадцати|лѣтъ обоихъ жи-|телей М. Груд-|ка и Грудецко-|го Костела|…", "Крестьянъ Луки и|Саломеи изъ Сив-|цовъ[?] Слободзя|новъ …|… Крестьянъ|Франца и Екате|рины изъ Когу[?]|евъ[?] Борытовъ[?]|… Крестьянъ|Іосифа Копыцяка[?]|Ивана Цисѣль|ского[?], Викен|тія Трящин[?]|ского.|…"],
+   "data": "1893-01-31",
+   "data_aktu": "1893-01-31",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Franciszek", "Słobodzian", "", "28 lat", "kawaler", "Gródek"],
+    ["panna młoda", "Marianna", "Boryt[?]", "", "17 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Łukasz", "Słobodzian", "", "", "włościanin", ""],
+    ["matka pana młodego", "Salomea", "Słobodzian", "Siwiec[?]", "", "włościanka", ""],
+    ["ojciec panny młodej", "Franciszek", "Boryt[?]", "", "", "włościanin", ""],
+    ["matka panny młodej", "Katarzyna", "Boryt[?]", "Koguj[?]", "", "włościanka", ""],
+    ["świadek", "Józef", "Kopyciak[?]", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Cisielski[?]", "", "", "włościanin", ""],
+    ["świadek", "Wincenty", "Triaszczyński[?]", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panny młodej (Борытовъ) i nazwiska panieńskiego jej matki (Когу?евъ), a także nazwiska panieńskiego matki pana młodego (Сивцовъ) i nazwisk świadków. Końce wierszy przy zszyciu słabo widoczne."
+  },
+  {
+   "typ": "M",
+   "nr": "15",
+   "str": [127],
+   "margines": "Завадзкихъ",
+   "kolumny": ["31."],
+   "tekst": ["… третьяго … Ян|варя тридцать перваго|… Грудецкомъ|… Ксендзъ Ан|тони Ведегисъ[?] Ви-|карный оного Ко|стела|… 17 Января|… 24. Января …|31 Января …|… 1893. года …", "Іосифа холостого|двадцати Семи лѣтъ|Жителя С. Ивахновецъ[?]|Кутковецкого Костела|Прихожанина|съ Антониною дѣви|цею девятнадцати|лѣтъ Жителькою|М. Грудка и Грудецкого|Костела Прихожанкою обоихъ|~~прихожанъ,~~ …", "Австрійскихъ Подданыхъ|Эдуарда и Юліи изъ|Кручинскихъ[?]|Завадс|кихъ …|… Крестьянъ|Станислава и Ю-|ліи изъ Свишнс[?]-|кихъ Грановскихъ|… Австрій. Поддан.|Ивана Завадзкого|кр. Ивана Согада[?]|на, Казими-|ра Роговско|го.|…"],
+   "data": "1893-01-31",
+   "data_aktu": "1893-01-31",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Józef", "Zawadzki", "", "27 lat", "kawaler", "Iwachnowce[?]"],
+    ["panna młoda", "Antonina", "Granowska", "", "19 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Edward", "Zawadzki", "", "", "poddany austriacki", ""],
+    ["matka pana młodego", "Julia", "Zawadzka", "Kruczyńska[?]", "", "poddana austriacka", ""],
+    ["ojciec panny młodej", "Stanisław", "Granowski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Julia", "Granowska", "Swiszńska[?]", "", "włościanka", ""],
+    ["świadek", "Jan", "Zawadzki", "", "", "poddany austriacki", ""],
+    ["świadek", "Jan", "Sogadan[?]", "", "", "włościanin", ""],
+    ["świadek", "Kazimierz", "Rogowski", "", "", "", ""]
+   ],
+   "uwagi": "Pan młody z parafii Kutkowce (Кутковецкого Костела). Na marginesie Завадзкихъ, w kolumnie rodziców Завадскихъ. Niepewne nazwiska panieńskie obu matek (Кручинскихъ, Свишнскихъ), nazwisko świadka Согаданъ i nazwa wsi pana młodego."
+  },
+  {
+   "typ": "M",
+   "nr": "16",
+   "str": [127],
+   "margines": "Комарскихъ",
+   "kolumny": ["31."],
+   "tekst": ["… третьяго … Ян|варя тридцать перваго|… Грудецкомъ|… Ксендзъ Ан|тоній Ведегисъ[?] Ви|карный оного|Костела|… 17 Января|… 24 Января …|31 Января …|… 1893. года …", "Викентія холостого|двадцати трехъ лѣтъ|жителя С. Вишнев|чика Смотрическаго[?]|Костела Прихожа|нина съ Маріянною|дѣвицею двадцати|шести лѣтъ жи|телькою Д. Вербич[?]|ной Грудецкого Кос|тела прихожан|кою, обоихъ|~~прихожанъ,~~ …", "Крестьянъ Павла и|Розаліи изъ Прянишев[?]|скихъ Комар|скихъ …|… Крестьянъ|Петра и Гелены[?]|изъ Волянскихъ|Янкевичовъ|… Крестьянъ|Ивана Радзимин[?]|ского, Клемен|са Котони[?],|Ивана Горо|дыского[?]|…"],
+   "data": "1893-01-31",
+   "data_aktu": "1893-01-31",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Wincenty", "Komarski", "", "23 lata", "kawaler", "Wiśniowczyk"],
+    ["panna młoda", "Marianna", "Jankiewicz", "", "26 lat", "panna", "Werbiczna[?]"],
+    ["ojciec pana młodego", "Paweł", "Komarski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Rozalia", "Komarska", "Prianiszewska[?]", "", "włościanka", ""],
+    ["ojciec panny młodej", "Piotr", "Jankiewicz", "", "", "włościanin", ""],
+    ["matka panny młodej", "Helena[?]", "Jankiewicz", "Wolańska", "", "włościanka", ""],
+    ["świadek", "Jan", "Radzimiński[?]", "", "", "włościanin", ""],
+    ["świadek", "Klemens", "Kotoni[?]", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Horodyski[?]", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Pan młody z parafii Smotrycz. Niepewne: nazwisko panieńskie matki pana młodego (Прянишевскихъ), imię matki panny młodej, nazwa wsi panny młodej (Вербич?ной) oraz nazwiska świadków."
+  }
+ ],
+ "inne": ""
+}

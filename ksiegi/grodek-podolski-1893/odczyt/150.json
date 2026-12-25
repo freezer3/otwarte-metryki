@@ -1,0 +1,103 @@
+{
+ "strony": [150, 151],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "61",
+   "str": [150],
+   "margines": "Гимановъ.",
+   "kolumny": ["31."],
+   "tekst": ["… третьяго … Ок|тября тридцать| первого| … Грудецкомъ| … Ксендзъ Ан|тоній Ведегисъ[?]| Викарный оного| Костела| … 10. Октября| … 17. Октября …| 24. Октября …| … 1893 Года …", "Николая холостого| двадцати шести| лѣтъ съ Анастасіею| дѣвицею двадцати лѣтъ| обоихъ жителей| Д. Новосіолки Гру|децкого Ко|стела| …", "Крестьянъ, Шимона| и Теклы изъ Бел|скихъ Гима|новъ …| … Крестьянъ| Ивана и Викторіи| изъ Шендеровъ| Белскихъ| … Крестьянъ| Казимира Бел|ского, Ѳомы Бел|ского, Павла| Радюка[?]| …"],
+   "data": "1893-10-31",
+   "data_aktu": "1893-10-31",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["pan młody", "Mikołaj", "Giman", "", "26 lat", "kawaler", ""],
+    ["panna młoda", "Anastazja", "Bielska", "", "20 lat", "panna", ""],
+    ["ojciec pana młodego", "Szymon", "Giman", "", "", "włościanin", ""],
+    ["matka pana młodego", "Tekla", "Giman", "Bielska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Jan", "Bielski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Wiktoria", "Bielska", "Szender", "", "włościanka", ""],
+    ["świadek", "Kazimierz", "Bielski", "", "", "włościanin", ""],
+    ["świadek", "Tomasz", "Bielski", "", "", "włościanin", ""],
+    ["świadek", "Paweł", "Radiuk", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Nazwisko pana młodego odczytane jako Гимановъ, możliwe też Гишановъ lub Тимановъ. Nazwisko w zapisie „Белскихъ” (Bielski lub Belski). Nazwisko świadka Radiuk niepewne (możliwe Radion). Miejscowość: miejsce zamieszkania obojga młodych; ślub w kościele w Gródku."
+  },
+  {
+   "typ": "M",
+   "nr": "62",
+   "str": [150],
+   "margines": "Велняковъ.",
+   "kolumny": ["7"],
+   "tekst": ["… третьяго … Ноя|бря Седмого| … Грудецкомъ| … Ксендзъ| Антоній Ведегисъ[?]| Викарный оно|го костела| … 24. Октября| … 31. Октября …| 7. Ноября …| … 1893 года …", "Францишка холо-|стого двадцати шес|ти лѣтъ жителя С.| Жвищинецъ[?], съ Юліею[?]| дѣвицею восемнадцати| лѣтъ жителькою М.| Грудка обоихъ Гру-|децкого Костела| …", "Крестьянъ, Іосифа и| Варвары изъ Остров|скихъ Велня|ковъ …| … Крестьянъ| Францишка и Ро-|заліи изъ Голвинскихъ[?]| Лисовскихъ| … Крестьянъ| Андрея Фіялков|ского, Захарія Иль|ницкого[?], Василія| Зборовского| …"],
+   "data": "1893-11-07",
+   "data_aktu": "1893-11-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Franciszek", "Welniak", "", "26 lat", "kawaler", "Żwiszczyńce"],
+    ["panna młoda", "Julia", "Lisowska", "", "18 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Józef", "Welniak", "", "", "włościanin", ""],
+    ["matka pana młodego", "Barbara", "Welniak", "Ostrowska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Franciszek", "Lisowski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Rozalia", "Lisowska", "Gołwińska", "", "włościanka", ""],
+    ["świadek", "Andrzej", "Fijałkowski", "", "", "włościanin", ""],
+    ["świadek", "Zachariasz", "Ilnicki", "", "", "włościanin", ""],
+    ["świadek", "Bazyli", "Zborowski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczytania: imię panny młodej (Julia), nazwisko panieńskie jej matki (Голвинскихъ), nazwisko świadka Ilnicki oraz nazwa wsi pana młodego (Жвищинецъ). Końce wierszy prawej kolumny częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "M",
+   "nr": "63",
+   "str": [151],
+   "margines": "Березовъ.",
+   "kolumny": ["7."],
+   "tekst": ["… третьяго … Но-|ября Седмого| … Грудецкомъ| … Ксендзъ Ан|тоній Ведегисъ[?]| Викарный оного| Костела| … 24. Октября| … 31. Октября …| 7. Ноября …| … 1893 года …", "Ивана холостого| двадцати шести| лѣтъ жителя С. Бед-|рыховецъ[?], съ Розаліею| дѣвицею девятнад-|цати лѣтъ житель-|кою М. Грудка обоихъ| Грудецкого Костела| …", "Крестьянъ, Францишка| и Розаліи изъ Чубковъ[?]| Березовъ| …| … Крестьянъ| Казимира и Марце|лины изъ Малецкихъ| Дедовъ| … Крестьянъ| Петра Малецко|го, Матвѣя Марцу|ка[?], Іосифа Ма-|лецкого| …"],
+   "data": "1893-11-07",
+   "data_aktu": "1893-11-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Berez", "", "26 lat", "kawaler", "Bedrychowce"],
+    ["panna młoda", "Rozalia", "Ded", "", "19 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Franciszek", "Berez", "", "", "włościanin", ""],
+    ["matka pana młodego", "Rozalia", "Berez", "Czubek", "", "włościanka", ""],
+    ["ojciec panny młodej", "Kazimierz", "Ded", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marcelina", "Ded", "Malecka", "", "włościanka", ""],
+    ["świadek", "Piotr", "Malecki", "", "", "włościanin", ""],
+    ["świadek", "Mateusz", "Marcuk", "", "", "włościanin", ""],
+    ["świadek", "Józef", "Malecki", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Nazwiska w dopełniaczu liczby mnogiej, forma podstawowa niepewna: Березовъ (Berez lub Bereza), Дедовъ (Ded lub Dziad), Чубковъ (Czubek lub Czubko). Niepewne odczytanie nazwiska świadka Марцука oraz nazwy wsi Бедрыховецъ."
+  },
+  {
+   "typ": "M",
+   "nr": "64",
+   "str": [151],
+   "margines": "Марлибовъ[?].",
+   "kolumny": ["7."],
+   "tekst": ["… третьяго … Но-|ября Седмого| … Грудецкомъ| … Ксендзъ| Антоній Ведегисъ[?]| Викарный оно-|го костела| … 17. Октября| … 24. Октября …| 31. Октября …| … 1893 года …", "Николая холостого| двадцати пяти лѣтъ| съ Людвикою дѣвицею| двадцати трехъ лѣтъ| обоихъ жите-|лей М. Грудка| и Грудецко|го Костела| …", "Крестьянъ, Ивана и| Юзефы[?] изъ Когутовъ[?]| Марливовъ[?]| …| … Крестьянъ| Николая и Малгоржа|ты изъ Шатурскихъ[?]| Грабовскихъ| … Крестьянъ| Станислава Пта|шника[?], Ивана| Сагадина[?], Матвѣя| Загурского| …"],
+   "data": "1893-11-07",
+   "data_aktu": "1893-11-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Mikołaj", "Marliw", "", "25 lat", "kawaler", "Gródek"],
+    ["panna młoda", "Ludwika", "Grabowska", "", "23 lata", "panna", "Gródek"],
+    ["ojciec pana młodego", "Jan", "Marliw", "", "", "włościanin", ""],
+    ["matka pana młodego", "Józefa", "Marliw", "Kogut", "", "włościanka", ""],
+    ["ojciec panny młodej", "Mikołaj", "Grabowski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Małgorzata", "Grabowska", "Szaturska", "", "włościanka", ""],
+    ["świadek", "Stanisław", "Ptasznik", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Sagadin", "", "", "włościanin", ""],
+    ["świadek", "Mateusz", "Zagurski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Nazwisko pana młodego bardzo niepewne: w kolumnie rodziców odczytane jako Марливовъ, na marginesie, częściowo zasłoniętym przez zszycie, jako Марлибовъ. Niepewne także: imię matki pana młodego i jej nazwisko panieńskie (Когутовъ), nazwisko panieńskie matki panny młodej (Шатурскихъ) oraz nazwiska świadków Ptasznik i Sagadin."
+  }
+ ],
+ "inne": ""
+}

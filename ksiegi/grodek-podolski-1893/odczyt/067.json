@@ -1,0 +1,125 @@
+{
+ "strony": [67, 68],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "193",
+   "str": [67, 68],
+   "margines": "Зъмбицкихъ[?]",
+   "kolumny": ["90", "", "6", "11"],
+   "tekst": ["Тысяча восемсотъ девяносто третьяго года Ав|густа одинадцатого дня, въ Грудецкомъ Рим|ско-католическомъ приходскомъ костелѣ|окрещено дитя по имени Августинъ[?], Ксен|дзомъ Антоніемъ Ведегисомъ[?] Викарнымъ|оного костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ, Грудецкой Волости Викен|тія и Екатерины изъ Вышинскихъ|Зъмбицкихъ[?], законныхъ Супруговъ сынъ|родившійся текущаго года и Мца шесто|го дня сего прихода въ М. Грудкѣ.", "Воспріемниками были|Кр. Онуфрей Лашкевичъ[?]|съ Маріянною Вышин|скою дѣвицею."],
+   "data": "1893-08-06",
+   "data_aktu": "1893-08-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Augustyn", "Zembicki", "", "", "", ""],
+    ["ojciec", "Wincenty", "Zembicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Zembicka", "Wyszyńska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Onufry", "Laszkiewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Wyszyńska", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Зъмбицкихъ, możliwe Zembicki lub Ziembicki; na marginesie zapis mniej czytelny, być może Зъмлбицкихъ), imienia dziecka (Августинъ lub Августъ) oraz nazwiska chrzestnego."
+  },
+  {
+   "typ": "U",
+   "nr": "194",
+   "str": [67, 68],
+   "margines": "Братковскихъ",
+   "kolumny": ["91", "", "31 Іюля", "13"],
+   "tekst": ["Тысяча восемсотъ девяносто третьяго года|Августа тринадцатого дня, въ Грудецкомъ|Римско-Католическомъ приходскомъ косте|лѣ окрещено дитя по имени Лонгинъ,|Ксендзомъ Антоніемъ Ведегисомъ[?] Викар|нымъ оного костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ, Кузьминской Волости Пет|ра и Павлины изъ Галярусовъ[?] Брат-|ковскихъ, законныхъ супруговъ сынъ,|родившійся текущаго года Іюля трид-|цать первого дня, сего прихода въ М. Груд|кѣ.", "Воспріемниками были|Кр: Яковъ Замойскій|съ Анною Супругою|Василія Милянова[?]"],
+   "data": "1893-07-31",
+   "data_aktu": "1893-08-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Longin", "Bratkowski", "", "", "", ""],
+    ["ojciec", "Piotr", "Bratkowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Paulina", "Bratkowska", "Galarus", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jakub", "Zamojski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Milanow", "", "", "żona Bazylego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Галярусовъ) i nazwiska chrzestnej (Милянова; możliwe Milan lub Milanow). Na prawym marginesie słaby dopisek ołówkiem, nieczytelny."
+  },
+  {
+   "typ": "U",
+   "nr": "195",
+   "str": [67, 68],
+   "margines": "Ницкѣвичовъ[?]",
+   "kolumny": ["92", "", "11", "13"],
+   "tekst": ["Тысяча восемсотъ девяносто третьяго года Ав|густа тринадцатого дня, въ Грудецкомъ|Римско-Католическомъ приходскомъ косте-|лѣ окрещено дитя по имени Алоизій[?],|Ксендзомъ Антоніемъ Ведегисомъ[?] Викар|нымъ оного костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ, Грудецкой Волости Стани-|слава и Екатерины изъ Барановъ|Ницкѣвичовъ[?], законныхъ супруговъ сынъ,|родившійся текущаго года и Мца оди|надцатого дня, сего прихода въ М. Грудкѣ.", "Воспріемниками были|Кр. Иванъ Баранъ съ|Малгоржатою Супру-|гою Іосифа Копыцяка[?]"],
+   "data": "1893-08-11",
+   "data_aktu": "1893-08-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Alojzy", "Nickiewicz", "", "", "", ""],
+    ["ojciec", "Stanisław", "Nickiewicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Nickiewicz", "Baran", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Kopyciak", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Ницкѣвичовъ, możliwe też Ницѣвичовъ lub Низкѣвичовъ), imienia dziecka (Алоизій, możliwe Алекцій) i nazwiska chrzestnej (Копыцяка)."
+  },
+  {
+   "typ": "U",
+   "nr": "196",
+   "str": [67, 68],
+   "margines": "Шуліовскихъ",
+   "kolumny": ["", "104", "8", "15"],
+   "tekst": ["Тысяча восемсотъ девяносто третьяго года|Августа пятнадцатого дня въ Грудецкомъ Римско|Католическомъ приходскомъ костелѣ окре|щено дитя по имени Маріянна, Ксендзомъ|Антоніемъ Ведегисомъ[?] Викарнымъ оного|костела, съ совершеніемъ всѣхъ обрядовъ|таинства.", "Поб: Солд: Григорія и Домицеліи изъ|Дыховъ[?] Шуліовскихъ, законныхъ|супруговъ дочь, родившаяся текущаго|года и Мца восьмого дня, сего Грудецкого|прихода въ С. Лнысинцахъ[?].", "Воспріемниками были|Кр. Андрей Шуліовскій|съ Домицеліею Супругою|Петра Шуліовского"],
+   "data": "1893-08-08",
+   "data_aktu": "1893-08-15",
+   "miejsce": "",
+   "osoby": [
+    ["dziecko", "Marianna", "Szulowska", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Szulowski", "", "", "żołnierz", ""],
+    ["matka", "Domicela", "Szulowska", "Dych", "", "", ""],
+    ["chrzestny", "Andrzej", "Szulowski", "", "", "włościanin", ""],
+    ["chrzestna", "Domicela", "Szulowska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwa wsi urodzenia niepewna (zapis podobny do Лнысинцахъ), dlatego miejsce pozostawiono puste. Nazwisko zapisane Шуліовскихъ (Szulowski lub Szuliowski). Niepewny odczyt nazwiska panieńskiego matki (Дыховъ). Skrót przy ojcu «Поб: Солд:» – żołnierz."
+  },
+  {
+   "typ": "U",
+   "nr": "197",
+   "str": [67, 68],
+   "margines": "Гловацкихъ",
+   "kolumny": ["93", "", "13", "15"],
+   "tekst": ["Тысяча восемсотъ девяносто третьяго года|Августа пятнадцатого дня, въ Грудецкомъ Рим|ско-Католическомъ приходскомъ костелѣ|окрещено дитя по имени Антоній, Ксен|дзомъ Антоніемъ Ведегисомъ[?] Викарнымъ|оного костела съ совершеніемъ всѣхъ об|рядовъ таинства.", "Крестьянъ, Кузьминской Волости Войцѣ|ха и Агнѣшки изъ Паіонковъ Гловац|кихъ, законныхъ Супруговъ сынъ, ро-|дившійся текущаго года и Мца три-|надцатого дня, сего Грудецкого прихода въ|С. Бедриховцахъ.", "Воспріемниками были|Кр. Марко Шалапскій[?]|съ Юзефою Супругою|Григорія Колюды[?]."],
+   "data": "1893-08-13",
+   "data_aktu": "1893-08-15",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Antoni", "Głowacki", "", "", "", ""],
+    ["ojciec", "Wojciech", "Głowacki", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Agnieszka", "Głowacka", "Pająk", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Marek", "Szałapski", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Koluda", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk chrzestnych (Шалапскій, możliwe Шаланскій; Колюды, możliwe Колоды). Nazwisko panieńskie matki zapisane Паіонковъ (Pająk lub Pajonk). Drobne uszkodzenie karty przy szyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "198",
+   "str": [67, 68],
+   "margines": "Личняровскихъ",
+   "kolumny": ["94", "", "13", "15"],
+   "tekst": ["Тысяча восемсотъ девяносто третьяго года Авгу|ста пятнадцатого дня, въ Грудецкомъ Римско-Като|лическомъ Приходскомъ Костелѣ окрещено дитя|по имени Гиполитъ, Ксендзомъ Антоніемъ|Ведегисомъ[?] Викарнымъ оного костела, съ совер|шеніемъ всѣхъ обрядовъ таинства.", "Крестьянъ, Грудецкой Волости Ни-|колая и Марцелины изъ Марчуковъ[?] Лич|няровскихъ, законныхъ Супруговъ|сынъ, родившійся текущаго года и Мца|тринадцатого дня, сего прихода въ М. Грудкѣ.", "Воспріемниками были|Кр. Иванъ Личняровскій|съ Викторіею Супругою|Станислава Пискоржа[?]"],
+   "data": "1893-08-13",
+   "data_aktu": "1893-08-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Hipolit", "Liczniarowski", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Liczniarowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marcelina", "Liczniarowska", "Marczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Liczniarowski", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Piskorz", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Марчуковъ) i nazwiska chrzestnej (Пискоржа). Drobne uszkodzenie karty przy szyciu, przy słowie «сынъ»."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,103 @@
+{
+ "strony": [134, 135],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "29",
+   "str": [134],
+   "margines": "Слободзяновъ",
+   "kolumny": ["16"],
+   "tekst": ["… третьяго … Мая | Шеснадцатого | … Грудецкомъ | … Ксендзъ Ан | тоній Ведегисъ[?] | Викарный оного | Костела | … 25. Апрѣля | … 2. Мая … | 6. Мая … | … 1893 года …", "Пос.[?] Солд: Станисла- | ва холостого двадца | ти восьми лѣтъ | съ Анною дѣвицею | восемнадцати лѣтъ | обоихъ жителей М. | Грудка и Грудец | кого Костела …", "Крестьянъ Якова и | Елисаветы изъ Пуш[?] | ковъ Слободзя- | новъ … | … Крестьянъ | Мартина и Агнѣш[?] | ки изъ Ницѣвичовъ[?] | Котлярчуковъ | … Крестьянъ | Ивана Гульки, | Петра Слободзя | на, Ивана За | гурского …"],
+   "data": "1893-05-16",
+   "data_aktu": "1893-05-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Stanisław", "Słobodzian", "", "28 lat", "żołnierz, kawaler", "Gródek"],
+    ["panna młoda", "Anna", "Kotlarczuk", "", "18 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Jakub", "Słobodzian", "", "", "włościanin", ""],
+    ["matka pana młodego", "Elżbieta", "Słobodzian", "Puszek[?]", "", "włościanka", ""],
+    ["ojciec panny młodej", "Marcin", "Kotlarczuk", "", "", "włościanin", ""],
+    ["matka panny młodej", "Agnieszka[?]", "Kotlarczuk", "Nicewicz[?]", "", "włościanka", ""],
+    ["świadek", "Jan", "Gulka", "", "", "włościanin", ""],
+    ["świadek", "Piotr", "Słobodzian", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Zagórski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk panieńskich obu matek (Пуш..ковъ, Ницѣвичовъ) oraz imienia matki panny młodej; końce wierszy ukryte w zszyciu księgi. Niepewny skrót przed słowem „Солд:”."
+  },
+  {
+   "typ": "M",
+   "nr": "30",
+   "str": [134],
+   "margines": "Зѣмбицкихъ",
+   "kolumny": ["16"],
+   "tekst": ["… третьяго … Мая | Шеснадцатого | … Грудецкомъ | … Ксендзъ Ан | тоній Ведегисъ[?] | Викарный оного | Костела | … 25 Апрѣля | … 2 Мая … | 6 Мая … | … 1893 года …", "Блажея холосто | го двадцати двухъ | лѣтъ съ Францишъ- | кою дѣвицею двад- | цати лѣтъ обоихъ | жителей М. | Грудка и Грудец | кого Костела …", "Крестьянъ Николая | и Анны изъ Козачин | скихъ Зѣмбиц- | кихъ … | … Крестьянъ | Луки и Юзефы | изъ Крочаковъ[?] Стру | совскихъ[?] | … Крестьянъ | Іосифа Малинов | ского, Варфоло | мея Загурского, | Антона Мали | новского …"],
+   "data": "1893-05-16",
+   "data_aktu": "1893-05-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Błażej", "Ziembicki", "", "22 lata", "kawaler", "Gródek"],
+    ["panna młoda", "Franciszka", "Strusowska[?]", "", "20 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Mikołaj", "Ziembicki", "", "", "włościanin", ""],
+    ["matka pana młodego", "Anna", "Ziembicka", "Kozaczyńska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Łukasz", "Strusowski[?]", "", "", "włościanin", ""],
+    ["matka panny młodej", "Józefa", "Strusowska[?]", "Kroczak[?]", "", "włościanka", ""],
+    ["świadek", "Józef", "Malinowski", "", "", "włościanin", ""],
+    ["świadek", "Bartłomiej", "Zagórski", "", "", "włościanin", ""],
+    ["świadek", "Antoni", "Malinowski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panny młodej (Струсовскихъ) i nazwiska panieńskiego jej matki (Крочаковъ)."
+  },
+  {
+   "typ": "M",
+   "nr": "31",
+   "str": [135],
+   "margines": "Лошатецкихъ",
+   "kolumny": ["16"],
+   "tekst": ["… девяносто | третьяго … Мая | Шеснадцатого | … Грудецкомъ | … Ксендзъ Ан | тоній Ведегисъ[?] Ви | карный оного Костела | … 2 Мая | … 6 Мая … | 9 Мая … | … 1893 года …", "Николая вдовца пятьде | сяти шести лѣтъ | жителя С. Наперинецъ[?] | Кумановского костела | прихожанина, съ Евою | дѣвицею тридцати | шести лѣтъ. Житель | кою М. Грудка и Грудец | кого костела | прихожан | кою, обоихъ …", "Крестьянъ Лаврентія[?] | и Маріянны изъ Н. | Лошатец- | кихъ … | … Крестьянъ | Ивана и Розаліи изъ | Овсяковъ[?] | Чорнодоловъ[?] | … Крестьянъ | Венедикта Бере- | зовского, Карпа | Кравецкого, Іо | ахима Пилю[?] | ты …"],
+   "data": "1893-05-16",
+   "data_aktu": "1893-05-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Mikołaj", "Łoszatecki", "", "56 lat", "wdowiec", "Naperinec[?]"],
+    ["panna młoda", "Ewa", "Czornodoł[?]", "", "36 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Wawrzyniec[?]", "Łoszatecki", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Łoszatecka", "N.", "", "włościanka", ""],
+    ["ojciec panny młodej", "Jan", "Czornodoł[?]", "", "", "włościanin", ""],
+    ["matka panny młodej", "Rozalia", "Czornodoł[?]", "Owsiak[?]", "", "włościanka", ""],
+    ["świadek", "Benedykt", "Berezowski", "", "", "włościanin", ""],
+    ["świadek", "Karp", "Krawiecki", "", "", "włościanin", ""],
+    ["świadek", "Joachim", "Piluta[?]", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Pan młody z parafii kumanowskiej. Nazwisko panieńskie matki pana młodego nieznane (w księdze „изъ Н.”). Niepewne odczytanie nazwiska panny młodej (Чорнодоловъ), nazwiska panieńskiego jej matki (Овсяковъ), świadka Пилюты i nazwy wsi Наперинецъ. W druku skreślono „восемдесятъ” (nadpisano „девяносто”) oraz „прихожанъ”."
+  },
+  {
+   "typ": "M",
+   "nr": "32",
+   "str": [135],
+   "margines": "Брушневскихъ",
+   "kolumny": ["23"],
+   "tekst": ["… девяносто | третьяго … Мая | двадцать третьяго | … Грудецкомъ | … Ксендзъ Ан | тоній Ведегисъ[?] | Викарный оного | Костела | … 9. Мая | … 16. Мая … | 23. Мая … | … 1893 года …", "Ивана вдовца трид- | цати лѣтъ съ Юзе- | фою дѣвицею двад | цати одного года | обоихъ жителей | С. Олексинца Поле-[?] | сного[?] Грудецко | го Костела …", "Крестьянъ, Іосифа и | Маріянны изъ Вымо-[?] | марскихъ[?] Брушнев- | скихъ … | … Крестьянъ | Франца и Екатерины | изъ Редкевичовъ[?] | Тронцинскихъ[?] | … Крестьянъ | Ивана Надаховского[?], | Станислава Бру | шневского, Іо- | сифа Трянцин[?] | ского …"],
+   "data": "1893-05-23",
+   "data_aktu": "1893-05-23",
+   "miejsce": "Oleksiniec Polny[?]",
+   "osoby": [
+    ["pan młody", "Jan", "Bruszniewski", "", "30 lat", "wdowiec", "Oleksiniec Polny[?]"],
+    ["panna młoda", "Józefa", "Troncińska[?]", "", "21 lat", "panna", "Oleksiniec Polny[?]"],
+    ["ojciec pana młodego", "Józef", "Bruszniewski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Bruszniewska", "Wymomarska[?]", "", "włościanka", ""],
+    ["ojciec panny młodej", "Franciszek", "Tronciński[?]", "", "", "włościanin", ""],
+    ["matka panny młodej", "Katarzyna", "Troncińska[?]", "Redkiewicz[?]", "", "włościanka", ""],
+    ["świadek", "Jan", "Nadachowski[?]", "", "", "włościanin", ""],
+    ["świadek", "Stanisław", "Bruszniewski", "", "", "włościanin", ""],
+    ["świadek", "Józef", "Trianciński[?]", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panny młodej (Тронцинскихъ; u świadka Józefa jakby Трянцинского, zapewne to samo nazwisko), nazwisk panieńskich obu matek (Вымомарскихъ, Редкевичовъ), świadka Надаховского oraz przydomka wsi Олексинецъ. W druku skreślono „восемдесятъ”, nadpisano „девяносто”."
+  }
+ ],
+ "inne": ""
+}
