@@ -1,0 +1,87 @@
+{
+ "strony": [213, 214],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "257",
+   "str": [213, 214],
+   "margines": "Нагурныхъ[?]",
+   "kolumny": ["131", "\"", "25.", "30."],
+   "tekst": ["Тысяча девятьсот шестого года|Ноября тридцатаго дня въ Са|тановскомъ Римско Като|лическомъ приходскомъ кос|телѣ окрещено дитя по|имени Мартинъ Ксенд|зомъ Іоанномъ Ладыго Нас|тоятелемъ того костела|съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Юринецкой волости|Франциска и Агнесы[?] изъ|Лисовыковъ, Нагурныхъ,|законныхъ супруговъ сынъ,|родившійся тогожъ упо|мянутаго выше года|Ноября двадцать пята|го дня въ д. Ново[?]ставе|цѣ[?], Сатановскаго|прихода", "Воспріемниками|были крестьяне:|Петръ Винар|скій съ Анной|Мартина|Цысака[?] суп|ругой", ""],
+   "data": "1906-11-25",
+   "data_aktu": "1906-11-30",
+   "miejsce": "",
+   "osoby": [
+    ["dziecko", "Marcin", "Nagórny", "", "", "", ""],
+    ["ojciec", "Franciszek", "Nagórny", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Agnieszka", "Nagórna", "Lisowyk", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Piotr", "Winarski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Cysak", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie niewyraźne, odczytane w zgodzie z kolumną rodziców (Нагурныхъ). Niepewne: imię matki, nazwisko chrzestnej (Цысака) i nazwa wsi urodzenia (д. Ново[?]ставецъ[?]), dlatego miejsce pozostawiono puste."
+  },
+  {
+   "typ": "U",
+   "nr": "258",
+   "str": [213, 214],
+   "margines": "Рожсек[?]",
+   "kolumny": ["\"", "127", "2.", "3."],
+   "tekst": ["Тысяча девятьсот шестого|года Декабря третьяго дня|въ Сатановскомъ Римско|Католическомъ приход|скомъ костелѣ окреще|но дитя по имени Ан|на, Ксендзомъ Іоанномъ|Ладыго Настоятелем|того костела съ соверше|ніемъ всѣх обрядовъ Таинства", "Крнъ Юринецкой волости|Матфея и Маріанны|изъ Подгурскихъ, Рожек[?]|законныхъ супруговъ дочь,|родившаяся тогожъ упомя|нутаго выше года Де|кабря второго дня въ с.|Сатановкѣ, Сата|новскаго прихода", "Воспріемниками|были крестьяне:|Иванъ Зимный[?]|съ Анной|Петра Под|гурскаго суп|ругой.", ""],
+   "data": "1906-12-02",
+   "data_aktu": "1906-12-03",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Anna", "Rożek", "", "", "", ""],
+    ["ojciec", "Mateusz", "Rożek", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Marianna", "Rożek", "Podgórska", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Jan", "Zimny", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Podgórska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Odczyt nazwiska dziecka niepewny: na marginesie jakby Рожсек[?], w kolumnie rodziców Рожек[?]. Nazwisko chrzestnego (Зимный) niepewne. Imię ojca Матфей oddano jako Mateusz."
+  },
+  {
+   "typ": "U",
+   "nr": "259",
+   "str": [213, 214],
+   "margines": "Гутовъ.",
+   "kolumny": ["\"", "128", "21.", "3."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Декабря третьяго дня въ Сата|новскомъ Римско Католичес|комъ приходскомъ костелѣ|окрещено дитя по имени|Анна, Ксендзомъ Іоанномъ|Ладыго Настоятелемъ|того костела съ совер[...]|ніемъ всѣх обрядовъ Таин|ства", "Крестьянъ Юринецкой волости|Ивана и Феклы[?] изъ Пая|сіовъ[?], Гутовъ, законныхъ суп|руговъ дочь, родившаяся|тогожъ упомянутаго|выше года Ноября двад|цать перваго дня въ с.|Сатановкѣ, Сатанов|скаго прихода", "Воспріемниками|были крестьяне:|Иванъ Паясь|съ Еввой Пав|ла Паяся|супругой.", ""],
+   "data": "1906-11-21",
+   "data_aktu": "1906-12-03",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Anna", "Gut", "", "", "", ""],
+    ["ojciec", "Jan", "Gut", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Tekla", "Gut", "Pajaś", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Jan", "Pajaś", "", "", "włościanin", ""],
+    ["chrzestna", "Ewa", "Pajaś", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Imię matki (Фекла) niepewne. Dziecko urodzone w listopadzie, choć wpis stoi pod nagłówkiem grudnia. Karta przedziurawiona, część słowa w tekście chrztu zniszczona."
+  },
+  {
+   "typ": "U",
+   "nr": "260",
+   "str": [213, 214],
+   "margines": "Космосовъ[?].",
+   "kolumny": ["132", "\"", "5.", "6."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Декабря шестого дня въ С[...]та|новскомъ Римско Католичес|комъ приходскомъ кос|телѣ окрещено дитя|по имени Михаилъ, Ксендзомъ|Іоанномъ Ладыго Настояте|лемъ того костела съ совер|шеніем всѣх обрядов Таинства", "Крнъ Кузьминской волости Авгус|т[...] и Маріанны изъ Космосовъ[?]|Космосовъ[?], законныхъ супру|говъ сынъ, родившійся тогожъ|упомянутаго выше года Де|кабря пятаго дня въ с.|Турчинцахъ[?], Сата|новскаго прихода", "Воспріемниками|были крестьяне:|Адамъ Яст|ремскій[?] съ|Маріанной|Павла Вер|гуша[?] суп|ругой.", ""],
+   "data": "1906-12-05",
+   "data_aktu": "1906-12-06",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Michał", "Kosmos", "", "", "", ""],
+    ["ojciec", "August", "Kosmos", "", "", "włościanin", "gmina kuźmińska"],
+    ["matka", "Marianna", "Kosmos", "Kosmos", "", "włościanka", "gmina kuźmińska"],
+    ["chrzestny", "Adam", "Jastrzemski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Wergusz", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko Космосовъ niepewne (możliwe też Косносовъ); nazwisko ojca i panieńskie matki zapisane jednakowo. Końcówka imienia ojca zniszczona dziurą w karcie (August lub Augustyn). Niepewne nazwiska chrzestnych (Ястремскій, Вергуша) i nazwa wsi."
+  }
+ ],
+ "inne": ""
+}

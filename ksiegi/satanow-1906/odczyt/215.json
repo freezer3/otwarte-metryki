@@ -1,0 +1,87 @@
+{
+ "strony": [215, 216],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "261",
+   "str": [215, 216],
+   "margines": "Роясковъ[?]",
+   "kolumny": ["\"", "129", "6.", "7."],
+   "tekst": ["Тысяча девятьсотъ шестого года | Декабря седьмого дня въ Сатанов | скомъ Римско Католическомъ | приходскомъ Костелѣ окре | щено дитя по имени Юзе | фа, Ксендзомъ Іоанномъ Ла | дыго Настоятелемъ того | Костела съ совершеніемъ | всѣхъ обрядовъ Таинства.", "Крестьянъ Юринецкой волости | Войтѣха и Анны изъ Покубовъ[?], | Роисковъ[?], законныхъ супруговъ | дочь, родившаяся тогоже упо | мянутаго выше года Де | кабря шестого дня въ с. Мар | тынковцахъ, Сата | новскаго прихода", "Воспріемниками | были крестьяне: | Власій[?] Котовъ[?] | съ Розаліей | Августина | Патлата | го супругой", ""],
+   "data": "1906-12-06",
+   "data_aktu": "1906-12-07",
+   "miejsce": "Martynkowce",
+   "osoby": [
+    ["dziecko", "Józefa", "Roisk", "", "", "", ""],
+    ["ojciec", "Wojciech", "Roisk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Roisk", "Pokub", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Błażej", "Kotow", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Patłaty", "", "", "włościanka, żona Augustyna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie wygląda na „Роясковъ”, w kolumnie rodziców na „Роисковъ”. Niepewne także nazwisko panieńskie matki (Pokub?) oraz imię i nazwisko chrzestnego (Błażej Kotow?)."
+  },
+  {
+   "typ": "U",
+   "nr": "262",
+   "str": [215, 216],
+   "margines": "Крамаровъ",
+   "kolumny": ["\"", "130", "6.", "8."],
+   "tekst": ["Тысяча девятьсотъ шестого года | Декабря восьмого дня въ Сатанов | скомъ Римско Католическомъ при | ходскомъ Костелѣ окрещено ди | тя по имени Елисавета, | Ксендзомъ Іоанномъ Ладыго Нас | тоятелемъ того Костела съ | совершеніемъ всѣхъ обрядовъ Та | инства.", "Крестьянъ Юринецкой волости | Казиміра и Анны изъ Сохар[?] | скихъ, Крамаровъ, закон | ныхъ супруговъ дочь, родив | шаяся тогоже упомя | нутаго выше года Декаб | ря шестого дня въ с. Иван | ковцахъ Сатановскаго | прихода", "Воспріемниками | были крестьяне: | Иванъ Явный[?] | съ Софіей Ива | на Выш[?] | ки супругой", ""],
+   "data": "1906-12-06",
+   "data_aktu": "1906-12-08",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Elżbieta", "Kramar", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Kramar", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Kramar", "Socharska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Jawny", "", "", "włościanin", ""],
+    ["chrzestna", "Zofia", "Wyszka", "", "", "włościanka, żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Socharska, może Sochacka) oraz nazwisk chrzestnych (Jawny?, Wyszka?). Nazwisko na marginesie częściowo poprawiane."
+  },
+  {
+   "typ": "U",
+   "nr": "263",
+   "str": [215, 216],
+   "margines": "Рыбовъ",
+   "kolumny": ["133", "\"", "9.", "10."],
+   "tekst": ["Тысяча девятьсотъ шестого года | Декабря десятаго дня въ Сатанов | скомъ Римско Католическомъ при | ходскомъ Костелѣ окрещено дитя | по имени Мартинъ, Ксен | дзомъ Іоанномъ Ладыго Насто | ятелемъ того Костела съ совер | шеніемъ всѣхъ обрядовъ Таинства.", "Крнъ Юринецкой волости | Михаила и Розаліи изъ | Рудницкихъ, Рыбовъ, закон | ныхъ супруговъ сынъ, родив | шійся тогоже упомянута | го выше года Декабря дев | ятаго дня въ д. Богословкѣ[?], | Сатановскаго прихода", "Воспріемниками | были крестьяне: | Францъ Коло | дзѣй съ Агне | сой Войтѣ | ха Рыбы | супругой.", ""],
+   "data": "1906-12-09",
+   "data_aktu": "1906-12-10",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Marcin", "Ryba", "", "", "", ""],
+    ["ojciec", "Michał", "Ryba", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Ryba", "Rudnicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Kołodziej", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Ryba", "", "", "włościanka, żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwa miejsca urodzenia niepewna (Богословка?)."
+  },
+  {
+   "typ": "U",
+   "nr": "264",
+   "str": [215, 216],
+   "margines": "Костыковъ",
+   "kolumny": ["\"", "131", "9.", "10."],
+   "tekst": ["Тысяча девятьсотъ шестого года | Декабря десятаго дня въ Сатанов | скомъ Римско Католическомъ | приходскомъ Костелѣ окре | щено дитя по имени Ма | рія, Ксендзомъ Іоанномъ Ладыго | Настоятелемъ того Кос[...] | съ совершеніемъ всѣхъ | обрядовъ Таинства.", "Крнъ Юринецкой волости | Си[...]она[?] и Франциски изъ | Гутовъ[?], Костыковъ, законныхъ | супруговъ дочь, родившаяся | тогоже упомянутаго | выше года Декабря девя | т[...]го дня въ с. Сатанов | кѣ, Сатановскаго | прихода", "Воспріемниками | были крестьяне: | Антонъ Бу | ракъ съ Мар | целиной Сте | фана Соки[?] | супругой", ""],
+   "data": "1906-12-09",
+   "data_aktu": "1906-12-10",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Maria", "Kostyk", "", "", "", ""],
+    ["ojciec", "Szymon", "Kostyk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Kostyk", "Gut", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Burak", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Soka", "", "", "włościanka, żona Szczepana", ""]
+   ],
+   "uwagi": "Karta przedziurawiona w dwóch miejscach; imię ojca uszkodzone przez dziurę, odczytane jako Szymon (Симеонъ?) z wątpliwością. Niepewne nazwisko panieńskie matki (Gut?) i nazwisko chrzestnej (Soka?)."
+  }
+ ],
+ "inne": ""
+}

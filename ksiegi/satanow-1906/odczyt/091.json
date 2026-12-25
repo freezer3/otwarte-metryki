@@ -1,0 +1,87 @@
+{
+ "strony": [91, 92],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "13",
+   "str": [91, 92],
+   "margines": "Величковъ",
+   "kolumny": ["\"", "4.", "21.", "22."],
+   "tekst": ["Тысяча девятьсотъ шестого года | Января двадцать второго дня въ Сата- | новскомъ Римско Католическомъ приход- | скомъ Костелѣ окрещено дитя по име- | ни Юлія, Ксендзомъ Іоанномъ | Ладыго Настоятелемъ того Косте- | ла съ совершеніемъ всѣхъ обря- | довъ Таинства", "Крестьянъ Кузьминской волости | Матвѣя и Луціи[?] Величковъ, | законныхъ супруговъ дочь, родив- | шаяся тогожъ упомянутаго | выше года Января двадцать | перваго дня въ с Борщовкѣ, | Сатановскаго прихода", "Воспріемниками | были крестьяне: | Михаилъ Юха[?] | съ Аполлоніей | Мартина Кши- | нина[?] супругой"],
+   "data": "1906-01-21",
+   "data_aktu": "1906-01-22",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Julia", "Weliczko", "", "", "", ""],
+    ["ojciec", "Maciej", "Weliczko", "", "", "włościanin", "Borszczówka"],
+    ["matka", "Łucja", "Weliczko", "", "", "włościanka", "Borszczówka"],
+    ["chrzestny", "Michał", "Jucha", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Kszynin", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki nie podane. Imię matki (Луціи) oraz nazwiska chrzestnych (Юха, Кшинина) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "14",
+   "str": [91, 92],
+   "margines": "Ястрембскій",
+   "kolumny": ["10", "\"", "19.", "22."],
+   "tekst": ["Тысяча девятьсотъ шестого года | Января двадцать второго дня въ Сата- | новскомъ Римско Католическомъ приход- | скомъ Костелѣ окрещено дитя по име- | ни Иванъ, Ксендзомъ Іоанномъ | Ладыго Настоятелемъ того | Костела съ совершеніемъ | всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости | Мартина и Анели съ Рожковъ[?], | Ястрембскихъ, законныхъ суп- | руговъ сынъ, родившійся тогожъ | упомянутаго выше года Ян- | варя /:двадцать перваго:/ девятнадцатого дня въ | д. Жагиловкѣ[?], Сатановскаго | прихода", "Воспріемниками | были крестьяне: | Антонъ Цеудец- | кій[?] съ Петроне- |ліей Казиміра | Гуцала[?] супругой"],
+   "data": "1906-01-19",
+   "data_aktu": "1906-01-22",
+   "miejsce": "Żagiłówka",
+   "osoby": [
+    ["dziecko", "Jan", "Jastrzembski", "", "", "", ""],
+    ["ojciec", "Marcin", "Jastrzembski", "", "", "włościanin", "Żagiłówka"],
+    ["matka", "Aniela", "Jastrzembska", "Rożek", "", "włościanka", "Żagiłówka"],
+    ["chrzestny", "Antoni", "Ceudecki", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Gucał", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "W tekście pierwotnie „двадцать перваго” ujęte w znaki nawiasu, nad wierszem poprawka „девятнадцатого”, zgodna z kolumną urodzenia (19). Niepewne: nazwisko panieńskie matki (Рожковъ), nazwiska chrzestnych (Цеудецкій, Гуцала) i nazwa wsi (Жагиловка)."
+  },
+  {
+   "typ": "U",
+   "nr": "15",
+   "str": [91, 92],
+   "margines": "Віосибовъ[?]",
+   "kolumny": ["\"", "5", "21", "22"],
+   "tekst": ["Тысяча девятьсотъ шестого года | Января двадцать второго дня въ Сата- | новскомъ Римско Католическомъ приход- | скомъ Костелѣ окрещено дитя по | имени Агнесса, Ксендзомъ Іоан- | номъ Ладыго Настоятелемъ того | Костела съ совершеніемъ всѣхъ | обрядовъ Таинства", "Крестьянъ Кузьминской волости | Михаила и Агнессы съ Лиховъ[?], | Зіосибовъ[?], законныхъ супруговъ | дочь, родившаяся тогожъ упомя- | нутаго выше года Января двад- | цать перваго дня въ с Борщов- | кѣ, Сатановскаго прихода", "Воспріемниками | были крестьяне: | Ѳеодоръ Манецъ[?] | съ Маріей Коша- | ковой[?]."],
+   "data": "1906-01-21",
+   "data_aktu": "1906-01-22",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Ziosib", "", "", "", ""],
+    ["ojciec", "Michał", "Ziosib", "", "", "włościanin", "Borszczówka"],
+    ["matka", "Agnieszka", "Ziosib", "Lich", "", "włościanka", "Borszczówka"],
+    ["chrzestny", "Teodor", "Maniec", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Koszak", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie jakby „Віосибовъ”, w kolumnie rodziców jakby „Зіосибовъ”. Niepewne też nazwisko panieńskie matki (Лиховъ) i nazwiska chrzestnych (Манецъ, Кошаковой). Późniejszy dopisek niebieskim atramentem: „Выдано спр. о рожд № 420 13/VI 66[?]” (wydano zaświadczenie o urodzeniu); pod datami przeliczenie na nowy styl: 3/II i 4/II. Imię dziecka podkreślone."
+  },
+  {
+   "typ": "U",
+   "nr": "16",
+   "str": [91, 92],
+   "margines": "Цѣцѣровъ[?]",
+   "kolumny": ["\"", "6.", "21.", "22."],
+   "tekst": ["Тысяча девятьсотъ шестого года Янва- | ря двадцать второго дня въ Сатанов- | скомъ Римско Католическомъ приход- | скомъ Костелѣ окрещено дитя по | имени Марія, Ксендзомъ Іоан- | номъ Ладыго Настоятелемъ того | Костела съ совершеніемъ | всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости | Казиміра и Пелагіи съ Камин- | скихъ[?], Цѣцѣровъ[?], законныхъ | супруговъ дочь, родившаяся | тогожъ упомянутаго выше | года Января двадцать перва- | го дня въ д Глубковкѣ[?] | Сатановскаго прихода", "Воспріемниками | были крестьяне: | Адамъ Цѣцѣра[?] съ | Франциской Фран- | циска Цѣцѣры[?] | супругой."],
+   "data": "1906-01-21",
+   "data_aktu": "1906-01-22",
+   "miejsce": "Głubkówka",
+   "osoby": [
+    ["dziecko", "Maria", "Cecera", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Cecera", "", "", "włościanin", "Głubkówka"],
+    ["matka", "Pelagia", "Cecera", "Kamińska", "", "włościanka", "Głubkówka"],
+    ["chrzestny", "Adam", "Cecera", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Cecera", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko rodziny (Цѣцѣра, możliwe też Цѣцвѣра), nazwisko panieńskie matki (Каминскихъ) i nazwa wsi (Глубковка). Karta rozdarta przy grzbiecie, tekst czytelny."
+  }
+ ],
+ "inne": ""
+}

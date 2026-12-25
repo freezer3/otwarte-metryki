@@ -1,0 +1,87 @@
+{
+ "strony": [176, 177],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "185",
+   "str": [176, 177],
+   "margines": "Щегельскій",
+   "kolumny": ["89", "\"", "3.", "3."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Сентября третьяго дня въ Сата|новскомъ Римско Католическомъ|приходскомъ костелѣ окрещено ди|тя по имени Адамъ, Ксендзомъ|Іоанномъ Лодыго[?] Настояте|лемъ того костела съ соверше|ніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой[?] волости|Михаила и Викторіи съ Ямновъ[?],|Щегельскихъ законныхъ супру|говъ сынъ, родившійся тогожъ|упомянутого выше года|Сентября третьяго дня|въ с. Звѣрховцахъ[?], Сата|новскаго прихода", "Воспріемниками|были крестьяне:|Генрих[?] Виняр|скій съ Анной|Андреасъ[?] —|дѣвицей"],
+   "data": "1906-09-03",
+   "data_aktu": "1906-09-03",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Adam", "Szczegielski", "", "", "", ""],
+    ["ojciec", "Michał", "Szczegielski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Wiktoria", "Szczegielska", "Jamnow [?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Henryk [?]", "Winiarski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Andreas [?]", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Ямновъ?), imię chrzestnego (Генрихъ? lub Петръ?), nazwisko chrzestnej (Андреасъ?), nazwa wsi (Звѣрховцы?) oraz nazwa gminy."
+  },
+  {
+   "typ": "U",
+   "nr": "186",
+   "str": [176, 177],
+   "margines": "Рудницкій",
+   "kolumny": ["90", "\"", "2", "3."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Сентября третьяго дня въ Сата|новскомъ Римско Католическомъ при|ходскомъ костелѣ окрещено дитя|по имени Станиславъ, Ксен|дзомъ Іоанномъ Лодыго[?] Настоя|телемъ того костела съ соверше|ніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости|Ивана и Розаліи съ Цвѣцин[?]|скихъ Рудницкихъ, закон|ныхъ супруговъ сынъ, родив|шійся тогожъ упомянутого|выше года Сентября вто|рого дня въ м. Сатановѣ|сего прихода", "Воспріемниками|были крестьяне:|Александръ Яхон[?]|скій съ Елисаветой|Влассія[?] Руд|ницкаго суп|ругой"],
+   "data": "1906-09-02",
+   "data_aktu": "1906-09-03",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Stanisław", "Rudnicki", "", "", "", ""],
+    ["ojciec", "Jan", "Rudnicki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Rudnicka", "Cwiecińska [?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Aleksander", "Jachoński [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Rudnicka", "", "", "żona Błażeja [?]", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Цвѣцинскихъ?), nazwisko chrzestnego (Яхонскій?), imię męża chrzestnej (Влассія?)."
+  },
+  {
+   "typ": "U",
+   "nr": "187",
+   "str": [176, 177],
+   "margines": "Юховъ.",
+   "kolumny": ["91", "\"", "4.", "5."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Сентября пятого дня въ Сатанов|скомъ Римско Католическомъ|приходскомъ костелѣ окреще|но дитя по имени Юліанъ,|Ксендзомъ Іоанномъ Лодыго[?] насто|ятелемъ того костела съ со|вершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Кузьминской волости|Матвѣя и Варвары съ Садовыхъ[?]|Юховъ, законныхъ супруговъ|сынъ, родившійся тогожъ упо|мянутого выше года Сентяб|ря четвертаго дня въ с. Бор|щовкѣ[?], Сатановскаго|прихода", "Воспріемниками|были крестьяне:|Антонъ Надкер|ничный съ|Анной Ивана|Литвы[?] супру|гой."],
+   "data": "1906-09-04",
+   "data_aktu": "1906-09-05",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Julian", "Juch", "", "", "", ""],
+    ["ojciec", "Mateusz", "Juch", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Barbara", "Juch", "Sadowa [?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Nadkierniczny", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Litwa [?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Późniejsze dopiski fioletowym atramentem: pod datami „17/IX” i „18/IX” (nowy styl); na marginesie „Выдано спр. о рожд. № 787 28/XII-67 г.” (wydano zaświadczenie o urodzeniu). Imię dziecka podkreślone na czerwono. Niepewne odczytanie: nazwisko panieńskie matki (Садовыхъ?), nazwisko chrzestnej (Литвы?), nazwa wsi (Борщовка?). Karta przedziurawiona, bez istotnej utraty tekstu."
+  },
+  {
+   "typ": "U",
+   "nr": "188",
+   "str": [176, 177],
+   "margines": "Билясовъ[?].",
+   "kolumny": ["92", "\"", "5.", "6."],
+   "tekst": ["Тысяча девятьсотъ шестого года Сентяб|ря шестого дня въ Сатановскомъ Римско|Католическомъ приходскомъ ко[...]лѣ|окрещено дитя по имени Францискъ,|Ксендзомъ Іоанномъ Лодыго[?] Настояте|лемъ того костела съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости|Ивана и Анели съ Соховъ[?], Билясовъ[?],|За[...]ныхъ супруговъ сынъ, родившій|ся тогожъ упомянутого выше года|Сентября пятаго дня въ с. Сар[?]|новкѣ[?], Сатановскаго|прихода", "Воспріемниками|были крестьяне:|Ѳома[?] Градовскій[?]|съ Розаліей Ви[?]|нярской. —"],
+   "data": "1906-09-05",
+   "data_aktu": "1906-09-06",
+   "miejsce": "Sarnówka [?]",
+   "osoby": [
+    ["dziecko", "Franciszek", "Bilas [?]", "", "", "", ""],
+    ["ojciec", "Jan", "Bilas [?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Aniela", "Bilas [?]", "Soch [?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Tomasz [?]", "Gradowski [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Winiarska [?]", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko dziecka i rodziców (Билясовъ?), nazwisko panieńskie matki (Соховъ?), imię i nazwisko chrzestnego, nazwisko chrzestnej (Винярской?), nazwa wsi. Karta przedziurawiona na obu stronach, ubytek w słowach „костелѣ” i „законныхъ”."
+  }
+ ],
+ "inne": ""
+}

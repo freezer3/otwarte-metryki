@@ -1,0 +1,87 @@
+{
+ "strony": [174, 175],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "181",
+   "str": [174, 175],
+   "margines": "Пѣтаковъ",
+   "kolumny": ["86", "\"", "26.", "27."],
+   "tekst": ["Тысяча девятьсотъ шестого года|августа двадцать седьмого дня въ|Сатановскомъ Римско Католическомъ|приходскомъ Костелѣ окрещено дитя|по имени Антонъ, Ксендзомъ Іоан|номъ Ладыго Настоятелемъ того|Костела съ совершеніемъ всѣхъ обря|довъ Таинства", "Крестьянъ Юринецкой волости|Станислава и Анны съ Пѣтаков[?]|Пѣтаковъ, законныхъ супруговъ|сынъ, родившійся тогожъ упомя|нутого выше года Августа двад|цать шестого дня въ с. Жуков[?]|кѣ, Сатановскаго прихода", "Воспріемниками|были крестьяне:|Иванъ Покута[?]|съ Маріей Пет|ра Гребенюка[?]|супругой"],
+   "data": "1906-08-26",
+   "data_aktu": "1906-08-27",
+   "miejsce": "Żukówka [?]",
+   "osoby": [
+    ["dziecko", "Antoni", "Pietak", "", "", "", ""],
+    ["ojciec", "Stanisław", "Pietak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Pietak", "Pietak [?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Pokuta [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Grebeniuk [?]", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko zapisane jako Пѣтаковъ (dopełniacz l. mn.), możliwa forma Pietak lub Piątak. Nazwisko panieńskie matki wygląda tak samo jak nazwisko ojca, odczyt niepewny. Niepewne: nazwa wsi (Жуковка lub Журовка), nazwiska chrzestnych. Druga cyfra dnia urodzenia w kolumnie niewyraźna, w tekście 26 sierpnia."
+  },
+  {
+   "typ": "U",
+   "nr": "182",
+   "str": [174, 175],
+   "margines": "Маевскій",
+   "kolumny": ["87", "\"", "15.", "29."],
+   "tekst": ["Тысяча девятьсотъ шестого года|августа двадцать девятого дня въ|Сатановскомъ Римско католическомъ|приходскомъ Костелѣ окрещено дитя|по имени Іосифъ, Ксендзомъ Іоан|номъ Ладыго Настоятелемъ того|Костела съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Юринецкой волости|Михаила и Гонораты съ Вишнев[?]|скихъ, Маевскихъ, законныхъ суп|руговъ сынъ, родившійся тогожъ|упомянутого выше года авгус|та пятнадцатого дня въ с.|Туречинцахъ, Сатанов|скаго прихода", "Воспріемниками|были крестьяне:|Иванъ Ясинскій|съ Францишкой|Іосифа Котец[?]|каго супругой"],
+   "data": "1906-08-15",
+   "data_aktu": "1906-08-29",
+   "miejsce": "Tureczyńce",
+   "osoby": [
+    ["dziecko", "Józef", "Majewski", "", "", "", ""],
+    ["ojciec", "Michał", "Majewski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Honorata", "Majewska", "Wiszniewska [?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Jasiński", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Kotecka [?]", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki na końcu wiersza niewyraźne, odczyt niepewny. Nazwisko chrzestnej niepewne (Котецкаго lub Коцецкаго). Słowo Юринецкой wpisane innym, ciemniejszym atramentem."
+  },
+  {
+   "typ": "U",
+   "nr": "183",
+   "str": [174, 175],
+   "margines": "Войтаслюковъ[?]",
+   "kolumny": ["88", "\"", "28.", "29."],
+   "tekst": ["Тысяча девятьсотъ шестого года|августа двадцать девятого дня въ Са|тановскомъ Римско Католическомъ|приходскомъ Костелѣ окрещено|дитя по имени Ѳома[?], Ксендзомъ|Іоанномъ Ладыго Настоятелемъ|того костела съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости|Іосифа и Анны съ Бобляс[?]|овъ, Войтаслюковъ[?], законныхъ|супруговъ сынъ, родившійся|тогожъ упомянутого выше|года августа двадцать вось|мого дня въ д. Бубновкѣ[?], Са|тановскаго прихода", "Воспріемниками|были крестьяне|Яковъ Шкусла[?]|съ Францишкой|Матвѣя Бачу[?]|ли супругой"],
+   "data": "1906-08-28",
+   "data_aktu": "1906-08-29",
+   "miejsce": "Bubnówka [?]",
+   "osoby": [
+    ["dziecko", "Tomasz [?]", "Wojtasluk [?]", "", "", "", ""],
+    ["ojciec", "Józef", "Wojtasluk [?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Wojtasluk [?]", "Boblas [?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jakub", "Szkusla [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Baczula [?]", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Odczyt niepewny: imię dziecka (Ѳома), nazwisko rodziny (Войтаслюковъ lub Войтасюковъ, Войтатюковъ), nazwisko panieńskie matki, nazwiska chrzestnych i nazwa wsi. Dziury w papierze u dołu wpisu."
+  },
+  {
+   "typ": "U",
+   "nr": "184",
+   "str": [174, 175],
+   "margines": "Старо",
+   "kolumny": ["\"", "96", "30", "3."],
+   "tekst": ["Тысяча девятьсотъ шестого года Сен|тября третьяго дня въ Сатановскомъ|Римско Католическомъ приходскомъ|Костелѣ окрещено дитя по име|ни Юлія[?], Ксендзомъ Іоанномъ|Ладыго Настоятелемъ того|костела съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости|Михаила и Маріи съ Яиховъ[?]|Старо, законныхъ суп|руговъ дочь, родившаяся то|гожъ упомянутого выше|года Августа тридцатого|дня въ с. Борщовкѣ[?], Сата|новскаго прихода", "Воспріемниками|были крестьяне:|Войтѣхъ[?] Пас|тернак съ Со|фіей Ивана|Сѣка[?] супру|гой"],
+   "data": "1906-08-30",
+   "data_aktu": "1906-09-03",
+   "miejsce": "Borszczówka [?]",
+   "osoby": [
+    ["dziecko", "Julia [?]", "Staro", "", "", "", ""],
+    ["ojciec", "Michał", "Staro", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Staro", "Jaich [?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Wojciech [?]", "Pasternak", "", "", "włościanin", ""],
+    ["chrzestna", "Zofia", "Siek [?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Odczyt niepewny: imię dziecka, nazwisko panieńskie matki (Яиховъ lub Лиховъ), imię chrzestnego, nazwisko chrzestnej (Siek lub Sieka) i nazwa wsi. Dziury w papierze uszkadzają pojedyncze litery."
+  }
+ ],
+ "inne": ""
+}

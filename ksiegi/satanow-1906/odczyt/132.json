@@ -1,0 +1,87 @@
+{
+ "strony": [132, 133],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "93",
+   "str": [132, 133],
+   "margines": "Войтытюковъ[?]",
+   "kolumny": ["36", "", "26", "27"],
+   "tekst": ["Тысяча девятьсотъ шестого года|апрѣля двадцать седьмого дня въ Са|тановскомъ Римско Католическомъ|Приходскомъ Костелѣ окрещено|дитя по имени Фаддѣй[?], Ксен|дзомъ Іоанномъ Ладыго Настояте|лемъ того Костела съ совершені|ем всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой[?] волости|Степана и Антонины Вой|талюковъ[?], законныхъ супруговъ|сынъ, родившийся того же упо|мянутаго выше года апрѣля|двадцать шестого дня въ д. Буб|новкѣ[?], Сатановскаго при|хода.", "Воспріемниками|были крестьяне:|Иванъ Цѣцюра[?]|съ Юзефой Ма|цина[?] Кузне|цова[?] супругой"],
+   "data": "1906-04-26",
+   "data_aktu": "1906-04-27",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Tadeusz", "Wojtaluk", "", "", "", ""],
+    ["ojciec", "Szczepan", "Wojtaluk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Wojtaluk", "", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Cieciura", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Kuzniecow", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie zapis jak „Войтытюковъ”, w kolumnie rodziców „Войталюковъ”. Niepewne także: imię dziecka, nazwa gminy, nazwa wsi (Бубновка), nazwisko chrzestnego oraz imię męża i nazwisko chrzestnej (zapis „Мацина Кузнецова”)."
+  },
+  {
+   "typ": "U",
+   "nr": "94",
+   "str": [132, 133],
+   "margines": "Мнишковъ",
+   "kolumny": ["37", "", "8", "17"],
+   "tekst": ["Тысяча девятьсотъ шестого года|апрѣля семнадцатого дня въ Сата|новскомъ Римско Католическомъ|Приходскомъ Костелѣ окреще|но дитя по имени Вацлавъ,|Ксендзомъ Іоанномъ Ладыго Нас|тоятелемъ того Костела съ|совершеніемъ всѣхъ обрядовъ|Таинства.", "Дворянъ Тита-Стефана и Ма|ріи-Франциски съ Ягомин|скихъ[?], Мнишковъ, законныхъ|супруговъ сынъ, родившийся|тогожъ упомянутаго выше|года апрѣля восьмого дня|въ с. Куровкѣ[?], Сатановска|го прихода", "Воспріемниками|были дворяне:|Антонъ Яго|минскій[?] съ|Евелиной|Сигизмунда|Мнишка|супругой"],
+   "data": "1906-04-08",
+   "data_aktu": "1906-04-17",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Wacław", "Mniszek", "", "", "", ""],
+    ["ojciec", "Tytus Stefan", "Mniszek", "", "", "szlachcic", ""],
+    ["matka", "Maria Franciszka", "Mniszek", "Jagomińska", "", "szlachcianka", ""],
+    ["chrzestny", "Antoni", "Jagomiński", "", "", "szlachcic", ""],
+    ["chrzestna", "Ewelina", "Mniszek", "", "", "żona Zygmunta", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki i nazwiska chrzestnego (Ягоминскій, możliwe też Ягнинскій lub Ягошинскій) oraz nazwy wsi (Куровка)."
+  },
+  {
+   "typ": "U",
+   "nr": "95",
+   "str": [132, 133],
+   "margines": "Двойни Пславшевскихъ[?]",
+   "kolumny": ["38", "", "22", "23"],
+   "tekst": ["Тысяча девятьсотъ шестого года|апрѣля двадцать третьяго дня въ|Сатановскомъ Римско Католическомъ|Приходскомъ Костелѣ окрещено|дитя по имени Павелъ, Ксендзомъ|Іоанномъ Ладыго Настоятелемъ|того Костела съ совершеніемъ|всѣхъ обрядовъ Таинства", "Австрійскихъ подданныхъ|Владиміра-Ивана и Софіи|съ Кнуги[?] Пславшевскихъ[?], закон|ныхъ супруговъ сынъ, родив|шийся тогожъ упомянутаго|выше года марта двадцать|второго дня въ д. Борщовкѣ[?]|Сатановскаго прихода", "Воспріемниками|были Фаддѣй[?]|Франко съ Ка|миліей[?] Льва|Дулищкаго[?]|супругой."],
+   "data": "1906-03-22",
+   "data_aktu": "1906-04-23",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Paweł", "Pslawszewski", "", "", "", ""],
+    ["ojciec", "Włodzimierz Jan", "Pslawszewski", "", "", "poddany austriacki", ""],
+    ["matka", "Zofia", "Pslawszewska", "Knuga", "", "poddana austriacka", ""],
+    ["chrzestny", "Tadeusz", "Franko", "", "", "", ""],
+    ["chrzestna", "Kamila", "Dulicka", "", "", "żona Leona", ""]
+   ],
+   "uwagi": "Bliźnięta z nr 96; na marginesie wspólny zapis „Двойни” (bliźnięta) dla obu wpisów. Data urodzenia w tekście: 22 marca, chrzest 23 kwietnia. Nazwisko rodziny bardzo niepewne (możliwe też Полавшевскій, Пеславшевскій), podobnie nazwisko panieńskie matki (Кнуги, możliwe Книги), imię chrzestnego, imię i nazwisko chrzestnej oraz nazwa wsi. Ubytki papieru."
+  },
+  {
+   "typ": "U",
+   "nr": "96",
+   "str": [132, 133],
+   "margines": "Двойни Пславшевскихъ[?]",
+   "kolumny": ["39", "", "22", "23"],
+   "tekst": ["Тысяча девятьсотъ шестого года|апрѣля двадцать третьяго дня|въ Сатановскомъ Римско Катол[?]и|ческомъ Приходскомъ Костелѣ|окрещено дитя по имени Антонъ, Ксен|дзомъ Іоанномъ Ладыго Настоятелемъ того Косте|ла съ совершеніемъ всѣхъ обрядовъ Таинства", "Австрійскихъ подданныхъ Вла|диміра-Ивана и Софіи съ Кнуги[?]|П[...]вшевскихъ[?], законныхъ суп|руговъ сынъ, родившийся тогожъ|упомянутаго выше марта|двадцать второго дня въ д. Бор|щовкѣ[?], Сатановскаго прихода", "Воспріемниками|были Леонъ Ду|лицкій[?] Вла|диміра Свик|цицкаго[?] суп|ругой. —"],
+   "data": "1906-03-22",
+   "data_aktu": "1906-04-23",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Pslawszewski", "", "", "", ""],
+    ["ojciec", "Włodzimierz Jan", "Pslawszewski", "", "", "poddany austriacki", ""],
+    ["matka", "Zofia", "Pslawszewska", "Knuga", "", "poddana austriacka", ""],
+    ["chrzestny", "Leon", "Dulicki", "", "", "", ""],
+    ["chrzestna", "", "Swikcicka", "", "", "żona Włodzimierza", ""]
+   ],
+   "uwagi": "Bliźnięta z nr 95; na marginesie wspólny zapis „Двойни” (bliźnięta) dla obu wpisów. Data urodzenia w tekście: marzec, dzień 22, chrzest 23 kwietnia. Nazwisko rodziny bardzo niepewne, częściowo zniszczone przez ubytek papieru; niepewne także nazwisko panieńskie matki, nazwiska chrzestnych i nazwa wsi. Imienia chrzestnej w akcie nie podano, tylko „żona Włodzimierza”."
+  }
+ ],
+ "inne": ""
+}

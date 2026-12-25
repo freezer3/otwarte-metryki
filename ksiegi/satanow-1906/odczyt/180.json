@@ -1,0 +1,87 @@
+{
+ "strony": [180, 181],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "193",
+   "str": [180, 181],
+   "margines": "Кобелецкая[?]",
+   "kolumny": ["\"", "97", "8.", "12."],
+   "tekst": ["Тысяча девятьсот шестого года|Сентября двѣнадцатого дня в|Сатановскомъ Римско Католичес|комъ приходскомъ Костелѣ окре|щено дитя по имени Марі|анна, ксендзомъ Іоанномъ Лады|го Настоятелемъ того костела|съ совершеніемъ всѣх обря|дов таинства", "Крестьянъ Юринецкой волости|Ивана и Павлины[?] съ Иваниц-|ких, Кобелецких, законных|супругов дочь, родившаяся|тогожъ упомянутого выше|года Сентября восьмого|дня в сп.[?] Сатановѣ|сего прихода", "Воспріемниками|были крестьяне:|Игнатій[?] Кур|ницкій[?] съ Роза|ліей Каспра|Грудзинскаго[?]|супругой"],
+   "data": "1906-09-08",
+   "data_aktu": "1906-09-12",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Marianna", "Kobelecka", "", "", "", ""],
+    ["ojciec", "Jan", "Kobelecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Paulina", "Kobelecka", "Iwanicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Ignacy", "Kurnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Grudzińska", "", "", "żona Kaspra", ""]
+   ],
+   "uwagi": "Niepewne odczyty: imię matki (Павлины), chrzestny (Игнатій Курницкій) oraz nazwisko chrzestnej (Грудзинскаго). Końcówka nazwiska na marginesie niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "194",
+   "str": [180, 181],
+   "margines": "Сохарская[?]",
+   "kolumny": ["\"", "98.", "10.", "12"],
+   "tekst": ["Тысяча девятьсот шестого года|Сентября двѣнадцатого дня в|Сатановскомъ Римско Католичес|комъ Приходскомъ Костелѣ окре|щено дитя по имени Анеля, ксен|дзомъ Іоанномъ Ладыго Настоя|телемъ того Костела съ совер|шеніемъ всѣх обрядов таинства", "Крестьянъ Юринецкой волости|Каспра и Анны съ Мацькевич[?]|Сохарских, законных супру|гов дочь, родившаяся тогожъ|упомянутого выше года|Сентября десятаго дня|в с. Иванковцах Сатанов|скаго прихода", "Воспріемниками|были крестьяне:|Степанъ Павель|чук съ Марі|анной Войтѣ|ха Павельчука|супругой."],
+   "data": "1906-09-10",
+   "data_aktu": "1906-09-12",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Aniela", "Socharska", "", "", "", ""],
+    ["ojciec", "Kasper", "Socharski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Socharska", "Maćkiewicz", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szczepan", "Pawelczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Pawelczuk", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwisko Сохарскихъ: litera х niepewna. Nazwisko panieńskie matki (Мацькевич) niepewne. Końcówka nazwiska na marginesie niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "195",
+   "str": [180, 181],
+   "margines": "Отяновскій[?]",
+   "kolumny": ["97", "\"", "4.", "10."],
+   "tekst": ["Тысяча девятьсот шестого года|Сентября десятаго дня в Сатанов|скомъ Римско Католическомъ при|ходскомъ Костелѣ окрещено ди|тя по имени Людвикъ, Ксен|дзомъ Іоанномъ Ладыго Насто|ятелемъ того Костела съ совер|шеніемъ всѣх обрядов таинства", "Крестьянъ Юринецкой волости|Мартина и Розаліи Отя|новских[?], законных супру|гов сынъ, родившійся тогожъ|упомянутого выше года|Сентября четвертого|дня в сп.[?] Сатановѣ|сего прихода", "Воспріемниками|были крестьяне:|Казиміръ Фур|ман[?] съ Анной|Фурман[?]"],
+   "data": "1906-09-04",
+   "data_aktu": "1906-09-10",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Ludwik", "Otianowski", "", "", "", ""],
+    ["ojciec", "Marcin", "Otianowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Otianowska", "", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kazimierz", "Furman", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Furman", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne (Отяновскихъ, możliwe też Оляновскихъ). Nazwisko chrzestnych (Фурман) niepewne. Nazwiska panieńskiego matki nie podano. Papier uszkodzony przy ostatnich wierszach."
+  },
+  {
+   "typ": "U",
+   "nr": "196",
+   "str": [180, 181],
+   "margines": "Зызяков[?]",
+   "kolumny": ["98", "\"", "16.", "17."],
+   "tekst": ["Тысяча девятьсот шестого года|Сентября семнадцатого дня в Сата|новскомъ Римско Католическомъ|Приходскомъ Костелѣ окрещено дитя|по имени Францискъ Ксендзомъ|Іоанномъ Ладыго Настоятелемъ|того Костела съ совершеніемъ|всѣх обрядов таинства", "Крестьянъ Юринецкой волости|Осипа[?] и Еввы съ Лисовыков[?],|Зызяков[?], законных супругов|сынъ, родившійся тогожъ|упомянутого выше года|Сентября шестнадцатого|дня в д. Войтовинѣ[?], Са|тановскаго прихода", "Воспріемниками|были крестьяне:|Іосифъ Середа[?]|съ Агнессой[?]|Зызяковой[?]"],
+   "data": "1906-09-16",
+   "data_aktu": "1906-09-17",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Franciszek", "Zyziak", "", "", "", ""],
+    ["ojciec", "Józef", "Zyziak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Ewa", "Zyziak", "Lisowyk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Sereda", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Zyziak", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko Зызяков, imię ojca (Осипа), nazwisko panieńskie matki (Лисовыков), nazwisko chrzestnego (Середа), imię chrzestnej (Агнессой) i nazwa miejscowości (Войтовинѣ). Papier uszkodzony w kilku miejscach."
+  }
+ ],
+ "inne": ""
+}

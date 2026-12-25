@@ -1,0 +1,87 @@
+{
+ "strony": [128, 129],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "85",
+   "str": [128, 129],
+   "margines": "Полясевъ",
+   "kolumny": ["", "52", "9", "13"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Апрѣля тринадцатого дня въ Сата-|новскомъ Римско Католическомъ|приходскомъ Костелѣ окрещено|дитя по имени Антонина|Ксендзомъ Іоанномъ Ладыго[?] Насто-|ятелемъ того костела съ соверше-|ніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости|Николая и Маріи съ Ильяковъ[?],|Полясевъ, законныхъ супруговъ|дочь, родившаяся тогожъ|упомянутаго выше года|Апрѣля девятаго дня въ с|Сатановкѣ, Сатановскаго|прихода", "Воспріемниками|были крестьяне:|Иванъ Марчевскій|съ Елисаветой|Ровинской"],
+   "data": "1906-04-09",
+   "data_aktu": "1906-04-13",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Antonina", "Polasew", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Polasew", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Polasew", "Iljak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Marczewski", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Rowińska", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem: \"Свид. [...] I БВ. 255177 30 III 73\" (wydane świadectwo) oraz daty nowego stylu: ur. 22 IV, chrzest 26 IV. Nazwisko panieńskie matki (Ильяковъ) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "86",
+   "str": [128, 129],
+   "margines": "Вашкевичовъ",
+   "kolumny": ["", "53", "10", "16"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Апрѣля шестнадцатого дня въ Сата-|новскомъ Римско Католическомъ|приходскомъ Костелѣ окрещено дитя|по имени Елена, Ксендзомъ Іоан-|номъ Ладыго[?] Настоятелемъ|того Костела съ совершеніемъ|всѣхъ обрядовъ Таинства", "Австрійскихъ подданныхъ Мат-|вѣя и Брониславы-Антонины|съ Малиновскихъ Вашкевичовъ,|законныхъ супруговъ дочь, родив-|шаяся тогожъ упомянута-|го выше года апрѣля десята-|го дня въ м. Сатановѣ|сего прихода", "Воспріемниками|были крестьяне:|Валентинъ Соб-|чикъ[?] съ Анелей[?]|Рольской[?]"],
+   "data": "1906-04-10",
+   "data_aktu": "1906-04-16",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Helena", "Waszkiewicz", "", "", "", ""],
+    ["ojciec", "Mateusz", "Waszkiewicz", "", "", "poddany austriacki", ""],
+    ["matka", "Bronisława Antonina", "Waszkiewicz", "Malinowska", "", "poddana austriacka", ""],
+    ["chrzestny", "Walenty", "Sobczyk", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Rolska", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwiska chrzestnych (Собчикъ, Рольской) oraz imię chrzestnej odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "87",
+   "str": [128, 129],
+   "margines": "Слотвинскихъ[?]",
+   "kolumny": ["", "54", "15", "16"],
+   "tekst": ["Тысяча девятьсотъ шестого года|апрѣля шестнадцатого дня въ Са-|тановскомъ Римско Католическомъ|приходскомъ Костелѣ окрещено|дитя по имени Марцелина,|Ксендзомъ Іоанномъ Ладыго[?] Нас-|тоятелемъ того костела съ со-|вершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Юринецкой волости|Іосифа и Марцелины съ Воля-|ковъ[?], Слотвинскихъ[?], законныхъ|супруговъ дочь, родившаяся|тогожъ упомянутаго выше|года апрѣля пятнадцата-|го дня въ с. Сатановкѣ, Са-|тановскаго прихода", "Воспріемниками|были крестьяне:|Викентій Ка-|слиной[?] съ|Елисаветой|Ваврентія|Ровинскаго|супругой."],
+   "data": "1906-04-15",
+   "data_aktu": "1906-04-16",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Marcelina", "Słotwińska", "", "", "", ""],
+    ["ojciec", "Józef", "Słotwiński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marcelina", "Słotwińska", "Wolak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wincenty", "Kaslinoj", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Rowińska", "", "", "żona Wawrzyńca", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem: \"Выдано спр. о рожд. № 140 25/III 66 [?]\" (wydano zaświadczenie o urodzeniu) oraz daty nowego stylu: ur. 28/IV, chrzest 29/IV. Niepewne odczytanie: nazwisko rodziny (Слотвинскихъ), nazwisko panieńskie matki (Воляковъ, może Поляковъ) i nazwisko chrzestnego (Каслиной)."
+  },
+  {
+   "typ": "U",
+   "nr": "88",
+   "str": [128, 129],
+   "margines": "Ягушескихъ[?]",
+   "kolumny": ["34", "", "3", "17"],
+   "tekst": ["Тысяча девятьсотъ шестого года|апрѣля семнадцатого дня въ Сата-|новскомъ Римско Католическомъ при-|ходскомъ Костелѣ окрещено дитя|по имени Казиміръ Ксендзомъ|Іоанномъ Ладыго[?] Настоятелемъ|того Костела съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости|Николая и Анны съ Солацкихъ[?]|Я[...]шескихъ[?], законныхъ суп-|руговъ сынъ, родившійся то-|гожъ упомянутаго выше|года апрѣля третьяго|дня въ м. Сатановѣ, сего|прихода", "Воспріемниками|были крестьяне:|Иванъ Ягушевскій[?]|съ Маріей Мар-|тина Кобзов-|скаго[?] супругой."],
+   "data": "1906-04-03",
+   "data_aktu": "1906-04-17",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Kazimierz", "Jaguszeski", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Jaguszeski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Jaguszeska", "Sołacka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Jaguszewski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Kobzowska", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: w kolumnie rodziców początek uszkodzony (dziura w papierze), na marginesie Ягушескихъ [?]; możliwe Jaguszewski, jak u chrzestnego. Niepewne także nazwisko panieńskie matki (Солацкихъ) i nazwisko chrzestnej (Кобзовскаго)."
+  }
+ ],
+ "inne": ""
+}

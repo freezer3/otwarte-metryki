@@ -1,0 +1,87 @@
+{
+ "strony": [184, 185],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "201",
+   "str": [184, 185],
+   "margines": "Олишевская[?]",
+   "kolumny": ["", "101", "18", "19"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Сентября девятнадцатого дня|въ Сатановскомъ Римско Католи|ческомъ Приходскомъ Костелѣ ок|рещено дитя по имени Ма|ріанна, Ксендзомъ Іоанномъ|Ладыго[?] Настоятелемъ того|Костела съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Юринецкой волости|Варѳоломея[?] и Францишки съ|Гуцаловъ, Олишевскихъ[?], за|конныхъ супруговъ дочь, родив|шаяся тогоже упомяну|того выше года Сентяб|ря восемнадцатого дня|въ д Войтовинѣ[?], Сата|новскаго прихода", "Воспріемника|ми были кресть|яне: Маркъ Гу|цалъ съ Маріан|ною Симеона|Фурмана|супругою."],
+   "data": "1906-09-18",
+   "data_aktu": "1906-09-19",
+   "miejsce": "Wójtowina",
+   "osoby": [
+    ["dziecko", "Marianna", "Oliszewska", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Oliszewski", "", "", "włościanin", ""],
+    ["matka", "Franciszka", "Oliszewska", "Gucał", "", "włościanka", ""],
+    ["chrzestny", "Marek", "Gucał", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Furman", "", "", "żona Szymona", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Oliszewska, możliwe też inne odczytanie (np. Olitewska, Osiptewska). Niepewne także imię ojca (Bartłomiej) i nazwa wsi (Wójtowina)."
+  },
+  {
+   "typ": "U",
+   "nr": "202",
+   "str": [184, 185],
+   "margines": "Палясіовъ[?]",
+   "kolumny": ["101", "", "23", "24"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Сентября двадцать четвертого дня|въ Сатановскомъ Римско Католи|ческомъ Приходскомъ Костелѣ ок|рещено дитя по имени Ан|тоній, Ксендзомъ Іоанномъ|Ладыго[?] Настоятелемъ того|Костела съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Юринецкой волости|Ивана и Маріанны съ Гра|бовскихъ[?], Палясіовъ[?] закон|ныхъ супруговъ сынъ, ро|дившійся тогоже упомя|нутого выше года Сентяб|ря двадцать третьяго|дня въ с. Сатановкѣ, Сата|новскаго прихода", "Воспріемниками|были крестьяне:|Ѳома Домов|скій[?]|Ивана Зимно|го[?] супругою"],
+   "data": "1906-09-23",
+   "data_aktu": "1906-09-24",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Palasiów", "", "", "", ""],
+    ["ojciec", "Jan", "Palasiów", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Palasiów", "Grabowska", "", "włościanka", ""],
+    ["chrzestny", "Tomasz", "Domowski", "", "", "włościanin", ""],
+    ["chrzestna", "", "Zimny", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imienia chrzestnej nie wpisano, podano tylko, że była żoną Jana Zimnego. Niepewne nazwiska: Palasiów (forma podstawowa może brzmieć Palasi lub Palaś), Grabowska, Domowski (możliwe Domański), Zimny."
+  },
+  {
+   "typ": "U",
+   "nr": "203",
+   "str": [184, 185],
+   "margines": "Повслишинъ[?]",
+   "kolumny": ["102", "", "27", "28"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Сентября двадцать восьмого дня|въ Сатановскомъ Римско Като|лическомъ Приходскомъ Костелѣ|окрещено дитя по имени Фран|цискъ, Ксендзомъ Іоанномъ Ла|дыго[?] Настоятелемъ того Косте|ла съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Кузьминской волости|Павла и Маріанны съ Тра|чевскихъ[?] Павлишинъ[?],|законныхъ супруговъ сынъ,|родившійся тогоже упомя|н[у]того выше года Сентяб|ря двадцать седьмого дня|въ с Турчинцахъ Сата|новскаго прихода", "Воспріемника|ми были кресть|яне: Григорій|Космоса[?] съ Маг|далиною Ан|дрея Чибана[?]|супругою"],
+   "data": "1906-09-27",
+   "data_aktu": "1906-09-28",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Franciszek", "Pawliszyn", "", "", "", ""],
+    ["ojciec", "Paweł", "Pawliszyn", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Pawliszyn", "Traczewska", "", "włościanka", ""],
+    ["chrzestny", "Grzegorz", "Kosmosa", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Cziban", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie wygląda na Повслишинъ, w kolumnie rodziców na Павлишинъ; odczyt niepewny. Niepewne także nazwiska Traczewska, Kosmosa i Cziban. Drobne uszkodzenia papieru w tekście."
+  },
+  {
+   "typ": "U",
+   "nr": "204",
+   "str": [184, 185],
+   "margines": "Пѣлюховъ[?]",
+   "kolumny": ["103", "", "28", "28"],
+   "tekst": ["Тысяча девятьсотъ шестого года Сентяб|ря двадцать восьмого дня въ Сатанов|скомъ Римско Католическомъ При|ходскомъ Костелѣ окрещено дитя|по имени Станиславъ, Ксендзомъ|Іоанномъ Ладыго[?] Настоятелемъ того|Костела съ совершеніемъ всѣхъ|обрядовъ Таинства", "Кр[ес]тьянъ Юринецкой волости Иліи[?]|и Юзефы съ Войталюковъ[?], Пѣ|люховъ[?], законныхъ супруговъ сынъ,|родившійся тогоже упомянутого|выше года Сентября двадцать|восьмого дня въ д. Бубновкѣ[?],|Сатановскаго прихода", "Воспріемниками|были крестьяне:|Казиміръ Пѣ|люхъ[?] съ Анною|Матвѣя Бу|рого[?] супругою"],
+   "data": "1906-09-28",
+   "data_aktu": "1906-09-28",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Pieluch", "", "", "", ""],
+    ["ojciec", "Eliasz", "Pieluch", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Pieluch", "Wojtaluk", "", "włościanka", ""],
+    ["chrzestny", "Kazimierz", "Pieluch", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Bury", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Imię ojca niepewne: Иліи (Eliasz), możliwe też Ивана (Jan). Niepewne nazwiska Pieluch, Wojtaluk (możliwe Wojtatiuk) i Bury oraz nazwa wsi (Bubnówka). Dziury w papierze uszkodziły pojedyncze litery."
+  }
+ ],
+ "inne": ""
+}

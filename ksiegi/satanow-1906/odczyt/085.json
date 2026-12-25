@@ -1,0 +1,87 @@
+{
+ "strony": [85, 86],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "1",
+   "str": [85, 86],
+   "margines": "Услановскій[?]",
+   "kolumny": ["1.", "\"", "26.", "1"],
+   "tekst": ["Тысяча девятьсотъ шестого года Ян|варя перваго дня въ Сатановскомъ Рим|ско Католическомъ приходскомъ Косте|лѣ окрещено дитя по имени|Казиміръ, Ксендзомъ Іоанномъ|Ладыго Настоятелемъ того|Костела съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Ольховецкой волости|Петра и Феликса[?] съ Пославскихъ[?]|Услановскихъ[?] законныхъ супруговъ|сынъ, родившійся /: тогоже упомя|нутого выше года :/ 1905 года Де|кабря двадцать шестого дня въ|с. Иванковцахъ, Сатанов|скаго прихода", "Воспріемниками|были крестьяне:|Казиміръ Ка|минскій[?] съ|Антоніей Пос|лавской[?], – дѣви|цей."],
+   "data": "1905-12-26",
+   "data_aktu": "1906-01-01",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Kazimierz", "Usłanowski", "", "", "", ""],
+    ["ojciec", "Piotr", "Usłanowski", "", "", "włościanin", "gmina olchowiecka"],
+    ["matka", "Feliksa", "Usłanowska", "Posławska", "", "włościanka", "gmina olchowiecka"],
+    ["chrzestny", "Kazimierz", "Kamiński", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Posławska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Услановскій lub Улановскій (Usłanowski / Ułanowski). Niepewne także nazwisko panieńskie matki i chrzestnej (Posławska lub Pasławska), nazwisko chrzestnego (Kamiński lub Kasiński) oraz imię chrzestnej (Antonina lub Antonia). W tekście sprzeczność: „tegoż wyżej wspomnianego roku” obok „1905 roku”; przyjęto 1905."
+  },
+  {
+   "typ": "U",
+   "nr": "2",
+   "str": [85, 86],
+   "margines": "Новоселецкій",
+   "kolumny": ["2", "", "27.", "1."],
+   "tekst": ["Тысяча девятьсотъ шестого года Ян|варя перваго дня въ Сатановскомъ|Римско Католическомъ приходскомъ|Костелѣ окрещено дитя по имени|Мартинъ, Ксендзомъ Іоанномъ|Ладыго Настоятелемъ того Кос|тела съ совершеніемъ всѣхъ обря|довъ Таинства", "Крестьянъ Юринецкой волости|Іосифа и Розаліи съ Рудницкихъ|Новоселецкихъ, законныхъ супру-|говъ сынъ, родившійся 1905 года|Декабря двадцать седьмого дня,|в д Войтовинѣ[?], Сатанов-|скаго прихода", "Воспріемниками|были крестьяне:|Ѳома съ Анной|Франциска Яб|лонскаго суп|ругой. –"],
+   "data": "1905-12-27",
+   "data_aktu": "1906-01-01",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Marcin", "Nowosielecki", "", "", "", ""],
+    ["ojciec", "Józef", "Nowosielecki", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Rozalia", "Nowosielecka", "Rudnicka", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Tomasz", "", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Jabłońska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Tomasza) nie zostało wpisane albo Ѳома odczytano niepewnie. Nazwa wsi niepewna (Войтовина). Karta przedarta."
+  },
+  {
+   "typ": "U",
+   "nr": "3",
+   "str": [85, 86],
+   "margines": "Сохоръ[?]",
+   "kolumny": ["\"", "1.", "7.", "8."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Января восьмого дня въ Сатанов|скомъ Римско Католическомъ приход|скомъ Костелѣ окрещено дитя по|имени Агнесса, Ксендзомъ Іо|анномъ Ладыго, Настоятелемъ|того Костела съ совершеніемъ|всѣхъ обрядовъ Таинств[...]", "Крестьянъ Юринецкой волости|Стефана и Марцелины съ Ново|селецкихъ, Сохоръ[?], законныхъ супру|говъ дочь, родившійся тогоже упо|мянутого выше года Января|седьмого дня, въ с Сатановкѣ,|Сатановскаго прихода", "Воспріемниками|были крестьяне:|Іосифъ Виняр|скій съ Розаліей|Ивана Чечьвича[?]|супругой. –"],
+   "data": "1906-01-07",
+   "data_aktu": "1906-01-08",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Sochor", "", "", "", ""],
+    ["ojciec", "Szczepan", "Sochor", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Marcelina", "Sochor", "Nowosielecka", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Józef", "Winiarski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Czeczwicz", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Сохоръ lub Соховъ (Sochor / Sochow). Nazwisko chrzestnej niepewne (Чечьвича), być może to samo co w akcie nr 4. Brzeg karty 85 uszkodzony, ubytek końca ostatniego wiersza."
+  },
+  {
+   "typ": "U",
+   "nr": "4",
+   "str": [85, 86],
+   "margines": "Чечевичъ[?]",
+   "kolumny": ["3.", "\"", "14", "15."],
+   "tekst": ["Тысяча девятьсотъ шестого [...]|варя пятнадцатого дня въ Сата[...]|Римско Католическомъ приход[...]|телѣ окрещено дитя по и[...]ни|Власій, Ксендзомъ Іоанномъ Ла|дыго, Настоятелемъ того Косте|ла съ совершеніемъ всѣхъ обря|довъ Таинства", "Крестьянъ Юринецкой волости|Якова и Розаліи съ Цѣцвѣровъ[?], Че|чевичовъ[?], законныхъ супруговъ|сынъ, родившійся тогоже упо|мянутого выше года Января|четырнадцатого дня в д Буй-|мовкѣ[?], Сатановскаго при|хода. –", "Воспріемниками|были крестьяне:|Казиміръ Нѣпай[?]|съ Эвелиной[?] Апол|линарія Богу|сла[?] супругой."],
+   "data": "1906-01-14",
+   "data_aktu": "1906-01-15",
+   "miejsce": "Bujmówka",
+   "osoby": [
+    ["dziecko", "Błażej", "Czeczewicz", "", "", "", ""],
+    ["ojciec", "Jakub", "Czeczewicz", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Rozalia", "Czeczewicz", "Cecwer", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Kazimierz", "Niepaj", "", "", "włościanin", ""],
+    ["chrzestna", "Ewelina", "Bogusł", "", "", "żona Apolinarego", ""]
+   ],
+   "uwagi": "Brzeg karty 85 oderwany, brak końców kilku wierszy. Niepewne odczyty: nazwisko dziecka i rodziców (Чечевичъ), nazwisko panieńskie matki (Цѣцвѣровъ), nazwisko chrzestnego (Нѣпай), imię i nazwisko chrzestnej (Эвелина, Богусла) oraz nazwa wsi (Буймовка)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,88 @@
+{
+ "strony": [154, 155],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "141",
+   "str": [154, 155],
+   "margines": "Вытковъ.",
+   "kolumny": ["63", "", "6", "9"],
+   "tekst": ["Тысяча девятьсот шестого года|Іюля девятаго дня въ Сатановскомъ|Римско Католическомъ приходскомъ|Костелѣ окрещено дитя по име|ни Петръ, Ксендзомъ Іоанномъ|Ладыго Настоятелемъ того Косте|ла съ совершеніемъ всѣхъ обря|довъ таинства.", "Крестьянъ Юринецкой волости Ива|на и Зузанны Вытковъ, законныхъ|супруговъ сынъ, родившійся того[?]|упомянутаго выше года Іюля|шестаго дня въ с. Иванковцахъ|Сатановскаго прихода", "Воспріемниками|были крестьяне:|Казиміръ Кваснаръ[?]|съ Маріей Сте|пана Ще|панка супругой"],
+   "data": "1906-07-06",
+   "data_aktu": "1906-07-09",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Piotr", "Wytko", "", "", "", ""],
+    ["ojciec", "Jan", "Wytko", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Zuzanna", "Wytko", "", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kazimierz", "Kwasnar [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Szczepanek", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Nazwisko rodziny zapisane tylko w dopełniaczu l. mn. („Вытковъ”); forma podstawowa niepewna: Wytko, Wytka, Wytek lub Wytków. Nazwisko chrzestnego niepewne: Кваснаръ, Квасмаръ lub Краснаръ. Nazwisko panieńskie matki nie podane."
+  },
+  {
+   "typ": "U",
+   "nr": "142",
+   "str": [154, 155],
+   "margines": "Медвѣдіовъ.",
+   "kolumny": ["", "79", "4", "9"],
+   "tekst": ["Тысяча девятьсот шестого года Іюля|девятаго дня въ Сатановскомъ Римско|Католическомъ приходскомъ Костелѣ|окрещено дитя по имени Анна,|Ксендзомъ Іоанномъ Ладыго Насто|ятелемъ того Костела съ соверше|ніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости|Ивана и Каролины съ Витовъ, Мед|вѣдіовъ, законныхъ супруговъ дочь,|родившаяся того же упомяну|таго выше года Іюля чет|вертаго дня въ с. Турчинцахъ|Сатановскаго прихода", "Воспріемниками|были крестьяне:|Михаилъ Медвѣ|діовъ съ Ѳеодорой|Андрея Чечевича[?]|супругой."],
+   "data": "1906-07-04",
+   "data_aktu": "1906-07-09",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Anna", "Medwediów", "", "", "", ""],
+    ["ojciec", "Jan", "Medwediów", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Karolina", "Medwediów", "Wit", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Medwediów", "", "", "włościanin", ""],
+    ["chrzestna", "Teodora", "Czeczewicz [?]", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne: Чечевича, możliwe też Гечевича lub Чечевика. Nazwisko panieńskie matki zapisane w dopełniaczu l. mn. („съ Витовъ”)."
+  },
+  {
+   "typ": "U",
+   "nr": "143",
+   "str": [154, 155],
+   "margines": "Побутовъ.",
+   "kolumny": ["64", "", "8", "9"],
+   "tekst": ["Тысяча девятьсот шестого года|Іюля девятаго дня въ Сатановскомъ|Римско Католическомъ приходскомъ|Костелѣ окрещено дитя по имени|Александръ, Ксендзомъ Іоанномъ|Ладыго Настоятелемъ того Косте|ла съ совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Юринецкой волости|Ивана и Аполлоніи съ Вроновъ|Побутовъ, законныхъ супруговъ|сынъ, родившійся того же упо|мянутаго выше года Іюля|восьмого дня въ с Куровкѣ|Сатановскаго прихода", "Воспріемниками|были крестьяне:|Іосифъ Врона|съ Маріей Да|ніила Гре|бенюка[?] суп|ругой."],
+   "data": "1906-07-08",
+   "data_aktu": "1906-07-09",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Aleksander", "Pobut", "", "", "", ""],
+    ["ojciec", "Jan", "Pobut", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Apolonia", "Pobut", "Wrona", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Wrona", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Grebeniuk [?]", "", "", "żona Daniela", ""]
+   ],
+   "uwagi": "Nazwisko rodziny zapisane tylko w dopełniaczu l. mn. („Побутовъ”); forma podstawowa Pobut lub Pobuta. Końcówka nazwiska chrzestnej (Гребенюка) niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "144",
+   "str": [154, 155],
+   "margines": "Марчевскій",
+   "kolumny": ["65", "", "9", "10"],
+   "tekst": ["Тысяча девятьсот шестого года|Іюля десятаго дня въ Сатановскомъ|Римско Католическомъ приходскомъ|Костелѣ окрещено дитя по имени|Мартинъ, Ксендзомъ Францискомъ|Чирскимъ[?], викарнымъ Волочискаго костела|съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Юринецкой волости|Мартина и Маріанны съ Масла[?]|новыхъ[?], Марчевскихъ, законныхъ|супруговъ сынъ, родившійся|того же упомянутаго выше|года Іюля девятаго дня въ д.|Калиновкѣ[?], Сатановскаго|прихода", "Воспріемниками|были крестьяне:|Иванъ Дрогорубъ[?]|съ Анной Іоси|фа Лисовыка[?]|супругой."],
+   "data": "1906-07-09",
+   "data_aktu": "1906-07-10",
+   "miejsce": "Kalinówka [?]",
+   "osoby": [
+    ["dziecko", "Marcin", "Marczewski", "", "", "", ""],
+    ["ojciec", "Marcin", "Marczewski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Marczewska", "Masłan [?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Drogorub [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Lisowyk [?]", "", "", "żona Józefa", ""],
+    ["ksiądz", "Franciszek", "Czyrski [?]", "", "", "wikariusz", "Wołoczyska"]
+   ],
+   "uwagi": "Nazwisko panieńskie matki bardzo niepewne, przełamane między wierszami (Масла-новыхъ, możliwe też Масло-выхъ lub podobne). Niepewne też: nazwa wsi (Калиновкѣ), nazwiska chrzestnych i księdza. Karta przedziurawiona, uszkodzenia w obrębie wpisu."
+  }
+ ],
+ "inne": ""
+}

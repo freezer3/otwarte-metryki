@@ -1,0 +1,87 @@
+{
+ "strony": [207, 208],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "245",
+   "str": [207, 208],
+   "margines": "Адамишинъ",
+   "kolumny": ["123", "", "15", "16"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Ноября шестнадцатаго дня|въ Сатановскомъ Римско ка-|толическомъ приходскомъ|костелѣ окрещено дитя|по имени Михаилъ, Ксен|дзомъ Іоанномъ Ладыго,|Настоятелемъ того кос|тела съ совершеніемъ всѣхъ|обрядовъ Таинства.", "Крестьянъ Юринецкой волости|Гавріила и Агнесы изъ Рей|смовъ[?], Адамишиныхъ, законныхъ|супруговъ сынъ, родившій|ся тогожъ упомянута|го выше года Ноября пят|надцатаго дня въ с.|Иванковцахъ, Сата|новскаго прихо|да", "Воспріемниками|были крестьяне:|Иванъ Рейсма[?]|съ Терезой|Іосифа Дыш|канта[?] суп|ругой."],
+   "data": "1906-11-15",
+   "data_aktu": "1906-11-16",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Michał", "Adamiszyn", "", "", "", ""],
+    ["ojciec", "Gabriel", "Adamiszyn", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Adamiszyn", "Rejsma", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Rejsma", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Dyszkant", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska rodowego matki i chrzestnego (Rejsma) oraz nazwiska chrzestnej (Dyszkant)."
+  },
+  {
+   "typ": "U",
+   "nr": "246",
+   "str": [207, 208],
+   "margines": "Фарфдуковъ[?]",
+   "kolumny": ["124", "", "14", "19"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Ноября девятнадцатаго дня въ|Сатановскомъ Римско католи|ческомъ приходскомъ костелѣ|окрещено дитя по имени|Феликсъ, Ксендзомъ Іоанномъ|Ладыго Настоятелемъ того|костела съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости|Ивана и Розаліи изъ Гоньчи[?]|ковъ, Фарфруковъ[?], закон|ныхъ супруговъ сынъ, родив|шійся тогожъ упомянута|го выше года Ноября че|тырнадцатаго дня въ с.|Турчинцахъ[?], Сата|новскаго прихода", "Воспріемниками|были крестьяне:|Антонъ Гонь[?]|чикъ[?] съ Маг|даленой Ан|дрея Блоха[?]|супругой."],
+   "data": "1906-11-14",
+   "data_aktu": "1906-11-19",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Feliks", "Farfruk", "", "", "", ""],
+    ["ojciec", "Jan", "Farfruk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Farfruk", "Gończyk", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Gończyk", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Bloch", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie jakby „Фарфдуковъ”, w tekście „Фарфруковъ”. Niepewne także: nazwisko rodowe matki i chrzestnego (Gończyk), nazwisko chrzestnej (Bloch) oraz nazwa wsi (Turczyńce)."
+  },
+  {
+   "typ": "U",
+   "nr": "247",
+   "str": [207, 208],
+   "margines": "Лисовыковъ[?]",
+   "kolumny": ["125", "", "20", "21"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Ноября двадцать перваго дня|въ Сатановскомъ Римско като|лическомъ приходскомъ косте|лѣ окрещено дитя по имени|Станиславъ, Ксендзомъ Іо|анномъ Ладыго Настояте|лемъ того костела съ совер|шеніемъ всѣхъ обрядовъ Та|инства", "Крестьянъ Юринецкой волости|Ивана и Розаліи изъ Яблон|скихъ[?], Лисовыковъ[?], закон|ныхъ супруговъ сынъ, родив|шійся тогожъ упомяну|таго выше года Нояб|ря двадцатаго дня въ|д. Ксенжовкѣ[?], Сата|новскаго прихода.", "Воспріемниками|были крестьяне:|Антонъ Колодный[?]|съ Еленой|Іосифа Бор|тищака[?]|супругой."],
+   "data": "1906-11-20",
+   "data_aktu": "1906-11-21",
+   "miejsce": "Ksenżowka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Lisowyk", "", "", "", ""],
+    ["ojciec", "Jan", "Lisowyk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Lisowyk", "Jabłońska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Kołodny", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Bortyszczak", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytania: nazwisko dziecka (Lisowyk, możliwe Lisowczyk), nazwisko rodowe matki (Jabłońska), nazwiska chrzestnych (Kołodny, Bortyszczak) oraz nazwa wsi (podana w transliteracji)."
+  },
+  {
+   "typ": "U",
+   "nr": "248",
+   "str": [207, 208],
+   "margines": "Смотинскій[?]",
+   "kolumny": ["126", "", "19", "21"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Ноября двадцать перваго дня въ|Сатановскомъ Римско като|лическомъ приходскомъ косте|лѣ окрещено дитя по имени|Антонъ, Ксендзомъ Іоан|номъ Ладыго Настоятелемъ|того костела съ соверше|ніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Юринецкой волости|Николая и Екатерины изъ|Подгурскихъ, Смотинскихъ[?],|законныхъ супруговъ сынъ,|родившійся тогожъ упо|мянутаго выше года|Ноября девятнадцата|го дня въ с. Сатановкѣ,|Сатановскаго при|хода.", "Воспріемниками|были крестьяне:|Николай Па|ясь[?] съ Розаліей|Ивана Пру[?]|са[?] супругой."],
+   "data": "1906-11-19",
+   "data_aktu": "1906-11-21",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Smotyński", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Smotyński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Smotyńska", "Podgórska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Pajaś", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Prus", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Smotyński, możliwe Semotiński lub podobne). Niepewne nazwiska chrzestnych (Pajaś, Prus). Dziury w papierze uszkadzają pojedyncze litery na obu stronach."
+  }
+ ],
+ "inne": ""
+}

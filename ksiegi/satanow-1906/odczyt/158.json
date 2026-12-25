@@ -1,0 +1,90 @@
+{
+ "strony": [158, 159],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "149",
+   "str": [158, 159],
+   "margines": "Иваницкій",
+   "kolumny": ["68", "\"", "12", "13"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Іюля тринадцатаго дня въ Сатанов|скомъ Римско Католическомъ приход|скомъ Костелѣ окрещено дитя по име|ни Брониславъ Ксендзомъ|Францискомъ Чирскимъ[?] Викар|нымъ Волочискаго Костела съ|совершеніемъ всѣхъ обрядовъ Таинства", "Мѣщанъ м. Сатанова, Марти|на и Розаліи съ Бѣлинскихъ[?]|Иваницкихъ, законныхъ супруговъ|сынъ, родившійся тогоже упо|мянутаго выше года Іюля|двѣнадцатаго дня въ м. Сата|новѣ, сего прихода", "Воспріемниками|были крестьяне:|Игнатій[?] Рудниц|кій съ Маріан|ной Степана|Садовскаго|супругой", ""],
+   "data": "1906-07-12",
+   "data_aktu": "1906-07-13",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Bronisław", "Iwanicki", "", "", "", ""],
+    ["ojciec", "Marcin", "Iwanicki", "", "", "mieszczanin", "Satanów"],
+    ["matka", "Rozalia", "Iwanicka", "Bielińska", "", "mieszczanka", "Satanów"],
+    ["chrzestny", "Ignacy", "Rudnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Sadowska", "", "", "żona Szczepana", ""],
+    ["ksiądz", "Franciszek", "Czyrski", "", "", "wikary", "Wołoczyska"]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Бѣлинскихъ), imię chrzestnego (Игнатій), nazwisko księdza (Чирскимъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "150",
+   "str": [158, 159],
+   "margines": "Скавронскій",
+   "kolumny": ["69", "\"", "13", "13"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Іюля тринадцатаго дня въ Сатанов|скомъ Римско Католическомъ приход|скомъ Костелѣ окрещено дитя по|имени Павелъ, Ксендзомъ Фран|цискомъ Чирскимъ, Викар|нымъ Волочискаго Костела съ|совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой[?] волости|Станислава и Екатерины|съ Грушецкихъ, Скавронскихъ,|законныхъ супруговъ сынъ, родив|шійся тогоже упомянутаго|выше года Іюля тринадцатаго|дня въ с. Зверховцахъ, Сата|новскаго прихода", "Воспріемниками|были крестьяне:|Петръ Виняр|скій съ Маріан|ной Николая|Марциныши|на[?] супругой.", ""],
+   "data": "1906-07-13",
+   "data_aktu": "1906-07-13",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Paweł", "Skawroński", "", "", "", ""],
+    ["ojciec", "Stanisław", "Skawroński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Skawrońska", "Gruszecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Winiarski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Marcyniszyn", "", "", "żona Mikołaja", ""],
+    ["ksiądz", "Franciszek", "Czyrski", "", "", "wikary", "Wołoczyska"]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko chrzestnej (Марцинышина), nazwa gminy (Юринецкой)."
+  },
+  {
+   "typ": "U",
+   "nr": "151",
+   "str": [158, 159],
+   "margines": "Дрогодубъ[?]",
+   "kolumny": ["\"", "82", "12", "13"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Іюля тринадцатаго дня въ Сатанов|скомъ Римско Католическомъ приход|скомъ Костелѣ окрещено дитя по име|ни Маріанна, Ксендзомъ Фран|цискомъ Чирскимъ, Викарнымъ|Волочискаго Костела съ совершені|емъ всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой[?] волости|Игнатія и Екатерины съ|Бабіевъ[?], Дрогодубъ[?], законныхъ|супруговъ дочь, родившаяся|тогоже упомянутаго выше|года Іюля двѣнадцатаго|дня въ д. Ксенчовкѣ[?], Сата|новскаго прихода", "Воспріемниками|были крестьяне:|Иванъ Тушин|скій[?] съ Анной|Іосифа Лисовы|ка[?] супругой", ""],
+   "data": "1906-07-12",
+   "data_aktu": "1906-07-13",
+   "miejsce": "Ksenczowka",
+   "osoby": [
+    ["dziecko", "Marianna", "Drogodub", "", "", "", ""],
+    ["ojciec", "Ignacy", "Drogodub", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Drogodub", "Babij", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Tuszyński", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Lisowyk", "", "", "żona Józefa", ""],
+    ["ksiądz", "Franciszek", "Czyrski", "", "", "wikary", "Wołoczyska"]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko dziecka i ojca (Дрогодубъ, może Дрогозубъ), nazwisko panieńskie matki (Бабіевъ, bardzo niepewne), nazwa wsi (Ксенчовкѣ, bardzo niepewna), nazwiska chrzestnych, nazwa gminy (Юринецкой). Dziurki w papierze w ostatnich wierszach tekstu."
+  },
+  {
+   "typ": "U",
+   "nr": "152",
+   "str": [158, 159],
+   "margines": "Дындасовъ[?]",
+   "kolumny": ["70", "\"", "13", "16"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Іюля тринадцатаго дня въ Сатанов|скомъ Римско Католическомъ приход|скомъ Костелѣ окрещено дитя по|имени Ѳома[?], Ксендзомъ Іоанномъ|Ладыго[?] Настоятелемъ того Косте|ла съ совершеніемъ всѣхъ обря|довъ Таинства", "Крестьянъ Юринецкой[?] волости|Франца и Зузанны съ Повон|скихъ, Дындасовъ[?], законныхъ|супруговъ сынъ, родившійся|тогоже упомянутаго выше|года Іюля тринадцатаго|дня въ д Бубновкѣ[?], Сата|новскаго прихода", "Воспріемниками|были крестьяне:|Іосифъ Повонскій|съ Анной Ми|хаила Цѣцвѣ|ры[?] супругой", ""],
+   "data": "1906-07-13",
+   "data_aktu": "1906-07-16",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Tomasz", "Dyndas", "", "", "", ""],
+    ["ojciec", "Franciszek", "Dyndas", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Zuzanna", "Dyndas", "Powońska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Powoński", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Cecwera", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Data chrztu rozbieżna: w kolumnie liczbowej 16, w tekście 13 (тринадцатаго); podano 16. Niepewne odczytanie: imię dziecka (Ѳома), nazwisko dziecka i ojca (Дындасовъ; forma podstawowa Dyndas lub Dyndasów), nazwisko chrzestnej (Цѣцвѣры), nazwa wsi (Бубновкѣ), nazwa gminy (Юринецкой). Dziurki w papierze."
+  }
+ ],
+ "inne": ""
+}

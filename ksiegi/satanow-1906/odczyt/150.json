@@ -1,0 +1,87 @@
+{
+ "strony": [150, 151],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "133",
+   "str": [150, 151],
+   "margines": "Колодзѣйскій",
+   "kolumny": ["58", "\"", "26", "27"],
+   "tekst": ["тысяча девятьсотъ шестого года Іюня|двадцать седьмого дня въ Сатановскомъ|Римско Католическомъ приходскомъ|Костелѣ окрещено дитя по имени|Павелъ, Ксендзомъ Іоанномъ Ладыго[?]|Настоятелемъ того Костела съ со|вершеніемъ всѣхъ обрядовъ Таин|ства.", "Крестьянъ Юринецкой волости|Адама и Ядвиги[?] съ Рыбов[?], Ко|лодзѣйскихъ законныхъ супру|говъ сынъ, родившійся тогоже|упомянутаго выше года Іюня|двадцать шестого дня въ д Кон|товкѣ[?], Сатановскаго прихода", "Воспріемниками|были крестьяне:|Францъ Нагур|ный[?] съ Мартино[?]|Мерви[?] суп|ругой."],
+   "data": "1906-06-26",
+   "data_aktu": "1906-06-27",
+   "miejsce": "Kontówka",
+   "osoby": [
+    ["dziecko", "Paweł", "Kołodziejski", "", "", "", ""],
+    ["ojciec", "Adam", "Kołodziejski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Jadwiga", "Kołodziejska", "Ryb[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Nagórny", "", "", "włościanin", ""],
+    ["chrzestna", "", "Nagórna", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewne: imię matki (Jadwiga?) i jej nazwisko panieńskie (\"Рыбов\"), nazwa wsi (Kontówka?), nazwisko chrzestnego (Нагурный?). Imię chrzestnej nieodczytane pewnie; słowa \"Мартино Мерви\" mogą dotyczyć jej lub jej ojca."
+  },
+  {
+   "typ": "U",
+   "nr": "134",
+   "str": [150, 151],
+   "margines": "Надкернична[?]",
+   "kolumny": ["59", "\"", "29.", "29."],
+   "tekst": ["тысяча девятьсотъ шестого года Іюня|двадцать девятаго дня въ Сатановскомъ|Римско Католическомъ приходскомъ Кос|телѣ окрещено дитя по имени|Петръ, Ксендзомъ Іоанномъ Ладыго[?]|Настоятелемъ того Костела съ совер|шеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости Анто|на и Анны съ Гудзиков[?], Надкернич|ныхъ[?], законныхъ супруговъ сынъ, родив|шійся тогоже упомянутаго|выше года Іюня двадцать дев|ятаго дня въ с Борщовкѣ[?], Сата|новскаго прихода", "Воспріемниками|были крестьяне:|Викентій Грек[?]|съ Людвикой Ви|кентія Величко[?]|супругой."],
+   "data": "1906-06-29",
+   "data_aktu": "1906-06-29",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Piotr", "Nadkerniczny", "", "", "", ""],
+    ["ojciec", "Antoni", "Nadkerniczny", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Nadkerniczna", "Gudzik[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Wincenty", "Grek[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Ludwika", "Weliczko[?]", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka odczytane jako Nadkerniczny, końcówka na marginesie niepewna. Niepewne: nazwisko panieńskie matki (Gudzik?), nazwa wsi (Borszczówka?), nazwiska chrzestnych (Grek?, Weliczko?). Ludwika opisana jako żona Wincentego Weliczki, nie chrzestnego."
+  },
+  {
+   "typ": "U",
+   "nr": "135",
+   "str": [150, 151],
+   "margines": "Летвицкій[?]",
+   "kolumny": ["60", "\"", "28", "29."],
+   "tekst": ["Тысяча девятьсотъ шестого года Іюня|двадцать девятаго дня въ Сатановскомъ|Римско Католическомъ приходскомъ|Костелѣ окрещено дитя по имени|Петръ, Ксендзомъ Іоанномъ Ладыго[?]|Настоятелемъ того Костела съ совер|шеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости|Андрея и Маріи Лѣтвиц|кихъ[?], законныхъ супруговъ сынъ,|родившійся тогоже упомяну|того выше года Іюня двад|цать восьмого дня въ д Кси|жовкѣ[?], Сатановскаго прихода", "Воспріемниками|были крестьяне:|Францъ Лѣт|вицкій[?] съ Агнес|сой Михаила|Кундмана[?] суп|ругой."],
+   "data": "1906-06-28",
+   "data_aktu": "1906-06-29",
+   "miejsce": "[?]",
+   "osoby": [
+    ["dziecko", "Piotr", "Letwicki", "", "", "", ""],
+    ["ojciec", "Andrzej", "Letwicki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Letwicka", "", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Letwicki", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Kundman[?]", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie \"Летвицкій\", w tekście \"Лѣтвицкихъ\" (Letwicki, może Litwicki). Nazwisko panieńskie matki niepodane. Nazwa wsi niepewna (\"Ксижовкѣ\"?), nazwisko chrzestnej niepewne (Kundman?)."
+  },
+  {
+   "typ": "U",
+   "nr": "136",
+   "str": [150, 151],
+   "margines": "Щесльвичовъ[?]",
+   "kolumny": ["\"", "76", "15.", "18."],
+   "tekst": ["тысяча девятьсотъ шестого года Іюня|восемнадцатаго дня въ Сатановскомъ|Римско Католическомъ приходскомъ|Костелѣ окрещено дитя по имени|Франциска, Ксендзомъ Іоан|номъ Ладыго[?] Настоятелемъ|того Костела съ совершені|емъ всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости|Николая[?] и Тересы съ Коханскихъ[?]|Щесльвичовъ[?], законныхъ супруговъ|дочь, родившаяся тогоже упомя|нутого выше года Іюня пят|надцатаго дня", "Воспріемниками|были крестьяне:|Илья Подруцец|кій[?] съ Анной|Подольской[?]."],
+   "data": "1906-06-15",
+   "data_aktu": "1906-06-18",
+   "miejsce": "",
+   "osoby": [
+    ["dziecko", "Franciszka", "Szczeslwicz[?]", "", "", "", ""],
+    ["ojciec", "Mikołaj[?]", "Szczeslwicz[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Teresa", "Szczeslwicz[?]", "Kochańska[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Eliasz", "Podrucecki[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Podolska[?]", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Miejsce urodzenia nie zostało wpisane, tekst kończy się na dacie. Papier uszkodzony (dziury), m.in. przy imieniu ojca (Mikołaj?). Niepewne: nazwisko dziecka (margines i tekst: \"Щесльвичовъ\"?), nazwisko panieńskie matki (Kochańska?), nazwiska chrzestnych (Podrucecki?, Podolska?)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,87 @@
+{
+ "strony": [120, 121],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "69",
+   "str": [120, 121],
+   "margines": "Подутовъ[?]",
+   "kolumny": ["\"", "44", "25.", "27."],
+   "tekst": ["Тысяча девятьсотъ шестого года Мар|та двадцать седьмого дня въ Сатановскомъ|Римско Католическомъ Приходскомъ Костелѣ|окрещено дитя по имени Розалія,|Ксендзомъ Іоанномъ Ладыго[?] Настояте|лемъ того Костела съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости|Каспра и Феклы Подутовъ[?],|Законныхъ супруговъ дочь, ро|дившаяся тогоже упомяну|того выше года Марта двад|цать пятаго дня въ д. Бубнов[?]|кѣ, Сатановскаго Прихода", "Воспріемниками|были крестьяне:|Иванъ Подута[?]|съ Елисаветой|Ивана Поду|ты[?]"],
+   "data": "1906-03-25",
+   "data_aktu": "1906-03-27",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Rozalia", "Poduta", "", "", "", ""],
+    ["ojciec", "Kasper", "Poduta", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Tekla", "Poduta", "", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Poduta", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Poduta", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko Poduta odczytane niepewnie (możliwe też Pobuta); trzecia litera niejednoznaczna. Nazwisko panieńskie matki nie podane. Nazwa wsi Bubnówka niepewna, litery nadpisane. Pokrewieństwo chrzestnej z Janem nie jest nazwane wprost, zapis brzmi „Елисаветой Ивана”."
+  },
+  {
+   "typ": "U",
+   "nr": "70",
+   "str": [120, 121],
+   "margines": "Крыськовъ[?]",
+   "kolumny": ["26", "\"", "29.", "30"],
+   "tekst": ["Тысяча девятьсотъ шестого года Мар|та тридцатого дня въ Сатановскомъ|Римско Католическомъ Приходскомъ|Костелѣ окрещено дитя по имени Иванъ,|Ксендзомъ Іоанномъ Ладыго[?] Настояте|лемъ того Костела съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости|Игнасія[?] и Розаліи съ Ястребб[?]|скихъ, Крыськовъ[?], Законныхъ суп|руговъ сынъ, родившійся тогоже|упомянутого выше года Марта|двадцать девятого дня въ с. Куровкѣ,|Сатановскаго Прихода", "Воспріемниками|были крестьяне:|Иванъ Подута[?]|съ Михалиною|Іосифа Яст|ребскаго суп|ругой."],
+   "data": "1906-03-29",
+   "data_aktu": "1906-03-30",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Jan", "Kryśków", "", "", "", ""],
+    ["ojciec", "Ignacy", "Kryśków", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Kryśków", "Jastrzębska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Poduta", "", "", "włościanin", ""],
+    ["chrzestna", "Michalina", "Jastrzębska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: forma „Крыськовъ” może być dopełniaczem liczby mnogiej od Kryśko lub Krysiek. Imię ojca (Ignacy) odczytane niepewnie. Nazwisko chrzestnego Poduta niepewne (możliwe Pobuta). W kolumnie rodziców słowo „руговъ” obwiedzione kreską."
+  },
+  {
+   "typ": "U",
+   "nr": "71",
+   "str": [120, 121],
+   "margines": "Воляниновъ[?]",
+   "kolumny": ["27", "\"", "20", "24."],
+   "tekst": ["Тысяча девятьсотъ шестого года Мар|та двадцать четвертого дня въ Сатанов|скомъ Римско Католическомъ Приход|скомъ Костелѣ окрещено дитя по|имени Францискъ, Ксендзомъ Іоан|номъ Ладыго[?] Настоятелемъ того|Костела съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Кузьминской волости|Андрея и Павлины съ Дрогир[?]|Воляниновъ[?], Законныхъ супру|говъ сынъ, родившійся тогоже|упомянутого выше года Мар|та двадцатого дня въ д. Бор-|щовкѣ, Сатановскаго при|хода.", "Воспріемниками|были крестьяне:|Войтѣхъ Воля-|нинъ[?] съ Агнесой|Величковой"],
+   "data": "1906-03-20",
+   "data_aktu": "1906-03-24",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Wolanin", "", "", "", ""],
+    ["ojciec", "Andrzej", "Wolanin", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Paulina", "Wolanin", "Drogir", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Wojciech", "Wolanin", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Wieliczko", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki bardzo niepewne („Дрогир[?]”, koniec słowa przy krawędzi kolumny). Nazwisko Wolanin odczytane niepewnie, zwłaszcza na marginesie. Nazwisko chrzestnej „Величковой” może odpowiadać formie Wieliczko lub Wieliczek."
+  },
+  {
+   "typ": "U",
+   "nr": "72",
+   "str": [120, 121],
+   "margines": "Лихвовъ[?]",
+   "kolumny": ["28", "\"", "20", "24."],
+   "tekst": ["Тысяча девятьсотъ шестого года Мар|та двадцать четвертого дня въ Са[...]|новскомъ Римско Католическомъ При|ходскомъ Костелѣ окрещено дитя|по имени Маріанъ, Ксендзомъ|Іоанномъ Ладыго[?] Настоятелемъ|того Костела съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости|Ивана[?] и Анны съ Матузовъ[?] Лих|вовъ[?], Законныхъ супруговъ сынъ,|родившійся тогоже упомяну-|того выше года Марта двад|цатого дня въ с. Борщовкѣ|Сатановскаго При|хода", "Воспріемниками|были крестьяне:|Иванъ Лихва[?] съ|Маріей Ко|шалковой[?]."],
+   "data": "1906-03-20",
+   "data_aktu": "1906-03-24",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Marian", "Lichwa", "", "", "", ""],
+    ["ojciec", "Jan", "Lichwa", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Lichwa", "Matuz", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Lichwa", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Koszałka", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Karta przedziurawiona: uszkodzone imię ojca (Jan, odczyt niepewny) i część słowa „Сатановскомъ”. Nazwisko Lichwa niepewne; na marginesie zapis podobny do „Лидвовъ”. Niepewne też nazwisko panieńskie matki (Matuz) i nazwisko chrzestnej (Koszałka, możliwe Koszałko)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,86 @@
+{
+ "strony": [146, 147],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "121",
+   "str": [146, 147],
+   "margines": "Новоселецкий",
+   "kolumny": ["53.", "", "9.", "11"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Іюня одинадцатаго дня, въ Сатанов|скомъ Римско Католическомъ приход|скомъ Костелѣ окрещено дитя по|имени Викентій, Ксендзомъ|Іоанномъ Ладыго Настоятелемъ|того Костела съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости|Ивана и Анны съ Гутовъ[?], Новосе|лецкихъ, Законныхъ супруговъ сынъ,|родившійся того же упомянут|таго выше года Іюня девята|го дня въ с Сатановкѣ,|Сатановскаго|прихода", "Воспріемниками|были крестьяне:|Антонъ Гуцъ[?]|съ Софіей Ро|жек[?],"],
+   "data": "1906-06-09",
+   "data_aktu": "1906-06-11",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Wincenty", "Nowosielecki", "", "", "", ""],
+    ["ojciec", "Jan", "Nowosielecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Nowosielecka", "Gut", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Guc", "", "", "włościanin", ""],
+    ["chrzestna", "Zofia", "Rożek", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Гутовъ), nazwisko chrzestnego (Гуцъ) i chrzestnej (Рожек)."
+  },
+  {
+   "typ": "U",
+   "nr": "122",
+   "str": [146, 147],
+   "margines": "Жеховна[?]",
+   "kolumny": ["", "69.", "2 мая", "7."],
+   "tekst": ["Тысяча девятьсотъ шестого года|Іюня седьмого дня въ Сатановскомъ|Римско Католическомъ приходскомъ|Костелѣ окрещено дитя по имени|Геновефа, Ксендзомъ Іоанномъ|Ладыго Настоятелемъ того Кос|тела съ совершеніемъ всѣхъ|обрядовъ Таинства", "Мѣщанки м. Сатанова|Маріи Жеховны[?]|дочь, родившаяся безъ му|жа того же упомянута|го выше года мая второ|го дня въ м. Сатановѣ|сего прихода", "Воспріемниками|были крестьяне:|Иванъ Кржемин|скій[?] съ Агнессой|Крыштанови|човой[?]"],
+   "data": "1906-05-02",
+   "data_aktu": "1906-06-07",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Genowefa", "Żech", "", "", "", ""],
+    ["matka", "Maria", "Żech", "", "", "mieszczanka", "Satanów"],
+    ["chrzestny", "Jan", "Krzemiński", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Krysztanowicz", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Dziecko nieślubne, ojciec niepodany. Nazwisko matki niepewne: zapis Жеховна[?] (forma panieńska, może od Żech), w kolumnie rodziców pierwsze litery niewyraźne, możliwe też Ясеховны. Nazwiska chrzestnych niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "123",
+   "str": [146, 147],
+   "margines": "Тустановский",
+   "kolumny": ["", "70.", "3.", "18"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Іюня восемьнадцатаго дня въ Сатанов|скомъ Римско Католическомъ приход|скомъ Костелѣ окрещено дитя по имени|Геновефа, Ксендзомъ Іоанномъ Лады|го Настоятелемъ того Костела съ со|вершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости|Андрея и Франциски съ Яснин[?]|скихъ, Тустановскихъ,|Законныхъ супруговъ дочь, родив|шаяся того же упомянутаго|выше года Іюня третьяго|дня въ с. Иванковцахъ, Сатановскаго прихода", "Воспріемниками|были крестьяне:|Болеславъ Винярскій[?]|съ Маріей Ивана|Усановскаго[?]|супругой."],
+   "data": "1906-06-03",
+   "data_aktu": "1906-06-18",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Genowefa", "Tustanowska", "", "", "", ""],
+    ["ojciec", "Andrzej", "Tustanowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Tustanowska", "Jasnińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Bolesław", "Winiarski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Usanowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie w formie męskiej, choć dziecko jest płci żeńskiej. Niepewne odczytanie: nazwisko panieńskie matki (Яснинскихъ) oraz nazwiska chrzestnych (Винярскій, Усановскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "124",
+   "str": [146, 147],
+   "margines": "Мервовъ[?]",
+   "kolumny": ["", "71", "13.", "18."],
+   "tekst": ["Тысяча девятьсотъ шестого года Іюня|восемьнадцатаго дня въ Сатановскомъ|Римско Католическомъ приходскомъ|Костелѣ окрещено дитя по имени|Антонина, Ксендзомъ Іоанномъ|Ладыго Настоятелемъ того Кос|тела съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Юринецкой волости Севас|тіана и Агнессы съ Концѣховскихъ[?]|Мервовъ, Законныхъ супруговъ дочь,|родившаяся того же упомянута|го выше года Іюня тринадцата|го дня въ д Ксенжовкѣ[?], Сата|новскаго прихода", "Воспріемниками|были крестьяне:|Павелъ Зорич|ный[?] съ Розаліей|Ивана Войцѣ|ховскаго[?] супру|гой."],
+   "data": "1906-06-13",
+   "data_aktu": "1906-06-18",
+   "miejsce": "Ksenżowka",
+   "osoby": [
+    ["dziecko", "Antonina", "Merwa", "", "", "", ""],
+    ["ojciec", "Sebastian", "Merwa", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Merwa", "Konciechowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Paweł", "Zoriczny", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Wojciechowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka zapisane w dopełniaczu liczby mnogiej (Мервовъ), forma podstawowa niepewna: Merwa lub Merw. Niepewne odczytanie: nazwisko panieńskie matki (Концѣховскихъ, może Войцѣховскихъ), nazwiska chrzestnych i nazwa wsi (Ксенжовкѣ). Drobne uszkodzenia papieru, tekst w większości czytelny."
+  }
+ ],
+ "inne": ""
+}

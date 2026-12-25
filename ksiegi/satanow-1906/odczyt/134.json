@@ -1,0 +1,87 @@
+{
+ "strony": [134, 135],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "97",
+   "str": [134, 135],
+   "margines": "Бочулевъ[?]",
+   "kolumny": ["40", "\"", "30.", "1."],
+   "tekst": ["Тысяча девятьсот шестого года|Мая перваго дня въ Сатановскомъ|Римско Католическомъ приходскомъ|Костелѣ окрещено дитя по име-|ни Тома[?], Ксендзомъ Іоанномъ|Ладыго Настоятелемъ того|Костела съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Юринецкой волости Апо-|линарія[?] и Эвелины[?] съ Чевичовъ[?]|Бочулы[?], законныхъ супруговъ|сынъ, родившійся того же упо-|мянутаго выше года апрѣ-|ля тридцатаго дня въ д Буб-|новкѣ, Сатановскаго прихода", "Воспріемниками|были крестьяне:|Иванъ Чевичъ[?]|съ Розаліей|Якова Чевича[?]|супругой.", ""],
+   "data": "1906-04-30",
+   "data_aktu": "1906-05-01",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Tomasz", "Boczula", "", "", "", ""],
+    ["ojciec", "Apolinary", "Boczula", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Ewelina", "Boczula", "Czewicz", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Czewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Czewicz", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Odczyt niepewny: imię dziecka (Тома?), imiona rodziców (Apolinary, Ewelina), nazwisko dziecka (na marginesie jakby Бочулевъ, w tekście Бочулы) oraz nazwisko matki i chrzestnych (Czewicz lub Czelewicz)."
+  },
+  {
+   "typ": "U",
+   "nr": "98",
+   "str": [134, 135],
+   "margines": "Повонский[?]",
+   "kolumny": ["41", "\"", "1", "2"],
+   "tekst": ["Тысяча девятьсот шестого года|Мая второго дня въ Сатановскомъ|Римско Католическомъ приходскомъ|Костелѣ окрещено дитя по имени|Станиславъ, Ксендзомъ Іоан-|номъ Ладыго Настоятелемъ|того Костела съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости|Іосифа и Дорофеи съ Олейников[?],|Повонскихъ[?], законныхъ супру-|говъ сынъ, родившійся того же|упомянутаго выше года|Мая перваго дня въ д. Буб-|новкѣ, Сатановскаго прихо-|да.", "Воспріемниками|были крестьяне:|Францискъ|Дендала[?] съ|Екатериной|Нобутовой[?].", ""],
+   "data": "1906-05-01",
+   "data_aktu": "1906-05-02",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Powoński", "", "", "", ""],
+    ["ojciec", "Józef", "Powoński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Dorota", "Powońska", "Olejnik", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Dendala", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Nobutowa", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko dziecka i ojca (Powoński), nazwiska chrzestnych (Dendala, Nobutowa; pierwsza litera drugiego może być też П)."
+  },
+  {
+   "typ": "U",
+   "nr": "99",
+   "str": [134, 135],
+   "margines": "Бартощуковъ[?]",
+   "kolumny": ["42", "\"", "5.", "7."],
+   "tekst": ["Тысяча девятьсот шестого года|Мая седьмого дня въ Сатановскомъ|Римско Католическомъ приходскомъ|Костелѣ окрещено дитя по имени|Юліанъ, Ксендзомъ Іоанномъ|Ладыго Настоятелемъ того Кос-|тела съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Юринецкой волости|Ивана и Анны съ Лихвовъ[?],|Бартощаковъ[?], законныхъ супру-|говъ сынъ, родившійся того же|упомянутаго выше года|Мая пятаго дня въ д Звер-|ховцахъ[?], Сатановскаго|прихода", "Воспріемниками|были крестьяне:|Михаилъ Лих-|ва(п)[?] съ Анелией[?]|Антона Дуд-|ника[?] супругой", ""],
+   "data": "1906-05-05",
+   "data_aktu": "1906-05-07",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Julian", "Bartoszczak", "", "", "", ""],
+    ["ojciec", "Jan", "Bartoszczak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Bartoszczak", "Lichwa", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Lichwa", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Dudnik", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie zdaje się brzmieć Бартощуковъ, w tekście Бартощаковъ; oba odczyty niepewne. Niepewne także: nazwisko Lichwa (w nazwisku chrzestnego litera w nawiasie), imię chrzestnej (Aniela), nazwisko Dudnik i nazwa wsi. Karta uszkodzona (dziury) w dolnych wierszach wpisu."
+  },
+  {
+   "typ": "U",
+   "nr": "100",
+   "str": [134, 135],
+   "margines": "Кошалковъ[?]",
+   "kolumny": ["\"", "58", "13.", "15"],
+   "tekst": ["Тысяча девятьсот шестого года|Мая пятнадцатого дня въ Сата-|новскомъ Римско Католичес[...]|приходскомъ Костелѣ окрещено дитя|по имени Юлія[?], Ксендзомъ Іоан-|номъ Ладыго Настоятелемъ того|Костела съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Кузьминской волости|Казимира и Анны съ Велич-|к[...], Кошалковъ[?], законныхъ|супруговъ дочь, родившаяся|того же упомянутаго выше|года Мая тринадцатого|дня въ д Борщовкѣ[?], Сата-|новскаго прихода", "Воспріемниками|были крестьяне:|Иванъ Лихва[?]|съ Анной|Антона|Кошалки[?]|супругой", ""],
+   "data": "1906-05-13",
+   "data_aktu": "1906-05-15",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Julia", "Koszałka", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Koszałka", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Koszałka", "Wieliczko", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Lichwa", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Koszałka", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Karta uszkodzona (dziura) w miejscu końcówki nazwiska panieńskiego matki: czytelne Велич- к[...], forma Wieliczko jest domysłem. Niepewne także: imię dziecka (Julia), nazwiska Koszałka (możliwe Koszałek) i Lichwa oraz nazwa wsi (Borszczówka)."
+  }
+ ],
+ "inne": ""
+}

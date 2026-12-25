@@ -1,0 +1,87 @@
+{
+ "strony": [144, 145],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "117",
+   "str": [144, 145],
+   "margines": "Дутинскихъ[?]",
+   "kolumny": ["50", "", "7", "8"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Іюня восьмого дня въ Сатановскомъ|Римско Католическомъ приходскомъ|Костелѣ окрещено дитя по имени|Антонъ, Ксендзомъ Іоанномъ Лады|го Настоятелемъ того Костела|съ совершеніемъ всѣхъ обрядовъ|таинства", "Крестьянъ Юринецкой волости|Петра и Еввы съ Бартощаковъ[?]|Дутинскихъ[?], законныхъ супруговъ|сынъ, родившійся тогожъ упо|мянутаго выше года Іюня|седьмого дня /:Іюня:/ въ д. Клен|товкѣ[?], Сатановскаго прихода", "Воспріемниками|были крестьяне:|Иванъ Шепигель[?]|съ Анной Ли|такъ[?]"],
+   "data": "1906-06-07",
+   "data_aktu": "1906-06-08",
+   "miejsce": "Klentówka[?]",
+   "osoby": [
+    ["dziecko", "Antoni", "Dutyński[?]", "", "", "", ""],
+    ["ojciec", "Piotr", "Dutyński[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Ewa", "Dutyńska[?]", "Bartoszczak[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Szepigel[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Litak[?]", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny (Дутинскихъ, możliwe też Душинскихъ), nazwiska panieńskiego matki, nazwisk chrzestnych (Litak lub Pitak) oraz nazwy wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "118",
+   "str": [144, 145],
+   "margines": "Космосовъ[?]",
+   "kolumny": ["", "68", "1", "4"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Іюня четвертаго дня въ Сатанов|скомъ Римско Католическомъ при|ходскомъ Костелѣ окрещено|дитя по имени Юлія[?], Ксендзомъ|Іоанномъ Ладыго Настоятелемъ|того Костела съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости|Николая и Валеріи съ Новосе|лецкихъ[?], Космосовъ[?], законныхъ|супруговъ дочь, родившаяся|тогожъ упомянутаго выше|года Іюня перваго дня въ д. Нот|товинѣ[?], Сатановскаго|прихода", "Воспріемниками|были дворяне:|Титъ Миш|текъ[?] съ Павли|ной[?] Домбров|ской - дѣви|цей."],
+   "data": "1906-06-01",
+   "data_aktu": "1906-06-04",
+   "miejsce": "Nottowin[?]",
+   "osoby": [
+    ["dziecko", "Julia[?]", "Kosmos[?]", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Kosmos[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Waleria", "Kosmos[?]", "Nowosielecka[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Tytus", "Misztek[?]", "", "", "szlachcic", ""],
+    ["chrzestna", "Paulina[?]", "Dąbrowska", "", "", "szlachcianka, panna", ""]
+   ],
+   "uwagi": "Późniejsza adnotacja fioletowym atramentem: «Выдано спр. о рожд. № 76 8/II-66 г.» z podpisem (wydano zaświadczenie o urodzeniu); czerwony znak ołówkiem. Niepewny odczyt imienia dziecka, nazwiska rodziny (Космосовъ lub Костосовъ), nazwiska panieńskiego matki, nazwiska chrzestnego i nazwy wsi (być może ta sama miejscowość co we wpisie 120)."
+  },
+  {
+   "typ": "U",
+   "nr": "119",
+   "str": [144, 145],
+   "margines": "Боровяковъ",
+   "kolumny": ["51", "", "10", "10"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Іюня десятаго дня въ Сатановскомъ|Римско Католическомъ приходскомъ|Костелѣ окрещено дитя по имени|Станиславъ, Ксендзомъ Іоанномъ|Ладыго Настоятелемъ того Косте|ла съ совершеніемъ всѣхъ обря|довъ таинства", "Крестьянъ Юринецкой волости|Ивана и Магдалины съ Коз|ловскихъ, Боровяковъ, закон|ныхъ супруговъ сынъ, родившійся|тогожъ упомянутаго выше|года Іюня десятаго дня въ с.|Куровкѣ, Сатановскаго при|хода.", "Воспріемниками|были крестьяне:|Мартинъ Коз|ловскій съ Фран|циской Бѣль|ховской[?] -|вдовой"],
+   "data": "1906-06-10",
+   "data_aktu": "1906-06-10",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Borowiak", "", "", "", ""],
+    ["ojciec", "Jan", "Borowiak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Magdalena", "Borowiak", "Kozłowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marcin", "Kozłowski", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Bielchowska[?]", "", "", "włościanka, wdowa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska chrzestnej. Drobne uszkodzenie papieru przy końcu wpisu."
+  },
+  {
+   "typ": "U",
+   "nr": "120",
+   "str": [144, 145],
+   "margines": "Кудельновскихъ[?]",
+   "kolumny": ["52", "", "10", "11"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Іюня одинадцатого дня въ Сатанов|скомъ Римско Католическомъ при|ходскомъ костелѣ окрещено дитя[?]|по имени Антонъ, Ксендзомъ|Іоанномъ Ладыго Настоятелемъ|того Костела съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости|Михаила и Агнесы съ Марчев|скихъ[?], Кудельновскихъ[?], законныхъ|супруговъ сынъ, родившій|ся тогожъ упомянутаго|выше года Іюня десятаго|дня въ д. Нотовинѣ[?], Сата|новскаго прихода", "Воспріемниками|были крестьяне:|Андрей Лет|вицкій[?] съ Вар|варою Зарич|ною[?]"],
+   "data": "1906-06-10",
+   "data_aktu": "1906-06-11",
+   "miejsce": "Notowin[?]",
+   "osoby": [
+    ["dziecko", "Antoni", "Kudelnowski[?]", "", "", "", ""],
+    ["ojciec", "Michał", "Kudelnowski[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Kudelnowska[?]", "Marczewska[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Andrzej", "Letwicki[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Barbara", "Zaryczna[?]", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny (możliwe też Кудельяновскихъ lub Кудсмановскихъ), nazwiska panieńskiego matki, nazwisk chrzestnych i nazwy wsi. Papier uszkodzony przy słowach «дитя» i «супруговъ»."
+  }
+ ],
+ "inne": ""
+}

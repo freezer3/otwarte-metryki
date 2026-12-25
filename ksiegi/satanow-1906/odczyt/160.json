@@ -1,0 +1,91 @@
+{
+ "strony": [160, 161],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "153",
+   "str": [160, 161],
+   "margines": "Садовскій",
+   "kolumny": ["71", "", "10", "16"],
+   "tekst": ["Тысяча девятьсотъ шестого года | Іюля шестнадцатого дня въ Сата | новскомъ Римско Католическомъ | приходскомъ Костелѣ окрещено | дитя по имени Іосифъ, Ксен | дзомъ Францискомъ Чирскимъ[?] Викар | нымъ Волочискаго Костела съ совершені | емъ всѣхъ обрядовъ таинства", "Мѣщанъ м. Сатанова, Петра и | Агнесы съ Шиманскихъ, Садов | скихъ, законныхъ супруговъ сынъ, | родившійся того же упомя | нутаго выше года Іюля деся | таго дня въ м. Сатановѣ | сего прихода", "Воспріемниками | были крестьяне: | Касперъ Иваниц | кій съ Ѳеклой | Мартина | Шиманскаго | Супругой."],
+   "data": "1906-07-10",
+   "data_aktu": "1906-07-16",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Józef", "Sadowski", "", "", "", ""],
+    ["ojciec", "Piotr", "Sadowski", "", "", "mieszczanin", "Satanów"],
+    ["matka", "Agnieszka", "Sadowska", "Szymańska", "", "mieszczanka", "Satanów"],
+    ["chrzestny", "Kasper", "Iwanicki", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Szymańska", "", "", "żona Marcina", ""],
+    ["ksiądz", "Franciszek", "Czyrski", "", "", "wikary", "Wołoczyska"]
+   ],
+   "uwagi": "Nazwisko księdza (Чирскимъ) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "154",
+   "str": [160, 161],
+   "margines": "Козловскій",
+   "kolumny": ["72", "", "10", "16"],
+   "tekst": ["Тысяча девятьсотъ шестого года | Іюля шестнадцатого дня въ Сата | новскомъ Римско Католическомъ | приходскомъ Костелѣ окрещено | дитя по имени Іосифъ, Ксен | дзомъ Іосифомъ Карчевскимъ | Настоятелемъ Тарнорудскаго | Костела съ совершеніемъ | всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой[?] волости | Мартина и Марцелины съ Гро | децкихъ[?], Козловскихъ, закон | ныхъ супруговъ сынъ, родившійся | того же упомянутаго выше | года Іюля десятаго дня въ д. | Бубновкѣ, Сатановскаго | прихода", "Воспріемниками | были крестьяне: | Іосифъ Побута[?] | съ Маргаритой | Ивана Борови | ча[?] супругой"],
+   "data": "1906-07-10",
+   "data_aktu": "1906-07-16",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Józef", "Kozłowski", "", "", "", ""],
+    ["ojciec", "Marcin", "Kozłowski", "", "", "włościanin", "Bubnówka"],
+    ["matka", "Marcelina", "Kozłowska", "Grodecka", "", "włościanka", "Bubnówka"],
+    ["chrzestny", "Józef", "Pobuta", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Borowicz", "", "", "żona Jana", ""],
+    ["ksiądz", "Józef", "Karczewski", "", "", "proboszcz", "Tarnoruda"]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Гродецкихъ), nazwiska chrzestnych (Побута, Боровича) i nazwa gminy (Юринецкой)."
+  },
+  {
+   "typ": "U",
+   "nr": "155",
+   "str": [160, 161],
+   "margines": "Грелюсовъ[?]",
+   "kolumny": ["", "83", "13", "16"],
+   "tekst": ["Тысяча девятьсотъ шестого года | Іюля шестнадцатого дня въ Сатанов | скомъ Римско Католическомъ приход | скомъ Костелѣ окрещено дитя по имени | Анеля, Ксендзомъ Іосифомъ Кар | чевскимъ, Настоятелемъ Тарно | рудскаго Костела съ совершені | емъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой[?] волости | Михаила и Маріи съ Беляхов[?] | скихъ, Грылюсовъ[?], законныхъ | супруговъ дочь, родившаяся | того же упомянутаго выше | года Іюля тринадцатаго дня | въ д. Бубновкѣ, Сатанов | скаго прихода", "Воспріемниками | были крестьяне: | Иванъ Цицында[?] | съ Магдалиной | Матвѣя[?] | Гудыма | супругой."],
+   "data": "1906-07-13",
+   "data_aktu": "1906-07-16",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Grylus", "", "", "", ""],
+    ["ojciec", "Michał", "Grylus", "", "", "włościanin", "Bubnówka"],
+    ["matka", "Maria", "Grylus", "Bielachowska", "", "włościanka", "Bubnówka"],
+    ["chrzestny", "Jan", "Cycynda", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Gudyma", "", "", "żona Mateusza", ""],
+    ["ksiądz", "Józef", "Karczewski", "", "", "proboszcz", "Tarnoruda"]
+   ],
+   "uwagi": "Nazwisko rodziny bardzo niepewne: na marginesie jakby Грелюсовъ, w kolumnie rodziców jakby Грылюсовъ lub Грылисовъ; sprawdzić z innymi wpisami. Niepewne także nazwisko panieńskie matki (Беляховскихъ), nazwisko chrzestnego (Цицында) i imię męża chrzestnej (Матвѣя). Dziury w papierze, tekst czytelny."
+  },
+  {
+   "typ": "U",
+   "nr": "156",
+   "str": [160, 161],
+   "margines": "Величковъ",
+   "kolumny": ["", "84", "15", "17"],
+   "tekst": ["Тысяча девятьсотъ шестого года | Іюля семнадцатого дня въ Сатанов | скомъ Римско Католическомъ приход | скомъ Костелѣ окрещено дитя | по имени Юлія, Ксендзомъ | /:Іоанна:/ Францискомъ Чирс[?] | кимъ, Викарнымъ Волочискаго Косте | ла съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской волости | Петра и Маргариты съ Дом | бровскихъ, Величковъ, закон | ныхъ супруговъ дочь, родивша | яся того же упомянутаго вы | ше года Іюля пятнадцатаго | дня въ с. Борщовкѣ[?], Са | тановскаго прихода", "Воспріемниками | были крестьяне: | Михаилъ Лит | ва съ Розаліей | Павла Кобе | лянскаго | супругой"],
+   "data": "1906-07-15",
+   "data_aktu": "1906-07-17",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Julia Joanna", "Wieliczko", "", "", "", ""],
+    ["ojciec", "Piotr", "Wieliczko", "", "", "włościanin", "Borszczówka"],
+    ["matka", "Małgorzata", "Wieliczko", "Dąbrowska", "", "włościanka", "Borszczówka"],
+    ["chrzestny", "Michał", "Litwa", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Kobielańska", "", "", "żona Pawła", ""],
+    ["ksiądz", "Franciszek", "Czyrski", "", "", "wikary", "Wołoczyska"]
+   ],
+   "uwagi": "Drugie imię Іоанна dopisane między znakami /: :/ na początku wiersza, odniesione do dziecka. Nazwisko w księdze tylko w formie Величковъ; mianownik Wieliczko (możliwe też Wieliczek lub Wieliczkow) jest domysłem. Niepewne odczyty: nazwa wsi (Борщовкѣ) i nazwisko księdza (Чирскимъ). Dziury w papierze, tekst czytelny."
+  }
+ ],
+ "inne": ""
+}

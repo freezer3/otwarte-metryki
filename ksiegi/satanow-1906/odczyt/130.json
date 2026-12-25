@@ -1,0 +1,87 @@
+{
+ "strony": [130, 131],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "89",
+   "str": [130, 131],
+   "margines": "Сохацкій[?]",
+   "kolumny": ["", "55", "19", "19"],
+   "tekst": ["Тысяча девятьсотъ шестого года|апрѣля девятнадцатаго дня въ Сата|новскомъ Римско Католическомъ при|ходскомъ Костелѣ окрещено дитя|по имени Анастасія, Ксендзомъ|Іоанномъ Ладыго Настоятелемъ|того костела съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой[?] волости|Антона и Агнессы[?] съ Крысь|ковъ[?], Сохарскихъ[?], законныхъ|супруговъ дочь, родившаяся|тогожъ упомянутаго выше|года апрѣля девятнадцата|го дня въ с. Иванковцахъ, Са|тановскаго прихода", "Воспріемниками|были крестьяне:|Антоній Сохар|скій[?] съ Маріей|Войтѣха Пав|лищука[?] суп|ругой."],
+   "data": "1906-04-19",
+   "data_aktu": "1906-04-19",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Anastazja", "Socharska", "", "", "", ""],
+    ["ojciec", "Antoni", "Socharski", "", "", "włościanin", ""],
+    ["matka", "Agnieszka", "Socharska", "Kryśków", "", "włościanka", ""],
+    ["chrzestny", "Antoni", "Socharski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Pawliszczuk", "", "", "włościanka, żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie wygląda na Сохацкій (Sochacki), w kolumnie rodziców i chrzestnych na Сохарскихъ / Сохарскій (Socharski). Niepewne także: imię matki (Агнесса), jej nazwisko panieńskie (Крыськовъ), nazwisko chrzestnej (Павлищукъ) i nazwa gminy."
+  },
+  {
+   "typ": "U",
+   "nr": "90",
+   "str": [130, 131],
+   "margines": "Яблонскій",
+   "kolumny": ["35", "", "20", "23"],
+   "tekst": ["Тысяча девятьсотъ шестого года|апрѣля двадцать третьяго дня въ Са|тановскомъ Римско Католическомъ|приходскомъ Костелѣ окрещено|дитя по имени Брониславъ|Ксендзомъ Іоанномъ Ладыго Насто|ятелемъ того Костела съ совер|шеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой[?] волости|Іосифа и Анели[?] съ Иваницкихъ[?]|Яблонскихъ, законныхъ супруговъ|сынъ, родившійся тогожъ упо|мянутаго выше года апрѣля|двадцатаго дня въ м. Сата|новѣ, Сатановскаго|прихода", "Воспріемниками|были крестьяне:|Севастіанъ[?] Ива|ницкій[?] съ Апол|лоніей[?] Послав|ской[?]."],
+   "data": "1906-04-20",
+   "data_aktu": "1906-04-23",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Bronisław", "Jabłoński", "", "", "", ""],
+    ["ojciec", "Józef", "Jabłoński", "", "", "włościanin", ""],
+    ["matka", "Aniela", "Jabłońska", "Iwanicka", "", "włościanka", ""],
+    ["chrzestny", "Sebastian", "Iwanicki", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Posławska", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imię matki (Анеля), nazwisko Iwanicki/Iwanicka, imiona chrzestnych oraz nazwisko chrzestnej (Пославская)."
+  },
+  {
+   "typ": "U",
+   "nr": "91",
+   "str": [130, 131],
+   "margines": "Побутовъ[?]",
+   "kolumny": ["", "56", "23", "26"],
+   "tekst": ["Тысяча девятьсотъ шестого года|апрѣля двадцать шестого дня въ Сата|новскомъ Римско Католическомъ приход|скомъ Костелѣ окрещено дитя по име|ни Антонина, Ксендзомъ Іоан|номъ Ладыго Настоятелемъ того|Костела съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Юринецкой[?] волости|Ивана и Юзефы съ Козловскихъ[?]|Побутовъ[?], законныхъ супру|говъ дочь, родившаяся тогожъ|упомянутаго выше года ап|рѣля двадцать третьяго дня|въ с. Куровкѣ[?], Сатановскаго|прихода", "Воспріемниками|были крестьяне:|Варѳоломей[?]|Побутъ[?] съ Со|фіей Ивана|Грудецкаго[?]|супругой."],
+   "data": "1906-04-23",
+   "data_aktu": "1906-04-26",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Antonina", "Pobut", "", "", "", ""],
+    ["ojciec", "Jan", "Pobut", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Pobut", "Kozłowska", "", "włościanka", ""],
+    ["chrzestny", "Bartłomiej", "Pobut", "", "", "włościanin", ""],
+    ["chrzestna", "Zofia", "Grudecka", "", "", "włościanka, żona Jana", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem: «6/V», «9/V» (daty urodzenia i chrztu według nowego stylu) oraz «Выдана|спр. о рожд|№ 287|11/III[?] 66[?]» (wydano zaświadczenie o urodzeniu; data dopisku niepewna). Imię Антонина podkreślone tym samym atramentem. Niepewne odczytanie: nazwisko Pobut, nazwisko panieńskie matki (Козловская), imię chrzestnego, nazwisko chrzestnej (Грудецкій) i nazwa wsi. Karta uszkodzona przy ostatnim wierszu."
+  },
+  {
+   "typ": "U",
+   "nr": "92",
+   "str": [130, 131],
+   "margines": "Лисовыковъ[?]",
+   "kolumny": ["", "57", "26", "26"],
+   "tekst": ["Тысяча девятьсотъ шестого года|апрѣля двадцать шестого дня въ Сата|новскомъ Римско Католическомъ приход|скомъ Костелѣ окрещено дитя по[?]|имени Анеля[?], Ксендзомъ Іоан|номъ Ладыго Настоятелемъ|того Костела съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой[?] волости|Ивана и Юзефы съ Дрогорубовъ[?],|Лисовыковъ[?], законныхъ супру|говъ дочь, родившаяся тогожъ|упомянутаго выше года|Апрѣля двадцать шестого|дня въ д. Клемовкѣ[?], Сата|новскаго прихода", "Воспріемниками|были крестьяне:|Игнатій[?] Душин|скій[?] съ Юзефой|Шимона Боля[?]|супругой."],
+   "data": "1906-04-26",
+   "data_aktu": "1906-04-26",
+   "miejsce": "Klemówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Lisowyk", "", "", "", ""],
+    ["ojciec", "Jan", "Lisowyk", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Lisowyk", "Drogorub", "", "włościanka", ""],
+    ["chrzestny", "Ignacy", "Duszyński", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Bol", "", "", "włościanka, żona Szymona", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imię dziecka (Анеля, możliwe też Амелія), nazwisko Lisowyk, nazwisko panieńskie matki (Дрогорубъ), imię i nazwisko chrzestnego, nazwisko chrzestnej (Боля) oraz nazwa wsi (Клемовка). Karta uszkodzona (dziury) w kilku miejscach wpisu."
+  }
+ ],
+ "inne": ""
+}

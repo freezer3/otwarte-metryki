@@ -1,0 +1,87 @@
+{
+ "strony": [209, 210],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "249",
+   "str": [209, 210],
+   "margines": "Цѣрабовскій[?]",
+   "kolumny": ["\"", "123", "19.", "21."],
+   "tekst": ["Тысяча девятьсот шестого года|Ноября двадцать перваго дня в|Сатановскомъ Римско като|лическомъ приходскомъ Кос|телѣ окрещено дитя по|имени „Антонина„ Ксен|дзомъ Іоанномъ Ладыго Нас|тоятелемъ того костела|съ совершеніемъ всѣх об|рядов Таинства.", "Крестьянъ Юринецкой[?] волости|Антона и Маріи изъ Па|ясіовъ[?], Грабовских, закон|ных супругов дочь, родив|шаяся тогоже упомяну|таго выше года Нояб|ря девятнадцатаго|дня в с. Сатановкѣ,|Сатановскаго при|хода.", "Воспріемниками|были крестьяне:|Степанъ Па|ясь[?] съ Анной|Михаила|Смотинска|го[?] супругой."],
+   "data": "1906-11-19",
+   "data_aktu": "1906-11-21",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Antonina", "Grabowska", "", "", "", ""],
+    ["ojciec", "Antoni", "Grabowski", "", "", "włościanin", ""],
+    ["matka", "Maria", "Grabowska", "Pajas", "", "włościanka", ""],
+    ["chrzestny", "Szczepan", "Pajas", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Smotińska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie napisane niewyraźnie, początek odczytany inaczej niż w kolumnie rodziców (Грабовских); przyjęto Grabowski. Niepewne odczytanie nazwiska panieńskiego matki i chrzestnego (Pajas) oraz nazwiska chrzestnej (Smotińska, możliwe też Słotwińska lub podobne)."
+  },
+  {
+   "typ": "U",
+   "nr": "250",
+   "str": [209, 210],
+   "margines": "Грѣлюсов[?]",
+   "kolumny": ["127", "\"", "20.", "21."],
+   "tekst": ["Тысяча девятьсот шестого года|Ноября двадцать перваго дня|в Сатановскомъ Римско ка|толическомъ приходскомъ|Костелѣ окрещено дитя по|имени Юсифъ, Ксендзомъ|Іоанномъ Ладыго Настояте|лемъ того костела съ совер|шеніемъ всѣх обрядов Та|инства.", "Крестьянъ Юринецкой[?] волос|сти Степана и Алек|сандры изъ Войталюков[?],|Грѣлюсов[?], законных суп|ругов сынъ, родившій|ся тогоже упомянута|го выше года Ноября|двадцатаго дня в д. Буб|новкѣ[?], Сатановскаго|прихода.", "Воспріемниками|были крестьяне:|Войтѣх Вой|талюкъ[?] съ|Франциской|Михаила|Гудимы[?] суп|ругой."],
+   "data": "1906-11-20",
+   "data_aktu": "1906-11-21",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Józef", "Grelus", "", "", "", ""],
+    ["ojciec", "Szczepan", "Grelus", "", "", "włościanin", ""],
+    ["matka", "Aleksandra", "Grelus", "Wojtaluk", "", "włościanka", ""],
+    ["chrzestny", "Wojciech", "Wojtaluk", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Hudyma", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: Grelus (możliwe też Grelos, Hreluś), Wojtaluk (możliwe też Wojtaluk/Wojtasiuk) i Hudyma oraz nazwy miejscowości (Bubnówka)."
+  },
+  {
+   "typ": "U",
+   "nr": "251",
+   "str": [209, 210],
+   "margines": "Грѣхов[?]",
+   "kolumny": ["128", "\"", "18.", "21."],
+   "tekst": ["Тысяча девятьсот шестого года|Ноября двадцать перваго дня в|Сатановскомъ Римско като|лическомъ приходскомъ косте|лѣ окрещено дитя по име|ни Григорій, Ксендзомъ|Іоанномъ Ладыго Настояте|лемъ того Костела съ совер|шеніемъ всѣх обрядов Таинства", "Крестьянъ Кузьминской волости|Ивана и Анели[?] изъ Яцин|ских[?], Грѣховъ[?], законных|супругов сынъ, родившій|ся тогоже упомянутаго|выше года Ноября восем|надцатаго дня в с. Рад|ковицах, Сатанов|скаго прихода", "Воспріемниками|были крестьяне:|Михаилъ Грѣх[?]|съ Анной|Антона Бѣль|скаго[?] суп|ругой."],
+   "data": "1906-11-18",
+   "data_aktu": "1906-11-21",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Grzegorz", "Grech", "", "", "", ""],
+    ["ojciec", "Jan", "Grech", "", "", "włościanin", ""],
+    ["matka", "Aniela", "Grech", "Jacińska", "", "włościanka", ""],
+    ["chrzestny", "Michał", "Grech", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Bielska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko Grech (Грѣх, możliwe też Hrech), imię matki (Aniela), jej nazwisko panieńskie (Jacińska) i nazwisko chrzestnej (Bielska). Miejscowość zapisana jako „Радковицах”. Karta przedziurawiona u dołu wpisu."
+  },
+  {
+   "typ": "U",
+   "nr": "252",
+   "str": [209, 210],
+   "margines": "Радкевичов[?]",
+   "kolumny": ["129", "\"", "19.", "26.[?]"],
+   "tekst": ["Тысяча девятьсот шестого года|Ноября двадцать шестого дня в|Сатановскомъ Римско като|лическомъ приходскомъ кост[...]|лѣ окрещено дитя по [...]|ни Антонъ, Ксендзомъ Іо|анномъ Ладыго Настояте|лемъ того костела съ совер|шеніемъ всѣх обрядов|Таинства", "Крестьянъ Кузьминской волости|Іосифа и Изедоры[?] изъ Серовец|ких[?] Редкевичов[?], законных|супругов сынъ, родившій|ся тогоже упомянутаго|выше года Ноября девят|надцатаго дня в с. Рад|ковицах, Сатановскаго|прихода.", "Воспріемниками|были крестьяне:|Іосифъ Вишар|скій[?] съ Эми|ліей Лаза|ра[?] Вишар|скаго[?] суп|ругой."],
+   "data": "1906-11-19",
+   "data_aktu": "1906-11-26",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Antoni", "Redkiewicz", "", "", "", ""],
+    ["ojciec", "Józef", "Redkiewicz", "", "", "włościanin", ""],
+    ["matka", "Izydora", "Redkiewicz", "Serowiecka", "", "włościanka", ""],
+    ["chrzestny", "Józef", "Winiarski", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia", "Winiarska", "", "", "żona Łazarza", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie: Радкевичов, w kolumnie rodziców: Редкевичов (Radkiewicz / Redkiewicz). Niepewne odczytanie: imię matki (Izydora), jej nazwisko panieńskie (Serowiecka), nazwisko chrzestnych (Winiarski, możliwe też Wiszarski) i imię męża chrzestnej (Łazarz). Dzień chrztu w kolumnie niewyraźny (25 lub 26), w tekście „двадцать шестого”. Miejscowość zapisana jako „Радковицах”. Karta przedziurawiona i naddarta, ubytek kilku liter w tekście chrztu."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,87 @@
+{
+ "strony": [140, 141],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "109",
+   "str": [140, 141],
+   "margines": "Яблонский",
+   "kolumny": ["45", "", "25", "28"],
+   "tekst": ["тысяча девятьсот шестого года|Мая двадцать восьмого дня въ Сата|новскомъ Римско Католическомъ|Приходскомъ Костелѣ окрещено|Дитя по имени Антоній, Ксен|дзомъ Іоанномъ Ладыго Настояте|лемъ того Костела съ совершені|емъ всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости|Викентія и Агнессы съ Рогов[?]|ковъ, Яблонскихъ, законныхъ суп|руговъ сынъ, родившійся того[?]|упомянутаго выше года|Мая двадцать пятого дня|въ с Сатановкѣ, Сата|новскаго прихода", "Воспріемниками|были крестьяне:|Антоній Колодѣй[?]|съ Марцелиной|Іосифа Смолин[?]|скаго супру|гой."],
+   "data": "1906-05-25",
+   "data_aktu": "1906-05-28",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Jabłoński", "", "", "", ""],
+    ["ojciec", "Wincenty", "Jabłoński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Jabłońska", "Rowków[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Kołodij[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Smolińska[?]", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (w tekście „Рогов[?]|ковъ”, możliwe też Rojek, Rajek lub podobne) oraz nazwisk chrzestnych: Kołodij (możliwe Kołodziej) i Smolińska (możliwe Semolińska, Samolińska)."
+  },
+  {
+   "typ": "U",
+   "nr": "110",
+   "str": [140, 141],
+   "margines": "Черниховская",
+   "kolumny": ["", "65", "28", "29"],
+   "tekst": ["Тысяча девятьсот шестого года|Мая двадцать девятого дня въ Са|тановскомъ Римско Католическомъ|приходскомъ Костелѣ окрещено|Дитя по имени Анастасія,|Ксендзомъ Іоанномъ Ладыго Нас|тоятелемъ того Костела съ|совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Кузьминской волости|Доминика и Маріи съ Надкер|ничныхъ[?], Черниховскихъ, закон|ныхъ супруговъ дочь, родивша|яся тогожъ упомянутого|выше года Мая двадцать вось|мого дня въ с Борщовкѣ, Са|тановскаго прихода", "Воспріемника|ми были кресть|яне: Павелъ Садо|вой съ Розаліей|Каспра Сѣка[?]|супругой"],
+   "data": "1906-05-28",
+   "data_aktu": "1906-05-29",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Anastazja", "Czernichowska", "", "", "", ""],
+    ["ojciec", "Dominik", "Czernichowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Czernichowska", "Nadkerniczna[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Paweł", "Sadowy", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Sika[?]", "", "", "żona Kacpra", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Nadkerniczna, możliwe Nadkierniczna) i nazwiska chrzestnej (Сѣка, możliwe Sika lub Sieka)."
+  },
+  {
+   "typ": "U",
+   "nr": "111",
+   "str": [140, 141],
+   "margines": "Блихарский",
+   "kolumny": ["46", "", "28", "29"],
+   "tekst": ["Тысяча девятьсот шестого года|Мая двадцать девятого дня въ Сата|новскомъ Римско Католическомъ|Приходскомъ Костелѣ окрещено|Дитя по имени Феликсъ, Ксен|дзомъ Іоанномъ Ладыго Настояте|лемъ того Костела съ совершені|емъ всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости|Іосифа и Агнессы съ Мазуров[?]|Блихарскихъ, законныхъ супру|говъ сынъ, родившійся тогожъ|упомянутого выше года|Мая двадцать восьмого дня|въ д. Жаглевкѣ[?], Сата|новскаго прихода", "Воспріемниками|были крестьяне:|Иванъ Марчев|скій[?] съ Розаліей|Михаила Бли|харскаго суп|ругой."],
+   "data": "1906-05-28",
+   "data_aktu": "1906-05-29",
+   "miejsce": "Żaglówka[?]",
+   "osoby": [
+    ["dziecko", "Feliks", "Blicharski", "", "", "", ""],
+    ["ojciec", "Józef", "Blicharski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Blicharska", "Mazur[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Marczewski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Blicharska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwy wsi (Жаглевкѣ), nazwiska panieńskiego matki i nazwiska chrzestnego. Drobne uszkodzenie papieru przy nazwie miejscowości."
+  },
+  {
+   "typ": "U",
+   "nr": "112",
+   "str": [140, 141],
+   "margines": "Копчинский",
+   "kolumny": ["47", "", "31", "31"],
+   "tekst": ["Тысяча девятьсот шестого года|Мая тридцать первого дня въ Сата|новскомъ Римско Католическомъ При[?]|ходскомъ Костелѣ окрещено дитя|по имени Іосифъ, Ксендзомъ Іоан|номъ Ладыго Настоятелемъ того|Костела съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Юринецкой волости|Михаила и Антоніи съ Пѣ[?]|т[...]ковъ[?], Копчинскихъ, закон|ныхъ супруговъ сынъ, родившій|ся тогожъ упомянутого вы|ше года, Мая тридцать пер|ваго дня въ с. Сатановкѣ,|Сатановскаго прихода", "Воспріемниками|были крестьяне:|Антоній Грабовскій|съ Антониной|Ваврентія|Смолинскаго[?]|супругой"],
+   "data": "1906-05-31",
+   "data_aktu": "1906-05-31",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józef", "Kopczyński", "", "", "", ""],
+    ["ojciec", "Michał", "Kopczyński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Kopczyńska", "[...]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Grabowski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Smolińska[?]", "", "", "żona Wawrzyńca", ""]
+   ],
+   "uwagi": "Papier uszkodzony w miejscu nazwiska panieńskiego matki: widoczne „Пѣ[?]|т[...]ковъ”, możliwe Pietków, Piętka lub podobne. Nazwisko chrzestnej niepewne (możliwe Semolińska, Samolińska)."
+  }
+ ],
+ "inne": ""
+}

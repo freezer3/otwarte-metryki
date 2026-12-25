@@ -1,0 +1,87 @@
+{
+ "strony": [97, 98],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "25",
+   "str": [97, 98],
+   "margines": "Сѣковъ",
+   "kolumny": ["", "12", "1", "7"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Февраля седьмого дня въ Сатанов|скомъ Римско Католическомъ приход|скомъ Костелѣ окрещено дитя|по имени Анна, Ксендзомъ|Іоанномъ Ладыго Настоятелемъ|того Костела съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости|Людвика и Анны Сѣковъ, закон|ныхъ супруговъ дочь, родившаяся|тогоже упомянутого выше года|Февраля перваго дня въ с. Порицов[?]|кѣ, Сатановскаго прихода", "Воспріемниками|были крестьяне:|Іосифъ Баранъ|съ Маріей Вла|сія Басоваго[?]|супругой."],
+   "data": "1906-02-01",
+   "data_aktu": "1906-02-07",
+   "miejsce": "Poricowka [?]",
+   "osoby": [
+    ["dziecko", "Anna", "Siek", "", "", "", ""],
+    ["ojciec", "Ludwik", "Siek", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Siek", "", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Basowa [?]", "", "", "żona Błażeja", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwy wsi (Порицовка lub podobnie) oraz nazwiska chrzestnej (Басоваго lub Пасоваго). Nazwisko rodziców zapisane w dopełniaczu l. mn. (Сѣковъ), forma podstawowa Siek lub Siek/Sik niepewna. Nazwisko panieńskie matki nie podane."
+  },
+  {
+   "typ": "U",
+   "nr": "26",
+   "str": [97, 98],
+   "margines": "Пѣтаковъ",
+   "kolumny": ["", "13", "10", "11"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Февраля одиннадцатого дня въ Сата|новскомъ Римско Католическомъ|приходскомъ Костелѣ окрещено|дитя по имени Анна, Ксен|дзомъ Іоанномъ Ладыго Настоя|телемъ того Костела съ соверше|ніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости|Николая и Агнѣшки съ Павлов|скихъ, Пѣтаковъ, законныхъ суп|руговъ дочь, родившаяся тогоже|упомянутого выше года Февра|ля десятаго дня въ с Войто|винѣ, Сатановскаго при|хода", "Воспріемниками|были крестьяне:|Павелъ Сѣцинскій|съ Розаліей Мар|цина Мервы|супругой."],
+   "data": "1906-02-10",
+   "data_aktu": "1906-02-11",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Anna", "Pietak", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Pietak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Pietak", "Pawłowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Paweł", "Sieciński", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Merwa", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko w zapisie rosyjskim Пѣтаковъ; po polsku możliwe także Piętak. Pierwsza litera na marginesie ozdobna, podobna do Д."
+  },
+  {
+   "typ": "U",
+   "nr": "27",
+   "str": [97, 98],
+   "margines": "Паясіовъ[?]",
+   "kolumny": ["", "14", "11", "11"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Февраля одиннадцатого дня въ Са|тановскомъ Римско Католическомъ|приходскомъ Костелѣ окрещено|дитя по имени Анна, Ксендзомъ|Іоанномъ Ладыго Настоятелемъ|того Костела съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости|Павла и Эвелины[?] Палясіовъ[?],|законныхъ супруговъ дочь, родив|шаяся тогоже упомянутого|выше года Февраля одиннад|цатого дня въ с Сатановкѣ,|Сатановскаго прихода", "Воспріемниками|были крестьяне:|Александръ Ми|халюкъ съ Анто|ниной Ваврен|тія Телят[?]|ника супругой"],
+   "data": "1906-02-11",
+   "data_aktu": "1906-02-11",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Anna", "Palaś [?]", "", "", "", ""],
+    ["ojciec", "Paweł", "Palaś [?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Ewelina [?]", "Palaś [?]", "", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Aleksander", "Michaluk", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Telatnik [?]", "", "", "żona Wawrzyńca", ""]
+   ],
+   "uwagi": "Nazwisko różnie zapisane: w tekście Палясіовъ, na marginesie raczej Паясіовъ (możliwe Pajaś); odczyt niepewny. Niepewne także imię matki i nazwisko chrzestnej. Nazwisko panieńskie matki nie podane."
+  },
+  {
+   "typ": "U",
+   "nr": "28",
+   "str": [97, 98],
+   "margines": "Коваринцкихъ[?]",
+   "kolumny": ["", "15", "6", "11"],
+   "tekst": ["Тысяча девятьсотъ шестого года|Февраля одиннадцатого дня въ Сата|новскомъ Римско Католическомъ|приходскомъ Костелѣ окрещено|дитя по имени Леонтина,|Ксендзомъ Іоанномъ Ладыго,|Настоятелемъ того Костела|съ совершеніемъ всѣхъ обря-|довъ Таинства", "Крестьянъ Юринецкой волости|Іосифа и Антонины съ Вѣсолов[?]|скихъ, Кобаринцкихъ[?], законныхъ|супруговъ дочь, родившаяся|тогоже упомянутого выше|года Февраля шестого дня|въ с Верховцахъ[?], Сата|новскаго прихода", "Воспріемниками|были крестьяне:|Ѳома Грушецкій|съ Маріей Викен|тія Кобаринц[?]|каго супругой."],
+   "data": "1906-02-06",
+   "data_aktu": "1906-02-11",
+   "miejsce": "Wierzchowce [?]",
+   "osoby": [
+    ["dziecko", "Leontyna", "Kobaryncka [?]", "", "", "", ""],
+    ["ojciec", "Józef", "Kobaryncki [?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Kobaryncka [?]", "Wiesołowska [?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Tomasz", "Gruszecki", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Kobaryncka [?]", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwisko w tekście Кобаринцкихъ, na marginesie raczej Коваринцкихъ (б/в); odczyt niepewny. Niepewne też nazwisko panieńskie matki i nazwa wsi. Karta przedarta przy zszyciu, tekst czytelny."
+  }
+ ],
+ "inne": ""
+}
