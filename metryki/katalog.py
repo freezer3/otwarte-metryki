@@ -119,7 +119,7 @@ def _miejsca(words: list[str]) -> list[str]:
 
 def _krocej(words: list[str]) -> list[str]:
     """The question without what archives often leave out: "Piotrków Trybunalski" is "Piotrków" there."""
-    kept = [word for word in words if not re.fullmatch(".*[sc]k(i|a|ie)", word) or word not in _miejsca([word])]
+    kept = [word for word in words if not re.fullmatch(".*([sc]|dz)k(i|a|ie)", word) or word not in _miejsca([word])]
     if kept and kept[0] in ("miasto", "wies"):
         kept = kept[1:]
     return kept if _miejsca(kept) else words
