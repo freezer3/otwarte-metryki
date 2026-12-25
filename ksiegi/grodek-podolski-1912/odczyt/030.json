@@ -1,0 +1,106 @@
+{
+ "strony": [30, 31],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "66",
+   "str": [30, 31],
+   "margines": "Килімчуковъ[?]",
+   "kolumny": ["", "32", "12", "16"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года февраля ше|стнадцатого дня, въ Городокскомъ Римско Като|лическомъ приходскомъ Костелѣ окрещено дитя|по имени Михалина, Ксендзомъ Іосифомъ|Садовскимъ Настоятелемъ оного Костела|съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Мар|тина и Анастасіи изъ Килянчуковъ[?]|Буковскихъ законныхъ супруговъ дочь,|родившаяся сего года февраля двѣнадца|того дня, въ м. Городкѣ сего Прихода", "Воспріемниками были: Мар|тинъ Свилкакъ[?] съ Антони|ною супругою Станислава|Сивца", ""],
+   "data": "1912-02-12",
+   "data_aktu": "1912-02-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Michalina", "Bukowska", "", "", "", ""],
+    ["ojciec", "Marcin", "Bukowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anastazja", "Bukowska", "Kilianczuk[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Marcin", "Swilkak[?]", "", "", "", ""],
+    ["chrzestna", "Antonina", "Siwiec", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie (Килімчуковъ[?]) różni się od nazwiska rodziców w tekście (Буковскихъ) i odpowiada raczej nazwisku panieńskiemu matki (Килянчуковъ[?]); możliwa pomyłka pisarza. Niepewny odczyt nazwiska panieńskiego matki (Kilianczuk / Kilimczuk) oraz nazwiska chrzestnego."
+  },
+  {
+   "typ": "U",
+   "nr": "67",
+   "str": [30, 31],
+   "margines": "Вишинскихъ",
+   "kolumny": ["35", "", "17", "18"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года февраля|восемнадцатого дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ окре|щенъ младенецъ по имени Станиславъ|Ксендзомъ Іосифомъ Садовскимъ Настоятелемъ|оного Костела, съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Городокской волости, Петра|и Анны изъ Винчурковъ[?] Вишинскихъ|законныхъ супруговъ сынъ, родившійся|сего года февраля семнадцатого дня,|въ м. Городкѣ сего Прихода", "Воспріемниками были: Іо|сифъ Бѣлякъ съ Павлиною|Павла Филиповича[?]", ""],
+   "data": "1912-02-17",
+   "data_aktu": "1912-02-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Wiszyński", "", "", "", ""],
+    ["ojciec", "Piotr", "Wiszyński", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Wiszyńska", "Winczurek[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Bielak", "", "", "", ""],
+    ["chrzestna", "Paulina", "Filipowicz[?]", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki. Przy chrzestnej zapisano tylko „Павлиною Павла Филиповича”, bez słowa „супругою” – pokrewieństwo z Pawłem nieokreślone (zapewne żona)."
+  },
+  {
+   "typ": "U",
+   "nr": "68",
+   "str": [30, 31],
+   "margines": "Навойскихъ",
+   "kolumny": ["36", "", "15", "19"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года февраля|девятнадцатого дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ окре|щенъ младенецъ по имени Болеславъ|Ксендзомъ Іосифомъ Садовскимъ Настояте|лемъ оного Костела, съ совершеніемъ всѣхъ обря|довъ Таинства", "Крестьянъ Городокской волости, Викен|тія и Юліи изъ Колюдовъ[?] Навойскихъ|законныхъ супруговъ сынъ, родившійся|сего года февраля пятнадцатого дня,|въ м. Городкѣ сего Прихода", "Воспріемниками были:|Антоній Загурскій съ|Аделіею супругою Іосифа|Колюды[?]", ""],
+   "data": "1912-02-15",
+   "data_aktu": "1912-02-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Nawojski", "", "", "", ""],
+    ["ojciec", "Wincenty", "Nawojski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Nawojska", "Koluda[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Zagórski", "", "", "", ""],
+    ["chrzestna", "Adela", "Koluda[?]", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska Koluda (panieńskie matki i nazwisko chrzestnej)."
+  },
+  {
+   "typ": "U",
+   "nr": "69",
+   "str": [30, 31],
+   "margines": "Сагадыновъ[?]",
+   "kolumny": ["", "33", "16", "19"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года февраля|девятнадцатого дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ окре|щено дитя по имени Вероника, Ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ оного|Костела, съ совершеніемъ всѣхъ обрядовъ Та|инства", "Крестьянъ Городокской волости, Фран|циска и Юліи изъ Ленговъ[?] Сагады|новъ законныхъ супруговъ дочь, ро|дившаяся сего года февраля шестнад|цатого дня, въ м. Городкѣ сего Прихода", "Воспріемниками были:|Щепанъ Чарнецкій съ|Вероникою супругою|Станислава Яришев[?]-|скаго", ""],
+   "data": "1912-02-16",
+   "data_aktu": "1912-02-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Weronika", "Sagadyn", "", "", "", ""],
+    ["ojciec", "Franciszek", "Sagadyn", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Sagadyn", "Leng[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Szczepan", "Czarnecki", "", "", "", ""],
+    ["chrzestna", "Weronika", "Jaryszewska[?]", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Pierwsza litera nazwiska na marginesie niewyraźna (С lub З); w kolumnie rodziców Сагадыновъ. Niepewny odczyt nazwiska panieńskiego matki oraz nazwiska chrzestnej (Jaryszewska / Jaryszowska)."
+  },
+  {
+   "typ": "U",
+   "nr": "70",
+   "str": [30, 31],
+   "margines": "Тржцинскихъ",
+   "kolumny": ["", "34", "18", "19"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года февра[...]|девятнадцатого дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ окре|щено дитя по имени Маріянна, Ксен|дзомъ Іосифомъ Садовскимъ Настоятелемъ|оного Костела, съ совершеніемъ всѣхъ обряд[...]|Таинства", "Кр[...]тьянъ Городокской волости, Ивана|и Екатерины изъ Снигурскихъ Тржцин|скихъ законныхъ супруговъ дочь, родив-|шаяся сего года февраля восемнадцато|го дня, въ м. Городкѣ сего Прихода", "Воспріемниками были:|Валерій Возницкій съ|Маріянною супругою Фран|циска Слободзяна", ""],
+   "data": "1912-02-18",
+   "data_aktu": "1912-02-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Trzcińska", "", "", "", ""],
+    ["ojciec", "Jan", "Trzciński", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Trzcińska", "Snigurska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Walery", "Woźnicki", "", "", "", ""],
+    ["chrzestna", "Marianna", "Słobodzian", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Karta uszkodzona i podklejona przy grzbiecie; pojedyncze litery nieczytelne, nazwiska zachowane."
+  }
+ ],
+ "inne": ""
+}

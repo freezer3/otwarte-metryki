@@ -1,0 +1,106 @@
+{
+ "strony": [104, 105],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "251",
+   "str": [104, 105],
+   "margines": "Крушевская[?]",
+   "kolumny": ["", "112", "13", "19"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года авгус[...]|девятнадцатого дня, въ Городокскомъ Римско К[...]|толическомъ приходскомъ Костелѣ окреще[...]|дитя по имени Маріанна, Ксендзомъ|Антономъ Словиковскимъ[?] викарнымъ|онаго Костела, съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Городокской волости, Іоси|фа Иванова и Петрунели изъ За|гурскихъ Крушевскихъ законныхъ|супруговъ дочь, родившаяся сего года|и мѣсяца тринадцатого дня, въ м. Го|родкѣ сего Прихода", "Воспріемниками были:|Иванъ Ржеховскій[?] съ|Антониною супругою|Антонія Войтовича"],
+   "data": "1912-08-13",
+   "data_aktu": "1912-08-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Kruszewska", "", "", "", ""],
+    ["ojciec", "Józef", "Kruszewski", "", "", "włościanin, syn Jana", "gmina Gródek"],
+    ["matka", "Petronela", "Kruszewska", "Zagórska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Rzechowski[?]", "", "", "", ""],
+    ["chrzestna", "Antonina", "Wojtowicz", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Prawy brzeg tekstu chrztu niewidoczny (zgięcie księgi). Nazwisko chrzestnego niepewne (Ржеховскій lub Ржеховскій/Рыжовскій). Końcówka nazwiska na marginesie niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "252",
+   "str": [104, 105],
+   "margines": "Сивцовъ[?]",
+   "kolumny": ["140", "", "16", "19"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года августа|девятнадцатого дня, въ Городокскомъ Римско[...]|толическомъ приходскомъ Костелѣ окрещ[...]|младенецъ по имени Владиславъ Кс[...]|дзомъ Іосифомъ Садовскимъ Настоятел[...]|онаго Костела, съ совершеніемъ всѣхъ обря|довъ Таинства", "Крестьянъ Городокской волости, Ста|нислава Павлова и Петрунели|изъ Войтовичевъ Сивцевъ закон|ныхъ супруговъ сынъ, родившійся|сего года и мѣсяца шестнадцатого дня,|въ м. Городкѣ сего Прихода", "Воспріемниками были:|Лукашъ Сивецъ съ|Юліею супругою Нико|лая Деды[?]"],
+   "data": "1912-08-16",
+   "data_aktu": "1912-08-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław", "Siwiec", "", "", "", ""],
+    ["ojciec", "Stanisław", "Siwiec", "", "", "włościanin, syn Pawła", "gmina Gródek"],
+    ["matka", "Petronela", "Siwiec", "Wojtowicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Łukasz", "Siwiec", "", "", "", ""],
+    ["chrzestna", "Julia", "Deda[?]", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Prawy brzeg tekstu chrztu niewidoczny (zgięcie księgi). Nazwisko na marginesie: Сивцовъ[?], w kolumnie rodziców: Сивцевъ. Nazwisko chrzestnej niepewne (Деды)."
+  },
+  {
+   "typ": "U",
+   "nr": "253",
+   "str": [104, 105],
+   "margines": "Мостовая[?]",
+   "kolumny": ["", "113", "12", "19"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года авгус[...]|девятнадцатого дня, въ Городокскомъ Римск[...]|Католическомъ приходскомъ Костелѣ о[...]|щено дитя по имени Аделія, Ксенд[...]|Іосифомъ Садовскимъ Настоятеле[...]|онаго Костела, съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Городокской волости, Игна|тія Петрова и Розаліи изъ Сив|цевъ Мостовыхъ законныхъ супру|говъ дочь, родившаяся сего года и|мѣсяца двѣнадцатого дня, въ с. Па|пирной[?] сего Прихода", "Воспріемниками были:|Францискъ Павликов|скій съ Антониною|супругою Шимона|Сорокатого"],
+   "data": "1912-08-12",
+   "data_aktu": "1912-08-19",
+   "miejsce": "Papirnia[?]",
+   "osoby": [
+    ["dziecko", "Adela", "Mostowa", "", "", "", ""],
+    ["ojciec", "Ignacy", "Mostowy", "", "", "włościanin, syn Piotra", "gmina Gródek"],
+    ["matka", "Rozalia", "Mostowa", "Siwiec", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Pawlikowski", "", "", "", ""],
+    ["chrzestna", "Antonina", "Sorokaty", "", "", "żona Szymona", ""]
+   ],
+   "uwagi": "Prawy brzeg tekstu chrztu niewidoczny (zgięcie księgi). Nazwa wsi niepewna (Папирной). Końcówka nazwiska na marginesie niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "254",
+   "str": [104, 105],
+   "margines": "Линковъ[?]",
+   "kolumny": ["141", "", "14", "19"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года август[...]|девятнадцатого дня, въ Городокскомъ Римс[...]|Католическомъ приходскомъ Костелѣ о[...]|щенъ младенецъ по имени Іосифъ|Ксендзомъ Іосифомъ Садовскимъ На|стоятелемъ онаго Костела, съ совершен[...]|всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Ан|тонія Игнатіва и Маріянны|изъ Гвоздзкевичевъ[?] Линковъ[?] за|конныхъ супруговъ сынъ, родив|шійся сего года и мѣсяца четыр|надцатого дня, въ с. Лядѣтполѣ[?]|сего Прихода", "Воспріемниками были:|Филипъ Яровый съ|Павлиною супругою|Антонія Бонецкаго[?]"],
+   "data": "1912-08-14",
+   "data_aktu": "1912-08-19",
+   "miejsce": "Лядѣтполѣ[?]",
+   "osoby": [
+    ["dziecko", "Józef", "Linek[?]", "", "", "", ""],
+    ["ojciec", "Antoni", "Linek[?]", "", "", "włościanin, syn Ignacego", "gmina Gródek"],
+    ["matka", "Marianna", "Linek[?]", "Gwoździkiewicz[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Filip", "Jarowy", "", "", "", ""],
+    ["chrzestna", "Paulina", "Bonecka[?]", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Prawy brzeg tekstu chrztu niewidoczny (zgięcie księgi). Nazwisko rodziny niepewne: Линковъ, możliwe też Липковъ; forma podstawowa Linek lub Linka/Linko. Niepewne także nazwisko panieńskie matki, nazwisko chrzestnej i nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "255",
+   "str": [104, 105],
+   "margines": "Копыцякова[?]",
+   "kolumny": ["", "114", "8", "19"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года август[...]|девятнадцатого дня, въ Городокскомъ Римско[...]|толическомъ приходскомъ Костелѣ окреще[...]|дитя по имени Аделія, Ксендзомъ Іо|сифомъ Садовскимъ Настоятелемъ она|го Костела, съ совершеніемъ всѣхъ обря|довъ Таинства", "Крестьянъ Городокской волости,|Іосифа Іосифова и Маріянны изъ|Загурскихъ Копыцяковъ[?] закон|ныхъ супруговъ дочь, родившаяся|сего года и мѣсяца восьмого дня, въ|м. Городкѣ сего Прихода", "Воспріемниками были|Яковъ Цѣсельскій съ|Юліею супругою Фран|циска Грабовскаго"],
+   "data": "1912-08-08",
+   "data_aktu": "1912-08-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Kopyciak[?]", "", "", "", ""],
+    ["ojciec", "Józef", "Kopyciak[?]", "", "", "włościanin, syn Józefa", "gmina Gródek"],
+    ["matka", "Marianna", "Kopyciak[?]", "Zagórska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jakub", "Ciesielski", "", "", "", ""],
+    ["chrzestna", "Julia", "Grabowska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Prawy brzeg tekstu chrztu częściowo niewidoczny (zgięcie księgi). Nazwisko rodziny niepewne: Копыцяковъ, możliwe też Копыщаковъ."
+  }
+ ],
+ "inne": ""
+}

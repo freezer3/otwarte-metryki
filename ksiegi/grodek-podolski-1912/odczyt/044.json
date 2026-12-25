@@ -1,0 +1,106 @@
+{
+ "strony": [44, 45],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "101",
+   "str": [44, 45],
+   "margines": "Ѳедоровичъ",
+   "kolumny": ["57.", "", "15", "18."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года марта во|семнадцатаго дня, въ Городокскомъ Римско Ка|толическомъ приходскомъ Костелѣ окре|щенъ младенецъ по имени Карлъ, Ксендзомъ|Францискомъ Топольницкимъ викарнымъ|онаго Костела, съ совершеніемъ всѣхъ обря|довъ Таинства", "Крестьянъ Городокской волости, Ивана|Іосифова и Маріянны изъ Мацишиныхъ[?]|Ѳедоровичовъ законныхъ супруговъ сынъ,|родившійся сего года марта пятнадцатаго|дня, въ с. Людвиполѣ[?] Городокскаго Прихо|да", "Воспріемниками были: Петръ|Копищакъ[?] съ Юліею супру-|гою Юліяна Горчицы[?]"],
+   "data": "1912-03-15",
+   "data_aktu": "1912-03-18",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Karol", "Fedorowicz", "", "", "", ""],
+    ["ojciec", "Jan", "Fedorowicz", "", "", "włościanin, syn Józefa", "gmina Gródek"],
+    ["matka", "Marianna", "Fedorowicz", "Maciszyn", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Kopiszczak", "", "", "", ""],
+    ["chrzestna", "Julia", "Horczyca", "", "", "żona Juliana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Maciszyn?), nazwisko chrzestnego (Kopiszczak?), nazwisko chrzestnej (Horczyca?) i nazwa wsi (Ludwipol?)."
+  },
+  {
+   "typ": "U",
+   "nr": "102.",
+   "str": [44, 45],
+   "margines": "Горбатюкова[?]",
+   "kolumny": ["58.", "", "12.", "18."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года марта во|семнадцатаго дня, въ Городокскомъ Римско Ка|толическомъ приходскомъ Костелѣ окрещенъ|младенецъ по имени Анна, Ксендзомъ|Францискомъ Топольницкимъ викарнымъ|онаго Костела, съ совершеніемъ всѣхъ обря|довъ Таинства", "Крестьянъ Городокской волости, Ста|нислава Матвѣева и Тересы изъ Чар|нецкихъ Горбатюковъ[?] законныхъ су-|пруговъ дочь родившаяся сего года марта|двѣнадцатаго дня, въ м. Городкѣ сего|Прихода", "Воспріемниками были:|Томашъ Малецкій[?] съ|Викторіею супругою Ла|врентія Сучко[?]"],
+   "data": "1912-03-12",
+   "data_aktu": "1912-03-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Anna", "Horbatiuk", "", "", "", ""],
+    ["ojciec", "Stanisław", "Horbatiuk", "", "", "włościanin, syn Mateusza", "gmina Gródek"],
+    ["matka", "Teresa", "Horbatiuk", "Czarnecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Tomasz", "Malecki", "", "", "", ""],
+    ["chrzestna", "Wiktoria", "Suczko", "", "", "żona Wawrzyńca", ""]
+   ],
+   "uwagi": "Dziewczynka wpisana w rubryce płci męskiej (nr 58). Niepewne odczytanie: nazwisko dziecka (Horbatiuk czy Horbaniuk), nazwiska chrzestnych (Malecki?, Suczko?)."
+  },
+  {
+   "typ": "U",
+   "nr": "103",
+   "str": [44, 45],
+   "margines": "Сохацкая[?]",
+   "kolumny": ["", "45", "14.", "18."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года марта во|семнадцатаго дня, въ Городокскомъ Римско Ка|толическомъ приходскомъ Костелѣ окреще|но дитя по имени Вероника, Ксендзомъ|Францискомъ Топольницкимъ викарнымъ|онаго Костела, съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Сатановской волости, Ивана|Симонова и Ядвиги изъ Козловъ[?] Со|хацкихъ законныхъ супруговъ дочь, родив-|шаяся сего года марта четырнадцатаго|дня, въ с. Жищинцахъ Городокскаго При|хода", "Воспріемниками были:|Лукашъ Куприкъ[?] съ|Антониною супругою|Ивана Каспришина[?]"],
+   "data": "1912-03-14",
+   "data_aktu": "1912-03-18",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Weronika", "Sochacka", "", "", "", ""],
+    ["ojciec", "Jan", "Sochacki", "", "", "włościanin, syn Szymona", "gmina Satanów"],
+    ["matka", "Jadwiga", "Sochacka", "Kozioł", "", "włościanka", "gmina Satanów"],
+    ["chrzestny", "Łukasz", "Kupryk", "", "", "", ""],
+    ["chrzestna", "Antonina", "Kaspryszyn", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Kozioł albo Kozłów?), nazwiska chrzestnych (Kupryk?, Kaspryszyn?)."
+  },
+  {
+   "typ": "U",
+   "nr": "104.",
+   "str": [44, 45],
+   "margines": "Бѣгалковъ[?]",
+   "kolumny": ["59.", "", "11.", "18."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года марта восем|надцатаго дня, въ Городокскомъ Римско Като|лическомъ приходскомъ Костелѣ окрещенъ|младенецъ по имени Іосифъ, Ксендзомъ|Францискомъ Топольницкимъ викарнымъ|онаго Костела, съ совершеніемъ всѣхъ обря|довъ Таинства", "Крестьянъ Куминской[?] волости, Станислава|Иванова и Антонины изъ Романюковъ|Бегалковъ[?] законныхъ супруговъ сынъ,|родившійся сего года марта одинадца|таго дня, въ с. Завадинцахъ Городок|скаго Прихода", "Воспріемниками были:|Авксентій[?] Романюкъ съ|Маріянною Скромоковою[?]|дѣвицею"],
+   "data": "1912-03-11",
+   "data_aktu": "1912-03-18",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Józef", "Biegałko", "", "", "", ""],
+    ["ojciec", "Stanisław", "Biegałko", "", "", "włościanin, syn Jana", "gmina Kumin"],
+    ["matka", "Antonina", "Biegałko", "Romaniuk", "", "włościanka", "gmina Kumin"],
+    ["chrzestny", "Auksenty", "Romaniuk", "", "", "", ""],
+    ["chrzestna", "Marianna", "Skromok", "", "", "panna", ""]
+   ],
+   "uwagi": "Bardzo niepewne nazwisko dziecka: na marginesie i w rubryce rodziców odczyt niejednoznaczny (Biegałko?, Białków?, Błażków?). Niepewne także: nazwa gminy (Kumin?), imię chrzestnego (Auksenty?) i nazwisko chrzestnej (Skromok?)."
+  },
+  {
+   "typ": "U",
+   "nr": "105.",
+   "str": [44, 45],
+   "margines": "Загурская[?]",
+   "kolumny": ["", "46", "13.", "18."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года марта|восемнадцатаго дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ окрещено[?]|дитя по имени Мѣчислава, Ксендзомъ Фран|цискомъ Топольницкимъ викарнымъ онаго|Костела, съ совершеніемъ всѣхъ обрядовъ Та|инства", "Крестьянъ Городокской волости, Юлія-|на и Розаліи изъ Чарнецкихъ Загур|скихъ законныхъ супруговъ дочь родив-|шаяся сего года марта тринадца|таго дня, въ м. Городкѣ сего Прихо|[...]", "Воспріемниками были:|Томашъ Чарнецкій съ|Юліею супругою Марце|лія Ворона[?]"],
+   "data": "1912-03-13",
+   "data_aktu": "1912-03-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Mieczysława", "Zagórska", "", "", "", ""],
+    ["ojciec", "Julian", "Zagórski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Zagórska", "Czarnecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Tomasz", "Czarnecki", "", "", "", ""],
+    ["chrzestna", "Julia", "Worona", "", "", "żona Marcelego", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem pod numerem: \"Вислано[?] | п ур 929922[?] | 28/VIII-65 г.[?]\" (zapewne o wysłaniu odpisu; numer i data niepewne). Imiona Mieczysława i Rozalia oraz numer wpisu zaznaczone czerwoną kredką. Koniec rubryki rodziców nieczytelny, dół karty uszkodzony. Niepewne nazwisko chrzestnej (Worona?)."
+  }
+ ],
+ "inne": ""
+}

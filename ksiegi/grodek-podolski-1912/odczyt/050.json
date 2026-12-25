@@ -1,0 +1,106 @@
+{
+ "strony": [50, 51],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "116",
+   "str": [50, 51],
+   "margines": "Валинчковъ[?]",
+   "kolumny": ["", "49", "21", "26"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года марта двадцать|шестого дня, въ Городокскомъ Римско Католическомъ при|ходскомъ Костелѣ окрещено дитя по имени Аделя[?],|Ксендзомъ Францискомъ Топольницкимъ викарнымъ|оного Костела, съ совершеніемъ всѣхъ обрядовъ Та|инства", "Крестьянъ Ярмолинецкой волости, Ива|на Иванова и Маріянны изъ Бинковскихъ[?]|Валинчковъ[?] законныхъ супруговъ дочь, ро|дившаяся сего года марта двадцать пер|вого дня, въ с. Жищинцахъ Городок|ского Прихода", "Воспріемниками были:|Варфоломей Вондзона[?] съ|Еленою супругою Михаи|ла Коновала"],
+   "data": "1912-03-21",
+   "data_aktu": "1912-03-26",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Adela", "Walinczek", "", "", "", ""],
+    ["ojciec", "Jan", "Walinczek", "", "", "włościanin, syn Jana", "gmina Jarmolińce"],
+    ["matka", "Marianna", "Walinczek", "Binkowska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Bartłomiej", "Wondzona", "", "", "", ""],
+    ["chrzestna", "Helena", "Konował", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Walinczek / Walniczek / Walniuk), imienia dziecka (Adela), nazwiska panieńskiego matki (Binkowska) i nazwiska chrzestnego (Wondzona)."
+  },
+  {
+   "typ": "U",
+   "nr": "117",
+   "str": [50, 51],
+   "margines": "Банасова",
+   "kolumny": ["", "50", "24", "27"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года марта двад|цать седьмого дня, въ Городокскомъ Римско Католи|ческомъ приходскомъ Костелѣ окрещено дитя по|имени Михалина, Ксендзомъ Францискомъ|Топольницкимъ викарнымъ оного Костела|съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости, Ива|на Викентіева и Юзефы изъ Мирко|вовъ[?] Банасовъ законныхъ супруговъ|дочь родившаяся сего года марта двад|цать четвертого дня, въ с. Кремен|ной Городокского Прихода", "Воспріемниками были:|Станиславъ Вильчопка[?]|съ Юзефою супругою Ни|колая Пташника"],
+   "data": "1912-03-24",
+   "data_aktu": "1912-03-27",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Michalina", "Banas", "", "", "", ""],
+    ["ojciec", "Jan", "Banas", "", "", "włościanin, syn Wincentego", "gmina Kuźmin"],
+    ["matka", "Józefa", "Banas", "Mirków", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Stanisław", "Wilczopka", "", "", "", ""],
+    ["chrzestna", "Józefa", "Ptasznik", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Mirków / Mirek) i nazwiska chrzestnego (Wilczopka)."
+  },
+  {
+   "typ": "U",
+   "nr": "118",
+   "str": [50, 51],
+   "margines": "Дидорова",
+   "kolumny": ["", "51", "27", "1"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года апрѣля первого|дня, въ Городокскомъ Римско Католическомъ при|ходскомъ Костелѣ окрещено дитя по имени|Екатерина, Ксендзомъ Францискомъ То|польницкимъ викарнымъ оного Костела съ|совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Па|вла и Маріянны изъ Мальчуровъ[?]|Дидоровъ законныхъ супруговъ|дочь родившаяся сего года марта|двадцать седьмого дня, въ с. Чарны|водахъ Городокского Прихода", "Воспріемниками были:|Матвѣй Пшонка[?] съ|Емиліею Войцкихъ[?]"],
+   "data": "1912-03-27",
+   "data_aktu": "1912-04-01",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Didor", "", "", "", ""],
+    ["ojciec", "Paweł", "Didor", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Didor", "Malczur", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mateusz", "Pszonka", "", "", "", ""],
+    ["chrzestna", "Emilia", "Wojcka", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko w obu miejscach pisane przez „Дид-” (Didor), możliwa też forma Dydor. Niepewny odczyt nazwiska panieńskiego matki (Malczur) oraz nazwisk chrzestnych (Pszonka, Wojcka)."
+  },
+  {
+   "typ": "U",
+   "nr": "119",
+   "str": [50, 51],
+   "margines": "Яжецицкая[?]",
+   "kolumny": ["", "52", "2", "2"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года апрѣля вто|рого дня, въ Городокскомъ Римско Католическомъ|приходскомъ Костелѣ окрещено дитя по|имени Вероника, Ксендзомъ Францискомъ|Топольницкимъ викарнымъ оного Косте|ла съ совершеніемъ всѣхъ обрядовъ Та|инства", "Крестьянъ Городокской волости, Ма|твѣя Яковлева и Маріянны изъ|Ржезицкихъ[?] законныхъ|супруговъ дочь, родившаяся сего года|апрѣля второго дня, въ с. Чарныводахъ|Городокского Прихода", "Воспріемниками были: Вой|цѣхъ Музыка съ Домице|лію супругою Ивана Рже|зицкаго[?]"],
+   "data": "1912-04-02",
+   "data_aktu": "1912-04-02",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Weronika", "Jażecicka", "", "", "", ""],
+    ["ojciec", "Mateusz", "", "", "", "włościanin, syn Jakuba", "gmina Gródek"],
+    ["matka", "Marianna", "", "Rzezicka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wojciech", "Muzyka", "", "", "", ""],
+    ["chrzestna", "Domicela", "Rzezicka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "W kolumnie rodziców podano tylko jedno nazwisko (Ржезицкихъ), a przed nim zostawiono puste miejsce; nazwiska ojca osobno nie wpisano. Nazwisko na marginesie różni się od niego i jest niepewne (Jażecicka / Rzezicka?)."
+  },
+  {
+   "typ": "U",
+   "nr": "120",
+   "str": [50, 51],
+   "margines": "Мацюрова[?]",
+   "kolumny": ["68", "", "1", "2"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года апрѣля вто|рого дня, въ Городокскомъ Римско Католическомъ|приходскомъ Костелѣ окрещенъ младенецъ|по имени Феликсъ, Ксендзомъ Францискомъ|Топольницкимъ викарнымъ оного Костела|съ совершеніемъ всѣхъ обрядовъ Таин[...]", "Крестьянъ Кузьминской волости, Ми|хаила Викентіева и Анели изъ На|вроцкихъ Мацюровъ законныхъ су|пруговъ сынъ, родившійся сего года апрѣ|ля первого дня, въ с. Новоселкѣ Горо|докского Прихода", "Воспріемниками были:|Петръ Навроцкій съ|Розаліею супругою Евста|фія Атамана[?]"],
+   "data": "1912-04-01",
+   "data_aktu": "1912-04-02",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Feliks", "Maciur", "", "", "", ""],
+    ["ojciec", "Michał", "Maciur", "", "", "włościanin, syn Wincentego", "gmina Kuźmin"],
+    ["matka", "Aniela", "Maciur", "Nawrocka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Piotr", "Nawrocki", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Ataman", "", "", "żona Eustachego", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem: „Выдано | II-АВ[?] № 518261 | 28/IV[?]-72.” (wydano dokument). W kolumnach dat dopisano później „13/14” pod datą urodzenia i „15” pod datą chrztu (przeliczenie na nowy styl). Koniec tekstu chrztu zakryty naklejką. Niepewny odczyt nazwiska męża chrzestnej (Ataman)."
+  }
+ ],
+ "inne": ""
+}

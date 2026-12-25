@@ -1,0 +1,106 @@
+{
+ "strony": [86, 87],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "206",
+   "str": [86, 87],
+   "margines": "Янечковъ",
+   "kolumny": ["117.", "", "17", "24."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года Іюня двад|цать четвертаго дня, въ Городокскомъ Рим|ско Католическомъ приходскомъ Косте|лѣ окрещенъ младенецъ по имени Анто-|ній Ксендзомъ Іосифомъ Садовскимъ На|стоятелемъ онаго Костела, съ соверше|ніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Купинской волости, Але|ксандра Антонова и Франциски|изъ Вацковскихъ[?] Янечковъ законныхъ|супруговъ сынъ, родившійся сего года|и мѣсяца семнадцатаго дня, въ слободкѣ|Кузьминской сего Прихода", "Воспріемниками были:|Адольфъ Цвѣтухъ[?] съ|Юстиною супругою Гри-|горія Лисовскаго[?]"],
+   "data": "1912-06-17",
+   "data_aktu": "1912-06-24",
+   "miejsce": "Słobódka Kuźmińska",
+   "osoby": [
+    ["dziecko", "Antoni", "Janeczko", "", "", "", ""],
+    ["ojciec", "Aleksander", "Janeczko", "", "", "włościanin, syn Antoniego", "gmina Kupin"],
+    ["matka", "Franciszka", "Janeczko", "Wackowska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Adolf", "Cwietuch", "", "", "", ""],
+    ["chrzestna", "Justyna", "Lisowska", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Wątpliwe odczytanie: nazwisko panieńskie matki (Вацковскихъ), nazwisko chrzestnego (Цвѣтухъ) i nazwisko męża chrzestnej (Лисовскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "207",
+   "str": [86, 87],
+   "margines": "Пискоржъ[?]",
+   "kolumny": ["", "90.", "8", "26."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года Іюня двад|цать шестого дня, въ Городокскомъ Римско Ка|толическомъ приходскомъ Костелѣ окреще|но дитя по имени Елена, Ксендзомъ Іоси|фомъ Садовскимъ Настоятелемъ онаго|Костела, съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Городокской волости, Ста|нислава Викентіева и Викторіи|изъ Марчуковъ[?] Пискоржовъ[?] за|конныхъ супруговъ дочь, родившаяся|сего года и мѣсяца восьмого дня, въ|м. Городкѣ сего Прихода", "Воспріемниками были:|Францискъ Коковскій[?] съ|Мартиною супругою|Лукаша Райтаровскаго"],
+   "data": "1912-06-08",
+   "data_aktu": "1912-06-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Helena", "Piskorz", "", "", "", ""],
+    ["ojciec", "Stanisław", "Piskorz", "", "", "włościanin, syn Wincentego", "gmina Gródek"],
+    ["matka", "Wiktoria", "Piskorz", "Marczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Kokowski", "", "", "", ""],
+    ["chrzestna", "Martyna", "Rajtarowska", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Wątpliwe odczytanie: zakończenie nazwiska dziecka na marginesie i w tekście (Пискоржъ), nazwisko panieńskie matki (Марчуковъ) i nazwisko chrzestnego (Коковскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "208",
+   "str": [86, 87],
+   "margines": "Надворныхъ[?]",
+   "kolumny": ["", "91.", "25", "29."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года Іюня|двадцать девятаго дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ|окрещено дитя по имени Цецылія, Ксен|дзомъ Іосифомъ Садовскимъ Настояте|лемъ онаго Костела, съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Городокской волости, Ива|на Иванова и Марцелины изъ|Федощуковъ[?] Надворныхъ закон-|ныхъ супруговъ дочь, родившаяся|сего года и мѣсяца двадцать пятаго|дня, въ м. Городкѣ сего Прихода", "Воспріемниками были:|Иванъ Федощукъ[?] съ|Францискою супругою|Ивана Синчурскаго[?]"],
+   "data": "1912-06-25",
+   "data_aktu": "1912-06-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Cecylia", "Nadworna", "", "", "", ""],
+    ["ojciec", "Jan", "Nadworny", "", "", "włościanin, syn Jana", "gmina Gródek"],
+    ["matka", "Marcelina", "Nadworna", "Fedoszczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Fedoszczuk", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Sinczurska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Wątpliwe odczytanie: nazwisko panieńskie matki i nazwisko chrzestnego (Федощукъ), nazwisko męża chrzestnej (Синчурскаго), zakończenie nazwiska na marginesie."
+  },
+  {
+   "typ": "U",
+   "nr": "209",
+   "str": [86, 87],
+   "margines": "Гульковъ",
+   "kolumny": ["", "92.", "29.", "1."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года Іюля пер|ваго дня, въ Городокскомъ Римско Католиче|скомъ приходскомъ Костелѣ окрещено ди|тя по имени Гертруда, Ксендзомъ Іо|сифомъ Садовскимъ Настоятелемъ она|го Костела, съ совершеніемъ всѣхъ обря|довъ Таинства", "Крестьянъ Городокской волости, Ма|твѣя Войцѣхова и Анны изъ Па|ёнковъ[?] Гульковъ законныхъ супру-|говъ дочь, родившаяся сего года Іюня|двадцать девятаго дня, въ м. Городкѣ|сего Прихода", "Воспріемниками были:|Станиславъ Гулька съ|Петрунелею супругою|Франциска Мазура"],
+   "data": "1912-06-29",
+   "data_aktu": "1912-07-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Gertruda", "Gulka", "", "", "", ""],
+    ["ojciec", "Mateusz", "Gulka", "", "", "włościanin, syn Wojciecha", "gmina Gródek"],
+    ["matka", "Anna", "Gulka", "Pajonk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Gulka", "", "", "", ""],
+    ["chrzestna", "Petronela", "Mazur", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Wątpliwe odczytanie nazwiska panieńskiego matki (Паёнковъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "210",
+   "str": [86, 87],
+   "margines": "Казимирчуковъ",
+   "kolumny": ["118.", "", "29", "1."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года Іюля [...]|ваго дня, въ Городокскомъ Римско Католи|ческомъ приходскомъ Костелѣ окрещенъ|младенецъ по имени Петръ, Ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго Костела, съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Городокской волости,|Викентія Севастіянова и Елиса|веты изъ Баратовъ[?] Казимир|чуковъ законныхъ супруговъ сынъ,|родившійся сего года Іюня двадцать|девятаго дня, въ м. Городкѣ сего|Прихода", "Воспріемниками были:|Іосифъ Лизняровскій[?]|съ Агнѣшкою[?] супругою|Мартина Доброгор-|скаго"],
+   "data": "1912-06-29",
+   "data_aktu": "1912-07-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Piotr", "Kazimirczuk", "", "", "", ""],
+    ["ojciec", "Wincenty", "Kazimirczuk", "", "", "włościanin, syn Sebastiana", "gmina Gródek"],
+    ["matka", "Elżbieta", "Kazimirczuk", "Barat", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Lizniarowski", "", "", "", ""],
+    ["chrzestna", "Agnieszka", "Dobrogorska", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Wątpliwe odczytanie: nazwisko panieńskie matki (Баратовъ, może Боратовъ), nazwisko chrzestnego (Лизняровскій) i imię chrzestnej (Агнѣшкою). Koniec pierwszego wiersza tekstu chrztu zakryty; dzień chrztu według kolumny liczbowej."
+  }
+ ],
+ "inne": ""
+}

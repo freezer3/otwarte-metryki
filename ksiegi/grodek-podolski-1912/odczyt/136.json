@@ -1,0 +1,107 @@
+{
+ "strony": [136, 137],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "331",
+   "str": [136, 137],
+   "margines": "Внуковскихъ",
+   "kolumny": ["178.", "", "27", "4."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года ноября|четвертаго дня, въ Городокскомъ Римско Като-|лическомъ приходскомъ Костелѣ окрещенъ|младенецъ по имени Станиславъ, Ксен-|дзомъ Іосифомъ Садовскимъ Настояте-|лемъ онаго Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости,|Теодора Григорьева и Анны изъ|Туржанскихъ Внуковскихъ законныхъ супру-|говъ сынъ, родившійся сего года ок-|тября двадцать седьмаго дня въ|м. Городкѣ сего Прихода", "Воспріемниками были|Антонъ Туржанскій|съ Юзефою Загурскою|дѣвицею"],
+   "data": "1912-10-27",
+   "data_aktu": "1912-11-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Wnukowski", "", "", "", ""],
+    ["ojciec", "Teodor", "Wnukowski", "", "", "włościanin, syn Grzegorza", "gmina Gródek"],
+    ["matka", "Anna", "Wnukowska", "Turżańska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Turżański", "", "", "", ""],
+    ["chrzestna", "Józefa", "Zagórska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko „Внуковскихъ” w kolumnie rodziców dopisane nad wierszem."
+  },
+  {
+   "typ": "U",
+   "nr": "332",
+   "str": [136, 137],
+   "margines": "Милецкихъ",
+   "kolumny": ["179.", "", "1", "4."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года ноября|четвертаго дня, въ Городокскомъ Римско Като-|лическомъ приходскомъ Костелѣ окрещенъ|младенецъ по имени Іосифъ, Ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго Костела, съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Городокской волости, Ни-|колая Михайлова и Маріянны|изъ Денесюковъ Милецкихъ|законныхъ супруговъ сынъ, ро-|дившійся сего года и мѣсяца пер-|ваго дня, въ с. Людвиполѣ[?] сего|Прихода", "Воспріемниками были|Антоній Малецкій[?]|съ Викторіею супругою|Антона Милецкаго"],
+   "data": "1912-11-01",
+   "data_aktu": "1912-11-04",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Józef", "Milecki", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Milecki", "", "", "włościanin, syn Michała", "gmina Gródek"],
+    ["matka", "Marianna", "Milecka", "Denesiuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Malecki", "", "", "", ""],
+    ["chrzestna", "Wiktoria", "Milecka", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne: „Малецкій” czy „Милецкій”. Nazwa wsi (Людвиполь) niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "333",
+   "str": [136, 137],
+   "margines": "Мазуровичевъ",
+   "kolumny": ["180.", "", "4", "8."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года ноября|восьмаго дня, въ Городокскомъ Римско Католи-|ческомъ приходскомъ Костелѣ окрещенъ|младенецъ по имени Брониславъ|Ксендзомъ Антономъ Славиковскимъ[?]|викарнымъ онаго Костела, съ соверше-|ніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Іо-|сифа Николаева и Розаліи изъ Явор-[?]|скихъ Мазуровичевъ законныхъ|супруговъ сынъ, родившійся сего года|и мѣсяца четвертаго дня, въ м. Городкѣ|сего Прихода", "Воспріемниками были|Войцѣхъ Пташникъ[?]|съ Маріянною супругою|Францишка Коталь-[?]|ги[?]"],
+   "data": "1912-11-04",
+   "data_aktu": "1912-11-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Mazurowicz", "", "", "", ""],
+    ["ojciec", "Józef", "Mazurowicz", "", "", "włościanin, syn Mikołaja", "gmina Gródek"],
+    ["matka", "Rozalia", "Mazurowicz", "Jaworska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wojciech", "Ptasznik", "", "", "", ""],
+    ["chrzestna", "Marianna", "Kotalga", "", "", "żona Franciszka", ""],
+    ["ksiądz", "Antoni", "Sławikowski", "", "", "wikariusz", "Gródek"]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Яворскихъ), nazwiska chrzestnego (Пташникъ) i chrzestnej (Котальги) oraz nazwisko wikariusza."
+  },
+  {
+   "typ": "U",
+   "nr": "334",
+   "str": [136, 137],
+   "margines": "Гульковъ",
+   "kolumny": ["181.", "", "8", "11."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года ноя-|бря одинадцатаго дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ,|окрещенъ младенецъ по имени Іосифъ|Ксендзомъ Іосифомъ Садовскимъ Настоя-|телемъ онаго Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости,|Франца Іосифова и Анны изъ|Личняровскихъ[?] Гульковъ за-|конныхъ супруговъ сынъ, родив-|шійся сего года и мѣсяца восьмаго|дня, въ м. Городкѣ сего Прихода", "Воспріемниками были|Іосифъ Баранъ съ|Аннышкою[?] Шкавронъ[?]|дѣвицею"],
+   "data": "1912-11-08",
+   "data_aktu": "1912-11-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Gulka", "", "", "", ""],
+    ["ojciec", "Franciszek", "Gulka", "", "", "włościanin, syn Józefa", "gmina Gródek"],
+    ["matka", "Anna", "Gulka", "Liczniarowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Baran", "", "", "", ""],
+    ["chrzestna", "Agnieszka", "Szkawron", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka zapisane tylko w dopełniaczu l. mn. (Гульковъ); mianownik może brzmieć Gulka, Gulko lub Gulek. Niepewne: nazwisko panieńskie matki (Личняровскихъ) oraz imię i nazwisko chrzestnej (Agnieszka lub Anna; Szkawron)."
+  },
+  {
+   "typ": "U",
+   "nr": "335",
+   "str": [136, 137],
+   "margines": "Банасовъ",
+   "kolumny": ["", "154", "4", "11."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года ноября|одинадцатаго дня, въ Городокскомъ Римско Ка-|толическомъ приходскомъ Костелѣ окре-|щено дитя по имени Елеонора, Ксен-|дзомъ Іосифомъ Садовскимъ Настояте-|лемъ онаго Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости,|Томаша Иванова и Анны изъ|Лысаковскихъ[?] Банасовъ за-|конныхъ супруговъ дочь, родившая-|ся сего года и мѣсяца четвертаго|дня, въ с. Кременной[?] сего При-|хода", "Воспріемниками были|Феликсъ Лысаков-|скій съ Елисаветою|Дударъ[?] дѣвицею"],
+   "data": "1912-11-04",
+   "data_aktu": "1912-11-11",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Eleonora", "Banas", "", "", "", ""],
+    ["ojciec", "Tomasz", "Banas", "", "", "włościanin, syn Jana", "gmina Kuźmin"],
+    ["matka", "Anna", "Banas", "Łysakowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Feliks", "Łysakowski", "", "", "", ""],
+    ["chrzestna", "Elżbieta", "Dudar", "", "", "panna", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem: „Выдано спр. о рожд. № 597 14/XI 67.” (wydano zaświadczenie o urodzeniu); pod datami urodzenia i chrztu dopisano daty nowego stylu: 17/XI i 24/XI. Liczba w kolumnie płci żeńskiej poprawiana (154). Niepewne: nazwisko panieńskie matki, nazwisko chrzestnej (Дударъ) i nazwa wsi (Кременной)."
+  }
+ ],
+ "inne": ""
+}

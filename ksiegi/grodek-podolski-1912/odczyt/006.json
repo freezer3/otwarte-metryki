@@ -1,0 +1,106 @@
+{
+ "strony": [6, 7],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "6",
+   "str": [6, 7],
+   "margines": "Внуковскихъ",
+   "kolumny": ["3.", "", "27 дек. 1911 г.", ""],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года, января|перваго дня, въ Городокскомъ Римско Като|лическомъ приходскомъ Костелѣ окрещенъ|младенецъ по имени Иванъ, Ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ она|го Костела, съ совершеніемъ всѣхъ обря|довъ Таинства.", "Крестьянъ Городокской волости, Анто|на и Юліи изъ Внуковскихъ[?] Жезицкихъ[?]|законныхъ супруговъ сынъ, родившійся тыс|яча девятьсотъ одинадцатаго года декабря|двадцать седьмаго дня, въ м. Городкѣ сего же|Прихода", "Воспріемниками были: Иванъ|Буковскій[?] съ Екатериною|супругою Войцѣха"],
+   "data": "1911-12-27",
+   "data_aktu": "1912-01-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Wnukowski", "", "", "", ""],
+    ["ojciec", "Antoni", "Wnukowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Wnukowska", "Żezicka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Bukowski", "", "", "", ""],
+    ["chrzestna", "Katarzyna", "", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Kolejność nazwisk rodziców niejasna: w tekście „изъ Внуковскихъ Жезицкихъ”, na marginesie „Внуковскихъ”; nazwisko rodowe matki (Żezicka?) niepewne. Nazwisko chrzestnego niepewne (Bukowski / Bukowy?). Nazwiska chrzestnej nie podano. Dzień chrztu tylko w tekście, w kolumnie nieczytelny lub pusty."
+  },
+  {
+   "typ": "U",
+   "nr": "7.",
+   "str": [6, 7],
+   "margines": "Леповъ[?]",
+   "kolumny": ["", "4", "1", "1."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года января|перваго дня, въ Городокскомъ Римско Като|лическомъ приходскомъ Костелѣ окрещено|дитя по имени Янина, Ксендзомъ Іо|сифомъ Садовскимъ Настоятелемъ|онаго Костела, съ совершеніемъ всѣхъ обря|довъ Таинства", "Крестьянъ Городокской волости, Антона|и Франциски изъ Казимірчуковъ Леповъ[?]|законныхъ супруговъ дочь, родившаяся сего|года января перваго дня, въ м. Городкѣ|сего же Прихода", "Воспріемниками были: Рохъ[?]|Овсякъ[?] съ Францискою Яко|ва Трокцинскаго[?] супругою"],
+   "data": "1912-01-01",
+   "data_aktu": "1912-01-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Janina", "Lep", "", "", "", ""],
+    ["ojciec", "Antoni", "Lep", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Lep", "Kazimirczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Roch", "Owsiak", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Trokcińska", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Леповъ / Лотовъ / Лоповъ?). Niepewne także imię i nazwisko chrzestnego (Roch Owsiak?) oraz nazwisko chrzestnej (Trokcińska / Trzcińska?)."
+  },
+  {
+   "typ": "U",
+   "nr": "8",
+   "str": [6, 7],
+   "margines": "Глуховскихъ",
+   "kolumny": ["", "5", "28 дек. 1911 г.", "1."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года января перваго|дня, въ Городокскомъ Римско Католическомъ|приходскомъ Костелѣ окрещено дитя по име|ни Камиля[?], Ксендзомъ Іосифомъ Садов|скимъ Настоятелемъ онаго Костела, съ со|вершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Ярмолинецкой волости,|Антона и Маріанны изъ Модынскихъ[?]|Глуховскихъ законныхъ супруговъ дочь,|родившаяся тысяча девятьсотъ одинадцатаго|года декабря двадцать восьмаго дня, въ с.|Олексинцѣ[?] Подлѣсномъ[?] Городокскаго прихода", "Воспріемниками были: Иванъ|Попель[?] съ Антониною су|пругою Антона Оцем|стинскаго[?]"],
+   "data": "1911-12-28",
+   "data_aktu": "1912-01-01",
+   "miejsce": "Oleksiniec",
+   "osoby": [
+    ["dziecko", "Kamila", "Głuchowska", "", "", "", ""],
+    ["ojciec", "Antoni", "Głuchowski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Marianna", "Głuchowska", "Modyńska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Popiel", "", "", "", ""],
+    ["chrzestna", "Antonina", "Ocemstyńska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewne: imię dziecka (Kamila?), nazwisko rodowe matki (Modyńska / Medyńska?), nazwisko chrzestnego (Popiel?) i chrzestnej (Ocemstyńska?), nazwa wsi (Oleksiniec, drugi człon nazwy odczytany niepewnie)."
+  },
+  {
+   "typ": "U",
+   "nr": "9.",
+   "str": [6, 7],
+   "margines": "Павлюковъ",
+   "kolumny": ["4.", "", "24. дек. 1911 г.", "1."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года января перва|го дня, въ Городокскомъ Римско Католиче|скомъ приходскомъ Костелѣ окрещенъ мла|денецъ по имени Брониславъ, Ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ она|го Костела, съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Городокской волости, Ивана|и Юліи изъ Недзвѣцкихъ Павлюковъ|законныхъ супруговъ сынъ, родившійся|тысяча девятьсотъ одинадцатаго года|декабря двадцать четвертаго дня, въ|с. Людвиполѣ Городокскаго прихода", "Воспріемниками были:|Антонъ Федоровичъ съ|Анною супругою Войцѣ|ха Чайки"],
+   "data": "1911-12-24",
+   "data_aktu": "1912-01-01",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Bronisław", "Pawluk", "", "", "", ""],
+    ["ojciec", "Jan", "Pawluk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Pawluk", "Niedźwiecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Fedorowicz", "", "", "", ""],
+    ["chrzestna", "Anna", "Czajka", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "10",
+   "str": [6, 7],
+   "margines": "Денеснюкъ[?]",
+   "kolumny": ["5.", "", "1", "3."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года января|третьяго дня, въ Городокскомъ Римско Като|лическомъ приходскомъ Костелѣ окрещенъ|младенецъ по имени Іосифъ, Ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго Костела, съ совершеніемъ в[...]|обрядовъ Таинства", "Крестьянъ Городокской волости, Вар|фоломея и Антонины изъ Явныхъ[?]|[...] законныхъ супруговъ|сынъ, родившійся сего года января|перваго дня, въ с. Папирной Горо|[...]скаго Прихода", "Воспріемниками были:|Францъ Павлюкъ съ|Анною супругою Фран|ца Билыка[?]"],
+   "data": "1912-01-01",
+   "data_aktu": "1912-01-03",
+   "miejsce": "Papiernia",
+   "osoby": [
+    ["dziecko", "Józef", "Denesniuk", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Denesniuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Denesniuk", "Jawna", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Pawluk", "", "", "", ""],
+    ["chrzestna", "Anna", "Bilyk", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "W kolumnie rodziców miejsce na nazwisko przed słowem „законныхъ” jest puste lub wyblakłe; nazwisko wzięto z marginesu, odczyt niepewny (Денеснюкъ / Денисюкъ?). Niepewne także nazwisko rodowe matki (Jawna?) i nazwisko chrzestnej (Bilyk?). Prawy dolny róg strony 6 podklejony, część słowa zakryta."
+  }
+ ],
+ "inne": ""
+}

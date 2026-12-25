@@ -1,0 +1,106 @@
+{
+ "strony": [8, 9],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "11",
+   "str": [8, 9],
+   "margines": "Лобовъ",
+   "kolumny": ["", "6", "1", "4"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года января|четвертаго дня, въ Городокскомъ Римско-Ка|толическомъ приходскомъ Костелѣ окреще-|но дитя по имени Антонина, Ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ она|го Костела, съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Ярмолинецкой волости, Іоси|фа и Марцелины[?] изъ Цмуховъ[?] Ло|бовъ законныхъ супруговъ дочь, родив|шаяся сего года января перваго дня,|въ с. Жищинцахъ Городокскаго При|хода", "Воспріемниками были:|Лукашъ Кутрашъ[?] съ|Эмиліею супругою Михаи|ла Шулевскаго[?]"],
+   "data": "1912-01-01",
+   "data_aktu": "1912-01-04",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Antonina", "Łobow", "", "", "", ""],
+    ["ojciec", "Józef", "Łobow", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Marcelina", "Łobow", "Cmuch", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Łukasz", "Kutrasz", "", "", "", ""],
+    ["chrzestna", "Emilia", "Szulewska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie „Лобовъ”, w tekście w dopełniaczu l. mn. „Лобовъ”; możliwa forma podstawowa Łob lub Łoba. Niepewne odczyty: imię matki (Marcelina lub Marcjanna), jej nazwisko panieńskie (Cmuch), nazwiska chrzestnych Kutrasz i Szulewska."
+  },
+  {
+   "typ": "U",
+   "nr": "12",
+   "str": [8, 9],
+   "margines": "Паславскихъ",
+   "kolumny": ["6", "", "1", "7"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года января|седьмаго дня, въ Городокскомъ Римско-Католи|ческомъ приходскомъ Костелѣ окрещенъ мла|денецъ по имени Иванъ, Ксендзомъ Іоси|фомъ Садовскимъ Настоятелемъ онаго|Костела, съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Кузьминской волости, Бро|нислава и Брониславы изъ Варжиц|кихъ[?] Паславскихъ законныхъ супруговъ|сынъ, родившійся сего года перваго ян|варя въ м. Городкѣ сего Прихода", "Воспріемниками были:|Иванъ Малиновскій съ|Маріянною супругою Іоси|фа Варжицкаго[?]."],
+   "data": "1912-01-01",
+   "data_aktu": "1912-01-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Pasławski", "", "", "", ""],
+    ["ojciec", "Bronisław", "Pasławski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Bronisława", "Pasławska", "Warzycka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Malinowski", "", "", "", ""],
+    ["chrzestna", "Marianna", "Warzycka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki i nazwiska chrzestnej: Warzycka (Варжицк-), możliwe też Warężycka lub Warożycka."
+  },
+  {
+   "typ": "U",
+   "nr": "13",
+   "str": [8, 9],
+   "margines": "Баранова",
+   "kolumny": ["~~7~~", "7", "2", "8"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года января|восьмаго дня, въ Городокскомъ Римско-Католи|ческомъ приходскомъ Костелѣ окрещено дитя|по имени Елена, Ксендзомъ Іосифомъ Садов|скимъ Настоятелемъ онаго Костела съ совер|шеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости, Ивана|и Маріянны изъ Олиховъ[?] Барановъ за|конныхъ супруговъ дочь родившаяся се|го года января втораго дня, въ с. Ле|вадѣ[?], Городокскаго Прихода", "Воспріемниками были:|Іосифъ Боровскій[?] съ Ан|тониною супругою Ста|нислава Пѣтюка[?]"],
+   "data": "1912-01-02",
+   "data_aktu": "1912-01-08",
+   "miejsce": "Lewada",
+   "osoby": [
+    ["dziecko", "Helena", "Baran", "", "", "", ""],
+    ["ojciec", "Jan", "Baran", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Baran", "Olich", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Borowski", "", "", "", ""],
+    ["chrzestna", "Antonina", "Pietiuk", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Margines „Баранова”, w tekście „Барановъ” (dopełniacz l. mn.); nazwisko może brzmieć Baran lub Baranow. Niepewne odczyty: nazwisko panieńskie matki (Olich, może Oluch lub Opuch), nazwiska chrzestnych Borowski i Pietiuk, nazwa wsi Lewada. Cyfra 7 w kolumnie płci męskiej wygląda na przekreśloną; dziecko jest płci żeńskiej."
+  },
+  {
+   "typ": "U",
+   "nr": "14",
+   "str": [8, 9],
+   "margines": "Долинскихъ",
+   "kolumny": ["7", "", "29 дек.|1911 г.", "8"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года января вось|маго дня, въ Городокскомъ Римско-Католическомъ|приходскомъ Костелѣ окрещенъ младенецъ|по имени Вильгельмъ, Ксендзомъ Іосифомъ|Садовскимъ Настоятелемъ онаго Костела|съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Феликса|и Вацлавы изъ Лабронтовъ[?] Долин|скихъ законныхъ супруговъ сынъ ро|дившійся тысяча девятьсотъ одинад|цатаго года декабря двадцать девятаго|дня, въ м. Городкѣ сего Прихода", "Воспріемниками были:|Иванъ Коковскій[?] съ Ан|ною супругою Ивана|Долинскаго."],
+   "data": "1911-12-29",
+   "data_aktu": "1912-01-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Wilhelm", "Doliński", "", "", "", ""],
+    ["ojciec", "Feliks", "Doliński", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Wacława", "Dolińska", "Labront", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Kokowski", "", "", "", ""],
+    ["chrzestna", "Anna", "Dolińska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Urodzony w grudniu 1911, ochrzczony w styczniu 1912. Niepewne odczyty: nazwisko panieńskie matki (Лабронтовъ, może Лебронтовъ lub Лаброихтовъ) i nazwisko chrzestnego Kokowski."
+  },
+  {
+   "typ": "U",
+   "nr": "15",
+   "str": [8, 9],
+   "margines": "Дроздовъ",
+   "kolumny": ["", "8", "5", "8"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года января вось|маго дня въ Городокскомъ Римско-Католи|ческомъ приходскомъ Костелѣ окрещено|дитя по имени Анеля[?], Ксендзомъ Іоси|фомъ Садовскимъ Настоятелемъ онаго|Костела, съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Купинской волости, Яко|ва и Викторіи изъ Денесюковъ[?]|Дроздовъ законныхъ супруговъ|дочь родившаяся сего года января|пятаго дня, въ м. Купинѣ Городок|[...]го Прихода", "Воспріемниками были:|Михаилъ Кушниръ|съ Терезою супругою|Станислава Бляхар|скаго[?]"],
+   "data": "1912-01-05",
+   "data_aktu": "1912-01-08",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Aniela", "Drozd", "", "", "", ""],
+    ["ojciec", "Jakub", "Drozd", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Wiktoria", "Drozd", "Denesiuk", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Michał", "Kusznir", "", "", "", ""],
+    ["chrzestna", "Teresa", "Blacharska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko w księdze w formie „Дроздовъ” (dopełniacz l. mn.); może brzmieć Drozd lub Drozdow. Niepewne odczyty: imię dziecka (Aniela), nazwisko panieńskie matki (Denesiuk, może Denasiuk), nazwisko chrzestnej (Blacharska). Początek ostatniego wiersza w kolumnie rodziców zasłonięty."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,99 @@
+{
+ "strony": [165, 166],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "13",
+   "str": [165],
+   "margines": "Карпинскихъ",
+   "kolumny": ["22"],
+   "tekst": ["…сотъ двѣнад|цатого … января|двадцать второго|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій Настоя|тель оного Костела|… восьмого|… пятнадцатого …|двадцать второго января …|… года …", "Крестьянъ Войцѣха|Карпинского холоста|двадцати одного[?] года изъ|с. Жищинецъ съ Миха|линою Поплавскою дѣ|вицею восемнадцати лѣтъ|изъ с. Лисоводъ обоихъ Горо|докского Костела|…", "Мартина и Каталины[?]|изъ Яворскихъ Карпин|скихъ …|… Ивана и|Петронели изъ Гал|децкихъ[?] Поплавскихъ|…|Томашъ Зѣлин|скомъ Карлъ Ор|ловскомъ|…"],
+   "data": "1912-01-22",
+   "data_aktu": "1912-01-22",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["pan młody", "Wojciech", "Karpiński", "", "21 lat", "włościanin, kawaler", "Żyszczyńce"],
+    ["panna młoda", "Michalina", "Popławska", "", "18 lat", "włościanka, panna", "Lisowody"],
+    ["ojciec pana młodego", "Marcin", "Karpiński", "", "", "", ""],
+    ["matka pana młodego", "Katarzyna", "Karpińska", "Jaworska", "", "", ""],
+    ["ojciec panny młodej", "Jan", "Popławski", "", "", "", ""],
+    ["matka panny młodej", "Petronela", "Popławska", "Gałdecka", "", "", ""],
+    ["świadek", "Tomasz", "Zieliński", "", "", "", ""],
+    ["świadek", "Karol", "Orłowski", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczyty: wiek pana młodego (21 lat), imię jego matki (Katarzyna?), nazwisko panieńskie matki panny młodej (Gałdecka?). Panna młoda z Lisowód."
+  },
+  {
+   "typ": "M",
+   "nr": "14",
+   "str": [165],
+   "margines": "Велпунковъ[?]",
+   "kolumny": ["22."],
+   "tekst": ["…сотъ двѣнад|цатого … января|двадцать второго|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій Настоя|тель оного Костела|… шестого|… восьмого …|пятнадцатого января …|… года …", "Крестьянъ Антонія Вел|пунки[?] холоста двадца|ти шести лѣтъ изъ с.|Жищинецъ съ Юліею|Бѣлой дѣвицею восем|надцати лѣтъ изъ с. Па|пирной обоихъ Городок|ского Костела|…", "Мацѣя и Анны изъ|Карвацкихъ Вел|пунковъ[?] …|… Луки и|Францишки изъ Колю|довъ[?] Бѣлыхъ|…|Альбинъ Ман|дзій[?] Антоній|Шклярскомъ[?]|…"],
+   "data": "1912-01-22",
+   "data_aktu": "1912-01-22",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["pan młody", "Antoni", "Wełpunka", "", "26 lat", "włościanin, kawaler", "Żyszczyńce"],
+    ["panna młoda", "Julia", "Biała", "", "18 lat", "włościanka, panna", "Papiernia"],
+    ["ojciec pana młodego", "Maciej", "Wełpunka", "", "", "", ""],
+    ["matka pana młodego", "Anna", "Wełpunka", "Karwacka", "", "", ""],
+    ["ojciec panny młodej", "Łukasz", "Biały", "", "", "", ""],
+    ["matka panny młodej", "Franciszka", "Biała", "Koluda", "", "", ""],
+    ["świadek", "Albin", "Mandzij", "", "", "", ""],
+    ["świadek", "Antoni", "Szklarski", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko pana młodego (Wełpunka? – możliwe też Wełnianka lub podobne), nazwisko panieńskie matki panny młodej (Koluda?), nazwiska świadków (Mandzij?, Szklarski?). Panna młoda z miejscowości zapisanej jako Папирная."
+  },
+  {
+   "typ": "M",
+   "nr": "15",
+   "str": [166],
+   "margines": "Кржижановскихъ[?]",
+   "kolumny": ["22."],
+   "tekst": ["…сотъ двѣнад|цатого … января|двадцать второго|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій На|стоятель оного Костела|… первого|… восьмого …|пятнадцатого января …|… года …", "Крестьянъ Михаила[?]|Кржижановского[?] холо|ста двадцати шести|лѣтъ изъ экономіи Засло|трига[?] Фельштинского|Прихода, съ Брониславою[?]|Балицкою дѣвицею двадца|ти пяти лѣтъ изъ Нового|Порѣча Городокского Костела|…", "Іосифа и Клары изъ|Островскихъ Кржи|жановскихъ[?] …|… Іосифа и Ека|терины изъ Постунал|скихъ[?] Балицкихъ|…|Казимиръ Явор|скомъ Александръ|Внуковскомъ|…"],
+   "data": "1912-01-22",
+   "data_aktu": "1912-01-22",
+   "miejsce": "",
+   "osoby": [
+    ["pan młody", "Michał", "Krzyżanowski", "", "26 lat", "włościanin, kawaler", "ekonomia Zasłotryga (parafia Felsztyn)"],
+    ["panna młoda", "Bronisława", "Balicka", "", "25 lat", "włościanka, panna", "Nowe Porzecze"],
+    ["ojciec pana młodego", "Józef", "Krzyżanowski", "", "", "", ""],
+    ["matka pana młodego", "Klara", "Krzyżanowska", "Ostrowska", "", "", ""],
+    ["ojciec panny młodej", "Józef", "Balicki", "", "", "", ""],
+    ["matka panny młodej", "Katarzyna", "Balicka", "Postunalska", "", "", ""],
+    ["świadek", "Kazimierz", "Jaworski", "", "", "", ""],
+    ["świadek", "Aleksander", "Wnukowski", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczyty: imię i nazwisko pana młodego (Michał? Krzyżanowski?), imię panny młodej (Bronisława?), nazwisko panieńskie jej matki (Postunalska?), nazwa ekonomii (Заслотрига?). Pan młody z parafii Felsztyn."
+  },
+  {
+   "typ": "M",
+   "nr": "16",
+   "str": [166],
+   "margines": "Хижинскихъ[?]",
+   "kolumny": ["22."],
+   "tekst": ["…сотъ двѣнадца|того … января|двадцать второго|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій Настоя|тель оного Костела|… шестого|… восьмого …|пятнадцатого января …|… года …", "Крестьянъ Францишка|Хижинского[?] холоста|двадцати четырехъ лѣтъ|съ Маріянною Радомскою|дѣвицею семнадцати|лѣтъ обоихъ изъ м. Городка|сего Костела|…", "Ивана и Іоанны[?] изъ|Опигурскихъ[?] Хижин|скихъ[?] …|… Ивана и Ю|зефы изъ Тютюнни|ковъ[?] Радомскихъ|…|Иванъ Сагадина[?]|Антонъ Жезнѣ|комъ[?]|…"],
+   "data": "1912-01-22",
+   "data_aktu": "1912-01-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Franciszek", "Chiżyński", "", "24 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Marianna", "Radomska", "", "17 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Jan", "Chiżyński", "", "", "", ""],
+    ["matka pana młodego", "Joanna", "Chiżyńska", "Opigurska", "", "", ""],
+    ["ojciec panny młodej", "Jan", "Radomski", "", "", "", ""],
+    ["matka panny młodej", "Józefa", "Radomska", "Tytiunnik", "", "", ""],
+    ["świadek", "Jan", "Sagadyna", "", "", "", ""],
+    ["świadek", "Antoni", "Żeźnik", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko pana młodego (Chiżyński? – możliwe też Chinkiński lub podobne), imię i nazwisko panieńskie jego matki (Joanna? Opigurska?), nazwisko panieńskie matki panny młodej (Tytiunnik?), nazwiska świadków (Sagadyna?, Żeźnik?)."
+  }
+ ],
+ "inne": ""
+}

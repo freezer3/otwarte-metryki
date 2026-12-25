@@ -1,0 +1,106 @@
+{
+ "strony": [54, 55],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "126",
+   "str": [54, 55],
+   "margines": "Свитановъ",
+   "kolumny": ["70.", "", "23.", "8."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года, апрѣля восьма|го дня, въ Городокскомъ Римско Католическомъ|приходскомъ Костелѣ окрещенъ младенецъ по|имени Августинъ, Ксендзомъ Францискомъ|Топольницкимъ викарнымъ онаго Костела|съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Матвѣя|Іосифова и Антонины изъ Баратовъ[?]|Свитановъ законныхъ супруговъ сынъ,|родившійся сего года марта двадцать|третьяго дня, въ м. Городкѣ сего При|хода", "Воспріемниками были: Ла|врентій Жиловскій[?] съ Ека|териною супругою Ще|пана Тютюнника"],
+   "data": "1912-03-23",
+   "data_aktu": "1912-04-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Augustyn", "Świtan", "", "", "", ""],
+    ["ojciec", "Mateusz", "Świtan", "", "", "włościanin, syn Józefa", "gmina Gródek"],
+    ["matka", "Antonina", "Świtan", "Barat", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wawrzyniec", "Żyłowski", "", "", "", ""],
+    ["chrzestna", "Katarzyna", "Tiutiunnik", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Nazwisko rodowe matki niepewne: Баратовъ lub Боратовъ. Nazwisko chrzestnego niepewne (Жиловскій?)."
+  },
+  {
+   "typ": "U",
+   "nr": "127",
+   "str": [54, 55],
+   "margines": "Паславскій",
+   "kolumny": ["71.", "", "6", "8."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года апрѣля|восьмого дня, въ Городокскомъ Римско Католи|ческомъ приходскомъ Костелѣ окрещенъ мла|денецъ по имени Брониславъ, Ксендзомъ|Францискомъ Топольницкимъ викарнымъ|онаго Костела, съ совершеніемъ всѣхъ обря|довъ Таинства", "Крестьянъ Городокской волости, Фран|ца Николаева и Юліи изъ Пискорżовъ[?]|Паславскихъ законныхъ супруговъ|сынъ, родившійся сего года апрѣля ше|стого дня, въ м. Городкѣ сего Прихода", "Воспріемниками были:|Матвѣй Зембицкій[?]|съ Анною супругою|Франциска Деды[?]"],
+   "data": "1912-04-06",
+   "data_aktu": "1912-04-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Pasławski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Pasławski", "", "", "włościanin, syn Mikołaja", "gmina Gródek"],
+    ["matka", "Julia", "Pasławska", "Piskorz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mateusz", "Zembicki", "", "", "", ""],
+    ["chrzestna", "Anna", "Deda", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko rodowe matki (Piskorz?), nazwisko chrzestnego (Zembicki?) i nazwisko chrzestnej (Деды, może Deda lub Dedy)."
+  },
+  {
+   "typ": "U",
+   "nr": "128",
+   "str": [54, 55],
+   "margines": "Кубаевъ",
+   "kolumny": ["72.", "", "22", "8."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года апрѣля восьма|го дня, въ Городокскомъ Римско Католическомъ|приходскомъ Костелѣ окрещенъ младенецъ|по имени Владиславъ, Ксендзомъ Фран|цискомъ Топольницкимъ викарнымъ|онаго Костела, съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Городокской волости, Пе|тра Иванова и Цециліи изъ Ко|ковскихъ[?] Кубаевъ законныхъ супру|говъ сынъ, родившійся сего года марта|двадцать второго дня, въ м. Городкѣ|сего Прихода", "Воспріемниками были:|Петръ Пташникъ[?] съ|Маріанною супругою|Іосифа Коковскаго[?]"],
+   "data": "1912-03-22",
+   "data_aktu": "1912-04-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław", "Kubaj", "", "", "", ""],
+    ["ojciec", "Piotr", "Kubaj", "", "", "włościanin, syn Jana", "gmina Gródek"],
+    ["matka", "Cecylia", "Kubaj", "Kokowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Ptasznik", "", "", "", ""],
+    ["chrzestna", "Marianna", "Kokowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka w księdze tylko w formie Кубаевъ; forma podstawowa Kubaj lub Kubaja. Niepewne odczyty: nazwisko rodowe matki i nazwisko chrzestnej (Kokowska?, może Konowska), nazwisko chrzestnego (Ptasznik?)."
+  },
+  {
+   "typ": "U",
+   "nr": "129",
+   "str": [54, 55],
+   "margines": "Жиловскій",
+   "kolumny": ["73.", "", "31.", "8"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года апрѣля восьмого|дня, въ Городокскомъ Римско Католическомъ при|ходскомъ Костелѣ окрещенъ младенецъ по име|ни Іосифъ, Ксендзомъ Францискомъ То|польницкимъ викарнымъ онаго Костела съ|совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости|Франца Викентіева и Розаліи изъ|Мазуровъ Жиловскихъ закон|ныхъ супруговъ сынъ, родившійся|сего года марта тридцать перва|го дня, въ м. Городкѣ сего Прихода", "Воспріемниками были:|Маріянъ Ламентовскій[?]|съ Маріянною Мазуръ|дѣвицею"],
+   "data": "1912-03-31",
+   "data_aktu": "1912-04-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Żyłowski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Żyłowski", "", "", "włościanin, syn Wincentego", "gmina Gródek"],
+    ["matka", "Rozalia", "Żyłowska", "Mazur", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Marian", "Lamentowski", "", "", "", ""],
+    ["chrzestna", "Marianna", "Mazur", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne (Ламентовскій?). Nazwisko dziecka zapisane Жиловскій (Żyłowski lub Żiłowski)."
+  },
+  {
+   "typ": "U",
+   "nr": "130",
+   "str": [54, 55],
+   "margines": "Орловскій",
+   "kolumny": ["74.", "", "6", "11."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года апрѣля|одинадцатого дня, въ Городокскомъ Римско Като|лическомъ приходскомъ Костелѣ окрещенъ|младенецъ по имени Станиславъ, Ксен|дзомъ Іосифомъ Садовскимъ Настояте|лемъ онаго Костела, съ совершеніемъ в[...]|обрядовъ Таинства", "Крестьянъ Городокской волости, Ви|ктора Иванова и Терезы[?] изъ Си|корскихъ Орловскихъ законныхъ|супруговъ сынъ, родившійся сего го|да апрѣля шестого дня, въ м.|Городкѣ сего Прихода", "Воспріемниками были:|Карлъ Бискупскій|съ Анелею[?] супругою|Павла Крочака[?]"],
+   "data": "1912-04-06",
+   "data_aktu": "1912-04-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Orłowski", "", "", "", ""],
+    ["ojciec", "Wiktor", "Orłowski", "", "", "włościanin, syn Jana", "gmina Gródek"],
+    ["matka", "Teresa", "Orłowska", "Sikorska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Karol", "Biskupski", "", "", "", ""],
+    ["chrzestna", "Aniela", "Kroczak", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Niepewne odczyty: imię matki (Teresa?), imię chrzestnej (Aniela?) i jej nazwisko (Kroczak?). Koniec przedostatniego wiersza tekstu o chrzcie nieczytelny przy zgięciu karty. Chrztu udzielił proboszcz Józef Sadowski."
+  }
+ ],
+ "inne": ""
+}

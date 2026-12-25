@@ -1,0 +1,106 @@
+{
+ "strony": [10, 11],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "16",
+   "str": [10, 11],
+   "margines": "Бинецкая[?]",
+   "kolumny": ["", "9.", "6", "8."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года января вось-|маго дня, въ Городокскомъ Римско Католиче-|скомъ приходскомъ Костелѣ окрещено дитя|по имени Юзефа, Ксендзомъ Іосифомъ|Садовскимъ Настоятелемъ онаго Косте-|ла съ совершеніемъ всѣхъ обрядовъ Та-|инства", "Крестьянъ Городокской волости, Антона|и Павлины изъ Гвоздяковичевъ[?] Бинец-[?]|кихъ законныхъ супруговъ дочь, родив-|шаяся сего года и мѣсяца шестого дня,|въ с. Лядвѣтомъ[?] Городокскаго Прихода", "Воспріемниками были:|Францискъ Буримъ[?] съ|Анною супругою Лукаша|Орловскаго."],
+   "data": "1912-01-06",
+   "data_aktu": "1912-01-08",
+   "miejsce": "Lachwetom[?]",
+   "osoby": [
+    ["dziecko", "Józefa", "Binecka[?]", "", "", "", ""],
+    ["ojciec", "Antoni", "Binecki[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Paulina", "Binecka[?]", "Gwozdiakowicz[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Burym[?]", "", "", "", ""],
+    ["chrzestna", "Anna", "Orłowska", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka i rodziców (Бинецкая / Бинец-кихъ, może Биницкая), nazwiska panieńskiego matki, nazwiska chrzestnego oraz nazwy wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "17.",
+   "str": [10, 11],
+   "margines": "Трокцинская[?]",
+   "kolumny": ["", "10", "4", "8."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года января вось-|маго дня, въ Городокскомъ Римско Католиче-|скомъ приходскомъ Костелѣ окрещено ди-|тя по имени Геновефа, Ксендзомъ Іоси-|фомъ Садовскимъ Настоятелемъ онаго Ко-|стела, съ совершеніемъ всѣхъ обрядовъ Та-|инства", "Крестьянъ Фельштинской волости,|Виктора и Анны изъ Жуковскихъ|Трокцинскихъ[?] законныхъ супруговъ дочь|родившаяся сего года и мѣсяца четвертаго|дня, въ с. Старомъ Порѣчу[?] Городокскаго|Прихода", "Воспріемниками были: Ве-|недиктъ Липинскій съ|Маріанною супругою Ста-|нислава Оржеховскаго[?]"],
+   "data": "1912-01-04",
+   "data_aktu": "1912-01-08",
+   "miejsce": "Stare Porzecze[?]",
+   "osoby": [
+    ["dziecko", "Genowefa", "Trokcińska[?]", "", "", "", ""],
+    ["ojciec", "Wiktor", "Trokciński[?]", "", "", "włościanin", "gmina Felsztyn"],
+    ["matka", "Anna", "Trokcińska[?]", "Żukowska", "", "włościanka", "gmina Felsztyn"],
+    ["chrzestny", "Benedykt", "Lipiński", "", "", "", ""],
+    ["chrzestna", "Marianna", "Orzechowska[?]", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka i rodziców (Трокцинск-, może Трокшинск-), nazwiska chrzestnej oraz nazwy wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "18",
+   "str": [10, 11],
+   "margines": "Боритовъ[?]",
+   "kolumny": ["8", "", "22 дек. 1911 г.", "11."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года января|одинадцатаго дня, въ Городокскомъ Римско Ка-|толическомъ приходскомъ Костелѣ окрещенъ|младенецъ по имени Витольдъ, Ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ она-|го Костела, съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Городокской волости, Фран-|циска и Вероники изъ Малецкихъ[?] Бо-|ритовъ[?] законныхъ супруговъ сынъ, ро-|дившійся ~~сего года~~ тысяча девятьсотъ|одинадцатаго года декабря двадцать|второго дня въ м. Купинѣ Городок-|скаго Прихода", "Воспріемниками были:|Антонъ Море[?] съ Юліею|супругою Антона Буля[?]"],
+   "data": "1911-12-22",
+   "data_aktu": "1912-01-11",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Witold", "Boryt[?]", "", "", "", ""],
+    ["ojciec", "Franciszek", "Boryt[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Weronika", "Boryt[?]", "Malecka[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "More[?]", "", "", "", ""],
+    ["chrzestna", "Julia", "Bul[?]", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Urodzony w grudniu 1911, ochrzczony w styczniu 1912. Niepewny odczyt nazwiska dziecka i rodziców (Боритовъ, może Боратовъ), nazwiska panieńskiego matki oraz nazwisk chrzestnych. Słowa „сего года” skreślone."
+  },
+  {
+   "typ": "U",
+   "nr": "19.",
+   "str": [10, 11],
+   "margines": "Замбицкій",
+   "kolumny": ["9.", "", "6", "15."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года января пят-|надцатаго дня, въ Городокскомъ Римско Като-|лическомъ приходскомъ Костелѣ окрещенъ|младенецъ по имени Францъ, Ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ она-|го Костела, съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Городокской волости, Блажея|и Франциски изъ Струсовскихъ[?] Зам-|бицкихъ законныхъ супруговъ сынъ,|родившійся сего года и мѣсяца шесто-|го дня въ м. Городкѣ сего же Прихода", "Воспріемниками были:|Іосифъ Замбицкій съ|Розаліею супругою Ста-|нислава Козачинскаго[?]"],
+   "data": "1912-01-06",
+   "data_aktu": "1912-01-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Zambicki", "", "", "", ""],
+    ["ojciec", "Błażej", "Zambicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Zambicka", "Strusowska[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Zambicki", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Kozaczyńska[?]", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Imię dziecka zapisane jako „Францъ”. W nazwisku pierwsza samogłoska niewyraźna (Зам- / Зем-). Niepewny odczyt nazwiska panieńskiego matki i nazwiska chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "20",
+   "str": [10, 11],
+   "margines": "Каспрошина[?]",
+   "kolumny": ["", "11.", "12.", "15"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года января пят-|надцатаго дня, въ Городокскомъ Римско Католи-|ческомъ приходскомъ Костелѣ окрещено дитя|по имени Анна, Ксендзомъ Іосифомъ|Садовскимъ Настоятелемъ онаго Костела|съ совершеніемъ всѣхъ обрядовъ Таинства[?]", "Крестьянъ Купинской волости, Фели-|кса и Петрунели изъ Ситарчуковъ[?]|Каспрошиныхъ[?] законныхъ су-|пруговъ дочь, родившаяся сего года и|мѣсяца двѣнадцатаго дня, въ с. Яро-|[...]зонкѣ[?] Городокскаго Прихода", "Воспріемниками были:|Василій Галка[?] съ Агнѣш-[?]|кою супругою Николая Га-|ляпы[?]"],
+   "data": "1912-01-12",
+   "data_aktu": "1912-01-15",
+   "miejsce": "Jaro[...]zonka[?]",
+   "osoby": [
+    ["dziecko", "Anna", "Kasproszyn[?]", "", "", "", ""],
+    ["ojciec", "Feliks", "Kasproszyn[?]", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Petronela", "Kasproszyn[?]", "Sytarczuk[?]", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Bazyli", "Gałka[?]", "", "", "", ""],
+    ["chrzestna", "Agnieszka[?]", "Galapa[?]", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Karta uszkodzona i podklejona przy lewym brzegu strony 11 oraz prawym brzegu strony 10, część liter zakryta, w tym początek drugiej części nazwy wsi. Niepewny odczyt nazwiska dziecka i rodziców, nazwiska panieńskiego matki, nazwisk chrzestnych i imienia chrzestnej."
+  }
+ ],
+ "inne": ""
+}

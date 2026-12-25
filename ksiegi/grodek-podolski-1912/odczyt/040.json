@@ -1,0 +1,106 @@
+{
+ "strony": [40, 41],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "91",
+   "str": [40, 41],
+   "margines": "Ковалевъ",
+   "kolumny": ["53", "", "3", "11"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года марта оди|надцатого дня, въ Городокскомъ Римско Католи|ческомъ приходскомъ Костелѣ окрещенъ мла|денецъ по имени Іосифъ, Ксендзомъ Фран|цискомъ Топольницкимъ[?] викарнымъ|оного Костела, съ совершеніемъ всѣхъ обря|довъ Таинства", "Крестьянъ Купинской волости, Ми|хаила и Маріянны изъ Рогульскихъ|Ковалевъ законныхъ супруговъ сынъ,|родившійся сего года марта третья|го дня, въ с. Яромірка Городокского|Прихода", "Воспріемниками были: Иванъ|Коваль съ Юстиною супру|гою Василія Рогульского."],
+   "data": "1912-03-03",
+   "data_aktu": "1912-03-11",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Józef", "Kowal", "", "", "", ""],
+    ["ojciec", "Michał", "Kowal", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Marianna", "Kowal", "Rogulska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Jan", "Kowal", "", "", "", ""],
+    ["chrzestna", "Justyna", "Rogulska", "", "", "żona Wasyla", ""]
+   ],
+   "uwagi": "Na marginesie i przy rodzicach forma „Ковалевъ”, przy chrzestnym „Коваль”; nazwisko przyjęto jako Kowal, możliwe też Kowalew."
+  },
+  {
+   "typ": "U",
+   "nr": "92",
+   "str": [40, 41],
+   "margines": "Галецкая",
+   "kolumny": ["", "39", "1", "11"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года марта оди|надцатого дня, въ Городокскомъ Римско Като|лическомъ приходскомъ Костелѣ окрещено|дитя по имени Аделія, Ксендзомъ Фран|цискомъ Топольницкимъ[?] викарнымъ оно|го Костела, съ совершеніемъ всѣхъ обря|довъ Таинства", "Крестьянъ Городокской волости, Нико|лая и Петрунели изъ Сингалевичовъ[?]|Галецкихъ законныхъ супруговъ дочь,|родившаяся сего года марта перва|го дня, въ м. Городкѣ сего Прихода", "Воспріемниками были: Петръ|Ленга[?] съ Францишкою Ще|пана Шкаврона супругою"],
+   "data": "1912-03-01",
+   "data_aktu": "1912-03-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Galecka", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Galecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Petronela", "Galecka", "Singalewicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Lenga", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Szkawron", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Сингалевичовъ) i nazwiska chrzestnego (Ленга). Późniejsze dopiski: daty nowego stylu 14/III i 24/III; „Выдано II-А В № 659973[?] 13/XII-68г.” (wydano odpis aktu)."
+  },
+  {
+   "typ": "U",
+   "nr": "93",
+   "str": [40, 41],
+   "margines": "~~Курковъ~~ Курек",
+   "kolumny": ["", "40", "6", "11"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года марта|одинадцатого дня, въ Городокскомъ Римско Ка|толическомъ приходскомъ Костелѣ окре|щено дитя по имени Викторія, Ксен|дзомъ Францискомъ Топольницкимъ[?] ви|карнымъ оного Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Ан|тона и Розаліи изъ Загуровскихъ[?]|~~Курковъ~~ Курек законныхъ супруговъ дочь,|родившаяся сего года марта шестого|дня, въ м. Городкѣ сего Прихода", "Воспріемниками были: Іосифъ|Курекъ съ Анною супругою|Томаша Файки[?]"],
+   "data": "1912-03-06",
+   "data_aktu": "1912-03-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Kurek", "", "", "", ""],
+    ["ojciec", "Antoni", "Kurek", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Kurek", "Zagurowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Kurek", "", "", "", ""],
+    ["chrzestna", "Anna", "Fajka", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Nazwisko „Курковъ” poprawione później czerwonym atramentem na „Курек” na marginesie i przy rodzicach. Dopisek czerwony, częściowo nieczytelny: „Испр. фамилия Курков на Курек на основ. [...] Городокского[?] [...] ЗАГС от 29[?]/VII-1963 г. Зав. [...] ЗАГС”, z pieczęcią i podpisem. Inne dopiski: „[...] № 1103983[?] 14/VI-63г.”; daty nowego stylu 19/III i 24/III; niepewna data przy podpisie [...] 1964[?]. Niepewny odczyt nazwiska panieńskiego matki (Загуровскихъ) i nazwiska chrzestnej (Файки)."
+  },
+  {
+   "typ": "U",
+   "nr": "94",
+   "str": [40, 41],
+   "margines": "Радомская",
+   "kolumny": ["", "41", "4", "11"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года марта|одинадцатого дня, въ Городокскомъ Римско Католиче|скомъ приходскомъ Костелѣ окрещено дитя по|имени Бронислава, Ксендзомъ Францискомъ|Топольницкимъ[?] викарнымъ оного Костела|съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Іосифа|и Маріянны изъ Копыцяковъ[?] Радом|скихъ законныхъ супруговъ дочь родив|шаяся сего года марта четвертого|дня, въ м. Городкѣ сего Прихода", "Воспріемниками были:|Викентій Радомскій съ|Вороникою супругою Андрея|Радомского"],
+   "data": "1912-03-04",
+   "data_aktu": "1912-03-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisława", "Radomska", "", "", "", ""],
+    ["ojciec", "Józef", "Radomski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Radomska", "Kopyciak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Radomski", "", "", "", ""],
+    ["chrzestna", "Weronika", "Radomska", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Копыцяковъ). Późniejsze dopiski: daty nowego stylu 17/III i 24/III; „Вх № 242 Выслано I-АГ № 597152[?] 6/VI-67г.[?]” (wysłano odpis aktu)."
+  },
+  {
+   "typ": "U",
+   "nr": "95",
+   "str": [40, 41],
+   "margines": "Горчицовъ[?]",
+   "kolumny": ["54", "", "12", "12"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года, марта|двѣнадцатого дня, въ Городокскомъ Римско Ка|толическомъ приходскомъ Костелѣ окрещенъ|младенецъ по имени Владиславъ, Ксен|дзомъ Францискомъ Топольницкимъ[?]|викарнымъ оного Костела, съ соверше|ніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Ива|на и Брониславы изъ Внуковскихъ|Горчицовъ[?] законныхъ супруговъ|сынъ родившійся сего года марта|двѣнадцатого дня, въ м. Городкѣ|[...] Прихода", "Воспріемниками были:|Петръ Овсякъ[?] съ Юліею|супругою Феликса Но|восельского[?]"],
+   "data": "1912-03-12",
+   "data_aktu": "1912-03-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław", "Gorczyca", "", "", "", ""],
+    ["ojciec", "Jan", "Gorczyca", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Bronisława", "Gorczyca", "Wnukowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Owsiak", "", "", "", ""],
+    ["chrzestna", "Julia", "Nowosielska", "", "", "żona Feliksa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka i rodziców (Горчицовъ; Gorczyca lub Gorczyców) oraz nazwisk chrzestnych (Овсякъ, Новосельского). Lewy dolny róg strony 41 uszkodzony, początek ostatniego wiersza nieczytelny."
+  }
+ ],
+ "inne": ""
+}

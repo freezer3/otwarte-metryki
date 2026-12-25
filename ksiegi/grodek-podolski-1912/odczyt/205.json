@@ -1,0 +1,55 @@
+{
+ "strony": [205],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "93",
+   "str": [205],
+   "margines": "Орловскихъ",
+   "kolumny": ["25"],
+   "tekst": ["… сотъ двѣнад-|цатаго … ноября|двадцать пятаго|… Городокскомъ|… Ксендзъ|Антоній Словиковскій[?]|викарный онаго Костела|… двадцать|втораго[?]|… двадцать девя-|таго октября …|четвертаго ноября …|… года …", "Крестьянъ Михаила|Орловскаго холостаго двад-|цати восьми лѣтъ съ|Леонією[?] Ленговою[?]|дѣвицею двадцати лѣтъ|обоихъ изъ м. Городка|сего Костела|…", "Ивана и Францишки|изъ Загурскихъ[?] Орлов-|скихъ … Матвѣя и|Малгоржаты изъ Ва-|личковъ[?] Ленговъ[?]|…|Иванѣ Генсіоров-|скомъ Людвикѣ[?]|Якубицкомъ|…"],
+   "data": "1912-11-25",
+   "data_aktu": "1912-11-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Michał", "Orłowski", "", "28 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Leonia", "Lengow", "", "20 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Jan", "Orłowski", "", "", "", ""],
+    ["matka pana młodego", "Franciszka", "Orłowska", "Zagórska", "", "", ""],
+    ["ojciec panny młodej", "Mateusz", "Lengow", "", "", "", ""],
+    ["matka panny młodej", "Małgorzata", "Lengow", "Waliczko", "", "", ""],
+    ["świadek", "Jan", "Gensiorowski", "", "", "", ""],
+    ["świadek", "Ludwik", "Jakubicki", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt: imię panny młodej (Leonia), jej nazwisko (Lengow, może Lenga lub Lengowy), nazwiska panieńskie matek (Zagórska, Waliczko), imię świadka Jakubickiego oraz nazwisko wikarego (Словиковскій). Zapowiedzi: 22[?] i 29 października oraz 4 listopada."
+  },
+  {
+   "typ": "M",
+   "nr": "94",
+   "str": [205],
+   "margines": "Поликевичовъ",
+   "kolumny": ["25."],
+   "tekst": ["… сотъ двѣнад-|цатаго … ноября|двадцать пятаго|… Городокскомъ|… Ксендзъ|Антоній Словиковскій[?]|викарный онаго Костела|~~…~~|на основаніи индульта|~~…~~|Г. Управляющаго Луцко-Жи-|~~…~~|томірской Р. К. Епархіей|~~…~~|отъ 22 октября 1912 года|~~…~~|за № 2961.|…", "Крестьянъ Ивана Поли-|кевича холостаго двадцати|двухъ[?] лѣтъ съ Павли-|ною Весоловскою дѣ-|вицею девятнадцати|лѣтъ обоихъ изъ м. Кузь-|мина сего Костела|…", "Андрея и Маріи|изъ Трҍщинскихъ[?]|Поликевичовъ|… Антона|и Юзефы изъ Улянов-|скихъ[?] Весоловскихъ|…|Виталисѣ[?]|Трощинскомъ[?]|Петрѣ Доревицкомъ[?]|…"],
+   "data": "1912-11-25",
+   "data_aktu": "1912-11-25",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["pan młody", "Jan", "Polikiewicz", "", "22 lata", "włościanin, kawaler", "Kuźmin"],
+    ["panna młoda", "Paulina", "Wesołowska", "", "19 lat", "włościanka, panna", "Kuźmin"],
+    ["ojciec pana młodego", "Andrzej", "Polikiewicz", "", "", "", ""],
+    ["matka pana młodego", "Maria", "Polikiewicz", "Trzszczyńska", "", "", ""],
+    ["ojciec panny młodej", "Antoni", "Wesołowski", "", "", "", ""],
+    ["matka panny młodej", "Józefa", "Wesołowska", "Ulanowska", "", "", ""],
+    ["świadek", "Witalis", "Troszczyński", "", "", "", ""],
+    ["świadek", "Piotr", "Dorewicki", "", "", "", ""]
+   ],
+   "uwagi": "Formuła o zapowiedziach skreślona; ślub na podstawie indultu zarządcy diecezji łucko-żytomierskiej z 22 października 1912, nr 2961. Niepewny odczyt: wiek pana młodego, nazwisko panieńskie jego matki (być może to samo co świadka Troszczyńskiego), nazwisko panieńskie Ulanowska, imię świadka Witalisa i nazwisko świadka Dorewickiego, nazwisko wikarego. Na lewym marginesie dopisek „№” z nieczytelnym ciągiem dalszym."
+  }
+ ],
+ "inne": "Настоятель Городокскаго Римско Католи-|ческаго Костела Ксендзъ Іосифъ[?] Садовск[?]|[pieczęć:] ГОРОДОКСКАГО Р.-К. ПР[...] ПЕЧАТЬ"
+}

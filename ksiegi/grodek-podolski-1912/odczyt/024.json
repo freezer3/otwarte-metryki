@@ -1,0 +1,110 @@
+{
+ "strony": [24, 25],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "51",
+   "str": [24, 25],
+   "margines": "Колесниковъ",
+   "kolumny": ["25", "", "2", "5"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года февраля пя-|того дня, въ Городокскомъ Римско Католическомъ|приходскомъ Костелѣ окрещенъ младенецъ по име-|ни Францискъ, Ксендзомъ Іосифомъ Садов-|скимъ Настоятелемъ онаго Костела съ|совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Солодковской [?] волости,|Адама и Антонины изъ Колѣ-|сниковъ [?] Колѣсниковъ законныхъ|супруговъ сынъ, родившійся сего го-|да февраля второго дня, въ м.|Городкѣ сего Прихода", "Воспріемниками были:|Андрей Фіцыловскій [?]|съ Петрунелію супру-|гою Матеуша Загре-|бецкаго [?]"],
+   "data": "1912-02-02",
+   "data_aktu": "1912-02-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Kolesnikow", "", "", "", ""],
+    ["ojciec", "Adam", "Kolesnikow", "", "", "włościanin", "gmina Sołodkowce [?]"],
+    ["matka", "Antonina", "Kolesnikow", "Kolesnikow", "", "włościanka", "gmina Sołodkowce [?]"],
+    ["chrzestny", "Andrzej", "Ficyłowski [?]", "", "", "", ""],
+    ["chrzestna", "Petronela", "Zagrebecka [?]", "", "", "żona Mateusza", ""],
+    ["mąż", "Mateusz", "Zagrebecki [?]", "", "", "", ""]
+   ],
+   "uwagi": "Na marginesie „Колесниковъ”, w kolumnie rodziców „Колѣсниковъ”. Nazwisko panieńskie matki odczytane tak samo jak nazwisko ojca, odczyt niepewny. Niepewne nazwiska chrzestnych (Фіцыловскій, Загребецкаго) oraz nazwa gminy. Mateusz Zagrebecki to mąż chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "52",
+   "str": [24, 25],
+   "margines": "Рудницкая",
+   "kolumny": ["", "27", "1", "5"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года февраля пя-|того дня, въ Городокскомъ Римско Католиче-|скомъ приходскомъ Костелѣ окрещено ди-|тя по имени Вероника, Ксендзомъ Іо-|сифомъ Садовскимъ Настоятелемъ она-|го Костела, съ совершеніемъ всѣхъ обря-|довъ Таинства", "Крестьянъ Городокской волости, Петра|и Петрунели изъ Лялговъ [?] Рудниц-|кихъ законныхъ супруговъ дочь ро-|дившаяся сего года февраля перва-|го дня, въ м. Городкѣ сего Прихода", "Воспріемниками были:|Марцелій [?] Саладинъ [?]|съ Еленою Рудницкою|дѣвицею"],
+   "data": "1912-02-01",
+   "data_aktu": "1912-02-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Weronika", "Rudnicka", "", "", "", ""],
+    ["ojciec", "Piotr", "Rudnicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Petronela", "Rudnicka", "Lalg [?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Marceli [?]", "Saladin [?]", "", "", "", ""],
+    ["chrzestna", "Helena", "Rudnicka", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Лялговъ) oraz imienia i nazwiska chrzestnego (Марцелій Саладинъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "53",
+   "str": [24, 25],
+   "margines": "Рогульская",
+   "kolumny": ["", "28", "3.", "5."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года февраля|пятого дня, въ Городокскомъ Римско Ка-|толическомъ приходскомъ Костелѣ окре-|щено дитя по имени Франциска|Ксендзомъ Іосифомъ Садовскимъ Настоя-|телемъ онаго Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Купинской волости,|Григорія и Маріянны изъ Лыса-|ковскихъ [?] Рогульскихъ закон-|ныхъ супруговъ дочь родившаяся|сего года февраля третьяго дня, въ|с. Яромѣркѣ Городокскаго Прихода", "Воспріемниками были:|Іосифъ Шатурскій [?]|съ Англею [?] супругою Ми-|хаила Шараварскаго"],
+   "data": "1912-02-03",
+   "data_aktu": "1912-02-05",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Franciszka", "Rogulska", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Rogulski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Marianna", "Rogulska", "Łysakowska [?]", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Józef", "Szaturski [?]", "", "", "", ""],
+    ["chrzestna", "Aniela [?]", "Szarawarska", "", "", "żona Michała", ""],
+    ["mąż", "Michał", "Szarawarski", "", "", "", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem: „16/II” pod datą urodzenia (data nowego stylu) oraz „Выдано спр. о рожд. № 1 2/IV [?]-68 г.” (wydano zaświadczenie o urodzeniu). Imię dziecka podkreślone na czerwono. Niepewne: nazwisko panieńskie matki (Лысаковскихъ), nazwisko chrzestnego (Шатурскій) i imię chrzestnej. Michał Szarawarski to mąż chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "54",
+   "str": [24, 25],
+   "margines": "Долинскій",
+   "kolumny": ["26.", "", "31 янв.", "7."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года февраля|седьмого дня, въ Городокскомъ Римско Ка-|толическомъ приходскомъ Костелѣ окре-|щенъ младенецъ по имени Петръ|Ксендзомъ Іосифомъ Садовскимъ Настоя-|телемъ онаго Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Кар-|па [?] и Анны изъ Горинскихъ [?] До-|линскихъ законныхъ супруговъ|сынъ родившійся сего года января|тридцать перваго дня, въ м. Го-|родкѣ сего Прихода", "Воспріемниками были:|Томашъ Чарнецкій [?]|съ Анною супругою Ива-|на Долинскаго"],
+   "data": "1912-01-31",
+   "data_aktu": "1912-02-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Piotr", "Doliński", "", "", "", ""],
+    ["ojciec", "Karp [?]", "Doliński", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Dolińska", "Goryńska [?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Tomasz", "Czarnecki [?]", "", "", "", ""],
+    ["chrzestna", "Anna", "Dolińska", "", "", "żona Jana", ""],
+    ["mąż", "Jan", "Doliński", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne: imię ojca (Карпа, możliwe też Карла, czyli Karol), nazwisko panieńskie matki (Горинскихъ) i nazwisko chrzestnego. Jan Doliński to mąż chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "55",
+   "str": [24, 25],
+   "margines": "Мирохвова [?]",
+   "kolumny": ["27.", "", "11", "11."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года февра[...]|одинадцатого дня въ Городокскомъ Римско Ка-|толическомъ приходскомъ Костелѣ окре-|щенъ младенецъ по имени Станиславъ|Ксендзомъ Іосифомъ Садовскимъ Настоя-|телемъ онаго Костела, съ соверше[...]|всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости Іосифа|и Юліи изъ Малецкихъ [?] Мирохвовъ [?]|законныхъ супруговъ сынъ родившій-|ся сего года февраля одинадца-|того дня, въ м. Городкѣ сего При-|[...]да", "Воспріемниками были:|Матвѣй Капитанчукъ [?]|съ Антониною супругою|Іосифа Ожеховскаго [?]"],
+   "data": "1912-02-11",
+   "data_aktu": "1912-02-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Mirochwa [?]", "", "", "", ""],
+    ["ojciec", "Józef", "Mirochwa [?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Mirochwa [?]", "Malecka [?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mateusz", "Kapitańczuk [?]", "", "", "", ""],
+    ["chrzestna", "Antonina", "Orzechowska [?]", "", "", "żona Józefa", ""],
+    ["mąż", "Józef", "Orzechowski [?]", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka: na marginesie „Мирохвова”, w kolumnie rodziców „Мирохвовъ”. Niepewne także nazwisko panieńskie matki (Малецкихъ) i nazwiska chrzestnych. Karta uszkodzona i podklejona przy grzbiecie, część liter zakryta. Józef Orzechowski to mąż chrzestnej."
+  }
+ ],
+ "inne": ""
+}

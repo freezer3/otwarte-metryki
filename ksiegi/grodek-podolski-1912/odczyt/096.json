@@ -1,0 +1,106 @@
+{
+ "strony": [96, 97],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "231",
+   "str": [96, 97],
+   "margines": "Шклярскій",
+   "kolumny": ["131.", "", "10", "22."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года Іюля двад-|цать второго дня, въ Городокскомъ Римско Католи|ческомъ приходскомъ Костелѣ окрещенъ младе|нецъ по имени Брониславъ, Ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ онаго|Костела, съ совершеніемъ всѣхъ обрядовъ Та|инства", "Крестьянъ Ярмолинецкой волости, Ан|тона Михайлова и Елены изъ|Шклярскихъ закон|ныхъ супруговъ сынъ, родившійся сего|года и мѣца десятого дня, въ с. Жи-|щинцахъ сего Прихода", "Воспріемниками были:|Томашъ[?] Бурликъ[?] съ|Маріянною супругою|Лукаша Кутронь[?]"],
+   "data": "1912-07-10",
+   "data_aktu": "1912-07-22",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Szklarski", "", "", "", ""],
+    ["ojciec", "Antoni", "Szklarski", "", "", "włościanin, syn Michała", "gmina Jarmolińce"],
+    ["matka", "Helena", "Szklarska", "", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Tomasz", "Burlik", "", "", "", ""],
+    ["chrzestna", "Marianna", "Kutroń", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niewpisane: po „изъ” zostawiono puste miejsce. Niepewny odczyt chrzestnych: imię Tomasz, nazwiska Burlik i Kutroń."
+  },
+  {
+   "typ": "U",
+   "nr": "232",
+   "str": [96, 97],
+   "margines": "Шулевская",
+   "kolumny": ["", "101.", "16", "22."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года Іюля двад-|цать второго дня, въ Городокскомъ Римско Ка|толическомъ приходскомъ Костелѣ окрещено|дитя по имени Маріянна, Ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ она|го Костела съ совершеніемъ всѣхъ обря-|довъ Таинства", "Крестьянъ Городокской волости, Анто|на Иванова и Аделіи[?] изъ Жоловскихъ[?]|Шулёвскихъ законныхъ супруговъ|дочь родившаяся сего года и мѣца|шестнадцатого дня, въ м. Город|кѣ сего Прихода", "Воспріемниками были:|Юліянъ Крочакъ[?] съ Ро|залією Жоловскою[?] дѣ|вицею"],
+   "data": "1912-07-16",
+   "data_aktu": "1912-07-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Szulewska", "", "", "", ""],
+    ["ojciec", "Antoni", "Szulewski", "", "", "włościanin, syn Jana", "gmina Gródek"],
+    ["matka", "Adela", "Szulewska", "Żołowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Julian", "Kroczak", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Żołowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Na marginesie „Шулевская”, w kolumnie rodziców „Шулёвскихъ”. Niepewny odczyt: imię matki (Adela), nazwisko panieńskie matki i nazwisko chrzestnej (Żołowska, może Żyłowska lub Kosowska), nazwisko chrzestnego (Kroczak)."
+  },
+  {
+   "typ": "U",
+   "nr": "223",
+   "str": [96, 97],
+   "margines": "Гаецкая[?]",
+   "kolumny": ["Близ-[?]", "102.", "25.", "26."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года Іюля двад-|цать шестого дня, въ Городокскомъ Римско Ка|толическомъ приходскомъ Костелѣ окрещено|дитя по имени Анна, Ксендзомъ Іосифомъ|Садовскимъ Настоятелемъ онаго Костела|съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Купинской волости, Нико|лая Павлова и Розаліи изъ Оздобовъ|Гаецкихъ[?] законныхъ супруговъ|дочь родившаяся сего года и мѣца|двадцать пятого дня, въ с. Зава|динцахъ сего Прихода", "Воспріемниками были:|Иванъ Оздоба съ Але|ксандрою супругою Нико|лая Корнацкаго"],
+   "data": "1912-07-25",
+   "data_aktu": "1912-07-26",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Anna", "Gajecka", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Gajecki", "", "", "włościanin, syn Pawła", "gmina Kupin"],
+    ["matka", "Rozalia", "Gajecka", "Ozdoba", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Jan", "Ozdoba", "", "", "", ""],
+    ["chrzestna", "Aleksandra", "Kornacka", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Bliźnięta: siostra Helena w następnym wpisie; dopisek „Близ-ницы[?]” biegnie pionowo przez oba wpisy w kolumnie płci męskiej. Numer zapisany 223, z kolejności powinno być 233. Niepewny odczyt nazwiska: Gajecki, może Gasecki lub Gasucki."
+  },
+  {
+   "typ": "U",
+   "nr": "224",
+   "str": [96, 97],
+   "margines": "Гаецкая[?]",
+   "kolumny": ["ницы[?]", "103.", "25.", "26."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года Іюля два|цать шестого ~~года~~ дня, въ Городокскомъ Рим|ско Католическомъ приходскомъ Костелѣ|окрещено дитя по имени Елена, Ксен[...]|Іосифомъ Садовскимъ Настоятелемъ онаго Ко|стела, съ совершеніемъ всѣхъ обрядовъ Та|инства", "Крестьянъ Купинской волости, Ни|колая Павлова и Розаліи изъ Оздо|бовъ Гаецкихъ[?] законныхъ супру|говъ дочь родившаяся сего года и мѣца|двадцать пятого дня, въ с. Завадин|цахъ сего Прихода", "Воспріемниками были:|Мартинъ Гранатъ съ|Ольгою Игнатія Нагу-|ляка[?] супругою"],
+   "data": "1912-07-25",
+   "data_aktu": "1912-07-26",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Helena", "Gajecka", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Gajecki", "", "", "włościanin, syn Pawła", "gmina Kupin"],
+    ["matka", "Rozalia", "Gajecka", "Ozdoba", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Marcin", "Granat", "", "", "", ""],
+    ["chrzestna", "Olga", "Nagulak", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Bliźnięta: siostra Anna w poprzednim wpisie; wspólny dopisek „Близ-ницы[?]”. Numer zapisany 224, z kolejności powinno być 234. Niepewny odczyt nazwisk: Gajecki (może Gasecki lub Gasucki), Nagulak. Koniec wiersza po „Ксен” ginie w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "235",
+   "str": [96, 97],
+   "margines": "Сорокатая",
+   "kolumny": ["", "104.", "22.", "28."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года Іюля[?] два[?]|цать восьмого дня, въ Городокскомъ Римско Ка|толическомъ приходскомъ Костелѣ окре|щено дитя по имени Янина, Ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго Костела, съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Городокской волости, Па|вла Антонова и Маріянны изъ|Сорокатыхъ|законныхъ супруговъ дочь родившая|ся сего года и мѣца двадцать второ|го дня, въ с. Чарноводахъ сего Прихо|да", "Воспріемниками были|Казиміръ Огродникъ|съ Теофилею Юліана|Піотровскаго супругою"],
+   "data": "1912-07-22",
+   "data_aktu": "1912-07-28",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Janina", "Sorokata", "", "", "", ""],
+    ["ojciec", "Paweł", "Sorokaty", "", "", "włościanin, syn Antoniego", "gmina Gródek"],
+    ["matka", "Marianna", "Sorokata", "", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Kazimierz", "Ogrodnik", "", "", "", ""],
+    ["chrzestna", "Teofila", "Piotrowska", "", "", "żona Juliana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niewpisane: po „изъ” zostawiono puste miejsce. Plama na nazwie miesiąca w tekście chrztu; lipiec przyjęty według sąsiednich wpisów."
+  }
+ ],
+ "inne": ""
+}

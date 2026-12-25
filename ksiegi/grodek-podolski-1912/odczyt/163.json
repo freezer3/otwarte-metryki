@@ -1,0 +1,99 @@
+{
+ "strony": [163, 164],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "9",
+   "str": [163],
+   "margines": "Малецкихъ",
+   "kolumny": ["22"],
+   "tekst": ["…сотъ двѣнад|цатаго … января|двадцать второго|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій На|стоятель онаго Костела|… восьмого|… пятнадцатаго …|двадцать второго января …|… года …", "Крестьянъ Іосифа Ма|лецкого двадцати четы|рехъ лѣтъ съ Антони|ною Свитановою[?] дѣ дѣ|вицею двадцати лѣтъ|обоихъ изъ м. Городка|сего Костела|…", "Ивана и Францишки|изъ Раковскихъ Малец|кихъ …|… Франциска|и Юліи изъ Кваснев|скихъ[?] Свитановъ[?]|…|Титъ Снигур|скій[?] Францискъ|Загурскій|…"],
+   "data": "1912-01-22",
+   "data_aktu": "1912-01-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Józef", "Malecki", "", "24 lata", "włościanin", "Gródek"],
+    ["panna młoda", "Antonina", "Świtan", "", "20 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Jan", "Malecki", "", "", "", ""],
+    ["matka pana młodego", "Franciszka", "Malecka", "Rakowska", "", "", ""],
+    ["ojciec panny młodej", "Franciszek", "Świtan", "", "", "", ""],
+    ["matka panny młodej", "Julia", "Świtan", "Kwaśniewska", "", "", ""],
+    ["świadek", "Tytus", "Śnigurski", "", "", "", ""],
+    ["świadek", "Franciszek", "Zagórski", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panny młodej (Свитанова), nazwisko panieńskie jej matki (Кваснев-) oraz nazwisko świadka Tytusa (Снигурскій). Stan cywilny pana młodego nie jest podany."
+  },
+  {
+   "typ": "M",
+   "nr": "10",
+   "str": [163],
+   "margines": "Крамаревъ",
+   "kolumny": ["22"],
+   "tekst": ["…сотъ двѣнад|цатаго … января|двадцать второго|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій На|стоятель онаго Костела|… восьмого|… пятнадцатаго …|двадцать второго января …|… года …", "Крестьянъ Франциска|Крамаря холоста во|семнадцати лѣтъ съ Те|ресою Калиновскою дѣви|цею восемнадцати лѣтъ|обоихъ изъ м. Городка се|го Костела|…", "Мацѣя и Екатерины|изъ Лотовъ[?] Крама|ревъ …|… Петра и|Маріанны изъ Дедовъ[?]|Калиновскихъ|…|Карлъ Сокальскій[?]|Петръ Овсяка[?]|…"],
+   "data": "1912-01-22",
+   "data_aktu": "1912-01-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Franciszek", "Kramar", "", "18 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Teresa", "Kalinowska", "", "18 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Maciej", "Kramar", "", "", "", ""],
+    ["matka pana młodego", "Katarzyna", "Kramar", "Lot", "", "", ""],
+    ["ojciec panny młodej", "Piotr", "Kalinowski", "", "", "", ""],
+    ["matka panny młodej", "Marianna", "Kalinowska", "Ded", "", "", ""],
+    ["świadek", "Karol", "Sokalski", "", "", "", ""],
+    ["świadek", "Piotr", "Owsiaka", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwiska panieńskie matek (Лотовъ, Дедовъ) oraz nazwiska świadków (Сокальскій, Овсяка)."
+  },
+  {
+   "typ": "M",
+   "nr": "11",
+   "str": [164],
+   "margines": "Зиньковскихъ",
+   "kolumny": ["22"],
+   "tekst": ["…сотъ двѣнад|цатаго … января|двадцать второго|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій Настоя|тель онаго Костела|… восьмого|… пятнадцатаго …|двадцать второго января …|… года …", "Крестьянъ Михаила Зинь|ковского холоста двадца|ти одного года съ Брони|славою Голиковою[?] дѣви|цею девятнадцати лѣтъ|обоихъ изъ с. Жищинецъ|Городокского Костела|…", "Якова и Маріи изъ|Велицковъ[?] Зиньков|скихъ …|… Карла и|Магдалины изъ Ящи|шиныхъ[?] Голиковъ[?]|…|Францискъ Чыр|ка[?] Войцехъ Кар|пинскій|…"],
+   "data": "1912-01-22",
+   "data_aktu": "1912-01-22",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["pan młody", "Michał", "Zińkowski", "", "21 lat", "włościanin, kawaler", "Żyszczyńce"],
+    ["panna młoda", "Bronisława", "Golik", "", "19 lat", "włościanka, panna", "Żyszczyńce"],
+    ["ojciec pana młodego", "Jakub", "Zińkowski", "", "", "", ""],
+    ["matka pana młodego", "Maria", "Zińkowska", "Wielicki", "", "", ""],
+    ["ojciec panny młodej", "Karol", "Golik", "", "", "", ""],
+    ["matka panny młodej", "Magdalena", "Golik", "Jaszczyszyn", "", "", ""],
+    ["świadek", "Franciszek", "Czyrka", "", "", "", ""],
+    ["świadek", "Wojciech", "Karpiński", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panny młodej (Голикова), nazwiska panieńskie matek (Велицковъ, Ящишиныхъ) oraz nazwisko świadka Franciszka (Чырка). Ślub odbył się w kościele w Gródku; miejsce odnosi się do pochodzenia pary."
+  },
+  {
+   "typ": "M",
+   "nr": "12",
+   "str": [164],
+   "margines": "Ящишиныхъ[?]",
+   "kolumny": ["22"],
+   "tekst": ["…сотъ двѣнад|цатаго … января|двадцать второго|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій На|стоятель онаго Костела|… восьмого|… пятнадцатаго …|двадцать второго января …|… года …", "Крестьянъ Николая|Ящишина[?] холоста|двадцати семи лѣтъ|съ Анною Дидоръ[?] дѣ|вицею восемнадцати|лѣтъ обоихъ изъ с. Жищи|нецъ Городокского Костела|…", "Михаила и Францишки|изъ Велицковъ[?] Ящи|шиныхъ[?] …|… Ивана и|Францишки изъ Денде|ревичевъ[?] Дидоровъ[?]|…|Францискъ Ящи|шинъ[?] Иванъ|Сидорокомъ[?]|…"],
+   "data": "1912-01-22",
+   "data_aktu": "1912-01-22",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["pan młody", "Mikołaj", "Jaszczyszyn", "", "27 lat", "włościanin, kawaler", "Żyszczyńce"],
+    ["panna młoda", "Anna", "Dydor", "", "18 lat", "włościanka, panna", "Żyszczyńce"],
+    ["ojciec pana młodego", "Michał", "Jaszczyszyn", "", "", "", ""],
+    ["matka pana młodego", "Franciszka", "Jaszczyszyn", "Wielicki", "", "", ""],
+    ["ojciec panny młodej", "Jan", "Dydor", "", "", "", ""],
+    ["matka panny młodej", "Franciszka", "Dydor", "Denderewicz", "", "", ""],
+    ["świadek", "Franciszek", "Jaszczyszyn", "", "", "", ""],
+    ["świadek", "Jan", "Sidorokom", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko pana młodego (Ящишинъ), nazwisko panny młodej (Дидоръ), nazwiska panieńskie matek (Велицковъ, Дендеревичевъ) oraz nazwisko świadka Jana (Сидорокомъ). Ślub odbył się w kościele w Gródku; miejsce odnosi się do pochodzenia pary."
+  }
+ ],
+ "inne": ""
+}

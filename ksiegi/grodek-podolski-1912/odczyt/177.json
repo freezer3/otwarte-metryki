@@ -1,0 +1,99 @@
+{
+ "strony": [177, 178],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "37",
+   "str": [177],
+   "margines": "Цисельскихъ",
+   "kolumny": ["29"],
+   "tekst": ["… сотъ двѣнад-|цатого … апрѣля|двадцать девятого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій На-|стоятель онаго Костела|… восьмого|… пятнадцатого …|двадцать второго апрѣля …|… года …", "Крестьянъ Варфоломея|Цисельского вдовца трид-|цати четырехъ лѣтъ съ|Анною Ильницкою дѣви-|цею двадцати лѣтъ обоихъ|изъ м Городка Городок-|ского Костела|…", "Ивана и Францишки|изъ Зъмбицкихъ[?]|~~изъ~~ Цисельскихъ|… Захаріемъ|и Анѣли[?] изъ Олин-[?]|скихъ Ильницкихъ|…|Павлъ Баранъ[?]|Иванъ Сидор-|скимъ[?]|…"],
+   "data": "1912-04-29",
+   "data_aktu": "1912-04-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Bartłomiej", "Cisielski", "", "34 lata", "wdowiec, włościanin", "Gródek"],
+    ["panna młoda", "Anna", "Ilnicka", "", "20 lat", "panna, włościanka", "Gródek"],
+    ["ojciec pana młodego", "Jan", "Cisielski", "", "", "", ""],
+    ["matka pana młodego", "Franciszka", "Cisielska", "Zembicka", "", "", ""],
+    ["ojciec panny młodej", "Zachariasz", "Ilnicki", "", "", "", ""],
+    ["matka panny młodej", "Aniela", "Ilnicka", "Olińska", "", "", ""],
+    ["świadek", "Paweł", "Baran", "", "", "", ""],
+    ["świadek", "Jan", "Sidorski", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko panieńskie matki pana młodego (Зъмбицкихъ?), imię i nazwisko panieńskie matki panny młodej (Анѣли, Олинскихъ?) oraz nazwisko świadka Baran (koniec słowa przy zszyciu)."
+  },
+  {
+   "typ": "M",
+   "nr": "38",
+   "str": [177],
+   "margines": "Винярскіи",
+   "kolumny": ["29."],
+   "tekst": ["… сотъ двѣнад-|цатого … апрѣля|двадцать восьмого[?]|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій Настоя|тель онаго Костела|… пятнад-|цатого|… двадцать|второго …|двадцать девятого апрѣля …|… года …", "Крестьянъ ~~Винярского~~|Станислава Винярского|холоста девятнадцати лѣтъ|изъ с. Шышковецъ[?] Кума-[?]|новецкаго[?] Р. К. прихода съ|Тересою Свидерскою дѣви|цею девятнадцати лѣтъ изъ|с. Кузьмина Городокского|Прихода|…", "Станислава и Мал-[?]|гожаты[?] изъ Вронскихъ|Винярскихъ|… Іосифа и|Каролины изъ Троцев-[?]|скихъ Свидерскихъ|…|Андрей Виняр-|скимъ[?] Николай|Тустановскимъ[?]|…"],
+   "data": "1912-04-28",
+   "data_aktu": "1912-04-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Stanisław", "Winiarski", "", "19 lat", "kawaler, włościanin", "Szyszkowce"],
+    ["panna młoda", "Teresa", "Świderska", "", "19 lat", "panna, włościanka", "Kuźmin"],
+    ["ojciec pana młodego", "Stanisław", "Winiarski", "", "", "", ""],
+    ["matka pana młodego", "Małgorzata", "Winiarska", "Wrońska", "", "", ""],
+    ["ojciec panny młodej", "Józef", "Świderski", "", "", "", ""],
+    ["matka panny młodej", "Karolina", "Świderska", "Trocewska", "", "", ""],
+    ["świadek", "Andrzej", "Winiarski", "", "", "", ""],
+    ["świadek", "Mikołaj", "Tustanowski", "", "", "", ""]
+   ],
+   "uwagi": "Sprzeczność dat: w kolumnie dnia ślubu 29, w tekście prawdopodobnie 28 kwietnia (восьмого), a trzecia zapowiedź 29 kwietnia; w polach dat podano datę z tekstu. Niepewny odczyt: imię matki pana młodego (Małgorzata?), nazwisko panieńskie matki panny młodej (Троцевскихъ?), miejscowość Шышковецъ i nazwa parafii pana młodego (Куманowiecka?), nazwisko świadka Tustanowski."
+  },
+  {
+   "typ": "M",
+   "nr": "39",
+   "str": [178],
+   "margines": "Лирниковъ",
+   "kolumny": ["29."],
+   "tekst": ["… сотъ двѣнад-|цатого … апрѣля|двадцать девятого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій Настоя|тель онаго Костела|… восьмого|… пятнадцатого …|двадцать второго апрѣля …|… года …", "Крестьянъ Іосифа Лир-|ника холоста двадцати|пяти лѣтъ изъ с. Левада|Тынненского[?] Прихода|съ Марцелиною Коковскою[?]|дѣвицею восемнадцати|лѣтъ изъ м. Купина Горо|докского Костела|…", "Андрея и Героргты[?] изъ|Блажарскихъ[?] Лир-|никовъ … Викентія|и Розаліи изъ Радюковъ[?]|Коковскихъ[?]|…|Карлъ Хибовскимъ[?]|Иванъ Сикирка[?]|…"],
+   "data": "1912-04-29",
+   "data_aktu": "1912-04-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Józef", "Lirnik", "", "25 lat", "kawaler, włościanin", "Lewada"],
+    ["panna młoda", "Marcelina", "Kokowska", "", "18 lat", "panna, włościanka", "Kupin"],
+    ["ojciec pana młodego", "Andrzej", "Lirnik", "", "", "", ""],
+    ["matka pana młodego", "", "Lirnik", "Błażarska", "", "", ""],
+    ["ojciec panny młodej", "Wincenty", "Kokowski", "", "", "", ""],
+    ["matka panny młodej", "Rozalia", "Kokowska", "Radiuk", "", "", ""],
+    ["świadek", "Karol", "Chibowski", "", "", "", ""],
+    ["świadek", "Jan", "Sikirka", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt: imię matki pana młodego (Героргты?, może Dorota lub Małgorzata) i jej nazwisko panieńskie (Блажарскихъ?), nazwisko panny młodej (Коковская lub Каховская?), nazwisko panieńskie jej matki (Радюковъ?), nazwiska świadków (Хибовскимъ, Сикирка?), parafia pana młodego (Тынненского?)."
+  },
+  {
+   "typ": "M",
+   "nr": "40",
+   "str": [178],
+   "margines": "Тромбовы[?]",
+   "kolumny": ["29."],
+   "tekst": ["… сотъ двѣнад-|цатого … апрѣля|двадцать девятого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій На|стоятель онаго Костела|… пятнад-|цатого|… двадцать|второго …|двадцать девятого апрѣля …|… года …", "Крестьянъ Павла Тром|бы вдовца сорока лѣтъ|съ Павлиною Каште-[?]|ляновою[?] дѣвицею трид|цати лѣтъ обоихъ изъ|с. Жищинецъ[?] Горо|докского Костела|…", "Казиміра и Анны|изъ Горбуцкихъ[?] Тром|бовъ[?] … Іосифа и|Екатерины изъ Ка|штелл[?] Лысыхъ[?]|…|Шимонъ Ши-|порка[?] Михаилъ|Юзишинымъ[?]|…"],
+   "data": "1912-04-29",
+   "data_aktu": "1912-04-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Paweł", "Tromba", "", "40 lat", "wdowiec, włościanin", "Żyszczyńce"],
+    ["panna młoda", "Paulina", "Kasztelan", "", "30 lat", "panna, włościanka", "Żyszczyńce"],
+    ["ojciec pana młodego", "Kazimierz", "Tromba", "", "", "", ""],
+    ["matka pana młodego", "Anna", "Tromba", "Horbucka", "", "", ""],
+    ["ojciec panny młodej", "Józef", "Łysy", "", "", "", ""],
+    ["matka panny młodej", "Katarzyna", "Łysa", "Kasztelan", "", "", ""],
+    ["świadek", "Szymon", "Szyporka", "", "", "", ""],
+    ["świadek", "Michał", "Juzyszyn", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panny młodej (Каштеляновою?) różni się od nazwiska rodziców (Лысыхъ?), a jest podobne do panieńskiego nazwiska matki (Каштелл...?); zachowano oba, jak w księdze. Niepewny odczyt: nazwisko panieńskie matki pana młodego (Горбуцкихъ lub Борбуцкихъ?), nazwa wsi (Жищинецъ?), nazwiska świadków (Шипорка, Юзишинъ?)."
+  }
+ ],
+ "inne": ""
+}

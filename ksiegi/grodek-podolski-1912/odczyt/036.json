@@ -1,0 +1,106 @@
+{
+ "strony": [36, 37],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "81",
+   "str": [36, 37],
+   "margines": "Подбережняка[?]",
+   "kolumny": ["45", "", "18", "26"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года февраля|двадцать шестого дня, въ Городокскомъ Рим|ско Католическомъ приходскомъ Костелѣ|окрещенъ младенецъ по имени Брониславъ|Ксендзомъ Іосифомъ Садовскимъ[?] Настояте|лемъ онаго Костела съ совершеніемъ всѣхъ обря-|довъ Таинства", "Крестьянъ Купинской волости, Юлія|на и Маріи изъ Вольскихъ Подбе|режскихъ[?] законныхъ супруговъ сынъ,|родившійся сего года февраля восемнад|цатого дня, въ с. Вербичной Городокска|го Прихода", "Воспріемниками были:|Блажей Вольскій съ Ан|ною супругою Петра Ля|монтовскаго[?]"],
+   "data": "1912-02-18",
+   "data_aktu": "1912-02-26",
+   "miejsce": "Wierzbiczna",
+   "osoby": [
+    ["dziecko", "Bronisław", "Podbereski", "", "", "", ""],
+    ["ojciec", "Julian", "Podbereski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Maria", "Podbereska", "Wolska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Błażej", "Wolski", "", "", "", ""],
+    ["chrzestna", "Anna", "Lamontowska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie jakby „Подбережняка”, w kolumnie rodziców jakby „Подбережскихъ”. Nazwisko chrzestnej (Lamontowska) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "82",
+   "str": [36, 37],
+   "margines": "Миговъ[?]",
+   "kolumny": ["", "37", "1", "4"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года марта|четвертого дня, въ Городокскомъ Римско Ка|толическомъ приходскомъ Костелѣ окрещено|дитя по имени Антонина, Ксендзомъ|Францискомъ Топольницкимъ викарнымъ|онаго Костела, съ совершеніемъ всѣхъ обря-|довъ Таинства", "Крестьянъ Кузьминской волости, Ан|тона и Юліи изъ Гульковъ[?] Миговъ[?]|законныхъ супруговъ дочь, родившая-|ся сего года марта перваго дня, въ с.|Бедриковцахъ Городокскаго При|хода", "Воспріемниками были:|Мартинъ Перецъ съ|Маріянною супругою|Ивана Перца"],
+   "data": "1912-03-01",
+   "data_aktu": "1912-03-04",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Antonina", "Mig", "", "", "", ""],
+    ["ojciec", "Antoni", "Mig", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Julia", "Mig", "Gulka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Marcin", "Perec", "", "", "", ""],
+    ["chrzestna", "Marianna", "Perec", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko „Миговъ” odczytane niepewnie; forma podstawowa Mig lub Miga. Nazwisko panieńskie matki „Гульковъ” niepewne (Gulka lub Gulko)."
+  },
+  {
+   "typ": "U",
+   "nr": "83",
+   "str": [36, 37],
+   "margines": "Бѣлозоровъ[?]",
+   "kolumny": ["46", "", "2", "4"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года марта|четвертого дня, въ Городокскомъ Римско Ка|толическомъ приходскомъ Костелѣ окрещенъ|младенецъ по имени Антоній, Ксендзомъ|Францискомъ Топольницкимъ викарнымъ|онаго Костела, съ совершеніемъ всѣхъ обря-|довъ Таинства", "Крестьянъ Городокской волости,|Франциска и Франциски изъ Чар|нецкихъ Бѣлозоровъ[?] законныхъ|супруговъ сынъ, родившійся сего года|марта второго дня въ м. Городкѣ|сего Прихода", "Воспріемниками были:|Николай Малецкій|съ Елисаветою супругою|Александра Слободзяна"],
+   "data": "1912-03-02",
+   "data_aktu": "1912-03-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Białozor", "", "", "", ""],
+    ["ojciec", "Franciszek", "Białozor", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Białozor", "Czarnecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Malecki", "", "", "", ""],
+    ["chrzestna", "Elżbieta", "Słobodzian", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „Выдано спр. о рожд. № 421 26/VI.69 г.” (wydano zaświadczenie o urodzeniu; miesiąc i rok niepewne). Pod datami późniejsze przeliczenie na nowy styl: ołówkiem 15/III, atramentem 17/III (obok liczba 13, różnica kalendarzy). Imię Антоній podkreślone na czerwono. Druga litera nazwiska w kolumnie rodziców poprawiana, odczyt „Бѣлозоровъ” niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "84",
+   "str": [36, 37],
+   "margines": "Трокцинскій[?]",
+   "kolumny": ["47", "", "27", "4"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года марта|четвертого дня, въ Городокскомъ Римско Ка|толическомъ приходскомъ Костелѣ окре|щенъ младенецъ по имени Леонъ, Ксен|дзомъ Францискомъ Топольницкимъ|викарнымъ онаго Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Фельштинской волости,|Людвика и Павлины изъ Жуков|скихъ Трокцинскихъ[?] законныхъ|супруговъ сынъ, родившійся сего года|февраля двадцать седьмого дня, въ Ста|ромъ порѣчьѣ[?] Городокскаго Прихода", "Воспріемниками были:|Венедиктъ Липинскій|съ Софіею супругою"],
+   "data": "1912-02-27",
+   "data_aktu": "1912-03-04",
+   "miejsce": "Stare Porzecze",
+   "osoby": [
+    ["dziecko", "Leon", "Trokciński", "", "", "", ""],
+    ["ojciec", "Ludwik", "Trokciński", "", "", "włościanin", "gmina Felsztyn"],
+    ["matka", "Paulina", "Trokcińska", "Żukowska", "", "włościanka", "gmina Felsztyn"],
+    ["chrzestny", "Benedykt", "Lipiński", "", "", "", ""],
+    ["chrzestna", "Zofia", "Lipińska", "", "", "żona Benedykta", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców odczytane niepewnie (Трокцинскихъ lub Троксцинскихъ); zapis na marginesie mało czytelny. Nazwa miejsca urodzenia niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "85",
+   "str": [36, 37],
+   "margines": "Барановъ",
+   "kolumny": ["48", "", "29", "4"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года марта|четвертого дня, въ Городокскомъ Римско Ка-|толическомъ приходскомъ Костелѣ окре|щенъ младенецъ по имени Владиславъ|Ксендзомъ Францискомъ Топольницкимъ|викарнымъ онаго Костела, съ соверше-|ніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Анто|на и Елисаветы изъ Рудницкихъ|Барановъ законныхъ супруговъ сынъ,|родившійся сего года февраля двад|цать девятого дня, въ м. Городкѣ сего|Прихода", "Воспріемниками были:|Францъ Весоловскій съ|Маріянною Войтовичъ|вдовою"],
+   "data": "1912-02-29",
+   "data_aktu": "1912-03-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław", "Baran", "", "", "", ""],
+    ["ojciec", "Antoni", "Baran", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Elżbieta", "Baran", "Rudnicka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Wesołowski", "", "", "", ""],
+    ["chrzestna", "Marianna", "Wojtowicz", "", "", "wdowa", ""]
+   ],
+   "uwagi": ""
+  }
+ ],
+ "inne": ""
+}

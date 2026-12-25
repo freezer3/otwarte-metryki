@@ -1,0 +1,99 @@
+{
+ "strony": [159, 160],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "1",
+   "str": [159],
+   "margines": "Скромнова[?]",
+   "kolumny": ["15"],
+   "tekst": ["…сотъ двѣнад|цатого … Января|пятнадцатого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій На|стоятель онаго Костела|… перваго|… восьмаго …|пятнадцатого Января …|… года …", "Крестьянъ Петра Скро|мнка[?] холоста двадцати|пяти лѣтъ съ Юліею|Зачепиловою[?] дѣвицею|восемнадцати лѣтъ|обоихъ изъ мѣстечка|Городка сего Костела …", "Ивана и Ксеніи изъ|Яровыхъ Скромн|ковъ[?] … Ивана и|Гонораты изъ Гвоздев|скихъ[?] Зачепиловъ[?] …|Иванѣ Горчицѣ[?]|Шимонѣ Гра|новскомъ[?] …"],
+   "data": "1912-01-15",
+   "data_aktu": "1912-01-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Piotr", "Skromnek", "", "25 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Julia", "Zaczepiło", "", "18 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Jan", "Skromnek", "", "", "", ""],
+    ["matka pana młodego", "Ksenia", "Skromnek", "Jarowa", "", "", ""],
+    ["ojciec panny młodej", "Jan", "Zaczepiło", "", "", "", ""],
+    ["matka panny młodej", "Honorata", "Zaczepiło", "Gwoździewska", "", "", ""],
+    ["świadek", "Jan", "Horczyca", "", "", "", ""],
+    ["świadek", "Szymon", "Granowski", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: pana młodego (Skromnek / Skromniuk / Skromak; na marginesie „Скромнова[?]”), panny młodej (Zaczepiło / Zaczypiło), matki panny młodej z domu (Gwoździewska / Gwozdowska) oraz świadków (Horczyca, Granowski)."
+  },
+  {
+   "typ": "M",
+   "nr": "2",
+   "str": [159],
+   "margines": "Снигурскихъ",
+   "kolumny": ["15."],
+   "tekst": ["…сотъ двѣнад|цатого … Января|пятнадцатого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій Настоя|тель онаго Костела|… перваго|… восьмаго …|пятнадцатого Января …|… года …", "Крестьянъ Ивана Сни|гурскаго холоста двадца|ти двухъ лѣтъ съ Ан|ной Пискоржовой[?]|дѣвицею двадцати лѣтъ|обоихъ изъ м. Городка|сего Костела …", "Викентія и Анны|изъ Жиловскихъ[?] Снигур|скихъ … Томаша|и Агнешки изъ Скавро|новъ[?] Пискоржовъ[?] …|Матеушѣ Га|лецкомъ[?] Іосифѣ|Мирковѣ[?] …"],
+   "data": "1912-01-15",
+   "data_aktu": "1912-01-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Śnigurski", "", "22 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Anna", "Piskorz", "", "20 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Wincenty", "Śnigurski", "", "", "", ""],
+    ["matka pana młodego", "Anna", "Śnigurska", "Żyłowska", "", "", ""],
+    ["ojciec panny młodej", "Tomasz", "Piskorz", "", "", "", ""],
+    ["matka panny młodej", "Agnieszka", "Piskorz", "Skawron", "", "", ""],
+    ["świadek", "Mateusz", "Halecki", "", "", "", ""],
+    ["świadek", "Józef", "Mirków", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: panny młodej (Piskorz / Piskorzów), matki pana młodego z domu (Żyłowska / Kiłowska), matki panny młodej z domu (Skawron / Skowron) oraz świadków (Halecki / Galecki, Mirków)."
+  },
+  {
+   "typ": "M",
+   "nr": "3",
+   "str": [160],
+   "margines": "Новосельскихъ",
+   "kolumny": ["15"],
+   "tekst": ["…сотъ двѣнад|цатого … Января|пятнадцатого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій На|стоятель онаго Костела|… перваго|… восьмаго …|пятнадцатого Января …|… года …", "[...]|Крестьянъ Феликса|Новосельскаго холоста|двадцати пяти лѣтъ съ|Юліею Зарембовою дѣ|вицею восемнадцати лѣтъ|обоихъ изъ м. Городка се|го Костела …", "Іосифа и Юзефы изъ|Галецкихъ[?] Новосель|скихъ … Викентія|и Маріанны изъ Га|славскихъ[?] Зарембовъ …|Иванѣ Загурскомъ|Антонѣ Галец|комъ[?] …"],
+   "data": "1912-01-15",
+   "data_aktu": "1912-01-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Feliks", "Nowosielski", "", "25 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Julia", "Zaremba", "", "18 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Józef", "Nowosielski", "", "", "", ""],
+    ["matka pana młodego", "Józefa", "Nowosielska", "Halecka", "", "", ""],
+    ["ojciec panny młodej", "Wincenty", "Zaremba", "", "", "", ""],
+    ["matka panny młodej", "Marianna", "Zaremba", "Hasławska", "", "", ""],
+    ["świadek", "Jan", "Zagórski", "", "", "", ""],
+    ["świadek", "Antoni", "Halecki", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: matki pana młodego z domu i świadka (Halecki / Galecki / Bałacki), matki panny młodej z domu (Hasławska / Pasławska). Nad drugą kolumną krótki nieczytelny dopisek."
+  },
+  {
+   "typ": "M",
+   "nr": "4",
+   "str": [160],
+   "margines": "Новосельскихъ",
+   "kolumny": ["15"],
+   "tekst": ["…сотъ двѣнад|цатого … Января|пятнадцатого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій На|стоятель онаго Костела|… шестого[?]|… восьмаго …|пятнадцатого Января …|… года …", "Крестьянъ Ивана Ново|сельскаго холоста двадца|ти четырехъ лѣтъ изъ|с. Левады[?] Тынянскаго[?]|Прихода, съ Теофилею|Блухарскою[?] дѣвицею во|семнадцати лѣтъ изъ м.|Купина Городокскаго Костела …", "Карла и Юзефы изъ|Заіончковскихъ Новосель|скихъ … Михаила|и Каролины изъ Фіял|ковскихъ Блухарскихъ[?] …|Францѣ Новосель|скомъ Іосифѣ Гва|раньскомъ[?] …"],
+   "data": "1912-01-15",
+   "data_aktu": "1912-01-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Nowosielski", "", "24 lata", "włościanin, kawaler", "Lewada"],
+    ["panna młoda", "Teofila", "Błucharska", "", "18 lat", "włościanka, panna", "Kupin"],
+    ["ojciec pana młodego", "Karol", "Nowosielski", "", "", "", ""],
+    ["matka pana młodego", "Józefa", "Nowosielska", "Zajączkowska", "", "", ""],
+    ["ojciec panny młodej", "Michał", "Błucharski", "", "", "", ""],
+    ["matka panny młodej", "Karolina", "Błucharska", "Fijałkowska", "", "", ""],
+    ["świadek", "Franciszek", "Nowosielski", "", "", "", ""],
+    ["świadek", "Józef", "Gwarański", "", "", "", ""]
+   ],
+   "uwagi": "Pan młody z innej parafii (nazwa wsi i parafii niepewna: Lewada, „Тынянскаго[?]”), panna młoda z Kupina. Niepewne odczytanie nazwisk: panny młodej (Błucharska / Blicharska) i świadka (Gwarański / Barański). Data pierwszej zapowiedzi niepewna."
+  }
+ ],
+ "inne": ""
+}

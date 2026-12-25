@@ -1,0 +1,106 @@
+{
+ "strony": [16, 17],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "31",
+   "str": [16, 17],
+   "margines": "Гулькова",
+   "kolumny": ["", "21.", "23.", "26."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года января двад-|цать шестого дня, въ Городокскомъ Римско Ка-|толическомъ приходскомъ Костелѣ окрещено ди-|тя по имени Викторія, Ксендзомъ Іосифомъ|Садовскимъ Настоятелемъ онаго Костела|съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Ста-|нислава и Агнѣшки изъ Задорожныхъ[?]|Гульковъ законныхъ супруговъ дочь ро-|дившаяся сего года и мѣсяца двадцать|третого[?] дня, въ м. Городкѣ оного Прихода", "Воспріемниками были: То-|машъ Шкавронъ[?] съ Каро-|линою супругою Петра|Драчковскаго[?]"],
+   "data": "1912-01-23",
+   "data_aktu": "1912-01-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Gulka", "", "", "", ""],
+    ["ojciec", "Stanisław", "Gulka", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Gulka", "Zadorożna", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Tomasz", "Szkawron", "", "", "", ""],
+    ["chrzestna", "Karolina", "Draczkowska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko rodziny zapisane w formie rosyjskiej (Гулькова, Гульковъ); forma podstawowa Gulka lub Gulko niepewna. Niepewne odczyty: nazwisko panieńskie matki (Задорожныхъ), nazwiska chrzestnych (Шкавронъ, Драчковскаго). Dzień urodzenia w tekście słabo czytelny, w kolumnie 23."
+  },
+  {
+   "typ": "U",
+   "nr": "32",
+   "str": [16, 17],
+   "margines": "Курокневъ[?]",
+   "kolumny": ["11.", "", "25", "27."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года января|двадцать седмого дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ окрещенъ|младенецъ по имени Станиславъ Ксен-|дзомъ Іосифомъ Садовскимъ Настояте-|лемъ онаго Костела, съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Малиницкой[?] волости,|Станислава и Юзефы изъ Бѣляковъ Ку-|рокневъ[?] законныхъ супруговъ сынъ, ро-|дившійся сего года и мѣсяца двадцать|пятого дня, въ м. Кузьминѣ Городок-|скаго Прихода", "Воспріемниками были: Ми-|хаилъ Соколовскій съ Анѣ-|лею[?] супругою Войцѣха Со-|коловскаго"],
+   "data": "1912-01-25",
+   "data_aktu": "1912-01-27",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Stanisław", "Kurokień", "", "", "", ""],
+    ["ojciec", "Stanisław", "Kurokień", "", "", "włościanin", "gmina Malinicze"],
+    ["matka", "Józefa", "Kurokień", "Bielak", "", "włościanka", "gmina Malinicze"],
+    ["chrzestny", "Michał", "Sokołowski", "", "", "", ""],
+    ["chrzestna", "Aniela", "Sokołowska", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie i w tekście odczytano Курокневъ, możliwe też inne odczytanie (np. Курокиевъ, Куракневъ). Niepewne: imię chrzestnej (Анѣлею), nazwa gminy (Малиницкой)."
+  },
+  {
+   "typ": "U",
+   "nr": "33",
+   "str": [16, 17],
+   "margines": "Кокошева[?]",
+   "kolumny": ["", "22.", "26", "29."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года января|двадцать девятого дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ окре-|щено дитя, по имени Маріянна, Ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ онаго|Костела, съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Городокской волости, Фран-|циска и Антонины изъ Гальковъ[?] Ко-|кошевъ[?] законныхъ супруговъ дочь, родив-|шаяся сего года и мѣсяца двадцать ше-|стого дня, въ с. Людвиполѣ[?] Городок-|скаго Прихода", "Воспріемниками были: Іо-|сифъ Шатурскій[?] съ Елиса-|ветою супругою Михаила|Галки[?]"],
+   "data": "1912-01-26",
+   "data_aktu": "1912-01-29",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Marianna", "Kokosz", "", "", "", ""],
+    ["ojciec", "Franciszek", "Kokosz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Kokosz", "Galka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Szaturski", "", "", "", ""],
+    ["chrzestna", "Elżbieta", "Galka", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko rodziny (Кокошева / Кокошевъ), nazwisko panieńskie matki (Гальковъ), nazwiska chrzestnych (Шатурскій, Галки), nazwa miejscowości (Людвиполѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "34",
+   "str": [16, 17],
+   "margines": "Скочилясовъ[?]",
+   "kolumny": ["12.", "", "25.", "29."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года января двад-|цать девятого дня, въ Городокскомъ Римско Ка-|толическомъ приходскомъ Костелѣ окрещенъ|младенецъ по имени Карлъ, Ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ она-|го Костела, съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Ярмолинецкой волости, Лео-|на[?] и Анны изъ Шулевскихъ[?] Скочи-|лясовъ законныхъ супруговъ сынъ родив-|шійся сего года и мѣсяца двадцать пя-|того дня, въ с. Жищинцахъ Городок-|скаго Прихода", "Воспріемниками были:|Иванъ Каспрашикъ[?] съ|Анною супругою Андрея|Шулевскаго[?]"],
+   "data": "1912-01-25",
+   "data_aktu": "1912-01-29",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Karol", "Skoczylas", "", "", "", ""],
+    ["ojciec", "Leon", "Skoczylas", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Anna", "Skoczylas", "Szulewska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Kaspraszyk", "", "", "", ""],
+    ["chrzestna", "Anna", "Szulewska", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Zapis nazwiska na marginesie słabo czytelny, w tekście Скочилясовъ. Niepewne odczyty: imię ojca (Леона), nazwisko panieńskie matki i chrzestnej (Шулевскихъ, Шулевскаго), nazwisko chrzestnego (Каспрашикъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "35",
+   "str": [16, 17],
+   "margines": "Гаврошковъ[?]",
+   "kolumny": ["13.", "", "22.", "29."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года января[?]|двадцать девятого дня, въ Городокскомъ Рим-|ско Католическомъ приходскомъ Костелѣ|окрещенъ младенецъ по имени Иванъ|Ксендзомъ Іосифомъ Садовскимъ Настоя-|телемъ онаго Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Ярмолинецкой волости, Ще-|пана[?] и Анѣли[?] изъ Каштеля-|новъ[?] Гаврошковъ[?] законныхъ су-|пруговъ сынъ, родившійся сего года и|мѣсяца января двадцать второго дня[?]|[...] въ Олексинцѣ[?] Польномъ[?] Горо-|докскаго Прихода", "Воспріемниками были:|Станиславъ Каштелянъ[?]|съ Розаліею супругою Ива-|на Козицкаго[?]"],
+   "data": "1912-01-22",
+   "data_aktu": "1912-01-29",
+   "miejsce": "Oleksiniec Polny",
+   "osoby": [
+    ["dziecko", "Jan", "Gawroszek", "", "", "", ""],
+    ["ojciec", "Szczepan", "Gawroszek", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Aniela", "Gawroszek", "Kasztelan", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Stanisław", "Kasztelan", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Kozicka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Karta przy grzbiecie uszkodzona i podklejona, początki niektórych wierszy zasłonięte. Niepewne odczyty: nazwisko rodziny (Гаврошковъ), imiona rodziców (Щепана, Анѣли), nazwisko panieńskie matki i nazwisko chrzestnego (odczytane jako Каштелянъ), nazwisko chrzestnej (Козицкаго), nazwa miejscowości (Олексинцѣ Польномъ)."
+  }
+ ],
+ "inne": ""
+}

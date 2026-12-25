@@ -1,0 +1,106 @@
+{
+ "strony": [90, 91],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "216",
+   "str": [90, 91],
+   "margines": "Сильскихъ[?]",
+   "kolumny": ["", "95", "4", "8"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года Іюля восьмаго|дня, въ Городокскомъ Римско-Католическомъ при-|ходскомъ Костелѣ окрещено дитя по имени|Марціина[?], Ксендзомъ Іосифомъ Садов-|скимъ Настоятелемъ онаго Костела съ|совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости, Ка-|зиміра Иванова и Юзефы изъ Мор-[?]|жынскихъ[?] Сильскихъ[?] законныхъ|супруговъ дочь, родившаяся сего года|и мѣсяца четвертаго дня, въ м. Кузьми-|нѣ сего Прихода", "Воспріемниками были:|Иванъ Сольскій[?] съ|Францискою Грабовскою|вдовою"],
+   "data": "1912-07-04",
+   "data_aktu": "1912-07-08",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Marcjanna", "Silski", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Silski", "", "", "włościanin, syn Jana", "gmina Kuźmin"],
+    ["matka", "Józefa", "Silska", "Morżyńska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Solski", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Grabowska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Imię dziecka niepewne (Marcjanna lub Marcina), dziecko zapisane w rubryce żeńskiej. Niepewne odczyty: nazwisko Silski, nazwisko panieńskie matki (Morżyńska lub Mierżyńska), nazwisko chrzestnego (Solski lub Silski)."
+  },
+  {
+   "typ": "U",
+   "nr": "217",
+   "str": [90, 91],
+   "margines": "Кржычковскихъ",
+   "kolumny": ["122", "", "23", "8"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года Іюля вось-|маго дня, въ Городокскомъ Римско Католиче-|скомъ приходскомъ Костелѣ окрещенъ мла-|денецъ по имени Иванъ, Ксендзомъ Іоси-|фомъ Садовскимъ Настоятелемъ онаго Ко-|стела, съ совершеніемъ всѣхъ обрядовъ Та-|инства", "Крестьянъ Куявской[?] волости Ста-|нислава Карлова и Юзефы изъ Горо-[?]|дыскихъ[?] Кржычковскихъ законныхъ|супруговъ сынъ, родившійся сего года Іюня|двадцать третьяго дня, въ Купинской|Левадѣ сего Прихода", "Воспріемниками были:|Томашъ Коссовскій съ Ка-|ролиною супругою|Войцѣховскаго[?]"],
+   "data": "1912-06-23",
+   "data_aktu": "1912-07-08",
+   "miejsce": "Lewada Kupińska",
+   "osoby": [
+    ["dziecko", "Jan", "Krzyczkowski", "", "", "", ""],
+    ["ojciec", "Stanisław", "Krzyczkowski", "", "", "włościanin, syn Karola", "gmina Kujawy"],
+    ["matka", "Józefa", "Krzyczkowska", "Horodyska", "", "włościanka", "gmina Kujawy"],
+    ["chrzestny", "Tomasz", "Kossowski", "", "", "", ""],
+    ["chrzestna", "Karolina", "Wojciechowska", "", "", "żona Wojciechowskiego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Horodyska) i nazwy gminy (Kujawy). Imienia męża chrzestnej nie podano."
+  },
+  {
+   "typ": "U",
+   "nr": "218",
+   "str": [90, 91],
+   "margines": "Ковальскихъ",
+   "kolumny": ["123", "", "16", "8"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года, Іюля восьма-|го дня, въ Городокскомъ Римско-Католическомъ|приходскомъ Костелѣ окрещенъ младенецъ|по имени Петръ, Ксендзомъ Іосифомъ Са-|довскимъ Настоятелемъ онаго Костела съ|совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Сѣдлецкой губерніи|Станислава Иванова и Эльжбѣ-|ты Ковальскихъ законныхъ су-|пруговъ сынъ родившійся сего года|Іюня шестнадцатаго дня, въ с. Жи-|щинцахъ[?] Городокскаго Прихода", "Воспріемниками были:|Войцехъ Войтовскій|съ Павлиною супругою|Александра Абрамскаго[?]"],
+   "data": "1912-06-16",
+   "data_aktu": "1912-07-08",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Piotr", "Kowalski", "", "", "", ""],
+    ["ojciec", "Stanisław", "Kowalski", "", "", "włościanin, syn Jana", "gubernia siedlecka"],
+    ["matka", "Elżbieta", "Kowalska", "", "", "włościanka", "gubernia siedlecka"],
+    ["chrzestny", "Wojciech", "Wojtowski", "", "", "", ""],
+    ["chrzestna", "Paulina", "Abramska", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Nazwiska panieńskiego matki nie podano. Niepewny odczyt nazwiska chrzestnej (Abramska lub Abramińska) i nazwy wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "219",
+   "str": [90, 91],
+   "margines": "Садловы[?]",
+   "kolumny": ["", "96", "8", "8"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года Іюля вось-|маго дня, въ Городокскомъ Римско Католиче-|скомъ приходскомъ Костелѣ окрещено ди-|тя по имени Станислава, Ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ онаго|Костела, съ совершеніемъ всѣхъ обрядовъ|Таинства", "Австрійскихъ подданныхъ Вале-|ріяна Михайлова и Марцелины|Гловацкихъ Садловъ законныхъ су-|пруговъ дочь, родившаяся сего года и мѣсяца|восьмаго дня, въ м. Городкѣ сего При-|хода", "Воспріемниками были:|Іосифъ Лета[?] съ Францис-|скою Садло дѣвицею"],
+   "data": "1912-07-08",
+   "data_aktu": "1912-07-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisława", "Sadło", "", "", "", ""],
+    ["ojciec", "Walerian", "Sadło", "", "", "poddany austriacki, syn Michała", ""],
+    ["matka", "Marcelina", "Sadło", "Głowacka", "", "poddana austriacka", ""],
+    ["chrzestny", "Józef", "Leta", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Sadło", "", "", "panna", ""]
+   ],
+   "uwagi": "Przed nazwiskiem Гловацкихъ brak słowa „изъ”; przyjęto je jako nazwisko panieńskie matki. Niepewny odczyt nazwiska chrzestnego (Leta)."
+  },
+  {
+   "typ": "U",
+   "nr": "220",
+   "str": [90, 91],
+   "margines": "Гогнюкова[?]",
+   "kolumny": ["", "97", "8", "8"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года Іюля|восьмаго дня, въ Городокскомъ Римско Католи-|ческомъ приходскомъ Костелѣ окрещено дитя|по имени Цецылія, Ксендзомъ Іосифомъ|Садовскимъ Настоятелемъ онаго Косте-|ла, съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Городокской волости, Ива-|на Иванова и Юліи изъ Буковскихъ[?]|Гогныковъ[?] законныхъ супруговъ|дочь родившаяся сего года и мѣсяца|восьмаго дня, въ м. Городкѣ сего|Прихода", "Воспріемниками были:|Станиславъ Внуковскій|съ Марцелиною супругою|Франциска Драчковскаго[?]"],
+   "data": "1912-07-08",
+   "data_aktu": "1912-07-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Cecylia", "Hogniuk", "", "", "", ""],
+    ["ojciec", "Jan", "Hogniuk", "", "", "włościanin, syn Jana", "gmina Gródek"],
+    ["matka", "Julia", "Hogniuk", "Bukowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Wnukowski", "", "", "", ""],
+    ["chrzestna", "Marcelina", "Draczkowska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko rodziny bardzo niepewne: na marginesie jakby Гогнюкова, w rubryce rodziców jakby Гогныковъ (możliwe też Гочнюкъ, Гочныкъ lub pierwsza litera Б); należy sprawdzić w innych aktach. Niepewne także nazwisko panieńskie matki (Bukowska) i nazwisko chrzestnej (Draczkowska)."
+  }
+ ],
+ "inne": ""
+}

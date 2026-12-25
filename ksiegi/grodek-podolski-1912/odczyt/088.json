@@ -1,0 +1,106 @@
+{
+ "strony": [88, 89],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "211",
+   "str": [88, 89],
+   "margines": "Фіялковскій",
+   "kolumny": ["119", "", "29", "1"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года Іюля перваго|дня, въ Городокскомъ Римско-Католическомъ при-|ходскомъ Костелѣ окрещенъ младенецъ по име-|ни Петръ, Ксендзомъ Іосифомъ Садовскимъ,|Настоятелемъ онаго Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Ярмолинецкой волости Крестьянъ|Павла Людвикова и Михалины|изъ Рацибержинскихъ[?] Фіялковскихъ|законныхъ супруговъ сынъ, родившій-|ся сего года Іюня двадцать девята-|го дня, въ с. Жищинцахъ сего При-|хода", "Воспріемниками были:|Иванъ Рациборжинскій[?] съ|Маѳорою[?] супругою Гри-|горія Степанова[?]"],
+   "data": "1912-06-29",
+   "data_aktu": "1912-07-01",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Piotr", "Fiałkowski", "", "", "", ""],
+    ["ojciec", "Paweł", "Fiałkowski", "", "", "włościanin, syn Ludwika", "gmina Jarmolińce"],
+    ["matka", "Michalina", "Fiałkowska", "Raciborzyńska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Raciborzyński", "", "", "", ""],
+    ["chrzestna", "Marta [?]", "Stepanow [?]", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki zapisane jakby „Рацибержинскихъ”, u chrzestnego „Рациборжинскій” – odczyt niepewny. Imię chrzestnej (Маѳора/Марѳа?) i nazwisko jej męża (Степановъ?) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "212",
+   "str": [88, 89],
+   "margines": "Дидоровъ",
+   "kolumny": ["120", "", "2", "6"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года Іюля ше-|стого дня, въ Городокскомъ Римско-Католиче-|скомъ приходскомъ Костелѣ окрещенъ младе-|нецъ по имени Станиславъ, Ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ онаго|Костела, съ совершеніемъ всѣхъ обрядовъ Та-|инства", "Крестьянъ Купинской[?] волости, Іоси-|фа Иванова и Розаліи изъ|[...] Дидоровъ законныхъ супруговъ сынъ,|родившійся сего года и м-ца второго|дня, въ с. Яромірки сего Прихода", "Воспріемниками были:|Игнатій Мацышинъ[?] съ|Терезою Ивана Лоса-|ковскаго[?] супругою"],
+   "data": "1912-07-02",
+   "data_aktu": "1912-07-06",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Dydorow", "", "", "", ""],
+    ["ojciec", "Józef", "Dydorow", "", "", "włościanin, syn Jana", "gmina Kupin [?]"],
+    ["matka", "Rozalia", "Dydorow", "", "", "włościanka", "gmina Kupin [?]"],
+    ["chrzestny", "Ignacy", "Macyszyn [?]", "", "", "", ""],
+    ["chrzestna", "Teresa", "Łosakowska [?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki nie widoczne: po „изъ” wiersz się kończy, następny zaczyna się od „Дидоровъ” (zapewne opuszczone przez piszącego). Nazwisko rodziny może brzmieć Dydor / Dydorów. Nazwiska chrzestnych niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "213",
+   "str": [88, 89],
+   "margines": "Малиновскій",
+   "kolumny": ["121", "", "7", "8"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года Іюля вось-|мого дня, въ Городокскомъ Римско-Католиче-|скомъ приходскомъ Костелѣ, окрещенъ мла-|денецъ по имени Брониславъ, Ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ онаго|Костела, съ совершеніемъ всѣхъ обрядовъ Та-|инства", "Крестьянъ Городокской волости, Іосифа|Яковлева и Юліи изъ Рудницкихъ|Малиновскихъ законныхъ супруговъ|сынъ, родившійся сего года и м-ца седьма-|го дня, въ м. Городкѣ сего Прихода", "Воспріемниками были:|Юліанъ Рудницкій съ Пе-|трунелею супругою Пе-|тра Рудницкаго"],
+   "data": "1912-07-07",
+   "data_aktu": "1912-07-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Malinowski", "", "", "", ""],
+    ["ojciec", "Józef", "Malinowski", "", "", "włościanin, syn Jakuba", "gmina Gródek"],
+    ["matka", "Julia", "Malinowska", "Rudnicka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Julian", "Rudnicki", "", "", "", ""],
+    ["chrzestna", "Petronela", "Rudnicka", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "214",
+   "str": [88, 89],
+   "margines": "Перцовъ[?]",
+   "kolumny": ["", "93", "8", "8"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года Іюля вось-|мого дня, въ Городокскомъ Римско-Католическомъ|приходскомъ Костелѣ окрещено дитя по име-|ни Аделія[?], Ксендзомъ Іосифомъ Садовскимъ|Настоятелемъ онаго Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости, Вой-|цѣха Казимірова и Екатерины изъ|Важанковъ[?] Перцевъ законныхъ су-|пруговъ дочь, родившаяся сего года и|м-ца восьмого дня, въ с. Бедриковцахъ|сего Прихода", "Воспріемниками были:|Антоній Перецъ съ|Марцелиною[?] супругою|Франциска Кульчи[?]"],
+   "data": "1912-07-08",
+   "data_aktu": "1912-07-08",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Adela [?]", "Perec", "", "", "", ""],
+    ["ojciec", "Wojciech", "Perec", "", "", "włościanin, syn Kazimierza", "gmina Kuźmin"],
+    ["matka", "Katarzyna", "Perec", "Ważanek [?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Perec", "", "", "", ""],
+    ["chrzestna", "Marcelina [?]", "Kulczy [?]", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Imię dziecka niepewne (Аделія lub Агалія?). Nazwisko na marginesie „Перцовъ”[?], w tekście „Перцевъ”, u chrzestnego „Перецъ”. Nazwisko panieńskie matki i dane chrzestnej niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "215",
+   "str": [88, 89],
+   "margines": "Коржыва[?]",
+   "kolumny": ["", "94", "8", "8"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года Іюля во[сь]-|мого дня, въ Городокскомъ Римско-Католическомъ|приходскомъ Костелѣ окрещено дитя по имени|Эмилія, Ксендзомъ Іосифомъ Садовскимъ|Настоятелемъ онаго Костела, съ соверше-|ніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Милинецкой[?] волости,|Сильвестра Іосифова и Викторіи|изъ Пироговыхъ[?] Коржывъ за-|конныхъ супруговъ, дочь родившаяся|сего года и м-ца восьмого дня, въ с.|Кузьминѣ сего Прихода", "Воспріемниками были:|Войцѣхъ Соколовскій|съ Юзефою супругою|Станислава Коржана[?]"],
+   "data": "1912-07-08",
+   "data_aktu": "1912-07-08",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Emilia", "Korżywa [?]", "", "", "", ""],
+    ["ojciec", "Sylwester", "Korżywa [?]", "", "", "włościanin, syn Józefa", "gmina Milińce [?]"],
+    ["matka", "Wiktoria", "Korżywa [?]", "Pirogowa [?]", "", "włościanka", "gmina Milińce [?]"],
+    ["chrzestny", "Wojciech", "Sokołowski", "", "", "", ""],
+    ["chrzestna", "Józefa", "Korżan [?]", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie „Коржыва”[?], w tekście „Коржывъ”. Nazwisko panieńskie matki i nazwisko chrzestnej niepewne (to ostatnie może być tym samym nazwiskiem co rodziny). Plamy na początku wierszy w kolumnie rodziców i na końcu pierwszego wiersza tekstu chrztu."
+  }
+ ],
+ "inne": ""
+}

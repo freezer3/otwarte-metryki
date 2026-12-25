@@ -1,0 +1,106 @@
+{
+ "strony": [70, 71],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "166",
+   "str": [70, 71],
+   "margines": "Ржедицкій[?]",
+   "kolumny": ["97.", "", "6", "13."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года, мая три-|надцатого дня, въ Городокскомъ Римско Католи-|ческомъ приходскомъ Костелѣ окрещенъ младенецъ|по имени Михаилъ, Ксендзомъ Францис-|скомъ Топольницкимъ викарнымъ онаго|Костела, съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Городокской волости, Іоси|фа Лукашева и Францишки изъ Шы|монюковъ[?] Ржедицкихъ законныхъ су-|пруговъ сынъ, родившійся сего года мая|шестого дня, въ с. Чарноводахъ Го-|родокского Прихода", "Воспріемниками были:|Яковъ Ющишинъ[?] съ|Антониною супругою|Варфоломея Шымоню|ка[?]"],
+   "data": "1912-05-06",
+   "data_aktu": "1912-05-13",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Michał", "Rzedycki", "", "", "", ""],
+    ["ojciec", "Józef", "Rzedycki", "", "", "włościanin, syn Łukasza", "gmina Gródek"],
+    ["matka", "Franciszka", "Rzedycka", "Szymoniuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jakub", "Juszczyszyn", "", "", "", ""],
+    ["chrzestna", "Antonina", "Szymoniuk", "", "", "żona Bartłomieja", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem w kolumnach liczbowych: przy dacie urodzenia „13” i „19”, przy dacie chrztu „13”, niżej „Видано II АВ. 518826 7 VII [...]” (wydano dokument; odczyt serii, numeru i daty niepewny). Niepewny odczyt nazwisk: Rzedycki, Szymoniuk (nazwisko panieńskie matki i nazwisko chrzestnej), Juszczyszyn."
+  },
+  {
+   "typ": "U",
+   "nr": "167",
+   "str": [70, 71],
+   "margines": "Франовичева[?]",
+   "kolumny": ["", "70.", "11", "14."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года, мая четыр-|надцатого дня, въ Городокскомъ Римско Католи-|ческомъ приходскомъ Костелѣ окрещено дитя|по имени Теофиля, Ксендзомъ Францис-|скомъ Топольницкимъ викарнымъ онаго|Костела, съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Городокской волости, Ива|на Мартинова и Юзефы изъ Козаковъ[?]|Франовичевъ[?] законныхъ супруговъ дочь,|родившаяся сего года одинадцатого|мая сего года въ м. Городкѣ сего|Прихода", "Воспріемниками были:|Касперъ Смертельный[?]|съ Антониною супругою|Антона"],
+   "data": "1912-05-11",
+   "data_aktu": "1912-05-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teofila", "Franowicz", "", "", "", ""],
+    ["ojciec", "Jan", "Franowicz", "", "", "włościanin, syn Marcina", "gmina Gródek"],
+    ["matka", "Józefa", "Franowicz", "Kozak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Kasper", "Smertelny", "", "", "", ""],
+    ["chrzestna", "Antonina", "", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwiska chrzestnej nie zapisano (tylko „żona Antoniego”). Niepewny odczyt nazwisk: Franowicz, Kozak (nazwisko panieńskie matki, koniec słowa przy linii kolumny), Smertelny."
+  },
+  {
+   "typ": "U",
+   "nr": "168",
+   "str": [70, 71],
+   "margines": "Ружицкая[?]",
+   "kolumny": ["", "71.", "6", "14."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года мая|четырнадцатого дня, въ Городокскомъ Римско Ка-|толическомъ приходскомъ Костелѣ окреще-|но дитя по имени Станислава, Ксендзомъ|Францискомъ Топольницкимъ викарнымъ|онаго Костела, съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Городокской волости, Анто-|на Мартинова и Маріянны изъ|Гроньскихъ[?] Ружицкихъ[?] закон-|ныхъ супруговъ дочь родившаяся сего|года мая шестого дня въ м. Городкѣ|сего Прихода", "Воспріемниками были|Петръ Плецинскій[?] съ|Розаліею супругою Ни|колая Сикурского[?]"],
+   "data": "1912-05-06",
+   "data_aktu": "1912-05-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisława", "Różycka", "", "", "", ""],
+    ["ojciec", "Antoni", "Różycki", "", "", "włościanin, syn Marcina", "gmina Gródek"],
+    ["matka", "Marianna", "Różycka", "Grońska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Pleciński", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Sikurska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: Różycki (możliwe też Rużnicki), Grońska, Pleciński, Sikurska."
+  },
+  {
+   "typ": "U",
+   "nr": "169",
+   "str": [70, 71],
+   "margines": "Островская",
+   "kolumny": ["", "72.", "10", "14."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года мая че-|тырнадцатого дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ окре|щено дитя по имени Марцелина|Ксендзомъ Францискомъ Топольницкимъ|викарнымъ онаго Костела, съ соверше-|ніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Ан-|тона Иванова и Маріянны изъ|Мазуровъ Островскихъ законныхъ|супруговъ дочь, родившаяся сего го|да мая десятого дня, въ м. Городкѣ|сего Прихода", "Воспріемниками были:|Антоній Мазуръ съ|Маріянною супругою|Юліяна Свитаны[?]"],
+   "data": "1912-05-10",
+   "data_aktu": "1912-05-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marcelina", "Ostrowska", "", "", "", ""],
+    ["ojciec", "Antoni", "Ostrowski", "", "", "włościanin, syn Jana", "gmina Gródek"],
+    ["matka", "Marianna", "Ostrowska", "Mazur", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Mazur", "", "", "", ""],
+    ["chrzestna", "Marianna", "Switana", "", "", "żona Juliana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska chrzestnej: Switana."
+  },
+  {
+   "typ": "U",
+   "nr": "170",
+   "str": [70, 71],
+   "margines": "Высотинскій[?]",
+   "kolumny": ["98.", "", "5.", "14."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года мая че|тырнадцатого дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ окре|щенъ младенецъ Брониславъ, Ксен-|дзомъ Францискомъ Топольницкимъ|викарнымъ онаго Костела, съ совер[?]|ніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости,|Ивана Антонова и Антонины|изъ Говорскихъ[?] Высотинскихъ[?]|законныхъ супруговъ сынъ, родив-|шійся сего года мая пятого дня|въ м. Городкѣ сего Прихода", "Воспріемниками были|Касперъ Мироква[?] съ|Станиславою Жми|гродскою[?] дѣвицею"],
+   "data": "1912-05-05",
+   "data_aktu": "1912-05-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Wysotyński", "", "", "", ""],
+    ["ojciec", "Jan", "Wysotyński", "", "", "włościanin, syn Antoniego", "gmina Kuźmin"],
+    ["matka", "Antonina", "Wysotyńska", "Goworska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kasper", "Mirokwa", "", "", "", ""],
+    ["chrzestna", "Stanisława", "Żmigrodzka", "", "", "panna", ""]
+   ],
+   "uwagi": "Brzeg strony przy grzbiecie zabrudzony, końce i początki niektórych wierszy słabo czytelne. Niepewny odczyt nazwisk: Wysotyński (możliwe też Wysocińskі), Goworska, Mirokwa, Żmigrodzka."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,105 @@
+{
+ "strony": [22, 23],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "46",
+   "str": [22, 23],
+   "margines": "Марчукъ",
+   "kolumny": ["21.", "", "3", "4."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года, февраля|четвертаго дня, въ Городокскомъ Римско Католи|ческомъ приходскомъ Костелѣ окрещенъ младе|нецъ по имени Антоній, Ксендзомъ Іоси|фомъ Садовскимъ Настоятелемъ онаго Ко|стела, съ совершеніемъ всѣхъ обрядовъ Та|инства", "Крестьянки Кузьминской волости,|Анели Ивановной Марчуковой сынъ|родившійся сего года февраля третьяго|дня, въ с. Скотынянахъ[?]", "Воспріемниками были:|Иванъ Олейникъ съ Ан|ною супругою Ивана Ко|зака", ""],
+   "data": "1912-02-03",
+   "data_aktu": "1912-02-04",
+   "miejsce": "Skotyniany",
+   "osoby": [
+    ["dziecko", "Antoni", "Marczuk", "", "", "", ""],
+    ["matka", "Aniela", "Marczuk", "", "", "włościanka, córka Jana", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Olejnik", "", "", "", ""],
+    ["chrzestna", "Anna", "Kozak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Ojciec nie podany, wpisana tylko matka (dziecko zapewne nieślubne). Odczyt nazwy miejscowości Skotyniany niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "47",
+   "str": [22, 23],
+   "margines": "Годымовъ",
+   "kolumny": ["22.", "", "31.", "5."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года февраля пя|таго дня, въ Городокскомъ Римско Католиче|скомъ приходскомъ Костелѣ окрещенъ мла|денецъ по имени Петръ, Ксендзомъ Іоси|фомъ Садовскимъ Настоятелемъ онаго|Костела, съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Городокской волости, То|маша и Маріянны изъ Кичиковъ[?]|Годымовъ законныхъ супруговъ сынъ,|родившійся сего года января тридцать|перваго дня, въ м. Городкѣ сего Прихо|да", "Воспріемниками были:|Петръ Кичикъ[?] съ Юзе|фою супругою Франциска|Свитыни[?]", ""],
+   "data": "1912-01-31",
+   "data_aktu": "1912-02-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Piotr", "Godym", "", "", "", ""],
+    ["ojciec", "Tomasz", "Godym", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Godym", "Kiczik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Kiczik", "", "", "", ""],
+    ["chrzestna", "Józefa", "Świtynia", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki i nazwiska chrzestnego (Кичикъ, może Кинчикъ) oraz nazwiska chrzestnej (Свитыни)."
+  },
+  {
+   "typ": "U",
+   "nr": "48",
+   "str": [22, 23],
+   "margines": "Стаховыхъ[?]",
+   "kolumny": ["23.", "", "26", "5."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года февраля|пятаго дня, въ Городокскомъ Римско Като|лическомъ приходскомъ Костелѣ окре|щенъ младенецъ по имени Альбинъ|Ксендзомъ Іосифомъ Садовскимъ Настоя|телемъ онаго Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Купинской волости,|Карла и Анели изъ Казиминыхъ[?]|Стаховыхъ[?] законныхъ супруговъ|сынъ, родившійся сего года января,|двадцать шестого дня, въ с. Яромір|ка Городокскаго Прихода", "Воспріемниками были:|Томашъ Банасъ съ|Францискою супругою|Павла Мазура", ""],
+   "data": "1912-01-26",
+   "data_aktu": "1912-02-05",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Albin", "Stachowy", "", "", "", ""],
+    ["ojciec", "Karol", "Stachowy", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Aniela", "Stachowy", "Kazimin", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Tomasz", "Banas", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Mazur", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka i rodziców (Стаховыхъ; możliwa forma Stachowy lub Stachów) oraz nazwiska panieńskiego matki (Казиминыхъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "49",
+   "str": [22, 23],
+   "margines": "Гродскихъ[?]",
+   "kolumny": ["24.", "", "31.", "5."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года февраля|пятаго дня, въ Городокскомъ Римско Като|лическомъ приходскомъ Костелѣ окрещенъ|младенецъ по имени Владиславъ, Ксен|дзомъ Іосифомъ Садовскимъ Настоятелемъ|онаго Костела, съ совершеніемъ всѣхъ обря|довъ Таинства", "Дворянъ Подольской губерніи Ла|врентія и Софіи изъ Влохъ[?] Грод|скихъ законныхъ супруговъ сынъ, ро|дившійся сего года января тридцать|перваго дня въ с. Кременной Го|родокскаго Прихода", "Воспріемниками были:|Исидоръ Комарниц|кій съ Маріянною|супругою Николая Мо|рачинскаго[?]", ""],
+   "data": "1912-01-31",
+   "data_aktu": "1912-02-05",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Władysław", "Grodski", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Grodski", "", "", "szlachcic", "gubernia podolska"],
+    ["matka", "Zofia", "Grodska", "Włoch", "", "szlachcianka", "gubernia podolska"],
+    ["chrzestny", "Izydor", "Komarnicki", "", "", "", ""],
+    ["chrzestna", "Marianna", "Moraczyńska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Влохъ) i nazwiska chrzestnej (Морачинскаго, może Мороzинскаго lub podobne). Końcówka nazwiska na marginesie niewyraźna."
+  },
+  {
+   "typ": "U",
+   "nr": "50",
+   "str": [22, 23],
+   "margines": "Яцышына[?]",
+   "kolumny": ["", "26", "29", "5."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года февраля|пятаго дня, въ Городокскомъ Римско Католи|ческомъ приходскомъ Костелѣ окрещено[?]|дитя по имени Бр[...], [...]|Іосифомъ Садовскимъ Настоятелемъ|онаго Костела, съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Городокской волости,|Лукаша и Анны изъ Кисилёв|скихъ Яцышыныхъ[?] законныхъ|супруговъ дочь, родившаяся сего го|да января двадцать девятаго дня,|въ м. Городкѣ сего же Прихода", "Воспріемниками были:|Антонъ Яцышынъ[?]|съ Антониною Киси|левскою дѣвицею", ""],
+   "data": "1912-01-29",
+   "data_aktu": "1912-02-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Br[...]", "Jacyszyn", "", "", "", ""],
+    ["ojciec", "Łukasz", "Jacyszyn", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Jacyszyn", "Kisilewska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Jacyszyn", "", "", "", ""],
+    ["chrzestna", "Antonina", "Kisilewska", "", "", "panna", ""]
+   ],
+   "uwagi": "Imię dziecka (dziewczynka) uszkodzone, czytelny tylko początek „Бр”, być może Bronisława. Strona uszkodzona i podklejona. Nazwisko Jacyszyn odczytane niepewnie; u chrzestnego pierwsza litera może być Ю."
+  }
+ ],
+ "inne": ""
+}

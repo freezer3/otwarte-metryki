@@ -1,0 +1,106 @@
+{
+ "strony": [120, 121],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "291",
+   "str": [120, 121],
+   "margines": "Сагадатовъ[?]",
+   "kolumny": ["", "131.", "23.", "2."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года октября|втораго дня, въ Городокскомъ Римско Католи|ческомъ приходскомъ Костелѣ окрещено ди|тя по имени Цецилія[?], Ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго Костела, съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Городокской волости Викен|тія Иванова и Юліи изъ Доброгор|скихъ Сагадатовъ[?] законныхъ супру|говъ дочь родившаяся сего года сентя|бря двадцать третьяго дня, въ м.|Городкѣ сего Прихода", "Воспріемниками были:|Иванъ Ленга съ Пе|трунелею супругою|Іосифа Курка"],
+   "data": "1912-09-23",
+   "data_aktu": "1912-10-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Cecylia", "Sagadat", "", "", "", ""],
+    ["ojciec", "Wincenty", "Sagadat", "", "", "włościanin, syn Jana", "gmina Gródek"],
+    ["matka", "Julia", "Sagadat", "Dobrogorska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Lenga", "", "", "", ""],
+    ["chrzestna", "Petronela", "Kurek", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców odczytane niepewnie (Сагадатовъ, może Сагадаковъ lub Сагадыновъ). Imię dziecka niewyraźne, prawdopodobnie Cecylia. Nazwisko męża chrzestnej w dopełniaczu „Курка” (Kurek lub Kurka)."
+  },
+  {
+   "typ": "U",
+   "nr": "292",
+   "str": [120, 121],
+   "margines": "Горецкихъ",
+   "kolumny": ["161.", "", "2", "7."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года октя|бря седьмаго дня, въ Городокскомъ Римско Като|лическомъ приходскомъ Костелѣ окрещенъ|младенецъ по имени Эдуардъ, Ксен|дзомъ Антономъ Словиковскимъ викар|нымъ онаго Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости Ста|нислава Стефанова и Викторіи|изъ Барановъ Горецкихъ закон|ныхъ супруговъ сынъ, родившійся се|го года и м-ца втораго дня, въ м. Го|родкѣ сего Прихода", "Воспріемниками были|Павелъ Баранъ съ|Францишкою супругою|Ивана Кинчика[?]"],
+   "data": "1912-10-02",
+   "data_aktu": "1912-10-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Edward", "Gorecki", "", "", "", ""],
+    ["ojciec", "Stanisław", "Gorecki", "", "", "włościanin, syn Szczepana", "gmina Gródek"],
+    ["matka", "Wiktoria", "Gorecka", "Baran", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Paweł", "Baran", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Kinczyk", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko męża chrzestnej (Кинчика) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "293",
+   "str": [120, 121],
+   "margines": "Тржцинскихъ[?]",
+   "kolumny": ["162.", "", "1", "7."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года октября|седьмаго дня, въ Городокскомъ Римско Като|лическомъ приходскомъ Костелѣ окрещенъ|младенецъ по имени Брониславъ|Ксендзомъ Антономъ Словиковскимъ ви|карнымъ онаго Костела, съ соверше|ніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости|Юліяна Петрова и Юліи изъ|Ленговъ Тржцинскихъ[?] закон|ныхъ супруговъ сынъ, родившійся|сего года и м-ца перваго дня, въ м.|Городкѣ сего Прихода", "Воспріемниками были:|Іосифъ Орловскій съ|Антониною супругою|Адольфа Раковскаго"],
+   "data": "1912-10-01",
+   "data_aktu": "1912-10-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Trzciński", "", "", "", ""],
+    ["ojciec", "Julian", "Trzciński", "", "", "włościanin, syn Piotra", "gmina Gródek"],
+    ["matka", "Julia", "Trzcińska", "Lenga", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Orłowski", "", "", "", ""],
+    ["chrzestna", "Antonina", "Rakowska", "", "", "żona Adolfa", ""]
+   ],
+   "uwagi": "Środkowe litery nazwiska dziecka i rodziców niewyraźne (Тржцинскихъ, może Тржищинскихъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "294",
+   "str": [120, 121],
+   "margines": "Миржвовъ[?]",
+   "kolumny": ["163.", "", "3", "7"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года октября|седьмаго дня, въ Городокскомъ Римско Като|лическомъ приходскомъ Костелѣ окрещенъ|младенецъ по имени Брониславъ Ксен|дзомъ Антономъ Словиковскимъ викар|нымъ онаго Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости|Николая Иванова и Людвики изъ|Грабовскихъ[?] Миржвовъ[?] законныхъ|супруговъ сынъ родившійся сего го|да и м-ца третьяго дня, въ м.|Городкѣ сего Прихода", "Воспріемниками были:|Иванъ Лешкевичъ[?] съ|Аделіею Колюда[?] дѣ|вицею"],
+   "data": "1912-10-03",
+   "data_aktu": "1912-10-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Mirżwa", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Mirżwa", "", "", "włościanin, syn Jana", "gmina Gródek"],
+    ["matka", "Ludwika", "Mirżwa", "Grabowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Leszkiewicz", "", "", "", ""],
+    ["chrzestna", "Adela", "Koluda", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców odczytane niepewnie (Миржвовъ, może Mierzwa). Niepewne także nazwisko rodowe matki (Грабовскихъ lub Гробовскихъ) i nazwiska chrzestnych (Лешкевичъ, Колюда)."
+  },
+  {
+   "typ": "U",
+   "nr": "295",
+   "str": [120, 121],
+   "margines": "Крушевскихъ",
+   "kolumny": ["", "132.", "1 14/X", "7. 20/X"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года октя|бря седьмаго дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ|окрещено дитя по имени Аделія, Ксен|дзомъ Антономъ Словиковскимъ викар|нымъ онаго Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости|Ивана[?] Владиславова и Маріанны|изъ Струтынскихъ[?] Крушевскихъ|законныхъ супруговъ дочь, родив|шаяся сего года и м-ца перваго|дня въ м. Кузьминѣ сего Прихо|да", "Воспріемниками были|Станиславъ Хойнац[?]|скій съ Францишкою|супругою Іосифа Кар|манскаго[?]"],
+   "data": "1912-10-01",
+   "data_aktu": "1912-10-07",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Adela", "Kruszewska", "", "", "", ""],
+    ["ojciec", "Jan", "Kruszewski", "", "", "włościanin, syn Władysława", "gmina Kuźmin"],
+    ["matka", "Marianna", "Kruszewska", "Strutyńska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Stanisław", "Chojnacki", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Karmańska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem: „Выдано спр. о рожд. № 512 29/XI[?]-69[?].” (wydano zaświadczenie o urodzeniu); tą samą ręką dopisane daty nowego stylu 14/X i 20/X. Imię dziecka podkreślone na czerwono. Imię ojca poprawiane w rękopisie, z dopiskiem nad wierszem, odczyt „Ивана” niepewny. Nazwisko chrzestnego niepewne (Хойнацскій lub Хойнынскій), niepewne też nazwisko rodowe matki i nazwisko chrzestnej."
+  }
+ ],
+ "inne": ""
+}

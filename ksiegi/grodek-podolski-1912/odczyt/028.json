@@ -1,0 +1,106 @@
+{
+ "strony": [28, 29],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "61",
+   "str": [28, 29],
+   "margines": "Чайковъ",
+   "kolumny": ["31.", "", "8", "12."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года, февраля|двѣнадцатаго дня, въ Городокскомъ Римско-|Католическомъ приходскомъ Костелѣ окре|щенъ младенецъ по имени Юліянъ, Ксен|дзомъ Іосифомъ Садовскимъ Настоятелемъ|онаго Костела, съ совершеніемъ всѣхъ обря|довъ Таинства", "Крестьянъ Городокской волости, Марти|на и Анастасіи изъ Шаварскихъ[?]|Чайковъ законныхъ супруговъ сынъ ро|дившійся сего года февраля восьмаго|дня, въ с. Людвиполѣ[?] Городокскаго При|хода", "Воспріемниками были:|Сильвестръ Корчакъ[?] съ|съ Петрою[?] Шатурскою[?]|вдовою"],
+   "data": "1912-02-08",
+   "data_aktu": "1912-02-12",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Julian", "Czajka", "", "", "", ""],
+    ["ojciec", "Marcin", "Czajka", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anastazja", "Czajka", "Szawarska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Sylwester", "Korczak", "", "", "", ""],
+    ["chrzestna", "Petra", "Szaturska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Dzień urodzenia w kolumnie poprawiony, w tekście ósmy. Niepewne odczyty: nazwisko rodziny (w dopełniaczu Чайковъ: Czajka lub Czajko), nazwisko panieńskie matki, nazwa wsi, nazwisko chrzestnego, imię i nazwisko chrzestnej. Słowo „съ” powtórzone w oryginale."
+  },
+  {
+   "typ": "U",
+   "nr": "62",
+   "str": [28, 29],
+   "margines": "Козачинскихъ",
+   "kolumny": ["32.", "", "11.", "12."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года, февраля|двѣнадцатаго дня, въ Городокскомъ Римско-|Католическомъ приходскомъ Костелѣ|окрещенъ младенецъ по имени Августинъ|Ксендзомъ Іосифомъ Садовскимъ Настоя|телемъ онаго Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Ма|твѣя и Розаліи изъ Шкавроновъ|Козачинскихъ законныхъ супру|говъ сынъ, родившійся сего года фе|враля одинадцатаго дня, въ м. Город|кѣ сего Прихода", "Воспріемниками были:|Томашъ Шкавронъ съ|Терезою супругою Ро|ха Овсяка[?]"],
+   "data": "1912-02-11",
+   "data_aktu": "1912-02-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Augustyn", "Kozaczyński", "", "", "", ""],
+    ["ojciec", "Mateusz", "Kozaczyński", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Kozaczyńska", "Szkawron", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Tomasz", "Szkawron", "", "", "", ""],
+    ["chrzestna", "Teresa", "Owsiak", "", "", "żona Rocha", ""]
+   ],
+   "uwagi": "Bliźnię, zob. wpis 63; w kolumnie liczby urodzeń dopisek „близ|нецы” przez wpisy 62 i 63. Nazwisko chrzestnej niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "63",
+   "str": [28, 29],
+   "margines": "Козачинскихъ",
+   "kolumny": ["33.", "", "11.", "12."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года февраля|двѣнадцатаго дня, въ Городокскомъ Римско-|Католическомъ приходскомъ Костелѣ|окрещенъ младенецъ по имени Эдуардъ|Ксендзомъ Іосифомъ Садовскимъ На|стоятелемъ онаго Костела, съ совер|шеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Ма|твѣя и Розаліи изъ Шкавроновъ|Козачинскихъ законныхъ супру|говъ сынъ родившійся сего года|февраля одинадцатаго дня, въ м. Го|родкѣ сего Прихода", "Воспріемниками были:|Францъ Гулька съ Ан|тониною супругою|Игнатія Гульки"],
+   "data": "1912-02-11",
+   "data_aktu": "1912-02-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Edward", "Kozaczyński", "", "", "", ""],
+    ["ojciec", "Mateusz", "Kozaczyński", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Kozaczyńska", "Szkawron", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Gulka", "", "", "", ""],
+    ["chrzestna", "Antonina", "Gulka", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Bliźnię, zob. wpis 62; w kolumnie liczby urodzeń dopisek „близ|нецы” przez wpisy 62 i 63."
+  },
+  {
+   "typ": "U",
+   "nr": "64",
+   "str": [28, 29],
+   "margines": "Шулевскихъ",
+   "kolumny": ["", "31.", "12", "13."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года февраля|тринадцатаго дня, въ Городокскомъ Римско-|Католическомъ приходскомъ Костелѣ|окрещено дитя по имени Михалина|Ксендзомъ Іосифомъ Садовскимъ Настоя|телемъ онаго Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости,|Ивана и Юліи изъ Ярошевскихъ[?]|Шулевскихъ законныхъ супру|говъ дочь родившаяся сего года|февраля двѣнадцатаго дня, въ м.|Городкѣ сего Прихода", "Воспріемниками были:|Антоній Шулевскій|съ Маріянною супру|гою Петра Ковальскаго[?]"],
+   "data": "1912-02-12",
+   "data_aktu": "1912-02-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Michalina", "Szulewska", "", "", "", ""],
+    ["ojciec", "Jan", "Szulewski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Szulewska", "Jaroszewska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Szulewski", "", "", "", ""],
+    ["chrzestna", "Marianna", "Kowalska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki i nazwisko chrzestnej (Kowalska lub Nowalska)."
+  },
+  {
+   "typ": "U",
+   "nr": "65",
+   "str": [28, 29],
+   "margines": "Коцюбовъ",
+   "kolumny": ["34.", "", "12", "14."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года февр[...]|четырнадцатаго дня, въ Городокскомъ Римско-|Католическомъ приходскомъ Костелѣ|окрещенъ младенецъ по имени Иванъ,|Ксендзомъ Іосифомъ Садовскимъ Настояте|лемъ онаго Костела, съ совершеніемъ вс[...]|обрядовъ Таинства", "Крестьянъ Ярмолинецкой волости,|Николая и Анны изъ Вильковъ[?]|Коцюбовъ законныхъ супруговъ|сынъ, родившійся сего года февра|ля двѣнадцатаго дня, въ с. Жи|[...]инцахъ Городокскаго Прихода", "Воспріемниками были:|Адамъ Шпорка[?] съ|Анелею супругою Ни|кола[?] Вузбуцкаго[?]"],
+   "data": "1912-02-12",
+   "data_aktu": "1912-02-14",
+   "miejsce": "Ży[...]ińce",
+   "osoby": [
+    ["dziecko", "Jan", "Kociuba", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Kociuba", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Anna", "Kociuba", "Wilk", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Adam", "Szporka", "", "", "", ""],
+    ["chrzestna", "Aniela", "Wuzbucka", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Karta uszkodzona i podklejona przy grzbiecie: ubytek końców wierszy na s. 28 i początku nazwy wsi na s. 29. Niepewne odczyty: nazwisko rodziny (w dopełniaczu Коцюбовъ: Kociuba lub Kociub), nazwisko panieńskie matki (Wilk lub Wilko), nazwiska chrzestnych."
+  }
+ ],
+ "inne": ""
+}

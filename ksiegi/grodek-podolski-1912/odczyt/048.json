@@ -1,0 +1,106 @@
+{
+ "strony": [48, 49],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "111",
+   "str": [48, 49],
+   "margines": "Цегельковъ[?]",
+   "kolumny": ["", "48", "20", "24"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года марта двад|цать четвертаго дня, въ Городокскомъ Римско-Ка|толическомъ приходскомъ Костелѣ окрещена|дѣвица[?] по имени Розалія, Ксендзомъ Фран|цискомъ Топольницкимъ викарнымъ она|го Костела, съ совершеніемъ всѣхъ обря|довъ Таинства", "Крестьянъ Кузьминской волости, Андрея|Матвѣева и Маріанны изъ Волинскихъ[?]|Цегельковъ[?], законныхъ супруговъ дочь ро|дившаяся сего года марта двадцатаго|дня, въ с. Бедриковцахъ Городокскаго При|хода", "Воспріемниками были:|Викентій Слободзянъ съ|Францискою супругою Ма|твѣя Марчука"],
+   "data": "1912-03-20",
+   "data_aktu": "1912-03-24",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Rozalia", "Cegielków", "", "", "", ""],
+    ["ojciec", "Andrzej", "Cegielków", "", "", "włościanin, syn Mateusza", "gmina Kuźmin"],
+    ["matka", "Marianna", "Cegielków", "Wolińska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Wincenty", "Słobodzian", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Marczuk", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców odczytane niepewnie (Цегельковъ; możliwe też Цесельковъ lub Цеґельковъ, forma podstawowa może brzmieć Cegielko). Nazwisko panieńskie matki niepewne (Волинскихъ lub Вошинскихъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "112",
+   "str": [48, 49],
+   "margines": "Ныкавыхъ[?]",
+   "kolumny": ["64", "", "21", "26"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года марта|двадцать шестого дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ окре|щенъ младенецъ по имени Іосифъ, Ксен|дзомъ Францискомъ Топольницкимъ викар|нымъ онаго Костела, съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Сарновской волости, Андрея|Иванова и Марцелины изъ Личнаров|скихъ[?] Ныкавыхъ[?] законныхъ супруговъ|сынъ, родившійся сего года марта двад|цать перваго дня, въ м. Городкѣ сего|Прихода", "Воспріемниками были: Бро|ниславъ Врублевскій съ|Каролиною супругою Кса|верія Пасѣка[?]"],
+   "data": "1912-03-21",
+   "data_aktu": "1912-03-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Nykawy", "", "", "", ""],
+    ["ojciec", "Andrzej", "Nykawy", "", "", "włościanin, syn Jana", "gmina Sarnów"],
+    ["matka", "Marcelina", "Nykawy", "Licznarowska", "", "włościanka", "gmina Sarnów"],
+    ["chrzestny", "Bronisław", "Wróblewski", "", "", "", ""],
+    ["chrzestna", "Karolina", "Pasieka", "", "", "żona Ksawerego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne (Ныкавыхъ, możliwe Нѣкавыхъ lub Нонкавыхъ). Nazwisko panieńskie matki niepewne (Личнаровскихъ lub podobne). Nazwisko chrzestnej niepewne (Пасѣка lub Пасика)."
+  },
+  {
+   "typ": "U",
+   "nr": "113",
+   "str": [48, 49],
+   "margines": "Цегельковъ[?]",
+   "kolumny": ["65", "", "18", "26"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года марта|двадцать шестого дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ окре|щенъ младенецъ по имени Алоизій Ксен|дзомъ Францискомъ Топольницкимъ викар|нымъ онаго Костела, съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Кузьминской волости, Игна|тія Матвѣева и Анели изъ|[...] Цегельковъ[?] законныхъ|супруговъ сынъ, родившійся сего года|марта восемнадцатого дня, въ с.|Бедриковцахъ Городокскаго При|хода", "Воспріемниками были:|Іосифъ Марчукъ съ|Францискою супругою|Матвѣя Марчука"],
+   "data": "1912-03-18",
+   "data_aktu": "1912-03-26",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Alojzy", "Cegielków", "", "", "", ""],
+    ["ojciec", "Ignacy", "Cegielków", "", "", "włościanin, syn Mateusza", "gmina Kuźmin"],
+    ["matka", "Aniela", "Cegielków", "", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Marczuk", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Marczuk", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki: po „изъ” puste miejsce, nazwiska nie widać. Nazwisko dziecka i rodziców niepewne (Цегельковъ, możliwe Цесельковъ), jak w nr 111. Późniejsza notatka fioletowym atramentem przez kolumny liczbowe: „выдано|справ. о рожд. № 512[?]|1/IV[?].|8/IX-67г.” (wydano zaświadczenie o urodzeniu). Imię dziecka podkreślone czerwoną kredką."
+  },
+  {
+   "typ": "U",
+   "nr": "114",
+   "str": [48, 49],
+   "margines": "Дидоровъ[?]",
+   "kolumny": ["66", "", "24", "26"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года марта|двадцать шестого дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ окрещенъ|младенецъ по имени Станиславъ, Ксендзомъ|Францискомъ Топольницкимъ викарнымъ|онаго Костела, съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Городокской волости, Ка|зиміра Петрова и Агнѣшки[?]|изъ Бедратыхъ[?] Дидоровъ[?] закон|ныхъ супруговъ сынъ, родившійся|сего года марта двадцать четвер|таго дня, въ с. Жищинцахъ Горо|докскаго Прихода", "Воспріемниками были:|Михаилъ Колацкій[?] съ|Анною супругою Ми|хаила Кендзюка[?]"],
+   "data": "1912-03-24",
+   "data_aktu": "1912-03-26",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Dydor", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Dydor", "", "", "włościanin, syn Piotra", "gmina Gródek"],
+    ["matka", "Agnieszka", "Dydor", "Bedraty", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Michał", "Kołacki", "", "", "", ""],
+    ["chrzestna", "Anna", "Kendziuk", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka i rodziców (Дидоровъ, możliwe Сидоровъ/Дидуровъ), imię matki (Агнѣшки lub Аннѣшки), nazwisko panieńskie matki (Бедратыхъ), nazwiska chrzestnych (Колацкій, Кендзюка)."
+  },
+  {
+   "typ": "U",
+   "nr": "115",
+   "str": [48, 49],
+   "margines": "Олняржевъ[?]",
+   "kolumny": ["67", "", "19", "26"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатого года марта|двадцать шестого дня, въ Городокскомъ Римско|Католическомъ приходскомъ Костелѣ окре|щенъ младенецъ по имени Іосифъ, Ксен|дзомъ Францискомъ Топольницкимъ ви|карнымъ онаго Костела, съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости, Ста|нислава Томашева и Гонораты|изъ Быстрожицкихъ[?] Олняржевъ[?]|законныхъ супруговъ сынъ родившій|ся сего года марта девятнадцатого|дня въ м. Городкѣ сего Прихода", "Воспріемниками были:|Иванъ Улашкевичъ[?] съ|Цециліею Ющишиною[?]|дѣвицею"],
+   "data": "1912-03-19",
+   "data_aktu": "1912-03-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Olniarz", "", "", "", ""],
+    ["ojciec", "Stanisław", "Olniarz", "", "", "włościanin, syn Tomasza", "gmina Gródek"],
+    ["matka", "Honorata", "Olniarz", "Bystrożycka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Ułaszkiewicz", "", "", "", ""],
+    ["chrzestna", "Cecylia", "Juszczyszyn", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka i rodziców (Олняржевъ, możliwe Олпяржевъ lub Оляржевъ), nazwisko panieńskie matki (Быстрожицкихъ lub Быстрокицкихъ), nazwiska chrzestnych (Улашкевичъ, Ющишиною). Lewy dolny róg strony 49 podklejony, początki wierszy słabo czytelne."
+  }
+ ],
+ "inne": ""
+}

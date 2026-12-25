@@ -1,0 +1,107 @@
+{
+ "strony": [98, 99],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "236",
+   "str": [98, 99],
+   "margines": "Бильчковъ[?]",
+   "kolumny": ["", "105", "16.", "29."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года Іюля двад-|цать девятаго дня, въ Городокскомъ Римско-Като-|лическомъ приходскомъ Костелѣ окрещено ди-|тя по имени Маріцина[?], Ксендзомъ Ан-|тономъ Словиковскимъ викарнымъ онаго|Костела, съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Городокской волости, Фран-|циска Петрова и Франциски изъ Бур-|ликовъ[?] Бильчковъ[?] законныхъ супру-|говъ дочь, родившаяся сего года и м-ца|шестнадцатаго дня, въ с. Пятирной[?]|сего Прихода", "Воспріемниками были: Ан-|тоній Малецкій[?] съ Те-|ресою супругою Стани-|слава Бляхарскаго"],
+   "data": "1912-07-16",
+   "data_aktu": "1912-07-29",
+   "miejsce": "Piatyrna[?]",
+   "osoby": [
+    ["dziecko", "Marcjanna[?]", "Bilczków[?]", "", "", "", ""],
+    ["ojciec", "Franciszek", "Bilczków[?]", "", "", "włościanin, syn Piotra", "gmina Gródek"],
+    ["matka", "Franciszka", "Bilczków[?]", "Burlik[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Malecki[?]", "", "", "", ""],
+    ["chrzestna", "Teresa", "Blacharska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewne: imię dziecka (podkreślone w tekście), nazwisko rodziny, nazwisko panieńskie matki, nazwisko chrzestnego i nazwa wsi. Późniejsze dopiski: „Выдано спр. о рожд. № 45 31/I-67” oraz daty nowego stylu 29/VII i 11/VIII."
+  },
+  {
+   "typ": "U",
+   "nr": "237",
+   "str": [98, 99],
+   "margines": "Мостовый[?]",
+   "kolumny": ["132.", "", "25.", "29."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года Іюля двад-|цать девятаго дня, въ Городокскомъ Римско-Ка-|толическомъ приходскомъ Костелѣ окрещенъ|младенецъ по имени Антоній, Ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ она-|го Костела, съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Городокской волости, Ви-|кентія Иванова и Антонины изъ|Врублёвъ Мостовыхъ законныхъ|супруговъ сынъ, родившійся сего года|и м-ца двадцать пятаго дня, въ с.|Чарниводахъ сего Прихода", "Воспріемниками были:|Иванъ Врубель съ Пе-|трунелею супругою Ан-|тона Мостового"],
+   "data": "1912-07-25",
+   "data_aktu": "1912-07-29",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Antoni", "Mostowy", "", "", "", ""],
+    ["ojciec", "Wincenty", "Mostowy", "", "", "włościanin, syn Jana", "gmina Gródek"],
+    ["matka", "Antonina", "Mostowa", "Wróbel", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Wróbel", "", "", "", ""],
+    ["chrzestna", "Petronela", "Mostowa", "", "", "żona Antoniego", ""],
+    ["ksiądz", "Józef", "Sadowski", "", "", "proboszcz", ""]
+   ],
+   "uwagi": "Końcówka nazwiska na marginesie niepewna. Chrztu udzielił proboszcz, a nie wikary, jak w pozostałych wpisach na tych stronach."
+  },
+  {
+   "typ": "U",
+   "nr": "238",
+   "str": [98, 99],
+   "margines": "Каштеляновъ[?]",
+   "kolumny": ["133.", "", "29.", "29."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года Іюля двадцать|девятаго дня, въ Городокскомъ Римско-Католиче-|скомъ приходскомъ Костелѣ окрещенъ мла-|денецъ по имени Адольфъ, Ксендзомъ|Антономъ Словиковскимъ викарнымъ|онаго Костела, съ совершеніемъ всѣхъ обря-|довъ Таинства", "Крестьянъ Ярмолинецкой волости,|Павла Варѳоломеева и Анны изъ|Бедратыхъ[?] Каштеляновъ закон-|ныхъ супруговъ сынъ, родившійся се-|го года и м-ца двадцать девятаго дня|въ с. Жищинцахъ сего Прихода", "Воспріемниками были:|Матеушъ Бедратый[?]|съ Петрунелею супругою|Марка Каштеляна"],
+   "data": "1912-07-29",
+   "data_aktu": "1912-07-29",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Adolf", "Kasztelan", "", "", "", ""],
+    ["ojciec", "Paweł", "Kasztelan", "", "", "włościanin, syn Bartłomieja", "gmina Jarmolińce"],
+    ["matka", "Anna", "Kasztelan", "Bedraty[?]", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Mateusz", "Bedraty[?]", "", "", "", ""],
+    ["chrzestna", "Petronela", "Kasztelan", "", "", "żona Marka", ""]
+   ],
+   "uwagi": "Niepewne nazwisko panieńskie matki i chrzestnego (Бедратый[?]) oraz końcówka nazwiska na marginesie."
+  },
+  {
+   "typ": "U",
+   "nr": "239",
+   "str": [98, 99],
+   "margines": "Слободзяновъ",
+   "kolumny": ["", "106.", "1", "5."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года ~~Іюля~~ авгу-|ста пятаго дня, въ Городокскомъ Римско-Ка-|толическомъ приходскомъ Костелѣ окре-|щено дитя по имени Аделія[?], Ксендзомъ|Антономъ Словиковскимъ викарнымъ она-|го Костела, съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Городокской волости, Ан-|тона Иванова и Анастасіи изъ|Милецкихъ[?] Слободзяновъ законныхъ|супруговъ дочь, родившаяся сего года|и м-ца перваго дня, въ м. Городкѣ|сего Прихода", "Воспріемниками были:|Григорій Овсекъ[?] съ Фран-|цискою супругою Павла|Смуновскаго[?]"],
+   "data": "1912-08-01",
+   "data_aktu": "1912-08-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela[?]", "Słobodzian", "", "", "", ""],
+    ["ojciec", "Antoni", "Słobodzian", "", "", "włościanin, syn Jana", "gmina Gródek"],
+    ["matka", "Anastazja", "Słobodzian", "Milecka[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Grzegorz", "Owsek[?]", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Smunowska[?]", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Niepewne: imię dziecka, nazwisko panieńskie matki i nazwiska obojga chrzestnych. W dacie chrztu skreślono „Іюля” i wpisano „августа”."
+  },
+  {
+   "typ": "U",
+   "nr": "240",
+   "str": [98, 99],
+   "margines": "Рудницкій[?]",
+   "kolumny": ["134.", "", "4.", "5."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года, августа пя-|таго дня, въ Городокскомъ Римско-Католическомъ|приходскомъ Костелѣ окрещенъ младенецъ|по имени Болеславъ, Ксендзомъ Анто-|номъ Словиковскимъ викарнымъ онаго|Костела, съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Городокской волости|Феликса[?] Иванова и Юзефы изъ|Лотовъ[?] Рудницкихъ законныхъ|супруговъ сынъ, родившійся сего года|и м-ца четвертаго дня, въ м. Городкѣ|сего Прихода", "Воспріемниками были:|Петръ Рудницкій съ|Францискою супругою|Марцелія Свитыка[?]"],
+   "data": "1912-08-04",
+   "data_aktu": "1912-08-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Rudnicki", "", "", "", ""],
+    ["ojciec", "Feliks[?]", "Rudnicki", "", "", "włościanin, syn Jana", "gmina Gródek"],
+    ["matka", "Józefa", "Rudnicka", "Lot[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Rudnicki", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Śwityk[?]", "", "", "żona Marcelego", ""]
+   ],
+   "uwagi": "Niepewne: imię ojca (początek wiersza zatarty), nazwisko panieńskie matki, nazwisko chrzestnej i końcówka nazwiska na marginesie. Późniejsze dopiski: „Сем[?] ГБВ[?] 359690[?] 22 VIII 74” z podpisem oraz liczby 13/17 i 13/18 pod datami urodzenia i chrztu (17 i 18 to daty nowego stylu)."
+  }
+ ],
+ "inne": ""
+}
