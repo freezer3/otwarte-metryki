@@ -110,7 +110,7 @@ const DAY_FIRST = /(?<!\d)(\d{1,2})(?:\.|st|nd|rd|th)?\s+(\p{L}+)\.?,?\s+(\d{4})
 const MONTH_FIRST = /(?<!\p{L})(\p{L}+)\.?\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(\d{4})(?!\d)/gu;
 const MONTH_ONLY = /(?<!\p{L})(\p{L}+)\s+(\d{4})(?!\d|\s*[-\u2013\u2014/]\s*\d)/gu;
 // "Baran Jan 1882" is a man, "Baran jan 1882" too. Marzec with a capital letter is a surname, "marzec 1882" is a month.
-const FIRST_NAMES = /^(jan|marta?|maja)$/;
+const FIRST_NAMES = /^(jan|marta?|maja|august|jul)$/;
 const SURNAMES = /^(Stycze|Lut|Marz|Kwie|Maj|Czerw|Lip|Sierp|Wrze|Pa[zź]dz|Listop|Grudz)/;
 
 /** Takes dates and years out of a question: 25.03.1887, 1887-03-25, 1887, 1880-1890, 1880-90, about 1885. */

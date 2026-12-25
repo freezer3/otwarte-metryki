@@ -74,6 +74,7 @@ function wholeEntry(book, entry) {
 async function open(details, book, key) {
   if (details.dataset.loaded) return;
   details.dataset.loaded = "1";
+  for (const old of details.querySelectorAll(":scope > :not(summary)")) old.remove(); // the message of a failed try
   const waiting = node("p", {}, "Wczytuję wpis…");
   details.append(waiting);
   try {
