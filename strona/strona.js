@@ -175,6 +175,18 @@ const bookState = (book) =>
   : book.gotowe < book.grup ? `${plural(book.wpisow, "wpis", "wpisy", "wpisów")}, przeczytane ${Math.floor((100 * book.gotowe) / book.grup)}%`
   : plural(book.wpisow, "wpis", "wpisy", "wpisów"); // prettier-ignore
 
+/** Years without a book between the first and the last one: "1885, 1889, 1895-1905". */
+function luki(years) {
+  const spans = [];
+  for (let year = Math.min(...years); year < Math.max(...years); year++) {
+    if (years.includes(year)) continue;
+    const last = spans.at(-1);
+    if (last?.[1] === year - 1) last[1] = year;
+    else spans.push([year, year]);
+  }
+  return spans.map(([from, to]) => (from === to ? from : `${from}-${to}`)).join(", ");
+}
+
 function listBooks() {
   const parishes = new Map();
   for (const book of state.ksiegi) parishes.set(book.parafia, [...(parishes.get(book.parafia) ?? []), book]);
@@ -184,7 +196,11 @@ function listBooks() {
     const without = books.some((book) => book.pomijamy.includes("M"))
       ? node("p", { class: "cicho" }, "Bez ślubów, bo są już w ", node("a", { href: "https://geneteka.genealodzy.pl/" }, "Genetece"), ".")
       : null;
-    element("ksiegi").append(...[node("h3", {}, parish), without, node("ul", { class: "lata" }, ...links)].filter(Boolean));
+    const gaps = luki(books.map((book) => book.rok));
+    const missing = gaps
+      ? node("p", { class: "cicho" }, `Nie ma tu lat ${gaps}. Część z\u00a0nich może mieć `, node("a", { href: "https://geneteka.genealodzy.pl/" }, "Geneteka"), ".")
+      : null;
+    element("ksiegi").append(...[node("h3", {}, parish), without, missing, node("ul", { class: "lata" }, ...links)].filter(Boolean));
   }
 }
 

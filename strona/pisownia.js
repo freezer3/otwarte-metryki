@@ -33,6 +33,7 @@ const SAME_NAMES = [
   ["Agnieszka", "Агнія", "Agnes"], ["Małgorzata", "Маргарита", "Margaret"], ["Zofia", "Софія", "Sophie", "Sophia"], ["Ewa", "Eve"], ["Agata", "Агафія"],
   ["Tekla", "Фекла", "Thecla"], ["Teofila", "Феофила"], ["Dorota", "Дорофея", "Dorothy"], ["Justyna", "Устина", "Justine"], ["Weronika", "Veronica"],
   ["Zając", "Заєць", "Заяц"],
+  ["Marcin", "Martin", "Мартинъ"], ["Wiktoria", "Victoria"], ["Teresa", "Theresa"], ["Karolina", "Caroline"], ["Kacper", "Kasper"],
   ["Satanów", "Сатанів"], ["Gródek", "Gródku", "Gródka", "Городок", "Городку", "Horodok"], ["Księdzowa", "Księża", "Ксендзова"], ["Krzemienna", "Кремінна", "Кременная", "Кременной"], ["Porzecze", "Поріччя", "Порѣчье"],
   ["Żyszczyńce", "Жищинці"], ["Zawadyńce", "Завадинці"], ["Bedrychowce", "Bedrykowce", "Бедриківці"], ["Ludwipol", "Людвипіль"],
   ["Nowosiółka", "Nowosiółki", "Новосілка"], ["Papiernia", "Папірня"], ["Czarnowody", "Чорноводи"], ["Łysowody", "Лисоводи"],
@@ -49,9 +50,9 @@ export function litery(word) {
 
 /** One letter for one sound: rz, ж and zh are the same, so are w and v, ch and х. */
 function dzwieki(word) {
-  let text = word;
+  let text = word.replace(/(.{2}[sc])cy$/, "$1ki"); // Rudniccy, Żyłowscy
   for (const [pattern, letter] of LATIN) text = text.replace(pattern, letter);
-  text = text.replace(/ie/g, "e").replace(/li([aou])/g, "l$1").replace(/(.)\1+/g, "$1");
+  text = text.replace(/(.)\1+/g, "$1").replace(/ie/g, "e").replace(/li([aou])/g, "l$1").replace(/(.)\1+/g, "$1");
   // Piotrowska, Piotrowskich, Піотровского and Piotrovsky are one family.
   return text.replace(/(.{2}[scz]k)(?:i|a|aia|oi|ei|ic|ego|ogo)$/, "$1");
 }
@@ -68,6 +69,14 @@ export function formy(word) {
   // Baranówna, Baranowa, Baranowie and Баранова belong to the Baran family, which the lists give as Baran.
   const family = spelled.match(/^(.{3,}?)(?:owna|ownej|owa|owej|owie|ow)$/);
   return { litery: spelled, dzwieki: [...sounds], rodzina: family ? dzwieki(family[1]) : null };
+}
+
+/** What a Polish name in the genitive may be in the nominative: Pawła gives Paweł, Franciszka gives Franciszek. */
+export function mianownik(word) {
+  const endings = [[/ego$/, "y"], [/ego$/, "i"], [/ego$/, ""], [/ńca$/, "niec"], [/ca$/, "iec"], [/ka$/, "ek"], [/ła$/, "eł"], [/ra$/, "er"], [/a$/, ""],
+    [/ii$/, "ia"], [/y$/, "a"], [/i$/, "a"]]; // prettier-ignore
+  const found = endings.filter(([ending]) => ending.test(word)).map(([ending, instead]) => word.replace(ending, instead));
+  return found.length ? found : [word];
 }
 
 export function slowa(text) {

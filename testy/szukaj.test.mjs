@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { formy } from "../strona/pisownia.js";
+import { formy, mianownik } from "../strona/pisownia.js";
 import { daty, ocena, PODOBNA, KREWNY, MIEJSCE, POCZATEK, PARAFIA, PODOBNE_MIEJSCE, przygotuj, RAZEM, roznica, szukaj, TA_SAMA } from "../strona/szukaj.js";
 
 const books = [{ parafia: "Gródek Podolski, rzymskokatolicka" }, { parafia: "Satanów, rzymskokatolicka" }];
@@ -40,6 +40,9 @@ test("one name in Polish, Russian, Ukrainian and English letters", () => {
   same("Barbara", "Варвара");
   same("Katarzyna", "Екатерина", "Catherine");
   same("Anna", "Ганна");
+  same("Marcin", "Martin", "Мартинъ");
+  same("Rozalia", "Розалія", "Розалия");
+  same("Rudnicki", "Rudniccy");
   same("Zając", "Zajonc", "Заіонцовъ", "Заєць");
   same("Król", "Krul", "Круль");
   same("Krzemienna", "Кремінна", "Кременная");
@@ -169,6 +172,12 @@ test("a man named only beside his wife is found", () => {
   assert.equal(found.ocena, KREWNY);
   assert.deepEqual(found.osoby.map((person) => person[1]), ["Petronela"]);
   assert.equal(szukaj(wife, "Rudnicki syn Jana").length, 1);
+  assert.deepEqual(szukaj(wife, "Stanisława Rudnicki").pominiete, ["stanisława"]);
+  const cases = {
+    Franciszka: "Franciszek", Pawła: "Paweł", Wincentego: "Wincenty", Ignacego: "Ignacy", Wawrzyńca: "Wawrzyniec", Aleksandra: "Aleksander",
+    Kaspra: "Kasper", Bazylego: "Bazyli", Antoniego: "Antoni", Marka: "Marek", Michała: "Michał", Andrzeja: "Andrzej", Anny: "Anna", Marii: "Maria",
+  }; // prettier-ignore
+  for (const [genitive, name] of Object.entries(cases)) assert.ok(mianownik(genitive).includes(name), genitive);
 });
 test("small words count without Polish signs too, and a village beats a likeness of a name", () => {
   assert.deepEqual(keys("Gulka wies Kupin"), ["m7-1"]);
@@ -181,6 +190,9 @@ test("months in words", () => {
     assert.deepEqual(daty(`Baran ${query}`).spans, [["1887-03-25", "1887-03-25"]], query);
   }
   assert.deepEqual(daty("Baran marzec 1887").spans, [["1887-03", "1887-03-99"]]);
+  for (const query of ["Baran Jan 1882", "Baran jan 1882", "Baran Marta 1887", "Jan Marzec 1887", "Baran Jan 1880-1890"]) {
+    assert.match(daty(query).spans[0].join(), /^\d{4},\d{4}-99$/, query);
+  }
   assert.deepEqual(daty("Marzec 1887").spans, [["1887", "1887-99"]]);
   const names = ["stycznia", "lutego", "marca", "kwietnia", "maja", "czerwca", "lipca", "sierpnia", "września", "października", "listopada", "grudnia"];
   const russian = ["января", "февраля", "марта", "апрѣля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря"];

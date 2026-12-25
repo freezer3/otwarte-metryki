@@ -1,6 +1,6 @@
 // Pure search logic: no page, no network. Tested by testy/szukaj.test.mjs.
 
-import { formy, litery, slowa } from "./pisownia.js";
+import { formy, litery, mianownik, slowa } from "./pisownia.js";
 
 // One entry in dane/wpisy.json: [book number, key, date, date of the record, place, surname in the margin, people]
 export const WPIS = { ksiega: 0, klucz: 1, data: 2, dataAktu: 3, miejsce: 4, margines: 5, osoby: 6 };
@@ -66,7 +66,7 @@ export function przygotuj(entries, books) {
       for (const name of names) named.add(name);
       for (const name of first) firstNames.add(name);
       const family = !osoba[OSOBA.rola] || RODZINA.includes(osoba[OSOBA.rola]) ? margin : [];
-      return { osoba, first, names, family, places: [...words(osoba[OSOBA.miejsce]), ...place], parish, relative: words(osoba[OSOBA.krewny]).slice(1) };
+      return { osoba, first, names, family, places: [...words(osoba[OSOBA.miejsce]), ...place], parish, relative: slowa(osoba[OSOBA.krewny] ?? "").slice(1).flatMap((word) => words(mianownik(word).join(" "))) };
     });
     return { wpis, typ: wpis[WPIS.klucz][0], people };
   });
@@ -108,7 +108,10 @@ const MONTHS = [
 const miesiac = (word) => String(MONTHS.findIndex((names) => names.test(litery(word))) + 1 || "");
 const DAY_FIRST = /(?<!\d)(\d{1,2})(?:\.|st|nd|rd|th)?\s+(\p{L}+)\.?,?\s+(\d{4})(?!\d)/gu;
 const MONTH_FIRST = /(?<!\p{L})(\p{L}+)\.?\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(\d{4})(?!\d)/gu;
-const MONTH_ONLY = /(?<!\p{L})(\p{L}+)\s+(\d{4})(?!\d)/gu;
+const MONTH_ONLY = /(?<!\p{L})(\p{L}+)\s+(\d{4})(?!\d|\s*[-\u2013\u2014/]\s*\d)/gu;
+// "Baran Jan 1882" is a man, "Baran jan 1882" too. Marzec with a capital letter is a surname, "marzec 1882" is a month.
+const FIRST_NAMES = /^(jan|marta?|maja)$/;
+const SURNAMES = /^(Stycze|Lut|Marz|Kwie|Maj|Czerw|Lip|Sierp|Wrze|Pa[zź]dz|Listop|Grudz)/;
 
 /** Takes dates and years out of a question: 25.03.1887, 1887-03-25, 1887, 1880-1890, 1880-90, about 1885. */
 export function daty(query) {
@@ -122,9 +125,8 @@ export function daty(query) {
     .replace(DAY_FIRST, (whole, date, name, year) => (miesiac(name) ? day(year, miesiac(name), date) : whole))
     .replace(MONTH_FIRST, (whole, name, date, year) => (miesiac(name) ? day(year, miesiac(name), date) : whole))
     .replace(MONTH_ONLY, (whole, name, year, offset, all) => {
-      // Marzec, Maj and Listopad are surnames too, so a month without a day needs another word beside it.
       const others = all.slice(0, offset) + all.slice(offset + whole.length);
-      if (name.length < 3 || !miesiac(name) || !/\p{L}{3}/u.test(others)) return whole;
+      if (name.length < 3 || !miesiac(name) || FIRST_NAMES.test(litery(name)) || SURNAMES.test(name) || !/\p{L}{3}/u.test(others)) return whole;
       const month = `${year}-${two(miesiac(name))}`;
       spans.push([month, `${month}-99`]);
       return " ";
