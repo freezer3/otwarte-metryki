@@ -1,0 +1,106 @@
+{
+ "strony": [84, 85],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "197",
+   "str": [84, 85],
+   "margines": "Перцовъ.",
+   "kolumny": ["", "103", "17", "23"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ|четвертаго года Августа двадцать|третьяго дня въ Грудецкомъ Рим|ско Католическомъ приходском[?]|Костелѣ окрѣщено дитя име-|немъ Маріянна Кс. Іоанномъ|Даревичемъ[?] Викарнимъ онаго|Костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Побилетнаго Солд.[?] Антона|и Ѳекли съ Войтовичевъ|Перцовъ законныхъ супруговъ|дочь родившаяся Августа|семнадцатого дня сего года|въ с. Бедрыховцахъ.", "Воспріемниками|были Кр. Иванъ|Коляда[?] съ Ро|заліею Войтови|чевою."],
+   "data": "1884-08-17",
+   "data_aktu": "1884-08-23",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Marianna", "Perc", "", "", "", ""],
+    ["ojciec", "Antoni", "Perc", "", "", "żołnierz", ""],
+    ["matka", "Tekla", "Perc", "Wojtowicz", "", "", ""],
+    ["chrzestny", "Jan", "Kolada", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Wojtowicz", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zapisane tylko w dopełniaczu l. mn. (Перцовъ): forma podstawowa Perc lub Perec niepewna. Nazwisko chrzestnego (Коляда) odczytane niepewnie. Status ojca: żołnierz „побилетный” (urlopowany), skrót odczytany niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "198",
+   "str": [84, 85],
+   "margines": "Собковичевъ.",
+   "kolumny": ["95", "", "24", "24"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Августа двадцать|четвертаго дня въ Грудецкомъ|Римско Католическомъ приходском[?]|Костелѣ окрѣщено дитя именемъ|Францъ Кс. Викентіемъ Мура-[?]|ховскимъ[?] Настоятелемъ онаго|Костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Грудецкой Волости|Ивана и Петрунеліи съ Ко|пыцяковъ[?] Собковичевъ закон|ныхъ супруговъ сынъ родив|шійся Августа двадцать|четвертаго дня сего года въ|д. Клиновкѣ[?].", "Воспріемниками|были Кр. Петръ|Галецкій[?] съ Ма|ріею Гуньковою[?]."],
+   "data": "1884-08-24",
+   "data_aktu": "1884-08-24",
+   "miejsce": "Klinówka[?]",
+   "osoby": [
+    ["dziecko", "Franciszek", "Sobkowicz", "", "", "", ""],
+    ["ojciec", "Jan", "Sobkowicz", "", "", "włościanin", ""],
+    ["matka", "Petronela", "Sobkowicz", "Kopyciak", "", "włościanka", ""],
+    ["chrzestny", "Piotr", "Galecki", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Guńka", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Копыцяковъ), nazwiska chrzestnych (Галецкій, Гуньковою; forma podstawowa Guńka lub Guńko), nazwa wsi (Клиновкѣ) oraz nazwisko proboszcza (Мураховскимъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "199",
+   "str": [84, 85],
+   "margines": "Сингилевичевъ[?].",
+   "kolumny": ["96", "", "26", "27"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ|четвертаго года Августа двадцать|седмого дня въ Грудецкомъ Римско|Католическомъ приходскомъ|Костелѣ окрѣщено дитя именемъ|Людвикъ Кс. Іоанномъ Дареви|чемъ[?] Викарнимъ онаго Костела|съ совершеніемъ всѣхъ обрядовъ|таинства.", "Однодворцевъ Купиньской Во|лости Казимира и Юзефы[?]|съ Сурманьскихъ[?] Сингиле|вичевъ[?] законныхъ супруговъ|сынъ родившійся Августа двад|цать шестого дня сего года|въ с. Скибчѣ[?].", "Воспріемниками|были Кр. Антонъ|Воляньскій съ Ели|саветою Кошал-[?]|ковою[?].", "Ск.[?]"],
+   "data": "1884-08-26",
+   "data_aktu": "1884-08-27",
+   "miejsce": "Skipcze[?]",
+   "osoby": [
+    ["dziecko", "Ludwik", "Singilewicz", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Singilewicz", "", "", "jednodworzec", ""],
+    ["matka", "Józefa", "Singilewicz", "Surmańska", "", "", ""],
+    ["chrzestny", "Antoni", "Wolański", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Koszałka", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko rodziny (Сингилевичевъ), imię matki (Юзефы), jej nazwisko panieńskie (Сурманьскихъ), nazwisko chrzestnej (Кошалковою; forma podstawowa Koszałka lub Koszałko) i nazwa wsi (Скибчѣ). W kolumnie podpisów świadków krótki, nieczytelny dopisek."
+  },
+  {
+   "typ": "U",
+   "nr": "200",
+   "str": [84, 85],
+   "margines": "Комацкихъ[?].",
+   "kolumny": ["", "104", "23", "27"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ|четвертаго года Августа двад|цать седмого дня въ Грудецкомъ|Римско-Католическомъ приход-|скомъ Костелѣ окрѣщено дитя|именемъ Екатерина Кс. Іоанномъ|Даревичемъ[?] Викарнимъ онаго Ко|стела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Каспра и Розаліи|съ Шымонюковъ Комацкихъ[?]|законныхъ супруговъ дочь ро|дившаяся Августа двадцать|третьяго дня сего года въ с.|Иванцынцахъ[?].", "Воспріемниками|были Кр. Бартомъ[?]|Лысый съ Екатери|ною Велиляковою[?]."],
+   "data": "1884-08-23",
+   "data_aktu": "1884-08-27",
+   "miejsce": "[?]",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Komacka", "", "", "", ""],
+    ["ojciec", "Kasper", "Komacki", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Komacka", "Szymoniuk", "", "włościanka", ""],
+    ["chrzestny", "Bartłomiej", "Łysy", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Wielilak", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko rodziny (Комацкихъ, możliwe też Коляцкихъ lub Колацкихъ), imię chrzestnego (Бартомъ) i nazwisko chrzestnej (Велиляковою). Początek nazwy wsi zamazany plamą, dlatego miejsca urodzenia nie ustalono."
+  },
+  {
+   "typ": "U",
+   "nr": "201",
+   "str": [84, 85],
+   "margines": "Мацюровъ[?]",
+   "kolumny": ["97", "", "21", "27"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Августа двадцать|седмого дня въ Грудецкомъ Рим|ско-Католическомъ приходскомъ|Костелѣ окрѣщено дитя име|немъ Иванъ Кс. Іоанномъ|Даревичемъ[?] Викарнимъ онаго|Костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Кузьминьской|Волости Каетана и Марі|янны[?] съ Мацюровъ Радю|ковъ[?] законныхъ супруговъ|сынъ родившійся Августа|двадцать первого дня сего|года въ д. Новосіолкѣ.", "Воспріемниками|были Кр. Францъ|Маціора[?] съ Аг-|нѣшкою Мацюро|вою."],
+   "data": "1884-08-21",
+   "data_aktu": "1884-08-27",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Jan", "Radiuk", "", "", "", ""],
+    ["ojciec", "Kajetan", "Radiuk", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Radiuk", "Maciura", "", "włościanka", ""],
+    ["chrzestny", "Franciszek", "Maciora", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Maciura", "", "", "", ""]
+   ],
+   "uwagi": "Rozbieżność nazwiska: na marginesie Мацюровъ, a w kolumnie rodziców Мацюровъ jest nazwiskiem panieńskim matki, nazwisko rodziców to Радюковъ (odczyt niepewny). Dziecku przypisano nazwisko rodziców. Nazwisko chrzestnego zapisane chyba Маціора, zapewne ten sam ród co Мацюра. Imię matki częściowo zamazane plamą."
+  }
+ ],
+ "inne": ""
+}

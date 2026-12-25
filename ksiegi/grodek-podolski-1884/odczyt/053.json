@@ -1,0 +1,106 @@
+{
+ "strony": [53, 54],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "127",
+   "str": [53, 54],
+   "margines": "Спиньскихъ",
+   "kolumny": ["", "67", "12", "15"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ|четвертаго года Апрѣля пятнад|цатаго дня въ Грудецкомъ Римско|Католическомъ приходскомъ Костелѣ|окрѣщено дитя именемъ Гелена|Кс. Іоанномъ Даргѣвичемъ[?] Викар|нымъ онаго Костела съ совершеніем|всѣхъ обрядовъ таинства.", "Однодворцевъ Франца и Аделіи[?]|съ Заржицкихъ[?] Спиньскихъ|законныхъ супруговъ дочь родив|шаясь Апрѣля двенадцатого|дня сего года въ с. Вербычной[?].", "Воспріемниками|были Поб.[?] Санд.[?] Але-|ксандръ Заржыцкій[?]|съ Ог.[?] Маріею Тране[?]-|сѣцкою[?]."],
+   "data": "1884-04-12",
+   "data_aktu": "1884-04-15",
+   "miejsce": "Wierzbiczna",
+   "osoby": [
+    ["dziecko", "Helena", "Spińska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Spiński", "", "", "jednodworzec", ""],
+    ["matka", "Adela", "Spińska", "Zarzycka", "", "", ""],
+    ["chrzestny", "Aleksander", "Zarzycki", "", "", "", ""],
+    ["chrzestna", "Maria", "Tranesiecka", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imię matki (Adela), jej nazwisko panieńskie (Zarzycka), nazwisko chrzestnej (Tranesiecka), nazwa wsi oraz skróty przed imionami chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "128",
+   "str": [53, 54],
+   "margines": "Мацѣйчуковъ",
+   "kolumny": ["61", "", "13", "15"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ|четвертаго года Апрѣля пятнад|цатого дня въ Грудецкомъ Римско|Католическомъ приходскомъ Ко|стелѣ окрѣщено дитя именемъ|Леонъ Кс. Іоанномъ Даргѣвичемъ[?]|Викарнымъ онаго Костела съ совер|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Подоль. Губ. Проску|ровскаго Уѣзда Ярмолинецкой|Волости Войцѣха и Маріянны|съ Бочниковъ[?] Мацѣйчуковъ за|конныхъ супр: сынъ родившійся|Апрѣля тринадцатого дня|сего года въ с. Олешинку[?]-Под-|леснимъ[?].", "Воспріемниками|были Кр. Мартинъ|Лозиньскій[?] съ Ядви[?]|гою[?] Войцѣха Шевца|женою."],
+   "data": "1884-04-13",
+   "data_aktu": "1884-04-15",
+   "miejsce": "Oleszynek Podleśny",
+   "osoby": [
+    ["dziecko", "Leon", "Maciejczuk", "", "", "", ""],
+    ["ojciec", "Wojciech", "Maciejczuk", "", "", "włościanin", "gmina Jarmolińce, powiat płoskirowski"],
+    ["matka", "Marianna", "Maciejczuk", "Bocznik", "", "włościanka", "gmina Jarmolińce, powiat płoskirowski"],
+    ["chrzestny", "Marcin", "Łoziński", "", "", "włościanin", ""],
+    ["chrzestna", "Jadwiga", "Szewc", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Bocznik), nazwisko chrzestnego (Łoziński), imię chrzestnej (Jadwiga) i nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "129",
+   "str": [53, 54],
+   "margines": "Сагадыновъ",
+   "kolumny": ["62", "", "17", "17"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ четвер|таго года Апрѣля семнадцатого дня въ|Грудецкомъ Римско Католическомъ|приходскомъ Костелѣ окрѣщено дитя|именемъ Томашъ Кс. Викентіемъ|Шураковскимъ[?] Настоятелемъ онаго|Костела съ совершеніемъ всѣхъ обря|довъ таинства.", "Крестьянъ Подоль. Губ. Каменецкаго|Уѣзда Грудецкой Волости Стани|слава и Анелии съ Борытовъ[?]|Сагадыновъ зак: супр: сынъ ро|дившійся Апрѣля семнадцатого|дня сего года въ М. Грудкѣ", "Воспріемниками|были Кр. Варѳоломей|Люшнiовскій[?] съ Ро|заліею Войцѣха Бара[?]-|на[?] женою."],
+   "data": "1884-04-17",
+   "data_aktu": "1884-04-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Tomasz", "Sagadyn", "", "", "", ""],
+    ["ojciec", "Stanisław", "Sagadyn", "", "", "włościanin", "gmina Gródek, powiat kamieniecki"],
+    ["matka", "Aniela", "Sagadyn", "Boryta", "", "włościanka", "gmina Gródek, powiat kamieniecki"],
+    ["chrzestny", "Bartłomiej", "Luszniowski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Baran", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Boryta), nazwiska chrzestnych (Luszniowski, Baran). W rubryce podpisów świadków drobny dopisek, być może „ра”."
+  },
+  {
+   "typ": "U",
+   "nr": "130",
+   "str": [53, 54],
+   "margines": "Бржезицкихъ[?]",
+   "kolumny": ["63", "", "20", "22"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Апрѣля двадцать второго|дня въ Грудецкомъ Римско Католи|ческомъ приходскомъ Костелѣ окрѣ|щено дитя именемъ Іосифъ[?] Кс. Ви|кентіемъ Шураковскимъ[?] Настоя|телемъ онаго Костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Дворянъ двухъ именъ Кипріяна-|Герарда[?] и Валеріи съ Леген[?]|зѣвичевъ[?] Бржезицкихъ[?] законныхъ|супруговъ сынъ родившійся Ап|рѣля двадцатого дня сего года въ|с. Скибчѣ[?].", "Воспріемниками|были Дворянъ Ста|ниславъ Квечиньскій[?]|съ Ѳеодорою Леген[?]|зѣвичъ[?] дѣвицею."],
+   "data": "1884-04-20",
+   "data_aktu": "1884-04-22",
+   "miejsce": "Skibcze",
+   "osoby": [
+    ["dziecko", "Józef", "Brzezicki", "", "", "", ""],
+    ["ojciec", "Cyprian Gerard", "Brzezicki", "", "", "szlachcic", ""],
+    ["matka", "Waleria", "Brzezicka", "Legenziewicz", "", "szlachcianka", ""],
+    ["chrzestny", "Stanisław", "Kwieczyński", "", "", "szlachcic", ""],
+    ["chrzestna", "Teodora", "Legenziewicz", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko rodziny (Brzezicki; litery w środku niejasne na marginesie i w tekście), imię dziecka (Józef), drugie imię ojca (Gerard), nazwisko panieńskie matki i chrzestnej (Legenziewicz), nazwisko chrzestnego oraz nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "131",
+   "str": [53, 54],
+   "margines": "Лягушевъ[?]",
+   "kolumny": ["", "68", "23", "25"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Апрѣля двадцать пя|того дня въ Грудецкомъ Римско Ка|толическомъ приходскомъ Костелѣ|окрѣщено дитя именемъ Екате|рина Кс. Викентіемъ Шура|ковскимъ[?] Настоятелемъ онаго|Костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Ивана и Розаліи съ|Атамановъ Лягушевъ[?] законн:|супр: дочь родившаясь Апрѣля|двадцать третьяго дня сего|года въ с. Новосіолкѣ[?].", "Воспріемниками|были Кр. Иванъ|Бельскій[?] съ Маріян|ною Антона Ско|тынянскаго[?] женою."],
+   "data": "1884-04-23",
+   "data_aktu": "1884-04-25",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Lagusz", "", "", "", ""],
+    ["ojciec", "Jan", "Lagusz", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Lagusz", "Ataman", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Bielski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Skotyniańska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko rodziny (Lagusz; możliwe Lagusz lub Legusz), nazwiska chrzestnych (Bielski, Skotyniańska) i nazwa wsi. Karta przedziurawiona: uszkodzone fragmenty słów „Екатерина”, „Шураковскимъ” i „года”."
+  }
+ ],
+ "inne": ""
+}

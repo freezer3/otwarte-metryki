@@ -1,0 +1,106 @@
+{
+ "strony": [68, 69],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "157",
+   "str": [68, 69],
+   "margines": "Колодзіовъ",
+   "kolumny": ["", "82", "12", "12"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ четвер|таго года Іюня двенадцатого дня въ|Грудецкомъ Римско-Католическомъ|приходскомъ Костелѣ окрещено дитя|именемъ Антонина Кс. Іоанномъ|Даргѣвичемъ[?] Викарнымъ онаго Ко|стела съ совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Ивана и Дороты съ Фе|дощуковъ[?] Колодзѣіовъ законныхъ|супруговъ дочь родившаясь Іюня|двенадцатого дня сего года въ|М. Грудкѣ.", "Воспріемниками были|Кр. Иванъ Почосикъ[?]|съ Маріянною Чер|скою[?].", ""],
+   "data": "1884-06-12",
+   "data_aktu": "1884-06-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antonina", "Kołodziej", "", "", "", ""],
+    ["ojciec", "Jan", "Kołodziej", "", "", "włościanin", "Gródek"],
+    ["matka", "Dorota", "Kołodziej", "Fedoszczuk", "", "włościanka", "Gródek"],
+    ["chrzestny", "Jan", "Poczosik", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Czerska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie „Колодзіовъ”, w kolumnie rodziców „Колодзѣіовъ”. Niepewny odczyt nazwiska panieńskiego matki (Fedoszczuk) oraz nazwisk chrzestnych (Poczosik, Czerska)."
+  },
+  {
+   "typ": "U",
+   "nr": "158",
+   "str": [68, 69],
+   "margines": "Килiянчуковъ[?]",
+   "kolumny": ["", "83", "10", "13"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Іюня тринадцатого|дня въ Грудецкомъ Римско Католи|ческомъ приходскомъ Костелѣ окре|щено дитя именемъ Анѣлія Кс. Ви|кентіемъ Шураковскимъ[?] Настояте|лемъ онаго Костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Войцѣха и Маріянны|съ Колюдовъ[?] Киліянчуковъ за|конныхъ супруговъ дочь родив-|шаясь Іюня десятого дня сего|года въ д. Ксендзовой Слободкѣ.", "Воспріемниками были|Кр. Варфоломей Лю|тніовскій[?] съ Уршу|лею Антона Ющы|шиного[?] женою.", ""],
+   "data": "1884-06-10",
+   "data_aktu": "1884-06-13",
+   "miejsce": "Słobódka Księdzowa",
+   "osoby": [
+    ["dziecko", "Aniela", "Kilianczuk", "", "", "", ""],
+    ["ojciec", "Wojciech", "Kilianczuk", "", "", "włościanin", "Słobódka Księdzowa"],
+    ["matka", "Marianna", "Kilianczuk", "Koluda", "", "włościanka", "Słobódka Księdzowa"],
+    ["chrzestny", "Bartłomiej", "Lutniowski", "", "", "włościanin", ""],
+    ["chrzestna", "Urszula", "Juszczyszyn", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Koluda) oraz nazwisk chrzestnych (Lutniowski, Juszczyszyn)."
+  },
+  {
+   "typ": "U",
+   "nr": "159",
+   "str": [68, 69],
+   "margines": "Овсяковъ",
+   "kolumny": ["", "84", "12", "13"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Іюня тринадцатого дня|въ Грудецкомъ Римско-Католичес|комъ приходскомъ Костелѣ окре|щено дитя именемъ Антонина|Кс. Викентіемъ Шураковскимъ[?]|Настоятелемъ онаго Костела съ совер|шеніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Іосифа и Францишки|съ Горбанюковъ Овсяковъ закон|ныхъ супруговъ дочь родившаясь|Іюня тринадцатого дня сего года|въ д. Ксендзовой Слободкѣ.", "Воспріемниками были|Кр. Антонъ Горбанюкъ|съ Петрунелею Щуц|кою[?].", ""],
+   "data": "1884-06-12",
+   "data_aktu": "1884-06-13",
+   "miejsce": "Słobódka Księdzowa",
+   "osoby": [
+    ["dziecko", "Antonina", "Owsiak", "", "", "", ""],
+    ["ojciec", "Józef", "Owsiak", "", "", "włościanin", "Słobódka Księdzowa"],
+    ["matka", "Franciszka", "Owsiak", "Horbaniuk", "", "włościanka", "Słobódka Księdzowa"],
+    ["chrzestny", "Antoni", "Horbaniuk", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Szczucka", "", "", "", ""]
+   ],
+   "uwagi": "Rozbieżna data urodzenia: w kolumnie liczbowej 12, w tekście o rodzicach 13 czerwca; w polu data przyjęto kolumnę. Niepewny odczyt nazwiska chrzestnej (Szczucka)."
+  },
+  {
+   "typ": "U",
+   "nr": "160",
+   "str": [68, 69],
+   "margines": "Орловскихъ",
+   "kolumny": ["76", "", "15", "17"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Іюня семнадцатого дня|въ Грудецкомъ Римско-Католичес|комъ приходскомъ Костелѣ окре|щено дитя именемъ Антонъ Кс.|Викентіемъ Шураковскимъ[?] Настоя|телемъ онаго Костела съ соверше|ніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Кузьминьской Волости|Викентія и Маріянны съ Мель|никовъ Орловскихъ законныхъ|супруговъ сынъ родившійся Іюня|пятнадцатого дня сего года въ|М. Купинѣ.", "Воспріемниками|были Кр. Иванъ|Рудницкій съ Ана|стасіею Щепаню|ковою[?].", ""],
+   "data": "1884-06-15",
+   "data_aktu": "1884-06-17",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Antoni", "Orłowski", "", "", "", ""],
+    ["ojciec", "Wincenty", "Orłowski", "", "", "włościanin", "Kupin"],
+    ["matka", "Marianna", "Orłowska", "Melnik", "", "włościanka", "Kupin"],
+    ["chrzestny", "Jan", "Rudnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Szczepaniuk", "", "", "", ""]
+   ],
+   "uwagi": "Rodzice zapisani do gminy kuźmińskiej (Кузьминьской Волости). Niepewny odczyt nazwiska chrzestnej (Szczepaniuk)."
+  },
+  {
+   "typ": "U",
+   "nr": "161",
+   "str": [68, 69],
+   "margines": "Белькотовъ[?]",
+   "kolumny": ["77", "", "17", "18"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ|четвертаго года Іюня восемнадца|того дня въ Грудецкомъ Римско Ка|толическомъ приходскомъ Костелѣ|окрещено дитя именемъ Иванъ[?]|Кс. Іоанномъ Даргѣвичемъ[?] Ви|каріемъ онаго Костела съ совер|шеніемъ всѣхъ обрядовъ Св.|таинства.", "Побилетнаго Солд. Грудецкой|Волости Карла и Марцелины[?]|съ Ковальскихъ Белькотовъ[?]|законныхъ супруговъ сынъ|родившійся Іюня семнадца|того дня сего года въ М. Груд|кѣ.", "Воспріемниками|были Кр. Иванъ|Загурскій съ Ели|саветою Чарнецкою[?].", ""],
+   "data": "1884-06-17",
+   "data_aktu": "1884-06-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Belkot", "", "", "", ""],
+    ["ojciec", "Karol", "Belkot", "", "", "żołnierz urlopowany", "Gródek"],
+    ["matka", "Marcelina", "Belkot", "Kowalska", "", "", "Gródek"],
+    ["chrzestny", "Jan", "Zagórski", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Czarnecka", "", "", "", ""]
+   ],
+   "uwagi": "Dziura w papierze uszkadza koniec imienia dziecka (Иванъ). Niepewny odczyt nazwiska rodziny (Belkot), imienia matki (Marcelina) i nazwiska chrzestnej (Czarnecka)."
+  }
+ ],
+ "inne": "Скура[?]"
+}

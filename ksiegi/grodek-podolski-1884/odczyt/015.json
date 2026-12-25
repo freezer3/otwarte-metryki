@@ -1,0 +1,106 @@
+{
+ "strony": [15, 16],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "32",
+   "str": [15, 16],
+   "margines": "Рачковъ.",
+   "kolumny": ["", "17.", "23.", "24."],
+   "tekst": ["Тысяча восемьсотъ восемдесятъ четвер|таго года Января двадцать четвер-|таго дня въ Грудецкомъ Римско-Ка|толическомъ приходскомъ Костелѣ|окрещено дитя именемъ Елисавета|Кс. Викентіемъ Шураковскимъ Настоя|телемъ онаго Костела съ соверше|ніемъ всѣхъ обрядовъ таинства.", "Крестъ. Карла и Маріан|ны съ Скульскихъ[?] Рачковъ|законныхъ супруговъ|дочь родившаяся Января|двадцать перваго дня сего|года въ с. Кременной.", "Воспріемниками были|Од. Яковъ Чайковскій|съ Анною Михаила Му|шиньскаго[?] женою.", ""],
+   "data": "1884-01-23",
+   "data_aktu": "1884-01-24",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Elżbieta", "Raczków", "", "", "", ""],
+    ["ojciec", "Karol", "Raczków", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Raczków", "Skulska", "", "włościanka", ""],
+    ["chrzestny", "Jakub", "Czajkowski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Anna", "Muszyńska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Data urodzenia niezgodna: w kolumnie liczbowej 23, w tekście o rodzicach 21 stycznia (двадцать перваго). Niepewne odczyty: nazwisko panieńskie matki (Скульскихъ) i nazwisko chrzestnej (Мушиньскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "33",
+   "str": [15, 16],
+   "margines": "Лысыхъ.",
+   "kolumny": ["\"", "18.", "18.", "24."],
+   "tekst": ["Тысяча восемьсотъ восемдесятъ четвер|таго года Января двадцать четвер-|таго дня въ Грудецкомъ Римско Ка|толическомъ приходскомъ Костелѣ|окрещено дитя именемъ Маріанна|Кс. Іоанномъ Даресевичемъ[?] Викар|нымъ онаго Костела съ совершеніемъ|всѣхъ обрядовъ таинства. —", "Крестъ. Франца и Екате|рины Лысыхъ законныхъ|супруговъ дочь родившаяся|Января восемнадцатого|дня сего года въ с. Зава|дынцахъ. —", "Воспріемниками были|Кр. Казимиръ Гранатъ|съ Маріанною Андрея|Мазура женою.", ""],
+   "data": "1884-01-18",
+   "data_aktu": "1884-01-24",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Marianna", "Łysa", "", "", "", ""],
+    ["ojciec", "Franciszek", "Łysy", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Łysa", "", "", "włościanka", ""],
+    ["chrzestny", "Kazimierz", "Granat", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Mazur", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Nazwiska panieńskiego matki nie podano. Nazwisko księdza wikarego (Даресевичемъ) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "34",
+   "str": [15, 16],
+   "margines": "Ницышиныхъ[?]",
+   "kolumny": ["\"", "19.", "24.", "25."],
+   "tekst": ["Тысяча восемьсотъ восемдесятъ четвер|таго года Января двадцать пятого|дня въ Грудецкомъ Римско-Католи-|ческомъ приходскомъ Костелѣ окре|щено дитя именемъ Марія Кс. Ви-|кентіемъ Шураковскимъ Настоя|телемъ онаго Костела съ соверше|ніемъ всѣхъ обрядовъ таинства.", "Крестъ. Іосифа и Юзефы|съ Умашкевичевъ[?] Ницы|шиныхъ[?] законныхъ су|пруговъ дочь родившаяся|Января двадцать четвер|таго дня сего года въ д.|Климовой[?] Слободкѣ —", "Воспріемниками были Кр.|Іосифъ Умашкевичъ[?] съ|Юзефою Войцѣха Овсяка[?]|женою.", ""],
+   "data": "1884-01-24",
+   "data_aktu": "1884-01-25",
+   "miejsce": "Klimowa Słobódka",
+   "osoby": [
+    ["dziecko", "Maria", "Nicyszyn", "", "", "", ""],
+    ["ojciec", "Józef", "Nicyszyn", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Nicyszyn", "Umaszkiewicz", "", "włościanka", ""],
+    ["chrzestny", "Józef", "Umaszkiewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Owsiak", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka i rodziców (Ницышиныхъ), nazwisko panieńskie matki i chrzestnego (Умашкевичъ), nazwisko chrzestnej (Овсяка) oraz nazwa miejscowości (Климовой Слободкѣ). W kolumnie podpisów dopisek „Ка”, być może niezwiązany z wpisem."
+  },
+  {
+   "typ": "U",
+   "nr": "35",
+   "str": [15, 16],
+   "margines": "Вельяновъ.[?]",
+   "kolumny": ["\"", "20.", "22.", "25."],
+   "tekst": ["Тысяча восемьсотъ восемдесятъ чет|вертаго года Января двадцать пятого|дня въ Грудецкомъ Римско-Католи|ческомъ приходскомъ Костелѣ окре|щено дитя именемъ Маріанна|Кс. Викентіемъ Шураковскимъ|Настоятелемъ онаго Костела|съ совершеніемъ всѣхъ обрядовъ|таинства. —", "Крестъ. Франца и Фран|цишки съ Шумовскихъ[?]|Вельяновъ[?] законныхъ|супруговъ дочь родивша|яся Января двадцать|второго дня сего года въ|с. Шицинцахъ.[?] —", "Воспріемниками были|Кр. Петръ Шумовскій[?]|съ Евою Григорія Бурбуц|каго[?] женою.", ""],
+   "data": "1884-01-22",
+   "data_aktu": "1884-01-25",
+   "miejsce": "Szycińce",
+   "osoby": [
+    ["dziecko", "Marianna", "Welianów", "", "", "", ""],
+    ["ojciec", "Franciszek", "Welianów", "", "", "włościanin", ""],
+    ["matka", "Franciszka", "Welianów", "Szumowska", "", "włościanka", ""],
+    ["chrzestny", "Piotr", "Szumowski", "", "", "włościanin", ""],
+    ["chrzestna", "Ewa", "Burbucka", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka i rodziców (Вельяновъ, możliwe też Вельянковъ lub Вемняковъ), nazwisko panieńskie matki i chrzestnego (Шумовскій), nazwisko chrzestnej (Бурбуцкаго) oraz nazwa wsi (Шицинцахъ). Dziury w papierze, tekst czytelny."
+  },
+  {
+   "typ": "U",
+   "nr": "36",
+   "str": [15, 16],
+   "margines": "Бойковъ.[?]",
+   "kolumny": ["16.", "\"", "27.", "29."],
+   "tekst": ["Тысяча восемьсотъ восемдесятъ чет|вертаго года Января двадцать девя|того дня въ Грудецкомъ Римско Ка-|толическомъ приходскомъ Ко[...]ѣ|окрещено дитя именемъ Иванъ|Кс. Іоанномъ Даресевичемъ[?] Викарнымъ|онаго Костела съ совершеніемъ|всѣхъ обрядовъ таинства. —", "Крестъ. Подоль. губ. Каме|нецкаго Уѣзда Купинской|Волости Николая и Роза|ліи съ Витковскихъ[?] Бо|[...]въ законныхъ су-|пруговъ сынъ родившійся|Января двадцать седьмого|дня сего года въ с. Яро|миркѣ. —", "Воспріемниками были|Кр. Игнатъ[?] Марковъ съ|Елисаветою Витковскою[?]|дѣвицею.", ""],
+   "data": "1884-01-27",
+   "data_aktu": "1884-01-29",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Jan", "Bojków", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Bojków", "", "", "włościanin", "gmina Kupin, powiat kamieniecki"],
+    ["matka", "Rozalia", "Bojków", "Witkowska", "", "włościanka", "gmina Kupin, powiat kamieniecki"],
+    ["chrzestny", "Ignacy", "Marków", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Witkowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Papier rozdarty: nazwisko w kolumnie rodziców czytelne tylko częściowo (Бо[...]въ), podane za marginesem, gdzie odczyt Бойковъ jest niepewny (możliwe też Бомковъ). Niepewne także nazwisko panieńskie matki i chrzestnej (Витковская) oraz imię chrzestnego (Игнатъ)."
+  }
+ ],
+ "inne": ""
+}

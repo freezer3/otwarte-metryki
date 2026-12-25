@@ -1,0 +1,106 @@
+{
+ "strony": [98, 99],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "232",
+   "str": [98, 99],
+   "margines": "Шуліовскихъ",
+   "kolumny": ["116", "", "2", "9"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ|четвертаго года Октября девята|го дня въ Грудецкомъ Римско Като|лическомъ приходскомъ Костелѣ|окрѣщено дитя именемъ Григорій|Кс. Іоанномъ Даргѣвичемъ Викар|нымъ онаго Костела съ соверше|ніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Ярмолинецкой Во|лости Ивана и Терезы съ|Шиманьскихъ Шуліовскихъ|законныхъ супруговъ сынъ ро|дившійся Октября втораго дня|сего года въ с. Шыщиньцахъ[?].", "Воспріемниками|были Кр. Андрей|Суліовскій[?] съ Мары|янною Бендыровичъ[?]."],
+   "data": "1884-10-02",
+   "data_aktu": "1884-10-09",
+   "miejsce": "Szyszczyńce[?]",
+   "osoby": [
+    ["dziecko", "Grzegorz", "Szuliowski", "", "", "", ""],
+    ["ojciec", "Jan", "Szuliowski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Teresa", "Szuliowska", "Szymańska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Andrzej", "Suliowski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Bendyrowicz[?]", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego wygląda na Суліовскій, rodziców na Шуліовскихъ; pierwsza litera u chrzestnego niepewna. Nazwisko chrzestnej i nazwa wsi niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "233",
+   "str": [98, 99],
+   "margines": "Оздобовъ",
+   "kolumny": ["117", "", "6", "9"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ|четвертаго года Октября девятаго|дня въ Грудецкомъ Римско-Като|лическомъ приходскомъ Костелѣ|окрѣщено дитя именемъ Карлъ|Кс. Викентіемъ Шураковскимъ[?]|Настоятелемъ онаго Костела|съ совершеніемъ всѣхъ обрядовъ|таинства. —", "Поб. Солд. Купинской Волости|Лукаша и Екатерины съ Па|ренюковъ[?] Оздобовъ законныхъ|супруговъ сынъ родившійся|Октября шестого дня сего года|въ с. Завадыньцахъ. —", "Воспріемниками|были Кр. Францъ|Битыкъ[?] съ Анною|Каричиною[?]."],
+   "data": "1884-10-06",
+   "data_aktu": "1884-10-09",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Karol", "Ozdoba[?]", "", "", "", ""],
+    ["ojciec", "Łukasz", "Ozdoba[?]", "", "", "żołnierz", "gmina Kupin"],
+    ["matka", "Katarzyna", "Ozdoba[?]", "Pareniuk[?]", "", "", "gmina Kupin"],
+    ["chrzestny", "Franciszek", "Bityk[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Karyczyna[?]", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko w księdze tylko w dopełniaczu (Оздобовъ), mianownik może brzmieć Ozdoba lub Ozdób. Nazwisko panieńskie matki oraz nazwiska chrzestnych niepewne. Skrót „Поб. Солд.” przy ojcu oznacza żołnierza, pierwsze słowo nierozwinięte."
+  },
+  {
+   "typ": "U",
+   "nr": "234",
+   "str": [98, 99],
+   "margines": "Ковальчуковъ",
+   "kolumny": ["118", "", "3", "9"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ|четвертаго года Октября девятаго|дня въ Грудецкомъ Римско-Като|лическомъ приходскомъ Костелѣ|окрѣщено дитя именемъ Ми|хаилъ[?] Кс. Іоанномъ Даргѣвичемъ|Викарнымъ онаго Костела съ со|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Купинской Волости|Шымона и Гелены съ Кастры|шыныхъ[?] Ковальчуковъ закон|ныхъ супруговъ сынъ родив|шійся Октября третьяго дня|сего года въ д. Яромиркѣ. —", "Воспріемниками|были Кр. Стахъ|Мазуръ съ Екате|риною Ковальчу|ковою."],
+   "data": "1884-10-03",
+   "data_aktu": "1884-10-09",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Michał[?]", "Kowalczuk", "", "", "", ""],
+    ["ojciec", "Szymon", "Kowalczuk", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Helena", "Kowalczuk", "Kastryszyn[?]", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Stach", "Mazur", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Kowalczuk", "", "", "", ""]
+   ],
+   "uwagi": "Imię dziecka (Ми|хаилъ) i nazwisko panieńskie matki niepewne. W kolumnie podpisów świadków nieczytelny dopisek, być może „че”."
+  },
+  {
+   "typ": "U",
+   "nr": "235",
+   "str": [98, 99],
+   "margines": "Пташниковъ",
+   "kolumny": ["119", "", "5", "9"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Октября девятаго|дня въ Грудецкомъ Римско-Католи|ческомъ приходскомъ Костелѣ|окрѣщено дитя именемъ Францъ|Кс. Іоанномъ Даргѣвичемъ Викар|нымъ онаго Костела съ соверше|ніемъ всѣхъ обрядовъ таинства. —", "Поб. Солд. Грудецкой Волости|Франца и Юзефы съ Колю|довъ[?] Пташниковъ законныхъ|супруговъ сынъ родившійся|Октября пятого дня сего года|въ м. Грудкѣ. —", "Воспріемниками|были Кр. Павелъ|Пташникъ съ|Викторіею Пташ|никовою."],
+   "data": "1884-10-05",
+   "data_aktu": "1884-10-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Ptasznik", "", "", "", ""],
+    ["ojciec", "Franciszek", "Ptasznik", "", "", "żołnierz", "gmina Gródek"],
+    ["matka", "Józefa", "Ptasznik", "Koluda[?]", "", "", "gmina Gródek"],
+    ["chrzestny", "Paweł", "Ptasznik", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Ptasznik", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Колю|довъ). Skrót „Поб. Солд.” przy ojcu oznacza żołnierza, pierwsze słowo nierozwinięte."
+  },
+  {
+   "typ": "U",
+   "nr": "236",
+   "str": [98, 99],
+   "margines": "Вандуляковъ[?]",
+   "kolumny": ["120", "", "6", "9"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ|четвертаго года Октября девятаго|дня въ Грудецкомъ Римско-Като|лическомъ приходскомъ Костелѣ|окрѣщено дитя именемъ [...]|[...] Кс. Іоанномъ Даргѣвичемъ|Викарнымъ онаго Костела съ со|вершеніемъ всѣхъ обрядовъ таин|ства. —", "Крестьянъ Ярмолинецкой Во|лости Ивана и Аполоніи съ|Боднаровъ Вандуляковъ[?] закон|ныхъ супруговъ сынъ родив|шійся Октября шестого дня|сего года въ с. Олексиньцу[?]|Подлесномъ[?]. —", "Воспріемниками|были Кр. Иванъ|Бѣрнацкій съ Ан|ною Боднарчуковою."],
+   "data": "1884-10-06",
+   "data_aktu": "1884-10-09",
+   "miejsce": "Oleksiniec Podleśny[?]",
+   "osoby": [
+    ["dziecko", "", "Wandulak[?]", "", "", "", ""],
+    ["ojciec", "Jan", "Wandulak[?]", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Apolonia", "Wandulak[?]", "Bodnar", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Biernacki", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Bodnarczuk", "", "", "", ""]
+   ],
+   "uwagi": "Imię dziecka (syn) nieczytelne: papier uszkodzony lub zaplamiony w tym miejscu, na początku być może Ф, w następnym wierszu końcówka jakby „лай” lub „ліанъ”. Nazwisko rodziny i nazwa wsi niepewne."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [45, 46],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "107",
+   "str": [45, 46],
+   "margines": "Заяцовъ.",
+   "kolumny": ["52", "", "13", "28"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Марта двадцать вось|маго дня въ Грудецкомъ Римско-Ка|толическомъ приходскомъ Костелѣ|окрѣщено дитя именемъ Іосифъ|Кс. Іоанномъ Даргѣвичемъ[?] Викар|нымъ онаго Костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Подоль. Губ. Ка|менецкаго Уѣзда Жерди[?]|ской Волости Петра и|Ѳеклы съ Заворотныхъ[?]|Заяцовъ законныхъ|супруговъ сынъ родив|шійся Марта тринад|цатого дня сего года въ|М. Купинѣ.", "Воспріемниками были|Кр. Лаврентій Радюкъ|съ Татяною Андрея Па|ренюка женою."],
+   "data": "1884-03-13",
+   "data_aktu": "1884-03-28",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Józef", "Zając", "", "", "", ""],
+    ["ojciec", "Piotr", "Zając", "", "", "włościanin", ""],
+    ["matka", "Tekla", "Zając", "Zaworotna", "", "włościanka", ""],
+    ["chrzestny", "Wawrzyniec", "Radiuk", "", "", "włościanin", ""],
+    ["chrzestna", "Tacjana", "Pareniuk", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Nazwisko w księdze w formie „Заяцовъ” (Zając lub Zajączów). Niepewne odczytanie nazwiska panieńskiego matki (Заворотныхъ), nazwy gminy oraz nazwiska księdza."
+  },
+  {
+   "typ": "U",
+   "nr": "108",
+   "str": [45, 46],
+   "margines": "Дѣдовъ[?]",
+   "kolumny": ["53", "", "29", "31"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ четвер|таго года Марта тридцать перваго|дня въ Грудецкомъ Римско-Католи|ческомъ приходскомъ Костелѣ окрѣ|щено дитя именемъ Андрей Кс. Іоан|номъ Даргѣвичемъ[?] Викарнымъ|онаго Костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Отставнаго Солд. Гру|децкой Волости Казими|ра и Марцелины[?] съ|Малецкихъ[?] Дедовъ|законныхъ супруговъ|сынъ родившійся Мар|та двадцать девятого|дня сего года въ С. Ксен|дзовой Слободкѣ.", "Воспріемниками были|Кр. Францъ Тромевикъ[?]|съ Маріянною Казимира|Загурскаго женою."],
+   "data": "1884-03-29",
+   "data_aktu": "1884-03-31",
+   "miejsce": "Słobódka Księdzowa",
+   "osoby": [
+    ["dziecko", "Andrzej", "Did", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Did", "", "", "żołnierz dymisjonowany", ""],
+    ["matka", "Marcelina", "Did", "Malecka", "", "", ""],
+    ["chrzestny", "Franciszek", "Tromewik", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Zagórska", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie „Дѣдовъ” (niepewne), w kolumnie rodziców „Дедовъ”; możliwa też forma Ded lub Dziad. Niepewne: imię matki (Marcelina), jej nazwisko panieńskie (Malecka lub Maciecka) i nazwisko chrzestnego (Tromewik)."
+  },
+  {
+   "typ": "U",
+   "nr": "109",
+   "str": [45, 46],
+   "margines": "Гребенюковъ Близнецы.",
+   "kolumny": ["54", "", "1", "1"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ|четвертаго года Апрѣля перваго|дня въ Грудецкомъ Римско-Като|лическомъ приходскомъ Костелѣ|окрѣщено дитя именемъ Францъ|Кс. Іоанномъ Даргѣвичемъ[?] Викар|нымъ онаго Костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Подоль. Губ.|Каменецкаго Уѣзда Гру|децкой Волости Викен|тія и Магдалены съ Но|восельскихъ Гребеню|ковъ законныхъ супр.|сынъ и дочь близнецы|родившіесь Апрѣля|перваго дня сего года|въ М. Грудкѣ.", "Воспріемниками были|Кр. Лука Гулька[?], съ Ан|тониною Барановою."],
+   "data": "1884-04-01",
+   "data_aktu": "1884-04-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Hrebeniuk", "", "", "", ""],
+    ["ojciec", "Wincenty", "Hrebeniuk", "", "", "włościanin", ""],
+    ["matka", "Magdalena", "Hrebeniuk", "Nowosielska", "", "włościanka", ""],
+    ["chrzestny", "Łukasz", "Hulka", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Baran", "", "", "", ""]
+   ],
+   "uwagi": "Bliźnięta: brat Wiktorii (nr 110); wspólny margines i wspólny tekst o rodzicach dla obu wpisów. Niepewne nazwisko chrzestnego (Hulka). Nazwisko chrzestnej w księdze „Барановою” (Baran lub Baranowa). W kolumnie podpisów świadków dopisek „сте[?]”, na wysokości tego wpisu, znaczenie niejasne."
+  },
+  {
+   "typ": "U",
+   "nr": "110",
+   "str": [45, 46],
+   "margines": "Гребенюковъ Близнецы.",
+   "kolumny": ["", "56", "1", "1"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ|четвертаго года Апрѣля перваго дня|въ Грудецкомъ Римско-Католическомъ|приходскомъ Костелѣ окрѣщено вто|рое изъ близнецовъ дитя именемъ|Викторія Кс. Іоанномъ Даргѣви|чемъ[?] Викарнымъ онаго Костела|съ совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Подоль. Губ.|Каменецкаго Уѣзда Гру|децкой Волости Викен|тія и Магдалены съ Но|восельскихъ Гребеню|ковъ законныхъ супр.|сынъ и дочь близнецы|родившіесь Апрѣля|перваго дня сего года|въ М. Грудкѣ.", "Воспріемниками были|Кр. Іосифъ Новосельскій|съ Анелією Височиньскою[?]."],
+   "data": "1884-04-01",
+   "data_aktu": "1884-04-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Hrebeniuk", "", "", "", ""],
+    ["ojciec", "Wincenty", "Hrebeniuk", "", "", "włościanin", ""],
+    ["matka", "Magdalena", "Hrebeniuk", "Nowosielska", "", "włościanka", ""],
+    ["chrzestny", "Józef", "Nowosielski", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Wysoczyńska", "", "", "", ""]
+   ],
+   "uwagi": "Bliźnięta: siostra Franciszka (nr 109); wspólny margines i wspólny tekst o rodzicach dla obu wpisów. Niepewne nazwisko chrzestnej (Wysoczyńska) oraz liczba w kolumnie płci żeńskiej (56)."
+  },
+  {
+   "typ": "U",
+   "nr": "111",
+   "str": [45, 46],
+   "margines": "Шемчуковъ[?].",
+   "kolumny": ["55", "", "1", "1"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ|четвертаго года Апрѣля перваго|дня въ Грудецкомъ Римско-Като|лическомъ приходскомъ Костелѣ|окрѣщено дитя именемъ Францъ[?]|Кс. Викентіемъ Шураховскимъ[?]|Настоятелемъ онаго Костела съ|совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Подоль. Губ.|Каменецкаго Уѣзда Гру|децкой Волости Матвея|и Ѳеклы съ Пасѣчниковъ[?]|Шем[...]ковъ зак. супр.|сынъ родившійся Ап|рѣля перваго дня сего|года въ С. Чарноводахъ.", "Воспріемниками были|Кр. Иванъ Музыка съ|Анастасіею Ивана|Гнапа[?] женою."],
+   "data": "1884-04-01",
+   "data_aktu": "1884-04-01",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Franciszek", "Szemczuk", "", "", "", ""],
+    ["ojciec", "Mateusz", "Szemczuk", "", "", "włościanin", ""],
+    ["matka", "Tekla", "Szemczuk", "Pasiecznik", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Muzyka", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Hnap", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie „Шемчуковъ” (możliwe też Шешуковъ lub Шемликовъ), w kolumnie rodziców środek nazwiska uszkodzony plamą lub dziurą. Imię dziecka częściowo zalane atramentem (Franciszek). Niepewne nazwisko panieńskie matki (Pasiecznik) i nazwisko chrzestnej (Hnap)."
+  }
+ ],
+ "inne": ""
+}

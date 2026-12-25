@@ -1,0 +1,106 @@
+{
+ "strony": [108, 109],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "257",
+   "str": [108, 109],
+   "margines": "Ковальскихъ.",
+   "kolumny": ["133.", "\"", "30 Октября", "8."],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Ноября восьмаго дня|въ Грудецкомъ Римско Католичес-|комъ приходскомъ Костелѣ окрѣ|щено дитя именемъ Мартинъ|Кс. Викентіемъ Шураковскимъ|Настоятелемъ онаго Костела съ со|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Грудецкой Волости|Томаша и Ельжбѣты съ Ка|литовъ[?] Ковальскихъ законныхъ|супруговъ сынъ родившійся Ок-|тября тридцатого дня сего года|въ М. Грудкѣ. –", "Воспріемниками|были Кр. Николай|Ковальскій съ Те|клею Слободзяновою."],
+   "data": "1884-10-30",
+   "data_aktu": "1884-11-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marcin", "Kowalski", "", "", "", ""],
+    ["ojciec", "Tomasz", "Kowalski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Elżbieta", "Kowalska", "Kalita", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Kowalski", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Słobodzian", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Kalita) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "258",
+   "str": [108, 109],
+   "margines": "Верстыниковъ[?]",
+   "kolumny": ["134.", "\"", "10.", "11."],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Ноября одинадцатого|дня въ Грудецкомъ Римско-Католи|ческомъ приходскомъ Костелѣ окрѣ|щено дитя именемъ Михаилъ Кс.|Викентіемъ Шураковскимъ На|стоятелемъ онаго Костела съ совер|шеніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Грудецкой Волости|Лаврентія и Ельжбѣты съ Гор-|чицовъ[?] Верстыниковъ[?] законныхъ|супруговъ сынъ родившійся Ноября|девятого[?] дня сего года въ д. Людви|новѣ[?]. –", "Воспріемниками|были Кр. Варѳоло|мей Крочакъ съ Юзе|фою Бѣликовою[?]."],
+   "data": "1884-11-10",
+   "data_aktu": "1884-11-11",
+   "miejsce": "Ludwinów [?]",
+   "osoby": [
+    ["dziecko", "Michał", "Werstynik [?]", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Werstynik [?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Elżbieta", "Werstynik [?]", "Gorczyca [?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Bartłomiej", "Kroczak", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Bielik [?]", "", "", "", ""]
+   ],
+   "uwagi": "Data urodzenia: w kolumnie liczbowej 10, w tekście prawdopodobnie „девятого” (9) – odczyt niepewny; podano według kolumny. Niepewny odczyt nazwiska rodziny, nazwiska panieńskiego matki, nazwiska chrzestnej i nazwy wsi. Liczba 134 w kolumnie poprawiana i podkreślona."
+  },
+  {
+   "typ": "U",
+   "nr": "259",
+   "str": [108, 109],
+   "margines": "Цыманьскихъ[?].",
+   "kolumny": ["\"", "125.", "11.", "11."],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Ноября одинадцатого|дня въ Грудецкомъ Римско Католи|ческомъ приходскомъ Костелѣ окрѣ|щено дитя именемъ Марцелина|Кс. Викентіемъ Шураковскимъ На|стоятелемъ онаго Костела съ совер-|шеніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Томаша и Фран|цишки съ Гавришкевичовъ[?] Цы-|маньскихъ[?] законныхъ супруговъ|дочь родившаясь Ноября одинад|цатого дня сего года въ М. Грудкѣ.", "Воспріемниками|были Кр. Казимиръ|Баранъ съ Геленою|Гавковою[?]."],
+   "data": "1884-11-11",
+   "data_aktu": "1884-11-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marcelina", "Cymańska [?]", "", "", "", ""],
+    ["ojciec", "Tomasz", "Cymański [?]", "", "", "włościanin", ""],
+    ["matka", "Franciszka", "Cymańska [?]", "Gawryszkiewicz [?]", "", "włościanka", ""],
+    ["chrzestny", "Kazimierz", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Gawka [?]", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: pierwsza litera Ц lub Ш (Cymański / Szymański). Niepewne także nazwisko panieńskie matki i nazwisko chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "260",
+   "str": [108, 109],
+   "margines": "Веснянковъ[?].",
+   "kolumny": ["135.", "\"", "9.", "12."],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Ноября двенадцатого|дня въ Грудецкомъ Римско-Католичес|комъ приходскомъ Костелѣ окрѣщено|дитя именемъ Северынъ Кс. Викен|тіемъ Шураковскимъ Настояте-|лемъ онаго Костела съ совершеніемъ|всѣхъ обрядовъ таинства. –", "Крестьянъ Ярмолинецкой Волости|Іосифа[?] и Терессы съ Бара|новъ Веснянковъ[?] законныхъ|супруговъ сынъ родившійся|Ноября девятого дня сего года|въ с. Шыщынцахъ[?]. –", "Воспріемниками|были Кр. Войцѣхъ|Войтовичъ съ Юлією[?]|Вроновою[?]."],
+   "data": "1884-11-09",
+   "data_aktu": "1884-11-12",
+   "miejsce": "Szyszczyńce [?]",
+   "osoby": [
+    ["dziecko", "Seweryn", "Wesnianek [?]", "", "", "", ""],
+    ["ojciec", "Józef [?]", "Wesnianek [?]", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Teresa", "Wesnianek [?]", "Baran", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Wojciech", "Wojtowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Julia [?]", "Wrona [?]", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny (Веснянковъ lub Вешняковъ), imienia ojca, imienia i nazwiska chrzestnej oraz nazwy wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "261",
+   "str": [108, 109],
+   "margines": "Гранатовъ.",
+   "kolumny": ["\"", "126.", "17.", "18."],
+   "tekst": ["Тысяча восемсотъ восемдесятъ|четвертаго года Ноября восемнад-|цатого дня въ Грудецкомъ Римско|Католическомъ приходскомъ Костелѣ|окрѣщено дитя именемъ Анѣля|Кс. Викентіемъ Шураковскимъ|Настоятелемъ онаго Костела|съ совершеніемъ всѣхъ обрядовъ|таинства. –", "Кабинет.[?] Санд.[?] Якова и Ядвиги|съ Цисаровъ Гранатовъ закон|ныхъ супруговъ дочь родившаясь|Ноября семнадцатого дня сего|года въ с. Заводынцахъ[?]. –", "Воспріемниками|были Кр. Яковъ Ма-|зуръ съ Розалією|Марцюковою."],
+   "data": "1884-11-17",
+   "data_aktu": "1884-11-18",
+   "miejsce": "Zawodyńce [?]",
+   "osoby": [
+    ["dziecko", "Aniela", "Granat", "", "", "", ""],
+    ["ojciec", "Jakub", "Granat", "", "", "", ""],
+    ["matka", "Jadwiga", "Granat", "Cisar", "", "", ""],
+    ["chrzestny", "Jakub", "Mazur", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Marciuk", "", "", "", ""]
+   ],
+   "uwagi": "Skrócone określenie stanu lub przynależności rodziców na początku zapisu („Кабинет. Санд.”, być może poddani austriaccy z Galicji lub z Sandomierskiego) nieczytelne na pewno. Nazwa wsi niepewna, papier w tym miejscu uszkodzony."
+  }
+ ],
+ "inne": "На[?]"
+}

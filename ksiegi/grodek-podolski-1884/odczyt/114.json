@@ -1,0 +1,106 @@
+{
+ "strony": [114, 115],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "272",
+   "str": [114, 115],
+   "margines": "Трощинскихъ",
+   "kolumny": ["141", "", "24", "1"],
+   "tekst": ["Тысяча восемьсотъ восемьдесятъ чет-|вертаго года Декабря перваго дня въ|Грудецкомъ Римско-Католическомъ|приходскомъ Костелѣ окрѣщено дитя|именемъ Юліянъ[?]. Кс. Іоанномъ|Даргевичемъ[?] Викарнымъ онаго|Костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Однодворцевъ Грудецкой Волости|Іосифа и Розаліи съ Михаль-|скихъ Трощинскихъ закон-|ныхъ супруговъ сынъ родившійся|Ноября двадцать четвертаго|дня сего года въ М. Грудкѣ.", "Воспріемниками|были Кр. Іосифъ|Михальскій съ|Маріянною Орли-[?]|ховскою[?]."],
+   "data": "1884-11-24",
+   "data_aktu": "1884-12-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julian", "Troszczyński", "", "", "", ""],
+    ["ojciec", "Józef", "Troszczyński", "", "", "jednodworzec", "Gródek"],
+    ["matka", "Rozalia", "Troszczyńska", "Michalska", "", "", ""],
+    ["chrzestny", "Józef", "Michalski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Orlichowska", "", "", "", ""]
+   ],
+   "uwagi": "Imię dziecka niewyraźne (Юліянъ?). Nazwisko chrzestnej niepewne (Orlichowska?). Nazwisko wikarego we wszystkich wpisach odczytane z wątpliwością."
+  },
+  {
+   "typ": "U",
+   "nr": "273",
+   "str": [114, 115],
+   "margines": "Чырковъ",
+   "kolumny": ["", "132", "2", "2"],
+   "tekst": ["Тысяча восемьсотъ восемьдесятъ|четвертаго года Декабря втораго|дня въ Грудецкомъ Римско-Като-|лическомъ приходскомъ Костелѣ|окрѣщено дитя именемъ Маріян-|на Кс. Іоанномъ Даргевичемъ[?]|Викарнымъ онаго Костела съ со-|вершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Михаила и Анто-|нины съ Кальтанюковъ[?] Чыр-|ковъ законныхъ супруговъ|дочь родившаяся Декабря|втораго дня сего года въ д.|Папирнѣ.", "Воспріемниками|были Кр. Григорій|Врублевскій[?] съ|Евою Мандзѣіовою[?]."],
+   "data": "1884-12-02",
+   "data_aktu": "1884-12-02",
+   "miejsce": "Papiernia",
+   "osoby": [
+    ["dziecko", "Marianna", "Czyrko", "", "", "", ""],
+    ["ojciec", "Michał", "Czyrko", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Czyrko", "Kaltaniuk", "", "", ""],
+    ["chrzestny", "Grzegorz", "Wróblewski", "", "", "włościanin", ""],
+    ["chrzestna", "Ewa", "Mandziej", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko w dopełniaczu l.mn. (Чырковъ), forma podstawowa Czyrko lub Czyrek niepewna. Wątpliwe odczyty: nazwisko panieńskie matki (Kaltaniuk?), nazwiska chrzestnych (Wróblewski?, Mandziej?)."
+  },
+  {
+   "typ": "U",
+   "nr": "274",
+   "str": [114, 115],
+   "margines": "Лисьніовскихъ",
+   "kolumny": ["", "133", "2", "2"],
+   "tekst": ["Тысяча восемьсотъ восемьдесятъ|четвертаго года Декабря втораго|дня въ Грудецкомъ Римско-Като-|лическомъ приходскомъ Костелѣ|окрѣщено дитя именемъ Емилі[...]|Кс. Іоанномъ Даргевичемъ[?] Викар-|нымъ онаго Костела съ соверше-|ніемъ всѣхъ обрядовъ таинства.", "Однодворцевъ Ивана и Марь-|янны съ Весоловскихъ Лись-|ніовскихъ законныхъ супруговъ|дочь родившаяся Декабря|втораго дня сего года въ|М. Кузьминѣ.", "Воспріемниками|были Од. Михаилъ|Недзѣльскій[?] съ|Викторіею Цыбуль-[?]|скою.", "р-а[?]"],
+   "data": "1884-12-02",
+   "data_aktu": "1884-12-02",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Emilia", "Liśniowska", "", "", "", ""],
+    ["ojciec", "Jan", "Liśniowski", "", "", "jednodworzec", ""],
+    ["matka", "Marianna", "Liśniowska", "Wesołowska", "", "", ""],
+    ["chrzestny", "Michał", "Niedzielski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Wiktoria", "Cybulska", "", "", "", ""]
+   ],
+   "uwagi": "Koniec imienia dziecka niewidoczny w zszyciu księgi (Емилі...). Nazwiska chrzestnych niepewne (Niedzielski?, Cybulska?). W ostatniej kolumnie krótki, nieczytelny dopisek."
+  },
+  {
+   "typ": "U",
+   "nr": "275",
+   "str": [114, 115],
+   "margines": "Лысаковскихъ",
+   "kolumny": ["142", "", "2", "2"],
+   "tekst": ["Тысяча восемьсотъ восемьдесятъ|четвертаго года Декабря втораго|дня въ Грудецкомъ Римско-Като-|лическомъ приходскомъ Костелѣ|окрѣщено дитя именемъ Андрей|Кс. Іоанномъ Даргевичемъ[?] Викар-|нымъ онаго Костела съ соверше-|ніемъ всѣхъ обрядовъ таинства.", "Побилетнаго[?] Солд. Купинской[?]|Волости Ивана и Екатерины|съ Квятковскихъ Лысаков-|скихъ законныхъ супруговъ|сынъ родившійся Декабря|втораго дня сего года въ С.|Яромиркѣ[?].", "Воспріемниками|были Кр. Иванъ|Пачосикъ[?] съ Марь-|янною Федощуковою[?]."],
+   "data": "1884-12-02",
+   "data_aktu": "1884-12-02",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Andrzej", "Łysakowski", "", "", "", ""],
+    ["ojciec", "Jan", "Łysakowski", "", "", "żołnierz", "gmina Kupin"],
+    ["matka", "Katarzyna", "Łysakowska", "Kwiatkowska", "", "", ""],
+    ["chrzestny", "Jan", "Paczosik", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Fedoszczuk", "", "", "", ""]
+   ],
+   "uwagi": "Ojciec: żołnierz urlopowany (za biletem). Początek nazwy miejscowości zalany atramentem, odczyt Jaromirka niepewny. Nazwiska chrzestnych niepewne (Paczosik?, Fedoszczuk?)."
+  },
+  {
+   "typ": "U",
+   "nr": "276",
+   "str": [114, 115],
+   "margines": "Пшонковъ[?]",
+   "kolumny": ["143", "", "2", "2"],
+   "tekst": ["Тысяча восемьсотъ восемьдесятъ|четвертаго года Декабря втораго|дня въ Грудецкомъ Римско-Като-|лическомъ приходскомъ Костелѣ|окрѣщено дитя именемъ Анд[...][?]|Кс. Іоанномъ Даргевичемъ[?] Ви-|карнымъ онаго Костела съ|совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Грудецкой Волости|Антона и Терессы съ Зѣлин-[?]|ицкихъ[?] Пшонковъ[?] законныхъ|супруговъ сынъ родившійся|Декабря втораго дня сего года|въ М. Грудкѣ.", "Воспріемниками|были Кр. Амвросій|Свитана[?] съ Ека-|териною Шитов-[?]|скою."],
+   "data": "1884-12-02",
+   "data_aktu": "1884-12-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Andrzej", "Pszonka", "", "", "", ""],
+    ["ojciec", "Antoni", "Pszonka", "", "", "włościanin", "Gródek"],
+    ["matka", "Teresa", "Pszonka", "Zielińicka", "", "", ""],
+    ["chrzestny", "Ambroży", "Switana", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Szytowska", "", "", "", ""]
+   ],
+   "uwagi": "Imię dziecka zamazane atramentem, czytelny tylko początek (Анд...?), Andrzej to odczyt niepewny. Nazwisko rodziny odczytane jako Пшонковъ, niepewne (możliwe Pszonka lub Pszonek). Nazwisko panieńskie matki bardzo niepewne (Зѣл...ицкихъ). Nazwiska chrzestnych niepewne (Switana?, Szytowska?)."
+  }
+ ],
+ "inne": ""
+}

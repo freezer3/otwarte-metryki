@@ -1,0 +1,107 @@
+{
+ "strony": [41, 42],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "97",
+   "str": [41, 42],
+   "margines": "Станиславскихъ.",
+   "kolumny": ["", "51", "19", "19"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ четвер|таго года Марта девятнадцатого|дня въ Грудецкомъ Римско Като|лическомъ приходскомъ Костелѣ|окрещено дитя именемъ Анеліою[?]|Кс. Викентіемъ Шураковскимъ|Настоятелемъ онаго Костела съ|совершеніемъ всѣхъ обрядовъ таинств[...]", "Отставнаго Санд.[?] Фран|ца и Антонины съ Зѣ[?]|линьскихъ Станислав|скихъ законныхъ супру-|говъ дочь родившаясь|Марта девятнадцатого|дня сего года въ М.|Кузьминѣ.", "Воспріемниками были|от.[?] Иванъ Янковскій[?] съ|Екатериною Николая Жу-[?]|ковскаго женою.", ""],
+   "data": "1884-03-19",
+   "data_aktu": "1884-03-19",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Aniela", "Stanisławska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Stanisławski", "", "", "dymisjonowany", ""],
+    ["matka", "Antonina", "Stanisławska", "Zielińska", "", "", ""],
+    ["chrzestny", "Jan", "Jankowski", "", "", "", ""],
+    ["chrzestna", "Katarzyna", "Żukowska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Imię dziecka niepewne (koniec wyrazu w zszyciu). Niepewne: określenie stanu ojca („Отставнаго Санд.”), nazwisko panieńskie matki, nazwiska chrzestnych Jankowski i Żukowska."
+  },
+  {
+   "typ": "U",
+   "nr": "98",
+   "str": [41, 42],
+   "margines": "Чуловскихъ.[?]",
+   "kolumny": ["", "52", "19", "20"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Марта двадцатого|дня въ Грудецкомъ Римско Катол[?]|ческомъ приходскомъ Костелѣ окре|щено дитя именемъ Юзефа Кс.|Викентіемъ Шураковскимъ Нас|тоятелемъ онаго Костела съ совер|шеніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Ивана и Ро[?]|заліи съ Фіялковскихъ|Чуловскихъ[?] законныхъ|супруговъ дочь родив|шаясь Марта девят|надцатого дня сего года|въ С. Шищынцахъ.[?]", "Воспріемниками были|Кр. Матвей Рациборинь-[?]|скій съ Эмиліею[?] Фіял-|ковского.", ""],
+   "data": "1884-03-19",
+   "data_aktu": "1884-03-20",
+   "miejsce": "Szyszczyńce[?]",
+   "osoby": [
+    ["dziecko", "Józefa", "Czułowska", "", "", "", ""],
+    ["ojciec", "Jan", "Czułowski", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Czułowska", "Fijałkowska", "", "włościanka", ""],
+    ["chrzestny", "Mateusz", "Raciborzyński", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia", "Fijałkowska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: Czułowski lub Czurłowski/Czerłowski. Niepewne także: imię matki (Rozalia), nazwisko chrzestnego, imię chrzestnej oraz nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "99",
+   "str": [41, 42],
+   "margines": "Крушевскихъ.",
+   "kolumny": ["47", "", "19", "20"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Марта двадцатого|дня въ Грудецкомъ Римско-Като|лическомъ приходскомъ Костелѣ|окрещено дитя именемъ Іосифъ|Кс. Викентіемъ Шураковскимъ|Настоятелемъ онаго Костела съ|совершеніемъ всѣхъ обрядовъ таинств[...]", "Крестьянъ Подоль. Губ.|Проскуровскаго Уѣзда|Кузьминьской Волости|Ивана и Саліомеи съ|Мирзьвовъ[?] Крушев|скихъ законныхъ супру-|говъ сынъ родившійся|Марта девятнадцатого|дня сего года въ д. Сло|бодкѣ Кузьминьской.", "Воспріемниками были|Кр. Іосифъ Пентороба[?]|съ Францишкою Мирзи[?]|вовою.", ""],
+   "data": "1884-03-19",
+   "data_aktu": "1884-03-20",
+   "miejsce": "Słobódka Kuźmińska",
+   "osoby": [
+    ["dziecko", "Józef", "Kruszewski", "", "", "", ""],
+    ["ojciec", "Jan", "Kruszewski", "", "", "włościanin", "gmina Kuźmin, powiat płoskirowski"],
+    ["matka", "Salomea", "Kruszewska", "Mirzwa", "", "włościanka", ""],
+    ["chrzestny", "Józef", "Pentoroba", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Mirziwa", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko panieńskie matki (Mirzwa, zapis „Мирзьвовъ”) i nazwisko chrzestnej (zapis „Мирзивовою”), być może to samo nazwisko; nazwisko chrzestnego Pentoroba."
+  },
+  {
+   "typ": "U",
+   "nr": "100",
+   "str": [41, 42],
+   "margines": "Чарнецкихъ.",
+   "kolumny": ["48", "", "21", "21"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет-|вертаго года Марта двадцать пер|вого дня въ Грудецкомъ Римско-Ка|толическомъ приходскомъ Костелѣ|окрещено дитя именемъ Юліянъ|Кс. Викентіемъ Шураковскимъ|Настоятелемъ онаго Костела съ со-|вершеніемъ всѣхъ обрядовъ таинств[...]", "Крестьянъ Подоль. Губ.|Каменецкаго Уѣзда Гру-|децкой Волости Войцѣха|и Θекли съ Мирзивовъ[?]|Чарнѣцкихъ законныхъ|супруговъ сынъ родив|шійся Марта двадцать|первого дня сего года въ М.|Грудкѣ.", "Воспріемниками были|Кр. Петръ Калиновскій|съ Марцелиною Ленго[?]|вою.", ""],
+   "data": "1884-03-21",
+   "data_aktu": "1884-03-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julian", "Czarnecki", "", "", "", ""],
+    ["ojciec", "Wojciech", "Czarnecki", "", "", "włościanin", "gmina Gródek, powiat kamieniecki"],
+    ["matka", "Tekla", "Czarnecka", "Mirziwa", "", "włościanka", ""],
+    ["chrzestny", "Piotr", "Kalinowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Lengowa", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko panieńskie matki (zapis „Мирзивовъ”, może Mirzwa) i nazwisko chrzestnej (zapis „Ленговою”, forma podstawowa może brzmieć Lengo lub Lenga)."
+  },
+  {
+   "typ": "U",
+   "nr": "101",
+   "str": [41, 42],
+   "margines": "Личнеровскихъ.[?]",
+   "kolumny": ["", "53", "19", "21"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Марта двадцать пер-|вого дня въ Грудецкомъ Римско-Ка|толическомъ приходскомъ Костелѣ|окрещено дитя именемъ Екатери|на Кс. Іоанномъ Даровичемъ[?] Ви|карнымъ онаго Костела съ соверше|ніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Станислава|и Агнѣшки съ Драч-[?]|ковскихъ Личнеров[?]|скихъ законныхъ супру-|говъ дочь родившаясь|Марта девятнадцатого|дня сего года въ д. Клин[?]|довой Слободкѣ.", "Воспріемниками были|Кр. Мартинъ Овсякъ[?]|съ Анѣліею Перцовою.[?]", ""],
+   "data": "1884-03-19",
+   "data_aktu": "1884-03-21",
+   "miejsce": "Klindowa Słobódka[?]",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Licznerowska", "", "", "", ""],
+    ["ojciec", "Stanisław", "Licznerowski", "", "", "włościanin", ""],
+    ["matka", "Agnieszka", "Licznerowska", "Draczkowska", "", "włościanka", ""],
+    ["chrzestny", "Marcin", "Owsiak", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Perc", "", "", "", ""],
+    ["ksiądz", "Jan", "Darowicz", "", "", "wikariusz", "Gródek"]
+   ],
+   "uwagi": "Niepewne: nazwisko rodziny (Licznerowski), nazwisko panieńskie matki, nazwiska chrzestnych, nazwisko wikariusza (Darowicz lub Darołowicz) i pierwszy człon nazwy wsi. Dziury w papierze przy imieniu dziecka i przy słowie „супруговъ”."
+  }
+ ],
+ "inne": ""
+}

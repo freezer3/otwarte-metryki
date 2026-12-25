@@ -1,0 +1,106 @@
+{
+ "strony": [35, 36],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "82",
+   "str": [35, 36],
+   "margines": "Горецкихъ.",
+   "kolumny": ["39", "", "7", "7"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет-|вертаго года Марта седмого дня|въ Грудецкомъ Римско-Католичес|комъ приходскомъ Костелѣ окре|щено дитя именемъ Брониславъ Кс.|Викентіемъ Шураковскимъ Настоя|телемъ онаго костела съ совершеніемъ|всѣхъ обрядовъ таинства.-", "Побилетнаго Солд. Карла|и Кивелины[?] съ Цѣсель-[?]|скихъ Горецкихъ закон|ныхъ супруговъ сынъ|родившійся Марта|седмого дня сего года|въ с. Олексинцу-Польномъ.", "Воспріемниками были|Крестьяне Антонъ|Горецкій съ Маріянною|Ивана Надаховскаго[?] же|ною.", ""],
+   "data": "1884-03-07",
+   "data_aktu": "1884-03-07",
+   "miejsce": "Oleksiniec Polny",
+   "osoby": [
+    ["dziecko", "Bronisław", "Gorecki", "", "", "", ""],
+    ["ojciec", "Karol", "Gorecki", "", "", "żołnierz", ""],
+    ["matka", "Ewelina[?]", "Gorecka", "Ciesielska[?]", "", "", ""],
+    ["chrzestny", "Antoni", "Gorecki", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Nadachowska[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię matki niepewne (zapis podobny do „Кивелины”); nazwisko panieńskie matki i nazwisko chrzestnej odczytane niepewnie. Ojciec: żołnierz urlopowany (za biletem)."
+  },
+  {
+   "typ": "U",
+   "nr": "83",
+   "str": [35, 36],
+   "margines": "Козачыньскихъ.",
+   "kolumny": ["40", "", "7", "7"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет-|вертаго года Марта седмого дня|въ Грудецкомъ Римско-Католичес|комъ приходскомъ Костелѣ окре|щено дитя именемъ Томашъ|Кс. Викентіемъ Шураковскимъ|Настоятелемъ онаго Костела съ со|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Подоль. Губ.|Каменецкаго Уѣзда|Грудецкой Волости Нико|лая и Антонины съ Киль-[?]|чыковъ[?] Козачыньскихъ|законныхъ супруговъ|сынъ родившійся Мар-|та седмого дня сего года|въ М. Грудкѣ.-", "Воспріемниками были|Кр. Францъ Курекъ съ|Петрунелією Михаила|Внуковскаго[?] женою.", ""],
+   "data": "1884-03-07",
+   "data_aktu": "1884-03-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Tomasz", "Kozaczyński", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Kozaczyński", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Kozaczyńska", "Kilczyk[?]", "", "włościanka", ""],
+    ["chrzestny", "Franciszek", "Kurek", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Wnukowska[?]", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Kilczyk?) i nazwisko chrzestnej (Wnukowska?) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "84",
+   "str": [35, 36],
+   "margines": "Галковъ[?]",
+   "kolumny": ["", "44", "9", "9"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Марта девятого дня|въ Грудецкомъ Римско-Католи|ческомъ приходскомъ Костелѣ|окрещено дитя именемъ Фран-|цишка Кс. Викентіемъ Шураков|скимъ Настоятелемъ онаго Костела|съ совершеніемъ всѣхъ обрядовъ|таинства.-", "Крестьянъ Станислава|и Анны съ Сикурскихъ[?]|Галковъ[?] законныхъ|супруговъ дочь родив|шаяся Марта девятого|дня сего года въ Ксен-|дзовой Слободкѣ.-", "Воспріемниками были|Кр. Лаврентій Сончков[?]|скій съ Розалією Цюсніо[?]|вою.", ""],
+   "data": "1884-03-09",
+   "data_aktu": "1884-03-09",
+   "miejsce": "Słobódka Księża",
+   "osoby": [
+    ["dziecko", "Franciszka", "Galek[?]", "", "", "", ""],
+    ["ojciec", "Stanisław", "Galek[?]", "", "", "włościanin", ""],
+    ["matka", "Anna", "Galek[?]", "Sikurska[?]", "", "włościanka", ""],
+    ["chrzestny", "Wawrzyniec", "Sączkowski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Ciuśniowa[?]", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Галковъ lub Гаиковъ/Гаяковъ (Galek, Gałka, Gajek?). Niepewne także nazwisko panieńskie matki oraz nazwiska chrzestnych. W kolumnie podpisów drobny, nieczytelny znak."
+  },
+  {
+   "typ": "U",
+   "nr": "85",
+   "str": [35, 36],
+   "margines": "Люшніовскихъ[?] Близнецы.",
+   "kolumny": ["", "45", "9", "9"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Марта девятого дня|въ Грудецкомъ Римско-Католичес|скомъ приходскомъ Костелѣ окре|щено изъ близнецовъ дитя именемъ|Францишка Кс. Викентіемъ Шу|раковскимъ Настоятелемъ онаго|Костела съ совершеніемъ всѣхъ обря|довъ таинства.-", "Побилетнаго Солд.|Каспра и Францишки|съ Голыньскихъ[?] Лю-|шніовскихъ[?] закон|ныхъ супруговъ близне-|цы дочери родившіясь|Марта девятого|дня сего года въ М.|Грудкѣ.-", "Воспріемниками были|Кр. Томашъ Горчица[?]|съ Саліомеею Антона|Барана женою.-", ""],
+   "data": "1884-03-09",
+   "data_aktu": "1884-03-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszka", "Luszniowska[?]", "", "", "", ""],
+    ["ojciec", "Kasper", "Luszniowski[?]", "", "", "żołnierz", ""],
+    ["matka", "Franciszka", "Luszniowska[?]", "Golińska[?]", "", "", ""],
+    ["chrzestny", "Tomasz", "Gorczyca[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Salomea", "Baran", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Bliźnięta: siostra Antonina pod nr 86; nazwisko na marginesie i tekst o rodzicach wspólne dla obu wpisów. Nazwisko rodziny niepewne (Люшніовскихъ lub Лошніовскихъ), podobnie nazwisko panieńskie matki. Karta uszkodzona (dziurki). Ojciec: żołnierz urlopowany (za biletem)."
+  },
+  {
+   "typ": "U",
+   "nr": "86",
+   "str": [35, 36],
+   "margines": "Люшніовскихъ[?] Близнецы.",
+   "kolumny": ["", "46", "9", "9"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Марта девятого дня|въ Грудецкомъ Римско-Католичес|комъ приходскомъ Костелѣ окре|щено изъ близнецовъ дитя именемъ[?]|Антонина Кс. Викентіемъ Шу-|раковскимъ Настоятелемъ онаго|Костела съ совершеніемъ всѣхъ|обрядовъ таинства.-", "Побилетнаго Солд.|Каспра и Францишки|съ Голыньскихъ[?] Лю-|шніовскихъ[?] закон|ныхъ супруговъ близне-|цы дочери родившіясь|Марта девятого|дня сего года въ М.|Грудкѣ.-", "Воспріемниками были|Кр. Иванъ Скросмекъ[?]|съ Анастасією Кисилев[?]|скою.", ""],
+   "data": "1884-03-09",
+   "data_aktu": "1884-03-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antonina", "Luszniowska[?]", "", "", "", ""],
+    ["ojciec", "Kasper", "Luszniowski[?]", "", "", "żołnierz", ""],
+    ["matka", "Franciszka", "Luszniowska[?]", "Golińska[?]", "", "", ""],
+    ["chrzestny", "Jan", "Skrosmek[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Kisielewska[?]", "", "", "", ""]
+   ],
+   "uwagi": "Bliźnięta: siostra Franciszka pod nr 85; nazwisko na marginesie i tekst o rodzicach wspólne dla obu wpisów. Nazwisko rodziny niepewne (Люшніовскихъ lub Лошніовскихъ), podobnie nazwisko panieńskie matki i nazwiska chrzestnych (chrzestny może: Skrosnek). Karta uszkodzona, słowo „именемъ” częściowo zniszczone. Ojciec: żołnierz urlopowany (za biletem)."
+  }
+ ],
+ "inne": ""
+}

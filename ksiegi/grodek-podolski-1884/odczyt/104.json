@@ -1,0 +1,106 @@
+{
+ "strony": [104, 105],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "247",
+   "str": [104, 105],
+   "margines": "Футурняковъ[?]",
+   "kolumny": ["128.", "", "16.", "21."],
+   "tekst": ["Тысяча восемсотъ четвертаго года|Октября двадцать первого дня въ Гру|децкомъ Римско-Католическомъ при|ходскомъ Костелѣ окрѣщено Дитя|именемъ Иванъ Кс. Викентіемъ|Мураковскимъ[?] Настоятелемъ|онаго Костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Ярмолинецкой Волости|Николая и Текли съ Олейниковъ|Футурняковъ[?] законныхъ супру-|говъ сынъ родившійся Октября|шестнадцатого дня сего года въ|с. Олексиньцу-Подлесномъ.", "Воспріемниками|были Кр. Матвей|Багруцкій[?] съ Теклею|Ивановою."],
+   "data": "1884-10-16",
+   "data_aktu": "1884-10-21",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Jan", "Futurniak", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Futurniak", "", "", "włościanin", "Oleksiniec Podleśny"],
+    ["matka", "Tekla", "Futurniak", "Olejnik", "", "włościanka", "Oleksiniec Podleśny"],
+    ["chrzestny", "Mateusz", "Bagrucki", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Iwanow", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Futurniak, może Futupniak lub Furtuniak). Nazwisko chrzestnego niepewne (Bagrucki?). W roku chrztu pisarz opuścił słowo „восемдесятъ”; rok 1884 według księgi. Nazwisko proboszcza niepewne (Murakowski lub Szurakowski), tak samo w następnych wpisach."
+  },
+  {
+   "typ": "U",
+   "nr": "248",
+   "str": [104, 105],
+   "margines": "Сциньскихъ.",
+   "kolumny": ["129.", "", "19.", "21."],
+   "tekst": ["Тысяча восемсотъ восемдесятъ|четвертаго года Октября двадцать|первого дня въ Грудецкомъ Римско-|Католическомъ приходскомъ Костелѣ|окрѣщено Дитя именемъ Францъ|Кс. Викентіемъ Мураковскимъ[?] Насто|ятелемъ онаго Костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Однодворцевъ Ярмолинецкой Воло|сти Іосифа и Ангеліи[?] съ Тлом-|чиньскихъ[?] Сциньскихъ законныхъ|супруговъ сынъ родившійся|Октября девятнадцатого дня|сего года въ с. Олексиньцу-Подлес|номъ.", "Воспріемниками|были Кр. Антонъ|Сциньскій съ Ма-|ріею Комарницкою."],
+   "data": "1884-10-19",
+   "data_aktu": "1884-10-21",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Franciszek", "Sciński", "", "", "", ""],
+    ["ojciec", "Józef", "Sciński", "", "", "jednodworzec", "Oleksiniec Podleśny"],
+    ["matka", "Aniela", "Scińska", "Tłomczyńska", "", "jednodworzec", "Oleksiniec Podleśny"],
+    ["chrzestny", "Antoni", "Sciński", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Komarnicka", "", "", "", ""]
+   ],
+   "uwagi": "Imię matki (Aniela?) i jej nazwisko panieńskie (Tłomczyńska?) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "249",
+   "str": [104, 105],
+   "margines": "Горецкихъ.",
+   "kolumny": ["", "120.", "16.", "21."],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Октября двадцать|первого дня въ Грудецкомъ Римско-|Католическомъ приходскомъ Костелѣ|окрѣщено Дитя именемъ Юзефа|Кс. Викентіемъ Мураковскимъ[?]|Настоятелемъ онаго Костела съ|совершеніемъ всѣхъ обрядовъ таин|ства.", "Однодворцевъ Франца и Кароли-|ны съ Рациборжиньскихъ[?] Горец-|кихъ законныхъ супруговъ дочь|родившаясь Октября шестнад-|цатого дня сего года въ с. Олек-|синьцу-Подлесномъ.", "Воспріемниками|были Од. Доминикъ|Піотровскій съ Марь-|яною Зѣлиньскою[?]."],
+   "data": "1884-10-16",
+   "data_aktu": "1884-10-21",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Józefa", "Gorecka", "", "", "", ""],
+    ["ojciec", "Franciszek", "Gorecki", "", "", "jednodworzec", "Oleksiniec Podleśny"],
+    ["matka", "Karolina", "Gorecka", "Raciborzyńska", "", "jednodworzec", "Oleksiniec Podleśny"],
+    ["chrzestny", "Dominik", "Piotrowski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Marianna", "Zielińska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Raciborzyńska?) i nazwisko chrzestnej (Zielińska?) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "250",
+   "str": [104, 105],
+   "margines": "Трутовъ.",
+   "kolumny": ["", "121.", "28.", "30."],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Октября тридцатого|дня въ Грудецкомъ Римско-Католи|ческомъ приходскомъ Костелѣ|окрѣщено дитя именемъ Розалія|Кс. Викентіемъ Мураковскимъ[?] На|стоятелемъ онаго Костела съ совер|шеніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Франца и Маріян|ны съ Остаповъ Трутовъ|законныхъ супруговъ дочь родив|шаясь Октября двадцать вось-|маго дня сего года въ с. Чорны-|водахъ.", "Воспріемниками|были Кр. Іосифъ|Кузьминьскій съ|Розаліею Лисіов[?]|скою."],
+   "data": "1884-10-28",
+   "data_aktu": "1884-10-30",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Rozalia", "Trut", "", "", "", ""],
+    ["ojciec", "Franciszek", "Trut", "", "", "włościanin", "Czarnowody"],
+    ["matka", "Marianna", "Trut", "Ostap", "", "włościanka", "Czarnowody"],
+    ["chrzestny", "Józef", "Kuźmiński", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Lisiowska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne (Lisiowska, może Lisniowska)."
+  },
+  {
+   "typ": "U",
+   "nr": "251",
+   "str": [104, 105],
+   "margines": "Копыцяковъ.",
+   "kolumny": ["130.", "", "28.", "30."],
+   "tekst": ["Тысяча восемсотъ восемдесятъ|четвертаго года Октября тридца|того дня въ Грудецкомъ Римско-|Католическомъ приходскомъ|Костелѣ окрѣщено Дитя име-|немъ Іосифъ Кс. Викентіемъ|Мураковскимъ[?] Настоятелемъ|онаго Костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Побил.[?] Солд. Грудецкой Волости|Андрея и Людвики съ Загур-|скихъ Копыцяковъ законныхъ|супруговъ сынъ родившійся|Октября двадцать восьмаго|дня сего года въ м. Грудкѣ.", "Воспріемниками|были Кр. Иванъ Ко-|пыцякъ съ Юзефою|Миржвовою[?]."],
+   "data": "1884-10-28",
+   "data_aktu": "1884-10-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Kopyciak", "", "", "", ""],
+    ["ojciec", "Andrzej", "Kopyciak", "", "", "żołnierz", "Gródek"],
+    ["matka", "Ludwika", "Kopyciak", "Zagórska", "", "", "Gródek"],
+    ["chrzestny", "Jan", "Kopyciak", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Mirżwa", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne (Mirżwa?). Skrót przed „Солд.” (stan ojca) niepewny."
+  }
+ ],
+ "inne": "Ко"
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [37, 38],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "87",
+   "str": [37, 38],
+   "margines": "Гонсіоровскихъ[?]",
+   "kolumny": ["41", "\"", "11", "11"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Марта одинадцатого|дня въ Грудецкомъ Римско-Католи|ческомъ приходскомъ Костелѣ окре|щено дитя именемъ Иванъ Кс. Іоан|номъ Даргѣвичемъ[?] Викарнымъ она|Костела съ совершеніемъ всѣхъ|обрядовъ таинства.—", "Побилетнаго Солд.[?] Ка|зимира и Маріянны|съ Бецгеровъ[?] Гонсіоров[?]|скихъ законныхъ супру|говъ сынъ родившійся|Марта одинадцатого|дня сего года въ М. Груд|кѣ.—", "Воспріемниками были|кр. Петръ Сокольскій|съ Анною Александра|Хреноловича[?] женою.", ""],
+   "data": "1884-03-11",
+   "data_aktu": "1884-03-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Gonsiorowski[?]", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Gonsiorowski[?]", "", "", "żołnierz", ""],
+    ["matka", "Marianna", "Gonsiorowska[?]", "Becgier[?]", "", "", ""],
+    ["chrzestny", "Piotr", "Sokolski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Chrenołowicz[?]", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Gonsiorowski, możliwe Gensiorowski), nazwiska panieńskiego matki (Becgier) i nazwiska chrzestnej. Określenie ojca „Побилетнаго Солд.” odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "88",
+   "str": [37, 38],
+   "margines": "Курковъ[?]",
+   "kolumny": ["\"", "47", "11", "12"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Марта двенадцатого|дня въ Грудецкомъ Римско-Католи|ческомъ приходскомъ Костелѣ окре|щено дитя именемъ Теофилія|Кс. Іоанномъ Даргѣвичемъ[?] Викар|нымъ онаго Костела съ совершеніемъ|всѣхъ обрядовъ таинства.—", "Крестьянъ Франца и|Петрунеліи[?] съ Михаль|скихъ Курковъ[?] закон|ныхъ супруговъ дочь|родившаяся Марта|одинадцатого дня сего|года въ М. Грудкѣ.", "Воспріемниками были|кр. Николай Козачинь|скій[?] съ Розаліею Карла|Мазура женою.", ""],
+   "data": "1884-03-11",
+   "data_aktu": "1884-03-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teofilia", "Kurek[?]", "", "", "", ""],
+    ["ojciec", "Franciszek", "Kurek[?]", "", "", "włościanin", ""],
+    ["matka", "Petronela", "Kurek[?]", "Michalska", "", "włościanka", ""],
+    ["chrzestny", "Mikołaj", "Kozaczyński[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Mazur", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Nazwisko dziecka zapisane tylko w dopełniaczu „Курковъ”; mianownik może brzmieć Kurek lub Kurka. Niepewny odczyt nazwiska chrzestnego."
+  },
+  {
+   "typ": "U",
+   "nr": "89",
+   "str": [37, 38],
+   "margines": "Марчуковъ",
+   "kolumny": ["42", "\"", "11", "14"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ четвер|того года Марта четырнадцатого дня|въ Грудецкомъ Римско-Католическомъ|приходскомъ Костелѣ окрещено дитя|именемъ Григорій Кс. Іоанномъ Дар|гѣвичемъ[?] Викарнымъ онаго Костела|съ совершеніемъ всѣхъ обрядовъ|таинства.—", "Крестьянъ Подоль. Губ.|Проскуровскаго Уѣзда Кузь|миньской Волости Ан-|тона и Феклы съ Пер|цовъ[?] Марчуковъ закон|ныхъ супруговъ сынъ|родившійся Марта|одинадцатого дня сего|года въ С. Бедриховцахъ[?].", "Воспріемниками были|кр. Антонъ Дода[?] съ|Маріянною Колюговою[?].", "че[?]"],
+   "data": "1884-03-11",
+   "data_aktu": "1884-03-14",
+   "miejsce": "Bedrychowce[?]",
+   "osoby": [
+    ["dziecko", "Grzegorz", "Marczuk", "", "", "", ""],
+    ["ojciec", "Antoni", "Marczuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Tekla", "Marczuk", "Perec[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Doda[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Koluga[?]", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki („съ Перцовъ”), nazwisk chrzestnych oraz nazwy wsi. W ostatniej kolumnie drobny dopisek, być może „че”, znaczenie niejasne."
+  },
+  {
+   "typ": "U",
+   "nr": "90",
+   "str": [37, 38],
+   "margines": "Крамаровъ[?]",
+   "kolumny": ["43", "\"", "14", "16"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Марта шестнадцатого|дня въ Грудецкомъ Римско-Католи|ческомъ приходскомъ Костелѣ окре|щено дитя именемъ Іосифъ Кс.|Іоанномъ Даргѣвичемъ[?] Викарнымъ|онаго Костела съ совершеніемъ всѣхъ|обрядовъ таинства.—", "Крестьянъ Подоль. Губ.|Проскуровскаго Уѣзда|Кузьминьской Волости|Матвея и Маріянны|съ Бѣлковскихъ[?] Крамар|овъ[?] законныхъ супру|говъ сынъ родившійся|Марта четырнадцатого|дня сего года въ М. Грудкѣ.", "Воспріемниками были|кр. Себестьянъ Кази|мирчикъ[?] съ Варварою|Бѣлковскою[?].", ""],
+   "data": "1884-03-14",
+   "data_aktu": "1884-03-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Kramar[?]", "", "", "", ""],
+    ["ojciec", "Mateusz", "Kramar[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Kramar[?]", "Biłkowska[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Sebastian", "Kazimirczyk[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Barbara", "Biłkowska[?]", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka: na marginesie „Крамаровъ”, w kolumnie rodziców końcówka po podziale wiersza niewyraźna (możliwe „Крамарчовъ” lub „Крамарзовъ”). Nazwisko panieńskie matki i nazwisko chrzestnej możliwe też jako Bujkowska lub Bukowska. Karta uszkodzona, dziurki przy dolnym brzegu wpisu."
+  },
+  {
+   "typ": "U",
+   "nr": "91",
+   "str": [37, 38],
+   "margines": "Павлюковъ",
+   "kolumny": ["44", "\"", "14", "18"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Марта восемнадцатого|дня въ Грудецкомъ Римско-Католи|ческомъ приходскомъ Костелѣ|окрещено дитя именемъ Іосифъ[?]|Кс. Іоанномъ Даргѣвичемъ[?] [...]|нымъ онаго Костела съ соверше|ніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Подоль. Губ.|Каменецкаго Уѣзда Гру|децкой Волости Григо|рія и Маріянны съ|Фурмановъ[?] Павлю|ковъ законныхъ супру|говъ сынъ родившійся|четырнадцатого Марта|сего года въ М. Грудкѣ.—", "Воспріемниками были|кр. Іосифъ Павлюкъ|съ Люціею[?] Николая|Попадына[?] женою.", ""],
+   "data": "1884-03-14",
+   "data_aktu": "1884-03-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef[?]", "Pawluk", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Pawluk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Pawluk", "Furman[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Pawluk", "", "", "włościanin", ""],
+    ["chrzestna", "Łucja[?]", "Popadyn[?]", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Karta rozdarta w miejscu imienia dziecka i słowa po nazwisku księdza (zapewne „Викар-”); imię Józef odczytane niepewnie. Niepewny odczyt nazwiska panieńskiego matki oraz imienia i nazwiska chrzestnej."
+  }
+ ],
+ "inne": ""
+}

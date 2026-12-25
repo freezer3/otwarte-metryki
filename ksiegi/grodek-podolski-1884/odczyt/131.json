@@ -1,0 +1,99 @@
+{
+ "strony": [131, 132],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "9",
+   "str": [131],
+   "margines": "Дидоровъ.",
+   "kolumny": ["29"],
+   "tekst": ["… четвертаго … Январ[?]|двадцать девятаго|… Грудецкомъ|… Настоя|тель онаго Кс. Ви|кентій Шураковскій[?]|… 8го|… 15го …|22го …|… Января …", "Крестьянинъ Мар|тинъ Дидора хо|лостъ лѣтъ 22 изъ|с. Чарнывадъ съ Кр.|Францишкою Со|кальскою дѣвицею|лѣтъ 16ти изъ М.|Грудка упомяну|таго Костела|…", "Кр. Петра и Те|резіи съ Роговъ[?]|Дидоровъ|…|… Кр. Ми|хаила и Маріанны|съ Валицкихъ|Сокальскихъ|… Кр. Осипъ[?]|Сокальскомъ|Антонъ Дидора[?]|…"],
+   "data": "1884-01-29",
+   "data_aktu": "1884-01-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Marcin", "Didora", "", "22 lata", "włościanin, kawaler", "Czarnowody"],
+    ["panna młoda", "Franciszka", "Sokalska", "", "16 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Piotr", "Didora", "", "", "włościanin", ""],
+    ["matka pana młodego", "Teresa", "Didora", "Rogów[?]", "", "włościanka", ""],
+    ["ojciec panny młodej", "Michał", "Sokalski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marianna", "Sokalska", "Walicka", "", "włościanka", ""],
+    ["świadek", "Józef", "Sokalski", "", "", "włościanin", ""],
+    ["świadek", "Antoni", "Didora", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki pana młodego niepewne (zapis „съ Роговъ”, może Rogów lub Róg). Końce wierszy trzeciej kolumny wchodzą w zszycie. Nazwisko proboszcza odczytane niepewnie."
+  },
+  {
+   "typ": "M",
+   "nr": "10",
+   "str": [131],
+   "margines": "Кульчицкихъ.",
+   "kolumny": ["29"],
+   "tekst": ["… четвертаго … Янва|ря двадцать девятаго|… Грудецкомъ|… Настоя|тель онаго Кс. Ви|кентій Шураковскій[?]|… 15го|… 22го …|29го …|… Января …", "Однодворецъ Іосифъ|Кульчицкій хо|лостъ лѣтъ 30|изъ с. Наертовки[?]|Фульштын|скаго Костела съ|Од. Гиполитою[?]|Горватовою дѣ|вицею лѣтъ 20ть|изъ с. Яромирки|Грудецкаго Костела|…", "Од. Ивана и Маріи|съ Барщевскихъ[?]|Кульчиц|кихъ …|… Од. Алек|сандра и Кароли|ны съ Балицкихъ[?]|Горватовъ|… Од. Ста|ниславъ Куль|чицкимъ Нико|лаю Билиньскимъ[?]|…"],
+   "data": "1884-01-29",
+   "data_aktu": "1884-01-29",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["pan młody", "Józef", "Kulczycki", "", "30 lat", "jednodworzec, kawaler", "Naertówka[?]"],
+    ["panna młoda", "Hipolita", "Horwat", "", "20 lat", "jednodworzec, panna", "Jaromirka"],
+    ["ojciec pana młodego", "Jan", "Kulczycki", "", "", "jednodworzec", ""],
+    ["matka pana młodego", "Maria", "Kulczycka", "Barszczewska[?]", "", "jednodworzec", ""],
+    ["ojciec panny młodej", "Aleksander", "Horwat", "", "", "jednodworzec", ""],
+    ["matka panny młodej", "Karolina", "Horwat", "Balicka[?]", "", "jednodworzec", ""],
+    ["świadek", "Stanisław", "Kulczycki", "", "", "jednodworzec", ""],
+    ["świadek", "Mikołaj", "Biliński[?]", "", "", "jednodworzec", ""]
+   ],
+   "uwagi": "Pan młody z parafii Fulsztyn; nazwa jego wsi niepewna. Niepewne nazwiska panieńskie obu matek (Barszczewska, Balicka) i nazwisko świadka Mikołaja. Końce wierszy trzeciej kolumny wchodzą w zszycie."
+  },
+  {
+   "typ": "M",
+   "nr": "11",
+   "str": [132],
+   "margines": "Борытовъ.",
+   "kolumny": ["5 Февраля"],
+   "tekst": ["… четвертаго … Фев|раля пятого|… Грудецкомъ|… Викарій|онаго Кс. Іоаннъ|Даржевичъ[?]|… 15го|… 22го …|29го …|~~…~~ Января …", "Крестьянинъ Иванъ|Борыта холостъ|лѣтъ 24 съ Кр. Еле|ною[?] Будусіовою[?]|вдовою по 1мъ бра|ку лѣтъ 24 обоихъ|изъ М. Грудка упо|мянутаго Костела|…", "Кр. Петра и Евы[?]|съ Гѣровъ[?] Бо|рытовъ …|… Кр. Осипа[?]|и Францишки|съ Бобровскихъ|Будусіовъ[?]|… Кр. Фран|цъ Левандовскимъ|Карлъ Трящиньскимъ[?]|тоже[?]|…"],
+   "data": "1884-02-05",
+   "data_aktu": "1884-02-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Boryta", "", "24 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Helena[?]", "Buduś[?]", "", "24 lata", "włościanka, wdowa", "Gródek"],
+    ["ojciec pana młodego", "Piotr", "Boryta", "", "", "włościanin", ""],
+    ["matka pana młodego", "Ewa[?]", "Boryta", "Gier[?]", "", "włościanka", ""],
+    ["ojciec panny młodej", "Józef[?]", "Buduś[?]", "", "", "włościanin", ""],
+    ["matka panny młodej", "Franciszka", "Buduś[?]", "Bobrowska", "", "włościanka", ""],
+    ["świadek", "Franciszek", "Lewandowski", "", "", "włościanin", ""],
+    ["świadek", "Karol", "Trzaszczyński[?]", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Panna młoda wdowa po pierwszym mężu, którego nazwiska nie podano. Niepewne: imię panny młodej (Helena), jej nazwisko (zapis „Будусіовою”), imię i nazwisko panieńskie matki pana młodego oraz nazwisko świadka Karola. Drukowane słowo „сего” przed „Января” przekreślone. Dopisek nad ostatnim wierszem trzeciej kolumny nieczytelny pewnie. Ślubu udzielił wikary."
+  },
+  {
+   "typ": "M",
+   "nr": "12",
+   "str": [132],
+   "margines": "Цвитликовскихъ[?]",
+   "kolumny": ["5"],
+   "tekst": ["… четвертаго … Февра|ля пятого|… Грудецкомъ|… Викарій|онаго Кс. Іоаннъ|Даржевичъ[?]|… 29го Января|… 2го …|5го …|… Февраля …", "Крестьянинъ Кази|миръ Цвитликов|скій вдовъ лѣтъ|53 изъ с. Барыко|вецъ[?] съ Кр. Маріан|ною Банасовою|дѣвицею лѣтъ 25|изъ с. Кременной|обоихъ упомяну|таго Костела|…", "Кр. Осипа[?] и Ма|ріянны съ Сафац|кихъ[?] Цвитликов|скихъ …|… Кр. Андрея|и Юзефы съ Ме|дыцкихъ[?] Банасовъ|… Кр. Павелъ|Собацкимъ[?] Сте|панъ Сторожукъ[?]|…"],
+   "data": "1884-02-05",
+   "data_aktu": "1884-02-05",
+   "miejsce": "Kremenna",
+   "osoby": [
+    ["pan młody", "Kazimierz", "Cwitlikowski", "", "53 lata", "włościanin, wdowiec", "Barykowce[?]"],
+    ["panna młoda", "Marianna", "Banas", "", "25 lat", "włościanka, panna", "Kremenna"],
+    ["ojciec pana młodego", "Józef[?]", "Cwitlikowski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Cwitlikowska", "Safacka[?]", "", "włościanka", ""],
+    ["ojciec panny młodej", "Andrzej", "Banas", "", "", "włościanin", ""],
+    ["matka panny młodej", "Józefa", "Banas", "Medycka[?]", "", "włościanka", ""],
+    ["świadek", "Paweł", "Sobacki[?]", "", "", "włościanin", ""],
+    ["świadek", "Szczepan", "Storożuk[?]", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne: wieś pana młodego (Barykowce), nazwiska panieńskie obu matek (Safacka, Medycka) i nazwiska świadków; nazwisko panieńskie matki pana młodego i nazwisko świadka Pawła mogą być tym samym nazwiskiem. Nazwisko na marginesie częściowo zakryte przez zszycie. Ślubu udzielił wikary."
+  }
+ ],
+ "inne": ""
+}

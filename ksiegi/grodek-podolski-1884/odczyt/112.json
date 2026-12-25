@@ -1,0 +1,107 @@
+{
+ "strony": [112, 113],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "267",
+   "str": [112, 113],
+   "margines": "Ксіондзовъ",
+   "kolumny": ["139", "", "16", "22"],
+   "tekst": ["Тысяча восемьсотъ восемдесятъ четвер|таго года Ноября двадцать втораго|дня въ Грудецкомъ Римско-Католичес|комъ приходскомъ Костелѣ окрѣ|щено дитя именемъ Михаилъ|Кс. Викентіемъ Шураковскимъ На|стоятелемъ онаго Костела съ совер|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Ярмолинецкой Волости|Войцѣха и Антонины съ Бедра|тыхъ[?] Ксіондзовъ законныхъ|супруговъ сынъ родившійся Нояб|ря шестнадцатого дня сего года|въ с. Шмырынцахъ[?].", "Воспріемниками|были Кр. Станиславъ|Божикъ[?] съ Фран|цишкою Велмянко[?]|вою."],
+   "data": "1884-11-16",
+   "data_aktu": "1884-11-22",
+   "miejsce": "Szmyrynci [?]",
+   "osoby": [
+    ["dziecko", "Michał", "Ksiondzow", "", "", "", ""],
+    ["ojciec", "Wojciech", "Ksiondzow", "", "", "włościanin", "gmina jarmoliniecka"],
+    ["matka", "Antonina", "Ksiondzow", "Bedraty [?]", "", "włościanka", "gmina jarmoliniecka"],
+    ["chrzestny", "Stanisław", "Bożik [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Welmianko [?]", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko panieńskie matki, nazwiska chrzestnych i nazwa wsi. Nazwisko dziecka w księdze „Ксіондзовъ” może być formą dopełniacza od Ksiondz."
+  },
+  {
+   "typ": "U",
+   "nr": "268",
+   "str": [112, 113],
+   "margines": "Загурскихъ.",
+   "kolumny": ["140", "", "22", "22"],
+   "tekst": ["Тысяча восемьсотъ восемдесятъ чет|вертаго года Ноября двадцать вто|раго дня въ Грудецкомъ Римско-Ка|толическомъ приходскомъ Костелѣ|окрѣщено дитя именемъ Юліянъ|Кс. Іосифомъ[?] Даргевичемъ[?] Викар|нымъ онаго Костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Грудецкой Волости Ан|тона и Францишки съ Сецин[?]|скихъ Загурскихъ законныхъ су|пруговъ сынъ родившійся Нояб|ря двадцать втораго дня сего|года въ М. Грудкѣ.", "Воспріемниками|были Кр. Матвей|Будзъ[?] съ Юзефою|Леговою[?]."],
+   "data": "1884-11-22",
+   "data_aktu": "1884-11-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julian", "Zagurski", "", "", "", ""],
+    ["ojciec", "Antoni", "Zagurski", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Franciszka", "Zagurska", "Secinska [?]", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Mateusz", "Budz [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Legowa [?]", "", "", "", ""],
+    ["ksiądz", "Józef [?]", "Dargiewicz [?]", "", "", "wikary", "Gródek"]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko panieńskie matki, nazwiska chrzestnych oraz imię i nazwisko wikarego."
+  },
+  {
+   "typ": "U",
+   "nr": "269",
+   "str": [112, 113],
+   "margines": "Снигурскихъ.",
+   "kolumny": ["", "129", "25", "25"],
+   "tekst": ["Тысяча восемьсотъ восемдесятъ чет|вертаго года Ноября двадцать пя|того дня въ Грудецкомъ Римско-Ка|толическомъ приходскомъ Костелѣ|окрѣщено дитя именемъ Екатери|на Кс. Викентіемъ Шураковскимъ|Настоятелемъ онаго Костела съ|совершеніемъ всѣхъ обрядовъ таин|ства.", "Крестьянъ Андрея и Маріянны|съ Горчицовъ[?] Снигурскихъ за|конныхъ супруговъ дочь родившаясь|Ноября двадцать пятого дня сего|года въ М. Грудкѣ.", "Воспріемниками|были Кр. Андрей Гор|чица[?] съ Петру|нелією Горчицовою[?]."],
+   "data": "1884-11-25",
+   "data_aktu": "1884-11-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Snigurska", "", "", "", ""],
+    ["ojciec", "Andrzej", "Snigurski", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Snigurska", "Gorczyca [?]", "", "włościanka", ""],
+    ["chrzestny", "Andrzej", "Gorczyca [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Gorczyca [?]", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska Gorczyca (panieńskie matki i chrzestnych)."
+  },
+  {
+   "typ": "U",
+   "nr": "270",
+   "str": [112, 113],
+   "margines": "Слободзяновъ.",
+   "kolumny": ["", "130", "25", "25"],
+   "tekst": ["Тысяча восемьсотъ восемдесятъ четвер|таго года Ноября двадцать пятого дня|въ Грудецкомъ Римско-Католическомъ|приходскомъ Костелѣ окрѣщено дитя|именемъ Агнѣшка[?] Кс. Викентіемъ|Шураковскимъ Настоятелемъ онаго|Костела съ совершеніемъ всѣхъ обря|довъ таинства.", "Крестьянъ Петра и Юзефы съ За|гурскихъ Слободзяновъ законныхъ|супруговъ дочь родившаясь Нояб|ря двадцать пятого дня сего года|въ М. Грудкѣ.", "Воспріемниками|были Кр. Антонъ|Горбанюкъ[?] съ Те|клею[?] Леговою[?]."],
+   "data": "1884-11-25",
+   "data_aktu": "1884-11-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Agnieszka [?]", "Słobodzian", "", "", "", ""],
+    ["ojciec", "Piotr", "Słobodzian", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Słobodzian", "Zagurska", "", "włościanka", ""],
+    ["chrzestny", "Antoni", "Gorbaniuk [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla [?]", "Legowa [?]", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt: imię dziecka, nazwiska chrzestnych i imię chrzestnej. W ostatniej kolumnie, między wpisami 269 i 270, nieczytelny znak lub parafa."
+  },
+  {
+   "typ": "U",
+   "nr": "271",
+   "str": [112, 113],
+   "margines": "Рогульскихъ.",
+   "kolumny": ["", "131", "25", "25"],
+   "tekst": ["Тысяча восемьсотъ восемдесятъ чет|вертаго года Ноября двадцать пя|того дня въ Грудецкомъ Римско-Ка|толическомъ приходскомъ Костелѣ|окрѣщено дитя именемъ Екате|рина Кс. Викентіемъ Шураков|скимъ Настоятелемъ онаго Ко|стела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Павла и Францишк|ки съ Павлюковъ Рогульскихъ|законныхъ супруговъ дочь ро|дившаясь Ноября двадцать|пятого дня сего года въ с. Обро|шаркѣ[?].", "Воспріемниками|были Кр. Григорій|Квасница съ Юзе|фою Вавриковою[?]."],
+   "data": "1884-11-25",
+   "data_aktu": "1884-11-25",
+   "miejsce": "Obroszarka [?]",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Rogulska", "", "", "", ""],
+    ["ojciec", "Paweł", "Rogulski", "", "", "włościanin", ""],
+    ["matka", "Franciszka", "Rogulska", "Pawluk", "", "włościanka", ""],
+    ["chrzestny", "Grzegorz", "Kwasnica", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Wawryk [?]", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwy wsi (początek ostatniego wiersza uszkodzony) i nazwiska chrzestnej. Drobne uszkodzenia papieru przy grzbiecie."
+  }
+ ],
+ "inne": ""
+}

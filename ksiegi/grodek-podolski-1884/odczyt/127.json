@@ -1,0 +1,99 @@
+{
+ "strony": [127, 128],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "1",
+   "str": [127],
+   "margines": "Кульповъ.",
+   "kolumny": ["15. Января"],
+   "tekst": ["… четвертаго … Янва|ря пятнадцатаго|… Грудецкомъ|… Намѣст[?]|тель онаго Кс. Викен|тій Мураховскій[?]|… шестаго|… 8го …|15го …|… Января …", "Крестьянинъ Павелъ|Кульпа холостъ|лѣтъ отъ роду|19ть съ Кр. Анелею[?]|Березовою дѣвицею|лѣтъ 20ть обоихъ|изъ С. Бедрыковецъ[?]|упомянутаго Костела|…", "Кр. Іосифа и Мар|целины[?] Куль|повъ …|… Кр. Тома|ша и Маріянны|съ Перцовъ[?] Березовъ|… Кр. Петрѣ|Мичѣ[?], Ива|нѣ Колюдѣ[?]|…"],
+   "data": "1884-01-15",
+   "data_aktu": "1884-01-15",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["pan młody", "Paweł", "Kulpa", "", "19 lat", "włościanin, kawaler", "Bedrykowce"],
+    ["panna młoda", "Aniela", "Bereza", "", "20 lat", "włościanka, panna", "Bedrykowce"],
+    ["ojciec pana młodego", "Józef", "Kulpa", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marcelina", "Kulpa", "", "", "włościanka", ""],
+    ["ojciec panny młodej", "Tomasz", "Bereza", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marianna", "Bereza", "Perec", "", "włościanka", ""],
+    ["świadek", "Piotr", "Micza", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Koluda", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczyty: imię panny młodej (Aniela), imię matki pana młodego (Marcelina), nazwisko panieńskie Перцовъ (Perec lub Perc), nazwisko panny młodej w formie podstawowej (Bereza lub Berezowa), nazwiska świadków (Micza, Koluda), nazwa wsi. Nazwisko panieńskie matki pana młodego nie zostało podane."
+  },
+  {
+   "typ": "M",
+   "nr": "2",
+   "str": [127],
+   "margines": "Остаповъ.",
+   "kolumny": ["22."],
+   "tekst": ["… четвертаго … Января|двадцать втораго|… Грудецкомъ|… Викарій|онаго Кс. Іоаннъ|Даргевичъ[?]|… 8го|… 15го …|22го …|… Января …", "Крестьянинъ Ста|ниславъ Остапъ|холостъ лѣтъ 27.|съ Кр. Маріянною|Киньчиковою[?] дѣ|вицею лѣтъ 18ть|обоихъ изъ М. Груд|ка упомянута|го Костела|…", "Кр. Антона и Ека|терины съ Дозор|цовъ[?] Оста|повъ …|… Кр. Севас|тьяна и Петру|неліи[?] съ Мыховскихъ[?]|Киньчиковъ[?]|… Кр. В[ар?]|ѳоломею Бавиц|кимъ[?] Войцѣхѣ|Пшонкѣ|…"],
+   "data": "1884-01-22",
+   "data_aktu": "1884-01-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Stanisław", "Ostap", "", "27 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Marianna", "Kińczyk", "", "18 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Antoni", "Ostap", "", "", "włościanin", ""],
+    ["matka pana młodego", "Katarzyna", "Ostap", "Dozorca", "", "włościanka", ""],
+    ["ojciec panny młodej", "Sebastian", "Kińczyk", "", "", "włościanin", ""],
+    ["matka panny młodej", "Petronela", "Kińczyk", "Mychowska", "", "włościanka", ""],
+    ["świadek", "Bartłomiej", "Bawicki", "", "", "włościanin", ""],
+    ["świadek", "Wojciech", "Pszonka", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panny młodej (Kińczyk), nazwiska panieńskie matek (Dozorca; Mychowska, może Miłkowska), nazwisko świadka Bawicki (może Balicki lub Babicki). Imię pierwszego świadka częściowo zatarte, uszkodzenie papieru."
+  },
+  {
+   "typ": "M",
+   "nr": "3",
+   "str": [128],
+   "margines": "Снигурскихъ.",
+   "kolumny": ["22."],
+   "tekst": ["… четвертаго … Января|двадцать втораго|… Грудецкомъ|… Викарій|онаго Кс. Іоаннъ|Даргевичъ[?]|… 8го|… 15го …|22го …|… Января …", "Отставной Солд.|Варѳоломей Сни|гурскій холостъ|лѣтъ 28 съ Крест.|Мартыною Стру|совскою дѣвицею|лѣтъ 20 обоихъ|изъ М. Грудка упо|мянутаго Костела|…", "Кр. Павла и Маріи|съ Кузовяновъ[?]|Снигурскихъ|…|… Кр. Лу|каша и Юзефы|съ Крочаковъ[?]|Струсовскихъ|… Кр. Войцѣ|хѣ Пшонкѣ Вар|ѳоломею Бавицкимъ[?]|ни[?]|…"],
+   "data": "1884-01-22",
+   "data_aktu": "1884-01-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Bartłomiej", "Śnigurski", "", "28 lat", "żołnierz dymisjonowany, kawaler", "Gródek"],
+    ["panna młoda", "Martyna", "Strusowska", "", "20 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Paweł", "Śnigurski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Maria", "Śnigurska", "Kuzowian", "", "włościanka", ""],
+    ["ojciec panny młodej", "Łukasz", "Strusowski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Józefa", "Strusowska", "Kroczak", "", "włościanka", ""],
+    ["świadek", "Wojciech", "Pszonka", "", "", "włościanin", ""],
+    ["świadek", "Bartłomiej", "Bawicki", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwiska panieńskie matek (Kuzowian, Kroczak), nazwisko świadka Bawicki (może Balicki lub Babicki). U dołu trzeciej kolumny osobny krótki dopisek, odczytany niepewnie jako «ни»."
+  },
+  {
+   "typ": "M",
+   "nr": "4",
+   "str": [128],
+   "margines": "Бурликовъ[?]",
+   "kolumny": ["22."],
+   "tekst": ["… четвертаго … Января|двадцать втораго|… Грудецкомъ|… Викарій|онаго Кс. Іоаннъ|Даргевичъ[?]|… 8го|… 15го …|22го …|… Января …", "Отставной Солд.|Степанъ Бурликъ[?]|холостъ лѣтъ 32|изъ д. Лютвиновки[?]|съ Кр. Маріянною|Сикорковою[?] дѣви|цею лѣтъ 18ть изъ|М. Купина обоихъ|упомянутаго Костела|…", "Кр. Ивана и Юзефы|съ Поляцкихъ[?]|Бурликовъ[?]|…|… Кр. Іосифа|и Анны съ Воло|вичевъ[?] Сикорковъ[?]|… Кр. Михай|лѣ Бурликѣ[?]|Петрѣ Карвацкимъ|…"],
+   "data": "1884-01-22",
+   "data_aktu": "1884-01-22",
+   "miejsce": "",
+   "osoby": [
+    ["pan młody", "Szczepan", "Burlik", "", "32 lata", "żołnierz dymisjonowany, kawaler", "Lutwinówka"],
+    ["panna młoda", "Marianna", "Sikorka", "", "18 lat", "włościanka, panna", "Kupin"],
+    ["ojciec pana młodego", "Jan", "Burlik", "", "", "włościanin", ""],
+    ["matka pana młodego", "Józefa", "Burlik", "Polacka", "", "włościanka", ""],
+    ["ojciec panny młodej", "Józef", "Sikorka", "", "", "włościanin", ""],
+    ["matka panny młodej", "Anna", "Sikorka", "Wołowicz", "", "włościanka", ""],
+    ["świadek", "Michał", "Burlik", "", "", "włościanin", ""],
+    ["świadek", "Piotr", "Karwacki", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Pan młody i panna młoda z różnych miejscowości (Lutwinówka, odczyt niepewny, i Kupin). Niepewne odczyty: nazwisko pana młodego Burlik (może Burwik), nazwisko panny młodej Sikorka (może Sikirka), nazwiska panieńskie matek (Polacka, Wołowicz). Margines przy zszyciu słabo czytelny."
+  }
+ ],
+ "inne": ""
+}

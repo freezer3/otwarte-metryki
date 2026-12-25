@@ -1,0 +1,107 @@
+{
+ "strony": [110, 111],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "262",
+   "str": [110, 111],
+   "margines": "Казмирчуковъ[?]",
+   "kolumny": ["\"", "127", "19", "20"],
+   "tekst": ["Тысяча восемсотъ восмидесятъ чет|вертаго года Ноября двадцатого дня|въ Грудецкомъ Римско-Католичес|комъ приходскомъ Костелѣ окрѣ|щено дитя именемъ Елисавѣта[?]|Кс. Іоанномъ Дарѣвичемъ[?] Викар|нимъ онаго Костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Петра и Камиліи[?] съ|Лиховскихъ[?] Казмирчуковъ[?] закон|ныхъ супруговъ дочь родившаясь|Ноября девятнадцатого дня сего|года въ М. Грудкѣ", "Воспріемниками были|из Дворянъ причислен|ныхъ къ обществу кре|стьянъ Станиславъ|Войцѣховскій съ Кр.|Магдаленою Яремовичъ[?]."],
+   "data": "1884-11-19",
+   "data_aktu": "1884-11-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Elżbieta", "Kazmirczuk", "", "", "", ""],
+    ["ojciec", "Piotr", "Kazmirczuk", "", "", "włościanin", ""],
+    ["matka", "Kamila", "Kazmirczuk", "Lichowska", "", "włościanka", ""],
+    ["chrzestny", "Stanisław", "Wojciechowski", "", "", "szlachcic, włościanin", ""],
+    ["chrzestna", "Magdalena", "Jaremowicz", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewny odczyt: imię dziecka (Elżbieta), nazwisko Kazmirczuk, imię matki (Kamila) i jej nazwisko panieńskie (Lichowska), nazwisko chrzestnej (Jaremowicz). Chrzestny ze szlachty zaliczonej do gminy włościańskiej."
+  },
+  {
+   "typ": "U",
+   "nr": "263",
+   "str": [110, 111],
+   "margines": "Плазинскихъ[?]",
+   "kolumny": ["136", "\"", "19", "20"],
+   "tekst": ["Тысяча восемсотъ восмидесятъ четвер|таго года Ноября двадцатого дня въ|Грудецкомъ Римско-Католическомъ|приходскомъ Костелѣ окрѣщено дитя|именемъ Станиславъ Кс. Іоанномъ|Дарѣвичемъ[?] Викарнымъ онаго Ко|стела съ совершеніемъ всѣхъ обря|довъ таинства.", "Однодворцевъ Грудецкой Волости|Ивана и Францишки съ Буховскихъ[?]|Плазиньскихъ[?] законныхъ супруговъ|сынъ родившійся Ноября девятнад|цатого дня сего года въ М. Грудкѣ.", "Воспріемниками|были Од. Антонъ|Высочыньскій съ|Маріею Добржань-|ского[?]."],
+   "data": "1884-11-19",
+   "data_aktu": "1884-11-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Płaziński", "", "", "", ""],
+    ["ojciec", "Jan", "Płaziński", "", "", "jednodworzec", "gmina Gródek"],
+    ["matka", "Franciszka", "Płazińska", "Buchowska", "", "jednodworzec", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Wysoczyński", "", "", "jednodworzec", ""],
+    ["chrzestna", "Maria", "Dobrzańska", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska Płaziński oraz nazwiska panieńskiego matki (Buchowska). Na lewym marginesie znak ołówkiem."
+  },
+  {
+   "typ": "U",
+   "nr": "264",
+   "str": [110, 111],
+   "margines": "Драчыньскихъ",
+   "kolumny": ["\"", "128", "21", "22"],
+   "tekst": ["Тысяча восемсотъ восмидесятъ четвер|таго года Ноября двадцать второго|дня въ Грудецкомъ Римско-Католичес|комъ приходскомъ Костелѣ окрѣщено|дитя именемъ Анна Кс. Викентіемъ|Шураховскимъ[?] Настоятелемъ онаго|Костела съ совершеніемъ всѣхъ обря|довъ таинства.", "Крестьянъ Леона и Терезы съ Ван-|дуляковъ[?] Драчыньскихъ законныхъ|супруговъ дочь родившаясь Нояб-|ря двадцать первого дня сего года|въ с. Олексинцу-Польнымъ.", "Воспріемниками|были Кр. Иванъ|Валентюкъ съ Ан-|ною Шевчуковою.", "Леонар[?]"],
+   "data": "1884-11-21",
+   "data_aktu": "1884-11-22",
+   "miejsce": "Oleksiniec Polny",
+   "osoby": [
+    ["dziecko", "Anna", "Draczyńska", "", "", "", ""],
+    ["ojciec", "Leon", "Draczyński", "", "", "włościanin", ""],
+    ["matka", "Teresa", "Draczyńska", "Wandulak", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Walentiuk", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Szewczuk", "", "", "", ""],
+    ["ksiądz", "Wincenty", "Szurachowski", "", "", "proboszcz", "Gródek"]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Wandulak) i nazwiska proboszcza (Szurachowski). W kolumnie podpisów, przy dolnej krawędzi wpisu, krótki dopisek, odczyt niepewny (Леонар?)."
+  },
+  {
+   "typ": "U",
+   "nr": "265",
+   "str": [110, 111],
+   "margines": "Ковалiовъ[?]",
+   "kolumny": ["137", "\"", "21", "22"],
+   "tekst": ["Тысяча восемсотъ восмидесятъ чет|вертаго года Ноября двадцать второ|го дня въ Грудецкомъ Римско-Католи|ческомъ приходскомъ Костелѣ окрѣ|щено дитя именемъ Иванъ Кс. Іоан-|номъ Дарѣвичемъ[?] Викарнимъ онаго|Костела съ совершеніемъ всѣхъ обря|довъ таинства.", "Крестьянъ Купиньской Волости|Каспра и Маріянны Коваліовъ[?]|законныхъ супруговъ сынъ родив|шійся Ноября двадцать первого|дня сего года въ с. Яромиркѣ.", "Воспріемниками|были Кр. Стахъ Ли-|сиковскій[?] съ Анто|ниною Огроднико|вою."],
+   "data": "1884-11-21",
+   "data_aktu": "1884-11-22",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Jan", "Kowal", "", "", "", ""],
+    ["ojciec", "Kasper", "Kowal", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Marianna", "Kowal", "", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Stach", "Lisikowski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Ogrodnik", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko rodziny zapisane tylko w dopełniaczu liczby mnogiej (Коваліовъ); forma podstawowa niepewna (Kowal lub Kowalów). Niepewny odczyt nazwiska chrzestnego (Lisikowski). Nazwiska panieńskiego matki nie podano."
+  },
+  {
+   "typ": "U",
+   "nr": "266",
+   "str": [110, 111],
+   "margines": "Скомскихъ[?]",
+   "kolumny": ["138", "\"", "8", "22"],
+   "tekst": ["Тысяча восемсотъ восмидесятъ чет|вертаго года Ноября двадцать вто|раго дня въ Грудецкомъ Римско-Ка|толическомъ приходскомъ Костелѣ|окрѣщено дитя именемъ Михаилъ|Кс. Іоанномъ Дарѣвичемъ[?] Ви[?]|карнымъ онаго Костела съ совер|шеніемъ всѣхъ обрядовъ таин-|ства.", "Побилет.[?] Солд. Кузьминьской|Волости Лаврентія и Екате|рины съ Симерецкихъ[?] Скомп[?]|скихъ законныхъ супруговъ|сынъ родившійся Ноября|восьмаго дня сего года въ|М. Кузьминѣ.", "Воспріемниками|были Од. Станиславъ|Лисніовскій[?] съ Ана|ліею[?] Воляньскою."],
+   "data": "1884-11-08",
+   "data_aktu": "1884-11-22",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Michał", "Skompski", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Skompski", "", "", "żołnierz", "gmina Kuźmin"],
+    ["matka", "Katarzyna", "Skompska", "Simerecka", "", "", "gmina Kuźmin"],
+    ["chrzestny", "Stanisław", "Liśniowski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Aniela", "Wolańska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie jakby Скомскихъ, w tekście Скомп|скихъ (Skomski lub Skompski). Niepewny odczyt nazwiska panieńskiego matki (Simerecka), nazwiska chrzestnego (Liśniowski) i imienia chrzestnej (Aniela lub Amalia). Ojciec: żołnierz, prawdopodobnie urlopowany (skrót niepewny). Uszkodzenie papieru i plama przy słowie „Викарнымъ”."
+  }
+ ],
+ "inne": ""
+}

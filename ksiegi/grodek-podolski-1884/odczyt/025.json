@@ -1,0 +1,106 @@
+{
+ "strony": [25, 26],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "57",
+   "str": [25, 26],
+   "margines": "Личняровскихъ[?]",
+   "kolumny": ["", "31", "8", "12"],
+   "tekst": ["Тысяча восемьсотъ восемьдесятъ четвер|таго года Февраля двенадцатого дня|въ Грудецкомъ Римско Католическомъ|приходскомъ Костелѣ окрещено ди|тя именемъ Екатерина Кс. Викен|тіемъ Шураковскимъ Настоятелемъ|онаго Костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Ивана и Маг|далены съ Томашев|скихъ Личняровскихъ[?]|законныхъ супруговъ дочь|родившаяся Февраля|восьмаго дня сего года|въ д. Ксендзовой[?] Слободкѣ", "Воспріемниками были|Кр. Иванъ Гудыма[?] съ|Францишкою Варѳоло|мея Собковича[?] женою."],
+   "data": "1884-02-08",
+   "data_aktu": "1884-02-12",
+   "miejsce": "Ksendzowa Słobódka",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Liczniarowska", "", "", "", ""],
+    ["ojciec", "Jan", "Liczniarowski", "", "", "włościanin", ""],
+    ["matka", "Magdalena", "Liczniarowska", "Tomaszewska", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Gudyma", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Sobkowicz", "", "", "żona Bartłomieja", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska Liczniarowski, nazwisk chrzestnych (Gudyma, Sobkowicz) oraz nazwy wsi (Ksendzowa Słobódka)."
+  },
+  {
+   "typ": "U",
+   "nr": "58",
+   "str": [25, 26],
+   "margines": "Скомпскихъ[?]",
+   "kolumny": ["", "32", "8", "12"],
+   "tekst": ["Тысяча восемьсотъ восемьдесятъ чет|вертаго года Февраля двенадцатого|дня въ Грудецкомъ Римско Католи|ческомъ приходскомъ Костелѣ окре|щено дитя именемъ Маріянна|Кс. Викентіемъ Шураковскимъ|Настоятелемъ онаго Костела съ|совершеніемъ всѣхъ обрядовъ таин|ства.", "Б. однодворцевъ Ивана|и Саліомеи съ Мало|добрыхъ Скомпскихъ[?]|законныхъ супруговъ|дочь родившаяся Фев|раля восьмаго дня сего|года въ М. Грудкѣ.", "Воспріемниками были|Од. Антонъ Высочинь[?]|скій съ Агнѣшкою Іоси|фа Быстрыцкаго женою."],
+   "data": "1884-02-08",
+   "data_aktu": "1884-02-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Skompska", "", "", "", ""],
+    ["ojciec", "Jan", "Skompski", "", "", "były jednodworzec", ""],
+    ["matka", "Salomea", "Skompska", "Małodobra", "", "", ""],
+    ["chrzestny", "Antoni", "Wysoczyński", "", "", "jednodworzec", ""],
+    ["chrzestna", "Agnieszka", "Bystrycka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziców: Skompski (Skąpski), możliwe też Skoliński. Niepewne nazwisko chrzestnego (Wysoczyński lub Wysoczański)."
+  },
+  {
+   "typ": "U",
+   "nr": "59",
+   "str": [25, 26],
+   "margines": "Мирсивовъ[?]",
+   "kolumny": ["27", "", "14", "15"],
+   "tekst": ["Тысяча восемьсотъ восемьдесятъ чет|вертаго года Февраля двенадцатого|дня въ Грудецкомъ Римско Католичес|комъ приходскомъ Костелѣ окре|щено дитя именемъ Иванъ Кс. Іоан|номъ Даржевичемъ[?] Викарнымъ|онаго Костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Подоль. Губ.|Каменецкаго Уѣзда Гру|децкой Волости Варѳо|ломея и Евы съ Сагади|новъ[?] Мирсивовъ[?] за|конныхъ супруговъ сынъ|родившійся Февраля|четырнадцатого дня|сего года въ М. Грудкѣ.", "Воспріемниками были|Кр. Блажей[?] Кошалка[?]|съ Гоноратою Ивана|Зачепнаго женою."],
+   "data": "1884-02-14",
+   "data_aktu": "1884-02-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Mirsiw", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Mirsiw", "", "", "włościanin", ""],
+    ["matka", "Ewa", "Mirsiw", "Sagadin", "", "włościanka", ""],
+    ["chrzestny", "Błażej", "Koszałka", "", "", "włościanin", ""],
+    ["chrzestna", "Honorata", "Zaczepna", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "W tekście chrzest pod datą 12 lutego, w kolumnie 15; przyjęto 15, bo dziecko urodziło się 14 lutego. Bardzo niepewny odczyt nazwiska rodziców (Mirsiw); niepewne też nazwisko panieńskie matki (Sagadin) i chrzestnego (Koszałka lub Komałka). W kolumnie podpisów mały nieczytelny znak."
+  },
+  {
+   "typ": "U",
+   "nr": "60",
+   "str": [25, 26],
+   "margines": "Сокальскихъ",
+   "kolumny": ["", "33", "14", "19"],
+   "tekst": ["Тысяча восемьсотъ восемьдесятъ четвер|таго года Февраля девятнадцатого|дня въ Грудецкомъ Римско Католи|ческомъ приходскомъ Костелѣ окре|щено дитя именемъ Аполіонія|Кс. Викентіемъ Шураковскимъ|Настоятелемъ онаго Костела съ со|вершеніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Станислава|и Маріянны съ Ковац[?]|кихъ Сокальскихъ|законныхъ супруговъ|дочь родившаяся Фев|ря четырнадцатого дня|сего года въ д. Людвиполѣ[?]", "Воспріемниками были|Кр. Иванъ Ситарчукъ[?]|съ Ѳеклею Моисея Бурли[?]|ка женою."],
+   "data": "1884-02-14",
+   "data_aktu": "1884-02-19",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Apolonia", "Sokalska", "", "", "", ""],
+    ["ojciec", "Stanisław", "Sokalski", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Sokalska", "Kowacka", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Sitarczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Burlik", "", "", "żona Mojżesza", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Kowacka, możliwe Nowacka), nazwy wsi (Ludwipol) i nazwisk chrzestnych (Sitarczuk lub Sitarczyk; Burlik lub Burlak)."
+  },
+  {
+   "typ": "U",
+   "nr": "61",
+   "str": [25, 26],
+   "margines": "Роговскихъ",
+   "kolumny": ["28", "", "16", "19"],
+   "tekst": ["Тысяча восемьсотъ восемьдесятъ чет|вертаго года Февраля девятнадца|того дня въ Грудецкомъ Римско Ка|толическомъ приходскомъ Костелѣ|окрещено дитя двухъ именъ[?] [...]|Юліянъ Кс. Іоанномъ Даржевичемъ[?]|Викарнымъ онаго Костела съ совер|шеніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Подоль. Губ.|Каменецкаго Уѣзда Гру|децкой Волости Павла|и Ѳекли съ Слободзяновъ[?]|[...]овскихъ законныхъ|[...]пруговъ сынъ родив|шійся Февраля шест|надцатого дня сего года|въ М. Грудкѣ.", "Воспріемниками были|Кр. Казимиръ Роговскій|съ Елисаветою Себес|тьяна Роговскаго женою"],
+   "data": "1884-02-16",
+   "data_aktu": "1884-02-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "[...] Julian", "Rogowski", "", "", "", ""],
+    ["ojciec", "Paweł", "Rogowski", "", "", "włościanin", ""],
+    ["matka", "Tekla", "Rogowska", "Słobodzian", "", "włościanka", ""],
+    ["chrzestny", "Kazimierz", "Rogowski", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Rogowska", "", "", "żona Sebastiana", ""]
+   ],
+   "uwagi": "Karta uszkodzona (dziura): dziecko otrzymało dwa imiona, pierwsze zniszczone, czytelne tylko drugie, Julian. Początek nazwiska rodziców zniszczony, uzupełniony w wykazie osób według marginesu. Niepewna końcówka nazwiska panieńskiego matki (Słobodzian)."
+  }
+ ],
+ "inne": ""
+}

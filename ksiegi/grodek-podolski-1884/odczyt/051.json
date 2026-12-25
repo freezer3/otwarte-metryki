@@ -1,0 +1,106 @@
+{
+ "strony": [51, 52],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "122",
+   "str": [51, 52],
+   "margines": "Вандэляковъ[?]",
+   "kolumny": ["", "62", "8", "9"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Апрѣля девятаго дня|въ Грудецкомъ Римско-Католичес|комъ приходскомъ Костелѣ окрѣ|щено дитя именемъ Анна Кс. Іоан|номъ Даргевичемъ[?] Викаріемъ|онаго Костела съ совершеніемъ всѣ[...]|обрядовъ таинства.", "Крестьянъ Матвѣя и Маріи съ|Шеліонговъ[?] Вандэляковъ[?] законн:|супр: дочь родившаяся Апрѣля|восьмаго дня сего года въ с. Сло|бодкѣ Олексинецкой.", "Воспріемниками были|Кр. Михаилъ Ван|дэлякъ[?] съ Розалію|Бондарчуковою.", ""],
+   "data": "1884-04-08",
+   "data_aktu": "1884-04-09",
+   "miejsce": "Słobódka Oleksiniecka",
+   "osoby": [
+    ["dziecko", "Anna", "Wandelak", "", "", "", ""],
+    ["ojciec", "Mateusz", "Wandelak", "", "", "włościanin", ""],
+    ["matka", "Maria", "Wandelak", "Szeląg", "", "włościanka", ""],
+    ["chrzestny", "Michał", "Wandelak", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Bondarczuk", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i ojca oraz nazwisko panieńskie matki (Шеліонговъ) odczytane niepewnie. Końce wierszy lewej strony ukryte w grzbiecie."
+  },
+  {
+   "typ": "U",
+   "nr": "123",
+   "str": [51, 52],
+   "margines": "Снигурскихъ",
+   "kolumny": ["", "63", "9", "9"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ|четвертаго года Апрѣля девятаго|дня въ Грудецкомъ Римско-Като|лическомъ приходскомъ Костелѣ|окрѣщено дитя именемъ Марiан[?]|на Кс. Іоанномъ Даргевичемъ[?] Ви|каріемъ онаго Костела съ совер|шеніемъ всѣхъ обрядовъ таинств[...]", "Крестьянъ Лукаша и Францишки|съ Калиновскихъ Снигурскихъ|законныхъ супруговъ дочь родив|шаяся Апрѣля девятаго дня|сего года въ М. Грудкѣ.", "Воспріемниками|были Кр. Францъ|Калиновскій съ|Анѣлію Сивцовою[?].", ""],
+   "data": "1884-04-09",
+   "data_aktu": "1884-04-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Śnigurska", "", "", "", ""],
+    ["ojciec", "Łukasz", "Śnigurski", "", "", "włościanin", ""],
+    ["matka", "Franciszka", "Śnigurska", "Kalinowska", "", "włościanka", ""],
+    ["chrzestny", "Franciszek", "Kalinowski", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Siwiec", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Сивцовою) odczytane niepewnie. Końce wierszy lewej strony ukryte w grzbiecie."
+  },
+  {
+   "typ": "U",
+   "nr": "124",
+   "str": [51, 52],
+   "margines": "Горецкихъ",
+   "kolumny": ["", "64", "5", "10"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Апрѣля десятаго дня|въ Грудецкомъ Римско-Католичес|комъ приходскомъ Костелѣ окрѣ|щено дитя именемъ Ангелія[?] Кс.|Іоанномъ Даргевичемъ[?] Викаріемъ|онаго Костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Однодворцевъ Ивана и Александры|съ Нѣдзѣльскихъ[?] Горецкихъ за|конныхъ супруговъ дочь родив|шаяся Апрѣля пятаго дня сего|года въ с. Олексинцу Полье|номъ[?].", "Воспріемниками|были Од. Іосифъ Ан|друшкевичъ съ Аг|нѣшкою Жуковскою.", ""],
+   "data": "1884-04-05",
+   "data_aktu": "1884-04-10",
+   "miejsce": "Oleksiniec Polny",
+   "osoby": [
+    ["dziecko", "Aniela", "Gorecka", "", "", "", ""],
+    ["ojciec", "Jan", "Gorecki", "", "", "jednodworzec", ""],
+    ["matka", "Aleksandra", "Gorecka", "Niedzielska", "", "jednodworzec", ""],
+    ["chrzestny", "Józef", "Andruszkiewicz", "", "", "jednodworzec", ""],
+    ["chrzestna", "Agnieszka", "Żukowska", "", "", "", ""]
+   ],
+   "uwagi": "Imię dziecka (Ангелія) i nazwisko panieńskie matki (Нѣдзѣльскихъ) odczytane niepewnie. W ostatniej kolumnie, u dołu wiersza, nieczytelny znak lub parafa."
+  },
+  {
+   "typ": "U",
+   "nr": "125",
+   "str": [51, 52],
+   "margines": "Томковъ[?]",
+   "kolumny": ["", "65", "9", "10"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Апрѣля десятаго дня|въ Грудецкомъ Римско-Католи|ческомъ приходскомъ Костелѣ|окрѣщено дитя именемъ Агнѣш[?]|ка Кс. Іоанномъ Даргевичемъ[?] Ви|каріемъ онаго Костела съ совер|шеніемъ всѣхъ обрядовъ таинств[...]", "Крестьянъ Николая и Анны съ|Мышатихъ[?] Томковъ[?] зак:|супр: дочь родившаяся Апрѣля|девятаго дня сего года въ д.|Слободкѣ Олексинецкой.", "Воспріемниками|были Кр. Іосифъ|Бзума[?] съ Евфрози|ною Делековою[?].", ""],
+   "data": "1884-04-09",
+   "data_aktu": "1884-04-10",
+   "miejsce": "Słobódka Oleksiniecka",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Tomków", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Tomków", "", "", "włościanin", ""],
+    ["matka", "Anna", "Tomków", "Myszata", "", "włościanka", ""],
+    ["chrzestny", "Józef", "Bzuma", "", "", "włościanin", ""],
+    ["chrzestna", "Eufrozyna", "Delek", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko rodziny (Томковъ, możliwe też Tomek, Tomko lub Tomków), nazwisko panieńskie matki (Мышатихъ) i nazwiska chrzestnych (Бзума, Делековою). Imię dziecka częściowo ukryte w grzbiecie."
+  },
+  {
+   "typ": "U",
+   "nr": "126",
+   "str": [51, 52],
+   "margines": "Ленговъ[?]",
+   "kolumny": ["", "66", "10", "12"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ|четвертаго года Апрѣля двенадца|таго дня въ Грудецкомъ Римско-|Католическомъ приходскомъ|Костелѣ окрѣщено дитя име|немъ Юлія Кс. Викентіемъ|Шураковскимъ[?] Настоятелемъ|онаго Костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Осипа[?] и Розаліи|съ Ковальскихъ Ленговъ[?]|законныхъ супруговъ дочь|родившаяся Апрѣля деся|таго дня сего года въ М.|Грудкѣ.", "Воспріемниками|были Кр. Войцѣхъ|Драчковскій[?] съ Пе|трунелiою Михаила|Оляра[?] женою.", ""],
+   "data": "1884-04-10",
+   "data_aktu": "1884-04-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Leng", "", "", "", ""],
+    ["ojciec", "Józef", "Leng", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Leng", "Kowalska", "", "włościanka", ""],
+    ["chrzestny", "Wojciech", "Draczkowski", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Olar", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko rodziny (Ленговъ, możliwe Leng, Lenga lub Lęg), imię ojca (Осипа), nazwiska chrzestnych (Драчковскій, Оляра). Karta uszkodzona (dziury) w wierszu tego wpisu."
+  }
+ ],
+ "inne": ""
+}

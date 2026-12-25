@@ -1,0 +1,106 @@
+{
+ "strony": [118, 119],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "282",
+   "str": [118, 119],
+   "margines": "Крочаковъ.",
+   "kolumny": ["147.", "\"", "11.", "11."],
+   "tekst": ["Тысяча восемсотъ восемдесятъ|четвертаго года Декабря одинадца|таго дня въ Грудецкомъ Римско|Католическомъ приходскомъ Ко|стелѣ окрѣщено дитя именемъ|Іосифъ Кс. Викентіемъ Шураков|скимъ Настоятелемъ онаго Ко|стела съ совершеніемъ всѣхъ|обрядовъ таинства. –", "Крестьянъ Грудецкой Волости [?]|Адама и Маріянны съ Чар-|нецкихъ Крочаковъ законныхъ|супруговъ сынъ родившійся|Декабря одинадцатого дня сего|года въ М. Грудкѣ. –", "Воспріемниками|были Кр. Павелъ|Буковскій съ Марь-|янною Барановою.", ""],
+   "data": "1884-12-11",
+   "data_aktu": "1884-12-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Kroczak", "", "", "", ""],
+    ["ojciec", "Adam", "Kroczak", "", "", "włościanin", "Gródek"],
+    ["matka", "Marianna", "Kroczak", "Czarnecka", "", "włościanka", "Gródek"],
+    ["chrzestny", "Paweł", "Bukowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Baran", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej zapisane w formie „Барановою” – możliwe Baran lub Baranowa. Imię dziecka zapisane niewyraźnie. Słowo po „Грудецкой” niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "283",
+   "str": [118, 119],
+   "margines": "Радюковъ.",
+   "kolumny": ["\"", "136.", "11.", "12."],
+   "tekst": ["Тысяча восемсотъ восемдесятъ|четвертаго года Декабря одинад-|цатого дня въ Грудецкомъ Рим-|ско-Католическомъ приходскомъ|Костелѣ окрѣщено дитя именемъ|Розалія Кс. Викентіемъ Шураков|скимъ Настоятелемъ онаго Ко|стела съ совершеніемъ всѣхъ|обрядовъ таинства. –", "Крестьянъ Іосифа и Екатерины|съ Бѣльскихъ [?] Радюковъ закон-|ныхъ супруговъ дочь родив|шаяся Декабря одинадцатого|дня сего года въ с. Новосіолкѣ [?].", "Воспріемниками|были Кр. Иванъ|Радюкъ съ Агнѣш-|кою Мацюровою [?].", ""],
+   "data": "1884-12-11",
+   "data_aktu": "1884-12-12",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Rozalia", "Radiuk", "", "", "", ""],
+    ["ojciec", "Józef", "Radiuk", "", "", "włościanin", "Nowosiółka"],
+    ["matka", "Katarzyna", "Radiuk", "Bielska", "", "włościanka", "Nowosiółka"],
+    ["chrzestny", "Jan", "Radiuk", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Maciura", "", "", "", ""]
+   ],
+   "uwagi": "W tekście chrztu dzień zapisany słownie jako jedenasty, w kolumnie chrztu 12. Niepewny odczyt nazwiska panieńskiego matki (Bielska) i nazwiska chrzestnej (Мацюровою – Maciura lub Maciur)."
+  },
+  {
+   "typ": "U",
+   "nr": "284",
+   "str": [118, 119],
+   "margines": "Навойскихъ.",
+   "kolumny": ["\"", "137.", "15.", "15."],
+   "tekst": ["Тысяча восемсотъ восемдесятъ|четвертаго года Декабря пятнад|цатого дня въ Грудецкомъ Римско|Католическомъ приходскомъ Ко|стелѣ окрѣщено дитя именемъ|Францишка Кс. Викентіемъ|Шураковскимъ Настоятелемъ|онаго Костела съ совершеніемъ всѣхъ|обрядовъ таинства. –", "Крестьянъ Станислава и Ан|ны съ Бычковъ Навойскихъ|законныхъ супруговъ дочь ро|дившаяся Декабря пятнадца|того дня сего года въ с. Чарны|водахъ. –", "Воспріемниками|были Кр. Францъ|Навойскій съ Апо|лioнiею Каленковою [?].", "Скій [?]"],
+   "data": "1884-12-15",
+   "data_aktu": "1884-12-15",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Franciszka", "Nawojska", "", "", "", ""],
+    ["ojciec", "Stanisław", "Nawojski", "", "", "włościanin", "Czarnowody"],
+    ["matka", "Anna", "Nawojska", "Byczek", "", "włościanka", "Czarnowody"],
+    ["chrzestny", "Franciszek", "Nawojski", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Kalenkowa", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki zapisane „съ Бычковъ” – Byczek lub Byczko. Nazwisko chrzestnej niepewne (Каленковою – możliwe Kalenko lub Kalenka). W kolumnie podpisów, na dole wiersza, pojedynczy dopisek „Скій” o niejasnym znaczeniu."
+  },
+  {
+   "typ": "U",
+   "nr": "285",
+   "str": [118, 119],
+   "margines": "Свидерскихъ.",
+   "kolumny": ["\"", "138.", "12.", "16."],
+   "tekst": ["Тысяча восемсотъ восемдесятъ|четвертаго года Декабря шестнад|цатого дня въ Грудецкомъ Римско|Католическомъ приходскомъ Ко|стелѣ окрѣщено дитя именемъ|Вероника Кс. Іоанномъ Даргѣ|вичемъ [?] Викарнымъ онаго Костела|съ совершеніемъ всѣхъ обрядовъ|таинства", "Крестьянъ Роха и Мартыны|съ Ироньскихъ [?] Свидерскихъ|законныхъ супруговъ дочь|родившаяся Декабря двенад-|цатого дня сего года въ М.|Кузьминѣ. –", "Воспріемниками|были Однодворцы|Войцѣхъ Свидерскій|съ Юліею Ярошев [?]|скою.", ""],
+   "data": "1884-12-12",
+   "data_aktu": "1884-12-16",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Weronika", "Świderska", "", "", "", ""],
+    ["ojciec", "Roch", "Świderski", "", "", "włościanin", "Kuźmin"],
+    ["matka", "Martyna", "Świderska", "Irońska", "", "włościanka", "Kuźmin"],
+    ["chrzestny", "Wojciech", "Świderski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Julia", "Jaroszewska", "", "", "jednodworka", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Ироньскихъ) i nazwiska chrzestnej (Ярошевскою). Chrzcił wikary Jan, nazwisko niepewne (Даргѣвичемъ). Plamka lub dziurka w papierze przy słowach „Костела” i „Кузьминѣ”."
+  },
+  {
+   "typ": "U",
+   "nr": "286",
+   "str": [118, 119],
+   "margines": "Медыньскихъ.",
+   "kolumny": ["\"", "139.", "9.", "16."],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Декабря шестнадцатого|дня въ Грудецкомъ Римско-Като|лическомъ приходскомъ Кос[...]|окрѣщено дитя именемъ Каро|лина Кс. Іоанномъ Даргѣвичемъ [?]|Викарнымъ онаго Костела съ|совершеніемъ всѣхъ обрядовъ|таинства. –", "Однодворцевъ Франца и Анѣ|ліи [?] съ Зѣлиньскихъ [?] Медынь|скихъ законныхъ супруговъ|дочь родившаяся Декабря|девятого дня сего года въ|с. Олексинцу-Подлѣсномъ [?].", "Воспріемниками|были од. Ста-|ниславъ Піотров|скій съ Евою Зѣ|линьскою [?].", ""],
+   "data": "1884-12-09",
+   "data_aktu": "1884-12-16",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Karolina", "Medyńska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Medyński", "", "", "jednodworzec", "Oleksiniec Podleśny"],
+    ["matka", "Aniela", "Medyńska", "Zielińska", "", "jednodworka", "Oleksiniec Podleśny"],
+    ["chrzestny", "Stanisław", "Piotrowski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Ewa", "Zielińska", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt imienia matki (Анѣліи), nazwiska Zielińska (matka i chrzestna) oraz drugiego członu nazwy wsi (Подлѣсномъ). Chrzcił wikary Jan, nazwisko niepewne (Даргѣвичемъ). Uszkodzenie papieru przy słowie „Костелѣ” i przy „Медыньскихъ”."
+  }
+ ],
+ "inne": ""
+}

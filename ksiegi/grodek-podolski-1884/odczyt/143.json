@@ -1,0 +1,100 @@
+{
+ "strony": [143, 144],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "33",
+   "str": [143],
+   "margines": "Аберле[?]",
+   "kolumny": ["22."],
+   "tekst": ["… четвертаго … Іюля|двадцать втораго|… Грудецкомъ|… Настоя|тельснаго Кс. Ви|кентій Шураковскій|… 8го|… 15го …|22го …|… Іюля …", "Австрійскій Подда|ный Владыславъ|Аберле[?] холостъ|лѣтъ 22 съ Од. Ан|тониною Тополь|ницкою дѣвицею|лѣтъ 22 обоихъ|изъ М. Грудка|сего Костела|…", "Австр. Подд. Іосифа|и Михалины съ|Медынскихъ[?]|Аберле[?] … Однодвор|цевъ Андрея и Те|рессіи съ Деркачев|скихъ[?] Топольницкихъ|… Кр. Щепанъ[?]|Мазуръ Игнатій|Топольницкимъ|…"],
+   "data": "1884-07-22",
+   "data_aktu": "1884-07-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Władysław", "Aberle", "", "22 lata", "poddany austriacki, kawaler", "Gródek"],
+    ["panna młoda", "Antonina", "Topolnicka", "", "22 lata", "jednodworka, panna", "Gródek"],
+    ["ojciec pana młodego", "Józef", "Aberle", "", "", "poddany austriacki", ""],
+    ["matka pana młodego", "Michalina", "Aberle", "Medyńska", "", "", ""],
+    ["ojciec panny młodej", "Andrzej", "Topolnicki", "", "", "jednodworzec", ""],
+    ["matka panny młodej", "Teresa", "Topolnicka", "Derkaczewska", "", "", ""],
+    ["świadek", "Szczepan", "Mazur", "", "", "włościanin", ""],
+    ["świadek", "Ignacy", "Topolnicki", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska pana młodego (Aberle) oraz nazwisk panieńskich matek (Medyńska, Derkaczewska); imię świadka Mazura (Szczepan) niepewne. Końce wierszy prawej kolumny częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "M",
+   "nr": "34",
+   "str": [143],
+   "margines": "Загурскихъ.",
+   "kolumny": ["26"],
+   "tekst": ["… четвертаго … Авгус|та двадцать шестого|… Грудецкомъ|… Настоя|тельснаго Кс. Ви|кентій Шураковскій|… 12го|… 19го …|26го …|… Августа …", "Крестьянинъ Францъ|Загурскій вдовъ|лѣтъ 40 съ Од.|Антониною Орлов|скою дѣвицею лѣтъ|25 обоихъ изъ М.|Грудка сего Костела|…", "Кр. Андрея и Ека[?]|терины съ Гуль|ковъ[?] Загурс|кихъ … Од. Іосифа|и Маріянны|съ Терлецкихъ[?]|Орловскихъ|… Кр. Тома|шъ[?] Горчыцъ[?]|Игнатій Пие[?]|къ[?]|…"],
+   "data": "1884-08-26",
+   "data_aktu": "1884-08-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Franciszek", "Zagórski", "", "40 lat", "włościanin, wdowiec", "Gródek"],
+    ["panna młoda", "Antonina", "Orłowska", "", "25 lat", "jednodworka, panna", "Gródek"],
+    ["ojciec pana młodego", "Andrzej", "Zagórski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Katarzyna", "Zagórska", "Gulko", "", "", ""],
+    ["ojciec panny młodej", "Józef", "Orłowski", "", "", "jednodworzec", ""],
+    ["matka panny młodej", "Marianna", "Orłowska", "Terlecka", "", "", ""],
+    ["świadek", "Tomasz", "Gorczyc", "", "", "włościanin", ""],
+    ["świadek", "Ignacy", "", "", "", "", ""]
+   ],
+   "uwagi": "Pod numerem wpisu nagłówek miesiąca „Августа”. Niepewne nazwiska panieńskie matek (Gulko lub Gulków, Terlecka) oraz świadek Tomasz Gorczyc; nazwisko świadka Ignacego nieczytelne (Пие..къ?), koniec wiersza ukryty w zszyciu."
+  },
+  {
+   "typ": "M",
+   "nr": "35",
+   "str": [144],
+   "margines": "Дермонтовъ",
+   "kolumny": ["26."],
+   "tekst": ["… четвертаго … Августа|двадцать шестого|… Грудецкомъ|… Настоя|тельснаго Кс. Викен|тій Шураковскій|… 15го|… 22го …|29го …|… Іюля …", "Дворянинъ двухъ|именъ Иванъ-Ро|манъ Дермонтъ|изъ М. Томашполя|тамошняго Костела|холостъ лѣтъ 32|съ Дворянкою Юзе|финою Ильницкою|дѣвицею лѣтъ 18ть|изъ С. Лисоводъ|Грудецкаго Костела|…", "Дворянъ Евстафія[?]|и Анелии[?] съ Ло|вицкихъ[?] Дермон|товъ … Дв. Іоси-|фа и Емиліи[?]|съ Чайковскихъ|Ильницкихъ|… Дворя|нахъ Ленардъ[?]|Малиновскимъ|Петръ Ильницкимъ|…"],
+   "data": "1884-08-26",
+   "data_aktu": "1884-08-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan Roman", "Dermont", "", "32 lata", "szlachcic, kawaler", "Tomaszpol"],
+    ["panna młoda", "Józefina", "Ilnicka", "", "18 lat", "szlachcianka, panna", "Lisowody"],
+    ["ojciec pana młodego", "Eustachy", "Dermont", "", "", "szlachcic", ""],
+    ["matka pana młodego", "Aniela", "Dermont", "Łowicka", "", "", ""],
+    ["ojciec panny młodej", "Józef", "Ilnicki", "", "", "szlachcic", ""],
+    ["matka panny młodej", "Emilia", "Ilnicka", "Czajkowska", "", "", ""],
+    ["świadek", "Leonard", "Malinowski", "", "", "szlachcic", ""],
+    ["świadek", "Piotr", "Ilnicki", "", "", "szlachcic", ""]
+   ],
+   "uwagi": "Ślub w kościele w Gródku; pan młody z parafii Tomaszpol, panna młoda ze wsi Lisowody. Niepewne: imiona rodziców pana młodego (Eustachy, Aniela), nazwisko panieńskie jego matki (Łowicka), imię matki panny młodej (Emilia) i imię świadka Malinowskiego (Leonard)."
+  },
+  {
+   "typ": "M",
+   "nr": "36",
+   "str": [144],
+   "margines": "Суліовскихъ[?]",
+   "kolumny": ["2."],
+   "tekst": ["… четвертаго … Сентя|бря второго|… Грудецкомъ|… Викарій|снаго Кс. Іоаннъ|Даргевичъ[?]|… 19го|… 26 Августа …|2го …|… Сентября …", "Крестьянинъ Іосифъ|Суліовскій[?] холостъ|лѣтъ 22 съ Кр. Ма|ріянною Внуков|скою вдовою по 1мъ|браку лѣтъ 23|обоихъ изъ М. Груд-|ка сего Костела|…", "Крестьянъ Фран-|ца и Маріянны|съ Левандов|скихъ Суліов-|скихъ[?] … Кр. Вой-|цѣха и Маріянны|съ Горецкихъ[?]|Мирзивовъ[?]|… Кр. Нико|лай Мазуръ|Іосифъ Киньчыкъ[?]|…"],
+   "data": "1884-09-02",
+   "data_aktu": "1884-09-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Józef", "Suliowski", "", "22 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Marianna", "Wnukowska", "Mirziw", "23 lata", "włościanka, wdowa", "Gródek"],
+    ["ojciec pana młodego", "Franciszek", "Suliowski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Suliowska", "Lewandowska", "", "", ""],
+    ["ojciec panny młodej", "Wojciech", "Mirziw", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marianna", "Mirziw", "Gorecka", "", "", ""],
+    ["świadek", "Mikołaj", "Mazur", "", "", "włościanin", ""],
+    ["świadek", "Józef", "Kinczyk", "", "", "", ""],
+    ["ksiądz", "Jan", "Dargiewicz", "", "", "wikariusz", ""]
+   ],
+   "uwagi": "Pod numerem wpisu nagłówek miesiąca „Сентября”. Panna młoda wdowa po pierwszym mężu; Wnukowska to zapewne nazwisko po nim, nazwisko rodowe według rodziców Mirziw (odczyt bardzo niepewny). Niepewne także: nazwisko pana młodego (Suliowski), panieńskie nazwisko matki panny młodej (Gorecka), świadek Kinczyk i nazwisko księdza (Dargiewicz)."
+  }
+ ],
+ "inne": "ска"
+}

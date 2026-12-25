@@ -1,0 +1,106 @@
+{
+ "strony": [116, 117],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "277",
+   "str": [116, 117],
+   "margines": "Загурскихъ.",
+   "kolumny": ["\"", "134.", "6.", "6."],
+   "tekst": ["Тысяча восемсотъ восемдесятъ|четвертаго года Декабря шестого|дня въ Грудецкомъ Римско-Ка|толическомъ приходскомъ Костелѣ|окрѣщено Дитя именемъ Марiя|на Кс. Iоанномъ Даргѣвичемъ[?]|Викарнымъ онаго Костела съ|совершенiемъ всѣхъ обрядовъ|таинства. -", "Крестьянъ Ивана и Терезы[?]|съ Кречаковъ[?] Загурскихъ за|конныхъ супруговъ дочь родив|шаясь Декабря шестого дня|сего года въ М. Грудкѣ.", "Воспрiемниками|были кр. Яковъ|Баранъ съ Петру-|нелiею Горчицовою."],
+   "data": "1884-12-06",
+   "data_aktu": "1884-12-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Zagórska", "", "", "", ""],
+    ["ojciec", "Jan", "Zagórski", "", "", "włościanin", ""],
+    ["matka", "Teresa", "Zagórska", "Kreczak", "", "włościanka", ""],
+    ["chrzestny", "Jakub", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Horczyca", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Кречаковъ) i jej imienia (Терезы)."
+  },
+  {
+   "typ": "U",
+   "nr": "278",
+   "str": [116, 117],
+   "margines": "Гвоздзякевичовъ.[?]",
+   "kolumny": ["144.", "\"", "6.", "8."],
+   "tekst": ["Тысяча восемсотъ восемдесятъ|четвертаго года Декабря восьмаго|дня въ Грудецкомъ Римско-Катол[...]|ческомъ приходскомъ Костелѣ|окрѣщено дитя именемъ Нико|лай Кс. Викентiемъ Шурако[...]|скимъ Настоятелемъ онаго Ко|стела съ совершенiемъ всѣхъ|обрядовъ таинства. -", "Крестьянъ Грудецкой Волости|Викентiя и Павлины съ Гор-|чицовъ Гвоздзякевичевъ за|конныхъ супруговъ сынъ родив|шiйся Декабря шестого дня сего|года въ д. Людвиповкѣ[?].", "Воспрiемниками|были кр. Викентiй|Коцюравскiй[?] съ|Геленою Старжинь-[?]|скою."],
+   "data": "1884-12-06",
+   "data_aktu": "1884-12-08",
+   "miejsce": "Ludwipówka",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Gwoździakiewicz", "", "", "", ""],
+    ["ojciec", "Wincenty", "Gwoździakiewicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Paulina", "Gwoździakiewicz", "Horczyca", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Kociurawski", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Starzyńska", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk chrzestnych (Коцюравскiй, Старжиньскою) oraz nazwy wsi. Nazwisko na marginesie z końcówką -овъ, w tekście -евъ."
+  },
+  {
+   "typ": "U",
+   "nr": "279",
+   "str": [116, 117],
+   "margines": "Кѣльбусовъ.[?]",
+   "kolumny": ["145.", "\"", "7.", "9."],
+   "tekst": ["Тысяча восемсотъ восемдесятъ чет|вертаго года Декабря девятого дня|въ Грудецкомъ Римско-Католичес|комъ приходскомъ Костелѣ окрѣ|щено Дитя именемъ Иванъ Кс.|Викентiемъ Шураковскимъ Нас|тоятелемъ онаго Костела съ сов[...]|шенiемъ всѣхъ обрядовъ таинства", "Крестьянъ Проскуровскаго Уѣзда|Ярмолинецкой Волости Нико|лая и Розалiи съ Грещуковъ[?]|Кѣльбусовъ законныхъ супруговъ|сынъ родившiйся Декабря сед-|мого дня сего года въ С. Олек|синцу-Подлесныемъ[?].", "Воспрiемниками|были кр. Иванъ|Симовичъ[?] съ Го|норатою Криворуч-|кою.", "Ков[?]"],
+   "data": "1884-12-07",
+   "data_aktu": "1884-12-09",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Jan", "Kiełbus", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Kiełbus", "", "", "włościanin", "gmina Jarmolińce, powiat płoskirowski"],
+    ["matka", "Rozalia", "Kiełbus", "Hreszczuk", "", "włościanka", "gmina Jarmolińce, powiat płoskirowski"],
+    ["chrzestny", "Jan", "Simowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Honorata", "Kryworuczka", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska rodziny (Кѣльбусовъ), nazwiska panieńskiego matki (Грещуковъ) i nazwiska chrzestnego (Симовичъ). W kolumnie podpisów krótki, nieczytelny dopisek (Ков?)."
+  },
+  {
+   "typ": "U",
+   "nr": "280",
+   "str": [116, 117],
+   "margines": "Киньчиковъ.[?]",
+   "kolumny": ["\"", "135.", "9.", "10."],
+   "tekst": ["Тысяча восемсотъ восемдесятъ|четвертаго года Декабря девятого|дня въ Грудецкомъ Римско-Катол[...]|ческомъ приходскомъ Костелѣ окр[...]|щено дитя именемъ Екатерина|Кс. Викентiемъ Шураковскимъ|Настоятелемъ онаго Костела съ|совершенiемъ всѣхъ обрядовъ таинства[?]", "Крестьянъ Iосифа и Юлiи съ|Остаповъ[?] Киньчиковъ[?] закон|ныхъ супруговъ дочь родившаясь|Декабря девятого дня сего года|въ М. Грудкѣ. -", "Воспрiемниками|были кр. Iосифъ|Люшнiовскiй[?] съ|Теклею Слупскою.[?]"],
+   "data": "1884-12-09",
+   "data_aktu": "1884-12-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Kińczyk", "", "", "", ""],
+    ["ojciec", "Józef", "Kińczyk", "", "", "włościanin", ""],
+    ["matka", "Julia", "Kińczyk", "Ostap", "", "włościanka", ""],
+    ["chrzestny", "Józef", "Luszniowski", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Słupska", "", "", "", ""]
+   ],
+   "uwagi": "Data chrztu rozbieżna: w kolumnie liczbowej 10, w tekście 9 grudnia (девятого); podano datę z tekstu. Niepewne odczytanie nazwiska rodziny (Киньчиковъ), nazwiska panieńskiego matki (Остаповъ) i nazwisk chrzestnych (Люшнiовскiй, Слупскою). Ostatnie słowo tekstu chrztu uszkodzone."
+  },
+  {
+   "typ": "U",
+   "nr": "281",
+   "str": [116, 117],
+   "margines": "Горчицовъ.",
+   "kolumny": ["146.", "\"", "10.", "10."],
+   "tekst": ["Тысяча восемсотъ восемдесятъ|четвертаго года Декабря десятого|дня въ Грудецкомъ Римско-Катол[...]|ческомъ приходскомъ Костелѣ|окрѣщено дитя именемъ Ан[?]|дрей Кс. Викентiемъ Шурако[...]|скимъ Настоятелемъ онаго К[...]|стела съ совершенiемъ всѣхъ|обрядовъ таинства. -", "Крестьянъ Грудецкой Волости|Ивана и Марiянны съ Овсян[?]|ковъ[?] Горчицовъ законныхъ|супруговъ сынъ родившiйся|Декабря десятого дня сего|года въ д. Людвиповкѣ[?].", "Воспрiемниками|были кр. Томашъ|Демснюкъ[?] съ Юзе|фою Горчицовою."],
+   "data": "1884-12-10",
+   "data_aktu": "1884-12-10",
+   "miejsce": "Ludwipówka",
+   "osoby": [
+    ["dziecko", "Andrzej", "Horczyca", "", "", "", ""],
+    ["ojciec", "Jan", "Horczyca", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Horczyca", "Owsianek", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Tomasz", "Demsniuk", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Horczyca", "", "", "", ""]
+   ],
+   "uwagi": "Karta uszkodzona przy imieniu dziecka: początek imienia (Ан) słabo widoczny, czytelne «дрей». Niepewne odczytanie nazwiska panieńskiego matki (Овсянковъ), nazwiska chrzestnego (Демснюкъ) oraz nazwy wsi."
+  }
+ ],
+ "inne": ""
+}
