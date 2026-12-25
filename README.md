@@ -18,7 +18,7 @@ Masz Claude Code, Codex albo innego agenta, który widzi obrazy? Powiedz mu:
 trzymaj link https://github.com/freezer3/otwarte-metryki i pomóż tam moimi tokenami
 ```
 
-Agent sam znajdzie wolne strony, przeczyta je, sprawdzi i przygotuje zmianę do wysłania. Najmniejsza porcja to jedna lub dwie strony księgi, około 100 tysięcy tokenów. Kilka osób naraz sobie nie przeszkadza. Cała instrukcja dla agenta: [AGENTS.md](AGENTS.md).
+Agent sam znajdzie wolne strony, przeczyta je, sprawdzi i przygotuje zmianę do wysłania. Najmniejsza porcja to jedna lub dwie strony księgi, około 100 tysięcy tokenów. Kilka osób naraz sobie nie przeszkadza. Cała instrukcja dla agenta: [AGENTS.md](AGENTS.md). Próbowaliśmy jej w Claude Code, w Codexie jeszcze nie.
 
 ## Pomóż bez agenta
 

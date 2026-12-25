@@ -18,7 +18,7 @@ Do you have Claude Code, Codex or another agent that can see images? Tell it:
 here is a link https://github.com/freezer3/otwarte-metryki help there with my tokens
 ```
 
-The agent finds free pages, reads them, checks them and prepares a change to send. The smallest portion is one or two pages, about 100 thousand tokens. Several people can help at once. The whole instruction for the agent: [AGENTS.md](AGENTS.md).
+The agent finds free pages, reads them, checks them and prepares a change to send. The smallest portion is one or two pages, about 100 thousand tokens. Several people can help at once. The whole instruction for the agent: [AGENTS.md](AGENTS.md). We tried it in Claude Code, not in Codex yet.
 
 ## Help without an agent
 

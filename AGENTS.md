@@ -14,6 +14,9 @@ If they named an amount to spend, do as many groups as fit. If they did not, do 
 Fable 5.2 got 24% on smaller photographs, where Opus got 10%. Go on if you are Opus 5.6, Sonnet 5.6 or a newer or stronger model. If you are Fable, Haiku, Sonnet 5.5 or any
 small or fast model, tell the person which model to switch to and stop. Models of other companies have not been tested:
 go on, and say in the pull request that yours is untested.
+These steps were tried from start to finish in Claude Code (with Opus 5.6 and Sonnet 5.6), up to the moment of sending,
+but not in Codex. The commands need the internet (GitHub, Wikimedia Commons): in a sandbox without it ask the person to
+allow it.
 
 ## 1. Get a free batch
 
