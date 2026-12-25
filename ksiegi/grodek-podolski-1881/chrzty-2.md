@@ -1,4 +1,4 @@
-# Chrzty 151-298: Gródek Podolski, rzymskokatolicka, 1881
+# Chrzty 151-293: Gródek Podolski, rzymskokatolicka, 1881
 
 [Opis księgi](README.md)
 
@@ -475,6 +475,54 @@ ojciec: Mikołaj Gyra (włościanin, Gródek); matka: Ewa Gyra z d. Ziembicka; c
 *Uwaga: Niepewne odczytanie: nazwisko dziecka (Гыровъ, być może Гѣровъ; forma podstawowa Gyra lub Gyr), nazwisko panieńskie matki (Зѣмбицкой), nazwiska chrzestnych (Мирджва, Мапецкаго). Otwory w karcie przy słowach „Крестьянѣ” i „женою”.*
 
 > Гыровъ\[?\] ¶ Тысяча восмсотъ восмдесятъ первого года Августа шес надцатого дня въ Грудецкомъ Римско Католи ческомъ приходс комъ Костелѣ окрещена дѣвица Маріянна Кс. Іоанномъ Доргевичемъ Ви каріемъ упомя нутого Косте ла съ соверше ніемъ всѣхъ об рядовъ таинс тва ¶ Кр. Никола я и Евы съ Зѣмбиц кой\[?\] Гыровъ\[?\] законныхъ супруговъ дочь родив шаяся Ав густа деся того дня въ М. Груд кѣ ¶ Воспріем никами были Кре стьянѣ Викентій Мирджва\[?\] съ Францы шкою Ива на Мапец каго\[?\] женою.
+
+### 196. Jan Zagórski
+
+Gródek · ur. 15.08.1881, chrzest 16.08.1881 · [skan, str. 69](https://commons.wikimedia.org/w/index.php?curid=102646153&page=69) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1881/u69-196)
+
+ojciec: Wawrzyniec Zagórski (włościanin); matka: Rozalia Zagórska z d. Kozaczweńska; chrzestny: Mateusz Kroczek (włościanin); chrzestna: Anna Topaszewska (żona Andrzeja)
+
+*Uwaga: Nazwisko panieńskie matki niepewne (Козачвенской, może Козачевской lub Козачинской). Nazwisko chrzestnego niepewne: Kroczek lub Kroczak; imię Матвей może oznaczać także Macieja. Nazwisko chrzestnej niepewne: Topaszewska lub Topaczewska.*
+
+> Загурскихъ ¶ Тысяча восемьсотъ восемдесятъ перваго Года Августа шес\[?\] надцатого дня в Грудецкомъ Римс ко Католическомъ приходскомъ косте лѣ окрещенъ мла денецъ Иванъ Кс. Іоанномъ Дор гевичемъ Вика ріемъ упомяну того костела съ совершеніемъ всехъ обрядовъ таинства ¶ Кр Подольской Губ. Грудец кой Волости Лаврентія и Розаліи съ Козачвенской\[?\] Загурскихъ законныхъ супруговъ сынъ родившійся Августа пят надцатого дня в М. Грудкѣ ¶ Воспріем никами бы ли Крестья не Матвей Крочекъ\[?\] съ Анною Анд рея Топа шевскаго\[?\] женою.
+
+### 197. osoby nieczytelne
+
+miejscowość nieczytelna · ur. 13.08.1881, chrzest 16.08.1881 · [skan, str. 69](https://commons.wikimedia.org/w/index.php?curid=102646153&page=69) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1881/u69-197)
+
+*Uwaga: Wpis ucięty na krawędzi zdjęcia, widoczne tylko pierwsze wiersze; imion i nazwisk nie da się odczytać. Rodzice: byli jednodworcy. Nazwisko na marginesie zaczyna się prawdopodobnie na В.*
+
+> В\[...\] ¶ Тысяча восемьсотъ восемдесятъ перваго года Августа шес\[?\] \[...\] ¶ б. Однодвор Подольской Губер Грудец\[?\] \[...\] ¶ Воспріем никами бы \[...\]
+
+### 199. Wawrzyniec Mig
+
+Bedrykowce · ur. 16.08.1881, chrzest 17.08.1881 · [skan, str. 70](https://commons.wikimedia.org/w/index.php?curid=102646153&page=70) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1881/u70-199)
+
+ojciec: Piotr Mig (włościanin); matka: Dorota Mig z d. Nawrocka; chrzestny: Mateusz Perec (włościanin); chrzestna: Petronela Perec (żona Kazimierza)
+
+*Uwaga: Nazwisko w zapisie tylko w dopełniaczu liczby mnogiej (Миговъ); forma mianownika Mig lub Miga niepewna.*
+
+> Миговъ ¶ Тысяча восемьсотъ восемдесятъ перваго Года Августа сем надцатого дня въ Грудецкомъ Римско Католи ческомъ приходс комъ костелѣ окрещенъ мла денецъ Лаврен тій Кс Іоанномъ Доргевичемъ Викаріемъ упо мянутого Кос тела съ соверше ніемъ всехъ об рядовъ таинства ¶ Кр Подольской Губер Куз минской Волости Петра и Доротеи съ Навроцкой Миговъ за конныхъ суп руговъ сынъ родившій ся Августа шеснадцатого дня в с. Бед риковцахъ ¶ Воспріем никами были Кре стьяне Матеушъ Перецъ съ Петруне лією Кази мира Пер ца женою
+
+### 200. Bartłomiej Marczuk
+
+Bedrykowce · ur. 22.08.1881, chrzest 23.08.1881 · [skan, str. 70](https://commons.wikimedia.org/w/index.php?curid=102646153&page=70) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1881/u70-200)
+
+ojciec: Stanisław Marczuk (włościanin); matka: Petronela Marczuk z d. Cegenkowa; chrzestny: Piotr Trewik (włościanin); chrzestna: Katarzyna Szendera (żona Wawrzyńca)
+
+*Uwaga: Nazwisko panieńskie matki niepewne (Цегенковой lub Цеченковой; mianownik może też brzmieć Cegenko lub Cegenek). Nazwisko chrzestnego niepewne: Trewik lub Trawik. Nazwisko chrzestnej (Шендеря) niepewne w końcówce.*
+
+> Марчуковъ ¶ Тысяча восемьсотъ восемдесятъ пер ваго Года Августа двадцать третяго дня въ Грудецкомъ Римско Католи ческомъ приходс комъ Костелѣ окрещенъ Мла денецъ Варѳо ломей Кс Іоан номъ Доргеви чемъ Викаріемъ упомянутого Костела съ совер шеніемъ всехъ обрядовъ таинства ¶ Кр Подоль ской Губер Кузминской Волости Станислава и Петруне ліи съ Це генковой\[?\] Марчуковъ законныхъ супруговъ сынъ родившійся Августа двад цать втораго дня въ с. Бед риковцахъ ¶ Воспріем никами были Кре стьяне Петръ Тре викъ\[?\] съ Ека териною Лаврентія Шендеря\[?\] женою.
+
+### 201. Wawrzyniec Czajkowski
+
+Krzemienna · ur. 10.08.1881, chrzest 23.08.1881 · [skan, str. 70](https://commons.wikimedia.org/w/index.php?curid=102646153&page=70) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1881/u70-201)
+
+ojciec: Jakub Czajkowski (były jednodworzec); matka: Marianna Czajkowska z d. Okuńska; chrzestny: Stanisław Muszyński (jednodworzec); chrzestna: Julia Okuńska (żona Rocha)
+
+*Uwaga: Nazwisko na marginesie Чайковскихъ, w kolumnie rodziców zapisane chyba bez в (Чайкоскихъ). Nazwisko chrzestnego niepewne (Мушинскій). Karta uszkodzona: dziury i wydarcie w kolumnach numeru i dat, poniżej zapisanych liczb.*
+
+> Чайковскихъ ¶ Тысяча восемьсотъ в осемдесятъ перваго Года Августа двад цать третяго дня въ Грудецкомъ Римско Католи ческомъ приходс комъ костелѣ ок рещенъ Младе нецъ Лаврентій Кс. Іоанномъ Доргевичемъ Ви каріемъ упомяну того костела съ со вершеніемъ всехъ обрядовъ таинства ¶ б. Однодвор. Подольской Гу бер. Кузмин ской Волости Якова и Мар янны съ Окунской Чайкоскихъ\[?\] законныхъ су пруговъ сынъ родившійся Августа де сятого дня въ с. Кремен ной. ¶ Воспріем никами были Однод ворцы Ста ниславъ Му шинскій\[?\] съ Юліею Ро ха Окунь скаго женою
 
 ### 202. Ludwik Snigurski
 
@@ -1435,53 +1483,3 @@ ojciec: Antoni Mazur (włościanin, gmina Kupin); matka: Franciszka Mazur z d. K
 *Uwaga: Nazwisko chrzestnego niepewne: Гренатъ, możliwe Гранатъ. Nazwisko chrzestnej (Лысаковкого) niepewne.*
 
 > Мазуровъ ¶ Тысяча восмсотъ восмдесятъ пер ваго Года Декаб ря тринадцатого дня въ Грудецкомъ Римско Католи ческомъ Приходс комъ Костелѣ ок рещенъ Младе нецъ Николай Кс. Іоанномъ Дор жевичемъ\[?\] Вика ріемъ упомяну того Костела съ совершеніемъ всѣхъ обрядовъ та инства ¶ Кр Подоль ской Губерни. Купинской Волости Антона и Францишка\[?\] съ Колодзѣіо вой Мазу ровъ закон ныхъ супруговъ сынъ родив шійся Декаб ря четвертого дня въ С. Зова динцахъ ¶ Воспріем никами бы ли Крестья нъ Кази миръ Гре натъ\[?\] съ Ека териною Франца Лысаков\[?\] кого женою
-
-### 294. Andrzej Dudek
-
-Zawadyńce · ur. 10.12.1881, chrzest 13.12.1881 · [skan, str. 102](https://commons.wikimedia.org/w/index.php?curid=102646153&page=102) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1881/u102-294)
-
-ojciec: Franciszek Dudek (włościanin, gmina Kupin); matka: Teresa Dudek z d. Raba (włościanka, gmina Kupin); chrzestny: Mateusz Ogrodnik (włościanin); chrzestna: Teresa Gr\[...\]nat (żona Antoniego)
-
-*Uwaga: Nazwisko zapisane tylko w dopełniaczu (Дудковъ); możliwe też Dudka lub Dudko. Nazwisko panieńskie matki (Рабой) niepewne. Nazwisko chrzestnej uszkodzone dziurą w karcie, zapewne Гренатъ lub Гранатъ, jak we wpisie 293.*
-
-> Дудковъ ¶ Тысяча восмсотъ восмдесятъ перваго Года Декабря три надцатого дня въ Грудецкомъ Римс ко Католическомъ Приходскомъ Ко стелѣ окрещенъ Младенецъ Ан дрей Кс Іоаномъ Доржевичемъ\[?\] Викаріемъ упо мянутого Косте ла съ соверше ніемъ всѣхъ об рядовъ таинства ¶ Кр Подоль ской Губерни Купинской Волости Франца и Терезіи съ Рабой\[?\] Дудковъ законныхъ суп руговъ сынъ родившійся Декабря деся того дня въ С. Завадин цахъ ¶ Воспріем никами были кре стьянинъ\[?\] Мат вей Огрод никъ съ Те резіею Ан тона Гр\[...\] ната женою
-
-### 295. Franciszka Polikiewicz
-
-Kuźmin · ur. 12.12.1881, chrzest 13.12.1881 · [skan, str. 103](https://commons.wikimedia.org/w/index.php?curid=102646153&page=103) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1881/u103-295)
-
-ojciec: Kazimierz Polikiewicz (jednodworzec, Kuźmin); matka: Ewa Polikiewicz z d. Stanisławska (Kuźmin); chrzestny: Jan Jankoski (jednodworzec); chrzestna: Katarzyna Jankoska (wdowa)
-
-*Uwaga: Nazwisko panieńskie matki (Stanisławska) i nazwisko chrzestnych (Jankoski/Jankowski) – odczyt niepewny.*
-
-> Поликѣвичовъ ¶ Тысяча восмьсотъ восмдесятъ первого года Декабря три надцатого дня въ Грудецкомъ Римс ко Католическомъ приходскомъ Ко стелѣ окрещена дѣвица Фран цишка Кс Іоа номъ Даргевичемъ Викаріемъ упо мянутого косте ла съ соверше ніемъ всѣхъ обря довъ таинства ¶ б. Однодвор Казимира и Еввы съ Ста ниславской\[?\] Поликѣвичовъ законныхъ супруговъ дочь родив шаяся Декаб ря двѣнад цатого дня въ М Куз минѣ ¶ Воспріем никами бы ли Однодвор цы Иванъ Янкоскій\[?\] съ Екате риною Ян коскою\[?\] вдо вою.
-
-### 296. Franciszek Wiszniarowski
-
-Kiendzowa Słobódka · ur. 13.12.1881, chrzest 15.12.1881 · [skan, str. 103](https://commons.wikimedia.org/w/index.php?curid=102646153&page=103) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1881/u103-296)
-
-ojciec: Józef Wiszniarowski (włościanin, gmina Gródek); matka: Ludwika Wiszniarowska z d. Wnukowska (włościanka, gmina Gródek); chrzestny: Bartłomiej Sobkowicz (włościanin); chrzestna: Anna Wnukowska
-
-*Uwaga: Nazwisko na marginesie „Вишнѣроскихъ\[?\]”, w kolumnie rodziców „Вишняровскихъ\[?\]” – odczyt niepewny. Niepewne także: imię dziecka (Францъ), nazwisko panieńskie matki, imię chrzestnego i nazwa miejscowości (Кендзовая слободка). W ostatniej kolumnie dopisek, odczyt niepewny: „ра\[?\]”.*
-
-> Вишнѣроскихъ\[?\] ¶ Тысяча восмьсотъ восмдесятъ первого года Декабря пят надцатого дня въ Грудецкомъ Римс ко Католическомъ приходскомъ косте лѣ окрещенъ мла денецъ Францъ\[?\] Кс. Іоанномъ Даргевичемъ Ви каріемъ упомя нутого костела съ совершеніемъ всѣхъ обрядовъ таинства. ¶ Кр Подоль ской Губер Грудецкой Волости Іосифа и Людвики съ Внуков\[?\] кои\[?\] Виш няровскихъ\[?\] законныхъ супруговъ сынъ родив шійся Декабря тринадцатого дня въ Кендзо вой слободкѣ ¶ Воспріем никами были кре стьянѣ Вар ѳоломей\[?\] Собковичъ съ Анною Внуковскою
-
-### 297. Józefa Luśniowska
-
-Kuźmin · ur. 14.12.1881, chrzest 20.12.1881 · [skan, str. 103](https://commons.wikimedia.org/w/index.php?curid=102646153&page=103) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1881/u103-297)
-
-ojciec: Jan Luśniowski (jednodworzec, Kuźmin); matka: Marianna Luśniowska z d. Wesołowska (Kuźmin); chrzestny: Józef Grabowski (jednodworzec); chrzestna: Marianna Sarnowska (żona Karola)
-
-*Uwaga: Nazwisko na marginesie „Люсніовскихъ\[?\]”, w kolumnie rodziców „Люсніоскихъ\[?\]”. Niepewne: imię dziecka (Эюзефа – Józefa lub Euzefa), nazwisko panieńskie matki (Весолоская), nazwisko chrzestnej. Dziurki w karcie przy lewym brzegu tekstu.*
-
-> Люсніовскихъ\[?\] ¶ Тысяча восмьсотъ восмдесятъ первого года Декабря двад цатого дня въ Гру децкомъ Римско католическомъ приходскомъ ко стелѣ окрещена дѣвица Эюзе фа\[?\] Кс. Іоанномъ Даргевичемъ Ви каріемъ упомя нутого костела съ совершеніемъ всѣхъ обрядовъ таинства ¶ б. Однодвор Ивана и Маріянны съ Весоло\[?\] ской Люс ніоскихъ\[?\] законныхъ супруговъ дочь родив шаяся Дека бря четыр надцатого дня въ М. Кузминѣ ¶ Воспріем никами бы ли Однодвор цы Іосифъ Грабовскій съ Маріян ною Карла Сарновского\[?\] женою
-
-### 298. Wiktoria Bukowska
-
-Gródek · ur. 20.12.1881, chrzest 22.12.1881 · [skan, str. 104](https://commons.wikimedia.org/w/index.php?curid=102646153&page=104) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1881/u104-298)
-
-ojciec: Piotr Bukowski (włościanin, Gródek); matka: Aniela Bukowska z d. Wnukowska (włościanka, Gródek); chrzestny: Andrzej Gorczyca (włościanin); chrzestna: Petronela Wnukowska (żona Michała)
-
-*Uwaga: Nazwisko panieńskie matki zapisane „Внукоской\[?\]”; nazwiska chrzestnych (Горчица, Внуковского) – odczyt niepewny.*
-
-> Буковскихъ ¶ Тысяча восмьсотъ восмдесятъ первого года Декабря двад цать второго дня въ Грудецкомъ Римс ко Католическомъ приходскомъ ко стелѣ окрещена дѣвица Викто рія Кс. Іоанномъ Даргевичемъ Ви каріемъ упомя нутого костела съ совершеніемъ всѣхъ обрядовъ та инства. ¶ Крестьянъ Петра и Анели съ Внукоской\[?\] Буковскихъ законныхъ супруговъ дочь родивша яся Декабря двадцатого дня въ М. Грудкѣ. ¶ Воспріем никами бы ли Кресть янѣ Анд рей Горчица\[?\] съ Петруне лію Миха ила Вну ковского\[?\] же ною.
