@@ -1,4 +1,4 @@
-# Zgony 1-50: Gródek Podolski, rzymskokatolicka, 1884
+# Zgony 1-\[1\]50: Gródek Podolski, rzymskokatolicka, 1884
 
 [Opis księgi](README.md)
 
@@ -192,7 +192,7 @@ ojciec: Marcin Bukowski (włościanin); matka: Agnieszka Bukowska z d. Koziej \[
 
 > Буковскихъ ¶ Тысяча восмсотъ восем десятъ четвертаго Года Января четирнадца того дня въ М. Грудкѣ скончалось дитя име немъ Иванъ отъ диф терита ¶ Крестьянъ Мар тина и Агнѣшки съ Козѣіовъ\[?\] Буков скихъ законныхъ супруговъ сынъ имѣв шій отъ роду четире года Грудецкаго Ко стела Прихожанъ ¶ Тѣло его похоро ронилъ Кс Іоаннъ Даргевичъ Вика рій онаго Косте ла Января шес надцатого дня на мѣстномъ приходскомъ Кладбищѣ
 
-### 20.. Marianna Chadowska \[?\]
+### 20. Marianna Chadowska \[?\]
 
 Kuźmin · zm. 14.01.1884, pogrzeb 16.01.1884 · 9 lat, jednodworka, panna, Kuźmin · [skan, str. 163](https://commons.wikimedia.org/w/index.php?curid=112696472&page=163) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1884/z163-20)
 
@@ -576,7 +576,7 @@ córka: Teofila
 
 > Натрашевска\[?\] ¶ Тысяча восмсотъ во смдесятъ четвертаго года февраля двадцать шестаго дня въ С Кре менной скончалась б. Однодворка Ека терина съ\[?\] Натра шевска\[?\] отъ тифа была пріобщена Св. таинъ ¶ Вдова имѣла отъ роду шесде сятъ семь лѣтъ Грудецкаго Кос тела прихожан ка Оставила дочь Теофилю ¶ Тѣло ее похо ронилъ Кс Ви кентій Жура ковскій Насто ятель онаго Ко стела февра ля двадцать восмаго дня на мѣстномъ при ходскомъ кладбищѣ
 
-### 59.. Jan Malinowski
+### 59. Jan Malinowski
 
 Gródek · zm. 28.02.1884, pogrzeb 1.03.1884 · 28 lat, włościanin · [skan, str. 171](https://commons.wikimedia.org/w/index.php?curid=112696472&page=171) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1884/z171-59)
 
@@ -1024,7 +1024,7 @@ syn: Piotr Andrzejewski; córka: Franciszka Andrzejewska
 
 ### 104. Jan Kokowski
 
-miejscowość nieczytelna · zm. 17.05.1884, pogrzeb 19.05.1884 · 1 rok · [skan, str. 180](https://commons.wikimedia.org/w/index.php?curid=112696472&page=180) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1884/z180-104)
+bez miejscowości · zm. 17.05.1884, pogrzeb 19.05.1884 · 1 rok · [skan, str. 180](https://commons.wikimedia.org/w/index.php?curid=112696472&page=180) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1884/z180-104)
 
 ojciec: Wojciech Kokowski (żołnierz urlopowany); matka: Franciszka Kokowska z d. Franowicz
 
@@ -1472,9 +1472,9 @@ ojciec: Franciszek Ptasznik (żołnierz); matka: Zofia Ptasznik z d. Koluda
 
 > Пташниковъ\[?\] ¶ Тысяча восмсотъ восм десятъ четвертаго года Ноября девятнадцатого дня въ М Грудкѣ скон чалось дитя именемъ Петрунелія отъ ро фіи\[?\] ¶ Побилетнаго\[?\] сол дата Франца и Софіи съ Колю довъ\[?\] Пташни ковъ законныхъ су пруговъ дочь имѣла отъ роду четыре года Грудецкаго Костела прихожан\[?\] ¶ Тѣло ея похоро нилъ КС Викентій Жураковскій На стоятель онаго Костела Ноября двадцать перваго дня на мѣстномъ приходскомъ кла дбищѣ.
 
-### 50. Paulina Sokalska z d. Szpakowska
+### \[1\]50. Paulina Sokalska z d. Szpakowska
 
-Kuźmin · zm. 21.11.1884, pogrzeb 23.11.1884 · 51 lat, jednodworzec, wdowa, Kuźmin · [skan, str. 190](https://commons.wikimedia.org/w/index.php?curid=112696472&page=190) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1884/z190-50)
+Kuźmin · zm. 21.11.1884, pogrzeb 23.11.1884 · 51 lat, jednodworzec, wdowa, Kuźmin · [skan, str. 190](https://commons.wikimedia.org/w/index.php?curid=112696472&page=190) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1884/z190-150)
 
 syn: Jan Sokalski
 

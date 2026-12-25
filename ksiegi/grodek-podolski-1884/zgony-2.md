@@ -1,10 +1,10 @@
-# Zgony 51-175: Gródek Podolski, rzymskokatolicka, 1884
+# Zgony \[1\]51-175: Gródek Podolski, rzymskokatolicka, 1884
 
 [Opis księgi](README.md)
 
-### 51. Bartłomiej Szaturski
+### \[1\]51. Bartłomiej Szaturski
 
-Ludwikówka\[?\] · zm. 23.11.1884, pogrzeb 25.11.1884 · 59 lat, włościanin, Ludwikówka\[?\] · [skan, str. 190](https://commons.wikimedia.org/w/index.php?curid=112696472&page=190) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1884/z190-51)
+Ludwikówka\[?\] · zm. 23.11.1884, pogrzeb 25.11.1884 · 59 lat, włościanin, Ludwikówka\[?\] · [skan, str. 190](https://commons.wikimedia.org/w/index.php?curid=112696472&page=190) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1884/z190-151)
 
 żona: Franciszka Szaturska z d. Gorczyca\[?\]; syn: Józef Szaturski; córka: Julia Szaturska; córka: Franciszka Szaturska
 
@@ -12,9 +12,9 @@ Ludwikówka\[?\] · zm. 23.11.1884, pogrzeb 25.11.1884 · 59 lat, włościanin, 
 
 > Шатурскій\[?\] ¶ Тысяча восемсотъ восем десятъ четвертаго Года Ноября двадцать тре тяго дня въ д. Людвико нѣ\[?\] скончался Кр–сть\[?\] Варфоломей Шатур скій отъ ядухи бывъ приобщенъ Св таинъ ¶ Оставшейся Фран цишки съ Горчи цовъ\[?\] супругъ имѣлъ отъ роду лѣтъ пя десятъ девять Грудецкаго Косте ла прихожанинъ оставилъ сына Іо сифа дочери Юлію Францишку. ¶ Тѣло его Похоро нилъ КС Іоаннъ Даргевичъ Вика рій онаго Костела Ноября двадцать пятаго дня на мѣстномъ при ходскомъ кладбищѣ Католическаго Костела\[?\]
 
-### 52. Kajetan Skopowski\[?\]
+### \[1\]52. Kajetan Skopowski\[?\]
 
-Gródek · zm. 23.11.1884, pogrzeb 25.11.1884 · 1 rok, włościanin, Gródek · [skan, str. 190](https://commons.wikimedia.org/w/index.php?curid=112696472&page=190) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1884/z190-52)
+Gródek · zm. 23.11.1884, pogrzeb 25.11.1884 · 1 rok, włościanin, Gródek · [skan, str. 190](https://commons.wikimedia.org/w/index.php?curid=112696472&page=190) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1884/z190-152)
 
 ojciec: Grzegorz Skopowski\[?\] (włościanin); matka: Antonina Skopowska\[?\] z d. Malecka\[?\] (włościanka)
 
@@ -22,9 +22,9 @@ ojciec: Grzegorz Skopowski\[?\] (włościanin); matka: Antonina Skopowska\[?\] z
 
 > Скоповскій\[?\] ¶ Тысяча восемсотъ восем десятъ четвертаго Года Ноября двадцать тре тяго дня въ М Грудкѣ скончался младенецъ именемъ Каетанъ отъ чиходки\[?\] ¶ Крестьянъ Гри горія и Антони ны съ Малецкихъ\[?\] \[...\] Скоповскихъ\[?\] законныхъ супру говъ сынъ имѣлъ отъ роду одинъ годъ Грудецкаго Косте ла прихожанинъ ¶ Тѣло его Похо ронилъ КС Ви кентій Жура ковскій Настоя тель онаго Костела Ноября двадцать пятаго дня на мѣстномъ при ходскомъ кладбищѣ
 
-### 53. Weronika\[?\] Świtan\[?\]
+### \[1\]53. Weronika\[?\] Świtan\[?\]
 
-Gródek · zm. 26.11.1884, pogrzeb 28.11.1884 · 15 lat, włościanka, panna, Gródek · [skan, str. 190](https://commons.wikimedia.org/w/index.php?curid=112696472&page=190) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1884/z190-53)
+Gródek · zm. 26.11.1884, pogrzeb 28.11.1884 · 15 lat, włościanka, panna, Gródek · [skan, str. 190](https://commons.wikimedia.org/w/index.php?curid=112696472&page=190) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1884/z190-153)
 
 ojciec: Stanisław Świtan\[?\] (włościanin); matka: Józefa Świtan\[?\] z d. Miryaw\[?\] (włościanka)
 
@@ -32,9 +32,9 @@ ojciec: Stanisław Świtan\[?\] (włościanin); matka: Józefa Świtan\[?\] z d.
 
 > Свитановъ\[?\] ¶ Тысяча восемсотъ восемде сятъ четвертаго Года Но ября двадцать шестаго дня въ М Грудкѣ скон чалась дѣвица именемъ Вероника\[?\] отъ ти фа была приобщена Св. таинъ. ¶ Крестьянъ Ста нислава и Юзе фы съ Мирявовъ\[?\] Свитановъ\[?\] за конныхъ супруговъ дочь имѣла отъ роду лѣтъ пятнадцать Грудецкаго Костела прихожан\[?\] ¶ Тѣло ея Похо ронилъ КС Іо аннъ Даргевичъ Викарій онаго костела Ноября двадцать восмаго дня на Мѣстномъ приходскомъ клад бищѣ.
 
-### 54. Józef Kwaśniowski
+### \[1\]54. Józef Kwaśniowski
 
-Gródek · zm. 26.11.1884, pogrzeb 28.11.1884 · 80 lat, włościanin, wdowiec, Gródek · [skan, str. 190](https://commons.wikimedia.org/w/index.php?curid=112696472&page=190) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1884/z190-54)
+Gródek · zm. 26.11.1884, pogrzeb 28.11.1884 · 80 lat, włościanin, wdowiec, Gródek · [skan, str. 190](https://commons.wikimedia.org/w/index.php?curid=112696472&page=190) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1884/z190-154)
 
 syn: Łukasz Kwaśniowski; syn: Kalina\[?\] Kwaśniowski; córka: Elżbieta Kwaśniowska
 

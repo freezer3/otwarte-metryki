@@ -34,7 +34,7 @@ ojciec pana młodego: Paweł Śnigurski (włościanin); matka pana młodego: Mar
 
 ### 4. Szczepan Burlik i Marianna Sikorka
 
-miejscowość nieczytelna · ślub 22.01.1884 · 32 lata, żołnierz dymisjonowany, kawaler, Lutwinówka; 18 lat, włościanka, panna, Kupin · [skan, str. 128](https://commons.wikimedia.org/w/index.php?curid=112696472&page=128) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1884/m128-4)
+bez miejscowości · ślub 22.01.1884 · 32 lata, żołnierz dymisjonowany, kawaler, Lutwinówka; 18 lat, włościanka, panna, Kupin · [skan, str. 128](https://commons.wikimedia.org/w/index.php?curid=112696472&page=128) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1884/m128-4)
 
 ojciec pana młodego: Jan Burlik (włościanin); matka pana młodego: Józefa Burlik z d. Polacka (włościanka); ojciec panny młodej: Józef Sikorka (włościanin); matka panny młodej: Anna Sikorka z d. Wołowicz (włościanka); świadek: Michał Burlik (włościanin); świadek: Piotr Karwacki (włościanin)
 

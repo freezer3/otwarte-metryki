@@ -1404,7 +1404,7 @@ ojciec: Jan Sitarczuk (włościanin, Ludwinówka\[?\]); matka: Helena Sitarczuk 
 
 ### 141. Helena Kowalczuk
 
-miejscowość nieczytelna · ur. 13.05.1884, chrzest 13.05.1884 · [skan, str. 57](https://commons.wikimedia.org/w/index.php?curid=112696472&page=57) [skan, str. 58](https://commons.wikimedia.org/w/index.php?curid=112696472&page=58) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1884/u57-141)
+bez miejscowości · ur. 13.05.1884, chrzest 13.05.1884 · [skan, str. 57](https://commons.wikimedia.org/w/index.php?curid=112696472&page=57) [skan, str. 58](https://commons.wikimedia.org/w/index.php?curid=112696472&page=58) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1884/u57-141)
 
 ojciec: Andrzej Kowalczuk (włościanin); matka: Katarzyna Kowalczuk z d. Banas (włościanka); chrzestny: Kazimierz Cwitkowski\[?\] (włościanin); chrzestna: Teresa Banas
 

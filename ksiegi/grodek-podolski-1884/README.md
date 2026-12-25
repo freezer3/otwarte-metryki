@@ -3,8 +3,8 @@
 - [Chrzty 1-150](chrzty.md)
 - [Chrzty 151-299](chrzty-2.md)
 - [Śluby 1-63](sluby.md)
-- [Zgony 1-50](zgony.md)
-- [Zgony 51-175](zgony-2.md)
+- [Zgony 1-[1]50](zgony.md)
+- [Zgony [1]51-175](zgony-2.md)
 - [Wszystkie osoby w tabeli](osoby.tsv)
 
 - Parafia dziś: Городок, obwód chmielnicki, Ukraina
@@ -21,8 +21,6 @@
 - U 280 (str. 116): dzień chrztu w kolumnie 10., w tekście 1884-12-09
 - Z 17 (str. 163): dzień zgonu w kolumnie 12., w tekście 1884-01-11
 - Z 18 (str. 163): dzień zgonu w kolumnie 4., w tekście 1884-01-14
-- Z: brak numerów 150, 151, 152, 153, 154
-- Z: numery użyte więcej niż raz 50, 51, 52, 53, 54
 
 ## Inne zapiski w księdze
 
