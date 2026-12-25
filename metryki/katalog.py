@@ -28,7 +28,7 @@ ENDINGS = {
     "cha": "sze",
     "o": "u a ie e ze zie",
     "to": "cie",
-    "ie": "ich im",
+    "ie": "ich im iu",
     "e": "a u ach iach ich ym ego ych",
     "i": "ach iach ow iego ich",
     "y": "ach ow ego ej ych",
@@ -61,14 +61,14 @@ ENDINGS = {
 
 # Words people ask with, whole, so that the towns Słubice and Żydowo stay towns, and how the archives' words begin.
 KINDS = {
-    r"urodz(iny|en|enia|eni|onych)|chrz(est|ty|tu|tow|ciny)": (
+    r"ur|(u|na)rodz(iny|in|en|enia|eni|onych)|chrz(est|ty|tu|tow|ciny)": (
         *("urodz", "chrzt", "chrzc", "chrzest", "nator", "natus", "bapti", "gebur", "tauf", "rozd", "urozd", "rodivs"),
         *("narodz",),
     ),
     r"malzenstw(o|a)?|slub(y|u|ow)?|zaslubin(y)?": (
         *("malz", "slub", "zaslub", "copul", "heirat", "trau", "getraut", "brakos"),
     ),
-    r"zgon(y|u|ow)|smierc(i)?|pogrzeb(y|u|ow)?|zmarl(i|ych)|zejsc(ia|ie)?": (
+    r"zm|zgon(y|u|ow)|smierc(i)?|pogrzeb(y|u|ow)?|pochow(ek|ki|kow)|zmarl(i|ych)|zejsc(ia|ie)?": (
         *("zgon", "zejsc", "zeysc", "zmar", "pogrz", "umar", "umer", "smert", "mortu", "sterb", "gestorb", "tod"),
         *("begrab", "defunct", "pochow", "smierc"),
     ),
@@ -76,13 +76,13 @@ KINDS = {
 CONFESSIONS = {
     r"zydowsk\w+|zydzi|zydow|izraelick\w+|mojzeszow\w+": ("zydow", "izrael", "mojzesz", "bozni"),
     r"(rzymsko)?katolick\w+|katolicy": ("rzymskokatol", "katol"),
-    r"grecko\w*|unic(k\w+|i)": ("grecko", "greko", "unic"),
+    r"grec?ko\w*|unic(k\w+|i)": ("grecko", "greko", "unic"),
     r"ewangelic\w+|lutera\w+|protestan\w+": ("ewang", "luter", "protest"),
 }
 # Words that say nothing about the place: "parafia Turek" is Turek.
 GENERIC = re.compile(
-    r"parafi\w*|gmin(a|y|ie)|ksieg(a|i|e|ach)?|ksiag|metryk\w*|akt\w*|rejestr\w*|spis\w*|duplikat\w*|miejscowosc\w*|kosciol(a|y)?|powiat(u)?|usc"
-    r"|rok(u)?|lat(a|ach)?|w|we|z|ze|i|o|od|do|nad|pod"
+    r"parafi\w*|gmin(a|y|ie)|ksieg(a|i|e|ach)?|ksiag|metryk\w*|akt\w*|rejestr\w*|spis\w*|duplikat\w*|miejscowosc\w*|stanu?|cywiln\w*|rzymsko|kosciol(a|y)?|powiat(u)?|usc"
+    r"|rok(u)?|lat(a|ach)?|we|ze|od|do|nad|pod|par|pow|gm|woj|dla|skan\w*|[^\W\d]"  # the last one: "r." after a year
 )
 _ANY_KIND = tuple(start for starts in KINDS.values() for start in starts)
 
@@ -196,6 +196,16 @@ def _lata(row: dict[str, str]) -> str:
     return " ".join(row.get(name, "") for name in ("lata", "od_roku", "do_roku"))
 
 
+def _nazwy_miejsc(rows: list[dict[str, str]]) -> set[str]:
+    """Words of the names of towns: what follows "w" in the name of a parish or office, else its last word."""
+    towns: set[str] = set()
+    for fond in {bez_ogonkow(row.get("zespol", "")) for row in rows}:
+        towns.update(word for pair in re.findall(r"\bwe? (\w+)(?:[ -](\w+))?", fond) for word in pair)
+        if not re.search(r"\bwe? ", fond):
+            towns.update(re.findall(r"\w+", fond)[-1:])
+    return towns
+
+
 def _zespoly(rows: list[dict[str, str]]) -> list[str]:
     """One line per parish or office: name, how many registers, years."""
     lines = []
@@ -246,7 +256,7 @@ def pokaz(asked: str) -> None:
         hint = f"Nic nie pasuje dokładnie do: {asked}." + (
             f" Podobne słowa w spisie: {', '.join(near)}." if near else ""
         )
-        found = szukaj(asked, podobne=True)
+        found, others = szukaj(asked, podobne=True), []
         if not found:  # "Biała Podlaska" may stand in the tables as "w Białej"
             years = [word for word in words if YEAR.match(word)]
             saints = {
@@ -257,24 +267,24 @@ def pokaz(asked: str) -> None:
             }
             town = _krocej([word for index, word in enumerate(words) if index not in saints])
             single = [word for word in _miejsca(town) if len(word) > 2]
-            fonds = {row.get("zespol", "") for row in rows}
-
-            def ogolne(word: str) -> tuple[bool, int]:
-                """Last come words said of many places, and words no parish or office has in its name."""
-                many = sum(pasuje(word, fond) for fond in fonds)
-                return bool(re.match("(now|star|wielk|mal|gorn|doln)", word)), many or len(fonds)
-
-            single.sort(key=ogolne)
-            places = [" ".join(word for word in town if word not in years), *single]
+            named = _nazwy_miejsc(rows)
+            single = [
+                word for word in single if not re.match("now|star|wielk|mal|gorn|doln|katedr|kolegiat", word)
+            ] or single
+            towns = [word for word in single if not named.isdisjoint(odmiany(word))]
+            places = [" ".join(word for word in town if word not in years), *(towns or single)]
             tries = [" ".join([place, *rest]) for place in places for rest in (years, [])]
             if question := next((one for one in tries if one != asked and szukaj(one)), ""):
                 asked, found = question, szukaj(question)
+                others = [word for word in towns if word not in _slowa(asked)]
         if not found and here:
             print(f"Na listach nie ma więcej pod tą nazwą. {UKRAINE}")
             return
         if not found:
             raise SystemExit(f"{hint} Spróbuj też nazwy parafii zamiast wsi. {INCOMPLETE} {UKRAINE}")
         print(f"{hint} Najbliższe, {asked}:")
+        for word in others:
+            print(f"Osobno: python3 -m metryki katalog {word}")
         if not here:
             _pokaz_nasze(asked)
     if len(found) <= FEW and not any(row.get("plik") for row in found):

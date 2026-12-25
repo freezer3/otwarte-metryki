@@ -605,7 +605,10 @@ def test_a_full_name_tells_about_the_short_one(asked, short, monkeypatch, capsys
         ("USC Skalmierzyce miasto", "Skalmierzyce"),
         ("Nowy Dwór Mazowiecki", "Nowym Dworze"),
         ("Jan Kowalski Turek", "Parafii Rzymskokatolickiej Turek"),
-        ("Kraków Podgórze", "w Podgórzu"),
+        ("Tarnów katedra", "Tarn"),
+        ("Kraków św. Piotra i Pawła", "Krak"),
+        ("Warszawa katedra św. Jana", "Warsz"),
+        ("Szczecin Dąbie", "Szczecin"),
     ],
 )
 def test_the_nearest_answer_is_about_the_town(asked, town, monkeypatch, capsys):
@@ -627,6 +630,17 @@ def test_years_from_to_find_every_register_that_overlaps():
     assert not katalog.pasuje("Turek 1840-1845", "Turek", "1846-1850")
 
 
+def test_a_district_with_its_own_registers_is_named_too(monkeypatch, capsys):
+    monkeypatch.setattr(katalog, "FOLDER", Path(__file__).parents[1] / "katalog")
+    katalog.pokaz("Kraków Podgórze")
+    assert "Osobno: python3 -m metryki katalog podgorze\n" in capsys.readouterr().out
+
+
+@pytest.mark.parametrize("asked", ["Turek 1850 r.", "akta stanu cywilnego Turek", "parafia rzymsko-katolicka Turek"])
+def test_the_usual_way_to_write_a_question_changes_nothing(asked):
+    assert katalog.pasuje(asked, "Parafia Rzymskokatolicka Turek", "1850")
+
+
 def test_two_years_mean_all_years_between_them():
     for asked in ("Turek od 1840 do 1845", "Turek 1845 1840"):
         assert katalog.pasuje(asked, "Turek", "1844")
@@ -636,6 +650,12 @@ def test_two_years_mean_all_years_between_them():
 @pytest.mark.parametrize("asked", ["akty zgonów Turek", "rejestr zgonów Turek", "akty Turek", "miejscowość Turek"])
 def test_words_for_a_register_are_not_a_place(asked):
     assert katalog.pasuje(asked, "Parafia w Turku", "", "Akta zmarłych")
+
+
+def test_spellings_of_kinds_and_confessions():
+    assert katalog.pasuje("Sanok grekokatolicka", "Parafia Greckokatolicka w Sanoku")
+    assert katalog.pasuje("Turek narodziny", "Turek", "", "Akta urodzeń")
+    assert katalog.pasuje("Turek pochówki", "Turek", "", "Akta zgonów")
 
 
 @pytest.mark.parametrize("asked", ["urodzenia", "śluby", "zgony"])
