@@ -619,6 +619,12 @@ def test_a_full_name_tells_about_the_short_one(asked, short, monkeypatch, capsys
         ("żydowska Koło", "Koło"),
         ("Radom miasto 1880", "1880"),
         ("Kowalski Końskie 1850", "Końskich"),
+        ("parafia Wszystkich Świętych Kielce 1880", "Kielc"),
+        ("Ducha Świętego Toruń 1880", "Toru"),
+        ("Trójcy Świętej Lublin 1880", "Lublin"),
+        ("Święta Anna Kraków 1880", "Krak"),
+        ("Święta Barbara Częstochowa 1880", "Częstoch"),
+        ("akt urodzenia w powiecie Kielce 1880", "Kielc"),
         ("Opole Lubelskie żydowska 1850", "Bożniczego w Opolu"),
         ("Tomaszów Lubelski greckokatolicka 1850", "Greckokatolickiej"),
         ("Paweł Nowak Radom 1880", "Radom"),
@@ -649,7 +655,9 @@ def test_years_from_to_find_every_register_that_overlaps():
     assert not katalog.pasuje("Turek 1840-1845", "Turek", "1846-1850")
 
 
-@pytest.mark.parametrize("asked", ["Maków Mazowiecki", "Mała Wieś 1880", "Jan Nowak Nibylandia", "Pruszcz Gdański"])
+@pytest.mark.parametrize(
+    "asked", ["Maków Mazowiecki", "Święta Katarzyna 1880", "Mała Wieś 1880", "Jan Nowak Nibylandia", "Pruszcz Gdański"]
+)
 def test_a_place_the_lists_lack_is_not_replaced_by_another(asked, monkeypatch, capsys):
     monkeypatch.setattr(katalog, "FOLDER", Path(__file__).parents[1] / "katalog")
     with pytest.raises(SystemExit):
@@ -660,6 +668,8 @@ def test_the_answer_names_the_words_it_left_out(monkeypatch, capsys):
     monkeypatch.setattr(katalog, "FOLDER", Path(__file__).parents[1] / "katalog")
     katalog.pokaz("Zduńska Wola 1880")
     assert "wola 1880 (bez: zdunska):" in capsys.readouterr().out
+    katalog.pokaz("Kraków żydowska")
+    assert "krakow (bez: zydowska):" in capsys.readouterr().out
 
 
 def test_the_name_of_a_person_does_not_hide_registers_of_the_town(monkeypatch, capsys):
@@ -698,6 +708,16 @@ def test_a_saint_alone_is_not_every_register_of_that_year(monkeypatch):
     monkeypatch.setattr(katalog, "FOLDER", Path(__file__).parents[1] / "katalog")
     with pytest.raises(SystemExit):
         katalog.pokaz("parafia św. Barbary 1850")
+
+
+def test_a_reading_stays_in_its_own_line(book):
+    assert buduj._bez_znacznikow("a\n\nTytuł\n===") == "a Tytuł ==="
+
+
+def test_a_book_folder_that_is_a_link_is_refused(book, tmp_path):
+    link = ksiega.KSIEGI / "inna-1890"
+    link.symlink_to(book.folder.resolve(), target_is_directory=True)
+    assert "dowiązaniem" in sprawdz.bledy(link)[0]
 
 
 def test_page_numbers_that_only_equal_whole_numbers_are_refused(book):

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import csv
 import difflib
+import functools
 import re
 import unicodedata
 from collections.abc import Iterator
@@ -89,31 +90,34 @@ CONFESSIONS = {
 # Words that say nothing about the place: "parafia Turek" is Turek.
 GENERIC = re.compile(
     r"parafi\w*|gmin(a|y|ie)|ksieg(a|i|e|ach)?|ksiag|metryk\w*|akt\w*|rejestr\w*|spis(y|ow)?|duplikat\w*|miejscowosc\w*|stanu?|cywiln\w*|rzymsko"
-    r"|wyznani\w*|(archi)?diecezj\w*|obwod\w*|cerk(iew|wi)|odpis(y|u)?|archiwum|okolic(a|e|y|ach)|kosciol(a|y)?|powiat(u)?|usc"
+    r"|wyznani\w*|(archi)?diecezj\w*|obwod\w*|cerk(iew|wi)|odpis(y|u)?|archiwum|okolic(a|e|y|ach)|kosciol(a|y)?|powiat(u|y)?|powiecie|usc"
     r"|rok(u|iem)?|lat(a|ach)?|we|ze|od|do|po|przed|sprzed|okolo|ok|nad|pod|par|pow|gm|woj|dla|skan(y|ow)?"
     r"|[^\W\d]"  # "r." after a year
 )
+SAINT = r"sw|swiet(y|a|ego|ej|ych)|swieci"
 # Said of many places: alone they do not say which one is meant.
 VAGUE = re.compile(r"(now|star|wielk|mal|gorn|doln)(y|a|e|i|ie|ego|ej|ym)|katedr\w*|kolegiat\w*|koscieln\w*")
 # Words of the names of parishes and offices that are not the name of a town.
-_OFFICES = r"urzad|okreg\w*|bozni\w*|augsbur\w*|zbior\w*|zbor(u)?|swiet(y|a|ego|ej|ych)|nmp"
-OFFICE = re.compile("|".join([GENERIC.pattern, *CONFESSIONS, _OFFICES]))
+_OFFICES = r"urzad|okreg\w*|bozni\w*|augsbur\w*|zbior\w*|zbor(u)?|nmp"
+OFFICE = re.compile("|".join([GENERIC.pattern, *CONFESSIONS, _OFFICES, SAINT]))
 _ANY_KIND = tuple(start for starts in KINDS.values() for start in starts)
 
 
+@functools.cache  # one question compares every name in the lists many times
 def bez_ogonkow(text: str) -> str:
     plain = unicodedata.normalize("NFD", text.casefold().replace("ł", "l"))
     return "".join(letter for letter in plain if not unicodedata.combining(letter))
 
 
-def odmiany(name: str) -> set[str]:
+@functools.cache
+def odmiany(name: str) -> frozenset[str]:
     """The name itself and the forms it can take in the tables."""
     forms = {name, name[:-1]} if name.endswith(("e", "i", "y")) and len(name) > 4 else {name}
     for ending, others in ENDINGS.items():
         stem = name[: len(name) - len(ending)]
         if name.endswith(ending) and stem:
             forms |= {stem + other for other in others.split()}
-    return forms
+    return frozenset(forms)
 
 
 def _lata_pasuja(first: int, last: int, years: str) -> bool:
@@ -245,10 +249,16 @@ def _miejscowosci(words: list[str], rows: list[dict[str, str]]) -> list[list[str
     """Towns named in a question, each as one or two words, in the order of the question."""
     first, second = _nazwy_miejsc(rows)
     towns: list[list[str]] = []
+    patrons: list[list[str]] = []  # "św. Jana", but also "Wszystkich Świętych Kielce": towns when there is no other
     before = ""  # the word before, when it may still belong to the name of a town
     for word in words:
         kind_of_place = word in ("miasto", "wies")
-        if re.fullmatch("sw|swiet(y|a|ego|ej|ych)", before) or (word == "kolo" and towns):  # a patron; "near"
+        if word == "kolo" and towns:  # "near"
+            before = ""
+        elif re.fullmatch(SAINT, word) or word in ("trojca", "trojcy"):
+            before = word
+        elif re.fullmatch(SAINT, before):
+            patrons += [[word]] if first & odmiany(word) else []
             before = ""
         elif towns and [before] == towns[-1] and not kind_of_place and second & odmiany(word):
             towns[-1].append(word)
@@ -260,7 +270,7 @@ def _miejscowosci(words: list[str], rows: list[dict[str, str]]) -> list[list[str
             if not VAGUE.fullmatch(word) and not kind_of_place and first & odmiany(word):
                 towns.append([word])
             before = word
-    return towns
+    return towns or patrons
 
 
 def _zespoly(rows: list[dict[str, str]]) -> list[str]:
@@ -331,8 +341,8 @@ def pokaz(asked: str) -> None:
             return
         if not found:
             raise SystemExit(f"{hint} Spróbuj też nazwy parafii zamiast wsi. {INCOMPLETE} {UKRAINE}")
-        used = {*_slowa(asked), *_slowa(" ".join(others))}
-        left = ", ".join(word for word in places if word not in used)
+        used = {*_pytanie(asked), *" ".join(others).split()}
+        left = ", ".join(word for word in words if word not in used)
         left_out = f" (bez: {left})" if left else ""
         print(f"{hint} Najbliższe, {asked}{left_out}:")
         for word in others:

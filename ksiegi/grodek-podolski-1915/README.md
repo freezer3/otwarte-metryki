@@ -34,6 +34,5 @@
 - [str. 137](https://commons.wikimedia.org/w/index.php?curid=197562108&page=137): Житоміръ, Типографія М. Розенблата
 - [str. 141](https://commons.wikimedia.org/w/index.php?curid=197562108&page=141): Житоміръ, Типографія М. Розенблата
 - [str. 143](https://commons.wikimedia.org/w/index.php?curid=197562108&page=143): Житоміръ, Типографія М. Розенблата\[?\]
-- [str. 149](https://commons.wikimedia.org/w/index.php?curid=197562108&page=149): Вѣрно Настоятель Городокскаго Р К Костела Ксендзъ Садовс\[...\]
-\[печать:\] \[...\] ПЕЧАТЬ \[...\]
+- [str. 149](https://commons.wikimedia.org/w/index.php?curid=197562108&page=149): Вѣрно Настоятель Городокскаго Р К Костела Ксендзъ Садовс\[...\] \[печать:\] \[...\] ПЕЧАТЬ \[...\]
 - [str. 243](https://commons.wikimedia.org/w/index.php?curid=197562108&page=243): Вѣрно Наст\[...\] Городокскаго Р К Костела\[?\] К Садов\[?\] \[...\] ЖИТОМІРЪ, ТИП. ГЕРШЕНГОРНА.

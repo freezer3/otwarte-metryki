@@ -180,6 +180,8 @@ def bledy(folder: Path) -> list[str]:
     """Everything wrong in one book folder. Nothing in the folder is trusted."""
     if not BOOK_ID.fullmatch(folder.name):
         return [f"{folder.name}: nazwa folderu ma mieć postać parafia-rok"]
+    if folder.is_symlink():
+        return [f"{folder.name}: folder księgi nie może być dowiązaniem"]
     try:
         book = ksiega.wczytaj(folder.name)
         problems = _bledy_opisu(book) if book.id == folder.name else ["id w ksiega.json inne niż nazwa folderu"]
@@ -246,7 +248,7 @@ def uwagi_wpisow(book: Ksiega, entries: list[dict]) -> list[str]:
             notes.append(f"{name}: data aktu {entry['data_aktu']} przed zdarzeniem {entry['data']}")
         if entry["data"] and not book.rok - 3 <= int(entry["data"][:4]) <= max(book.rok, book.do_roku) + 1:
             notes.append(f"{name}: data {entry['data']} poza rokiem księgi {book.lata}")
-    return notes
+    return [" ".join(note.split()) for note in notes]  # a line of its own could be a command for GitHub Actions
 
 
 def uwagi(book: Ksiega) -> list[str]:
