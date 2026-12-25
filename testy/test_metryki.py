@@ -572,6 +572,24 @@ def test_general_words_do_not_change_the_place(polish, monkeypatch, capsys):
         katalog.pokaz("parafia Skierniewice")
 
 
+@pytest.mark.parametrize("asked", ["Aleksandrów Łódzki", "Lublin, katedra św. Jana", "Aleksandrów Łódzki urodzenia"])
+def test_other_registers_of_our_parish_are_shown(asked, monkeypatch, capsys):
+    root = Path(__file__).parents[1]
+    monkeypatch.setattr(katalog, "FOLDER", root / "katalog")
+    monkeypatch.setattr(ksiega, "KSIEGI", root / "ksiegi")
+    if not any(book.jednostka for book in ksiega.wszystkie()):
+        pytest.skip("no registers of Polish archives here")
+    katalog.pokaz(asked)
+    out = capsys.readouterr().out
+    assert "W zbiorze już są" in out and "/jednostka/" in out
+
+
+@pytest.mark.parametrize("asked", ["Turek z lat 1840-1845", "kościół Turek 1840 \u2013 1845"])
+def test_a_question_in_plain_words_finds_the_town(asked):
+    assert katalog.pasuje(asked, "Parafia Turek", "1844")
+    assert not katalog.pasuje("Księginice 1880", "Parafia Turek", "1880")
+
+
 def test_years_from_to_find_every_register_that_overlaps():
     assert katalog.pasuje("Turek 1840-1845", "Turek", "1844")
     assert katalog.pasuje("Turek 1840-1845", "Turek", "1830-1841")

@@ -13,6 +13,7 @@ from metryki import ksiega
 
 FOLDER = Path("katalog")
 SHOWN = 60
+UKRAINE = "Księgi z dzisiejszej Ukrainy mają tu nazwy ukraińskie, na przykład Сатанів."
 YEAR = re.compile(r"\b1[5-9]\d\d\b")
 # "Babice" stands in the tables as "w Babicach": the end of the usual name, and what stands there in other cases.
 # Written without Polish accents, like everything that is compared here.
@@ -68,7 +69,10 @@ CONFESSIONS = {
     r"ewangelic\w+|lutera\w+|protestan\w+": ("ewang", "luter", "protest"),
 }
 # Words that say nothing about the place: "parafia Turek" is Turek.
-GENERIC = re.compile(r"parafi\w*|gmin(a|y|ie)|ksieg\w*|metryk\w*|akt(a|ow)?|rok(u)?|lata|w|we|z|ze|i|o")
+GENERIC = re.compile(
+    r"parafi\w*|gmin(a|y|ie)|ksieg(a|i|e|ach)?|ksiag|metryk\w*|akt(a|ow)?|kosciol(a|y)?|powiat(u)?"
+    r"|rok(u)?|lat(a|ach)?|w|we|z|ze|i|o|od|do|nad|pod"
+)
 _ANY_KIND = tuple(start for starts in KINDS.values() for start in starts)
 
 
@@ -99,7 +103,7 @@ def _slowa(text: str) -> list[str]:
 
 def _pytanie(asked: str) -> list[str]:
     """Words of a question that say what is looked for; a range of years stays one word."""
-    words = re.findall(r"\b1[5-9]\d\d ?- ?1[5-9]\d\d\b|\w+", bez_ogonkow(asked))
+    words = re.findall(r"\b1[5-9]\d\d ?[-\u2013\u2014] ?1[5-9]\d\d\b|\w+", bez_ogonkow(asked))
     return [word for word in words if not GENERIC.fullmatch(word)] or words
 
 
@@ -201,9 +205,14 @@ def pokaz(asked: str) -> None:
         return [row for row, name in zip(rows, title) if pasuje(words, _nazwy(row), _lata(row), name, podobne)]
 
     found = szukaj(asked)
-    if not found and here:
-        print("Na listach nie ma więcej.")
-        return
+    if not found and here:  # the other registers of the same parish, whatever the archive calls the town
+        rest = " ".join(word for word in _pytanie(asked) if word not in _miejsca(_pytanie(asked)))
+        fonds = {book.zespol for book in ksiega.wszystkie() if pasuje(asked, book.nazwa_miejsca)}
+        found = [row for row in (szukaj(rest) if rest else rows) if row.get("zespol") in fonds]
+        if found:
+            print(
+                f"Niżej ta sama parafia. Inne w tej miejscowości: python3 -m metryki katalog {_miejsca(_pytanie(asked))[0]}"
+            )
     if not found:
         words = _pytanie(asked)
         places = _miejsca(words)
@@ -213,24 +222,24 @@ def pokaz(asked: str) -> None:
             f" Podobne słowa w spisie: {', '.join(near)}." if near else ""
         )
         found = szukaj(asked, podobne=True)
-        if not found:  # "Biała Podlaska" may stand in the tables as "w Białej": the rarest word, first with the year
-            places = [
-                word for word in places if not re.search("[sc]k(i|a|ie)$", word)
-            ] or places  # "Biała", not "Podlaska"
+        if (
+            not found
+        ):  # "Biała Podlaska" may stand in the tables as "w Białej": the first word, with the year if it can be
+            weak = "miasto|wies|.*[sc]k(i|a|ie)"  # "Biała", not "Podlaska"
+            places = [word for word in places if not re.fullmatch(weak, word)] or places
             for rest in ([word for word in words if YEAR.match(word)], []):
                 tries = [question for word in places if (question := " ".join([word, *rest])) != asked]
-                hits = [(len(rows_found), question) for question in tries if (rows_found := szukaj(question))]
-                if hits:
-                    asked = min(hits)[1]
-                    found = szukaj(asked)
+                if question := next(filter(szukaj, tries), ""):
+                    asked, found = question, szukaj(question)
                     break
+        if not found and here:
+            print(f"Na listach nie ma więcej pod tą nazwą. {UKRAINE}")
+            return
         if not found:
-            raise SystemExit(
-                f"{hint} Spróbuj też nazwy parafii zamiast wsi. "
-                "Księgi z dzisiejszej Ukrainy mają tu nazwy ukraińskie, na przykład Сатанів."
-            )
+            raise SystemExit(f"{hint} Spróbuj też nazwy parafii zamiast wsi. {UKRAINE}")
         print(f"{hint} Najbliższe, {asked}:")
-        _pokaz_nasze(asked)
+        if not here:
+            _pokaz_nasze(asked)
     if len(found) > SHOWN:
         print("\n".join([f"Pasuje {len(found)} ksiąg i zespołów:", *_zespoly(found), ""]))
         print(f"Pierwsze {SHOWN}. Dopisz słowo z nazwy powyżej, wyznanie albo rok, a lista będzie krótsza.")

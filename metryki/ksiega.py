@@ -59,6 +59,11 @@ class Ksiega:
         return f"{self.id} {self.parafia} {self.parafia_dzis.split(',')[0]}"
 
     @property
+    def zespol(self) -> str:
+        """The name of the fond in 'plik', the same as in the lists; empty for Wikimedia Commons."""
+        return self.plik[: -len(self.tytul) - 2] if self.jednostka else ""
+
+    @property
     def tytul(self) -> str:
         """The title of the register in 'plik', without the name of the fond before it."""
         return re.split(r"(?<!\b[śŚ]w)\. ", self.plik, maxsplit=1)[-1]
