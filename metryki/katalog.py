@@ -12,8 +12,9 @@ from pathlib import Path
 from metryki import ksiega
 
 FOLDER = Path("katalog")
-SHOWN = 60
+SHOWN, FEW = 60, 10
 UKRAINE = "Księgi z dzisiejszej Ukrainy mają tu nazwy ukraińskie, na przykład Сатанів."
+INCOMPLETE = "Lista jeszcze rośnie, więc sprawdź też na szukajwarchiwach.gov.pl."
 YEAR = re.compile(r"\b1[5-9]\d\d\b")
 # "Babice" stands in the tables as "w Babicach": the end of the usual name, and what stands there in other cases.
 # Written without Polish accents, like everything that is compared here.
@@ -31,6 +32,7 @@ ENDINGS = {
     "e": "a u ach iach ich ym ego ych",
     "i": "ach iach ow iego ich",
     "y": "ach ow ego ej ych",
+    "el": "lu la",
     "ek": "ku ka",
     "iek": "ku ka",
     "ec": "cu ca",
@@ -74,7 +76,7 @@ CONFESSIONS = {
 }
 # Words that say nothing about the place: "parafia Turek" is Turek.
 GENERIC = re.compile(
-    r"parafi\w*|gmin(a|y|ie)|ksieg(a|i|e|ach)?|ksiag|metryk\w*|akt(a|ow)?|kosciol(a|y)?|powiat(u)?"
+    r"parafi\w*|gmin(a|y|ie)|ksieg(a|i|e|ach)?|ksiag|metryk\w*|akt(a|ow)?|kosciol(a|y)?|powiat(u)?|usc"
     r"|rok(u)?|lat(a|ach)?|w|we|z|ze|i|o|od|do|nad|pod"
 )
 _ANY_KIND = tuple(start for starts in KINDS.values() for start in starts)
@@ -239,7 +241,10 @@ def pokaz(asked: str) -> None:
         if not found:  # "Biała Podlaska" may stand in the tables as "w Białej"
             years = [word for word in words if YEAR.match(word)]
             saints = {
-                index + step for index, word in enumerate(words) if re.match("sw$|swiet", word) for step in (0, 1)
+                index + step
+                for index, word in enumerate(words)
+                if re.fullmatch("sw|swiet(y|a|ego|ej|ych)", word)
+                for step in (0, 1)
             }
             town = _krocej([word for index, word in enumerate(words) if index not in saints])
             single = [word for word in _miejsca(town) if len(word) > 2]
@@ -254,10 +259,12 @@ def pokaz(asked: str) -> None:
             print(f"Na listach nie ma więcej pod tą nazwą. {UKRAINE}")
             return
         if not found:
-            raise SystemExit(f"{hint} Spróbuj też nazwy parafii zamiast wsi. {UKRAINE}")
+            raise SystemExit(f"{hint} Spróbuj też nazwy parafii zamiast wsi. {INCOMPLETE} {UKRAINE}")
         print(f"{hint} Najbliższe, {asked}:")
         if not here:
             _pokaz_nasze(asked)
+    if len(found) <= FEW and not any(row.get("plik") for row in found):
+        print(UKRAINE)
     shorter = " ".join(_krocej(_pytanie(asked)))
     if shorter != " ".join(_pytanie(asked)) and (more := len(szukaj(shorter))) > len(found):
         print(f"Pod krótszą nazwą jest więcej ({more}): python3 -m metryki katalog {shorter}")

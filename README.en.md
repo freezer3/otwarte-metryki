@@ -31,7 +31,7 @@ Can you read old handwriting? Open an entry on the [site](https://freezer3.githu
 
 - <!-- gotowe -->82 registers<!-- /gotowe --> from Polish state archives, ready to read now: Kraków, Lublin, Częstochowa, Płock, Białystok, Tarnów, Jędrzejów, Turek, Konin, Szczebrzeszyn and others. Full list: [STAN.md](STAN.md).
 - Links to <!-- linki -->6648<!-- /linki --> more registers in our [lists](katalog/), from [Szukaj w Archiwach](https://www.szukajwarchiwach.gov.pl/en/), the service of the Polish state archives. The list grows.
-- [A list of <!-- zespoly -->4826<!-- /zespoly --> parishes and offices](katalog/zespoly.tsv) with scans there, over 22 million in total.
+- [A list of <!-- zespoly -->4820<!-- /zespoly --> parishes and offices](katalog/zespoly.tsv) with scans there, over 22 million in total.
 - [Almost 2000 registers](katalog/wikimedia-commons.tsv) from Podolia, Volhynia, the Kyiv region and Galicia, on Wikimedia Commons.
 
 Looking for your own parish? Tell your agent "take pages from the parish of Jędrzejów". If its scans are on the list, the agent prepares the register with you.

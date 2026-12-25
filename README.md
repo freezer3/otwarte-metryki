@@ -31,7 +31,7 @@ Czytasz stare pismo? Otwórz wpis na [stronie](https://freezer3.github.io/otwart
 
 - <!-- gotowe -->82 księgi<!-- /gotowe --> z polskich archiwów państwowych, gotowe do czytania od zaraz: Kraków, Lublin, Częstochowa, Płock, Białystok, Tarnów, Jędrzejów, Turek, Konin, Szczebrzeszyn i inne. Pełna lista: [STAN.md](STAN.md).
 - Linki do <!-- linki -->6648<!-- /linki --> kolejnych ksiąg w [katalogu](katalog/), z serwisu [Szukaj w Archiwach](https://www.szukajwarchiwach.gov.pl/), każda z linkiem do skanów. Lista rośnie.
-- [Spis <!-- zespoly -->4826<!-- /zespoly --> parafii, gmin i urzędów](katalog/zespoly.tsv), których akta mają tam skany: razem ponad 22 miliony.
+- [Spis <!-- zespoly -->4820<!-- /zespoly --> parafii, gmin i urzędów](katalog/zespoly.tsv), których akta mają tam skany: razem ponad 22 miliony.
 - [Prawie 2000 ksiąg z Kresów](katalog/wikimedia-commons.tsv): Podole, Wołyń, Kijowszczyzna i Galicja, z Wikimedia Commons.
 
 Szukasz swojej parafii? Powiedz agentowi: „weź strony z parafii Jędrzejów”. Jeśli jej skany są w spisie, agent przygotuje księgę razem z Tobą.
