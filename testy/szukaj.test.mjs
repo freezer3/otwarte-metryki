@@ -136,6 +136,12 @@ test("words for the kind of entry work as a filter", () => {
   assert.deepEqual(keys("Słobodzian zgon"), ["z12-4"]);
   assert.deepEqual(keys("Gulka ślub wieś Kupin"), ["m7-1"]);
 });
+test("rough years", () => {
+  assert.deepEqual(daty("Baran ok. 1885").spans, [["1882", "1888-99"]]);
+  assert.deepEqual(daty("Baran 1880-90").spans, [["1880", "1890-99"]]);
+  assert.deepEqual(daty("Baran 1887-03-29").spans, [["1887-03-29", "1887-03-29"]]);
+  assert.deepEqual(keys("death Słobodzian około 1889"), ["z12-4"]);
+});
 test("filters, also without any word", () => {
   assert.deepEqual(keys("Słobodzian", { typ: "z" }), ["z12-4"]);
   assert.deepEqual(keys("Słobodzian", { od: 1888 }), ["z12-4"]);

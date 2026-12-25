@@ -9,7 +9,7 @@ Przed masowym czytaniem sprawdziliśmy, który model daje najlepszy odczyt za sw
 - Błąd to imię lub nazwisko, które w odczycie brzmi inaczej niż w kluczu albo go nie ma.
 - Koszt to średnia liczba tokenów na grupę stron razy [cennik API](https://platform.claude.com/docs/en/about-claude/pricing) z 25 grudnia 2026. W abonamencie płaci się limitem planu.
 
-**Słaby punkt próby:** klucz odpowiedzi ułożył z powiększonych zdjęć Claude Opus 5.6, a nie człowiek. Model z tej samej rodziny może powtarzać te same pomyłki, więc prawdziwy błąd Opusa jest zapewne większy niż 3%. Próba ma też trzy inne ograniczenia: nie liczyliśmy nazw, których nie dało się rozstrzygnąć na zdjęciu, przy kilku nazwach uznawaliśmy więcej niż jedną pisownię, a ocenialiśmy tekst rosyjski, nie polskie formy imion i nazwisk ze spisów. Porównanie między modelami i ustawieniami jest pewniejsze niż sama liczba. Klucz sprawdzony przez paleografa bardzo by pomógł: [zgłoś się](https://github.com/freezer3/otwarte-metryki/issues/new).
+**Słaby punkt próby:** klucz odpowiedzi ułożył z powiększonych zdjęć Claude Opus 5.6, a nie człowiek. Model z tej samej rodziny może powtarzać te same pomyłki, więc prawdziwy błąd Opusa jest zapewne większy niż 3%. Próba ma też trzy inne ograniczenia: nie liczyliśmy nazw, których nie dało się rozstrzygnąć na zdjęciu, przy 70 z 332 nazw uznawaliśmy więcej niż jedną pisownię, a ocenialiśmy tekst rosyjski, nie polskie formy imion i nazwisk ze spisów. Porównanie między modelami i ustawieniami jest pewniejsze niż sama liczba. Klucz sprawdzony przez paleografa bardzo by pomógł: [zgłoś się](https://github.com/freezer3/otwarte-metryki/issues/new).
 
 ## Wynik
 

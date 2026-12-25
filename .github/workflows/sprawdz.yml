@@ -36,6 +36,6 @@ jobs:
           python-version: "3.9"
       - run: python3 -m metryki sprawdz
       - run: pip install pytest ruff pillow pypdf
-      - run: ruff check && ruff format --check
       - run: python3 -m pytest -q
       - run: node --test testy/*.mjs
+      - run: ruff check && ruff format --check

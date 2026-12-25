@@ -335,6 +335,7 @@ def test_a_broken_picture_costs_one_batch_of_the_map(book, monkeypatch):
 
 
 def test_guessed_digits_leave_no_gap_in_the_numbers(book):
-    entries = [entry(nr=number) for number in ("1", "[2]", "3.", "[...]4", "~~5~~ 6", "109/1887", "1 2 3 4 5 6 7 8", "12~~x~~34~~y~~567")]
+    numbers = ("1", "[2]", "3.", "[...]4", "~~5~~ 6", "109/1887", "1 2 3 4 5 6 7 8", "12~~x~~34~~y~~567")
+    entries = [entry(nr=number) for number in numbers]
     assert [sprawdz._numer(one) for one in entries] == [1, 2, 3, 0, 6, 109, 1, 12]
     assert not any(sprawdz.bledy_formatu({"wpisy": [one], "inne": ""}, [3, 4]) for one in entries)

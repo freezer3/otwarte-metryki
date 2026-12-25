@@ -108,6 +108,7 @@ function result({ wpis, osoby }) {
   return node("li", {}, details);
 }
 
+const FIELDS = { q: "pytanie", typ: "typ", od: "od", do: "do" }; // name in the address: field on the page
 const HEADINGS = { [PARAFIA]: "Inne miejscowości tej parafii", [RAZEM]: "Słowa pasują do różnych osób z jednego wpisu", [PODOBNA]: "Podobna pisownia" };
 
 function more() {
@@ -147,9 +148,14 @@ function search() {
   state.wyniki = szukaj(state.zbior, query, { typ, od, doRoku });
   const similar = state.wyniki.filter((item) => item.ocena === PODOBNA).length;
   const around = state.wyniki.filter((item) => item.ocena === PARAFIA).length;
-  const exact = state.wyniki.length - similar - around;
+  const together = state.wyniki.filter((item) => item.ocena === RAZEM).length;
+  const exact = state.wyniki.length - similar - around - together;
+  const parts = [plural(exact, "wpis", "wpisy", "wpisów")];
+  if (around) parts.push(`${around} z innych miejscowości parafii`);
+  if (together) parts.push(`${together}, gdzie słowa pasują do różnych osób`);
+  if (similar) parts.push(`${similar} o podobnej pisowni`);
   element("stan").textContent = state.wyniki.length
-    ? `Znaleziono ${plural(exact, "wpis", "wpisy", "wpisów")}` + (around ? `, ${around} z innych miejscowości parafii` : "") + (similar ? ` i ${similar} o podobnej pisowni` : "")
+    ? `Znaleziono ${parts.join(", ")}.`
     : `${query ? `Nie ma „${query}”` : "Nie ma takich wpisów"} w tym, co już przeczytane. Spróbuj samego nazwiska, krótszego jego początku albo usuń lata. Lista niżej pokazuje, które księgi są gotowe.`;
   if (!state.wyniki.length) element("zbior").hidden = false;
   more();
@@ -189,7 +195,11 @@ function fromAddress() {
     // a broken address is the same as none
   }
   const [id, key] = address.split("/");
-  if (!id || !key) return search();
+  if (!id || !key) {
+    const asked = new URLSearchParams(location.search);
+    for (const [name, field] of Object.entries(FIELDS)) element(field).value = asked.get(name) ?? "";
+    return search();
+  }
   const found = state.zbior.entries.find(({ wpis }) => wpis[WPIS.klucz] === key && state.ksiegi[wpis[WPIS.ksiega]].id === id);
   element("wiecej").hidden = true;
   element("zbior").hidden = Boolean(found);
@@ -203,9 +213,13 @@ function fromAddress() {
   element("stan").textContent = "Jeden wpis z linku";
 }
 
-/** A new question replaces the single entry that a link opened. */
+/** A new question replaces the single entry that a link opened. The address keeps it, so it can be sent to somebody. */
 function ask() {
-  if (location.hash) history.pushState(null, "", location.pathname + location.search);
+  const asked = new URLSearchParams();
+  for (const [name, field] of Object.entries(FIELDS)) if (element(field).value) asked.set(name, element(field).value);
+  const address = location.pathname + (String(asked) ? `?${asked}` : "");
+  if (location.hash) history.pushState(null, "", address);
+  else history.replaceState(null, "", address);
   if (state.zbior) search();
 }
 

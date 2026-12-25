@@ -68,11 +68,12 @@ export function przygotuj(entries, books) {
 }
 
 const LINKING = new Set(["z", "d", "zd", "dom", "domu", "de", "née", "nee", "i", "ur", "ok", "około", "rodzina", "vel", "family",
-  "wieś", "parafia", "par", "w", "we", "rok", "roku", "akt", "metryka", "metryki", "świadectwo"]); // prettier-ignore
+  "wieś", "parafia", "par", "w", "we", "rok", "roku", "akt", "metryka", "metryki", "świadectwo",
+  "syn", "córka", "son", "daughter", "of", "in"]); // prettier-ignore
 const KIND_WORDS = {
-  u: /^(chrz(est|ty|tu|tow|ciny)|urodz(ony|ona|eni|enie|enia|en|iny))$/,
-  m: /^(slub(y|u|ow)?|malzenstw(o|a|)|wesele)$/,
-  z: /^(zgon(y|u|ow)?|zm|zmar(l|la|li|ly)|smierc|pogrzeb(y|u)?)$/,
+  u: /^(chrz(est|ty|tu|tow|ciny)|urodz(ony|ona|eni|enie|enia|en|iny)|baptisms?|births?|born)$/,
+  m: /^(slub(y|u|ow)?|malzenstw(o|a|)|wesele|marriages?)$/,
+  z: /^(zgon(y|u|ow)?|zm|zmar(l|la|li|ly)|smierc|pogrzeb(y|u)?|deaths?|died|burials?)$/,
 };
 /** Kind of entry named by a word, or undefined. "ur." asks for baptisms only next to a year, else it starts a maiden name. */
 function rodzaj(word, dated) {
@@ -80,9 +81,10 @@ function rodzaj(word, dated) {
   if (plain === "ur") return dated ? "u" : undefined;
   return Object.keys(KIND_WORDS).find((kind) => KIND_WORDS[kind].test(plain));
 }
+const ABOUT = 3; // years on each side of "about 1885"
 const two = (number) => number.padStart(2, "0");
 
-/** Takes dates and years out of a question: 25.03.1887, 1887-03-25, 1887, 1880-1890. */
+/** Takes dates and years out of a question: 25.03.1887, 1887-03-25, 1887, 1880-1890, 1880-90, about 1885. */
 export function daty(query) {
   const spans = [];
   const day = (year, month, date) => {
@@ -93,6 +95,11 @@ export function daty(query) {
   const text = query
     .replace(/\b(\d{4})-(\d{1,2})-(\d{1,2})\b/g, (_, year, month, date) => day(year, month, date))
     .replace(/\b(\d{1,2})[./](\d{1,2})[./](\d{4})\b/g, (_, date, month, year) => day(year, month, date))
+    .replace(/(?<!\p{L})(?:ok\.?|około|okolo|ca\.?|about)\s*(\d{4})\b/giu, (_, year) => {
+      spans.push([String(Number(year) - ABOUT), `${Number(year) + ABOUT}-99`]);
+      return " ";
+    })
+    .replace(/\b(\d{2})(\d{2})\s*[-\u2013]\s*(\d{2})\b(?![-./]?\d)/g, "$1$2-$1$3")
     .replace(/\b(\d{4})(?:\s*[-\u2013]\s*(\d{4}))?\b/g, (_, from, to) => {
       spans.push([from, `${to ?? from}-99`]);
       return " ";
