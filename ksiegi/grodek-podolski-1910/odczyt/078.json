@@ -1,0 +1,106 @@
+{
+ "strony": [78, 79],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "191",
+   "str": [78, 79],
+   "margines": "Астржембскихъ[?]",
+   "kolumny": ["", "99", "25", "30"],
+   "tekst": ["… Десятого …|Мая тридцатого …|…|…|… Анна … [...]|Садовскимъ Настоятелемъ …|…", "… Фельштинской волости|Михаила и Михалины изъ Чайковскихъ|Ястржембскихъ … Дочь|…аяся …|… Мая двадцать пятого|… Новомъ Порѣчьѣ|…", "…|… Иванъ Чай-|ковскій съ Юзефою|женою Доминика|Ястржембскаго"],
+   "data": "1910-05-25",
+   "data_aktu": "1910-05-30",
+   "miejsce": "Nowe Porzecze",
+   "osoby": [
+    ["dziecko", "Anna", "Jastrzębska", "", "", "", ""],
+    ["ojciec", "Michał", "Jastrzębski", "", "", "włościanin", "gmina Felsztyn"],
+    ["matka", "Michalina", "Jastrzębska", "Czajkowska", "", "włościanka", "gmina Felsztyn"],
+    ["chrzestny", "Jan", "Czajkowski", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Jastrzębska", "", "", "żona Dominika", ""]
+   ],
+   "uwagi": "Początek nazwiska na marginesie niewyraźny; w kolumnie rodziców początek nazwiska częściowo ukryty w zszyciu, odczytany z pomocą nazwiska chrzestnej (Ястржембскаго). Imię księdza ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "192",
+   "str": [78, 79],
+   "margines": "Мельничуковъ",
+   "kolumny": ["93", "", "24", "30"],
+   "tekst": ["… Десятого …|Мая тридцатого …|…|…|… Александръ … [...]|Садовскимъ Настоятелемъ …|…", "… Купинской волости Яко-|ва и Антонины изъ Рогульскихъ|Мельничуковъ … сынъ|…ійся …|… Мая двадцать пятого|… Яромиркѣ|…", "…|… Михаилъ|Гвоздзакевичъ[?] съ|Тересою женою|Франциска Мель-|ничука."],
+   "data": "1910-05-24",
+   "data_aktu": "1910-05-30",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Aleksander", "Melniczuk", "", "", "", ""],
+    ["ojciec", "Jakub", "Melniczuk", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Antonina", "Melniczuk", "Rogulska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Michał", "Gwoździakiewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Melniczuk", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Rozbieżna data urodzenia: w kolumnie liczbowej 24, w tekście słownie 25 maja (двадцать пятого). Odczyt nazwiska chrzestnego (Гвоздзакевичъ) niepewny. Imię księdza ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "193",
+   "str": [78, 79],
+   "margines": "Рудницкихъ",
+   "kolumny": ["94", "", "29", "30"],
+   "tekst": ["… Десятого …|Мая тридцатого …|…|…|… Феликсъ … [...]|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Доминика и Юзефы изъ Рудницкихъ|Рудницкихъ … сынъ|…ійся …|… Мая двадцать девятого|… м. Городкѣ|…", "…|… Францискъ|Рудницкій съ Са-|ломеею женою|Ѳомы Рудниц-|каго."],
+   "data": "1910-05-29",
+   "data_aktu": "1910-05-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Feliks", "Rudnicki", "", "", "", ""],
+    ["ojciec", "Dominik", "Rudnicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Rudnicka", "Rudnicka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Rudnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Salomea", "Rudnicka", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki takie samo jak nazwisko ojca. Imię księdza ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "194",
+   "str": [78, 79],
+   "margines": "Гульковъ",
+   "kolumny": ["95", "", "28", "30"],
+   "tekst": ["… Десятого …|Мая тридцатого …|…|…|… Антоній … [...]|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Николая и Розаліи изъ Тржевиковъ|Гульковъ … сынъ|…ійся …|… Мая двадцать восьмого|… Бедрыховцахъ|…", "…|… Матѳій|Тржевикъ съ|Екатериною же-|ною Франциска|Тржевика."],
+   "data": "1910-05-28",
+   "data_aktu": "1910-05-30",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Antoni", "Gulko", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Gulko", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Gulko", "Trzewik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mateusz", "Trzewik", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Trzewik", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców zapisane tylko w dopełniaczu liczby mnogiej (Гульковъ); forma mianownika Gulko niepewna, możliwe też Gulka lub Gulek. Imię księdza ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "195",
+   "str": [78, 79],
+   "margines": "Сокальскихъ",
+   "kolumny": ["", "100", "1", "2"],
+   "tekst": ["… Десятого …|Іюня второго …|…|…|… Елена … [...]|Садовскимъ Настоятелемъ …|…", "… Кузминской волости|Варѳоломея и Юліи изъ Крошевскихъ[?]|Сокальскихъ … Дочь|…аяся …|… Іюня первого|… м. Кузминѣ|…", "…|… Мартинъ|Люсневскій[?] съ|Маріанною Горо-|дыскою[?] вдовою"],
+   "data": "1910-06-01",
+   "data_aktu": "1910-06-02",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Helena", "Sokalska", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Sokalski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Julia", "Sokalska", "Kroszewska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Marcin", "Lusniewski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Horodyska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Крошевскихъ) oraz nazwisk chrzestnych (Люсневскій, Городыскою). Imię księdza ukryte w zszyciu."
+  }
+ ],
+ "inne": ""
+}

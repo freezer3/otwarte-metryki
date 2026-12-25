@@ -1,0 +1,106 @@
+{
+ "strony": [20, 21],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "46",
+   "str": [20, 21],
+   "margines": "Банасовъ",
+   "kolumny": ["22.", "", "31. Янв.", "1 Февр."],
+   "tekst": ["… Десятого … | Февраля первого … | … | … | … Петръ … Гонор[?] | Садовскимъ Настоятелемъ … | …", "… Кузьминской волости Ива|на и Антонины изъ Цыгенковъ Ба-|насовъ … сынъ | … ійся … | … Января тридцать первого | … Кременной | …", "… | … Ѳома Шара|варскій съ Антони|ною женою Гавріила | Поврозника."],
+   "data": "1910-01-31",
+   "data_aktu": "1910-02-01",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Piotr", "Banas", "", "", "", ""],
+    ["ojciec", "Jan", "Banas", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Antonina", "Banas", "Cygenko", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Tomasz", "Szarawarski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Powroźnik", "", "", "żona Gabriela", ""]
+   ],
+   "uwagi": "Trojaczki (wpisy 46, 47, 48); na marginesie dopisek przy trzech wpisach: «трой-не-й[?]». Nazwisko panieńskie matki: tu «Цыгенковъ», we wpisach 47 i 48 «Цыгеньковъ»; możliwa forma Cygenko lub Cygenek."
+  },
+  {
+   "typ": "U",
+   "nr": "47",
+   "str": [20, 21],
+   "margines": "Банасовъ",
+   "kolumny": ["", "25.", "31. Янв.", "1."],
+   "tekst": ["… Десятого … | Февраля первого … | … | … | … Францишка … Гонор[?] | Садовскимъ Настоятелемъ … | …", "… Кузьминской волости | Ивана и Антонины изъ Цыгеньковъ | Банасовъ … дочь | … аяся … | … Января тридцать первого | … Кременной | …", "… | … Николай | Поврозникъ съ | Анною женою Яко|ва Банаса."],
+   "data": "1910-01-31",
+   "data_aktu": "1910-02-01",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Franciszka", "Banas", "", "", "", ""],
+    ["ojciec", "Jan", "Banas", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Antonina", "Banas", "Cygenko", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Powroźnik", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Banas", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Trojaczki (wpisy 46, 47, 48); na marginesie dopisek przy trzech wpisach: «трой-не-й[?]». Nazwisko panieńskie matki zapisane «Цыгеньковъ» (we wpisie 46 «Цыгенковъ»); możliwa forma Cygenko lub Cygenek."
+  },
+  {
+   "typ": "U",
+   "nr": "48",
+   "str": [20, 21],
+   "margines": "Банасовъ",
+   "kolumny": ["", "26", "31. Янв.", "1"],
+   "tekst": ["… Десятого … | Февраля первого … | … | … | … Анна … Гонор[?] | Садовскимъ Настоятелемъ … | …", "… Кузьминской волости | Ивана и Антонины изъ Цыгеньковъ | Банасовъ … дочь | … аяся … | … Января тридцать первого | … Кременной | …", "… | … Андрей | Щуръ съ Ѳеклою | Банасъ вдовою."],
+   "data": "1910-01-31",
+   "data_aktu": "1910-02-01",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Anna", "Banas", "", "", "", ""],
+    ["ojciec", "Jan", "Banas", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Antonina", "Banas", "Cygenko", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Andrzej", "Szczur", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Banas", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Trojaczki (wpisy 46, 47, 48); na marginesie dopisek przy trzech wpisach: «трой-не-й[?]». Nazwisko panieńskie matki zapisane «Цыгеньковъ» (we wpisie 46 «Цыгенковъ»); możliwa forma Cygenko lub Cygenek."
+  },
+  {
+   "typ": "U",
+   "nr": "49",
+   "str": [20, 21],
+   "margines": "Овсяковъ",
+   "kolumny": ["23.", "", "1.", "1."],
+   "tekst": ["… Десятого … | Февраля первого … | … | … | … Иванъ … Гонор[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | Ивана и Каролины изъ Янчуровъ[?] | Овсяковъ … сынъ | … ійся … | … Февраля первого | … м. Городкѣ | …", "… | … Николай | Овсякъ съ Юліею[?] | женою Демитрія | Рынцука[?]"],
+   "data": "1910-02-01",
+   "data_aktu": "1910-02-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Owsiak", "", "", "", ""],
+    ["ojciec", "Jan", "Owsiak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Karolina", "Owsiak", "Janczur", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Owsiak", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Ryncuk", "", "", "żona Dymitra", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki («Янчуровъ») oraz imię i nazwisko chrzestnej («Юліею», «Рынцука»)."
+  },
+  {
+   "typ": "U",
+   "nr": "50",
+   "str": [20, 21],
+   "margines": "Раковскихъ",
+   "kolumny": ["24.", "", "30 Янв.", "2"],
+   "tekst": ["… Десятого … | Февраля второго … | … | … | … Болеславъ … Гонор[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Адоль|фа и Антонины изъ Личняровскихъ[?] | Раковскихъ … сынъ | … ійся … | … Января тридцатого | … м. Городкѣ | …", "… | … Иванъ Бѣ-|лякъ съ Викторіею | дѣвицею Орловскою."],
+   "data": "1910-01-30",
+   "data_aktu": "1910-02-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Rakowski", "", "", "", ""],
+    ["ojciec", "Adolf", "Rakowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Rakowska", "Liczniarowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Bielak", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Orłowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki («Личняровскихъ»). Karta uszkodzona i podklejona, tekst drukowany miejscami zakryty."
+  }
+ ],
+ "inne": ""
+}

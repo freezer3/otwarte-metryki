@@ -1,0 +1,106 @@
+{
+ "strony": [120, 121],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "296",
+   "str": [120, 121],
+   "margines": "Мазуровичевъ",
+   "kolumny": ["", "155", "1.", "5."],
+   "tekst": ["… Десятого … | Сентября пятого … | … Ѳеофила … [...] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Іоси-[?] | [...]а и Розаліи изъ Яворскихъ Мазу- | [...]вичевъ … дочь | … аяся … | … Сентября первого | … м. Городкѣ | …", "… | … Иванъ Ов- | сякъ съ Агнесою | Войтовичъ же- | ною Андрея.", ""],
+   "data": "1910-09-01",
+   "data_aktu": "1910-09-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teofila", "Mazurowicz", "", "", "", ""],
+    ["ojciec", "Józef", "Mazurowicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Mazurowicz", "Jaworska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Owsiak", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Wojtowicz", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców ukryte w grzbiecie księgi; imię ojca (Іоси[...]а) odczytane częściowo."
+  },
+  {
+   "typ": "U",
+   "nr": "297",
+   "str": [120, 121],
+   "margines": "Пшадзиньскихъ[?]",
+   "kolumny": ["", "156", "7", "7"],
+   "tekst": ["… Десятого … | Сентября седмого … | … Геновефа … [...] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | [...]нислава и Анны изъ Рыщаковъ | [...]дзиньскихъ[?] … дочь | … аяся … | … Сентября седмого | … м. Городкѣ | …", "… | … Францискъ | Винярскій съ Ма- | ріанною Новосель- | скою женою Нико- | лая.", ""],
+   "data": "1910-09-07",
+   "data_aktu": "1910-09-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Genowefa", "Pszadziński", "", "", "", ""],
+    ["ojciec", "", "Pszadziński", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Pszadzińska", "Ryszczak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Winiarski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Nowosielska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: początek na marginesie nieczytelny (Пшадзиньскихъ?), a w kolumnie rodziców ukryty w grzbiecie księgi. Imię ojca widoczne tylko jako „[...]нислава” (Stanisław lub Bronisław)."
+  },
+  {
+   "typ": "U",
+   "nr": "298",
+   "str": [120, 121],
+   "margines": "Копыцяковъ[?]",
+   "kolumny": ["", "157", "10", "10"],
+   "tekst": ["… Десятого … | Сентября десятого … | … Юзефа … [...] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | [...]іана и Маріанны изъ Загурскихъ | [...]пыцяковъ[?] … дочь | … аяся … | … Сентября десятого | … м. Городкѣ | …", "… | … Францискъ | Шатурскій[?] съ Ан- | ною Пачосикъ[?] | женою Антона", ""],
+   "data": "1910-09-10",
+   "data_aktu": "1910-09-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józefa", "Kopyciak", "", "", "", ""],
+    ["ojciec", "", "Kopyciak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Kopyciak", "Zagurska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Szaturski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Paczosik", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne (Копыцяковъ?), na marginesie widoczna poprawka lub dopisek nad literami. Imię ojca widoczne tylko jako „[...]іана” (np. Marian, Julian), początek ukryty w grzbiecie. Niepewne nazwiska chrzestnych: Шатурскій lub Шапурскій, Пачосикъ lub Пачосекъ."
+  },
+  {
+   "typ": "U",
+   "nr": "299",
+   "str": [120, 121],
+   "margines": "Пацановъ",
+   "kolumny": ["142", "", "10", "12"],
+   "tekst": ["… Десятого … | Сентября двѣнадцатого … | … Брониславъ … [...] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | [...]ана[?] и Агнесы изъ Коковскихъ | [...]цановъ … сынъ | … ійся … | … Сентября десятого | … м. Городкѣ | …", "… | … Петръ Ко- | вальскій съ Ма- | ріанною Коков- | скою женою | Франциска.", ""],
+   "data": "1910-09-10",
+   "data_aktu": "1910-09-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Pacan", "", "", "", ""],
+    ["ojciec", "", "Pacan", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Pacan", "Kokowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Kowalski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kokowska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Imię ojca widoczne tylko jako „[...]ана” (np. Jan), początek ukryty w grzbiecie księgi."
+  },
+  {
+   "typ": "U",
+   "nr": "300",
+   "str": [120, 121],
+   "margines": "Доброгорскихъ",
+   "kolumny": ["", "158", "10", "12"],
+   "tekst": ["… Десятого … | Сентября двѣнадцатого … | … Викторія … [...] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | [...]ртина и Агнесы изъ Казимирчуковъ | [...]брогорскихъ … дочь | … аяся … | … Сентября десятого | … м. Городкѣ | …", "… | … Юліанъ | Доброгорскій | съ Анною Ющи- | шиновою женою | Антона.", ""],
+   "data": "1910-09-10",
+   "data_aktu": "1910-09-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Dobrogorska", "", "", "", ""],
+    ["ojciec", "Marcin", "Dobrogorski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Dobrogorska", "Kazimirczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Julian", "Dobrogorski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Juszczyszyn", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców ukryte w grzbiecie księgi; imię ojca odczytane z „[...]ртина”."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [140, 141],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "346",
+   "str": [140, 141],
+   "margines": "Заржицкихъ[?]",
+   "kolumny": ["168", "\"", "26", "26"],
+   "tekst": ["… Десятого …|Октября двадцать шестого …|…|…|… Францискъ … Іоси[...]|Садовскимъ Настоятелемъ …|…", "… Купинской волости Кас|пра и Маріанны изъ Биньковскихъ[?] За|ржицкихъ[?] … сынъ|… ійся …|… Октября двадцать шестого|… м. Купинѣ|…", "…|… Іосифъ Ан|тончукъ съ Розаліею|Снигурскою[?] женою|Юліана."],
+   "data": "1910-10-26",
+   "data_aktu": "1910-10-26",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Franciszek", "Zarzycki", "", "", "", ""],
+    ["ojciec", "Kasper", "Zarzycki", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Marianna", "Zarzycka", "Bińkowska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Józef", "Antończuk", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Snigurska", "", "", "żona Juliana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie Заржицкихъ[?], w kolumnie rodziców podzielone między wiersze, początek drugiego wiersza w zgięciu karty. Niepewne także nazwisko panieńskie matki (Биньковскихъ) i nazwisko chrzestnej (Снигурскою)."
+  },
+  {
+   "typ": "U",
+   "nr": "347",
+   "str": [140, 141],
+   "margines": "Цѣбѣневъ",
+   "kolumny": ["\"", "179.", "22.", "31."],
+   "tekst": ["… Десятого …|Октября тридцать первого …|…|…|… Юлія … Іосиф[...]|Садовскимъ Настоятелемъ …|…", "… Городокской волости Вла|са[?] и Викторіи изъ Бонковъ Цѣ|бѣневъ … дочь|… алея[?] …|… Октября двадцать второго|… м. Городкѣ|…", "…|… Карлъ Кро|чакъ съ Юліею Піо-|тровскою женою|Альбина[?]"],
+   "data": "1910-10-22",
+   "data_aktu": "1910-10-31",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Cebeń", "", "", "", ""],
+    ["ojciec", "Błażej", "Cebeń", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Wiktoria", "Cebeń", "Bonk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Karol", "Kroczak", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Piotrowska", "", "", "żona Albina", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem w kolumnach liczbowych: \"Выдано: ІІ-БВ № 292599[?] 26.06.81.\" (wydano odpis). Imię ojca niepewne: Вла|са[?] (Власъ = Błażej), początek drugiego wiersza w zgięciu karty. Imię męża chrzestnej niepewne (Альбина lub Ильбина)."
+  },
+  {
+   "typ": "U",
+   "nr": "348",
+   "str": [140, 141],
+   "margines": "Саладыновъ[?]",
+   "kolumny": ["169.", "\"", "29.", "31."],
+   "tekst": ["… Десятого …|Октября тридцать первого …|…|…|… Болеславъ … Іосиф[...]|Садовскимъ Настоятелемъ …|…", "… Городокской волости Ан|тона и Анны изъ Огродниковъ Са|ладиновъ[?] … сынъ|… ійся …|… Октября двадцать девятого|… м. Городкѣ|…", "…|… Ѳеодоръ|Огродникъ съ Фран-|цискою Шимонюкъ|женою Войтѣха."],
+   "data": "1910-10-29",
+   "data_aktu": "1910-10-31",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Saladyn", "", "", "", ""],
+    ["ojciec", "Antoni", "Saladyn", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Saladyn", "Ogrodnik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Teodor", "Ogrodnik", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Szymoniuk", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwisko dziecka: na marginesie Саладыновъ[?], w kolumnie rodziców Саладиновъ[?]; litera w środku (л lub г) niepewna, możliwe też Sagadyn."
+  },
+  {
+   "typ": "U",
+   "nr": "349",
+   "str": [140, 141],
+   "margines": "Внуковскихъ",
+   "kolumny": ["170.", "\"", "26", "31."],
+   "tekst": ["… Десятого …|Октября тридцать первого …|…|…|… Іосифъ … Іосиф[...]|Садовскимъ Настоятелемъ …|…", "… Городокской волости Юлі-|ана и Юліи изъ Козачинскихъ Вну-|ковскихъ … сынъ|… ійся …|… Октября двадцать шестого|… м. Городкѣ|…", "…|… Степанъ|Шкавронъ съ Тере|сою Гановичъ[?] же|ною Ивана."],
+   "data": "1910-10-26",
+   "data_aktu": "1910-10-31",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Wnukowski", "", "", "", ""],
+    ["ojciec", "Julian", "Wnukowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Wnukowska", "Kozaczyńska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Szczepan", "Szkawron", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Hanowicz", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne: Гановичъ[?] (Hanowicz lub Ganowicz)."
+  },
+  {
+   "typ": "U",
+   "nr": "350.",
+   "str": [140, 141],
+   "margines": "Миговъ",
+   "kolumny": ["\"", "180", "26", "31."],
+   "tekst": ["… Десятого …|Октября тридцать первого …|…|…|… Вероника … Іосиф[...]|Садовскимъ Настоятелемъ …|…", "… Кузьминской волости|Ивана и Петрониллы изъ Бялогровъ[?]|Миговъ … дочь|… аяся …|… Октября двадцать шестого|… Бедриковцахъ|…", "…|… Викентій|Перецъ[?] съ Маріан-|ною Навроцкою|вдовою."],
+   "data": "1910-10-26",
+   "data_aktu": "1910-10-31",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Weronika", "Mig", "", "", "", ""],
+    ["ojciec", "Jan", "Mig", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Petronela", "Mig", "Białogrow", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Wincenty", "Perec", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Nawrocka", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: Бялогровъ[?], końcówka poprawiana lub ściśnięta przy linii. Nazwisko chrzestnego niepewne: Перецъ[?]. Nazwisko Миговъ może odpowiadać formie Mig lub Miga."
+  }
+ ],
+ "inne": ""
+}

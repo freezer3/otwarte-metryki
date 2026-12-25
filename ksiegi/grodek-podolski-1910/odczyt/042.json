@@ -1,0 +1,106 @@
+{
+ "strony": [42, 43],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "101",
+   "str": [42, 43],
+   "margines": "Городыскихъ",
+   "kolumny": ["", "54", "2", "14"],
+   "tekst": ["… десятого …|Марта четырнадцатого …|… Елена … Іоси[?]|Садовскимъ Настоятелемъ …", "… Кузминской волости Дыз-|ана[?] и Эмиліи изъ Янчевскихъ[?] Го-|родыскихъ … дочь|… аяся …|… Марта второго|… м. Кузьминѣ|…", "… Мартинъ|Городыскій съ Ма|ріанною женою|Николая Скомскаго[?]", ""],
+   "data": "1910-03-02",
+   "data_aktu": "1910-03-14",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Helena", "Horodyska", "", "", "", ""],
+    ["ojciec", "Dyzan[?]", "Horodyski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Emilia", "Horodyska", "Janczewska[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Marcin", "Horodyski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Skomska[?]", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Imię ojca niepewne: początek „Дыз-” na końcu wiersza, dalszy ciąg „-ана” przy zszyciu (może Dyzma). Niepewne nazwisko panieńskie matki (Янчевскихъ) i nazwisko chrzestnej (Скомскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "102",
+   "str": [42, 43],
+   "margines": "Сагадыновъ",
+   "kolumny": ["", "55", "3", "14"],
+   "tekst": ["… Десятого …|Марта четырнадцатого …|… Франциска … Іоси[?]|Садовскимъ Настоятелемъ …", "… Городокской волости Пе-|тра[?] и Агнесы изъ Вавржиковскихъ|Сагадиновъ … дочь|… аяся …|… Марта третьяго|… м. Городкѣ|…", "… Андрей|Вавржиковскій|съ Гоноратою Ко|нопко дѣвицею.", ""],
+   "data": "1910-03-03",
+   "data_aktu": "1910-03-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszka", "Sagadyn", "", "", "", ""],
+    ["ojciec", "Piotr[?]", "Sagadyn", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Sagadyn", "Wawrzykowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Andrzej", "Wawrzykowski", "", "", "włościanin", ""],
+    ["chrzestna", "Honorata", "Konopko", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie „Сагадыновъ”, w tekście „Сагадиновъ”. Imię ojca częściowo zasłonięte uszkodzeniem przy zszyciu (Пе-[тр]а), odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "103",
+   "str": [42, 43],
+   "margines": "Люсніовскихъ[?]",
+   "kolumny": ["", "56", "7", "14"],
+   "tekst": ["… Десятого …|Марта четырнадцатого …|… Франциска … Іоси[?]|Садовскимъ Настоятелемъ …", "… Кузьминской волости|Карла и Елены изъ Ротовскихъ[?]|Люсніовскихъ[?] … дочь|… аяся …|… Марта седьмого|… Кузьминской Слободкѣ|…", "… Владиславъ|Люсніовскій[?] съ Лео-|нардою женою|Станислава Чай-|ковскаго.", ""],
+   "data": "1910-03-07",
+   "data_aktu": "1910-03-14",
+   "miejsce": "Słobódka Kuźmińska",
+   "osoby": [
+    ["dziecko", "Franciszka", "Luśniowska[?]", "", "", "", ""],
+    ["ojciec", "Karol", "Luśniowski[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Helena", "Luśniowska[?]", "Rotowska[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Władysław", "Luśniowski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Leonarda", "Czajkowska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: Люсніовскій lub Люскіовскій. Nazwisko panieńskie matki (Ротовскихъ) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "104",
+   "str": [42, 43],
+   "margines": "Собковичевъ",
+   "kolumny": ["48", "", "13", "14"],
+   "tekst": ["… Десятого …|Марта четырнадцатого …|… Петръ … Іоси[?]|Садовскимъ Настоятелемъ …", "… Городокской волости Варѳо-|ломея и Маріанны изъ Геровъ[?] Соб-|ковичевъ … сынъ|… ійся …|… Марта тридцатого|… м Городкѣ|…", "… Иванъ Рован-|скій[?] съ Анною же-|ною Роха Личнаров|скаго[?]", ""],
+   "data": "1910-03-13",
+   "data_aktu": "1910-03-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Piotr", "Sobkowicz", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Sobkowicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Sobkowicz", "Ger[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Rowański[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Licznarowska[?]", "", "", "żona Rocha", ""]
+   ],
+   "uwagi": "Data urodzenia: w kolumnie 13, w tekście „тридцатого” (30), zapewne pomyłka zamiast „тринадцатого”, bo chrzest odbył się 14 marca; przyjęto 13. Niepewne nazwisko panieńskie matki (Геровъ) oraz nazwiska chrzestnych (Рованскій, Личнаровскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "105",
+   "str": [42, 43],
+   "margines": "Корнацкихъ",
+   "kolumny": ["49", "", "10", "14"],
+   "tekst": ["… Десятого …|Марта четырнадцатого …|… Иванъ … Іоси[?]|Садовскимъ Настоятелемъ …", "… Купинской волости Ни-|колая и Александры изъ Хоецкихъ|Корнацкихъ … сынъ|… ійся …|… Марта десятого|… Завадыньцахъ|…", "… Лаврентій|Хоецкій съ Юліею|женою Николая|Хонтыца[?].", ""],
+   "data": "1910-03-10",
+   "data_aktu": "1910-03-14",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Jan", "Kornacki", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Kornacki", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Aleksandra", "Kornacka", "Chojecka", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Wawrzyniec", "Chojecki", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Chontyc[?]", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Хонтыца) niepewne. Karta uszkodzona przy zszyciu, bez utraty nazwisk."
+  }
+ ],
+ "inne": ""
+}

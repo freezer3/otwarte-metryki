@@ -1,0 +1,106 @@
+{
+ "strony": [92, 93],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "226",
+   "str": [92, 93],
+   "margines": "Кульоновъ[?]",
+   "kolumny": ["", "120.", "28.", "29."],
+   "tekst": ["… десятого … | Іюня двадцать девятого … | … | … | … Маріанна … Іо[...] | Садовскимъ Настоятелемъ … | …", "… Кузминской волости Іосифа | [...] Антонины изъ Рудницкихъ Куль- | [...]овъ … дочь | …аяся … | … Іюня двадцать восьмого | … Бедриховцахъ | …", "… | … Иванъ Руд- | ницкій съ Анелею | женою Игнатія | Цигенки.[?]", ""],
+   "data": "1910-06-28",
+   "data_aktu": "1910-06-29",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Marianna", "Kulon", "", "", "", ""],
+    ["ojciec", "Józef", "Kulon", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Antonina", "Kulon", "Rudnicka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Rudnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Cygenka", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie Кульоновъ[?], w kolumnie rodziców środek nazwiska ukryty w zszyciu. Nazwisko chrzestnej (Цигенки) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "227",
+   "str": [92, 93],
+   "margines": "Радзюковъ",
+   "kolumny": ["", "121.", "26.", "29."],
+   "tekst": ["… десятого … | Іюня двадцать девятого … | … | … | … Петронилла … Іо[...] | Садовскимъ Настоятелемъ … | …", "… Василія и Ѳеклы изъ | Шатурскихъ[?] Радзюковъ | … дочь | …аяся … | … Іюня двадцать шестого | … Новоселкѣ | …", "… | … Илія Ра- | дзюкъ съ Анною | женою Василія | Мацюры.", ""],
+   "data": "1910-06-26",
+   "data_aktu": "1910-06-29",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Petronela", "Radziuk", "", "", "", ""],
+    ["ojciec", "Bazyli", "Radziuk", "", "", "włościanin", ""],
+    ["matka", "Tekla", "Radziuk", "Szaturska", "", "włościanka", ""],
+    ["chrzestny", "Eliasz", "Radziuk", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Maciura", "", "", "żona Bazylego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: pierwsza litera częściowo ukryta w zszyciu (Шатурскихъ lub Затурскихъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "228",
+   "str": [92, 93],
+   "margines": "Зембицкихъ[?]",
+   "kolumny": ["", "122.", "27.", "29."],
+   "tekst": ["… десятого … | Іюня двадцать девятого … | … | … | … Констанція … Іо[...] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Ада- | ма и Анны изъ Копыцяковъ Зембиц- | кихъ … дочь | …аяся … | … Іюня двадцать седмого | … м. Городкѣ | …", "… | … Варѳоломей | Зембицкій съ Ви- | кторіею женою Іо- | сифа Слободзяна", ""],
+   "data": "1910-06-27",
+   "data_aktu": "1910-06-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Konstancja", "Zembicka", "", "", "", ""],
+    ["ojciec", "Adam", "Zembicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Zembicka", "Kopyciak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Bartłomiej", "Zembicki", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Słobodzian", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Druga litera nazwiska na marginesie niewyraźna; w kolumnie rodziców i chrzestnych Зембиц-."
+  },
+  {
+   "typ": "U",
+   "nr": "229",
+   "str": [92, 93],
+   "margines": "Реформатовъ",
+   "kolumny": ["107.", "", "2. Іюля", "4"],
+   "tekst": ["… десятого … | Іюля четвертого … | … | … | … Карлъ … Іо[...] | Садовскимъ Настоятелемъ … | …", "… Ярмолинецкой волости | Ивана и Франциски изъ Велканковъ[?] | Реформатовъ … сынъ | …ійся … | … Іюля второго | … Жищинцахъ | …", "… | … Яковъ Ка- | штелянъ[?] съ Ма- | ріанною женою | Симона Шипурки[?]", ""],
+   "data": "1910-07-02",
+   "data_aktu": "1910-07-04",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Karol", "Reformat", "", "", "", ""],
+    ["ojciec", "Jan", "Reformat", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Franciszka", "Reformat", "Wełkanek", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jakub", "Kasztelan", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Szypurka", "", "", "żona Szymona", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Велканковъ) oraz nazwisko chrzestnej (Шипурки lub Шикурки)."
+  },
+  {
+   "typ": "U",
+   "nr": "230",
+   "str": [92, 93],
+   "margines": "Киліанчуковъ",
+   "kolumny": ["108.", "", "29 Іюня", "4."],
+   "tekst": ["… десятого … | Іюля четвертого … | … | … | … Петръ … Іо[...] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | Франциска и Магдалины изъ Малиновскихъ | Киліанчуковъ … сынъ | …ійся … | … Іюня двадцать девятого. | … м. Городкѣ | …", "… | … Иванъ По- | чосикъ[?] съ Маріан- | ною женою Анто- | на Киліанчука", ""],
+   "data": "1910-06-29",
+   "data_aktu": "1910-07-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Piotr", "Kilianczuk", "", "", "", ""],
+    ["ojciec", "Franciszek", "Kilianczuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Magdalena", "Kilianczuk", "Malinowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Poczosik", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kilianczuk", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne (По-чосикъ, może Пе-чосикъ lub По-госикъ). Drobne uszkodzenie papieru przy zszyciu."
+  }
+ ],
+ "inne": ""
+}

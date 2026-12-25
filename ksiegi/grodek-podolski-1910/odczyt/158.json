@@ -1,0 +1,106 @@
+{
+ "strony": [158, 159],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "391",
+   "str": [158, 159],
+   "margines": "Войтовичевъ",
+   "kolumny": ["", "206", "15", "16"],
+   "tekst": ["… Десятого … | Декабря шестнидцатого … | … | … | … Роза … Іоси[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Пе-|[тр]а[?] и Франциски изъ Гардзелевъ[?] | [Во]йтовичевъ … дочь | …аяся … | … Декабря пятнадцатого | … м. Городкѣ | …", "… | … Іосифъ Войто-|вичъ съ Цециліею | Войтовичъ женою | Франциска."],
+   "data": "1910-12-15",
+   "data_aktu": "1910-12-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Róża", "Wojtowicz", "", "", "", ""],
+    ["ojciec", "Piotr", "Wojtowicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Wojtowicz", "Gardzel", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Wojtowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Cecylia", "Wojtowicz", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Początki wierszy na str. 159 ukryte w zszyciu; imię ojca widoczne jako „Пе-|[..]а”, odczytane jako Piotr (Петра) – niepewne. Nazwisko panieńskie matki niepewne (Гардзелевъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "392",
+   "str": [158, 159],
+   "margines": "Сиротовъ",
+   "kolumny": ["", "207", "14", "18"],
+   "tekst": ["… Десятого … | Декабря восемнадцатого … | … | … | … Антонина … Іоси[?] | Садовскимъ Настоятелемъ … | …", "… Ярмолинецкой волости | [...]ра[?] и Анны изъ Мазіовъ[?] Сиро-|[т]овъ … дочь | …аяся … | … Декабря четырнадцатого | … Жищинцахъ | …", "… | … Іосифъ Велкан-|ка[?] съ Францискою | Бедратою[?] женою | Петра."],
+   "data": "1910-12-14",
+   "data_aktu": "1910-12-18",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Antonina", "Sirota", "", "", "", ""],
+    ["ojciec", "[...]", "Sirota", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Anna", "Sirota", "Mazij[?]", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Józef", "Welkanka[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Bedrata[?]", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Imię ojca ukryte w zszyciu, widoczna tylko końcówka „-ра” (możliwe Петра lub Александра). Niepewne: nazwisko panieńskie matki (Мазіовъ), nazwisko chrzestnego (Велканка, może Великанка lub Велнанка) i chrzestnej (Бедратою)."
+  },
+  {
+   "typ": "U",
+   "nr": "393",
+   "str": [158, 159],
+   "margines": "Навойскихъ",
+   "kolumny": ["", "208", "18", "19"],
+   "tekst": ["… Десятого … | Декабря девятнадцатого … | … | … | … Адель … Іоси[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | Франциска и Марцеллины изъ Кинчи-|[ко]въ[?] Навойскихъ … дочь | …аяся … | … Декабря восемнадцатого | … м. Городкѣ | …", "… | … Иванъ Кин-|чикъ съ Анною | Гвоздовскою же-|ною Алексѣя"],
+   "data": "1910-12-18",
+   "data_aktu": "1910-12-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Nawojska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Nawojski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marcelina", "Nawojska", "Kinczyk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Kinczyk", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Gwozdowska", "", "", "żona Aleksego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki częściowo ukryte w zszyciu („Кинчи-|[..]въ”), odczytane jako Kinczyk przez porównanie z nazwiskiem chrzestnego."
+  },
+  {
+   "typ": "U",
+   "nr": "394",
+   "str": [158, 159],
+   "margines": "Сарновскихъ",
+   "kolumny": ["", "209", "21", "26"],
+   "tekst": ["… Десятого … | Декабря двадцать шестого … | … | … | … Цецилія … Іоси[?] | Садовскимъ Настоятелемъ … | …", "… Кузминской волости Ива-|[на] и Петрониллы изъ Станиславскихъ | [Са]рновскихъ … дочь | …аяся … | … Декабря двадцать первого | … Кузьминской Слободкѣ | …", "… | … Иванъ Чайков-|скій съ Вероникою | Галярусовою[?] же-|ною Викентія"],
+   "data": "1910-12-21",
+   "data_aktu": "1910-12-26",
+   "miejsce": "Słobódka Kuźmińska",
+   "osoby": [
+    ["dziecko", "Cecylia", "Sarnowska", "", "", "", ""],
+    ["ojciec", "Jan", "Sarnowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Petronela", "Sarnowska", "Stanisławska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Czajkowski", "", "", "włościanin", ""],
+    ["chrzestna", "Weronika", "Galarus[?]", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Początki wierszy na str. 159 ukryte w zszyciu. Nazwisko chrzestnej niepewne (Галярусовою)."
+  },
+  {
+   "typ": "U",
+   "nr": "395",
+   "str": [158, 159],
+   "margines": "Врублевскихъ",
+   "kolumny": ["186", "", "19", "26"],
+   "tekst": ["… Десятого … | Декабря двадцать шестого … | … | … | … Францискъ … Іоси[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Яко-|ва и Маріанны изъ Сокальскихъ Вру-|[б]левскихъ … сынъ | …ійся … | … Декабря девятнадцатого | … м. Городкѣ | …", "… | … Иванъ Со-|кальскій съ Ека-|териною Сокаль-|скою женою Петра."],
+   "data": "1910-12-19",
+   "data_aktu": "1910-12-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Wróblewski", "", "", "", ""],
+    ["ojciec", "Jakub", "Wróblewski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Wróblewska", "Sokalska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Sokalski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Sokalska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": ""
+  }
+ ],
+ "inne": ""
+}

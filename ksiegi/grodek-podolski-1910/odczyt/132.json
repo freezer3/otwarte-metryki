@@ -1,0 +1,106 @@
+{
+ "strony": [132, 133],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "326",
+   "str": [132, 133],
+   "margines": "Пашкевичевъ[?]",
+   "kolumny": ["157", "", "27 Сент.", "3 Окт."],
+   "tekst": ["… Десятого …|Октября третьяго …|… Казимиръ … [...]|Садовскимъ Настоятелемъ …", "… Кузминской волости Якова|[...] Казимиры изъ [пропускъ] Па-|[...]кевичевъ … сынъ|…ійся …|… Сентября двадцать седмого|… м. Кузминѣ|…", "… Людовикъ|Сельскій съ Кароли-|ною Свидерскою вдо-|вою."],
+   "data": "1910-09-27",
+   "data_aktu": "1910-10-03",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Kazimierz", "Paszkiewicz", "", "", "", ""],
+    ["ojciec", "Jakub", "Paszkiewicz", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Kazimiera", "Paszkiewicz", "", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Ludwik", "Sielski", "", "", "włościanin", ""],
+    ["chrzestna", "Karolina", "Świderska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki nie wpisane (puste miejsce w księdze). Początki wierszy na str. 133 ukryte w zszyciu. Odczyt nazwiska Paszkiewicz niepewny: na marginesie możliwe też Łaszkiewicz, w kolumnie rodziców widoczne „Па-|[...]кевичевъ”."
+  },
+  {
+   "typ": "U",
+   "nr": "327",
+   "str": [132, 133],
+   "margines": "Горецкихъ",
+   "kolumny": ["158", "", "28 Сент.", "3 Окт."],
+   "tekst": ["… Десятого …|Октября третьяго …|… Вацлавъ … [...]|Садовскимъ Настоятелемъ …", "… Городокской волости|[...]ртина и Юзефы изъ Тромбовъ|[...]рецкихъ … сынъ|…ійся …|… Сентября двадцать восьмого|… Жищинцахъ|…", "… Мечиславъ|Кропинскій[?] съ Ма-|ріанною Горецкою|дѣвицею."],
+   "data": "1910-09-28",
+   "data_aktu": "1910-10-03",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Wacław", "Gorecki", "", "", "", ""],
+    ["ojciec", "Marcin", "Gorecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Gorecka", "Tromb", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mieczysław", "Kropiński", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Gorecka", "", "", "panna", ""]
+   ],
+   "uwagi": "Początki wierszy na str. 133 ukryte w zszyciu; imię ojca odczytane z widocznego „[...]ртина”. Nazwisko chrzestnego niepewne (Kropiński lub Kroniński). Nazwisko panieńskie matki w księdze „Тромбовъ” (Tromb lub Tromba)."
+  },
+  {
+   "typ": "U",
+   "nr": "328",
+   "str": [132, 133],
+   "margines": "Глуховскихъ",
+   "kolumny": ["", "170", "27 Сент.", "3."],
+   "tekst": ["… Десятого …|Октября третьяго …|… Ѳеофила … [...]|Садовскимъ Настоятелемъ …", "… Ярмолинецкой волости|[...]тона и Маріанны изъ Медыньскихъ|[...]уховскихъ … дочь|…аяся …|… Сентября двадцать седмого|… Олексинцѣ Подлѣсномъ[?]|…", "… Николай|Глуховскій съ|Тржцинскою[?] вдо-|вою."],
+   "data": "1910-09-27",
+   "data_aktu": "1910-10-03",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Teofila", "Głuchowska", "", "", "", ""],
+    ["ojciec", "Antoni", "Głuchowski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Marianna", "Głuchowska", "Medyńska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Mikołaj", "Głuchowski", "", "", "włościanin", ""],
+    ["chrzestna", "", "Trzcińska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Imię chrzestnej nie wpisane w księdze; jej nazwisko niepewne. Początki wierszy na str. 133 ukryte w zszyciu; imię ojca odczytane z widocznego „[...]тона” (Antoni). Imię dziecka podkreślone fioletowym ołówkiem."
+  },
+  {
+   "typ": "U",
+   "nr": "329",
+   "str": [132, 133],
+   "margines": "Косовскихъ",
+   "kolumny": ["159", "", "1. Октября", "3. Октября"],
+   "tekst": ["… Десятого …|Октября третьяго …|… Станиславъ … [...]|Садовскимъ Настоятелемъ …", "… Купинской волости Ра-|[...]ила и Маріанны изъ Гнаповъ[?]|[...]совскихъ … сынъ|…ійся …|… Октября первого|… м. Купинѣ|…", "… Антонъ|Сикирка съ Ѳек-|лою Сикирка же-|ною Каетана."],
+   "data": "1910-10-01",
+   "data_aktu": "1910-10-03",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Stanisław", "Kosowski", "", "", "", ""],
+    ["ojciec", "Rafał", "Kosowski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Marianna", "Kosowska", "Gnap", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Antoni", "Sikirka", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Sikirka", "", "", "żona Kajetana", ""]
+   ],
+   "uwagi": "Początki wierszy na str. 133 ukryte w zszyciu; imię ojca „Ра-|[...]ила” – prawdopodobnie Rafał. Nazwisko panieńskie matki niepewne (Gnap lub Gnan)."
+  },
+  {
+   "typ": "U",
+   "nr": "330",
+   "str": [132, 133],
+   "margines": "Пацановъ",
+   "kolumny": ["", "171", "1.", "3."],
+   "tekst": ["… Десятого …|Октября третьяго …|… Бронислава … [...]|Садовскимъ Настоятелемъ …", "… Городокской волости Го-[?]|[...]ра и Юліи изъ Шубиньскихъ|Пацановъ … Дочь|…аяся …|… Октября первого|… м. Городкѣ|…", "… Яковъ Па-|цанъ съ Наталіею|Голынскою вдовою"],
+   "data": "1910-10-01",
+   "data_aktu": "1910-10-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisława", "Pacan", "", "", "", ""],
+    ["ojciec", "", "Pacan", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Pacan", "Szubińska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jakub", "Pacan", "", "", "włościanin", ""],
+    ["chrzestna", "Natalia", "Gołyńska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Imię ojca nieczytelne w całości: widoczne „Го-[?]|[...]ра”, środek ukryty w zszyciu (może Gotfryd lub inne; nie ustalono). Nazwisko chrzestnej możliwe też Holińska / Golińska."
+  }
+ ],
+ "inne": ""
+}

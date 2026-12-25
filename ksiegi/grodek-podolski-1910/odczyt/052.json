@@ -1,0 +1,106 @@
+{
+ "strony": [52, 53],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "126",
+   "str": [52, 53],
+   "margines": "Дударовъ",
+   "kolumny": ["58", "", "31 Марта", "1 Апр."],
+   "tekst": ["… Десятого …|Апрѣля первого …|… Францискъ … [...]|Садовскимъ Настоятелемъ …", "… Городокской волости Ан-|тона и Антонины изъ Личкаровскихъ[?]|Дударовъ … сынъ|…ійся …|… Марта тридцать первого|… Людвиполѣ|…", "…|… Францискъ|Дударъ съ Анною|женою Петра Копы-[?]|цяка.[?]"],
+   "data": "1910-03-31",
+   "data_aktu": "1910-04-01",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Franciszek", "Dudar", "", "", "", ""],
+    ["ojciec", "Antoni", "Dudar", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Dudar", "Liczkarowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Dudar", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Kopyciak", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Личкаровскихъ) i nazwiska chrzestnej (Копыцяка). Imię księdza Sadowskiego ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "127",
+   "str": [52, 53],
+   "margines": "Орловскихъ",
+   "kolumny": ["", "69.", "27 Марта", "1."],
+   "tekst": ["… Десятого …|Апрѣля первого …|… Каролина … [...]|Садовскимъ Настоятелемъ …", "… Купинской волости Луки|[...] Анны изъ Бинецкихъ[?] Орлов-|скихъ … дочь|…аяся …|… Марта двадцать седьмого|… м. Купинѣ|…", "…|… Николай|Бобровскій съ|Маріанною женою|Юліана Заенца."],
+   "data": "1910-03-27",
+   "data_aktu": "1910-04-01",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Karolina", "Orłowska", "", "", "", ""],
+    ["ojciec", "Łukasz", "Orłowski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Anna", "Orłowska", "Biniecka", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Mikołaj", "Bobrowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Zajenc", "", "", "żona Juliana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Бинецкихъ). Imię księdza Sadowskiego ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "128",
+   "str": [52, 53],
+   "margines": "Петровскихъ",
+   "kolumny": ["", "70.", "26 Марта", "1."],
+   "tekst": ["… Десятого …|Апрѣля первого …|… Аполонія … [...]|Садовскимъ Настоятелемъ …", "… Шаровецкой волости Павла|и Юзефы изъ Велняковъ[?] Петров-|скихъ … дочь|…аяся …|… двадцать шестого Марта|… Жищинцахъ|…", "…|… Войцѣхъ|Войтовскій съ Ан-|тониною женою|Антона Сироты"],
+   "data": "1910-03-26",
+   "data_aktu": "1910-04-01",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Apolonia", "Petrowska", "", "", "", ""],
+    ["ojciec", "Paweł", "Petrowski", "", "", "włościanin", "gmina Szarówka"],
+    ["matka", "Józefa", "Petrowska", "Welniak", "", "włościanka", "gmina Szarówka"],
+    ["chrzestny", "Wojciech", "Wojtowski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Sirota", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Велняковъ). Imię księdza Sadowskiego ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "129",
+   "str": [52, 53],
+   "margines": "Перцовъ",
+   "kolumny": ["59.", "", "24. Марта", "2."],
+   "tekst": ["… Десятого …|Апрѣля второго …|… Станиславъ … [...]|Садовскимъ Настоятелемъ …", "… Кузьминской волости Ни-|колая и Марцеллины изъ Билоусовъ|Перцовъ … сынъ|…ійся …|… Марта двадцать четвертого|… Бедрыховцахъ|…", "…|… Матѳей Ко-|люда[?] съ Маріан-|ною женою Ивана|Березы."],
+   "data": "1910-03-24",
+   "data_aktu": "1910-04-02",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Perc", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Perc", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marcelina", "Perc", "Biłous", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mateusz", "Koluda", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Bereza", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko w dopełniaczu l.mn. (Перцовъ); forma podstawowa niepewna: Perc lub Perec. Niepewne odczytanie nazwiska chrzestnego (Колюда). Imię księdza Sadowskiego ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "130",
+   "str": [52, 53],
+   "margines": "Крочаковъ",
+   "kolumny": ["60.", "", "27.", "2"],
+   "tekst": ["… Десятого …|Апрѣля второго …|… Виталій … [...]|Садовскимъ Настоятелемъ …", "… Городокской волости Пав-|ла и Анны изъ Медзвѣцкихъ|Крочаковъ … сынъ|…ійся …|… Марта двадцать седьмого|… м. Городкѣ|…", "…|… Феликсъ|Сагадинъ[?] съ Екате-|риною Радомскою|дѣвицею."],
+   "data": "1910-03-27",
+   "data_aktu": "1910-04-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Witalis", "Kroczak", "", "", "", ""],
+    ["ojciec", "Paweł", "Kroczak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Kroczak", "Miedźwiecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Feliks", "Sagadin", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Radomska", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska chrzestnego (Сагадинъ lub Сагадикъ). Imię księdza Sadowskiego ukryte w zszyciu. Strona uszkodzona przy zszyciu."
+  }
+ ],
+ "inne": ""
+}

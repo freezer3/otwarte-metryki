@@ -1,0 +1,106 @@
+{
+ "strony": [30, 31],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "71",
+   "str": [30, 31],
+   "margines": "Галковъ",
+   "kolumny": ["34", "", "17", "18"],
+   "tekst": ["… Десятого … | Февраля восемнадцатого … | … | … | … Францискъ … Госиф.[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Васи- | лія (Базилія) и Аполоніи изъ Ситарчуковъ[?] | Галковъ … сынъ | … ійся … | … Февраля семнадцатого | … Людвиполѣ | …", "… | … Іосифъ Ша- | турскій съ Елисаве- | тою Ситарчукъ же- | ною Лаврентія", ""],
+   "data": "1910-02-17",
+   "data_aktu": "1910-02-18",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Franciszek", "Galków", "", "", "", ""],
+    ["ojciec", "Bazyli", "Galków", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Apolonia", "Galków", "Sitarczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Szaturski", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Sitarczuk", "", "", "żona Wawrzyńca", ""]
+   ],
+   "uwagi": "Nazwisko w księdze w formie „Галковъ” (margines i kolumna rodziców); może to być forma dopełniacza od Galek lub Galka. Zapis imienia ojca: Василій (Базилій). Imię księdza Sadowskiego skrócone i ukryte w zszyciu, odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "72",
+   "str": [30, 31],
+   "margines": "Бѣлозоровъ",
+   "kolumny": ["", "38", "15", "21"],
+   "tekst": ["… Десятого … | Февраля двадцать первого … | … | … | … Ѳеофила … Госиф.[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Фран- | циска и Франциски изъ Чарнецкихъ | Бѣлозоровъ … дочь | … аяся … | … пятнадцатого Февра- | ля … м. Городкѣ | …", "… | … Антонъ | Чарнецкій съ Пе- | тронеліею Федо- | щуковою[?] дѣвицею", ""],
+   "data": "1910-02-15",
+   "data_aktu": "1910-02-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teofila", "Białozór", "", "", "", ""],
+    ["ojciec", "Franciszek", "Białozór", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Białozór", "Czarnecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Czarnecki", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Fedoszczuk", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko w księdze: Бѣлозоровъ (możliwa też forma Biełozor). Nazwisko chrzestnej niepewne: Федощукова lub Федоцукова. W kolumnach dat późniejsze dopiski ołówkiem, przeliczenie na nowy styl: „+13 / 28.02.” i „13 / 4.03.” (sam odczyt dopisku; 21 lutego + 13 dni daje 6 marca). Imię księdza ukryte w zszyciu, odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "73",
+   "str": [30, 31],
+   "margines": "Тржцинскихъ[?]",
+   "kolumny": ["35", "", "7", "21"],
+   "tekst": ["… Десятого … | Февраля двадцать первого … | … | … | … Петръ … Госиф.[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Юлiа- | на и Юліи изъ Ленговъ Тржцин- | скихъ[?] … сынъ | … ійся … | … Февраля седмого | … м. Городкѣ | …", "… | … Иванъ Ши- | монюкъ съ Фран- | цискою женою Ан- | тона Калиновскаго", ""],
+   "data": "1910-02-07",
+   "data_aktu": "1910-02-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Piotr", "Trzciński", "", "", "", ""],
+    ["ojciec", "Julian", "Trzciński", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Trzcińska", "Leng", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Szymoniuk", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Kalinowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne w środkowych literach: Тржцинскихъ lub Тржасцинскихъ (Trzciński lub Trzaściński). Nazwisko panieńskie matki zapisane „изъ Ленговъ” (Leng, może Lenga lub Łęg). Imię ojca, dzielone między wiersze i częściowo w zszyciu, odczytane jako Юліанъ. Imię księdza ukryte w zszyciu, odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "74",
+   "str": [30, 31],
+   "margines": "Андрушкевичъ[?]",
+   "kolumny": ["36", "", "13", "21"],
+   "tekst": ["… Десятого … | Февраля двадцать первого … | … | … | … Феликсъ … Госиф.[?] | Садовскимъ Натоятелемъ … | …", "… Ярмолинецкой воло- | сти Франциска и Антонины изъ | Целестинскихъ Андрушкевичевъ | … сынъ | … ійся … | … Февраля тринадцатого | … Олексинцѣ Подлѣсномъ | …", "… | … Брониславъ | Ясинскій съ Магда- | леною женою Ивана | Сцелестинскаго.", ""],
+   "data": "1910-02-13",
+   "data_aktu": "1910-02-21",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Feliks", "Andruszkiewicz", "", "", "", ""],
+    ["ojciec", "Franciszek", "Andruszkiewicz", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Antonina", "Andruszkiewicz", "Celestyńska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Bronisław", "Jasiński", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Scelestyńska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Końcówka nazwiska na marginesie ściśnięta i niepewna. Nazwisko panieńskie matki zapisane „Целестинскихъ”, a nazwisko męża chrzestnej „Сцелестинскаго”; być może to samo nazwisko, zachowano obie formy. Imię księdza ukryte w zszyciu, odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "75",
+   "str": [30, 31],
+   "margines": "Колюдовъ",
+   "kolumny": ["", "39", "19", "22"],
+   "tekst": ["… Десятого … | Февраля двадцать второго … | … | … | … Аделя … Госиф.[?] | Садовскимъ Настоятелемъ … | …", "… Кузьминской волости | Павла и Маріанны изъ Чайковскихъ | Колюдовъ … дочь | … аяся … | … Февраля девятнадцатого | … Бедриковцахъ | …", "… | … Николай | Шиндера съ женою | Ивана Чайковскаго | Вероникою.", ""],
+   "data": "1910-02-19",
+   "data_aktu": "1910-02-22",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Adela", "Koluda", "", "", "", ""],
+    ["ojciec", "Paweł", "Koluda", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Koluda", "Czajkowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Szyndera", "", "", "włościanin", ""],
+    ["chrzestna", "Weronika", "Czajkowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko w księdze tylko w formie „Колюдовъ”; forma podstawowa Koluda jest domysłem (możliwe też Kolud). Karta uszkodzona i podklejona przy zszyciu, część druku nieczytelna. Imię księdza ukryte w zszyciu, odczyt niepewny."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [100, 101],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "246",
+   "str": [100, 101],
+   "margines": "Жезицкихъ[?]",
+   "kolumny": ["\"", "131.", "19.", "20."],
+   "tekst": ["… Десятого … | Іюля двадцатого … | … | … | … Ѳеофила … Іосиф.[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Мат-|ѳія и Маріанны изъ Молотюковъ | Жезицкихъ[?] … дочь | …аяся … | … Іюля девятнадцатого | … Черноводахъ | …", "… | … Павелъ Ди-|дора[?] съ Эмиліею Же-|зицкою женою Войтѣ-|ха."],
+   "data": "1910-07-19",
+   "data_aktu": "1910-07-20",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Teofila", "Żezicka", "", "", "", ""],
+    ["ojciec", "Maciej", "Żezicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Żezicka", "Mołotiuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Paweł", "Didora", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia", "Żezicka", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka: Жезицкихъ, na marginesie możliwe też Жедицкихъ. Niepewny odczyt nazwiska chrzestnego (Дидора). Początki wierszy prawej strony częściowo ukryte w grzbiecie."
+  },
+  {
+   "typ": "U",
+   "nr": "247",
+   "str": [100, 101],
+   "margines": "Миржвовъ[?]",
+   "kolumny": ["116", "\"", "17", "22."],
+   "tekst": ["… Десятого … | Іюля двадцать второго … | … | … | … Алексѣй … Іосиф.[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Пе-|тра и Франциски изъ Миржвовъ[?] | Миржвовъ[?] … сынъ | …ійся … | … Іюля семнадцатого | … м. Городкѣ | …", "… | … Юліанъ Ново-|сельскій съ Викто-|ріею Личняровскою[?] | дѣвицею."],
+   "data": "1910-07-17",
+   "data_aktu": "1910-07-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Aleksy", "Mirżwa", "", "", "", ""],
+    ["ojciec", "Piotr", "Mirżwa", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Mirżwa", "Mirżwa", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Julian", "Nowosielski", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Liczniarowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny (Миржвовъ); nazwisko panieńskie matki zapisane tak samo jak nazwisko męża. Niepewny odczyt nazwiska chrzestnej (Личняровскою)."
+  },
+  {
+   "typ": "U",
+   "nr": "248",
+   "str": [100, 101],
+   "margines": "Банасовъ",
+   "kolumny": ["117.", "\"", "19.", "25"],
+   "tekst": ["… Десятого … | Іюля двадцать пятого … | … | … | … Адольфъ … Іосиф.[?] | Садовскимъ Настоятелемъ … | …", "… Кузминской волости | Матѳія и Елены изъ Левандовскихъ | Банасовъ … сынъ | …шійся … | … Іюля девятнадцатого | … м. Городкѣ | …", "… | … Петръ Бу-|ковскій съ Эмиліею | Новаковскою дѣ-|вицею."],
+   "data": "1910-07-19",
+   "data_aktu": "1910-07-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adolf", "Banas", "", "", "", ""],
+    ["ojciec", "Maciej", "Banas", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Helena", "Banas", "Lewandowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Piotr", "Bukowski", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia", "Nowakowska", "", "", "panna", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "249",
+   "str": [100, 101],
+   "margines": "Сикирковъ",
+   "kolumny": ["\"", "132", "23", "25"],
+   "tekst": ["… Десятого … | Іюля двадцать пятого … | … | … | … Маріанна … Іосиф.[?] | Садовскимъ Настоятелемъ … | …", "… Купинской волости Вой-|тѣха и Ѳеклы изъ Старжинскихъ | Сикирковъ … дочь | …аяся … | … Іюля двадцать третьяго | … м. Купинѣ | …", "… | … Игнатій | Сикирка съ Маріан-|ною Китлинскою | женою Николая"],
+   "data": "1910-07-23",
+   "data_aktu": "1910-07-25",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Marianna", "Sikirka", "", "", "", ""],
+    ["ojciec", "Wojciech", "Sikirka", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Tekla", "Sikirka", "Starzyńska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Ignacy", "Sikirka", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kitlińska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "250",
+   "str": [100, 101],
+   "margines": "Линковъ",
+   "kolumny": ["\"", "133.", "20.", "25"],
+   "tekst": ["… Десятого … | Іюля двадцать пятого … | … | … | … Анна … Іосиф.[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Ан-|тона и Маріанны изъ Варшавскихъ | Линковъ … дочь | …аяся … | … Іюля двадцатого | … д. Людвинолѣ[?] | …", "… | … Яковъ | съ Апо-|лоніею Варшавскою | женою Доминика."],
+   "data": "1910-07-20",
+   "data_aktu": "1910-07-25",
+   "miejsce": "Ludwinol",
+   "osoby": [
+    ["dziecko", "Anna", "Linek", "", "", "", ""],
+    ["ojciec", "Antoni", "Linek", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Linek", "Warszawska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jakub", "", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Warszawska", "", "", "żona Dominika", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Яковъ) nie wpisane, w księdze zostawione puste miejsce. Forma podstawowa nazwiska niepewna: Линковъ może oznaczać Linek lub Linka. Niepewny odczyt nazwy wsi (Людвинолѣ)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,99 @@
+{
+ "strony": [165, 166],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "5",
+   "str": [165],
+   "margines": "Жлобицкіе",
+   "kolumny": ["24."],
+   "tekst": ["…ьсотъ де|сятого … Янва|ря двадцать четвер|того … Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 10 го|… 17 го …|24 го …|… Января …", "Крестьянъ Городок|ской волости Нико|лая Жлобицкаго|холостаго 20 лѣтъ|съ Маріанною Янчу|ровою дѣвицею 18|лѣтъ, обоихъ изъ м.|Городка, Городокска|го прихода|…", "Франциска и Петро|ниллы изъ Загурски[...]|Жлобицкихъ|… Ивана и|Аполлоніи изъ|Загурскихъ Ян-|чуровъ|…|Иванѣ Загур-|скомъ, Каспрѣ|Козѣѣ[?]|…"],
+   "data": "1910-01-24",
+   "data_aktu": "1910-01-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Mikołaj", "Żłobicki", "", "20 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Marianna", "Janczur", "", "18 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Franciszek", "Żłobicki", "", "", "", ""],
+    ["matka pana młodego", "Petronela", "Żłobicka", "Zagórska", "", "", ""],
+    ["ojciec panny młodej", "Jan", "Janczur", "", "", "", ""],
+    ["matka panny młodej", "Apolonia", "Janczur", "Zagórska", "", "", ""],
+    ["świadek", "Jan", "Zagórski", "", "", "", ""],
+    ["świadek", "Kasper", "Koziej", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko drugiego świadka niepewne (Козѣѣ: Koziej lub Koza). Końcówka nazwiska panieńskiego matki pana młodego niewidoczna przy zszyciu."
+  },
+  {
+   "typ": "M",
+   "nr": "6",
+   "str": [165],
+   "margines": "Залуцкіе",
+   "kolumny": ["24."],
+   "tekst": ["…ьсотъ де-|сятого … Января|двадцать четвертого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 10 го|… 17 го …|24 го …|… Января …", "Крестьянъ Горо-|докской волости|Варѳоломея Залуц|каго холостаго 29|лѣтъ съ Юліею Вой|товичъ дѣвицею|19 лѣтъ, обоихъ|изъ м. Городка,|Городокскаго прихода|…", "Франциска и Роза-[?]|ліи изъ Бакасов[?][...]|Залуцкихъ|… Симона|и Маріанны изъ|Галецкихъ Вой|товичевъ|…|Петрѣ Квас-|невскомъ,|Юліанѣ Горчи-|цѣ|…"],
+   "data": "1910-01-24",
+   "data_aktu": "1910-01-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Bartłomiej", "Załucki", "", "29 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Julia", "Wojtowicz", "", "19 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Franciszek", "Załucki", "", "", "", ""],
+    ["matka pana młodego", "Rozalia", "Załucka", "Bakas", "", "", ""],
+    ["ojciec panny młodej", "Szymon", "Wojtowicz", "", "", "", ""],
+    ["matka panny młodej", "Marianna", "Wojtowicz", "Galecka", "", "", ""],
+    ["świadek", "Piotr", "Kwaśniewski", "", "", "", ""],
+    ["świadek", "Julian", "Gorczyca", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki pana młodego niepewne (Бакасов...), koniec wiersza niewidoczny przy zszyciu."
+  },
+  {
+   "typ": "M",
+   "nr": "7",
+   "str": [166],
+   "margines": "Копыцяковъ",
+   "kolumny": ["24."],
+   "tekst": ["…ьсотъ деся-|того … Января|седмого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 10 го|… 17 го …|24 - го …|… Января …", "Крестьянъ Городокской|волости Петра Копы-|цяка холостаго 24|лѣтъ съ Анною Вой-|товичъ дѣвицею|19 лѣтъ, обоихъ изъ|м. Городка, Городок|скаго прихода|…", "Ивана и Елисаветы|изъ Буковскихъ|Копыцяковъ|… Николая|и Юзефы изъ Шо-|стаковъ Войто-|вичевъ|…|Іосифѣ Копы-|цякѣ, Григоріѣ|Загурскомъ|…"],
+   "data": "1910-01-24",
+   "data_aktu": "1910-01-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Piotr", "Kopyciak", "", "24 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Anna", "Wojtowicz", "", "19 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Jan", "Kopyciak", "", "", "", ""],
+    ["matka pana młodego", "Elżbieta", "Kopyciak", "Bukowska", "", "", ""],
+    ["ojciec panny młodej", "Mikołaj", "Wojtowicz", "", "", "", ""],
+    ["matka panny młodej", "Józefa", "Wojtowicz", "Szostak", "", "", ""],
+    ["świadek", "Józef", "Kopyciak", "", "", "", ""],
+    ["świadek", "Grzegorz", "Zagórski", "", "", "", ""]
+   ],
+   "uwagi": "Sprzeczność dat: w tekście ślub „седмого” (7) stycznia, w kolumnie dnia ślubu 24; trzecia zapowiedź 24 stycznia, dlatego przyjęto 24 stycznia."
+  },
+  {
+   "typ": "M",
+   "nr": "8",
+   "str": [166],
+   "margines": "Гиржицкихъ",
+   "kolumny": ["24"],
+   "tekst": ["…ьсотъ де-|сятого … Янва-|ря двадцать четвер-|того … Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 10 го|… 17 го …|24 го …|… Января …", "Карла Гиржиц-|каго холостаго|29 лѣтъ изъ с. Ве-|сельца Кутковец-|каго прихода, съ|Адельею Сельскою|дѣвицею 19 лѣтъ|изъ м. Кузьмина|Городокскаго при|хода|…", "Іосифа и Маріи|изъ Поликевичевъ|Гиржицкихъ|… Николая|и Петрониллы|изъ Городыскихъ[?]|Сельскихъ|…|Игнатій Гу-|минскій, Ми-|хаилъ Поли-|кевичъ|…"],
+   "data": "1910-01-24",
+   "data_aktu": "1910-01-24",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["pan młody", "Karol", "Girzycki", "", "29 lat", "kawaler", "Weselec"],
+    ["panna młoda", "Adela", "Sielska", "", "19 lat", "panna", "Kuźmin"],
+    ["ojciec pana młodego", "Józef", "Girzycki", "", "", "", ""],
+    ["matka pana młodego", "Maria", "Girzycka", "Polikiewicz", "", "", ""],
+    ["ojciec panny młodej", "Mikołaj", "Sielski", "", "", "", ""],
+    ["matka panny młodej", "Petronela", "Sielska", "Horodyska", "", "", ""],
+    ["świadek", "Ignacy", "Humiński", "", "", "", ""],
+    ["świadek", "Michał", "Polikiewicz", "", "", "", ""]
+   ],
+   "uwagi": "Pan młody ze wsi Веселец (parafia kutkowiecka), panna młoda z Kuźmina (parafia gródecka); ślub w kościele w Gródku. Nazwisko panieńskie matki panny młodej niepewne (Городыскихъ). Nazwisko Гиржицкій może odpowiadać polskiemu Giżycki, Humiński może brzmieć Gumiński."
+  }
+ ],
+ "inne": ""
+}

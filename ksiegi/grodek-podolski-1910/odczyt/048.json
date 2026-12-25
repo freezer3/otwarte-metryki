@@ -1,0 +1,106 @@
+{
+ "strony": [48, 49],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "116",
+   "str": [48, 49],
+   "margines": "Мазовскихъ [?]",
+   "kolumny": ["53", "", "19", "25"],
+   "tekst": ["Тысяча девятьсотъ десятого года Мар-|та двадцать пятого дня въ Городокском[...]|Римско-Католическомъ приходскомъ Ко[...]|лѣ окрещено дитя по имени Іосифъ К[...]|дзомъ Іосифомъ Садовскимъ Настоятел[...]|онаго Костела съ совершеніемъ всѣ[...]|обрядовъ Св. Таинства.", "… Юринецкой волости Миха-|ла и Франциски изъ Якубовскихъ Ла-|[...]овскихъ … сынъ|… ійся …|… Марта девятнадцатого|… Новомъ Поречѣ|…", "…|… Симонъ Ана-|ровскій [?] съ Юзефою|супругою Павла На-|зевича [?]", ""],
+   "data": "1910-03-19",
+   "data_aktu": "1910-03-25",
+   "miejsce": "Nowe Porzecze",
+   "osoby": [
+    ["dziecko", "Józef", "Łazowski [?]", "", "", "", ""],
+    ["ojciec", "Michał", "Łazowski [?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Łazowska [?]", "Jakubowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szymon", "Anarowski [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Naziewicz [?]", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie początek wygląda na „Мазовскихъ” lub „Лазовскихъ”, w kolumnie rodziców „Ла-|[...]овскихъ” (litera na początku wiersza ukryta w zszyciu). Nazwiska chrzestnych niepewne. Końce wierszy lewej strony ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "117",
+   "str": [48, 49],
+   "margines": "Люшневскихъ [?]",
+   "kolumny": ["", "64", "15", "25"],
+   "tekst": ["Тысяча девятьсотъ десятого год[...]|Марта двадцать пятого дня въ Городок[...]|Римскокатолическомъ приходскомъ Кос-|телѣ окрещено дитя по имени Вероник[...]|Ксендзомъ Іосифомъ Садовскимъ Насто-|ятелемъ онаго Костела съ соверше-|ніемъ всѣхъ обрядовъ Св. Таинства", "… Городокской волости Григо-|[...] и Маріанны изъ Овсяковъ Лю-|[...]невскихъ … дочь|… аяся …|… Марта пятнадцатого|… м. Городкѣ|…", "…|… Іосифъ Кро-|шевскій [?] съ Розаліею|супругою Іоанна|Ющишина [?].", ""],
+   "data": "1910-03-15",
+   "data_aktu": "1910-03-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Weronika", "Luszniewska [?]", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Luszniewski [?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Luszniewska [?]", "Owsiak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Kroszewski [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Juszczyszyn [?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Środek nazwiska dziecka niepewny: na marginesie „Люшневскихъ” (możliwe też „Люпневскихъ”, „Любневскихъ”), w kolumnie rodziców „Лю-|[...]невскихъ” z początkiem wiersza ukrytym w zszyciu. Nazwiska chrzestnych niepewne. Dziura w papierze przy imieniu ojca."
+  },
+  {
+   "typ": "U",
+   "nr": "118",
+   "str": [48, 49],
+   "margines": "Коморскихъ",
+   "kolumny": ["", "65", "25", "27"],
+   "tekst": ["Тысяча девятьсотъ десятого год[...]|Марта двадцать седьмого дня въ Го-|родокскомъ Римскокатолическомъ прихо[...]|скомъ Костелѣ окрещено дитя по им[...]|Маріанна Ксендзомъ Іосифомъ Садовским[...]|Настоятелемъ онаго Костела съ совер-|шеніемъ всѣхъ обрядовъ Св. Таинства", "… Городокской волости Мат-|вѣя и Розаліи изъ Банасовъ|Коморскихъ … дочь|… аяся …|… Марта двадцать пятого|… Кременной|…", "…|… Лука Банасъ|съ Францискою суп-|ругою Адама|Банаса.", ""],
+   "data": "1910-03-25",
+   "data_aktu": "1910-03-27",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Marianna", "Komorska", "", "", "", ""],
+    ["ojciec", "Mateusz", "Komorski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Komorska", "Banas", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Łukasz", "Banas", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Banas", "", "", "żona Adama", ""]
+   ],
+   "uwagi": "Imię ojca „Матвѣй” może odpowiadać imieniu Mateusz lub Maciej."
+  },
+  {
+   "typ": "U",
+   "nr": "119",
+   "str": [48, 49],
+   "margines": "Горчицовъ",
+   "kolumny": ["", "66", "25", "28"],
+   "tekst": ["Тысяча девятьсотъ десятого года Мар-|та двадцать восьмого дня въ Городокск[...]|Римско-Католическомъ приходскомъ Ко-|стелѣ окрещено дитя по имени Маріан-|на Ксендзомъ Іосифомъ Садовскимъ На-|стоятелемъ онаго Костела съ совершені[...]|всѣхъ обрядовъ Св. Таинства", "… Городокской волости|Павла и Агнесы [?] изъ Колодѣевъ|Горчицовъ … дочь|… аяся …|… Марта двадцать пятого|… м. Городкѣ|…", "…|… Іосифъ Сло-|бодзянъ съ Юліею|Колюдовою [?] вдо-|вою.", ""],
+   "data": "1910-03-25",
+   "data_aktu": "1910-03-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Gorczyca", "", "", "", ""],
+    ["ojciec", "Paweł", "Gorczyca", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka [?]", "Gorczyca", "Kołodziej", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Słobodzian", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Koluda [?]", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Imię matki zapisane niewyraźnie (Агнеса lub Анеса). Nazwisko chrzestnej niepewne (Koluda lub Kaluda)."
+  },
+  {
+   "typ": "U",
+   "nr": "120",
+   "str": [48, 49],
+   "margines": "Пшонковъ [?]",
+   "kolumny": ["54", "", "23", "28"],
+   "tekst": ["Тысяча девятьсотъ десятого года Мар-|та двадцать восьмого дня въ Городок-|скомъ Римско-Католическомъ приход-|скомъ Костелѣ окрещено дитя по имени|Юліанъ Ксендзомъ Іосифомъ Садовским[...] [...]|стоятелемъ онаго Костела съ соверше-|ніемъ всѣхъ обрядовъ Св. Таинства", "… Городокской волости|Юліана и Юліи изъ Бинецкихъ|Пшонковъ [?] … сынъ|… ійся …|… Марта двадцать третьяго|[...] м. Городкѣ|…", "…|… Іосифъ|Бинецкой съ Ѳеофи-|лою супругою Ви-|кентія Залуцкаго [?].", ""],
+   "data": "1910-03-23",
+   "data_aktu": "1910-03-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julian", "Pszonka [?]", "", "", "", ""],
+    ["ojciec", "Julian", "Pszonka [?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Pszonka [?]", "Biniecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Biniecki", "", "", "włościanin", ""],
+    ["chrzestna", "Teofila", "Załucka [?]", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: „Пшонковъ” lub „Пионковъ” (Pszonka albo Pionka/Pionek). Nazwisko chrzestnej niepewne. Papier uszkodzony przy zszyciu."
+  }
+ ],
+ "inne": ""
+}

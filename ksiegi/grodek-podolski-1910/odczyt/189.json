@@ -1,0 +1,99 @@
+{
+ "strony": [189, 190],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "53",
+   "str": [189],
+   "margines": "Горчицовъ",
+   "kolumny": ["12."],
+   "tekst": ["…сотъ де-|сятого … Сентября|двѣнадцатого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 22 го|… 29 Августа …|5 Сентября …|… года …", "Крестьянъ Городокской|волости Петра Гор-|чицу холоста 26|лѣтъ съ Михали-|ною Холынскою дѣ-|вицею 17 лѣтъ обо-|ихъ изъ м. Город-|ка, Городокскаго|прихода|…", "Іосифа и Анели|изъ Погниковъ[?] Гор-|чицовъ|… Діонисія|и Юзефы изъ Бы-|стржицкихъ Хо-|лынскихъ|…|Янъ Стржель-|бицкій, Рохъ|Овсякъ|…"],
+   "data": "1910-09-12",
+   "data_aktu": "1910-09-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Piotr", "Gorczyca", "", "26 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Michalina", "Chołyńska", "", "17 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Józef", "Gorczyca", "", "", "", ""],
+    ["matka pana młodego", "Aniela", "Gorczyca", "Pognik", "", "", ""],
+    ["ojciec panny młodej", "Dionizy", "Chołyński", "", "", "", ""],
+    ["matka panny młodej", "Józefa", "Chołyńska", "Bystrzycka", "", "", ""],
+    ["świadek", "Jan", "Strzelbicki", "", "", "", ""],
+    ["świadek", "Roch", "Owsiak", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki pana młodego (Погниковъ) odczytane niepewnie, możliwe też Почниковъ lub Ночниковъ."
+  },
+  {
+   "typ": "M",
+   "nr": "54",
+   "str": [189],
+   "margines": "Вышинскихъ",
+   "kolumny": ["3."],
+   "tekst": ["…сотъ де-|сятого … Октяб-|ря третьяго|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 29 Августа|… 5 го …|12 Сентября|… года …", "Крестьянъ Городок-|ской волости Пе-|тра Вышинскаго|холоста 25 лѣтъ|съ Анною Вивчур-|ковою дѣвицею|21 годъ обоихъ изъ|м. Городка, Городок-|скаго прихода|…", "Петра и Антони-|ны изъ Ленговъ[?]|Вышинскихъ|… Даніила|и Ѳеодоры изъ По-|дателевъ[?] Вивчур-|ковъ|…|Иванъ Борыта[?]|Петръ Жуков-|скій|…"],
+   "data": "1910-10-03",
+   "data_aktu": "1910-10-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Piotr", "Wyszyński", "", "25 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Anna", "Wiwczurek", "", "21 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Piotr", "Wyszyński", "", "", "", ""],
+    ["matka pana młodego", "Antonina", "Wyszyńska", "Leng", "", "", ""],
+    ["ojciec panny młodej", "Daniel", "Wiwczurek", "", "", "", ""],
+    ["matka panny młodej", "Teodora", "Wiwczurek", "Podatel", "", "", ""],
+    ["świadek", "Jan", "Boryta", "", "", "", ""],
+    ["świadek", "Piotr", "Żukowski", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwiska panieńskie matek (Ленговъ, Подателевъ) oraz nazwisko świadka Борыта. Nazwisko panny młodej podane tylko w formach Вивчурковою, Вивчурковъ; mianownik może brzmieć Wiwczurek lub Wiwczurko."
+  },
+  {
+   "typ": "M",
+   "nr": "[5]5",
+   "str": [190],
+   "margines": "[...]",
+   "kolumny": ["10"],
+   "tekst": ["…сотъ де-|сятого … Октя-|бря десятого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 19 го|… 26 Сентября …|3 го Октября …|… года …", "Крестьянъ Юліа-|на Зюбрицкаго хо-|лоста 26 лѣтъ изъ|с. Балакеровъ[?] Скази-|нецкаго прихода съ|Юліею Вроновою дѣ-|вицею 17 лѣтъ изъ|с. Жищинецъ, Го-|родокскаго прихода|…", "Ксаверія и Маріи|изъ Крушельницкихъ|Зюбрицкихъ|… Карла и|Маріанны изъ Ра-|циборжинскихъ|Вроновъ|…|Войцѣхъ Вой-|товичъ, Брони-|славъ Чеховскій|…"],
+   "data": "1910-10-10",
+   "data_aktu": "1910-10-10",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["pan młody", "Julian", "Ziubrzycki", "", "26 lat", "włościanin, kawaler", "Bałakiry"],
+    ["panna młoda", "Julia", "Wrona", "", "17 lat", "włościanka, panna", "Żyszczyńce"],
+    ["ojciec pana młodego", "Ksawery", "Ziubrzycki", "", "", "", ""],
+    ["matka pana młodego", "Maria", "Ziubrzycka", "Kruszelnicka", "", "", ""],
+    ["ojciec panny młodej", "Karol", "Wrona", "", "", "", ""],
+    ["matka panny młodej", "Marianna", "Wrona", "Raciborzyńska", "", "", ""],
+    ["świadek", "Wojciech", "Wojtowicz", "", "", "", ""],
+    ["świadek", "Bronisław", "Czechowski", "", "", "", ""]
+   ],
+   "uwagi": "Numer i margines w zgięciu księgi: widoczna tylko druga cyfra numeru, nazwisko na marginesie nieczytelne. Pan młody ze wsi Bałakiry (odczyt niepewny), parafia Skazińce; panna młoda ze wsi Żyszczyńce. Nazwisko panny młodej podane tylko w formach Вроновою, Вроновъ; mianownik może brzmieć Wrona lub Wron."
+  },
+  {
+   "typ": "M",
+   "nr": "[5]6",
+   "str": [190],
+   "margines": "Даманскихъ[?]",
+   "kolumny": ["10"],
+   "tekst": ["…сотъ де-|сятого … Октя-|ря десятого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 5 го|… 12 го …|19 го …|Сентября …", "Мѣщанина Проску-|ровскаго общества|Николая Доманска-|го холоста 30 лѣтъ изъ|г. Проскурова того же|прихода съ Антони-|ною Вроновою дѣви-|цею 22 лѣтъ изъ с.|Жищинецъ Городокска-|го прихода|…", "Карла и Маріи изъ|Мородовскихъ[?] До-|манскихъ|… Матѳія|и Юліи изъ Медын-|скихъ Вроновъ|…|Иванъ Доман-|скій, Николай|Доманскій|…"],
+   "data": "1910-10-10",
+   "data_aktu": "1910-10-10",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["pan młody", "Mikołaj", "Domański", "", "30 lat", "mieszczanin, kawaler", "Płoskirów"],
+    ["panna młoda", "Antonina", "Wrona", "", "22 lata", "panna", "Żyszczyńce"],
+    ["ojciec pana młodego", "Karol", "Domański", "", "", "", ""],
+    ["matka pana młodego", "Maria", "Domańska", "Morodowska", "", "", ""],
+    ["ojciec panny młodej", "Maciej", "Wrona", "", "", "", ""],
+    ["matka panny młodej", "Julia", "Wrona", "Medyńska", "", "", ""],
+    ["świadek", "Jan", "Domański", "", "", "", ""],
+    ["świadek", "Mikołaj", "Domański", "", "", "", ""]
+   ],
+   "uwagi": "Numer i margines częściowo w zgięciu księgi: widoczna tylko druga cyfra numeru, nazwisko na marginesie słabo czytelne. Nazwisko panieńskie matki pana młodego niepewne: Мородовскихъ lub Морозовскихъ (Morozowska). Pan młody z Płoskirowa, panna młoda ze wsi Żyszczyńce. Nazwisko panny młodej podane tylko w formach Вроновою, Вроновъ; mianownik może brzmieć Wrona lub Wron. W nazwie miesiąca zapisano „Октя-ря”."
+  }
+ ],
+ "inne": ""
+}

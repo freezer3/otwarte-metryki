@@ -1,0 +1,106 @@
+{
+ "strony": [118, 119],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "291",
+   "str": [118, 119],
+   "margines": "Сивцовъ[?]",
+   "kolumny": ["", "154", "1", "5"],
+   "tekst": ["… Десятого … | Сентября пятого … | … | … | … Геновефа … | Садовскимъ Настоятелемъ … | …", "… Городокской волости Фе- | [ли]кса и Каролины изъ Врублевскихъ | [Си]вцовъ … дочь | … аяся … | … Сентября перваго | … м. Городкѣ | …", "… | … Брониславъ | Врублевскій съ | Марцеллиною Са- | лямоновскою дѣ- | вицею."],
+   "data": "1910-09-01",
+   "data_aktu": "1910-09-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Genowefa", "Siwców", "", "", "", ""],
+    ["ojciec", "Feliks", "Siwców", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Karolina", "Siwców", "Wróblewska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Bronisław", "Wróblewski", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Salamonowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie „Сивцовъ” (możliwe też Siwiec lub Siwców), w kolumnie rodziców początek nazwiska ukryty w zszyciu, widoczne „-вцовъ”. Początki wierszy prawej strony częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "292",
+   "str": [118, 119],
+   "margines": "Радзіюковъ",
+   "kolumny": ["138", "", "28 Авг.", "5"],
+   "tekst": ["… Десятого … | Сентября пятого … | … | … | … Иванъ … | Садовскимъ Настоятелемъ … | …", "… Кузьминской волости | [...]мы и Розаліи изъ Белскихъ | [Ра]дзіюковъ … сынъ | … ійся … | … Августа двадцать восьмого | … Новоселкѣ | …", "… | … Иванъ Ма- | цюра съ Анною | Радзіюковою дѣ- | вицею."],
+   "data": "1910-08-28",
+   "data_aktu": "1910-09-05",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Jan", "Radziuk", "", "", "", ""],
+    ["ojciec", "", "Radziuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Radziuk", "Bielska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Maciura", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Radziuk", "", "", "panna", ""]
+   ],
+   "uwagi": "Imię ojca częściowo ukryte w zszyciu, widoczna tylko końcówka „-мы” (może Кузьмы lub Ѳомы). Nazwisko zapisane „Радзіюковъ” (Radzijuk/Radziuk)."
+  },
+  {
+   "typ": "U",
+   "nr": "293",
+   "str": [118, 119],
+   "margines": "Бурликовъ[?]",
+   "kolumny": ["139", "", "30 Авг.", "5"],
+   "tekst": ["… Десятого … | Сентября пятого … | … | … | … Іосифъ … | Садовскимъ Настоятелемъ … | …", "… Городокской волости | Франциска и Маріанны изъ Сагадиновъ | Бурликовъ[?] … сынъ | … ійся … | … Августа тридцатого | … д. Людвиполѣ | …", "… | … Викентій | Сагадинъ съ Юліею | Казимирчукъ | дѣвицею."],
+   "data": "1910-08-30",
+   "data_aktu": "1910-09-05",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Józef", "Burlik", "", "", "", ""],
+    ["ojciec", "Franciszek", "Burlik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Burlik", "Sagadin", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Sagadin", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Kazimierczuk", "", "", "panna", ""]
+   ],
+   "uwagi": "Odczyt nazwiska dziecka niepewny: „Бурликовъ”, możliwe też „Буршиковъ”; początek nazwiska w kolumnie rodziców przy zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "294",
+   "str": [118, 119],
+   "margines": "Щулёвскихъ[?]",
+   "kolumny": ["140", "", "3 Сентября", "5"],
+   "tekst": ["… Десятого … | Сентября пятого … | … | … | … Болеславъ … | Садовскимъ Настоятелемъ … | …", "… Ярмолинецкой волости | [Пе]тра и Домициллы[?] изъ Собко- | [ви]чевъ Шулёвскихъ … сынъ | … ійся … | … Сентября третьяго | … Жищинцахъ | …", "… | … Григорій | Шулевскій съ | Аполоніею Шу- | левскою женою | Андрея."],
+   "data": "1910-09-03",
+   "data_aktu": "1910-09-05",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Bolesław", "Szulewski", "", "", "", ""],
+    ["ojciec", "Piotr", "Szulewski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Domicela", "Szulewska", "Sobkowicz", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Grzegorz", "Szulewski", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Szulewska", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem: „Видано | свид.[?] о рожд. № 257[?] | 14/V[?] 70 г.” (wydano świadectwo urodzenia); pod datami dopisane tym samym atramentem „16/IX” i „18/IX” (daty nowego stylu). Pierwsza litera nazwiska na marginesie niepewna (Щ lub Ш), w tekście „Шулёвскихъ”, „Шулевскій”. Imię ojca częściowo w zszyciu, widoczne „-тра”. Imię matki odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "295",
+   "str": [118, 119],
+   "margines": "Келбусовъ",
+   "kolumny": ["141", "", "1", "5"],
+   "tekst": ["… десятого … | Сентября пятого … | … | … | … Иванъ … | Садовскимъ Настоятелемъ … | …", "… Ярмолинецкой волости | Матвея[?] и Антонины изъ Бернацкихъ[?] | Келбусовъ … сынъ | … ійся … | … Сентября перваго | … Олексинцѣ Подлѣскомъ[?] | …", "… | … Феликсъ | Келбусъ съ Маріан- | ною Вандалюкъ | женою Николая"],
+   "data": "1910-09-01",
+   "data_aktu": "1910-09-05",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Jan", "Kiełbus", "", "", "", ""],
+    ["ojciec", "Mateusz", "Kiełbus", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Antonina", "Kiełbus", "Bernacka", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Feliks", "Kiełbus", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Wandaluk", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Imię ojca przy zszyciu, odczyt niepewny (Матвея lub Матѳея). Końcówka nazwiska panieńskiego matki stłoczona, odczyt niepewny. Nazwisko zapisane „Келбусъ” (Kelbus/Kiełbus)."
+  }
+ ],
+ "inne": ""
+}

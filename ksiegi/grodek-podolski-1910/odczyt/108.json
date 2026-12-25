@@ -1,0 +1,108 @@
+{
+ "strony": [108, 109],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "266",
+   "str": [108, 109],
+   "margines": "Перцевъ",
+   "kolumny": ["127", "", "8", "9"],
+   "tekst": ["… Десятого … | Августа девятого … | … | … | … Феликсъ … Іоси[?] | Садовскимъ Настоятелемъ … | …", "… Кузминской волости Мат-|[...]я и Юзефы изъ Бакасовъ[?] Пер-|цевъ … сынъ | …ійся … | … Августа восьмого | … Бедрыховцахъ | …", "… | … Степанъ | Марчукъ съ Мар-|целлиною Перецъ | женою Николая"],
+   "data": "1910-08-08",
+   "data_aktu": "1910-08-09",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Feliks", "Perec", "", "", "", ""],
+    ["ojciec", "Mateusz", "Perec", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Józefa", "Perec", "Bakas", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Szczepan", "Marczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Perec", "", "", "włościanka, żona Mikołaja", ""]
+   ],
+   "uwagi": "Imię ojca częściowo ukryte w zszyciu (Мат…я), odczyt Mateusz niepewny (możliwe też Maciej). Nazwisko panieńskie matki (Бакасовъ) niepewne. Nazwisko w formie Перцевъ, u chrzestnej Перецъ."
+  },
+  {
+   "typ": "U",
+   "nr": "267",
+   "str": [108, 109],
+   "margines": "Рудницкихъ",
+   "kolumny": ["", "140", "8", "10"],
+   "tekst": ["… Десятого … | Августа десятого … | … | … | … Констанція … Іоси[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | [...]ліана и Юзефы изъ Ленговъ | [...]дницкихъ … дочь | …аяся … | … Августа восьмого | … м. Городкѣ | …", "… | … Францискъ | Рудницкій съ Ма-|ріанною Михаль|скою женою Юліа-|на."],
+   "data": "1910-08-08",
+   "data_aktu": "1910-08-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Konstancja", "Rudnicka", "", "", "", ""],
+    ["ojciec", "Julian", "Rudnicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Rudnicka", "Leng", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Rudnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Michalska", "", "", "włościanka, żona Juliana", ""]
+   ],
+   "uwagi": "Początek imienia ojca ukryty w zszyciu (…ліана), odczyt Julian prawdopodobny. Nazwisko panieńskie matki w formie Ленговъ (Leng lub Lengow)."
+  },
+  {
+   "typ": "U",
+   "nr": "268",
+   "str": [108, 109],
+   "margines": "Слободзянъ",
+   "kolumny": ["128", "", "9", "10"],
+   "tekst": ["… Десятого … | Августа десятого … | … | … | … Болеславъ … Іоси[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | [...] и Розаліи изъ Загурскихъ | [...]бодзяновъ … сынъ | …ійся … | … Августа девятого | … м. Городкѣ | …", "… | … Антоній | Загурскій съ Ма-|ріанною Вацковою[?] | женою Михаила"],
+   "data": "1910-08-09",
+   "data_aktu": "1910-08-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Słobodzian", "", "", "", ""],
+    ["ojciec", "", "Słobodzian", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Słobodzian", "Zagórska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Zagórski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Wackowa[?]", "", "", "włościanka, żona Michała", ""]
+   ],
+   "uwagi": "Imię ojca nieczytelne, początek ukryty w zszyciu. Nazwisko chrzestnej (Вацковою) niepewne, częściowo pod pieczęcią. Późniejsze dopiski: przy datach daty nowego stylu 21.08.1910 i 22.08.1910; na prawej stronie niebieska pieczęć urzędowa ukraińska i adnotacja o wydaniu dokumentu, nr 3570352, 22.07.2009[?], dalej podpis nieczytelny."
+  },
+  {
+   "typ": "U",
+   "nr": "269",
+   "str": [108, 109],
+   "margines": "Менчинскихъ",
+   "kolumny": ["", "141", "2", "12"],
+   "tekst": ["… Десятого … | Августа двѣнадцатого … | … | … | … Маріанна … Іоси[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | Матвея[?] и Антонины изъ Шостаковъ | Менчинскихъ … дочь | …аяся … | … Августа второго | … м. Городкѣ | …", "… | … Феликсъ | Шостакъ съ Ека|териною Буковскою | женою Луки."],
+   "data": "1910-08-02",
+   "data_aktu": "1910-08-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Menczyńska", "", "", "", ""],
+    ["ojciec", "Mateusz", "Menczyński", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Menczyńska", "Szostak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Feliks", "Szostak", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Bukowska", "", "", "włościanka, żona Łukasza", ""]
+   ],
+   "uwagi": "Imię ojca częściowo ukryte w zszyciu, odczyt Mateusz niepewny (możliwe też Maciej)."
+  },
+  {
+   "typ": "U",
+   "nr": "270",
+   "str": [108, 109],
+   "margines": "Ѳедощуковъ",
+   "kolumny": ["", "142", "11", "12"],
+   "tekst": ["… Десятого … | Августа двѣнадцатого … | … | … | … Констанція … Іоси[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | Ивана и Мартыны изъ Барановъ | Ѳедощуковъ … дочь | …аяся … | … Августа одинадцатого | … м. Городкѣ | …", "… | … Юліанъ Баранъ | съ Антониною Загур-|скою женою Ивана, | Іосифъ Буковскій | съ Мартиною Ша-|турскою[?]."],
+   "data": "1910-08-11",
+   "data_aktu": "1910-08-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Konstancja", "Fedoszczuk", "", "", "", ""],
+    ["ojciec", "Jan", "Fedoszczuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Martyna", "Fedoszczuk", "Baran", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Julian", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Zagórska", "", "", "włościanka, żona Jana", ""],
+    ["asysta", "Józef", "Bukowski", "", "", "włościanin", ""],
+    ["asysta", "Martyna", "Szaturska[?]", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko drugiej kobiety w asyście (Шатурскою) niepewne."
+  }
+ ],
+ "inne": ""
+}

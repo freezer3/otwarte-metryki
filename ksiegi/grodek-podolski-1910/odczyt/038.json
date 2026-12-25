@@ -1,0 +1,104 @@
+{
+ "strony": [38, 39],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "91",
+   "str": [38, 39],
+   "margines": "Свитановъ",
+   "kolumny": ["44", "", "6", "6"],
+   "tekst": ["… Десятого …|Марта шестого …|…|… Станиславъ … Іос[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости Юліа-|на и Маріанны изъ Мазуровъ Сви-|тановъ … сынъ|… ійся …|… Марта шестого|… м. Городкѣ|…", "…"],
+   "data": "1910-03-06",
+   "data_aktu": "1910-03-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Świtan", "", "", "", ""],
+    ["ojciec", "Julian", "Świtan", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Świtan", "Mazur", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Rubryka chrzestnych niewypełniona. Nazwisko Świtan (Свитановъ) – możliwa też forma Switan."
+  },
+  {
+   "typ": "U",
+   "nr": "92",
+   "str": [38, 39],
+   "margines": "Ленговъ",
+   "kolumny": ["", "48", "6", "7"],
+   "tekst": ["… десятого …|Марта седьмого …|…|… Викторія … Іос[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости Матвѣя|и Маргариты изъ Величковъ|Ленговъ … дочь|… аяся …|… Марта шестого|… м. Городкѣ|…", "…|… Станиславъ|Загурскій съ Юліею|женою Лаврентія|Загурскаго"],
+   "data": "1910-03-06",
+   "data_aktu": "1910-03-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Leng", "", "", "", ""],
+    ["ojciec", "Mateusz", "Leng", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Małgorzata", "Leng", "Wieliczko", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Zagórski", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Zagórska", "", "", "żona Wawrzyńca", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie dopisane ołówkiem. Forma podstawowa nazwiska Ленговъ niepewna (Leng, Lenga lub Lęg). Nazwisko panieńskie matki Величковъ: Wieliczko lub Wieliczek."
+  },
+  {
+   "typ": "U",
+   "nr": "93",
+   "str": [38, 39],
+   "margines": "Ситарчукъ",
+   "kolumny": ["45", "", "5", "7"],
+   "tekst": ["… десятого …|Марта седьмого …|…|… Іосифъ … Іос[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Каетана и Анны изъ Бурликовъ|Ситарчуковъ … сынъ|… ійся …|… Марта пятого|… д. Людвиполѣ|…", "…|… Василій|Галка съ Екатери-|ною женою Матвѣя|Огродника"],
+   "data": "1910-03-05",
+   "data_aktu": "1910-03-07",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Józef", "Sitarczuk", "", "", "", ""],
+    ["ojciec", "Kajetan", "Sitarczuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Sitarczuk", "Burlik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Bazyli", "Gałka", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Ogrodnik", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego Галка: Gałka lub Halka."
+  },
+  {
+   "typ": "U",
+   "nr": "94",
+   "str": [38, 39],
+   "margines": "Жедицкихъ[?]",
+   "kolumny": ["", "49", "1", "7"],
+   "tekst": ["… десятого …|Марта седьмого …|…|… Антонина … Іос[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Войтѣха и Эмиліи изъ Колюдовъ[?]|Жедицкихъ[?] … дочь|… аяся …|… Марта первого|… Чарныводахъ|…", "…|… Доминикъ|Рыбакъ съ Терес-|сою женою Людови-|ка Значнаго"],
+   "data": "1910-03-01",
+   "data_aktu": "1910-03-07",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Antonina", "Żedicka", "", "", "", ""],
+    ["ojciec", "Wojciech", "Żedicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Emilia", "Żedicka", "Koluda", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Dominik", "Rybak", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Znaczny", "", "", "żona Ludwika", ""]
+   ],
+   "uwagi": "Odczyt nazwiska Жедицкихъ niepewny (możliwe Жезицкихъ), podobnie nazwiska panieńskiego matki Колюдовъ. Późniejszy dopisek fioletowym atramentem pod numerem: «выдано | спр. о рожд | № 453 | 8/VII-66[?]» (wydano zaświadczenie o urodzeniu); pod datami przeliczenie na nowy styl: «14/III», «20/III»."
+  },
+  {
+   "typ": "U",
+   "nr": "95",
+   "str": [38, 39],
+   "margines": "Федоровичевъ",
+   "kolumny": ["", "50", "7", "7"],
+   "tekst": ["… десятого …|Марта седьмого …|…|… Бронислава … Іос[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости Лу-|ки и Доминики изъ Бурликовъ|Федоровичевъ … дочь|… аяся …|… Марта седьмого|… Людвиполѣ|…", "…|… Францискъ|Бурликъ съ Анною|женою Антона Фе-|доровича"],
+   "data": "1910-03-07",
+   "data_aktu": "1910-03-07",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Bronisława", "Fedorowicz", "", "", "", ""],
+    ["ojciec", "Łukasz", "Fedorowicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Dominika", "Fedorowicz", "Burlik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Burlik", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Fedorowicz", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Imię ojca (Луки) podzielone między wiersze, początek drugiego wiersza przy zszyciu słabo czytelny."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [152, 153],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "376",
+   "str": [152, 153],
+   "margines": "Надворныхъ",
+   "kolumny": ["", "196", "21", "28"],
+   "tekst": ["… Десятого … | Ноября двадцать восьмого … | … | … | … Маріанна … Іос[...] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Ан-| [...]на и Агнесы изъ Сокальскихъ Над | [...]ныхъ … дочь | … аяся … | … Ноября двадцать перваго | … м. Городкѣ | …", "… | … Іосифъ Суч[?]-| ко съ Цециліею | Надворною женою | Сомы[?]"],
+   "data": "1910-11-21",
+   "data_aktu": "1910-11-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Nadworna", "", "", "", ""],
+    ["ojciec", "An[...]", "Nadworny", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Nadworna", "Sokalska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Suczko", "", "", "włościanin", ""],
+    ["chrzestna", "Cecylia", "Nadworna", "", "", "żona Somy[?]", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców ukryte w zszyciu: imię ojca widoczne tylko jako „Ан-|[...]на” (może Антона albo Аміана), nie rozstrzygnięto. Niepewne nazwisko chrzestnego (Сучко) i imię męża chrzestnej (Сомы)."
+  },
+  {
+   "typ": "U",
+   "nr": "377",
+   "str": [152, 153],
+   "margines": "Гранатовъ",
+   "kolumny": ["", "197", "21", "28"],
+   "tekst": ["… Десятого … | Ноября двадцать восьмого … | … | … | … Эмилія … Іос[...] | Садовскимъ Настоятелемъ … | …", "… Купинской волости | [...]тона и Анны изъ Рудыхъ Гра | [...]товъ … дочь | … аяся … | … Ноября двадцать перваго | … Завадынь цахъ | …", "… | … Францискъ | Гранатъ съ Агне | сою Гранатъ же | ною Петра"],
+   "data": "1910-11-21",
+   "data_aktu": "1910-11-28",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Emilia", "Granat", "", "", "", ""],
+    ["ojciec", "Antoni", "Granat", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Anna", "Granat", "Ruda", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Franciszek", "Granat", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Granat", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców ukryte w zszyciu; imię ojca odczytane z końcówki „[...]тона” (Антона)."
+  },
+  {
+   "typ": "U",
+   "nr": "378",
+   "str": [152, 153],
+   "margines": "Малецкихъ",
+   "kolumny": ["", "198", "23", "28"],
+   "tekst": ["… Десятого … | Ноября двадцать восьмого … | … | … | … Михалина … Іос[...] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | [...]на и Маріанны изъ Шкавроновъ | [...]лецкихъ … дочь | … аяся … | … Ноября двадцать третьяго | … м. Городкѣ | …", "… | … Францискъ | Малецкій съ Агне-| сою Пшонка же | ною Петра."],
+   "data": "1910-11-23",
+   "data_aktu": "1910-11-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Michalina", "Malecka", "", "", "", ""],
+    ["ojciec", "[...]", "Malecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Malecka", "Szkawron", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Malecki", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Pszonka", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców ukryte w zszyciu: z imienia ojca widoczna tylko końcówka „[...]на” lub „[...]ана” (może Ивана lub Яна)."
+  },
+  {
+   "typ": "U",
+   "nr": "379",
+   "str": [152, 153],
+   "margines": "Грабовскихъ",
+   "kolumny": ["", "199", "29", "30"],
+   "tekst": ["… Десятого … | Ноября тридцатого … | … | … | … Ѳеофила … Іосиф[...] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | [...]ака[?] и Эмиліи изъ Будусевъ[?] | [...]абовскихъ … дочь | … аяся … | … Ноября двадцать девятого | … м. Городкѣ | …", "… | … Антоній | Загурскій съ Ма-| ріанною Чарнец-| кою женою Щепа | на."],
+   "data": "1910-11-29",
+   "data_aktu": "1910-11-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teofila", "Grabowska", "", "", "", ""],
+    ["ojciec", "[...]", "Grabowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Emilia", "Grabowska", "Buduś[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Zagurski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Czarnecka", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców ukryte w zszyciu: z imienia ojca widoczna tylko końcówka „[...]ака” lub „[...]ка” (może Исаака, Марка). Nazwisko panieńskie matki niepewne: Будусевъ lub Бубусевъ."
+  },
+  {
+   "typ": "U",
+   "nr": "380",
+   "str": [152, 153],
+   "margines": "Сагадиновъ",
+   "kolumny": ["", "200", "28", "30"],
+   "tekst": ["… Десятого … | Ноября тридцатого … | … | … | … Юзефа … Іосиф[...] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | [...]колая и Домитиллы изъ Слободзя-| [...]въ Сагадиновъ … дочь | … аяся … | … Ноября двадцать восьмого | … м. Городкѣ | …", "… | … Людовикъ | Пшонка съ Юзефою | Слободзянъ женою | Франциска."],
+   "data": "1910-11-28",
+   "data_aktu": "1910-11-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józefa", "Sagadin", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Sagadin", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Domicela", "Sagadin", "Słobodzian", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Ludwik", "Pszonka", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Słobodzian", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców częściowo ukryte w zszyciu; imię ojca z „[...]колая” (Николая). Imię matki w oryginale Домитилла (Domitylla). Zakończenie nazwiska chrzestnej niepewne: Слободзянъ lub Слободзякъ."
+  }
+ ],
+ "inne": ""
+}

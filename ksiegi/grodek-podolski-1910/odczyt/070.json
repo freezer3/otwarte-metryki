@@ -1,0 +1,106 @@
+{
+ "strony": [70, 71],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "171",
+   "str": [70, 71],
+   "margines": "Марковскихъ",
+   "kolumny": ["", "89", "2", "6"],
+   "tekst": ["… Десятого …|Мая шестого …|…|…|… Вероника … Іоси[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Францишка и Маріанны изъ Сивцовъ[?]|Марковскихъ … дочь|… лася …|… Мая второго|… м. Городкѣ|…", "… Антонъ Лен[?]|га съ Франциско[?]|женою Ивана Ко|шалки."],
+   "data": "1910-05-02",
+   "data_aktu": "1910-05-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Weronika", "Markowska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Markowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Markowska", "Siwiec", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Lenga", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Koszałka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Сивцовъ) i nazwisko chrzestnego (Ленга) – odczyt niepewny; Сивцовъ może oznaczać Siwiec lub Siwcow."
+  },
+  {
+   "typ": "U",
+   "nr": "172",
+   "str": [70, 71],
+   "margines": "Мазуровъ[?]",
+   "kolumny": ["83", "", "3", "6"],
+   "tekst": ["… Десятого …|Мая шестого …|…|…|… Брониславъ … Іосиф[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Андрея и Юліи изъ Роговскихъ|Мазуровъ … сынъ|… ійся …|… Мая третьяго|… м. Городкѣ|…", "… Юліянъ Ро|говскій съ Екатери|ною женою Стефа|на Тютюника."],
+   "data": "1910-05-03",
+   "data_aktu": "1910-05-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Mazur", "", "", "", ""],
+    ["ojciec", "Andrzej", "Mazur", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Mazur", "Rogowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Julian", "Rogowski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Tiutiunnik", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie wydaje się dłuższe niż w kolumnie rodziców (być może Мазуровичевъ, tj. Mazurowicz); w kolumnie rodziców Мазуровъ. Nazwisko dziecka i rodziców podano według kolumny rodziców – do sprawdzenia."
+  },
+  {
+   "typ": "U",
+   "nr": "173",
+   "str": [70, 71],
+   "margines": "Шкавроновъ",
+   "kolumny": ["", "90", "6", "9"],
+   "tekst": ["… Десятого …|Мая девятого …|…|…|… Цецилія … Іоси[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Ѳомы[?] и Розаліи изъ Остаповъ|Шкавроновъ … дочь|… лася …|… Мая шестого|… м. Городкѣ|…", "… Иванъ Кин[?]|чикъ[?] съ Розаліею|женою Станислава|Казачинскаго."],
+   "data": "1910-05-06",
+   "data_aktu": "1910-05-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Cecylia", "Szkawron", "", "", "", ""],
+    ["ojciec", "Tomasz", "Szkawron", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Szkawron", "Ostap", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Kinczyk", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Kazaczyńska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Imię ojca częściowo ukryte w zszyciu (Ѳомы?). Nazwisko chrzestnego niepewne: Кинчикъ lub Кингикъ. Nazwisko chrzestnej tu Казачинскаго, we wpisie 175 Козачинскаго."
+  },
+  {
+   "typ": "U",
+   "nr": "174",
+   "str": [70, 71],
+   "margines": "Бендковскихъ",
+   "kolumny": ["", "91", "3", "9"],
+   "tekst": ["… Десятого …|Мая девятого …|…|…|… Софія … Іосиф[?]|Садовскимъ Настоятелемъ …|…", "Мѣщанъ Эдуарда и Эмиліи|изъ Мельхертовъ Бендковскихъ|… дочь|… лася …|… Мая третьяго|… м. Городкѣ|…", "… Александръ|Мельхертъ съ Мар|тиной женою|Богдана Хмѣль|ницкаго."],
+   "data": "1910-05-03",
+   "data_aktu": "1910-05-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Zofia", "Bendkowska", "", "", "", ""],
+    ["ojciec", "Edward", "Bendkowski", "", "", "mieszczanin", ""],
+    ["matka", "Emilia", "Bendkowska", "Melchert", "", "mieszczanka", ""],
+    ["chrzestny", "Aleksander", "Melchert", "", "", "włościanin", ""],
+    ["chrzestna", "Martyna", "Chmielnicka", "", "", "żona Bogdana", ""]
+   ],
+   "uwagi": "Słowo „Мѣщанъ” wpisano na drukowanym „Крестьянъ”."
+  },
+  {
+   "typ": "U",
+   "nr": "175",
+   "str": [70, 71],
+   "margines": "Зембицкихъ[?]",
+   "kolumny": ["", "92", "9", "13"],
+   "tekst": ["… Десятого …|Мая тринадцатого …|…|…|… Констанція … Іосиф[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Петра и Екатерины изъ Загуровскихъ|Зембицкихъ[?] … дочь|… лася …|… Мая девятого|… м. Городкѣ|…", "… Петръ Пшон[?]|ка съ Розаліею же|ною Станислава|Козачинскаго."],
+   "data": "1910-05-09",
+   "data_aktu": "1910-05-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Konstancja", "Zembicka", "", "", "", ""],
+    ["ojciec", "Piotr", "Zembicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Zembicka", "Zagurowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Pszonka", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Kozaczyńska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Początek nazwiska rodziców ukryty w zszyciu; odczyt Зембицкихъ niepewny (możliwe Зелибицкихъ lub podobne). Nazwisko chrzestnego (Пшонка) niepewne, możliwe Піонка. Nazwisko chrzestnej tu Козачинскаго, we wpisie 173 Казачинскаго."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [142, 143],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "351",
+   "str": [142, 143],
+   "margines": "Кротаковъ[?]",
+   "kolumny": ["", "181", "26", "31"],
+   "tekst": ["… Десятого …|Октября тридцать первого …|…|…|… Юлія … Госиф[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости Фран|циска и Михалины изъ Ленговъ Кро|таковъ[?] … дочь|… аяся …|… Октября двадцать шестого|… м. Городкѣ|…", "…|… Антоній Ба|лицкій съ Юзефою|женою Юліана Руд|ницкаго."],
+   "data": "1910-10-26",
+   "data_aktu": "1910-10-31",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Krotak", "", "", "", ""],
+    ["ojciec", "Franciszek", "Krotak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Michalina", "Krotak", "Leng", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Balicki", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Rudnicka", "", "", "żona Juliana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Кротаковъ lub Крочаковъ (Krotak / Kroczak); początek drugiego wiersza nazwiska przy zszyciu słabo widoczny. Nazwisko panieńskie matki w dopełniaczu: Ленговъ."
+  },
+  {
+   "typ": "U",
+   "nr": "352",
+   "str": [142, 143],
+   "margines": "Попадыновъ[?]",
+   "kolumny": ["", "182", "29", "31"],
+   "tekst": ["… Десятого …|Октября тридцать первого …|…|…|… Анна … Госиф[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Димитрія и Юліи изъ Орловскихъ|Попадыновъ[?] … дочь|… аяся …|… Октября двадцать девятого|… д. Людвиполѣ|…", "…|… Антоній|Шатурскій съ Юліею|Чайка женою Симо|на."],
+   "data": "1910-10-29",
+   "data_aktu": "1910-10-31",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Anna", "Popadyn", "", "", "", ""],
+    ["ojciec", "Dymitr", "Popadyn", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Popadyn", "Orłowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Szaturski", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Czajka", "", "", "żona Szymona", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Попадыновъ lub Попадыковъ (Popadyn / Popadyk)."
+  },
+  {
+   "typ": "U",
+   "nr": "353",
+   "str": [142, 143],
+   "margines": "Собковъ",
+   "kolumny": ["171", "", "26", "31"],
+   "tekst": ["… Десятого …|Октября тридцать первого …|…|…|… Николай … Госиф[?]|Садовскимъ Настоятелемъ …|…", "… Ярмолинецкой волости|Каспра и Розаліи изъ Проскуровскихъ|Собковъ … сынъ|… ійся …|… Октября двадцать шестого|… Олексинцѣ Подлѣсномъ|…", "…|… Феликсъ|Музыка съ Маріан-|ною Шмульковою|женою Димитрія."],
+   "data": "1910-10-26",
+   "data_aktu": "1910-10-31",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Sobków", "", "", "", ""],
+    ["ojciec", "Kasper", "Sobków", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Rozalia", "Sobków", "Proskurowska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Feliks", "Muzyka", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Szmulkowa", "", "", "żona Dymitra", ""]
+   ],
+   "uwagi": "Собковъ może być dopełniaczem liczby mnogiej od Собко / Собекъ (Sobko, Sobek) lub nazwiskiem Sobków. Nazwisko chrzestnej w narzędniku: Шмульковою."
+  },
+  {
+   "typ": "U",
+   "nr": "354",
+   "str": [142, 143],
+   "margines": "Кинчиковъ[?]",
+   "kolumny": ["172", "", "30 Окт.", "1 Ноябр."],
+   "tekst": ["… Десятого …|Ноября первого …|…|…|… Октавіанъ … Госиф[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Ивана и Франциски изъ Котлиньскихъ|Кинчиковъ[?] … сынъ|… ійся …|… Октября тридцатого|… м. Городкѣ|…", "…|… Степанъ|Шимонюкъ съ Ма-|ріанною Улашкевичъ|дѣвицею."],
+   "data": "1910-10-30",
+   "data_aktu": "1910-11-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Oktawian", "Kinczyk", "", "", "", ""],
+    ["ojciec", "Jan", "Kinczyk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Kinczyk", "Kotlińska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Szczepan", "Szymoniuk", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Ułaszkiewicz", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne (Кинчиковъ); w kolumnie rodziców środek nazwiska poprawiany lub zalany atramentem."
+  },
+  {
+   "typ": "U",
+   "nr": "355",
+   "str": [142, 143],
+   "margines": "Пташниковъ",
+   "kolumny": ["", "183", "4 Ноября", "7 Ноября"],
+   "tekst": ["… Десятого …|Ноября седмого …|…|…|… Ѳеофила … Госиф[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Ивана и Анны изъ Тютюниковъ|Пташниковъ … дочь|… аяся …|… Ноября четвертого|… м. Городкѣ|…", "…|… Викентій|Залуцкій съ Варва|рою Ганъ[?] женою|Іосифа."],
+   "data": "1910-11-04",
+   "data_aktu": "1910-11-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teofila", "Ptasznik", "", "", "", ""],
+    ["ojciec", "Jan", "Ptasznik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Ptasznik", "Tiutiunik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Załucki", "", "", "włościanin", ""],
+    ["chrzestna", "Barbara", "Gan", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne: Ганъ lub Ганч (Gan / Hancz). Słowo „Ноября” w kolumnach dat napisane raz, wspólnie dla urodzenia i chrztu."
+  }
+ ],
+ "inne": ""
+}

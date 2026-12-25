@@ -1,0 +1,106 @@
+{
+ "strony": [82, 83],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "201",
+   "str": [82, 83],
+   "margines": "Новотарскихъ",
+   "kolumny": ["97", "", "5 Апр.", "7"],
+   "tekst": ["… десятого … | Іюня седьмого … Ѳаддей … Іос.[?] | Садовскимъ Настоятелемъ …", "… Макаровецкой волости | [...]ушицкаго уѣзда Игнатія | и Эмиліи[?] изъ Зарембовъ Ново-|тарскихъ … сынъ | … ійся … | Апрѣля пятого | … Лысоводахъ | …", "… Іосифъ Чер-|невскій съ Викто-|ріею женою Сигиз-|мунда Рыхта[?]"],
+   "data": "1910-04-05",
+   "data_aktu": "1910-06-07",
+   "miejsce": "Łysowody",
+   "osoby": [
+    ["dziecko", "Tadeusz", "Nowotarski", "", "", "", ""],
+    ["ojciec", "Ignacy", "Nowotarski", "", "", "włościanin", "gmina Makarowiecka"],
+    ["matka", "Emilia", "Nowotarska", "Zaremba", "", "włościanka", "gmina Makarowiecka"],
+    ["chrzestny", "Józef", "Czerniewski", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Rychta", "", "", "żona Zygmunta", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców ukryte w zszyciu: imię matki (Emilia) i początek nazwy powiatu (zapewne nowouszycki) niepewne. Nazwisko chrzestnej (Rychta) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "202",
+   "str": [82, 83],
+   "margines": "Старжинскихъ",
+   "kolumny": ["", "105", "4", "7"],
+   "tekst": ["… десятого … | Іюня седьмого … Евва … Іос.[?] | Садовскимъ Настоятелемъ …", "… Купинской волости Іо-|сифа и Антонины изъ Ровинскихъ | Старжинскихъ … дочь | … аяся … | Іюня четвертого | … м. Купинѣ | …", "… Антоній | Ровинскій съ Эма-|ліею Рувинскою | дѣвицею."],
+   "data": "1910-06-04",
+   "data_aktu": "1910-06-07",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Ewa", "Starzyńska", "", "", "", ""],
+    ["ojciec", "Józef", "Starzyński", "", "", "włościanin", "gmina Kupińska"],
+    ["matka", "Antonina", "Starzyńska", "Rowińska", "", "włościanka", "gmina Kupińska"],
+    ["chrzestny", "Antoni", "Rowiński", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia", "Ruwińska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej zapisane „Рувинскою”, chrzestnego i matki „Ровинскій / Ровинскихъ” – być może to samo nazwisko. Początek nazwiska i imienia ojca w kolumnie rodziców częściowo ukryty w zszyciu; nazwisko według marginesu."
+  },
+  {
+   "typ": "U",
+   "nr": "203",
+   "str": [82, 83],
+   "margines": "Бычковъ",
+   "kolumny": ["", "106", "2", "7"],
+   "tekst": ["… десятого … | Іюня седьмого … Юлія … Іос.[?] | Садовскимъ Настоятелемъ …", "… Городокской волости | Антонія и Франциски изъ Лична-|вскихъ[?] Бычковъ … дочь | … аяся … | Іюня второго | … Черноводахъ | …", "… Игнатій | Шименко съ Анто-|ниною женою | Войтѣха Мо-|стового."],
+   "data": "1910-06-02",
+   "data_aktu": "1910-06-07",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Julia", "Byczek", "", "", "", ""],
+    ["ojciec", "Antoni", "Byczek", "", "", "włościanin", "gmina Gródecka"],
+    ["matka", "Franciszka", "Byczek", "Licznawska", "", "włościanka", "gmina Gródecka"],
+    ["chrzestny", "Ignacy", "Szymenko", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Mostowy", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Личнавскихъ, możliwe też Мичнавскихъ, Личковскихъ lub podobne). Nazwisko dziecka zapisane tylko w dopełniaczu „Бычковъ”: możliwa forma Byczek lub Byczkow. Późniejszy dopisek fioletowym atramentem w kolumnach dat: 15/VI, 20/VI (daty nowego stylu); „Выдано VII-МР[?] № 1062539[?] 30/IV 66[?]” (wydanie dokumentu). Imię Юлія podkreślone."
+  },
+  {
+   "typ": "U",
+   "nr": "204",
+   "str": [82, 83],
+   "margines": "Буковскихъ[?]",
+   "kolumny": ["", "107", "5", "7"],
+   "tekst": ["… десятого … | Іюня седьмого … Юлія … Іос.[?] | Садовскимъ Настоятелемъ …", "… Городокской волости | Луки и Екатерины изъ Менчинскихъ | Буковскихъ[?] … дочь | … аяся … | Іюня пятого | … м. Городкѣ | …", "… Алоисій | Менчинскій съ | Юліею Тютюни-|ковою дѣвицею"],
+   "data": "1910-06-05",
+   "data_aktu": "1910-06-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Bukowska", "", "", "", ""],
+    ["ojciec", "Łukasz", "Bukowski", "", "", "włościanin", "gmina Gródecka"],
+    ["matka", "Katarzyna", "Bukowska", "Menczyńska", "", "włościanka", "gmina Gródecka"],
+    ["chrzestny", "Alojzy", "Menczyński", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Tiutiunnik", "", "", "panna", ""]
+   ],
+   "uwagi": "Pierwsza litera nazwiska rodziny niepewna: Буковскихъ, możliwe też Гуковскихъ (Hukowski). Nazwisko chrzestnej zapisane „Тютюниковою”, przez jedno „н”; możliwa też forma Tiutiunikow."
+  },
+  {
+   "typ": "U",
+   "nr": "205",
+   "str": [82, 83],
+   "margines": "Заржицкихъ",
+   "kolumny": ["98", "", "22 Мая", "8"],
+   "tekst": ["… десятого … | Іюня восьмого … Сигизмундъ … Іос.[?] | Садовскимъ Настоятелемъ …", "… Бережанской[?] волости | Викентія и Адольфины изъ Го-|лынскихъ Заржицкихъ … сынъ | … ійся … | Мая двадцать второго | … м. Городкѣ | …", "… Викентій | Люсневскій[?] съ | Михалиною Го-|лынскою дѣвицею."],
+   "data": "1910-05-22",
+   "data_aktu": "1910-06-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Zygmunt", "Zarzycki", "", "", "", ""],
+    ["ojciec", "Wincenty", "Zarzycki", "", "", "włościanin", "gmina Bereżańska"],
+    ["matka", "Adolfina", "Zarzycka", "Golińska", "", "włościanka", "gmina Bereżańska"],
+    ["chrzestny", "Wincenty", "Lusniewski", "", "", "włościanin", ""],
+    ["chrzestna", "Michalina", "Golińska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne (Люсневскій, możliwe też Лисневскій lub Лосневскій). Nazwa gminy niepewna (Бережанской lub Березанской). Nazwisko matki i chrzestnej zapisane „Голынск-”, możliwa też forma Hołyńska."
+  }
+ ],
+ "inne": ""
+}

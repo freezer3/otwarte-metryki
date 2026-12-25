@@ -1,0 +1,106 @@
+{
+ "strony": [60, 61],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "146",
+   "str": [60, 61],
+   "margines": "Солодковскихъ",
+   "kolumny": ["71.", "", "15.", "17."],
+   "tekst": ["… Десятого … | Апрѣля семнадцатого … | … | … | … Иванъ … Іо[...] | Садовскимъ Настоятелемъ … | …", "… Кузминской волости Павла | Маріанны изъ Рудницкихъ Солод | овскихъ … сынъ | … ійся … | … Апрѣля пятнадцатого | … с. Бедрыховцахъ | …", "… | … Иванъ Баранъ | съ Анелею женою | Симона Рудницкаго"],
+   "data": "1910-04-15",
+   "data_aktu": "1910-04-17",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Jan", "Sołodkowski", "", "", "", ""],
+    ["ojciec", "Paweł", "Sołodkowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Sołodkowska", "Rudnicka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Rudnicka", "", "", "żona Szymona", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie: Солодковскихъ; w kolumnie rodziców widoczne „Солод | овскихъ” (początek wiersza przy zszyciu, litera „к” niewidoczna)."
+  },
+  {
+   "typ": "U",
+   "nr": "147",
+   "str": [60, 61],
+   "margines": "Климковскихъ[?]",
+   "kolumny": ["", "76.", "1.", "19"],
+   "tekst": ["… Десятого … | Апрѣля девятнадцатого … | … | … | … Агнеса … Іо[...] | Садовскимъ Настоятелемъ … | …", "… Куявской волости Петра | Брониславы изъ Сингелевичевъ | Климчковскихъ[?] … дочь | … аяся … | … Апрѣля первого | … с. Купинской Левадѣ | …", "… | … Ѳома Косов | скій съ Маріанною | женою Николая | Моздра."],
+   "data": "1910-04-01",
+   "data_aktu": "1910-04-19",
+   "miejsce": "Lewada Kupińska",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Klimkowska[?]", "", "", "", ""],
+    ["ojciec", "Piotr", "Klimkowski[?]", "", "", "włościanin", "gmina Kujawy"],
+    ["matka", "Bronisława", "Klimkowska[?]", "Singielewicz", "", "włościanka", "gmina Kujawy"],
+    ["chrzestny", "Tomasz", "Kosowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Mozdr[?]", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie Климковскихъ[?], w kolumnie rodziców Климчковскихъ[?] (początek słowa zatarty przy zszyciu); możliwe też Klimczkowski lub Kłymaczkowski. Nazwisko męża chrzestnej w dopełniaczu „Моздра”, mianownik Mozdr lub Mozdra."
+  },
+  {
+   "typ": "U",
+   "nr": "148",
+   "str": [60, 61],
+   "margines": "Водницкихъ",
+   "kolumny": ["72.", "", "13.", "19."],
+   "tekst": ["… десятого … | Апрѣля девятнадцатого … | … | … | … Іосифъ … Іо[...] | Садовскимъ Настоятелемъ … | …", "… Сарновской волости Вале- | ріана и Антонины изъ Слободзяновъ | Водницких … сынъ | … ійся … | … Апрѣля тринадцатого | … м. Городкѣ | …", "… | … Ксаверій | Пасикъ съ Маріан- | ною Петра Коваль- | скаго женою."],
+   "data": "1910-04-13",
+   "data_aktu": "1910-04-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Wodnicki", "", "", "", ""],
+    ["ojciec", "Walerian", "Wodnicki", "", "", "włościanin", "gmina Sarnów[?]"],
+    ["matka", "Antonina", "Wodnicka", "Słobodzian", "", "włościanka", "gmina Sarnów[?]"],
+    ["chrzestny", "Ksawery", "Pasik", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kowalska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Polska nazwa gminy (Сарновская волость) niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "149",
+   "str": [60, 61],
+   "margines": "Экснеровъ[?]",
+   "kolumny": ["73", "", "4.", "19."],
+   "tekst": ["… десятого … | Апрѣля девятнадцатого … | … | … | … Эдуардъ … Іо[...] | Садовскимъ Настоятелемъ … | …", "Прусскихъ подданныхъ Мак- | са и Вильгельмины изъ Шварцовъ | Экснеровъ[?] … сынъ | … ійся … | … Апрѣля четвертого | … м. Кузминѣ | …", "… | … Иванъ Милец | кій съ Юзефою же | ною Карла Верож[?] | бицкаго."],
+   "data": "1910-04-04",
+   "data_aktu": "1910-04-19",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Edward", "Eksner[?]", "", "", "", ""],
+    ["ojciec", "Maks", "Eksner[?]", "", "", "poddany pruski", ""],
+    ["matka", "Wilhelmina", "Eksner[?]", "Szwarc", "", "poddana pruska", ""],
+    ["chrzestny", "Jan", "Milecki", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Wierożbicka[?]", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: Экснеровъ lub Экенеровъ (Eksner / Ekener). Nazwisko chrzestnej niepewne: Верожбицкаго lub Веромбицкаго."
+  },
+  {
+   "typ": "U",
+   "nr": "150",
+   "str": [60, 61],
+   "margines": "Ситарчуковъ",
+   "kolumny": ["", "77.", "12.", "19."],
+   "tekst": ["… десятого … | Апрѣля девятнадцатого … | … | … | … Вероника … Іо[...] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Ан | тона и Маріанны изъ Смульскихъ | Ситарчуковъ … дочь | … аяся … | … Апрѣля двѣнадцатого | … д. Людвиполѣ | …", "… | … Григорій | Бурликъ съ Аполо | ніею женою Доми | ника Гвоздзкевича[?]"],
+   "data": "1910-04-12",
+   "data_aktu": "1910-04-19",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Weronika", "Sitarczuk", "", "", "", ""],
+    ["ojciec", "Antoni", "Sitarczuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Sitarczuk", "Smulska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Grzegorz", "Burlik", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Gwoździkiewicz[?]", "", "", "żona Dominika", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne: Гвоздзкевича lub Гвоздякевича (Gwoździkiewicz / Gwoździakiewicz)."
+  }
+ ],
+ "inne": ""
+}

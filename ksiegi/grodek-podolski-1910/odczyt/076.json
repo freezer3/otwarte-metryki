@@ -1,0 +1,106 @@
+{
+ "strony": [76, 77],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "186",
+   "str": [76, 77],
+   "margines": "Маціяшковъ",
+   "kolumny": ["89", "", "19", "23"],
+   "tekst": ["… Десятого …|Мая двадцать третьяго …|…|…|… Сигизмундъ … Іос[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости Ка-|[...]ра и Агнесы изъ Мержвовъ[?]|Маціяшковъ … сынъ|…ійся …|… Мая девятнадцатого|… м. Городкѣ|…", "…|… Антоній|Бляхарскій съ|Анною женою|Петра Горчицы", ""],
+   "data": "1910-05-19",
+   "data_aktu": "1910-05-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Zygmunt", "Maciaszków", "", "", "", ""],
+    ["ojciec", "Kasper [?]", "Maciaszków", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Maciaszków", "Merżwa [?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Blacharski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Horczyca", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Imię ojca częściowo ukryte w zszyciu (Ка-|[...]ра): Kasper lub Kazimierz nie do rozstrzygnięcia z całą pewnością, końcówka -ра wskazuje na Kaspra. Nazwisko panieńskie matki (Мержвовъ) odczytane niepewnie. Nazwisko rodziny w formie rosyjskiej Маціяшковъ, możliwa forma podstawowa Maciaszek."
+  },
+  {
+   "typ": "U",
+   "nr": "187",
+   "str": [76, 77],
+   "margines": "Слободзяновъ",
+   "kolumny": ["", "98", "22", "27"],
+   "tekst": ["… Десятого …|Мая двадцать седьмого …|…|…|… Адель … Іос[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости|[...]іана[?] и Анны изъ Монастырскихъ|Слободзяновъ … дочь|…аяся …|… Мая двадцать второго|… м. Городкѣ|…", "…|… Францискъ|Загурскій съ Мар|тиною Слободзя-|новою дѣвицею.", ""],
+   "data": "1910-05-22",
+   "data_aktu": "1910-05-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Słobodzian", "", "", "", ""],
+    ["ojciec", "[...]", "Słobodzian", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Słobodzian", "Monastyrska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Zagórski", "", "", "włościanin", ""],
+    ["chrzestna", "Martyna", "Słobodzian", "", "", "panna", ""]
+   ],
+   "uwagi": "Początek imienia ojca ukryty w zszyciu, widoczna tylko końcówka -іана lub -ана [?]; imienia nie ustalono."
+  },
+  {
+   "typ": "U",
+   "nr": "188",
+   "str": [76, 77],
+   "margines": "Квасмёвскій[?]",
+   "kolumny": ["90", "", "22", "27"],
+   "tekst": ["… Десятого …|Мая двадцать седьмого …|…|…|… Іосифъ … Іос[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Викентія и Розаліи изъ Курковъ|Кваскёвскихъ[?] … сынъ|…ійся …|… Мая двадцать второго|… м. Городкѣ|…", "…|… Станиславъ|Витковскій съ|Ѳеклою женою|Антона Курка.", ""],
+   "data": "1910-05-22",
+   "data_aktu": "1910-05-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Kwaskiewski [?]", "", "", "", ""],
+    ["ojciec", "Wincenty", "Kwaskiewski [?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Kwaskiewska [?]", "Kurek", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Witkowski", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Kurek", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: w kolumnie rodziców Кваскёвскихъ, na marginesie środkowa litera niewyraźna (Квасмёвскій lub Кваснёвскій); możliwe także Kwaśniewski. Nazwisko Курковъ / Курка może mieć formę Kurek lub Kurka."
+  },
+  {
+   "typ": "U",
+   "nr": "189",
+   "str": [76, 77],
+   "margines": "Цебеневъ",
+   "kolumny": ["91", "", "28", "30"],
+   "tekst": ["… Десятого …|Мая тридцатого …|…|…|… Брониславъ … Іос[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Якова и Юліи изъ Чарнецкихъ|Цебеневъ … сынъ|…ійся …|… Мая двадцать восьмого|… м. Городкѣ|…", "…|… Иванъ Пачо-[?]|сикъ съ Анною|женою Ивана|Саляшовскаго[?]", ""],
+   "data": "1910-05-28",
+   "data_aktu": "1910-05-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Cebeń [?]", "", "", "", ""],
+    ["ojciec", "Jakub", "Cebeń [?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Cebeń [?]", "Czarnecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Paczosik [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Salaszowska [?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko rodziny zapisane jako Цебеневъ; forma podstawowa (Cebeń, Cebenia) niepewna. Nazwisko chrzestnego Пачосикъ lub Пагосикъ, nazwisko chrzestnej Саляшовскаго lub Салямовскаго, odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "190",
+   "str": [76, 77],
+   "margines": "Сивцовъ",
+   "kolumny": ["92", "", "25", "30"],
+   "tekst": ["… Десятого …|Мая тридцатого …|…|…|… Антоній … Іос[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Ивана и Маріанны изъ Банасовъ|Сивцовъ … сынъ|…ійся …|… Мая двадцать пятого|… м. Городкѣ|…", "…|… Іосифъ Вит-|ковскій съ Доми-|никою Банасовою|дѣвицею.", ""],
+   "data": "1910-05-25",
+   "data_aktu": "1910-05-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Siwiec [?]", "", "", "", ""],
+    ["ojciec", "Jan", "Siwiec [?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Siwiec [?]", "Banas", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Witkowski", "", "", "włościanin", ""],
+    ["chrzestna", "Dominika", "Banas", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko rodziny zapisane jako Сивцовъ; forma podstawowa Siwiec lub Siwca niepewna. Nazwisko Банасовъ może odpowiadać formie Banaś."
+  }
+ ],
+ "inne": ""
+}

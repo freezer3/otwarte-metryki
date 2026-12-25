@@ -1,0 +1,106 @@
+{
+ "strony": [46, 47],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "111",
+   "str": [46, 47],
+   "margines": "Шулевскихъ",
+   "kolumny": ["", "60", "13", "20"],
+   "tekst": ["… Десятого …|Марта двадцатого …|…|…|… Юзефа … [...]|Садовскимъ Настоятелемъ …|…", "Крестьянъ Ярмолинецкой волости|Ивана и Елены изъ Бедратыхъ|Шулевскихъ законныхъ супруговъ|дочь родившаяся тысяча девять|сотъ десятого года Марта три-|надцатого дня въ с. Жищинцахъ", "Воспріемниками были|Яковъ Мостовый съ|Маріею женою Гавріи-|ла."],
+   "data": "1910-03-13",
+   "data_aktu": "1910-03-20",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Józefa", "Szulewska", "", "", "", ""],
+    ["ojciec", "Jan", "Szulewski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Helena", "Szulewska", "Bedraty", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jakub", "Mostowy", "", "", "", ""],
+    ["chrzestna", "Maria", "", "", "", "żona Gabriela", ""]
+   ],
+   "uwagi": "Nazwiska chrzestnej nie podano wprost: „Маріею женою Гавріила” (może Mostowa). Imię księdza Sadowskiego ukryte w zgięciu strony."
+  },
+  {
+   "typ": "U",
+   "nr": "112",
+   "str": [46, 47],
+   "margines": "Гладкихъ",
+   "kolumny": ["52", "", "13", "21"],
+   "tekst": ["… Десятого …|Марта двадцать первого …|…|…|… Генрихъ … [...]|Садовскимъ Настоятелемъ …|…", "Крестьянъ Городокской волости Іо-|сифа и Юліи изъ Рациборжинь-[?]|скихъ Гладкихъ законныхъ супру-|говъ сынъ родившійся тысяча|девятьсотъ десятого года Марта|тринадцатого дня въ м. Городкѣ", "Воспріемниками бы-|ли Іосифъ Орлов-|скій съ Анною Иль-|ницкою дѣвицею."],
+   "data": "1910-03-13",
+   "data_aktu": "1910-03-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Henryk", "Gładki", "", "", "", ""],
+    ["ojciec", "Józef", "Gładki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Gładka", "Raciborzyńska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Orłowski", "", "", "", ""],
+    ["chrzestna", "Anna", "Ilnicka", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki: odczyt „Рациборжиньскихъ” niepewny w środkowej części. Imię księdza Sadowskiego ukryte w zgięciu strony."
+  },
+  {
+   "typ": "U",
+   "nr": "113",
+   "str": [46, 47],
+   "margines": "Терлецкихъ",
+   "kolumny": ["", "61", "19", "21"],
+   "tekst": ["… десятого …|Марта двадцать первого …|…|…|… Юзефа … [...]|Садовскимъ Настоятелемъ …|…", "Крестьянъ Ярмолинецкой волости|Григорія и Антонины изъ Лонскихъ|Терлецкихъ законныхъ супру-|говъ дочь родившаяся тысяча|девятьсотъ десятого года Мар-|та девятнадцатого дня въ|Жищинцахъ.", "Воспріемниками бы-|ли: Ѳома Бурликъ|съ Маріанною Луки|Кульпы супругою"],
+   "data": "1910-03-19",
+   "data_aktu": "1910-03-21",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Józefa", "Terlecka", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Terlecki", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Antonina", "Terlecka", "Łońska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Tomasz", "Burlik", "", "", "", ""],
+    ["chrzestna", "Marianna", "Kulpa", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki zapisane „Лонскихъ” (Łońska lub Lonska). Imię księdza Sadowskiego ukryte w zgięciu strony."
+  },
+  {
+   "typ": "U",
+   "nr": "114",
+   "str": [46, 47],
+   "margines": "Горболинскихъ",
+   "kolumny": ["", "62", "18", "21"],
+   "tekst": ["… Десятого …|Марта двадцать первого …|…|…|… Домитилла … [...]|Садовскимъ Настоятелемъ …|…", "Крестьянъ Ярмолинецкой волости|Андрея и Гонораты изъ Ванду-|ляковъ[?] Горболинскихъ законныхъ|супруговъ дочь родившаяся ты-|сяча девятьсотъ десятого года|Марта восемнадцатого дня въ м.|Городкѣ.", "Воспріемниками|были: Доминикъ|Пташникъ съ Роза-|ліею Навроцкою|женою Іоанна."],
+   "data": "1910-03-18",
+   "data_aktu": "1910-03-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Domicela", "Horbolińska", "", "", "", ""],
+    ["ojciec", "Andrzej", "Horboliński", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Honorata", "Horbolińska", "Wandulak", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Dominik", "Ptasznik", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Nawrocka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię dziecka w księdze: „Домитилла” (Domitylla), podkreślone później. Nazwisko panieńskie matki (Wandulak) niepewne. Późniejszy dopisek niebieskim atramentem: „Вх № 289 | Выслано | VII-ЧР № 1062718[?] | 7/VI 66г[?]”; pod datami przeliczenie na nowy styl: „31/III” i „3/IV”. Imię księdza Sadowskiego ukryte w zgięciu strony."
+  },
+  {
+   "typ": "U",
+   "nr": "115",
+   "str": [46, 47],
+   "margines": "Мошинскихъ",
+   "kolumny": ["", "63", "19", "25"],
+   "tekst": ["… Десятого …|Марта двадцать пятого …|…|…|… Елена … [...]|Садовскимъ Настоятел[...] …|…", "Крестьянъ Кузьминской волости|Николая и Маріанны изъ Оконь-|скихъ Мошинскихъ законныхъ|супруговъ дочь родившаяся ты-|сяча девятьсотъ десятого года|Марта девятнадцатого дня|въ с. Кременной.", "Воспріемниками|были: Александръ|Поплавскій съ Еле-|ною женою Марцел-|ла Оконьскаго."],
+   "data": "1910-03-19",
+   "data_aktu": "1910-03-25",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Helena", "Moszyńska", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Moszyński", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Moszyńska", "Okońska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Aleksander", "Popławski", "", "", "", ""],
+    ["chrzestna", "Helena", "Okońska", "", "", "żona Marcelego", ""]
+   ],
+   "uwagi": "Lewa strona pofałdowana i uszkodzona, część tekstu przy zgięciu słabo czytelna; imię księdza Sadowskiego nieczytelne."
+  }
+ ],
+ "inne": ""
+}

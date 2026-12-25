@@ -1,0 +1,106 @@
+{
+ "strony": [36, 37],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "86",
+   "str": [36, 37],
+   "margines": "Ровинскихъ",
+   "kolumny": ["", "45", "24", "28"],
+   "tekst": ["… десятого …|Февраля двадцать восьмого …|… Ядвига … Іоси[?]|фомъ Садовскимъ Настоятелемъ …", "… Купинской волости Алек[?]|сандра и Елисаветы изъ Исаковичевъ[?]|Ровинскихъ … дочь|… аяся …|… Февраля двадцать четвертого|… м. Купинѣ|…", "…|… Андрей|Гнатъ съ Тересою|женою Станисла|ва Бляхарскаго."],
+   "data": "1910-02-24",
+   "data_aktu": "1910-02-28",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Jadwiga", "Rowińska", "", "", "", ""],
+    ["ojciec", "Aleksander", "Rowiński", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Elżbieta", "Rowińska", "Isakowicz", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Andrzej", "Gnat", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Blacharska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki: Исаковичевъ, odczyt niepewny (Isakowicz lub Isakiewicz). Początek nazwiska rodziców częściowo ukryty w zszyciu, uzupełniony z marginesu."
+  },
+  {
+   "typ": "U",
+   "nr": "87",
+   "str": [36, 37],
+   "margines": "Заньковскихъ[?]",
+   "kolumny": ["", "46", "20", "28"],
+   "tekst": ["… Десятого …|Февраля двадцать восьмого …|… Вероника … Іосиф[?]|Садовскимъ Настоятелемъ …", "… Ярмолинецкой волости|Франциска и Маргариты Зинь[?]|ковскихъ … дочь|… аяся …|… Февраля двадцатого|… Жищинцахъ|…", "…|… Станиславъ|Скочилясъ[?] съ Пав-|линою женою|Доминика Велнян-[?]|ки."],
+   "data": "1910-02-20",
+   "data_aktu": "1910-02-28",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Weronika", "Zińkowska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Zińkowski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Małgorzata", "Zińkowska", "", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Stanisław", "Skoczylas", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Wełnianka", "", "", "żona Dominika", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie raczej Заньковскихъ (Zańkowski), w kolumnie rodziców raczej Зиньковскихъ (Zińkowski). Nazwiska panieńskiego matki nie podano. Nazwisko męża chrzestnej (Велнянки) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "88",
+   "str": [36, 37],
+   "margines": "Горчицовъ",
+   "kolumny": ["", "47", "22", "28"],
+   "tekst": ["… Десятого …|Февраля двадцать восьмого …|… Юлія … Іосиф[?]|Садовскимъ Настоятелемъ …", "… Городокской волости|Ивана и Брониславы изъ Вицковскихъ[?]|Горчицовъ … дочь|… аяся …|… Февраля двадцать второго|… м. Городкѣ|…", "…|… Юліянъ|Горчица съ Вар-|варою женою|Клеменса Вну-[?]|ковскаго"],
+   "data": "1910-02-22",
+   "data_aktu": "1910-02-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Gorczyca", "", "", "", ""],
+    ["ojciec", "Jan", "Gorczyca", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Bronisława", "Gorczyca", "Wickowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Julian", "Gorczyca", "", "", "włościanin", ""],
+    ["chrzestna", "Barbara", "Wnukowska", "", "", "żona Klemensa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Вицковскихъ) oraz nazwiska chrzestnej (Внуковскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "89",
+   "str": [36, 37],
+   "margines": "Дударовъ близнецы",
+   "kolumny": ["42", "", "5 Марта", "5 Марта"],
+   "tekst": ["… Десятого …|Марта пятого …|… Болеславъ … Іосиф[?]|Садовскимъ Настоятелемъ …", "… Городокской волости|Викентія и Маріанны изъ Козѣевъ[?]|Дударовъ … сынъ|… ійся …|… Марта пятого|… м. Городкѣ|…", "…|… Николай|Жлобицкій[?] съ|Агнесою женою|Карла Козѣи[?]"],
+   "data": "1910-03-05",
+   "data_aktu": "1910-03-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Dudar", "", "", "", ""],
+    ["ojciec", "Wincenty", "Dudar", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Dudar", "Kozieja", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Żłobicki", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Kozieja", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Bliźnię, brat Jana (nr 90); nazwisko i dopisek «близнецы» na marginesie wspólne dla nr 89 i 90. Niepewny odczyt nazwisk Козѣевъ / Козѣи (Kozieja) i Жлобицкій."
+  },
+  {
+   "typ": "U",
+   "nr": "90",
+   "str": [36, 37],
+   "margines": "Дударовъ близнецы",
+   "kolumny": ["43", "", "5 Марта", "5 Марта"],
+   "tekst": ["… Десятого …|Марта пятого …|… Иванъ … Іосиф[?]|Садовскимъ Настоятелемъ …", "… Городокской волости|Викентія и Маріанны изъ Козѣевъ[?]|Дударовъ … сынъ|… ійся …|… Марта пятого|… м. Городкѣ|…", "…|… Иванъ Мар-|ковскій съ Марцел-|линою женою Ста-|нислава Загурскаго"],
+   "data": "1910-03-05",
+   "data_aktu": "1910-03-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Dudar", "", "", "", ""],
+    ["ojciec", "Wincenty", "Dudar", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Dudar", "Kozieja", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Markowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Zagórska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Bliźnię, brat Bolesława (nr 89); nazwisko i dopisek «близнецы» na marginesie wspólne dla nr 89 i 90. Niepewny odczyt nazwiska panieńskiego matki (Козѣевъ)."
+  }
+ ],
+ "inne": ""
+}

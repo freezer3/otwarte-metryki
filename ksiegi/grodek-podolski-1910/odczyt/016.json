@@ -1,0 +1,106 @@
+{
+ "strony": [16, 17],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "36",
+   "str": [16, 17],
+   "margines": "Горецкихъ",
+   "kolumny": ["16", "\"", "9", "24"],
+   "tekst": ["… десятого … | Января двадцать четвертого … | … Владиславъ … Іосиф[?] | Садовскимъ Настоятелемъ … | …", "… Ярмолинецкой волости Ста- | нислава и Юзефы изъ Орловскихъ | Горецкихъ … сынъ | … ійся … | … Января девятого | … м. Купинѣ | …", "… | … Иванъ Гвоз- | дякевичъ съ Аполо- | ніею женою Доми- | ника Гвоздякевича"],
+   "data": "1910-01-09",
+   "data_aktu": "1910-01-24",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Władysław", "Gorecki", "", "", "", ""],
+    ["ojciec", "Stanisław", "Gorecki", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Józefa", "Gorecka", "Orłowska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Gwozdiakiewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Gwozdiakiewicz", "", "", "żona Dominika", ""]
+   ],
+   "uwagi": "Imię księdza przy krawędzi strony częściowo niewidoczne."
+  },
+  {
+   "typ": "U",
+   "nr": "37",
+   "str": [16, 17],
+   "margines": "Мазуровъ",
+   "kolumny": ["\"", "21", "20", "24"],
+   "tekst": ["… десятого … | Января двадцать четвертого … | … Михалина … Іосиф[?] | Садовскимъ Настоятелемъ … | …", "… Купинской волости | Станислава[?] и Анны изъ Мазуровъ | Мазуровъ … дочь | … аяся … | … Января двадцатого | … Завадыньцахъ | …", "… | … Иванъ Гра- | натъ съ Марцеи- | линою женою | Якова Мазура."],
+   "data": "1910-01-20",
+   "data_aktu": "1910-01-24",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Michalina", "Mazur", "", "", "", ""],
+    ["ojciec", "Stanisław [?]", "Mazur", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Anna", "Mazur", "Mazur", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Jan", "Granat", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Mazur", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Początek imienia ojca zasłonięty uszkodzeniem przy grzbiecie, widoczne „-ислава”; odczyt Stanisław niepewny. Nazwisko panieńskie matki takie samo jak nazwisko ojca. Imię księdza przy krawędzi strony częściowo niewidoczne."
+  },
+  {
+   "typ": "U",
+   "nr": "38",
+   "str": [16, 17],
+   "margines": "Піотровскихъ",
+   "kolumny": ["17", "\"", "13", "24"],
+   "tekst": ["… Десятого … | Января двадцать четвертого … | … Иванъ … Іосиф[?] | Садовскимъ Настоятелемъ … | …", "… Ярмолинецкой волости | Николая и Юліи изъ Мосцицкихъ | Піотровскихъ … сынъ | … ійся … | … Января тринадцатого | … Олексинцѣ Подлѣскомъ | …", "… | … Иванъ Попель | съ Францишкою | женою Іосифа | Качковскаго."],
+   "data": "1910-01-13",
+   "data_aktu": "1910-01-24",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Jan", "Piotrowski", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Piotrowski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Julia", "Piotrowska", "Mościcka", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Popiel", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Kaczkowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Imię księdza przy krawędzi strony częściowo niewidoczne."
+  },
+  {
+   "typ": "U",
+   "nr": "39",
+   "str": [16, 17],
+   "margines": "Паранюковъ",
+   "kolumny": ["18", "\"", "21 Ноября 1909 г.", "24"],
+   "tekst": ["… десятого … | Января двадцать четвертого … | … Доминикъ … Іосиф[?] | Садовскимъ Настоятелемъ … | …", "… Купинской волости Але- | ксандра и Юліи изъ Горчицовъ Па- | ранюковъ … сынъ | … ійся тысяча девятьсотъ девятого ~~того-жъ упомянутаго выше~~ | … Ноября двадцать первого | … м. Купинѣ | …", "… | … Антонъ Руд- | ницкій съ Марцеи- | линою Гнапъ[?] же- | ною Викентія"],
+   "data": "1909-11-21",
+   "data_aktu": "1910-01-24",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Dominik", "Paraniuk", "", "", "", ""],
+    ["ojciec", "Aleksander", "Paraniuk", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Julia", "Paraniuk", "Gorczyca", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Antoni", "Rudnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Gnap [?]", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Urodzony w listopadzie 1909, ochrzczony w styczniu 1910; drukowane „того-жъ упомянутаго выше” skreślone i zastąpione rokiem 1909. Nazwisko chrzestnej (Гнапъ) niepewne. Imię księdza przy krawędzi strony częściowo niewidoczne."
+  },
+  {
+   "typ": "U",
+   "nr": "40",
+   "str": [16, 17],
+   "margines": "Гульковъ",
+   "kolumny": ["19", "\"", "20", "26"],
+   "tekst": ["… Десятого … | Января двадцать шестого … | … Францискъ … Іосиф[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Ни- | колая и Аполоніи изъ Мичкаровскихъ[?] | Гульковъ … сынъ | … ійся … | … Января двадцатого | … м. Городкѣ | …", "… | … Іосифъ Суч- | ко[?] съ Юзефою | Каспра Гульки | женою."],
+   "data": "1910-01-20",
+   "data_aktu": "1910-01-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Gulka", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Gulka", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Apolonia", "Gulka", "Miczkarowska [?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Suczko [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Gulka", "", "", "żona Kaspra", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Мичкаровскихъ) i nazwisko chrzestnego (Сучко) niepewne. Forma nazwiska Gulka przyjęta według zapisu „Каспра Гульки”; na marginesie i u rodziców „Гульковъ”. Strona uszkodzona i podklejona przy grzbiecie. Imię księdza przy krawędzi strony częściowo niewidoczne."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [80, 81],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "196",
+   "str": [80, 81],
+   "margines": "Шпигурскихъ [?]",
+   "kolumny": ["", "101", "2", "2"],
+   "tekst": ["… десятого … | Іюня второго … | … | … | … Ѳеофила … Іос[...] | Садовскимъ Настоятелемъ … | …", "… Городовской волости | Петра и Юліи изъ Медзвѣдзкихъ | [...]гурскихъ [?] … дочь | …аяся … | … Іюня второго дня | … м. Городкѣ | …", "… | … Иванъ Пташ- | никъ съ Маріанною | женою Франциска | Пташника."],
+   "data": "1910-06-02",
+   "data_aktu": "1910-06-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teofila", "Szpigurska [?]", "", "", "", ""],
+    ["ojciec", "Piotr", "Szpigurski [?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Szpigurska [?]", "Miedźwiedzka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Ptasznik", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Ptasznik", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: na marginesie Шпигурскихъ [?], w kolumnie rodziców początek ukryty w zszyciu, widoczne tylko zakończenie; możliwe także Opigurski / Snigurski (por. wpis 197)."
+  },
+  {
+   "typ": "U",
+   "nr": "197",
+   "str": [80, 81],
+   "margines": "Снигурскихъ [?]",
+   "kolumny": ["", "102", "21", "2"],
+   "tekst": ["… десятого … | Іюня второго … | … | … | … Адель … Іос[...] | Садовскимъ Настоятелемъ … | …", "… Городовской волости | [...]ліана [?] и Розаліи изъ Сикирковъ | [...]игурскихъ … дочь | …аяся … | … Мая двадцать первого | … м. Купинѣ | …", "… | … Антоній | Сикирка съ Марцел- | линою женою Ви | кентія Гнапа [?]."],
+   "data": "1910-05-21",
+   "data_aktu": "1910-06-02",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Adela", "Snigurska [?]", "", "", "", ""],
+    ["ojciec", "Julian [?]", "Snigurski [?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Snigurska [?]", "Sikirka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Sikirka", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Gnap [?]", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Początek imienia ojca i nazwiska w kolumnie rodziców ukryty w zszyciu; imię ojca niepewne (Julian lub inne na -lian / -mian). Pierwsze litery nazwiska na marginesie niepewne (Снигурскихъ lub Опигурскихъ). Nazwisko męża chrzestnej niepewne (Гнапа [?])."
+  },
+  {
+   "typ": "U",
+   "nr": "198",
+   "str": [80, 81],
+   "margines": "Марчуковъ",
+   "kolumny": ["", "103", "2", "4"],
+   "tekst": ["… десятого … | Іюня четвертого … | … | … | … Антонина … Іос[...] | Садовскимъ Настоятелемъ … | …", "… Кузминской волости | Ѳеодора [?] и Анны изъ Кульповъ | Марчуковъ … дочь | …аяся … | … Іюня второго | … д. Бедриховцахъ | …", "… | … Францискъ | Кульпа съ Агне | сою женою Анто | на Перца."],
+   "data": "1910-06-02",
+   "data_aktu": "1910-06-04",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Antonina", "Marczuk", "", "", "", ""],
+    ["ojciec", "Teodor [?]", "Marczuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Marczuk", "Kulpa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Franciszek", "Kulpa", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Perc [?]", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Początek imienia ojca ukryty w zszyciu, widoczne [...]одора. Nazwisko męża chrzestnej w dopełniaczu: Перца (Perc lub Perec)."
+  },
+  {
+   "typ": "U",
+   "nr": "199",
+   "str": [80, 81],
+   "margines": "Мазуровъ",
+   "kolumny": ["96", "", "13 Мая", "7"],
+   "tekst": ["… десятого … | Іюня седьмого … | … | … | … Сервацій … Іос[...] | Садовскимъ Настоятелемъ … | …", "… Городовской волости | Петра и Маріанны изъ Гоневичевъ | Мазуровъ … сынъ | …ійся … | … Мая тринадцатого | … м. Городкѣ | …", "… | … Станиславъ | Шляга съ Елиса | ветою женою | Александра Гоне | вича."],
+   "data": "1910-05-13",
+   "data_aktu": "1910-06-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Serwacy", "Mazur", "", "", "", ""],
+    ["ojciec", "Piotr", "Mazur", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Mazur", "Goniewicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Szlaga", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Goniewicz", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "200",
+   "str": [80, 81],
+   "margines": "Войнаровскихъ",
+   "kolumny": ["", "104", "4", "7"],
+   "tekst": ["… десятого … | Іюня седьмого … | … | … | … Янина … Іос[...] | Садовскимъ Настоятелемъ … | …", "… Кузминской волости | Альбина и Маріанны изъ Сокальскихъ | Войнаровскихъ … дочь | …аяся … | … Іюня четвертого | … м. Кузминѣ | …", "… | … Станиславъ | Сельскій съ Марга | ритою женою Ни | колая Якубовскаго."],
+   "data": "1910-06-04",
+   "data_aktu": "1910-06-07",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Janina", "Wojnarowska", "", "", "", ""],
+    ["ojciec", "Albin", "Wojnarowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Wojnarowska", "Sokalska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Stanisław", "Sielski", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Jakubowska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Koniec nazwiska na marginesie przy dolnej krawędzi strony słabo widoczny."
+  }
+ ],
+ "inne": ""
+}

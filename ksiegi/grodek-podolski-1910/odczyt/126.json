@@ -1,0 +1,106 @@
+{
+ "strony": [126, 127],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "311",
+   "str": [126, 127],
+   "margines": "Мазуровъ",
+   "kolumny": ["151", "", "1", "19"],
+   "tekst": ["… Десятого … | Сентября девятнадцатого … | … | … | … Станиславъ … І.[?] | Садовскимъ Настоятелемъ … | …", "… Купинской волости Казими- | [...] и Екатерины изъ Голембіовскихъ | Мазуровъ … сынъ | … ійся … | … Сентября первого | … Завадынцахъ[?] | …", "… | … Францискъ | Прозорскій съ Ма- | ріанною Маковскою | женою Ивана."],
+   "data": "1910-09-01",
+   "data_aktu": "1910-09-19",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Mazur", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Mazur", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Katarzyna", "Mazur", "Gołębiowska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Franciszek", "Prozorski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Makowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Początki wierszy na stronie 127 częściowo ukryte w grzbiecie księgi. Nazwa wsi zapisana jakby „Завадыньцахъ”, odczyt końcówki niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "312",
+   "str": [126, 127],
+   "margines": "Гульковъ",
+   "kolumny": ["152", "", "13", "19"],
+   "tekst": ["… Десятого … | Сентября девятнадцатого … | … | … | … Антоній … І.[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | [...]тія[?] и Антонины изъ Шкавроновъ[?] | Гульковъ … сынъ | … ійся … | … Сентября тринадцатого | … м. Городкѣ | …", "… | … Войтѣхъ | Гулька съ Маріан- | ною Гульковою | женою Франциска."],
+   "data": "1910-09-13",
+   "data_aktu": "1910-09-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Gulka", "", "", "", ""],
+    ["ojciec", "[...]", "Gulka", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Gulka", "Szkawron[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wojciech", "Gulka", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Gulka", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Początek imienia ojca ukryty w grzbiecie księgi, widoczna tylko końcówka „-тія” lub „-нія” (możliwe np. Maciej albo Antoni). Nazwisko panieńskie matki niepewne: Шкавроновъ lub Шкавроковъ."
+  },
+  {
+   "typ": "U",
+   "nr": "313",
+   "str": [126, 127],
+   "margines": "Загурскихъ",
+   "kolumny": ["", "161", "13", "19"],
+   "tekst": ["… Десятого … | Сентября девятнадцатого … | … | … | … Ѳеофила … І.[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | Антона и Розаліи изъ Пагутовъ[?] | Загурскихъ … дочь | … аяся … | … Сентября тринадцатого | … м. Городкѣ | …", "… | … Николай | Жиловскій съ | Софіею Жиловскою | женою Антона."],
+   "data": "1910-09-13",
+   "data_aktu": "1910-09-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teofila", "Zagurska", "", "", "", ""],
+    ["ojciec", "Antoni", "Zagurski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Zagurska", "Pagut[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Żyłowski", "", "", "włościanin", ""],
+    ["chrzestna", "Zofia", "Żyłowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: Пагутовъ lub Лагутовъ. Początki wierszy na stronie 127 częściowo ukryte w grzbiecie księgi."
+  },
+  {
+   "typ": "U",
+   "nr": "314",
+   "str": [126, 127],
+   "margines": "Слободзяновъ",
+   "kolumny": ["", "162", "14", "19"],
+   "tekst": ["… Десятого … | Сентября девятнадцатого … | … | … | … Геновефа … І.[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Ни- | колая и Маріанны изъ Борытовъ[?] | Слободзяновъ … Дочь | … аяся … | … Сентября четырнадцатого | … м. Городкѣ | …", "… | … Иванъ Баранъ | съ Розаліею Малец- | кою женою Нико- | лая."],
+   "data": "1910-09-14",
+   "data_aktu": "1910-09-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Genowefa", "Słobodzian", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Słobodzian", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Słobodzian", "Boryta[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Malecka", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: w zapisie „Борытовъ” (Boryta lub Boryt). Początki wierszy na stronie 127 częściowo ukryte w grzbiecie księgi."
+  },
+  {
+   "typ": "U",
+   "nr": "315",
+   "str": [126, 127],
+   "margines": "Шатурскихъ",
+   "kolumny": ["153", "", "19", "23"],
+   "tekst": ["… Десятого … | Сентября двадцать третьяго … | … | … | … Владиславъ … І.[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | Мартина и Іоанны[?] изъ Горчицовъ Ша- | турскихъ … сынъ | … ійся … | … Сентября девятнадцатого | … м. Городкѣ | …", "… | … Антоній | Горчица съ Анною | Шатурскою женою | Франциска."],
+   "data": "1910-09-19",
+   "data_aktu": "1910-09-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław", "Szaturski", "", "", "", ""],
+    ["ojciec", "Marcin", "Szaturski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Joanna[?]", "Szaturska", "Gorczyca", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Gorczyca", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Szaturska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Imię matki niepewne: Іоанны lub Жанны. Karta uszkodzona i poplamiona przy grzbiecie."
+  }
+ ],
+ "inne": ""
+}

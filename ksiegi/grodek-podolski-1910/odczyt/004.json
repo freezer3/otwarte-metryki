@@ -1,0 +1,106 @@
+{
+ "strony": [4, 5],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "6",
+   "str": [4, 5],
+   "margines": "Орловскихъ",
+   "kolumny": ["„", "4.", "26 Декаб. 1909г.", "3."],
+   "tekst": ["… десятого …|Января третьяго …|…|…|… Ѳеофила … Іос[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости Викто-|ра и Терезіи изъ Сикорскихъ Ор-|ловскихъ … дочь|…лася ~~…~~ тысяча девятьсотъ девятого|… Декабря двадцать шестого|… м. Городкѣ|…", "…|… Павелъ Крочакъ|съ Домитиллою су-|пругою Казимира|Мазура."],
+   "data": "1909-12-26",
+   "data_aktu": "1910-01-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teofila", "Orłowska", "", "", "", ""],
+    ["ojciec", "Wiktor", "Orłowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Teresa", "Orłowska", "Sikorska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Paweł", "Kroczak", "", "", "włościanin", ""],
+    ["chrzestna", "Domitylla", "Mazur", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Końcówki wyrazów przy grzbiecie księgi słabo widoczne (imię księdza, imię ojca)."
+  },
+  {
+   "typ": "U",
+   "nr": "7",
+   "str": [4, 5],
+   "margines": "Врублевскихъ",
+   "kolumny": ["„", "5.", "24 Декаб. 1909г.", "3."],
+   "tekst": ["… Десятого …|Января третьяго …|…|…|… Леонтина … Іос[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости Брони-|слава и Антонины изъ Гронскихъ[?] Вру-|блевскихъ … дочь|…лася ~~…~~ тысяча девятьсотъ девятого|… Декабря двадцать четвертого|… м. Городкѣ|…", "…|… Феликсъ|Сивецъ съ Маріанною|Антона Рожицкаго[?]|супругою."],
+   "data": "1909-12-24",
+   "data_aktu": "1910-01-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Leontyna", "Wróblewska", "", "", "", ""],
+    ["ojciec", "Bronisław", "Wróblewski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Wróblewska", "Grońska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Feliks", "Siwiec", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Rożycka", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Гронскихъ) i nazwisko chrzestnej (Рожицкаго) – odczyt niepewny. Początki wierszy przy grzbiecie księgi słabo widoczne."
+  },
+  {
+   "typ": "U",
+   "nr": "8",
+   "str": [4, 5],
+   "margines": "Заурскихъ",
+   "kolumny": ["„", "6.", "1.", "3."],
+   "tekst": ["… десятого …|Января третьяго …|…|…|… Адела … Іос[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости Ивана|и Франциски изъ Радомскихъ За-|урскихъ … дочь|…лася …|… Января первого|… м. Городкѣ|…", "…|… Іосифъ Пе-|рецъ[?] съ Францискою|супругою Ивана|Цвитликовскаго"],
+   "data": "1910-01-01",
+   "data_aktu": "1910-01-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Zaurska", "", "", "", ""],
+    ["ojciec", "Jan", "Zaurski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Zaurska", "Radomska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Perec", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Cwitlikowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Перецъ) – odczyt niepewny. Początki wierszy przy grzbiecie księgi słabo widoczne."
+  },
+  {
+   "typ": "U",
+   "nr": "9",
+   "str": [4, 5],
+   "margines": "Бельскихъ",
+   "kolumny": ["", "7", "22 Декаб. 1909г.", "3."],
+   "tekst": ["… Десятого …|Января третьяго …|…|…|… Викторія … Іос[?]|Садовскимъ Настоятелемъ …|…", "… Кузьминской волости Іо-|сифа и Маріанны изъ Слободзяновъ|Бельскихъ … дочь|…лася ~~…~~ тысяча девятьсотъ девятого|… Декабря двадцать второго|… Новоселкѣ|…", "…|… Леонъ Бель|скій съ Луциною|супругою Петра|Навроцкаго"],
+   "data": "1909-12-22",
+   "data_aktu": "1910-01-03",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Bielska", "", "", "", ""],
+    ["ojciec", "Józef", "Bielski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Bielska", "Słobodzian", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Leon", "Bielski", "", "", "włościanin", ""],
+    ["chrzestna", "Lucyna", "Nawrocka", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Początki wierszy przy grzbiecie księgi słabo widoczne."
+  },
+  {
+   "typ": "U",
+   "nr": "10",
+   "str": [4, 5],
+   "margines": "Боковскихъ",
+   "kolumny": ["„", "8", "29 Декаб. 1909г.", "3."],
+   "tekst": ["… Десятого …|Января третьяго …|…|…|… Регина … [...]|Садовскимъ Настоятелемъ …|…", "… Городокской волости Вар-|ѳоломея[?] и Каролины изъ Заурскихъ|Боковскихъ … дочь|…лася ~~…~~ тысяча девятьсотъ девятого|… Декабря двадцать девятого|… м. Городкѣ|…", "…|… Станиславъ|Слободзянъ съ Тере-|зіею супругою Карла|Белкота[?]"],
+   "data": "1909-12-29",
+   "data_aktu": "1910-01-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Regina", "Bokowska", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Bokowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Karolina", "Bokowska", "Zaurska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Słobodzian", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Bełkot", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Karta 4 uszkodzona: oddarty prawy dolny róg, brak imienia księdza; karta 5 przy grzbiecie podklejona, początki wierszy częściowo nieczytelne (imię ojca). Nazwisko chrzestnej (Белкота) – odczyt niepewny."
+  }
+ ],
+ "inne": ""
+}

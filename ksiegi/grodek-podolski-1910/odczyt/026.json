@@ -1,0 +1,106 @@
+{
+ "strony": [26, 27],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "61",
+   "str": [26, 27],
+   "margines": "Весоловскихъ",
+   "kolumny": ["", "32", "7", "9"],
+   "tekst": ["… Десятого …|Февраля девятого …|…|…|… Янина … Гонор[?]|Садовскимъ Настоятелемъ …|…", "… Кузьминской волости|Карла и Франциски изъ Водзянскихъ|Весоловскихъ … Дочь|… аяся …|… Февраля седмого|… м. Кузьминѣ|…", "…|… Николай|Весоловскій съ|Адольфиною женою|Франца Иваницкаго"],
+   "data": "1910-02-07",
+   "data_aktu": "1910-02-09",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Janina", "Wesołowska", "", "", "", ""],
+    ["ojciec", "Karol", "Wesołowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Wesołowska", "Wodziańska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Wesołowski", "", "", "włościanin", ""],
+    ["chrzestna", "Adolfina", "Iwanicka", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Imię męża chrzestnej zapisane „Франца” (Franc/Franciszek)."
+  },
+  {
+   "typ": "U",
+   "nr": "62",
+   "str": [26, 27],
+   "margines": "Водзянскихъ",
+   "kolumny": ["30", "", "7", "9"],
+   "tekst": ["… Десятого …|Февраля девятого …|…|…|… Брониславъ … Гонор[?]|Садовскимъ Настоятелемъ …|…", "… Ярмолинецкой волости|Ивана и Франциски изъ Кашубскихъ[?]|Водзянскихъ … сынъ|… ійся …|… Февраля седмого|… селѣ Жищинцахъ|…", "…|… Карлъ Шу-|ліовскій[?] съ Юзефою|женою Павла Пин-|касевича."],
+   "data": "1910-02-07",
+   "data_aktu": "1910-02-09",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Wodziański", "", "", "", ""],
+    ["ojciec", "Jan", "Wodziański", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Franciszka", "Wodziańska", "Kaszubska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Karol", "Szuliowski", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Pinkasewicz", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Кашубскихъ) i nazwiska chrzestnego (Шуліовскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "63",
+   "str": [26, 27],
+   "margines": "Радзишевскихъ",
+   "kolumny": ["31", "", "8", "11"],
+   "tekst": ["… Десятого …|Февраля одинадцатого …|…|…|… Сигизмундъ … Гонор[?]|Садовскимъ Настоятелемъ …|…", "… Кузьминской волости|Ивана и Викторіи изъ Рудницкихъ|Радзишевскихъ … сынъ|… ійся …|… Февраля восьмого|… Новоселкѣ|…", "…|… Леонъ Бель-|скій съ Розаліею|женою Николая|Бельскаго."],
+   "data": "1910-02-08",
+   "data_aktu": "1910-02-11",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Zygmunt", "Radziszewski", "", "", "", ""],
+    ["ojciec", "Jan", "Radziszewski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Wiktoria", "Radziszewska", "Rudnicka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Leon", "Bielski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Bielska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "64",
+   "str": [26, 27],
+   "margines": "Барановъ",
+   "kolumny": ["32", "", "10", "14"],
+   "tekst": ["… десятого …|Февраля четырнадцатого …|…|…|… Брониславъ … Гонор[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Іосифа и Домицелы изъ Горобцовъ|Барановъ … сынъ|… ійся …|… Февраля десятого|… м. Городкѣ …|…", "…|… Иванъ Бру-|шкевскій[?] съ Марга-|ритою Барановою|дѣвицею."],
+   "data": "1910-02-10",
+   "data_aktu": "1910-02-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Baran", "", "", "", ""],
+    ["ojciec", "Józef", "Baran", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Domicela", "Baran", "Horobiec", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Bruszkiewski", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Baran", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska chrzestnego (Брушкевскій lub Брушневскій). Nazwisko panieńskie matki zapisane „Горобцовъ”."
+  },
+  {
+   "typ": "U",
+   "nr": "65",
+   "str": [26, 27],
+   "margines": "Бачинскихъ",
+   "kolumny": ["", "33", "9", "14"],
+   "tekst": ["… Десятого …|Февраля четырнадцатого …|…|…|… Аделя … Гонор[?]|Садовскимъ Настоятелемъ …|…", "… Куявской волости|Франциска и Терезіи изъ Сцигурскихъ[?]|Бачинскихъ … дочь|… аяся …|… Февраля девятого|… м. Городкѣ …|…", "…|… Иванъ Вну-|ковскій съ Маріан-|ною Загурскою дѣ-|вицею."],
+   "data": "1910-02-09",
+   "data_aktu": "1910-02-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Baczyńska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Baczyński", "", "", "włościanin", "gmina Kujawy"],
+    ["matka", "Teresa", "Baczyńska", "Ścigurska", "", "włościanka", "gmina Kujawy"],
+    ["chrzestny", "Jan", "Wnukowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Zagórska", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Сцигурскихъ lub Снигурскихъ, tj. Śnigurska)."
+  }
+ ],
+ "inne": ""
+}

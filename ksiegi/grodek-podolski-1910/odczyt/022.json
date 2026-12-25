@@ -1,0 +1,106 @@
+{
+ "strony": [22, 23],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "51",
+   "str": [22, 23],
+   "margines": "Пташниковъ",
+   "kolumny": ["", "27", "1", "2"],
+   "tekst": ["… Десятого …|Февраля второго …|… Агнеса … Іосиф[?]|Садовскимъ Настоятелемъ …", "… Городокской волости Іосифа[?]|и Терезіи изъ Борытовъ Пташни-|ковъ … дочь|… аяся …|… Февраля первого|… м. Городкѣ|…", "… Станиславъ|Копыцякъ съ Эми-|ліею женою Ан|тона Малецкаго."],
+   "data": "1910-02-01",
+   "data_aktu": "1910-02-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Ptasznik", "", "", "", ""],
+    ["ojciec", "Józef", "Ptasznik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Teresa", "Ptasznik", "Boryta", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Kopyciak", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia", "Malecka", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko w księdze w formie „Пташниковъ”; nazwisko panieńskie matki („изъ Борытовъ”) może brzmieć Boryta lub Boryt. Koniec imienia ojca niewyraźny przy krawędzi kolumny."
+  },
+  {
+   "typ": "U",
+   "nr": "52",
+   "str": [22, 23],
+   "margines": "Огородниковъ",
+   "kolumny": ["", "28", "29 Январ", "4"],
+   "tekst": ["… Десятого …|Февраля четвертого …|… Францишка … Іосиф[?]|Садовскимъ Настоятелемъ …", "… Городокской волости Ѳе-|дора[?] и Розаліи изъ Ленговъ|Огродниковъ … дочь|… аяся …|… Января двадцать девятого|… м. Городкѣ|…", "… Антонъ|Сагадынъ съ Мар|целлиною женою|Франциска Навой-|скаго."],
+   "data": "1910-01-29",
+   "data_aktu": "1910-02-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszka", "Ogrodnik", "", "", "", ""],
+    ["ojciec", "Teodor", "Ogrodnik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Ogrodnik", "Lenga", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Sagadyn", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Nawojska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Na marginesie „Огородниковъ”, w kolumnie rodziców „Огродниковъ”. Imię ojca niepewne: początek drugiego wiersza uszkodzony przy zszyciu (Ѳедора lub Егора?). Nazwisko panieńskie matki („изъ Ленговъ”) może brzmieć Lenga lub Leng."
+  },
+  {
+   "typ": "U",
+   "nr": "53",
+   "str": [22, 23],
+   "margines": "Мацышинъ[?]",
+   "kolumny": ["25", "", "2", "4"],
+   "tekst": ["… Десятого …|Февраля четвертого …|… Станиславъ … Іосиф[?]|Садовскимъ Настоятелемъ …", "… Купинской волости|Ивана и Юліи изъ Войтовичевъ|Мацышиныхъ[?] … сынъ|… ійся …|… Февраля второго|… м. Городкѣ|…", "… Петръ|Буковскій съ Ма-|ріанною женою|Станислава Копы|цяка."],
+   "data": "1910-02-02",
+   "data_aktu": "1910-02-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Macyszyn", "", "", "", ""],
+    ["ojciec", "Jan", "Macyszyn", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Julia", "Macyszyn", "Wojtowicz", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Piotr", "Bukowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kopyciak", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Zakończenie nazwiska dziecka niepewne na marginesie i w kolumnie rodziców (Мацышинъ / Мацышиныхъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "54",
+   "str": [22, 23],
+   "margines": "Чирковъ",
+   "kolumny": ["26", "", "4", "5"],
+   "tekst": ["… Десятого …|Февраля пятого …|… Антонъ … Іосиф[?]|Садовскимъ Настоятелемъ …", "… Городокской волости|Франциска и Анны изъ Зиньковскихъ|Чирковъ … сынъ|… ійся …|… Февраля четвертого|… Чарныводахъ|…", "… Павелъ|Дидора съ Роза|ліею женою Лу-|ки"],
+   "data": "1910-02-04",
+   "data_aktu": "1910-02-05",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Antoni", "Czirko", "", "", "", ""],
+    ["ojciec", "Franciszek", "Czirko", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Czirko", "Zińkowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Paweł", "Didora", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Nazwisko w księdze w formie „Чирковъ”; forma podstawowa niepewna (Czirko, Czyrko lub Czirków). Nazwiska chrzestnej nie podano: zapisano tylko „женою Луки”, być może chodzi o Łukasza Didorę."
+  },
+  {
+   "typ": "U",
+   "nr": "55",
+   "str": [22, 23],
+   "margines": "Шкавроновъ",
+   "kolumny": ["27", "", "5", "7"],
+   "tekst": ["… Десятого …|Февраля седмаго …|… Иванъ … Іосифомъ[?]|Садовскимъ Настоятелемъ …", "… Городокской волости|Матвѣя и Каролины изъ Рожиловъ[?]|Шкавроновъ … сынъ|… ійся …|… Февраля пятого|… м. Городкѣ|…", "… Францискъ|Баранъ съ Анною|Пискорясъ[?] дѣви-|цею."],
+   "data": "1910-02-05",
+   "data_aktu": "1910-02-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Szkawron", "", "", "", ""],
+    ["ojciec", "Mateusz", "Szkawron", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Karolina", "Szkawron", "Rożiło", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Piskorias", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne („изъ Рожиловъ”, środkowe litery niewyraźne). Nazwisko chrzestnej niepewne (Пискорясъ lub Пискоржъ?). Karta uszkodzona i podklejona przy zszyciu, naruszony tylko tekst drukowany."
+  }
+ ],
+ "inne": ""
+}

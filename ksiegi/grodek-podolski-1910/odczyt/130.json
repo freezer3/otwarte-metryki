@@ -1,0 +1,106 @@
+{
+ "strony": [130, 131],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "321",
+   "str": [130, 131],
+   "margines": "Антончуковъ",
+   "kolumny": ["", "166", "21", "26"],
+   "tekst": ["… Десятого … |Сентября двадцать шестого … |… |… |… Софія … [...]|Садовскимъ Настоятелемъ … |…", "… Купинской волости Фран-|[...]ка и Анны изъ Бляхарскихъ|[...]ончуковъ … Дочь|… аяся … |… Сентября двадцать первого|… м. Купинѣ|…", "… |… Каспръ|Антончукъ съ|Людвикою Бля-|харскою женою|Ивана."],
+   "data": "1910-09-21",
+   "data_aktu": "1910-09-26",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Zofia", "Antończuk", "", "", "", ""],
+    ["ojciec", "Franciszek", "Antończuk", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Anna", "Antończuk", "Blacharska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Kasper", "Antończuk", "", "", "włościanin", ""],
+    ["chrzestna", "Ludwika", "Blacharska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Początki wierszy prawej strony ukryte w zszyciu; imię ojca (Фран-|[...]ка) i nazwisko uzupełnione według widocznej części i marginesu."
+  },
+  {
+   "typ": "U",
+   "nr": "322",
+   "str": [130, 131],
+   "margines": "Радзіюковъ",
+   "kolumny": ["", "167", "19", "26"],
+   "tekst": ["… Десятого … |Сентября двадцать шестого … |… |… |… Цецилія … [...]|Садовскимъ Настоятелемъ … |…", "… Кузьминской волости|[...]она[?] и Розаліи изъ Марчуковъ|[...]дзіюковъ … дочь|… аяся … |… Сентября девятнадцатого|… Новоселкѣ|…", "… |… Василій|Радзіюкъ съ Ро-|заліею Радзіюкъ|женою Ѳомы"],
+   "data": "1910-09-19",
+   "data_aktu": "1910-09-26",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Cecylia", "Radziuk", "", "", "", ""],
+    ["ojciec", "[...]", "Radziuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Radziuk", "Marczuk", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Bazyli", "Radziuk", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Radziuk", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Początek imienia ojca ukryty w zszyciu, widoczna tylko końcówka „[...]она” (odczyt niepewny); imienia nie ustalono."
+  },
+  {
+   "typ": "U",
+   "nr": "323",
+   "str": [130, 131],
+   "margines": "Овсяковъ",
+   "kolumny": ["", "168", "22", "26"],
+   "tekst": ["… Десятого … |Сентября двадцать шестого … |… |… |… Михалина … [...]|Садовскимъ Настоятелемъ … |…", "… Городокской волости|[...]уки[?] и Анастасіи изъ Перцевъ|[...]сяковъ … дочь|… аяся … |… Сентября двадцать второго|… м. Городкѣ|…", "… |… Станиславъ|Смульскій съ Ан-|ною Личнаровскою[?]|дѣвицею."],
+   "data": "1910-09-22",
+   "data_aktu": "1910-09-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Michalina", "Owsiak", "", "", "", ""],
+    ["ojciec", "Łukasz [?]", "Owsiak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anastazja", "Owsiak", "Perec [?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Smulski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Licznarowska [?]", "", "", "panna", ""]
+   ],
+   "uwagi": "Początek imienia ojca ukryty w zszyciu, widoczne „[...]уки”, prawdopodobnie Луки (Łukasz). Nazwisko panieńskie matki w formie „изъ Перцевъ”: mianownik niepewny (Perec lub Perc). Nazwisko chrzestnej niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "324",
+   "str": [130, 131],
+   "margines": "Милецкихъ",
+   "kolumny": ["156", "", "15", "26"],
+   "tekst": ["… Десятого … |Сентября двадцать шестого … |… |… |… Владиславъ … [...]|Садовскимъ Настоятелемъ … |…", "… Кузминской волости|[...]ка[?] и Викторіи изъ Заклицкихъ[?]|[...]лецкихъ … сынъ|… ійся … |… Сентября пятнадцатого|… Бедрыховцахъ|…", "… |… Михаилъ|Паленга съ Павли-|ною Вержбицкою|женою Бронислава"],
+   "data": "1910-09-15",
+   "data_aktu": "1910-09-26",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Władysław", "Milecki", "", "", "", ""],
+    ["ojciec", "[...]", "Milecki", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Wiktoria", "Milecka", "Zaklicka [?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Palenga", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Wierzbicka", "", "", "żona Bronisława", ""]
+   ],
+   "uwagi": "Początek imienia ojca ukryty w zszyciu, widoczna tylko końcówka „[...]ка” lub „[...]на”; imienia nie ustalono. Nazwisko panieńskie matki niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "325",
+   "str": [130, 131],
+   "margines": "Рудницкихъ",
+   "kolumny": ["", "169", "27", "28"],
+   "tekst": ["… десятого … |Сентября двадцать восьмого … |… |… |… Антонина … [...]|Садовскимъ Настоятелемъ … |…", "… Кузминской волости|Ивана[?] и Агнесы[?] изъ Милецкихъ|Рудницкихъ … дочь|… аяся … |… Сентября двадцать седмого|… Бедрыховцахъ|…", "… |… Игнатій|Колюда съ Ма-|ріанною Кульпа|женою Антона."],
+   "data": "1910-09-27",
+   "data_aktu": "1910-09-28",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Antonina", "Rudnicka", "", "", "", ""],
+    ["ojciec", "Jan [?]", "Rudnicki", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Agnieszka [?]", "Rudnicka", "Milecka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Ignacy", "Koluda", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kulpa", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Początek imienia ojca częściowo ukryty w zszyciu, prawdopodobnie Ивана. Imię matki niewyraźne, prawdopodobnie Агнесы."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,30 @@
+{
+ "strony": [8, 9],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "16",
+   "str": [8, 9],
+   "margines": "Собковичевъ Иванъ[?]",
+   "kolumny": ["4", "", "28 Декаб 1909 г.", "10"],
+   "tekst": ["… Десятого …|Января Десятого …|…|…|… Иванъ … Іоси[?]|Садовскимъ Настоятелемъ …|…", "… Городокой волости Стани|слава и Анны изъ Витвиновскихъ Собко|вичевъ … сынъ|… ійся ~~того-жъ упомянутаго выше~~ тысяча девятьсотъ девято[?]|… Декабря двадцать восьмого|… м. Городкѣ|…", "…|… Марцелъ|Баранъ съ Петро|ниллою супругою|Антона Маціяш|ка."],
+   "data": "1909-12-28",
+   "data_aktu": "1910-01-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Sobkowicz", "", "", "", ""],
+    ["ojciec", "Stanisław", "Sobkowicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Sobkowicz", "Witwinowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Marceli", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Maciaszek", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Na marginesie pewne jest tylko nazwisko Собковичевъ. Urodzony w grudniu 1909; drukowane „того-жъ упомянутаго выше” skreślone, rok dopisany nad wierszem. Nazwisko chrzestnej w dopełniaczu „Маціяшка”: możliwe Maciaszek lub Maciaszko. Imię księdza przy zszyciu słabo czytelne."
+  }
+ ],
+ "inne": ""
+}

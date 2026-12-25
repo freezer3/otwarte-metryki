@@ -1,0 +1,106 @@
+{
+ "strony": [86, 87],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "211",
+   "str": [86, 87],
+   "margines": "Якубовскихъ",
+   "kolumny": ["102.", "", "24 Мая", "13."],
+   "tekst": ["… Десятого …|Іюня тринадцатого …|… Юліанъ … [...]|Садовскимъ Настоятелемъ …", "~~…~~ Дворянъ Подольской губерніи|[...]іана[?] и Юліи изъ Павловскихъ|Якубовскихъ … сынъ|…ійся …|… Мая двадцать четвертого|… Завадыньцахъ|…", "… Іосифъ Яку-|бовскій съ Леонти|ною женою Флоріа|на Скибицкаго"],
+   "data": "1910-05-24",
+   "data_aktu": "1910-06-13",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Julian", "Jakubowski", "", "", "", ""],
+    ["ojciec", "[...]", "Jakubowski", "", "", "szlachcic", ""],
+    ["matka", "Julia", "Jakubowska", "Pawłowska", "", "szlachcianka", ""],
+    ["chrzestny", "Józef", "Jakubowski", "", "", "włościanin", ""],
+    ["chrzestna", "Leontyna", "Skibicka", "", "", "żona Floriana", ""]
+   ],
+   "uwagi": "Imię ojca częściowo ukryte w zszyciu, widoczna tylko końcówka „-іана” lub „-ана” (może Julian, Marian lub Jan). Drukowane „Крестьянъ” przekreślone i poprawione na „Дворянъ”."
+  },
+  {
+   "typ": "U",
+   "nr": "212",
+   "str": [86, 87],
+   "margines": "Чайковскихъ",
+   "kolumny": ["", "110.", "3.", "17."],
+   "tekst": ["… Десятого …|Іюня семнадцатого …|… Геновефа … [...]|Садовскимъ Настоятелемъ …", "… Кузминской волости|[...]ана и Эмиліи изъ Врублевскихъ|Чайковскихъ … Дочь|…аяся …|… Іюня третьяго|… Кузминской Слободкѣ|…", "… Петръ Лю-|сневскій[?] съ Элеоно|рою женою Стани|слава Чайковскаго"],
+   "data": "1910-06-03",
+   "data_aktu": "1910-06-17",
+   "miejsce": "Słobódka Kuźmińska",
+   "osoby": [
+    ["dziecko", "Genowefa", "Czajkowska", "", "", "", ""],
+    ["ojciec", "[...]", "Czajkowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Emilia", "Czajkowska", "Wróblewska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Piotr", "Lusniewski", "", "", "włościanin", ""],
+    ["chrzestna", "Eleonora", "Czajkowska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Imię ojca częściowo ukryte w zszyciu, widoczna tylko końcówka „-ана” (może Jan). Nazwisko chrzestnego niepewne: „Люсневскій”."
+  },
+  {
+   "typ": "U",
+   "nr": "213",
+   "str": [86, 87],
+   "margines": "Слободзяновъ",
+   "kolumny": ["103", "", "14", "17"],
+   "tekst": ["… Десятого …|Іюня семнадцатого …|… Иванъ … [...]|Садовскимъ Настоятелемъ …", "… Городокской волости|Франциска и Маріанны изъ Борытовъ[?]|Слободзяновъ … сынъ|…ійся …|… Іюня четырнадцатого|… м. Городкѣ|…", "… Иванъ Бѣ-|лоусъ съ Маріанною|женою Викентія|Радомскаго."],
+   "data": "1910-06-14",
+   "data_aktu": "1910-06-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Słobodzian", "", "", "", ""],
+    ["ojciec", "Franciszek", "Słobodzian", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Słobodzian", "Boryta", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Białous", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Radomska", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: „Борытовъ” (forma Boryta lub Boryt). Nazwisko chrzestnego w oryginale „Бѣлоусъ”."
+  },
+  {
+   "typ": "U",
+   "nr": "214",
+   "str": [86, 87],
+   "margines": "Кваснёвскихъ",
+   "kolumny": ["", "111.", "14.", "17."],
+   "tekst": ["… Десятого …|Іюня семнадцатого …|… Марцеллина … [...]|Садовскимъ Настоятелемъ …", "… Городокской волости|Станислава и Магдалины изъ Шимонюковъ[?]|Кваснёвскихъ … Дочь|…аяся …|… Іюня четырнадцатого|… м. Городкѣ|…", "… Іосифъ Кан-|чикъ[?] съ Францишкою|женою Станислава|Витковскаго"],
+   "data": "1910-06-14",
+   "data_aktu": "1910-06-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marcelina", "Kwaśniewska", "", "", "", ""],
+    ["ojciec", "Stanisław", "Kwaśniewski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Magdalena", "Kwaśniewska", "Szymoniuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Kanczyk", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Witkowska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: „Шимонюковъ” lub „Шимоноковъ”. Nazwisko chrzestnego niepewne: „Канчикъ”."
+  },
+  {
+   "typ": "U",
+   "nr": "215",
+   "str": [86, 87],
+   "margines": "Галицкихъ[?]",
+   "kolumny": ["", "112", "19.", "20."],
+   "tekst": ["… Десятого …|Іюня двадцатого …|… Елена … [...]|Садовскимъ Настоятелемъ …", "… Городокской волости|Петра и Франциски изъ Чарнецкихъ|Галицкихъ[?] … Дочь|…аяся …|… Іюня девятнадцатого|… м. Городкѣ|…", "… Антоній|Нидевичъ[?] съ Юзефою[?]|женою Феликса|Нидевича[?]."],
+   "data": "1910-06-19",
+   "data_aktu": "1910-06-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Helena", "Galicka", "", "", "", ""],
+    ["ojciec", "Piotr", "Galicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Galicka", "Czarnecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Nidewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Nidewicz", "", "", "żona Feliksa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: „Галицкихъ” lub „Палицкихъ” (Galicki lub Palicki); w kolumnie rodziców pierwsza litera ukryta w zszyciu. Nazwisko chrzestnych niepewne: „Нидевичъ” lub „Низевичъ”. Imię chrzestnej niepewne: „Юзефою”."
+  }
+ ],
+ "inne": ""
+}

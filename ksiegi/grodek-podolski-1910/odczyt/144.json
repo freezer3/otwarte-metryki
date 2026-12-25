@@ -1,0 +1,106 @@
+{
+ "strony": [144, 145],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "356",
+   "str": [144, 145],
+   "margines": "Березовъ",
+   "kolumny": ["173", "", "1.", "7."],
+   "tekst": ["… Десятого … | Ноября седмого … | … | … | … Людовикъ … Іос. [?] | Садовскимъ Настоятелемъ … | …", "… Кузминской волости Іоси-|фа и Юліи изъ Колюдовъ [?] Бере-|зовъ … сынъ | … ійся … | … Ноября первого | … Бедрыховцахъ | …", "… | … Антоній Пе|рецъ съ Маріанною | Перецъ женою Мат|ѳея [?]", ""],
+   "data": "1910-11-01",
+   "data_aktu": "1910-11-07",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Ludwik", "Berezow", "", "", "", ""],
+    ["ojciec", "Józef", "Berezow", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Julia", "Berezow", "Koluda", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Perec", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Perec", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie i w kolumnie rodziców w formie „Березовъ” (możliwa forma podstawowa: Bereza); litera „з” na marginesie niewyraźna. Nazwisko panieńskie matki „Колюдовъ” – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "357",
+   "str": [144, 145],
+   "margines": "Щулёвскихъ [?]",
+   "kolumny": ["", "184.", "1.", "7."],
+   "tekst": ["… Десятого … | Ноября седмого … | … | … | … Юзефа … Іос. [?] | Садовскимъ Настоятелемъ … | …", "… Ярмолинецкой волости | Андрея и Анны изъ Скочилясовъ | Щулёвскихъ [?] … дочь | … аяся … | … Ноября первого | … Жищинцахъ | …", "… | … Иванъ Ско-|чилясъ съ Антони-|ною Бедратою | женою Ивана.", ""],
+   "data": "1910-11-01",
+   "data_aktu": "1910-11-07",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Józefa", "Szczulowska", "", "", "", ""],
+    ["ojciec", "Andrzej", "Szczulowski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Anna", "Szczulowska", "Skoczylas", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Skoczylas", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Bedrata", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: „Щулёвскихъ” lub „Шулёвскихъ” (Szczulowski / Szulowski)."
+  },
+  {
+   "typ": "U",
+   "nr": "358",
+   "str": [144, 145],
+   "margines": "Лысаковскихъ",
+   "kolumny": ["174.", "", "11. Октяб.", "7."],
+   "tekst": ["… Десятого … | Ноября седмого … | … | … | … Эдуардъ … Іосиф. [?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | Іосифа и Юліи изъ Галецкихъ Лы-|саковскихъ … сынъ | … ійся … | … Октября одинадцатого | … м. Городкѣ | …", "… | … Францискъ | Паранъ [?] съ Кароли-|ною Лысаковскою | дѣвицею.", ""],
+   "data": "1910-10-11",
+   "data_aktu": "1910-11-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Edward", "Łysakowski", "", "", "", ""],
+    ["ojciec", "Józef", "Łysakowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Łysakowska", "Galecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Paran", "", "", "włościanin", ""],
+    ["chrzestna", "Karolina", "Łysakowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne: „Паранъ” lub „Таранъ” (Paran / Taran)."
+  },
+  {
+   "typ": "U",
+   "nr": "359",
+   "str": [144, 145],
+   "margines": "Михальскихъ",
+   "kolumny": ["175.", "", "24. Окт.", "7"],
+   "tekst": ["… Десятого … | Ноября седмого … | … | … | … Людовикъ … Іосиф. [?] | Садовскимъ Настоятелемъ … | …", "… Данаевецкой волости | Андрея и Станиславы изъ Бендковскихъ | Михальскихъ … сынъ | … ійся … | … Октября двадцать четвертого | … м. Городкѣ | …", "… | … Казимиръ | Ястембовскій съ | Іоанною Лайдвичъ [?] | дѣвицею.", ""],
+   "data": "1910-10-24",
+   "data_aktu": "1910-11-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Ludwik", "Michalski", "", "", "", ""],
+    ["ojciec", "Andrzej", "Michalski", "", "", "włościanin", "gmina Dunajowce"],
+    ["matka", "Stanisława", "Michalska", "Bendkowska", "", "włościanka", "gmina Dunajowce"],
+    ["chrzestny", "Kazimierz", "Jastembowski", "", "", "włościanin", ""],
+    ["chrzestna", "Joanna", "Lajdwicz", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej „Лайдвичъ” – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "360",
+   "str": [144, 145],
+   "margines": "Шоповаловъ",
+   "kolumny": ["", "185.", "9.", "10."],
+   "tekst": ["… Десятого … | Ноября десятого … | … | … | … Леонтина … Іосиф. [?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Ан-|тона и Екатерины изъ Овсяковъ | Шоповаловъ … дочь | … аяся … | … Ноября девятого | … м. Городкѣ | …", "… | … Викентій | Личкаровскій [?] съ Ро-|заліею Надворною | женою Юліана", ""],
+   "data": "1910-11-09",
+   "data_aktu": "1910-11-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Leontyna", "Szopowałow", "", "", "", ""],
+    ["ojciec", "Antoni", "Szopowałow", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Szopowałow", "Owsiak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Liczkarowski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Nadworna", "", "", "żona Juliana", ""]
+   ],
+   "uwagi": "Nazwisko w formie „Шоповаловъ” (możliwa forma podstawowa: Szopował). Nazwisko chrzestnego „Личкаровскій” – odczyt niepewny (możliwe też „Личнаровскій”)."
+  }
+ ],
+ "inne": ""
+}

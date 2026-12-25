@@ -1,0 +1,106 @@
+{
+ "strony": [136, 137],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "336",
+   "str": [136, 137],
+   "margines": "Липинскихъ",
+   "kolumny": ["162", "", "7", "17"],
+   "tekst": ["… Десятого … | Октября семнадцатого … | … Андрей … Госиф[?] | Садовскимъ Настоятелемъ …", "… Сарновской волости Ве- | недикта и Констанціи изъ Малишев- | [...]ихъ Липинскихъ … сынъ | …ійся … | … Октября седьмого | … м. Кузьминѣ | …", "… Викторъ | Трясцинскій съ | Павлиною Трясцинь- | скою женою Людо- | вика.", ""],
+   "data": "1910-10-07",
+   "data_aktu": "1910-10-17",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Andrzej", "Lipiński", "", "", "", ""],
+    ["ojciec", "Benedykt", "Lipiński", "", "", "włościanin", "gmina Sarnowska"],
+    ["matka", "Konstancja", "Lipińska", "Maliszewska", "", "włościanka", "gmina Sarnowska"],
+    ["chrzestny", "Wiktor", "Trzaściński", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Trzaścińska", "", "", "żona Ludwika", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki częściowo ukryte w zszyciu (Малишев-[...]ихъ), odczyt Maliszewska niepewny. Nazwisko chrzestnych w oryginale: Трясцинскій, odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "337",
+   "str": [136, 137],
+   "margines": "Мостовыхъ",
+   "kolumny": ["", "175", "7", "17"],
+   "tekst": ["… Десятого … | Октября семнадцатого … | … Антонина … Госиф[?] | Садовскимъ Настоятелемъ …", "… Городокской волости | [...]натія[?] и Розаліи изъ Сивцовъ | [...]стовыхъ … дочь | …аяся … | … Октября седмого | … д. Папирной | …", "… Симонъ Со- | рокаты съ Маріан- | ною Павлюковскою | женою Франциска", ""],
+   "data": "1910-10-07",
+   "data_aktu": "1910-10-17",
+   "miejsce": "Papiernia",
+   "osoby": [
+    ["dziecko", "Antonina", "Mostowa", "", "", "", ""],
+    ["ojciec", "Ignacy[?]", "Mostowy", "", "", "włościanin", "gmina Gródecka"],
+    ["matka", "Rozalia", "Mostowa", "Siwiec[?]", "", "włościanka", "gmina Gródecka"],
+    ["chrzestny", "Szymon", "Sorokaty", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Pawlukowska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Początek imienia ojca ukryty w zszyciu, odczyt Ignacy niepewny. Nazwisko panieńskie matki w oryginale: изъ Сивцовъ (Siwiec lub Siwców). Miejscowość w oryginale: д. Папирная."
+  },
+  {
+   "typ": "U",
+   "nr": "338",
+   "str": [136, 137],
+   "margines": "Кицишиныхъ[?]",
+   "kolumny": ["163", "", "10", "17"],
+   "tekst": ["… Десятого … | Октября семнадцатого … | … Брониславъ … Госиф[?] | Садовскимъ Настоятелемъ …", "… Городокской волости | [...]кентія и Марцеллины изъ Цисельскихъ | [...]ицишиныхъ[?] … сынъ | …ійся … | … Октября десятого | … м. Городкѣ | …", "… Францискъ | Карчмаржъ съ | Маріанною Пачо- | сиковою[?] дѣвицею.", ""],
+   "data": "1910-10-10",
+   "data_aktu": "1910-10-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Kiciszyn[?]", "", "", "", ""],
+    ["ojciec", "Wincenty", "Kiciszyn[?]", "", "", "włościanin", "gmina Gródecka"],
+    ["matka", "Marcelina", "Kiciszyn[?]", "Cisielska", "", "włościanka", "gmina Gródecka"],
+    ["chrzestny", "Franciszek", "Karczmarz", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Paczosik[?]", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie Кицишиныхъ[?], w kolumnie rodziców początek ukryty w zszyciu. Początek imienia ojca również ukryty ([...]кентія = Викентія). Nazwisko chrzestnej niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "339",
+   "str": [136, 137],
+   "margines": "Мацюровъ",
+   "kolumny": ["164", "", "20", "24"],
+   "tekst": ["… Десятого … | Октября двадцать четвертого … | … Брониславъ … Госиф[?] | Садовскимъ Настоятелемъ …", "… Кузьминской волости | [...]вана и Франциски изъ Шендеровъ | Мацюровъ … сынъ | …ійся … | … Октября двадцатого | … Кременной | …", "… Антоній | Банасъ съ Еле- | ною Банасовою | женою Петра.", ""],
+   "data": "1910-10-20",
+   "data_aktu": "1910-10-24",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Bronisław", "Maciura[?]", "", "", "", ""],
+    ["ojciec", "Jan", "Maciura[?]", "", "", "włościanin", "gmina Kuźmińska"],
+    ["matka", "Franciszka", "Maciura[?]", "Szender", "", "włościanka", "gmina Kuźmińska"],
+    ["chrzestny", "Antoni", "Banas", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Banas", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko w oryginale tylko w dopełniaczu l. mn. (Мацюровъ): mianownik może brzmieć Maciura lub Maciur. Początek imienia ojca ukryty w zszyciu ([...]вана = Ивана)."
+  },
+  {
+   "typ": "U",
+   "nr": "340",
+   "str": [136, 137],
+   "margines": "Годымовъ",
+   "kolumny": ["165", "", "22", "24"],
+   "tekst": ["… Десятого … | Октября двадцать четвертого … | … Августинъ … Госиф[?] | Садовскимъ Настоятелемъ …", "… Городокской волости Ка- | [...]имира и Викторіи изъ Слободяновъ | Годымовъ … сынъ | …ійся … | … Октября двадцать второго | … м. Городкѣ | …", "… Иванъ Ов- | сякъ съ Петронил- | лою Годымовою | вдовою.", ""],
+   "data": "1910-10-22",
+   "data_aktu": "1910-10-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Augustyn", "Godyma[?]", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Godyma[?]", "", "", "włościanin", "gmina Gródecka"],
+    ["matka", "Wiktoria", "Godyma[?]", "Słobodzian", "", "włościanka", "gmina Gródecka"],
+    ["chrzestny", "Jan", "Owsiak", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Godyma[?]", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwisko w oryginale w dopełniaczu l. mn. (Годымовъ): mianownik może brzmieć Godyma lub Godym."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,99 @@
+{
+ "strony": [167, 168],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "9",
+   "str": [167],
+   "margines": "Чайки",
+   "kolumny": ["24"],
+   "tekst": ["…всотъ де|сятого … Января|двадцать четвертого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 3 го|… 10 го …|17 го …|… Января …", "Крестьянъ Городок|ской волости Войтѣ|ха Чайку холоста|го 26 лѣтъ съ Анною|Мандзіевой дѣвицею|21 годъ, обоихъ изъ|м. Городка, Городок|скаго прихода|…", "Ѳомы и Юзефы|изъ Галковъ Чай[?]|ковъ …|… Франци-|ска и Розаліи изъ|Велнянковъ[?]|Мандзіевъ|…|Сильвестръ|Корчакъ, Иван[ъ][?]|Галка|…"],
+   "data": "1910-01-24",
+   "data_aktu": "1910-01-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Wojciech", "Czajka", "", "26 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Anna", "Mandziej", "", "21 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Tomasz", "Czajka", "", "", "", ""],
+    ["matka pana młodego", "Józefa", "Czajka", "Gałka", "", "", ""],
+    ["ojciec panny młodej", "Franciszek", "Mandziej", "", "", "", ""],
+    ["matka panny młodej", "Rozalia", "Mandziej", "Welnianka", "", "", ""],
+    ["świadek", "Sylwester", "Korczak", "", "", "", ""],
+    ["świadek", "Jan", "Gałka", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panny młodej zapisane „Мандзіевой”, rodziców „Мандзіевъ”; forma podstawowa niepewna (Mandziej lub Mandzij). Nazwisko panieńskie matki panny młodej („Велнянковъ”) odczytane niepewnie. Końce wierszy w ostatniej kolumnie częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "M",
+   "nr": "10",
+   "str": [167],
+   "margines": "Миржва",
+   "kolumny": ["31"],
+   "tekst": ["…всотъ де|сятого … Янва-|ря тридцать|первого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 17 го|… 24 го …|31 - го …|… Января …", "Крестьянъ Горо-|докской волости|Юліана Миржву|холостаго 26 лѣтъ|съ Доминикою Бог-[?]|ныкъ[?] дѣвицею 19 лѣтъ|обоихъ изъ м. Город-|ка, Городокскаго|прихода|…", "Варѳоломея и Ев|вы изъ Сагади-|новъ Миржвовъ|…|… Стани-|слава и Викто-|ріи изъ Канцеви|чевъ Богныковъ[?]|…|Николай Малец-[?]|кій, Иванъ Мирж[?]|ва|…"],
+   "data": "1910-01-31",
+   "data_aktu": "1910-01-31",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Julian", "Mirżwa", "", "26 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Dominika", "Bognyk", "", "19 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Bartłomiej", "Mirżwa", "", "", "", ""],
+    ["matka pana młodego", "Ewa", "Mirżwa", "Sagadin", "", "", ""],
+    ["ojciec panny młodej", "Stanisław", "Bognyk", "", "", "", ""],
+    ["matka panny młodej", "Wiktoria", "Bognyk", "Kancewicz", "", "", ""],
+    ["świadek", "Mikołaj", "Malecki", "", "", "", ""],
+    ["świadek", "Jan", "Mirżwa", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panny młodej i jej rodziców niepewne: Bognyk, może Bochnyk lub Botnyk. Nazwisko panieńskie matki pana młodego z formy „Сагадиновъ”: Sagadin lub Sagadyn. Nazwisko świadka Maleckiego częściowo ukryte w zszyciu, odczyt niepewny."
+  },
+  {
+   "typ": "M",
+   "nr": "11",
+   "str": [168],
+   "margines": "Буковскіе",
+   "kolumny": ["31."],
+   "tekst": ["…всотъ деся|того … Янва-|ря тридцать|первого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 10 го|… 17 го …|24 - го - …|… Января …", "Крестьянъ Городок|ской волости Іоси-|фа Буковскаго холо|стаго 24 года съ|Наталіею Кваснiов|скою дѣвицею 23|лѣтъ, обоихъ изъ|м. Городка, сего|прихода|…", "Мартина и Агне|сы изъ Загурскихъ|Буковскихъ|…|… Калины[?]|и Антонины изъ|Улашкевичевъ|Квасніовскихъ|…|Францискъ|Крочакъ[?], Фран-|цискъ Федо-|щукъ[?]|…"],
+   "data": "1910-01-31",
+   "data_aktu": "1910-01-31",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Józef", "Bukowski", "", "24 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Natalia", "Kwaśniowska", "", "23 lata", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Marcin", "Bukowski", "", "", "", ""],
+    ["matka pana młodego", "Agnieszka", "Bukowska", "Zagórska", "", "", ""],
+    ["ojciec panny młodej", "Kalin", "Kwaśniowski", "", "", "", ""],
+    ["matka panny młodej", "Antonina", "Kwaśniowska", "Ułaszkiewicz", "", "", ""],
+    ["świadek", "Franciszek", "Kroczak", "", "", "", ""],
+    ["świadek", "Franciszek", "Fedoszczuk", "", "", "", ""]
+   ],
+   "uwagi": "Imię ojca panny młodej w dopełniaczu „Калины”, odczyt i forma mianownika niepewne. Nazwisko pierwszego świadka niepewne: Kroczak lub Krogak. Nazwisko drugiego świadka zapisane „Федощукъ”, odczyt niepewny."
+  },
+  {
+   "typ": "M",
+   "nr": "12",
+   "str": [168],
+   "margines": "Барановѣ[?]",
+   "kolumny": ["31."],
+   "tekst": ["…всотъ де-|сятого … Января|тридцать первого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 17 го|… 24 го …|31 - го …|… Января …", "Крестьянъ Городок-|ской волости Ан-|тона Барана хо-|лостаго 20 лѣтъ|съ Марцеллиною|Куковскою дѣвицею|20 лѣтъ обоихъ изъ|м. Городка, сего|прихода|…", "Адама и Магда|лины изъ Паца-|новъ[?] Барановъ|…|… Петра|и Петрониллы|изъ Загурскихъ|Куковскихъ|…|Симонъ Гра-|новскій, Ан-|тонъ Загурскій|…"],
+   "data": "1910-01-31",
+   "data_aktu": "1910-01-31",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Antoni", "Baran", "", "20 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Marcelina", "Kukowska", "", "20 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Adam", "Baran", "", "", "", ""],
+    ["matka pana młodego", "Magdalena", "Baran", "Pacan", "", "", ""],
+    ["ojciec panny młodej", "Piotr", "Kukowski", "", "", "", ""],
+    ["matka panny młodej", "Petronela", "Kukowska", "Zagórska", "", "", ""],
+    ["świadek", "Szymon", "Granowski", "", "", "", ""],
+    ["świadek", "Antoni", "Zagórski", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki pana młodego („Пацановъ”) niepewne: Pacan lub Paca. Końcówka nazwiska na marginesie niepewna."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,105 @@
+{
+ "strony": [14, 15],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "31",
+   "str": [14, 15],
+   "margines": "Гронскій",
+   "kolumny": ["12.", "\"", "1 Января", "22"],
+   "tekst": ["… Десятого …|двадцать второго Января …|… Владиславъ … Іос[?]|Садовскимъ Настоятелемъ …", "…и Городокской волости|Анели Францисковой Гронской|вдовы не…~~ыхъ супруговъ~~ прижитый[?] сынъ|…ійся …|… Января перваго|… м. Городкѣ|…", "… Григорій|Брилинскій съ Ане|лею женою Якова|Шуминскаго."],
+   "data": "1910-01-01",
+   "data_aktu": "1910-01-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław", "Gronski", "", "", "", ""],
+    ["matka", "Aniela", "Gronska", "", "", "włościanka, wdowa, córka Franciszka", "gmina Gródek"],
+    ["chrzestny", "Grzegorz", "Bryliński", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Szumińska", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Dziecko nieślubne, matka wdowa; ojca nie podano. W druku skreślono „законныхъ супруговъ” i nadpisano słowo odczytane jako „прижитый” (odczyt niepewny). Nazwisko Гронскій/Гронской: pierwsza litera Г, możliwy odczyt Тронскій. Nazwisko Шуминскаго odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "32",
+   "str": [14, 15],
+   "margines": "Бѣлецкихъ",
+   "kolumny": ["\"", "20", "21.", "24"],
+   "tekst": ["… Десятого …|двадцать четвертого Января …|… Аделя … Іос[?]|Садовскимъ Настоятелемъ …", "… Кузьминской волости|Николая и Маріанны изъ Колюдовъ[?]|Бѣлецкихъ … дочь|…аяся …|… Января двадцать перваго|… селѣ Кременной|…", "… Матеушъ|Шендеръ съ Маріан|ною женою Ивана|Березы."],
+   "data": "1910-01-21",
+   "data_aktu": "1910-01-24",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Adela", "Bielecka", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Bielecki", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Bielecka", "Koluda", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mateusz", "Szender", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Bereza", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Колюдовъ) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "33",
+   "str": [14, 15],
+   "margines": "Богуцкихъ",
+   "kolumny": ["13", "\"", "20", "24."],
+   "tekst": ["… Десятого …|двадцать четвертого Января …|… Нарцизъ … Іос[?]|Садовскимъ Настоятелемъ …", "… Ольховецкой волости|Ѳомы и Юліи изъ Борытовъ[?] Бо-|гуцкихъ … сынъ|…ійся …|… Января двадцатого|… м. Городкѣ|…", "… Викентій|Островскій съ Це-|циліею женою Фран-|циска Войтовича"],
+   "data": "1910-01-20",
+   "data_aktu": "1910-01-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Narcyz", "Bogucki", "", "", "", ""],
+    ["ojciec", "Tomasz", "Bogucki", "", "", "włościanin", "gmina Olchowiec"],
+    ["matka", "Julia", "Bogucka", "Boryt", "", "włościanka", "gmina Olchowiec"],
+    ["chrzestny", "Wincenty", "Ostrowski", "", "", "włościanin", ""],
+    ["chrzestna", "Cecylia", "Wojtowicz", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Борытовъ) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "34",
+   "str": [14, 15],
+   "margines": "Плавуцкихъ",
+   "kolumny": ["14.", "\"", "14.", "24."],
+   "tekst": ["… Десятого …|Января двадцать четвертого …|… Брониславъ … Іос[?]|Садовскимъ Настоятелемъ …", "… Городокской волости|Стефана и Антонины изъ Велькановъ[?]|Плавуцкихъ … сынъ|…ійся …|… Января четырнадцатого|… м. Городкѣ|…", "… Александръ|Высочинскій съ|Павлиною женою|Леона Высочинскаго"],
+   "data": "1910-01-14",
+   "data_aktu": "1910-01-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Pławucki", "", "", "", ""],
+    ["ojciec", "Szczepan", "Pławucki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Pławucka", "Welkan", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Aleksander", "Wysoczyński", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Wysoczyńska", "", "", "żona Leona", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Велькановъ) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "35",
+   "str": [14, 15],
+   "margines": "Павликовскихъ",
+   "kolumny": ["15.", "\"", "11", "24."],
+   "tekst": ["… Десятого …|Января двадцать четвертого …|… Иванъ … Іос[?]|Садовскимъ Настоятелемъ …", "… Куявской[?] волости|Франциска и Маріанны изъ Яворскихъ|Павликовскихъ … сынъ|…ійся …|… Января одинадцатого|[...] деревнѣ Папирной[?]|…", "… Войцѣхъ|Павликовскій съ|Антониною же|ною Варѳоломея|Денсаюка[?]."],
+   "data": "1910-01-11",
+   "data_aktu": "1910-01-24",
+   "miejsce": "Papiernia",
+   "osoby": [
+    ["dziecko", "Jan", "Pawlikowski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Pawlikowski", "", "", "włościanin", "gmina Kujawy"],
+    ["matka", "Marianna", "Pawlikowska", "Jaworska", "", "włościanka", "gmina Kujawy"],
+    ["chrzestny", "Wojciech", "Pawlikowski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Densajuk", "", "", "żona Bartłomieja", ""]
+   ],
+   "uwagi": "Karta uszkodzona i podklejona przy grzbiecie. Niepewny odczyt: nazwisko chrzestnej (Денсаюка), nazwa wsi (Папирной) i gminy (Куявской)."
+  }
+ ],
+ "inne": ""
+}

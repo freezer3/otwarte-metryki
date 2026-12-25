@@ -1,0 +1,106 @@
+{
+ "strony": [90, 91],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "221",
+   "str": [90, 91],
+   "margines": "Пташниковъ",
+   "kolumny": ["106", "\"", "24", "27"],
+   "tekst": ["… Десятого … | Іюня двадцать седьмого … | … | … | … Иванъ … Іо[...] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Ка[...]|мира и Маріанны изъ Килянчуковъ[?] | [...]ташниковъ … сынъ | …ійся … | … Іюня двадцать четвертого | … м. Городкѣ | …", "… | … Николай | Малецкій съ Юзе-|фою женою Ивана | Кошалки.", ""],
+   "data": "1910-06-24",
+   "data_aktu": "1910-06-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Ptasznik", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Ptasznik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Ptasznik", "Kilanczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Malecki", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Koszałka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Килянчуковъ) odczytane niepewnie. Początki wierszy na prawej stronie częściowo ukryte w grzbiecie; imię ojca czytelne jako Ка[...]мира. Nazwisko chrzestnej (Кошалки, dopełniacz po mężu) może brzmieć Koszałka lub Koszałko."
+  },
+  {
+   "typ": "U",
+   "nr": "222",
+   "str": [90, 91],
+   "margines": "Яроцкихъ",
+   "kolumny": ["\"", "116", "26", "27"],
+   "tekst": ["… Десятого … | Іюня двадцать седьмого … | … | … | … Юлія … Іос[...] | Садовскимъ Настоятелемъ … | …", "… Купинской волости | Франциска и Франциски изъ Бу|[...]овскихъ Яроцкихъ … дочь | …аяся … | … Іюня двадцать шестого | … м. Купинѣ | …", "… | … Павелъ | Чарный съ Эми-|ліею женою Ива-|на Гнана[?]", ""],
+   "data": "1910-06-26",
+   "data_aktu": "1910-06-27",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Julia", "Jarocka", "", "", "", ""],
+    ["ojciec", "Franciszek", "Jarocki", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Franciszka", "Jarocka", "Bu[...]owska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Paweł", "Czarny", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia", "Gnan[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Бу[...]овскихъ) niepełne: początek drugiego wiersza ukryty w grzbiecie. Nazwisko Яроцкихъ dopisane nad wierszem. Nazwisko chrzestnej (Гнана) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "223",
+   "str": [90, 91],
+   "margines": "Рудницкихъ",
+   "kolumny": ["\"", "117", "21", "27"],
+   "tekst": ["… Десятого … | Іюня двадцать седмого … | … | … | … Вероника … Іос[...] | Садовскимъ Настоятелемъ … | …", "… Купинской волости | Антона и Юліи изъ Рогульскихъ | Рудницкихъ … дочь | …аяся … | … Іюня двадцать первого | … м. Купинѣ | …", "… | … Венедиктъ | Старжинскій съ | Маріанною женою | Антона Блахар-|скаго.", ""],
+   "data": "1910-06-21",
+   "data_aktu": "1910-06-27",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Weronika", "Rudnicka", "", "", "", ""],
+    ["ojciec", "Antoni", "Rudnicki", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Julia", "Rudnicka", "Rogulska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Benedykt", "Starzyński", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Blacharska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "224",
+   "str": [90, 91],
+   "margines": "Маковскихъ",
+   "kolumny": ["\"", "118", "13", "27"],
+   "tekst": ["… Десятого … | Іюня двадцать седмого … | … | … | … Бронислава … Іос[...] | Садовскимъ Настоятелемъ … | …", "… Березанской[?] волости | Ивана и Михалины изъ Голембіовскихъ | Маковскихъ … дочь | …аяся … | … Іюня тринадцатого | … Яромиркѣ | …", "… | … Людовикъ | Бонкъ съ Фран-|цискою Голем-|біовскою дѣвицею.", ""],
+   "data": "1910-06-13",
+   "data_aktu": "1910-06-27",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Bronisława", "Makowska", "", "", "", ""],
+    ["ojciec", "Jan", "Makowski", "", "", "włościanin", "gmina Березанская[?]"],
+    ["matka", "Michalina", "Makowska", "Gołembiowska", "", "włościanka", "gmina Березанская[?]"],
+    ["chrzestny", "Ludwik", "Bonk", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Gołembiowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwa gminy (Березанской) odczytana niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "225",
+   "str": [90, 91],
+   "margines": "Внуковскихъ",
+   "kolumny": ["\"", "119", "21", "27"],
+   "tekst": ["… Десятого … | Іюня двадцать седмого … | … | … | … Леонарда … Іос[...] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Ѳео-|дора и Анны изъ Туржанскихъ | Внуковскихъ … дочь | …аяся … | … Іюня двадцать первого | … м. Городкѣ | …", "… | … Иванъ | Гмытрукъ[?] съ Па-|влиною женою | Павла Филиповича.", ""],
+   "data": "1910-06-21",
+   "data_aktu": "1910-06-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Leonarda", "Wnukowska", "", "", "", ""],
+    ["ojciec", "Teodor", "Wnukowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Wnukowska", "Turżańska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Gmytruk[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Filipowicz", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Гмытрукъ) odczytane niepewnie. Plama przy początku wiersza z miejscem urodzenia."
+  }
+ ],
+ "inne": ""
+}

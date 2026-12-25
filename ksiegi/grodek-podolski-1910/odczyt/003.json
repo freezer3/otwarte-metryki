@@ -1,0 +1,106 @@
+{
+ "strony": [3],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "1",
+   "str": [3],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["… Городокской волости Анто-|на и Ѳеклы изъ Ленговъ Пачо-|сиковъ … Дочь|… аяся тысяча девятьсотъ девятаго ~~…~~|… Декабря двадцать второго|… м. Городкѣ|…", "… Лука Бу-|ковскій съ Екатери-|ною супругою Петра|Овсяка."],
+   "data": "1909-12-22",
+   "data_aktu": "",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "", "Paczosik", "", "", "córka Antoniego", ""],
+    ["ojciec", "Antoni", "Paczosik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Tekla", "Paczosik", "Leng", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Łukasz", "Bukowski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Owsiak", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Brak lewej strony wpisu (imię dziecka, data chrztu, margines); numer według ołówkowego dopisku w ostatniej kolumnie. Nazwisko panieńskie matki (изъ Ленговъ) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "2",
+   "str": [3],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["… Городокской волости Па-|вла и Маріанны изъ Шимонюковъ[?] Со-|[...]катыхъ[?] … Дочь|… аяся тысяча девятьсотъ девятаго ~~…~~|… Декабря двадцать второго|… Чарныводахъ|…", "… Антонъ|Огродникъ съ Ѳео-|филою супругою|Юліана Піотровскаго"],
+   "data": "1909-12-22",
+   "data_aktu": "",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "", "So[...]katy[?]", "", "", "córka Pawła", ""],
+    ["ojciec", "Paweł", "So[...]katy[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "So[...]kata[?]", "Szymoniuk[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Ogrodnik", "", "", "włościanin", ""],
+    ["chrzestna", "Teofila", "Piotrowska", "", "", "żona Juliana", ""]
+   ],
+   "uwagi": "Brak lewej strony wpisu (imię dziecka, data chrztu, margines); numer według ołówkowego dopisku. Nazwisko rodziców podzielone między wiersze, początek drugiego wiersza zasłonięty przy grzbiecie – odczyt niepewny. Nazwisko panieńskie matki niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "3",
+   "str": [3],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["… Ярмолинецкой волости|[...]ципска[?] и Маргариты изъ Янковскихъ|[...]елятинскихъ[?] … сынъ|… ійся тысяча девятьсотъ девятаго ~~…~~|… Декабря двадцать девятого|… м. Кузьминѣ|…", "… Іосифъ Кор-|манскій съ Юзе-|фою супругою Іоси-|фа Хоптынскаго."],
+   "data": "1909-12-29",
+   "data_aktu": "",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "", "[...]elatyński[?]", "", "", "syn", ""],
+    ["ojciec", "[...]", "[...]elatyński[?]", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Małgorzata", "[...]elatyńska[?]", "Jankowska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Józef", "Kormański", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Choptyńska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Brak lewej strony wpisu (imię dziecka, data chrztu, margines); numer według ołówkowego dopisku. Imię ojca i początek nazwiska zasłonięte przy grzbiecie – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "4",
+   "str": [3],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["… Городокской волости Лу-|[...] и Анеліи изъ Денесюковъ Соколь-|[...]кихъ … дочь|… аяся тысяча девятьсотъ девятаго ~~…~~|… Декабря тридцатого|… д. Людвиполѣ|…", "… Францискъ Бур-|ликъ[?] съ Екатери-|ною супругою Ан-|дрея Денесюка."],
+   "data": "1909-12-30",
+   "data_aktu": "",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "", "Sokolski[?]", "", "", "córka", ""],
+    ["ojciec", "Łu[...] (Łukasz?)", "Sokolski[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Aniela", "Sokolska[?]", "Denesiuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Burlik[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Denesiuk", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Brak lewej strony wpisu (imię dziecka, data chrztu, margines); numer według ołówkowego dopisku. Koniec imienia ojca (Лу-...) i część nazwiska zasłonięte przy grzbiecie; możliwe Łukasz, nazwisko Sokolski lub podobne. Nazwisko chrzestnego niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "5",
+   "str": [3],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["… Городокской волости Ива-|[...]уціи[?] изъ Люшнiовскихъ[?] Явор-|[...]кихъ … сынъ|… ійся тысяча девятьсотъ девятаго ~~…~~|… Декабря двадцать третьяго|… м. Городкѣ|…", "… Ѳома Кашуб-|скій съ Домителлою|Ивана Галецкаго су-|пругою."],
+   "data": "1909-12-23",
+   "data_aktu": "",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "", "Jaworski[?]", "", "", "syn Jana", ""],
+    ["ojciec", "Jan", "Jaworski[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "[...]ucja[?]", "Jaworska[?]", "Luszniowska[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Tomasz", "Kaszubski", "", "", "włościanin", ""],
+    ["chrzestna", "Domicela", "Galecka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Brak lewej strony wpisu (imię dziecka, data chrztu, margines); numer według ołówkowego dopisku. Karta naddarta przy grzbiecie: brak początku imienia matki i części nazwiska rodziców (Явор-...кихъ, zapewne Jaworski). Nazwisko panieńskie matki niepewne."
+  }
+ ],
+ "inne": ""
+}

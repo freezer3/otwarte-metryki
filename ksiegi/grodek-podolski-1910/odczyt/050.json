@@ -1,0 +1,105 @@
+{
+ "strony": [50, 51],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "121",
+   "str": [50, 51],
+   "margines": "Мостовыхъ",
+   "kolumny": ["", "67", "22", "28"],
+   "tekst": ["… Десятого … | Марта двадцать восьмого … | … | … | … Вероника … Іосиф[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Мат- | вѣя и Антонины изъ Велняковъ[?] | Мостовыхъ … дочь | …аяся … | … Марта двадцать второго | … Чарныводахъ | …", "… | … Иванъ | съ Анто | ниною супругою Вой- | тѣха Мостового"],
+   "data": "1910-03-22",
+   "data_aktu": "1910-03-28",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Weronika", "Mostowy", "", "", "", ""],
+    ["ojciec", "Mateusz", "Mostowy", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Mostowy", "Welniak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Mostowy", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego Jana nie wpisane (puste miejsce w księdze). Nazwisko panieńskie matki niepewne: Велняковъ lub Велнянковъ (Welniak / Welnianko)."
+  },
+  {
+   "typ": "U",
+   "nr": "122",
+   "str": [50, 51],
+   "margines": "Крымской внѣбрачная",
+   "kolumny": ["", "68", "22", "28"],
+   "tekst": ["… Десятого … | Марта двадцать восьмого … | … | … | … Маріанна … Іосиф[?] | Садовскимъ Настоятелемъ … | …", "…ки Куявской волости Апо- | лоніи[?] Іосифовой Крымской дѣ- | вицы ~~…~~ дочь | …аяся … | … Марта пятнадцатого | … м. Купинѣ | …", "… | … Рафаилъ | Косовскій съ Каро- | линою женою Ан- | дрея Солодковскаго"],
+   "data": "1910-03-15",
+   "data_aktu": "1910-03-28",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Marianna", "Krymska", "", "", "", ""],
+    ["matka", "Apolonia", "Krymska", "", "", "panna, włościanka, córka Józefa", "gmina Kujawy"],
+    ["chrzestny", "Rafał", "Kosowski", "", "", "włościanin", ""],
+    ["chrzestna", "Karolina", "Sołodkowska", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Dziecko nieślubne. Rozbieżność daty urodzenia: w kolumnie liczbowej 22, w tekście słownie 15 marca (przyjęto datę z tekstu). Imię matki częściowo zasłonięte przy zszyciu, odczyt Apolonia niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "123",
+   "str": [50, 51],
+   "margines": "Скочилясовъ",
+   "kolumny": ["55", "", "25", "28"],
+   "tekst": ["… Десятого … | Марта двадцать восьмого … | … | … | … Іосифъ … Іосиф[?] | Садовскимъ Настоятелемъ … | …", "… Ярмолинецкой волости | Михаила и Анастазіи изъ Моргошиныхъ[?] | Скочилясовъ … сынъ | …ійся … | … Марта двадцать пятого | … Жищинцахъ | …", "… | … Леонъ Ско- | чилясъ съ Анною | женою Франциска | Маргоши"],
+   "data": "1910-03-25",
+   "data_aktu": "1910-03-28",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Józef", "Skoczylas", "", "", "", ""],
+    ["ojciec", "Michał", "Skoczylas", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Anastazja", "Skoczylas", "Morgosza", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Leon", "Skoczylas", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Margosza", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki zapisane jako Моргошиныхъ[?], u chrzestnej Маргоши; zapewne to samo nazwisko (Margosza / Morgosza)."
+  },
+  {
+   "typ": "U",
+   "nr": "124",
+   "str": [50, 51],
+   "margines": "Собковъ",
+   "kolumny": ["56", "", "25", "28"],
+   "tekst": ["… Десятого … | Марта двадцать восьмого … | … | … | … Петръ … Іосиф[?] | Садовскимъ Настоятелемъ … | …", "… Ярмолинецкой волости | Ивана и Антонины изъ Кѣлбусовъ | Собковъ … сынъ | …ійся … | … Марта двадцать пятого | … Олексинцѣ Подлѣсномъ | …", "… | … Францискъ | Безрукій съ Павли- | ною женою Филип- | па Кѣлбуса"],
+   "data": "1910-03-25",
+   "data_aktu": "1910-03-28",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Piotr", "Sobków", "", "", "", ""],
+    ["ojciec", "Jan", "Sobków", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Antonina", "Sobków", "Kiełbus", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Franciszek", "Bezruki", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Kiełbus", "", "", "żona Filipa", ""]
+   ],
+   "uwagi": "Nazwisko Собковъ może być formą dopełniacza liczby mnogiej od Sobek / Sobko; forma podstawowa niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "125",
+   "str": [50, 51],
+   "margines": "Надиховскихъ[?]",
+   "kolumny": ["57", "", "24", "28"],
+   "tekst": ["… Десятого … | Марта двадцать восьмого … | … | … | … Карлъ … Іосиф[?] | Садовскимъ Настоятелемъ … | …", "… Ярмолинецкой волости | Карла и Анны изъ Фелонскихъ[?] | Надиховскихъ[?] … сынъ | …ійся … | … Марта двадцать четвертого | … Олексинцѣ Подлѣсномъ | …", "… | … Антонъ Глу- | ховскій съ Антони- | ною женою Антона | Сцѣлестинскаго[?]"],
+   "data": "1910-03-24",
+   "data_aktu": "1910-03-28",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Karol", "Nadichowski", "", "", "", ""],
+    ["ojciec", "Karol", "Nadichowski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Anna", "Nadichowska", "Felońska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Antoni", "Głuchowski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Scelestyńska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: Надиховскихъ lub Надаховскихъ / Надольскихъ (w kolumnie rodziców zapis ściśnięty, nieczytelny w środku). Niepewne także nazwisko panieńskie matki (Фелонскихъ) i nazwisko chrzestnej (Сцѣлестинскаго). Późniejsze dopiski niebieskim atramentem: „Выдано спр. о рожд. № 80 6/II-70 г.” (wydano zaświadczenie o urodzeniu) oraz daty nowego stylu pod kolumnami: 6/IV (urodzenie) i 10/IV (chrzest). Karta uszkodzona przy zszyciu."
+  }
+ ],
+ "inne": ""
+}

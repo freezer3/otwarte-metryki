@@ -1,0 +1,108 @@
+{
+ "strony": [154, 155],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "381",
+   "str": [154, 155],
+   "margines": "Личняровскихъ",
+   "kolumny": ["", "201.", "29.", "30."],
+   "tekst": ["… десятого …|Ноября тридцатого …|… Бронислава … Іоси-[?]|Садовскимъ Настоятелемъ …", "… Городокской волости Ро-|[...] и Анны изъ Шиманскихъ Личняров-|[...]ихъ … дочь|…аяся …|… Ноября двадцать девятого|… м. Городкѣ …", "… Варѳоломей|Собковичъ съ Юліею|Овсякъ женою|Виктора"],
+   "data": "1910-11-29",
+   "data_aktu": "1910-11-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisława", "Licznarowska", "", "", "", ""],
+    ["ojciec", "Ro[...]", "Licznarowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Licznarowska", "Szymańska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Bartłomiej", "Sobkowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Owsiak", "", "", "żona Wiktora", ""]
+   ],
+   "uwagi": "Imię ojca częściowo ukryte w zszyciu: widoczne tylko „Ро-” (może Roman lub Roch). Nazwisko na marginesie i w tekście: Личняровскихъ (dosłownie Liczniarowski)."
+  },
+  {
+   "typ": "U",
+   "nr": "382",
+   "str": [154, 155],
+   "margines": "Левандовскихъ",
+   "kolumny": ["", "202.", "28.", "30."],
+   "tekst": ["… десятого …|Ноября тридцатого …|… Ѳеофила … Іоси-[?]|Садовскимъ Настоятелемъ …", "… Городокской волости Яко-|[...] и Розаліи изъ Овсяковъ Леван-|[...]вскихъ … дочь|…аяся …|… Ноября двадцать восьмого|… д. Людвиполѣ …", "… Казимиръ|Денесюкъ съ Ане-|лею Дударъ женою|Франциска."],
+   "data": "1910-11-28",
+   "data_aktu": "1910-11-30",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Teofila", "Lewandowska", "", "", "", ""],
+    ["ojciec", "Jakub", "Lewandowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Lewandowska", "Owsiak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Kazimierz", "Denesiuk", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Dudar", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Końcówka imienia ojca („Яко-”) ukryta w zszyciu. Późniejsze dopiski fioletowym atramentem: pod datami przeliczenie na nowy styl „11/XII” i „13/XII”; obok „Вх № 113 | Выслано | VII ЦР[?] № 0665267[?] | 17/III 67 г.[?]”. Imię dziecka podkreślone."
+  },
+  {
+   "typ": "U",
+   "nr": "383",
+   "str": [154, 155],
+   "margines": "Малиновскихъ",
+   "kolumny": ["181.", "", "2 Декабря", "5 Декабря"],
+   "tekst": ["… десятого …|Декабря пятого …|… Францискъ … Іоси-[?]|Садовскимъ Настоятелемъ …", "… Городокской волости Ан-|[...]на и Екатерины изъ Залуцкихъ|[...]алиновскихъ … сынъ|…ійся …|… Декабря второго|… м. Городкѣ …", "… Варѳоломей|Залуцкій съ Юліею|Пачосикъ женою|Ивана."],
+   "data": "1910-12-02",
+   "data_aktu": "1910-12-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Malinowski", "", "", "", ""],
+    ["ojciec", "An[...]", "Malinowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Malinowska", "Załucka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Bartłomiej", "Załucki", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Paczosik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię ojca częściowo ukryte w zszyciu: widoczne „Ан-” i końcówka „-на” (może Antoni, ros. Антона)."
+  },
+  {
+   "typ": "U",
+   "nr": "384",
+   "str": [154, 155],
+   "margines": "Слободзяновъ",
+   "kolumny": ["182.", "", "3 Декабря", "5 Декабря"],
+   "tekst": ["… десятого …|Декабря пятого …|… Іосифъ … Іоси-[?]|Садовскимъ Настоятелемъ …", "… Городокской волости|[...]нислава и Анны изъ Котлярчуковъ|[...]бодзяновъ … сынъ|…ійся …|… Декабря третьяго|… м. Городкѣ …", "… Варѳоломей|Буковскій съ Маріан-|ною Ковальского|женою Петра"],
+   "data": "1910-12-03",
+   "data_aktu": "1910-12-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Słobodzian", "", "", "", ""],
+    ["ojciec", "[...]nisław", "Słobodzian", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Słobodzian", "Kotlarczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Bartłomiej", "Bukowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kowalska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Początek imienia ojca ukryty w zszyciu: widoczne „-нислава” (Stanisław lub Bronisław). Nazwisko chrzestnej zapisane w formie „Ковальского”."
+  },
+  {
+   "typ": "U",
+   "nr": "385",
+   "str": [154, 155],
+   "margines": "Люсневскихъ",
+   "kolumny": ["", "203.", "25 Ноябр.", "5."],
+   "tekst": ["… десятого …|Декабря пятого …|… Ѳеофила … Іоси-[?]|Садовскимъ Настоятелемъ …", "… Городокской волости Іо-|[...]фа и Маріанны изъ Барановъ|[...]юсневскихъ … дочь|…аяся …|… Ноября двадцать пятого|… м. Городкѣ …", "… Юліанъ За-|гурскій съ Маріан-|ною Сивецъ женою|Ивана; Марцелъ[?]|Баранъ съ Маріею|Люсневскою."],
+   "data": "1910-11-25",
+   "data_aktu": "1910-12-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teofila", "Lusniewska", "", "", "", ""],
+    ["ojciec", "Józef", "Lusniewski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Lusniewska", "Baran", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Julian", "Zagórski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Siwiec", "", "", "żona Jana", ""],
+    ["asysta", "Marceli", "Baran", "", "", "", ""],
+    ["asysta", "Maria", "Lusniewska", "", "", "", ""]
+   ],
+   "uwagi": "Środek imienia ojca ukryty w zszyciu („Іо-…-фа”, Józef). Końcówka imienia Марцелъ niepewna."
+  }
+ ],
+ "inne": ""
+}

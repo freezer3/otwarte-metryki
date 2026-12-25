@@ -1,0 +1,106 @@
+{
+ "strony": [150, 151],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "371",
+   "str": [150, 151],
+   "margines": "Милецкихъ",
+   "kolumny": ["178", "\"", "14.", "21."],
+   "tekst": ["… Десятого …|Ноября двадцать первого …|…|…|… Антоній … Іос[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости Ни-|колая и Маріанны изъ Денесюковъ|Милецкихъ … сынъ|… ійся …|… Ноября четырнадцатого|… д. Людвиполѣ|…", "…|… Антоній|Молацкій[?] съ Доми-|тиллою Музыка|женою Іосифа"],
+   "data": "1910-11-14",
+   "data_aktu": "1910-11-21",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Antoni", "Milecki", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Milecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Milecka", "Denesiuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Mołacki", "", "", "włościanin", ""],
+    ["chrzestna", "Domicela", "Muzyka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne: Молацкій. Imię chrzestnej zapisane jako Домитилла (Domitylla)."
+  },
+  {
+   "typ": "U",
+   "nr": "372",
+   "str": [150, 151],
+   "margines": "Козыровъ",
+   "kolumny": ["\"", "194.", "19.", "23."],
+   "tekst": ["… Десятого …|Ноября двадцать третьяго …|…|…|… Цецилія … Іос[?]|Садовскимъ Настоятелемъ …|…", "… Кузминской волости Луки[?]|и Анны изъ Сокальскихъ Козыровъ|… дочь|… аяся …|… Ноября девятнадцатого|… Бедрыховцахъ|…", "…|… Леонъ Куль-|па[?] съ Розаліею Со-|кальскою женою|Луки."],
+   "data": "1910-11-19",
+   "data_aktu": "1910-11-23",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Cecylia", "Kozyr", "", "", "", ""],
+    ["ojciec", "Łukasz", "Kozyr", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Kozyr", "Sokalska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Leon", "Kulpa", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Sokalska", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne: Кульпа lub Кульна. Końcówka imienia ojca (Луки) słabo czytelna."
+  },
+  {
+   "typ": "U",
+   "nr": "373",
+   "str": [150, 151],
+   "margines": "Ленговъ",
+   "kolumny": ["179", "\"", "22.", "25."],
+   "tekst": ["… Десятого …|Ноября двадцать пятого …|…|…|… Феликсъ … Іос[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Станислава и Маріанны изъ Кур-[?]|овъ[?] Ленговъ … сынъ|… ійся …|… Ноября двадцать второго|… м. Городкѣ|…", "…|… Иванъ Ба-|лицкій съ Екате-|риною Курекъ же-|ною Ѳомы."],
+   "data": "1910-11-22",
+   "data_aktu": "1910-11-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Feliks", "Leng", "", "", "", ""],
+    ["ojciec", "Stanisław", "Leng", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Leng", "Kur", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Balicki", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Kurek", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: Кур-овъ, koniec wiersza i początek następnego przy zszyciu słabo widoczne; możliwe też Kurek (por. nazwisko chrzestnej). Nazwisko dziecka zapisane tylko w dopełniaczu (Ленговъ), możliwa forma Leng lub Lenga."
+  },
+  {
+   "typ": "U",
+   "nr": "374",
+   "str": [150, 151],
+   "margines": "Буковскихъ",
+   "kolumny": ["180", "\"", "21.", "25."],
+   "tekst": ["… Десятого …|Ноября двадцать пятого …|…|…|… Брониславъ … Іос[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Іосифа и Анатоліи изъ Кваснёвскихъ|Буковскихъ … сынъ|… ійся …|… Ноября двадцать первого|… м. Городкѣ|…", "…|… Иванъ Фе-|дощукъ[?] съ Людо-|викою Миржва[?]|женою Николая"],
+   "data": "1910-11-21",
+   "data_aktu": "1910-11-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Bukowski", "", "", "", ""],
+    ["ojciec", "Józef", "Bukowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anatolia", "Bukowska", "Kwaśniewska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Fedoszczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Ludwika", "Mirżwa", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwiska chrzestnych niepewne: Федощукъ, Миржва (możliwe Mierzwa)."
+  },
+  {
+   "typ": "U",
+   "nr": "375",
+   "str": [150, 151],
+   "margines": "Шимейковъ",
+   "kolumny": ["\"", "195.", "23.", "28"],
+   "tekst": ["… Десятого …|Ноября двадцать восьмого …|…|…|… Франциска … Іос[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Іосифа и Анны изъ Котлинскихъ|Шимейковъ … дочь|… аяся …|… Ноября двадцать третьяго|… Жищинцахъ|…", "…|… Михаилъ|Велнянка[?] съ Ан-|ною Бедратою[?]|женою Петра."],
+   "data": "1910-11-23",
+   "data_aktu": "1910-11-28",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Franciszka", "Szymejko", "", "", "", ""],
+    ["ojciec", "Józef", "Szymejko", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Szymejko", "Kotlińska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Michał", "Wełnianka", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Bedrata", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwiska chrzestnych niepewne: Велнянка, Бедрата. Nazwisko dziecka zapisane tylko w dopełniaczu (Шимейковъ), możliwa forma Szymejko lub Szymejek. Plama przy dolnym brzegu strony, tekst czytelny."
+  }
+ ],
+ "inne": ""
+}

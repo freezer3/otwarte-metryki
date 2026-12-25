@@ -1,0 +1,106 @@
+{
+ "strony": [104, 105],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "256",
+   "str": [104, 105],
+   "margines": "Жиловскихъ",
+   "kolumny": ["121", "", "26 Іюля", "1 Авг."],
+   "tekst": ["… Десятого …|Августа первого …|… Людовикъ … Іосиф.[?]|Садовскимъ Настоятелемъ …", "… Городокской волости Лав|рентія и Агнесы изъ Пинковскихъ|Жиловскихъ … сынъ|… ійся …|… Іюля двадцать шестого|… м. Городкѣ|…", "… Леонардъ|Жиловскій съ|Ѳеофилою Жилов|ского дѣвицею."],
+   "data": "1910-07-26",
+   "data_aktu": "1910-08-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Ludwik", "Żyłowski", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Żyłowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Żyłowska", "Pinkowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Leonard", "Żyłowski", "", "", "włościanin", ""],
+    ["chrzestna", "Teofila", "Żyłowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko w oryginale przez „и”: Жиловскій (Żyłowski lub Żiłowski). Początek imienia ojca częściowo ukryty w zgięciu karty."
+  },
+  {
+   "typ": "U",
+   "nr": "257",
+   "str": [104, 105],
+   "margines": "Свитановъ[?]",
+   "kolumny": ["", "136", "25 Іюля", "1"],
+   "tekst": ["… Десятого …|Августа первого …|… Михалина … Іосиф.[?]|Садовскимъ Настоятелемъ …", "… Городокской волости Мар-|цила[?] и Франциски изъ Рудницкихъ|Свитановъ[?] … дочь|… аяся …|… Іюля двадцать пятого|… м. Городкѣ|…", "… Францискъ|Рудницкій съ Еле-|ною Рудницкого|дѣвицею."],
+   "data": "1910-07-25",
+   "data_aktu": "1910-08-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Michalina", "Świtan", "", "", "", ""],
+    ["ojciec", "Marceli", "Świtan", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Świtan", "Rudnicka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Rudnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Rudnicka", "", "", "panna", ""]
+   ],
+   "uwagi": "Odczyt nazwiska Свитановъ niepewny (Świtan). Imię ojca niepewne: środek wyrazu ukryty w zgięciu karty (Марцила lub Маркила)."
+  },
+  {
+   "typ": "U",
+   "nr": "258",
+   "str": [104, 105],
+   "margines": "Пагосиковъ[?]",
+   "kolumny": ["", "137", "31 Іюля", "1"],
+   "tekst": ["… Десятого …|Августа первого …|… Геновефа … Іосиф.[?]|Садовскимъ Настоятелемъ …", "… Городокской волости Ан-|тона и Юліи изъ Загурскихъ Паго-|сиковъ[?] … дочь|… аяся …|… Іюля тридцать первого|… м. Городкѣ|…", "… Іосифъ За-|гурскій съ Верони|кою Гановичъ[?]|дѣвицею."],
+   "data": "1910-07-31",
+   "data_aktu": "1910-08-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Genowefa", "Pagosik", "", "", "", ""],
+    ["ojciec", "Antoni", "Pagosik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Pagosik", "Zagórska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Zagórski", "", "", "włościanin", ""],
+    ["chrzestna", "Weronika", "Hanowicz", "", "", "panna", ""]
+   ],
+   "uwagi": "Odczyt nazwiska Пагосиковъ niepewny (Pagosik lub Pahosik). Nazwisko chrzestnej niepewne: Гановичъ (Hanowicz lub Ganowicz)."
+  },
+  {
+   "typ": "U",
+   "nr": "259",
+   "str": [104, 105],
+   "margines": "Перцевъ",
+   "kolumny": ["122", "", "31 Іюля", "1"],
+   "tekst": ["… Десятого …|Августа первого …|… Алоизій … Іосиф.[?]|Садовскимъ Настоятелемъ …", "… Кузминской волости Вой-|тѣха и Екатерины изъ Велняковъ[?]|Перцевъ … сынъ|… ійся …|… Іюля тридцать первого|… Бедриховцахъ|…", "… Степанъ|Марчукъ съ Роза|ліею Гука женою|Николая"],
+   "data": "1910-07-31",
+   "data_aktu": "1910-08-01",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Alojzy", "Perec", "", "", "", ""],
+    ["ojciec", "Wojciech", "Perec", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Katarzyna", "Perec", "Welniak", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Szczepan", "Marczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Huk", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem: „Выдано спр. о рожд. № 562[?] 24/XII 69г.” (wydano zaświadczenie o urodzeniu); pod datami dopisano daty nowego stylu: 13/VIII i 14/VIII. Imię dziecka podkreślone na czerwono. Forma podstawowa nazwiska Перцевъ niepewna (Perec lub Perc). Nazwisko panieńskie matki niepewne: Велняковъ. Nazwisko chrzestnej zapisane „Гука” (Huk lub Huka)."
+  },
+  {
+   "typ": "U",
+   "nr": "260",
+   "str": [104, 105],
+   "margines": "Паёнковъ",
+   "kolumny": ["123", "", "22 Іюля", "1"],
+   "tekst": ["… Десятого …|Августа первого …|… Антоній … Іосиф.[?]|Садовскимъ Настоятелемъ …", "… Городокской волости|Войтѣха и Антонины изъ Сокальскихъ|Паёнковъ … сынъ|… ійся …|… Іюля двадцать второго|… м. Городкѣ|…", "… Антоній|Баранъ съ Фран|цискою Боднарчукъ|женою Антона."],
+   "data": "1910-07-22",
+   "data_aktu": "1910-08-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Pajonk", "", "", "", ""],
+    ["ojciec", "Wojciech", "Pajonk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Pajonk", "Sokalska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Bodnarczuk", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko w oryginale Паёнковъ (Pajonk, możliwe też Pająk lub Pajonek)."
+  }
+ ],
+ "inne": ""
+}

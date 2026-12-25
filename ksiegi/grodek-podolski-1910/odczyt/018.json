@@ -1,0 +1,106 @@
+{
+ "strony": [18, 19],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "41",
+   "str": [18, 19],
+   "margines": "Филиповичевъ",
+   "kolumny": ["20", "", "24", "26"],
+   "tekst": ["… Десятого …|Января двадцать шестого …|…|…|… Іосифъ … Іосиф[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости Ро-|мана и Розаліи изъ Миржвовъ[?]|Филиповичевъ … сынъ|… ійся …|… Января двадцать четвертого|… м. Городкѣ|…", "…|… Викентій|Миржва[?] съ Стефа|ниною женою Пав-|ла Филиповича."],
+   "data": "1910-01-24",
+   "data_aktu": "1910-01-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Filipowicz", "", "", "", ""],
+    ["ojciec", "Roman", "Filipowicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Filipowicz", "Mirżwa", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Mirżwa", "", "", "włościanin", ""],
+    ["chrzestna", "Stefanina", "Filipowicz", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki i nazwisko chrzestnego (Миржва) - odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "42",
+   "str": [18, 19],
+   "margines": "Ильяшкевичевъ[?]",
+   "kolumny": ["", "22", "22", "28"],
+   "tekst": ["… Десятого …|Января двадцать восьмого …|…|…|… Цецилія … Іосиф[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Зефірія[?] и Францишки изъ Свитановъ|Ильяшкевичей[?] … дочь|… аяся …|… Января двадцать второго|… м. Городкѣ|…", "…|… Николай|Рыщакъ[?] съ Юліею|женою Амброзія|Свитаны."],
+   "data": "1910-01-22",
+   "data_aktu": "1910-01-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Cecylia", "Iljaszkiewicz", "", "", "", ""],
+    ["ojciec", "Zefiryn", "Iljaszkiewicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Iljaszkiewicz", "Switana", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Ryszczak", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Switana", "", "", "żona Ambrożego", ""]
+   ],
+   "uwagi": "Początek nazwiska dziecka niepewny: na marginesie i w kolumnie rodziców pierwsze litery słabo czytelne (możliwe też Ляшкевичъ / Laszkiewicz). Imię ojca częściowo w zgięciu karty, odczyt niepewny. Nazwisko chrzestnego niepewne. Późniejszy dopisek fioletowym atramentem: «Выслана|копия[?]|31/I[?] 68[?]»."
+  },
+  {
+   "typ": "U",
+   "nr": "43",
+   "str": [18, 19],
+   "margines": "Вовгаруковъ",
+   "kolumny": ["", "23", "28", "29"],
+   "tekst": ["… Десятого …|Января двадцать девятого …|…|…|… Аделя … Іосиф[?]|Садовскимъ Настоятелемъ …|…", "… Купинской волости|Якова и Ѳеклы изъ Кушнировъ Вов-|гаруковъ … дочь|… аяся …|… Января двадцать восьмого|… м. Купинѣ|…", "…|… Станиславъ|Бляхарскій[?] съ|Маріанною женою|Антона Овсяка."],
+   "data": "1910-01-28",
+   "data_aktu": "1910-01-29",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Adela", "Wowgaruk", "", "", "", ""],
+    ["ojciec", "Jakub", "Wowgaruk", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Tekla", "Wowgaruk", "Kusznir", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Stanisław", "Blacharski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Owsiak", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Бляхарскій) - odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "44",
+   "str": [18, 19],
+   "margines": "Лицишиныхъ[?]",
+   "kolumny": ["", "24", "24", "30"],
+   "tekst": ["… Десятого …|Января тридцатого …|…|…|… Антонина … Іосиф[?]|Садовскимъ Настоятелемъ …|…", "… Ярмолинецкой волости|Варѳоломея и Францишки|изъ Кашталяновъ[?] Лицишиныхъ[?]|… дочь|… аяся …|… Января двадцать четвертого|… с. Жищинцахъ|…", "…|… Михаилъ|Лаба съ Анною|Петра Бедратого[?]|женою."],
+   "data": "1910-01-24",
+   "data_aktu": "1910-01-30",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Antonina", "Liciszyn", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Liciszyn", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Franciszka", "Liciszyn", "Kasztalan", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Michał", "Łaba", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Bedraty", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: w kolumnie rodziców pierwsza litera może być Л lub Я (Лицишиныхъ / Ящишиныхъ). Nazwisko panieńskie matki niepewne (Кашталяновъ lub Кашталяковъ), podobnie nazwisko chrzestnej. Późniejsze dopiski fioletowym atramentem: pod datami przeliczenie na nowy styl «6/II», «13/II» oraz «Выдано|спр. о рожд. №613|17/XI[?]-67.». Imię dziecka podkreślone na czerwono."
+  },
+  {
+   "typ": "U",
+   "nr": "45",
+   "str": [18, 19],
+   "margines": "Островскихъ",
+   "kolumny": ["21", "", "20", "31"],
+   "tekst": ["… Десятого …|Января тридцать первого …|…|…|… Станиславъ … Іосиф[?]|Садовскимъ Настоятелемъ …|…", "… Городокской волости|Антона и Маріанны изъ Мазуровъ|Островскихъ … сынъ|… ійся …|… Января двадцатого|… м. Городкѣ|…", "…|… Людвикъ|Островскій съ|Маріанною женою|Антона Мазура."],
+   "data": "1910-01-20",
+   "data_aktu": "1910-01-31",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Ostrowski", "", "", "", ""],
+    ["ojciec", "Antoni", "Ostrowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Ostrowska", "Mazur", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Ludwik", "Ostrowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Mazur", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Karta uszkodzona i poplamiona przy zgięciu; nazwiska czytelne."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [28, 29],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "66",
+   "str": [28, 29],
+   "margines": "Радюковъ",
+   "kolumny": ["", "34", "12", "14"],
+   "tekst": ["… Десятого …|Февраля четырнадцатого …|… Бронислава … Госиф[?]|Садовскимъ Настоятелемъ …", "… Кузьминской волости|Іосифа и Маріанны изъ Малишевскихъ|Радюковъ … дочь|… алея[?] …|… Февраля двѣнадцатого|… Новоселкѣ …", "… Станиславъ|Малишевскій съ Ека|териною женою Пе-|тра Гимона"],
+   "data": "1910-02-12",
+   "data_aktu": "1910-02-14",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Bronisława", "Radiuk", "", "", "", ""],
+    ["ojciec", "Józef", "Radiuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Radiuk", "Maliszewska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Stanisław", "Maliszewski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Gimon", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Imię księdza Sadowskiego wchodzi w zszycie, odczyt niepewny. Początek imienia ojca częściowo zasłonięty."
+  },
+  {
+   "typ": "U",
+   "nr": "67",
+   "str": [28, 29],
+   "margines": "Малецкихъ",
+   "kolumny": ["", "35", "10", "14"],
+   "tekst": ["… Десятого …|Февраля четырнадцатого …|… Маріанна … [...]|Садовскимъ Настоятелемъ …", "… Городокской волости Ѳо-|мы[?] и Юзефы изъ Личнаровскихъ|Малецкихъ … дочь|… аяся …|… Февраля десятого|… д. Людвиполѣ", "… Андрей Бы[?]|ковый[?] съ Кларою|Шатурскою вдовою."],
+   "data": "1910-02-10",
+   "data_aktu": "1910-02-14",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Marianna", "Malecka", "", "", "", ""],
+    ["ojciec", "Tomasz", "Malecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Malecka", "Licznarowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Andrzej", "Bykowy", "", "", "włościanin", ""],
+    ["chrzestna", "Klara", "Szaturska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Imię ojca częściowo zasłonięte w zszyciu (Ѳо-|[мы]), odczyt Tomasz niepewny. Nazwisko chrzestnego niepewne: Быковый lub Гыковый."
+  },
+  {
+   "typ": "U",
+   "nr": "68",
+   "str": [28, 29],
+   "margines": "Водзянскихъ",
+   "kolumny": ["", "36", "6", "14"],
+   "tekst": ["… Десятого …|Февраля четырнадцатого …|… Вероника … [...]|Садовскимъ Настоятелемъ …", "… Кузьминской волости|Петра и Антонины изъ Уборскихъ|Водзянскихъ … дочь|… аяся …|… Февраля шестого|… Олексинцѣ Подлѣсномъ", "… Иванъ Горец[?]|кій съ Анною|Трожцинскою[?]|вдовою"],
+   "data": "1910-02-06",
+   "data_aktu": "1910-02-14",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Weronika", "Wodziańska", "", "", "", ""],
+    ["ojciec", "Piotr", "Wodziański", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Antonina", "Wodziańska", "Uborska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Gorecki", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Trożcińska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwiska chrzestnych niepewne: Горецкій, Трожцинская."
+  },
+  {
+   "typ": "U",
+   "nr": "69",
+   "str": [28, 29],
+   "margines": "Шатурскихъ",
+   "kolumny": ["", "37", "6", "14"],
+   "tekst": ["… Десятого …|Февраля четырнадцатого …|… Михалина … [...]|Садовскимъ Настоятелемъ …", "… Городокской волости|Ивана и Агнесы изъ Загурскихъ|Шатурскихъ … дочь|… аяся …|… Февраля шестого|… м. Городкѣ …", "… Петръ|Мерва съ Ма-|ріанною женою|Матвѣя Кали-|таньчука[?]"],
+   "data": "1910-02-06",
+   "data_aktu": "1910-02-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Michalina", "Szaturska", "", "", "", ""],
+    ["ojciec", "Jan", "Szaturski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Szaturska", "Zagurska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Merwa", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kalitańczuk", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne: Калитаньчукъ."
+  },
+  {
+   "typ": "U",
+   "nr": "70",
+   "str": [28, 29],
+   "margines": "Садовскихъ",
+   "kolumny": ["33", "", "7", "14"],
+   "tekst": ["… Десятого …|Февраля четырнадцатого …|… Ѳаддей … [...]|Садовскимъ Настоятелемъ …", "Дворянъ Подольской губерніи|Бронислава и Людвики изъ Ивашкевичовъ|Садовскихъ … сынъ|… ійся …|… Февраля седмого|… Большой Мочулкѣ Гай|синскаго уѣзда …", "… дворянинъ Густавъ|Сломовскій[?] съ Че-|славою Сипайло[?]|женою Николая."],
+   "data": "1910-02-07",
+   "data_aktu": "1910-02-14",
+   "miejsce": "Wielka Moczułka",
+   "osoby": [
+    ["dziecko", "Tadeusz", "Sadowski", "", "", "", ""],
+    ["ojciec", "Bronisław", "Sadowski", "", "", "szlachcic", "gubernia podolska"],
+    ["matka", "Ludwika", "Sadowska", "Iwaszkiewicz", "", "szlachcianka", "gubernia podolska"],
+    ["chrzestny", "Gustaw", "Słomowski", "", "", "szlachcic", ""],
+    ["chrzestna", "Czesława", "Sipajło", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Urodzony poza parafią, w powiecie hajsyńskim; dopisek zachodzi na drukowane «Городокскаго прихода». Nazwiska chrzestnych niepewne: Сломовскій, Сипайло. Karta podklejona i uszkodzona przy zszyciu."
+  }
+ ],
+ "inne": ""
+}

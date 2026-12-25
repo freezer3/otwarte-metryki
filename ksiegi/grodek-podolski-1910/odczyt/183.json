@@ -1,0 +1,99 @@
+{
+ "strony": [183, 184],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "41",
+   "str": [183],
+   "margines": "Жиловскихъ",
+   "kolumny": ["6"],
+   "tekst": ["…ьсотъ деся|того … Іюня|шестого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 23 го|… 30 Мая …|6 го Іюня ~~чиселъ~~|… года …", "Крестьянъ Городок-|ской волости Каспра|Жиловскаго вдовца|50 лѣтъ съ Кларого|Грабовскою урожден-|ною Цихоньского вдо|вою 45 лѣтъ обоихъ|изъ м. Городка, Горо-|докскаго прихода|…", "Симона и Анны [...]|Сцягайловъ Жи[?]|ловскихъ|… Фран[...]|ска и Анны изъ|Галецкихъ Цихонь[...]|…|Францискъ Б[?][...]|ранъ, Іосифъ|Мошневскій[?]|…"],
+   "data": "1910-06-06",
+   "data_aktu": "1910-06-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Kasper", "Żyłowski", "", "50 lat", "włościanin, wdowiec", "Gródek"],
+    ["panna młoda", "Klara", "Grabowska", "Cichońska", "45 lat", "wdowa", "Gródek"],
+    ["ojciec pana młodego", "Szymon", "Żyłowski", "", "", "", ""],
+    ["matka pana młodego", "Anna", "Żyłowska", "Sciagajło", "", "", ""],
+    ["ojciec panny młodej", "Franciszek", "Cichoński", "", "", "", ""],
+    ["matka panny młodej", "Anna", "Cichońska", "Galecka", "", "", ""],
+    ["świadek", "Franciszek", "Baran", "", "", "", ""],
+    ["świadek", "Józef", "Moszniewski", "", "", "", ""]
+   ],
+   "uwagi": "Prawy brzeg kolumny rodziców i świadków zasłonięty w zszyciu. Nazwisko pierwszego świadka częściowo niewidoczne (Б…ранъ, prawdopodobnie Baran). Nazwisko drugiego świadka niepewne: Мошневскій lub Люшневскій. Nazwisko pana młodego zapisane Жиловскій (Żyłowski lub Żiłowski). Nazwisko panieńskie matki pana młodego zapisane Сцягайловъ."
+  },
+  {
+   "typ": "M",
+   "nr": "42",
+   "str": [183],
+   "margines": "Борковскихъ",
+   "kolumny": ["6"],
+   "tekst": ["…ьсотъ де|сятого … Ію-|ня шестого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 9 го|… 16 го …|23 - го …|мѣсяца Мая …", "Крестьянина Смо-|тричской волости|Петра Борковскаго|холоста 27 лѣтъ|изъ Новой Гуты Смо-|тричскаго прихода съ|Петрониллою Гржи-[?]|бовскою дѣвицею|17 лѣтъ изъ с. Скипча|Городокскаго прихода|…", "Станислава и Юзе[?]|фы изъ Городыс[?][...]|Борковскихъ|… Іосифа|и Каролины изъ М[?][...]|настырскихъ Гржи[?]|бовскихъ|…|Петръ Броцкій|Францискъ|Наистъ[?]|…"],
+   "data": "1910-06-06",
+   "data_aktu": "1910-06-06",
+   "miejsce": "Nowa Huta; Skipcze",
+   "osoby": [
+    ["pan młody", "Piotr", "Borkowski", "", "27 lat", "włościanin, kawaler", "Nowa Huta"],
+    ["panna młoda", "Petronela", "Grzybowska", "", "17 lat", "panna", "Skipcze"],
+    ["ojciec pana młodego", "Stanisław", "Borkowski", "", "", "", ""],
+    ["matka pana młodego", "Józefa", "Borkowska", "", "", "", ""],
+    ["ojciec panny młodej", "Józef", "Grzybowski", "", "", "", ""],
+    ["matka panny młodej", "Karolina", "Grzybowska", "Monastyrska", "", "", ""],
+    ["świadek", "Piotr", "Brocki", "", "", "", ""],
+    ["świadek", "Franciszek", "Naist", "", "", "", ""]
+   ],
+   "uwagi": "Prawy brzeg kolumny rodziców zasłonięty w zszyciu. Nazwisko panieńskie matki pana młodego ucięte: Городыс…. Nazwisko panieńskie matki panny młodej częściowo niewidoczne (М…настырскихъ, prawdopodobnie Monastyrska). Nazwisko panny młodej (Гржибовская) i świadka Naist odczytane niepewnie. Pan młody z parafii Smotrycz."
+  },
+  {
+   "typ": "M",
+   "nr": "43",
+   "str": [184],
+   "margines": "Павлюковъ",
+   "kolumny": ["6"],
+   "tekst": ["…ьсотъ де-|сятого … Іюня|шестого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 25 го|… 30 Мая …|6 го Іюня …|… года …", "Крестьянъ Городокской|волости Іосифа Пав|люка холоста 26|лѣтъ изъ д. Людвипо|ля съ Юзефою Горчи-|ца дѣвицею 19 лѣтъ|изъ д. Людвиполя|обоихъ Городокска|го прихода|…", "Григорія и Екатери|ны изъ Фурмановъ|Павлюковъ|… Викентія|и Екатерины изъ|Дударовъ Горчи-|цовъ|…|Антоній Фе|доровичъ, Іосифъ|Федоровичъ|…"],
+   "data": "1910-06-06",
+   "data_aktu": "1910-06-06",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["pan młody", "Józef", "Pawluk", "", "26 lat", "włościanin, kawaler", "Ludwipol"],
+    ["panna młoda", "Józefa", "Gorczyca", "", "19 lat", "panna", "Ludwipol"],
+    ["ojciec pana młodego", "Grzegorz", "Pawluk", "", "", "", ""],
+    ["matka pana młodego", "Katarzyna", "Pawluk", "Furman", "", "", ""],
+    ["ojciec panny młodej", "Wincenty", "Gorczyca", "", "", "", ""],
+    ["matka panny młodej", "Katarzyna", "Gorczyca", "Dudar", "", "", ""],
+    ["świadek", "Antoni", "Fedorowicz", "", "", "", ""],
+    ["świadek", "Józef", "Fedorowicz", "", "", "", ""]
+   ],
+   "uwagi": "Numer wpisu i nazwisko na marginesie częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "M",
+   "nr": "44",
+   "str": [184],
+   "margines": "Холодзинскихъ",
+   "kolumny": ["24"],
+   "tekst": ["…ьсотъ де-|сято … Іюня|двадцать четвертого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|… 14 го|… 21 го …|28 Февраля ~~чиселъ~~|… года …", "Крестьянъ Анто|на Холодзинскаго|вдовца 50 лѣтъ|съ Маріанною|урожденною Урба-|нюкъ Смульскою|вдовою 29 лѣтъ обо-|ихъ изъ м. Городка|Городокскаго прихода|…", "Станислава и Ма|ріанны изъ Ива-|ницкихъ Холо|дзинскихъ … Антона|и Юзефы изъ Радом-|скихъ Урбанюковъ|…|Павелъ Баранъ|Михаилъ Вит[?]|ковскій|…"],
+   "data": "1910-06-24",
+   "data_aktu": "1910-06-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Antoni", "Chołodziński", "", "50 lat", "włościanin, wdowiec", "Gródek"],
+    ["panna młoda", "Marianna", "Smulska", "Urbaniuk", "29 lat", "wdowa", "Gródek"],
+    ["ojciec pana młodego", "Stanisław", "Chołodziński", "", "", "", ""],
+    ["matka pana młodego", "Marianna", "Chołodzińska", "Iwanicka", "", "", ""],
+    ["ojciec panny młodej", "Antoni", "Urbaniuk", "", "", "", ""],
+    ["matka panny młodej", "Józefa", "Urbaniuk", "Radomska", "", "", ""],
+    ["świadek", "Paweł", "Baran", "", "", "", ""],
+    ["świadek", "Michał", "Witkowski", "", "", "", ""]
+   ],
+   "uwagi": "Numer wpisu i nazwisko na marginesie częściowo ukryte w zszyciu. Nazwisko drugiego świadka niepewne: Витковскій lub Вуйковскій."
+  }
+ ],
+ "inne": ""
+}

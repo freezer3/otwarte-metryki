@@ -1,0 +1,106 @@
+{
+ "strony": [88, 89],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "216",
+   "str": [88, 89],
+   "margines": "Снигурскихъ",
+   "kolumny": ["", "113", "13", "20"],
+   "tekst": ["… Десятого … | Іюня двадцатого … | … Антонина … І.[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Ви- | кентія и Екатерины изъ Пташни- | ковъ Снигурскихъ … дочь | …аяся … | … Іюня тринадцатого | … м. Городкѣ | …", "… | … Брониславъ | Колюда съ Агне | сою Пташникъ | дѣвицею."],
+   "data": "1910-06-13",
+   "data_aktu": "1910-06-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antonina", "Snigurska", "", "", "", ""],
+    ["ojciec", "Wincenty", "Snigurski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Snigurska", "Ptasznik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Bronisław", "Koluda", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Ptasznik", "", "", "panna", ""]
+   ],
+   "uwagi": "Początek imienia ojca częściowo ukryty w zszyciu. Inicjał księdza przy zszyciu nieczytelny."
+  },
+  {
+   "typ": "U",
+   "nr": "217",
+   "str": [88, 89],
+   "margines": "Шатурскихъ",
+   "kolumny": ["104", "", "18", "20"],
+   "tekst": ["… Десятого … | Іюня двадцатого … | … Мартинъ … І.[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | Іосифа и Каролины изъ Лыса- | [...]овскихъ Шатурскихъ … сынъ | …ійся … | … Іюня восемнадцатого | … д. Людвиполѣ | …", "… | … Михаилъ | Бурликъ съ Ма- | ріанною женою | Антона Лична[?] | ровскаго."],
+   "data": "1910-06-18",
+   "data_aktu": "1910-06-20",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Marcin", "Szaturski", "", "", "", ""],
+    ["ojciec", "Józef", "Szaturski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Karolina", "Szaturska", "Łysa[...]owska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Michał", "Burlik", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Licznarowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki częściowo ukryte w zszyciu (Лыса-|[...]овскихъ, może Łysakowska). Nazwisko chrzestnej (Личнаровскаго) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "218",
+   "str": [88, 89],
+   "margines": "Водзянскихъ",
+   "kolumny": ["", "114", "16", "20"],
+   "tekst": ["… Десятого … | Іюня двадцатого … | … Луцина … І.[?] | Садовскимъ Настоятелемъ … | …", "… Ярмолинецкой волости | Лаврентія и Маріанны изъ | Трясцинскихъ[?] Водзянскихъ … дочь | …аяся … | … Іюня шестнадцатого | … Жищинцахъ | …", "… | … Войтѣхъ | Войтовскій съ | Викторіею же- | ною Іосифа Ястржемб- | скаго."],
+   "data": "1910-06-16",
+   "data_aktu": "1910-06-20",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Lucyna", "Wodziańska", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Wodziański", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Marianna", "Wodziańska", "Triascińska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Wojciech", "Wojtowski", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Jastrzembska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Трясцинскихъ, może Trzciński lub Trzeciński), początek przy zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "219",
+   "str": [88, 89],
+   "margines": "Шатурскихъ",
+   "kolumny": ["", "115", "2", "2"],
+   "tekst": ["… Десятого … | Іюня второго … | … Елена … І.[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости | Николая и Урсулы изъ Крыловскихъ | Шатурскихъ … дочь | …аяся … | … Іюня второго | … м. Городкѣ | …", "… | … Іосифъ Ша- | турскій съ Мар- | тиною женою | Ивана Шатур- | скаго."],
+   "data": "1910-06-02",
+   "data_aktu": "1910-06-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Helena", "Szaturska", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Szaturski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Urszula", "Szaturska", "Kryłowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Szaturski", "", "", "włościanin", ""],
+    ["chrzestna", "Martyna", "Szaturska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Wpis poza kolejnością dat: urodzenie i chrzest 2 czerwca, tak w kolumnach i w tekście."
+  },
+  {
+   "typ": "U",
+   "nr": "220",
+   "str": [88, 89],
+   "margines": "Кукуриковъ",
+   "kolumny": ["105", "", "23", "24"],
+   "tekst": ["… Десятого … | Іюня двадцать четвертого … | … Францискъ … І.[?] | Садовскимъ Настоятелемъ … | …", "… Городокской волости Лю- | довика и Агнесы изъ Огродниковъ | Кукуриковъ … сынъ | …ійся … | … Іюня двадцать третьяго | … Черныводахъ | …", "… | … Матѳій | Пшонка съ Ма- | ріанною женою | Павла Дидоры."],
+   "data": "1910-06-23",
+   "data_aktu": "1910-06-24",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Franciszek", "Kukuryk", "", "", "", ""],
+    ["ojciec", "Ludwik", "Kukuryk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Kukuryk", "Ogrodnik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mateusz", "Pszonka", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Didora", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko męża chrzestnej w dopełniaczu (Дидоры), mianownik Didora odtworzony."
+  }
+ ],
+ "inne": ""
+}

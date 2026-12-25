@@ -1,0 +1,106 @@
+{
+ "strony": [40, 41],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "96",
+   "str": [40, 41],
+   "margines": "Федощуковъ",
+   "kolumny": ["", "51", "1", "10"],
+   "tekst": ["… десятого …|Марта десятого …|… Елена … Іоси[?]|Садовскимъ Настоятелемъ …", "… Городокской волости Анто-|на и Франциски изъ Кошалковъ[?]|Федощуковъ … дочь|… аяся …|… Марта первого|… м. Городкѣ|…", "…|… Антонъ Па-|госикъ[?] съ Антониною|женою Симона Кин-|чика[?]."],
+   "data": "1910-03-01",
+   "data_aktu": "1910-03-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Helena", "Fedoszczuk", "", "", "", ""],
+    ["ojciec", "Antoni", "Fedoszczuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Fedoszczuk", "Koszałk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Pagosik", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Kinczyk", "", "", "żona Szymona", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Кошалковъ, może Koszałka lub Koszałko) oraz nazwisk chrzestnych: Pagosik, Kinczyk (Кинчика, może Kinczyka). Imię księdza częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "97",
+   "str": [40, 41],
+   "margines": "Дударовъ",
+   "kolumny": ["46", "", "9", "10"],
+   "tekst": ["… десятого …|Марта десятого …|… Іосифъ … Іоси[?]|Садовскимъ Настоятелемъ …", "… Городокской волости|Франциска и Анели изъ Гранатовъ|Дударовъ … сынъ|… ійся …|… Марта девятого|… д. Людвиполѣ|…", "…|… Яковъ Ле-|вандовскій съ Ан-|ною женою Ивана|Корчака."],
+   "data": "1910-03-09",
+   "data_aktu": "1910-03-10",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Józef", "Dudar", "", "", "", ""],
+    ["ojciec", "Franciszek", "Dudar", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Aniela", "Dudar", "Granat", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jakub", "Lewandowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Korczak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię księdza częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "98",
+   "str": [40, 41],
+   "margines": "Миколаевъ",
+   "kolumny": ["47", "", "8", "11"],
+   "tekst": ["… десятого …|Марта одинадцатого …|… Владиславъ … Іоси[?]|Садовскимъ Настоятелемъ …", "… Городокской волости Яко-|ва и Розаліи изъ Овсяковъ|Миколаевъ … сынъ|… ійся …|… Марта восьмого|… м. Городкѣ|…", "…|… Николай|Балицкій съ Ан-|ною Григорія Загур-|скаго женою."],
+   "data": "1910-03-08",
+   "data_aktu": "1910-03-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław", "Mikołajów", "", "", "", ""],
+    ["ojciec", "Jakub", "Mikołajów", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Mikołajów", "Owsiak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Balicki", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Zagórska", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Forma podstawowa nazwiska niepewna: w księdze Миколаевъ (Mikołajów lub Mikołaj). Imię księdza częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "99",
+   "str": [40, 41],
+   "margines": "Маціяшковъ",
+   "kolumny": ["", "52", "12", "12"],
+   "tekst": ["… десятого …|Марта двѣнадцатого …|… Аделя … Іоси[?]|Садовскимъ Настоятелемъ …", "… Городокской волости Фе-|ликса и Юзефы изъ Гловинскихъ|Маціяшковъ … дочь|… аяся …|… Марта двѣнадцатого|… м. Городкѣ|…", "…|… Иванъ Пташ-|никъ съ Петронил-|лою женою Антона|Маціяшка."],
+   "data": "1910-03-12",
+   "data_aktu": "1910-03-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Maciaszek", "", "", "", ""],
+    ["ojciec", "Feliks", "Maciaszek", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Maciaszek", "Głowińska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Ptasznik", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Maciaszek", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko w księdze tylko w dopełniaczu (Маціяшковъ, Маціяшка); forma podstawowa Maciaszek lub Maciaszko. Imię księdza częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "100",
+   "str": [40, 41],
+   "margines": "Кобзовскихъ",
+   "kolumny": ["", "53", "8", "14"],
+   "tekst": ["… десятого …|Марта четырнадцатого …|… Констанція … Іоси[?]|Садовскимъ Настоятелемъ …", "… Юринецкой волости|Мартина и Маріанны изъ Блахарскихъ[?]|Кобзовскихъ … дочь|… аяся …|… Марта восьмого|… м. Купинѣ|…", "…|… Андрей|Бурликъ[?] съ Марцел-|линою женою Ви-|кентія Коковскаго[?]"],
+   "data": "1910-03-08",
+   "data_aktu": "1910-03-14",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Konstancja", "Kobzowska", "", "", "", ""],
+    ["ojciec", "Marcin", "Kobzowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Kobzowska", "Blacharska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Andrzej", "Burlik", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Kokowska", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: Blacharska (matka), Burlik i Kokowska (chrzestni). Lewy dolny róg strony 41 uszkodzony i poplamiony. Imię księdza częściowo ukryte w zszyciu."
+  }
+ ],
+ "inne": ""
+}

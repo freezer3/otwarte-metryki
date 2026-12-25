@@ -1,0 +1,106 @@
+{
+ "strony": [134, 135],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "331",
+   "str": [134, 135],
+   "margines": "Пташниковъ",
+   "kolumny": ["", "172", "3", "3"],
+   "tekst": ["… Десятого …|Октября третьяго …|… Маріанна … Іос[?]|Садовскимъ Настоятелемъ …", "… Городокской волости Ива-|[...] и Франциски изъ Маціашковъ|[...]ашниковъ … Дочь|… аяся …|… Октября третьяго|… м. Городкѣ|…", "… Иванъ Ба-|ранъ съ Маріан|ною Чиском[?] же-|ною Станислава"],
+   "data": "1910-10-03",
+   "data_aktu": "1910-10-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Ptasznik", "", "", "", ""],
+    ["ojciec", "Jan", "Ptasznik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Ptasznik", "Maciaszek", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Czyska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców ukryte w grzbiecie księgi (imię ojca „Ива[на]”, nazwisko „[Пт]ашниковъ” uzupełnione według marginesu). Nazwisko chrzestnej niepewne (Чиском / Чискою). Nazwisko panieńskie matki w dopełniaczu l.mn. „Маціашковъ” (Maciaszek lub Maciaszko)."
+  },
+  {
+   "typ": "U",
+   "nr": "332",
+   "str": [134, 135],
+   "margines": "Горбанюковъ",
+   "kolumny": ["", "173", "3", "5"],
+   "tekst": ["… Десятого …|Октября пятого …|… Маріанна … Іос[?]|Садовскимъ Настоятелемъ …", "… Городокской волости Ива-|[...] и Юліи изъ Зембицкихъ Горба-|[...]юковъ … дочь|… аяся …|… Октября третьяго|… м. Городкѣ|…", "… Николай|Малецкій съ Ма-|ріанною Пачосикъ[?]|женою Маріана"],
+   "data": "1910-10-03",
+   "data_aktu": "1910-10-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Horbaniuk", "", "", "", ""],
+    ["ojciec", "Jan", "Horbaniuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Horbaniuk", "Zembicka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Malecki", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Paczosik", "", "", "żona Mariana", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców ukryte w grzbiecie księgi (imię ojca „Ива[на]”). Nazwisko Горбанюкъ możliwe także jako Gorbaniuk. Nazwisko chrzestnej niepewne (Пачосикъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "333",
+   "str": [134, 135],
+   "margines": "Пѣтуховъ",
+   "kolumny": ["", "174", "8", "10"],
+   "tekst": ["… Десятого …|Октября десятого …|… Бригида … Іос[?]|Садовскимъ Настоятелемъ …", "… Городокской волости|Тита[?] и Марцеллины изъ Малецкихъ|[...]ѣтуховъ … дочь|… аяся …|… Октября восьмого|… м. Городкѣ|…", "… Францискъ|Пѣтухъ съ Ма-|ріанною Пѣтухъ|дѣвицею."],
+   "data": "1910-10-08",
+   "data_aktu": "1910-10-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Brygida", "Pietuch", "", "", "", ""],
+    ["ojciec", "Tyt", "Pietuch", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marcelina", "Pietuch", "Malecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Pietuch", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Pietuch", "", "", "panna", ""]
+   ],
+   "uwagi": "Imię ojca niepewne: początek wiersza w grzbiecie księgi, widoczne „[?]ита” (Тита, możliwe też Вита – Wit)."
+  },
+  {
+   "typ": "U",
+   "nr": "334",
+   "str": [134, 135],
+   "margines": "Федоровичевъ",
+   "kolumny": ["160", "", "3", "10"],
+   "tekst": ["… десятого …|Октября десятого …|… Брониславъ … Іос[?]|Садовскимъ Настоятелемъ …", "… Городокской волости Іо-|[...]а и Варвары изъ Ситарчуковъ|[...]доровичевъ … сынъ|… ійся …|… Октября третьяго|… д. Людвиполѣ|…", "… Антоній|Федоровичъ съ|Агнесою женою|Людовика Ситар-|чука."],
+   "data": "1910-10-03",
+   "data_aktu": "1910-10-10",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Bronisław", "Fedorowicz", "", "", "", ""],
+    ["ojciec", "Józef [?]", "Fedorowicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Barbara", "Fedorowicz", "Sitarczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Fedorowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Sitarczuk", "", "", "żona Ludwika", ""]
+   ],
+   "uwagi": "Imię ojca niepewne: widoczne tylko „Іо-” na końcu wiersza i końcówka „-а” w następnym, środek ukryty w grzbiecie księgi (prawdopodobnie Іосифа, możliwe inne imię na Іо-)."
+  },
+  {
+   "typ": "U",
+   "nr": "335",
+   "str": [134, 135],
+   "margines": "Дозорцовъ",
+   "kolumny": ["161", "", "16", "17"],
+   "tekst": ["… Десятого …|Октября семнадцатого …|… Іосифъ … Іос[?]|Садовскимъ Настоятелемъ …", "… Городокской волости Фран-|[...]ска и Ѳеклы изъ Банасовъ Дозор-|цовъ … сынъ|… ійся …|… Октября шестнадцатого|… с. Кременной|…", "… Николай|Пташникъ съ Ѳе-|клою Милецкою[?]|вдовою."],
+   "data": "1910-10-16",
+   "data_aktu": "1910-10-17",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Józef", "Dozorca", "", "", "", ""],
+    ["ojciec", "Franciszek", "Dozorca", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Tekla", "Dozorca", "Banas", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Ptasznik", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Milecka", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców częściowo ukryte w grzbiecie księgi. Nazwisko zapisane w dopełniaczu l.mn. „Дозорцовъ”; forma podstawowa Dozorca lub Dozorzec niepewna. Nazwisko chrzestnej niepewne: Милецкою, możliwe Малецкою (Malecka). Nazwisko panieńskie matki Banas lub Banaś."
+  }
+ ],
+ "inne": ""
+}

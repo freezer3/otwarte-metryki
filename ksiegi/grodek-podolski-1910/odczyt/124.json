@@ -1,0 +1,108 @@
+{
+ "strony": [124, 125],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "306",
+   "str": [124, 125],
+   "margines": "Ленговъ",
+   "kolumny": ["148", "", "30. Авг.", "12."],
+   "tekst": ["… Десятого …|Сентября двѣнадцатого …|… Владиславъ … Іоси[?]|Садовскимъ Настоятелемъ …", "… Городокской волости Фран|[...]ка и Викторіи изъ Михальскихъ|[...]нговъ … сынъ|…ійся …|… Августа тридцатого|… м. Городкѣ …", "… Антоній Ма|ціяшекъ съ Аделью|Колюда женою Іоси-|фа; Стефанъ Голу-|никъ[?] съ Юліею Ми|хальского."],
+   "data": "1910-08-30",
+   "data_aktu": "1910-09-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław", "Lengow", "", "", "", ""],
+    ["ojciec", "Franciszek", "Lengow", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Wiktoria", "Lengow", "Michalska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Maciaszek", "", "", "włościanin", ""],
+    ["chrzestna", "Adela", "Koluda", "", "", "żona Józefa", ""],
+    ["asysta", "Stefan", "Gołunik", "", "", "włościanin", ""],
+    ["asysta", "Julia", "Michalska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie „Ленговъ” może być dopełniaczem l. mn. od Leng (Lenga); początek nazwiska w kolumnie rodziców ukryty w zszyciu. Niepewne nazwisko asysty: Голуникъ."
+  },
+  {
+   "typ": "U",
+   "nr": "307",
+   "str": [124, 125],
+   "margines": "Квасневскихъ",
+   "kolumny": ["", "159", "13.", "13."],
+   "tekst": ["… Десятого …|Сентября тринадцатого …|… Геновефа … Іоси[?]|Садовскимъ Настоятелемъ …", "… Городокской волости Пе-|[...] и Маріанны изъ Залуцкихъ|[...]васневскихъ … дочь|…аяся …|… Сентября тринадцатого|… м. Городкѣ …", "… Андрей Ква|сневскій съ Ѳеофилою|Залуцкою женою Ви-|кентія."],
+   "data": "1910-09-13",
+   "data_aktu": "1910-09-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Genowefa", "Kwasniewska", "", "", "", ""],
+    ["ojciec", "Piotr", "Kwasniewski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Kwasniewska", "Załucka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Andrzej", "Kwasniewski", "", "", "włościanin", ""],
+    ["chrzestna", "Teofila", "Załucka", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Imię ojca częściowo ukryte w zszyciu: widoczne „Пе-”, odczyt Piotr (Петра) prawdopodobny, niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "308",
+   "str": [124, 125],
+   "margines": "Банасовъ[?]",
+   "kolumny": ["149", "", "13.", "16"],
+   "tekst": ["… Десятого …|Сентября шестнадцатого …|… Антоній … Іоси[?]|Садовскимъ Настоятелемъ …", "… Кузьминской волости|[...]вана[?] и Францишки изъ Курковъ|[...]насовъ[?] … сынъ|…ійся …|… Сентября тринадцатого|… с. Кременной …", "… Іосифъ|Шаварскій съ Роза|ліею Банасовою[?]|женою Ивана."],
+   "data": "1910-09-13",
+   "data_aktu": "1910-09-16",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Antoni", "Banas", "", "", "", ""],
+    ["ojciec", "Jan", "Banas", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Banas", "Kurek", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Szawarski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Banas", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: Банасовъ lub Бакасовъ (Banas / Bakas). Imię ojca częściowo ukryte w zszyciu, odczyt Jan (Ивана) niepewny. Nazwisko panieńskie matki zapisane „изъ Курковъ”: Kurek lub Kurkow."
+  },
+  {
+   "typ": "U",
+   "nr": "309",
+   "str": [124, 125],
+   "margines": "Щигельскихъ",
+   "kolumny": ["150", "", "12.", "16"],
+   "tekst": ["… Десятого …|Сентября шестнадцатого …|… Антоній … Іоси[?]|Садовскимъ Настоятелемъ …", "… Купинской[?] волости Фран-|[...]ска и Ѳеклы изъ Зелинскихъ|[...]гельскихъ … сынъ|…ійся …|… Сентября двѣнадцатого|… с. Яромиркѣ …", "… Антоній|Навроцкій съ Ма|ріанною Навроцкою|женою Франциска."],
+   "data": "1910-09-12",
+   "data_aktu": "1910-09-16",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Antoni", "Szczygielski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Szczygielski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Tekla", "Szczygielska", "Zielińska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Antoni", "Nawrocki", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Nawrocka", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwa gminy niepewna: Купинской lub Кутинской."
+  },
+  {
+   "typ": "U",
+   "nr": "310",
+   "str": [124, 125],
+   "margines": "Снигурскихъ",
+   "kolumny": ["", "160", "8.", "19."],
+   "tekst": ["… Десятого …|Сентября девятнадцатого …|… Адольфина … Іоси[?]|Садовскимъ Настоятелемъ …", "… Городокской волости Вар-|[...]ломея и Антонины изъ Загуровскихъ|[...]нигурскихъ … дочь|…аяся …|… Сентября восьмого|… м. Городкѣ …", "… Григорій|Загуровскій съ Маг-|далиною Снигурскою|женою Ивана."],
+   "data": "1910-09-08",
+   "data_aktu": "1910-09-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adolfina", "Snigurska", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Snigurski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Snigurska", "Zagurowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Grzegorz", "Zagurowski", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Snigurska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": ""
+  }
+ ],
+ "inne": ""
+}
