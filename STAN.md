@@ -27,7 +27,7 @@
 | [Satanów, rzymskokatolicka, 1883](ksiegi/satanow-1883/) | 462 | 80 z 80 |
 | [Satanów, rzymskokatolicka, 1884](ksiegi/satanow-1884/) | 522 | 89 z 89 |
 | [Satanów, rzymskokatolicka, 1885](ksiegi/satanow-1885/) | 416 | 70 z 70 |
-| [Satanów, rzymskokatolicka, 1886](ksiegi/satanow-1886/) | 0 | 0 z 71 |
+| [Satanów, rzymskokatolicka, 1886](ksiegi/satanow-1886/) | 418 | 71 z 71 |
 | [Satanów, rzymskokatolicka, 1887](ksiegi/satanow-1887/) | 0 | 0 z 80 |
 | [Satanów, rzymskokatolicka, 1888](ksiegi/satanow-1888/) | 0 | 0 z 72 |
 | [Satanów, rzymskokatolicka, 1889](ksiegi/satanow-1889/) | 0 | 0 z 88 |
