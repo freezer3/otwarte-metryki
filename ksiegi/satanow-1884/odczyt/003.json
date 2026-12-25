@@ -1,0 +1,105 @@
+{
+ "strony": [3, 4],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "1",
+   "str": [3, 4],
+   "margines": "Шевцовъ",
+   "kolumny": ["", "1.", "1883 г: Декабря 31. дня", "1."],
+   "tekst": ["Тысяча Восемьсотъ Восемьдесятъ четвер|таго Года Января перваго дня въ Сатанов=|скомъ Римско Католическомъ приходскомъ Ко|стелѣ окрещено дитя именемъ Антонина|Ксендзомъ Станиславомъ Цихоцкимъ Насто|ятелемъ того Костела съ совершеніемъ всѣхъ|обрядовъ таинства.—", "Кресть: Юринецкой Волости Игна|тія и Марцелины съ Середовъ Шев=|цовъ закон: супру: дочь, родившаясь|прошлаго Тысяча Восемьсотъ Восемь|десятъ третьяго года Декабря тридцать|перваго дня въ Д: Войтовинѣ Сата|новскаго прихода.", "Воспріемниками были|Кресть Лаврентій Пи|такъ съ Аннѣшкою Ма|цѣя Подгурскаго суп|ругою."],
+   "data": "1883-12-31",
+   "data_aktu": "1884-01-01",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Antonina", "Szewców", "", "", "", ""],
+    ["ojciec", "Ignacy", "Szewców", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marcelina", "Szewców", "Sereda", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wawrzyniec", "Pitak", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Podgórska", "", "", "żona Macieja", ""]
+   ],
+   "uwagi": "Nazwisko w księdze w formie „Шевцовъ” (margines i kolumna rodziców); forma podstawowa może brzmieć Szewc lub Szewców. Nazwisko panieńskie matki „съ Середовъ” – Sereda lub Sered."
+  },
+  {
+   "typ": "U",
+   "nr": "2",
+   "str": [3, 4],
+   "margines": "Мазуркевичовъ",
+   "kolumny": ["", "2.", "3.", "3."],
+   "tekst": ["Тысяча Восемьсотъ Восемьдесятъ четвер|таго Года Января третьяго дня въ Сата|новскомъ Римско Католическомъ приход|скомъ Костелѣ окрещено дитя именемъ|Марія, Ксендзомъ Станиславомъ Цихоц|кимъ Настоятелемъ того Костела съ совер|шеніемъ всѣхъ обрядовъ таинства", "Кресть: Юринецкой Волости Ивана|и Феклы съ Жуковъ Мазуркевичовъ|законныхъ супру: дочь, родившаясь|тогожъ упомянутаго выше Года|Января третьяго дня въ Д: Вой|товинѣ Сатановскаго прихода.", "Воспріемниками были|Кресть: Иванъ Даянов[?]|скій съ Маріею Мацѣ|я Корчинскаго суп|ругою."],
+   "data": "1884-01-03",
+   "data_aktu": "1884-01-03",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Maria", "Mazurkiewicz", "", "", "", ""],
+    ["ojciec", "Jan", "Mazurkiewicz", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Tekla", "Mazurkiewicz", "Żuk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Dajanowski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Korczyńska", "", "", "żona Macieja", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne: „Даяновскій” (Dajanowski), możliwe też Dołnowski lub Dalnowski."
+  },
+  {
+   "typ": "U",
+   "nr": "3",
+   "str": [3, 4],
+   "margines": "Бартощаковъ",
+   "kolumny": ["1.", "", "5.", "5."],
+   "tekst": ["Тысяча Восемьсотъ Восемьдесятъ четверта[?]|го Года Января пятаго дня въ Сатановскомъ|Римско Католическомъ приходскомъ|Костелѣ окрещено дитя именемъ Иванъ|Ксендзомъ Станиславомъ Цихоцкимъ На|стоятелемъ того Костела съ соверше|ніемъ всѣхъ обрядовъ таинства.—", "Кресть: Юринецкой Волости Михаи|ла[?] и Анны съ Лисовиковъ Бартоща=|ковъ закон: супру: сынъ родившійся|тогожъ упомянутаго выше Года|Января пятаго дня въ Д. Ксенднов[?]|кѣ Сатановскаго прихода.", "Воспріемниками были|Кресть: Игнатій Но=|восѣлецкій съ Агатою|Ѳомы Гуты супругою."],
+   "data": "1884-01-05",
+   "data_aktu": "1884-01-05",
+   "miejsce": "Ksendzówka",
+   "osoby": [
+    ["dziecko", "Jan", "Bartoszczak", "", "", "", ""],
+    ["ojciec", "Michał", "Bartoszczak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Bartoszczak", "Lisowik", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Ignacy", "Nowosielecki", "", "", "włościanin", ""],
+    ["chrzestna", "Agata", "Guta", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Brzeg karty uszkodzony, końcówka imienia ojca („Михаила”) częściowo nieczytelna. Nazwa miejscowości niepewna (Ksendzówka?). Nazwisko dziecka może brzmieć Bartoszczak lub Bartoszak (щ/ш). Nazwisko chrzestnej „Гуты” – Guta lub Huta."
+  },
+  {
+   "typ": "U",
+   "nr": "4",
+   "str": [3, 4],
+   "margines": "Юзвиковъ",
+   "kolumny": ["2.", "", "4.", "6."],
+   "tekst": ["Тысяча Восемьсотъ Восемьдесятъ четверта|го Года Января шестаго дня въ Сатанов|скомъ Римско Католическомъ приходскомъ|Костелѣ окрещено дитя именемъ Іо=|сифъ, Ксендзомъ Станиславомъ Цихоц|кимъ Настоятелемъ того Костела съ со|вершеніемъ всѣхъ обрядовъ таинства.—", "Кресть: Юринецкой Волости Антона|и Анны Юзвиковъ законныхъ суп|руговъ сынъ родивійся тогожъ упо|мянутаго выше Года Января|четвертаго дня въ С: Иванковцахъ|Сатановскаго прихода.", "Воспріемниками были|Кресть. Войцѣхъ Явный|съ Еленною Фурфьевы[?]|Петровскаго супругою."],
+   "data": "1884-01-04",
+   "data_aktu": "1884-01-06",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Józef", "Juźwik", "", "", "", ""],
+    ["ojciec", "Antoni", "Juźwik", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Juźwik", "", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wojciech", "Jawny", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Piotrowska", "", "", "mężatka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki nie podane. Imię męża chrzestnej niepewne („Фурфьевы”?)."
+  },
+  {
+   "typ": "U",
+   "nr": "5",
+   "str": [3, 4],
+   "margines": "незаконно-рожден",
+   "kolumny": ["", "3.", "5.", "6."],
+   "tekst": ["Тысяча Восемьсотъ Восемьдесятъ четвер|таго Года Января шестаго дня въ Сатанов=|скомъ Римско Католическомъ приходскомъ|Костелѣ окрещено дитя именемъ Анна, Ксен|дзомъ Станиславомъ Цихоцкимъ Настоя[?]|телемъ того Костела съ совершеніемъ|всѣхъ обрядовъ таинства.—", "Кресть: Юринецкой Волости Ма|ріи съ Родиковъ[?] Зимной незакон|но-рожденная дочь, родившаясь|тогожъ упомянутаго выше Года|Января пятаго дня въ С: Сата|новкѣ Сатановскаго прихода.", "Воспріемниками были|Кресть: Иванъ Ро=|днекъ[?], съ Маріею Пав=|ла Паася[?] супругою."],
+   "data": "1884-01-05",
+   "data_aktu": "1884-01-06",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Anna", "Zimna", "", "", "", ""],
+    ["matka", "Maria", "Zimna", "Rodik", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Rodnek", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Paaś", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Dziecko nieślubne; ojciec nie podany, na marginesie zamiast nazwiska „незаконно-рожден”. Nazwisko dziecka przyjęto po matce. Niepewne odczyty: nazwisko panieńskie matki („Родиковъ”, może Romików lub Rożików), nazwisko chrzestnego („Роднекъ”, może Rodick) i chrzestnej („Паася”, może Pajaś)."
+  }
+ ],
+ "inne": ""
+}

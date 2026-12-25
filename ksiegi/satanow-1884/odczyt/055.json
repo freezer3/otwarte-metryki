@@ -1,0 +1,106 @@
+{
+ "strony": [55, 56],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "131",
+   "str": [55, 56],
+   "margines": "Гольниковъ",
+   "kolumny": ["67", "", "9", "10"],
+   "tekst": ["Тысяча Восемьсотъ Восемьдесятъ четвер|таго Года Іюня десятаго дня въ Сата|новскомъ Римско Католическомъ при|ходскомъ Костелѣ окрещено дитя име|немъ Антонъ, Ксендзомъ Станиславомъ|Цихоцкимъ Настоятелемъ того Ко|стела съ совершеніемъ всѣхъ обря|довъ таинства.-", "Крестъ: Кузьминской Волости Іо|сифа и Маріи съ Кубиновъ[?] Гольниковъ|законныхъ супруговъ сынъ родившій|ся тогожъ упомянутаго выше Года|Іюня девятаго дня въ Д: Борщов|кѣ Сатановскаго прихода", "Воспріемниками были|Крестъ: Шымонъ Кошал|ка съ Ѳеклею Іосифа|Рудницкаго супругою"],
+   "data": "1884-06-09",
+   "data_aktu": "1884-06-10",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Golnik", "", "", "", ""],
+    ["ojciec", "Józef", "Golnik", "", "", "włościanin", "Borszczówka"],
+    ["matka", "Maria", "Golnik", "Kubin", "", "włościanka", "Borszczówka"],
+    ["chrzestny", "Szymon", "Koszałka", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Rudnicka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Кубиновъ). Nazwisko dziecka zapisane tylko w dopełniaczu l. mn. (Гольниковъ); forma podstawowa Golnik lub Golnikow."
+  },
+  {
+   "typ": "U",
+   "nr": "132",
+   "str": [55, 56],
+   "margines": "Дрогихъ",
+   "kolumny": ["68", "", "9", "10"],
+   "tekst": ["Тысяча Восемьсотъ Восемьдесятъ четвер|таго Года Іюня десятаго дня въ Сата|новскомъ Римско Католическомъ приход|скомъ Костелѣ окрещено дитя именемъ|Антонъ, Ксендзомъ Станиславомъ Цихоц|кимъ Настоятелемъ того Костела съ|совершеніемъ всѣхъ обрядовъ таинства", "Крестъ: Кузьминской Волости Андрея и|Юстины съ Худзиковъ[?] Дрогихъ закон-|ныхъ супруговъ сынъ родившійся Тогожъ|упомянутаго выше Года Іюня де|вятаго дня въ Д: Радковице Сата|новскаго прихода.-", "Воспріемниками были|Крестъ: Варфоломѣй Дро|гій съ Анною Іосифа Вер|бицкаго супругою."],
+   "data": "1884-06-09",
+   "data_aktu": "1884-06-10",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Antoni", "Drogi", "", "", "", ""],
+    ["ojciec", "Andrzej", "Drogi", "", "", "włościanin", "Radkowce"],
+    ["matka", "Justyna", "Drogi", "Chudzik", "", "włościanka", "Radkowce"],
+    ["chrzestny", "Bartłomiej", "Drogi", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Wierzbicka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: Худзиковъ (Chudzik) lub Лудзиковъ (Ludzik). Nazwisko chrzestnej w księdze: Вербицкій (Werbicka / Wierzbicka)."
+  },
+  {
+   "typ": "U",
+   "nr": "133",
+   "str": [55, 56],
+   "margines": "Надкерничныхъ",
+   "kolumny": ["", "65", "9", "10"],
+   "tekst": ["Тысяча Восемьсотъ Восемьдесятъ четвер|таго Года Іюня десятаго дня въ Сата|новскомъ Римско Католическомъ при|ходскомъ Костелѣ окрещено дитя|именемъ Маргарита, Ксендзомъ|Станиславомъ Цихоцкимъ Настояте|лемъ того Костела съ совершеніемъ|всѣхъ обрядовъ таинства.-", "Крестъ: Кузьминской Волости Мацѣя|и Магдалены съ Вольковъ Надкернич|ныхъ законныхъ супруговъ дочь, ро-|дившаясь тогожъ упомянутаго вы|ше Года Іюня девятаго дня въ Д: Бор|щовкѣ Сатановскаго прихода", "Воспріемниками были|Крестъ: Іосифъ Куртала[?]|съ Розаліею Фомы Баса|супругою."],
+   "data": "1884-06-09",
+   "data_aktu": "1884-06-10",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Małgorzata", "Nadkierniczna", "", "", "", ""],
+    ["ojciec", "Maciej", "Nadkierniczny", "", "", "włościanin", "Borszczówka"],
+    ["matka", "Magdalena", "Nadkierniczna", "Wolk", "", "włościanka", "Borszczówka"],
+    ["chrzestny", "Józef", "Kurtala", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Bas", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne: Куртала (Kurtala) lub Курпала (Kurpala). Nazwisko panieńskie matki zapisane jako Вольковъ (Wolk lub Wolkow). Nazwisko męża chrzestnej w dopełniaczu: Баса (Bas lub Basa)."
+  },
+  {
+   "typ": "U",
+   "nr": "134",
+   "str": [55, 56],
+   "margines": "Побутовъ",
+   "kolumny": ["69", "", "17", "17"],
+   "tekst": ["Тысяча Восемьсотъ Восемьдесятъ чет|вертаго Года Іюня семьнадцатаго дня|въ Сатановскомъ Римско Католичес|комъ приходскомъ Костелѣ окрещено|дитя именемъ Иванъ, Ксендзомъ|Станиславомъ Цихоцкимъ Настоя|телемъ того Костела съ совершеніемъ|всѣхъ обрядовъ таинства.-", "Крестъ: Юринецкой Вости Ивана и|Маріи Побутовъ законныхъ суп[?]|говъ сынъ родившійся тогожъ упо|мянутаго выше Года Іюня семнад|цатаго дня въ Д: Бубновкѣ Сата|новскаго прихода.-", "Воспріемниками были|Крестъ: Гаспаръ Побу|та съ Каролиною Анд|рея Грелюса[?] супругою"],
+   "data": "1884-06-17",
+   "data_aktu": "1884-06-17",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Jan", "Pobuta", "", "", "", ""],
+    ["ojciec", "Jan", "Pobuta", "", "", "włościanin", "Bubnówka"],
+    ["matka", "Maria", "Pobuta", "", "", "włościanka", "Bubnówka"],
+    ["chrzestny", "Kasper", "Pobuta", "", "", "włościanin", ""],
+    ["chrzestna", "Karolina", "Grelus", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Nazwiska panieńskiego matki nie podano. Nazwisko męża chrzestnej niepewne (Грелюса). W księdze skrócone zapisy: „Вости” zamiast „Волости” oraz niepełne „супруговъ”."
+  },
+  {
+   "typ": "U",
+   "nr": "135",
+   "str": [55, 56],
+   "margines": "Мѣдвѣдіовъ",
+   "kolumny": ["", "66", "17", "18"],
+   "tekst": ["Тысяча Восемьсотъ Восемьдесятъ чет|вертаго Года Іюня восемьнадцатаго дня|въ Сатановскомъ Римско Католическомъ|приходскомъ Костелѣ окрещено ди|тя именемъ Петрунеля, Ксендзомъ|Станиславомъ Цихоцкимъ Настояте|лемъ того Костела съ совершеніемъ|всѣхъ обрядовъ таинства.-", "Крестъ: Юринецкой Волости Луки и|Розаліи съ Собковъ Мѣдвѣдіовъ закон|ныхъ супруговъ дочь, родившаясь то|гожъ упомянутаго выше Года Іюня|семнадцатаго дня въ С: Иванков-|цахъ Сатановскаго прихода.-", "Воспріемниками были|Крестъ: Павелъ Сохар|скій, съ Маріею Ивана|Мѣдвѣдя супругою."],
+   "data": "1884-06-17",
+   "data_aktu": "1884-06-18",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Petronela", "Miedwiedź", "", "", "", ""],
+    ["ojciec", "Łukasz", "Miedwiedź", "", "", "włościanin", "Iwankowce"],
+    ["matka", "Rozalia", "Miedwiedź", "Sobek", "", "włościanka", "Iwankowce"],
+    ["chrzestny", "Paweł", "Socharski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Miedwiedź", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Karta przedziurawiona w kilku miejscach, pojedyncze litery uszkodzone. Pod tekstem o rodzicach drobny nieczytelny dopisek przy dziurze. Nazwisko panieńskie matki zapisane jako Собковъ (Sobek lub Sobko)."
+  }
+ ],
+ "inne": ""
+}
