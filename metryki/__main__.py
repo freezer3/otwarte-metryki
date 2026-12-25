@@ -53,12 +53,14 @@ def _z_archiwum(options: argparse.Namespace) -> dict:
         raise SystemExit(
             f"nazw skanów jest {len(scans)}, a księga ma {row['skanow']}. Ponad 200 skanów: kilka stron listy"
         )
-    if row and not katalog.pasuje(str(options.rok), "", row["lata"]):
-        raise SystemExit(f"rok {options.rok} nie pasuje do księgi z lat {row['lata']}")
+    first, _, last = row.get("lata", "").partition("-")
+    if row and options.rok != int(first):
+        raise SystemExit(f"podaj --rok {first}, bo to księga z lat {row['lata']}")
     return {
         "plik": row.get("tytul") or options.parafia,
         "archiwum": row.get("archiwum", ""),
         "sygnatura": row.get("sygnatura", ""),
+        "do_roku": int(last or 0),
         "jednostka": options.jednostka,
         "commons_id": 0,
         "sha1": "",
@@ -115,6 +117,8 @@ def sprawdzaj(options: argparse.Namespace) -> None:
     if problems:
         raise SystemExit("\n".join(problems))
     books = [ksiega.wczytaj(folder.name) for folder in folders]
+    if twice := sprawdz.powtorzone(books):
+        raise SystemExit("\n".join(twice))
     if options.uwagi:
         print("\n".join(f"{book.id} {note}" for book in books for note in sprawdz.uwagi(book)))
     print(f"W porządku: {len(books)} ksiąg, {sum(len(book.odczyty()) for book in books)} odczytów")

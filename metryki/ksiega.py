@@ -37,6 +37,7 @@ class Ksiega:
     stron: int
     licencja: str
     pomijamy: str = ""  # page kinds that another free index already has
+    do_roku: int = 0  # last year of a register of several years
     jednostka: int = 0  # number of the unit in szukajwarchiwach.gov.pl; its photographs are listed in skany.tsv
 
     @property

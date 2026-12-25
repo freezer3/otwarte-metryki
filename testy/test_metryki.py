@@ -1,6 +1,7 @@
 import csv
 import io
 import json
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -464,11 +465,64 @@ def test_the_catalogue_is_searched_without_polish_accents(polish, capsys):
         ("Babice", "Babicach"), ("Warszawa", "Warszawie"), ("Kielce", "Kielcach"), ("Jędrzejów", "Jędrzejowie"),
         ("Rawa", "Rawie"), ("Lublin", "Lublinie"), ("Częstochowa", "Częstochowie"), ("Żabno", "Żabnie"),
         ("Zakopane", "Zakopanem"), ("Biała", "Białej"), ("Czarnca", "Czarncy"), ("Sieradz", "Sieradzu"),
+        ("Białystok", "Białymstoku"), ("Krasnystaw", "Krasnymstawie"), ("Wieliczka", "Wieliczce"), ("Rabka", "Rabce"),
+        ("Rawa Mazowiecka", "Rawie Mazowieckiej"), ("Mińsk Mazowiecki", "Mińsku Mazowieckim"), ("Turek", "Turku"),
+        ("Jelenia Góra", "Jeleniej Górze"), ("Nowe Miasto", "Nowym Mieście"), ("Nowa Wieś", "Nowej Wsi"),
+        ("Mielec", "Mielcu"), ("Suwałki", "Suwałkach"), ("Tarnowskie Góry", "Tarnowskich Górach"), ("Dąb", "Dębie"),
+        ("Zamość", "Zamościu"), ("Końskie", "Końskich"), ("Gniezno", "Gnieźnie"), ("Ełk", "Ełku"), ("Łódź", "Łodzi"),
     ],
 )  # fmt: skip
 def test_a_place_is_found_under_its_usual_name(name, written):
     assert katalog.pasuje(name, f"Akta stanu cywilnego Parafii Rzymskokatolickiej w {written}")
     assert not katalog.pasuje(name, "Akta stanu cywilnego Parafii Rzymskokatolickiej w Rawiczu i Warcie")
+
+
+@pytest.mark.parametrize(
+    "name, other", [("Rzeszów", "Ostrzeszowie"), ("Chełm", "Chełmnie"), ("Ełk", "Wielkich"), ("Łódź", "Łódzkim")]
+)
+def test_a_longer_name_is_only_a_similar_one(name, other):
+    assert not katalog.pasuje(name, f"Parafia w {other}")
+
+
+@pytest.mark.parametrize(
+    "name", ["Białystok", "Rzeszów", "Chełm", "Wieliczka", "Rawa Mazowiecka", "Łódź", "Krasnystaw"]
+)
+def test_the_lists_in_the_repo_have_this_place(name, monkeypatch):
+    monkeypatch.setattr(katalog, "FOLDER", Path(__file__).parents[1] / "katalog")
+    assert any(katalog.pasuje(name, row.get("zespol", "")) for row in katalog.wiersze())
+
+
+def test_one_register_cannot_be_stored_twice(polish, monkeypatch):
+    shutil.copytree(polish.folder, "ksiegi/leg-inaczej-1850")
+    ksiega.pisz(
+        Path("ksiegi/leg-inaczej-1850/ksiega.json"),
+        (polish.folder / "ksiega.json").read_text(encoding="utf-8").replace("leg-1850", "leg-inaczej-1850"),
+    )
+    monkeypatch.setattr(sys, "argv", ["metryki", "sprawdz"])
+    with pytest.raises(SystemExit) as refused:
+        __main__.main()
+    assert "ta sama księga" in str(refused.value)
+
+
+def test_a_list_of_photographs_belongs_only_to_a_polish_archive(book):
+    ksiega.pisz(book.folder / "skany.tsv", "<script>")
+    assert any("nieznany plik" in problem for problem in sprawdz.bledy(book.folder))
+
+
+def test_a_register_of_several_years_takes_dates_of_all_of_them(polish):
+    polish.do_roku = 1854
+    assert not sprawdz.uwagi_wpisow(polish, [entry(data="1854-02-01", data_aktu="1854-02-03", kolumny=[])])
+    polish.do_roku = 0
+    assert sprawdz.uwagi_wpisow(polish, [entry(data="1854-02-01", data_aktu="1854-02-03", kolumny=[])])
+
+
+def test_a_place_is_not_mixed_up_with_its_voivodeship(polish, monkeypatch):
+    polish.parafia_dzis = "Łęg, województwo opolskie"
+    polish.zapisz()
+    monkeypatch.setattr(pomoc, "otwarte_zmiany", set)
+    for where in ("Opole", "opolskie"):
+        with pytest.raises(SystemExit):
+            pomoc.pomoz(1, where)
 
 
 def test_a_register_with_missing_scans_or_a_wrong_year_is_not_added(polish, monkeypatch):

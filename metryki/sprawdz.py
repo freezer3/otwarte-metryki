@@ -142,10 +142,11 @@ def bledy_odczytu(book: Ksiega, pages: list[int], reading: dict) -> list[str]:
 
 def _bledy_opisu(book: Ksiega) -> list[str]:
     """Wrong data of the book itself. Later steps build paths and links from it."""
-    numbers = (book.rok, book.commons_id, book.stron, book.jednostka)
-    texts = [value for name, value in vars(book).items() if name not in ("rok", "commons_id", "stron", "jednostka")]
+    numbers = (book.rok, book.do_roku, book.commons_id, book.stron, book.jednostka)
+    not_texts = ("rok", "do_roku", "commons_id", "stron", "jednostka")
+    texts = [value for name, value in vars(book).items() if name not in not_texts]
     if any(type(number) is not int for number in numbers) or not 0 < book.stron < MOST_PAGES:
-        return ["rok, commons_id, stron i jednostka mają być liczbami"]
+        return ["rok, do_roku, commons_id, stron i jednostka mają być liczbami"]
     if min(book.commons_id, book.jednostka) != 0 or max(book.commons_id, book.jednostka) < 1:
         return ["księga ma mieć albo commons_id, albo jednostka"]
     if book.jednostka and (
@@ -157,7 +158,9 @@ def _bledy_opisu(book: Ksiega) -> list[str]:
     if any(not isinstance(text, str) or "\n" in text for text in texts):
         return ["pola opisu mają być tekstem w jednej linii"]
     wrong = _bledy_tekstu(texts)
-    if not 1500 < book.rok <= LAST_YEAR:
+    if book.do_roku and book.do_roku <= book.rok:
+        wrong.append("do_roku to ostatni rok księgi z kilku lat, późniejszy niż rok")
+    if not 1500 < book.rok <= LAST_YEAR or book.do_roku > LAST_YEAR:
         wrong.append(f"bierzemy księgi najpóźniej z {LAST_YEAR} roku")
     if book.licencja not in OPEN_LICENCES:
         wrong.append("skany muszą być w domenie publicznej albo na CC0")
@@ -188,7 +191,9 @@ def bledy(folder: Path) -> list[str]:
         else:
             wrong = bledy_odczytu(book, groups[path.name], reading)
         problems += [f"{folder.name}/{path.name}: {problem}" for problem in wrong]
-    known = {"skany.tsv", "ksiega.json", "mapa.tsv", "odczyt", "README.md", "osoby.tsv"}
+    known = {"ksiega.json", "mapa.tsv", "odczyt", "README.md", "osoby.tsv"} | (
+        {"skany.tsv"} if book.jednostka else set()
+    )
     problems += [
         f"{folder.name}/{path.name}: nieznany plik"
         for path in folder.iterdir()
@@ -198,6 +203,16 @@ def bledy(folder: Path) -> list[str]:
         and not re.fullmatch(r"(chrzty|sluby|zgony)(-\d+)?\.md", path.name)
     ]
     return problems
+
+
+def powtorzone(books: list[Ksiega]) -> list[str]:
+    """One register stored under two names."""
+    first: dict[str, str] = {}
+    return [
+        f"{book.id}: ta sama księga co {first[book.link]}"
+        for book in books
+        if first.setdefault(book.link, book.id) != book.id
+    ]
 
 
 def _dzien(cell: str) -> int:
@@ -224,7 +239,7 @@ def uwagi_wpisow(book: Ksiega, entries: list[dict]) -> list[str]:
                 notes.append(f"{name}: dzień {what} w kolumnie {cell}, w tekście {date}")
         if entry["data"] and entry["data_aktu"] and entry["data"] > entry["data_aktu"]:
             notes.append(f"{name}: data aktu {entry['data_aktu']} przed zdarzeniem {entry['data']}")
-        if entry["data"] and not book.rok - 3 <= int(entry["data"][:4]) <= book.rok + 1:
+        if entry["data"] and not book.rok - 3 <= int(entry["data"][:4]) <= max(book.rok, book.do_roku) + 1:
             notes.append(f"{name}: data {entry['data']} poza rokiem księgi {book.rok}")
     return notes
 

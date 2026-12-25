@@ -21,6 +21,7 @@ WWW = "https://freezer3.github.io/otwarte-metryki/"
 PART = 150  # entries in one file: GitHub does not show texts over 512 KB
 COUNTER = re.compile(r"(<!-- licznik -->).*?(<!-- /licznik -->)", re.S)
 LINKS = re.compile(r"(<!-- linki -->).*?(<!-- /linki -->)", re.S)
+READY = re.compile(r"(<!-- gotowe -->).*?(<!-- /gotowe -->)", re.S)
 
 
 def data_pl(date: str) -> str:
@@ -232,10 +233,13 @@ def zbuduj_wszystko() -> str:
     _stan(books)
     totals = _podsumowanie(books, people)
     waiting = katalog.ile_ksiag()
+    ready = sum(book["jednostka"] > 0 and book["gotowe"] < book["grup"] for book in books)
+    ready_words = {"README.md": odmiana(ready, "księga", "księgi", "ksiąg"), "README.en.md": f"{ready} registers"}
     for name, words in totals.items():
         if Path(name).exists():
             text = Path(name).read_text(encoding="utf-8")
             text = COUNTER.sub(rf"\g<1>{words}\g<2>", text)
+            text = READY.sub(rf"\g<1>{ready_words[name]}\g<2>", text)
             ksiega.pisz(Path(name), LINKS.sub(rf"\g<1>{waiting}\g<2>", text))
     return totals["README.md"]
 
