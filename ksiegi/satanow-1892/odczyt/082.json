@@ -1,0 +1,87 @@
+{
+ "strony": [82, 83],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "153",
+   "str": [82, 83],
+   "margines": "Садовыхъ",
+   "kolumny": ["82", "", "19", "22"],
+   "tekst": ["Тысяча восемьсотъ девяносто|втораго года Іюля двадцать|втораго дня, въ Сатановскомъ|Римско-Католическомъ приход-|скомъ Костелѣ окрещено ди-|тя по имени Илія, ксендзомъ|Станиславомъ Цихоцкимъ|Настоятелемъ того Косте-|ла, съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Кузьминской во-|лости; Якова и Маргари-|ты съ Худзиковъ Садовыхъ|закон. супру. сынъ, родившій-|ся тогожъ упомянутаго|выше года Іюля девят-|надцатаго дня, въ д. Бор-|щовкѣ, Сатановскаго при-|хода.", "Воспріемниками|были крестьяне:|Михаилъ Зіомба,|съ Аполоніею Ми-|хаила Волянина|супругою."],
+   "data": "1892-07-19",
+   "data_aktu": "1892-07-22",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Eliasz", "Sadowy", "", "", "", ""],
+    ["ojciec", "Jakub", "Sadowy", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Małgorzata", "Sadowa", "Chudzik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Ziomba", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Wolanin", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko dziecka zapisane w dopełniaczu liczby mnogiej (Садовыхъ); możliwa forma Sadowy lub Sadowych. Nazwisko panieńskie matki: Худзиковъ, pierwsza litera Х."
+  },
+  {
+   "typ": "U",
+   "nr": "154",
+   "str": [82, 83],
+   "margines": "Блихарскихъ",
+   "kolumny": ["83", "", "20", "23"],
+   "tekst": ["Тысяча восемьсотъ девяносто|втораго года Іюля двадцать|третьяго дня, въ Сатановскомъ|Римско-Католическомъ приход-|скомъ Костелѣ окрещено дитя|по имени Илія, ксендзомъ Ста-|ниславомъ Цихоцкимъ Настоя-|телемъ того Костела, съ совер-|шеніемъ всѣхъ обрядовъ таин-|ства.", "Крестьянъ Юринецкой воло-|сти; Павла и Антонины|съ Блаховъ Блихарскихъ|закон. супру. сынъ, родившій-|ся тогожъ упомянутаго|выше года Іюля двадцата-|го дня, въ д. Жагліовкѣ, Сата-|новскаго прихода.", "Воспріемниками|были крестьяне:|Мартинъ Озименъ[?],|съ Агнѣшкою Іоси-|фа Блихарскаго|супругою."],
+   "data": "1892-07-20",
+   "data_aktu": "1892-07-23",
+   "miejsce": "Żaglówka",
+   "osoby": [
+    ["dziecko", "Eliasz", "Blicharski", "", "", "", ""],
+    ["ojciec", "Paweł", "Blicharski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Blicharska", "Blach", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marcin", "Ozimen", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Blicharska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne: Озименъ lub Озимекъ (Ozimen / Ozimek). Nazwisko panieńskie matki: Blach lub Blacha (w tekście Блаховъ). Nazwa wsi w tekście: Жагліовка."
+  },
+  {
+   "typ": "U",
+   "nr": "155",
+   "str": [82, 83],
+   "margines": "Дрогихъ",
+   "kolumny": ["", "72", "20", "27"],
+   "tekst": ["Тысяча восемьсотъ девяносто|втораго года Іюля двадцать|седьмаго дня, въ Сатановскомъ|Римско-Католическомъ при-|ходскомъ Костелѣ окрещено|дитя по имени Анна, ксендзомъ|Станиславомъ Цихоцкимъ Нас-|тоятелемъ того Костела, съ|совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Кузьминской во-|лости; Ивана и Франциш-|ки съ Колосовъ Дрогихъ закон.|супру. дочь, родившаяся то-|гожъ упомянутаго выше го-|да Іюля двадцатаго дня,|въ с. Турчинцахъ, Сатанов-|скаго прихода.", "Воспріемниками|были крестьяне:|Мацей Колоса,|съ Маріею Алексан-|дра Домбровскаго|супругою."],
+   "data": "1892-07-20",
+   "data_aktu": "1892-07-27",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Anna", "Droga", "", "", "", ""],
+    ["ojciec", "Jan", "Drogi", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Droga", "Kolosa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Maciej", "Kolosa", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Dąbrowska", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Nazwisko rodziny zapisane w dopełniaczu liczby mnogiej (Дрогихъ); możliwa forma Drogi lub Drogich. Nazwisko panieńskie matki (Колосовъ) podano według formy chrzestnego Колоса."
+  },
+  {
+   "typ": "U",
+   "nr": "156",
+   "str": [82, 83],
+   "margines": "Грудецкихъ",
+   "kolumny": ["", "73", "25", "28"],
+   "tekst": ["Тысяча восемьсотъ девяносто|втораго года Іюля двадцать|восьмаго дня, въ Сатановскомъ|Римско-Католическомъ приход-|скомъ Костелѣ окрещено дитя|по имени Анна, ксендзомъ Ста-|ниславомъ Цихоцкимъ Настоя-|телемъ того Костела, съ совер-|шеніемъ всѣхъ обрядовъ таин-|ства.", "Крестьянъ Юринецкой воло-|сти; Якова и Маріи съ Ду-|дзяковъ[?] Грудецкихъ закон.|супру. дочь, родившаяся то-|гожъ упомянутаго выше|года Іюля двадцать пята-|го дня, въ д. Жагліовкѣ, Са-|тановскаго прихода.", "Воспріемниками|были крестьяне:|Яковъ Бартощакъ[?],|съ Маріею Гаспра|Подгурскаго супру-|гою."],
+   "data": "1892-07-25",
+   "data_aktu": "1892-07-28",
+   "miejsce": "Żaglówka",
+   "osoby": [
+    ["dziecko", "Anna", "Grudecka", "", "", "", ""],
+    ["ojciec", "Jakub", "Grudecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Grudecka", "Dudziak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jakub", "Bartoszczak", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Podgurska", "", "", "żona Kaspra", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: dziura w papierze w środku wyrazu (Дудзяковъ lub Дудзяновъ). Nazwisko chrzestnego niepewne: Бартощакъ (Bartoszczak / Bartoszak). Dziury w papierze także w tekście chrztu."
+  }
+ ],
+ "inne": ""
+}

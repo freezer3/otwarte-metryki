@@ -8,7 +8,7 @@ Old Polish parish registers (baptisms, marriages, deaths), transcribed word for 
 
 ### [Search for an ancestor: surname or village](https://freezer3.github.io/otwarte-metryki/)
 
-In the collection: <!-- licznik -->17530 entries, 83573 mentions of people, 29 registers, years 1881-1915<!-- /licznik -->. Full list: [STAN.md](STAN.md).
+In the collection: <!-- licznik -->17988 entries, 85559 mentions of people, 30 registers, years 1881-1915<!-- /licznik -->. Full list: [STAN.md](STAN.md).
 
 ## Help with your tokens
 

@@ -1,0 +1,87 @@
+{
+ "strony": [50, 51],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "89",
+   "str": [50, 51],
+   "margines": "Вытковъ.",
+   "kolumny": ["\"", "44", "20", "23"],
+   "tekst": ["Тысяча восемьсотъ девяносто|втораго года Апрѣля двадцать|третьяго дня, въ Сатановскомъ|Римско-Католическомъ при-|ходскомъ Костелѣ окрещено|дитя по имени Агнѣшка,|ксендзомъ Станиславомъ|Цихоцкимъ Настоятелемъ|того Костела, съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Юринецкой воло-|сти; Франца и Оляны съ|Вытковъ - Вытковъ закон.|супру. дочь, родившаясь то-|гожъ упомянутаго выше|года Апрѣля двадцата-|го дня, въ с. Иванковцахъ,|Сатановскаго прихода.", "Воспріемниками были|крестьяне: Иванъ|Рейма, съ Марцели-|ною Иліи Явнаго[?]|супругою."],
+   "data": "1892-04-20",
+   "data_aktu": "1892-04-23",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Wytków", "", "", "", ""],
+    ["ojciec", "Franciszek", "Wytków", "", "", "włościanin", "Iwankowce"],
+    ["matka", "Olana", "Wytków", "Wytków", "", "włościanka", "Iwankowce"],
+    ["chrzestny", "Jan", "Rejma", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Jawna", "", "", "żona Eliasza", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Явнаго) odczytane niepewnie. Nazwisko panieńskie matki takie samo jak nazwisko ojca. Rodzice z gminy (wołości) Juryńce."
+  },
+  {
+   "typ": "U",
+   "nr": "90",
+   "str": [50, 51],
+   "margines": "Рогаліовъ.",
+   "kolumny": ["\"", "45", "24", "24"],
+   "tekst": ["Тысяча восемьсотъ девяносто|втораго года Апрѣля двадцать|четвертаго дня, въ Сатановскомъ|Римско-Католическомъ при-|ходскомъ Костелѣ окрещено|дитя по имени Марія, ксен-|дзомъ Станиславомъ Цихоц-|кимъ Настоятелемъ того|Костела, съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Юринецкой воло-|сти; Петра и Фелиціи съ|Жуковскихъ Рогаліовъ закон.|супру. дочь, родившаясь то-|гожъ упомянутаго выше|года Апрѣля двадцать чет-|вертаго дня, въ м. Сатано-|вѣ.", "Воспріемниками были|крестьянинъ Антонъ|Скавронскій, съ Ав-|стрійскою Поддан-|ною Магдаленною|Войцѣха Киля-|ровскаго[?] супругою."],
+   "data": "1892-04-24",
+   "data_aktu": "1892-04-24",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Maria", "Rogal", "", "", "", ""],
+    ["ojciec", "Piotr", "Rogal", "", "", "włościanin", "Satanów"],
+    ["matka", "Felicja", "Rogal", "Żukowska", "", "włościanka", "Satanów"],
+    ["chrzestny", "Antoni", "Skawroński", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Kilarowska", "", "", "poddana austriacka, żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwisko w księdze tylko w dopełniaczu l.mn. (Рогаліовъ); forma podstawowa niepewna: Rogal lub Rogala. Nazwisko chrzestnej (Киляровскаго) odczytane niepewnie, możliwe też Kimarowska. Rodzice z gminy (wołości) Juryńce."
+  },
+  {
+   "typ": "U",
+   "nr": "91",
+   "str": [50, 51],
+   "margines": "Фарфурковъ.",
+   "kolumny": ["46", "\"", "24", "24"],
+   "tekst": ["Тысяча восемьсотъ девяносто|втораго года Апрѣля двадцать|четвертаго дня, въ Сатановскомъ|Римско-Католическомъ приход-|скомъ Костелѣ окрещено дитя|по имени Францъ, ксендзомъ|Станиславомъ Цихоцкимъ|Настоятелемъ того Костела,|съ совершеніемъ всѣхъ обря-|довъ таинства.", "Крестьянъ Кузьминской во-|лости; Николая и Кляры|съ Люшніовскихъ[?] Фарфур-|ковъ закон. супру. сынъ, родив-|шійся тогожъ упомянута-|го выше года Апрѣля двад-|цать четвертаго дня, въ|с. Турчинцахъ, Сатановскаго|прихода.", "Воспріемниками|были крестьяне:|Іосифъ Сѣкъ[?], съ|Агнѣшкою Іоси-|фа Вольскаго[?]|супругою."],
+   "data": "1892-04-24",
+   "data_aktu": "1892-04-24",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Franciszek", "Farfurek", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Farfurek", "", "", "włościanin", "Turczyńce"],
+    ["matka", "Klara", "Farfurek", "Luszniowska", "", "włościanka", "Turczyńce"],
+    ["chrzestny", "Józef", "Siek", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Wolska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko w księdze tylko w dopełniaczu l.mn. (Фарфурковъ); forma podstawowa niepewna: Farfurek lub Farfurka. Niepewne odczyty: nazwisko panieńskie matki (Люшніовскихъ), nazwisko chrzestnego (Сѣкъ) i chrzestnej (Вольскаго). Rodzice z gminy (wołości) Kuźmin."
+  },
+  {
+   "typ": "U",
+   "nr": "92",
+   "str": [50, 51],
+   "margines": "Корчовыхъ.",
+   "kolumny": ["\"", "46", "27", "28"],
+   "tekst": ["Тысяча восемьсотъ девяносто|втораго года Апрѣля двад-|цать восьмаго дня, въ Сата-|новскомъ Римско-Католиче-|скомъ приходскомъ Костелѣ|окрещено дитя по имени Мар|целина, ксендзомъ Стани-[?]|славомъ Цихоцкимъ Настоя-|телемъ того Костела, съ|совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Юринецкой воло-|сти; Ивана и Феклы съ|Павельчуковъ Корчовыхъ|закон. супру. дочь, родивша-|ясь тогожъ упомянутаго|выше года Апрѣля двад-|цать седьмаго дня, въ|с. Иванковцахъ, Сатанов-|скаго прихода.", "Воспріемниками|были крестьяне:|Яковъ Сабадахъ[?],|съ Анастазіею|Павла Сохарскаго[?]|супругою."],
+   "data": "1892-04-27",
+   "data_aktu": "1892-04-28",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Marcelina", "Korczowa", "", "", "", ""],
+    ["ojciec", "Jan", "Korczowy", "", "", "włościanin", "Iwankowce"],
+    ["matka", "Tekla", "Korczowa", "Pawelczuk", "", "włościanka", "Iwankowce"],
+    ["chrzestny", "Jakub", "Sabadach", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Socharska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Karta przedziurawiona w kilku miejscach, drobne ubytki liter. Niepewne odczyty: nazwisko chrzestnego (Сабадахъ) i chrzestnej (Сохарскаго). Rodzice z gminy (wołości) Juryńce."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,31 @@
+{
+ "strony": [142, 143],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "273",
+   "str": [142, 143],
+   "margines": "Кубицкихъ",
+   "kolumny": ["140", "\"", "1 Марта 1873г.", "31."],
+   "tekst": ["Тысяча восемьсотъ девяносто|втораго года Декабря тридцать|перваго дня, въ Сатановскомъ|Римско-Католическомъ при-|ходскомъ Костелѣ дополненъ|обрядъ Св. крещенія надъ двад-|цати лѣтнимъ юношею по|имени Богумилъ, ксендзомъ|Станиславомъ Цихоцкимъ|Настоятелемъ того Костела.", "Лѣсовода, Петрековской Гу-|берніи Ченстоховскаго уѣзда,|Карла и Берты урожденной|Хельманъ[?] Кубицкихъ закон.|супру. сыномъ, родившимся|тысяча восемьсотъ семьде-|сятъ третьяго года Марта|перваго дня, въ Усадьбѣ Гюлья-|ца[?] въ приходѣ Потокъ-Зло-|ты и тогоже года Марта|24 дня по угрожавшей опа-|сности окрещеннымъ одною|только водою ксендзомъ|Людвикомъ Яниковскимъ|Настоятелемъ того прихо-|да.", "Воспріемниками|были Карлъ Горо-|дыскій, Докторъ,|съ Дворянкою Ма-|ріею Бронислава|Пенскаго супругою.", ""],
+   "data": "1873-03-01",
+   "data_aktu": "1892-12-31",
+   "miejsce": "Julianka[?] (parafia Potok Złoty)",
+   "osoby": [
+    ["dziecko", "Bogumił", "Kubicki", "", "", "", ""],
+    ["ojciec", "Karol", "Kubicki", "", "", "leśnik", "gubernia piotrkowska, powiat częstochowski"],
+    ["matka", "Berta", "Kubicka", "Helman", "", "", ""],
+    ["chrzestny", "Karol", "Horodyski", "", "", "doktor", ""],
+    ["chrzestna", "Maria", "Pieńska", "", "", "szlachcianka, żona Bronisława", ""],
+    ["ksiądz", "Ludwik", "Janikowski", "", "", "proboszcz", "Potok Złoty"]
+   ],
+   "uwagi": "Dopełnienie obrzędów chrztu nad dwudziestoletnim młodzieńcem; ochrzczony z wody 24 marca 1873 r. z powodu zagrożenia życia przez ks. Ludwika Janikowskiego, proboszcza parafii Potok Złoty. Nazwa miejsca urodzenia niepewna: w tekście „Усадьба Гюльяца[?]”, Julianka to tylko przypuszczenie. Nazwisko panieńskie matki niepewne: Хельманъ (Helman lub Chelman). Nazwisko chrzestnej w zapisie „Пенскаго”: Pieńska lub Peńska."
+  }
+ ],
+ "inne": "Что настоящая копія метрическихъ выписей о родившихся съ подлинникомъ вѣрна и никакому|сомнѣнію не подлежитъ, въ томъ подписомъ и приложеніемъ Костельной печати удостовѣряю.|Настоятель Сатановскаго Костела и вмѣстѣ Проскуровскій|Деканъ Кс: Цихоцкій|[печать:] SIGILLUM ECCLESIÆ PAROCHIALIS SATANOVENSIS"
+}
