@@ -1,0 +1,102 @@
+{
+ "strony": [100, 101],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "1",
+   "str": [100],
+   "margines": "Гросицкихъ.",
+   "kolumny": ["14."],
+   "tekst": ["… девяно|сто втораго …|Января Четырнад|цатого|… Грудецкомъ|… Ксендзъ Ало|изій Матковскій[?] Настоя|тель оного Костела|… 1. Января|… 5. Января …|12. Января …|… 1892 Года …", "Карла холостого|двадцати Четырехъ|лѣтъ, жителя Г. Камен|ца, по тринитарского|Костела Прихожанина|съ Казимирою дѣви-|цею двадцати двухъ|лѣтъ, жительною М.|Грудка и Грудецкого Ко|стела Прихожанкою, обоихъ|~~прихожанъ~~, …", "Дворянъ Ксаверія и|Михалины изъ Сави[?]|кихъ Гросиц-|кихъ …|… Австрійскихъ|Подданныхъ Адама|и Теофилы изъ Скрон[?]|чинскихъ[?] Шаляй[?]|… Дворянъ|Казимира Евдоки|мова[?], Доктора|Евстафія Таргов|ского|…"],
+   "data": "1892-01-14",
+   "data_aktu": "1892-01-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Karol", "Grosicki", "", "24 lata", "kawaler", "Kamieniec"],
+    ["panna młoda", "Kazimiera", "Szalaj", "", "22 lata", "panna", "Gródek"],
+    ["ojciec pana młodego", "Ksawery", "Grosicki", "", "", "szlachcic", ""],
+    ["matka pana młodego", "Michalina", "Grosicka", "Sawicka", "", "szlachcianka", ""],
+    ["ojciec panny młodej", "Adam", "Szalaj", "", "", "poddany austriacki", ""],
+    ["matka panny młodej", "Teofila", "Szalaj", "Skrończyńska", "", "poddana austriacka", ""],
+    ["świadek", "Kazimierz", "Eudokimow", "", "", "szlachcic", ""],
+    ["świadek", "Eustachy", "Targowski", "", "", "szlachcic, doktor", ""]
+   ],
+   "uwagi": "Niepewne odczytania: nazwisko panny młodej (Шаляй), nazwiska panieńskie matek (Sawicka, Skrończyńska; końce wierszy przy zszyciu), świadek Евдокимовъ. Słowo „Доктора” stoi między świadkami, może dotyczyć jednego lub drugiego. Pan młody z parafii potrynitarskiej w Kamieńcu. Ślubu udzielił proboszcz Alojzy Matkowski (nazwisko niepewne). Drukowane słowo „прихожанъ” skreślone."
+  },
+  {
+   "typ": "M",
+   "nr": "2",
+   "str": [100],
+   "margines": "Милецкихъ.",
+   "kolumny": ["19."],
+   "tekst": ["… девяно-|сто втораго …|Января девятнадцатого|… Грудецкомъ|… Ксендзъ Анто|ній Бржезинскій Ви|карный оного Костела|… 5. Января|… 12. Января …|19. Января …|… 1892 Года …", "Франца холостого|двадцати Семи лѣтъ|жителя С. Бедриховецъ|съ Францишкою дѣ|вицею Семнадцати|лѣтъ, жительною|М. Грудка обоихъ|Грудецкого Костела|…", "Крестьянъ, Викентія|и Маріянны изъ Овся|ковъ Милец-|кихъ …|… Крестьянъ|Петра и Маріянны|изъ Загурскихъ|Галецкихъ|… Крестьянъ|Петра Милецкого,|Ивана Деда[?],|Михаила Овсяка|…"],
+   "data": "1892-01-19",
+   "data_aktu": "1892-01-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Franciszek", "Milecki", "", "27 lat", "kawaler", "Bedrychowce"],
+    ["panna młoda", "Franciszka", "Galecka", "", "17 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Wincenty", "Milecki", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Milecka", "Owsiak", "", "włościanka", ""],
+    ["ojciec panny młodej", "Piotr", "Galecki", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marianna", "Galecka", "Zagórska", "", "włościanka", ""],
+    ["świadek", "Piotr", "Milecki", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Ded", "", "", "włościanin", ""],
+    ["świadek", "Michał", "Owsiak", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska świadka Деда (Ded)."
+  },
+  {
+   "typ": "M",
+   "nr": "3",
+   "str": [101],
+   "margines": "Белскихъ.",
+   "kolumny": ["26."],
+   "tekst": ["… втораго … Ян-|варя двадцать Шестого|… Грудецкомъ|… Ксендзъ Анто|ній Бржезинскій Ви-|карный оного Костела|… 12. Января|… 19. Января …|26го Января …|… 1892 Года …", "Юльяна Холостого|Восемнадцати лѣтъ|съ Анастасіею Дѣви-|цею Семнадцати|лѣтъ обоихъ жите|лей Д. Новосёлки|Грудецкого Костела|…", "Крестьянъ, Варфоломея|и Екатерины изъ Юзвы[?]|шыныхъ[?] Бел-|скихъ …|… Крестьянъ|Петра и Маріянны|изъ Белскихъ Ма-|ціоховъ[?]|… Крестьянъ|Мартина Белского|Іосифа Пенёнка[?]|Каэтана Рудюка[?]|…"],
+   "data": "1892-01-26",
+   "data_aktu": "1892-01-26",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["pan młody", "Julian", "Bielski", "", "18 lat", "kawaler", "Nowosiółka"],
+    ["panna młoda", "Anastazja", "Macioch", "", "17 lat", "panna", "Nowosiółka"],
+    ["ojciec pana młodego", "Bartłomiej", "Bielski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Katarzyna", "Bielska", "Józwyszyn", "", "włościanka", ""],
+    ["ojciec panny młodej", "Piotr", "Macioch", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marianna", "Macioch", "Bielska", "", "włościanka", ""],
+    ["świadek", "Marcin", "Bielski", "", "", "włościanin", ""],
+    ["świadek", "Józef", "Pienionek", "", "", "włościanin", ""],
+    ["świadek", "Kajetan", "Rudiuk", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczytania: nazwisko panieńskie matki pana młodego (Юзвышыныхъ), nazwisko panny młodej (Маціоховъ), świadkowie Pienionek i Rudiuk."
+  },
+  {
+   "typ": "M",
+   "nr": "4",
+   "str": [101],
+   "margines": "Чарнецкихъ.",
+   "kolumny": ["26."],
+   "tekst": ["… Втораго … Ян-|варя двадцать Шестого|… Грудецкомъ|… Ксендзъ Анто|ній Бржезинскій Викар-|ный оного Костела|… 5. Января|… 12 Января …|19. Января …|… 1892 Года …", "Мартина Холостого|двадцати шети[?] лѣтъ|съ Маріянною Дѣвицею|Восемнадцати лѣтъ|обоихъ жителей|М. Грудка и Грудец-|кого Костела|…", "Крестьянъ, Іосифа и|Анны изъ Козачын-|скихъ Чарнец-|кихъ …|… Крестьянъ|Станислава и Фран|цишки изъ Низеви-[?]|човъ Собковичовъ|… Крестьянъ|Павла Красневского[?],|Петра Низевича[?]|Павла Загурского,|…"],
+   "data": "1892-01-26",
+   "data_aktu": "1892-01-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Marcin", "Czarnecki", "", "26 lat", "kawaler", "Gródek"],
+    ["panna młoda", "Marianna", "Sobkowicz", "", "18 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Józef", "Czarnecki", "", "", "włościanin", ""],
+    ["matka pana młodego", "Anna", "Czarnecka", "Kozaczyńska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Stanisław", "Sobkowicz", "", "", "włościanin", ""],
+    ["matka panny młodej", "Franciszka", "Sobkowicz", "Niziewicz", "", "włościanka", ""],
+    ["świadek", "Paweł", "Kraśniewski", "", "", "włościanin", ""],
+    ["świadek", "Piotr", "Niziewicz", "", "", "włościanin", ""],
+    ["świadek", "Paweł", "Zagórski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczytania: nazwisko Низевичъ (matka panny młodej i świadek), świadek Красневскій, wiek pana młodego („шети”, zapewne 26)."
+  }
+ ],
+ "inne": ""
+}

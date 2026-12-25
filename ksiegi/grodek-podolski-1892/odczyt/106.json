@@ -1,0 +1,103 @@
+{
+ "strony": [106, 107],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "13",
+   "str": [106],
+   "margines": "Чайковъ",
+   "kolumny": ["9"],
+   "tekst": ["… девяносто втораго|… Февраля|девятого|… Грудецкомъ|… Ксендзъ|Антоній Бржезинскій|Викарный оного Костела|… 19|Января …|26. Января|… 2го Февраля|… 1892 Года|…", "Каспра вдовца Со|рока Пяти Лѣтъ|съ Маріянною|дѣвицею двад-|цати Семи Лѣтъ,|обоихъ жителей|М. Грудка и Гру-|децкого Костела|…", "Крестьянъ, Ивана и|Екатерины изъ Са|турскихъ[?] Чайковъ|… Крестьянъ Госпора[?]|и Маріянны изъ|Галасовъ[?] Коморскихъ|… Крестьянъ|Каспра Люшнёвского[?]|Ивана Внуковского[?]|Ивана Загурского|…"],
+   "data": "1892-02-09",
+   "data_aktu": "1892-02-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Kasper", "Czajka", "", "45 lat", "wdowiec", ""],
+    ["panna młoda", "Marianna", "Komorska", "", "27 lat", "panna", ""],
+    ["ojciec pana młodego", "Jan", "Czajka", "", "", "włościanin", ""],
+    ["matka pana młodego", "Katarzyna", "Czajka", "Saturska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Kasper", "Komorski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marianna", "Komorska", "Hałas", "", "włościanka", ""],
+    ["świadek", "Kasper", "Luszniowski", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Wnukowski", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Zagórski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Nazwisko pana młodego zapisane tylko w dopełniaczu l. mn. (Чайковъ): Czajka lub Czajko. Niepewne odczyty: nazwisko panieńskie matki pana młodego (Saturska, może Szaturska), nazwisko panieńskie matki panny młodej (Hałas), imię ojca panny młodej (Госпора, może Kacper/Kasper), nazwiska świadków Luszniowski i Wnukowski."
+  },
+  {
+   "typ": "M",
+   "nr": "14",
+   "str": [106],
+   "margines": "Стахурскихъ",
+   "kolumny": ["9."],
+   "tekst": ["… девяносто второго|… Февраля|девятого|… Грудецкомъ|… Ксендзъ|Антоній Бржезинскій|Викарный оного Костела|… 26.|Января …|2. Февраля|… 9. Февраля|… 1892 Года|…", "Ивана холостого|тридцати Семи|лѣтъ, съ Теклёю|дѣвицею двадцати|Пяти Лѣтъ, обоихъ|жителей М. Грудка|и Грудецкого Костела|…", "Крестьянъ, Варфоломея|и Анны изъ Кравцо-|выхъ Стахурскихъ|… Крестьянъ Шымона|и Розаліи изъ Слобо|дзяновъ Шатурскихъ|… Крестьянъ|Луки Файторовского[?]|Антона Галки,|Викентія Чырского[?]|…"],
+   "data": "1892-02-09",
+   "data_aktu": "1892-02-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Stachurski", "", "37 lat", "kawaler", ""],
+    ["panna młoda", "Tekla", "Szaturska", "", "25 lat", "panna", ""],
+    ["ojciec pana młodego", "Bartłomiej", "Stachurski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Anna", "Stachurska", "Krawiec", "", "włościanka", ""],
+    ["ojciec panny młodej", "Szymon", "Szaturski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Rozalia", "Szaturska", "Słobodzian", "", "włościanka", ""],
+    ["świadek", "Łukasz", "Fajtorowski", "", "", "włościanin", ""],
+    ["świadek", "Antoni", "Gałka", "", "", "włościanin", ""],
+    ["świadek", "Wincenty", "Czyrski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki pana młodego zapisane jako „изъ Кравцовыхъ”: Krawiec lub Krawcow. Niepewne odczyty nazwisk świadków: Файторовского (pierwsza litera poprawiana, może Райтаровского) i Чырского."
+  },
+  {
+   "typ": "M",
+   "nr": "15",
+   "str": [107],
+   "margines": "Лысыхъ",
+   "kolumny": ["9."],
+   "tekst": ["… девяносто второго|… Февраля|девятого|… Грудецкомъ|… Ксендзъ|Антоній Бржезинскій|Викарный оного Костела|… 26.|Января …|2. Февраля|… 9. Февраля|… 1892 Года|…", "Луки холостого|двадцати двухъ|лѣтъ жителя С. За|вадинецъ, съ Викто|ріею дѣвицею|девятнадцати|лѣтъ, жителькою|Д. Людвиполя[?], обоихъ[?]|Грудецкого Костела|…", "Крестьянъ, Франца и|Екатерины изъ Гра-|натовъ Лысыхъ|… Крестьянъ, Шымона|и Францишки изъ|Котлярчуковъ|Шатурскихъ|… Крестьянъ|Петра Граната|Мартина Граната|Михаила Галки|…"],
+   "data": "1892-02-09",
+   "data_aktu": "1892-02-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Łukasz", "Łysy", "", "22 lata", "kawaler", "Zawadyńce"],
+    ["panna młoda", "Wiktoria", "Szaturska", "", "19 lat", "panna", "Ludwipol"],
+    ["ojciec pana młodego", "Franciszek", "Łysy", "", "", "włościanin", ""],
+    ["matka pana młodego", "Katarzyna", "Łysa", "Granat", "", "włościanka", ""],
+    ["ojciec panny młodej", "Szymon", "Szaturski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Franciszka", "Szaturska", "Kotlarczuk", "", "włościanka", ""],
+    ["świadek", "Piotr", "Granat", "", "", "włościanin", ""],
+    ["świadek", "Marcin", "Granat", "", "", "włościanin", ""],
+    ["świadek", "Michał", "Gałka", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Pan młody z Zawadyniec, panna młoda z Ludwipola (odczyt nazwy niepewny); jako miejsce podano miejsce ślubu."
+  },
+  {
+   "typ": "M",
+   "nr": "16",
+   "str": [107],
+   "margines": "Мизювовъ[?]",
+   "kolumny": ["16."],
+   "tekst": ["… девяносто второго|… Февраля|Шестнадцатого|… Грудецкомъ|… Ксендзъ|Антоній Бржезинскій|Викарный оного Костела|… 2.|Февраля …|9. Февраля|… 16. Февраля|… 1892 Года|…", "Доминика холостого|двадцати трехъ|лѣтъ, съ Антони-|ною дѣвицею Сем|надцати Лѣтъ|обоихъ жителей|М. Грудка и Гру-|децкого Костела|…", "Крестьянъ Госпора[?] и|Анастасіи изъ Загур|скихъ Мизювовъ[?]|… Крестьянъ Фомы|и Юзефы изъ Мація-|шковъ[?] Менчынскихъ|… Крестьянъ|Викентія Мизювы[?],|Петра Мизювы[?]|Павла Загурского|…"],
+   "data": "1892-02-16",
+   "data_aktu": "1892-02-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Dominik", "Miziuwa", "", "23 lata", "kawaler", ""],
+    ["panna młoda", "Antonina", "Menczyńska", "", "17 lat", "panna", ""],
+    ["ojciec pana młodego", "Kasper", "Miziuwa", "", "", "włościanin", ""],
+    ["matka pana młodego", "Anastazja", "Miziuwa", "Zagórska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Tomasz", "Menczyński", "", "", "włościanin", ""],
+    ["matka panny młodej", "Józefa", "Menczyńska", "Maciaszek", "", "włościanka", ""],
+    ["świadek", "Wincenty", "Miziuwa", "", "", "włościanin", ""],
+    ["świadek", "Piotr", "Miziuwa", "", "", "włościanin", ""],
+    ["świadek", "Paweł", "Zagórski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Nazwisko pana młodego niepewne: Мизювовъ, możliwe też Мирзивовъ lub Мизивовъ (Mirzwa, Miziwa); to samo dotyczy świadków Wincentego i Piotra. Niepewne także imię ojca pana młodego (Госпора, może Kacper/Kasper) i nazwisko panieńskie matki panny młodej (Maciaszek)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,103 @@
+{
+ "strony": [104, 105],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "9",
+   "str": [104],
+   "margines": "Снигурскихъ.",
+   "kolumny": ["2."],
+   "tekst": ["… втораго … Фев-|раля втораго|… Грудецкомъ|… Ксендзъ Анто-|ній Бржезинскій Викар-|ный оного Костела|… 12, Января|… 19, Января …|26 Января …|… 1892 года …", "Ивана холостого|двадцати шести|лѣтъ, съ Магдален-|ного дѣвицего двад-|цати лѣтъ, обоихъ|жителей М. Грудка|и Грудецкого Костела …", "Крестьянъ Луки и|Юзефы изъ Вишня-|ровскихъ Снигур-|скихъ …|… Крестьянъ|Варфоломея и Анны|изъ Надворныхъ[?] Пта-|шниковъ|… Крестьянъ|Ивана Вишняровского|Франца Роговского,|Ивана Харжевского[?] …"],
+   "data": "1892-02-02",
+   "data_aktu": "1892-02-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Snigurski", "", "26 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Magdalena", "Ptasznik", "", "20 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Łukasz", "Snigurski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Józefa", "Snigurska", "Wiszniarowska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Bartłomiej", "Ptasznik", "", "", "włościanin", ""],
+    ["matka panny młodej", "Anna", "Ptasznik", "Nadworna", "", "włościanka", ""],
+    ["świadek", "Jan", "Wiszniarowski", "", "", "włościanin", ""],
+    ["świadek", "Franciszek", "Rogowski", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Charzewski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki panny młodej (Надворныхъ) oraz nazwiska świadka Харжевского."
+  },
+  {
+   "typ": "M",
+   "nr": "10",
+   "str": [104],
+   "margines": "Зембицкихъ.",
+   "kolumny": ["2."],
+   "tekst": ["… втораго … Фев-|раля втораго|… Грудецкомъ|… Ксендзъ Анто-|ній Бржезинскій Викар-|ный оного Костела|… 12 Января|… 19, Января …|26, Января …|… 1892 года …", "Петра холостого|девятнадцати лѣтъ|съ Екатериного дѣви-|цего семнадцати|лѣтъ, обоихъ жите-|лей м. Грудка и|Грудецкого Костела …", "Крестьянъ Варфоло-|мея и Маріянны|изъ Гнотовъ[?] Зем-|бицкихъ …|… Крестьянъ|Луки и Францишки|изъ Малецкихъ[?] За-|гурскихъ|… Крестьянъ|Петра Зембицкого,|Викентія Мирзы[?]|Ивана Гульки[?] …"],
+   "data": "1892-02-02",
+   "data_aktu": "1892-02-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Piotr", "Zembicki", "", "19 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Katarzyna", "Zagurska", "", "17 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Bartłomiej", "Zembicki", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Zembicka", "Gnot", "", "włościanka", ""],
+    ["ojciec panny młodej", "Łukasz", "Zagurski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Franciszka", "Zagurska", "Malecka", "", "włościanka", ""],
+    ["świadek", "Piotr", "Zembicki", "", "", "włościanin", ""],
+    ["świadek", "Wincenty", "Mirza", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Gulka", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk panieńskich matek (Гнотовъ, Малецкихъ) oraz nazwisk świadków Мирзы i Гульки."
+  },
+  {
+   "typ": "M",
+   "nr": "11",
+   "str": [105],
+   "margines": "Ржезицкихъ.",
+   "kolumny": ["2."],
+   "tekst": ["… девяносто втораго|… Февраля|втораго|… Грудецкомъ|… Ксендзъ|Антоній Бржезинскій|Викарный оного Костела|… 19,|Января …|26, Января|… 2, Февраля|… 1892 Года …", "Франца холостого|двадцати одного|Года съ Теклёго|дѣвицего двадцати|лѣтъ обоихъ жи-|телей С. Чарныводъ|Грудецкого Костела …", "Крестьянъ, Госифа[?] и|Дороты изъ Орже-|ховскихъ Ржезицкихъ|…|… Крестьянъ|Петра и Терезы|изъ Роговъ Дидоровъ[?]|… Крестьянъ|Доминика Значного[?],|Якова Ржезицкого|Трофима Рога …"],
+   "data": "1892-02-02",
+   "data_aktu": "1892-02-02",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["pan młody", "Franciszek", "Rzezicki", "", "21 lat", "włościanin, kawaler", "Czarnowody"],
+    ["panna młoda", "Tekla", "Didor", "", "20 lat", "włościanka, panna", "Czarnowody"],
+    ["ojciec pana młodego", "Józef", "Rzezicki", "", "", "włościanin", ""],
+    ["matka pana młodego", "Dorota", "Rzezicka", "Orzechowska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Piotr", "Didor", "", "", "włościanin", ""],
+    ["matka panny młodej", "Teresa", "Didor", "Róg", "", "włościanka", ""],
+    ["świadek", "Dominik", "Znaczny", "", "", "włościanin", ""],
+    ["świadek", "Jakub", "Rzezicki", "", "", "włościanin", ""],
+    ["świadek", "Trofim", "Róg", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt imienia ojca pana młodego (Госифа, zapewne Józef), nazwiska panny młodej (Дидоровъ) i nazwiska świadka Значного."
+  },
+  {
+   "typ": "M",
+   "nr": "12",
+   "str": [105],
+   "margines": "Собковичовъ.",
+   "kolumny": ["9."],
+   "tekst": ["… девяносто втораго|… Февраля|девятого|… Грудецкомъ|… Ксендзъ|Антоній Бржезинскій|Викарный оного Костела|… 26|Января …|2, Февраля|… 9, Февраля|… 1892 Года …", "Антона холостого|двадцати лѣтъ|съ Викторіего дѣ-|вицего тридцати|лѣтъ обоихъ жи-|телей М. Грудка|и Грудецкого Костела …", "Крестьянъ Викентія|и Екатерины изъ Мѣдз-[?]|вѣцкихъ[?] Собковичовъ|…|… Крестьянъ|Франца и Екатерины|изъ Радомскихъ|Горчицовъ[?]|… Крестьянъ|Антона Свитаны[?],|Петра Ярышевского,|Якова Марцинишина[?] …"],
+   "data": "1892-02-09",
+   "data_aktu": "1892-02-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Antoni", "Sobkowicz", "", "20 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Wiktoria", "Gorczyca", "", "30 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Wincenty", "Sobkowicz", "", "", "włościanin", ""],
+    ["matka pana młodego", "Katarzyna", "Sobkowicz", "Miedzwiecka", "", "włościanka", ""],
+    ["ojciec panny młodej", "Franciszek", "Gorczyca", "", "", "włościanin", ""],
+    ["matka panny młodej", "Katarzyna", "Gorczyca", "Radomska", "", "włościanka", ""],
+    ["świadek", "Antoni", "Switana", "", "", "włościanin", ""],
+    ["świadek", "Piotr", "Jaryszewski", "", "", "włościanin", ""],
+    ["świadek", "Jakub", "Marciniszyn", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki pana młodego (Мѣдзвѣцкихъ), nazwiska panny młodej (Горчицовъ) oraz nazwisk świadków Свитаны i Марцинишина."
+  }
+ ],
+ "inne": ""
+}

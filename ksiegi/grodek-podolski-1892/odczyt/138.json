@@ -1,0 +1,57 @@
+{
+ "strony": [138],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "81",
+   "str": [138],
+   "margines": "Левандовскихъ.",
+   "kolumny": ["22."],
+   "tekst": ["… второго … Ноя-|бря двадцать второго|… Грудецкомъ|… Ксендзъ Ало-|изій Матковскій Настоя-|тель оного Костела|… 8 Ноября|… 15 Ноября …|22 Ноября …|… 1892 года …", "Якова холостого|двадцати шести|лѣтъ съ Терессою|дѣвицею двадцати|трехъ лѣтъ, обоихъ|жителей М. Грудка и|Грудецкого Костела|…", "Крестьянъ Франца и|Геленны изъ Слободзя-[?]|новъ Левандов-|скихъ … Крестьянъ|Антона и Евы изъ|Игольниковъ[?] Сви-|тановъ[?]|… Крестьянъ|Павла Шостака,|Франца Жлобицкого[?]|Мартина Ленги[?],|…"],
+   "data": "1892-11-22",
+   "data_aktu": "1892-11-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jakub", "Lewandowski", "", "26 lat", "kawaler, włościanin", "Gródek"],
+    ["panna młoda", "Teresa", "Switan", "", "23 lata", "panna, włościanka", "Gródek"],
+    ["ojciec pana młodego", "Franciszek", "Lewandowski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Helena", "Lewandowska", "Słobodzian", "", "włościanka", ""],
+    ["ojciec panny młodej", "Antoni", "Switan", "", "", "włościanin", ""],
+    ["matka panny młodej", "Ewa", "Switan", "Igolnik", "", "włościanka", ""],
+    ["świadek", "Paweł", "Szostak", "", "", "włościanin", ""],
+    ["świadek", "Franciszek", "Żłobicki", "", "", "włościanin", ""],
+    ["świadek", "Marcin", "Lenga", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: panny młodej (Свитановъ), jej matki z domu (Игольниковъ) oraz świadków Żłobicki i Lenga; nazwisko rodowe matki pana młodego (Слободзяновъ) częściowo niewyraźne przy zszyciu."
+  },
+  {
+   "typ": "M",
+   "nr": "82",
+   "str": [138],
+   "margines": "Карнецкихъ.[?]",
+   "kolumny": ["22."],
+   "tekst": ["… второго … Ноя-|бря двадцать второго|… Грудецкомъ|… Ксендзъ Ало-|изій Матковскій Настоя-|тель оного Костела|… 8 Ноября|… 15 Ноября …|22 Ноября …|… 1892 года …", "Станислава холостого|двадцати шести лѣтъ|жителя С. Гелетинецъ[?]|Фульштинского Костела|прихожанина, съ Апо-|лоніею дѣвицею восем-|надцати лѣтъ житель-|кою Кузьминской Слобод-|ки Грудецкого Костела|прихожанкою, обоихъ|~~прихожанъ~~, …", "Крестьянъ Ивана и|Магдаленны изъ Стад-[?]|кѣвичовъ[?] Карнец-[?]|кихъ … Крестьянъ|Андрея и Варвары|изъ Паевскихъ[?]|Водзянскихъ|… Крестьянъ|Франца Карнецкого[?],|Михаила Водзянского|Ивана Водзянского|…"],
+   "data": "1892-11-22",
+   "data_aktu": "1892-11-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Stanisław", "Karnecki", "", "26 lat", "kawaler, włościanin", "Heletyńce"],
+    ["panna młoda", "Apolonia", "Wodzianska", "", "18 lat", "panna, włościanka", "Słobódka Kuźmińska"],
+    ["ojciec pana młodego", "Jan", "Karnecki", "", "", "włościanin", ""],
+    ["matka pana młodego", "Magdalena", "Karnecka", "Stadkiewicz", "", "włościanka", ""],
+    ["ojciec panny młodej", "Andrzej", "Wodzianski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Barbara", "Wodzianska", "Pajewska", "", "włościanka", ""],
+    ["świadek", "Franciszek", "Karnecki", "", "", "włościanin", ""],
+    ["świadek", "Michał", "Wodzianski", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Wodzianski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska pana młodego: Карнецкихъ, możliwe też Карпецкихъ / Чарнецкихъ (Karpecki / Czarnecki). Niepewne nazwiska rodowe matek: Stadkiewicz (koniec wiersza niewyraźny przy zszyciu) i Pajewska. Pan młody z parafii Felsztyn. Drukowane słowo «прихожанъ» przekreślone."
+  }
+ ],
+ "inne": "Что сіи Метрическія выпис[...]"
+}

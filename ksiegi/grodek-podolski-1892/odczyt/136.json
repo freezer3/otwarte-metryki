@@ -1,0 +1,103 @@
+{
+ "strony": [136, 137],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "73",
+   "str": [136],
+   "margines": "Перцова.",
+   "kolumny": ["8."],
+   "tekst": ["… девяноста втораго | … Ноября | восьмого | … Грудецкомъ | … Ксендзъ | Алоизій Матковскій | Настоятель оного Костела | … 25. | Октября … | 1. Ноября | … 8. Ноября | … 1892 года …", "Антона холостого | двадцати четырехъ | лѣтъ жителя С. Бед- | риховецъ, съ Анною | дѣвицею восемнадца | ти лѣтъ житель- | кою М. Грудко, обо- | ихъ Грудецкого Костела …", "Крестьянъ, Григорія и | Екатерины изъ Шен | деровъ Перцовъ | … Крестьянъ Франца | и Анны изъ Кинько-[?] | Ленговъ | … Крестьянъ | Шымона Шендеры, | Іосифа Колтовы,[?] | Петра Вышынского …"],
+   "data": "1892-11-08",
+   "data_aktu": "1892-11-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Antoni", "Perc", "", "24 lata", "kawaler, włościanin", "Bedrychowce"],
+    ["panna młoda", "Anna", "Leng", "", "18 lat", "panna, włościanka", "Gródek"],
+    ["ojciec pana młodego", "Grzegorz", "Perc", "", "", "włościanin", ""],
+    ["matka pana młodego", "Katarzyna", "Perc", "Szendera", "", "włościanka", ""],
+    ["ojciec panny młodej", "Franciszek", "Leng", "", "", "włościanin", ""],
+    ["matka panny młodej", "Anna", "Leng", "Kińko [?]", "", "włościanka", ""],
+    ["świadek", "Szymon", "Szendera", "", "", "włościanin", ""],
+    ["świadek", "Józef", "Kołtowa [?]", "", "", "włościanin", ""],
+    ["świadek", "Piotr", "Wyszyński", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki panny młodej (koniec słowa przy zszyciu) oraz nazwiska świadka Józefa. Nazwiska Perc i Leng odtworzone z form „Перцовъ”, „Ленговъ”; możliwe też Perec / Perca i Lenga."
+  },
+  {
+   "typ": "M",
+   "nr": "74",
+   "str": [136],
+   "margines": "Думиховъ.",
+   "kolumny": ["8."],
+   "tekst": ["… девяноста втораго | … Ноября | восьмого | … Грудецкомъ | … Ксендзъ | Алоизій Матковскій На- | стоятель оного Костела | … 25. | Октября … | 1. Ноября | … 8. Ноября | … 1892 года …", "Феодора холостого | двадцати пяти | лѣтъ съ Гоноратою | дѣвицею двадцати | четырехъ лѣтъ обо- | ихъ жителей Д. Па- | пирни, Грудец- | кого Костела …", "Крестьянъ, Юльяна и | и Кидеры[?] изъ Явныхъ[?] | Думиховъ | … Крестьянъ Влади- | слава и Маріянны | изъ Янечковъ[?] | Сорокатыхъ | … Крестьянъ | Фомы Плавуцкого,[?] | Карла Явного,[?] | Фомы Беднарчука …"],
+   "data": "1892-11-08",
+   "data_aktu": "1892-11-08",
+   "miejsce": "Papiernia",
+   "osoby": [
+    ["pan młody", "Teodor", "Dumich", "", "25 lat", "kawaler, włościanin", "Papiernia"],
+    ["panna młoda", "Honorata", "Sorokaty", "", "24 lata", "panna, włościanka", "Papiernia"],
+    ["ojciec pana młodego", "Julian", "Dumich", "", "", "włościanin", ""],
+    ["matka pana młodego", "Kidera [?]", "Dumich", "Jawny [?]", "", "włościanka", ""],
+    ["ojciec panny młodej", "Władysław", "Sorokaty", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marianna", "Sorokaty", "Janeczko [?]", "", "włościanka", ""],
+    ["świadek", "Tomasz", "Pławucki [?]", "", "", "włościanin", ""],
+    ["świadek", "Karol", "Jawny [?]", "", "", "włościanin", ""],
+    ["świadek", "Tomasz", "Bednarczuk", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Imię matki pana młodego niepewne: odczytane jako „Кидеры”, być może zniekształcona forma innego imienia (np. Izydora). Niepewne nazwiska Jawny (możliwe też Diwny), Janeczko i Pławucki. Spójnik „и” zapisany dwukrotnie."
+  },
+  {
+   "typ": "M",
+   "nr": "77",
+   "str": [137],
+   "margines": "Заіонцовъ.",
+   "kolumny": ["8."],
+   "tekst": ["… второго … Ноя | бря восьмого | … Грудецкомъ | … Ксендзъ Ало | изій Матковскій Насто | ятель оного Костела | … 18. Октября | … 25. Октября … | 1. Ноября … | … 1892 года …", "Ивана холостого | двадцати четырехъ | лѣтъ, съ Марцелиною | дѣвицею двадцати | одного года обоихъ | жителя М. Купина | Грудецкого Костела …", "Крестьянъ, Петра и | Теклы[?] изъ Заворот- | ныхъ Заіон- | цовъ … Крестьянъ | Іосифа и Анны изъ | Воловичовъ[?] | Сикирковъ[?] | … Крестьянъ | Войцѣха Старшинс-[?] | Войцѣха Патлатого[?] | Кирилія Штыха[?] …"],
+   "data": "1892-11-08",
+   "data_aktu": "1892-11-08",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["pan młody", "Jan", "Zając", "", "24 lata", "kawaler, włościanin", "Kupin"],
+    ["panna młoda", "Marcelina", "Sikirka [?]", "", "21 lat", "panna, włościanka", "Kupin"],
+    ["ojciec pana młodego", "Piotr", "Zając", "", "", "włościanin", ""],
+    ["matka pana młodego", "Tekla [?]", "Zając", "Zawrotny", "", "włościanka", ""],
+    ["ojciec panny młodej", "Józef", "Sikirka [?]", "", "", "włościanin", ""],
+    ["matka panny młodej", "Anna", "Sikirka [?]", "Wołowicz [?]", "", "włościanka", ""],
+    ["świadek", "Wojciech", "Starszyński [?]", "", "", "włościanin", ""],
+    ["świadek", "Wojciech", "Patłaty [?]", "", "", "włościanin", ""],
+    ["świadek", "Cyryl", "Sztych [?]", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne nazwiska panny młodej (Sikirka, możliwe też Sikierka), jej matki z domu oraz wszystkich świadków; końce nazwisk dwóch pierwszych świadków giną przy zszyciu. Nazwisko matki pana młodego z domu zapisane „Заворотныхъ” (Zaworotny)."
+  },
+  {
+   "typ": "M",
+   "nr": "78",
+   "str": [137],
+   "margines": "Ковальчуковъ",
+   "kolumny": ["15"],
+   "tekst": ["… второго … Ноя | бря пятнадцатого | … Грудецкомъ | … Ксендзъ Ало | изій Матковскій Насто- | ятель оного Костела | … 1. Ноября | … 8. Ноября … | 15. Ноября … | … 1892 года …", "Ивана холостого | двадцати пяти лѣтъ | жителя Д. Новосёлки | съ Екатериною дѣви- | цею двадцати пяти | лѣтъ жителькою | Д. Папирни обоихъ | Грудецкого Костела …", "Крестьянъ Ивана и | Маріянны изъ Чор- | ныхъ Коваль- | чуковъ … Крестьянъ | Ивана и Юзефы изъ | Чырковъ[?] Рокошовъ[?] | … Крестьянъ | Ильи Гусака, | Казимира Чорного, | Леона Чырки,[?] …"],
+   "data": "1892-11-15",
+   "data_aktu": "1892-11-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Kowalczuk", "", "25 lat", "kawaler, włościanin", "Nowosiółka"],
+    ["panna młoda", "Katarzyna", "Rokosz [?]", "", "25 lat", "panna, włościanka", "Papiernia"],
+    ["ojciec pana młodego", "Jan", "Kowalczuk", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Kowalczuk", "Czorny", "", "włościanka", ""],
+    ["ojciec panny młodej", "Jan", "Rokosz [?]", "", "", "włościanin", ""],
+    ["matka panny młodej", "Józefa", "Rokosz [?]", "Czyrka [?]", "", "włościanka", ""],
+    ["świadek", "Eliasz", "Husak", "", "", "włościanin", ""],
+    ["świadek", "Kazimierz", "Czorny", "", "", "włościanin", ""],
+    ["świadek", "Leon", "Czyrka [?]", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk Rokosz i Czyrka. Nazwisko świadka „Гусака” możliwe też jako Gusak."
+  }
+ ],
+ "inne": ""
+}

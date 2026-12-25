@@ -1,0 +1,124 @@
+{
+ "strony": [13, 14],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "39",
+   "str": [13, 14],
+   "margines": "Ковальчуковъ",
+   "kolumny": ["", "24", "12", "13"],
+   "tekst": ["Тысяча восемсотъ девяносто второго|Года Февраля тринадцатого дня, въ|Грудецкомъ Римско-Католическомъ при|ходскомъ Костелѣ окрещено дитя по|имени Юлія Ксендзомъ Антоніемъ|Бржезинскимъ Викарнымъ оного|Костела съ совершеніемъ всѣхъ об-|рядовъ таинства.", "Крестьянъ, Шымона и Магдалены|изъ Крыщышыныхъ[?] Ковальчуковъ|законныхъ Супруговъ дочь, родив-|шаяся текущаго Года и Мца двѣ|надцатого дня, сего Грудецкого при|хода въ С. Яромиркѣ.", "Воспріемниками были|Кр. Францъ Крыщышынъ[?]|съ Анною Супругою|Андрея Ковальчука"],
+   "data": "1892-02-12",
+   "data_aktu": "1892-02-13",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Julia", "Kowalczuk", "", "", "", ""],
+    ["ojciec", "Szymon", "Kowalczuk", "", "", "włościanin", "Jaromirka"],
+    ["matka", "Magdalena", "Kowalczuk", "Kryszczyszyn", "", "włościanka", "Jaromirka"],
+    ["chrzestny", "Franciszek", "Kryszczyszyn", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Kowalczuk", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki i nazwiska chrzestnego (Крыщышынъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "40",
+   "str": [13, 14],
+   "margines": "Піотровской",
+   "kolumny": ["", "25", "13", "14"],
+   "tekst": ["Тысяча восемсотъ девяносто второго|Года Февраля четырнадцатого дня, въ|Грудецкомъ Римско-Католическомъ при|ходскомъ Костелѣ окрещено дитя по|имени Розалія Ксендзомъ Антоніемъ|Бржезинскимъ Викарнымъ оного Ко-|стела съ совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянки, Францишки Домини|ковой Піотровской незаконно|рожденная дочь, родившаяся|текущаго Года и Мца тринад-|цатого дня, сего Грудецкого при-|хода въ С. Олексинцѣ-Подлесномъ.", "Воспріемниками были|Кр. Михаилъ Горецкій[?]|съ Антониною Супру-|гою Александра Вили-|невича[?]."],
+   "data": "1892-02-13",
+   "data_aktu": "1892-02-14",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Rozalia", "Piotrowska", "", "", "nieślubna", ""],
+    ["matka", "Franciszka", "Piotrowska", "", "", "włościanka, córka Dominika", "Oleksiniec Podleśny"],
+    ["chrzestny", "Michał", "Gorecki", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Wilinewicz", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Dziecko nieślubne, ojca nie podano. Niepewny odczyt nazwisk chrzestnych (Горецкій, Вилиневича). „Доминиковой” odczytano jako patronimik."
+  },
+  {
+   "typ": "U",
+   "nr": "41",
+   "str": [13, 14],
+   "margines": "Брылинскихъ",
+   "kolumny": ["", "26", "11", "16"],
+   "tekst": ["Тысяча восемсотъ девяносто второго Го-|да Февраля шестнадцатого дня, въ|Грудецкомъ Римско-Католическомъ при|ходскомъ Костелѣ окрещено дитя|по имени Юзефа Ксендзомъ Анто-|ніемъ Бржезинскимъ Викарнымъ|оного Костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ, Григорія и Маріянны|изъ Стржельскихъ Брылинскихъ|законныхъ Супруговъ дочь, родив-|шаяся текущаго Года и Мца|одинадцатого дня, сего Грудецкого|Прихода въ М. Купинѣ.", "Воспріемниками были|Кр. Станиславъ Ту-|становскій съ Доротою|Супругою Эразма[?]|Стржельского."],
+   "data": "1892-02-11",
+   "data_aktu": "1892-02-16",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Józefa", "Brylińska", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Bryliński", "", "", "włościanin", "Kupin"],
+    ["matka", "Marianna", "Brylińska", "Strzelska", "", "włościanka", "Kupin"],
+    ["chrzestny", "Stanisław", "Tustanowski", "", "", "włościanin", ""],
+    ["chrzestna", "Dorota", "Strzelska", "", "", "żona Erazma", ""]
+   ],
+   "uwagi": "Niepewny odczyt imienia męża chrzestnej (Эразма)."
+  },
+  {
+   "typ": "U",
+   "nr": "42",
+   "str": [13, 14],
+   "margines": "Марчуковъ",
+   "kolumny": ["", "27", "13", "16"],
+   "tekst": ["Тысяча восемсотъ девяносто второго Года|Февраля шестнадцатого дня, въ Гру-|децкомъ Римско-Католическомъ при|ходскомъ Костелѣ окрещено дитя по|имени Маріянна Ксендзомъ Анто-|ніемъ Бржезинскимъ Викарнымъ|оного Костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ, Франца и Екатерины|изъ Кульповъ[?] Марчуковъ закон-|ныхъ Супруговъ дочь, родившаяся|текущаго Года и Мца тринад-|цатого дня, сего Грудецкого Прихода|въ С. Бедриховцахъ.", "Воспріемниками были|Кр. Карлъ Милецкій[?]|съ Маріянною Супру-|гою Людвика Марчу-|ка."],
+   "data": "1892-02-13",
+   "data_aktu": "1892-02-16",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Marianna", "Marczuk", "", "", "", ""],
+    ["ojciec", "Franciszek", "Marczuk", "", "", "włościanin", "Bedrychowce"],
+    ["matka", "Katarzyna", "Marczuk", "Kulpa", "", "włościanka", "Bedrychowce"],
+    ["chrzestny", "Karol", "Milecki", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Marczuk", "", "", "żona Ludwika", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Кульповъ; możliwe Kulpa lub Kulp) i nazwiska chrzestnego (Милецкій)."
+  },
+  {
+   "typ": "U",
+   "nr": "43",
+   "str": [13, 14],
+   "margines": "Явныхъ",
+   "kolumny": ["16", "", "17", "19"],
+   "tekst": ["Тысяча восемсотъ девяносто второго Года|Февраля девятнадцатого дня, въ Гру|децкомъ Римско-Католическомъ при-|ходскомъ Костелѣ окрещено дитя|по имени Михаилъ Ксендзомъ|Антоніемъ Бржезинскимъ Ви-|карнымъ оного Костела съ совер-|шеніемъ всѣхъ обрядовъ таинства.", "Крестьянъ, Грудецкой Волости,|Карла и Анны изъ Биленькихъ|Явныхъ законныхъ Супруговъ|Сынъ, родившійся текущаго Года|и Мца Семнадцатого дня, сего|Грудецкого Прихода въ Д. Папирнѣ", "Воспріемниками были|Кр. Ѳома Ющышынъ[?]|съ Юлiею[?] Супругою|Ѳомы Плавуцкого[?]."],
+   "data": "1892-02-17",
+   "data_aktu": "1892-02-19",
+   "miejsce": "Papiernia",
+   "osoby": [
+    ["dziecko", "Michał", "Jawny", "", "", "", ""],
+    ["ojciec", "Karol", "Jawny", "", "", "włościanin", "Papiernia"],
+    ["matka", "Anna", "Jawna", "Bileńka", "", "włościanka", "Papiernia"],
+    ["chrzestny", "Tomasz", "Juszczyszyn", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Pławucka", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Rodzice z gminy (wołosti) gródeckiej. Niepewny odczyt danych chrzestnych (Ющышынъ, Юлiею, Плавуцкого)."
+  },
+  {
+   "typ": "U",
+   "nr": "44",
+   "str": [13, 14],
+   "margines": "Бѣлскихъ[?]",
+   "kolumny": ["17", "", "16 13/III", "20 13/III[?]"],
+   "tekst": ["Тысяча восемсотъ девяносто второго Го-|да Февраля двадцатого дня, въ|Грудецкомъ Римско-Католи[...]|Приходскомъ Костелѣ окрещено|дитя по имени Іосифъ Ксен-|дзомъ Антоніемъ Брже-|зинскимъ Викарнымъ оно-|го Костела съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ, Кузьминской Волости,|Казимира и Розаліи изъ Рач-|ко[...][?] Белскихъ[?] законныхъ Су-|пруговъ сынъ, родившійся|текущаго Года и Мца шест-|надцатого дня, сего Грудецкого|Прихода въ С. Кременной.", "Воспріемниками были|Кр. Иванъ Белскій[?] съ|Францишкою Супру-|гою Ивана Радюка[?]."],
+   "data": "1892-02-16",
+   "data_aktu": "1892-02-20",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Józef", "Bielski", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Bielski", "", "", "włościanin", "Krzemienna"],
+    ["matka", "Rozalia", "Bielska", "Raczko[...]", "", "włościanka", "Krzemienna"],
+    ["chrzestny", "Jan", "Bielski", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Radiuk", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Karta uszkodzona (dziura): nazwisko panieńskie matki czytelne tylko częściowo (Рач-|ко...). Niepewny odczyt nazwiska rodziny na marginesie i w tekście (Бѣлскихъ / Белскихъ) oraz nazwiska męża chrzestnej (Радюка). Pod datami urodzenia i chrztu późniejszy dopisek innym atramentem, z poprawkami: 13/III i 13/III[?]; w polach daty podano daty z tekstu (16 i 20 lutego). Rodzice z gminy (wołosti) kuźmińskiej."
+  }
+ ],
+ "inne": ""
+}

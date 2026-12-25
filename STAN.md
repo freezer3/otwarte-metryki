@@ -10,7 +10,7 @@
 | [Gródek Podolski, rzymskokatolicka, 1887](ksiegi/grodek-podolski-1887/) | 584 | 91 z 91 |
 | [Gródek Podolski, rzymskokatolicka, 1888](ksiegi/grodek-podolski-1888/) | 669 | 103 z 103 |
 | [Gródek Podolski, rzymskokatolicka, 1890](ksiegi/grodek-podolski-1890/) | 642 | 97 z 97 |
-| [Gródek Podolski, rzymskokatolicka, 1892](ksiegi/grodek-podolski-1892/) | 0 | 0 z 96 |
+| [Gródek Podolski, rzymskokatolicka, 1892](ksiegi/grodek-podolski-1892/) | 694 | 96 z 96 |
 | [Gródek Podolski, rzymskokatolicka, 1893](ksiegi/grodek-podolski-1893/) | 0 | 0 z 97 |
 | [Gródek Podolski, rzymskokatolicka, 1894](ksiegi/grodek-podolski-1894/) | 0 | 0 z 104 |
 | [Gródek Podolski, rzymskokatolicka, 1906](ksiegi/grodek-podolski-1906/) | 0 | 0 z 136 |
@@ -39,8 +39,8 @@
 | [Satanów, rzymskokatolicka, 1905](ksiegi/satanow-1905/) | 0 | 0 z 88 |
 | [Satanów, rzymskokatolicka, 1906](ksiegi/satanow-1906/) | 0 | 0 z 112 |
 | [Satanów, rzymskokatolicka, 1907](ksiegi/satanow-1907/) | 0 | 0 z 65 |
-| [Satanów, rzymskokatolicka, 1909](ksiegi/satanow-1909/) | 0 | czeka na mapę stron |
-| [Satanów, rzymskokatolicka, 1910](ksiegi/satanow-1910/) | 0 | czeka na mapę stron |
+| [Satanów, rzymskokatolicka, 1909](ksiegi/satanow-1909/) | 0 | 0 z 65 |
+| [Satanów, rzymskokatolicka, 1910](ksiegi/satanow-1910/) | 0 | 0 z 68 |
 | [Satanów, rzymskokatolicka, 1911](ksiegi/satanow-1911/) | 0 | czeka na mapę stron |
 | [Satanów, rzymskokatolicka, 1912](ksiegi/satanow-1912/) | 0 | czeka na mapę stron |
 | [Satanów, rzymskokatolicka, 1913](ksiegi/satanow-1913/) | 0 | czeka na mapę stron |

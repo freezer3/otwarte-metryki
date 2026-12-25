@@ -1,0 +1,144 @@
+{
+ "strony": [17, 18],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "52",
+   "str": [17, 18],
+   "margines": "Слободзяновъ[?]",
+   "kolumny": ["", "31", "21", "23"],
+   "tekst": ["Тысяча восемсотъ девяносто второго Года|Февраля двадцать третьяго дня, въ|Грудецкомъ Римско-Католическомъ При|ходскомъ Костелѣ Окрещено дитя|по имени Вероника Ксендзомъ|Антоніемъ Бржезинскимъ Викар|нымъ оного Костела съ соверше-|ніемъ всѣхъ обрядовъ Таинства.", "Крестьянъ, Петра и Юзефы изъ За|гурскихъ Слободзяновъ законныхъ|Супруговъ дочь, родившаяся теку|щаго Года и Мца двадцать перво|го дня, сего Прихода въ м. Грудкѣ.", "Воспріемниками были|Кр. Войцѣхъ Крочакъ[?]|съ Марцелиною Супру-|гою Антона Загур|ского."],
+   "data": "1892-02-21",
+   "data_aktu": "1892-02-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Weronika", "Słobodzian", "", "", "", ""],
+    ["ojciec", "Piotr", "Słobodzian", "", "", "włościanin", "Gródek"],
+    ["matka", "Józefa", "Słobodzian", "Zagórska", "", "włościanka", "Gródek"],
+    ["chrzestny", "Wojciech", "Kroczak", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Zagórska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie słabo czytelne, w kolumnie rodziców „Слободзяновъ”. Nazwisko chrzestnego (Kroczak) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "53",
+   "str": [17, 18],
+   "margines": "Перцовъ.",
+   "kolumny": ["22", "", "21", "23"],
+   "tekst": ["Тысяча восемсотъ девяносто второго Года|Февраля двадцать третьяго дня, въ Грудец|комъ Римско-Католическомъ Приходскомъ|Костелѣ Окрещено Дитя по имени Іосифъ|Ксендзомъ Антоніемъ Бржезинскимъ|Викарнымъ оного Костела съ соверше|ніемъ всѣхъ обрядовъ Таинства.", "Крестьянъ Кузьминской Волости|Ивана и Викторіи изъ Радом-|скихъ Перцовъ законныхъ Су-|пруговъ сынъ, родившійся теку|щаго Года и Мца двадцать перво|го дня, сего Грудецкого Прихода въ|С. Бедриховцахъ[?].", "Воспріемниками бы|ли; Кр. Францъ Ма-|зуръ съ Маріянною|Супругою Петра|Радомского."],
+   "data": "1892-02-21",
+   "data_aktu": "1892-02-23",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Józef", "Perc", "", "", "", ""],
+    ["ojciec", "Jan", "Perc", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Wiktoria", "Perc", "Radomska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Franciszek", "Mazur", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Radomska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Forma mianownika nazwiska niepewna: „Перцовъ” może oznaczać Perc lub Percow. Pierwsza litera nazwy wsi odczytana niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "54",
+   "str": [17, 18],
+   "margines": "Жыловскихъ[?]",
+   "kolumny": ["23", "", "21", "23"],
+   "tekst": ["Тысяча восемсотъ девяносто второго Года|Февраля двадцать третьяго дня, въ Гру|децкомъ Римско-Католическомъ Приход|скомъ Костелѣ окрещено дитя по име|ни Францъ Ксендзомъ Антоніемъ|Бржезинскимъ Викарнымъ оного|Костела съ совершеніемъ всѣхъ об-|рядовъ Таинства.", "Поб: Солд: Грудецкой Волости, Ивана|и Терессы изъ Пѣржхаловъ[?] Жылов-|скихъ законныхъ супруговъ сынъ, ро|дившійся текущаго Года и Мца двад|цать первого дня, сего Прихода въ м.|Грудкѣ.", "Воспріемниками были|Кр. Ѳома Горчыца съ|Терессою супругою И-|вана Загурского."],
+   "data": "1892-02-21",
+   "data_aktu": "1892-02-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Żyłowski", "", "", "", ""],
+    ["ojciec", "Jan", "Żyłowski", "", "", "żołnierz", "gmina Gródek"],
+    ["matka", "Teresa", "Żyłowska", "Pierzchała", "", "żona żołnierza", "gmina Gródek"],
+    ["chrzestny", "Tomasz", "Gorczyca", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Zagórska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko Żyłowski odczytane niepewnie, zwłaszcza na marginesie. Nazwisko panieńskie matki (Pierzchała) niepewne. Skrót „Поб: Солд:” przy ojcu pozostawiono bez rozwinięcia."
+  },
+  {
+   "typ": "U",
+   "nr": "55",
+   "str": [17, 18],
+   "margines": "Куковскихъ",
+   "kolumny": ["", "32", "22", "24"],
+   "tekst": ["Тысяча восемсотъ девяносто второго Года|Февраля двадцать четвертого дня, въ|Грудецкомъ Римско-Католическомъ|Приходскомъ Костелѣ Окрещено Дитя|по имени Антонина Ксендзомъ Анто|ніемъ Бржезинскимъ Викарнымъ оного Ко-|стела съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ, Франца и Елисаветы|изъ Розманковъ[?] Куковскихъ|законныхъ Супруговъ дочь, родивша|яся текущаго Года и Мца двад|цать второго дня, сего Прихода|въ м. Грудкѣ.", "Воспріемниками были|Кр. Іосифъ Куковскій|съ Францишкою супру|гою Петра Куковского"],
+   "data": "1892-02-22",
+   "data_aktu": "1892-02-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antonina", "Kukowska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Kukowski", "", "", "włościanin", "Gródek"],
+    ["matka", "Elżbieta", "Kukowska", "Rozmanek", "", "włościanka", "Gródek"],
+    ["chrzestny", "Józef", "Kukowski", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Kukowska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki odczytane niepewnie (Розманковъ: Rozmanek lub Rozmanko)."
+  },
+  {
+   "typ": "U",
+   "nr": "56",
+   "str": [17, 18],
+   "margines": "Галецкихъ",
+   "kolumny": ["", "33", "21", "24"],
+   "tekst": ["Тысяча восемсотъ девяносто второго Года|Февраля двадцать четвертого дня, въ|Грудецкомъ Римско-Католическомъ При|ходскомъ Костелѣ окрещено дитя по име|ни Вероника, Ксендзомъ Антоніемъ Брже|зинскимъ Викарнымъ оного Костела съ|совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ, Николая и Анны|изъ Курковъ Галецкихъ закон|ныхъ Супруговъ дочь, родившая|ся текущаго Года и Мца двад-|цать первого дня, сего Прихода|въ м. Грудкѣ.", "Воспріемниками были|Кр: Францъ Цисель[?]|скій съ Розаліею Супру|гою Антона Курка"],
+   "data": "1892-02-21",
+   "data_aktu": "1892-02-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Weronika", "Galecka", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Galecki", "", "", "włościanin", "Gródek"],
+    ["matka", "Anna", "Galecka", "Kurek", "", "włościanka", "Gródek"],
+    ["chrzestny", "Franciszek", "Cisielski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Kurek", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Cisielski) odczytane niepewnie. Nazwisko „Курковъ”, „Курка” może w mianowniku brzmieć Kurek lub Kurka."
+  },
+  {
+   "typ": "U",
+   "nr": "57",
+   "str": [17, 18],
+   "margines": "Жыловскихъ[?]",
+   "kolumny": ["24", "", "21", "24"],
+   "tekst": ["Тысяча восемсотъ девяносто второго Года|Февраля двадцать четвертого дня, въ|Грудецкомъ Римско-Католическомъ При|ходскомъ Костелѣ Окрещено дитя по|имени Леонардъ, Ксендзомъ Антоніемъ|Бржезинскимъ Викарнымъ оного Косте|ла съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Грудецкой Волости, Мар|тина и Екатерины изъ Піонковъ[?]|Жыловскихъ законныхъ супруговъ|сынъ, родившійся текущаго Года|и Мца двадцать первого дня, се|го Прихода въ М. Грудкѣ.", "Воспріемниками были|Кр. Карлъ Дубицкій[?]|съ Анною Супругою|Станислава Жылов|ского."],
+   "data": "1892-02-21",
+   "data_aktu": "1892-02-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Leonard", "Żyłowski", "", "", "", ""],
+    ["ojciec", "Marcin", "Żyłowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Żyłowska", "Pionek", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Karol", "Dubicki", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Żyłowska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko Żyłowski odczytane niepewnie, zwłaszcza na marginesie. Niepewne także nazwisko panieńskie matki (Піонковъ: Pionek lub Pionko) i nazwisko chrzestnego (Dubicki)."
+  },
+  {
+   "typ": "U",
+   "nr": "58",
+   "str": [17, 18],
+   "margines": "Шымонюковъ.",
+   "kolumny": ["25", "", "22", "25"],
+   "tekst": ["Тысяча восемсотъ девяносто второго [...]|Февраля двадцать пятого дня, въ|Грудецкомъ Римско-Католическомъ|Приходскомъ Костелѣ Окрещено|дитя по имени Іосифъ, Ксен-|дзомъ Антоніемъ Бржезинскимъ|Викарнымъ оного Костела съ|совершеніемъ всѣхъ обрядовъ|Таинства.", "Крестьянъ, Ярмолинецкой Волости|Лаврентія и Анны изъ Карвац-|кихъ[?] Шымонюковъ законныхъ|Супруговъ сынъ, родившійся те|кущаго Года и Мца двадцать|второго дня, сего Грудецкого При|хода въ С. Жыщинцахъ.", "Воспріемниками были|Кр: Карлъ Слободзянъ|съ Агнѣшкою супру-|гою Михаила Шкляр[?]|ского."],
+   "data": "1892-02-22",
+   "data_aktu": "1892-02-25",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Józef", "Szymoniuk", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Szymoniuk", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Anna", "Szymoniuk", "Karwacka", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Karol", "Słobodzian", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Szklarska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Karta uszkodzona przy szyciu, koniec pierwszej linii tekstu chrztu nieczytelny. Nazwisko panieńskie matki (Karwacka) i nazwisko chrzestnej (Szklarska) odczytane niepewnie."
+  }
+ ],
+ "inne": ""
+}
