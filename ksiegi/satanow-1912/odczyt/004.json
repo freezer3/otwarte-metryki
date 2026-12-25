@@ -1,0 +1,106 @@
+{
+ "strony": [4, 5],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "1",
+   "str": [4, 5],
+   "margines": "Ястржембскихъ[?]",
+   "kolumny": ["1", "", "1", "2"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года|Января второго дня въ Сатановскомъ|Римско-Католическомъ приходскомъ Косте|лѣ окрещенъ младенецъ именемъ Констан|тинъ Ксендзомъ Іоанномъ Ладыго[?], штат|нымъ Настоятелемъ, съ совершеніемъ|всѣхъ обрядовъ таинства.", "… Кузьминской волости Франци|ска и Эмиліи изъ Колосовъ[?] Ястржембскихъ[?]|… сынъ|… ійся …|Января перваго …|… Турчинцахъ …", "… Костанъ[?]|Домбровскій[?] съ Ан-|ною Костана[?] Франко[?]|супругою"],
+   "data": "1912-01-01",
+   "data_aktu": "1912-01-02",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Konstanty", "Jastrzębski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Jastrzębski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Emilia", "Jastrzębska", "Kołos", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kajetan", "Dąbrowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Franko", "", "", "żona Kajetana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska Ястржембскихъ (margines i kolumna rodziców), nazwiska panieńskiego matki (Колосовъ lub Колосовъ/Комосовъ) oraz imienia i nazwisk chrzestnych (Костанъ, może Каетанъ; Домбровскій; Франко)."
+  },
+  {
+   "typ": "U",
+   "nr": "2",
+   "str": [4, 5],
+   "margines": "Зіомбаковъ[?]",
+   "kolumny": ["2", "", "2", "3"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года|Января третьяго дня въ Сатановскомъ|Римско-Католическомъ приходскомъ Косте|лѣ окрещенъ младенецъ именемъ Іосифъ[?]|Ксендзомъ Іоанномъ Ладыго[?], штат-|нымъ Настоятелемъ, съ совершеніемъ|всѣхъ обрядовъ таинства.", "… Кузьминской вол Степана и Ма|ріанны изъ Колосовъ[?] Зіомбаковъ[?]|… сынъ|… ійся …|Января второго …|… Борщовкѣ …", "… Феликсъ Ко-|лоса[?] съ Павлиною|Станислава Черняв-|скаго супругою"],
+   "data": "1912-01-02",
+   "data_aktu": "1912-01-03",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Józef", "Ziombak", "", "", "", ""],
+    ["ojciec", "Szczepan", "Ziombak", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Ziombak", "Kołos", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Feliks", "Kołosa", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Czerniawska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Późniejszy dopisek: \"Выдано II-АВ № 518368 11/IV 72 г.\" (miesiąc i seria niepewne); pod datami dopisano daty nowego stylu 15/I i 16/I. Imię dziecka podkreślone na czerwono, końcówka słabo czytelna przy brzegu karty. Niepewny odczyt nazwisk Зіомбаковъ (może Зіолбаковъ) i Колосовъ/Колоса (może Комосовъ/Комоса)."
+  },
+  {
+   "typ": "U",
+   "nr": "3",
+   "str": [4, 5],
+   "margines": "Новоселицкихъ[?]",
+   "kolumny": ["", "1", "5", "6"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года|Января шестого дня въ Сатановскомъ|Римско-Католическомъ приходскомъ Ко-|стелѣ окрещенъ младенецъ именемъ|Елена, Ксендзомъ Іоанномъ Ладыго[?]|штатнымъ Настоятелемъ, съ соверше|ніемъ всѣхъ обрядовъ таинства", "… Юринецкой вол Роха и Бригиды|изъ Копачей[?] Новоселицкихъ[?]|… дочь|… аяся …|Января пятаго …|… д. Войтовинѣ[?] …", "… Николай Ко-|лоса[?] съ Елизаветою|Викентія Копача[?]|супругою"],
+   "data": "1912-01-05",
+   "data_aktu": "1912-01-06",
+   "miejsce": "Wójtowina",
+   "osoby": [
+    ["dziecko", "Helena", "Nowosielicka", "", "", "", ""],
+    ["ojciec", "Roch", "Nowosielicki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Brygida", "Nowosielicka", "Kopacz", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Kołosa", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Kopacz", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk Новоселицкихъ (może Новосилецкихъ lub Новослицкихъ), Копачей/Копача, Колоса (może Комоса) oraz nazwy wsi Войтовинѣ."
+  },
+  {
+   "typ": "U",
+   "nr": "4",
+   "str": [4, 5],
+   "margines": "Вонковичъ[?]",
+   "kolumny": ["", "2", "14", "15"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года|Января пятнадцатаго дня въ Сатановскомъ|Римско-Католическомъ приходскомъ Ко|стелѣ окрещенъ младенецъ именемъ|Антонина, Ксендзомъ Іоанномъ|Ладыго[?], штатнымъ Настоятелемъ,|съ совершеніемъ всѣхъ обрядовъ [...]|инства.", "… Кузьминской вол Якова и Ан|ны изъ Кухаровъ Вонковичовъ[?]|… дочь|… аяся …|Января четырнадцатаго …|… Борщовкѣ …", "… Францискъ|Кобылянскій съ Марі-|анною Ивана Сѣко[?]|супругою"],
+   "data": "1912-01-14",
+   "data_aktu": "1912-01-15",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Antonina", "Wonkowicz", "", "", "", ""],
+    ["ojciec", "Jakub", "Wonkowicz", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Wonkowicz", "Kuchar", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Franciszek", "Kobylański", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Seko", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Karta uszkodzona i podklejona przy końcu tekstu chrztu oraz w dole kolumny rodziców. Niepewny odczyt nazwiska Вонковичъ (może Венковичъ) oraz nazwiska chrzestnej Сѣко (może Сѣнко)."
+  },
+  {
+   "typ": "U",
+   "nr": "5",
+   "str": [4, 5],
+   "margines": "Юховъ",
+   "kolumny": ["3", "", "14", "15"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года|Января пятнадцатаго дня въ Сатановскомъ|Римско-Католическомъ приходскомъ Косте|лѣ окрещенъ младенецъ именемъ Ма[?]|ріанна[?] Ксендзомъ Іоанномъ Ладыго[?],|штатнымъ Настоятелемъ, со совер|шеніемъ всѣхъ обрядовъ таинства", "… Кузьминской вол Матвія[?] и|Варвары изъ Садовыхъ Юховъ|… сынъ|… [...]ся …|Января четырнадцатаго …|… Борщовкѣ …", "… Иванъ Свѣтій[?]|съ Анною Антона|Надкрынитаго[?] су|пругою"],
+   "data": "1912-01-14",
+   "data_aktu": "1912-01-15",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Marian", "Juch", "", "", "", ""],
+    ["ojciec", "Mateusz", "Juch", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Barbara", "Juch", "Sadowa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Świety", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Nadkrynity", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Imię dziecka w tekście wygląda na żeńskie \"Маріанна\", ale wpis liczony jest w kolumnie płci męskiej i w kolumnie rodziców stoi \"сынъ\" (podkreślone); późniejszą ręką nadpisano \"Марьян.\", stąd przyjęto Marian. Późniejsze dopiski: \"Выслано II-АВ № 548812 25.VI.1970 р.\" oraz \"Выслан[о] повторно[?] I АВ 407252 18/II 71\" (cyfry i słowa częściowo niepewne); pod datami dopisano daty nowego stylu 27.I i 28.I. Karta uszkodzona i podklejona. Niepewny odczyt imienia ojca (Матвія lub Матѳія, czyli Mateusz lub Maciej) oraz nazwisk chrzestnych Свѣтій i Надкрынитаго."
+  }
+ ],
+ "inne": ""
+}

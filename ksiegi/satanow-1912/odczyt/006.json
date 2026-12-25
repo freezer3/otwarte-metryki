@@ -1,0 +1,106 @@
+{
+ "strony": [6, 7],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "6",
+   "str": [6, 7],
+   "margines": "Гарниковъ[?]",
+   "kolumny": ["", "3", "14", "15"],
+   "tekst": ["… двѣнадцатаго … | Января пятнадцатаго … | … | … | Маріянна … Іоанномъ | Ладыго … | …", "… Кузьминской вол. Николая и | Маріянны ур. Ягодовъ Гарниковъ[?] | … дочь родившаяся | ~~родивш ая~~ … | Января четырнадцатаго … | … Борщовки[?] … | …", "… | … Иванъ Кубина[?] | съ Анною Матвѣя | Климки[?] супругою"],
+   "data": "1912-01-14",
+   "data_aktu": "1912-01-15",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Marianna", "Garnik", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Garnik", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Garnik", "Jagoda", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Kubina", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Klimka", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka i rodziców (Garnik), nazwisk chrzestnych (Kubina, Klimka) oraz nazwy wsi (Борщовки lub Березовки)."
+  },
+  {
+   "typ": "U",
+   "nr": "7",
+   "str": [6, 7],
+   "margines": "Побуговъ[?]",
+   "kolumny": ["", "4", "13", "15"],
+   "tekst": ["… двѣнадцатаго … | Января пятнадцатаго … | … | … | Вероника … Іоанномъ | Ладыго … | …", "… Юринецкой вол. Ивана и Юзефи | ны ур. Ястржембскихъ Побутовъ[?] | … дочь | … алая[?] … | Января тринадцатаго … | … Куровки … | …", "… | … Станиславъ | Цѣсакъ[?] съ Маріянною | Войтѣха Питака[?] | супругою"],
+   "data": "1912-01-13",
+   "data_aktu": "1912-01-15",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Weronika", "Pobuta", "", "", "", ""],
+    ["ojciec", "Jan", "Pobuta", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Józefina", "Pobuta", "Jastrzębska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Stanisław", "Ciesak", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Pitak", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka i rodziców: na marginesie jakby Побуговъ, w kolumnie rodziców jakby Побутовъ (Pobuta, Pobut lub Pobug). Niepewne nazwiska chrzestnych (Ciesak, Pitak)."
+  },
+  {
+   "typ": "U",
+   "nr": "8",
+   "str": [6, 7],
+   "margines": "Францовскихъ[?]",
+   "kolumny": ["", "5", "13", "15"],
+   "tekst": ["… двѣнадцатаго … | Января пятнадцатаго … | … | … | Вероника … Іоанномъ | Ладыго … | …", "… Юринецкой вол. Михаила и Вар | вары ур. Ястржембскихъ Францовскихъ[?] | … дочь | … алая[?] … | Января тринадцатаго … | … Бубновки … | …", "… | … Михаилъ Бѣля | ковъ[?] съ Ядвигою Карла | Пѣлюха[?] супругою"],
+   "data": "1912-01-13",
+   "data_aktu": "1912-01-15",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Weronika", "Francowska", "", "", "", ""],
+    ["ojciec", "Michał", "Francowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Barbara", "Francowska", "Jastrzębska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Bielaków", "", "", "włościanin", ""],
+    ["chrzestna", "Jadwiga", "Pieluch", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka i rodziców (Francowski) oraz nazwisk chrzestnych (Bielaków, Pieluch)."
+  },
+  {
+   "typ": "U",
+   "nr": "9",
+   "str": [6, 7],
+   "margines": "Подгурскихъ",
+   "kolumny": ["4", "", "21", "22"],
+   "tekst": ["… двѣнадцатаго … | Января двадцать второго … | … | … | Мартинъ … Іоанномъ | Ладыго … | …", "… Юринецкой вол. Осипа и Юліянны | ур. Пинковскихъ Подгурскихъ | … сынъ | … | Января двадцать перваго … | … Сатановки … | [...]", "… | … Иванъ Чече | вичъ[?] съ Анастасіею | Николая Чечвича[?] | супругою"],
+   "data": "1912-01-21",
+   "data_aktu": "1912-01-22",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Marcin", "Podgórski", "", "", "", ""],
+    ["ojciec", "Józef", "Podgórski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Julianna", "Podgórska", "Pinkowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Czeczewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Czeczewicz", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska chrzestnych (Czeczewicz lub podobnie; przy chrzestnej zapis jakby Чечвича). Karta podklejona, dolny wiersz druku w kolumnie rodziców zasłonięty."
+  },
+  {
+   "typ": "U",
+   "nr": "10",
+   "str": [6, 7],
+   "margines": "Пѣлюховъ[?]",
+   "kolumny": ["5", "", "19", "22"],
+   "tekst": ["… двѣнадцатаго … | Января двадцать второ … | … | … | Александръ … Іоанномъ | Ладыго … | …", "… Юринецкой вол. Ивана и Марі | янны ур. Цѣцвѣровъ[?] Пѣлюховъ[?] | … сынъ | [...]ая[?] … | Января девятнадцатаго … | … Бубновки … | …", "… | … Яковъ Шкула[?] | съ Анною Михаила | Пѣлюха[?] супругою"],
+   "data": "1912-01-19",
+   "data_aktu": "1912-01-22",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Aleksander", "Pieluch", "", "", "", ""],
+    ["ojciec", "Jan", "Pieluch", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Pieluch", "Ciećwier", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jakub", "Szkuła", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Pieluch", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka i rodziców (Pieluch), nazwiska panieńskiego matki (Ciećwier) i nazwiska chrzestnego (Szkuła). Karta podklejona, część druku i słowo „родивш…” częściowo zasłonięte."
+  }
+ ],
+ "inne": ""
+}

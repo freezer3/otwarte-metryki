@@ -1,0 +1,106 @@
+{
+ "strony": [24, 25],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "51",
+   "str": [24, 25],
+   "margines": "Зимныя[?]",
+   "kolumny": ["23", "", "1", "4"],
+   "tekst": ["… двѣнадцатаго … Марта четвертаго … Юліанъ … Іоанномъ | Ладыго …", "… Юринецкой вол. Франциска и | Ѳеклы ур Рожковъ Зимныхъ … сынъ … ійся … Марта перваго … Сатановкѣ …", "… Андрей Ли- | совикъ съ Анелею[?] | Викентія Яблон- | скаго супругою"],
+   "data": "1912-03-01",
+   "data_aktu": "1912-03-04",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Julian", "Zimny", "", "", "", ""],
+    ["ojciec", "Franciszek", "Zimny", "", "", "włościanin", "wołost juryniecka"],
+    ["matka", "Tekla", "Zimna", "Rożek", "", "włościanka", "wołost juryniecka"],
+    ["chrzestny", "Andrzej", "Lisowik", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Jabłońska", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Końcówka nazwiska na marginesie (Зимныя) różni się od kolumny rodziców (Зимныхъ). Imię chrzestnej niepewne (Aniela?). Nazwisko panieńskie matki zapisane w dopełniaczu: Рожковъ (Rożek lub Rożko)."
+  },
+  {
+   "typ": "U",
+   "nr": "52",
+   "str": [24, 25],
+   "margines": "Лихвовъ[?]",
+   "kolumny": ["24", "", "2", "4"],
+   "tekst": ["… двѣнадцатаго … Марта четвертаго … Владиславъ … Іоанномъ | Ладыго …", "… Кузьминской вол Ивана и Ѳек- | лы ур Зимаковъ[?] Лихвовъ[?] … сынъ … ійся … Марта второго … Борщовкѣ …", "… Варѳоломей | Ромачка[?] съ Маріею | Щепана Повонскаго[?] | супругою"],
+   "data": "1912-03-02",
+   "data_aktu": "1912-03-04",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Władysław", "Lichwo", "", "", "", ""],
+    ["ojciec", "Jan", "Lichwo", "", "", "włościanin", "wołost kuźmińska"],
+    ["matka", "Tekla", "Lichwo", "Zimak", "", "włościanka", "wołost kuźmińska"],
+    ["chrzestny", "Bartłomiej", "Romaczka", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Powońska", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Niepewne odczyty nazwisk: rodziny (Лихвовъ, forma podstawowa Lichwo lub Lichwa), panieńskiego matki (Зимаковъ lub Зиляковъ), chrzestnego (Ромачка, może Комачка lub Ромашка) i chrzestnej (Повонскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "53",
+   "str": [24, 25],
+   "margines": "Рожков",
+   "kolumny": ["", "29", "1", "4"],
+   "tekst": ["… двѣнадцатаго … Марта четвертаго … Александра … Іоанномъ | Ладыго …", "… Юринецкой вол. Войтѣха и Ан- | ны ур Гутовъ Рожковъ … дочь … аяся … Марта перваго … Мартынковцахъ …", "… Иванъ Гутъ | съ Розаліею Августа | Пелихатаго[?] супругою"],
+   "data": "1912-03-01",
+   "data_aktu": "1912-03-04",
+   "miejsce": "Martynkowce",
+   "osoby": [
+    ["dziecko", "Aleksandra", "Rożek", "", "", "", ""],
+    ["ojciec", "Wojciech", "Rożek", "", "", "włościanin", "wołost juryniecka"],
+    ["matka", "Anna", "Rożek", "Gut", "", "włościanka", "wołost juryniecka"],
+    ["chrzestny", "Jan", "Gut", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Pelichata", "", "", "żona Augusta", ""]
+   ],
+   "uwagi": "Nazwisko rodziny zapisane w dopełniaczu: Рожковъ (Rożek lub Rożko). Nazwisko chrzestnej niepewne (Пелихатаго?)."
+  },
+  {
+   "typ": "U",
+   "nr": "54",
+   "str": [24, 25],
+   "margines": "Лисовиков",
+   "kolumny": ["", "30", "3", "5"],
+   "tekst": ["… двѣнадцатаго … Марта пятаго … Анеля[?] … Іоанномъ | Ладыго …", "… Юринецкой вол Мартина и | Ядвиги ур Рыбовъ Лисовиковъ … дочь … аяся … Марта третьяго … д Богословкѣ …", "… Іосифъ | Цымбалюкъ съ Ма | ріею Ивана Лисо- | вика супругою"],
+   "data": "1912-03-03",
+   "data_aktu": "1912-03-05",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Lisowik", "", "", "", ""],
+    ["ojciec", "Marcin", "Lisowik", "", "", "włościanin", "wołost juryniecka"],
+    ["matka", "Jadwiga", "Lisowik", "Ryba", "", "włościanka", "wołost juryniecka"],
+    ["chrzestny", "Józef", "Cymbaluk", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Lisowik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „Выдано спр. о рожд № 642 28/XI 67.” (wydano zaświadczenie o urodzeniu); pod dniem urodzenia dopisano „16/III” (data nowego stylu). Imię dziecka podkreślone na czerwono, odczyt końcówki niepewny. Karta naddarta i podklejona, tekst drukowany częściowo zakryty."
+  },
+  {
+   "typ": "U",
+   "nr": "55",
+   "str": [24, 25],
+   "margines": "Юзвиков",
+   "kolumny": ["", "31", "5", "6"],
+   "tekst": ["… двѣнадцатаго … Марта шестаго … Агнеса[?] … Іоанномъ | Ладыго …", "… Юринецкой вол Іосифа и Ан- | ны ур Крысковъ[?] Юзвиковъ … дочь … аяся … Марта пятаго … Иванковцахъ …", "… Николай | Сахарскій съ Ана | стасіею Павла | Юзвика супругою"],
+   "data": "1912-03-05",
+   "data_aktu": "1912-03-06",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Juzwik", "", "", "", ""],
+    ["ojciec", "Józef", "Juzwik", "", "", "włościanin", "wołost juryniecka"],
+    ["matka", "Anna", "Juzwik", "Krysko", "", "włościanka", "wołost juryniecka"],
+    ["chrzestny", "Mikołaj", "Sacharski", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Juzwik", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Imię dziecka niepewne (Агнеса?). Nazwisko panieńskie matki niepewne (Крысковъ lub Крыськовъ). Karta uszkodzona i podklejona przy słowie „родившаяся”."
+  }
+ ],
+ "inne": ""
+}

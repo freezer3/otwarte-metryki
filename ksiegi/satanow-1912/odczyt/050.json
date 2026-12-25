@@ -1,0 +1,106 @@
+{
+ "strony": [50, 51],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "116",
+   "str": [50, 51],
+   "margines": "Бортощаковъ[?]",
+   "kolumny": ["55", "", "29", "30"],
+   "tekst": ["… двѣнадцятого … |Мая тридцятого … |Болеслав[?] … Іоанномъ |Ладыго …", "… Юринецкой вол. Ивана и Анны |ур. Михвовъ[?] Бортощаковъ |… сынъ — |… ійся … |Мая двадцять девятого … |… Звѣрховцяхъ …", "… Иванъ Середа |съ Розаліею Ивана Ху-[?] |дзика[?] супругою", ""],
+   "data": "1912-05-29",
+   "data_aktu": "1912-05-30",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Bolesław", "Bortoszczak", "", "", "", ""],
+    ["ojciec", "Jan", "Bortoszczak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Bortoszczak", "Michwów", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Sereda", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Chudzik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko rodziny (Бортощаковъ, możliwe też Бартощаковъ), nazwisko panieńskie matki (Михвовъ) oraz nazwisko chrzestnej (Худзика)."
+  },
+  {
+   "typ": "U",
+   "nr": "117",
+   "str": [50, 51],
+   "margines": "Кропскихъ[?]",
+   "kolumny": ["", "62", "28", "30"],
+   "tekst": ["… двѣнадцятого … |Мая тридцятого … |Анна … Іоанномъ |Ладыго …", "… Юринецкой вол. Людовика и |Екатерины ур. Коляниковъ[?] Кропскихъ[?] |… дочь — |… аяся … |Мая двадцять восьмого … |… Спасовкѣ …", "… Петръ Кипяр-[?] |скій съ Розаліею Ко-[?] |ляновскою[?] вдовою.", ""],
+   "data": "1912-05-28",
+   "data_aktu": "1912-05-30",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["dziecko", "Anna", "Kropska", "", "", "", ""],
+    ["ojciec", "Ludwik", "Kropski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Kropska", "Kolanik", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Kiparski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Kolanowska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko rodziny (Кропскихъ, możliwe też Кронскихъ), nazwisko panieńskie matki (Коляниковъ) oraz nazwiska chrzestnych (Кипярскій, Коляновская)."
+  },
+  {
+   "typ": "U",
+   "nr": "118",
+   "str": [50, 51],
+   "margines": "Михалюковъ[?]",
+   "kolumny": ["56", "", "31", "31"],
+   "tekst": ["… двѣнадцятого … |Мая тридцять первого … |Станиславъ … Іоанномъ |Ладыго …", "… Юринецкой вол. Александра и |Францишки ур. Кипярскихъ[?] Михалюковъ[?] |… сынъ — |… ійся … |Мая тридцять первого … |… Сатановкѣ …", "… Іосифъ Кипяр-[?] |скій съ Анелею[?] |Антона Кипярского[?] |супругою", ""],
+   "data": "1912-05-31",
+   "data_aktu": "1912-05-31",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Michaluk", "", "", "", ""],
+    ["ojciec", "Aleksander", "Michaluk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Michaluk", "Kiparska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Kiparski", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Kiparska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko rodziny (Михалюковъ, na marginesie poprawiane w środku wyrazu; możliwe też Михальчковъ), nazwisko Кипярскій oraz imię chrzestnej (Анеля)."
+  },
+  {
+   "typ": "U",
+   "nr": "119",
+   "str": [50, 51],
+   "margines": "Колятиковъ[?]",
+   "kolumny": ["", "63", "2", "3"],
+   "tekst": ["… двѣнадцятого … |Іюня третьего, … |Антонина … Іоанномъ |Ладыго …", "… Кузьминской вол. Николая и |Юліянны ур. Фарфуровскихъ[?] Коляниковъ[?] |… дочь — |… аяся … |Іюня второго — … |… Раковицѣ[?] …", "… Юліянъ Коль-[?] |скій съ Маріянною |Антона Кольского[?] |супругою", ""],
+   "data": "1912-06-02",
+   "data_aktu": "1912-06-03",
+   "miejsce": "Rakowica",
+   "osoby": [
+    ["dziecko", "Antonina", "Kolanik", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Kolanik", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Julianna", "Kolanik", "Farfurowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Julian", "Kolski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kolska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie czytane Колятиковъ, w kolumnie rodziców Коляниковъ. Niepewne także: nazwisko panieńskie matki (Фарфуровскихъ), nazwisko chrzestnych (Кольскій) i nazwa wsi (Раковица, możliwe też Рудковица). Dół wpisu uszkodzony i podklejony, ubytek dotyczy tekstu drukowanego."
+  },
+  {
+   "typ": "U",
+   "nr": "120",
+   "str": [50, 51],
+   "margines": "Копалюковъ[?]",
+   "kolumny": ["", "64", "1", "3"],
+   "tekst": ["… двѣнадцят[...] … |Іюня третьего, … |Юзефа … Іоанномъ |Ладыго …", "… Кузьминской вол. Казимира и Ма-[?] |[...]ны у[...]р. Сяковъ[?] Копалюковъ[?] — |… дочь — |… [...]аяся … |Іюня первого … |… Раковицѣ[?] …", "… Іосифъ Юхa[?] |съ Розаліею Петра |Дрогого[?] супругою", ""],
+   "data": "1912-06-01",
+   "data_aktu": "1912-06-03",
+   "miejsce": "Rakowica",
+   "osoby": [
+    ["dziecko", "Józefa", "Kopaluk", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Kopaluk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "", "Kopaluk", "Siak", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Jucha", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Drogi", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Karta uszkodzona i podklejona: imię matki czytelne tylko częściowo (Ма[...]ны, być może Marianna). Numer wpisu poprawiany. Niepewny odczyt: nazwisko rodziny (Копалюковъ, możliwe też Коталюковъ lub Котлюковъ), nazwisko panieńskie matki (Сяковъ), nazwiska chrzestnych (Юха, Дрогого) i nazwa wsi (Раковица, możliwe też Рудковица)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [40, 41],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "91",
+   "str": [40, 41],
+   "margines": "Новосицкихъ",
+   "kolumny": ["40", "", "23", "28"],
+   "tekst": ["… двѣнадцатаго …|Апрѣля двадцать восьмого …|…|… Валентинъ … Іоанномъ|Ладыго[?] …", "… Юринецкой вол. Петра и Ане-|сы[?] ур. Новосицкихъ Новосицкихъ|… сынъ|… ійся …|Апрѣля двадцать третьяго …|… Войтовинѣ[?] …", "… Каетанъ Му-|линъ[?] съ Юзефою|Михаила Новосиц-|каго супругою"],
+   "data": "1912-04-23",
+   "data_aktu": "1912-04-28",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Walentyn", "Nowosicki", "", "", "", ""],
+    ["ojciec", "Piotr", "Nowosicki", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Agnieszka", "Nowosicka", "Nowosicka", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Kajetan", "Mulin", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Nowosicka", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem w kolumnach: \"6/V\", \"11/V\" (daty nowego stylu) oraz \"Выдано спр о рожд №369 9/VI-67\" (wydano zaświadczenie o urodzeniu). Nazwisko na marginesie podkreślone na czerwono. Niepewne: imię matki (Анеса?), nazwisko chrzestnego (Мулинъ?), nazwa wsi (Войтовина?)."
+  },
+  {
+   "typ": "U",
+   "nr": "92",
+   "str": [40, 41],
+   "margines": "Повонскихъ[?]",
+   "kolumny": ["", "52", "27", "29"],
+   "tekst": ["… двѣнадцатаго …|Апрѣля двадцать девятаго …|…|… Розалія … Іоанномъ|Ладыго[?] …", "… Юринецкой вол. Антона и Ане-|ли ур. Комтлянскихъ[?] Павенскихъ[?]|… дочь|… аяся …|Апрѣля двадцать седьмого …|… Куровкѣ …", "… Петръ Випяр-|скій[?] съ Розаліею Викен-|тія Кодютинскаго[?] супру|гою"],
+   "data": "1912-04-27",
+   "data_aktu": "1912-04-29",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Rozalia", "Pawenska", "", "", "", ""],
+    ["ojciec", "Antoni", "Pawenski", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Aniela", "Pawenska", "Komtlanska", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Piotr", "Wipiarski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Kodiutinska", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka różni się: na marginesie Повонскихъ, w kolumnie rodziców Павенскихъ (oba odczyty niepewne). Niepewne także: nazwisko panieńskie matki (Комтлянскихъ?), nazwiska chrzestnych (Випярскій?, Кодютинскаго?)."
+  },
+  {
+   "typ": "U",
+   "nr": "93",
+   "str": [40, 41],
+   "margines": "Соховъ",
+   "kolumny": ["", "53", "25", "29"],
+   "tekst": ["… двѣнадцатаго …|Апрѣля двадцать девятаго …|…|… Юліянна … Іоанномъ|Ладыго[?] …", "… Юринецкой вол. Войтѣха и Ро-|заліи ур. Смолинскихъ Соховъ|… дочь|… аяся …|Апрѣля двадцать пятаго …|… Сатановкѣ …", "… Іосифъ Смо-|линскій съ Розаліею|Станислава Колодзѣй-|скаго[?] супругою"],
+   "data": "1912-04-25",
+   "data_aktu": "1912-04-29",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Julianna", "Soch", "", "", "", ""],
+    ["ojciec", "Wojciech", "Soch", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Rozalia", "Soch", "Smolinska", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Józef", "Smolinski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Kołodziejska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko Соховъ może odpowiadać formie Soch lub Socha. Nazwisko chrzestnej (Колодзѣйскаго) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "94",
+   "str": [40, 41],
+   "margines": "Пасловскихъ",
+   "kolumny": ["41", "", "10", "29"],
+   "tekst": ["… двѣнадцатаго …|Апрѣля двадцать девятаго …|…|… Мечиславъ … Іоанномъ|Ладыго[?] …", "… Кузьминской вол. Франциска и|Маріи ур. Випярскихъ[?] Пасловскихъ|… сынъ|… ійся …|Апрѣля десятаго …|… м. Сатановѣ …", "… Власій Стац-|кій[?] съ Людовикою|Головчинскою[?]"],
+   "data": "1912-04-10",
+   "data_aktu": "1912-04-29",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Mieczysław", "Pasłowski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Pasłowski", "", "", "włościanin", "gmina Kuźmińska"],
+    ["matka", "Maria", "Pasłowska", "Wipiarska", "", "włościanka", "gmina Kuźmińska"],
+    ["chrzestny", "Błażej", "Stacki", "", "", "włościanin", ""],
+    ["chrzestna", "Ludwika", "Hołowczyńska", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko panieńskie matki (Випярскихъ?), nazwiska chrzestnych (Стацкій?, Головчинскою?). Karta uszkodzona u dołu wpisu, ubytek tylko w tekście drukowanym."
+  },
+  {
+   "typ": "U",
+   "nr": "95",
+   "str": [40, 41],
+   "margines": "Побутовъ",
+   "kolumny": ["", "54", "27", "29"],
+   "tekst": ["… двѣнадцатаго …|Апрѣля двадцать девятаго …|…|… Франциска … Іоанномъ|Ладыго[?] …", "… Юринецкой вол. Ивана и Ага-|ты[?] ур. Цымбалюковъ Побутовъ|… дочь|… [...]аяся …|Апрѣля двадцать седьмого …|… Куровкѣ …", "… Даніилъ Гре-|блюкъ[?] съ Маріянною|Петра Грудецкаго[?]|супругою"],
+   "data": "1912-04-27",
+   "data_aktu": "1912-04-29",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Franciszka", "Pobut", "", "", "", ""],
+    ["ojciec", "Jan", "Pobut", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Agata", "Pobut", "Cymbaluk", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Daniel", "Grebluk", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Grudecka", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewne: imię matki (Агаты?), nazwiska chrzestnych (Греблюкъ?, Грудецкаго?). Karta uszkodzona przy lewym brzegu str. 41, początek wiersza \"родившаяся\" zakryty."
+  }
+ ],
+ "inne": ""
+}

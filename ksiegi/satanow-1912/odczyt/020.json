@@ -1,0 +1,106 @@
+{
+ "strony": [20, 21],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "41",
+   "str": [20, 21],
+   "margines": "Грелюсов[?]",
+   "kolumny": ["18", "", "19", "22"],
+   "tekst": ["… двѣнадцатого …|Февраля двадцать второго …|…|…|Мартинъ … Іоанномъ|Ладыго …|…", "… Юринецкой вол. Михаила и|Маріи изъ Грудецкихъ[?] Грелюсовъ[?]|… сынъ|…ійся …|Февраля девятнадцатаго …|… Бубновкѣ …|…", "…|…: Іосифъ Повш-[?]|скій[?] съ Марцелиною[?]|Николая Побуты[?] су-|пругою"],
+   "data": "1912-02-19",
+   "data_aktu": "1912-02-22",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Marcin", "Grelus", "", "", "", ""],
+    ["ojciec", "Michał", "Grelus", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Grelus", "Grudecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Powszski", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Pobuta", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Грелюсовъ, możliwe też Грелюс-/Грешосовъ); niepewne nazwisko panieńskie matki, nazwiska obojga chrzestnych i imię chrzestnej. Późniejsze dopiski niebieskim atramentem: „видано св. [?] 178 д. 19 X 72 г. [?]”; pod datami przeliczenie na nowy styl: „19[?] / 3 III 12 г.”, „13[?]”."
+  },
+  {
+   "typ": "U",
+   "nr": "42",
+   "str": [20, 21],
+   "margines": "Мазуров",
+   "kolumny": ["", "24", "23", "23"],
+   "tekst": ["… двѣнадцатого …|Февраля двадцать третьяго …|…|…|Анеля[?] … Іоанномъ|Ладыго …|…", "… Кузьминской вол. Ивана и Еввы|изъ Домбровскихъ Мазуровъ|… дочь|…алася …|Февраля двадцать третьяго …|… Турчинцахъ …|…", "…|…: Иванъ Зіом-[?]|бакъ[?] съ Маріанною|Ивана Земяка[?] супру-|гою"],
+   "data": "1912-02-23",
+   "data_aktu": "1912-02-23",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Aniela", "Mazur", "", "", "", ""],
+    ["ojciec", "Jan", "Mazur", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Ewa", "Mazur", "Dombrowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Ziombak", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Ziemiak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię dziecka niepewne (Анеля, możliwe Анна), podkreślone czerwoną kredką. Niepewne nazwiska chrzestnych. Późniejsze dopiski niebieskim atramentem: „Выдано спр. о рожд. № 79 12/I 68 г.”; pod datą urodzenia nowy styl: „7/III”."
+  },
+  {
+   "typ": "U",
+   "nr": "43",
+   "str": [20, 21],
+   "margines": "Грабовских",
+   "kolumny": ["", "25", "22", "26"],
+   "tekst": ["… двѣнадцатого …|Февраля двадцать шестого …|…|…|Юзефа … Іоанномъ|Ладыго …|…", "… Юринецкой вол. Антона и|Маріанны изъ Паясъ[?] Грабовскихъ|… дочь|…алася …|Февраля двадцать второго …|… Сатановкѣ …|…", "…|…: Діонисій Ко-[?]|яковскій[?] съ Антони-|ною Михаила Ко-|стки[?] супругою"],
+   "data": "1912-02-22",
+   "data_aktu": "1912-02-26",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Grabowska", "", "", "", ""],
+    ["ojciec", "Antoni", "Grabowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Grabowska", "Pajas", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Dionizy", "Kojakowski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Kostka", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewne nazwisko panieńskie matki (Паясъ) oraz nazwiska chrzestnych. Dzień urodzenia w kolumnie poprawiany, w tekście słownie „двадцать второго”. Późniejsze dopiski niebieskim atramentem: nowy styl „7/III”, „11/III”; „Выдано спр. о рожд. № 553 29/IX 66”."
+  },
+  {
+   "typ": "U",
+   "nr": "44",
+   "str": [20, 21],
+   "margines": "Козловских",
+   "kolumny": ["", "26", "25", "26"],
+   "tekst": ["… двѣнадцатого …|Февраля двадцать шестого …|…|…|Маріанна … Іоанномъ|Ладыго …|…", "… Юринецкой вол. Ивана и Ма-|ріанны изъ Михалюковъ[?] Козловскихъ|… дочь|…алася …|Февраля двадцать пятаго …|… Сатановкѣ …|…", "…|…: Иванъ Ми-|халюкъ[?] съ Аполоніею[?]|Ивана Михалюка[?]|супругою"],
+   "data": "1912-02-25",
+   "data_aktu": "1912-02-26",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Marianna", "Kozłowska", "", "", "", ""],
+    ["ojciec", "Jan", "Kozłowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Kozłowska", "Michaluk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Michaluk", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Michaluk", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko Михалюкъ niepewne (możliwe Михальчукъ lub Михалокъ); imię chrzestnej niepewne. Karta naddarta u dołu wpisu, uszkodzony tylko tekst drukowany."
+  },
+  {
+   "typ": "U",
+   "nr": "45",
+   "str": [20, 21],
+   "margines": "Щигельских",
+   "kolumny": ["19", "", "24", "26"],
+   "tekst": ["… двѣнадцатого …|Февраля двадцать шестого …|…|…|Брониславъ … Іоанномъ|Ладыго …|…", "… Юринецкой вол. Викентія и|Михалины изъ Ижецкихъ[?] Щыгельскихъ|… сынъ|…ійся …|Февраля двадцать четвертаго …|… Александровкѣ …|…", "…|…: Алоизій[?]|Калиновскій[?] съ Маріею|Ивана Полюкевича[?]|супругою"],
+   "data": "1912-02-24",
+   "data_aktu": "1912-02-26",
+   "miejsce": "Aleksandrówka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Szczygielski", "", "", "", ""],
+    ["ojciec", "Wincenty", "Szczygielski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Michalina", "Szczygielska", "Iżecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Alojzy", "Kalinowski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Polukiewicz", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie „Щигельских”, w rubryce rodziców „Щыгельскихъ”. Niepewne nazwisko panieńskie matki (Ижецкихъ), imię i nazwisko chrzestnego oraz nazwisko chrzestnej. Karta naddarta, uszkodzony początek wiersza „родившійся”."
+  }
+ ],
+ "inne": ""
+}

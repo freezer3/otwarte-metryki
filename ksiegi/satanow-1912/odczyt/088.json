@@ -1,0 +1,106 @@
+{
+ "strony": [88, 89],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "211",
+   "str": [88, 89],
+   "margines": "Коймановъ[?]",
+   "kolumny": ["93", "", "5", "24"],
+   "tekst": ["… двѣнадцатаго … | Октября двадцать четвертаго … | … | … | Адольфъ … Іоанномъ | Ладыго …", "… Юринецкой вол. Іосифа и Ан- | тонины ур Загурскихъ Коймановъ[?] | … сынъ | …ійся … | Октября пятаго … | … Бубновкѣ …", "… Францискъ | Бурый съ Екатериною | Павла Францовскаго[?] | супругою."],
+   "data": "1912-10-05",
+   "data_aktu": "1912-10-24",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Adolf", "Kojman", "", "", "", ""],
+    ["ojciec", "Józef", "Kojman", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Kojman", "Zagórska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Bury", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Francowska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: na marginesie i w kolumnie rodziców możliwe także Kojtman lub Kojtmanow. Nazwisko chrzestnej niepewne (Францовскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "212",
+   "str": [88, 89],
+   "margines": "Койцеховскій[?]",
+   "kolumny": ["94", "", "20", "25"],
+   "tekst": ["… двѣнадцатаго … | Октября двадцать пятаго … | … | … | Іосифъ … Іоанномъ | Ладыго …", "… Юринецкой вол Матвѣя и | Розаліи[?] ур Новакъ Койцеховскихъ[?] | … сынъ | …ійся … | Октября двадцатаго … | … Покровкѣ …", "… Иванъ Койце- | ховскій[?] съ Анною | Петра Гума[?] супругою"],
+   "data": "1912-10-20",
+   "data_aktu": "1912-10-25",
+   "miejsce": "Pokrówka",
+   "osoby": [
+    ["dziecko", "Józef", "Kojcechowski", "", "", "", ""],
+    ["ojciec", "Mateusz", "Kojcechowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Kojcechowska", "Nowak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Kojcechowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Guma", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko Kojcechowski niepewne w pisowni (może Wojciechowski). Imię matki niepewne, początek słowa w zszyciu. Nazwisko chrzestnej niepewne (Гума)."
+  },
+  {
+   "typ": "U",
+   "nr": "213",
+   "str": [88, 89],
+   "margines": "Высочинскій",
+   "kolumny": ["95", "", "18", "27"],
+   "tekst": ["… двѣнадцатаго … | Октября двадцать седьмого … | … | … | Станиславъ … Іоанномъ | Ладыго …", "… Юринецкой вол Феликса и | Анны ур Дахновскихъ[?] Высочинскихъ | … сынъ | …ійся … | Октября восемнадцатаго … | … М. Сатановѣ …", "… Каспаръ Ива- | ницкій съ Эмиліею | Викентія Марчев- | скаго супругою"],
+   "data": "1912-10-18",
+   "data_aktu": "1912-10-27",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Stanisław", "Wysoczyński", "", "", "", ""],
+    ["ojciec", "Feliks", "Wysoczyński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Wysoczyńska", "Dachnowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kasper", "Iwanicki", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia", "Marczewska", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Дахновскихъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "214",
+   "str": [88, 89],
+   "margines": "Шандровъ[?]",
+   "kolumny": ["", "119", "25", "27"],
+   "tekst": ["… двѣнадцатаго … | Октября двадцать седьмого … | … | … | Елизавета … Іоанномъ | Ладыго …", "… Юринецкой вол. Станислава и | Розаліи[?] ур Зіомбковъ[?] Шандровъ[?] | … дочь | …аяся … | Октября двадцать пятаго … | … Зверховцахъ …", "… Лаврентій | Билясъ[?] съ Анною[?] | Михаила Багоры[?] | супругою."],
+   "data": "1912-10-25",
+   "data_aktu": "1912-10-27",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Elżbieta", "Szandra", "", "", "", ""],
+    ["ojciec", "Stanisław", "Szandra", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Szandra", "Ziombek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wawrzyniec", "Bilas", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Bagora", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem: «Выдано | спр. о рожден[?] 687[?] | 7/XI. 67.», obok «7/XI» (wydano zaświadczenie o urodzeniu, 7 XI 1967). Imię dziecka podkreślone na czerwono. Niepewne: nazwisko dziecka i rodziców (Шандровъ, może Szander lub Szandrow), imię i nazwisko panieńskie matki, nazwisko chrzestnego, imię i nazwisko chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "215",
+   "str": [88, 89],
+   "margines": "Менжскій[?]",
+   "kolumny": ["", "120", "20", "27"],
+   "tekst": ["… двѣнадцатаго … | Октября двадцать седьмого … | … | … | Эмилія[?] … Іоанномъ | Ладыго …", "… Юринецкой вол Станислава | и Антонины ур Малиновскихъ Менжскихъ[?] | … дочь | …аяся[?] … | Октября двадцатаго … | … М. Сатановѣ …", "… Иванъ Курни- | цкій[?] съ Маріею | Канцевичевою[?]"],
+   "data": "1912-10-20",
+   "data_aktu": "1912-10-27",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Emilia", "Menżska", "", "", "", ""],
+    ["ojciec", "Stanisław", "Menżski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Menżska", "Malinowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Kurnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Kancewicz", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: na marginesie jakby Менжскій lub Мелжскій, w kolumnie rodziców początek nazwiska niewyraźny (może Ленжскихъ, Яnинскихъ). Niepewne także imię dziecka i nazwiska chrzestnych. Papier miejscami uszkodzony."
+  }
+ ],
+ "inne": ""
+}

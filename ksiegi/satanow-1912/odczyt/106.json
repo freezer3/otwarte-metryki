@@ -1,0 +1,105 @@
+{
+ "strony": [106, 107],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "256",
+   "str": [106, 107],
+   "margines": "Сѣковъ[?]",
+   "kolumny": ["118", "", "17", "18"],
+   "tekst": ["… двѣнадцатаго …|Декабря восемнадцатаго …|…|…|Іосифъ … Іоанномъ|Ладыго …|…", "… Кузьминской вол. Карла и|Павлины изъ Дронскихъ[?] Сѣковъ[?]|… сынъ|… ійся …|Декабря семнадцатаго …|… Боризовки[?] …|…", "…|… Михаилъ|Повонскій[?] съ Юзефою|Ивана Сѣка[?] су-|пругою", ""],
+   "data": "1912-12-17",
+   "data_aktu": "1912-12-18",
+   "miejsce": "Boryzówka",
+   "osoby": [
+    ["dziecko", "Józef", "Siek", "", "", "", ""],
+    ["ojciec", "Karol", "Siek", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Paulina", "Siek", "Drońska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Powoński", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Siek", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: Siek (Сѣковъ), Drońska, Powoński; niepewna nazwa wsi (Боризовки)."
+  },
+  {
+   "typ": "U",
+   "nr": "257",
+   "str": [106, 107],
+   "margines": "Койталюковъ[?]",
+   "kolumny": ["", "139", "8", "22"],
+   "tekst": ["… двѣнадцатаго …|Декабря двадцать второго …|…|…|Франциска … Іоанномъ|Ладыго …|…", "… Юринецкой вол. Ивана и|Анны изъ Галецкихъ[?] Койталюковъ[?]|… дочь|… аяся …|Декабря восьмого …|… Бубновки …|…", "…|… Михаилъ|Шкдла[?] съ Оскаюю[?]|Степана Заюги[?]|супругою", ""],
+   "data": "1912-12-08",
+   "data_aktu": "1912-12-22",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Franciszka", "Kojtaluk", "", "", "", ""],
+    ["ojciec", "Jan", "Kojtaluk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Kojtaluk", "Galecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Szkdla[?]", "", "", "włościanin", ""],
+    ["chrzestna", "[?]", "Zajuga[?]", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: Kojtaluk (możliwe Kojtaniuk), Galecka, nazwisko chrzestnego oraz imię i nazwisko chrzestnej. W kolumnach liczbowych nieczytelne odbicie fioletowego atramentu."
+  },
+  {
+   "typ": "U",
+   "nr": "258",
+   "str": [106, 107],
+   "margines": "Рыба",
+   "kolumny": ["", "140", "17", "22"],
+   "tekst": ["… двѣнадцатаго …|Декабря двадцать второго …|…|…|Маріанна … Іоанномъ|Ладыго …|…", "…ки Юзефы Домиников-|ны Рыба, незамужней матери|~~законныхъ супруговъ~~ сынъ|… ійся …|Декабря семнадцатаго …|… Богословки[?] …|…", "…|… Петръ Ки-|перскій[?] съ Розаліею|Ожеповскою[?] вдовою", ""],
+   "data": "1912-12-17",
+   "data_aktu": "1912-12-22",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Marianna", "Ryba", "", "", "", ""],
+    ["matka", "Józefa", "Ryba", "", "", "włościanka, niezamężna, córka Dominika", ""],
+    ["chrzestny", "Piotr", "Kiperski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Ożepowska[?]", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Dziecko nieślubne; pod numerem dopisek „незак.[?]”. Sprzeczność w księdze: imię Marianna i kolumna płci żeńskiej, lecz w tekście o rodzicach „сынъ” i „родившійся”. Niepewne odczytanie nazwisk chrzestnych i nazwy wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "259",
+   "str": [106, 107],
+   "margines": "Заринскихъ[?]",
+   "kolumny": ["", "141", "15", "23"],
+   "tekst": ["… двѣнадцатаго …|Декабря двадцать третьяго …|…|…|Бронислава … Іоанномъ|Ладыго …|…", "… Юринецкой вол. Ивана и Роза-|ліи изъ Дрогорубовъ[?] Заринскихъ[?]|… дочь|… аяся …|Декабря пятнадцатаго …|… Жилиновки[?] …|…", "…|… Станиславъ|Лисовикъ[?] съ Розаліею|Ивана Лисовика[?]|супругою", ""],
+   "data": "1912-12-15",
+   "data_aktu": "1912-12-23",
+   "miejsce": "Żylinówka[?]",
+   "osoby": [
+    ["dziecko", "Bronisława", "Zaryńska", "", "", "", ""],
+    ["ojciec", "Jan", "Zaryński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Zaryńska", "Drohorub", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Stanisław", "Lisowik", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Lisowik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem pod numerem: „Выслано | IV ур 194 1799[?]”, a pod datą urodzenia „28/XII” (data 15 grudnia według nowego stylu). Niepewne odczytanie nazwisk: Zaryński, Drohorub, Lisowik; niepewna nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "260",
+   "str": [106, 107],
+   "margines": "Грудецкихъ[?]",
+   "kolumny": ["119", "", "20", "23"],
+   "tekst": ["… двѣнадцатаго …|Декабря двадцать третьяго …|…|…|Станиславъ … Іоанномъ|Ладыго …|…", "… Юринецкой вол. Степана и|Антонины изъ Бѣлихоронскихъ[?] Грудецкихъ[?]|… сынъ|… [...]ся …|Декабря двадцатаго …|… Жилиевки[?] …|…", "…|… Михаилъ|Голота[?] съ Розаліею|Матвія[?] Грудецкаго[?]|супругою", ""],
+   "data": "1912-12-20",
+   "data_aktu": "1912-12-23",
+   "miejsce": "Żylinówka[?]",
+   "osoby": [
+    ["dziecko", "Stanisław", "Grudecki", "", "", "", ""],
+    ["ojciec", "Szczepan", "Grudecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Grudecka", "Bielichorońska[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Hołota", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Grudecka", "", "", "żona Macieja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: Grudecki (możliwe Grudzecki), nazwisko panieńskie matki, Hołota; niepewna nazwa wsi, zapewne ta sama co we wpisie 259. Drobne uszkodzenia papieru na obu stronach."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [72, 73],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "171",
+   "str": [72, 73],
+   "margines": "Гуцаловъ",
+   "kolumny": ["", "95", "18", "19"],
+   "tekst": ["… двѣнадцатаго … | Августа девятнадцатаго … | … | Юзефа[?] … Іоанномъ | Ладыго[?] … | …", "… Юринецкой вол. Михаила и Фек-[?]|лы изъ Жуковъ Гуцаловъ | … дочь | … шаяся … | Августа восемнадцатаго … | … Сатановки … | …", "… | … Иванъ Саха[?] съ | Анною Петра Буран-[?]|на[?] супругою", ""],
+   "data": "1912-08-18",
+   "data_aktu": "1912-08-19",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Gucał", "", "", "", ""],
+    ["ojciec", "Michał", "Gucał", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Tekla", "Gucał", "Żuk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Sacha", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Buran", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Imię dziecka niepewne (Юзефа?), płeć żeńska według kolumny. Imię matki niepewne (Tekla, zapis Фекла?). Nazwiska chrzestnych niepewne: Саха lub Соха; Буранъ lub podobne."
+  },
+  {
+   "typ": "U",
+   "nr": "172",
+   "str": [72, 73],
+   "margines": "Подгурскихъ[?]",
+   "kolumny": ["77", "", "18", "19"],
+   "tekst": ["… двѣнадцатаго … | Августа девятнадцатаго … | … | Степанъ … Іоанномъ | Ладыго[?] … | …", "… Юринецкой вол. Иліи[?] и Ане-[?]|лы[?] изъ Смолинскихъ[?] Подгурскихъ | … сынъ | … шійся … | Августа восемнадцатаго … | … Сатановки … | …", "… | … Михаилъ | Сабадахъ[?] съ Розаліею | Ивана Шевца су-|пругою", ""],
+   "data": "1912-08-18",
+   "data_aktu": "1912-08-19",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Szczepan", "Podgurski", "", "", "", ""],
+    ["ojciec", "Eliasz", "Podgurski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Aniela", "Podgurska", "Smolińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Sabadach", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Szewc", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczyty: imiona rodziców (Иліи, Анелы), nazwisko panieńskie matki (Смолинскихъ?), nazwisko chrzestnego (Сабадахъ?). Przy nazwisku na marginesie znak fioletowym ołówkiem lub atramentem."
+  },
+  {
+   "typ": "U",
+   "nr": "173",
+   "str": [72, 73],
+   "margines": "Лиховъ[?]",
+   "kolumny": ["", "96", "17", "19"],
+   "tekst": ["… двѣнадцатаго … | Августа девятнадцатаго … | … | Эмилія[?] … Іоанномъ | Ладыго[?] … | …", "… Кузьминской вол. Антона и | Дороты[?] изъ Свитихъ[?] Лихвовъ[?] | … дочь | … шаяся … | Августа семнадцатаго … | … Борщовки … | …", "… | … Карлъ Орже-|ховскій съ Еленою | Людовика Свитаго[?] | супругою", ""],
+   "data": "1912-08-17",
+   "data_aktu": "1912-08-19",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Emilia", "Lichwa", "", "", "", ""],
+    ["ojciec", "Antoni", "Lichwa", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Dorota", "Lichwa", "Świta", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Karol", "Orzechowski", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Świta", "", "", "żona Ludwika", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie Лиховъ lub Лихвовъ, w kolumnie rodziców Лихвовъ (Lichwa?). Niepewne też imię dziecka (Эмилія?), imię matki (Дороты?) oraz nazwisko Свитихъ / Свитаго (Świty?)."
+  },
+  {
+   "typ": "U",
+   "nr": "174",
+   "str": [72, 73],
+   "margines": "Кропскихъ[?]",
+   "kolumny": ["78", "", "10", "21"],
+   "tekst": ["… двѣнадцатаго … | Августа двадцать перваго … | … | Брониславъ … Іоанномъ | Ладыго[?] … | …", "… Кузьминской вол. Антона и | Аполоніи изъ Закржевскихъ Кропскихъ[?] | … сынъ | … шійся … | Августа десятаго … | … Радковицы[?] … | …", "… | … Романъ Ма-|лишевскій[?] съ Аполо-|ніею Михаила Ма-|лишевскаго[?] супругою", ""],
+   "data": "1912-08-10",
+   "data_aktu": "1912-08-21",
+   "miejsce": "Radkowice",
+   "osoby": [
+    ["dziecko", "Bronisław", "Kropski", "", "", "", ""],
+    ["ojciec", "Antoni", "Kropski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Apolonia", "Kropska", "Zakrzewska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Roman", "Maliszewski", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Maliszewska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: Кропскихъ, możliwe też Кринскихъ lub Крупскихъ. Nazwisko chrzestnych (Малишевскій?) i nazwa wsi (Радковицы?) niepewne. Drobne uszkodzenie papieru u dołu wpisu, tylko w tekście drukowanym."
+  },
+  {
+   "typ": "U",
+   "nr": "175",
+   "str": [72, 73],
+   "margines": "Гуковъ[?]",
+   "kolumny": ["79", "", "24", "25"],
+   "tekst": ["… двѣнадцатаго … | Августа двадцать пятаго … | … | Станиславъ … Іоанномъ | Ладыго[?] … | …", "… Юринецкой вол. Петра и Анны | изъ Войцеховскихъ[?] Гуковъ[?] | … сынъ | … [...]ся … | Августа двадцать четвертаго … | … Сатановки … | …", "… | … Павелъ Паясъ[?] | съ Анелею[?] Ивана | Рогинскаго[?] супругою", ""],
+   "data": "1912-08-24",
+   "data_aktu": "1912-08-25",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Guk", "", "", "", ""],
+    ["ojciec", "Piotr", "Guk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Guk", "Wojciechowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Paweł", "Pajas", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Rogińska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: Гуковъ, możliwe też Гутовъ lub Гумовъ. Niepewne także nazwisko panieńskie matki (Войцеховскихъ?), nazwisko chrzestnego (Паясъ?) oraz imię i nazwisko chrzestnej (Анелею Рогинскаго?). Papier uszkodzony przy słowie «родившійся» i w tekście drukowanym."
+  }
+ ],
+ "inne": ""
+}

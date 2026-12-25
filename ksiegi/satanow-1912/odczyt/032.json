@@ -1,0 +1,106 @@
+{
+ "strony": [32, 33],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "71",
+   "str": [32, 33],
+   "margines": "Бурыхъ",
+   "kolumny": ["", "39", "26", "27"],
+   "tekst": ["… двѣнадцатаго …|Марта двадцать седьмого …|Адольфина … Іоанномъ|Ладыго …", "… Юринецкой вол. Христофора|и Оксины[?] изъ Пелоховъ[?] Бурыхъ|… дочь|… аяся …|Марта двадцать шестого …|… Бубновкѣ …", "… Михаилъ Дын-[?]|сома[?] съ Анною Мат-|вѣя Бураго супругою"],
+   "data": "1912-03-26",
+   "data_aktu": "1912-03-27",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Adolfina", "Bury", "", "", "", ""],
+    ["ojciec", "Krzysztof", "Bury", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Ksenia", "Bury", "Peloch [?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Dynsoma [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Bury", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego bardzo niepewne (Дын-|сома?). Nazwisko panieńskie matki niepewne: Пелоховъ lub Пеноховъ. Imię matki (Оксины?) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "72",
+   "str": [32, 33],
+   "margines": "Муликовъ[?]",
+   "kolumny": ["", "40", "25", "31"],
+   "tekst": ["… двѣнадцатаго …|Марта тридцать перваго …|Юзефа … Іоанномъ|Ладыго …", "… Юринецкой вол. Мартина и|Анны изъ Яблонскихъ Муликовъ[?]|… дочь|… аяся …|Марта двадцать пятаго …|… Войтовинѣ …", "… Иванъ Лисо-|викъ[?] съ Анною Петра|Яблонскаго супругою"],
+   "data": "1912-03-25",
+   "data_aktu": "1912-03-31",
+   "miejsce": "Wójtowina",
+   "osoby": [
+    ["dziecko", "Józefa", "Mulik [?]", "", "", "", ""],
+    ["ojciec", "Marcin", "Mulik [?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Mulik [?]", "Jabłońska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Lisowik [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Jabłońska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Муликовъ lub Мушиковъ. Końcówka nazwiska chrzestnego (Лисовикъ?) niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "73",
+   "str": [32, 33],
+   "margines": "Петаковъ[?]",
+   "kolumny": ["", "41", "4", "4"],
+   "tekst": ["… двѣнадцатаго …|Апрѣля четвертаго …|Софія … Іоанномъ|Ладыго …", "… Юринецкой вол. Николая и Ма-|ріи изъ Совѣцкихъ[?] Петаковъ[?]|… дочь|… аяся …|Апрѣля четвертаго …|… Жолевкѣ[?] …", "… Іосифъ Себе-|стіянскій съ Анаста-|сіею Николая Гру-|децкаго[?] супругою"],
+   "data": "1912-04-04",
+   "data_aktu": "1912-04-04",
+   "miejsce": "Żolewka [?]",
+   "osoby": [
+    ["dziecko", "Zofia", "Petak [?]", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Petak [?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Petak [?]", "Sowiecka [?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Sebestiański", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Grudecka [?]", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: Петаковъ, Совѣцкихъ (panieńskie matki), Грудецкаго (chrzestna) oraz nazwy wsi (Жолевкѣ lub Жалевкѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "74",
+   "str": [32, 33],
+   "margines": "Ястрембскихъ",
+   "kolumny": ["", "42", "1", "5"],
+   "tekst": ["… двѣнадцатаго …|Апрѣля пятаго …|Юліанна … Іоанномъ|Ладыго …", "… Кузьминской вол. Ивана и Ан-|ны изъ Домбровскихъ Ястрембскихъ|… дочь|… аяся …|Апрѣля перваго …|… Турчинцахъ …", "… Иванъ Ястремб-|скій съ Юзефою Іоси-|фа Трачевскаго[?] су-|пругою"],
+   "data": "1912-04-01",
+   "data_aktu": "1912-04-05",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Julianna", "Jastrzembska", "", "", "", ""],
+    ["ojciec", "Jan", "Jastrzembski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Jastrzembska", "Dąbrowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Jastrzembski", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Traczewska [?]", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne (Трачевскаго lub Тралевскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "75",
+   "str": [32, 33],
+   "margines": "Смолинскихъ",
+   "kolumny": ["", "43", "4", "8"],
+   "tekst": ["… двѣнадцатаго …|Апрѣля восьмого …|Вероника … Іоанномъ|Ладыго …", "… Юринецкой вол. Ивана и Анны|изъ Костковъ[?] Смолинскихъ|… дочь|… аяся …|Апрѣля четвертаго …|… Сатановкѣ …", "… Петръ Смо-|линскій съ Маріею|Ивана Дрогоруба[?]|супругою"],
+   "data": "1912-04-04",
+   "data_aktu": "1912-04-08",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Weronika", "Smolińska", "", "", "", ""],
+    ["ojciec", "Jan", "Smoliński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Smolińska", "Kostek [?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Smoliński", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Drogorub [?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Костковъ; możliwe Kostek lub Kostko) i nazwisko chrzestnej (Дрогоруба) niepewne. Drobne uszkodzenia papieru na druku formularza."
+  }
+ ],
+ "inne": ""
+}

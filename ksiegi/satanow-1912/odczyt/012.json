@@ -1,0 +1,106 @@
+{
+ "strony": [12, 13],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "21",
+   "str": [12, 13],
+   "margines": "Бортацаковъ[?]",
+   "kolumny": ["", "13", "1", "2"],
+   "tekst": ["… двѣнадцатаго …|февраля второго …|…|… Юзефа … Іоанномъ|Ладыго …", "… Юринецкой волости Ивана|и Анны изъ Смолинскихъ[?] Бортацаковъ[?]|… дочь|…аяся …|февраля перваго …|… Сатановкѣ …", "… Войтѣхъ Со-|ха съ Маріянною|Станислава Гребе-|люка супругою."],
+   "data": "1912-02-01",
+   "data_aktu": "1912-02-02",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Bortacak", "", "", "", ""],
+    ["ojciec", "Jan", "Bortacak", "", "", "włościanin", "gmina Juryniec"],
+    ["matka", "Anna", "Bortacak", "Smolińska", "", "włościanka", "gmina Juryniec"],
+    ["chrzestny", "Wojciech", "Socha", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Grebeluk", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Odczyt nazwiska Bortacak niepewny (możliwe Bartacak, Bortaczak); nazwisko panieńskie matki Smolińska niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "22",
+   "str": [12, 13],
+   "margines": "Мазуровъ",
+   "kolumny": ["9", "", "1", "2"],
+   "tekst": ["… двѣнадцатаго …|февраля второго …|…|… Францискъ … Іоанномъ|Ладыго …", "… Кузьминской вол. Іосифа и|Маріянны изъ Куфлевъ[?] Мазуровъ|… сынъ|…ійся …|февраля перваго …|… Турчинцахъ …", "… Станиславъ|Мазуръ съ Анною|Ивана Трачевскаго[?]|супругою"],
+   "data": "1912-02-01",
+   "data_aktu": "1912-02-02",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Franciszek", "Mazur", "", "", "", ""],
+    ["ojciec", "Józef", "Mazur", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Mazur", "Kufel", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Stanisław", "Mazur", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Traczewska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Kufel) i nazwiska chrzestnej (Traczewska; początek wyrazu poprawiany)."
+  },
+  {
+   "typ": "U",
+   "nr": "23",
+   "str": [12, 13],
+   "margines": "Дрогия[?]",
+   "kolumny": ["", "14", "1", "2"],
+   "tekst": ["… двѣнадцатаго …|Февраля второго …|…|… Бронислава … Іоанномъ|Ладыго …", "… Кузьминской волости Андрея|и Елены изъ Ференцовъ Дрогихъ[?]|… сынъ|…ійся …|февраля перваго …|… Радковицѣ[?] …", "… Иванъ Велич-[?]|ка съ Франциской|Мартина Корони-[?]|стаго супругою."],
+   "data": "1912-02-01",
+   "data_aktu": "1912-02-02",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Bronisława", "Droga", "", "", "", ""],
+    ["ojciec", "Andrzej", "Drogi", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Helena", "Droga", "Ferenc", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Wieliczka", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Koronista", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Sprzeczność co do płci: imię Bronisława i numer 14 w rubryce żeńskiej, lecz w tekście o rodzicach „сынъ”, „родившійся”. Nazwisko na marginesie „Дрогия”, w tekście „Дрогихъ”, odczyt niepewny. Niepewne także nazwiska chrzestnych (Wieliczka, Koronista) oraz nazwa miejscowości."
+  },
+  {
+   "typ": "U",
+   "nr": "24",
+   "str": [12, 13],
+   "margines": "Худзиковъ",
+   "kolumny": ["", "15", "4", "6"],
+   "tekst": ["… двѣнадцатаго …|февраля шестого …|…|… Елена[?] … Іоанномъ|Ладыго …", "… Юринецкой вол. Антона и|Анели изъ Гарниковъ[?] Худзиковъ|… дочь|…аяся …|февраля четвертаго …|… Звѣрховцахъ …", "… Каспаръ Сѣк[?]|съ Маріянною|Ивана Маковскаго|супругою"],
+   "data": "1912-02-04",
+   "data_aktu": "1912-02-06",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Helena", "Chudzik", "", "", "", ""],
+    ["ojciec", "Antoni", "Chudzik", "", "", "włościanin", "gmina Juryniec"],
+    ["matka", "Aniela", "Chudzik", "Garnik", "", "włościanka", "gmina Juryniec"],
+    ["chrzestny", "Kasper", "Siek", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Makowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt imienia dziecka (Елена albo Елиза), nazwiska panieńskiego matki (Garnik lub Gornik) i nazwiska chrzestnego (Siek; koniec wyrazu przy krawędzi rubryki). Karta podklejona, część druku zakryta."
+  },
+  {
+   "typ": "U",
+   "nr": "25",
+   "str": [12, 13],
+   "margines": "Новаковъ",
+   "kolumny": ["", "16", "1", "6"],
+   "tekst": ["… двѣнадцатаго …|февраля шестого …|…|… Маріянна … Іоанномъ|Ладыго …", "… Юринецкой вол Ивана и Ека|терины изъ Чернявскихъ Новаковъ|… дочь|…ася …|февраля перваго …|… Сатановкѣ …", "… Іосифъ Но-|вакъ съ Анною Іо-|сифа Явнаго[?] су|пругою"],
+   "data": "1912-02-01",
+   "data_aktu": "1912-02-06",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Marianna", "Nowak", "", "", "", ""],
+    ["ojciec", "Jan", "Nowak", "", "", "włościanin", "gmina Juryniec"],
+    ["matka", "Katarzyna", "Nowak", "Czerniawska", "", "włościanka", "gmina Juryniec"],
+    ["chrzestny", "Józef", "Nowak", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Jawna", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Явнаго) niepewne. Karta podklejona, początek kilku wierszy na stronie 13 zakryty."
+  }
+ ],
+ "inne": ""
+}

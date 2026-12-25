@@ -1,0 +1,106 @@
+{
+ "strony": [16, 17],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "31",
+   "str": [16, 17],
+   "margines": "Гребенюковъ",
+   "kolumny": ["13", "", "9", "12"],
+   "tekst": ["… двѣнадцатаго …|Февраля двѣнадцатаго …|…|…|Петръ[?] … Іоанномъ|Ладыго …|…", "… Юринецкой вол. Даніила и|Маріанны изъ Рожковъ[?] Гребенюковъ|… сынъ|…ійся …|Февраля девятаго …|… Куровкѣ …|…", "… ~~были~~|… Иванъ По-|бутъ[?] съ Доминикою|Фомы[?] Рожка[?] супру-|гою", ""],
+   "data": "1912-02-09",
+   "data_aktu": "1912-02-12",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Piotr", "Grebeniuk", "", "", "", ""],
+    ["ojciec", "Daniel", "Grebeniuk", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Grebeniuk", "Rożek", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Pobut", "", "", "włościanin", ""],
+    ["chrzestna", "Dominika", "Rożek", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Imię dziecka niepewne (Петръ?). Niepewne odczytanie nazwisk Rożek (Рожковъ / Рожка) i Pobut oraz imienia męża chrzestnej (Tomasz?). Późniejsze dopiski w kolumnach liczbowych: daty nowego stylu 22/II i 25/II oraz „Выдано спр. о рожд. №9 2/III[?] 72 г.”"
+  },
+  {
+   "typ": "U",
+   "nr": "32",
+   "str": [16, 17],
+   "margines": "Величковъ",
+   "kolumny": ["14", "", "8", "12"],
+   "tekst": ["… двѣнадцатаго …|двѣнадцатаго Февраля …|…|…|Аполинарій … Іоанномъ|Ладыго …|…", "… Кузьминской вол. Петра и Мар-|гариты изъ Кухаровъ Величковъ|… сынъ|…ійся …|Февраля восьмого …|… Борщовкѣ …|…", "…|… Павелъ Ко-|былянскій съ Фек-|лою[?] Михаила|Михвы[?] супругою", ""],
+   "data": "1912-02-08",
+   "data_aktu": "1912-02-12",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Apolinary", "Weliczko", "", "", "", ""],
+    ["ojciec", "Piotr", "Weliczko", "", "", "włościanin", ""],
+    ["matka", "Małgorzata", "Weliczko", "Kuchar", "", "włościanka", ""],
+    ["chrzestny", "Paweł", "Kobylański", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Michwa", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewne odczytanie imienia i nazwiska chrzestnej (Феклою? Михвы?). Nazwisko dziecka zapisane w dopełniaczu liczby mnogiej (Величковъ), forma podstawowa Weliczko przypuszczalna."
+  },
+  {
+   "typ": "U",
+   "nr": "33",
+   "str": [16, 17],
+   "margines": "Воляниковъ[?]",
+   "kolumny": ["15", "", "11", "14"],
+   "tekst": ["… двѣнадцатаго …|Февраля четырнадцатаго …|…|…|Алоизій[?] … Іоанномъ|Ладыго …|…", "… Кузьминской вол. Ивана и Пав-|лины изъ Когмановъ[?] Воляниковъ[?]|… сынъ|…ійся …|Февраля одиннадцатаго …|… Борщовкѣ …|…", "…|… Николай Во-|лянитъ[?] съ Юзефою|Волянитовою[?] вдовою", ""],
+   "data": "1912-02-11",
+   "data_aktu": "1912-02-14",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Alojzy", "Wolanik", "", "", "", ""],
+    ["ojciec", "Jan", "Wolanik", "", "", "włościanin", ""],
+    ["matka", "Paulina", "Wolanik", "Kogman", "", "włościanka", ""],
+    ["chrzestny", "Mikołaj", "Wolanit", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Wolanit", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka i rodziców (Воляниковъ / Волянитовъ / Волянюковъ?); u chrzestnych zapis wygląda na Волянитъ, Волянитовою, zapewne to samo nazwisko. Niepewne imię dziecka (Алоизій / Алексій?) i nazwisko panieńskie matki (Когмановъ?)."
+  },
+  {
+   "typ": "U",
+   "nr": "34",
+   "str": [16, 17],
+   "margines": "Винярскій[?]",
+   "kolumny": ["16", "", "31 янв.", "5 фев."],
+   "tekst": ["… двѣнадцатаго …|Февраля пятаго …|…|…|Ипполитъ … Іоанномъ|Ладыго …|…", "… Кузьминской вол. Ивана и Ста-|ниславы изъ Кульчицкихъ Винярскихъ|… сынъ|…ійся …|Января тридцать перваго …|… Борщовкѣ …|…", "…|… Сигизмундъ|Бачинскій[?] съ Анаста-|сіею Сигизмунда|Добровольскаго супругою", ""],
+   "data": "1912-01-31",
+   "data_aktu": "1912-02-05",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Hipolit", "Winiarski", "", "", "", ""],
+    ["ojciec", "Jan", "Winiarski", "", "", "włościanin", ""],
+    ["matka", "Stanisława", "Winiarska", "Kulczycka", "", "włościanka", ""],
+    ["chrzestny", "Zygmunt", "Baczyński", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Dobrowolska", "", "", "żona Zygmunta", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska chrzestnego (Бачинскій / Бочинскій?) i końcówki nazwiska na marginesie. Późniejsze dopiski: data nowego stylu 13.II oraz „Выдано св. о рожд. А.-АВ[?] № 518372 11.IV.1972 г.” Karta uszkodzona u dołu wpisu."
+  },
+  {
+   "typ": "U",
+   "nr": "35",
+   "str": [16, 17],
+   "margines": "Свижая[?]",
+   "kolumny": ["", "13", "15", "16"],
+   "tekst": ["… двѣнадцатаго …|Февраля шестнадцатаго …|…|…", "… Кузьминской вол. Антона и Ро-|заліи изъ Драгихъ[?] Свижихъ[?]|… дочь|[...]аяся[?] …|Февраля пятнадцатаго …|… Борщовкѣ …|…", "…|… Карлъ Ор-|жеховскій съ Еввою|Власія Сѣка[?] су-|пругою", ""],
+   "data": "1912-02-15",
+   "data_aktu": "1912-02-16",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "", "Świża", "", "", "", ""],
+    ["ojciec", "Antoni", "Świży", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Świża", "Draga", "", "włościanka", ""],
+    ["chrzestny", "Karol", "Orzechowski", "", "", "włościanin", ""],
+    ["chrzestna", "Ewa", "Sik", "", "", "żona Błażeja", ""]
+   ],
+   "uwagi": "Imię dziecka (córka) i nazwisko księdza niewpisane – miejsca w formularzu puste. Karta naderwana i podklejona. Niepewne odczytanie nazwiska rodziców (Свижихъ?), nazwiska panieńskiego matki (Драгихъ?) i nazwiska chrzestnej (Сѣка?)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,153 @@
+{
+ "strony": [169, 170],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "81",
+   "str": [169],
+   "margines": "Кубиновъ[?]",
+   "kolumny": ["23", "7"],
+   "tekst": ["Тысяча девятьсотъ двѣ|надцатаго года Іюня|двадцать третьяго|дня въ Борщовкѣ скон|чалось отъ скарла|тины дитя именемъ|Маріянъ.", "Крестьянъ Ивана|и Юзефы изъ Ко-|тликовъ[?] Кубиновъ[?]|законныхъ супру-|говъ сынъ семи|лѣтъ отъ роду,|Сатановскихъ при|хожанъ.", "Тѣло его двадцать|пятаго Іюня того|же года Настоя|тель Кс. Іоаннъ|Ладыго[?] на Са-|тановскомъ клад|бищѣ похоронилъ."],
+   "data": "1912-06-23",
+   "data_aktu": "1912-06-25",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Marian", "Kubin", "", "7 lat", "włościanin", "Borszczówka"],
+    ["ojciec", "Jan", "Kubin", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Kubin", "Kotlik", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: Kubin czy Kubik. Nazwisko panieńskie matki (Kotlik) niepewne. Nazwisko proboszcza, ks. Jana (Ладыго), niepewne na obu stronach."
+  },
+  {
+   "typ": "Z",
+   "nr": "82",
+   "str": [169],
+   "margines": "Вонсовъ[?]",
+   "kolumny": ["1", "9"],
+   "tekst": ["Тысяча девятьсотъ двѣ|надцатаго года Іюля|перваго дня въ Тур-|чинцахъ скончалось|отъ скарлатины ди-|тя именемъ Іоанна", "Крестьянъ Іосифа|и Людвики изъ Зе-|ляковъ[?] Вонсовъ[?]|законныхъ супру-|говъ дочь девяти|лѣтъ отъ роду, Са|тановскихъ при-|хожанъ.", "Тѣло ея третьяго|Іюля того же го|да Настоятель|Кс. Іоаннъ Ладыго[?]|на Сатановскомъ|рк. кладбищѣ|похоронилъ"],
+   "data": "1912-07-01",
+   "data_aktu": "1912-07-03",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["zmarły", "Joanna", "Wons", "", "9 lat", "włościanka", "Turczyńce"],
+    ["ojciec", "Józef", "Wons", "", "", "włościanin", ""],
+    ["matka", "Ludwika", "Wons", "Zelak", "", "włościanka", ""]
+   ],
+   "uwagi": "Pierwsza litera nazwiska przypomina „Р”, ale pisarz tak samo pisze „В” (por. Викентій, Владиславъ); odczyt Wons (Wąs) niepewny. Nazwisko panieńskie matki (Zelak) niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "83",
+   "str": [169],
+   "margines": "Старухова[?]",
+   "kolumny": ["2", "55"],
+   "tekst": ["Тысяча девятьсотъ|двѣнадцатаго года|Іюля второго дня въ|Борщовкѣ скончалась|Анна Іосифовна|изъ Дудиковъ Ста-|рухъ, бывъ пріобще-|на св. таинъ", "Крестьянка, пяти|десятипяти[?] лѣтъ|отъ роду, Сатанов|ская прихожан-|ка. Оставила|мужа Ивана Ста|руха, дѣтей: Ми-|хаила и Анесу[?]", "Тѣло ея четвер-|таго Іюля, того|же года Насто-|ятель Кс. Іо-|аннъ Ладыго[?]|на Сатанов|скомъ кладби-|щѣ похоронилъ"],
+   "data": "1912-07-02",
+   "data_aktu": "1912-07-04",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Anna", "Staruch", "Dudik", "55 lat", "włościanka, córka Józefa", "Borszczówka"],
+    ["mąż", "Jan", "Staruch", "", "", "", ""],
+    ["syn", "Michał", "Staruch", "", "", "", ""],
+    ["córka", "Agnieszka", "Staruch", "", "", "", ""]
+   ],
+   "uwagi": "Na marginesie nazwisko w formie żeńskiej „Старухова”, w tekście „Старухъ”. Imię córki niepewne: Agnieszka czy Anna. Początek słowa „десятипяти” poprawiany; wiek 55 potwierdza kolumna."
+  },
+  {
+   "typ": "Z",
+   "nr": "84",
+   "str": [169],
+   "margines": "Яблонскій",
+   "kolumny": ["1", "40"],
+   "tekst": ["Тысяча девятьсотъ двѣ|надцатаго года Іюля|перваго дня въ Жолив[?]|кѣ скончался отъ про-|студы Викентій|Ѳомичъ[?] Яблонскій|бывъ пріобщенъ св.|таинъ.", "Крестьянинъ соро|ка лѣтъ отъ ро-|ду, Сатановскій|прихожанинъ.|Оставилъ жену|Марію изъ Бли-[?]|харскихъ[?], дѣтей:|Михаила, Маг-|далину, Анну,|Ѳому, Антона|и Софію.", "Тѣло его третьяго|Іюля, того же|года Настоятель|Кс. Іоаннъ Ладыго[?]|на Сатанов|скомъ рк. клад|бищѣ похоро|нилъ."],
+   "data": "1912-07-01",
+   "data_aktu": "1912-07-03",
+   "miejsce": "Żoliwka [?]",
+   "osoby": [
+    ["zmarły", "Wincenty", "Jabłoński", "", "40 lat", "włościanin, syn Tomasza", "Żoliwka [?]"],
+    ["żona", "Maria", "Jabłońska", "Blicharska", "", "", ""],
+    ["syn", "Michał", "Jabłoński", "", "", "", ""],
+    ["córka", "Magdalena", "Jabłońska", "", "", "", ""],
+    ["córka", "Anna", "Jabłońska", "", "", "", ""],
+    ["syn", "Tomasz", "Jabłoński", "", "", "", ""],
+    ["syn", "Antoni", "Jabłoński", "", "", "", ""],
+    ["córka", "Zofia", "Jabłońska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwa miejscowości niepewna. Nazwisko panieńskie żony (Blicharska) niepewne, początek mało czytelny. Imię ojca zmarłego (Tomasz) z niepewnie odczytanego patronimiku."
+  },
+  {
+   "typ": "Z",
+   "nr": "85",
+   "str": [170],
+   "margines": "Сицинскихъ",
+   "kolumny": ["1", "2"],
+   "tekst": ["Тысяча девятьсотъ двѣ|надцатаго года Іюля|перваго дня въ Войто|винѣ[?] скончалось дитя|именемъ Валентъ[?]|отъ вередовъ", "Крестьянъ Нико-|лая и Юзефы изъ|Сабадаховъ[?] Сици-|нскихъ, законныхъ|супруговъ сынъ двухъ|лѣтъ отъ роду,|Сатановскихъ|прихожанъ.", "Тѣло его третьяго|Іюля того же|года Настоятель|Кс. Іоаннъ Ладыго[?]|на Сатанов|скомъ Рк. клад|бищѣ похоронилъ"],
+   "data": "1912-07-01",
+   "data_aktu": "1912-07-03",
+   "miejsce": "Wojtowina [?]",
+   "osoby": [
+    ["zmarły", "Walenty", "Siciński", "", "2 lata", "włościanin", "Wojtowina [?]"],
+    ["ojciec", "Mikołaj", "Siciński", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Sicińska", "Sabadach", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwa miejscowości, imię dziecka (Walenty) i nazwisko panieńskie matki (Sabadach) niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "86",
+   "str": [170],
+   "margines": "Себестіанскихъ[?]",
+   "kolumny": ["4", "5 мѣс"],
+   "tekst": ["Тысяча девятьсотъ двѣ|надцатаго года Іюля|четвертаго дня въ Тур-|чинцахъ скончалось отъ|конвульсіи дитя име|немъ Антонъ", "Крестьянъ Марка|и Маріи изъ Ива|ницкихъ Себесті-[?]|янскихъ, законныхъ|супруговъ сынъ пяти|мѣсяцевъ отъ роду|Сатановскихъ при|хожанъ", "Тѣло его шестого|Іюля того же го-|да Настоятель|Кс. Іоаннъ Ла-|дыго[?] на Сатанов|скомъ Рк. кладби|щѣ похоронилъ"],
+   "data": "1912-07-04",
+   "data_aktu": "1912-07-06",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["zmarły", "Antoni", "Sebestiański", "", "5 miesięcy", "włościanin", "Turczyńce"],
+    ["ojciec", "Marek", "Sebestiański", "", "", "włościanin", ""],
+    ["matka", "Maria", "Sebestiańska", "Iwanicka", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne w środkowej samogłosce: Sebestiański czy Sebastiański."
+  },
+  {
+   "typ": "Z",
+   "nr": "87",
+   "str": [170],
+   "margines": "Юсховъ[?]",
+   "kolumny": ["5", "12"],
+   "tekst": ["Тысяча девятьсотъ двѣ|надцатаго года Іюля|пятаго дня въ Борщо|вкѣ скончалось отъ ти|фа дитя именемъ|Юзефа", "Крестьянъ Мат|ѳія и Варвары|изъ Садовскихъ|Юсховъ[?], законныхъ|супруговъ дочь двѣ-|надцати лѣтъ|отъ роду, Сата|новскихъ при-|хожанъ.", "Тѣло ея седьмого|Іюля того же|года Настоя-|тель Кс. Іоаннъ|Ладыго[?] на Са-|тановскомъ|Рк. кладбищѣ|похоронилъ"],
+   "data": "1912-07-05",
+   "data_aktu": "1912-07-07",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Józefa", "Jusch", "", "12 lat", "włościanka", "Borszczówka"],
+    ["ojciec", "Maciej", "Jusch", "", "", "włościanin", ""],
+    ["matka", "Barbara", "Jusch", "Sadowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: Jusch (Юсховъ) czy Jusk (Юсковъ)."
+  },
+  {
+   "typ": "Z",
+   "nr": "88",
+   "str": [170],
+   "margines": "Колосовъ[?]",
+   "kolumny": ["7", "4 мѣс"],
+   "tekst": ["Тысяча девятьсотъ|двѣнадцатаго года Іюля|седьмого дня въ Тур-|чинцахъ скончалось|отъ скарлатины ди-|тя именемъ|Владиславъ", "Крестьянъ Каспа|ра и Агнесы[?] изъ|Трачевскихъ|Колосовъ[?], за-|конныхъ супру|говъ сынъ четы-|рехъ мѣсяцевъ|отъ роду, Са-|тановскихъ|прихожанъ", "Тѣло его девя-|таго Іюля того|же года Насто|ятель Кс. Іо|аннъ Ладыго[?]|на Сатанов|скомъ Рк. клад|бищѣ похо|ронилъ"],
+   "data": "1912-07-07",
+   "data_aktu": "1912-07-09",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["zmarły", "Władysław", "Kolos", "", "4 miesiące", "włościanin", "Turczyńce"],
+    ["ojciec", "Kasper", "Kolos", "", "", "włościanin", ""],
+    ["matka", "Agnieszka", "Kolos", "Traczewska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: Kolos czy Cholos (Холосовъ), pierwsza litera niejasna. Imię matki (Agnieszka) niepewne."
+  }
+ ],
+ "inne": "Житоміръ, Типографія М. Розенблата"
+}

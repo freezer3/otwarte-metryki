@@ -1,0 +1,106 @@
+{
+ "strony": [82, 83],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "196",
+   "str": [82, 83],
+   "margines": "Слободзяновъ",
+   "kolumny": ["", "109", "27", "30"],
+   "tekst": ["… двѣнадцатаго …|Сентября тридцатаго …|…|…|Анна … Іоанномъ|Ладыго …|…", "… Юринецкой вол Антона и Фран-|цишки изъ Ронсковъ[?] Слободзяновъ|… дочь —|… аяся …|Сентября двадцать седьмого …|… Сатановки …|…", "…|… Иванъ Гтлясъ[?]|съ Анною[?] Ивана|Зызака[?] супругою", ""],
+   "data": "1912-09-27",
+   "data_aktu": "1912-09-30",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Anna", "Słobodzian", "", "", "", ""],
+    ["ojciec", "Antoni", "Słobodzian", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Słobodzian", "Rońska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Gtlas", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Zyzak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Ронсковъ, może Рожсковъ lub Рыжсковъ). Nazwisko chrzestnego nieczytelne, zapis Gtlas tylko orientacyjny. Imię chrzestnej (Анною) i nazwisko jej męża (Зызака) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "197",
+   "str": [82, 83],
+   "margines": "Юсковъ",
+   "kolumny": ["", "110", "27", "30"],
+   "tekst": ["… двѣнадцатаго …|Сентября тридцатаго …|…|…|Софія … Іоанномъ|Ладыго …|…", "… Кузьминской вол. Ивана и Ма-|ріанны изъ Зіомбаковъ[?] Юсковъ|… дочь —|… аяся …|Сентября двадцать седьмого …|… Радковцы[?] …|…", "…|… Николай Кран-|скій[?] съ Фелиціею|Ивана Павенскаго[?]|супругою", ""],
+   "data": "1912-09-27",
+   "data_aktu": "1912-09-30",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Zofia", "Jusków", "", "", "", ""],
+    ["ojciec", "Jan", "Jusków", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Jusków", "Ziombak", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Krański", "", "", "włościanin", ""],
+    ["chrzestna", "Felicja", "Paweńska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka może brzmieć Jusków lub Jusko (forma Юсковъ). Niepewne: nazwisko panieńskie matki (Зіомбаковъ), nazwiska chrzestnych (Кранскій, Павенскаго) oraz nazwa wsi (Радковцы)."
+  },
+  {
+   "typ": "U",
+   "nr": "198",
+   "str": [82, 83],
+   "margines": "Комасковъ[?]",
+   "kolumny": ["", "111", "27", "30"],
+   "tekst": ["… двѣнадцатаго …|Сентября тридцатаго …|…|…|Анеля … Іоанномъ|Ладыго …|…", "… Кузьминской вол Ивана и|Анны изъ Грсковъ[?] Комасковъ[?]|… дочь —|… аяся …|Сентября двадцать седьмого …|… Борщовки …|…", "…|… Михаилъ|Павонскій[?] съ Маріею|Степана Лисквы[?]|супругою", ""],
+   "data": "1912-09-27",
+   "data_aktu": "1912-09-30",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Komasków", "", "", "", ""],
+    ["ojciec", "Jan", "Komasków", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Komasków", "Gresków", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Pawoński", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Liskwa", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Комасковъ, może Комаснковъ lub Комашковъ (Komaszko). Nazwisko panieńskie matki niepewne (Грсковъ, może Гресковъ), podobne do nazwiska we wpisie 199. Nazwiska chrzestnych (Павонскій, Лисквы) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "199",
+   "str": [82, 83],
+   "margines": "Гресковъ[?]",
+   "kolumny": ["", "112", "1", "2"],
+   "tekst": ["… двѣнадцатаго …|Октября второго — …|…|…|Маріанна … Іоанномъ|Ладыго …|…", "… Кузьминской вол Ивана и|Маргариты изъ Надкрыничныхъ[?] Гресковъ[?]|… дочь —|… аяся …|Октября перваго …|… Борщовки …|…", "…|… Иванъ Голь-|никъ[?] съ Розаліею|Станислава Генсіора[?]|супругою", ""],
+   "data": "1912-10-01",
+   "data_aktu": "1912-10-02",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Marianna", "Gresków", "", "", "", ""],
+    ["ojciec", "Jan", "Gresków", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Małgorzata", "Gresków", "Nadkryniczna", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Golnik", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Gensior", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Гресковъ, może Грсковъ lub Гусковъ. Niepewne też nazwisko panieńskie matki (Надкрыничныхъ) i nazwiska chrzestnych (Гольникъ, Генсіора). W kolumnach nagłówek miesiąca: Октябрь."
+  },
+  {
+   "typ": "U",
+   "nr": "200",
+   "str": [82, 83],
+   "margines": "Цисневичъ[?]",
+   "kolumny": ["", "113", "4", "7"],
+   "tekst": ["… двѣнадцатаго …|Октября седьмого …|…|…|Аделя[?] … Іоанномъ|Ладыго …|…", "… Юринецкой вол Антона и Ма-|ріи изъ Глоговсковъ[?] Цисневичей[?]|… дочь —|… аяся …|Октября четвертаго …|… Юринцахъ …|…", "…|… Иванъ Савиц-|кій съ Еленою Ан-|тона Жуковскаго|супругою", ""],
+   "data": "1912-10-04",
+   "data_aktu": "1912-10-07",
+   "miejsce": "Juryńce",
+   "osoby": [
+    ["dziecko", "Adela", "Cisniewicz", "", "", "", ""],
+    ["ojciec", "Antoni", "Cisniewicz", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Cisniewicz", "Głogowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Sawicki", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Żukowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem: „Выдано спр. о рожд. № 269[?] 26/XII 67.” (wydano zaświadczenie o urodzeniu) oraz daty nowego stylu pod kolumnami: „17/X – 20/X”. Imię dziecka podkreślone na czerwono, odczyt Аделя niepewny. Nazwisko dziecka niepewne: Цисневичъ, może Цисневичевъ lub Цисельевичъ. Nazwisko panieńskie matki niepewne (Глоговсковъ, może Глоговяковъ, Głogowiak). Karta miejscami uszkodzona i podklejona."
+  }
+ ],
+ "inne": ""
+}

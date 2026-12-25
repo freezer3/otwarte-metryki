@@ -1,0 +1,50 @@
+{
+ "strony": [112, 113],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "271",
+   "str": [112, 113],
+   "margines": "Чечевичъ[?]",
+   "kolumny": ["122", "", "18", "20"],
+   "tekst": ["… двѣнадцатаго … | Декабря двадцатаго … | … ~~Сатановскомъ~~ Тарнорудскомъ[?] … | … | Стефанъ … Прон-[?] | шовскимъ[?] … | …", "… Юринецкой вол. Михаила и | Бригиды[?] изъ Ницпоновъ[?] Чечевичей[?] | … сынъ | … ійся … | Декабря восемнадцатаго … | … Рѣчаной[?], Тарнорудскаго[?] ~~Сатановскаго~~ | …", "… : Іосифъ Цицю-[?] | ра съ Эмиліею[?] Ни- | колая Францовскаго[?] | супругою"],
+   "data": "1912-12-18",
+   "data_aktu": "1912-12-20",
+   "miejsce": "Reczana [?]",
+   "osoby": [
+    ["dziecko", "Szczepan", "Czeczewicz", "", "", "", ""],
+    ["ojciec", "Michał", "Czeczewicz", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Brygida", "Czeczewicz", "Nicpoń", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Józef", "Cyciura", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia", "Francowska", "", "", "żona Mikołaja", ""],
+    ["ksiądz", "", "Pronszowski", "", "", "proboszcz", "Tarnoruda"]
+   ],
+   "uwagi": "Chrzest w kościele tarnorudzkim: drukowane „Сатановскомъ” i „Сатановскаго” przekreślone i poprawione ręcznie na parafię Tarnoruda. Odczyt niepewny: nazwisko dziecka (Czeczewicz), imię i nazwisko rodowe matki (Brygida, Nicpoń), nazwiska chrzestnych (Cyciura, Francowska), nazwisko księdza (Pronszowski) oraz miejscowość (Reczana)."
+  },
+  {
+   "typ": "U",
+   "nr": "272",
+   "str": [112, 113],
+   "margines": "Паевскихъ[?]",
+   "kolumny": ["123", "", "22 Сент.", "20 Дек."],
+   "tekst": ["… двѣнадцатаго … | Декабря двадцатаго … | … | … | Іосифъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Юліана и | Екатерины изъ Билыковъ[?] Паевскихъ[?] | … сынъ | … ійся … | Сентября двадцать второго … | … Кайтовкѣ[?] … | …", "… : Юліанъ Кос-[?] | минскій[?] съ Бронисла- | вою Михаила До-[?] | манскаго[?] супру | гою"],
+   "data": "1912-09-22",
+   "data_aktu": "1912-12-20",
+   "miejsce": "Kajtówka [?]",
+   "osoby": [
+    ["dziecko", "Józef", "Pajewski", "", "", "", ""],
+    ["ojciec", "Julian", "Pajewski", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Katarzyna", "Pajewska", "Bilyk", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Julian", "Kosmiński", "", "", "włościanin", ""],
+    ["chrzestna", "Bronisława", "Domańska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Chrzest prawie trzy miesiące po urodzeniu. Odczyt niepewny: nazwisko dziecka i rodziców (Pajewski), nazwisko rodowe matki (Bilyk), nazwiska chrzestnych (Kosmiński, Domańska) oraz miejscowość (Kajtówka)."
+  }
+ ],
+ "inne": "ВѢРНО: | ПРОСКУРОВСКІЙ ДЕКАНЪ | Ксендзъ Ладыго | ПЕЧАТЬ ПРОСКУРОВСКАГО ДЕКАНА | ВѢРНО: | ПРОСКУРОВСКІЙ ДЕКАНЪ | Ксендзъ Ладыго | ПЕЧАТЬ ПРОСКУРОВСКАГО ДЕКАНА"
+}

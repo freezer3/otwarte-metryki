@@ -1,0 +1,105 @@
+{
+ "strony": [56, 57],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "131",
+   "str": [56, 57],
+   "margines": "Цѣцвѣровъ",
+   "kolumny": ["", "70", "23", "24"],
+   "tekst": ["… двѣнадцатаго … | Іюня двадцать четвертаго … | … | … | Аполонія … Іоанномъ | Ладыко … | …", "… Юринецкой вол. Мартина и Ан- | ны изъ Папхаевъ[?] Цѣцвѣровъ | … дочь | … алая … | Іюня двадцать четвертаго … | … Бубновки … | …", "… | … Лаврентій Оле- | щукъ съ Анною Каспера | Набуха[?] супругою"],
+   "data": "1912-06-23",
+   "data_aktu": "1912-06-24",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Apolonia", "Cecwer", "", "", "", ""],
+    ["ojciec", "Marcin", "Cecwer", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Cecwer", "Papchaj", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wawrzyniec", "Oleszczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Nabuch", "", "", "żona Kaspra", ""]
+   ],
+   "uwagi": "Data urodzenia: w kolumnie 23, w tekście prawej strony „двадцать четвертаго” (24); przyjęto datę z kolumny. Późniejsze dopiski niebieskim atramentem: pod datami „6/VII” i „7/VII” (nowy styl) oraz „Выдано спр. о рожд. № 206 5/III-69 г.”. Imię dziecka podkreślone na czerwono. Niepewne odczyty: nazwisko panieńskie matki (Папхаевъ) i nazwisko chrzestnej (Набуха)."
+  },
+  {
+   "typ": "U",
+   "nr": "132",
+   "str": [56, 57],
+   "margines": "Чечевичевъ[?]",
+   "kolumny": ["62", "", "22", "24"],
+   "tekst": ["… двѣнадцатаго … | Іюня двадцать четвертаго … | … | … | Иванъ … Іоанномъ | Ладыко … | …", "… Юринецкой вол Ивана и Анто- | нины изъ Саровъ[?] Чечевичевъ[?] | … сынъ | … ійся … | Іюня двадцать втораго … | … Бубновки … | …", "… | … Михаилъ Ниц- | полъ[?] съ Саломеею Ка- | зимира Пѣтюха[?] су- | пругою"],
+   "data": "1912-06-22",
+   "data_aktu": "1912-06-24",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Jan", "Czeczewicz", "", "", "", ""],
+    ["ojciec", "Jan", "Czeczewicz", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Czeczewicz", "Sar", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Nicpol", "", "", "włościanin", ""],
+    ["chrzestna", "Salomea", "Pietiuch", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka (Чечевичевъ), nazwisko panieńskie matki (Саровъ), nazwiska chrzestnych (Ницполъ, Пѣтюха)."
+  },
+  {
+   "typ": "U",
+   "nr": "133",
+   "str": [56, 57],
+   "margines": "Юховъ",
+   "kolumny": ["", "71", "20", "24"],
+   "tekst": ["… двѣнадцатаго … | Іюня двадцать четвертаго … | … | … | Эмилія … Іоанномъ | Ладыко … | …", "… Юринецкой вол Викентія | и Маріанны изъ Космосовъ[?] Юховъ | … дочь | … алая … | Іюня двадцатаго … | … Турчинцахъ … | …", "… | … Антонъ Мар- | ва[?] съ Анелею[?] Филипа | Космосы[?] супругою"],
+   "data": "1912-06-20",
+   "data_aktu": "1912-06-24",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Emilia", "Juch", "", "", "", ""],
+    ["ojciec", "Wincenty", "Juch", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Juch", "Kosmos", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Marwa", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Kosmos", "", "", "żona Filipa", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Космосовъ), nazwisko chrzestnego (Марва), imię i nazwisko chrzestnej (Анелею, Космосы)."
+  },
+  {
+   "typ": "U",
+   "nr": "134",
+   "str": [56, 57],
+   "margines": "Купчинской",
+   "kolumny": ["63", "", "24", "24"],
+   "tekst": ["… двѣнадцатаго … | Іюня двадцать четвертаго … | … | … | Петръ … Іоанномъ | Ладыко … | …", "… ки Юринецкой вол Маріанны | Севастіяновны Купчинской неза | мужней матери сынъ | … ійся … | Іюня двадцать четвертаго … | … Сатановки … | …", "… | … Михаилъ Куп- | чинскій съ Саломеею | Осипа Боржещака[?] | супругою"],
+   "data": "1912-06-24",
+   "data_aktu": "1912-06-24",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Piotr", "Kupczyński", "", "", "", ""],
+    ["matka", "Marianna", "Kupczyńska", "", "", "włościanka, panna, córka Sebastiana", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Kupczyński", "", "", "włościanin", ""],
+    ["chrzestna", "Salomea", "Borzeszczak", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Dziecko nieślubne; pod numerem wpisu dopisek „незак.”. Słowa „мужней матери сынъ” napisano na druku „законныхъ супруговъ”. Nazwisko chrzestnej (Боржещака) niepewne. Dół wpisu uszkodzony i podklejony."
+  },
+  {
+   "typ": "U",
+   "nr": "135",
+   "str": [56, 57],
+   "margines": "Пачевскихъ[?]",
+   "kolumny": ["", "72", "29", "30"],
+   "tekst": ["… двѣнадцатаго … | Іюня тридцатаго … | … | … | Петронелла[?] … Іоанномъ | Ладыко … | …", "… Городокской вол. Франциска и | Агафіи[?] изъ Тужесневскихъ[?] Пачевскихъ[?] | … дочь | … алая … | Іюня двадцать девятаго … | въ м. Сатановѣ … | …", "… | … Симонъ Рат- | ницкій[?] съ Маріею | Грабовскою"],
+   "data": "1912-06-29",
+   "data_aktu": "1912-06-30",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Petronela", "Paczewska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Paczewski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agafia", "Paczewska", "Tużesniewska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Szymon", "Ratnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Grabowska", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka (Пачевскихъ), imię dziecka (Петронелла), imię i nazwisko panieńskie matki (Агафіи, Тужесневскихъ), nazwisko chrzestnego (Ратницкій). Karta uszkodzona i podklejona, część druku nieczytelna."
+  }
+ ],
+ "inne": ""
+}

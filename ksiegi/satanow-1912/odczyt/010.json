@@ -1,0 +1,106 @@
+{
+ "strony": [10, 11],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "16",
+   "str": [10, 11],
+   "margines": "Улановская",
+   "kolumny": ["", "9", "27", "29"],
+   "tekst": ["… двѣнадцатаго … | Января двадцать девятаго … | Марія … Іоанномъ | Ладыко[?] …", "… Ольховецкой вол Петра и Фе- | ликсы ур Паславскихъ Улановскихъ | … дочь | … аяся … | Января двадцать седьмого … | … Иванковцахъ …", "… Казимиръ Ка- | минскій съ Маріею | Ивана Улановскаго су | пругою"],
+   "data": "1912-01-27",
+   "data_aktu": "1912-01-29",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Maria", "Ułanowska", "", "", "", ""],
+    ["ojciec", "Piotr", "Ułanowski", "", "", "włościanin", "gmina olchowiecka"],
+    ["matka", "Feliksa", "Ułanowska", "Pasławska", "", "włościanka", "gmina olchowiecka"],
+    ["chrzestny", "Kazimierz", "Kamiński", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Ułanowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "17",
+   "str": [10, 11],
+   "margines": "Адамишинъ[?]",
+   "kolumny": ["8", "", "25", "29"],
+   "tekst": ["… двѣнадцатаго … | Января двадцать девятаго … | Антонъ … Іоанномъ | Ладыко[?] …", "… Юринецкой вол Гавріила и Аг- | нессы[?] ур Реймовъ Адамишиновъ | … сынъ | … ійся … | Января двадцать пятаго … | … Иванковцахъ …", "… Іосифъ Рейма | съ Терессою Іосифа | Дыниканта[?] супру | гою"],
+   "data": "1912-01-25",
+   "data_aktu": "1912-01-29",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Antoni", "Adamiszyn", "", "", "", ""],
+    ["ojciec", "Gabriel", "Adamiszyn", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Agnieszka", "Adamiszyn", "Rejma", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Józef", "Rejma", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Dynikant", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Końcówka nazwiska na marginesie poprawiana, nieczytelna. Niepewne nazwisko chrzestnej (Дыниканта?) oraz imię matki (Агнесса?)."
+  },
+  {
+   "typ": "U",
+   "nr": "18",
+   "str": [10, 11],
+   "margines": "Зимная",
+   "kolumny": ["", "10", "25", "29"],
+   "tekst": ["… двѣнадцатаго … | Января двадцать девятаго … | Анна … Іоанномъ | Ладыко[?] …", "… Юринецкой вол Ивана и Агне- | сы ур Смолинскихъ Зимныхъ | … дочь | … аяся … | Января двадцать пятаго … | … Сатановкѣ …", "… Симонъ Гра- | бовскій съ Маріанною | Ивана Паяся[?] супру | гою"],
+   "data": "1912-01-25",
+   "data_aktu": "1912-01-29",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Anna", "Zimna", "", "", "", ""],
+    ["ojciec", "Jan", "Zimny", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Agnieszka", "Zimna", "Smolińska", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Szymon", "Grabowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Pajas", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem w kolumnach dat: 8/II, 12/II (daty nowego stylu: 7 i 11 lutego wg przeliczenia, w dopisku o dzień więcej); niżej «[...] справка[?] 27/III 65[?]». Niepewne nazwisko chrzestnej (Паяся?)."
+  },
+  {
+   "typ": "U",
+   "nr": "19",
+   "str": [10, 11],
+   "margines": "Паславская",
+   "kolumny": ["", "11", "27", "29"],
+   "tekst": ["… двѣнадцатаго … | Января двадцать девятаго … | Марія … Іоанномъ | Ладыко[?] …", "… Юринецкой вол Ивана и Ма | ріи ур Курлюковъ[?] Паславскихъ | … дочь | … аяся … | Января двадцать седьмого … | … Юринцахъ …", "… Болеславъ | Савицкій съ Аполо- | ніею Ивана Ясинскаго[?] | супругою"],
+   "data": "1912-01-27",
+   "data_aktu": "1912-01-29",
+   "miejsce": "Juryńce",
+   "osoby": [
+    ["dziecko", "Maria", "Pasławska", "", "", "", ""],
+    ["ojciec", "Jan", "Pasławski", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Maria", "Pasławska", "Kurluk", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Bolesław", "Sawicki", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Jasińska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: «13[?] / 10.II», «Выдано спр. о рожд[?] №687 22 III 65[?]» (wydano zaświadczenie o urodzeniu). Niepewne nazwisko panieńskie matki (Курлюковъ?) i nazwisko chrzestnej (Ясинскаго?). Karta podklejona, druk częściowo zakryty."
+  },
+  {
+   "typ": "U",
+   "nr": "20",
+   "str": [10, 11],
+   "margines": "Калитова[?]",
+   "kolumny": ["", "12", "29", "31"],
+   "tekst": ["… двѣнадцатаго … | Января тридцать перваго … | Марія … Іоанномъ | Ладыко[?] …", "… Юринецкой вол. Іосифа и Агне- | сы ур Рудницкихъ Калитовъ[?] | … дочь | … аяся … | Января двадцать девятаго … | … Богословкѣ …", "… Иванъ Зим- | ный съ Антониною | Александра Лисо- | вика[?] супругою"],
+   "data": "1912-01-29",
+   "data_aktu": "1912-01-31",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Maria", "Kalita", "", "", "", ""],
+    ["ojciec", "Józef", "Kalita", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Agnieszka", "Kalita", "Rudnicka", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Jan", "Zimny", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Lisowik", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Niepewne nazwisko dziecka i rodziców: Калитовъ, możliwe też Камитовъ; forma podstawowa Kalita lub Kalit. Niepewne nazwisko chrzestnej (Лисовика?). Karta podklejona, druk częściowo zakryty."
+  }
+ ],
+ "inne": ""
+}

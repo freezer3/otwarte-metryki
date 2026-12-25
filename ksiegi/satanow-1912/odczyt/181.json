@@ -1,0 +1,192 @@
+{
+ "strony": [181, 182],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "138",
+   "str": [181],
+   "margines": "Зіомбаковъ",
+   "kolumny": ["6", "5"],
+   "tekst": ["… двѣнадцатаго … | Декабря … шестого | … | … Борщовкѣ | … ось отъ конвуль | сіи дитя именемъ | Елена", "Крестьянъ Ивана | и Маріанны изъ | Гольниковъ[?] Зіом- | баковъ, законныхъ | супруговъ дочь пя | ти лѣтъ отъ ро | ду, Сатановскихъ | прихожанъ", "… ея … | Іоаннъ Ладыко[?] | … | того же года Декабря | седьмого … | …"],
+   "data": "1912-12-06",
+   "data_aktu": "1912-12-07",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Helena", "Ziombak", "", "5 lat", "włościanka", "Borszczówka"],
+    ["ojciec", "Jan", "Ziombak", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Ziombak", "Golnik", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Гольниковъ) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "139",
+   "str": [181],
+   "margines": "Новосицкихъ[?]",
+   "kolumny": ["12", "6 нед."],
+   "tekst": ["… двѣнадцатаго … | Декабря … двѣнад- | цатаго … | … Сатановкѣ | … ось дитя именемъ | Петръ | … конвульсіи", "Крестьянъ Степа | на и Анастасіи | изъ Подгурскихъ | Новосицкихъ[?] | законныхъ супруговъ | сынъ шести недѣль | отъ роду, Сатанов | скихъ прихожанъ", "… его … | Іоаннъ Ладыко[?] | … | того же года Декабря | тринадцатаго … | …"],
+   "data": "1912-12-12",
+   "data_aktu": "1912-12-13",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Piotr", "Nowosicki", "", "6 tygodni", "włościanin", "Satanówka"],
+    ["ojciec", "Szczepan", "Nowosicki", "", "", "włościanin", ""],
+    ["matka", "Anastazja", "Nowosicka", "Podgurska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko odczytane niepewnie: Новосицкихъ, możliwe też Новоселицкихъ."
+  },
+  {
+   "typ": "Z",
+   "nr": "140",
+   "str": [181],
+   "margines": "Юховъ",
+   "kolumny": ["17", "2"],
+   "tekst": ["… двѣнадцатаго … | Декабря … семнад- | цатаго … | … Борщовкѣ | … ось дитя именемъ | Иванъ | … конвульсіи", "Крестьянъ Михаи | ла и Агнесы изъ Ке | лишковъ[?] Юховъ, за | конныхъ супруговъ | сынъ двухъ лѣтъ | отъ роду, Сатанов | скихъ прихожанъ", "… его … | Іоаннъ Ладыко[?] | … | того же года Декабря | девятнадцатаго … | …"],
+   "data": "1912-12-17",
+   "data_aktu": "1912-12-19",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Jan", "Juch", "", "2 lata", "włościanin", "Borszczówka"],
+    ["ojciec", "Michał", "Juch", "", "", "włościanin", ""],
+    ["matka", "Agnieszka", "Juch", "Keliszek", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Келишковъ) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "141",
+   "str": [181],
+   "margines": "Грудзинскій",
+   "kolumny": ["17 Іюля", "43"],
+   "tekst": ["… двѣнадцатаго … | Іюля … семнад- | цатаго … | … м. Сатановѣ | … ся Мартинъ Пав | ловичъ Грудзинскій | … чахотки, бывъ пріоб- | щенъ Св. таинъ", "Крестьянинъ, соро | ка трехъ лѣтъ | отъ роду, Сатанов | скій прихожанинъ. | Оставилъ жену Ека | терину изъ Стемб- | ліовскихъ[?], дѣтей: | Франца, Степана, | Агнесу и Марію", "… его … | Іоаннъ Ладыко[?] | … | того же года Іюля | девятнадцатаго … | …"],
+   "data": "1912-07-17",
+   "data_aktu": "1912-07-19",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["zmarły", "Marcin", "Grudziński", "", "43 lata", "włościanin, syn Pawła", "Satanów"],
+    ["żona", "Katarzyna", "Grudzińska", "Stembliowska", "", "wdowa", ""],
+    ["syn", "Franciszek", "Grudziński", "", "", "", ""],
+    ["syn", "Szczepan", "Grudziński", "", "", "", ""],
+    ["córka", "Agnieszka", "Grudzińska", "", "", "", ""],
+    ["córka", "Maria", "Grudzińska", "", "", "", ""]
+   ],
+   "uwagi": "Zgon lipcowy wpisany wśród grudniowych. Nazwisko panieńskie żony odczytane niepewnie; we wpisie 142 zapisane jako Стемблевскихъ[?]."
+  },
+  {
+   "typ": "Z",
+   "nr": "142",
+   "str": [181],
+   "margines": "Грудзинскихъ",
+   "kolumny": ["22 окт.", "8"],
+   "tekst": ["… двѣнадцатаго … | Октября … двадцать | второго … | … м. Сатановѣ | … ось дитя именемъ | Марія, отъ неопредѣ | ленной болѣзни", "Крестьянъ Марти | на и Екатерины изъ | Стемблевскихъ[?] | Грудзинскихъ, за | конныхъ супруговъ | дочь восьми лѣтъ | отъ роду, Сата | новскихъ прихожан.", "… ея … | Іоаннъ Ладыко[?] | … | того же года Октября | двадцать третьяго … | …"],
+   "data": "1912-10-22",
+   "data_aktu": "1912-10-23",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["zmarły", "Maria", "Grudzińska", "", "8 lat", "włościanka", "Satanów"],
+    ["ojciec", "Marcin", "Grudziński", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Grudzińska", "Stemblewska", "", "włościanka", ""]
+   ],
+   "uwagi": "Zgon październikowy wpisany wśród grudniowych. Nazwisko panieńskie matki odczytane niepewnie; we wpisie 141 zapisane jako Стембліовскихъ[?]."
+  },
+  {
+   "typ": "Z",
+   "nr": "143",
+   "str": [182],
+   "margines": "Козловскихъ",
+   "kolumny": ["19 дек", "13"],
+   "tekst": ["… двѣнадцатаго … | Декабря … девятнад- | цатаго … | … Исаковкѣ[?] | … ось дитя име- | немъ Францискъ | … внутренней болѣзни | бывъ пріобщено Св. таинъ", "Крестьянъ Павла и | Луціи изъ Козловскихъ | Козловскихъ, закон- | ныхъ супруговъ сынъ | тринадцати лѣтъ | отъ роду, Сатанов | скихъ прихожанъ", "… его … | Іоаннъ Ладыко[?] | … | того же года Декабря | двадцатаго … | …"],
+   "data": "1912-12-19",
+   "data_aktu": "1912-12-20",
+   "miejsce": "Isakówka",
+   "osoby": [
+    ["zmarły", "Franciszek", "Kozłowski", "", "13 lat", "włościanin", "Isakówka"],
+    ["ojciec", "Paweł", "Kozłowski", "", "", "włościanin", ""],
+    ["matka", "Łucja", "Kozłowska", "Kozłowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwa miejscowości odczytana niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "144",
+   "str": [182],
+   "margines": "Заричный",
+   "kolumny": ["27", "42"],
+   "tekst": ["… двѣнадцатаго … | Декабря … двадцать | седьмого … | … Войтовинѣ[?] | … ся Иванъ Михай | ловъ Заричный | … неопредѣленной болѣзни | бывъ пріобщенъ Св. таинъ", "Крестьянинъ, сорока | двухъ лѣтъ отъ роду, | Сатановскій прихо- | жанинъ. Оставилъ | жену Варвару изъ Но- | восицкихъ[?], дѣтей: | Іосифа, Мартина, | Франца, Анну и | Станислава.", "… его … | Іоаннъ Ладыко[?] | … | того же года Декабря | двадцать девятаго … | …"],
+   "data": "1912-12-27",
+   "data_aktu": "1912-12-29",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["zmarły", "Jan", "Zaryczny", "", "42 lata", "włościanin, syn Michała", "Wojtowina"],
+    ["żona", "Barbara", "Zaryczna", "Nowosicka", "", "wdowa", ""],
+    ["syn", "Józef", "Zaryczny", "", "", "", ""],
+    ["syn", "Marcin", "Zaryczny", "", "", "", ""],
+    ["syn", "Franciszek", "Zaryczny", "", "", "", ""],
+    ["córka", "Anna", "Zaryczna", "", "", "", ""],
+    ["syn", "Stanisław", "Zaryczny", "", "", "", ""]
+   ],
+   "uwagi": "Nazwa miejscowości i nazwisko panieńskie żony (Новосицкихъ, możliwe też Новоселицкихъ) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "145",
+   "str": [182],
+   "margines": "Иваницкая",
+   "kolumny": ["28", "62"],
+   "tekst": ["… двѣнадцатаго … | Декабря … двадцать | восьмого … | … Турчинцахъ | … ась Марія Анто | новна изъ Кольскихъ[?] Ива | ницкая, бывъ пріобщена | Св. таинъ", "Крестьянка шестиде | сяти двухъ лѣтъ отъ | роду, Сатановская | прихожанка. Остави | ла мужа Адама | Иваницкаго, дѣтей: | Антона, Марію | и Геновефу.", "… ея … | Іоаннъ Ладыко[?] | … | того же года Декабря | двадцать девятаго … | …"],
+   "data": "1912-12-28",
+   "data_aktu": "1912-12-29",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["zmarły", "Maria", "Iwanicka", "Kolska", "62 lata", "włościanka, córka Antoniego", "Turczyńce"],
+    ["mąż", "Adam", "Iwanicki", "", "", "wdowiec", ""],
+    ["syn", "Antoni", "Iwanicki", "", "", "", ""],
+    ["córka", "Maria", "Iwanicka", "", "", "", ""],
+    ["córka", "Genowefa", "Iwanicka", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie zmarłej (Кольскихъ) odczytane niepewnie. Przyczyny zgonu nie podano."
+  },
+  {
+   "typ": "Z",
+   "nr": "146",
+   "str": [182],
+   "margines": "Садовская",
+   "kolumny": ["13", "64"],
+   "tekst": ["… двѣнадцатаго … | Декабря … тринад- | цатаго … | … м. Сатановѣ | … ась Розалія изъ Бѣ-[?] | линскихъ[?] Садовская | … паралича сердца, бывъ | пріобщена Св. таинъ", "Крестьянка, шестиде | сяти четырехъ лѣтъ | отъ роду, Сатанов | ская прихожанка, | вдова послѣ Лаврен- | тія Садовскаго. Оста | вила дѣтей: Розалію, | Степана, Марга | риту[?], Каролину | и Марію", "… ея … | Іоаннъ Ладыко[?] | … | того же года Декабря | пятнадцатаго … | …"],
+   "data": "1912-12-13",
+   "data_aktu": "1912-12-15",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["zmarły", "Rozalia", "Sadowska", "Bielińska", "64 lata", "włościanka, wdowa", "Satanów"],
+    ["mąż", "Wawrzyniec", "Sadowski", "", "", "zmarły wcześniej", ""],
+    ["córka", "Rozalia", "Sadowska", "", "", "", ""],
+    ["syn", "Szczepan", "Sadowski", "", "", "", ""],
+    ["córka", "Małgorzata", "Sadowska", "", "", "", ""],
+    ["córka", "Karolina", "Sadowska", "", "", "", ""],
+    ["córka", "Maria", "Sadowska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie zmarłej (Бѣлинскихъ) oraz imię córki Małgorzaty odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "147",
+   "str": [182],
+   "margines": "Ставерій[?]",
+   "kolumny": ["3 апр. 1906 г.", "71"],
+   "tekst": ["… шестого … | Апрѣля … третьяго | … | … Турчинцахъ | … ся Владиславъ | Іосифовъ Ставерій[?], | бывъ пріобщенъ Св. таинъ", "Семидесяти од- | ного года отъ ро | ду, Сатанов | скій прихо | жанинъ", "… его … | Іоаннъ Ладыко[?] | … | того же года Апрѣля | пятаго … | …"],
+   "data": "1906-04-03",
+   "data_aktu": "1906-04-05",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["zmarły", "Władysław", "Stawery", "", "71 lat", "syn Józefa", "Turczyńce"]
+   ],
+   "uwagi": "Zgon z 1906 roku wpisany dodatkowo do księgi za 1912 rok. Nazwisko odczytane niepewnie. Stanu i przyczyny zgonu nie podano."
+  }
+ ],
+ "inne": ""
+}

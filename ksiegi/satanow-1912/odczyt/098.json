@@ -1,0 +1,106 @@
+{
+ "strony": [98, 99],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "236",
+   "str": [98, 99],
+   "margines": "Грѣносовъ[?]",
+   "kolumny": ["106", "", "16", "18"],
+   "tekst": ["… двѣнадцатаго … | Ноября восемнадцатаго … | … | … | Станиславъ … Іоанномъ | Ладыго … | …", "… Юринецкой вол. Ивана и Це- | циліи изъ Колосовъ[?] Грѣносовъ[?] | … сынъ | … ійся … | Ноября шестнадцатаго … | … Бубновки[?] … | …", "… | … Іосифъ Пѣнюхъ[?] | съ Антониною Ан- | тона Драмы[?] супругою"],
+   "data": "1912-11-16",
+   "data_aktu": "1912-11-18",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Grenos", "", "", "", ""],
+    ["ojciec", "Jan", "Grenos", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Cecylia", "Grenos", "Kołos", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Pieniuch", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Drama", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: dziecka i ojca (Грѣносовъ / Грсносовъ?), panieńskiego matki (Колосовъ / Космосовъ?), chrzestnego (Пѣнюхъ?) i chrzestnej (Драма?). Nazwa wsi częściowo zamazana, odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "237",
+   "str": [98, 99],
+   "margines": "Комаемковъ[?]",
+   "kolumny": ["107", "", "16", "18"],
+   "tekst": ["… двѣнадцатаго … | Ноября восемнадцатаго … | … | … | Адольфъ … Іоанномъ | Ладыго … | …", "… Кузьминской вол. Михаила и | Маріянны изъ Сторуховъ Комашковъ[?] | … сынъ | … ійся … | Ноября шестнадцатаго … | … Борщовки … | …", "… | … Андрей Спѣкъ[?] | съ Розаліею[?] Миха- | ила Повонскаго[?] су- | пругою"],
+   "data": "1912-11-16",
+   "data_aktu": "1912-11-18",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Adolf", "Komaszek", "", "", "", ""],
+    ["ojciec", "Michał", "Komaszek", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Komaszek", "Storuch", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Andrzej", "Spiek", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Powońska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i ojca niepewne: na marginesie wygląda na Комаемковъ, w kolumnie rodziców na Комашковъ (możliwe też Komaszko). Niepewne także nazwiska chrzestnych (Спѣкъ?, Повонскій?) i imię chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "238",
+   "str": [98, 99],
+   "margines": "Ортынскихъ",
+   "kolumny": ["108", "", "16", "19"],
+   "tekst": ["… двѣнадцатаго … | Ноября девятнадцатаго … | … | … | Еронимъ … Іоанномъ | Ладыго … | …", "… Кузьминской вол. Іосифа и Ан- | ны изъ Кутасевичевъ[?] Ортынскихъ | … сынъ | … ійся … | Ноября шестнадцатаго … | … Борщовки … | …", "… | … Иванъ Кухаръ | съ Маріею"],
+   "data": "1912-11-16",
+   "data_aktu": "1912-11-19",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Hieronim", "Ortyński", "", "", "", ""],
+    ["ojciec", "Józef", "Ortyński", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Ortyńska", "Kutasewicz", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Kuchar", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Кутасевичевъ?). Nazwiska chrzestnej nie podano."
+  },
+  {
+   "typ": "U",
+   "nr": "239",
+   "str": [98, 99],
+   "margines": "Скубашевскихъ[?]",
+   "kolumny": ["", "131", "1", "25"],
+   "tekst": ["… двѣнадцатаго … | Ноября двадцать пятаго … | … | … | Валентина[?] … Іоанномъ | Ладыго … | …", "… Юринецкой вол. Ѳаддѣя и Ека- | терины изъ Свидницкихъ Скубашевскихъ[?] | … дочь | … алася … | Ноября перваго … | … Юринцахъ … | …", "… | … Иванъ Мулякъ[?] | съ Маріею Касперскою[?]"],
+   "data": "1912-11-01",
+   "data_aktu": "1912-11-25",
+   "miejsce": "Juryńce",
+   "osoby": [
+    ["dziecko", "Walentyna", "Skubaszewska", "", "", "", ""],
+    ["ojciec", "Tadeusz", "Skubaszewski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Skubaszewska", "Świdnicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Mulak", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Kasperska", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko dziecka i ojca (Скубашевскихъ / Скубошевскихъ?), imię dziecka (pierwsza litera wygląda na К), nazwiska chrzestnych (Мулякъ?, Касперская?)."
+  },
+  {
+   "typ": "U",
+   "nr": "240",
+   "str": [98, 99],
+   "margines": "Гребенюковъ[?]",
+   "kolumny": ["109", "", "23", "25"],
+   "tekst": ["… двѣнадцатаго … | Ноября двадцать пятаго … | … | … | Станиславъ … Іоанномъ | Ладыго … | …", "… Юринецкой вол. Петра и | Анны изъ Пепкалевъ[?] Гребенюковъ | … сынъ | … ійся … | Ноября двадцать третьяго … | … Куровки … | …", "… | … Казимиръ Гре- | бенюкъ съ Гоноратою | Мартина Шариц- | ка[?] супругою"],
+   "data": "1912-11-23",
+   "data_aktu": "1912-11-25",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Hrebeniuk", "", "", "", ""],
+    ["ojciec", "Piotr", "Hrebeniuk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Hrebeniuk", "Pepkal", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kazimierz", "Hrebeniuk", "", "", "włościanin", ""],
+    ["chrzestna", "Honorata", "Szarycka", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Пепкалевъ / Пѣнкалевъ?), podobnie nazwisko męża chrzestnej (Шариц-ка?). Strona częściowo zabrudzona przy tym wpisie."
+  }
+ ],
+ "inne": ""
+}

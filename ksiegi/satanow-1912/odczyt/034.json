@@ -1,0 +1,104 @@
+{
+ "strony": [34, 35],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "76",
+   "str": [34, 35],
+   "margines": "Дронихъ[?]",
+   "kolumny": ["33", "", "6", "8"],
+   "tekst": ["… двѣнадцатаго … | Апрѣля восьмого … | … | … | Маріянъ … Іоанномъ | Ладыго[?] … | …", "… Кузьминской вол. Петра и Ак[?] | ины изъ Зюмбаковъ[?] Дронихъ[?] | … сынъ | … ійся … | Апрѣля шестого … | … Турчинцахъ … | …", "… | … Леонъ Матуш[?] | съ Франциской Си- | мона Земяка су | пругой."],
+   "data": "1912-04-06",
+   "data_aktu": "1912-04-08",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Marian", "Dronich", "", "", "", ""],
+    ["ojciec", "Piotr", "Dronich", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Akulina", "Dronich", "Ziumbak", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Leon", "Matusz", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Ziemiak", "", "", "włościanka, żona Szymona", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka (Дронихъ, może Дроникъ), imię matki (Ак..ины), jej nazwisko panieńskie (Зюмбаковъ, może Зюлбаковъ) oraz nazwisko chrzestnego (koniec wyrazu przy linii kolumny)."
+  },
+  {
+   "typ": "U",
+   "nr": "77",
+   "str": [34, 35],
+   "margines": "Зызаковъ[?]",
+   "kolumny": ["", "44", "2", "8"],
+   "tekst": ["… двѣнадцатаго … | Апрѣля восьмого … | … | … | Вероника … Іоанномъ | Ладыго[?] … | …", "… Юринецкой вол. Франциска и | Маргариты изъ Зызаковъ[?] Зызаковъ[?] | … дочь | … аяся … | Апрѣля второго … | … Пойтовкѣ[?] … | …", "… | … Иванъ Нова | сицкій[?] съ Розаліей | Ивана Мулика[?] су | пругой."],
+   "data": "1912-04-02",
+   "data_aktu": "1912-04-08",
+   "miejsce": "Pojtowka",
+   "osoby": [
+    ["dziecko", "Weronika", "Zyzak", "", "", "", ""],
+    ["ojciec", "Franciszek", "Zyzak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Małgorzata", "Zyzak", "Zyzak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Nowasicki", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Mulik", "", "", "włościanka, żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko rodziców i panieńskie matki zapisane jednakowo; odczyt niepewny (Зызаковъ, może Зызяковъ). Niepewne też nazwiska chrzestnych (Новасицкій, może Новосицкій lub Новоселицкій; Мулика) i nazwa miejscowości (Пойтовка, może Войтовка)."
+  },
+  {
+   "typ": "U",
+   "nr": "78",
+   "str": [34, 35],
+   "margines": "Повонская[?]",
+   "kolumny": ["", "45", "9 | 22/IV", "11 | 24/IV"],
+   "tekst": ["… двѣнадцатаго … | Апрѣля одиннадцатаго … | … | … | Софія … Іоанномъ | Ладыго[?] … | …", "… Юринецкой вол. Іосифа и | Анны изъ Койталюковъ[?] Повонскихъ[?] | … дочь | … аяся … | Апрѣля девятаго … | … Бубновкѣ … | …", "… | … Иванъ Бли- | харскій[?] съ Маріей | Михаила Гринюса[?] | супругой"],
+   "data": "1912-04-09",
+   "data_aktu": "1912-04-11",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Zofia", "Powońska", "", "", "", ""],
+    ["ojciec", "Józef", "Powoński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Powońska", "Kojtaluk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Blicharski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Grynius", "", "", "włościanka, żona Michała", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem na lewej stronie: «Выдано | VII[?] ЯЮ[?] № 1062717[?] | 7/VI 86г.[?]» i podpis (wydano odpis metryki); pod datami dopisano daty nowego stylu 22/IV i 24/IV; imię podkreślone na czerwono. Niepewne odczyty: nazwisko rodziny (Повонскій, może Новонскій), nazwisko panieńskie matki (Койталюковъ, może Войталюковъ), nazwiska chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "79",
+   "str": [34, 35],
+   "margines": "Бичевская[?]",
+   "kolumny": ["", "46", "7 | Ноября | 1911 г.", "14 | апр. | 1912 г."],
+   "tekst": ["… двѣнадцатаго … | Апрѣля четырнадцатаго … | … | … | Станислава … Іоанномъ | Ладыго[?] … | …", "… Юринецкой вол. Маріяна и | Маріи изъ Струзинскихъ[?] Бичевскихъ[?] | … дочь | … аяся тысяча девятьсотъ | одиннадцатаго года Ноября седьмого … | … Турчинцахъ … | …", "… | … Іосифъ Ястржемб- | скій съ Винцентой[?] | Антона Карпинскаго[?] | супругой."],
+   "data": "1911-11-07",
+   "data_aktu": "1912-04-14",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Stanisława", "Biczewska", "", "", "", ""],
+    ["ojciec", "Marian", "Biczewski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Biczewska", "Struzińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Jastrzembski", "", "", "włościanin", ""],
+    ["chrzestna", "Wincenta", "Karpińska", "", "", "włościanka, żona Antoniego", ""]
+   ],
+   "uwagi": "Urodzona w listopadzie 1911, ochrzczona w kwietniu 1912; drukowane słowa «того-жъ упомянутаго выше года» przekreślone i zastąpione datą 1911. Niepewne odczyty: nazwisko rodziny (Бичевскій, może Баневскій lub Биневскій), nazwisko panieńskie matki (Струзинская, może Струцинская), imię i nazwisko chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "80",
+   "str": [34, 35],
+   "margines": "Цымбалюковъ[?]",
+   "kolumny": ["", "47", "13", "15"],
+   "tekst": ["… двѣнадцатаго … | Апрѣля пятнадцатаго … | … | … | Анеля[?] … Іоанномъ | Ладыго[?] … | …", "… Юринецкой вол. Луки и Маріи | изъ Грабовскихъ Цымбалюковъ | … дочь | … аяся … | Апрѣля тринадцатаго … | … Горбановкѣ[?] … | …", "…"],
+   "data": "1912-04-13",
+   "data_aktu": "1912-04-15",
+   "miejsce": "Horbanówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Cymbaluk", "", "", "", ""],
+    ["ojciec", "Łukasz", "Cymbaluk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Cymbaluk", "Grabowska", "", "włościanka", "gmina Juryńce"]
+   ],
+   "uwagi": "Rubryka chrzestnych niewypełniona. Niepewny odczyt imienia dziecka (Анеля, może Анелія) i nazwy miejscowości (Горбановка, może Горбасовка)."
+  }
+ ],
+ "inne": ""
+}

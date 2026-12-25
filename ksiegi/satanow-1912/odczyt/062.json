@@ -1,0 +1,106 @@
+{
+ "strony": [62, 63],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "146",
+   "str": [62, 63],
+   "margines": "Пахолков",
+   "kolumny": ["", "80", "4", "5"],
+   "tekst": ["… двѣнадцатаго … | Іюля пятаго … | Анна … Іоанномъ | Ладыго[?] …", "… Кузьминской вол Ивана и | Юзефы ур Пакуловъ[?] Пахолковъ | … дочь | … аяся … | Іюля четвертаго … | … Борщовкѣ …", "… Людвикъ Ра- | фаловскій съ Анною | Франциска Ястршиб[?]- | скаго супругою"],
+   "data": "1912-07-04",
+   "data_aktu": "1912-07-05",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Anna", "Pachołek", "", "", "", ""],
+    ["ojciec", "Jan", "Pachołek", "", "", "włościanin", "Borszczówka"],
+    ["matka", "Józefa", "Pachołek", "Pakuła", "", "włościanka", "Borszczówka"],
+    ["chrzestny", "Ludwik", "Rafałowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Jastrzybska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko rodziców zapisane w dopełniaczu l. mn. (Пахолковъ), forma mianownika Pachołek odtworzona. Nazwisko panieńskie matki niepewne (Пакуловъ: Pakuła lub Pakuł). Nazwisko chrzestnej niepewne, być może Jastrzębska."
+  },
+  {
+   "typ": "U",
+   "nr": "147",
+   "str": [62, 63],
+   "margines": "Щигельскихъ[?]",
+   "kolumny": ["67", "", "14", "20"],
+   "tekst": ["… двѣнадцатаго … | Іюля двадцатаго … | Станиславъ … Іоанномъ | Ладыго[?] …", "… Юринецкой вол Михаила и | Викторіи ур Яниловъ[?] Щигельскихъ | … сынъ | … ійся … | Іюля четырнадцатаго … | … Зверховцахъ …", "… Петръ Киляр[?]- | скій съ Розаліею Оси[?]- | новскою[?] вдовою"],
+   "data": "1912-07-14",
+   "data_aktu": "1912-07-20",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Szczygielski", "", "", "", ""],
+    ["ojciec", "Michał", "Szczygielski", "", "", "włościanin", "Zwierzchowce"],
+    ["matka", "Wiktoria", "Szczygielska", "Janiło", "", "włościanka", "Zwierzchowce"],
+    ["chrzestny", "Piotr", "Kilarski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Osinowska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Яниловъ, może Яниговъ) oraz nazwisk chrzestnych: Килярскій (może Кинярскій), Осиновская (może Осиповская). Końcówka nazwiska na marginesie niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "148",
+   "str": [62, 63],
+   "margines": "Сохацкихъ[?]",
+   "kolumny": ["68", "", "13 | 26/VI", "22 | 5/VII"],
+   "tekst": ["… двѣнадцатаго … | Іюля двадцать второго … | Болеславъ … Іоанномъ | Ладыго[?] …", "… Юринецкой вол Франциска и | Розаліи ур Иваницкихъ Сохацкихъ | … сынъ | … ійся … | Іюля тринадцатаго … | … м. Сатановѣ …", "… Іосифъ Яблон- | скій съ Маргаритою | Каспара Иваницкаго | супругою"],
+   "data": "1912-07-13",
+   "data_aktu": "1912-07-22",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Bolesław", "Sochacki", "", "", "", ""],
+    ["ojciec", "Franciszek", "Sochacki", "", "", "włościanin", "Satanów"],
+    ["matka", "Rozalia", "Sochacka", "Iwanicka", "", "włościanka", "Satanów"],
+    ["chrzestny", "Józef", "Jabłoński", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Iwanicka", "", "", "żona Kaspra", ""]
+   ],
+   "uwagi": "Późniejsze dopiski niebieskim atramentem pod datami: 26/VI i 5/VII (przeliczenie na nowy styl, odpowiadające czerwcowi). Miesiąc w tekście odczytano jako lipiec (Іюля), zgodnie z sąsiednimi wpisami; dopisek temu przeczy, datę warto sprawdzić. Końcówka nazwiska na marginesie niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "149",
+   "str": [62, 63],
+   "margines": "Муликов[?]",
+   "kolumny": ["", "81", "19 | 1/VIII", "22 | 4/VIII"],
+   "tekst": ["… двѣнадцатаго … | Іюля двадцать второго … | Елена … Іоанномъ | Ладыго[?] …", "… Юринецкой вол Каспара и Ма | ріанны ур Новосилецкихъ[?] Муликовъ[?] | … дочь | … аяся … | Іюля девятнадцатаго … | … Спасовкѣ …", "… Францискъ Ко- | лодзѣйскій[?] съ Агнесою | Петра Новосилецкаго[?] | супругою"],
+   "data": "1912-07-19",
+   "data_aktu": "1912-07-22",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["dziecko", "Helena", "Mulik", "", "", "", ""],
+    ["ojciec", "Kasper", "Mulik", "", "", "włościanin", "Spasówka"],
+    ["matka", "Marianna", "Mulik", "Nowosielecka", "", "włościanka", "Spasówka"],
+    ["chrzestny", "Franciszek", "Kołodziejski", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Nowosielecka", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Муликовъ, może Мусиковъ lub Мулиновъ. Nazwisko panieńskie matki i nazwisko chrzestnej niepewne (Новосилецк-, może Новосицк-). Późniejsze dopiski niebieskim atramentem: pod datami 1/VIII i 4/VIII (nowy styl); pod numerem wpisu notatka częściowo zamazana: [...] VI-[...] 393094[?], 20/IV-1964г."
+  },
+  {
+   "typ": "U",
+   "nr": "150",
+   "str": [62, 63],
+   "margines": "Побутов[?]",
+   "kolumny": ["69", "", "20", "22"],
+   "tekst": ["… двѣнадцатаго … | Іюля двадцать второго … | Брониславъ … Іоанномъ | Ладыго[?] …", "… Юринецкой вол Петра и Кон- | станціи ур Ястршибскихъ[?] Побутовъ[?] | … сынъ | … [...]ся … | Іюля двадцатаго … | … Куровкѣ[?] …", "… Иванъ Горо- | децкій съ Розаліею | Григорія Гребинюка[?] | супругою"],
+   "data": "1912-07-20",
+   "data_aktu": "1912-07-22",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Pobuta", "", "", "", ""],
+    ["ojciec", "Piotr", "Pobuta", "", "", "włościanin", "Kurówka"],
+    ["matka", "Konstancja", "Pobuta", "Jastrzybska", "", "włościanka", "Kurówka"],
+    ["chrzestny", "Jan", "Horodecki", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Hrebiniuk", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Побутовъ, może Побуновъ; mianownik Pobuta odtworzony. Nazwisko panieńskie matki być może Jastrzębska. Niepewne także nazwisko chrzestnej (Гребинюка, może Гребинока) i nazwa wsi. Karta uszkodzona i zabrudzona, część tekstu zatarta."
+  }
+ ],
+ "inne": ""
+}

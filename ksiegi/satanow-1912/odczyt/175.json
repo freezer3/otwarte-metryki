@@ -1,0 +1,192 @@
+{
+ "strony": [175, 176],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "108",
+   "str": [175],
+   "margines": "Ящишиныхъ[?]",
+   "kolumny": ["4", "8 мѣс"],
+   "tekst": ["… двѣнадцатаго … | Сентября … четвер- | таго … | … Иванковцахъ | … ась дитя именемъ | Елена | … чахотки[?]", "Крестьянъ Андрея | и Оксеньи[?] изъ Казимир- | чуковъ Ящишиныхъ[?] | законныхъ супруговъ | дочь восьми мѣся- | цевъ отъ роду. Са- | тановскихъ при- | хожанъ.", "… ея … | Іоаннъ Ладыко[?] | … | тогоже года Сентября | пятаго …"],
+   "data": "1912-09-04",
+   "data_aktu": "1912-09-05",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["zmarły", "Helena", "Jaszczyszyn", "", "8 miesięcy", "córka Andrzeja", "Iwankowce"],
+    ["ojciec", "Andrzej", "Jaszczyszyn", "", "", "włościanin", ""],
+    ["matka", "Ksenia", "Jaszczyszyn", "Kazimirczuk", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska Ящишиныхъ (Jaszczyszyn lub Jaciszyn), imienia matki i przyczyny śmierci."
+  },
+  {
+   "typ": "Z",
+   "nr": "109",
+   "str": [175],
+   "margines": "Францовскій",
+   "kolumny": ["5", "36"],
+   "tekst": ["… двѣнадцатаго … | Сентября … пята- | го … | … Бубновкѣ | … ся Мартинъ | Михайловъ Францовскій | … воспаленія почекъ, бывъ | пріобщенъ св. таинъ", "Крестьянинъ трид- | цати шести лѣтъ | отъ роду. Сатанов- | скій прихожанинъ. | Оставилъ жену Юзе- | фу изъ Войтаню- | ковъ[?], дѣтей: Юлі- | анну, Анелю и | Кристину.", "… его … | Іоаннъ Ладыко[?] | … | тогоже года Сентября | седьмого …"],
+   "data": "1912-09-05",
+   "data_aktu": "1912-09-07",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["zmarły", "Marcin", "Francowski", "", "36 lat", "włościanin, syn Michała", "Bubnówka"],
+    ["żona", "Józefa", "Francowska", "Wojtaniuk", "", "", ""],
+    ["córka", "Julianna", "Francowska", "", "", "", ""],
+    ["córka", "Aniela", "Francowska", "", "", "", ""],
+    ["córka", "Krystyna", "Francowska", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego żony (Войтанюковъ)."
+  },
+  {
+   "typ": "Z",
+   "nr": "110",
+   "str": [175],
+   "margines": "Дембовская",
+   "kolumny": ["12", "46"],
+   "tekst": ["… двѣнадцатаго … | Сентября … двѣнадца- | таго … | … Сатановской больницѣ | … ась Антонина Мар- | тиновна изъ Боровскихъ Дем- | бовская, бывъ пріобщена | св. таинъ.", "Крестьянка Сорока | шести лѣтъ отъ роду. | Оставила мужа | Ивана, дѣтей: Ка- | зимира, Игнатія, | Адольфа, Цезаря, | Каролину, Фран- | цишку, Оксену[?] и | Эмилію[?]", "… ея … | Іоаннъ Ладыко[?] | … | тогоже года Сентября | четырнадцатаго …"],
+   "data": "1912-09-12",
+   "data_aktu": "1912-09-14",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["zmarły", "Antonina", "Dembowska", "Borowska", "46 lat", "włościanka, córka Marcina", "Satanów"],
+    ["mąż", "Jan", "Dembowski", "", "", "", ""],
+    ["syn", "Kazimierz", "Dembowski", "", "", "", ""],
+    ["syn", "Ignacy", "Dembowski", "", "", "", ""],
+    ["syn", "Adolf", "Dembowski", "", "", "", ""],
+    ["syn", "Cezary", "Dembowski", "", "", "", ""],
+    ["córka", "Karolina", "Dembowska", "", "", "", ""],
+    ["córka", "Franciszka", "Dembowska", "", "", "", ""],
+    ["córka", "Ksenia", "Dembowska", "", "", "", ""],
+    ["córka", "Emilia", "Dembowska", "", "", "", ""]
+   ],
+   "uwagi": "Zmarła w szpitalu w Satanowie. Niepewne odczytanie imion dwóch ostatnich córek (Оксену, Эмилію)."
+  },
+  {
+   "typ": "Z",
+   "nr": "111",
+   "str": [175],
+   "margines": "Трачевскихъ",
+   "kolumny": ["13", "4"],
+   "tekst": ["… двѣнадцатаго … | Сентября … три- | надцатаго … | … Турчинцахъ | … ась отъ скарлати- | на дитя именемъ | Вероника", "Крестьянъ Ивана | и Анны изъ Бабковъ[?] | Трачевскихъ, | законныхъ супруговъ | дочь четырехъ лѣтъ | отъ роду, Сатанов- | скихъ прихожанъ", "… ея … | Іоаннъ Ладыко[?] | … | тогоже года Сентября | пятнадцатаго …"],
+   "data": "1912-09-13",
+   "data_aktu": "1912-09-15",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["zmarły", "Weronika", "Traczewska", "", "4 lata", "córka Jana", "Turczyńce"],
+    ["ojciec", "Jan", "Traczewski", "", "", "włościanin", ""],
+    ["matka", "Anna", "Traczewska", "Babek", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Бабковъ: Babek, Babko lub Babków)."
+  },
+  {
+   "typ": "Z",
+   "nr": "112",
+   "str": [175],
+   "margines": "Садовый",
+   "kolumny": ["16", "56"],
+   "tekst": ["… двѣнадцатаго … | Сентября … шестнад- | цатаго … | … Борщовкѣ | … ся Яковъ Яков- | левъ Садовый | … простуды, бывъ прі- | общенъ св. таинъ.", "Крестьянинъ пяти- | десяти шести лѣтъ | отъ роду, Сатанов- | скій прихожанинъ | Оставилъ жену | Марцинину[?] изъ | Худзиковъ, дѣтей: | Варвару, Юзефу[?], | Костаню[?] и Фе- | ликса[?]", "… его … | Іоаннъ Ладыко[?] | … | тогоже года Сентября | восемнадцатаго …"],
+   "data": "1912-09-16",
+   "data_aktu": "1912-09-18",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Jakub", "Sadowy", "", "56 lat", "włościanin, syn Jakuba", "Borszczówka"],
+    ["żona", "Marcjanna", "Sadowa", "Chudzik", "", "", ""],
+    ["córka", "Barbara", "Sadowa", "", "", "", ""],
+    ["córka", "Józefa", "Sadowa", "", "", "", ""],
+    ["córka", "Konstancja", "Sadowa", "", "", "", ""],
+    ["syn", "Feliks", "Sadowy", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie imienia żony (Марцинину, może Marcjanna) oraz imion dzieci: Юзефу (Józefa lub Józef), Костаню (może Konstancja) i Феликса."
+  },
+  {
+   "typ": "Z",
+   "nr": "113",
+   "str": [176],
+   "margines": "Козовъ",
+   "kolumny": ["22", "1 1/2"],
+   "tekst": ["… двѣнадцатаго … | Сентября … двадцать | второго … | … Борщовкѣ | … ась дитя именемъ | Юзефа | … скарлатина", "Крестьянъ Ивана | и Юліанны изъ Ху- | дзиковъ Козовъ, закон- | ныхъ супруговъ дочь | полтора года отъ | роду, Сатановскихъ | прихожанъ.", "… ея … | Іоаннъ Ладыко[?] | … | тогоже года Сентября | двадцать четвертаго[?] …"],
+   "data": "1912-09-22",
+   "data_aktu": "1912-09-24",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Józefa", "Koza", "", "1,5 roku", "córka Jana", "Borszczówka"],
+    ["ojciec", "Jan", "Koza", "", "", "włościanin", ""],
+    ["matka", "Julianna", "Koza", "Chudzik", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko zapisane tylko w dopełniaczu liczby mnogiej (Козовъ); mianownik niepewny: Koza, Koz lub Kozów. Dzień pogrzebu odczytany niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "114",
+   "str": [176],
+   "margines": "Каланчукъ[?]",
+   "kolumny": ["23", "80"],
+   "tekst": ["… двѣнадцатаго … | Сентября … двадцать | третьяго … | … Юринцахъ | … ась Марія изъ Ки- | довъ[?] Каланчукова[?] | … старости, бывъ | пріобщена св. таинъ", "Крестьянка восьмиде- | сяти лѣтъ отъ роду, | вдова послѣ Филиппа | Каланчука[?], Сатанов- | ская прихожанка. | Оставила по перво- | му браку дочь Пет- | ронелю[?] Михай- | ловну Марцини- | шинъ[?]", "… ея … | Іоаннъ Ладыко[?] | … | тогоже года Сентября | двадцатьпятаго …"],
+   "data": "1912-09-23",
+   "data_aktu": "1912-09-25",
+   "miejsce": "Juryńce",
+   "osoby": [
+    ["zmarły", "Maria", "Kałańczuk", "Kid", "80 lat", "włościanka, wdowa", "Juryńce"],
+    ["mąż", "Filip", "Kałańczuk", "", "", "", ""],
+    ["córka", "Petronela", "Marciniszyn", "", "", "córka Michała", ""]
+   ],
+   "uwagi": "Mąż Filip zmarł wcześniej. Córka Petronela z pierwszego małżeństwa zmarłej. Niepewne odczytanie nazwisk Каланчукъ (może Коланчукъ), Кидовъ i Марцинишинъ."
+  },
+  {
+   "typ": "Z",
+   "nr": "115",
+   "str": [176],
+   "margines": "Мазуркевичъ",
+   "kolumny": ["26", "2 1/2"],
+   "tekst": ["… двѣнадцатаго … | Сентября … двадцать | шестого … | … Косиковкѣ[?] | … ась отъ дифте- | рита[?] дитя именемъ | Станиславъ", "Крестьянъ Севасті- | ана и Анны[?] изъ | Войцѣховскихъ[?] | Мазуркевичей, за- | конныхъ супруговъ | сынъ двухъ съ по- | ловиною лѣтъ отъ | роду, Сатановскихъ | прихожанъ.", "… его … | Іоаннъ Ладыко[?] | … | тогоже года Сентября | двадцать восьмого …"],
+   "data": "1912-09-26",
+   "data_aktu": "1912-09-28",
+   "miejsce": "Kosikówka",
+   "osoby": [
+    ["zmarły", "Stanisław", "Mazurkiewicz", "", "2,5 roku", "syn Sebastiana", "Kosikówka"],
+    ["ojciec", "Sebastian", "Mazurkiewicz", "", "", "włościanin", ""],
+    ["matka", "Anna", "Mazurkiewicz", "Wojciechowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwy wsi (Косиковкѣ), imienia matki (Anna lub Agnieszka) i jej nazwiska panieńskiego (Войцѣховскихъ)."
+  },
+  {
+   "typ": "Z",
+   "nr": "116",
+   "str": [176],
+   "margines": "Экснеровъ[?]",
+   "kolumny": ["29", "11 мѣс"],
+   "tekst": ["… двѣнадцатаго … | Сентября … двадцать | девятаго … | … м. Сатановѣ | … ась дитя име- | немъ Франциска | … конвульсіи", "Прусскихъ подданныхъ | Фердинанда и Пра- | кседы изъ Бодаковъ[?] | Экснеровъ[?], закон- | ныхъ супруговъ дочь | одиннадцати мѣ- | сяцевъ отъ роду, | Сатановскихъ | прихожанъ.", "… ея … | Іоаннъ Ладыко[?] | … | тогоже года Сентября | тридцатаго …"],
+   "data": "1912-09-29",
+   "data_aktu": "1912-09-30",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["zmarły", "Franciszka", "Eksner", "", "11 miesięcy", "córka Ferdynanda", "Satanów"],
+    ["ojciec", "Ferdynand", "Eksner", "", "", "poddany pruski", ""],
+    ["matka", "Prakseda", "Eksner", "Bodak", "", "poddana pruska", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska Экснеровъ (Eksner, może Eksper) i nazwiska panieńskiego matki (Бодаковъ)."
+  },
+  {
+   "typ": "Z",
+   "nr": "117",
+   "str": [176],
+   "margines": "Коломко[?]",
+   "kolumny": ["29", "7"],
+   "tekst": ["… двѣнадцатаго … | Сентября … двадцать | девятаго … | … Борщовкѣ | … ась дитя име- | немъ Карлъ[?] | … крупы", "Крестьянки Гоно- | раты Михайловны | Коломко[?] вдовы | внѣбрачный сынъ | семи лѣтъ отъ ро- | ду, Сатановской | прихожанки.", "… его … | Іоаннъ Ладыко[?] | … | тогоже года Сентября | тридцатаго …"],
+   "data": "1912-09-29",
+   "data_aktu": "1912-09-30",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Karol", "Kołomko", "", "7 lat", "syn Honoraty", "Borszczówka"],
+    ["matka", "Honorata", "Kołomko", "", "", "włościanka, wdowa, córka Michała", ""]
+   ],
+   "uwagi": "Dziecko nieślubne. Niepewne odczytanie nazwiska (Коломко, może Каламко lub Котомко) i imienia zmarłego (Карлъ)."
+  }
+ ],
+ "inne": ""
+}

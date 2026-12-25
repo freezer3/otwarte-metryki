@@ -1,0 +1,106 @@
+{
+ "strony": [48, 49],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "111",
+   "str": [48, 49],
+   "margines": "Лихвовъ",
+   "kolumny": ["50", "", "19", "20"],
+   "tekst": ["… двѣнадцатаго … | Мая двадцатаго — … | … | … | Антонъ … Іоанномъ | Лодыго[?] … | …", "… Юринецкой вол. Каетана и Те-[?] | рессы ур. Надкрыничныхъ Лихвовъ | … сынъ — | …шійся … | Мая девятнадцатаго … | … Борщовкѣ … | …", "… | … Иванъ Лихва | съ Юзефою Павла Чер- | нявскаго[?] супругою"],
+   "data": "1912-05-19",
+   "data_aktu": "1912-05-20",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Lichwa", "", "", "", ""],
+    ["ojciec", "Kajetan", "Lichwa", "", "", "włościanin, gmina juryniecka", ""],
+    ["matka", "Teresa", "Lichwa", "Nadkryniczna", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Lichwa", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Czerniawska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko męża chrzestnej (Czerniawski) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "112",
+   "str": [48, 49],
+   "margines": "Мальцовъ",
+   "kolumny": ["51", "", "19", "20"],
+   "tekst": ["… двѣнадцатаго … | Мая двадцатаго — … | … | … | Филиппъ … Іоанномъ | Лодыго[?] … | …", "… Кузьминской вол. Григорія и Ма | ріи ур. Гольниковъ[?] Мальцовъ | … сынъ — | …шійся … | Мая девятнадцатаго … | … Борщовкѣ … | …", "… | … Иванъ Гольникъ[?] | съ Параскевою Ѳеодора | Коредна[?] супругою"],
+   "data": "1912-05-19",
+   "data_aktu": "1912-05-20",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Filip", "Malec", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Malec", "", "", "włościanin, gmina kuźmińska", ""],
+    ["matka", "Maria", "Malec", "Golnik", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Golnik", "", "", "włościanin", ""],
+    ["chrzestna", "Paraskewa", "Koredna", "", "", "żona Teodora", ""]
+   ],
+   "uwagi": "Forma podstawowa nazwiska dziecka niepewna (w księdze: Мальцовъ; Malec lub Malcow). Nazwisko panieńskie matki i nazwisko chrzestnego (Golnik) oraz nazwisko chrzestnej (Koredna) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "113",
+   "str": [48, 49],
+   "margines": "Гутовъ",
+   "kolumny": ["52", "", "19", "20"],
+   "tekst": ["… двѣнадцатаго … | Мая двадцатаго … | … | … | Іосифъ … Іоанномъ | Лодыго[?] … | …", "… Юринецкой вол. Иліи и Маріи | ур. Гибасовъ[?] Гу-т-о-въ — | … сынъ — | …шійся … | Мая девятнадцатаго … | … Койтовкѣ[?] … | …", "… | … Адамъ Коло- | дзѣй съ Аполоніею Іо- | сифа Гута[?] супругою"],
+   "data": "1912-05-19",
+   "data_aktu": "1912-05-20",
+   "miejsce": "Kojtówka",
+   "osoby": [
+    ["dziecko", "Józef", "Gut", "", "", "", ""],
+    ["ojciec", "Eliasz", "Gut", "", "", "włościanin, gmina juryniecka", ""],
+    ["matka", "Maria", "Gut", "Gibas", "", "włościanka", ""],
+    ["chrzestny", "Adam", "Kołodziej", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Gut", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Forma podstawowa nazwiska dziecka niepewna (w księdze: Гутовъ; Gut lub Guta). Nazwisko panieńskie matki (Gibas), nazwisko chrzestnej i nazwa miejscowości odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "114",
+   "str": [48, 49],
+   "margines": "Колодзѣйскихъ[?]",
+   "kolumny": ["53", "", "25", "27"],
+   "tekst": ["… двѣнадцатаго … | Мая двадцать седьмого … | … | … | Болеславъ … Іоанномъ | Лодыго[?] … | …", "… Юринецкой вол. Николая и Агне- | сы ур. Павлишиныхъ[?] Колодзѣйскихъ | … сынъ — | …шійся … | Мая двадцать пятаго … | … Койтовкѣ[?] … | …", "… | … Казимиръ Вой-[?] | цѣховскій съ Розаліею | Ивана Мушка[?] су- | пругою."],
+   "data": "1912-05-25",
+   "data_aktu": "1912-05-27",
+   "miejsce": "Kojtówka",
+   "osoby": [
+    ["dziecko", "Bolesław", "Kołodziejski", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Kołodziejski", "", "", "włościanin, gmina juryniecka", ""],
+    ["matka", "Agnieszka", "Kołodziejska", "Pawliszyn", "", "włościanka", ""],
+    ["chrzestny", "Kazimierz", "Wojciechowski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Muszka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Pawliszyn), nazwiska chrzestnych (Wojciechowski, Muszka) i nazwa miejscowości odczytane niepewnie. Karta u dołu wpisu uszkodzona i podklejona."
+  },
+  {
+   "typ": "U",
+   "nr": "115",
+   "str": [48, 49],
+   "margines": "Гудымовъ",
+   "kolumny": ["54", "", "28 10/VI", "28 10/VI"],
+   "tekst": ["… двѣнадцатаго … | Мая двадцать восьмого … | … | … | Романъ[?] … Іоанномъ | Лодыго[?] … | …", "… Юринецкой вол. Іосифа и Ан- | ны ур. Рожковъ[?] Гудымовъ | … сынъ — | …шійся … | Мая двадцать восьмого … | … Бубновкѣ[?] … | …", "… | … Станиславъ | Пѣнюхъ[?] съ Розаліею | Ивана Мушка[?] су- | пругою"],
+   "data": "1912-05-28",
+   "data_aktu": "1912-05-28",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Roman", "Gudyma", "", "", "", ""],
+    ["ojciec", "Józef", "Gudyma", "", "", "włościanin, gmina juryniecka", ""],
+    ["matka", "Anna", "Gudyma", "Rożek", "", "włościanka", ""],
+    ["chrzestny", "Stanisław", "Pieniuch", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Muszka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: «Выдано спр. о рожд. № 31 3/III-71г.» (wydano zaświadczenie o urodzeniu); tym samym atramentem pod datami urodzenia i chrztu dopisano 10/VI (data nowego stylu). Imię dziecka podkreślone na czerwono, odczytane niepewnie (Roman). Forma podstawowa nazwiska dziecka niepewna (w księdze: Гудымовъ; Gudyma lub Gudym). Nazwisko panieńskie matki (Rożek lub Rożko), nazwiska chrzestnych i nazwa miejscowości odczytane niepewnie. Karta uszkodzona i podklejona, część tekstu zatarta."
+  }
+ ],
+ "inne": ""
+}

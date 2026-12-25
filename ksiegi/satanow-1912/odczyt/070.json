@@ -1,0 +1,105 @@
+{
+ "strony": [70, 71],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "166",
+   "str": [70, 71],
+   "margines": "Цѣцѣров[?]",
+   "kolumny": ["72", "", "6", "12"],
+   "tekst": ["… двѣнадцатаго … | Августа двѣнадцатаго … | … | … | Францискъ … Іоанномъ | Ладыго[?] … | …", "… Юринецкой вол. Іосифа и Еле-|ны изъ Новосилецкихъ[?] Цѣцѣровъ[?] | … сынъ | … ійся … | Августа шестого … | … Бубновкѣ[?] … | …", "… | … Іосифъ Цѣцѣ-|ра съ Маріею Лаврен-|тія Цѣцѣры супру-|гою"],
+   "data": "1912-08-06",
+   "data_aktu": "1912-08-12",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Cecera", "", "", "", ""],
+    ["ojciec", "Józef", "Cecera", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Helena", "Cecera", "Nowosielecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Cecera", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Cecera", "", "", "żona Wawrzyńca", ""]
+   ],
+   "uwagi": "Nazwisko Cecera niepewne: możliwe też Cecwera / Ciećwiera (Цѣцвѣра). Niepewne także nazwisko panieńskie matki (Новосилецкихъ) i nazwa wsi (Бубновка lub Бутовка)."
+  },
+  {
+   "typ": "U",
+   "nr": "167",
+   "str": [70, 71],
+   "margines": "Цѣцѣров[?]",
+   "kolumny": ["73", "", "6", "13"],
+   "tekst": ["… двѣнадцатаго … | Августа тринадцатаго … | … | … | Владиславъ … Іоанномъ | Ладыго[?] … | …", "… Юринецкой вол. Казиміра и | Пелагіи[?] изъ Каминскихъ[?] Цѣцѣровъ[?] | … сынъ | … ійся … | Августа шестого … | … Бубновкѣ[?] … | …", "… | … Николай По-|бума[?] съ Юстиною | Мартина Войта-|сика[?] супругою"],
+   "data": "1912-08-06",
+   "data_aktu": "1912-08-13",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Władysław", "Cecera", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Cecera", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Pelagia", "Cecera", "Kamińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Pobuma", "", "", "włościanin", ""],
+    ["chrzestna", "Justyna", "Wojtasik", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko Cecera niepewne: możliwe też Cecwera / Ciećwiera (Цѣцвѣра). Niepewne: imię matki (Пелагіи), jej nazwisko panieńskie (Каминскихъ), nazwiska chrzestnych (Побума, Войтасика) i nazwa wsi (Бубновка lub Бутовка)."
+  },
+  {
+   "typ": "U",
+   "nr": "168",
+   "str": [70, 71],
+   "margines": "Кирикъ",
+   "kolumny": ["74", "", "13", "15"],
+   "tekst": ["… двѣнадцатаго … | Августа пятнадцатаго … | … | … | Маріанъ … Іоанномъ | Ладыго[?] … | …", "… ки Кузьминской вол. Анели[?] Іо-|сифовны Кирикъ, незамужней | матери сынъ | … ійся … | Августа тринадцатаго … | … Борщовкѣ[?] … | …", "… | … Иванъ Кирикъ | съ Анною Марка | Пашлевскаго[?] супругою"],
+   "data": "1912-08-13",
+   "data_aktu": "1912-08-15",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Marian", "Kiryk", "", "", "nieślubny", ""],
+    ["matka", "Aniela", "Kiryk", "", "", "córka Józefa, niezamężna włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Kiryk", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Paszlewska", "", "", "żona Marka", ""]
+   ],
+   "uwagi": "Dziecko nieślubne; pod numerem dopisek „незак.”. Słowa „матери сынъ” wpisano na druku „законныхъ супруговъ”. Niepewne: imię matki (Анели), nazwisko chrzestnej (Пашлевскаго) i nazwa wsi (Борщовка)."
+  },
+  {
+   "typ": "U",
+   "nr": "169",
+   "str": [70, 71],
+   "margines": "Повонскій[?]",
+   "kolumny": ["75", "", "17", "18"],
+   "tekst": ["… двѣнадцатаго … | Августа восемнадцатаго … | … | … | Маріанъ … Іоанномъ | Ладыго[?] … | …", "… Кузьминской вол. Михаила и Па-|влины изъ Горниковъ[?] Повонскихъ[?] | … сынъ | … ійся … | Августа семнадцатаго … | … Борщовкѣ[?] … | …", "… | … Карлъ Скиъ[?] | съ Маріанною Миха-|ила Клеизки[?] супругою"],
+   "data": "1912-08-17",
+   "data_aktu": "1912-08-18",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Marian", "Powoński", "", "", "", ""],
+    ["ojciec", "Michał", "Powoński", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Paulina", "Powońska", "Gornik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Karol", "[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "[?]", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwiska obojga chrzestnych nieczytelne (zapis w tekście jest tylko przybliżony). Niepewne: nazwisko Powoński, nazwisko panieńskie matki (Горниковъ) i nazwa wsi (Борщовка). Dół wpisu lekko uszkodzony."
+  },
+  {
+   "typ": "U",
+   "nr": "170",
+   "str": [70, 71],
+   "margines": "Козловскій",
+   "kolumny": ["76", "", "15", "19"],
+   "tekst": ["… двѣнадцатаго … | Августа девятнадцатаго … | … | … | Маріанъ … Іоанномъ | Ладыго[?] … | …", "… Юринецкой вол. Іосифа и Анны | изъ Копачовъ[?] Козловскихъ | … сынъ | … [...]ся … | Августа пятнадцатаго … | … Клиновкѣ[?] … | …", "… | … Францискъ | Копачъ[?] съ Анною Коз-|ловскою дѣвицею"],
+   "data": "1912-08-15",
+   "data_aktu": "1912-08-19",
+   "miejsce": "Klinówka",
+   "osoby": [
+    ["dziecko", "Marian", "Kozłowski", "", "", "", ""],
+    ["ojciec", "Józef", "Kozłowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Kozłowska", "Kopacz", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Kopacz", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Kozłowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwa wsi bardzo niepewna (Клиновка?). Niepewne także nazwisko Kopacz (Копачъ). Karta miejscami zabrudzona i przetarta."
+  }
+ ],
+ "inne": ""
+}

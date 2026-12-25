@@ -1,0 +1,106 @@
+{
+ "strony": [28, 29],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "61",
+   "str": [28, 29],
+   "margines": "Чернявская",
+   "kolumny": ["", "35", "15", "18"],
+   "tekst": ["… двѣнадцатаго … | Марта восемнадцатаго … | Анеля[?] … Іоанномъ | Ладыко[?] …", "Крестьянъ Юринецкой волости Иліи и | Марцелины ур. Смолинскихъ | Чернявскихъ, законныхъ супруговъ | дочь родившаяся пятнадцатаго | Марта того же года въ Сата | новкѣ, Сатановскаго прихода", "Воспріемниками были: | Матвѣй Чернявскій съ | Анелею[?] Мона[?] Гребино[?] | ка супругою"],
+   "data": "1912-03-15",
+   "data_aktu": "1912-03-18",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Czerniawska", "", "", "", ""],
+    ["ojciec", "Eliasz", "Czerniawski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marcelina", "Czerniawska", "Smolińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mateusz", "Czerniawski", "", "", "", ""],
+    ["chrzestna", "Aniela", "Grebinok", "", "", "żona Mona[?]", ""]
+   ],
+   "uwagi": "Niepewne: imię dziecka i chrzestnej (Aniela), imię męża chrzestnej oraz jego nazwisko (Гребинока, może Гребинюка)."
+  },
+  {
+   "typ": "U",
+   "nr": "62",
+   "str": [28, 29],
+   "margines": "Калитовъ[?]",
+   "kolumny": ["27", "", "14", "18"],
+   "tekst": ["… двѣнадцатаго … | Марта восемнадцатаго … | Петръ … Іоанномъ | Ладыко[?] …", "Крестьянъ Юринецкой волости Ивана | и Юзефы ур. Осяповскихъ[?] Калитовъ[?] | законныхъ супруговъ сынъ родившій | ся четырнадцатаго Марта то- | гоже года въ Багаловкѣ[?], Са- | тановскаго прихода.", "Воспріемниками были: | Николай Доманскій | съ Розаліею Марти- | на Лисовика супругою"],
+   "data": "1912-03-14",
+   "data_aktu": "1912-03-18",
+   "miejsce": "Bagałówka[?]",
+   "osoby": [
+    ["dziecko", "Piotr", "Kalita[?]", "", "", "", ""],
+    ["ojciec", "Jan", "Kalita[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Józefa", "Kalita[?]", "Osiapowska[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Domański", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Lisowik", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: Калитовъ, możliwe też Комитовъ lub podobne. Niepewne także nazwisko rodowe matki i nazwa miejscowości (Багаловка, może Богдановка)."
+  },
+  {
+   "typ": "U",
+   "nr": "63",
+   "str": [28, 29],
+   "margines": "Продеусовъ",
+   "kolumny": ["28", "", "15", "18"],
+   "tekst": ["… двѣнадцатаго … | Марта восемнадцатаго … | Іосифъ[?] … Іоанномъ | Ладыко[?] …", "Крестьянъ Кузьминской волости | Петра и Маріанны ур. Надкрынич | ныхъ Продеусовъ, законныхъ су- | пруговъ сынъ родившійся пятнад | цатаго Марта, того же года | въ Борщовкѣ, Сатановскаго | прихода", "Воспріемниками были: | Михаилъ Надкрынич- | ный съ Анелею[?] Фран- | циска[?] Куркаш[?] су- | пругою."],
+   "data": "1912-03-15",
+   "data_aktu": "1912-03-18",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Józef", "Prodeus", "", "", "", ""],
+    ["ojciec", "Piotr", "Prodeus", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Prodeus", "Nadkryniczna", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Nadkryniczny", "", "", "", ""],
+    ["chrzestna", "Aniela[?]", "Kurkasz[?]", "", "", "żona Franciszka[?]", ""]
+   ],
+   "uwagi": "Niepewne: imię i nazwisko chrzestnej oraz imię jej męża."
+  },
+  {
+   "typ": "U",
+   "nr": "64",
+   "str": [28, 29],
+   "margines": "Палясевъ[?]",
+   "kolumny": ["29", "", "19", "21"],
+   "tekst": ["… двѣнадцатаго … | Марта двадцать перваго … | Антонъ … Іоанномъ | Ладыко[?] …", "Крестьянъ Юринецкой волости | Романа и Маріи ур. Коначовъ[?] | Палеевъ[?], законныхъ супруговъ | сынъ родившійся девятнадцатаго | Марта, того же года въ Са- | тановкѣ, Сатановскаго прихода", "Воспріемниками были: | Францишекъ Миха | люкъ[?] съ Анною Ива- | на Бартащука[?] су- | пругою."],
+   "data": "1912-03-19",
+   "data_aktu": "1912-03-21",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Palej[?]", "", "", "", ""],
+    ["ojciec", "Roman", "Palej[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Palej[?]", "Konacz[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Michaluk[?]", "", "", "", ""],
+    ["chrzestna", "Anna", "Bartaszczuk[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie jakby Палясевъ, w tekście Палеевъ. Niepewne też nazwisko rodowe matki (Коначовъ, może Ткачовъ) i nazwiska chrzestnych. Karta naddarta i podklejona, zasłonięty tylko druk."
+  },
+  {
+   "typ": "U",
+   "nr": "65",
+   "str": [28, 29],
+   "margines": "Билинская[?]",
+   "kolumny": ["", "36", "21", "21"],
+   "tekst": ["… двѣнадцатаго … | Марта двѣнадцатаго … | Юзефа … Іоанномъ | Ладыко[?] …", "Крестьянъ Юринецкой волости | Антона и Доминики[?] ур. Юз- | виковъ[?] Билинскихъ[?], законныхъ | супруговъ дочь родившаяся двад- | цать перваго Марта того же года | въ м. Сатановѣ, Сатановскаго | прихода.", "Воспріемниками были: | Викентій Марчев- | скій съ Анелею[?] Іосифа | Шиманскаго супру | гою."],
+   "data": "1912-03-21",
+   "data_aktu": "1912-03-21",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Józefa", "Bilińska[?]", "", "", "", ""],
+    ["ojciec", "Antoni", "Biliński[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Dominika[?]", "Bilińska[?]", "Juzwik[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wincenty", "Marczewski", "", "", "", ""],
+    ["chrzestna", "Aniela[?]", "Szymańska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Data chrztu: w kolumnie 21, słownie w tekście „двѣнадцатаго” (12) marca, zapewne pomyłka pisarza, bo dziecko urodzone 21 marca. Późniejszy dopisek niebieskim atramentem: „Выдано спр. о рожд. № 666 2/XII-67 г.” oraz pod datą urodzenia „4/IV”. Niepewne: nazwisko rodziny (Билинскихъ), imię i nazwisko rodowe matki, imię chrzestnej."
+  }
+ ],
+ "inne": "Житоміръ, Типографія М. Розенблата"
+}

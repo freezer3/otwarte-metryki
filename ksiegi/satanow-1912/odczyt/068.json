@@ -1,0 +1,106 @@
+{
+ "strony": [68, 69],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "161",
+   "str": [68, 69],
+   "margines": "Новоселицкихъ",
+   "kolumny": ["71", "", "11", "12"],
+   "tekst": ["… двѣнадцатаго … | Августа двѣнадцатаго … | … | Брониславъ … Іоанномъ | Ладыго … | …", "… Юринецкой вол. Ивана и Вар-|вары изъ Валиттовъ[?] Новоселицкихъ | … сынъ | … шійся … | Августа одиннадцатаго … | … Войтовцы … | …", "… | … Павелъ Марва[?] | съ Агнесою Петра Ново|селицкаго супругою"],
+   "data": "1912-08-11",
+   "data_aktu": "1912-08-12",
+   "miejsce": "Wójtowce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Nowosielicki", "", "", "", ""],
+    ["ojciec", "Jan", "Nowosielicki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Barbara", "Nowosielicka", "Walitt[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Paweł", "Marwa[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Nowosielicka", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Późniejsze dopiski fioletowym atramentem w kolumnach liczbowych: „св. о рожд.[?] № 028784[?] 24-X-61[?].”, „Выдано спр. о рожд. № 18[?] 16/II-72 г.”; pod datami urodzenia i chrztu dopisano daty nowego stylu: 24/VIII i 25/VIII. Imię dziecka podkreślone na czerwono. Niepewne nazwisko panieńskie matki (Валиттовъ? Калиттовъ?) i nazwisko chrzestnego (Марва?)."
+  },
+  {
+   "typ": "U",
+   "nr": "162",
+   "str": [68, 69],
+   "margines": "Войталюковъ[?]",
+   "kolumny": ["", "91", "8", "12"],
+   "tekst": ["… двѣнадцатаго … | Августа двѣнадцатаго … | … | Софія … Іоанномъ | Ладыго … | …", "… Юринецкой вол. Ивана и Анѣ-|ли изъ Селосинскихъ[?] Войталюковъ[?] | … дочь | … алая[?] … | Августа восьмого … | … Бубновки … | …", "… | … Степанъ Цѣц-|вѣра[?] съ Розаліею | Цѣцвѣра[?] вдовою"],
+   "data": "1912-08-08",
+   "data_aktu": "1912-08-12",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Zofia", "Wojtaluk[?]", "", "", "", ""],
+    ["ojciec", "Jan", "Wojtaluk[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Aniela", "Wojtaluk[?]", "Sełosińska[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szczepan", "Cecwira[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Cecwira[?]", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Niepewne nazwisko rodziny: Войталюковъ lub Войтатоковъ / Войтанюковъ. Niepewne nazwisko panieńskie matki (Селосинскихъ? Селюшинскихъ?) oraz nazwisko chrzestnych (Цѣцвѣра?)."
+  },
+  {
+   "typ": "U",
+   "nr": "163",
+   "str": [68, 69],
+   "margines": "Грудзинскихъ",
+   "kolumny": ["", "92", "1", "12"],
+   "tekst": ["… двѣнадцатаго … | Августа двѣнадцатаго … | … | Геновефа … Іоанномъ | Ладыго … | …", "… Юринецкой вол. Мартина и | Розаліи изъ Садовскихъ Грудзинскихъ | … дочь | … алая[?] … | Августа перваго … | … М. Сатановѣ … | …", "… | … Каспаръ Гру|дзинскій съ Софіею | Ивана Иваницкаго[?] | супругою"],
+   "data": "1912-08-01",
+   "data_aktu": "1912-08-12",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Genowefa", "Grudzińska", "", "", "", ""],
+    ["ojciec", "Marcin", "Grudziński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Grudzińska", "Sadowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kasper", "Grudziński", "", "", "włościanin", ""],
+    ["chrzestna", "Zofia", "Iwanicka[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne nazwisko chrzestnej (Иваницкаго? Иварицкаго?)."
+  },
+  {
+   "typ": "U",
+   "nr": "164",
+   "str": [68, 69],
+   "margines": "Гольниковъ[?]",
+   "kolumny": ["", "93", "7", "12"],
+   "tekst": ["… двѣнадцатаго … | Августа двѣнадцатаго … | … | Юліянна … Іоанномъ | Ладыго … | …", "… Кузьминской вол. Ивана и Со-|фіи изъ Кобылянскихъ Гольниковъ[?] | … дочь | … алая[?] … | Августа седьмого … | … Борщовки[?] … | …", "… | … Иванъ Кобы-|лянскій съ Параске|вою Барабашевою[?] | вдовою"],
+   "data": "1912-08-07",
+   "data_aktu": "1912-08-12",
+   "miejsce": "Borszczówka[?]",
+   "osoby": [
+    ["dziecko", "Julianna", "Golnik[?]", "", "", "", ""],
+    ["ojciec", "Jan", "Golnik[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Zofia", "Golnik[?]", "Kobylańska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Kobylański", "", "", "włościanin", ""],
+    ["chrzestna", "Paraskewa", "Barabasz[?]", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Niepewne nazwisko rodziny: pierwsza litera Г lub Б (Гольниковъ / Больниковъ). Niepewne nazwisko chrzestnej (Барабашевою?) i nazwa wsi (Борщовки?)."
+  },
+  {
+   "typ": "U",
+   "nr": "165",
+   "str": [68, 69],
+   "margines": "Сяровъ[?]",
+   "kolumny": ["", "94", "5", "12"],
+   "tekst": ["… двѣнадцатаго … | Августа двѣнадцатаго … | … | Мартинъ … Іоанномъ | Ладыго … | …", "… Юринецкой вол. Франциска | и Елизаветы изъ Шкуловъ[?] Сяровъ[?] | … сынъ | … [...]ся … | Августа пятаго … | … Бубновки … | …", "… | … Войтѣхъ Вой-|талюкъ[?] съ Маріан-|ною[?] Цѣцвѣра[?] вдовою"],
+   "data": "1912-08-05",
+   "data_aktu": "1912-08-12",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Marcin", "Siar[?]", "", "", "", ""],
+    ["ojciec", "Franciszek", "Siar[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Elżbieta", "Siar[?]", "Szkuł[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wojciech", "Wojtaluk[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna[?]", "Cecwira[?]", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Chłopiec (сынъ, Мартинъ), lecz numer 94 wpisano w kolumnie płci żeńskiej. Niepewne nazwisko rodziny (Сяровъ? Саровъ?), nazwisko panieńskie matki (Шкуловъ?) oraz dane chrzestnych. Papier uszkodzony przy słowie „родивш…”."
+  }
+ ],
+ "inne": ""
+}

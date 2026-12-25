@@ -1,0 +1,106 @@
+{
+ "strony": [42, 43],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "96",
+   "str": [42, 43],
+   "margines": "Зыдяковъ [?]",
+   "kolumny": ["42", "", "20", "29"],
+   "tekst": ["… двѣнадцатаго … | Апрѣля двадцать девятаго … | Юліанъ … Іоанномъ | Ладыко [?] …", "… Юринецкой вол. Петра и | Маріи изъ Рудницкихъ | … сынъ | … ійся … | Апрѣля двадцатаго … | … Войтовинѣ …", "… Іосифъ Руд- | ницкій съ Францишкою | Франца Медника [?] су- | пругою"],
+   "data": "1912-04-20",
+   "data_aktu": "1912-04-29",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Julian", "Zydiak", "", "", "", ""],
+    ["ojciec", "Piotr", "Zydiak", "", "", "włościanin", ""],
+    ["matka", "Maria", "Zydiak", "Rudnicka", "", "włościanka", ""],
+    ["chrzestny", "Józef", "Rudnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Mednik", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka tylko na marginesie, odczyt niepewny (Зыдяковъ?); w kolumnie rodziców nazwisko ojca pominięto, w tym miejscu kreska. Nazwisko chrzestnej niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "97",
+   "str": [42, 43],
+   "margines": "Душинская [?]",
+   "kolumny": ["", "55", "25", "29"],
+   "tekst": ["… двѣнадцатаго … | Апрѣля двадцать девятаго … | Аделя … Іоанномъ | Ладыко [?] …", "… Юринецкой вол. Каспара и Ма- | ріанны изъ Додичевъ [?] Душинскихъ [?] | … дочь | … аяся … | Апрѣля пятаго … | … Ксентовкѣ [?] …", "… Мартинъ | Додичъ [?] съ Юзефою | Симона Бабія [?] су- | пругою"],
+   "data": "1912-04-25",
+   "data_aktu": "1912-04-29",
+   "miejsce": "Ksentówka [?]",
+   "osoby": [
+    ["dziecko", "Adela", "Duszyńska", "", "", "", ""],
+    ["ojciec", "Kasper", "Duszyński", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Duszyńska", "Dodicz", "", "włościanka", ""],
+    ["chrzestny", "Marcin", "Dodicz", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Babij", "", "", "żona Szymona", ""]
+   ],
+   "uwagi": "Data urodzenia rozbieżna: w kolumnie liczbowej 25, w tekście „Апрѣля пятаго” (5 kwietnia), zapewne pominięto „двадцать”; przyjęto 25. Nazwisko dziecka niepewne: Душинская lub Дулинская. Niepewne także nazwisko panieńskie matki i chrzestnego (Додичъ), nazwisko chrzestnej oraz nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "98",
+   "str": [42, 43],
+   "margines": "Сѣковъ",
+   "kolumny": ["43", "", "24", "29"],
+   "tekst": ["… двѣнадцатаго … | Апрѣля двадцать девятаго … | Владиславъ … Іоанномъ | Ладыко [?] …", "… Кузьминской вол. Антона и Ма- | ріанны изъ Гольниковъ [?] Сѣковъ | … сынъ | … ійся … | Апрѣля двадцать четвертаго … | … Борцовкѣ [?] …", "… Степанъ Сѣка [?] | съ Александрою Алек- | сандра Орла [?] су- | пругою"],
+   "data": "1912-04-24",
+   "data_aktu": "1912-04-29",
+   "miejsce": "Borcówka [?]",
+   "osoby": [
+    ["dziecko", "Władysław", "Sieka", "", "", "", ""],
+    ["ojciec", "Antoni", "Sieka", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Sieka", "Golnik", "", "włościanka", ""],
+    ["chrzestny", "Szczepan", "Sieka", "", "", "włościanin", ""],
+    ["chrzestna", "Aleksandra", "Orzeł", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Forma podstawowa nazwiska niepewna (Sieka lub Siek): w księdze „Сѣковъ”, u chrzestnego końcówka przy linii nieczytelna. Niepewne nazwisko panieńskie matki (Гольниковъ?), nazwisko chrzestnej (Орла?) i nazwa wsi (Борцовка lub Борщовка)."
+  },
+  {
+   "typ": "U",
+   "nr": "99",
+   "str": [42, 43],
+   "margines": "Пенкалевъ",
+   "kolumny": ["", "56", "1", "6"],
+   "tekst": ["… двѣнадцатаго … | Мая шестого, … | Аделя … Іоанномъ | Ладыко [?] …", "… Юринецкой вол. Викентія и | Маріи изъ Фаберовъ Пенкалевъ | … дочь | … аяся … | Мая перваго … | … Богословкѣ …", "… Рохъ [?] Новосе- | лицкій [?] съ Анною | Игнатія Волянина [?] | супругою"],
+   "data": "1912-05-01",
+   "data_aktu": "1912-05-06",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Adela", "Penkal", "", "", "", ""],
+    ["ojciec", "Wincenty", "Penkal", "", "", "włościanin", ""],
+    ["matka", "Maria", "Penkal", "Faber", "", "włościanka", ""],
+    ["chrzestny", "Roch", "Nowosielicki", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Wolanin", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Forma podstawowa nazwiska dziecka niepewna (Penkal lub Penkala): w księdze tylko „Пенкалевъ”. Niepewne imię i nazwisko chrzestnego oraz nazwisko chrzestnej (Волянина lub Полянина). Karta uszkodzona u dołu wpisu, bez straty tekstu odręcznego."
+  },
+  {
+   "typ": "U",
+   "nr": "100",
+   "str": [42, 43],
+   "margines": "Генсіоровъ",
+   "kolumny": ["44", "", "3", "6"],
+   "tekst": ["… двѣнадцатаго … | Мая шестого, … | Владиславъ … Іоанномъ | Ладыко [?] …", "… Кузьминской вол. Станислава | и Розаліи изъ Лихвовъ [?] Генсіоровъ | … сынъ | … [...]ся … | Мая третьяго … | … Борцовкѣ [?] …", "… Иванъ Лих- | ва [?] съ Софіею Ива- | на Генсіора супругою"],
+   "data": "1912-05-03",
+   "data_aktu": "1912-05-06",
+   "miejsce": "Borcówka [?]",
+   "osoby": [
+    ["dziecko", "Władysław", "Gensior", "", "", "", ""],
+    ["ojciec", "Stanisław", "Gensior", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Gensior", "Lichwa", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Lichwa", "", "", "włościanin", ""],
+    ["chrzestna", "Zofia", "Gensior", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Лихвовъ lub Лиховъ), odczytane w zestawieniu z nazwiskiem chrzestnego. Nazwa wsi niepewna (Борцовка lub Борщовка). Karta uszkodzona przy lewym brzegu, początek słowa „родившійся” nieczytelny."
+  }
+ ],
+ "inne": ""
+}

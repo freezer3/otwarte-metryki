@@ -1,0 +1,106 @@
+{
+ "strony": [78, 79],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "186",
+   "str": [78, 79],
+   "margines": "Моргевскихъ[?]",
+   "kolumny": ["", "102", "10", "18"],
+   "tekst": ["… двѣнадцатаго … | Сентября восемнадцатаго … | … | … | Аделя[?] … Іоанномъ | Ладыко … | …", "… Юринецкой вол. Лаврентія и | Анели изъ Цимицинскихъ[?] Моргевскихъ[?] | … дочь | …алая … | Сентября десятаго … | въ М. Сатановѣ … | …", "… | … Яковъ Грудзин- | скій съ Анелею Ала- | сія[?] Гноговяка[?] супругою"],
+   "data": "1912-09-10",
+   "data_aktu": "1912-09-18",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Adela", "Morgiewska", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Morgiewski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Aniela", "Morgiewska", "Cimicińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jakub", "Grudziński", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Gnogowiak", "", "", "włościanka, zamężna", ""]
+   ],
+   "uwagi": "Odczyt niepewny: imię dziecka (Аделя), nazwisko Моргевскихъ (możliwe też Марцевскихъ / Marcewski), nazwisko panieńskie matki oraz imię i nazwisko męża chrzestnej (Аласія[?] Гноговяка[?])."
+  },
+  {
+   "typ": "U",
+   "nr": "187",
+   "str": [78, 79],
+   "margines": "Гольниковъ",
+   "kolumny": ["", "103", "18", "19"],
+   "tekst": ["… двѣнадцатаго … | Сентября девятнадцатаго … | … | … | Юзефа … Іоанномъ | Ладыко. … | …", "… Юринецкой вол. Павла и Ро- | заліи изъ Марковъ[?] Гольниковъ | … дочь | …алая … | Сентября восемнадцатаго … | … Спасовкѣ … | …", "… | … Александръ | Бартощакъ[?] съ Розаліею | Станислава Колодзея[?] | супругою"],
+   "data": "1912-09-18",
+   "data_aktu": "1912-09-19",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Golnik", "", "", "", ""],
+    ["ojciec", "Paweł", "Golnik", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Golnik", "Marek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Aleksander", "Bartoszczak", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Kołodziej", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko panieńskie matki (Марковъ, możliwe też Мервовъ), nazwiska chrzestnych (Бартощакъ[?], Колодзея[?])."
+  },
+  {
+   "typ": "U",
+   "nr": "188",
+   "str": [78, 79],
+   "margines": "Пѣлюховъ[?]",
+   "kolumny": ["85", "", "24 авг.", "19"],
+   "tekst": ["… двѣнадцатаго … | Сентября девятнадцатаго … | … | … | Бартоломей[?] … Іоанномъ | Ладыко … | …", "… Юринецкой вол. Иліи и Юзефы | изъ Войталюковъ[?] Пѣлюховъ[?] | … сынъ | …ійся … | Августа двадцать четвертаго … | … Бубновкѣ … | …", "… | … Іосифъ Цѣцвѣ- | ра[?] съ Анною[?] Хри- | стофора Бураго[?] | супругою"],
+   "data": "1912-08-24",
+   "data_aktu": "1912-09-19",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Bartłomiej", "Pieluch", "", "", "", ""],
+    ["ojciec", "Eliasz", "Pieluch", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Józefa", "Pieluch", "Wojtaluk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Cećwiera", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Bury", "", "", "żona Krzysztofa", ""]
+   ],
+   "uwagi": "Odczyt niepewny: imię dziecka (Бартоломей[?]), nazwisko Пѣлюховъ[?], nazwisko panieńskie matki (Войталюковъ, możliwe też Койталюковъ), nazwisko chrzestnego oraz imię i nazwisko chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "189",
+   "str": [78, 79],
+   "margines": "Грековъ[?]",
+   "kolumny": ["", "104", "22", "23"],
+   "tekst": ["… двѣнадцатаго … | Сентября двадцать третьяго … | … | … | Анна … Іоанномъ | Ладыко … | …", "… Кузьминской вол. Петра и Пав- | лины изъ Кошалковъ[?] Грековъ[?] | … дочь | …алая … | Сентября двадцать втораго … | … Боризовкѣ[?] … | …", "… | … Казимиръ Ко- | шалка[?] съ Анелею | Степана Рапски[?] | супругою"],
+   "data": "1912-09-22",
+   "data_aktu": "1912-09-23",
+   "miejsce": "Boryzówka",
+   "osoby": [
+    ["dziecko", "Anna", "Grek", "", "", "", ""],
+    ["ojciec", "Piotr", "Grek", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Paulina", "Grek", "Koszałka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kazimierz", "Koszałka", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Rapska", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko Грековъ (możliwe też Грсковъ / Гресковъ), nazwisko panieńskie matki i chrzestnego (Кошалка, możliwe też Комалка), nazwisko chrzestnej (Рапски[?]) i nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "190",
+   "str": [78, 79],
+   "margines": "Ликвовъ[?]",
+   "kolumny": ["", "105", "18 ~~[...]~~ 1·X", "23 6·X·"],
+   "tekst": ["… двѣнадцатаго … | Сентября двадцать третьяго … | … | … | Павлина … Іоанномъ | Ладыко … | …", "… Юринецкой вол. Петра и Каро- | лины изъ Кисилыковъ[?] Ликвовъ[?] | … дочь | …алая … | Сентября восемнадцатаго … | … Боризовкѣ[?] … | …", "… | … Степанъ | Сѣкъ[?] съ Юзефою Анто- | на Коваля супругою"],
+   "data": "1912-09-18",
+   "data_aktu": "1912-09-23",
+   "miejsce": "Boryzówka",
+   "osoby": [
+    ["dziecko", "Paulina", "Likwa", "", "", "", ""],
+    ["ojciec", "Piotr", "Likwa", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Karolina", "Likwa", "Kisiłyk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szczepan", "Siek", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Kowal", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem w kolumnach numerów: «Видано довідка про нар. N 267 24·VI·1970 р.» (miesiąc niepewny) – wydano zaświadczenie o urodzeniu. Tym samym atramentem dopisano daty nowego stylu: 1·X (poprawiane) i 6·X; podkreślono nazwisko na marginesie i imię dziecka. Odczyt niepewny: nazwisko Ликвовъ (możliwe też Лихвовъ / Lichwa), nazwisko panieńskie matki, nazwisko chrzestnego (Сѣкъ[?]) i nazwa wsi. Karta miejscami zabrudzona i uszkodzona."
+  }
+ ],
+ "inne": ""
+}

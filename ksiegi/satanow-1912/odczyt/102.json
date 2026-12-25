@@ -1,0 +1,106 @@
+{
+ "strony": [102, 103],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "246",
+   "str": [102, 103],
+   "margines": "Цѣцѣровъ[?]",
+   "kolumny": ["113", "", "3", "8"],
+   "tekst": ["… двѣнадцатаго … |Декабря восьмаго … |Антонъ … Іоанномъ|Ладыго[?] …", "… Юринецкой вол. Войтѣха и|Терессы супруговъ Цѣцѣровъ[?]|… сынъ|…ійся …|Декабря третьяго …|… Бубновкѣ …", "… Михаилъ|Повенскій[?] съ Маріею|Ивана Пѣлюха[?] су-|пругою"],
+   "data": "1912-12-03",
+   "data_aktu": "1912-12-08",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Cicerow", "", "", "", ""],
+    ["ojciec", "Wojciech", "Cicerow", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Teresa", "Cicerow", "", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Poweński", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Pieluch", "", "", "żona Iwana (Jana)", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne (Цѣцѣровъ, może Цѣцвѣровъ; forma mianownika niepewna: Cicerow lub Cicer). Nazwiska chrzestnych niepewne (Повенскій, Пѣлюхъ). Nazwisko panieńskie matki nie podane."
+  },
+  {
+   "typ": "U",
+   "nr": "247",
+   "str": [102, 103],
+   "margines": "Трачевская",
+   "kolumny": ["", "134", "2 15/XII", "9 22/XII"],
+   "tekst": ["… двѣнадцатаго … |Декабря девятаго … |Діонисія … Іоанномъ|Ладыго[?] …", "… Кузьминской вол. Іосифа и Юзе-|фы изъ Гольниковъ[?] Трачевскихъ|… дочь|…аяся …|Декабря второго …|… Турчинцахъ …", "… Карлъ Ки-|перскій[?] съ Анною|Ивана Яструмбскаго[?]|супругою"],
+   "data": "1912-12-02",
+   "data_aktu": "1912-12-09",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Dionizja", "Traczewska", "", "", "", ""],
+    ["ojciec", "Józef", "Traczewski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Józefa", "Traczewska", "Golnik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Karol", "Kiperski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Jastrzębska", "", "", "żona Iwana (Jana)", ""]
+   ],
+   "uwagi": "Niebieskim atramentem dopisano daty nowego stylu: 15/XII (urodzenie) i 22/XII (chrzest). Niepewne: nazwisko panieńskie matki (Гольниковъ) oraz nazwiska chrzestnych (Киперскій, Яструмбскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "248",
+   "str": [102, 103],
+   "margines": "Пипкашъ[?]",
+   "kolumny": ["114", "", "8", "9"],
+   "tekst": ["… двѣнадцатаго … |Декабря девятаго … |Николай … Іоанномъ|Ладыго[?] …", "… Юринецкой вол. Андрея и Ека-|терины изъ Грудецкихъ Пипкашъ[?]|… сынъ|…ійся …|Декабря восьмого …|… Куровкѣ …", "… Францискъ|Дзиковскій[?] съ Анною|Іосифа Дзиковскаго[?]|супругою"],
+   "data": "1912-12-08",
+   "data_aktu": "1912-12-09",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Pipkasz", "", "", "", ""],
+    ["ojciec", "Andrzej", "Pipkasz", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Pipkasz", "Grudecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Dzikowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Dzikowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne (Пипкашъ, może Пинкасъ, Пинкашъ lub Пипкалевъ). Nazwisko chrzestnych niepewne (Дзиковскій, może Диковскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "249",
+   "str": [102, 103],
+   "margines": "Литвицкій[?]",
+   "kolumny": ["115", "", "4", "9"],
+   "tekst": ["… двѣнадцатаго … |Декабря девятаго … |Маріянъ … Іоанномъ|Ладыго[?] …", "… Юринецкой вол. Андрея и|Маріи изъ Мазуркевичъ|… Литвицкихъ сынъ|…ійся …|Декабря четвертаго …|… Ксентовкѣ[?] …", "… Михаилъ|Кудемановскій[?] съ|Маріею Цымба-|люковою[?]"],
+   "data": "1912-12-04",
+   "data_aktu": "1912-12-09",
+   "miejsce": "Ksentówka",
+   "osoby": [
+    ["dziecko", "Marian", "Litwicki", "", "", "", ""],
+    ["ojciec", "Andrzej", "Litwicki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Litwicka", "Mazurkiewicz", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Kudemanowski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Cymbaluk", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Końcówka nazwiska na marginesie niepewna. Niepewne: nazwa wsi (Ксентовка) oraz nazwiska chrzestnych (Кудемановскій, Цымбалюкова)."
+  },
+  {
+   "typ": "U",
+   "nr": "250",
+   "str": [102, 103],
+   "margines": "Нагурныя[?]",
+   "kolumny": ["", "135", "11", "13"],
+   "tekst": ["… двѣнадцатаго … |Декабря тринадцатаго … |Эмилія[?] … Іоанномъ|Ладыго[?] …", "… Юринецкой вол. Мартина|и Анны изъ Рыбовъ[?] Нагурныхъ|… дочь|…аяся[?] …|Декабря одиннадцатаго …|… Богословкѣ …", "… Францискъ|Нагурный съ Аполо-|ніею Франциска|Нагурнаго супругою"],
+   "data": "1912-12-11",
+   "data_aktu": "1912-12-13",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Emilia", "Nagórna", "", "", "", ""],
+    ["ojciec", "Marcin", "Nagórny", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Nagórna", "Ryb", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Nagórny", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Nagórna", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Imię dziecka niepewne (Эмилія). Nazwisko panieńskie matki niepewne (изъ Рыбовъ: Ryb lub Ryba, może inne). Końcówka nazwiska na marginesie niepewna. Drobne uszkodzenia papieru w obrębie wpisu."
+  }
+ ],
+ "inne": ""
+}

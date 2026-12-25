@@ -1,0 +1,106 @@
+{
+ "strony": [8, 9],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "11",
+   "str": [8, 9],
+   "margines": "Шермуновъ[?]",
+   "kolumny": ["", "6", "20", "22"],
+   "tekst": ["… двѣнадцатаго …|Января двадцать второго …|…|…|Анна … Іоанномъ|Ладыго[?] …|…", "… Юринецкой вол. Мартина и Го-[?]|норатыи[?] изъ Оримковъ[?] Шермуновъ[?]|… дочь|… алася …|Января двадцатаго …|… Куровкѣ …|…", "…|… Казимиръ Ори-[?]|макъ[?] съ Маріанною|Казимира Шермуна[?]|супругою", ""],
+   "data": "1912-01-20",
+   "data_aktu": "1912-01-22",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Anna", "Szermun", "", "", "", ""],
+    ["ojciec", "Marcin", "Szermun", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Honorata", "Szermun", "Orimek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kazimierz", "Orimak", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Szermun", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Odczyt nazwiska Szermun niepewny (możliwe Szerszun). Nazwisko panieńskie matki i nazwisko chrzestnego (Orimek / Orimak) niepewne, zapewne to samo nazwisko. Imię matki (Honorata) odczytane z podzielonego wyrazu, początek niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "12",
+   "str": [8, 9],
+   "margines": "Невядовъ",
+   "kolumny": ["6", "", "21", "22"],
+   "tekst": ["… двѣнадцатаго …|Января двадцать второго …|…|…|Антонъ … Іоанномъ|Ладыго[?] …|…", "… Юринецкой вол. Симона и Юлі-|янны изъ Ровинскихъ[?] Невядовъ|… сынъ|… ійся …|Января двадцать перваго …|… Сатановкѣ …|…", "…|… Степанъ Ро-[?]|жекъ[?] съ Розаліею Ста-|нислава Колосы[?] супру|гою", ""],
+   "data": "1912-01-21",
+   "data_aktu": "1912-01-22",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Niewiad", "", "", "", ""],
+    ["ojciec", "Szymon", "Niewiad", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Julianna", "Niewiad", "Rowińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szczepan", "Rożek", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Kolosa", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: panieńskiego matki (Rowińska) oraz chrzestnych (Rożek, Kolosa)."
+  },
+  {
+   "typ": "U",
+   "nr": "13",
+   "str": [8, 9],
+   "margines": "Бартощаковъ[?]",
+   "kolumny": ["", "7", "23", "24"],
+   "tekst": ["… двѣнадцатаго …|Января двадцать четвертаго …|…|…|Анна … Іоанномъ|Ладыго[?] …|…", "… Юринецкой вол. Іосифа и Ро-|заліи изъ Лисовиковъ[?] Бартощаковъ[?]|… дочь|… алася …|Января двадцать третьяго …|… Ксентовкѣ[?] …|…", "…|… Иванъ Лисовикъ[?]|съ Анною Ивана Бар-|тощака[?] супругою", ""],
+   "data": "1912-01-23",
+   "data_aktu": "1912-01-24",
+   "miejsce": "Ksentówka",
+   "osoby": [
+    ["dziecko", "Anna", "Bartoszczak", "", "", "", ""],
+    ["ojciec", "Józef", "Bartoszczak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Bartoszczak", "Lisowik", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Lisowik", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Bartoszczak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Odczyt nazwisk Bartoszczak (możliwe Bartoszak / Bartacak) i Lisowik (możliwe Lisowin) niepewny. Nazwa miejscowości niepewna (Ksentówka lub Ksenżówka)."
+  },
+  {
+   "typ": "U",
+   "nr": "14",
+   "str": [8, 9],
+   "margines": "Бурыхъ[?]",
+   "kolumny": ["", "8", "25", "26"],
+   "tekst": ["… двѣнадцатаго …|Января двадцать шестого …|…|…|Маріанна … Іоанномъ|Ладыго[?] …|…", "… Юринецкой вол. Ивана и Ан-|ны изъ Вындаловъ[?] Бурыхъ[?]|… дочь|… алася …|Января двадцать пятаго …|… Бубновкѣ …|…", "…|… Францискъ|Вындала[?] съ Анною|Михаила Гремоса[?]|супругою", ""],
+   "data": "1912-01-25",
+   "data_aktu": "1912-01-26",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Marianna", "Bury", "", "", "", ""],
+    ["ojciec", "Jan", "Bury", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Bury", "Wyndała", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Wyndała", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Gremos", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: Bury (możliwe Buryk), Wyndała (pierwsza litera możliwa także D) i Gremos. Strona sklejana, uszkodzony tylko druk."
+  },
+  {
+   "typ": "U",
+   "nr": "15",
+   "str": [8, 9],
+   "margines": "Маргевскихъ[?]",
+   "kolumny": ["7", "", "21", "29"],
+   "tekst": ["… двѣнадцатаго …|Января двадцать девятаго …|…|…|Фаддѣй[?] … Іоанномъ|Ладыго[?] …|…", "… Юринецкой вол. Ивана и Ма-|ріи изъ Вахновскихъ[?] Маргевскихъ[?]|… дочь|… ася …|Января двадцать перваго …|… м. Сатановѣ …|…", "…|… Иванъ Ма|тушевскій[?] съ Маріею|Молодовскою[?] вдовою", ""],
+   "data": "1912-01-21",
+   "data_aktu": "1912-01-29",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Tadeusz", "Margiewski", "", "", "", ""],
+    ["ojciec", "Jan", "Margiewski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Margiewska", "Wachnowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Matuszewski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Mołodowska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Sprzeczność w księdze: dziecko wpisane w kolumnie płci męskiej (nr 7) i pod imieniem męskim (Tadeusz), a w tekście o rodzicach stoi „дочь” (córka) i końcówka żeńska „ася”. Niepewny odczyt nazwisk: Margiewski (możliwe Marczewski), Wachnowska, Matuszewski, Mołodowska. Strona sklejana, początek wyrazu „родивш…” zakryty."
+  }
+ ],
+ "inne": ""
+}

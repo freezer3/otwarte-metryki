@@ -1,0 +1,106 @@
+{
+ "strony": [64, 65],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "151",
+   "str": [64, 65],
+   "margines": "Жуковскихъ",
+   "kolumny": ["", "82", "26", "29"],
+   "tekst": ["… двѣнадцатаго …|Іюля двадцать девятаго …|Анна … Іоанномъ|Ладыго[?] …", "… Юринецкой вол Антона и Ане|ли изъ Дрогорубовъ[?] Жуковскихъ|… дочь|… аяся …|Іюля двадцать шестого …|… Юринцахъ …", "… Иванъ Зарич-|ный[?] съ Анною Петра|Костки[?] супругою"],
+   "data": "1912-07-26",
+   "data_aktu": "1912-07-29",
+   "miejsce": "Juryńce",
+   "osoby": [
+    ["dziecko", "Anna", "Żukowska", "", "", "", ""],
+    ["ojciec", "Antoni", "Żukowski", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Aniela", "Żukowska", "Drohorub", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Jan", "Zariczny", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Kostka", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko panieńskie matki (Дрогорубовъ) oraz nazwiska chrzestnych (Заричный, Костки)."
+  },
+  {
+   "typ": "U",
+   "nr": "152",
+   "str": [64, 65],
+   "margines": "Чернявскихъ",
+   "kolumny": ["", "83", "15|мар|1909", "29"],
+   "tekst": ["… двѣнадцатаго …|Іюля двадцать девятаго …|Генрика[?] … Іоанномъ|Ладыго[?] …", "… Юринецкой вол. Франциска и|Юзефы изъ Фельштинскихъ|… Чернявскихъ дочь|… аяся тысяча девятьсотъ де|вятаго года Марта пятнадцатаго …|… М. Сатановѣ …", "… Степанъ Мар-|чевскій[?] съ Екатериною|Грудзинскою вдовою"],
+   "data": "1909-03-15",
+   "data_aktu": "1912-07-29",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Henryka", "Czerniawska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Czerniawski", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Józefa", "Czerniawska", "Felsztyńska", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Szczepan", "Marczewski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Grudzińska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Dziecko urodzone w 1909, ochrzczone dopiero w 1912; data urodzenia wpisana na przekreślonym druku „того-жъ упомянутаго выше года”. Niepewny odczyt imienia dziecka (Генрика) i nazwiska chrzestnego (Марчевскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "153",
+   "str": [64, 65],
+   "margines": "Душинскихъ[?]",
+   "kolumny": ["70", "", "22", "29"],
+   "tekst": ["… двѣнадцатаго …|Іюля двадцать девятаго …|Иванъ … Іоанномъ|Ладыго[?] …", "… Юринецкой вол Мартина и|Антонины изъ Мазуркевичъ[?]|… Душинскихъ[?] сынъ|… ійся …|Іюля двадцать второго …|… Ксенжовкѣ[?] …", "… Мартинъ До-|дичъ[?] съ Анною Іоси-|фа Середы[?] супругою"],
+   "data": "1912-07-22",
+   "data_aktu": "1912-07-29",
+   "miejsce": "Ksenżówka",
+   "osoby": [
+    ["dziecko", "Jan", "Duszyński", "", "", "", ""],
+    ["ojciec", "Marcin", "Duszyński", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Antonina", "Duszyńska", "Mazurkiewicz", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Marcin", "Dodycz", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Sereda", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: Душинскихъ, możliwe też Дучинскихъ lub Дунинскихъ. Niepewne także nazwiska chrzestnych (Додичъ, Середы) i nazwa wsi (Ксенжовкѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "154",
+   "str": [64, 65],
+   "margines": "Пасловскихъ",
+   "kolumny": ["", "84", "26|13|8 VIII", "29|13"],
+   "tekst": ["… двѣнадцатаго …|Іюля двадцать девятаго …|Анна … Іоанномъ|Ладыго[?] …", "… Юринецкой вол. Станислава|и Францишки изъ Пасловскихъ Калинскихъ[?]|… дочь|… аяся …|Іюля двадцать шестого …|… Ив[...]вцахъ[?] …", "… Флоріанъ Пас-|ловскій съ Еленою|Ивана Ясинскою[?]|супругою"],
+   "data": "1912-07-26",
+   "data_aktu": "1912-07-29",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Anna", "Kalińska", "", "", "", ""],
+    ["ojciec", "Stanisław", "Kaliński", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Franciszka", "Kalińska", "Pasłowska", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Florian", "Pasłowski", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Jasińska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Na marginesie nazwisko Пасловскихъ, a w kolumnie rodziców „изъ Пасловскихъ Калинскихъ[?]”: według układu innych wpisów Пасловскихъ to nazwisko panieńskie matki, a nazwisko ojca to Калинскихъ (możliwe też Каминскихъ); na marginesie wpisano więc zapewne nazwisko matki. Nazwisko chrzestnej niepewne. Nazwa wsi zatarta, Iwankowce to odczyt prawdopodobny. Późniejszy dopisek fioletowym atramentem: „справка|[...]|№10 [...] 2 II 72 г.[?]” oraz przeliczenie daty urodzenia na nowy styl (26 + 13 = 8 VIII). Karta uszkodzona i podklejona."
+  },
+  {
+   "typ": "U",
+   "nr": "155",
+   "str": [64, 65],
+   "margines": "Подгурскихъ",
+   "kolumny": ["", "85", "19", "29"],
+   "tekst": ["… двѣнадцатаго …|Іюля двадцать девятаго …|Анна … Іоанномъ|Ладыго[?] …", "… Юринецкой вол Петра и Юзефы|изъ Новоселецкихъ[?] Подгурскихъ|… дочь|… аяся …|[...]юля девятнадцатаго …|… Сатановкѣ …", "… Петръ Гутъ[?]|съ Маріею Симона|Грабовскаго супругою"],
+   "data": "1912-07-19",
+   "data_aktu": "1912-07-29",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Anna", "Podgórska", "", "", "", ""],
+    ["ojciec", "Piotr", "Podgórski", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Józefa", "Podgórska", "Nowosielecka", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Piotr", "Gut", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Grabowska", "", "", "żona Szymona", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko panieńskie matki (Новоселецкихъ) i nazwisko chrzestnego (Гутъ). Karta uszkodzona i podklejona, początki wierszy częściowo zatarte."
+  }
+ ],
+ "inne": ""
+}

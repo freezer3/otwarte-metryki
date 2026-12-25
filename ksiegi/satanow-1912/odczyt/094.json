@@ -1,0 +1,106 @@
+{
+ "strony": [94, 95],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "226",
+   "str": [94, 95],
+   "margines": "Новосецкихъ[?]",
+   "kolumny": ["101", "", "1", "4"],
+   "tekst": ["… двѣнадцатаго … | Ноября четвертаго … | … | … | Петръ … Іоанномъ | Ладыго …", "… Юринецкой вол. Степана и | Анастасіи изъ Подгурскихъ[?] Новосецкихъ[?] | … сынъ … | … ійся … | Ноября перваго … | … Сатановки …", "… Севастіянъ | Кекошъ[?] съ Францишкою | Симона Бурачка[?] су | пругою", ""],
+   "data": "1912-11-01",
+   "data_aktu": "1912-11-04",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Piotr", "Nowosiecki", "", "", "", ""],
+    ["ojciec", "Szczepan", "Nowosiecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anastazja", "Nowosiecka", "Podgórska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Sebastian", "Kekosz", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Buraczek", "", "", "żona Szymona", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: Nowosiecki (możliwe też Nowosielecki), nazwisko panieńskie matki Podgórska, chrzestny Kekosz, chrzestna Buraczek."
+  },
+  {
+   "typ": "U",
+   "nr": "227",
+   "str": [94, 95],
+   "margines": "Шкуновъ[?]",
+   "kolumny": ["102", "", "5", "11"],
+   "tekst": ["… двѣнадцатаго … | Ноября одиннадцатаго … | … | … | Станиславъ … Іоанномъ | Ладыго …", "… Юринецкой вол Михаила и | Антонины изъ Побутовъ[?] Шкуновъ[?] | … сынъ … | … ійся … | Ноября пятаго … | … Бубновки …", "… Францискъ | Дындала[?] съ Екатери | ною Матвѣя Шевца[?] | супругою", ""],
+   "data": "1912-11-05",
+   "data_aktu": "1912-11-11",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Szkun", "", "", "", ""],
+    ["ojciec", "Michał", "Szkun", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Szkun", "Pobuta", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Dyndała", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Szewc", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: Szkun (na marginesie i w tekście), nazwisko panieńskie matki Pobuta (możliwe też Pobut), chrzestny Dyndała, chrzestna Szewc."
+  },
+  {
+   "typ": "U",
+   "nr": "228",
+   "str": [94, 95],
+   "margines": "Тарнавскихъ",
+   "kolumny": ["", "126", "8", "11"],
+   "tekst": ["… двѣнадцатаго … | Ноября двѣнадцатаго[?] … | … | … | Михалина … Іоанномъ | Ладыго …", "… Ивана и Анны изъ | Цѣцвѣровъ[?] Тарнавскихъ | … дочь … | … аяся … | Ноября восьмого … | … Бубновки …", "… Иванъ Пѣ- | лохъ[?] съ Маріею | Ивана Пѣлоха[?] | супругою", ""],
+   "data": "1912-11-08",
+   "data_aktu": "1912-11-11",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Michalina", "Tarnawska", "", "", "", ""],
+    ["ojciec", "Jan", "Tarnawski", "", "", "włościanin", ""],
+    ["matka", "Anna", "Tarnawska", "Cećwier", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Pieloch", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Pieloch", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Sprzeczna data chrztu: w kolumnie 11, w tekście słownie raczej 12 listopada; w polu data_aktu podano datę z kolumny. Niepewne odczytanie nazwiska panieńskiego matki (Cećwier) i nazwiska chrzestnych (Pieloch)."
+  },
+  {
+   "typ": "U",
+   "nr": "229",
+   "str": [94, 95],
+   "margines": "Побутовъ[?]",
+   "kolumny": ["103", "", "10", "11"],
+   "tekst": ["… двѣнадцатаго … | Ноября одиннадцатаго … | … | … | Станиславъ … Іоанномъ | Ладыго …", "… Юринецкой вол. Степана и | Павлины изъ Капнеровъ[?] Побутовъ[?] | … сынъ … | … ійся … | Ноября десятаго … | … Куровки …", "… Іосифъ Побута[?] | съ Анною Капнеръ[?] | дѣвицею", ""],
+   "data": "1912-11-10",
+   "data_aktu": "1912-11-11",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Pobuta", "", "", "", ""],
+    ["ojciec", "Szczepan", "Pobuta", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Paulina", "Pobuta", "Kapner", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Pobuta", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Kapner", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: Pobuta (możliwe też Pobut), Kapner (możliwe też Kapler)."
+  },
+  {
+   "typ": "U",
+   "nr": "230",
+   "str": [94, 95],
+   "margines": "Мыргутовъ[?]",
+   "kolumny": ["", "127", "12", "18"],
+   "tekst": ["… двѣнадцатаго … | Ноября восемнадцатаго … | … | … | Маріанна … Іоанномъ | Ладыго …", "… Юринецкой вол Ивана и | Анны изъ Побутовъ[?] Мыргутовъ[?] | … дочь … | … аяся … | Ноября двѣнадцатаго … | … Куровки …", "… Петръ Побута[?] | съ Францишкою | Станислава Савиц- | каго[?] супругою", ""],
+   "data": "1912-11-12",
+   "data_aktu": "1912-11-18",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Marianna", "Myrguta", "", "", "", ""],
+    ["ojciec", "Jan", "Myrguta", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Myrguta", "Pobuta", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Pobuta", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Sawicka", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Późniejsze dopiski niebieskim atramentem: pod datami urodzenia i chrztu daty nowego stylu „25/XI” i „31/XI[?]” (18 listopada starego stylu to 1 grudnia nowego stylu); obok „Выдано | свид. о рожд.[?] 772[?] | 26/XII 67[?]” (wydano świadectwo urodzenia). Imię dziecka podkreślone na czerwono. Niepewne odczytanie nazwisk: Myrguta (możliwe też Myrgut), Pobuta (możliwe też Pobut), chrzestna Sawicka."
+  }
+ ],
+ "inne": ""
+}

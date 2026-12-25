@@ -1,0 +1,106 @@
+{
+ "strony": [54, 55],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "126",
+   "str": [54, 55],
+   "margines": "Бачинскихъ",
+   "kolumny": ["60", "", "8", "12"],
+   "tekst": ["… двѣнадцатаго … | Іюня двѣнадцатаго … | … | … | Сигизмундъ … Іоанномъ | Ладыго[?] … | …", "… Кузьминской вол Сигизмунда | и Юзефы ур Кіперскихъ[?] Бачинскихъ | … сынъ | … ійся … | Іюня восьмого … | … Турчинцахъ[?] … | …", "… | Владиміръ Рациба- | ровскій съ Софіею Па- | венскою[?] дѣвицею"],
+   "data": "1912-06-08",
+   "data_aktu": "1912-06-12",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Zygmunt", "Baczyński", "", "", "", ""],
+    ["ojciec", "Zygmunt", "Baczyński", "", "", "włościanin", "gmina kuźmińska"],
+    ["matka", "Józefa", "Baczyńska", "Kiperska", "", "włościanka", "gmina kuźmińska"],
+    ["chrzestny", "Włodzimierz", "Raciborowski", "", "", "", ""],
+    ["chrzestna", "Zofia", "Paweńska", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Kiperska), nazwisko chrzestnej (Paweńska), miejsce urodzenia (Turczyńce). Nazwisko chrzestnego zapisane „Рацибаровскій”. Początek imienia chrzestnego poprawiany w rękopisie."
+  },
+  {
+   "typ": "U",
+   "nr": "127",
+   "str": [54, 55],
+   "margines": "Медвѣдь",
+   "kolumny": ["", "67", "14", "17"],
+   "tekst": ["… двѣнадцатаго … | Іюня семнадцатаго … | … | … | Анна … Іоанномъ | Ладыго[?] … | …", "… Юринецкой вол Іосифа и Екате- | рины ур Сохарскихъ[?] Медвѣдевъ[?] | … дочь | … аяся … | Іюня четырнадцатаго … | … Иванковцахъ … | …", "… | … Францискъ Кра- | маръ[?] съ Маргаритою | Антона Зарицкаго[?] | супругою"],
+   "data": "1912-06-14",
+   "data_aktu": "1912-06-17",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Anna", "Medwedź", "", "", "", ""],
+    ["ojciec", "Józef", "Medwedź", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Katarzyna", "Medwedź", "Socharska", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Franciszek", "Kramar", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Zarycka", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Socharska), nazwisko chrzestnego (Kramar) i nazwisko chrzestnej (Zarycka)."
+  },
+  {
+   "typ": "U",
+   "nr": "128",
+   "str": [54, 55],
+   "margines": "Войцѣховскихъ",
+   "kolumny": ["", "68", "15", "17"],
+   "tekst": ["… двѣнадцатаго … | Іюня семнадцатаго … | … | … | Адэля[?] … Іоанномъ | Ладыго[?] … | …", "… Юринецкой вол Каэтана[?] и Ма- | ріанны ур Колодзѣйскихъ Войцѣховскихъ | … дочь | … аяся … | Іюня пятнадцатаго … | … Ксентовкѣ[?] … | …", "… | … Іосифъ Карась | съ Маріанною Анто- | на Лисовика[?] супругою"],
+   "data": "1912-06-15",
+   "data_aktu": "1912-06-17",
+   "miejsce": "Ksentówka[?]",
+   "osoby": [
+    ["dziecko", "Adela", "Wojciechowska", "", "", "", ""],
+    ["ojciec", "Kajetan", "Wojciechowski", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Marianna", "Wojciechowska", "Kołodziejska", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Józef", "Karaś", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Lisowik", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Późniejsze dopiski fioletowym atramentem: pod datami przeliczenie na nowy styl „13 | 28 VI” i „30 VI”; w kolumnach „Выдано | спр. о рож[?] | № 723[?] | 15 XII-67.” (wydano zaświadczenie o urodzeniu). Imię dziecka podkreślone. Niepewne odczytanie: imię dziecka (Adela), imię ojca (Kajetan), nazwisko chrzestnej (Lisowik), miejsce urodzenia."
+  },
+  {
+   "typ": "U",
+   "nr": "129",
+   "str": [54, 55],
+   "margines": "Гуцаловъ[?]",
+   "kolumny": ["61", "", "15", "17"],
+   "tekst": ["… двѣнадцатаго … | Іюня семнадцатаго … | … | … | Адольфъ[?] … Іоанномъ | Ладыго[?] … | …", "… Юринецкой вол. Марка и Анны | ур Кундзьмановскихъ[?] Гуцаловъ | … сынъ | … ійся … | Іюня пятнадцатаго … | … Войтовинѣ[?] … | …", "… | … Игнатій Коло- | дзѣйскій съ Юзефою | Казимира Новосель- | каго[?] супругою"],
+   "data": "1912-06-15",
+   "data_aktu": "1912-06-17",
+   "miejsce": "Wojtowina[?]",
+   "osoby": [
+    ["dziecko", "Adolf[?]", "Gucał", "", "", "", ""],
+    ["ojciec", "Marek", "Gucał", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Anna", "Gucał", "Kundzmanowska[?]", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Ignacy", "Kołodziejski", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Nowosielska", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imię dziecka (Adolf lub Adalbert, czyli Wojciech), nazwisko rodziny (Gucał), nazwisko panieńskie matki, nazwisko chrzestnej (Nowosielska), miejsce urodzenia. Dolny brzeg wpisu na str. 55 uszkodzony, częściowo zaklejony."
+  },
+  {
+   "typ": "U",
+   "nr": "130",
+   "str": [54, 55],
+   "margines": "Францовскихъ[?]",
+   "kolumny": ["", "69", "20", "23"],
+   "tekst": ["… двѣнадцатаго … | Іюня двадцать третьяго … | … | … | Викторія … Іоанномъ | Ладыго[?] … | …", "… Юринецкой вол Павла и Ека- | тери[...]ы ур Ницпановъ[?] Францовскихъ[?] | … дочь | … [...]ся … | Іюня двадцатаго … | … Бубновкѣ[?] … | …", "… | … Іосифъ Вой- | тасюкъ[?] съ Екатериною | Андрея Пинковскаго[?] | супругою"],
+   "data": "1912-06-20",
+   "data_aktu": "1912-06-23",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Francowska[?]", "", "", "", ""],
+    ["ojciec", "Paweł", "Francowski[?]", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Katarzyna", "Francowska[?]", "Nicpan[?]", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Józef", "Wojtasiuk[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Pinkowska[?]", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko rodziny (Francowski), nazwisko panieńskie matki (Nicpan), nazwiska chrzestnych (Wojtasiuk, Pinkowska), miejsce urodzenia (Bubnówka). Lewy brzeg wpisu na str. 55 uszkodzony, częściowo zaklejony."
+  }
+ ],
+ "inne": ""
+}

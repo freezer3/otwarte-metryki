@@ -1,0 +1,106 @@
+{
+ "strony": [92, 93],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "221",
+   "str": [92, 93],
+   "margines": "Гольниковъ",
+   "kolumny": ["", "122", "1", "2"],
+   "tekst": ["… двѣнадцатаго … | Ноября второго, … | … | … | Ванда … Іоанномъ | Ладыго[?] … | …", "… Кузьминской вол Войтѣха и | Маріи ур Китарскихъ[?] Гольниковъ | … дочь | … алая … | Ноября перваго … | … Радковицы … | …", "… | … Францискъ | Керпебицкій[?] съ Апо- | лоніею Михаила | Томашевскаго | супругою"],
+   "data": "1912-11-01",
+   "data_aktu": "1912-11-02",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Wanda", "Golnik", "", "", "", ""],
+    ["ojciec", "Wojciech", "Golnik", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Golnik", "Kitarska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Franciszek", "Kerpebicki", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Tomaszewska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Китарскихъ), nazwisko chrzestnego (Керпебицкій) i nazwa wsi (Радковицы)."
+  },
+  {
+   "typ": "U",
+   "nr": "222",
+   "str": [92, 93],
+   "margines": "Сковронскихъ",
+   "kolumny": ["", "123", "1", "2"],
+   "tekst": ["… двѣнадцатаго … | Ноября второго … | … | … | Елена … Іоанномъ | Ладыго[?] … | …", "… Юринецкой вол Григорія и Ан- | ны ур Ясинскихъ Сковронскихъ | … дочь | … алая … | Ноября перваго … | … Зверховцахъ … | …", "… | … Антонъ | Ясинскій съ Гоно- | ратою Ясинскою"],
+   "data": "1912-11-01",
+   "data_aktu": "1912-11-02",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Helena", "Skowrońska", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Skowroński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Skowrońska", "Jasińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Jasiński", "", "", "włościanin", ""],
+    ["chrzestna", "Honorata", "Jasińska", "", "", "włościanka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "223",
+   "str": [92, 93],
+   "margines": "Шолдровъ[?]",
+   "kolumny": ["", "124", "3", "4"],
+   "tekst": ["… двѣнадцатаго … | Ноября четвертаго … | … | … | Станислава … Іоанномъ | Ладыго[?] … | …", "… Юринецкой вол. Ивана и Ане- | лиур[?] Драловъ[?] Шолдровъ[?] | … дочь | … алая … | Ноября третьяго … | … Зверховцахъ … | …", "… | … Антонъ | Ясинскій съ Елизаве- | тою Ивана Бов- | ровскаго[?] супругою"],
+   "data": "1912-11-03",
+   "data_aktu": "1912-11-04",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Stanisława", "Szołdra", "", "", "", ""],
+    ["ojciec", "Jan", "Szołdra", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Aniela", "Szołdra", "Dral", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Jasiński", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Bowrowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko dziecka (Шолдровъ, może Шындровъ), nazwisko panieńskie matki (Драловъ, może Драговъ lub Драповъ) i nazwisko chrzestnej (Бовровскаго, może Бобровскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "224",
+   "str": [92, 93],
+   "margines": "Грабовскихъ",
+   "kolumny": ["", "125", "1", "4"],
+   "tekst": ["… двѣнадцатаго … | Ноября четвертаго … | … | … | Юзефа … Іоанномъ | Ладыго[?] … | …", "… Юринецкой вол Войтѣха и | Кларыур[?] Новосѣлецкихъ[?] Грабовскихъ | … дочь | … алая … | Ноября перваго … | … Сатановкѣ … | …", "… | … Іосифъ Но- | воселицкій[?] съ Маріею | Матвѣя Рѣпска[?] | супругою"],
+   "data": "1912-11-01",
+   "data_aktu": "1912-11-04",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Grabowska", "", "", "", ""],
+    ["ojciec", "Wojciech", "Grabowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Klara", "Grabowska", "Nowosielicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Nowosielicki", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Repska", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imię matki (Клары), jej nazwisko panieńskie i nazwisko chrzestnego (Новоселицкій / Новосѣлецкій) oraz nazwisko chrzestnej (Рѣпска, może Рапска)."
+  },
+  {
+   "typ": "U",
+   "nr": "225",
+   "str": [92, 93],
+   "margines": "Заричныхъ[?]",
+   "kolumny": ["100", "", "1", "4"],
+   "tekst": ["… двѣнадцатаго … | Ноября четвертаго … | … | … | Станиславъ … Іоанномъ | Ладыго[?] … | …", "… Юринецкой вол. Ивана и Вар- | вары ур Новоселицкихъ[?] Заричныхъ[?] | … сынъ | … [...] … | Ноября перваго … | … Войтовинѣ[?] … | …", "… | … Петръ Но- | воселицкій[?] съ Апо- | лоніею Исидора | Заричнаго[?] супругою"],
+   "data": "1912-11-01",
+   "data_aktu": "1912-11-04",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Stanisław", "Zaryczny", "", "", "", ""],
+    ["ojciec", "Jan", "Zaryczny", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Barbara", "Zaryczny", "Nowosielicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Nowosielicki", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Zaryczny", "", "", "żona Izydora", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: «Выдано | спр. о рожд[?] и 21[?] | 25/II.72.» (wydano zaświadczenie o urodzeniu); pod datami dopisano daty nowego stylu: 14/XI i 17/XI. Nazwisko na marginesie i imię dziecka podkreślone na czerwono. Niepewne odczytanie: nazwisko rodziny (Заричныхъ, może Заришныхъ), nazwisko panieńskie matki i nazwa wsi (Войтовинѣ). Końcówka słowa «родивш…» uszkodzona."
+  }
+ ],
+ "inne": ""
+}

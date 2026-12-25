@@ -1,0 +1,106 @@
+{
+ "strony": [46, 47],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "106",
+   "str": [46, 47],
+   "margines": "Гловяковъ[?]",
+   "kolumny": ["47", "", "29 апр.", "14 мая"],
+   "tekst": ["… двѣнадцатаго … | Мая шестнадцатаго … | … | … | Богданъ … Іоанномъ | Ладыго … | …", "… Юринецкой вол Николая и Ка- | ролины ур Садовскихъ Гловяковъ[?] | … сынъ | … ійся … | Апрѣля двадцать девятаго … | … М. Сатановѣ … | …", "… | … Александръ | съ Анелею Іосифа Ива- | ницкаго супругою", ""],
+   "data": "1912-04-29",
+   "data_aktu": "1912-05-14",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Bogdan", "Głowiak", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Głowiak", "", "", "włościanin", "gmina Juryniec"],
+    ["matka", "Karolina", "Głowiak", "Sadowska", "", "włościanka", "gmina Juryniec"],
+    ["chrzestny", "Aleksander", "", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Iwanicka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Data chrztu niezgodna: w kolumnie 14 maja, w tekście „шестнадцатаго” (16 maja). Nazwisko dziecka odczytane niepewnie (Гловяковъ, może Глоговяковъ – Głogowiak). Przy chrzestnym Aleksandrze nie zapisano nazwiska. W druku „приходскомъ” przekreślone „скомъ”."
+  },
+  {
+   "typ": "U",
+   "nr": "107",
+   "str": [46, 47],
+   "margines": "Гребенюковъ[?]",
+   "kolumny": ["48", "", "13", "14"],
+   "tekst": ["… двѣнадцатаго … | Мая четырнадцатаго … | … | … | Станиславъ … Іоанномъ | Ладыго … | …", "… Юринецкой вол Николая и | Анны[?] ур Дроздовъ Гребенюковъ[?] | … сынъ | … ійся … | Мая тринадцатаго … | … Сатановкѣ … | …", "… | … Францискъ | Гутъ[?] съ Анною Сма- | линскою[?]", ""],
+   "data": "1912-05-13",
+   "data_aktu": "1912-05-14",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Grebeniuk", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Grebeniuk", "", "", "włościanin", "gmina Juryniec"],
+    ["matka", "Anna", "Grebeniuk", "Drozd", "", "włościanka", "gmina Juryniec"],
+    ["chrzestny", "Franciszek", "Gut", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Smalińska", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko dziecka (Гребенюковъ, może Гребелюковъ), imię matki (Анны, może Анеліи lub Алисы), nazwiska chrzestnych (Гутъ, Смалинская)."
+  },
+  {
+   "typ": "U",
+   "nr": "108",
+   "str": [46, 47],
+   "margines": "Драновъ[?]",
+   "kolumny": ["", "60", "13", "15"],
+   "tekst": ["… двѣнадцатаго … | Мая пятнадцатаго … | … | … | Юліанна … Іоанномъ | Ладыго … | …", "… Кузьминской волос. Іосифа и | Маріи ур Старуховъ[?] Драновъ[?] | … дочь | … аяся … | Мая тринадцатаго … | … Борщовкѣ[?] … | …", "… | … Иванъ Домб- | ровскій съ Анелею | Іосифа Бартошака[?] | супругою.", ""],
+   "data": "1912-05-13",
+   "data_aktu": "1912-05-15",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Julianna", "Dran", "", "", "", ""],
+    ["ojciec", "Józef", "Dran", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Dran", "Staruch", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Dąbrowski", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Bartoszak", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko dziecka (Драновъ, może Драловъ lub Драгановъ), nazwisko panieńskie matki (Старуховъ), nazwisko chrzestnej (Бартошакъ, może Бартощакъ) i nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "109",
+   "str": [46, 47],
+   "margines": "Войцѣховскихъ[?]",
+   "kolumny": ["", "61", "14", "15"],
+   "tekst": ["… двѣнадцатаго … | Мая пятнадцатаго … | … | … | Янина … Іоанномъ | Ладыго … | …", "… Юринецкой вол Симона и Вик- | торіи ур Курницкихъ[?] Войцѣховскихъ[?] | … дочь | … аяся … | Мая четырнадцатаго … | … Иванковцахъ … | …", "… | … Станиславъ | Ясинскій[?] съ Маріею | Петра Концевича[?] | супругою", ""],
+   "data": "1912-05-14",
+   "data_aktu": "1912-05-15",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Janina", "Wojciechowska", "", "", "", ""],
+    ["ojciec", "Szymon", "Wojciechowski", "", "", "włościanin", "gmina Juryniec"],
+    ["matka", "Wiktoria", "Wojciechowska", "Kurnicka", "", "włościanka", "gmina Juryniec"],
+    ["chrzestny", "Stanisław", "Jasiński", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Koncewicz", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem w poprzek kolumn: „Выдано | Спр. о рожд № 140” (wydano zaświadczenie o urodzeniu); pod datą urodzenia ołówkiem powtórzone „14 V”[?]. Niepewny odczyt: nazwisko dziecka (Войцѣховскихъ, może Койцѣховскихъ), panieńskie matki (Курницкихъ) i nazwiska chrzestnych (Ясинскій, Концевичъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "110",
+   "str": [46, 47],
+   "margines": "Винарскихъ[?]",
+   "kolumny": ["49", "", "15", "17"],
+   "tekst": ["… двѣнадцатаго … | Мая семнадцатаго … | … | … | Францискъ … Іоанномъ | Ладыго … | …", "… Юринецкой вол Антона и Ро- | заліи[?] ур Гутовъ[?] Винарскихъ[?] | … сынъ | … ійся … | Мая пятнадцатаго … | … Сатановкѣ … | …", "… | … Иванъ Гутъ[?] | съ Екатериною | Ивана Новака су- | пругою", ""],
+   "data": "1912-05-15",
+   "data_aktu": "1912-05-17",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Winarski", "", "", "", ""],
+    ["ojciec", "Antoni", "Winarski", "", "", "włościanin", "gmina Juryniec"],
+    ["matka", "Rozalia", "Winarska", "Gut", "", "włościanka", "gmina Juryniec"],
+    ["chrzestny", "Jan", "Gut", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Nowak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko dziecka (Винарскихъ, może Витарскихъ lub Китарскихъ), imię matki (Розаліи, może Регины) i nazwisko Гутъ. Karta uszkodzona i podklejona, część druku zakryta."
+  }
+ ],
+ "inne": ""
+}

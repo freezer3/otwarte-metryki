@@ -1,0 +1,106 @@
+{
+ "strony": [18, 19],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "36",
+   "str": [18, 19],
+   "margines": "Ящишиныхъ[?]",
+   "kolumny": ["", "20", "15", "16"],
+   "tekst": ["… двѣнадцатаго … | Февраля шестнадцатаго … | … | … | Анеля … Іоанномъ | Ладыго … | …", "… Юринецкой вол. Андрея и Ѳе- | клы Ящишиныхъ[?] | … дочь | … алая … | Февраля пятнадцатаго … | … Иванковцахъ … | …", "… | … Карлъ Сохар- | скій съ Викторіею | Ивана Сохарскаго | супругою"],
+   "data": "1912-02-15",
+   "data_aktu": "1912-02-16",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Aniela", "Jaszczyszyn", "", "", "", ""],
+    ["ojciec", "Andrzej", "Jaszczyszyn", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Tekla", "Jaszczyszyn", "", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Karol", "Socharski", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Socharska", "", "", "żona Iwana (Jana) Socharskiego", ""]
+   ],
+   "uwagi": "Odczyt nazwiska rodziców i dziecka niepewny (Ящишиныхъ / Ящитиныхъ). Nazwiska panieńskiego matki nie podano. Imię matki na końcu wiersza częściowo niewyraźne."
+  },
+  {
+   "typ": "U",
+   "nr": "37",
+   "str": [18, 19],
+   "margines": "Озимковъ",
+   "kolumny": ["17", "", "16", "17"],
+   "tekst": ["… двѣнадцатаго … | Февраля семнадцатаго … | … | … | Іосифъ … Іоанномъ | Ладыго … | …", "… Юринецкой вол. Костана[?] | и Варвары изъ Кухарскихъ Озимковъ | … сынъ | … ійся … | Февраля шестнадцатаго … | … Куровкѣ … | …", "… | … Станиславъ | Цѣсакъ[?] съ Юзефою | Павла Чечевича[?] | супругою"],
+   "data": "1912-02-16",
+   "data_aktu": "1912-02-17",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Józef", "Ozimek", "", "", "", ""],
+    ["ojciec", "Konstanty", "Ozimek", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Barbara", "Ozimek", "Kucharska", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Stanisław", "Ciesak", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Czeczewicz", "", "", "żona Pawła Czeczewicza", ""]
+   ],
+   "uwagi": "Imię ojca niepewne (Костана[?], może Kasjan lub Konstanty). Niepewne nazwiska chrzestnych: Цѣсакъ, Чечевича. Nazwisko może też brzmieć Ozimków/Ozimko (w księdze tylko dopełniacz l. mn.). Późniejsze dopiski fioletowym atramentem: «Выдано II АВ № 548705 7/IV 70 г.»; pod datami przeliczenie na nowy styl: 29/II i ~~30~~[?] 1/III."
+  },
+  {
+   "typ": "U",
+   "nr": "38",
+   "str": [18, 19],
+   "margines": "Гольниковъ[?]",
+   "kolumny": ["", "21", "12", "17"],
+   "tekst": ["… двѣнадцатаго … | Февраля семнадцатаго … | … | … | Марія … Іоанномъ | Ладыго … | …", "… Кузьминской вол. Антона и | Павлины изъ Свижихъ[?] Гольниковъ[?] | … дочь | … алася … | Февраля двѣнадцатаго … | … Борщовкѣ … | …", "… | … Иванъ Сви- | жій[?] съ Анелею Ми- | хаила Дралы[?] | супругою"],
+   "data": "1912-02-12",
+   "data_aktu": "1912-02-17",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Maria", "Golnik", "", "", "", ""],
+    ["ojciec", "Antoni", "Golnik", "", "", "włościanin", "gmina Kuźmińska"],
+    ["matka", "Paulina", "Golnik", "Świży", "", "włościanka", "gmina Kuźmińska"],
+    ["chrzestny", "Jan", "Świży", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Drała", "", "", "żona Michała Drały", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: dziecka i rodziców (Гольниковъ / Гольпиковъ), panieńskiego matki i chrzestnego (Свижихъ, Свижій) oraz chrzestnej (Дралы)."
+  },
+  {
+   "typ": "U",
+   "nr": "39",
+   "str": [18, 19],
+   "margines": "Генсіоровскихъ[?]",
+   "kolumny": ["", "22", "16", "19"],
+   "tekst": ["… двѣнадцатаго … | Февраля девятнадцатаго … | … | … | Юлія … Іоанномъ | Ладыго … | …", "… Кузьминской вол. Ивана и | Софіи изъ Цилицинскихъ[?] Генсіоровскихъ | … дочь | … алася … | Февраля шестнадцатаго … | … Турчинцахъ[?] … | …", "… | … Станиславъ | Генсіоръ съ Маріанною | Павла Генсіора супру | гою"],
+   "data": "1912-02-16",
+   "data_aktu": "1912-02-19",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Julia", "Gensiorowska", "", "", "", ""],
+    ["ojciec", "Jan", "Gensiorowski", "", "", "włościanin", "gmina Kuźmińska"],
+    ["matka", "Zofia", "Gensiorowska", "Cylicyńska", "", "włościanka", "gmina Kuźmińska"],
+    ["chrzestny", "Stanisław", "Gensior", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Gensior", "", "", "żona Pawła Gensiora", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Цилицинскихъ[?]). Zapis na marginesie mniej wyraźny, końcówka niepewna. Nazwa wsi niepewna (Турчинцахъ[?]). Rodzice zapisani jako Генсіоровскихъ, chrzestni jako Генсіоръ. Karta uszkodzona i podklejona przy dolnym brzegu wpisu."
+  },
+  {
+   "typ": "U",
+   "nr": "40",
+   "str": [18, 19],
+   "margines": "Сохарскихъ",
+   "kolumny": ["", "23", "19", "22"],
+   "tekst": ["… двѣнадцатаго … | Февраля двадцать второго … | … | … | Людвика … Іоанномъ | Ладыго … | …", "… Юринецкой вол. Іосифа и Агне- | сы изъ Колодзѣйскихъ Сохарскихъ | … дочь | … алася … | Февраля девятнадцатаго … | … Иванковцахъ … | …", "… | … Николай Ко- | лодзѣй съ Аполоніею | Мартина Коло- | дзѣйскаго супругою"],
+   "data": "1912-02-19",
+   "data_aktu": "1912-02-22",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Ludwika", "Socharska", "", "", "", ""],
+    ["ojciec", "Józef", "Socharski", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Agnieszka", "Socharska", "Kołodziejska", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Mikołaj", "Kołodziej", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Kołodziejska", "", "", "żona Marcina Kołodziejskiego", ""]
+   ],
+   "uwagi": "Chrzestny zapisany jako Колодзѣй, matka i mąż chrzestnej w formie Колодзѣйскій. Późniejsze dopiski fioletowym atramentem: «Выдано спр. о рож. № 63[?] 5 III 68[?] г.»; pod datą urodzenia: «13» i «4 III» (4 III to data urodzenia według nowego stylu). Imię dziecka podkreślone. Karta uszkodzona i podklejona."
+  }
+ ],
+ "inne": ""
+}

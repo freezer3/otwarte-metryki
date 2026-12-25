@@ -1,0 +1,106 @@
+{
+ "strony": [30, 31],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "66",
+   "str": [30, 31],
+   "margines": "Малишевскихъ",
+   "kolumny": ["30", "", "15 Февр.", "26 Мар."],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года|Марта двадцать шестого дня въ Сатановскомъ|Римско-Католическомъ приходскомъ Костелѣ|окрещенъ младенецъ именемъ Эдуардъ,|Ксендзомъ Іоанномъ Ладыго[?], мѣстнымъ|Настоятелемъ, съ совершеніемъ всѣхъ|обрядовъ таинства.", "… Кузьминской вол. Михаила и Апо-|лоніи изъ Горбановскихъ[?] Малишевскихъ|… сынъ|… шійся …|Февраля пятнадцатаго …|… Радковцы …", "… Михаилъ Зда-|невичъ[?] съ Еленою Ста-|нислава Малишевскаго|супругою"],
+   "data": "1912-02-15",
+   "data_aktu": "1912-03-26",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Edward", "Maliszewski", "", "", "", ""],
+    ["ojciec", "Michał", "Maliszewski", "", "", "włościanin", "Radkowce"],
+    ["matka", "Apolonia", "Maliszewska", "Gorbanowska", "", "włościanka", "Radkowce"],
+    ["chrzestny", "Michał", "Zdaniewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Maliszewska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „Выдано спр. о рожд. № 3 12/I 72 г.[?]” (wydano zaświadczenie o urodzeniu); pod datami dopisano przeliczenie na nowy styl: 28/II i +13/III[?]. Niepewne odczyty: nazwisko panieńskie matki (Gorbanowska), nazwisko chrzestnego (Zdaniewicz), nazwisko księdza (Ladygo)."
+  },
+  {
+   "typ": "U",
+   "nr": "67",
+   "str": [30, 31],
+   "margines": "Медвѣдевъ",
+   "kolumny": ["", "37", "22", "26"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года|Марта двадцать шестого дня въ Сатанов|скомъ Римско-Католическомъ приходскомъ|Костелѣ окрещенъ младенецъ именемъ|Анна[?], Ксендзомъ Іоанномъ Ладыго[?]|мѣстнымъ Настоятелемъ, съ соверше|ніемъ всѣхъ обрядовъ таинства.", "… Юринецкой вол. Николая и Роза-|ліи изъ Сендзѣвскихъ[?] Медвѣдевъ.|… дочь|… шаяся …|Марта двадцать второго …|… Иванковцахъ …", "… Францъ Кра-|маръ съ Маріею Ми-|хаила Синевскаго[?]|супругою"],
+   "data": "1912-03-22",
+   "data_aktu": "1912-03-26",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Anna", "Miedwiediew", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Miedwiediew", "", "", "włościanin", "Iwankowce"],
+    ["matka", "Rozalia", "Miedwiediew", "Sendziewska", "", "włościanka", "Iwankowce"],
+    ["chrzestny", "Franciszek", "Kramar", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Siniewska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewne odczyty: imię dziecka (Анна albo Алиса), nazwisko panieńskie matki (Sendziewska), nazwisko chrzestnej (Siniewska). Forma „Медвѣдевъ” może być dopełniaczem liczby mnogiej od nazwiska Медвѣдь (Niedźwiedź/Medwid)."
+  },
+  {
+   "typ": "U",
+   "nr": "68",
+   "str": [30, 31],
+   "margines": "Кухаровъ",
+   "kolumny": ["31", "", "21", "26"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года|Марта двадцать шестого дня въ Сатанов|скомъ Римско-Католическомъ приходскомъ|Костелѣ окрещенъ младенецъ именемъ Бро|ниславъ, Ксендзомъ Іоанномъ Ладыго[?],|мѣстнымъ Настоятелемъ, съ соверше|ніемъ всѣхъ обрядовъ таинства.", "… Кузьминской вол. Ивана и Фран-|циски изъ Сѣковъ Кухаровъ|… сынъ|… шійся …|Марта двадцать перваго …|… Борщовкѣ[?] …", "… Іосифъ Горни-|стый[?] съ Тересою|Антона Сѣка супру|гою"],
+   "data": "1912-03-21",
+   "data_aktu": "1912-03-26",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Kuchar", "", "", "", ""],
+    ["ojciec", "Jan", "Kuchar", "", "", "włościanin", "Borszczówka"],
+    ["matka", "Franciszka", "Kuchar", "Sieka", "", "włościanka", "Borszczówka"],
+    ["chrzestny", "Józef", "Gornisty", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Sieka", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko chrzestnego (Gornisty), nazwa miejscowości (Борщовка). Nazwisko Сѣка/Сѣкъ: forma mianownika niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "69",
+   "str": [30, 31],
+   "margines": "Сицинскихъ[?]",
+   "kolumny": ["", "38", "21", "26"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года|Марта двадцать шестого дня въ Сатанов|скомъ Римско-Католическомъ приходскомъ|Костелѣ окрещенъ младенецъ именемъ|Анастасія, Ксендзомъ Іоанномъ Ла-|дыго[?], мѣстнымъ Настоятелемъ, съ|совершеніемъ всѣхъ обрядовъ таинст[...]", "… Юринецкой вол. Антона и|Анны[?] изъ Середовъ Сицинскихъ[?]|… дочь|… шаяся …|Марта двадцать перваго …|… Войтовцы[?] …", "… Левъ Литвиц-|кій[?] съ Анною Іосифа|Середы супругою"],
+   "data": "1912-03-21",
+   "data_aktu": "1912-03-26",
+   "miejsce": "Wójtowce",
+   "osoby": [
+    ["dziecko", "Anastazja", "Sicińska", "", "", "", ""],
+    ["ojciec", "Antoni", "Siciński", "", "", "włościanin", "Wójtowce"],
+    ["matka", "Anna", "Sicińska", "Sereda", "", "włościanka", "Wójtowce"],
+    ["chrzestny", "Leon", "Litwicki", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Sereda", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko rodziny (Сицинскихъ, na marginesie możliwe też Сищинскихъ), imię matki (Anna), nazwisko chrzestnego (Litwicki), nazwa miejscowości (Wójtowce). Karta podklejona, koniec ostatniego wiersza na str. 30 nieczytelny."
+  },
+  {
+   "typ": "U",
+   "nr": "70",
+   "str": [30, 31],
+   "margines": "Стадниковъ",
+   "kolumny": ["32", "", "25", "26"],
+   "tekst": ["Тысяча девятьсотъ двѣнадцатаго года|Марта двадцать шестого дня въ Сатанов|скомъ Римско-Католическомъ приходскомъ|Костелѣ окрещенъ младенецъ и[...]емъ|Францискъ, Ксендзомъ Іоанномъ Ла|дыго[?], мѣстнымъ Настоятелемъ, съ совер|шеніемъ всѣхъ обрядовъ таинства", "… Юринецкой вол. Петра и Фран-|циски изъ Шкеровъ[?] Стадниковъ|… сынъ|… ш[...]ся …|Марта двадцать пятаго …|… Иванковцахъ …", "… Григорій Со-|харскій[?] съ Анною|Матвѣя Сольхар-|скаго[?] супругою"],
+   "data": "1912-03-25",
+   "data_aktu": "1912-03-26",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Franciszek", "Stadnik", "", "", "", ""],
+    ["ojciec", "Piotr", "Stadnik", "", "", "włościanin", "Iwankowce"],
+    ["matka", "Franciszka", "Stadnik", "Szkier", "", "włościanka", "Iwankowce"],
+    ["chrzestny", "Grzegorz", "Socharski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Solcharska", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Шкеровъ, możliwe też Шклеровъ lub Инкеровъ), nazwiska chrzestnych (Сохарскій i Сольхарскаго, być może to samo nazwisko). Karta podklejona, część liter zakryta."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [44, 45],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "101",
+   "str": [44, 45],
+   "margines": "Колосовъ",
+   "kolumny": ["", "57", "13 | мар. | 26/III", "6 | 19/V"],
+   "tekst": ["… двѣнадцатаго … | Мая шестого … | … | … | Вероника … Іоанномъ | Ладыго … | …", "… Юринецкой вол. Николая и | Ксверіи[?] изъ Новосилецкихъ[?] Колосовъ | … дочь | … алая … | Марта тринадцатаго … | … Войтовцы … | …", "… | … Иванъ Мар- | чевскій[?] съ Маріею | Романа Паяся[?] супру | гою."],
+   "data": "1912-03-13",
+   "data_aktu": "1912-05-06",
+   "miejsce": "Wójtowce",
+   "osoby": [
+    ["dziecko", "Weronika", "Kolos", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Kolos", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Ksaweria", "Kolos", "Nowosielecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Marczewski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Pajaś", "", "", "włościanka, żona Romana", ""]
+   ],
+   "uwagi": "Późniejsze dopiski: przy dacie urodzenia „мар. 26/III”, przy dacie chrztu „19/V” (daty nowego stylu); „Выдано спр. о рожд. N 85 12/I 68 г.[?]”; „выд. III-БВ[?] N 307494[?] 10.07.1990[?]”. Niepewne odczytanie: imię matki (Ксверіи), jej nazwisko rodowe (Новосилецкихъ), nazwiska chrzestnych (Марчевскій, Паяся)."
+  },
+  {
+   "typ": "U",
+   "nr": "102",
+   "str": [44, 45],
+   "margines": "Гольниковъ",
+   "kolumny": ["45", "", "5", "6"],
+   "tekst": ["… двѣнадцатаго … | Мая шестого … | … | … | Викторъ … Іоанномъ | Ладыго … | …", "… Кузьминской вол. Ивана и Алек- | сандры изъ Вронскихъ[?] Гольниковъ | … сынъ | … ійся … | Мая пятого … | … Борщовки … | …", "… | … Михаилъ Над- | крыничный[?] съ Маріею | Николая Гольника | супругою"],
+   "data": "1912-05-05",
+   "data_aktu": "1912-05-06",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Wiktor", "Golnik", "", "", "", ""],
+    ["ojciec", "Jan", "Golnik", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Aleksandra", "Golnik", "Wrońska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Nadkryniczny", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Golnik", "", "", "włościanka, żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko rodowe matki (Вронскихъ), nazwisko chrzestnego (Надкрыничный)."
+  },
+  {
+   "typ": "U",
+   "nr": "103",
+   "str": [44, 45],
+   "margines": "Колосовъ",
+   "kolumny": ["", "58", "6", "13"],
+   "tekst": ["… двѣнадцатаго … | Мая тринадцатаго … | … | … | Анеля … Іоанномъ | Ладыго … | …", "… Кузьминской вол. Феликса и | Анны[?] изъ Колосовъ Колосовъ | … дочь | … алая … | Мая шестого … | … Турчинцахъ … | …", "… | … Степанъ | Зіомбанъ[?] съ Маріею | Петра Колоса су- | пругою"],
+   "data": "1912-05-06",
+   "data_aktu": "1912-05-13",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Aniela", "Kolos", "", "", "", ""],
+    ["ojciec", "Feliks", "Kolos", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Kolos", "Kolos", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Szczepan", "Ziomban", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Kolos", "", "", "włościanka, żona Piotra", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imię matki (Анны, możliwe także Анели), nazwisko chrzestnego (Зіомбанъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "104",
+   "str": [44, 45],
+   "margines": "Мазуровъ",
+   "kolumny": ["46", "", "10", "13"],
+   "tekst": ["… двѣнадцатаго … | Мая тринадцатаго … | … | … | Іосифъ … Іоанномъ | Ладыго … | …", "… Юринецкой вол. Ивана и | Анны изъ Марвовъ[?] Мазуровъ | … сынъ | … ійся … | Мая десятаго … | … Войтовцы … | …", "… | … Мартинъ | Марва[?] съ Анною[?] | Викентія Цыцяка[?] | супругою"],
+   "data": "1912-05-10",
+   "data_aktu": "1912-05-13",
+   "miejsce": "Wójtowce",
+   "osoby": [
+    ["dziecko", "Józef", "Mazur", "", "", "", ""],
+    ["ojciec", "Jan", "Mazur", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Mazur", "Marwa", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marcin", "Marwa", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Cyciak", "", "", "włościanka, żona Wincentego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko rodowe matki i nazwisko chrzestnego (Марва, możliwe także Мерва), imię chrzestnej (Анною, możliwe także Анелею) i jej nazwisko (Цыцяка)."
+  },
+  {
+   "typ": "U",
+   "nr": "105",
+   "str": [44, 45],
+   "margines": "Осицуковъ[?]",
+   "kolumny": ["", "59", "9", "13"],
+   "tekst": ["… двѣнадцатаго … | Мая тринадцатаго … | … | … | Анеля … Іоанномъ | Ладыго … | …", "… Юринецкой вол. Варѳоломея | изъ[?] Француски[?] изъ Гуцаловъ[?] Осисецкихъ[?] | … дочь | [...]алая … | Мая девятаго … | … Войтовцы … | …", "… | … Антонъ Мар- | ва[?] съ Анною[?] Адама | Колодзея[?] супругою"],
+   "data": "1912-05-09",
+   "data_aktu": "1912-05-13",
+   "miejsce": "Wójtowce",
+   "osoby": [
+    ["dziecko", "Aniela", "Osisecka", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Osisecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Osisecka", "Gucał", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Marwa", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Kołodziej", "", "", "włościanka, żona Adama", ""]
+   ],
+   "uwagi": "Nazwisko różni się: na marginesie „Осицуковъ[?]”, w rubryce rodziców „Осисецкихъ[?]”; oba odczytania niepewne, w osobach podano formę z rubryki rodziców. Niepewne także: nazwisko rodowe matki (Гуцаловъ), nazwisko chrzestnego (Марва, możliwe Мерва), imię chrzestnej (Анною, możliwe Анелею) i jej nazwisko (Колодзея). Strona uszkodzona i podklejona, część druku zakryta."
+  }
+ ],
+ "inne": ""
+}

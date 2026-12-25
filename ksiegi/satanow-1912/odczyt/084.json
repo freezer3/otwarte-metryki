@@ -1,0 +1,105 @@
+{
+ "strony": [84, 85],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "201",
+   "str": [84, 85],
+   "margines": "Кобчинскихъ[?]",
+   "kolumny": ["88", "", "4", "7"],
+   "tekst": ["… двѣнадцатаго … | Октября седьмого … | … | … | Францискъ … Іоанномъ | Ладыго … | …", "… Юринецкой вол. Михаила и | Аполоніи изъ Филатовъ[?] Кобчинскихъ[?] | … сынъ | … ійся … | Октября четвертаго … | … Сотоновки[?] … | …", "… | … Даніилъ[?] Кал-[?] | ковскій[?] съ Саломеею | Осипа Бартощака[?] | супругою"],
+   "data": "1912-10-04",
+   "data_aktu": "1912-10-07",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Kobczyński", "", "", "", ""],
+    ["ojciec", "Michał", "Kobczyński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Apolonia", "Kobczyńska", "Fiłatow", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Daniel", "Kalkowski", "", "", "włościanin", ""],
+    ["chrzestna", "Salomea", "Bartoszczak", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: Kobczyński (możliwe też Kobyliński lub podobne), panieńskie matki Fiłatow, chrzestny Kalkowski, chrzestna Bartoszczak (możliwe Bartoszek). Niepewne imię chrzestnego (Daniel) i nazwa wsi (Sotonówka/Satanówka)."
+  },
+  {
+   "typ": "U",
+   "nr": "202",
+   "str": [84, 85],
+   "margines": "Комаиковъ[?]",
+   "kolumny": ["89", "", "3", "7"],
+   "tekst": ["… двѣнадцатаго … | Октября седьмого … | … | … | Францискъ … Іоанномъ | Ладыго … | …", "… Кузьминской вол. Антона и | Розаліи[?] изъ Гольниковъ[?] Комаиковъ[?] | … сынъ | … ійся … | Октября третьяго … | … Борщовки … | …", "… | … Иванъ Ма-[?] | ковскій съ Анастасіею | Михаила Решитки[?] | супругою"],
+   "data": "1912-10-03",
+   "data_aktu": "1912-10-07",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Komaik", "", "", "", ""],
+    ["ojciec", "Antoni", "Komaik", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Komaik", "Golnik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Makowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Reszytka", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: «Выдано | свид. о рожд. и[?] 36[?] | 11/VIII 72.» oraz daty nowego stylu «16/X» i «20/X»; imię dziecka podkreślone na czerwono. Niepewny odczyt nazwisk: Komaik (możliwe Komasik, Komanik lub Kołmakow), panieńskie matki Golnik, chrzestny Makowski, chrzestna Reszytka. Niepewne imię matki (Rozalia)."
+  },
+  {
+   "typ": "U",
+   "nr": "203",
+   "str": [84, 85],
+   "margines": "Барановъ[?]",
+   "kolumny": ["", "114", "5", "7"],
+   "tekst": ["… двѣнадцатаго … | Октября седьмого … | … | … | Аполонія … Іоанномъ | Ладыго … | …", "… Кузьминской вол. Власія и Лю-[?] | довики изъ Китовъ[?] Барановъ[?] | … дочь | … аяся … | Октября пятаго … | … Борщовки … | …", "… | … Іосифъ Голь-[?] | никъ[?] съ Маріанною | Антона Грека[?] су | пругою"],
+   "data": "1912-10-05",
+   "data_aktu": "1912-10-07",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Apolonia", "Baran", "", "", "", ""],
+    ["ojciec", "Błażej", "Baran", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Ludwika", "Baran", "Kit", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Golnik", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Grek", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: Baran (możliwe Baron lub Baranow), panieńskie matki Kit, chrzestny Golnik, chrzestna Grek. Imię ojca zapisane jako «Власій»."
+  },
+  {
+   "typ": "U",
+   "nr": "204",
+   "str": [84, 85],
+   "margines": "Пивонской",
+   "kolumny": ["", "115", "23 сент", "7"],
+   "tekst": ["… двѣнадцатаго … | Октября седьмого … | … | … | Павлина … Іоанномъ | Ладыго … | …", "… ки Кузьминской вол. Екатери- | ны Матвѣевны Пивонской неза | мужней матери сынъ | … ійся … | Сентября двадцать третьяго … | … Борщовки … | …", "… | … Станиславъ | Грекъ[?] съ Софіею Каси-[?] | нія[?] Собадаха[?] супругою"],
+   "data": "1912-09-23",
+   "data_aktu": "1912-10-07",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Paulina", "Piwońska", "", "", "", ""],
+    ["matka", "Katarzyna", "Piwońska", "", "", "włościanka, niezamężna, córka Mateusza", "gmina Kuźmin"],
+    ["chrzestny", "Stanisław", "Grek", "", "", "włościanin", ""],
+    ["chrzestna", "Zofia", "Sobadach", "", "", "zamężna", ""]
+   ],
+   "uwagi": "Dziecko nieślubne; pod numerem dopisek «незак.». Sprzeczność co do płci: na lewej stronie imię żeńskie Павлина i numer w rubryce żeńskiej (115), na prawej «сынъ», «родившійся». Drukowane słowa «законныхъ супруговъ» przekreślone i zapisane pismem. Niepewny odczyt nazwisk chrzestnych: Grek i Sobadach (możliwe Sabadach), oraz imienia męża chrzestnej (Касинія[?])."
+  },
+  {
+   "typ": "U",
+   "nr": "205",
+   "str": [84, 85],
+   "margines": "Литвицкихъ[?]",
+   "kolumny": ["", "116", "13", "14"],
+   "tekst": ["… двѣнадцатаго … | Октября четырнадцатаго … | … | … | Анна … Іоанномъ | Ладыго … | …", "… Кузьминской вол. Мартина и | Агнесы[?] изъ Дулинскихъ[?] Литвицкихъ[?] | … дочь | … ая[?]ся … | Октября тридцатаго[?] … | … Ксентовки[?] … | …", "… | … Петръ Юзвикъ[?] | съ Маріею Дулин-[?] | скою дѣвицею"],
+   "data": "1912-10-13",
+   "data_aktu": "1912-10-14",
+   "miejsce": "Ksentowka",
+   "osoby": [
+    ["dziecko", "Anna", "Litwicka", "", "", "", ""],
+    ["ojciec", "Marcin", "Litwicki", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Agnieszka", "Litwicka", "Dulińska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Piotr", "Juźwik", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Dulińska", "", "", "panna", ""]
+   ],
+   "uwagi": "Dzień urodzenia w tekście wygląda na «тридцатаго» (30), zapewne pomyłka zamiast «тринадцатаго»; data przyjęta według rubryki (13), chrzest 14 października. Niepewny odczyt nazwisk: Litwicki (możliwe Litwiński), Duliński (możliwe Dumiński), Juźwik; niepewne imię matki (Agnieszka) i nazwa wsi (Ксентовка, możliwe Ксенжовка). Papier uszkodzony, część druku zatarta."
+  }
+ ],
+ "inne": ""
+}
