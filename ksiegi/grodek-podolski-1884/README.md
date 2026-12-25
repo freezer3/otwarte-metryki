@@ -3,8 +3,8 @@
 - [Chrzty 1-150](chrzty.md)
 - [Chrzty 151-299](chrzty-2.md)
 - [Śluby 1-63](sluby.md)
-- [Zgony 1-[1]50](zgony.md)
-- [Zgony [1]51-175](zgony-2.md)
+- [Zgony 1-\[1\]50](zgony.md)
+- [Zgony \[1\]51-175](zgony-2.md)
 - [Wszystkie osoby w tabeli](osoby.tsv)
 
 - Parafia dziś: Городок, obwód chmielnicki, Ukraina

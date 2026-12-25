@@ -76,6 +76,7 @@ def test_a_helper_gives_an_answer_and_the_lists_follow(book, capsys):
         {"nr": "9999999999"},
         {"osoby": [["dziecko", "", "", "", "", "", ""]]},
         {"nr": "99[9]999"},
+        {"uwagi": "[x](https\\:\\/\\/example.com)"},
         {"tekst": ["htt-|ps://example.com"]},
         {"tekst": ["[skan]: //example.com"]},
         {"uwagi": "a\u202eb"},
@@ -255,6 +256,19 @@ def test_an_entry_cut_off_by_the_page_is_kept_with_a_note(book):
 def test_links_in_place_of_our_files_are_refused(book):
     (book.folder / "README.md").symlink_to("/etc/hosts")
     assert sprawdz.bledy(book.folder)
+    (book.folder / "README.md").unlink()
+    answer(book)
+    pomoc.oddaj("wies-1887-003", "some-model", "low")
+    reading = book.folder / "odczyt" / "003.json"
+    reading.symlink_to(reading.rename("ukryte.json").resolve())
+    assert sprawdz.bledy(book.folder)
+
+
+@pytest.mark.parametrize("model", ["[GPT](x)", "a\n# Nagłówek", "", "x" * 100])
+def test_the_name_of_the_model_is_plain(book, model):
+    answer(book)
+    with pytest.raises(SystemExit):
+        pomoc.oddaj("wies-1887-003", model, "low")
 
 
 def test_brackets_from_a_reading_never_become_a_link(book):

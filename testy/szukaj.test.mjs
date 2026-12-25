@@ -128,6 +128,9 @@ test("a surname that looks like the parish name never brings the whole parish", 
   const found = (query) => szukaj(parish, query).map(({ wpis }) => wpis[6][0][2]);
   for (const name of ["Grodzki", "Gudek", "Podolak"]) assert.deepEqual(found(name), [name]);
   assert.deepEqual(found("Podolski"), ["Podolak"]);
+  const other = przygotuj([[0, "z1-1", "1881", "", "Bedrychowce", "", [["zmarły", "Jan", "Mazur", "", ""]]],
+    [0, "z2-1", "1881", "", "Kupin", "", [["zmarły", "Jan", "Bedrykowski", "", ""]]]], books); // prettier-ignore
+  assert.equal(szukaj(other, "Mazur Bedrykowce").length, 1);
 });
 test("words for the kind of entry work as a filter", () => {
   for (const word of ["zgon", "ZGONU", "zmarł", "zmarl", "zmarła", "pogrzeb"]) assert.deepEqual(keys(`Słobodzian ${word}`), ["z12-4"], word);
@@ -140,6 +143,8 @@ test("rough years", () => {
   assert.deepEqual(daty("Baran ok. 1885").spans, [["1882", "1888-99"]]);
   assert.deepEqual(daty("Baran 1880-90").spans, [["1880", "1890-99"]]);
   assert.deepEqual(daty("Baran 1887-03-29").spans, [["1887-03-29", "1887-03-29"]]);
+  for (const years of ["1887 r.", "1887r", "lata 1886-1887", "w 1887 r."]) assert.deepEqual(keys(`Baran ${years}`), ["u39-109"], years);
+  assert.deepEqual(keys("Baran w. Gródek"), ["u39-109"]);
   assert.deepEqual(keys("death Słobodzian około 1889"), ["z12-4"]);
 });
 test("filters, also without any word", () => {

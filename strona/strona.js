@@ -195,11 +195,7 @@ function fromAddress() {
     // a broken address is the same as none
   }
   const [id, key] = address.split("/");
-  if (!id || !key) {
-    const asked = new URLSearchParams(location.search);
-    for (const [name, field] of Object.entries(FIELDS)) element(field).value = asked.get(name) ?? "";
-    return search();
-  }
+  if (!id || !key) return search();
   const found = state.zbior.entries.find(({ wpis }) => wpis[WPIS.klucz] === key && state.ksiegi[wpis[WPIS.ksiega]].id === id);
   element("wiecej").hidden = true;
   element("zbior").hidden = Boolean(found);
@@ -211,6 +207,11 @@ function fromAddress() {
   element("wyniki").append(result({ wpis: found.wpis, osoby: [] }));
   element("wyniki").querySelector("details").open = true;
   element("stan").textContent = "Jeden wpis z linku";
+}
+
+function fillFields() {
+  const asked = new URLSearchParams(location.search);
+  for (const [name, field] of Object.entries(FIELDS)) element(field).value = asked.get(name) ?? "";
 }
 
 /** A new question replaces the single entry that a link opened. The address keeps it, so it can be sent to somebody. */
@@ -225,6 +226,7 @@ function ask() {
 
 async function start() {
   let timer = 0;
+  fillFields(); // before the data loads, so nothing typed in the meantime is lost
   element("szukaj").addEventListener("submit", (event) => {
     event.preventDefault();
     clearTimeout(timer);
@@ -246,7 +248,10 @@ async function start() {
   listBooks();
   element("wiecej").addEventListener("click", more);
   addEventListener("hashchange", fromAddress);
-  addEventListener("popstate", fromAddress);
+  addEventListener("popstate", () => {
+    fillFields();
+    fromAddress();
+  });
   fromAddress();
 }
 

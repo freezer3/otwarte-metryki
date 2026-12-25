@@ -18,7 +18,7 @@ go on, and say in the pull request that yours is untested.
 ## 1. Get a free batch
 
 ```
-git clone --depth 1 https://github.com/freezer3/otwarte-metryki.git
+git clone https://github.com/freezer3/otwarte-metryki.git
 cd otwarte-metryki
 python3 -m metryki pomoz
 ```

@@ -108,7 +108,11 @@ def _opis_ksiegi(book: Ksiega, entries: list[dict], files: list[tuple[str, str]]
     )
     lines = [f"# {parish}, {book.rok}", ""]
     if entries:
-        lines += [*(f"- [{title}]({name})" for name, title in files), "- [Wszystkie osoby w tabeli](osoby.tsv)", ""]
+        lines += [
+            *(f"- [{_bez_znacznikow(title)}]({name})" for name, title in files),
+            "- [Wszystkie osoby w tabeli](osoby.tsv)",
+            "",
+        ]
     lines += [f"- Parafia dziś: {today}", f"- Archiwum: {archive}, sygnatura {unit}"]
     lines += [f"- Skany: [{file}]({book.link}), {book.stron} stron, {book.licencja}"]
     lines += [f"- Przeczytane: {len(readings)} z {len(groups)} grup stron" if groups else "- Czeka na mapę stron"]
@@ -117,7 +121,7 @@ def _opis_ksiegi(book: Ksiega, entries: list[dict], files: list[tuple[str, str]]
             "- Śluby z tej księgi są już w indeksie [Geneteki](https://geneteka.genealodzy.pl/), więc ich nie czytamy"
         ]
     if readers:
-        lines += [f"- Czytał model: {readers}. Człowiek tego nie sprawdził, więc zajrzyj do skanu."]
+        lines += [f"- Czytał model: {_bez_znacznikow(readers)}. Człowiek tego nie sprawdził, więc zajrzyj do skanu."]
     lines += ["- Daty są takie jak w księdze. W zaborze rosyjskim to kalendarz juliański: nasza data jest późniejsza"]
     lines += ["  o 12 dni, a od marca 1900 roku o 13 dni."]
     if notes := sprawdz.uwagi(book):

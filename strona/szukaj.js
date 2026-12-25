@@ -69,7 +69,7 @@ export function przygotuj(entries, books) {
 
 const LINKING = new Set(["z", "d", "zd", "dom", "domu", "de", "née", "nee", "i", "ur", "ok", "około", "rodzina", "vel", "family",
   "wieś", "parafia", "par", "w", "we", "rok", "roku", "akt", "metryka", "metryki", "świadectwo",
-  "syn", "córka", "son", "daughter", "of", "in"]); // prettier-ignore
+  "lata", "latach", "syn", "córka", "son", "daughter", "of", "in"]); // prettier-ignore
 const KIND_WORDS = {
   u: /^(chrz(est|ty|tu|tow|ciny)|urodz(ony|ona|eni|enie|enia|en|iny)|baptisms?|births?|born)$/,
   m: /^(slub(y|u|ow)?|malzenstw(o|a|)|wesele|marriages?)$/,
@@ -100,7 +100,7 @@ export function daty(query) {
       return " ";
     })
     .replace(/\b(\d{2})(\d{2})\s*[-\u2013]\s*(\d{2})\b(?![-./]?\d)/g, "$1$2-$1$3")
-    .replace(/\b(\d{4})(?:\s*[-\u2013]\s*(\d{4}))?\b/g, (_, from, to) => {
+    .replace(/\b(\d{4})(?:\s*[-\u2013]\s*(\d{4}))?(?:\s*r\b\.?|\b)/giu, (_, from, to) => {
       spans.push([from, `${to ?? from}-99`]);
       return " ";
     });
@@ -126,7 +126,7 @@ function pasujace(asked, vocabulary, named, towns) {
       const score = ocena(token, forms);
       if (score !== null) fitting.set(known, score);
     }
-    // Grodzki and Gudek look like people we have, so they never mean the village Gródek only because of a likeness.
+    // Grodzki and Gudek look like people we have, so a likeness alone never makes them the town the parish is named after.
     const isName = [...fitting.keys()].some((known) => named.has(known));
     return { fitting, initial: word.length === 1, isName };
   });
@@ -139,10 +139,10 @@ function zOsoby({ fitting, initial, isName, parish: asked }, { first, names, fam
   if (initial) return najlepsza(fitting, first);
   const name = najlepsza(fitting, names) ?? najlepsza(fitting, family);
   if (name !== null) return name;
-  const place = najlepsza(fitting, places);
+  const place = najlepsza(fitting, isName ? places.filter((word) => !parish.includes(word) || fitting.get(word) <= POCZATEK) : places);
   if (place !== null && place <= POCZATEK) return place;
   if ((najlepsza(fitting, asked ? parish : []) ?? PODOBNA) <= POCZATEK) return PARAFIA;
-  return isName ? null : place;
+  return place;
 }
 
 /** The people of one entry who answer the question, with the rank of the answer. */
@@ -176,7 +176,7 @@ function wEntry(tokens, people) {
  */
 export function szukaj({ entries, vocabulary, named, towns }, query, { typ = "", od = 0, doRoku = 9999 } = {}) {
   const { text, spans } = daty(query);
-  const initials = [...text.matchAll(/(?<!\p{L})(\p{L})\.(?!\s*d\.)/gu)].map(([, letter]) => letter.toLowerCase());
+  const initials = [...text.matchAll(/(?<!\p{L})(?!w\.)(\p{L})\.(?!\s*d\.)/gu)].map(([, letter]) => letter.toLowerCase());
   const maiden = /(?<!\p{L})z\s*d\./iu.test(text) ? ["d"] : [];
   const kept = initials.filter((letter) => !maiden.includes(letter));
   const asked = slowa(text);

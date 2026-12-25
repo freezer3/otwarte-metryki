@@ -85,6 +85,12 @@ def _numer(entry: dict) -> int:
     return int(digits[0]) if digits else 0
 
 
+def _postacie(text: str) -> tuple[str, ...]:
+    """The text as written, joined over line ends, and as a page would show it after decoding."""
+    joined = ciagly(text)
+    return text, joined, html.unescape(joined), html.unescape(joined).replace("\\", "")
+
+
 def _teksty(value: object) -> Iterator[str]:
     if isinstance(value, str):
         yield value
@@ -96,9 +102,7 @@ def _teksty(value: object) -> Iterator[str]:
 def _bledy_tekstu(value: object) -> list[str]:
     texts = list(_teksty(value))
     wrong = []
-    if any(
-        MARKUP.search(form) for text in texts for form in (text, ciagly(text), html.unescape(ciagly(text)))
-    ):  # also a link cut in two lines
+    if any(MARKUP.search(form) for text in texts for form in _postacie(text)):  # also a link cut in two lines
         wrong.append("jest link albo znacznik HTML, a księga ich nie zawiera")
     if any(
         unicodedata.category(letter) in ("Cc", "Cf", "Cs") for text in texts for letter in text if letter not in "\n\t"
@@ -112,8 +116,10 @@ def bledy_odczytu(book: Ksiega, pages: list[int], reading: dict) -> list[str]:
     if set(reading) != {"strony", "czytal", "wpisy", "inne"} or reading["strony"] != pages:
         return ["pola główne albo numery stron inne niż w mapie księgi"]
     reader = reading["czytal"]
-    if set(reader) != READER or not all(isinstance(value, str) and value for value in reader.values()):
-        return ["pole czytal ma mieć niepuste teksty model, effort, dnia"]
+    if set(reader) != READER or not all(
+        isinstance(value, str) and re.fullmatch(r"[\w.:/ -]{1,60}", value) for value in reader.values()
+    ):
+        return ["pole czytal ma mieć krótkie nazwy model, effort, dnia, bez znaków specjalnych"]
     wrong = bledy_formatu({"wpisy": reading["wpisy"], "inne": reading["inne"]}, pages)
     if wrong:
         return wrong
@@ -163,7 +169,7 @@ def bledy(folder: Path) -> list[str]:
         return [f"{folder.name}: {problem}" for problem in problems]
     groups = {f"{pages[0]:03}.json": pages for pages in book.grupy()}
     for path in sorted((folder / "odczyt").glob("*")):
-        reading = book.odczyt(path)
+        reading = None if path.is_symlink() else book.odczyt(path)
         if path.name not in groups or reading is None:
             wrong = ["nazwa pliku spoza mapy księgi albo niepoprawny JSON"]
         else:
@@ -229,7 +235,9 @@ def uwagi(book: Ksiega) -> list[str]:
             missing = sorted(set(range(1, max(numbers) + 1)) - set(numbers))
             twice = sorted(number for number, count in numbers.items() if count > 1)
             if missing:
-                notes.append(f"{kind}: brak numerów {', '.join(map(str, missing[:30]))}")
+                unknown = sum(entry["typ"] == kind and not _numer(entry) for entry in entries)
+                read = f", a {unknown} przeczytanych wpisów ma nieczytelny numer" if unknown else ""
+                notes.append(f"{kind}: brak numerów {', '.join(map(str, missing[:30]))}{read}")
             if twice:
                 notes.append(f"{kind}: numery użyte więcej niż raz {', '.join(map(str, twice[:30]))}")
     return notes
