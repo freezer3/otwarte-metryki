@@ -52,6 +52,10 @@ ENDINGS = {
     "sien": "snie",
     "ystok": "ymstoku",
     "ystaw": "ymstawie ymstawu",
+    "azd": "ezdzie",
+    "iew": "wi",
+    "ybor": "ymborze",
+    "ien": "niu",
 }
 
 
@@ -59,13 +63,14 @@ ENDINGS = {
 KINDS = {
     r"urodz(iny|en|enia|eni|onych)|chrz(est|ty|tu|tow|ciny)": (
         *("urodz", "chrzt", "chrzc", "chrzest", "nator", "natus", "bapti", "gebur", "tauf", "rozd", "urozd", "rodivs"),
+        *("narodz",),
     ),
     r"malzenstw(o|a)?|slub(y|u|ow)?|zaslubin(y)?": (
-        *("malz", "slub", "zaslub", "copul", "heirat", "trauun", "getraut", "brakos"),
+        *("malz", "slub", "zaslub", "copul", "heirat", "trau", "getraut", "brakos"),
     ),
     r"zgon(y|u|ow)|smierc(i)?|pogrzeb(y|u|ow)?|zmarl(i|ych)|zejsc(ia|ie)?": (
         *("zgon", "zejsc", "zeysc", "zmar", "pogrz", "umar", "umer", "smert", "mortu", "sterb", "gestorb", "tod"),
-        *("begrab", "defunct"),
+        *("begrab", "defunct", "pochow", "smierc"),
     ),
 }
 CONFESSIONS = {
@@ -76,7 +81,7 @@ CONFESSIONS = {
 }
 # Words that say nothing about the place: "parafia Turek" is Turek.
 GENERIC = re.compile(
-    r"parafi\w*|gmin(a|y|ie)|ksieg(a|i|e|ach)?|ksiag|metryk\w*|akt(a|ow)?|kosciol(a|y)?|powiat(u)?|usc"
+    r"parafi\w*|gmin(a|y|ie)|ksieg(a|i|e|ach)?|ksiag|metryk\w*|akt\w*|rejestr\w*|spis\w*|duplikat\w*|miejscowosc\w*|kosciol(a|y)?|powiat(u)?|usc"
     r"|rok(u)?|lat(a|ach)?|w|we|z|ze|i|o|od|do|nad|pod"
 )
 _ANY_KIND = tuple(start for starts in KINDS.values() for start in starts)
@@ -108,9 +113,13 @@ def _slowa(text: str) -> list[str]:
 
 
 def _pytanie(asked: str) -> list[str]:
-    """Words of a question that say what is looked for; a range of years stays one word."""
+    """Words of a question that say what is looked for; years come as one range."""
     words = re.findall(r"\b1[5-9]\d\d ?[-\u2013\u2014] ?1[5-9]\d\d\b|\w+", bez_ogonkow(asked))
-    return [word for word in words if not GENERIC.fullmatch(word)] or words
+    words = [word for word in words if not GENERIC.fullmatch(word)] or words
+    years = sorted(year for word in words if YEAR.match(word) for year in YEAR.findall(word))
+    if len(years) < 2:
+        return words
+    return [*(word for word in words if not YEAR.match(word)), f"{years[0]}-{years[-1]}"]
 
 
 def _miejsca(words: list[str]) -> list[str]:
@@ -248,13 +257,18 @@ def pokaz(asked: str) -> None:
             }
             town = _krocej([word for index, word in enumerate(words) if index not in saints])
             single = [word for word in _miejsca(town) if len(word) > 2]
-            single.sort(key=lambda word: bool(re.match("(now|star|wielk|mal|gorn|doln)", word)))  # said of many places
-            for rest in (years, []):
-                tries = [" ".join([word for word in town if word not in years] + rest)]
-                tries += [" ".join([word, *rest]) for word in single]
-                if question := next((one for one in tries if one != asked and szukaj(one)), ""):
-                    asked, found = question, szukaj(question)
-                    break
+            fonds = {row.get("zespol", "") for row in rows}
+
+            def ogolne(word: str) -> tuple[bool, int]:
+                """Last come words said of many places, and words no parish or office has in its name."""
+                many = sum(pasuje(word, fond) for fond in fonds)
+                return bool(re.match("(now|star|wielk|mal|gorn|doln)", word)), many or len(fonds)
+
+            single.sort(key=ogolne)
+            places = [" ".join(word for word in town if word not in years), *single]
+            tries = [" ".join([place, *rest]) for place in places for rest in (years, [])]
+            if question := next((one for one in tries if one != asked and szukaj(one)), ""):
+                asked, found = question, szukaj(question)
         if not found and here:
             print(f"Na listach nie ma więcej pod tą nazwą. {UKRAINE}")
             return
