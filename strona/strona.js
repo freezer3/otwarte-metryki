@@ -151,9 +151,9 @@ function search() {
   const together = state.wyniki.filter((item) => item.ocena === RAZEM).length;
   const exact = state.wyniki.length - similar - around - together;
   const parts = [plural(exact, "wpis", "wpisy", "wpisów")];
-  if (around) parts.push(`${around} z innych miejscowości parafii`);
-  if (together) parts.push(`${together} ze słowami u różnych osób`);
-  if (similar) parts.push(`${similar} o podobnej pisowni`);
+  if (around) parts.push(`${around} z\u00a0innych miejscowości parafii`);
+  if (together) parts.push(`${together} ze\u00a0słowami u\u00a0różnych osób`);
+  if (similar) parts.push(`${similar}\u00a0o\u00a0podobnej pisowni`);
   element("stan").textContent = state.wyniki.length
     ? `Znaleziono ${parts.join(", ")}.`
     : `${query ? `Nie ma „${query}”` : "Nie ma takich wpisów"} w tym, co już przeczytane. Spróbuj samego nazwiska, krótszego jego początku albo usuń lata. Lista niżej pokazuje, które księgi są gotowe.`;
@@ -209,9 +209,12 @@ function fromAddress() {
   element("stan").textContent = "Jeden wpis z linku";
 }
 
-function fillFields() {
+/** Puts the question from the address on the page. At the start it leaves alone what somebody has already typed. */
+function fillFields(start) {
   const asked = new URLSearchParams(location.search);
-  for (const [name, field] of Object.entries(FIELDS)) element(field).value = asked.get(name) ?? "";
+  for (const [name, field] of Object.entries(FIELDS)) {
+    if (!start || asked.has(name)) element(field).value = asked.get(name) ?? "";
+  }
 }
 
 /** A new question replaces the single entry that a link opened. The address keeps it, so it can be sent to somebody. */
@@ -226,7 +229,7 @@ function ask() {
 
 async function start() {
   let timer = 0;
-  fillFields(); // before the data loads, so nothing typed in the meantime is lost
+  fillFields(true); // before the data loads, so nothing typed in the meantime is lost
   element("szukaj").addEventListener("submit", (event) => {
     event.preventDefault();
     clearTimeout(timer);
@@ -249,7 +252,7 @@ async function start() {
   element("wiecej").addEventListener("click", more);
   addEventListener("hashchange", fromAddress);
   addEventListener("popstate", () => {
-    fillFields();
+    fillFields(false);
     fromAddress();
   });
   fromAddress();

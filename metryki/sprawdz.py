@@ -188,7 +188,7 @@ def bledy(folder: Path) -> list[str]:
 
 
 def _dzien(cell: str) -> int:
-    digits = re.search(r"\d+", cell)
+    digits = re.search(r"(?<!\d)\d{1,2}(?!\d)", cell)
     return int(digits[0]) if digits else 0
 
 

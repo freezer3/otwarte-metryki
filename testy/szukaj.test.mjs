@@ -147,6 +147,20 @@ test("rough years", () => {
   assert.deepEqual(keys("Baran w. Gródek"), ["u39-109"]);
   assert.deepEqual(keys("death Słobodzian około 1889"), ["z12-4"]);
 });
+test("a surname after a year keeps its first letter, odd ranges still work", () => {
+  for (const [query, left] of [["1887 Różycki", "Różycki"], ["1881-1890 Rębacz", "Rębacz"], ["1887 г. Баран", "Баран"]]) {
+    assert.equal(daty(query).text.trim(), left);
+  }
+  assert.deepEqual(daty("1890-1885").spans, [["1885", "1890-99"]]);
+  assert.deepEqual(daty("1887-03").spans, [["1887", "1887-99"]]);
+  assert.deepEqual(daty("ok. 1885-1890").spans, [["1882", "1893-99"]]);
+});
+test("a surname that is also a common word is searched as a name", () => {
+  const born = przygotuj([[0, "z1-1", "1881", "", "Kupin", "", [["zmarły", "Jan", "Born", "", ""]]], ...entries], books);
+  assert.deepEqual(szukaj(born, "Born").map(({ wpis }) => wpis[1]), ["z1-1"]);
+  assert.deepEqual(keys("Son"), []);
+  assert.deepEqual(keys("zgony"), ["z12-4"]);
+});
 test("filters, also without any word", () => {
   assert.deepEqual(keys("Słobodzian", { typ: "z" }), ["z12-4"]);
   assert.deepEqual(keys("Słobodzian", { od: 1888 }), ["z12-4"]);

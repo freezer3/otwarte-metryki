@@ -6,7 +6,7 @@
 - [Śluby 1-60](sluby.md)
 - [Zgony 1-150](zgony.md)
 - [Zgony 151-238](zgony-2.md)
-- [Wszystkie osoby w tabeli](osoby.tsv)
+- [Wszystkie osoby w tabeli](osoby.tsv?raw=1), do otwarcia w arkuszu
 
 - Parafia dziś: Городок, obwód chmielnicki, Ukraina
 - Archiwum: Державний архів Хмельницької області (Archiwum Państwowe Obwodu Chmielnickiego), sygnatura 17-1-51
@@ -18,10 +18,7 @@
 
 ## Do sprawdzenia ze skanem
 
-- Z 62 (str. 164): dzień zgonu w kolumnie 1889 Года 1го Октябр, w tekście 1889-10-01
-- Z 63 (str. 164): dzień zgonu w kolumnie 1889 года 20 Декабр, w tekście 1889-12-20
 - Z 67 (str. 165): dzień zgonu w kolumnie 18.\[?\], w tekście 1890-03-08
-- Z 68 (str. 165): dzień zgonu w kolumnie 1889. года 26 Декабр, w tekście 1889-12-26
 
 ## Inne zapiski w księdze
 

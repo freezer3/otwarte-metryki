@@ -58,7 +58,8 @@ def _osoba(person: list[str]) -> str:
 
 
 def _bez_znacznikow(text: str) -> str:
-    return re.sub(r"([\\`*_<>#\[\]|&])", r"\\\1", text)
+    """~~crossed out~~ stays, three tildes would open a block of code."""
+    return re.sub(r"([\\`*_<>#\[\]|&]|(?<=~~)~|~(?=~~))", r"\\\1", text)
 
 
 def _wpis_md(book: Ksiega, entry: dict) -> str:
@@ -110,7 +111,7 @@ def _opis_ksiegi(book: Ksiega, entries: list[dict], files: list[tuple[str, str]]
     if entries:
         lines += [
             *(f"- [{_bez_znacznikow(title)}]({name})" for name, title in files),
-            "- [Wszystkie osoby w tabeli](osoby.tsv)",
+            "- [Wszystkie osoby w tabeli](osoby.tsv?raw=1), do otwarcia w arkuszu",
             "",
         ]
     lines += [f"- Parafia dziś: {today}", f"- Archiwum: {archive}, sygnatura {unit}"]

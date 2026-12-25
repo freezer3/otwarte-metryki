@@ -353,3 +353,18 @@ def test_guessed_digits_leave_no_gap_in_the_numbers(book):
     entries = [entry(nr=number) for number in numbers]
     assert [sprawdz._numer(one) for one in entries] == [1, 2, 3, 0, 6, 109, 1, 12]
     assert not any(sprawdz.bledy_formatu({"wpisy": [one], "inne": ""}, [3, 4]) for one in entries)
+
+
+def test_brackets_in_a_text_are_stored_as_written(book):
+    texts = ["слово [ ...] и [ ] конецъ"]
+    answer(book, tekst=texts)
+    pomoc.oddaj("wies-1887-003", "some-model", "low")
+    [stored] = book.odczyty()
+    assert stored["wpisy"][0]["tekst"] == texts
+
+
+def test_a_line_of_tildes_opens_no_code_block(book):
+    answer(book, miejsce="~~~")
+    pomoc.oddaj("wies-1887-003", "some-model", "low")
+    buduj.zbuduj_wszystko()
+    assert "\n~~~" not in (book.folder / "chrzty.md").read_text(encoding="utf-8")

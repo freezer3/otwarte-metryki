@@ -107,8 +107,9 @@ branch. When the plan limit stops it, run the same command later, it continues f
 ## Adding a book
 
 [katalog.tsv](katalog.tsv) lists almost 2000 open registers on Wikimedia Commons that wait for a reader. First look in the
-[list of Geneteka](https://geneteka.genealodzy.pl/rejestry.php?lang=pol&w=21uk) if the parish and years are already
-indexed there, and take books that are not. For Volhynia look at https://wolyn-metryki.pl/ too. If another index has
+[list of Geneteka](https://geneteka.genealodzy.pl/rejestry.php?lang=pol&w=21uk)
+if the parish and years are already indexed there, and take books that are not. The visible text shows only the first and
+the last year; the exact years stand in the `title` of each link. For Volhynia look at https://wolyn-metryki.pl/ too. If another index has
 only some of the records, say which kinds of pages to leave out, e.g. `--pomijamy M` for marriages. To prepare a book:
 
 ```

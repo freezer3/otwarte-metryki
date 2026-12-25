@@ -6,7 +6,7 @@
 - [Śluby 1-87](sluby.md)
 - [Zgony 1-150](zgony.md)
 - [Zgony 151-281](zgony-2.md)
-- [Wszystkie osoby w tabeli](osoby.tsv)
+- [Wszystkie osoby w tabeli](osoby.tsv?raw=1), do otwarcia w arkuszu
 
 - Parafia dziś: Городок, obwód chmielnicki, Ukraina
 - Archiwum: Державний архів Хмельницької області (Archiwum Państwowe Obwodu Chmielnickiego), sygnatura 17-1-54

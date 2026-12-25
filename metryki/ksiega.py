@@ -114,7 +114,7 @@ def wszystkie() -> list[Ksiega]:
 def write_json(path: Path, content: object) -> None:
     """One key per line and one person per line, so that a corrected word is a one-line diff."""
     text = json.dumps(content, ensure_ascii=False, indent=1)
-    text = SHORT_LIST.sub(lambda found: re.sub(r"\n\s+", " ", found[0]).replace("[ ", "[").replace(" ]", "]"), text)
+    text = SHORT_LIST.sub(lambda found: "[" + re.sub(r"\n\s+", " ", found[0][1:-1]).strip() + "]", text)
     pisz(path, text + "\n")
 
 
