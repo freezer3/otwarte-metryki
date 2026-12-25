@@ -1,0 +1,106 @@
+{
+ "strony": [30, 31],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "66",
+   "str": [30, 31],
+   "margines": "Витовъ",
+   "kolumny": ["34", "", "11", "12"],
+   "tekst": ["… пятнадцатаго … | Марта двѣнадцатаго … | … | … | П-а-в-е-л-ъ … Іоанномъ | Ладыгомъ … | …", "… Кузьм. вол. Павла и | Розаліи изъ Сѣковъ Войтовъ[?] | … с-ы-н-ъ | …ійся … | Марта одинадцатаго … | … д. Борщовкѣ[?] … | …", "… | … Антонъ | Сѣкъ съ Варварою | Ивана Вита | супругою"],
+   "data": "1915-03-11",
+   "data_aktu": "1915-03-12",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Paweł", "Wit", "", "", "", ""],
+    ["ojciec", "Paweł", "Wit", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Wit", "Sęk", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Sęk", "", "", "włościanin", ""],
+    ["chrzestna", "Barbara", "Wit", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko: na marginesie „Витовъ”, w kolumnie rodziców raczej „Войтовъ” (Wojt?); chrzestna „Ивана Вита супругою”. Nazwisko panieńskie matki „Сѣковъ” – Sęk lub Siek. Końcówka nazwy wsi niewyraźna."
+  },
+  {
+   "typ": "U",
+   "nr": "67",
+   "str": [30, 31],
+   "margines": "Пастернаковъ",
+   "kolumny": ["35", "", "14", "15"],
+   "tekst": ["… пятнадцатаго … | Марта пятнадцатаго … | … | … | М-и-х-а-и-л-ъ … Іоанномъ | Ладыго … | …", "… Кузьм. вол. Михаи | ла и Гонораты изъ Юховъ Па | стернаковъ | … с-ы-н-ъ | …ійся … | Марта четырнадцатаго … | … д. Борщовкѣ … | …", "… | … Антонъ | Кошалка[?] съ Пав | линою Ивана Во- | лянина[?] супругою"],
+   "data": "1915-03-14",
+   "data_aktu": "1915-03-15",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Michał", "Pasternak", "", "", "", ""],
+    ["ojciec", "Michał", "Pasternak", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Honorata", "Pasternak", "Jucha", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Koszałka", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Wolanin", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk chrzestnych: „Кошалка” (Koszałka) i „Волянина” (Wolanin). Nazwisko panieńskie matki w dopełniaczu „Юховъ”, przyjęto Jucha (por. „Юхи” we wpisach 68 i 69)."
+  },
+  {
+   "typ": "U",
+   "nr": "68",
+   "str": [30, 31],
+   "margines": "Дрогихъ",
+   "kolumny": ["36", "", "15", "19"],
+   "tekst": ["… пятнадцатаго … | Марта девятнадцатаго … | … | … | И-в-а-н-ъ … Іоанномъ | Ладыго … | …", "… Кузьм. вол. Петра | и Розаліи изъ Сѣковъ Дрогихъ | … с-ы-н-ъ | …ійся … | Марта пятнадцатаго … | … д. Борщовкѣ … | …", "… | … Карлъ | Кошалка[?] съ | Тересою Іосифа | Юхи супругою"],
+   "data": "1915-03-15",
+   "data_aktu": "1915-03-19",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Jan", "Drogi", "", "", "", ""],
+    ["ojciec", "Piotr", "Drogi", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Drogi", "Sęk", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Karol", "Koszałka", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Jucha", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko tylko w dopełniaczu „Дрогихъ”; mianownik Drogi przyjęty (możliwe też Drohi). Nazwisko panieńskie matki „Сѣковъ” – Sęk lub Siek. Nazwisko chrzestnego „Кошалка” niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "69",
+   "str": [30, 31],
+   "margines": "Лихвовъ",
+   "kolumny": ["37", "", "18", "19"],
+   "tekst": ["… пятнадцатаго … | Марта девятнадцатаго … | … | … | І-о-с-и-ф-ъ … | …", "… Кузьм. вол. Каетана | Цециліи изъ Гаршковъ[?] Ли- | хвовъ | … с-ы-н-ъ | …ійся … | Марта восемнадцатаго … | … д. Борщовкѣ … | …", "… | … Иванъ Лих- | ва съ Евою Вла- | сія Юхи супру | гою."],
+   "data": "1915-03-18",
+   "data_aktu": "1915-03-19",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Józef", "Lichwa", "", "", "", ""],
+    ["ojciec", "Kajetan", "Lichwa", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Cecylia", "Lichwa", "Garszek", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Lichwa", "", "", "włościanin", ""],
+    ["chrzestna", "Ewa", "Jucha", "", "", "żona Błażeja", ""]
+   ],
+   "uwagi": "Nazwisko księdza niewpisane (puste miejsce w formularzu). Nazwisko panieńskie matki niepewne: „Гаршковъ” lub „Гарниковъ”. Między imionami rodziców brak spójnika „и”."
+  },
+  {
+   "typ": "U",
+   "nr": "70",
+   "str": [30, 31],
+   "margines": "Бѣльски[...]",
+   "kolumny": ["", "33", "18", "19"],
+   "tekst": ["… пятнадцатаго … | Марта девятнадцатаго … | … | … | А-д-о-л-ь-ф-и-н-а … Іоанномъ | Ладыго … | …", "… Кузьм. вол. Антона | и Анны изъ Малишевскихъ Бѣль | скихъ | … д-о-ч-ь | …аяся … | Марта восемнадцатаго … | … д. Радковицѣ[?], … | …", "… | … Михаилъ | Грыкъ[?] съ Анною | Іосифа Домбров- | скаго[?] супругою"],
+   "data": "1915-03-18",
+   "data_aktu": "1915-03-19",
+   "miejsce": "Radkowice",
+   "osoby": [
+    ["dziecko", "Adolfina", "Bielska", "", "", "", ""],
+    ["ojciec", "Antoni", "Bielski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Bielska", "Maliszewska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Gryk", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Dąbrowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Koniec nazwiska na marginesie ucięty na dole strony. Nazwisko chrzestnego niepewne: „Грыкъ” lub „Грикъ”. Końcówka nazwy wsi niewyraźna."
+  }
+ ],
+ "inne": ""
+}

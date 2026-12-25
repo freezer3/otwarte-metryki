@@ -1,0 +1,186 @@
+{
+ "strony": [113, 114],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "20",
+   "str": [113],
+   "margines": "Сокацкая",
+   "kolumny": ["28", "68"],
+   "tekst": ["… пятнадцатаго|года … Января|двадцать восьмого …|… М. Сатановкѣ|… ась Розалія Стани|славовна изъ Бара|новскихъ Сокацкая|бывъ пріобщена св. таинъ|… старости", "Крестьянка ше|стидесяти вось|ми лѣтъ отъ|роду вдова Сата|новская прихо-|жанка остави|ла дѣтей: Ма|ріанну Агнесу|Анну Ивана|и Феклу.", "… ея …|Іоаннъ Ладыго|…|сего года Января|тридцатого …|…"],
+   "data": "1915-01-28",
+   "data_aktu": "1915-01-30",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Rozalia", "Sokacka", "Baranowska", "68 lat", "włościanka, wdowa, córka Stanisława", "Satanówka"],
+    ["córka", "Marianna", "", "", "", "", ""],
+    ["córka", "Agnieszka", "", "", "", "", ""],
+    ["córka", "Anna", "", "", "", "", ""],
+    ["syn", "Jan", "", "", "", "", ""],
+    ["córka", "Tekla", "", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie i w tekście czytane Сокацкая, odczyt niepewny (możliwe Сохацкая). Miejscowość odczytana jako Сатановка (z dopiskiem М.), możliwe też miasteczko Satanów."
+  },
+  {
+   "typ": "Z",
+   "nr": "21",
+   "str": [113],
+   "margines": "Улятовская[?]",
+   "kolumny": ["20", "24"],
+   "tekst": ["… пятнадцатаго|года … Марта|двадцатаго …|… Сатановкѣ|… ась отъ болѣзни|сердца Марія изъ Якне|ровъ[?] Улятовская[?] бывъ|… пріобщена св. таинъ", "Прусская поддан|ная двадцати че-|тырехъ лѣтъ отъ|роду Сатановская|прихожанка|Оставила мужа|Іосифа и дочь|Марію", "… ея …|Іоаннъ Ладыго|…|Марта двадцать|четвертаго …|…"],
+   "data": "1915-03-20",
+   "data_aktu": "1915-03-24",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Maria", "Ulatowska", "Jakner", "24 lata", "poddana pruska", "Satanówka"],
+    ["mąż", "Józef", "Ulatowski", "", "", "", ""],
+    ["córka", "Maria", "Ulatowska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zmarłej (Улятовская) i nazwisko panieńskie (Якнеровъ) odczytane niepewnie. Zapis marcowy stoi przed zapisami ze stycznia i lutego."
+  },
+  {
+   "typ": "Z",
+   "nr": "22",
+   "str": [113],
+   "margines": "Билинскихъ",
+   "kolumny": ["3", "1 1/2"],
+   "tekst": ["… пятнадцатаго|года … Февраля|третьяго …|… Сатановкѣ|… ось дитя|именемъ Брониславъ|… воспаленія легкихъ", "Крестьянъ Фран|циска и Юліи|изъ Коберницкихъ|Билинскихъ за|конныхъ супру|говъ сынъ полто-|ра года отъ ро|ду Сатановскихъ|прихожанъ", "… его …|Іоаннъ Ладыго|…|Марта двад|цать четверт[?] …|…"],
+   "data": "1915-02-03",
+   "data_aktu": "1915-03-24",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Bronisław", "Biliński", "", "1,5 roku", "", ""],
+    ["ojciec", "Franciszek", "Biliński", "", "", "włościanin", "Satanówka"],
+    ["matka", "Julia", "Bilińska", "Kobernicka", "", "włościanka", "Satanówka"]
+   ],
+   "uwagi": "Data pogrzebu zapisana jako marzec, choć zgon 3 lutego; prawdopodobna pomyłka pisarza, dzień pogrzebu odczytany niepewnie. Nad wpisem dopisek ołówkiem: Февраль."
+  },
+  {
+   "typ": "Z",
+   "nr": "23",
+   "str": [113],
+   "margines": "Крепсовъ[?]",
+   "kolumny": ["18 Янв.", "7/12"],
+   "tekst": ["… пятнадцатаго|года … Января|восемнадцатаго …|… М. Сатановѣ|… ось дитя име|немъ Леопольдъ|… поноса", "Крестьянъ Се|верина и Маріи|изъ Верицинскихъ[?]|Крепсовъ[?] закон|ныхъ супруговъ|сынъ семи мѣ-|сяцевъ отъ ро|ду Сатанов|скихъ прихо-|жанъ", "… его …|Іоаннъ Ладыго|…|Января два|дцатаго …|…"],
+   "data": "1915-01-18",
+   "data_aktu": "1915-01-20",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["zmarły", "Leopold", "Kreps", "", "7 miesięcy", "", ""],
+    ["ojciec", "Seweryn", "Kreps", "", "", "włościanin", "Satanów"],
+    ["matka", "Maria", "Kreps", "Wierzycińska", "", "włościanka", "Satanów"]
+   ],
+   "uwagi": "Nazwisko Крепсовъ odczytane niepewnie (możliwe Кребсовъ). Nazwisko panieńskie matki niepewne: Верицинскихъ lub podobnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "24",
+   "str": [113],
+   "margines": "Новиковъ[?]",
+   "kolumny": ["3", "60"],
+   "tekst": ["… пятнадцатаго|года … Февраля|третьяго …|… Сатановкѣ|… ась Викторія|Власіевна[?] изъ Войталюковъ[?]|Новикъ[?] бывъ пріобщ. св. таинъ|… старости лѣтъ", "Крестьянка ше|стидесяти лѣтъ|отъ роду вдова|послѣ Игнатія|Новака[?] Сатано|вская прихожанка|Оставила сы|на Николая|и дочь Елисаве|ту.", "… ея …|Іоаннъ Ладыго|…|Февраля|пятого …|…"],
+   "data": "1915-02-03",
+   "data_aktu": "1915-02-05",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Wiktoria", "Nowik", "Wojtaluk", "60 lat", "włościanka, wdowa, córka Błażeja", "Satanówka"],
+    ["mąż", "Ignacy", "Nowak", "", "", "", ""],
+    ["syn", "Mikołaj", "", "", "", "", ""],
+    ["córka", "Elżbieta", "", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zapisane niejednolicie: na marginesie Новиковъ, w tekście Новикъ, przy mężu Новака; odczyt niepewny. Niepewne także nazwisko panieńskie (Войталюковъ) i imię ojca (Власіевна)."
+  },
+  {
+   "typ": "Z",
+   "nr": "25",
+   "str": [114],
+   "margines": "Даманскихъ[?]",
+   "kolumny": ["5", "17"],
+   "tekst": ["… пятнадцатаго|года … Февраля|пятого …|… Александровкѣ|… ась дѣвица име|немъ Франциска бывъ|пріобщена св. таинъ|… воспаленія почекъ", "Крестьянъ Нико|лая и Аполоніи|изъ Куницкихъ До|манскихъ закон|ныхъ супруговъ|дочь семнадцати|лѣтъ отъ роду|Сатановскихъ|прихожанъ", "… ея …|Іоаннъ Ладыго|…|Февраля|седьмого …|…"],
+   "data": "1915-02-05",
+   "data_aktu": "1915-02-07",
+   "miejsce": "Aleksandrówka",
+   "osoby": [
+    ["zmarły", "Franciszka", "Domańska", "", "17 lat", "panna", "Aleksandrówka"],
+    ["ojciec", "Mikołaj", "Domański", "", "", "włościanin", ""],
+    ["matka", "Apolonia", "Domańska", "Kunicka", "", "włościanka", ""]
+   ],
+   "uwagi": "Na marginesie nazwisko wygląda na Даманскихъ, w tekście Доманскихъ."
+  },
+  {
+   "typ": "Z",
+   "nr": "26",
+   "str": [114],
+   "margines": "Цымбалюковъ",
+   "kolumny": ["19", "2"],
+   "tekst": ["… пятнадцатаго|года … Февраля|девятнадцатаго …|… Богословкѣ|… ось дитя име|немъ Анеля|… конвульсіи", "Крестьянки|Маріи Ивановны|изъ Юзвовъ[?] Цы|мбалюковой|вдовы дочь|двухъ лѣтъ|отъ роду Сата|новской при|хожанки", "… ея …|Іоаннъ Ладыго|…|Февраля|двадцать перв[?] …|…"],
+   "data": "1915-02-19",
+   "data_aktu": "1915-02-21",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["zmarły", "Aniela", "Cymbaluk", "", "2 lata", "", "Bogosłówka"],
+    ["matka", "Maria", "Cymbaluk", "Józwa", "", "włościanka, wdowa, córka Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Юзвовъ) odczytane niepewnie. Ojciec niewymieniony, matka nazwana wdową."
+  },
+  {
+   "typ": "Z",
+   "nr": "27",
+   "str": [114],
+   "margines": "Новоселецкая",
+   "kolumny": ["19", "83"],
+   "tekst": ["… пятнадцатаго|года … Февраля|девятнадцатаго …|… Сатановкѣ|… ась Розалія|Игнатіевна изъ|Рожковъ[?] Новоселецкихъ|бывъ пріобщена св. таинъ|… старости лѣтъ", "Крестьянка|восьмидесяти|трехъ лѣтъ отъ|роду вдова послѣ|Іосифа Ново|селецкаго Сата|новская прихо|жанка остави|ла дѣтей Елиса|вету, Марцелину|и Стефана[?]", "… ея …|Іоаннъ Ладыго|…|Февраля двад|цать первого …|…"],
+   "data": "1915-02-19",
+   "data_aktu": "1915-02-21",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Rozalia", "Nowosielecka", "Rożek", "83 lata", "włościanka, wdowa, córka Ignacego", "Satanówka"],
+    ["mąż", "Józef", "Nowosielecki", "", "", "", ""],
+    ["córka", "Elżbieta", "Nowosielecka", "", "", "", ""],
+    ["córka", "Marcelina", "Nowosielecka", "", "", "", ""],
+    ["syn", "Stefan", "Nowosielecki", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie (Рожковъ) i imię syna (Стефана) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "28",
+   "str": [114],
+   "margines": "Билинская",
+   "kolumny": ["22", "18"],
+   "tekst": ["… пятнадцатаго|года … Февраля|двадцать второго …|… Сатановкѣ|… ась дѣвица|именемъ Теофила[?]|бывъ пріобщена св.|таинъ|… простуды", "Крестьянка|дочь Франциска|и Юліи изъ Ко|берницкихъ Би|линскихъ восе|мнадцати|лѣтъ отъ|роду Сатано|вская прихо|жанка", "… ея …|Іоаннъ Ладыго|…|Февраля двад|цать четвертаго …|…"],
+   "data": "1915-02-22",
+   "data_aktu": "1915-02-24",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Teofila", "Bilińska", "", "18 lat", "włościanka, panna", "Satanówka"],
+    ["ojciec", "Franciszek", "Biliński", "", "", "", ""],
+    ["matka", "Julia", "Bilińska", "Kobernicka", "", "", ""]
+   ],
+   "uwagi": "Imię zmarłej odczytane niepewnie (Теофила lub Ѳеофила). Ci sami rodzice co we wpisie nr 22."
+  },
+  {
+   "typ": "Z",
+   "nr": "29",
+   "str": [114],
+   "margines": "Избинскій[?]",
+   "kolumny": ["12", "87"],
+   "tekst": ["… пятнадцатаго|года … Апрѣля|двадцатого …|… М. Сатановѣ|… ся Іосифъ|Наркисъ Избинскій[?]|бывъ пріобщенъ св. таинъ|…", "Дворянинъ вось|мидесяти семи|лѣтъ отъ роду|вдовецъ Сатано|вскій прихо|жанинъ оста|вилъ дочерей|Аделю и Софію", "… его …|Іоаннъ Ладыго|…|Апрѣля три|дцатого[?] …|…"],
+   "data": "1915-04-20",
+   "data_aktu": "1915-04-30",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["zmarły", "Józef Narcyz", "Izbiński", "", "87 lat", "szlachcic, wdowiec", "Satanów"],
+    ["córka", "Adela", "Izbińska", "", "", "", ""],
+    ["córka", "Zofia", "Izbińska", "", "", "", ""]
+   ],
+   "uwagi": "Rozbieżność daty zgonu: w kolumnie 12, w tekście двадцатого (20); podano datę z tekstu. Dzień pogrzebu (30) odczytany niepewnie. Nazwisko Избинскій niepewne. Przyczyna śmierci niewpisana."
+  }
+ ],
+ "inne": "Февраль"
+}

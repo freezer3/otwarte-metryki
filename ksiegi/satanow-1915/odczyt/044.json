@@ -1,0 +1,106 @@
+{
+ "strony": [44, 45],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "101",
+   "str": [44, 45],
+   "margines": "Драловъ",
+   "kolumny": ["", "50", "7", "10"],
+   "tekst": ["… пятнадцатаго … | Мая десятого … | … | … | М-а-р-і-а-н-н-а … Іоанномъ | Ладыго … | …", "… Кузьм. вол. Михаила | и Анели изъ Козовъ Драловъ | … д-о-ч-ь | … лася … | Мая седьмого … | … д. Борщовкѣ … | …", "… | … Михаилъ | Надкрыничный[?] съ | Павлиною Карла | Сѣка супругою"],
+   "data": "1915-05-07",
+   "data_aktu": "1915-05-10",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Marianna", "Dral", "", "", "", ""],
+    ["ojciec", "Michał", "Dral", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Aniela", "Dral", "Koza", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Nadkryniczny", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Sik", "", "", "włościanka, żona Karola", ""]
+   ],
+   "uwagi": "Późniejsze dopiski niebieskim atramentem: daty nowego stylu 20/V i 23/V; «Выдано спр. о рожд. N 6 от 15/V 57 г.» (odczyt numeru i daty niepewny). Nazwisko panieńskie matki w dopełniaczu «Козовъ» (Koza lub Kozów). Nazwisko chrzestnego niepewne. Nazwisko chrzestnej w dopełniaczu «Сѣка» (Sik lub Siek)."
+  },
+  {
+   "typ": "U",
+   "nr": "102",
+   "str": [44, 45],
+   "margines": "Дындаловъ",
+   "kolumny": ["52", "", "11", "21"],
+   "tekst": ["… пятнадцатаго … | Мая двадцать первого … | … | … | М-а-р-т-и-н-ъ … Іоанномъ | Ладыго … | …", "… Юринец. вол. Петра | и Анели изъ Невядовъ[?] Дын- | даловъ … с-ы-н-ъ | … ійся … | Мая одинадцатаго … | … д. Бубновкѣ … | …", "… | … Іосифъ Чече- | вичъ съ Анною | Михаила Грели[?] | са супругою"],
+   "data": "1915-05-11",
+   "data_aktu": "1915-05-21",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Marcin", "Dyndal", "", "", "", ""],
+    ["ojciec", "Piotr", "Dyndal", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Aniela", "Dyndal", "Niewiad", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Czeczewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Grelis", "", "", "włościanka, żona Michała", ""]
+   ],
+   "uwagi": "Późniejsze dopiski niebieskim atramentem: daty nowego stylu 24.V i 3.VI; «Выдана спр. N 75 26.V.72 р.» (odczyt numeru i daty niepewny). Nazwisko panieńskie matki «Невядовъ» i nazwisko chrzestnej «Грелиса» – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "103",
+   "str": [44, 45],
+   "margines": "Повонскихъ",
+   "kolumny": ["53", "", "20", "21"],
+   "tekst": ["… пятнадцатаго … | Мая двадцать первого … | … | … | І-о-с-и-ф-ъ … Іоанномъ | Ладыго … | …", "… Кузьм. вол. Михаи | ла и Павлины изъ Гарпиковъ[?] | Повонскихъ, … с-ы-н-ъ | … ійся … | Мая двадцатаго … | … д. Борщовкѣ … | …", "… | … Іосифъ Вои[?] | новичъ[?] съ Павлиною | Карла Сѣка | супругою"],
+   "data": "1915-05-20",
+   "data_aktu": "1915-05-21",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Józef", "Powoński", "", "", "", ""],
+    ["ojciec", "Michał", "Powoński", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Paulina", "Powońska", "Garpik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Woinowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Sik", "", "", "włościanka, żona Karola", ""]
+   ],
+   "uwagi": "Późniejsze dopiski niebieskim atramentem: przy dacie urodzenia «13» i «3 VI», przy chrzcie «4 VI»; «Свид. I БВ 872946[?] 9 VII 74 г.[?]». Nazwisko panieńskie matki «Гарпиковъ» niepewne (może Гарниковъ). Nazwisko chrzestnego niepewne: Воиновичъ lub Вонновичъ / Войновичъ. Nazwisko chrzestnej w dopełniaczu «Сѣка» (Sik lub Siek)."
+  },
+  {
+   "typ": "U",
+   "nr": "104",
+   "str": [44, 45],
+   "margines": "Пѣлюховъ",
+   "kolumny": ["54", "", "20", "21"],
+   "tekst": ["… пятнадцатаго … | Мая двадцать первого … | … | … | А-н-т-о-н-ъ … Іоанномъ | Ладыго … | …", "… Юринец. вол. Ивана | и Розаліи изъ Мыргутовъ[?] | Пѣлюховъ, … зак[?] с-ы-н-ъ | … ійся … | Мая двадцатаго … | … д. Бубновкѣ … | …", "… | … Яковъ Сяра[?] | съ Францискою | Степана Чечеви | ча супругою"],
+   "data": "1915-05-20",
+   "data_aktu": "1915-05-21",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Pieluch", "", "", "", ""],
+    ["ojciec", "Jan", "Pieluch", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Pieluch", "Myrgut", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jakub", "Siara", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Czeczewicz", "", "", "włościanka, żona Szczepana", ""]
+   ],
+   "uwagi": "Późniejsze dopiski niebieskim atramentem: daty nowego stylu 2/VI i 3/VI; «Выдано I-БВ N 362021 17/VI 75 г.» (odczyt częściowo niepewny). Nazwisko w obu miejscach może brzmieć Пѣлюховъ lub Пѣлюковъ. Nazwisko panieńskie matki «Мыргутовъ» i nazwisko chrzestnego «Сяра» – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "105",
+   "str": [44, 45],
+   "margines": "Середовъ",
+   "kolumny": ["55", "", "20", "21"],
+   "tekst": ["… пятнадцатаго … | Мая двадцать первого … | … | … | П-е-т-р-ъ … Іоанномъ | Ладыго … | …", "… Юринец. вол. Севері-[?] | ана и Агнесы изъ Подгурскихъ[?] | Середовъ … с-ы-н-ъ | … ійся … | Мая двадцатаго … | … д. Войтовинѣ[?] … | …", "… | … Казиміръ | Ренчкаль[?] съ Роза | ліею Антона | Ренчкаля[?] супругою"],
+   "data": "1915-05-20",
+   "data_aktu": "1915-05-21",
+   "miejsce": "Wójtowina",
+   "osoby": [
+    ["dziecko", "Piotr", "Sereda", "", "", "", ""],
+    ["ojciec", "Seweryn", "Sereda", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Sereda", "Podgórska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kazimierz", "Renczkal", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Renczkal", "", "", "włościanka, żona Antoniego", ""]
+   ],
+   "uwagi": "Imię ojca niepewne: «Севері-ана» (Seweryn / Sewerian) lub «Севасті-ана» (Sebastian). Nazwisko w dopełniaczu «Середовъ» (Sereda lub Sered). Nazwisko panieńskie matki, nazwisko chrzestnych «Ренчкаль» i nazwa wsi – odczyt niepewny."
+  }
+ ],
+ "inne": ""
+}

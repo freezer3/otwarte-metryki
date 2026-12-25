@@ -1,0 +1,106 @@
+{
+ "strony": [46, 47],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "106",
+   "str": [46, 47],
+   "margines": "Медвѣдевъ",
+   "kolumny": ["", "51", "20", "20"],
+   "tekst": ["… пятнадцатаго …|Мая двадцать первого …|… Б-р-о-н-и-с-л-а-в-а … Іоанномъ|Ладыго …", "… Юринец. вол. Іосифа|и Екатерины изъ Сохарскихъ Мед|вѣдевъ … д-о-ч-ь|… алася …|Мая двадцатаго …|… Иванковцахъ …", "… Александръ|Яворскій съ Гоно|ратою Леона|Медвѣдя супругою", ""],
+   "data": "1915-05-20",
+   "data_aktu": "1915-05-21",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Bronisława", "Miedwiediew", "", "", "", ""],
+    ["ojciec", "Józef", "Miedwiediew", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Miedwiediew", "Socharska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Aleksander", "Jaworski", "", "", "włościanin", ""],
+    ["chrzestna", "Honorata", "Miedwied", "", "", "żona Leona", ""]
+   ],
+   "uwagi": "Data chrztu: w kolumnie liczbowej 20, w tekście 21 maja (przyjęto tekst). Nazwisko rodziców zapisane „Медвѣдевъ”, męża chrzestnej „Медвѣдя” (Miedwied) – być może to samo nazwisko."
+  },
+  {
+   "typ": "U",
+   "nr": "107",
+   "str": [46, 47],
+   "margines": "Кошалковъ",
+   "kolumny": ["56", "", "28", "31"],
+   "tekst": ["… пятнадцатаго …|Мая тридцать первого …|… М-и-х-а-и-л-ъ … Іоанномъ|Ладыго …", "… Кузьм. вол. Казими|ра и Каролины изъ Лихвовъ[?]|Кошалковъ … с-ы-н-ъ|… ійся …|Мая двадцать восьмого …|… д. Борщовкѣ[?] …", "… Петръ Грыхъ[?]|съ Людвикою Ивана|Волянина[?] супру-|гою.", ""],
+   "data": "1915-05-28",
+   "data_aktu": "1915-05-31",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Michał", "Koszałko", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Koszałko", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Karolina", "Koszałko", "Lichwa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Piotr", "Grych", "", "", "włościanin", ""],
+    ["chrzestna", "Ludwika", "Wolanin", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko rodziców „Кошалковъ” (Koszałko lub Koszałka), nazwisko panieńskie matki „Лихвовъ”, chrzestny „Грыхъ”, mąż chrzestnej „Волянина”, miejscowość „Борщовкѣ”."
+  },
+  {
+   "typ": "U",
+   "nr": "108",
+   "str": [46, 47],
+   "margines": "Германовъ",
+   "kolumny": ["57", "", "2 фев", "31"],
+   "tekst": ["… пятнадцатаго …|Мая тридцать первого …|… М-а-р-і-а-н-ъ … Іоанномъ|Ладыго …", "… Австрійскихъ Поддан|ныхъ Ивана и Анны изъ Куб-[?]|чинскихъ[?] Германовъ с-ы-н-ъ|… ійся …|Февраля второго …|… с. Сатановкѣ …", "… Леопольдъ|Бржоспевскій[?] съ|Викторіей Вѣ-|говною[?] дѣвицею", ""],
+   "data": "1915-02-02",
+   "data_aktu": "1915-05-31",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Marian", "German", "", "", "", ""],
+    ["ojciec", "Jan", "German", "", "", "poddany austriacki", ""],
+    ["matka", "Anna", "German", "Kubczyńska", "", "poddana austriacka", ""],
+    ["chrzestny", "Leopold", "Brzospiewski", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Wieg", "", "", "panna", ""]
+   ],
+   "uwagi": "Rodzice są poddanymi austriackimi. Niepewne odczyty: nazwisko panieńskie matki „Кубчинскихъ” (pierwsza litera poprawiana), chrzestny „Бржоспевскій”, chrzestna „Вѣговною” (forma panieńska, nazwisko podstawowe niepewne)."
+  },
+  {
+   "typ": "U",
+   "nr": "109",
+   "str": [46, 47],
+   "margines": "Лисовыковъ",
+   "kolumny": ["", "52", "28", "31"],
+   "tekst": ["… пятнадцатаго …|Мая тридцать первого …|… Ю-з-е-ф-а … Іоанномъ|Ладыго …", "… Юринец. вол. Ивана|и Юзефы изъ Дрогорубовъ Лисо-|выковъ … д-о-ч-ь|… алася …|Мая двадцать восьмого …|… д. Клиновкѣ[?] …", "… Войтѣхъ|Душинскій[?] съ Роза-|ліей Антона Ма|зуркевича супругою", ""],
+   "data": "1915-05-28",
+   "data_aktu": "1915-05-31",
+   "miejsce": "Klinówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Lisowyk", "", "", "", ""],
+    ["ojciec", "Jan", "Lisowyk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Józefa", "Lisowyk", "Drogorub", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wojciech", "Duszyński", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Mazurkiewicz", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewne odczyty: miejscowość „Клиновкѣ”, chrzestny „Душинскій”."
+  },
+  {
+   "typ": "U",
+   "nr": "110",
+   "str": [46, 47],
+   "margines": "Дальныхъ[?]",
+   "kolumny": ["", "53", "1", "4"],
+   "tekst": ["… пятнадцатаго …|Іюня четвертаго …|… М-а-р-ц-е-л-и-на … Іоанномъ|Ладыго …", "… Юринец. вол. Францы|ска и Екатерины изъ Побутовъ[?]|Дальныхъ … д-о-ч-ь|… алася …|Іюня первого …|… д. Жаглевкѣ[?] …", "… Павелъ Ро-|манюкъ съ Анною|Побутъ[?]", ""],
+   "data": "1915-06-01",
+   "data_aktu": "1915-06-04",
+   "miejsce": "Żaglówka",
+   "osoby": [
+    ["dziecko", "Marcelina", "Dalna", "", "", "", ""],
+    ["ojciec", "Franciszek", "Dalny", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Dalna", "Pobuta", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Paweł", "Romaniuk", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Pobuta", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie wyblakłe i poprawiane, odczyt niepewny; w kolumnie rodziców „Дальныхъ”. Niepewne odczyty: nazwisko panieńskie matki „Побутовъ” i chrzestnej „Побутъ” (Pobut lub Pobuta), miejscowość „Жаглевкѣ”."
+  }
+ ],
+ "inne": ""
+}

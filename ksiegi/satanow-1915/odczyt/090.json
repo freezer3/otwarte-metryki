@@ -1,0 +1,106 @@
+{
+ "strony": [90, 91],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "216",
+   "str": [90, 91],
+   "margines": "Слободзяновъ",
+   "kolumny": ["", "103", "18", "20"],
+   "tekst": ["Тысяча девятьсотъ пятнад-|цатаго года декабря двадцатаго|дня, въ Сатановскомъ римско|католическомъ приходскомъ|костелѣ окрещенъ младенецъ|именемъ Елена, ксендзомъ Сиги|змундомъ Клемчевскимъ[?]|мѣстнымъ викарнымъ съ|совершеніемъ всѣхъ обрядовъ|таинства", "Крестьянъ Юринецкой волости|Антона и Францишки изъ Рож-[?]|ковъ[?] Слободзяновъ, законныхъ|супруговъ дочь, родившаяся|восемнадцатаго декабря|сего года въ Сатановѣ,|Сатановскаго прихода.", "Воспріемниками|были Иванъ Зызякъ[?]|съ Анелею Іосифа|Грудецкаго суп|ругою"],
+   "data": "1915-12-18",
+   "data_aktu": "1915-12-20",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Helena", "Słobodzian", "", "", "", ""],
+    ["ojciec", "Antoni", "Słobodzian", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Słobodzian", "Rożek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Zyziak", "", "", "", ""],
+    ["chrzestna", "Aniela", "Grudecka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Рожковъ) i nazwisko chrzestnego (Зызякъ) – odczyt niepewny. Późniejsze dopiski niebieskim atramentem: „31/XII”, „2/I” (daty według nowego stylu) oraz „Видано II-АВ[?] № 518159 9/III[?] 72” (wydanie odpisu). Nazwisko na marginesie i imię dziecka podkreślone na czerwono."
+  },
+  {
+   "typ": "U",
+   "nr": "217",
+   "str": [90, 91],
+   "margines": "Шондровъ",
+   "kolumny": ["214", "", "18", "20"],
+   "tekst": ["Тысяча девятьсотъ пятнадца|таго года декабря двадцатаго|дня, въ Сатановскомъ римско|католическомъ приходскомъ|костелѣ окрещенъ младенецъ|именемъ Іосифъ, ксендзомъ|Іоанномъ Ладыго[?] мѣстнымъ|настоятелемъ съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой во|лости Станислава и Фе-[?]|клы[?] изъ Зіомбовъ Шондровъ|законныхъ супруговъ сынъ,|родившійся восемнадцатаго|декабря сего года въ Звер|ховцахъ Сатановскаго|прихода", "Воспріемниками|были Лаврентій|Бонасъ[?] съ Агнесою|Іосифа Ясинскаго|супругою"],
+   "data": "1915-12-18",
+   "data_aktu": "1915-12-20",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Józef", "Szonder", "", "", "", ""],
+    ["ojciec", "Stanisław", "Szonder", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Tekla", "Szonder", "Ziomb", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wawrzyniec", "Bonas", "", "", "", ""],
+    ["chrzestna", "Agnieszka", "Jasińska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Odczyt niepewny: imię matki (Фекла), nazwisko chrzestnego (Бонасъ). Nazwisko dziecka zapisane tylko w dopełniaczu (Шондровъ), forma podstawowa Szonder lub Szondra."
+  },
+  {
+   "typ": "U",
+   "nr": "218",
+   "str": [90, 91],
+   "margines": "Зіомбовъ",
+   "kolumny": ["", "104", "17", "20"],
+   "tekst": ["Тысяча девятьсотъ пятнад|цатаго года декабря двадцата|го дня, въ Сатановскомъ рим|ско католическомъ прихо|дскомъ костелѣ окрещенъ|младенецъ именемъ Юлія|ксендзомъ Сигизмундомъ Кле|мчинскимъ[?] мѣстнымъ|викарнымъ съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской во|лости Ивана и Людвики|изъ Гольниковъ[?] Зіомбовъ,|законныхъ супруговъ|дочь, родившаяся семнад-|цатаго декабря сего года|въ Борщовкѣ, Сатанов|скаго прихода", "Воспріемниками|были Казиміръ|Кошалка[?] съ Ма|ріанною Голь|никовою[?]"],
+   "data": "1915-12-17",
+   "data_aktu": "1915-12-20",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Julia", "Ziomb", "", "", "", ""],
+    ["ojciec", "Jan", "Ziomb", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Ludwika", "Ziomb", "Golnik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kazimierz", "Koszałka", "", "", "", ""],
+    ["chrzestna", "Marianna", "Golnik", "", "", "", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko chrzestnego (Кошалка) oraz nazwisko panieńskie matki i chrzestnej (Гольникъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "219",
+   "str": [90, 91],
+   "margines": "Подгурскихъ",
+   "kolumny": ["", "105", "20", "21"],
+   "tekst": ["Тысяча девятьсотъ пятнадца|таго года декабря двадцать|перваго дня, въ Сатановскомъ|римско католическомъ при|ходскомъ костелѣ окрещенъ|младенецъ именемъ Елена|ксендзомъ Сигизмундомъ Клем|пчинскимъ[?] мѣстнымъ|викарнымъ съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой воло|сти Франциска и Анны|изъ Новаковъ Подгурскихъ|законныхъ супруговъ дочь,|родившаяся двадцатаго|декабря сего года въ Са|тановкѣ, въ Сата-|новскомъ приходѣ.", "Воспріемниками|были Августъ[?]|Смалинскій[?] съ|Юліею Фомы[?]|Подгурскаго|супругою"],
+   "data": "1915-12-20",
+   "data_aktu": "1915-12-21",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Helena", "Podgórska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Podgórski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Podgórska", "Nowak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "August", "Smaliński", "", "", "", ""],
+    ["chrzestna", "Julia", "Podgórska", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Odczyt niepewny: imię i nazwisko chrzestnego (Августъ Смалинскій) oraz imię męża chrzestnej (Фомы). Późniejszy dopisek niebieskim atramentem: „[...] VI-УЮ[?] № 898373[?] 11/VI[?]-1964 г.” (zapewne wydanie odpisu)."
+  },
+  {
+   "typ": "U",
+   "nr": "220",
+   "str": [90, 91],
+   "margines": "Олещуковъ[?]",
+   "kolumny": ["", "106", "21", "22"],
+   "tekst": ["Тысяча девятьсотъ пятнадца|таго года декабря двадцать|второго дня, въ Сатанов|скомъ Римско католическомъ|приходскомъ костелѣ окреще[...]|младенецъ именемъ Ма|ріанна ксендзомъ Сигизму[...]|домъ Клемпчинскимъ[?] мѣ[...]|стнымъ викарнымъ съ совер|шеніемъ всѣхъ обрядовъ таинст[...]", "Крестьянъ Юринецкой воло|сти Станислава и Аполо|ніи Гребенюковъ[?] Олещу-[?]|ковъ, законныхъ супруговъ|дочь, родившаяся двадцать|перваго декабря сего года|въ Бубновкѣ[?] въ Сата|новскаго прихода", "Воспріемниками|были Лаврентій|Шкула[?] съ Павли|ною Петра Вой|талюка[?] суп|ругою."],
+   "data": "1915-12-21",
+   "data_aktu": "1915-12-22",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Marianna", "Oleszczuk", "", "", "", ""],
+    ["ojciec", "Stanisław", "Oleszczuk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Apolonia", "Oleszczuk", "Hrebeniuk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wawrzyniec", "Szkuła", "", "", "", ""],
+    ["chrzestna", "Paulina", "Wojtaluk", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko dziecka (Олещуковъ, na marginesie możliwe też Олещуковъ/Слещуковъ), nazwisko panieńskie matki (Гребенюковъ), nazwiska chrzestnych (Шкула, Войталюка) i miejscowość (Бубновка). Końce niektórych wierszy na lewej stronie ukryte w grzbiecie księgi."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [20, 21],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "41",
+   "str": [20, 21],
+   "margines": "Лисовыковъ",
+   "kolumny": ["20", "", "17", "18"],
+   "tekst": ["… пятнадцатаго …|февраля восемнадцатаго …|…|…|І-о-с-и-ф-ъ … Іоанномъ|Ладыго …|…", "… Юринец. вол. Іосифа и|Анны изъ Заричныхъ[?] Лисовыковъ|… с-ы-н-ъ|… ійся …|февраля семнадцатаго …|… д. Клижовкѣ[?] …|…", "…|… Иванъ Лисовыкъ|съ Агнесою[?] Фран|нца[?] Крупы|супругою", ""],
+   "data": "1915-02-17",
+   "data_aktu": "1915-02-18",
+   "miejsce": "Klimkowce[?]",
+   "osoby": [
+    ["dziecko", "Józef", "Lisowyk", "", "", "", ""],
+    ["ojciec", "Józef", "Lisowyk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Lisowyk", "Zaryczna[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Lisowyk", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka[?]", "Krupa", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewne: nazwa wsi (Клижовка / Климовка), nazwisko panieńskie matki (Заричныхъ) i imię chrzestnej (Агнесою)."
+  },
+  {
+   "typ": "U",
+   "nr": "42",
+   "str": [20, 21],
+   "margines": "Середовъ",
+   "kolumny": ["21", "", "17", "18"],
+   "tekst": ["… пятнадцатаго …|февраля восемнадцатаго …|…|…|І-о-с-и-ф-ъ … Іоанномъ|Ладыго …|…", "… Юринец. вол. Николая|и Анны изъ Зызяковъ Середовъ|… с-ы-н-ъ|… ійся …|февраля семнадцатаго …|… д. Войтовина[?] …|…", "…|… Викентій|Зызякъ съ Марга-|ритою Франца|Зызяка супругою", ""],
+   "data": "1915-02-17",
+   "data_aktu": "1915-02-18",
+   "miejsce": "Wojtowina[?]",
+   "osoby": [
+    ["dziecko", "Józef", "Sereda", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Sereda", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Sereda", "Zyziak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wincenty", "Zyziak", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Zyziak", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko zapisane tylko w dopełniaczu liczby mnogiej (Середовъ); forma podstawowa Sereda lub Sered niepewna. Niepewna końcówka nazwy wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "43",
+   "str": [20, 21],
+   "margines": "Курпановъ[?]",
+   "kolumny": ["22", "", "17", "18"],
+   "tekst": ["… пятнадцатаго …|февраля восемнадцатаго …|…|…|В-и-к-т-о-р-ъ … Іоанномъ|Ладыго …|…", "… Кузьм. вол. Франци|ска и Іоанны изъ Медзвѣдзевъ[?]|Курпановъ[?]|… с-ы-н-ъ|… ійся …|февраля семнадцатаго …|… д. Борщовкѣ[?] …|…", "…|… Петръ Про-|деусъ съ Маріанною|Іосифа Драмы[?]|супругою", ""],
+   "data": "1915-02-17",
+   "data_aktu": "1915-02-18",
+   "miejsce": "Borszczówka[?]",
+   "osoby": [
+    ["dziecko", "Wiktor", "Kurpan[?]", "", "", "", ""],
+    ["ojciec", "Franciszek", "Kurpan[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Joanna", "Kurpan[?]", "Miedźwiedź[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Piotr", "Prodeus", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Drama[?]", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko rodziny (Курпановъ lub Курпаловъ), nazwisko panieńskie matki, nazwisko chrzestnej (Драмы / Драпы) i nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "44",
+   "str": [20, 21],
+   "margines": "Пѣлюховъ[?]",
+   "kolumny": ["", "22", "18", "18"],
+   "tekst": ["… пятнадцатаго …|февраля восемнадцатаго …|…|…|С-о-ф-і-я … Іоанномъ|Ладыго …|…", "… Юринец. вол. Иліи|и Юзефы изъ Войцѣховскихъ|Пѣлюховъ[?]|… д-о-ч-ь|… аяся …|февраля восемнадцатаго …|… д. Бубновкѣ[?] …|…", "…|… Казиміръ|Пѣлюхъ[?] съ Ека|териною Ивана|Цѣцвѣры[?] супругою", ""],
+   "data": "1915-02-18",
+   "data_aktu": "1915-02-18",
+   "miejsce": "Bubnówka[?]",
+   "osoby": [
+    ["dziecko", "Zofia", "Pieluch[?]", "", "", "", ""],
+    ["ojciec", "Eliasz", "Pieluch[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Józefa", "Pieluch[?]", "Wojciechowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kazimierz", "Pieluch[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Ciećwiera[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko rodziny (Пѣлюхъ lub Пѣлюкъ), nazwisko chrzestnej (Цѣцвѣры) i nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "45",
+   "str": [20, 21],
+   "margines": "Маковскій[?]",
+   "kolumny": ["23", "", "18", "22"],
+   "tekst": ["… пятнадцатаго …|февраля двадцать второго …|…|…|И-в-а-н-ъ … Іоанномъ|Ладыго …|…", "… Кузьм. вол. Ивана и|Маріаны изъ Горниковъ[?] Маковскихъ|… с-ы-н-ъ|… ійся …|февраля восемнадцатаго …|… д. Борщовкѣ[?] …|…", "…|… Каспаръ|Сѣкъ[?] съ Юліан-|ною Кошалка[?]|вдовою", ""],
+   "data": "1915-02-18",
+   "data_aktu": "1915-02-22",
+   "miejsce": "Borszczówka[?]",
+   "osoby": [
+    ["dziecko", "Jan", "Makowski", "", "", "", ""],
+    ["ojciec", "Jan", "Makowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Makowska", "Górnik[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kasper", "Siek[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Julianna", "Koszałka[?]", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Koniec nazwiska na marginesie ucięty przy krawędzi strony. Niepewne: nazwisko panieńskie matki (Горниковъ / Герниковъ), nazwiska chrzestnych (Сѣкъ, Кошалка) i nazwa wsi."
+  }
+ ],
+ "inne": ""
+}

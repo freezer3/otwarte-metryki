@@ -1,0 +1,106 @@
+{
+ "strony": [10, 11],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "16",
+   "str": [10, 11],
+   "margines": "Медвѣдевъ",
+   "kolumny": ["", "9", "15", "16"],
+   "tekst": ["… пятнадцатаго … | Января шестнадцатаго … | … | М-а-р-і-а-н-н-а … Іоанномъ | Ладыго …", "… Юринец. вол. Іосифа | и Агнессы изъ Сохарскихъ | Медвѣдевъ … д-о-ч-ь | …алася … | Января пятнадцатаго … | … Иванковцахъ …", "… Левъ Мед- | вѣдь съ Антони | ною Павла Ящи[?] | шина[?] супругою"],
+   "data": "1915-01-15",
+   "data_aktu": "1915-01-16",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Marianna", "Medwid", "", "", "", ""],
+    ["ojciec", "Józef", "Medwid", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Medwid", "Socharska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Lew", "Medwid", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Jaszczyszyn[?]", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie i u rodziców w formie „Медвѣдевъ”, u chrzestnego „Медвѣдь”. Nazwisko chrzestnej (Ящи|шина) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "17",
+   "str": [10, 11],
+   "margines": "Курнатовскихъ",
+   "kolumny": ["", "10", "7 фев.", "4 апр."],
+   "tekst": ["… пятнадцатаго … | Апрѣля четвертаго … | … | Я-д-в-и-г-а … Іоанномъ | Ладыго …", "Дворянъ ~~Крестьянъ~~ Калишской губ. Евстахія[?] | Антонія и Ванды-Маріи-Эмиліи изъ | Залескихъ Курнатовскихъ … д-о-ч-ь | …алася … | февраля седьмого … | … М. Сатановѣ …", "… | Дворяне ~~крестьяне~~ Игнатій | Сольманъ[?] съ Маріею | Мнишекъ супру- | гою Тита"],
+   "data": "1915-02-07",
+   "data_aktu": "1915-04-04",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Jadwiga", "Kurnatowska", "", "", "", ""],
+    ["ojciec", "Eustachy[?] Antoni", "Kurnatowski", "", "", "szlachcic", "gubernia kaliska"],
+    ["matka", "Wanda Maria Emilia", "Kurnatowska", "Zaleska", "", "szlachcianka", "gubernia kaliska"],
+    ["chrzestny", "Ignacy", "Solman[?]", "", "", "szlachcic", ""],
+    ["chrzestna", "Maria", "Mniszek", "", "", "żona Tytusa", ""]
+   ],
+   "uwagi": "W druku skreślono „Крестьянъ” i „крестьяне”, nadpisano „Дворянъ” i „Дворяне”. Pierwsze imię ojca (Евстахія) i nazwisko chrzestnego (Сольманъ) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "18",
+   "str": [10, 11],
+   "margines": "Сохарскихъ",
+   "kolumny": ["", "11", "16", "18"],
+   "tekst": ["… пятнадцатаго … | Января восемнадцатаго … | … | П-а-в-л-и-н-а … Іоанномъ | Ладыго …", "… Юринец. вол. Іосифа | и Агнессы изъ Колодіевъ | Сохарскихъ … д-о-ч-ь | …алася … | Января шестнадцатаго … | … Иванковцахъ …", "… Матѳей | Сохарскій и | Викторія Ива | на Сохарскаго | супруга"],
+   "data": "1915-01-16",
+   "data_aktu": "1915-01-18",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Paulina", "Socharska", "", "", "", ""],
+    ["ojciec", "Józef", "Socharski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Socharska", "Kołodij[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mateusz", "Socharski", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Socharska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „Выдано спр. о рож. №203[?] 24 I-68[?]”; pod datami dopisane przeliczenie na nowy styl (przy urodzeniu poprawiane, nieczytelne; przy chrzcie „31 I[?]”). Imię dziecka podkreślone na czerwono. Nazwisko panieńskie matki zapisane w dopełniaczu „Колодіевъ”, forma podstawowa niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "19",
+   "str": [10, 11],
+   "margines": "Кошалковъ[?]",
+   "kolumny": ["", "12", "15", "18"],
+   "tekst": ["… пятнадцатаго … | Января восемнадцатаго … | … | А-н-е-л-я … Іоанномъ | Ладыго …", "… Кузьмин. вол. Кар- | ла и Маріанны изъ Сѣковъ[?] | Кошалковъ[?] … д-о-ч-ь. | …алася … | Января пятнадцатаго … | … Радковицы …", "… Іосифъ Юха[?] | съ Анною Антона | Грѣка[?] супру | гою"],
+   "data": "1915-01-15",
+   "data_aktu": "1915-01-18",
+   "miejsce": "Radkowice",
+   "osoby": [
+    ["dziecko", "Aniela", "Koszałka[?]", "", "", "", ""],
+    ["ojciec", "Karol", "Koszałka[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Koszałka[?]", "Sek[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Jucha[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Grek[?]", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: rodziny (Кошалковъ), panieńskiego matki (Сѣковъ) i chrzestnych (Юха, Грѣка). Nazwiska rodziców zapisane w dopełniaczu, forma podstawowa niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "20",
+   "str": [10, 11],
+   "margines": "Войцѣховских[?]",
+   "kolumny": ["", "13", "18", "18"],
+   "tekst": ["… пятнадцатаго … | Января восемнадцатаго … | … | А-н-н-а … Іоанномъ | Ладыго …", "… Юринец. вол. Ивана | и Агнессы изъ Рудницкихъ | Войцѣховскихъ … д-о-ч-ь | …алася … | Января восемнадцатаго … | … д. Ксентовкѣ[?] …", "… Иванъ Вой- | цѣховскій съ | Анною Рудницка | го дѣвицей"],
+   "data": "1915-01-18",
+   "data_aktu": "1915-01-18",
+   "miejsce": "Ksentówka[?]",
+   "osoby": [
+    ["dziecko", "Anna", "Wojciechowska", "", "", "", ""],
+    ["ojciec", "Jan", "Wojciechowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Wojciechowska", "Rudnicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Wojciechowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Rudnicka", "", "", "panna", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „Выдано спр. о рожд. №162[?] 17/III 67[?]”; pod datami urodzenia i chrztu dopisano daty nowego stylu „31/I”. Koniec nazwiska na marginesie przy dolnej krawędzi słabo widoczny. Nazwa miejscowości (Ксентовкѣ) odczytana niepewnie."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [34, 35],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "76",
+   "str": [34, 35],
+   "margines": "Пѣлюховъ[?]",
+   "kolumny": ["39", "", "25", "25"],
+   "tekst": ["… пятнадцатаго …|Марта двадцать пятаго …|П-а-в-е-л-ъ … Іоанномъ|Ладыго …", "… Юринец. вол. Казими|ра и Анели изъ Шевчуковъ|Пѣлюховъ[?] … с-ы-н-ъ|… ійся …|Марта четырнадцатаго …|… Юринцахъ …", "… Илія Пѣ-|люхъ[?] съ Агатою|Ѳаддея Бочули|супругою"],
+   "data": "1915-03-14",
+   "data_aktu": "1915-03-25",
+   "miejsce": "Juryńce",
+   "osoby": [
+    ["dziecko", "Paweł", "Pieluch", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Pieluch", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Aniela", "Pieluch", "Szewczuk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Eliasz", "Pieluch", "", "", "włościanin", ""],
+    ["chrzestna", "Agata", "Boczula", "", "", "żona Tadeusza", ""]
+   ],
+   "uwagi": "Data urodzenia rozbieżna: w kolumnie 25, w tekście 14 marca (przyjęto tekst). Odczyt nazwiska Pieluch (Пѣлюхъ) niepewny, możliwe też Пѣмохъ."
+  },
+  {
+   "typ": "U",
+   "nr": "77",
+   "str": [34, 35],
+   "margines": "Лихвовъ",
+   "kolumny": ["40", "", "20", "25"],
+   "tekst": ["… пятнадцатаго …|Марта двадцать пятого …|Б-р-о-н-и-с-л-а-въ … Іоанномъ|Ладыго …", "… Кузьм. вол. Степана и|Маріанны изъ Зіомбовъ[?] Лихвовъ|… с-ы-н-ъ|… ійся …|Марта двадцатаго …|… д. Борщовкѣ …", "… Михаилъ По-|вонскій[?] съ Феклою[?]|Ивана Повонскаго[?]|супругою"],
+   "data": "1915-03-20",
+   "data_aktu": "1915-03-25",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Lichwa", "", "", "", ""],
+    ["ojciec", "Szczepan", "Lichwa", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Lichwa", "Ziomb", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Powoński", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Powońska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt: imię chrzestnej (Феклою?, zapis przypomina „Фенсою”), nazwisko chrzestnych (Powoński?) i nazwisko panieńskie matki (Ziomb?). Forma podstawowa nazwiska Lichwa odtworzona z dopełniacza „Лихвовъ”."
+  },
+  {
+   "typ": "U",
+   "nr": "78",
+   "str": [34, 35],
+   "margines": "Тустановскихъ",
+   "kolumny": ["41", "", "7 Янв.", "25"],
+   "tekst": ["… пятнадцатаго …|Марта двадцать пятого …|К-а-з-и-м-і-р-ъ … Іоанномъ|Ладыго …", "… Юринец. вол. Викентія|и Маріи изъ Водзинскихъ Тустано|вскихъ … с-ы-н-ъ|… ійся …|Января седьмого …|… Юринцахъ …", "… Казиміръ|Калинскій съ Людви|кою Андрея Гловчи|нскаго супругою"],
+   "data": "1915-01-07",
+   "data_aktu": "1915-03-25",
+   "miejsce": "Juryńce",
+   "osoby": [
+    ["dziecko", "Kazimierz", "Tustanowski", "", "", "", ""],
+    ["ojciec", "Wincenty", "Tustanowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Tustanowska", "Wodzińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kazimierz", "Kaliński", "", "", "włościanin", ""],
+    ["chrzestna", "Ludwika", "Głowczyńska", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "79",
+   "str": [34, 35],
+   "margines": "Курпаловъ[?]",
+   "kolumny": ["42", "", "25", "30"],
+   "tekst": ["… пятнадцатаго …|Марта тридцатаго …|А-л-о-и-с-і-й … Іоанномъ|Ладыго …", "… Кузьм. вол. Ивана|и Анны изъ Воронистыхъ[?] Кур-|паловъ[?] … с-ы-н-ъ|… ійся …|Марта двадцать пятого …|… д. Борщовкѣ …", "… Станиславъ|Садовый съ Павли|ною Ивана Воляни|на[?] супругою"],
+   "data": "1915-03-25",
+   "data_aktu": "1915-03-30",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Alojzy", "Kurpal", "", "", "", ""],
+    ["ojciec", "Jan", "Kurpal", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Kurpal", "Woronisty", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Stanisław", "Sadowy", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Wolanin", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: Kurpal (Курпаловъ?), panieńskie matki Woronisty (Воронистыхъ?) oraz chrzestnej Wolanin (Волянина?)."
+  },
+  {
+   "typ": "U",
+   "nr": "80",
+   "str": [34, 35],
+   "margines": "Костковъ",
+   "kolumny": ["", "38", "25", "30"],
+   "tekst": ["… пятнадцатаго …|Марта тридцатаго …|В-о-р-о-н-и-к-а … Іоанномъ|Ладыго …", "… Юринец. вол. Петра|и Анны изъ Жуковыхъ[?] Костковъ|… д-о-ч-ь|… аяся …|Марта двадцать пятого …|… Сатановкѣ …", "… Симонъ|Соха съ Анаста-|сіею Антона Ко-|стка супругою"],
+   "data": "1915-03-25",
+   "data_aktu": "1915-03-30",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Weronika", "Kostka", "", "", "", ""],
+    ["ojciec", "Piotr", "Kostka", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Kostka", "Żukowy", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szymon", "Socha", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Kostka", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: pierwsza litera poprawiana (Жуковыхъ?)."
+  }
+ ],
+ "inne": ""
+}

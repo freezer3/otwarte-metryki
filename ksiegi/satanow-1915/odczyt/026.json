@@ -1,0 +1,106 @@
+{
+ "strony": [26, 27],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "56",
+   "str": [26, 27],
+   "margines": "Франзовскихъ",
+   "kolumny": ["", "28", "1", "4"],
+   "tekst": ["Тисяча девятьсотъ пятнадцатаго|года Марта четвертаго дня, въ|Сатановскомъ римско-католи|ческомъ приходскомъ костелѣ|окрещенъ младенецъ именемъ|Франциска ксендзомъ Іоанномъ|Ладыго мѣстнымъ Настоятелемъ|съ совершеніемъ всѣхъ обрядовъ|таинства. —", "… Юринец. вол. Николая и|Эмиліи изъ Юзвовъ Франзовскихъ|… д-о-ч-ь|…аяся …|Марта первого …|… Борщовкѣ …|…", "… Иванъ Фра|нзовскихъ съ Ма-|ріею Якова Пѣ-|моха супругою"],
+   "data": "1915-03-01",
+   "data_aktu": "1915-03-04",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Franciszka", "Franzowska", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Franzowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Emilia", "Franzowska", "Juzwa", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Franzowski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Pimoch", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Пѣмоха / Пѣлюха) odczytane niepewnie: możliwe Pimoch lub Piluch. Nazwisko panieńskie matki w dopełniaczu l. mn. (Юзвовъ), forma podstawowa Juzwa lub Józw niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "57",
+   "str": [26, 27],
+   "margines": "Пѣмоховъ[?]",
+   "kolumny": ["29", "", "26 фев", "1"],
+   "tekst": ["Тясяча девятьсотъ пятнадцатаго|года Марта первого дня въ Сата|новскомъ Римско-Католическомъ|приходскомъ костелѣ окрещенъ|младенецъ именемъ Александръ|ксендзомъ Іоанномъ Ладыго, мѣ|стнымъ Настоятелемъ съ со-|вершеніемъ всѣхъ обрядовъ|таинства.", "… Юринец. вол. Ивана|и Маріанны изъ Пѣмохъ[?] Пѣмоховъ[?]|… д-о-ч-ь.|…аяся …|февраля двадцать шестого …|… д. Борщовкѣ …|…", "… Николай|Пѣмохъ[?] съ Марі-|анною Якова Бочу-[?]|ли супругою"],
+   "data": "1915-02-26",
+   "data_aktu": "1915-03-01",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Aleksander", "Pimoch", "", "", "", ""],
+    ["ojciec", "Jan", "Pimoch", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Pimoch", "Pimoch", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Pimoch", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Boczula", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Sprzeczność co do płci: imię Александръ i numer w rubryce męskiej, lecz w kolumnie rodziców wpisano „дочь” i „родившаяся”. Nazwisko Пѣмохъ niepewne: możliwe Пѣлюхъ (Piluch). Nazwisko chrzestnej niepewne: Boczula lub Bogula."
+  },
+  {
+   "typ": "U",
+   "nr": "58",
+   "str": [26, 27],
+   "margines": "Марцинкиновъ",
+   "kolumny": ["30", "", "25 фев.", "4"],
+   "tekst": ["Тясяча девятьсотъ пятнадца|таго года Марта четвертаго|дня въ Сатановскомъ Римско-Ка|толическомъ приходскомъ косте|лѣ окрещенъ младенецъ именемъ|Доминикъ ксендзомъ Іоанномъ|Ладыго мѣстнымъ Насто|ятелемъ съ совершеніемъ|всѣхъ обрядовъ таинства", "… Городок. вол. Ивана|и Анны изъ Досгослюбныхъ[?] Ма-|рцинкиновъ|… с-ы-н-ъ|…ійся …|февраля двадцать пятого …|… Скотынянахъ ~~…~~ Кутковецкого[?]|…", "… Антонъ На-|лежитый съ Ма|ріанною Іліи Мир-|лишкаго[?] супругою"],
+   "data": "1915-02-25",
+   "data_aktu": "1915-03-04",
+   "miejsce": "Skotyniany",
+   "osoby": [
+    ["dziecko", "Dominik", "Marcinkin", "", "", "", ""],
+    ["ojciec", "Jan", "Marcinkin", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Marcinkin", "Dosgoslubna", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Należyty", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Mirliska", "", "", "żona Eliasza", ""]
+   ],
+   "uwagi": "Drukowane „Сатановскаго” skreślone, nad nim wpisano inną parafię: Кутковецкого (odczyt niepewny). Nazwisko panieńskie matki niepewne (Досгослюбныхъ, może Достослюбныхъ). Nazwisko chrzestnej niepewne (Мирлишкаго / Мирлискаго). Forma podstawowa nazwiska dziecka: Marcinkin lub Marcinkinów."
+  },
+  {
+   "typ": "U",
+   "nr": "59",
+   "str": [26, 27],
+   "margines": "Зіомбовъ",
+   "kolumny": ["31", "", "4", "5"],
+   "tekst": ["Тысяча девятьсотъ пятнадца|таго года Марта пятого дня|въ Сатановскомъ Римско-Като|лическомъ приходскомъ костелѣ|окрещенъ младенецъ именемъ|Каетанъ, ксендзомъ Іоанномъ|Ладыго, мѣстнымъ настоятелемъ|съ совершеніемъ всѣхъ обрядовъ|таинства", "… Кузьм. вол. Даніила|и Изабеллы Домбровскихъ Зіом-|бовъ|… с-ы-н-ъ|…ійся …|Марта четвертаго …|… Турчинцахъ …|…", "… Каетанъ|Дрогій[?] съ Маріан-|ною Павла Кор|нацкаго супругою"],
+   "data": "1915-03-04",
+   "data_aktu": "1915-03-05",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Kajetan", "Ziomb", "", "", "", ""],
+    ["ojciec", "Daniel", "Ziomb", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Izabela", "Ziomb", "Dąbrowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kajetan", "Drogi", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kornacka", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Przed nazwiskiem panieńskim matki brak słowa „изъ”. Nazwisko chrzestnego niepewne (Дрогій / Дрогіи)."
+  },
+  {
+   "typ": "U",
+   "nr": "60",
+   "str": [26, 27],
+   "margines": "Грѣховъ[?]",
+   "kolumny": ["", "29", "4", "8"],
+   "tekst": ["Тясяча девятьсотъ пятнадцата|го года Марта восьмого дня,|въ Сатановскомъ Римско-Като|лическомъ приходскомъ костелѣ|окрещенъ младенецъ именемъ|Юзефа ксендзомъ Іоанномъ|Ладыго мѣстнымъ Настояте|лемъ съ совершеніемъ всѣхъ обря|довъ таинства.", "… Кузьм. вол. Петра|и Павлины изъ Кошалковъ[?]|Грѣховъ[?]|… д-о-ч-ь|…аяся …|Марта четвертаго …|… Борщовкѣ …|…", "… Казиміръ|Кошалка[?] съ Ѳек-|лою Ивана Вели|чки супругою"],
+   "data": "1915-03-04",
+   "data_aktu": "1915-03-08",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Hrich", "", "", "", ""],
+    ["ojciec", "Piotr", "Hrich", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Paulina", "Hrich", "Koszalka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kazimierz", "Koszalka", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Weliczka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie Грѣховъ lub Гриховъ, w kolumnie rodziców dopisane nad drukiem, możliwe też Грѣковъ; forma polska Hrich lub Grzech. Nazwisko Кошалка niepewne (może Комалка)."
+  }
+ ],
+ "inne": ""
+}

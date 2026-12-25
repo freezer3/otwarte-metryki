@@ -1,0 +1,108 @@
+{
+ "strony": [12, 13],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "21",
+   "str": [12, 13],
+   "margines": "Мазуркевичъ",
+   "kolumny": ["8", "", "19", "21"],
+   "tekst": ["… пятнадцатаго … | Января двадцать перваго … | … | … | І-о-с-и-ф-ъ … Іоанномъ | Ладыго … | …", "… Юринец. вол. Іосифа | и Агнесы изъ Зызляковъ[?] Ма- | зуркевичовъ | … с-ы-н-ъ | … ійся … | Января девятнадцатаго … | … д. Ксентовкѣ[?] … | …", "… | … Никодымъ | Тачинскій[?] съ Аг- | несою Мазурке- | вичевой вдовою"],
+   "data": "1915-01-19",
+   "data_aktu": "1915-01-21",
+   "miejsce": "Ksentówka[?]",
+   "osoby": [
+    ["dziecko", "Józef", "Mazurkiewicz", "", "", "", ""],
+    ["ojciec", "Józef", "Mazurkiewicz", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Mazurkiewicz", "Zyzlak[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Nikodem", "Taczyński[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Mazurkiewicz", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Зызляковъ / Зызяковъ), nazwiska chrzestnego oraz nazwy wsi. Pod datami dopisano ołówkiem daty nowego stylu: 01.02 i 04.02 [?]. Późniejsze dopiski niebieskim atramentem po ukraińsku: „Реєстр № 3092043 від 24.06.2009р. | внесений пров. спец. в[?] РАЦС А.Б. Храновською[?]” oraz „Вид. витяг № 1099940[?] від | 14.08.2009р”."
+  },
+  {
+   "typ": "U",
+   "nr": "22",
+   "str": [12, 13],
+   "margines": "Лякентовскій[?]",
+   "kolumny": ["9", "", "17", "25"],
+   "tekst": ["… пятнадцатаго … | Января двадцать пятаго … | … | … | А-н-т-о-н-ъ … Іоанномъ | Ладыго … | …", "… Кузьмин. вол. Брони- | слава и Павлины[?] изъ Вербиц- | кихъ Лякентовскихъ[?] | … с-ы-н-ъ | … ійся … | Января семнадцатаго … | … Радковицы … | …", "… | … Иванъ Ми- | лецкій съ Тересою | Станислава Коваль- | скаго супругою"],
+   "data": "1915-01-17",
+   "data_aktu": "1915-01-25",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Antoni", "Lakentowski[?]", "", "", "", ""],
+    ["ojciec", "Bronisław", "Lakentowski[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Paulina[?]", "Lakentowska[?]", "Werbicka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Milecki", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Kowalska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny (Лякентовскій / Ляментовскій) i imienia matki. Nazwa wsi zapisana jako „Радковицы”."
+  },
+  {
+   "typ": "U",
+   "nr": "23",
+   "str": [12, 13],
+   "margines": "Трачевскихъ",
+   "kolumny": ["10", "", "17", "25"],
+   "tekst": ["… пятнадцатаго … | Января двадцать пятаго … | … | … | Б-р-о-н-и-с-л-а-въ … Іоанномъ | Ладыго … | …", "… Кузьмин. вол. Ивана | и Анны изъ Бобковъ[?] Тра- | чевскихъ | … с-ы-н-ъ | … ійся … | Января семнадцатаго … | … Турчинцахъ[?] … | …", "… | … Іосифъ | Ястремскій[?] | съ Маріанною Тра- | чевскую супругою"],
+   "data": "1915-01-17",
+   "data_aktu": "1915-01-25",
+   "miejsce": "Turczyńce[?]",
+   "osoby": [
+    ["dziecko", "Bronisław", "Traczewski", "", "", "", ""],
+    ["ojciec", "Jan", "Traczewski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Traczewska", "Bobek[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Jastrzemski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Traczewska", "", "", "mężatka", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Бобковъ / Бобыовъ), nazwiska chrzestnego (Ястремскій / Ястрембскій) i nazwy wsi. Przy chrzestnej słowo „супругою” bez imienia męża."
+  },
+  {
+   "typ": "U",
+   "nr": "24",
+   "str": [12, 13],
+   "margines": "Зимныхъ",
+   "kolumny": ["11", "", "22", "25"],
+   "tekst": ["… пятнадцатаго … | Января двадцать пятаго … | … | … | И-в-а-н-ъ … Іоанномъ | Ладыго … | …", "… Юринец. вол. Ива- | на и Анны изъ Копачевъ | Зимныхъ | … с-ы-н-ъ | … ійся … | Января двадцать втораго … | … Сатановкѣ … | …", "… | … Иванъ Гутъ[?] | съ Розаліею Ан- | дрея Лисовыпа[?] | супругою"],
+   "data": "1915-01-22",
+   "data_aktu": "1915-01-25",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Jan", "Zimny", "", "", "", ""],
+    ["ojciec", "Jan", "Zimny", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Zimna", "Kopacz", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Gut[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Lisowyp[?]", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk chrzestnych: Гутъ / Рутъ oraz Лисовыпа / Лисовына."
+  },
+  {
+   "typ": "U",
+   "nr": "25",
+   "str": [12, 13],
+   "margines": "Улятовскихъ",
+   "kolumny": ["", "14", "28 | фев.", "23 | мар."],
+   "tekst": ["… пятнадцатаго … | Марта двадцать третьяго … | … | … | М-а-р-і-я … Іоанномъ | Ладыго … | …", "… Прусскихъ Подданныхъ | Іосифа и Маріи изъ Яхноровъ[?] Уля- | товскихъ | … д-о-ч-ь | … аяся … | февраля двадцать восьмого … | … М. Сатановѣ … | …", "… | … Маріанъ Улятов- | скій съ Анелію[?] Михаила | Улятовскаго Супругою | присутствовали Станиславъ | Жураковскій съ Брони- | ною[?] Винтеровскую[?]"],
+   "data": "1915-02-28",
+   "data_aktu": "1915-03-23",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Maria", "Ulatowska", "", "", "", ""],
+    ["ojciec", "Józef", "Ulatowski", "", "", "poddany pruski", ""],
+    ["matka", "Maria", "Ulatowska", "Jachnor[?]", "", "poddana pruska", ""],
+    ["chrzestny", "Marian", "Ulatowski", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela[?]", "Ulatowska", "", "", "żona Michała", ""],
+    ["asysta", "Stanisław", "Żurakowski", "", "", "", ""],
+    ["asysta", "Bronisława[?]", "Winterowska[?]", "", "", "", ""]
+   ],
+   "uwagi": "Rodzice są poddanymi pruskimi. Niepewny odczyt nazwiska panieńskiego matki (Яхноровъ / Яхперовъ), imienia chrzestnej oraz imienia i nazwiska kobiety w asyście."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [38, 39],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "86",
+   "str": [38, 39],
+   "margines": "Лисовыковъ",
+   "kolumny": ["", "43", "2", "5"],
+   "tekst": ["… пятнадцатаго … | Апрѣля пятого … | … | … | Антонина … Іоанномъ | Ладыго … | …", "… Юринец. вол. Антона | и Еввы изъ Мазуркевичевъ Ли- | совыковъ | … дочь | … аяся … | Апрѣля второго … | … д. Ксенжовкѣ[?] … | …", "… | … Казиміръ | Новоселецкій съ Еввою | Ѳомы Зызяка[?] | супругою", ""],
+   "data": "1915-04-02",
+   "data_aktu": "1915-04-05",
+   "miejsce": "Księżówka[?]",
+   "osoby": [
+    ["dziecko", "Antonina", "Lisowyk", "", "", "", ""],
+    ["ojciec", "Antoni", "Lisowyk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Ewa", "Lisowyk", "Mazurkiewicz", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kazimierz", "Nowosielecki", "", "", "włościanin", ""],
+    ["chrzestna", "Ewa", "Zyziak[?]", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem w kolumnach dat: „15/IV 18/IV” (daty według nowego stylu), „Выдано спр. о рожд № 243 25/III 66[?]”. Niepewne odczytanie nazwiska chrzestnej (Зызяка) i nazwy wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "87",
+   "str": [38, 39],
+   "margines": "Пѣлюховъ",
+   "kolumny": ["44", "", "1", "5"],
+   "tekst": ["… пятнадцатаго … | Апрѣля пятого … | … | … | Антонина[?] … Іоанномъ | Ладыго … | …", "… Юринец. вол. Николая | и Павлины изъ Грудецкихъ | Пѣлюховъ | … сынъ | … ійся … | Апрѣля первого … | … д. Бубновкѣ … | …", "… | … Іосифъ Вой- | талюкъ[?] съ Марі- | анною Ивана Пѣ- | люха супругою", ""],
+   "data": "1915-04-01",
+   "data_aktu": "1915-04-05",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Antoni[?]", "Pieluch", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Pieluch", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Paulina", "Pieluch", "Grudecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Wojtaluk[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Pieluch", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię dziecka zapisane jakby „Антонина”, lecz wpis w rubryce płci męskiej (nr 44) i słowo „сынъ” wskazują na chłopca; imię Antoni jest domysłem. Niepewne odczytanie nazwiska chrzestnego."
+  },
+  {
+   "typ": "U",
+   "nr": "88",
+   "str": [38, 39],
+   "margines": "Кобылецкихъ",
+   "kolumny": ["45", "", "5", "7"],
+   "tekst": ["… пятнадцатаго … | Апрѣля седьмого … | … | … | Брониславъ … Іоанномъ | Ладыго … | …", "… Юринец. вол. Ѳомы | и Маріанны изъ Яцовскихъ[?] | Кобылецкихъ | … сынъ | … ійся … | Апрѣля пятого … | … М. Сатановѣ … | …", "… | … Іосифъ | Шиманскій съ | Анелею Іосифа | Яблонскаго супругою", ""],
+   "data": "1915-04-05",
+   "data_aktu": "1915-04-07",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Bronisław", "Kobylecki", "", "", "", ""],
+    ["ojciec", "Tomasz", "Kobylecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Kobylecka", "Jacowska[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Szymański", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Jabłońska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Яцовскихъ lub Янцовскихъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "89",
+   "str": [38, 39],
+   "margines": "Дзиковскихъ",
+   "kolumny": ["46", "", "15", "19"],
+   "tekst": ["… пятнадцатаго … | Апрѣля девятнадцатаго … | … | … | Мартинъ … Іоанномъ | Ладыго … | …", "… Юринец. вол. ˣ Анто- | на и Магдалины изъ Себе- | стіянскихъ Дзиковскихъ | … сынъ | … аяся[?] … | Апрѣля пятнадцатаго … | … д. Жилинцахъ[?] … | … | ˣ Написанное въ исправленномъ видѣ: „Антона и Магда- | лины изъ Себестіанскихъ Дзиковскихъ сынъ“ не подлежитъ[?] | сомнѣнію, какъ равно и „пятнадцатаго и Жилинцы[?]“ | Настоятель Кс. Лад[...]", "… | … Степанъ Дзи- | ковскій съ Анною | Іосифа Себестіанска- | го супругою", ""],
+   "data": "1915-04-15",
+   "data_aktu": "1915-04-19",
+   "miejsce": "[?]",
+   "osoby": [
+    ["dziecko", "Marcin", "Dzikowski", "", "", "", ""],
+    ["ojciec", "Antoni", "Dzikowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Magdalena", "Dzikowska", "Sebestiańska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szczepan", "Dzikowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Sebestiańska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Imiona i nazwisko rodziców, słowo „сынъ”, dzień urodzenia i nazwa wsi pisane po wyskrobaniu; poprawki potwierdzone dopiskiem proboszcza pod wpisem. Nazwa wsi poprawiana i niepewna (może Жилинцы), dlatego nie podano formy polskiej."
+  },
+  {
+   "typ": "U",
+   "nr": "90",
+   "str": [38, 39],
+   "margines": "Бурыхъ[?]",
+   "kolumny": ["", "44", "11", "19"],
+   "tekst": ["… пятнадцатаго … | Апрѣля девятнадцатаго … | … | … | Анна … Іоанномъ | Ладыго … | …", "… Юринец. вол. Христо- | фора и Ѳеклы изъ Пѣлюховъ Бу- | рыхъ | … дочь | … аяся … | Апрѣля одинадцатаго … | … д. Бубновкѣ … | …", "… | … Илія Пѣлюхъ | съ Франциской | Михаила Дында- | ля[?] супругою", ""],
+   "data": "1915-04-11",
+   "data_aktu": "1915-04-19",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Anna", "Bury[?]", "", "", "", ""],
+    ["ojciec", "Krzysztof", "Bury[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Tekla", "Bury[?]", "Pieluch", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Eliasz", "Pieluch", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Dyndal[?]", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie wyblakłe, odczyt niepewny; w kolumnie rodziców „Бурыхъ”. Niepewne nazwisko chrzestnej (Дындаля)."
+  }
+ ],
+ "inne": ""
+}

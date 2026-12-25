@@ -1,0 +1,190 @@
+{
+ "strony": [123, 124],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "70",
+   "str": [123],
+   "margines": "Винярскихъ",
+   "kolumny": ["22", "9"],
+   "tekst": ["… пятнадцат.|года … Апрѣля|Двадцать второго …|… Сатановкѣ|… ось Дитя|именемъ Анеля|… поноса", "Крестьянъ Іос|ифа и Елисаветы|изъ Яцниковъ[?]|Винярскихъ|законныхъ су|пруговъ дочь|девяти лѣтъ|отъ роду Са|тановскихъ|прихожанъ", "… ее …|Іоаннъ Ладыго|…|Апрѣля двад|цать четверт. …"],
+   "data": "1915-04-22",
+   "data_aktu": "1915-04-24",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Aniela", "Winiarska", "", "9 lat", "córka Józefa", ""],
+    ["ojciec", "Józef", "Winiarski", "", "", "włościanin", ""],
+    ["matka", "Elżbieta", "Winiarska", "Jacnik", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Яцниковъ) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "71",
+   "str": [123],
+   "margines": "Новоселецкихъ",
+   "kolumny": ["23", "2/3"],
+   "tekst": ["… пятнадца|года … Апрѣля|Двадцать третьяго …|… д Войтовинѣ[?]|… ось Дитя|именемъ Верони|ка|… коклюша", "Крестьянъ [...]|и Бригиды изъ|Копачовъ Ново|селецкихъ закон|ныхъ супруговъ|дочь Двухъ тре|тихъ года отъ|роду Сатано|вская прихо|жанка", "… ее …|Іоаннъ Ладыго|…|Апрѣля двад|цать пятого …"],
+   "data": "1915-04-23",
+   "data_aktu": "1915-04-25",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["zmarły", "Weronika", "Nowosielecka", "", "2/3 roku", "", ""],
+    ["ojciec", "", "Nowosielecki", "", "", "włościanin", ""],
+    ["matka", "Brygida", "Nowosielecka", "Kopacz", "", "włościanka", ""]
+   ],
+   "uwagi": "Imię ojca zamazane, poprawiane, nieczytelne. Nazwa miejscowości odczytana niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "72",
+   "str": [123],
+   "margines": "Павенскихъ[?]",
+   "kolumny": ["29", "3/4"],
+   "tekst": ["… пятнадца|года … Апрѣля|Двадцать девятого …|… д Бубновкѣ|… ось Дитя|именемъ Анна|… конвульсіи", "Крестьянъ Іос|ифа и Анели|изъ Войта-|люковъ[?] Павен|скихъ[?] законныхъ|супруговъ дочь|трехъ четвер|ти года отъ|роду Сатанов|скихъ прихожанъ", "… ея …|Іоаннъ Ладыго|…|Апрѣля трид|цать первого …"],
+   "data": "1915-04-29",
+   "data_aktu": "",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["zmarły", "Anna", "Paweńska", "", "3/4 roku", "córka Józefa", ""],
+    ["ojciec", "Józef", "Paweński", "", "", "włościanin", ""],
+    ["matka", "Aniela", "Paweńska", "Wojtaluk", "", "włościanka", ""]
+   ],
+   "uwagi": "Data pogrzebu zapisana jako 31 kwietnia (dzień nieistniejący). Nazwisko Павенскихъ i nazwisko panieńskie matki (Войталюковъ) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "73",
+   "str": [123],
+   "margines": "Гребелюковъ[?]",
+   "kolumny": ["1", "74"],
+   "tekst": ["… пятнадцат.|года … Мая|первого …|… Куровкѣ|… ся Иванъ Ва|рѳоломеевичъ Гре|белюкъ[?] бывъ пріобщен|св. таинъ.|… старости", "Крестьянинъ|семидесяти че|тырехъ лѣтъ|отъ роду Сата|новскій прихо|жанинъ оставилъ|жену Гонорату|дѣтей: Стани|слава Петра|Іосифа Ана|стасію и Апо|лонію", "… его …|Іоаннъ Ладыго|…|Мая|третьяго …"],
+   "data": "1915-05-01",
+   "data_aktu": "1915-05-03",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["zmarły", "Jan", "Grebeluk", "", "74 lata", "włościanin, syn Bartłomieja", ""],
+    ["żona", "Honorata", "Grebeluk", "", "", "", ""],
+    ["syn", "Stanisław", "Grebeluk", "", "", "", ""],
+    ["syn", "Piotr", "Grebeluk", "", "", "", ""],
+    ["syn", "Józef", "Grebeluk", "", "", "", ""],
+    ["córka", "Anastazja", "", "", "", "", ""],
+    ["córka", "Apolonia", "", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko odczytane niepewnie (Гребелюкъ)."
+  },
+  {
+   "typ": "Z",
+   "nr": "74",
+   "str": [123],
+   "margines": "Явный",
+   "kolumny": ["5", "35"],
+   "tekst": ["… пятнадцат|года … Мая|пятого …|… Иванковцахъ|… ся Павелъ Юлі|ановъ Явный бывъ|пріобщенъ св. таинъ|… чехотки", "Крестьянинъ|тридцати пя|ти лѣтъ отъ|роду Сатановскій|прихожанинъ|оставилъ жену|Антонину изъ|Медвѣдевъ[?]|и сына Ста|нислава", "… его …|Іоаннъ Ладыго|…|Мая|седьмого …"],
+   "data": "1915-05-05",
+   "data_aktu": "1915-05-07",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["zmarły", "Paweł", "Jawny", "", "35 lat", "włościanin, syn Juliana", ""],
+    ["żona", "Antonina", "Jawna", "Miedwiediew", "", "", ""],
+    ["syn", "Stanisław", "Jawny", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie żony (Медвѣдевъ) odczytane niepewnie; może to być forma dopełniacza od Медвѣдь."
+  },
+  {
+   "typ": "Z",
+   "nr": "75",
+   "str": [124],
+   "margines": "Сѣковъ",
+   "kolumny": ["6", "7/32"],
+   "tekst": ["… пятнадцат.|года … Мая|шестого …|… Борщовкѣ[?]|… ось Дитя|именемъ Брониславъ|… кашля", "Крестьянъ Ан|тона и Тересы|изъ Лютыхъ Сѣ|ковъ законныхъ|супруговъ сынъ|семи мѣсяцевъ|отъ роду Са|тановскихъ|прихожанъ", "… ее …|Іоаннъ Ладыго|…|Мая|восьмого …"],
+   "data": "1915-05-06",
+   "data_aktu": "1915-05-08",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Bronisław", "Sików", "", "7 miesięcy", "syn Antoniego", ""],
+    ["ojciec", "Antoni", "Sików", "", "", "włościanin", ""],
+    ["matka", "Teresa", "Sików", "Luta", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko w dopełniaczu liczby mnogiej (Сѣковъ); mianownik może brzmieć Sik lub Sek. Wiek w kolumnie zapisany jako 7/32, w tekście siedem miesięcy. Nazwa miejscowości odczytana niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "76",
+   "str": [124],
+   "margines": "Дольный",
+   "kolumny": ["8", "72"],
+   "tekst": ["… пятнадцат.|года … Мая|восьмого …|… Жилёвкѣ[?]|… ся Иванъ Ива|новъ Долный бывъ|пріобщенъ св. таинъ|… простуды", "Крестьянинъ|семидесяти|двухъ лѣтъ отъ|роду вдовецъ по|Аннѣ изъ Гон|чарскихъ[?] Сата|новскій прихо|жанинъ оста|вилъ дѣтей: Фра|нциска Мартина[?]|Ивана Антона[?] Ма|ріанну и Анастасію", "… его …|Іоаннъ Ладыго|…|Мая|Десятого …"],
+   "data": "1915-05-08",
+   "data_aktu": "1915-05-10",
+   "miejsce": "Żylówka",
+   "osoby": [
+    ["zmarły", "Jan", "Dolny", "", "72 lata", "włościanin, wdowiec, syn Jana", ""],
+    ["żona", "Anna", "Dolna", "Gonczarska", "", "", ""],
+    ["syn", "Franciszek", "Dolny", "", "", "", ""],
+    ["syn", "Marcin", "Dolny", "", "", "", ""],
+    ["syn", "Jan", "Dolny", "", "", "", ""],
+    ["syn", "Antoni", "Dolny", "", "", "", ""],
+    ["córka", "Marianna", "", "", "", "", ""],
+    ["córka", "Anastazja", "", "", "", "", ""]
+   ],
+   "uwagi": "Na marginesie Дольный, w tekście Долный. Żona Anna zmarła wcześniej. Niepewne odczytanie: nazwisko panieńskie żony (Гончарскихъ), imiona dzieci Marcin i Antoni oraz nazwa miejscowości."
+  },
+  {
+   "typ": "Z",
+   "nr": "77",
+   "str": [124],
+   "margines": "Домбровскихъ",
+   "kolumny": ["10", "1/2"],
+   "tekst": ["… пятнадцат.|года … Мая|десятого …|… Турчинцахъ|… ось Дитя|именемъ Антонъ|… конвульсіи", "Крестьянъ Ива|на и Розаліи изъ|Чернековскихъ[?]|Домбровскихъ|законныхъ су|пруговъ сынъ|полъ года отъ|роду Сатановскихъ|прихожанъ", "… ее …|Іоаннъ Ладыго|…|Мая|Двѣнадцат. …"],
+   "data": "1915-05-10",
+   "data_aktu": "1915-05-12",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["zmarły", "Antoni", "Dombrowski", "", "pół roku", "syn Jana", ""],
+    ["ojciec", "Jan", "Dombrowski", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Dombrowska", "Czernekowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki odczytane niepewnie (Чернековскихъ lub Черниковскихъ)."
+  },
+  {
+   "typ": "Z",
+   "nr": "78",
+   "str": [124],
+   "margines": "Костковъ",
+   "kolumny": ["10", "1/2"],
+   "tekst": ["… пятнадцат|года … Мая|Десятого …|… Сатановкѣ|… ось Дитя|именемъ Францискъ|… конвульсіи", "Крестьянъ Іос|ифа и Анны изъ|Смолинскихъ|Костковъ за|конныхъ супру|говъ сынъ полъ|года отъ роду|Сатановскихъ|прихожанъ", "… ее …|Іоаннъ Ладыго|…|Мая|Двѣнадцатого …"],
+   "data": "1915-05-10",
+   "data_aktu": "1915-05-12",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Franciszek", "Kostek", "", "pół roku", "syn Józefa", ""],
+    ["ojciec", "Józef", "Kostek", "", "", "włościanin", ""],
+    ["matka", "Anna", "Kostek", "Smolińska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko w dopełniaczu liczby mnogiej (Костковъ); mianownik może brzmieć Kostek, Kostka lub Kostków."
+  },
+  {
+   "typ": "Z",
+   "nr": "79",
+   "str": [124],
+   "margines": "Боровцовъ[?]",
+   "kolumny": ["12", "1/2"],
+   "tekst": ["… пятнадцат|года … Мая|Двѣнадцатого …|… Куровкѣ|… ось Дитя|именемъ Аполонія|… конвульсіи", "Крестьянъ|Ивана и Маг|далены изъ Ко|зловскихъ Бо|ровцовъ[?] закон|ныхъ супруговъ|дочь полъ года|отъ роду Сата|новскихъ при|хожанъ", "… ее …|Іоаннъ Ладыго|…|Мая|четырнадцат. …"],
+   "data": "1915-05-12",
+   "data_aktu": "1915-05-14",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["zmarły", "Apolonia", "Borowiec", "", "pół roku", "córka Jana", ""],
+    ["ojciec", "Jan", "Borowiec", "", "", "włościanin", ""],
+    ["matka", "Magdalena", "Borowiec", "Kozłowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko w dopełniaczu liczby mnogiej (Боровцовъ), odczytane niepewnie; mianownik może brzmieć Borowiec lub Borowców."
+  }
+ ],
+ "inne": ""
+}

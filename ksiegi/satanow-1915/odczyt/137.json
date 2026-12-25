@@ -1,0 +1,190 @@
+{
+ "strony": [137, 138],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "140",
+   "str": [137],
+   "margines": "Душинскій",
+   "kolumny": ["12", "16"],
+   "tekst": ["… пятнадцатаго[?] | года … Сентяб | ря двадцатого[?] … | … Войтовцахъ | … ось дитя | именемъ Антонъ | бывъ пріобщенъ св. таинъ | … грыжи[?]", "Крестьянъ Іоси | сфа[?] и Ядвиги изъ | Новоселецкихъ | Душинскихъ сынъ | шестнадцати | лѣтъ отъ роду | Сатановскихъ[?] | прихожанъ", "… его … | Іоаннъ Ладыго | … | Сентября | четырнадцат[?] … | …"],
+   "data": "1915-09-12",
+   "data_aktu": "1915-09-14",
+   "miejsce": "Wójtowce",
+   "osoby": [
+    ["zmarły", "Antoni", "Duszyński", "", "16 lat", "syn Józefa", ""],
+    ["ojciec", "Józef", "Duszyński", "", "", "włościanin", ""],
+    ["matka", "Jadwiga", "Duszyńska", "Nowosielecka", "", "włościanka", ""]
+   ],
+   "uwagi": "Dzień zgonu: w kolumnie 12, w tekście słownie jakby „двадцатого” (20); przyjęto 12, bo pogrzeb odbył się 14 września. Odczyt nazwiska Душинскій niepewny w środkowych literach."
+  },
+  {
+   "typ": "Z",
+   "nr": "141",
+   "str": [137],
+   "margines": "Заричная",
+   "kolumny": ["13", "28"],
+   "tekst": ["… пятнадцат[?] | года … Сентябр | тринадцотаго … | … Сатановкѣ | … ась Елисавета | изъ Граговскихъ[?] Зари | чная[?] бывъ пріобщ. св. | таинъ | … поноса", "Крестьянка | двадцати вось | ми лѣтъ отъ | роду вдова по | слѣ Михаила | Заричнаго Са | тановская при | хожанка | оставила сы | на Іосифа", "… ея … | Іоаннъ Ладыго | … | Сентября пя | тнадцотаго … | …"],
+   "data": "1915-09-13",
+   "data_aktu": "1915-09-15",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Elżbieta", "Zariczna", "Gragowska[?]", "28 lat", "wdowa, włościanka", ""],
+    ["mąż", "Michał", "Zariczny", "", "", "nieżyjący", ""],
+    ["syn", "Józef", "Zariczny", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie zmarłej niepewne (Граговскихъ, może Граковскихъ lub Грановскихъ)."
+  },
+  {
+   "typ": "Z",
+   "nr": "142",
+   "str": [137],
+   "margines": "Новаковъ",
+   "kolumny": ["20", "1/52"],
+   "tekst": ["… пятнадцат[?] | года … Сентябр | двадцатого … | … Сатановкѣ | … ось дитя | именемъ Елена | …", "Крестьянъ Ива | на и Антонины | изъ Смолинскихъ | Новаковъ закон | ныхъ супруговъ | дочь одной недѣ | ли отъ роду | Сатановскихъ | прихожанъ", "… ея … | Іоаннъ Ладыго | … | Сентября | двадцать[?] … | …"],
+   "data": "1915-09-20",
+   "data_aktu": "",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Helena", "Nowak", "", "1 tydzień", "córka Jana", ""],
+    ["ojciec", "Jan", "Nowak", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Nowak", "Smolińska", "", "włościanka", ""]
+   ],
+   "uwagi": "Dzień pogrzebu zapisany tylko jako „двадцать” (20?), być może niedokończony, dlatego data pogrzebu pozostawiona pusta. Przyczyny zgonu nie podano. Nazwisko na marginesie w formie Новаковъ."
+  },
+  {
+   "typ": "Z",
+   "nr": "143",
+   "str": [137],
+   "margines": "Мазуровъ",
+   "kolumny": ["24", "2"],
+   "tekst": ["… пятнадцат[?] | года … Сентябр | двадцать четвертаго … | … Войтовцахъ | … ось дитя | именемъ Іосифъ | … конвульсіи", "Крестьянъ Ива | на и Анны изъ | Мервовъ[?] Мазу | ровъ законныхъ | супруговъ сынъ | двухъ лѣтъ | отъ роду Сата | новскихъ при | хожанъ", "… ея … | Іоаннъ Ладыго | … | Сентября | двадцать шестого[?] … | …"],
+   "data": "1915-09-24",
+   "data_aktu": "1915-09-26",
+   "miejsce": "Wójtowce",
+   "osoby": [
+    ["zmarły", "Józef", "Mazur", "", "2 lata", "syn Jana", ""],
+    ["ojciec", "Jan", "Mazur", "", "", "włościanin", ""],
+    ["matka", "Anna", "Mazur", "Merwa[?]", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Мервовъ). Dzień pogrzebu (26) odczytany niepewnie. Nazwisko na marginesie w formie Мазуровъ."
+  },
+  {
+   "typ": "Z",
+   "nr": "144",
+   "str": [137],
+   "margines": "Зимная",
+   "kolumny": ["23", "42"],
+   "tekst": ["… пятнадцата[?] | года … Сентября | двадцать третьяго … | … Сатановкѣ | … ась Анастасія | Антоновна изъ Смоли | нскихъ[?] Зимная бывъ | пріобщена св. таинъ | … холеры", "Крестьянка | сорока двухъ | лѣтъ отъ роду | вдова послѣ Іо | сифа Зимнаго | Сатановская при | хожанка оста | вила дѣтей: | Ивана и Роза | лію.", "… ея … | Іоаннъ Ладыго | … | Сентября | двадцать четверта[?] … | …"],
+   "data": "1915-09-23",
+   "data_aktu": "1915-09-24",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Anastazja", "Zimna", "Smolińska[?]", "42 lata", "wdowa, córka Antoniego", ""],
+    ["mąż", "Józef", "Zimny", "", "", "nieżyjący", ""],
+    ["syn", "Jan", "Zimny", "", "", "", ""],
+    ["córka", "Rozalia", "Zimna", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie zmarłej niepewne (Смолинскихъ?). Dzień pogrzebu (24) odczytany niepewnie. Pierwsza cyfra wieku niewyraźna; w tekście słownie 42."
+  },
+  {
+   "typ": "Z",
+   "nr": "145",
+   "str": [138],
+   "margines": "Крыштановичъ[?]",
+   "kolumny": ["26", "7"],
+   "tekst": ["… пятнадцатаго | года … Сентября | двадцать шестого … | … Спасовкѣ[?] | … ось дитя | именемъ Станиславъ | … воспаленія легкихъ", "Крестьянъ Петра | и Екатерины изъ | Ващинскихъ[?] Кры | штановичевъ[?] | законныхъ суп | руговъ сынъ | семи лѣтъ отъ | роду Сатано | вскихъ прихо | жанъ", "… ее … | Іоаннъ Ладыго | … | Сентября два | дцать восьмого … | …"],
+   "data": "1915-09-26",
+   "data_aktu": "1915-09-28",
+   "miejsce": "Spasówka[?]",
+   "osoby": [
+    ["zmarły", "Stanisław", "Krysztanowicz[?]", "", "7 lat", "syn Piotra", ""],
+    ["ojciec", "Piotr", "Krysztanowicz[?]", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Krysztanowicz[?]", "Waszczyńska[?]", "", "włościanka", ""]
+   ],
+   "uwagi": "Odczyt nazwiska niepewny (Крыштановичъ), margines częściowo w zagięciu karty. Niepewne także nazwisko panieńskie matki (Ващинскихъ) i nazwa wsi (Спасовкѣ)."
+  },
+  {
+   "typ": "Z",
+   "nr": "146",
+   "str": [138],
+   "margines": "Вытка[?]",
+   "kolumny": ["1", "2"],
+   "tekst": ["… пятнадцота[?] | года … Октября | первого … | … Иванковцахъ | … ось дитя | именемъ Николай | … неопредѣленной | болѣзни", "Крестьянки | Анны Вытка[?] | незамужной | матери сынъ | двухъ лѣтъ | отъ роду Са | тановскихъ | прихожанъ", "… ее … | Іоаннъ Ладыго | … | Октября | третьяго … | …"],
+   "data": "1915-10-01",
+   "data_aktu": "1915-10-03",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["zmarły", "Mikołaj", "Wytka[?]", "", "2 lata", "syn Anny", ""],
+    ["matka", "Anna", "Wytka[?]", "", "", "włościanka, niezamężna", ""]
+   ],
+   "uwagi": "Dziecko nieślubne. Odczyt nazwiska niepewny (Вытка, może Витка); por. wpis 148."
+  },
+  {
+   "typ": "Z",
+   "nr": "147",
+   "str": [138],
+   "margines": "Ладанскій[?]",
+   "kolumny": ["1", "72"],
+   "tekst": ["… пятнадцата[?] | года … Октября | первого … | … Сатановкѣ | … ся Войтѣхъ | Лукичъ Ладан | скій[?] бывъ пріобщенъ | св. таинъ | … старости", "Крестьянинъ | семидесяти двухъ | лѣтъ отъ роду | Сатановскихъ при | хожанъ оставилъ | жену Петрунелю[?] | изъ Колодзеевъ[?] | и дѣтей: Марі | анну Аполонію | Елисавету и | Агнесу", "… его … | Іоанъ Ладыго | … | Октября | третьяго … | …"],
+   "data": "1915-10-01",
+   "data_aktu": "1915-10-03",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Wojciech", "Ladański[?]", "", "72 lata", "włościanin, syn Łukasza", ""],
+    ["żona", "Petronela", "Ladańska[?]", "Kołodziej[?]", "", "", ""],
+    ["córka", "Marianna", "Ladańska[?]", "", "", "", ""],
+    ["córka", "Apolonia", "Ladańska[?]", "", "", "", ""],
+    ["córka", "Elżbieta", "Ladańska[?]", "", "", "", ""],
+    ["córka", "Agnieszka", "Ladańska[?]", "", "", "", ""]
+   ],
+   "uwagi": "Odczyt nazwiska zmarłego niepewny: na marginesie i w tekście Ладанскій lub Ладенскій / Ладельскій. Nazwisko panieńskie żony niepewne (Колодзеевъ). Nazwiska córek podano za ojcem."
+  },
+  {
+   "typ": "Z",
+   "nr": "148",
+   "str": [138],
+   "margines": "Вытка[?]",
+   "kolumny": ["2", "42"],
+   "tekst": ["… пятнадцат[?] | года … Октября | второго … | … Иванковцахъ | … ась Агнеса | изъ Стадниковъ Вы | тка[?] бывъ пріобщенъ | св. таинъ. | … внутренней болѣзни", "Крестьянка со | рока двухъ лѣтъ | отъ роду Сата | новская прихо | жанка. Остави | ла мужа Ивана | Вытку[?] дѣтей: | Іосифа Юліана | Павла Анну | и Антонину", "… ея … | Іоаннъ Ладыго | … | Октября | четвертаго … | …"],
+   "data": "1915-10-02",
+   "data_aktu": "1915-10-04",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["zmarły", "Agnieszka", "Wytka[?]", "Stadnik", "42 lata", "włościanka", ""],
+    ["mąż", "Jan", "Wytka[?]", "", "", "", ""],
+    ["syn", "Józef", "Wytka[?]", "", "", "", ""],
+    ["syn", "Julian", "Wytka[?]", "", "", "", ""],
+    ["syn", "Paweł", "Wytka[?]", "", "", "", ""],
+    ["córka", "Anna", "Wytka[?]", "", "", "", ""],
+    ["córka", "Antonina", "Wytka[?]", "", "", "", ""]
+   ],
+   "uwagi": "Odczyt nazwiska niepewny (Вытка, może Витка); por. wpis 146."
+  },
+  {
+   "typ": "Z",
+   "nr": "149",
+   "str": [138],
+   "margines": "Кошалка[?]",
+   "kolumny": ["4", "80"],
+   "tekst": ["… пятнадцат[?] | года … Октября | четвертаго … | … Борщовкѣ[?] | … ся Иванъ Мар | тиновъ Кошал | ка[?] бывъ пріобщенъ | св. таинъ | … старости", "Крестьянинъ | восьмидесяти | лѣтъ отъ роду | вдовецъ послѣ | Маланіи Нико | лаевны Сатано | вскій прихожа | нинъ оставилъ | дѣтей Кристи | ну[?] Параскеву | и Анну", "… его … | Іоаннъ Ладыго | … | Октября | шестого … | …"],
+   "data": "1915-10-04",
+   "data_aktu": "1915-10-06",
+   "miejsce": "Borszczówka[?]",
+   "osoby": [
+    ["zmarły", "Jan", "Koszałka[?]", "", "80 lat", "wdowiec, syn Marcina", ""],
+    ["żona", "Melania", "Koszałka[?]", "", "", "nieżyjąca, córka Mikołaja", ""],
+    ["córka", "Krystyna[?]", "Koszałka[?]", "", "", "", ""],
+    ["córka", "Paraskewa", "Koszałka[?]", "", "", "", ""],
+    ["córka", "Anna", "Koszałka[?]", "", "", "", ""]
+   ],
+   "uwagi": "Odczyt nazwiska niepewny (Кошалка), margines częściowo w zagięciu karty. Niepewne także nazwa wsi (Борщовкѣ) i imię pierwszej córki. Nazwiska żony i córek podano za zmarłym."
+  }
+ ],
+ "inne": ""
+}

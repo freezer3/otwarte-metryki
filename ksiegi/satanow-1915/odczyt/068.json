@@ -1,0 +1,106 @@
+{
+ "strony": [68, 69],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "161",
+   "str": [68, 69],
+   "margines": "Шатковская[?]",
+   "kolumny": ["", "77", "6 Нояб.", "22"],
+   "tekst": ["… пятнадцатаго …|Августа двадцать второго …|В-а-н-д-а … Іоанномъ|Ладыго …", "Мѣщанъ|~~Крестьянъ~~ гор. Гамбина Варша|вской губ. Вацлава и Ѳеофили|ур. Тарнасюкъ[?] Шатковскихъ[?] … д-о-ч-ь|… аяся …|Ноября шестого …|… М. Сатановѣ …", "… Игнатій|Грессель[?] съ Марі-|ею Іосифа Звена-|гродскаго[?] супругою"],
+   "data": "1915-11-06",
+   "data_aktu": "1915-08-22",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Wanda", "Szatkowska", "", "", "", ""],
+    ["ojciec", "Wacław", "Szatkowski", "", "", "mieszczanin", "Gąbin, gubernia warszawska"],
+    ["matka", "Teofila", "Szatkowska", "Tarnasiuk", "", "mieszczanka", "Gąbin, gubernia warszawska"],
+    ["chrzestny", "Ignacy", "Gressel", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Zwenagrodzka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Data urodzenia niemożliwa: 6 listopada „tegoż roku” (1915) jest późniejsze niż chrzest 22 sierpnia 1915; prawdopodobnie chodzi o 6 listopada 1914. Niepewny odczyt nazwisk: Szatkowski (możliwe Szaczkowski lub Szotkowski), Tarnasiuk (możliwe Ternasiuk), Gressel (możliwe Bressel), Zwenagrodzka (możliwe Zwenigrodzka). Drukowane „Крестьянъ” skreślone i zastąpione przez „Мѣщанъ”."
+  },
+  {
+   "typ": "U",
+   "nr": "162",
+   "str": [68, 69],
+   "margines": "Шафранскихъ[?]",
+   "kolumny": ["", "78", "17", "24"],
+   "tekst": ["… пятнадцатаго …|Августа двадцать четверта|го …|А-п-о-л-о-н-і-я … Іоанномъ|Ладыго …", "… Купинской вол. Юліана|и Маріи Викентіевны Шаф-|ранскихъ … д-о-ч-ь|… аяся …|Августа семнадцатаго …|… М. Сатановѣ …", "… Петръ Фру-|тынскій[?] съ Анелею|Юліана Фрутын|скаго[?] супругою"],
+   "data": "1915-08-17",
+   "data_aktu": "1915-08-24",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Apolonia", "Szafrańska", "", "", "", ""],
+    ["ojciec", "Julian", "Szafrański", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Maria", "Szafrańska", "", "", "córka Wincentego", "gmina Kupin"],
+    ["chrzestny", "Piotr", "Frutyński", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Frutyńska", "", "", "żona Juliana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepodane. Niepewny odczyt nazwiska chrzestnych: Frutyński (możliwe Frutiński)."
+  },
+  {
+   "typ": "U",
+   "nr": "163",
+   "str": [68, 69],
+   "margines": "Себестіанскій[?]",
+   "kolumny": ["85", "", "20", "22"],
+   "tekst": ["… пятнадцатаго …|Августа двадцать второго …|І-о-с-и-ф-ъ … Іоанномъ|Ладыго …", "… Юринец. вол. Варѳоло|мея и Розаліи изъ Грабовскихъ|Севестіанскихъ … с-ы-н-ъ|… ійся …|Августа двадцатаго …|… д. Жаглевкѣ[?] …", "… Симонъ|Грабовскій съ|Анною Дольную[?]"],
+   "data": "1915-08-20",
+   "data_aktu": "1915-08-22",
+   "miejsce": "Żaglewka",
+   "osoby": [
+    ["dziecko", "Józef", "Sebestiański", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Sebestiański", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Sebestiańska", "Grabowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szymon", "Grabowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Dolna", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie „Себестіанскій”, w tekście „Севестіанскихъ” (Sewestiański). Niepewny odczyt nazwy wsi (Жаглевка) i nazwiska chrzestnej (Dolna)."
+  },
+  {
+   "typ": "U",
+   "nr": "164",
+   "str": [68, 69],
+   "margines": "Медвѣдовъ",
+   "kolumny": ["86", "", "21", "23"],
+   "tekst": ["… пятнадцатаго …|Августа двадцать третьяго …|М-и-х-а-и-лъ … Іоанномъ|Ладыго …", "… Кузьм. вол. Михаи|ла и Анны изъ Трачевъ Мед|вѣдевъ … с-ы-н-ъ|… ійся …|Августа двадцать перваго …|… Турчинцахъ …", "… Иванъ Мед-|вѣдь съ Розаліею|Фарфуревскую[?]"],
+   "data": "1915-08-21",
+   "data_aktu": "1915-08-23",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Michał", "Miedwiedź", "", "", "", ""],
+    ["ojciec", "Michał", "Miedwiedź", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Miedwiedź", "Tracz", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Miedwiedź", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Farfurewska", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie „Медвѣдовъ”, w tekście „Медвѣдевъ”; formę Miedwiedź przyjęto według zapisu chrzestnego („Медвѣдь”). Niepewny odczyt nazwiska chrzestnej: Farfurewska."
+  },
+  {
+   "typ": "U",
+   "nr": "165",
+   "str": [68, 69],
+   "margines": "Волянинов[...]",
+   "kolumny": ["", "79", "16", "23"],
+   "tekst": ["… пятнадцатаго …|Августа двадцать третьяго …|Е-л-е-н-а … Іоанномъ|Ладыго …", "… Кузьм. вол. Николая|и Констанціи изъ Слободзяновъ|Оляниновъ[?] … д-о-ч-ь|… аяся …|Августа шестнадцатаго …", "… Антонъ|Гольпинъ[?] съ Ма|ріею Гольпино-|вой[?]"],
+   "data": "1915-08-16",
+   "data_aktu": "1915-08-23",
+   "miejsce": "",
+   "osoby": [
+    ["dziecko", "Helena", "Wolanin", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Wolanin", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Konstancja", "Wolanin", "Słobodzian", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Golpin", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Golpin", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie „Волянинов…” (koniec ucięty na dole strony), w tekście „Оляниновъ” (Olanin); w wykazie osób przyjęto formę z marginesu. Miejsce urodzenia niewpisane, rubryka pusta. Niepewny odczyt nazwiska chrzestnych: Golpin (możliwe Golnin lub Golszin)."
+  }
+ ],
+ "inne": ""
+}

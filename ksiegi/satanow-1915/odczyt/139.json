@@ -1,0 +1,192 @@
+{
+ "strony": [139, 140],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "150",
+   "str": [139],
+   "margines": "Вытка",
+   "kolumny": ["4", "26"],
+   "tekst": ["… пятнадцат[?] | года … Октября | четвертаго … | … Иванковцахъ | … ась Анна | Ивановна Вытка | бывъ пріобщена св. таинъ | … поноса", "Крестьянка | двадцати ше | сти лѣтъ отъ | роду дѣвица | Сатановская | прихожанка", "… ея … | Іоаннъ Ладыго | … | Октября | шестого … | …"],
+   "data": "1915-10-04",
+   "data_aktu": "1915-10-06",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["zmarły", "Anna", "Wytka", "", "26 lat", "włościanka, panna, córka Jana", "Iwankowce"]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "Z",
+   "nr": "151",
+   "str": [139],
+   "margines": "Колодзейскихъ",
+   "kolumny": ["4", "1 1/2"],
+   "tekst": ["… пятнадца[?] | года … Октября | четвертаго … | … Спасовкѣ | … ось дитя | именемъ Марія | … поноса", "Крестьянъ | Франциска | и Анны изъ Ру | дницкихъ[?] Коло | дзейскихъ закон | ныхъ супруговъ | дочь полтора | года отъ роду | Сатановскихъ | прихожанъ", "… ея … | Іоаннъ Ладыго | … | Октября | шестого … | …"],
+   "data": "1915-10-04",
+   "data_aktu": "1915-10-06",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["zmarły", "Maria", "Kołodziejska", "", "1,5 roku", "włościanka", "Spasówka"],
+    ["ojciec", "Franciszek", "Kołodziejski", "", "", "włościanin", ""],
+    ["matka", "Anna", "Kołodziejska", "Rudnicka", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Rudnicka) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "152",
+   "str": [139],
+   "margines": "Зіомбаковъ",
+   "kolumny": ["11.", "8"],
+   "tekst": ["… пятнадцат[?] | года … Октября | одинадцатаго … | … Турчинцахъ | … ось дитя | именемъ Павелъ | … скарлятины", "Крестьянъ | Исидора и Ро- | заліи изъ Зіом | бовъ[?] Зіомбаковъ | законныхъ су | пруговъ сынъ | восьми лѣтъ | отъ роду | Сатановскихъ | прихожанъ", "… его … | Іоаннъ Ладыго | … | Октября | тринадцатаго … | …"],
+   "data": "1915-10-11",
+   "data_aktu": "1915-10-13",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["zmarły", "Paweł", "Ziombak", "", "8 lat", "włościanin", "Turczyńce"],
+    ["ojciec", "Izydor", "Ziombak", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Ziombak", "Ziomb", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Ziomb) odczytane niepewnie. Tego samego dnia zmarła Aniela, dziecko tych samych rodziców, także 8 lat (nr 153)."
+  },
+  {
+   "typ": "Z",
+   "nr": "153",
+   "str": [139],
+   "margines": "Зіомбаковъ",
+   "kolumny": ["11", "8"],
+   "tekst": ["… пятнадцат[?] | года … Октября | одинадцатаго … | … Турчинцахъ | … ось дитя | именемъ Анеля | … конвульсіи", "Крестьянъ Иси | дора и Розаліи | изъ Зіомбовъ[?] Зіо | мбаковъ закон | ныхъ супруговъ | дочь восьми | лѣтъ отъ роду | Сатановскихъ | прихожанъ", "… ея … | Іоаннъ Ладыго | … | Октября | тринадцатаго … | …"],
+   "data": "1915-10-11",
+   "data_aktu": "1915-10-13",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["zmarły", "Aniela", "Ziombak", "", "8 lat", "włościanka", "Turczyńce"],
+    ["ojciec", "Izydor", "Ziombak", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Ziombak", "Ziomb", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Ziomb) odczytane niepewnie. Tego samego dnia zmarł Paweł, dziecko tych samych rodziców, także 8 lat (nr 152)."
+  },
+  {
+   "typ": "Z",
+   "nr": "154",
+   "str": [139],
+   "margines": "Продусовъ[?]",
+   "kolumny": ["12", "8/12"],
+   "tekst": ["… пятнадца[?] | года … Октября | двандцатаго[?] … | … Борщовкѣ | … ось дитя | именемъ Францискъ | … конвульсіи", "Крестьянинъ | Франциска и Ан | ны изъ Бидаковъ[?] | Продусовъ[?] закон | ныхъ супруговъ | сынъ восьми мѣ | сяцевъ отъ ро | ду Сатанов | скихъ прихо | жанъ", "… его … | Іоаннъ Ладыго | … | Октября | четырнадцат[?] … | …"],
+   "data": "1915-10-12",
+   "data_aktu": "1915-10-14",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Franciszek", "Produs", "", "8 miesięcy", "włościanin", "Borszczówka"],
+    ["ojciec", "Franciszek", "Produs", "", "", "włościanin", ""],
+    ["matka", "Anna", "Produs", "Bidak", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko Produs oraz nazwisko panieńskie matki (Bidak) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "155",
+   "str": [140],
+   "margines": "Блихарскій",
+   "kolumny": ["13", "76"],
+   "tekst": ["… пятнадцат[?] | года … Октября | тринадцатаго … | … Жилевка[?] | … ся Антонъ | Блихарскій бывъ | пріобщенъ св. таинъ | … старости", "Крестьянинъ | семидесяти | шести лѣтъ | отъ роду вдовецъ | по Агнесѣ[?] изъ Ку | дмановскихъ[?] Са | тановскихъ при | хожанинъ Оста | вилъ дѣтей: Нико | лая Фабіана Сусан | ну Розалію и Анну", "… его … | Іоаннъ Ладыго | … | Октября | пятнадцат[?] … | …"],
+   "data": "1915-10-13",
+   "data_aktu": "1915-10-15",
+   "miejsce": "Żylewka",
+   "osoby": [
+    ["zmarły", "Antoni", "Blicharski", "", "76 lat", "włościanin, wdowiec", "Żylewka"],
+    ["żona", "Agnieszka", "Blicharska", "Kudmanowska", "", "", ""],
+    ["syn", "Mikołaj", "Blicharski", "", "", "", ""],
+    ["syn", "Fabian", "Blicharski", "", "", "", ""],
+    ["córka", "Zuzanna", "Blicharska", "", "", "", ""],
+    ["córka", "Rozalia", "Blicharska", "", "", "", ""],
+    ["córka", "Anna", "Blicharska", "", "", "", ""]
+   ],
+   "uwagi": "Żona zmarła wcześniej; jej imię (Agnieszka) i nazwisko panieńskie (Kudmanowska) odczytane niepewnie. Nazwa miejscowości niepewna. Nazwiska dzieci podane według ojca."
+  },
+  {
+   "typ": "Z",
+   "nr": "156",
+   "str": [140],
+   "margines": "Козловскихъ",
+   "kolumny": ["25", "7/12"],
+   "tekst": ["… пятнадца[?] | года … Октября | двадцать пятого … | … Сатановкѣ | … ось дитя | именемъ Агнеса | … конвульсіи", "Крестьянъ Іоси | фа и Анны изъ | Подгурскихъ Коз | ловскихъ закон | ныхъ супруговъ | дочь семи мѣ | сяцевъ отъ | роду Сата | новскихъ при | хожанъ", "… ея … | Іоаннъ Ладыго | … | Октября два | дцать седьмого … | …"],
+   "data": "1915-10-25",
+   "data_aktu": "1915-10-27",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Agnieszka", "Kozłowska", "", "7 miesięcy", "włościanka", "Satanówka"],
+    ["ojciec", "Józef", "Kozłowski", "", "", "włościanin", ""],
+    ["matka", "Anna", "Kozłowska", "Podgórska", "", "włościanka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "Z",
+   "nr": "157",
+   "str": [140],
+   "margines": "Винярскій",
+   "kolumny": ["6", "73"],
+   "tekst": ["… пятнадцат[?] | года … Октября | шестого … | … Иванковцахъ | … ся Антонъ | Винярскій бывъ | пріобщенъ св. таинъ | … старости", "Крестьянъ семи | десяти трехъ | лѣтъ отъ роду | Сатановскій | прихожанинъ | Оставилъ жену | Олимпію[?] изъ Жу | жицкихъ[?] дѣ | тей: Маріанна | Вячеслава[?] Стани | слава Іосифа Доми | ника[?] и Франциску", "… его … | Іоаннъ Ладыго | … | Октября | восьмого … | …"],
+   "data": "1915-10-06",
+   "data_aktu": "1915-10-08",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["zmarły", "Antoni", "Winiarski", "", "73 lata", "włościanin", "Iwankowce"],
+    ["żona", "Olimpia", "Winiarska", "[...]", "", "", ""],
+    ["syn", "Marian", "Winiarski", "", "", "", ""],
+    ["syn", "Wacław", "Winiarski", "", "", "", ""],
+    ["syn", "Stanisław", "Winiarski", "", "", "", ""],
+    ["syn", "Józef", "Winiarski", "", "", "", ""],
+    ["syn", "Dominik", "Winiarski", "", "", "", ""],
+    ["córka", "Franciszka", "Winiarska", "", "", "", ""]
+   ],
+   "uwagi": "Imię żony (Olimpia) niepewne, jej nazwisko panieńskie nieczytelne (może „Жужицкихъ”). Imiona dzieci Marian (może Marianna), Wacław i Dominik (może Dominika) niepewne. Nazwiska dzieci podane według ojca. Wpis poza kolejnością dat."
+  },
+  {
+   "typ": "Z",
+   "nr": "158",
+   "str": [140],
+   "margines": "Рыба",
+   "kolumny": ["29", "55"],
+   "tekst": ["… пятнадцат[?] | года … Октября | двадцать девятого … | … Богословкѣ | … ось Агнеса | Войцѣховна изъ Фра | бсровъ[?] Рыба бывъ прі | общенъ св. таинъ | … простуды", "Крестьянка пя | тидесяти пя | ти лѣтъ отъ | роду Сатанов | ская прихожа | нка Оставила | мужа Войтѣ | ха[?] Рыбу дѣтей | Ивана Анну | Іосифа и Ма- | ріанну", "… ея … | Іоаннъ Ладыго | … | Октября три | дцатого … | …"],
+   "data": "1915-10-29",
+   "data_aktu": "1915-10-30",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["zmarły", "Agnieszka", "Ryba", "[...]", "55 lat", "włościanka, córka Wojciecha", "Bogosłówka"],
+    ["mąż", "Wojciech", "Ryba", "", "", "", ""],
+    ["syn", "Jan", "Ryba", "", "", "", ""],
+    ["córka", "Anna", "Ryba", "", "", "", ""],
+    ["syn", "Józef", "Ryba", "", "", "", ""],
+    ["córka", "Marianna", "Ryba", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie zmarłej niepewne (zapis „изъ Фра|б?ровъ”, może Fraber lub podobnie). Imię męża (Wojciech) odczytane niepewnie. Nazwiska dzieci podane według ojca."
+  },
+  {
+   "typ": "Z",
+   "nr": "159",
+   "str": [140],
+   "margines": "Душинская",
+   "kolumny": ["28", "26"],
+   "tekst": ["… пятнадцат[?] | года … Октября | двадцать восьмого … | … Клитковкѣ[?] | … ось Розалія Севест[?] | ановна[?] изъ Новаковъ | Душинская бывъ прі | общенъ св. таинъ | … вередовъ[?]", "Крестьянка двад | цати шести | лѣтъ отъ роду | Сатановская | прихожанка | Оставила мужа | Іосифа Душин | скаго дѣтей: | Маріанну и Адама[?]", "… ея … | Іоаннъ Ладыго | … | Октября | тридцатого … | …"],
+   "data": "1915-10-28",
+   "data_aktu": "1915-10-30",
+   "miejsce": "Klitkówka",
+   "osoby": [
+    ["zmarły", "Rozalia", "Duszyńska", "Nowak", "26 lat", "włościanka, córka Sebastiana", "Klitkówka"],
+    ["mąż", "Józef", "Duszyński", "", "", "", ""],
+    ["córka", "Marianna", "Duszyńska", "", "", "", ""],
+    ["syn", "Adam", "Duszyński", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne: nazwa miejscowości, imię ojca zmarłej (z patronimikum, może Sebastian), imię syna Adama. Nazwiska dzieci podane według ojca."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [82, 83],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "196",
+   "str": [82, 83],
+   "margines": "Зызяковъ",
+   "kolumny": ["104", "", "30 окт", "1"],
+   "tekst": ["Тысяча девятьсотъ пятнадца|таго года ноября первого дня, въ|Сатановскомъ римско-католи|ческомъ приходскомъ костелѣ|окрещенъ младенецъ именемъ|Францискъ, ксендзомъ Іоан|номъ Ладыго, мѣстнымъ|Настоятелемъ съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости|Лаврентія и Анны Слѣдзіов=[?]|скихъ Зызяковъ, законныхъ су|пруговъ сынъ родившійся|тридцатаго октября|сего года въ Войтовинѣ[?]|Сатановскомъ при|ходѣ", "Воспріемниками|были Мартинъ|Калита съ Марі|анною Петра|Зызяка супру|гою"],
+   "data": "1915-10-30",
+   "data_aktu": "1915-11-01",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Franciszek", "Zyziak", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Zyziak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Zyziak", "Śledziowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marcin", "Kalita", "", "", "", ""],
+    ["chrzestna", "Marianna", "Zyziak", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: Слѣдзіовскихъ lub Смѣдзіовскихъ. Nazwa miejscowości (Войтовинѣ) niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "197",
+   "str": [82, 83],
+   "margines": "Лисовыковъ",
+   "kolumny": ["", "93", "1", "1"],
+   "tekst": ["Тысяча девятьсотъ пятнад|цатаго года ноября первого|дня, въ Сатановскомъ римско|католическомъ приходскомъ|костелѣ окрещенъ младенецъ|именемъ Маріанна,|ксендзомъ Іоанномъ Ладыго|мѣстнымъ Настоятелемъ|съ совершеніемъ всѣхъ обрядовъ|таинства", "Крестьянъ Юринецкой волости|Павла и Розаліи изъ Бавров=[?]|скихъ Лисовыковъ законныхъ|супруговъ дочь родившаяся|первого ноября сего года|въ Зверховцахъ[?] Сатано|вского прихода", "Воспріемниками|были Иванъ Шо=|лдра съ Юзефою|Ивана Марцины|шенного[?] супру|гою."],
+   "data": "1915-11-01",
+   "data_aktu": "1915-11-01",
+   "miejsce": "Zwerchowce",
+   "osoby": [
+    ["dziecko", "Marianna", "Lisowyk", "", "", "", ""],
+    ["ojciec", "Paweł", "Lisowyk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Lisowyk", "Bawrowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Szołdra", "", "", "", ""],
+    ["chrzestna", "Józefa", "Marcynyszyn", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Бавровскихъ), nazwisko chrzestnej (Марцинышенного) i nazwa wsi (Зверховцахъ lub Зверковцахъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "198",
+   "str": [82, 83],
+   "margines": "Загурскихъ",
+   "kolumny": ["", "94", "6", "8"],
+   "tekst": ["Тысяча девятьсотъ пятна|дцатаго года ноября восьмо|го дня, въ Сатановскомъ|Римско католическомъ|приходскомъ костелѣ|окрещенъ младенецъ име|немъ Станиславъ[?], ксендзомъ|Іоанномъ Ладыго Насто|ятелемъ съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой|волости Іоакима и Людви|ка изъ Попѣлевъ Загурскихъ|законныхъ супруговъ|дочь родившаяся ноября|шестого сего года въ|Иванковцахъ, Сатано|вскаго прихода", "Воспріемниками|были Иванъ Кобе|рницкій[?] съ Ми|халиною Стани|слава Попѣля|супругою"],
+   "data": "1915-11-06",
+   "data_aktu": "1915-11-08",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Zagurski", "", "", "", ""],
+    ["ojciec", "Joachim", "Zagurski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Ludwika", "Zagurska", "Popiel", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Kobernicki", "", "", "", ""],
+    ["chrzestna", "Michalina", "Popiel", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Sprzeczność co do płci: imię zapisane w formie męskiej (Станиславъ), lecz wpis liczony w rubryce żeńskiej i dziecko nazwane córką (дочь); być może Stanisława. Imię matki zapisane \"Людвика\" bez odmiany. Nazwisko chrzestnego niepewne (Коберницкій lub Коберицкій)."
+  },
+  {
+   "typ": "U",
+   "nr": "199",
+   "str": [82, 83],
+   "margines": "Юзвиковъ",
+   "kolumny": ["", "95", "3", "8"],
+   "tekst": ["Тысяча девятьсотъ пятна|дцатаго года Ноября вось|мого дня въ Сатановскомъ|Римско-Католическомъ|приходскомъ костелѣ|окрещенъ младенецъ име|немъ Анна ксендзомъ|Іоанномъ Ладыго, мѣстнымъ|Настоятелемъ съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой воло|сти Павла и Анастасіи|изъ Павельчуковъ Юзвиковъ|законныхъ супруговъ|дочь родившаяся тре|тьяго ноября сего года|въ Иванковцахъ Сатанов|скаго прихода", "Воспріемниками|были Степанъ|съ Екатериной|Іосифа Олянов[?]|скаго супругою"],
+   "data": "1915-11-03",
+   "data_aktu": "1915-11-08",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Anna", "Juźwik", "", "", "", ""],
+    ["ojciec", "Paweł", "Juźwik", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anastazja", "Juźwik", "Pawelczuk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szczepan", "", "", "", "", ""],
+    ["chrzestna", "Katarzyna", "Olanowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego Szczepana nie zostało wpisane. Nazwisko chrzestnej niepewne (Оляновскаго lub Оляковскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "200",
+   "str": [82, 83],
+   "margines": "Кошалковъ[?]",
+   "kolumny": ["", "96", "9", "11"],
+   "tekst": ["Тысяча девятьсотъ пятнад|цатаго года ноября одинад|цатаго дня, въ Сатановскомъ|Римско-Католическомъ|приходскомъ костелѣ окрещенъ|именемъ Людвикъ[?] ксе|ндзомъ Іоанномъ Ладыго мѣ|стнымъ, Настоятелемъ съ со|вершеніемъ всѣхъ обрядовъ|таинства", "Кузьминской волости|Ивана и Анны изъ Мали|новскихъ Кошалковъ[?], за|конныхъ супруговъ дочь|родившаяся девятаго но|ября сего года въ Борщовкѣ[?]|сатановскаго прихода", "Воспріемниками|были Степанъ|Слѣкъ[?] съ Павлиною|Михаила Надкри|ничного[?] супругою"],
+   "data": "1915-11-09",
+   "data_aktu": "1915-11-11",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Ludwik", "Koszałek", "", "", "", ""],
+    ["ojciec", "Jan", "Koszałek", "", "", "", "gmina Kuźmin"],
+    ["matka", "Anna", "Koszałek", "Malinowska", "", "", "gmina Kuźmin"],
+    ["chrzestny", "Szczepan", "Ślek", "", "", "", ""],
+    ["chrzestna", "Paulina", "Nadkryniczny", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Sprzeczność co do płci: imię zapisane w formie męskiej (Людвикъ), lecz wpis liczony w rubryce żeńskiej i dziecko nazwane córką (дочь); być może Ludwika. Niepewne odczyty: nazwisko rodziny (Кошалковъ, może też Koszałko), nazwisko chrzestnego (Слѣкъ lub Смѣкъ), nazwisko chrzestnej (Надкриничного) i nazwa miejscowości (Борщовкѣ)."
+  }
+ ],
+ "inne": ""
+}

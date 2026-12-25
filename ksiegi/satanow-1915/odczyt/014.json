@@ -1,0 +1,108 @@
+{
+ "strony": [14, 15],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "26",
+   "str": [14, 15],
+   "margines": "Яворскихъ",
+   "kolumny": ["12", "", "13 мар.", "9 апр."],
+   "tekst": ["… пятнадцатаго … | Апрѣля девятого … | … | … | Іосифъ Владиславъ … Іоанномъ | Ладыго … | …", "Дворянъ ~~Крестьянъ~~ Волынской губ. Іосифа | Зеферина[?] Маріи Варвары изъ Ястре | мбскихъ Яворскихъ … с-ы-н-ъ | …шійся … | Марта тринадцатаго … | … Турчинцахъ … | …", "… | … Михаилъ Яс[?] | трембскій съ Викторіею | Антона Карпинскаго | супругою Присутствовали | Власій Доманскій | съ Софіею Псевонскою[?]"],
+   "data": "1915-03-13",
+   "data_aktu": "1915-04-09",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Józef Władysław", "Jaworski", "", "", "", ""],
+    ["ojciec", "Józef Zeferyn", "Jaworski", "", "", "szlachcic", "gubernia wołyńska"],
+    ["matka", "Maria Barbara", "Jaworska", "Jastrzębska", "", "szlachcianka", "gubernia wołyńska"],
+    ["chrzestny", "Michał", "Jastrzębski", "", "", "", ""],
+    ["chrzestna", "Wiktoria", "Karpińska", "", "", "żona Antoniego", ""],
+    ["asysta", "Błażej", "Domański", "", "", "", ""],
+    ["asysta", "Zofia", "Psewońska", "", "", "", ""]
+   ],
+   "uwagi": "W rubryce rodziców drukowane „Крестьянъ” skreślone, nad nim wpisano „Дворянъ”. Drugie imię ojca (Zeferyn) niepewne. Nazwisko asystującej Zofii (Псевонскою) niepewne. Końcówka pierwszej części nazwiska chrzestnego przy krawędzi kolumny niewyraźna."
+  },
+  {
+   "typ": "U",
+   "nr": "27",
+   "str": [14, 15],
+   "margines": "Куфлевъ",
+   "kolumny": ["13", "", "23", "25"],
+   "tekst": ["… пятнадцатаго … | Января двадцать пятого … | … | … | К-а-з-и-м-і-р-ъ … Іоанномъ | Ладыго … | …", "… Кузьмин. вол. Іосифа | Маріанны изъ Виховъ[?] Куфлевъ | … с-ы-н-ъ | …шійся … | Января двадцать третьяго … | … Турчинцахъ … | …", "… | … Иванъ Медь- | вѣдь съ Анелею | Антона Колосы[?] | Супругою"],
+   "data": "1915-01-23",
+   "data_aktu": "1915-01-25",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Kazimierz", "Kufel", "", "", "", ""],
+    ["ojciec", "Józef", "Kufel", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Kufel", "Wich", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Miedźwiedź", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Kolosa", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko w księdze tylko w dopełniaczu l. mn. (Куфлевъ), mianownik Kufel odtworzony, możliwe też Kufla. Nazwisko panieńskie matki (Виховъ, może Витовъ) niepewne. Nazwisko chrzestnej (Колосы) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "28",
+   "str": [14, 15],
+   "margines": "Копачевъ",
+   "kolumny": ["14", "", "20", "25"],
+   "tekst": ["… пятнадцатаго … | Января двадцать пятого … | … | … | И-в-а-н-ъ … Іоанномъ | Ладыго … | …", "… Юринец. вол. Ивана | и Елисаветы изъ Яблонскихъ Ко- | пачевъ … с-ы-н-ъ | …шійся … | Января двадцатаго … | … д. Войтовинѣ[?] … | …", "… | … Антонъ | Слипискій[?] съ Бри | дою[?] Роха Новосе- | лецкаго супругою"],
+   "data": "1915-01-20",
+   "data_aktu": "1915-01-25",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Jan", "Kopacz", "", "", "", ""],
+    ["ojciec", "Jan", "Kopacz", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Elżbieta", "Kopacz", "Jabłońska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Slipiski", "", "", "włościanin", ""],
+    ["chrzestna", "Brygida", "Nowosielecka", "", "", "żona Rocha", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Слипискій, może Слицискій lub Слипинскій) niepewne. Imię chrzestnej zapisane „Бридою”, odczytane jako Brygida – niepewne. Nazwa miejscowości (Войтовинѣ) niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "29",
+   "str": [14, 15],
+   "margines": "Сковронскихъ",
+   "kolumny": ["", "15", "24", "25"],
+   "tekst": ["… пятнадцатаго … | Января двадцать пятого … | … | … | А-н-т-о-н-и-на … Іоанномъ | Ладыго … | …", "… Юринец. вол. Франца | и Антонина изъ Бартощаковъ[?] | Сковронскихъ … д-о-ч-ь | …шаяся … | Января двадцать четвертаго … | … д. Зверховцахъ … | …", "… | … Лаврентій | Банасъ съ Гонора | тою Антона Ясин[?] | искаго[?] супругою"],
+   "data": "1915-01-24",
+   "data_aktu": "1915-01-25",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Antonina", "Skowrońska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Skowroński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Skowrońska", "Bartoszczak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wawrzyniec", "Banas", "", "", "włościanin", ""],
+    ["chrzestna", "Honorata", "Jasińska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Бартощаковъ) niepewne. Nazwisko chrzestnej przy krawędzi kolumny niewyraźne (może Ясинскаго lub Янискаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "30",
+   "str": [14, 15],
+   "margines": "Свижихъ[?]",
+   "kolumny": ["", "16", "30 янв. 12.II", "1 февр. 14.II"],
+   "tekst": ["… пятнадцатаго … | Февраля первого … | … | … | Л-ю-д-в-и-к-а … Іоанномъ | Ладыго … | …", "… Кузьм. вол. Іоакима | и Анели изъ Заричныхъ Свижихъ[?] | … д-о-ч-ь | …шаяся … | Января тридцатаго … | … д. Борщовкѣ … | …", "… | … Николай | Подгурскій съ Анто | ниною Станислава | Мазуркевича суп | ругою"],
+   "data": "1915-01-30",
+   "data_aktu": "1915-02-01",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Ludwika", "Świża", "", "", "", ""],
+    ["ojciec", "Joachim", "Świży", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Aniela", "Świża", "Zaryczna", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Podgórski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Mazurkiewicz", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko rodziny (Свижихъ) niepewne, w rubryce rodziców ściśnięte przy krawędzi. Późniejszy dopisek niebieskim atramentem: „Выдана спр о рожд №90[?] 11.II.1970 г[?]” (wydano zaświadczenie o urodzeniu) oraz daty nowego stylu 12.II i 14.II pod datami urodzenia i chrztu. Imię dziecka podkreślone na czerwono."
+  }
+ ],
+ "inne": ""
+}

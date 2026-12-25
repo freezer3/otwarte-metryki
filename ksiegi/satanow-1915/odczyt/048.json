@@ -1,0 +1,106 @@
+{
+ "strony": [48, 49],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "111",
+   "str": [48, 49],
+   "margines": "Питаковъ",
+   "kolumny": ["", "54", "5", "7"],
+   "tekst": ["… пятнадцатаго … | Іюня седьмого … | … | … | А-д-е-л-я … Іоанномъ | Ладыго … | …", "… Юринец вол. Войтѣ-|ха и Маргариты изъ Совѣцкихъ[?] | Питаковъ … д-о-ч-ь | … аяся … | Іюня пятого … | … Сатановкѣ … | …", "… Иванъ Побу-|та съ Анастасіей | Михаила Пита|ка супругою"],
+   "data": "1915-06-05",
+   "data_aktu": "1915-06-07",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Adela", "Pitak", "", "", "", ""],
+    ["ojciec", "Wojciech", "Pitak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Małgorzata", "Pitak", "Sowiecka[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Pobuta", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Pitak", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Późniejsze dopiski niebieskim atramentem: „Выдано | спр. о рожд. № 253[?] | 5.V.70 г.” oraz daty nowego stylu pod kolumnami urodzenia i chrztu: „18-VI”, „20-VI”. Nazwisko panieńskie matki (Совѣцкихъ) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "112",
+   "str": [48, 49],
+   "margines": "Крамаровъ",
+   "kolumny": ["", "", "", ""],
+   "tekst": ["… пятнадцатаго … | Іюня седьмого … | … | … | Ю-л-і-а-н-н-а[?] … Іоанномъ | Ладыго … | …", "… Юринец. вол. Фран-|циска и Петронели изъ Медвѣдевъ[?] | Крамаровъ … д-о-ч-ь | … аяся … | Іюня третьяго … | … Иванковцахъ … | …", "… Іосифъ | Вытка[?] съ Анною | Ивана Боднара | супругою"],
+   "data": "1915-06-03",
+   "data_aktu": "1915-06-07",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Julianna", "Kramar", "", "", "", ""],
+    ["ojciec", "Franciszek", "Kramar", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Petronela", "Kramar", "Medwid[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Wytka[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Bodnar", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Kolumny liczbowe (płeć, dni urodzenia i chrztu) niewypełnione; daty wzięte z tekstu. Niepewne: końcówka imienia dziecka, nazwisko panieńskie matki (Медвѣдевъ, forma podstawowa może też brzmieć Medwed lub Miedwiediew) i nazwisko chrzestnego (Вытка)."
+  },
+  {
+   "typ": "U",
+   "nr": "113",
+   "str": [48, 49],
+   "margines": "Войталюкы[?]",
+   "kolumny": ["58", "", "6", "7"],
+   "tekst": ["… пятнадцатаго … | Іюня седьмого … | … | … | С-т-а-н-и-с-л-ав[?] … Іоанномъ | Ладыго … | …", "… Юринец. вол. Іосифа | и Маріанны изъ Гродецкихъ | Войталюковъ[?] … с-ы-н-ъ | … ійся … | Іюня шестого … | … Куровкѣ … | …", "… Иванъ Бли-|харскій съ Анною | Іосифа Рората | супругою"],
+   "data": "1915-06-06",
+   "data_aktu": "1915-06-07",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Wojtaluk[?]", "", "", "", ""],
+    ["ojciec", "Józef", "Wojtaluk[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Wojtaluk[?]", "Grodecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Blicharski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Rorat", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: Войталюкъ lub Войтамюкъ / Войташюкъ; końcówka na marginesie (-ы?) inna niż w kolumnie rodziców (-овъ). Końcówka imienia dziecka ściśnięta przy druku."
+  },
+  {
+   "typ": "U",
+   "nr": "114",
+   "str": [48, 49],
+   "margines": "Ясинскихъ[?]",
+   "kolumny": ["", "56", "8", "14"],
+   "tekst": ["… пятнадцатаго … | Іюня четырнадцатаго … | … | … | Л-ю-д-в-и-к-ъ[?] … Іоанномъ | Ладыго … | …", "… Юринец вол. Стани|слава и Антонины изъ Ма|линовскихъ[?] Ясинскихъ[?] … д-о-ч-ь | … аяся … | Іюня восьмого … | … М. Сатановѣ … | …", "… Левъ[?] Ма|линовскій[?] съ | Маріею Яси[?]|нскою[?]"],
+   "data": "1915-06-08",
+   "data_aktu": "1915-06-14",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Ludwika[?]", "Jasińska[?]", "", "", "", ""],
+    ["ojciec", "Stanisław", "Jasiński[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Jasińska[?]", "Malinowska[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Leon[?]", "Malinowski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Jasińska[?]", "", "", "", ""]
+   ],
+   "uwagi": "Sprzeczność w księdze: imię dziecka wygląda na męskie „Людвикъ”, lecz wpis stoi w kolumnie żeńskiej (56) i ma słowo „дочь”; przyjęto Ludwika. Wpis o chrzestnych wyblakły, nazwiska niepewne. Nazwisko rodziny może też brzmieć Jaliński, a panieńskie matki Maszowska lub podobnie."
+  },
+  {
+   "typ": "U",
+   "nr": "115",
+   "str": [48, 49],
+   "margines": "Муликовъ",
+   "kolumny": ["59", "", "13", "14"],
+   "tekst": ["… пятнадцатаго … | Іюня четырнадцатаго … | … | … | Іо-с-и-ф-ъ … Іоанномъ | Ладыго … | …", "… Юринец. Антона и | Антонины изъ Паясевъ[?] Му|ликовъ … с-ы-н-ъ | … ійся … | Іюня тринадцатаго … | … Сатановкѣ … | …", "… Николай | Гребелюкъ[?] съ | Розаліей Ивана | Мулика супругою"],
+   "data": "1915-06-13",
+   "data_aktu": "1915-06-14",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józef", "Mulik", "", "", "", ""],
+    ["ojciec", "Antoni", "Mulik", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Mulik", "Pajas[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Grebeluk[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Mulik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne nazwisko panieńskie matki (Паясевъ lub Палсевъ) oraz nazwisko chrzestnego (Гребелюкъ lub Гребенюкъ)."
+  }
+ ],
+ "inne": ""
+}

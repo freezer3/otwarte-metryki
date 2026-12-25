@@ -1,0 +1,106 @@
+{
+ "strony": [86, 87],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "206",
+   "str": [86, 87],
+   "margines": "Худзиковъ",
+   "kolumny": ["", "97", "18", "19"],
+   "tekst": ["Тысяча девятьсотъ пятнадцатаго|года ноября девятнадцатаго|дня, въ Сатановскомъ Римско|Католическомъ приходскомъ|костелѣ окрещенъ младенецъ|именемъ Викторія, ксендзомъ|Сигизмундомъ Клепачинскимъ|мѣстнымъ викарнымъ съ со|вершеніемъ всѣхъ обрядовъ|таинства", "Крестьянъ Юринецкой волости|Розаліи Казимировны Худзик[?]|незамужной матери дочь|родившаяся восемнадцата|го ноября сего года въ Звер-|ховцахъ Сатановскаго|прихода.", "Воспріемниками|были Иванъ Сере|да съ Ѳеклою Ива|на Оржеховска|го супругою"],
+   "data": "1915-11-18",
+   "data_aktu": "1915-11-19",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Chudzik", "", "", "", ""],
+    ["matka", "Rozalia", "Chudzik", "", "", "włościanka, córka Kazimierza, niezamężna", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Sereda", "", "", "", ""],
+    ["chrzestna", "Tekla", "Orzechowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Dziecko nieślubne, ojca nie podano. Końcówka nazwiska matki przy krawędzi kolumny niewyraźna; na marginesie „Худзиковъ”."
+  },
+  {
+   "typ": "U",
+   "nr": "207",
+   "str": [86, 87],
+   "margines": "Зызяковъ",
+   "kolumny": ["110", "", "20", "22"],
+   "tekst": ["Тысяча девятьсотъ пятнадца|таго года ноября двадцать|второго дня, въ Сатановскомъ|Римско-Католическомъ|приходскомъ костелѣ окре|щенъ младенецъ именемъ|Францискъ ксендзомъ Си|гизмундомъ Клепачинскимъ|мѣстнымъ викарнымъ, съ совер|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости|Іосифа и Розаліи изъ Саба-|даховъ[?] Зызяковъ законныхъ|супруговъ сынъ родившій|ся двадцатаго ноября се|го года въ Войтовинѣ[?] Са|тановскаго прихода", "Воспріемниками|были Лаврентій|Зызякъ съ Анною|Николая Мазур|кевича супру|гою"],
+   "data": "1915-11-20",
+   "data_aktu": "1915-11-22",
+   "miejsce": "Wojtowina [?]",
+   "osoby": [
+    ["dziecko", "Franciszek", "Zyziak", "", "", "", ""],
+    ["ojciec", "Józef", "Zyziak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Zyziak", "Sabadach [?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wawrzyniec", "Zyziak", "", "", "", ""],
+    ["chrzestna", "Anna", "Mazurkiewicz", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Сабадаховъ, może Сабадаковъ) oraz nazwy miejsca urodzenia (Войтовинѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "208",
+   "str": [86, 87],
+   "margines": "Сльозіовскихъ[?]",
+   "kolumny": ["", "98", "23", "29"],
+   "tekst": ["Тысяча девятьсотъ пятнадца|таго года ноября двадцать|девятого дня, въ Сатанов|скомъ Римско Католичес|комъ приходскомъ костелѣ|окрещенъ младенецъ именемъ|Аполонія, ксендзомъ Іоан|номъ Ладыго[?] мѣстнымъ|настоятелемъ съ совер|шеніемъ всѣхъ обрядовъ|таинства", "Крестьянъ Юринецкой во|лости Якова и Викторіи|изъ Щепаиковъ[?] Слѣд-[?]|зіовскихъ, законныхъ|супруговъ дочь, родивша|яся двадцать третья|го ноября сего года въ|Иванковцахъ, Сатано|вскаго прихода.", "Воспріемниками|были Матвѣй|Сохарскій съ|Елисаветою Ка|рла Сохарска|го супругою"],
+   "data": "1915-11-23",
+   "data_aktu": "1915-11-29",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Apolonia", "Śledziowska [?]", "", "", "", ""],
+    ["ojciec", "Jakub", "Śledziowski [?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Wiktoria", "Śledziowska [?]", "Szczepanik [?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mateusz", "Socharski", "", "", "", ""],
+    ["chrzestna", "Elżbieta", "Socharska", "", "", "żona Karola", ""],
+    ["ksiądz", "Jan", "Ładygo [?]", "", "", "proboszcz", "Satanów"]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: na marginesie jakby „Сльозіовскихъ”, w kolumnie rodziców jakby „Слѣдзіовскихъ”. Niepewne także nazwisko panieńskie matki (Щепаиковъ lub Щепаниковъ) i nazwisko proboszcza. Chrzcił proboszcz, a nie wikary jak w pozostałych wpisach."
+  },
+  {
+   "typ": "U",
+   "nr": "209",
+   "str": [86, 87],
+   "margines": "Кржеминскихъ[?]",
+   "kolumny": ["", "99", "15|нояб", "1"],
+   "tekst": ["Тысяча девятьсотъ пятна|дцатаго (дня) года декабря|третьяго дня, въ Сатанов|скомъ римско католиче|скомъ приходскомъ ко-|стелѣ окрещенъ младенецъ|именемъ Цезарія, ксендзомъ|Сигизмундомъ Клапчинскимъ[?]|мѣстнымъ викарнымъ съ соверше-|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости|Ивана и Екатерины изъ Сви|дницкихъ[?] Кржеминскихъ|законныхъ супруговъ дочь|родившаяся пятнадцата|го ноября сего года въ|Зверховцахъ Сатано|вскаго прихода", "Воспріемниками|были, Іосифъ|Марчевскій съ|Маріею Крже|минскую."],
+   "data": "1915-11-15",
+   "data_aktu": "1915-12-01",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Cezaria", "Krzemińska", "", "", "", ""],
+    ["ojciec", "Jan", "Krzemiński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Krzemińska", "Świdnicka [?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Marczewski", "", "", "", ""],
+    ["chrzestna", "Maria", "Krzemińska", "", "", "", ""]
+   ],
+   "uwagi": "Rozbieżność daty chrztu: w kolumnie liczbowej 1, w tekście „третьяго” (3) grudnia; w data_aktu podano datę z kolumny. Niepewne nazwisko panieńskie matki (Свидницкихъ). Nazwisko wikarego zapisane tu inaczej niż w sąsiednich wpisach (Клепачинскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "210",
+   "str": [86, 87],
+   "margines": "Величковъ",
+   "kolumny": ["111", "", "1", "2"],
+   "tekst": ["Тысяча девятьсотъ пятнад|цатаго года декабря|второго дня, въ Сатановском|римско католическомъ при|ходскомъ костелѣ окре|щенъ младенецъ именемъ|Иванъ ксендзомъ Сигизмун|домъ Клепчинскимъ[?] мѣ|стнымъ викарнымъ съ со|вершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Кузьминской|волости Ивана и Ѳеклы|изъ Грыховъ[?] Величковъ|законныхъ супруговъ сынъ|родившійся первого дека|бря сего года въ Борщовкѣ[?]|Сатановскаго прихода", "Воспріемниками|были Степанъ|Грыхъ[?] съ Анаста|сіею Карла Орже|ховскаго супру|гою"],
+   "data": "1915-12-01",
+   "data_aktu": "1915-12-02",
+   "miejsce": "Borszczówka [?]",
+   "osoby": [
+    ["dziecko", "Jan", "Wieliczko", "", "", "", ""],
+    ["ojciec", "Jan", "Wieliczko", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Tekla", "Wieliczko", "Grych [?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Szczepan", "Grych [?]", "", "", "", ""],
+    ["chrzestna", "Anastazja", "Orzechowska", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Nazwisko „Величковъ” może odpowiadać formie Wieliczko lub Wieliczek. Niepewne nazwisko panieńskie matki i chrzestnego (Грыхъ lub Грѣхъ) oraz miejsce urodzenia (Борщовкѣ)."
+  }
+ ],
+ "inne": ""
+}

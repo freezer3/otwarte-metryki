@@ -1,0 +1,183 @@
+{
+ "strony": [115, 116],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "30",
+   "str": [115],
+   "margines": "Сорока",
+   "kolumny": ["25", "57"],
+   "tekst": ["… пятнадцата[?]|года … февраля|двадцать пятого …|… Богословкѣ[?]|… ась Юзефа Ан|дреевна изъ Мазуръ[?]|Сорока|бывъ пріобщена св. Таинъ|… чекотки[?]", "Крестьянка|пятидесяти|семи лѣтъ отъ|роду Сатановс|кая прихожанка|Оставила мужа|Антона Сороку|дѣтей Елену|Марію и Игору[?]", "… ея …|Іоаннъ Ладыго|…|февраля двад|цать седьмого …|…"],
+   "data": "1915-02-25",
+   "data_aktu": "1915-02-27",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["zmarły", "Józefa", "Soroka", "Mazur", "57 lat", "włościanka, córka Andrzeja", ""],
+    ["mąż", "Antoni", "Soroka", "", "", "", ""],
+    ["córka", "Helena", "Soroka", "", "", "", ""],
+    ["córka", "Maria", "Soroka", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwy miejscowości oraz nazwiska panieńskiego (Mazur). Imię trzeciego dziecka nieczytelne (Игору?), nie ujęte w osobach."
+  },
+  {
+   "typ": "Z",
+   "nr": "31",
+   "str": [115],
+   "margines": "Вояковскихъ",
+   "kolumny": ["26", "1/6"],
+   "tekst": ["… пятнадцатого[?]|года … февраля|двадцать шестого …|… Сатановкѣ|… ось дитя|именемъ Антонъ|… конвульсіи", "Крестьянъ Діони|сія и Антонины|изъ Смашныхъ[?]|Вояковскихъ за|конныхъ супру|говъ сынъ двухъ|мѣсяцевъ отъ|роду Сатанов|скихъ прихо-|жанъ", "… ее …|Іаннъ Ладыго|…|февраля два|дцать восьмого …|…"],
+   "data": "1915-02-26",
+   "data_aktu": "1915-02-28",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Antoni", "Wojakowski", "", "2 miesiące", "włościanin", ""],
+    ["ojciec", "Dionizy", "Wojakowski", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Wojakowska", "Smaszna[?]", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Смашныхъ? Смашнскихъ?)."
+  },
+  {
+   "typ": "Z",
+   "nr": "32",
+   "str": [115],
+   "margines": "Гребелюковъ[?]",
+   "kolumny": ["", ""],
+   "tekst": ["… пятнадцат[?]|года … Марта|первого …|… Куровкѣ|… ась дѣвица|именемъ Екатерина|бывъ пріобщена св.|таинъ|… головной болѣзни", "Крестьянъ Фра|нциска и Марі|анны изъ Яблон|скихъ Гребелюков[?]|законныхъ суп|руговъ дочь|восемнадцати|лѣтъ отъ|роду Сатанов|скихъ прихожа|нъ", "… ея …|Іоаннъ Ладыго|…|Марта|третьяго …|…"],
+   "data": "1915-03-01",
+   "data_aktu": "1915-03-03",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["zmarły", "Katarzyna", "Grebeluk[?]", "", "18 lat", "panna, włościanka", ""],
+    ["ojciec", "Franciszek", "Grebeluk[?]", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Grebeluk[?]", "Jabłońska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: Гребелюковъ lub Гребелюковъ/Гребемоковъ na marginesie, w tekście podobnie niewyraźne. Kolumny daty śmierci i wieku puste."
+  },
+  {
+   "typ": "Z",
+   "nr": "33",
+   "str": [115],
+   "margines": "Гр. Мнишекъ",
+   "kolumny": ["19 апр", "80[?]"],
+   "tekst": ["… пятнадцата[?]|года … Апрѣля|девятнадцатаго …|… Жаглевкѣ[?]|… ся Сигизмундъ|Ксаверіи Титовичъ[?]|графъ Мнишекъ|бывъ пріобщенъ св. таинъ[?]|… ~~старости лѣтъ[?]~~", "Австрійскій|Подданный восе-|мидесяти лѣтъ|отъ роду вдовецъ|по Ев[?] еленѣ[?] Але|ксандрѣ Вильгель|минѣ изъ Кро-|ковскихъ[?] Сата|новскій прихо-|жанинъ оставилъ|сына Тита[?] Сте|фана и дочь Софію", "… его …|Іоаннъ Ладыго|…|Апрѣля двад-|цать первого …|…"],
+   "data": "1915-04-19",
+   "data_aktu": "1915-04-21",
+   "miejsce": "Żaglówka[?]",
+   "osoby": [
+    ["zmarły", "Zygmunt Ksawery", "Mniszek", "", "80 lat", "hrabia, wdowiec, poddany austriacki, syn Tytusa[?]", ""],
+    ["żona", "[...] Aleksandra Wilhelmina", "Mniszek", "Krokowska[?]", "", "", ""],
+    ["syn", "Tytus[?] Stefan", "Mniszek", "", "", "", ""],
+    ["córka", "Zofia", "Mniszek", "", "", "", ""]
+   ],
+   "uwagi": "Wpis kwietniowy umieszczony między marcowymi. Niepewne: nazwa miejscowości, patronimik zmarłego, pierwsze imię i nazwisko panieńskie żony, imię syna (może chodzić o dwóch synów). Ostatni wiersz z przyczyną śmierci częściowo skreślony lub zapisany jeden na drugim."
+  },
+  {
+   "typ": "Z",
+   "nr": "34",
+   "str": [115],
+   "margines": "Биртоща[?]",
+   "kolumny": ["2", "5/12"],
+   "tekst": ["… пятнадцата[?]|года … Марта|второго …|… Ксинсовкѣ[?]|… ась дитя|именемъ Людвика[?]|… кашля", "Крестьянъ Ива|на и Еввы изъ|Заричныхъ|Бартощаковъ[?]|законныхъ супру|говъ дочь пяти|мѣсяцевъ отъ|роду Сатанов|скихъ прихо|жанъ", "… ея …|Іоаннъ Ладыго|…|Марта|Четвертаго …|…"],
+   "data": "1915-03-02",
+   "data_aktu": "1915-03-04",
+   "miejsce": "Ksinsówka[?]",
+   "osoby": [
+    ["zmarły", "Ludwika[?]", "Bartoszczak[?]", "", "5 miesięcy", "włościanka", ""],
+    ["ojciec", "Jan", "Bartoszczak[?]", "", "", "włościanin", ""],
+    ["matka", "Ewa", "Bartoszczak[?]", "Zaryczna", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie Биртоща[?] (koniec niewyraźny), w tekście Бартощаковъ[?]. Niepewne także imię dziecka i nazwa miejscowości."
+  },
+  {
+   "typ": "Z",
+   "nr": "35",
+   "str": [116],
+   "margines": "Бартощановъ[?]",
+   "kolumny": ["2", "3"],
+   "tekst": ["… пятнадцат[?]|года … Марта|второго …|… Зверховцахъ[?]|… ось дитя|именемъ Брониславъ|… конвульсіи", "Крестьянъ Ива|на и Анны изъ|Ликвовъ[?] Барто|щановъ[?] законныхъ|супруговъ сынъ|трехъ лѣтъ|отъ роду Са|тановскихъ|прихожанъ", "… его …|Іоаннъ Ладыго|…|Марта|Четвертаго …|…"],
+   "data": "1915-03-02",
+   "data_aktu": "1915-03-04",
+   "miejsce": "Zwierzchowce[?]",
+   "osoby": [
+    ["zmarły", "Bronisław", "Bartoszczan[?]", "", "3 lata", "włościanin", ""],
+    ["ojciec", "Jan", "Bartoszczan[?]", "", "", "włościanin", ""],
+    ["matka", "Anna", "Bartoszczan[?]", "Likw[?]", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: Бартощановъ lub Бартощаковъ (por. wpis 34). Niepewne nazwisko panieńskie matki i nazwa miejscowości."
+  },
+  {
+   "typ": "Z",
+   "nr": "36",
+   "str": [116],
+   "margines": "Юковъ[?]",
+   "kolumny": ["1", "5/12"],
+   "tekst": ["… пятнадцат[?]|года … Марта|первого …|… Радковицѣ[?]|… ось дитя|именемъ Геновефа|… воспаленія легкихъ", "Крестьянъ Ива|на и Маріи изъ|Зіомковъ[?] Юковъ[?]|законныхъ супру|говъ дочь пяти|мѣсяцевъ отъ|роду Сатанов-|скихъ прихо|жанъ", "… ея …|Іоаннъ Ладыго|…|Марта|третьяго …|…"],
+   "data": "1915-03-01",
+   "data_aktu": "1915-03-03",
+   "miejsce": "Radkowice[?]",
+   "osoby": [
+    ["zmarły", "Genowefa", "Juk[?]", "", "5 miesięcy", "włościanka", ""],
+    ["ojciec", "Jan", "Juk[?]", "", "", "włościanin", ""],
+    ["matka", "Maria", "Juk[?]", "Ziomek[?]", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: Юковъ lub Юновъ. Niepewne nazwisko panieńskie matki (Зіомковъ?) i nazwa miejscowości."
+  },
+  {
+   "typ": "Z",
+   "nr": "37",
+   "str": [116],
+   "margines": "Даманскихъ[?]",
+   "kolumny": ["2", "1"],
+   "tekst": ["… пятнадца[?]|года … Марта|второго …|… Сатановкѣ|… ось дитя|именемъ Станиславъ|… воспаленія легкихъ", "Крестьянъ|Фомы[?] и|изъ Кепе|левъ[?] Доманскихъ[?]|законныхъ суп|руговъ сынъ|одного года|отъ роду Са|тановскихъ|прихожанъ", "… его …|Іаннъ Ладыго|…|Марта|Четвертаго …|…"],
+   "data": "1915-03-02",
+   "data_aktu": "1915-03-04",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Stanisław", "Domański[?]", "", "1 rok", "włościanin", ""],
+    ["ojciec", "Tomasz[?]", "Domański[?]", "", "", "włościanin", ""],
+    ["matka", "", "Domańska[?]", "Kepel[?]", "", "włościanka", ""]
+   ],
+   "uwagi": "Imię matki nie wpisane, w tekście pozostawiono puste miejsce. Nazwisko niepewne: na marginesie Даманскихъ[?], w tekście Доманскихъ[?]. Niepewne imię ojca i nazwisko panieńskie matki."
+  },
+  {
+   "typ": "Z",
+   "nr": "38",
+   "str": [116],
+   "margines": "Новаковъ",
+   "kolumny": ["2", "4/6"],
+   "tekst": ["… пятнадцата[?]|года … Марта|второго …|… Сатановкѣ|… ось дитя|именемъ Анна|… Конвульсіи", "Крестьянъ Ива|на и Екатерины|изъ Чернявскихъ|Новаковъ закон|ныхъ супруговъ|дочь восьми|мѣсяцевъ отъ|роду", "… ея …|Іоаннъ Ладыго|…|Марта|четвертаго …|…"],
+   "data": "1915-03-02",
+   "data_aktu": "1915-03-04",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Anna", "Nowak", "", "8 miesięcy", "włościanka", ""],
+    ["ojciec", "Jan", "Nowak", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Nowak", "Czerniawska", "", "włościanka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "Z",
+   "nr": "39",
+   "str": [116],
+   "margines": "Нагурныхъ",
+   "kolumny": ["5", "7/12"],
+   "tekst": ["… пятнадца[?]|года … Марта|пятого …|… Войтовкѣ[?]|… ось дитя|именемъ Маріанна|…", "Крестьянъ|Франциска и|Агнесы изъ Ли|совыхъ[?] Нагур|ныхъ законныхъ|супруговъ дочь|семи мѣсяцевъ|отъ роду Са|тановскихъ|прихожанъ", "… ея …|Іоаннъ Ладыго|…|Марта|седьмого …|…"],
+   "data": "1915-03-05",
+   "data_aktu": "1915-03-07",
+   "miejsce": "Wójtówka[?]",
+   "osoby": [
+    ["zmarły", "Marianna", "Nagórna", "", "7 miesięcy", "włościanka", ""],
+    ["ojciec", "Franciszek", "Nagórny", "", "", "włościanin", ""],
+    ["matka", "Agnieszka", "Nagórna", "Lisowa[?]", "", "włościanka", ""]
+   ],
+   "uwagi": "Przyczyna śmierci nie wpisana. Niepewne nazwisko panieńskie matki (Лисовыхъ?) i nazwa miejscowości."
+  }
+ ],
+ "inne": ""
+}

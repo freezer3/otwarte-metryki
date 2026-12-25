@@ -1,0 +1,105 @@
+{
+ "strony": [74, 75],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "176",
+   "str": [74, 75],
+   "margines": "Котецкихъ",
+   "kolumny": ["", "86", "25", "27"],
+   "tekst": ["Тысяча девятьсотъ пятнадцатаго|года сентября двадцать седь-|мого дня, въ Сатановскомъ|римско-католическомъ|приходскомъ костелѣ окрещен[?]|младенецъ именемъ Янина|ксендзомъ Іоанномъ Ладыго мѣ|стнымъ Настоятелемъ съ совер|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости|Людвика и Викторіи изъ Бин-[?]|ковскихъ[?] Котецкихъ законныхъ|супруговъ дочь родившаяся|двадцать пятаго сентя-|бря сего года въ Александро|вкѣ, Сатановскаго прихода", "Воспріемниками|Францискъ Бали[?]|нскій съ Маріей|Викентія Шуста[?]|новскаго супру|гою"],
+   "data": "1915-09-25",
+   "data_aktu": "1915-09-27",
+   "miejsce": "Aleksandrówka",
+   "osoby": [
+    ["dziecko", "Janina", "Kotecka", "", "", "", ""],
+    ["ojciec", "Ludwik", "Kotecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Wiktoria", "Kotecka", "Binkowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Baliński", "", "", "", ""],
+    ["chrzestna", "Maria", "Szustanowska", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Binkowska) oraz nazwisk chrzestnych: Baliński i Szustanowska (możliwe też Tustanowska)."
+  },
+  {
+   "typ": "U",
+   "nr": "177",
+   "str": [74, 75],
+   "margines": "Скобашевской[?]",
+   "kolumny": ["91", "", "20", "27"],
+   "tekst": ["Тысяча девятьсотъ пятнад-|цатаго года сентября двадцать|седьмого дня, въ Сатановскомъ|римско католическомъ при|ходскомъ костелѣ окрещенъ|младенецъ именемъ Іосифъ|ксендзомъ Іоанномъ Ладыго|мѣстнымъ Настоятелемъ съ|совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Юринецкой волости|Маріанны изъ Дышкантовъ[?]|Скобушевскихъ[?] вдовы сынъ|родившійся двадцатаго|сентября сего года въ|Иванковцахъ, сатановска|го прихода", "Воспріемниками|были Іосифъ Ме-|двѣдь съ Маріан-|ною Іосифа Го|дованного супру-|гою"],
+   "data": "1915-09-20",
+   "data_aktu": "1915-09-27",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Józef", "Skobuszewski", "", "", "", ""],
+    ["matka", "Marianna", "Skobuszewska", "Dyszkant", "", "wdowa, włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Medwedź", "", "", "", ""],
+    ["chrzestna", "Marianna", "Hodowana", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Matka jest wdową, ojca dziecka nie podano. Nazwisko różnie zapisane: na marginesie Скобашевской, w kolumnie rodziców Скобушевскихъ; oba odczyty niepewne. Niepewne nazwisko panieńskie matki (Dyszkant)."
+  },
+  {
+   "typ": "U",
+   "nr": "178",
+   "str": [74, 75],
+   "margines": "Сабадаховъ[?]",
+   "kolumny": ["", "87", "28", "28"],
+   "tekst": ["Тысяча девятьсотъ пятнад-|цатаго года сентября двад-|цать восьмого дня, въ Сатановском[?]|римско-католическомъ при|ходскомъ костелѣ окрещенъ|младенецъ именемъ Юзефа|ксендзомъ Іоанномъ Ладыго|мѣстнымъ Настоятелемъ|съ совершеніемъ всѣхъ обрядо[?]|таинства", "Крестьянъ Юринецкой волости|Іосифа и Агнесы изъ Драловъ[?]|Сабадаховъ[?] законныхъ супруговъ|дочь родившаяся двадцать|восьмого сентября сего го|да въ Клинковѣ[?], Сата|новскаго прихода", "Воспріемниками|были Іосифъ Ка|рась съ Розаліей|Іосифа Мазурке|вича супругою"],
+   "data": "1915-09-28",
+   "data_aktu": "1915-09-28",
+   "miejsce": "Klinkowo[?]",
+   "osoby": [
+    ["dziecko", "Józefa", "Sabadach", "", "", "", ""],
+    ["ojciec", "Józef", "Sabadach", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Sabadach", "Dral", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Karaś", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Mazurkiewicz", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska Sabadach (na marginesie możliwe też Сабадасовъ), nazwiska panieńskiego matki (Dral) i nazwy miejsca urodzenia."
+  },
+  {
+   "typ": "U",
+   "nr": "179",
+   "str": [74, 75],
+   "margines": "Паясевъ[?]",
+   "kolumny": ["92", "", "23", "30"],
+   "tekst": ["Тысяча девятьсотъ пятнадцатаго|года сентября тридцатаго дня|въ Сатановскомъ римско католи|ческомъ приходскомъ костелѣ|окрещенъ младенецъ именемъ|Иванъ, ксендзомъ Іоанномъ|Ладыго мѣстнымъ Настоя|телемъ съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости|Ивана и Розаліи изъ Кобутовъ[?]|Паясевъ[?], законныхъ супру|говъ сынъ, родившійся двад|цать третьяго сентября|сего года въ Сатановкѣ|Сатановскаго прихода", "Воспріемниками|были Іосифъ Гуцалъ[?]|съ Еввой[?] Павла|Паяся[?] супругою"],
+   "data": "1915-09-23",
+   "data_aktu": "1915-09-30",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Jan", "Pajaś", "", "", "", ""],
+    ["ojciec", "Jan", "Pajaś", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Pajaś", "Kobut", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Hucał", "", "", "", ""],
+    ["chrzestna", "Ewa", "Pajaś", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska Pajaś (możliwe też Palaś), nazwiska panieńskiego matki (Kobut, możliwe też Nobut) i nazwiska chrzestnego (Hucał)."
+  },
+  {
+   "typ": "U",
+   "nr": "180",
+   "str": [74, 75],
+   "margines": "Смолинскихъ[?]",
+   "kolumny": ["93", "", "27", "30"],
+   "tekst": ["Тысяча девятьсотъ пятнад-|цатаго сентября тридцатаго|дня, въ Сатановскомъ Римско|Католическомъ приходскомъ|костелѣ окрещенъ младенецъ|именемъ Станиславъ|ксендзомъ Іоанномъ Ладыго|мѣстнымъ Настоятелемъ|съ совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Юринецкой волости|Августа[?] и Анны изъ Душин[?]|скихъ Смолинскихъ законных[?]|супруговъ сынъ родившійся|двадцать седьмого сентября сего|года въ Сатановкѣ Сата|новскаго прихода.", "Воспріемниками|были Петръ Смо-|линскій съ Анелею|Іосифа Новака|супругою"],
+   "data": "1915-09-27",
+   "data_aktu": "1915-09-30",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Smoliński", "", "", "", ""],
+    ["ojciec", "August", "Smoliński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Smolińska", "Duszyńska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Smoliński", "", "", "", ""],
+    ["chrzestna", "Aniela", "Nowak", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie imienia ojca (August) i nazwiska panieńskiego matki (Duszyńska, możliwe też Dunińska). Koniec nazwiska na marginesie słabo czytelny."
+  }
+ ],
+ "inne": ""
+}

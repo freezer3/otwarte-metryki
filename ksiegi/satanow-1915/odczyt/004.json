@@ -1,0 +1,106 @@
+{
+ "strony": [4, 5],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "1",
+   "str": [4, 5],
+   "margines": "Кошолковъ[?]",
+   "kolumny": ["", "1", "28 Дек.", "1 Янв."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатаго|года Января перваго дня, въ Сатановско[...]|римско-католическомъ костелѣ окрещ[...]|младенецъ именемъ Адольфина кс.|Іоанномъ Ладыго мѣстнымъ настоят[...]|съ совершеніемъ всѣхъ обрядовъ|таинства.", "… Кузьм. вол. Ивана и Ва-|рвары изъ Вуйцовъ[?] Кошалковъ[?]|… дочь|… аяся ~~…~~|1914 года Декабря 28го …|… д Борщовкѣ[?] …", "…|… Іосифъ Войтъ[?]|съ Анною Каспара|Колосы[?] супру-|гою."],
+   "data": "1914-12-28",
+   "data_aktu": "1915-01-01",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Adolfina", "Koszołek", "", "", "", ""],
+    ["ojciec", "Jan", "Koszołek", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Barbara", "Koszołek", "Wójc", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Wojt", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Kołosa", "", "", "włościanka, żona Kaspra", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie „Кошолковъ”, w kolumnie rodziców raczej „Кошалковъ” (Koszołek / Koszałek). Niepewne także nazwisko panieńskie matki (Вуйцовъ), nazwiska chrzestnych (Войтъ, Колосы) i nazwa wsi (Борщовкѣ / Борицовкѣ). Końce wierszy lewej strony ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "2",
+   "str": [4, 5],
+   "margines": "Новоселецкихъ",
+   "kolumny": ["1", "27 дек.", "1 Янв."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатаго|года, Января перваго дня, въ Сатанов-|скомъ римско-католическомъ кост[...]|окрещенъ младенецъ именемъ [...][?]|ксендзомъ Іоанномъ Ладыго мѣстны[...]|настоятелемъ съ совершеніем[...]|всѣхъ обрядовъ таинства.", "… Юринец. вол. Степана и|Анастасіи изъ Подгурскихъ|Новоселецкихъ|… с-ы-н-ъ|… ійся ~~…~~|1914 года Декабря 27го …|… Сатановкѣ …", "…|… Семеонъ Ко-|стекъ съ Розаліи[?] Ива-|на Ткача супругою"],
+   "data": "1914-12-27",
+   "data_aktu": "1915-01-01",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "", "Nowosielecki", "", "", "", ""],
+    ["ojciec", "Szczepan", "Nowosielecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anastazja", "Nowosielecka", "Podgórska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szymon", "Kostek", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Tkacz", "", "", "włościanka, żona Jana", ""]
+   ],
+   "uwagi": "Imię dziecka (syn) częściowo ukryte w zszyciu; widoczny tylko początek, być może „Гпп…” lub „Ипп…” (Hipolit?), odczyt niepewny. Data urodzenia wpisana w kolumnie płci żeńskiej, kolumna urodzenia zawiera datę chrztu."
+  },
+  {
+   "typ": "U",
+   "nr": "3",
+   "str": [4, 5],
+   "margines": "Новоселецкихъ",
+   "kolumny": ["", "2", "31", "1"],
+   "tekst": ["Тысяча девятьсотъ пятнадцата-|го года, Января перваго дня, въ Са-|тановскомъ римско-католическо[...]|приходскомъ костёлѣ окрещенъ мла-|денецъ именемъ Розалія ксендзомъ|Іоанномъ Ладыго мѣстнымъ нас[...]|ятелемъ съ совершеніемъ всѣхъ|обрядовъ таинства.", "… Юринец. вол. Петра|и Агнесы[?] изъ Новоселецкихъ|Новоселецкихъ|… д-о-ч-ь|… аяся ~~…~~|1914 года Декабря 31го …|… д Войтовинѣ[?] …", "…|… Иванъ Ново-|селецкій съ Варва-|рою Заричного[?]|вдовою."],
+   "data": "1914-12-31",
+   "data_aktu": "1915-01-01",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Rozalia", "Nowosielecka", "", "", "", ""],
+    ["ojciec", "Piotr", "Nowosielecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Nowosielecka", "Nowosielecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Nowosielecki", "", "", "włościanin", ""],
+    ["chrzestna", "Barbara", "Zariczny", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki takie samo jak nazwisko męża. Imię matki (Агнесы), nazwisko chrzestnej (Заричного) i nazwa wsi (Войтовинѣ) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "4",
+   "str": [4, 5],
+   "margines": "Колодзѣйскихъ[?]",
+   "kolumny": ["", "3", "30", "1"],
+   "tekst": ["Тысяча девятьсотъ пятнадцат[...]|го года Января перваго дня, въ С[...]|тановскомъ римско-католи[...]|скомъ приходскомъ костелѣ, ок[...]|щенъ младенецъ именемъ Бол[...]|слава, ксендзомъ Іоанномъ|Ладыго мѣстнымъ настоятелемъ съ|совершеніемъ всѣхъ обрядовъ таинства", "… Юринец. вол. Каспара|и Анны изъ Новаковъ Кольдзей-[?]|скихъ|… д-о-ч-ь.|… аяся ~~…~~|1914го года Декабря 30го …|… д Войтовинѣ[?] …", "…|… Казимиръ|Войцѣховскій|съ Викторіею Іосифа|Калиты[?] супругою"],
+   "data": "1914-12-30",
+   "data_aktu": "1915-01-01",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Bolesława", "Kołodziejska", "", "", "", ""],
+    ["ojciec", "Kasper", "Kołodziejski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Kołodziejska", "Nowak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kazimierz", "Wojciechowski", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Kalita", "", "", "włościanka, żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko różnie zapisane: na marginesie „Колодзѣйскихъ”, w kolumnie rodziców „Кольдзейскихъ” (odczyt niepewny). Środek imienia dziecka ukryty w zszyciu (Бол[...]слава). Nazwisko chrzestnej (Калиты) i nazwa wsi niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "5",
+   "str": [4, 5],
+   "margines": "Матусовъ",
+   "kolumny": ["", "4", "15", "17"],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого|года Января четвертаго дня, въ Са-|тановскомъ римско-католическо[...]|приходскомъ костелѣ окрещенъ мл[...]|денецъ именемъ Владислава[?]|Кс. Іоанномъ Ладыго, мѣстным[...]|настоятелемъ совершеніемъ всѣхъ|обрядовъ таинства.", "… Кузь. вол. Леона и|Тересы изъ Ястрембскихъ Ма-|тусовъ|… д-о-ч-ь.|… аяся ~~…~~|1915 года Января 15го …|… Турчинцахъ …", "…|… Иванъ Ма-|зуръ съ Софіей Ива-|на Ястрембского|супругою"],
+   "data": "1915-01-15",
+   "data_aktu": "1915-01-17",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Władysława", "Matus", "", "", "", ""],
+    ["ojciec", "Leon", "Matus", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Teresa", "Matus", "Jastrzębska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Mazur", "", "", "włościanin", ""],
+    ["chrzestna", "Zofia", "Jastrzębska", "", "", "włościanka, żona Jana", ""]
+   ],
+   "uwagi": "Sprzeczna data chrztu: w kolumnie 17, w tekście „четвертаго дня” (4 stycznia), co jest wcześniejsze niż data urodzenia (15 stycznia); przyjęto 17. Końcówka imienia dziecka przy zszyciu niepewna (Владислава / Владиславъ), płeć żeńska według kolumny i słowa „дочь”. Nazwisko możliwe też jako Matusów."
+  }
+ ],
+ "inne": ""
+}

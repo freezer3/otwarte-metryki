@@ -1,0 +1,106 @@
+{
+ "strony": [18, 19],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "36",
+   "str": [18, 19],
+   "margines": "Козловскихъ",
+   "kolumny": ["", "19", "13", "15"],
+   "tekst": ["… пятнадцатаго … | Февраля пятнадцатаго … | … | … | Агнеса … Іоанномъ | Ладыго … | …", "… Юринец. вол. Іосифа | и Анны изъ Подгурскихъ Коз|ловскихъ … дочь | …аяся … | Февраля тридцатого[?] … | … с. Сатановкѣ … | …", "… | … Михаилъ | Купчинскій[?] съ Ро-|заліею Михаила | Козловского суп|ругою"],
+   "data": "1915-02-13",
+   "data_aktu": "1915-02-15",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Kozłowska", "", "", "", ""],
+    ["ojciec", "Józef", "Kozłowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Kozłowska", "Podgórska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Kupczyński", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Kozłowska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Dzień urodzenia: w kolumnie 13, w tekście słownie „тридцатого” (zapewne pomyłka zamiast тринадцатаго); przyjęto 13. Nazwisko chrzestnego (Купчинскій) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "37",
+   "str": [18, 19],
+   "margines": "Кобылянскихъ",
+   "kolumny": ["", "20", "12", "15"],
+   "tekst": ["… пятнадцатаго … | Февраля пятнадцатаго … | … | … | Аделя … Іоанномъ | Ладыго … | …", "… Кузьм. вол. Антона | и Юліи изъ Домбровскихъ | Кобылянскихъ … дочь | …аяся … | Февраля девятнадцатаго … | … д. Борщовкѣ … | …", "… | … Николай Лю-|тый съ Розаліею | Василія Дрогого[?] | супругою"],
+   "data": "1915-02-12",
+   "data_aktu": "1915-02-15",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Adela", "Kobylańska", "", "", "", ""],
+    ["ojciec", "Antoni", "Kobylański", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Julia", "Kobylańska", "Dąbrowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Luty", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Drogi", "", "", "żona Bazylego", ""]
+   ],
+   "uwagi": "Dzień urodzenia: w kolumnie 12, w tekście słownie „девятнадцатаго” (19), co jest niemożliwe przy chrzcie 15 lutego; przyjęto 12. Nazwisko chrzestnej (Дрогого) odczytane niepewnie. Późniejszy dopisek niebieskim atramentem na lewej stronie: „вид. ІІІБВ[?] | №406711[?] | 30.XI.93” (wydano dokument)."
+  },
+  {
+   "typ": "U",
+   "nr": "38",
+   "str": [18, 19],
+   "margines": "Гаевскихъ",
+   "kolumny": ["", "21", "12", "15"],
+   "tekst": ["… пятнадцатаго … | Февраля пятнадцатаго … | … | … | Юлія … Іоанномъ | Ладыго … | …", "… Юринец. вол. Юліана | и Екатерины изъ Билинскихъ[?] | Гаевскихъ … дочь | …аяся … | Февраля четырнадцатаго … | … д. Войтовинѣ[?] … | …", "… | … Леонъ Мед-|вѣдь съ Марцели|ною Викентія | Яблонскаго | супругою"],
+   "data": "1915-02-12",
+   "data_aktu": "1915-02-15",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Julia", "Gajewska", "", "", "", ""],
+    ["ojciec", "Julian", "Gajewski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Gajewska", "Bilińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Leon", "Medwedź", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Jabłońska", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Dzień urodzenia: w kolumnie 12, w tekście słownie „четырнадцатаго” (14); wpisano datę z kolumny. Nazwisko panieńskie matki (Билинскихъ) i nazwa miejscowości (Войтовинѣ) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "39",
+   "str": [18, 19],
+   "margines": "Юкневичевъ[?]",
+   "kolumny": ["18", "", "20 | Янв.", "15"],
+   "tekst": ["… пятнадцатаго … | Февраля пятнадцатаго … | … | … | Генрикъ … Іоанномъ | Ладыго … | …", "… Шлагбергской[?] вол. | Курляндской губ. Франциска и | Маріи изъ Карпинскихъ[?] Юкневичъ[?] | … сынъ | …ійся … | Января двадцатаго … | … с. Сатановкѣ … | …", "… | … Юліанъ Яво-|рскій съ Викто|ріею Вицговною[?] | дѣвицею"],
+   "data": "1915-01-20",
+   "data_aktu": "1915-02-15",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Henryk", "Jukniewicz", "", "", "", ""],
+    ["ojciec", "Franciszek", "Jukniewicz", "", "", "włościanin", "gmina Szlagberg, gubernia kurlandzka"],
+    ["matka", "Maria", "Jukniewicz", "Karpińska", "", "włościanka", "gmina Szlagberg, gubernia kurlandzka"],
+    ["chrzestny", "Julian", "Jaworski", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Wicg", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko rodziny (Юкневичъ), nazwisko panieńskie matki (Карпинскихъ), nazwisko chrzestnej (Вицговною, forma panieńska; podstawa nazwiska niepewna) i nazwa gminy (Шлагбергской)."
+  },
+  {
+   "typ": "U",
+   "nr": "40",
+   "str": [18, 19],
+   "margines": "Козовъ[?]",
+   "kolumny": ["19", "", "16", "17"],
+   "tekst": ["… пятнадцатаго … | Февраля семнадцатаго … | … | … | Францискъ … Іоанномъ | Ладыго … | …", "… Кузьм. вол. Ивана | и Юліанны изъ Худзиковъ[?] Ко-|зовъ … сынъ | …ійся … | Февраля шестнадцатаго … | … д. Борщовкѣ … | …", "… | … Іосифъ Де-|решъ[?] съ Алексан|дрою Ивана Ко-|заря супругою"],
+   "data": "1915-02-16",
+   "data_aktu": "1915-02-17",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Koza", "", "", "", ""],
+    ["ojciec", "Jan", "Koza", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Julianna", "Koza", "Chudzik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Deresz", "", "", "włościanin", ""],
+    ["chrzestna", "Aleksandra", "Kozar", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko rodziny zapisane tylko w dopełniaczu l. mn. (Козовъ); forma podstawowa niepewna: Koza lub Koz. Koniec nazwiska na marginesie przy dolnej krawędzi strony słabo widoczny. Niepewne odczyty: nazwisko panieńskie matki (Худзиковъ) i nazwisko chrzestnego (Дерешъ)."
+  }
+ ],
+ "inne": ""
+}

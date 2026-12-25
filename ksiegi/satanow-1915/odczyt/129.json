@@ -1,0 +1,187 @@
+{
+ "strony": [129, 130],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "100",
+   "str": [129],
+   "margines": "Думанская",
+   "kolumny": ["24", "24"],
+   "tekst": ["… пятнадцат[?]|года … Іюня|двадцать четвер …|… с Богословкѣ|… ась дѣвица|именемъ Марія|бывъ пріобщена св. таинъ|… холерины", "Крестьянъ Иг|натія и Антони|ны изъ Рабовъ[?]|Думанскихъ|законныхъ су|пруговъ дочь|двадцати че|тырехъ лѣтъ|отъ роду Са|тановскихъ|прихожанъ", "… ея …|Іоаннъ Ладыго|…|Іюня двадцать|шестого …|…"],
+   "data": "1915-06-24",
+   "data_aktu": "1915-06-26",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["zmarły", "Maria", "Dumańska", "", "24 lata", "panna, włościanka", "Bogosłówka"],
+    ["ojciec", "Ignacy", "Dumański", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Dumańska", "Rab", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Рабовъ) odczytane niepewnie. Przyczyna śmierci: choleryna."
+  },
+  {
+   "typ": "Z",
+   "nr": "101",
+   "str": [129],
+   "margines": "Медвѣдевъ",
+   "kolumny": ["24", "5"],
+   "tekst": ["… пятнадцать[?]|года … Іюня|двадцать четвертаго …|… Турчинцахъ|… ось дитя|именемъ Бронислав[?]|… скарлатины", "Крестьянъ Ива|на и Каролины|изъ Витовъ[?] Ме|двѣдевъ закон|ныхъ супруговъ|сынъ пяти лѣтъ|отъ роду Сата|новскихъ прихо|жанъ", "… ее …|Іоаннъ Ладыго|…|Іюня двадцать|шестого …|…"],
+   "data": "1915-06-24",
+   "data_aktu": "1915-06-26",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["zmarły", "Bronisław", "Medwediew", "", "5 lat", "włościanin", "Turczyńce"],
+    ["ojciec", "Jan", "Medwediew", "", "", "włościanin", ""],
+    ["matka", "Karolina", "Medwediew", "Wit", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Витовъ) odczytane niepewnie. Końcówka imienia dziecka niewyraźna; w tekście „сынъ”, ale w kolumnie pochówku „ее”. Przyczyna śmierci: szkarlatyna."
+  },
+  {
+   "typ": "Z",
+   "nr": "102",
+   "str": [129],
+   "margines": "Шершунова[?]",
+   "kolumny": ["24", "19"],
+   "tekst": ["… пятнадцат[?]|года … Іюня|двадцать четверта[?] …|… с Жаглевкѣ[?]|… ась Магдалена|изъ Груецкихъ[?] Шер|шунъ[?] бывъ пріобщена|св. таинъ|… чехотки", "Крестьянка|девятнадцати|лѣтъ отъ роду|Сатановская|прихожанка|оставила мужа|Казиміра Ше|ршуна[?]", "… ея …|Іоаннъ Ладыго|…|Іюня двадцать|шестого …|…"],
+   "data": "1915-06-24",
+   "data_aktu": "1915-06-26",
+   "miejsce": "Żaglówka",
+   "osoby": [
+    ["zmarły", "Magdalena", "Szerszun", "Gruecka", "19 lat", "włościanka", "Żaglówka"],
+    ["mąż", "Kazimierz", "Szerszun", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska (Шершунъ, możliwe też Шерпунъ), nazwiska panieńskiego (Груецкихъ) i nazwy wsi (Жаглевка). Przyczyna śmierci: suchoty."
+  },
+  {
+   "typ": "Z",
+   "nr": "103",
+   "str": [129],
+   "margines": "Мазурова",
+   "kolumny": ["2", "75"],
+   "tekst": ["… пятнадцать[?]|года … Іюля[?]|второго …|… Турчинцахъ|… ось Агнеса|Мазуръ бывъ пріоб|щена св. таинъ|… старости", "Крестьянка|семидесяти пя|ти лѣтъ отъ|роду Сатанов|ская прихожан|ка оставила|Мужа Анто|на Мазура|дѣтей Яна|Елену[?] Ивана Юзе|фу Станислава", "… ея …|Іоаннъ Ладыго|…|Іюля четве|ртаго …|…"],
+   "data": "1915-07-02",
+   "data_aktu": "1915-07-04",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["zmarły", "Agnieszka", "Mazur", "", "75 lat", "włościanka", "Turczyńce"],
+    ["mąż", "Antoni", "Mazur", "", "", "", ""],
+    ["syn", "Jan", "Mazur", "", "", "", ""],
+    ["córka", "Helena", "Mazur", "", "", "", ""],
+    ["syn", "Jan", "Mazur", "", "", "", ""],
+    ["córka", "Józefa", "Mazur", "", "", "", ""],
+    ["syn", "Stanisław", "Mazur", "", "", "", ""]
+   ],
+   "uwagi": "Wśród dzieci zapisano osobno „Яна” i „Ивана”; imię Елену odczytane niepewnie. Nazwa miesiąca zgonu niewyraźna (Іюля czy Іюня); lipiec przyjęto według nagłówka i daty pochówku. Przyczyna śmierci: starość."
+  },
+  {
+   "typ": "Z",
+   "nr": "104",
+   "str": [129],
+   "margines": "Кошалковъ[?]",
+   "kolumny": ["9", "1"],
+   "tekst": ["… пятнадц[?]|года … Іюля|девятого …|… Ратковцахъ[?]|… ось дитя|именемъ Анеля|…", "Крестьянъ|Карла и Ма|ріанны изъ Сѣ|ковъ[?] Кошалков[?]|законныхъ су|пруговъ дочь|одного года отъ|роду Сатанов|скихъ прихо-|жанъ", "… ее …|Іоаннъ Ладыго|…|Іюля одина|дцатаго …|…"],
+   "data": "1915-07-09",
+   "data_aktu": "1915-07-11",
+   "miejsce": "Ratkowce",
+   "osoby": [
+    ["zmarły", "Aniela", "Koszałek", "", "1 rok", "włościanka", "Ratkowce"],
+    ["ojciec", "Karol", "Koszałek", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Koszałek", "Sik", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska (Кошалковъ; forma podstawowa Koszałek lub Koszałko), nazwiska panieńskiego matki (Сѣковъ) i nazwy wsi (Ратковцы). Przyczyny śmierci nie wpisano (kreska)."
+  },
+  {
+   "typ": "Z",
+   "nr": "105",
+   "str": [130],
+   "margines": "Рожковъ[?]",
+   "kolumny": ["10", "7"],
+   "tekst": ["… пятнадцат[?]|года … Іюля|десятого …|… Спасовкѣ|… ось дитя|именемъ Карлъ|… конвульсіи", "Крестьянъ Вар|ѳоломея и Анны|изъ Габрылюковъ[?]|Рожковъ[?] закон|ныхъ супруговъ|сынъ семи лѣтъ|отъ роду Сата|новскихъ при|хожанъ", "… его …|Іоаннъ Ладыго|…|Іюля двѣна|дцатаго …|…"],
+   "data": "1915-07-10",
+   "data_aktu": "1915-07-12",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["zmarły", "Karol", "Rożek", "", "7 lat", "włościanin", "Spasówka"],
+    ["ojciec", "Bartłomiej", "Rożek", "", "", "włościanin", ""],
+    ["matka", "Anna", "Rożek", "Gabryluk", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska (Рожковъ, możliwe też Ромковъ; forma podstawowa Rożek lub Rożko) i nazwiska panieńskiego matki (Габрылюковъ). Przyczyna śmierci: konwulsje."
+  },
+  {
+   "typ": "Z",
+   "nr": "106",
+   "str": [130],
+   "margines": "Садовскій",
+   "kolumny": ["7", "55"],
+   "tekst": ["… пятнадцат[?]|года … Іюля|седьмого …|… М. Сатановѣ|… ся Петръ Са-|довскій бывъ пріоб|щенъ св. таинъ|… поноса", "Крестьянинъ|пятидесяти|пяти лѣтъ|отъ роду Сата|новскій прихо|жанинъ оста|вилъ жену Агне|су изъ Шуманских[?]|дѣтей: Влади|слава Францишка|Марію и Іосифа", "… его …|Іоаннъ Ладыго|…|Іюля|пятого …|…"],
+   "data": "1915-07-07",
+   "data_aktu": "1915-07-05",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["zmarły", "Piotr", "Sadowski", "", "55 lat", "włościanin", "Satanów"],
+    ["żona", "Agnieszka", "Sadowska", "Szumańska", "", "", ""],
+    ["syn", "Władysław", "Sadowski", "", "", "", ""],
+    ["syn", "Franciszek", "Sadowski", "", "", "", ""],
+    ["córka", "Maria", "Sadowska", "", "", "", ""],
+    ["syn", "Józef", "Sadowski", "", "", "", ""]
+   ],
+   "uwagi": "Sprzeczność dat w księdze: zgon 7 lipca, pochówek 5 lipca. Nazwisko panieńskie żony (Шуманскихъ) odczytane niepewnie. Przyczyna śmierci: biegunka."
+  },
+  {
+   "typ": "Z",
+   "nr": "107",
+   "str": [130],
+   "margines": "Гаришковъ[?]",
+   "kolumny": ["12", "3"],
+   "tekst": ["… пятнадцат[?]|года … Іюля|двѣнадцатаго …|… с Борщовкѣ[?]|… ось дитя|именемъ Алансій[?]|… дифтирита", "Крестьянъ Ива|на и Антонины|изъ Вириковъ[?]|Гаришковъ[?] за|конныхъ супру|говъ сынъ трехъ|лѣтъ отъ ро|ду Сатанов|скихъ прихо|жанъ.", "… ее …|Іоаннъ Ладыго|…|Іюля четыр|надцатаго …|…"],
+   "data": "1915-07-12",
+   "data_aktu": "1915-07-14",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Alansij [?]", "Gariszek", "", "3 lata", "włościanin", "Borszczówka"],
+    ["ojciec", "Jan", "Gariszek", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Gariszek", "Wirik", "", "włościanka", ""]
+   ],
+   "uwagi": "Imię dziecka niepewne: zapis wygląda na „Алансій”, być może Алоисій (Alojzy). Niepewne także nazwisko (Гаришковъ, możliwe Гарниковъ; forma podstawowa Gariszek lub Gariszko), nazwisko panieńskie matki (Вириковъ) i nazwa wsi (Борщовка). W tekście „сынъ”, ale w kolumnie pochówku „ее”. Przyczyna śmierci: dyfteryt."
+  },
+  {
+   "typ": "Z",
+   "nr": "108",
+   "str": [130],
+   "margines": "Милискевичевъ[?]",
+   "kolumny": ["18", "5"],
+   "tekst": ["… пятнадцат[?]|года … Іюля|восемнадцатаго …|… Юринцахъ|… ось дитя|именемъ Елисавета[?]|… воспаленія легкихъ", "Крестьянъ Ни|колая и Розаліи|изъ Ставурс[?]|кихъ Милиске|вичовъ[?] закон|ныхъ супруговъ|дочь пяти|лѣтъ отъ ро|ду Сатанов|скихъ прихо-|жанъ", "… ее …|Іоаннъ Ладыго|…|Іюля|двадцатого …|…"],
+   "data": "1915-07-18",
+   "data_aktu": "1915-07-20",
+   "miejsce": "Juryńce",
+   "osoby": [
+    ["zmarły", "Elżbieta", "Miliskiewicz", "", "5 lat", "włościanka", "Juryńce"],
+    ["ojciec", "Mikołaj", "Miliskiewicz", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Miliskiewicz", "Stawurska", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska (Милискевичъ, możliwe też Минскевичъ lub Мимскевичъ) i nazwiska panieńskiego matki (Ставурскихъ). Przyczyna śmierci: zapalenie płuc."
+  },
+  {
+   "typ": "Z",
+   "nr": "109",
+   "str": [130],
+   "margines": "Билинская",
+   "kolumny": ["20", "70"],
+   "tekst": ["… пятнадцат[?]|года … Іюля|двадцатаго …|… М. Сатановѣ|… ась Екатерина|Войтѣховна изъ|Фельштынскихъ[?]|Билинская бывъ пріоб|… поноса щена св. таинъ", "Крестьянка|семидесяти лѣтъ|отъ роду Сата|новская прихо|жанка вдова|послѣ Франца|Билинскаго|оставила сы|на Ивана", "… ее …|Іоаннъ Ладыго|…|Іюля двад|цать второго …|…"],
+   "data": "1915-07-20",
+   "data_aktu": "1915-07-22",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["zmarły", "Katarzyna", "Bilińska", "Felsztyńska", "70 lat", "wdowa, włościanka, córka Wojciecha", "Satanów"],
+    ["mąż", "Franciszek", "Biliński", "", "", "zmarły wcześniej", ""],
+    ["syn", "Jan", "Biliński", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie (Фельштынскихъ) odczytane niepewnie. Słowo „пріобщена” dokończono w wierszu z przyczyną śmierci. Przyczyna śmierci: biegunka."
+  }
+ ],
+ "inne": ""
+}

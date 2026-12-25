@@ -1,0 +1,106 @@
+{
+ "strony": [56, 57],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "131",
+   "str": [56, 57],
+   "margines": "Подгурскихъ",
+   "kolumny": ["68", "", "10", "12"],
+   "tekst": ["… пятнадцатаго …|Іюля двѣнадцатаго …|…|…|І-о-с-и-ф-ъ … Іоанномъ|Ладыго …|…", "… Юринец. вол. Влади-|слава и Агнесы изъ Войтурских[?]|Подгурскихъ … с-ы-н-ъ|… ійся …|Іюля десятаго …|… с. Сатановкѣ …|…", "…|… Яковъ Грудин-[?]|скій съ Маріею|Ивана Марчев-|скаго супругою"],
+   "data": "1915-07-10",
+   "data_aktu": "1915-07-12",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józef", "Podgurski", "", "", "", ""],
+    ["ojciec", "Władysław", "Podgurski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Podgurska", "Wojturska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jakub", "Grudiński", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Marczewska", "", "", "żona Iwana (Jana)", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Войтурских, może Войнурских) oraz nazwiska chrzestnego (Грудинскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "132",
+   "str": [56, 57],
+   "margines": "Думанскихъ",
+   "kolumny": ["", "64", "10", "12"],
+   "tekst": ["… пятнадцатаго …|Іюля двѣнадцатаго …|…|…|Ю-з-е-ф-а … Іоанномъ|Ладыго …|…", "… Юринец. вол. Іосифа[?]|и Розаліи изъ Рожковъ Думан|скихъ … д-о-ч-ь|… аяся …|Іюля десятого …|… д. Богословкѣ …|…", "…|… Антонъ Вой|цѣховскій съ Роза-|ліею Михаила|Рыбы супругою"],
+   "data": "1915-07-10",
+   "data_aktu": "1915-07-12",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Dumańska", "", "", "", ""],
+    ["ojciec", "Józef", "Dumański", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Dumańska", "Rożek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Wojciechowski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Ryba", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Imię ojca niepewne: Іосифа (Józef) albo Исидора (Izydor). Nazwisko panieńskie matki zapisane w dopełniaczu liczby mnogiej (Рожковъ): Rożek albo Rożko."
+  },
+  {
+   "typ": "U",
+   "nr": "133",
+   "str": [56, 57],
+   "margines": "Гуцаловъ",
+   "kolumny": ["69", "", "10", "12"],
+   "tekst": ["… пятнадцатаго …|Іюля двѣнадцатаго …|…|…|І-о-с-и-ф-ъ … Іоанномъ|Ладыго …|…", "… Юринец. вол. Марка|и Анны изъ Кудмановскихъ|Гуцаловъ … д-о-ч-ь|… аяся …|Іюля десятаго …|… д. Войтовинѣ[?] …|…", "…|… Адамъ Питакъ|съ Розаліею Игна|тія Питака|супругою"],
+   "data": "1915-07-10",
+   "data_aktu": "1915-07-12",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Józef", "Gucał", "", "", "", ""],
+    ["ojciec", "Marek", "Gucał", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Gucał", "Kudmanowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Adam", "Pitak", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Pitak", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Bliźnięta z nr 134 (ci sami rodzice i data urodzenia). Sprzeczność w księdze: imię Іосифъ i numer w rubryce męskiej, ale w kolumnie rodziców wpisano „дочь” i „родившаяся”. Nazwisko na marginesie wspólne dla nr 133 i 134; forma podstawowa Gucał albo Gucało. Nazwa wsi niepewna (Войтовинѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "134",
+   "str": [56, 57],
+   "margines": "Гуцаловъ",
+   "kolumny": ["", "65", "10", "12"],
+   "tekst": ["… пятнадцатаго …|Іюля двѣнадцатаго …|…|…|Э-м-и-л-і-я … Іоанномъ|Ладыго …|…", "… Юринец. вол. Марка|и Анны изъ Кудмановскихъ Гу-|цаловъ … д-о-ч-ь|… аяся …|Іюля десятаго …|… д. Войтовинѣ[?] …|…", "…|… Адамъ Пи|такъ съ Розаліею|Игнатія Питака|супругою"],
+   "data": "1915-07-10",
+   "data_aktu": "1915-07-12",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Emilia", "Gucał", "", "", "", ""],
+    ["ojciec", "Marek", "Gucał", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Gucał", "Kudmanowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Adam", "Pitak", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Pitak", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Bliźnięta z nr 133. Nazwisko na marginesie wspólne dla nr 133 i 134; forma podstawowa Gucał albo Gucało. Nazwa wsi niepewna (Войтовинѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "135",
+   "str": [56, 57],
+   "margines": "Вонковичовъ[?]",
+   "kolumny": ["", "66", "10", "12"],
+   "tekst": ["… пятнадцатаго …|Іюля двѣнадцатаго …|…|…|Ю-л-і-а-н-н-а[?] … Іоанномъ|Ладыго …|…", "… Кузьм. вол. Іосифа[?]|и Анели изъ Трачевскихъ|Вонковичовъ[?] … д-о-ч-ь|… аяся …|Іюля десятаго …|… д. Борицовкѣ[?] …|…", "…|… Михаилъ|Кошалка[?] съ Пав-|линою Михаила|Повонскаго[?] супругою"],
+   "data": "1915-07-10",
+   "data_aktu": "1915-07-12",
+   "miejsce": "Borycówka",
+   "osoby": [
+    ["dziecko", "Julianna", "Wonkowicz", "", "", "", ""],
+    ["ojciec", "Józef", "Wonkowicz", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Aniela", "Wonkowicz", "Traczewska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Koszałka", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Powońska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem w rubrykach liczbowych: „Выдано | свід-о[?] [...] | № 68[?] [...] 71 г.[?]” (wydano świadectwo) oraz pod datami: „13/23-VIII[?]” i „25-VIII”; nie zgadza się to z datami wpisu (10 i 12 lipca starego stylu). Niepewne odczytania: nazwisko dziecka i rodziców (Вонковичовъ), imię dziecka (Юліанна), imię ojca (Іосифа albo Исидора), nazwiska chrzestnych (Кошалка, Повонскаго), nazwa wsi (Борицовкѣ)."
+  }
+ ],
+ "inne": ""
+}

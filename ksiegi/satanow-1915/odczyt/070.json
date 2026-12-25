@@ -1,0 +1,106 @@
+{
+ "strony": [70, 71],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "166",
+   "str": [70, 71],
+   "margines": "Ясинскихъ",
+   "kolumny": ["87", "", "24", "25"],
+   "tekst": ["… пятнадцатаго … | Августа, двадцать пятаго … | … | … | Адольфъ … Іоанномъ | Ладыго … | …", "Крестьянъ Юринецкой волости | Іосифа и Агнесы изъ Войцѣховскихъ[?] | Ясинскихъ, законныхъ супруговъ | сынъ родившійся двадцать четвер- | таго сего въ Зверховцахъ, Са | тановскаго прихода", "Воспріемниками | были Станиславъ | Шондра съ Анною | Антона Радзіев- | скаго супругою."],
+   "data": "1915-08-24",
+   "data_aktu": "1915-08-25",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Adolf", "Jasiński", "", "", "", ""],
+    ["ojciec", "Józef", "Jasiński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Jasińska", "Wojciechowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Stanisław", "Szondra", "", "", "", ""],
+    ["chrzestna", "Anna", "Radziejewska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Войцѣховскихъ) odczytane niepewnie. Nazwisko chrzestnej w oryginale: Радзіевскаго (możliwe też Radziewska)."
+  },
+  {
+   "typ": "U",
+   "nr": "167",
+   "str": [70, 71],
+   "margines": "Побутовъ[?]",
+   "kolumny": ["", "80", "31 Авг.", "1"],
+   "tekst": ["… пятнадцатаго … | Сентября, перваго … | … | … | Вероника … Іоанномъ | Ладыго … | …", "Крестьянъ Юринецкой волости | Станислава и Михалины изъ | Загурскихъ Потѣловъ[?] законныхъ | супруговъ дочь родившаяся | тридцать перваго Августа | сего года въ Зверховцахъ | Сатановскаго прихода", "Воспріемниками | были Иванъ Кобер | ницкій[?] съ Павлиною | Людвика Боже | ка[?] супругою"],
+   "data": "1915-08-31",
+   "data_aktu": "1915-09-01",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Weronika", "Pobuta", "", "", "", ""],
+    ["ojciec", "Stanisław", "Pobuta", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Michalina", "Pobuta", "Zagórska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Kobernicki", "", "", "", ""],
+    ["chrzestna", "Paulina", "Bożek", "", "", "żona Ludwika", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie Побутовъ[?], w kolumnie rodziców odczyt Потѣловъ[?]; w polu osób przyjęto formę z marginesu. Nazwiska chrzestnych (Коберницкій, Божека) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "168",
+   "str": [70, 71],
+   "margines": "Басовъ",
+   "kolumny": ["88", "", "5", "6"],
+   "tekst": ["… пятнадцатаго … | Сентября шестого … | … | … | Михаилъ … Іоанномъ | Ладыго … | …", "Крестьянъ Кузьминской волости | Ивана и Агнесы изъ Воляниковъ[?] | Басовъ, законныхъ супруговъ | сынъ родившійся пятого | Сентября сего года въ | Борщовкѣ, Сатановскаго | прихода", "Воспріемниками | были Антонъ | Кошалка[?] съ | Маріанною Ка- | зиміра Гольни | ка[?] супругою"],
+   "data": "1915-09-05",
+   "data_aktu": "1915-09-06",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Michał", "Bas", "", "", "", ""],
+    ["ojciec", "Jan", "Bas", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Agnieszka", "Bas", "Wolanik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Koszałka", "", "", "", ""],
+    ["chrzestna", "Marianna", "Golnik", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Воляниковъ, możliwe też Воляниновъ) oraz nazwisk chrzestnych (Кошалка, Гольника)."
+  },
+  {
+   "typ": "U",
+   "nr": "169",
+   "str": [70, 71],
+   "margines": "Яворскихъ",
+   "kolumny": ["89", "", "2", "6"],
+   "tekst": ["… пятнадцатаго … | Сентября шестого … | … | … | Брониславъ … Іоанномъ | Ладыго … | …", "Крестьянъ Юринецкой волости | Александра и Сусанны Ва- | тковъ[?] Яворскихъ, законныхъ | супруговъ сынъ родившійся | второго Сентября сего года въ | Иванковцахъ, Сатановскаго | прихода", "Воспріемниками | были Антонъ Сока | рскій[?] съ Екатери | ною Іосифа Ме | двѣдя супругою"],
+   "data": "1915-09-02",
+   "data_aktu": "1915-09-06",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Jaworski", "", "", "", ""],
+    ["ojciec", "Aleksander", "Jaworski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Zuzanna", "Jaworska", "Watek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Sokarski", "", "", "", ""],
+    ["chrzestna", "Katarzyna", "Medwid", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Ватковъ, możliwe Watek lub Watko) i nazwisko chrzestnego (Сокарскій) odczytane niepewnie. Nazwisko chrzestnej w oryginale: Медвѣдя (możliwe też Niedźwiedź)."
+  },
+  {
+   "typ": "U",
+   "nr": "170",
+   "str": [70, 71],
+   "margines": "Шкуловъ[?]",
+   "kolumny": ["", "81", "15 Авг.", "13"],
+   "tekst": ["… пятнадцатаго … | Сентября тринадцатаго … | … | … | Маріанна … Іоанномъ | Ладыго … | …", "Крестьянъ Юринецкой волости | Лаврентія и Розаліи Шершуновъ[?] | Шкуловъ[?], законныхъ супруговъ | дочь родившаяся десятого[?] Сен | тября сего года въ Бубновкѣ, | Сатановскаго прихода", "Воспріемниками | были Францъ Гу- | дыма съ Магдале | ною Франца | Побуты[?] супру | гою"],
+   "data": "",
+   "data_aktu": "1915-09-13",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Marianna", "Szkuła", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Szkuła", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Szkuła", "Szerszun", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Hudyma", "", "", "", ""],
+    ["chrzestna", "Magdalena", "Pobuta", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Sprzeczne daty urodzenia: w kolumnie liczb 15 sierpnia (15 Авг.), w tekście o rodzicach 10 września (десятого[?] Сентября); datę pozostawiono pustą. Niepewny odczyt nazwiska rodziny (Шкуловъ), nazwiska panieńskiego matki (Шершуновъ) i nazwiska chrzestnej (Побуты)."
+  }
+ ],
+ "inne": ""
+}

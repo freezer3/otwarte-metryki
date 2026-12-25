@@ -1,0 +1,180 @@
+{
+ "strony": [141, 142],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "160",
+   "str": [141],
+   "margines": "Вириковъ",
+   "kolumny": ["28", "3"],
+   "tekst": ["… пятнадцат[?]|года … Октября|двадцатаго …|… д. Борщовкѣ|…ось дитя|именемъ Эмилія|… кашля", "Крестьянъ Ива|на и Маріянны|изъ Сѣковъ[?] Ви-|риковъ законныхъ|супруговъ дочь|трехъ лѣтъ|отъ роду|Сатановскихъ|прихожанъ", "… ея …|Іоаннъ Ладыго|…|Октября|тридцатого …|…"],
+   "data": "1915-10-28",
+   "data_aktu": "1915-10-30",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Emilia", "Wiryk", "", "3 lata", "", ""],
+    ["ojciec", "Jan", "Wiryk", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Wiryk", "Siek", "", "włościanka", ""]
+   ],
+   "uwagi": "Dzień zgonu: w kolumnie 28, w tekście tylko „двадцатаго” (20); przyjęto 28. Nazwisko panieńskie matki (Сѣковъ) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "161",
+   "str": [141],
+   "margines": "Овсяковъ[?]",
+   "kolumny": ["13", "28"],
+   "tekst": ["… пятнадцат[?]|года … Октября|тринадцатаго …|… М. Сатановѣ|…ась Маріанна|изъ Милицкихъ[?] Овся|кова[?] бывъ пріобщена|св. таинъ|… родовъ", "Крестьянка|двадцати восьми|лѣтъ отъ роду|Сатановская при|хожанка оста|вила мужа Гри|горія Овсяникъ[?]|дѣтей: Алоизія|Емилію Брони|слава и Адольфа", "… ея …|Іоаннъ Ладыго|…|Октября пя|тнадцатаго …|…"],
+   "data": "1915-10-13",
+   "data_aktu": "1915-10-15",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["zmarły", "Marianna", "Owsiak", "Milicka", "28 lat", "włościanka", "Satanów"],
+    ["mąż", "Grzegorz", "Owsianik", "", "", "", ""],
+    ["syn", "Alojzy", "", "", "", "", ""],
+    ["córka", "Emilia", "", "", "", "", ""],
+    ["syn", "Bronisław", "", "", "", "", ""],
+    ["syn", "Adolf", "", "", "", "", ""]
+   ],
+   "uwagi": "Zmarła przy porodzie. Nazwisko niepewne: na marginesie i przy zmarłej jakby Овсяковъ / Овсякова (możliwe też Овсянковъ), przy mężu jakby Овсяникъ. Nazwisko panieńskie (Милицкихъ) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "162",
+   "str": [141],
+   "margines": "Гуцаловъ",
+   "kolumny": ["18", "4"],
+   "tekst": ["… пятнадцат[?]|года … Октября|восемнадцатаго …|… Войтовинѣ|…ось дитя|именемъ Адольфъ|…", "Крестьянъ Ма|рка и Анны изъ|Кудмановскихъ[?]|Гуцаловъ закон|ныхъ супруговъ|четырехъ лѣтъ|отъ роду, Са|тановскихъ|прихожанъ", "… ее …|Іоаннъ Ладыго|…|Октября|двадцатаго …|…"],
+   "data": "1915-10-18",
+   "data_aktu": "1915-10-20",
+   "miejsce": "Wójtowina",
+   "osoby": [
+    ["zmarły", "Adolf", "Hucał", "", "4 lata", "", ""],
+    ["ojciec", "Marek", "Hucał", "", "", "włościanin", ""],
+    ["matka", "Anna", "Hucał", "Kudmanowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Przyczyny zgonu nie podano. Nazwisko panieńskie matki (Кудмановскихъ) odczytane niepewnie. Nazwisko w zapisie rosyjskim Гуцаловъ, możliwa forma polska także Gucał."
+  },
+  {
+   "typ": "Z",
+   "nr": "163",
+   "str": [141],
+   "margines": "Ястрембскій",
+   "kolumny": ["20", "77"],
+   "tekst": ["… пятнадцат[?]|года … Октября|двадцатаго …|… Турчинцахъ|…ся Мартинъ|Ястрембскій бывъ|пріобщенъ св. таинъ|… старости", "Крестьянъ|семидесяти|семи лѣтъ отъ|роду Сатанов|скій прихожа|нинъ оставилъ|сына Іосифа[?]|и жену Анастасію", "… его …|Іоаннъ Ладыго|…|Октября|двадцать[?] …|…"],
+   "data": "1915-10-20",
+   "data_aktu": "",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["zmarły", "Marcin", "Jastrzębski", "", "77 lat", "włościanin", "Turczyńce"],
+    ["żona", "Anastazja", "", "", "", "", ""],
+    ["syn", "Józef", "", "", "", "", ""]
+   ],
+   "uwagi": "Dzień pogrzebu niejasny: widać tylko „двадцать”, bez czytelnej drugiej liczby. Imię syna odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "164",
+   "str": [141],
+   "margines": "Повонскій[?]",
+   "kolumny": ["22", "22"],
+   "tekst": ["… пятнадц[?]|года … Октября|двадцать второго …|… д. Радковицъ[?]|…ся Петръ Ми|хайловъ|…", "Крестьянинъ|двадцати двухъ|лѣтъ отъ ро|ду холостъ|Сатановскій|прихожанъ", "… его …|Іоаннъ Ладыго|…|Октября|двадцать чет[?] …|…"],
+   "data": "1915-10-22",
+   "data_aktu": "1915-10-24",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["zmarły", "Piotr", "Powoński", "", "22 lata", "kawaler, syn Michała", "Radkowce"]
+   ],
+   "uwagi": "Nazwisko stoi tylko na marginesie, odczyt niepewny (Повонскій, możliwe też Ловонскій lub Лобонскій). Nazwa miejscowości i dzień pogrzebu (24) odczytane niepewnie. Przyczyny zgonu nie podano."
+  },
+  {
+   "typ": "Z",
+   "nr": "165",
+   "str": [142],
+   "margines": "Олещукъ",
+   "kolumny": ["5", "80"],
+   "tekst": ["… пятнадцат[?]|года … Ноября|пятого …|… Бубновкѣ|…ся Казиміръ Іо-|сифовъ Олещукъ|бывъ пріобщенъ св. таинъ|… старости|Написанное по исправленному[?] [...] „Казимиръ Іосифовъ“ не подле-|житъ сомнѣнію Настоятель[?]", "Крестьянинъ|восьмидесяти|лѣтъ отъ ро|ду Сатановскій|прихожанинъ|оставилъ жену|Маріанну изъ|Гретюковъ[?]", "… его …|Іоаннъ Ладыго|…|Ноября седь|мого …|…"],
+   "data": "1915-11-05",
+   "data_aktu": "1915-11-07",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["zmarły", "Kazimierz", "Oleszczuk", "", "80 lat", "włościanin, syn Józefa", "Bubnówka"],
+    ["żona", "Marianna", "Oleszczuk", "Gretiuk", "", "", ""]
+   ],
+   "uwagi": "Imię i imię ojca zmarłego poprawiane w tekście; dopisek proboszcza pod wpisem (przez całą szerokość strony) potwierdza poprawkę „Казимиръ Іосифовъ”. Nazwisko panieńskie żony poprawiane, odczyt bardzo niepewny."
+  },
+  {
+   "typ": "Z",
+   "nr": "166",
+   "str": [142],
+   "margines": "Пастернаковъ",
+   "kolumny": ["5", "2/3"],
+   "tekst": ["… пятнадцат[?]|года … Ноября|пятого …|… Борщовкѣ|…ось дитя|именемъ Михаилъ|… коклюша", "Крестьянъ Ми|хаила и Гонораты|изъ Юховъ[?] Пасте|рнаковъ закон|ныхъ супруговъ|сынъ восьми|мѣсяцевъ отъ|роду Сатано|вскихъ прихо-|жанъ", "… его …|Іоаннъ Ладыго|…|Ноября седь|мого …|…"],
+   "data": "1915-11-05",
+   "data_aktu": "1915-11-07",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Michał", "Pasternak", "", "8 miesięcy", "", ""],
+    ["ojciec", "Michał", "Pasternak", "", "", "włościanin", ""],
+    ["matka", "Honorata", "Pasternak", "Juch", "", "włościanka", ""]
+   ],
+   "uwagi": "Wiek w kolumnie zapisany jako ułamek roku (2/3). Nazwisko panieńskie matki (Юховъ) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "167",
+   "str": [142],
+   "margines": "Винярскій",
+   "kolumny": ["4", "22"],
+   "tekst": ["… пятнадцат[?]|года … Ноября|четвертого …|… Сатановкѣ|…ся Антонъ|Ивановъ Виняр-|скій бывъ пріобщенъ|св. таинъ|… чихотки[?]", "Крестьянинъ|двадцати двухъ|лѣтъ отъ ро|ду Сатанов|скій прихожа|нинъ оставилъ|жену Агнесу[?]|изъ Костковъ[?]", "… его …|Іоаннъ Ладыго|…|Ноября|шестого …|…"],
+   "data": "1915-11-04",
+   "data_aktu": "1915-11-06",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Antoni", "Winiarski", "", "22 lata", "włościanin, syn Jana", "Satanówka"],
+    ["żona", "Agnieszka", "Winiarska", "Kostek", "", "", ""]
+   ],
+   "uwagi": "Imię i nazwisko panieńskie żony odczytane niepewnie (Костковъ, możliwe też Костюковъ)."
+  },
+  {
+   "typ": "Z",
+   "nr": "168",
+   "str": [142],
+   "margines": "Фарфуровская",
+   "kolumny": ["7", "89"],
+   "tekst": ["… пятнадцат[?]|года … Ноября|седьмого …|… Турчинцахъ|…ась Маріанна|Фарфуровская|бывъ пріобщена св.|таинъ|… старости", "Крестьянка|восьмидесяти|девяти лѣтъ|отъ роду Са-|тановская|прихожанка|оставила|Александра|Фарфуровска|го и сына Ни|колая", "… ея …|Іоаннъ Ладыго|…|Ноября|девятого …|…"],
+   "data": "1915-11-07",
+   "data_aktu": "1915-11-09",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["zmarły", "Marianna", "Farfurowska", "", "89 lat", "włościanka", "Turczyńce"],
+    ["mąż", "Aleksander", "Farfurowski", "", "", "", ""],
+    ["syn", "Mikołaj", "", "", "", "", ""]
+   ],
+   "uwagi": "Przy Aleksandrze Farfurowskim nie widać słowa określającego pokrewieństwo; uznano go za męża, bo syn wymieniony jest osobno. Miejsce w tym wierszu częściowo zatarte."
+  },
+  {
+   "typ": "Z",
+   "nr": "169",
+   "str": [142],
+   "margines": "Притуловъ[?]",
+   "kolumny": ["14", "70"],
+   "tekst": ["… пятнадцат[?]|года … Ноября|четырнадцатаго …|… Борщовкѣ|…ся Францишка|Власіевна[?] изъ Пас|тернаковъ Приту|ла бывъ пріобщена св.|таинъ|… старости", "Крестьянка|семидесяти|лѣтъ отъ роду|вдова послѣ Вла|сія Притулы|Сатановская|прихожанка|оставила сы|на Ивана", "… ея …|Іоаннъ Ладыго|…|Ноября ше|стнадцатаго …|…"],
+   "data": "1915-11-14",
+   "data_aktu": "1915-11-16",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Franciszka", "Prytuła", "Pasternak", "70 lat", "wdowa, córka Błażeja", "Borszczówka"],
+    ["mąż", "Błażej", "Prytuła", "", "", "", ""],
+    ["syn", "Jan", "", "", "", "", ""]
+   ],
+   "uwagi": "Imię męża i imię ojca zmarłej zapisane jako Власій (Błażej); odczyt imienia ojca (Власіевна) niepewny. Na marginesie forma Притуловъ, w tekście Притула."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,105 @@
+{
+ "strony": [64, 65],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "151",
+   "str": [64, 65],
+   "margines": "Кончинскихъ",
+   "kolumny": ["77", "", "15", "2"],
+   "tekst": ["… пятнадцатаго … | Августа второго … | … | … | Ф-р-а-н-ц-и-с-къ … Іоанномъ | Ладыго … | …", "… Юринец. вол. Маріан- | ны Севастіановне Кончинской | незамужной ~~законныхъ супруговъ~~ с-ы-н-ъ | …ійся … | Іюля пятнадцатаго … | … с. Сатановкѣ[?] … | …", "… | … Иванъ Рутъ[?] | съ Соломеею Бар- | тощаковой вдо- | вой."],
+   "data": "1915-07-15",
+   "data_aktu": "1915-08-02",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Kończyński", "", "", "", ""],
+    ["matka", "Marianna", "Kończyńska", "", "", "włościanka, niezamężna, córka Sebastiana", "gmina Jurynce"],
+    ["chrzestny", "Jan", "Rut", "", "", "włościanin", ""],
+    ["chrzestna", "Salomea", "Bartoszczak", "", "", "włościanka, wdowa", ""]
+   ],
+   "uwagi": "Dziecko nieślubne; w druku skreślono «законныхъ супруговъ» i wpisano «незамужной». Nazwisko chrzestnego (Рутъ) i nazwa miejscowości (Сатановкѣ) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "152",
+   "str": [64, 65],
+   "margines": "Жуковскихъ",
+   "kolumny": ["78", "", "5", "9"],
+   "tekst": ["… пятнадцатаго … | Августа девятаго … | … | … | І-о-с-и-ф-ъ … Іоанномъ | Ладыго … | …", "… Юринец. вол. Антона | и Елены изъ Дрогорубовъ[?] Жу- | ковскихъ … с-ы-н-ъ | …ійся … | Іюля пятого … | … с. Юринцахъ … | …", "… | … Андрей За | ричный съ Розаліей | Ивана Зарична | го супругою"],
+   "data": "1915-07-05",
+   "data_aktu": "1915-08-09",
+   "miejsce": "Jurynce",
+   "osoby": [
+    ["dziecko", "Józef", "Żukowski", "", "", "", ""],
+    ["ojciec", "Antoni", "Żukowski", "", "", "włościanin", "gmina Jurynce"],
+    ["matka", "Helena", "Żukowska", "Drogorub", "", "włościanka", "gmina Jurynce"],
+    ["chrzestny", "Andrzej", "Zaryczny", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Zaryczna", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Miesiąc urodzenia według tekstu: lipiec (Іюля); w kolumnie tylko dzień 5, możliwa pomyłka zamiast sierpnia. Nazwisko panieńskie matki (Дрогорубовъ) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "153",
+   "str": [64, 65],
+   "margines": "Круповъ",
+   "kolumny": ["79", "", "7", "9"],
+   "tekst": ["… пятнадцатаго … | Августа девятаго … | … | … | М-а-р-т-и-н-ъ … Іоанномъ | Ладыго … | …", "… Юринец. вол. Фран | циска и Антонины Зари | чныхъ Круповъ … с-ы-н-ъ | …ійся … | Августа седьмого … | … д. Клениовкѣ[?] … | …", "… | … Викентій | Копачъ съ Розаліей | Іосифа Бартоща- | ка супругою"],
+   "data": "1915-08-07",
+   "data_aktu": "1915-08-09",
+   "miejsce": "Kleniówka",
+   "osoby": [
+    ["dziecko", "Marcin", "Krup", "", "", "", ""],
+    ["ojciec", "Franciszek", "Krup", "", "", "włościanin", "gmina Jurynce"],
+    ["matka", "Antonina", "Krup", "Zaryczna", "", "włościanka", "gmina Jurynce"],
+    ["chrzestny", "Wincenty", "Kopacz", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Bartoszczak", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwa miejscowości urodzenia bardzo niepewna (Клениовкѣ lub podobnie). Nazwisko w formie «Круповъ»: Krup lub Krupa."
+  },
+  {
+   "typ": "U",
+   "nr": "154",
+   "str": [64, 65],
+   "margines": "Рожковъ",
+   "kolumny": ["80", "", "11", "12"],
+   "tekst": ["… пятнадцатаго … | Августа двѣнадцатаго … | … | … | М-и-х-а-и-лъ … Іоанномъ | Ладыго … | …", "… Юринец. вол. Николая | и Анастасіи Подгускихъ[?] | Рожковъ … с-ы-н-ъ | …ійся … | Августа одинадцатаго … | … с. Сатановкѣ[?] … | …", "… | … Семеанъ[?] | Грабовскій[?] съ Ро- | заліею Ивана | Копача супругою"],
+   "data": "1915-08-11",
+   "data_aktu": "1915-08-12",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Michał", "Rożek", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Rożek", "", "", "włościanin", "gmina Jurynce"],
+    ["matka", "Anastazja", "Rożek", "Podguska", "", "włościanka", "gmina Jurynce"],
+    ["chrzestny", "Szymon", "Grabowski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Kopacz", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko w formie «Рожковъ»: Rożek lub Rożko. Nazwisko panieńskie matki (Подгускихъ), imię i nazwisko chrzestnego (Грабовскій lub Грибовскій) oraz nazwa miejscowości – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "155",
+   "str": [64, 65],
+   "margines": "Цѣцвѣровъ[?]",
+   "kolumny": ["81", "", "14", "15"],
+   "tekst": ["… пятнадцатаго … | Августа пятнадцатаго … | … | … | Ф-р-а-н-ц-и-с-къ … Іоанномъ | Ладыго … | …", "… Юринец вол Петра | и Анны изъ Озимковъ[?] Цѣцвѣ- | ровъ … с-ы-н-ъ | …ійся … | Августа четырнадцатаго … | … д Бубновкѣ[?] … | …", "… | … Маріанъ | Дрогій[?] съ Маріан | ною Станислава | Цѣцвѣра супру | гою.-"],
+   "data": "1915-08-14",
+   "data_aktu": "1915-08-15",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Cecwer", "", "", "", ""],
+    ["ojciec", "Piotr", "Cecwer", "", "", "włościanin", "gmina Jurynce"],
+    ["matka", "Anna", "Cecwer", "Ozimek", "", "włościanka", "gmina Jurynce"],
+    ["chrzestny", "Marian", "Drogi", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Cecwer", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko dziecka na marginesie ucięte przy dolnym brzegu, odczyt niepewny (Цѣцвѣръ). Niepewne także nazwisko panieńskie matki (Озимковъ), nazwisko chrzestnego (Дрогій) i nazwa miejscowości (Бубновкѣ)."
+  }
+ ],
+ "inne": ""
+}

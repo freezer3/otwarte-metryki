@@ -1,0 +1,106 @@
+{
+ "strony": [92, 93],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "221",
+   "str": [92, 93],
+   "margines": "Комоловъ[?]",
+   "kolumny": ["", "107", "22", "23"],
+   "tekst": ["Тысяча девятьсотъ пятнадца|таго года декабря двадцать|третьяго дня, въ Сатановском|римско католическомъ при|ходскомъ костелѣ окрещенъ|младенецъ именемъ Анто|нина ксендзомъ Сигизмундом|Клапчинскимъ[?] мѣстнымъ|викарнымъ съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Кузьминецкой волости|Леона и Юліанны изъ Дрогихъ[?]|Комалковъ[?] законныхъ супруговъ|дочь родившаяся двадцать|второго декабря сего года въ|Турчинцахъ Сатановскаго|прихода.", "Воспріемниками|Иванъ Ткачевскій|съ Эмиліею[?] Франца|Ястрембскаго суп|ругою."],
+   "data": "1915-12-22",
+   "data_aktu": "1915-12-23",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Antonina", "Komalków", "", "", "", ""],
+    ["ojciec", "Leon", "Komalków", "", "", "włościanin", "gmina kuźmińska"],
+    ["matka", "Julianna", "Komalków", "Droga", "", "włościanka", "gmina kuźmińska"],
+    ["chrzestny", "Jan", "Tkaczewski", "", "", "", ""],
+    ["chrzestna", "Emilia", "Jastrzębska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie odczytane „Комоловъ”, w kolumnie rodziców „Комалковъ” (może Komałek / Koszałek). Nazwisko panieńskie matki („изъ Дрогихъ”) i imię chrzestnej niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "222",
+   "str": [92, 93],
+   "margines": "Кузевъ",
+   "kolumny": ["115", "", "23", "27"],
+   "tekst": ["Тысяча девятьсотъ пятнадца|таго года декабря двадцать|седьмого дня, въ Сатановскомъ|римско-католическомъ|приходскомъ костелѣ ок|рещенъ младенецъ именемъ|Станиславъ, ксендзомъ|Сигизмундомъ Клапчинскимъ[?]|мѣстнымъ викарнымъ съ|совершеніемъ всѣхъ обрядовъ таин|ства", "Крестьянъ Юринецкой волости|Тихона и Елены изъ Михалю|ковъ[?] Кузевъ законныхъ супру|говъ сынъ родившійся двад|цать третьяго декабря се|го года въ Сатановкѣ, Сата|новскаго прихода", "Воспріемниками|были Михамонъ[?] съ|Анною Николая|Подгурскаго суп|ругою"],
+   "data": "1915-12-23",
+   "data_aktu": "1915-12-27",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Kuzew", "", "", "", ""],
+    ["ojciec", "Tychon", "Kuzew", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Helena", "Kuzew", "Michaluk", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "", "Michamon", "", "", "", ""],
+    ["chrzestna", "Anna", "Podgórska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Chrzestny zapisany jednym słowem, odczyt „Михамонъ” niepewny; nie wiadomo, czy to imię, czy nazwisko. Forma podstawowa nazwiska „Кузевъ” może brzmieć Kuź / Kuzew. Nazwisko panieńskie matki niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "223",
+   "str": [92, 93],
+   "margines": "Иваницкій",
+   "kolumny": ["116", "", "3", "28"],
+   "tekst": ["Тысяча девятьсотъ пятнадца|таго года декабря двадцать|восьмого дня, въ Сатанов-|скомъ Римско католиче|скомъ приходскомъ косте|лѣ окрещенъ младенецъ|именемъ Фаддѣй, ксендзомъ|Іоанномъ Лядыго[?], мѣстнымъ|Настоятелемъ съ совершеніем|всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости|Каспара и Маргариты изъ|Садовскихъ Иваницкихъ, за|конныхъ супруговъ сынъ родив-|шійся третьяго декабря сего|года въ М. Сатановѣ Сата|новскаго прихода.", "Воспріемниками|были Мартинъ|Иваницкій съ Анe|лію Яблонскаго[?]|вдовою"],
+   "data": "1915-12-03",
+   "data_aktu": "1915-12-28",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Tadeusz", "Iwanicki", "", "", "", ""],
+    ["ojciec", "Kasper", "Iwanicki", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Małgorzata", "Iwanicka", "Sadowska", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Marcin", "Iwanicki", "", "", "", ""],
+    ["chrzestna", "Aniela", "Jabłońska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej nieco niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "224",
+   "str": [92, 93],
+   "margines": "Сѣковъ",
+   "kolumny": ["", "108", "3 ф", "6"],
+   "tekst": ["Тысяча девятьсотъ пят|надцатаго года февраля|шестого дня, въ Сатано|вскомъ римско-католи|ческомъ приходскомъ|костелѣ окрещенъ младенецъ|именемъ Эмилія, ксендзомъ|Іоанномъ Лядыго[?], мѣстнымъ|настоятелемъ съ совершеніем|всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской волости|Севестіяна и Маріанны изъ|Домбровскихъ Сѣковъ закон-|ныхъ супруговъ дочь родившаяся|сего года февраля третьяго|дня въ Селѣ Турчинцахъ|Сатановского прихода", "Воспріемниками|были Доминикъ|Зіомакъ[?] съ Анною|Петра Генсюра[?]|супругою"],
+   "data": "1915-02-03",
+   "data_aktu": "1915-02-06",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Emilia", "Siek", "", "", "", ""],
+    ["ojciec", "Sebastian", "Siek", "", "", "włościanin", "gmina kuźmińska"],
+    ["matka", "Marianna", "Siek", "Dąbrowska", "", "włościanka", "gmina kuźmińska"],
+    ["chrzestny", "Dominik", "Ziomak", "", "", "", ""],
+    ["chrzestna", "Anna", "Gensiur", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Chrzest z lutego wpisany między aktami grudniowymi; przy dniu urodzenia dopisek „ф” (luty). Nazwiska chrzestnych niepewne (Ziomak / Zioman; Gensiur / Gęsiur). Nazwisko dziecka „Сѣковъ” może odpowiadać formie Siek lub Sików."
+  },
+  {
+   "typ": "U",
+   "nr": "225",
+   "str": [92, 93],
+   "margines": "Худзиковъ[?]",
+   "kolumny": ["", "109", "27", "28"],
+   "tekst": ["Тысяча девятьсотъ пят|надцатаго года декабря|двадцать восьмого дня въ|Сатановскомъ Римско|католическомъ приходском|костелѣ окрещенъ младенецъ|именемъ Цезарія ксендзомъ|Іоанномъ Лядыго[?] мѣстнымъ|Настоятелемъ съ совершеніем|всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости|Войтѣха и Павлины изъ|Марцинишиныхъ[?] Худзиковъ|законныхъ супруговъ дочь ро|дившаяся двадцать седьмо|го декабря сего года въ Звер|ховцахъ Сатановскаго при|хода.", "Воспріемниками|были Иванъ Шалдра[?]|съ Маріанною Вой|тѣха Марцини|шиною[?] супру-|гою"],
+   "data": "1915-12-27",
+   "data_aktu": "1915-12-28",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Cezaria", "Chudzik", "", "", "", ""],
+    ["ojciec", "Wojciech", "Chudzik", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Paulina", "Chudzik", "Marciniszyn", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Jan", "Szałdra", "", "", "", ""],
+    ["chrzestna", "Marianna", "Marciniszyn", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Końcówka nazwiska na marginesie słabo czytelna. Nazwisko chrzestnego (Szałdra / Szołdra) i Marciniszyn niepewne."
+  }
+ ],
+ "inne": ""
+}

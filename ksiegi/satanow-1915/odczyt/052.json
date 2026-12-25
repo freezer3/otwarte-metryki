@@ -1,0 +1,106 @@
+{
+ "strony": [52, 53],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "121",
+   "str": [52, 53],
+   "margines": "Дерешовъ",
+   "kolumny": ["", "58", "27", "28"],
+   "tekst": ["… пятнадцатаго … | Іюня двадцать восьмого … | … | … | Р-о-з-а-л-і-я … Іоанномъ | Ладыго … | …", "… Кузьм. вол. Іосифа и | Викторіи изъ Худзиковъ[?] Де- | решовъ | … д-о-ч-ь | … алася … | Іюня двадцать седьмого … | … д. Боризовкѣ … | …", "… | … Іосифъ Рафа | ловскій съ Юліан | ною Ивана Козы | супругою"],
+   "data": "1915-06-27",
+   "data_aktu": "1915-06-28",
+   "miejsce": "Boryzówka",
+   "osoby": [
+    ["dziecko", "Rozalia", "Deresz", "", "", "", ""],
+    ["ojciec", "Józef", "Deresz", "", "", "włościanin", "Boryzówka"],
+    ["matka", "Wiktoria", "Deresz", "Chudzik", "", "włościanka", "Boryzówka"],
+    ["chrzestny", "Józef", "Rafałowski", "", "", "włościanin", ""],
+    ["chrzestna", "Julianna", "Koza", "", "", "żona Iwana (Jana)", ""]
+   ],
+   "uwagi": "Późniejsze dopiski niebieskim atramentem: „Выдано спр. о рожд. № 536 25/XI.69.” oraz daty nowego stylu 9/VII i 10/VII. Imię dziecka podkreślone na czerwono. Nazwisko panieńskie matki (Худзиковъ) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "122",
+   "str": [52, 53],
+   "margines": "Лихвовъ",
+   "kolumny": ["", "59", "27", "28"],
+   "tekst": ["… пятнадцатаго … | Іюня двадцать восьмого … | … | … | А-н-н-а … Іоанномъ | Ладыго … | …", "… Кузьм. вол. Петра | и Каролины изъ Брошовъ[?] | Лихвовъ | … д-о-ч-ь | … алася … | Іюня двадцать седьмого … | … д. Боризовкѣ … | …", "… | … Павелъ Коби- | лецкій съ Павлиною | Петра Грѣха[?] | супругою"],
+   "data": "1915-06-27",
+   "data_aktu": "1915-06-28",
+   "miejsce": "Boryzówka",
+   "osoby": [
+    ["dziecko", "Anna", "Lichwa", "", "", "", ""],
+    ["ojciec", "Piotr", "Lichwa", "", "", "włościanin", "Boryzówka"],
+    ["matka", "Karolina", "Lichwa", "Brosz", "", "włościanka", "Boryzówka"],
+    ["chrzestny", "Paweł", "Kobylecki", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Grzech", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Późniejsze dopiski niebieskim atramentem: „Выдано спр. о рожд. № 266 24.VI.1970 г.” oraz daty nowego stylu 9.VII i 10.VII. Imię dziecka podkreślone na czerwono. Niepewne: nazwisko panieńskie matki (Брошовъ), nazwisko chrzestnej (Грѣха); forma podstawowa nazwiska Лихвовъ może brzmieć Lichwa lub Lichw."
+  },
+  {
+   "typ": "U",
+   "nr": "123",
+   "str": [52, 53],
+   "margines": "Грелюховъ[?]",
+   "kolumny": ["64", "", "29", "29"],
+   "tekst": ["… пятнадцатаго … | Іюня двадцать девятаго … | … | … | П-а-в-е-л-ъ … Іоанномъ | Ладыго … | …", "… Юринец. вол. Ивана | и Цециліи изъ Комсовъ[?] Гре- | лосовъ[?] | … с-ы-н-ъ | … ійся … | Іюня двадцать девятаго … | … д. Бубновкѣ … | …", "… | … Іосифъ Пѣлю | ховъ[?] съ Магдалиною | Франца Демы[?] | супругою"],
+   "data": "1915-06-29",
+   "data_aktu": "1915-06-29",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Paweł", "Greluch", "", "", "", ""],
+    ["ojciec", "Jan", "Greluch", "", "", "włościanin", "Bubnówka"],
+    ["matka", "Cecylia", "Greluch", "Koms", "", "włościanka", "Bubnówka"],
+    ["chrzestny", "Józef", "Pieluch", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Dema", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie jakby Грелюховъ, w kolumnie rodziców jakby Грелосовъ; w osobach przyjęto formę z marginesu. Niepewne także: nazwisko panieńskie matki (Комсовъ), nazwisko chrzestnego (Пѣлюховъ) i chrzestnej (Демы)."
+  },
+  {
+   "typ": "U",
+   "nr": "124",
+   "str": [52, 53],
+   "margines": "Ницпановъ",
+   "kolumny": ["65", "", "29 Іюня", "1"],
+   "tekst": ["… пятнадцатаго … | Іюля первого … | … | … | П-а-в-е-л-ъ … Іоанномъ | Ладыго … | …", "… Юринец. вол. Михаи | ла и Маріанны изъ Грудецкихъ | Ницпановъ | … с-ы-н-ъ | … ійся … | Іюня двадцать девятаго … | … д. Бубновкѣ … | …", "… | … Павелъ | Грудецкій съ Ека | териною Ста- | нислава Пѣлюха[?] | супругою"],
+   "data": "1915-06-29",
+   "data_aktu": "1915-07-01",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Paweł", "Nicpan", "", "", "", ""],
+    ["ojciec", "Michał", "Nicpan", "", "", "włościanin", "Bubnówka"],
+    ["matka", "Marianna", "Nicpan", "Grudecka", "", "włościanka", "Bubnówka"],
+    ["chrzestny", "Paweł", "Grudecki", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Pieluch", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Пѣлюха) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "125",
+   "str": [52, 53],
+   "margines": "Пакуловъ[?]",
+   "kolumny": ["66", "", "1", "2"],
+   "tekst": ["… пятнадцатаго … | Іюня[?] второго … | … | … | М-а-р-і-а-н-ъ … Іоанномъ | Ладыго … | …", "… Юринец. вол. Стани | слава и Маріанны изъ Корна | цкихъ[?] Пакуловъ[?] | … с-ы-н-ъ | … ійся … | Іюля первого … | … Зверховцахъ … | …", "… | … Яковъ Чечевитъ[?] | съ Маріанною Ма- | рципышиною[?]"],
+   "data": "1915-07-01",
+   "data_aktu": "1915-07-02",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Marian", "Pakuła", "", "", "", ""],
+    ["ojciec", "Stanisław", "Pakuła", "", "", "włościanin", "Zwierzchowce"],
+    ["matka", "Marianna", "Pakuła", "Kornacka", "", "włościanka", "Zwierzchowce"],
+    ["chrzestny", "Jakub", "Czeczewit", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Marcypysz", "", "", "włościanka", ""]
+   ],
+   "uwagi": "W tekście chrztu miesiąc wygląda na „Іюня”, lecz wpis stoi pod nagłówkiem lipca, a urodzenie zapisano 1 lipca; przyjęto lipiec. Niepewne: nazwisko dziecka (Пакуловъ, możliwe też Панциловъ lub podobne), nazwisko panieńskie matki (Корнацкихъ), nazwiska chrzestnych (Чечевитъ, Марципышиною)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [36, 37],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "81",
+   "str": [36, 37],
+   "margines": "Сѣковъ",
+   "kolumny": ["43", "", "30", "30"],
+   "tekst": ["… пятнадцатаго … | Марта тридцатаго … | … | … | К-а-р-л-ъ … Іоанномъ | Ладыго … | …", "… Кузьм. вол. Степана | и Анны изъ Повонскихъ[?] Сѣковъ | … с-ы-н-ъ | …ійся … | Марта тридцатаго … | … д. Борщовкѣ … | …", "… | … Казиміръ | Кошалка[?] съ Гоно- | ратою Михаила | Волянина супругою"],
+   "data": "1915-03-30",
+   "data_aktu": "1915-03-30",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Karol", "Sików", "", "", "", ""],
+    ["ojciec", "Szczepan", "Sików", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Sików", "Powońska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kazimierz", "Koszałka", "", "", "włościanin", ""],
+    ["chrzestna", "Honorata", "Wolanin", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko dziecka zapisane „Сѣковъ” (możliwe też Siek, Sieków). Niepewne odczyty: nazwisko panieńskie matki „Повонскихъ” i nazwisko chrzestnego „Кошалка”."
+  },
+  {
+   "typ": "U",
+   "nr": "82",
+   "str": [36, 37],
+   "margines": "Кудмановскихъ",
+   "kolumny": ["", "39", "30 | 13/IV", "31 | 14/IV[?]"],
+   "tekst": ["… пятнадцатаго … | Марта тридцать перваго … | … | … | М-а-р-і-а-н-н-а … Іоанномъ | Ладыго … | …", "… Юринец. вол. Михаила | и Розаліи изъ Рыбовъ Кудмано- | вскихъ | … д-о-ч-ь | …аяся … | Марта тридцатаго … | … д. Войтовцахъ[?] … | …", "… | … Францискъ | Нагурный съ Анто- | ниною Кудманов- | скою вдовою"],
+   "data": "1915-03-30",
+   "data_aktu": "1915-03-31",
+   "miejsce": "Wojtowce",
+   "osoby": [
+    ["dziecko", "Marianna", "Kudmanowska", "", "", "", ""],
+    ["ojciec", "Michał", "Kudmanowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Kudmanowska", "Ryba", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Nagórny", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Kudmanowska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim ołówkiem lub atramentem z datami nowego stylu: 13/IV i 14/IV (druga data słabo czytelna); imię dziecka podkreślone na czerwono. Niepewna końcówka nazwy miejscowości „Войтовцахъ”. Nazwisko panieńskie matki w dopełniaczu „Рыбовъ” (Ryba lub Ryb)."
+  },
+  {
+   "typ": "U",
+   "nr": "83",
+   "str": [36, 37],
+   "margines": "Зимныхъ",
+   "kolumny": ["", "40", "30 | Мар.", "1 | апр."],
+   "tekst": ["… пятнадцатаго … | Апрѣля второго … | … | … | А-н-н-а … Іоанномъ | Ладыго … | …", "… Юринец. вол. Франци | ска и Ѳеклы[?] изъ Рожсковъ[?] Зим- | ныхъ | … д-о-ч-ь | …аяся … | тридцатаго Л[?] … | … с. Сатановкѣ … | …", "… | … Іосифъ Мар- | чевскій съ Марцели | ною Іосифа Смолин | скаго супругою"],
+   "data": "1915-03-30",
+   "data_aktu": "1915-04-02",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Anna", "Zimna", "", "", "", ""],
+    ["ojciec", "Franciszek", "Zimny", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Tekla", "Zimna", "Rożsków", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Marczewski", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Smolińska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Rozbieżność daty chrztu: w kolumnie 1 kwietnia, w tekście 2 kwietnia (przyjęto datę z tekstu). W tekście o urodzeniu brak nazwy miesiąca; marzec według kolumny. Niepewne odczyty: imię matki „Ѳеклы” i jej nazwisko panieńskie „Рожсковъ” (może Рожковъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "84",
+   "str": [36, 37],
+   "margines": "Величковъ",
+   "kolumny": ["", "41", "23 | Мар", "2 | апр."],
+   "tekst": ["… пятнадцатаго … | Апрѣля второго … | … | … | Ю-л-і-я … Іоанномъ | Ладыго … | …", "… Кузьм. вол. Констан- | тина и Елены изъ Бичевскихъ | Величковъ | … д-о-ч-ь | …аяся … | Марта двадцать третьяго … | … с. Турчинцахъ … | …", "… | … Исидоръ | Поплавскій съ Яд- | вигою Юліана | Вольскаго супругою"],
+   "data": "1915-03-23",
+   "data_aktu": "1915-04-02",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Julia", "Wieliczków", "", "", "", ""],
+    ["ojciec", "Konstanty", "Wieliczków", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Helena", "Wieliczków", "Biczewska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Izydor", "Popławski", "", "", "włościanin", ""],
+    ["chrzestna", "Jadwiga", "Wolska", "", "", "żona Juliana", ""]
+   ],
+   "uwagi": "Nazwisko „Величковъ” w dopełniaczu liczby mnogiej; możliwa forma podstawowa Wieliczko."
+  },
+  {
+   "typ": "U",
+   "nr": "85",
+   "str": [36, 37],
+   "margines": "Грѣховъ",
+   "kolumny": ["", "42", "1", "5"],
+   "tekst": ["… пятнадцатаго … | Апрѣля пятого … | … | … | В-е-р-о-н-и-к-а … Іоанномъ | Ладыго … | …", "… Кузьм. вол. Михаила | и Маріанны изъ Радісковъ[?] Грѣ | ховъ | … д-о-ч-ь | …аяся … | Апрѣля перваго … | … с. Радковцѣ[?] … | …", "… | … Антонъ | Бѣльскій съ Ма- | ріанной Ивана | Юхи[?] супругою"],
+   "data": "1915-04-01",
+   "data_aktu": "1915-04-05",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Weronika", "Grzech", "", "", "", ""],
+    ["ojciec", "Michał", "Grzech", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Grzech", "Radisków", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Bielski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Jucha", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko „Грѣховъ” w dopełniaczu liczby mnogiej; możliwa też forma Grzechów. Niepewne odczyty: nazwisko panieńskie matki „Радісковъ”, nazwisko chrzestnej „Юхи” (wyblakły atrament) oraz końcówka nazwy miejscowości „Радковцѣ”."
+  }
+ ],
+ "inne": ""
+}

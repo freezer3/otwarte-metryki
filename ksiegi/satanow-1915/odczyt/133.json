@@ -1,0 +1,175 @@
+{
+ "strony": [133, 134],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "120",
+   "str": [133],
+   "margines": "Кубина",
+   "kolumny": ["2", "16"],
+   "tekst": ["… пятнадцат[?] | года … Августа | второго … | … Борщовкѣ | … ась Анна Ива | новна Кубина | бывъ пріобщена св. таинъ | … чехотки", "Крестьянка | шестнадцати | лѣтъ отъ ро | ду дѣвица | Сатановская | прихожанка", "… ея … | Іоаннъ Ладыго | … | Августа | Четвертого … | …"],
+   "data": "1915-08-02",
+   "data_aktu": "1915-08-04",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Anna", "Kubina", "", "16 lat", "włościanka, panna, córka Jana", "Borszczówka"]
+   ],
+   "uwagi": "Przyczyna śmierci: suchoty."
+  },
+  {
+   "typ": "Z",
+   "nr": "121",
+   "str": [133],
+   "margines": "Радзивиловъ",
+   "kolumny": ["2", "1"],
+   "tekst": ["… пятнадца[?] | года … Августа | второго … | … Ксенжовкѣ[?] | … ось Дитя | именемъ Иванъ | … поноса", "Крестьянинъ | Іосифа и Анны | изъ Масловъ[?] | Радзивиловъ | законныхъ су | пруговъ сынъ | одного года | отъ роду Са | тановскихъ | прихожанъ", "… ее … | Іоаннъ Ладыго | … | Августа | четвертаго … | …"],
+   "data": "1915-08-02",
+   "data_aktu": "1915-08-04",
+   "miejsce": "Ksenżówka",
+   "osoby": [
+    ["zmarły", "Jan", "Radziwił", "", "1 rok", "włościanin, syn Józefa", "Ksenżówka"],
+    ["ojciec", "Józef", "Radziwił", "", "", "włościanin", ""],
+    ["matka", "Anna", "Radziwił", "Masło", "", "włościanka", ""]
+   ],
+   "uwagi": "Przyczyna śmierci: biegunka. Nazwisko panieńskie matki niepewne (Масловъ albo Маселовъ). Nazwa wsi niepewna."
+  },
+  {
+   "typ": "Z",
+   "nr": "122",
+   "str": [133],
+   "margines": "Цѣцвѣра",
+   "kolumny": ["5", "82"],
+   "tekst": ["… пятнадцат[?] | года … Августа | пятого … | … Бубновкѣ | … ась Агнеса | Матвѣевна Цѣ | цвѣра бывъ пріобщен[?] | св. таинъ | … старости", "Крестьянка | восьмидесяти | двухъ лѣтъ | отъ роду Сата | новская прихо | жанка вдова | послѣ Григо | рія Цѣцвѣры", "… ея … | Іоаннъ Ладыго | … | Августа | Седьмого … | …"],
+   "data": "1915-08-05",
+   "data_aktu": "1915-08-07",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["zmarły", "Agnieszka", "Cecwera", "", "82 lata", "włościanka, wdowa, córka Mateusza", "Bubnówka"],
+    ["mąż", "Grzegorz", "Cecwera", "", "", "zmarły wcześniej", ""]
+   ],
+   "uwagi": "Przyczyna śmierci: starość."
+  },
+  {
+   "typ": "Z",
+   "nr": "123",
+   "str": [133],
+   "margines": "Повонскихъ",
+   "kolumny": ["8", "10"],
+   "tekst": ["… пятнадцат[?] | года … Августа | восьмого … | … Борщовкѣ | … ось дитя | именемъ Антонина | … Дифтирита", "Крестьянъ | Матвѣя и Вар | вары изъ Тра | чевскихъ[?] Пово | нскихъ закон | ныхъ супруговъ | дочь десяти | лѣтъ отъ ро | ду Сатанов | скихъ прихожанъ", "… ее … | Іоаннъ Ладыго | … | Августа | десятого … | …"],
+   "data": "1915-08-08",
+   "data_aktu": "1915-08-10",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Antonina", "Powońska", "", "10 lat", "włościanka, córka Mateusza", "Borszczówka"],
+    ["ojciec", "Mateusz", "Powoński", "", "", "włościanin", ""],
+    ["matka", "Barbara", "Powońska", "Traczewska", "", "włościanka", ""]
+   ],
+   "uwagi": "Przyczyna śmierci: dyfteryt. Nazwisko panieńskie matki niepewne (Трачевскихъ albo Траневскихъ)."
+  },
+  {
+   "typ": "Z",
+   "nr": "124",
+   "str": [133],
+   "margines": "Сохарская[?]",
+   "kolumny": ["8", "25"],
+   "tekst": ["… пятнадцат[?] | года … Августа | восьмого … | … Ивашковцахъ | … ась Агнеса | Войтѣховна | Сахарская[?] бывъ | пріобщена св. таинъ | … чахотки[?]", "Крестьянка | двадцати | пяти лѣтъ | отъ роду | Сатановская | прихожанка", "… ея … | Іоаннъ Ладыго | … | Августа | Десятого … | …"],
+   "data": "1915-08-08",
+   "data_aktu": "1915-08-10",
+   "miejsce": "Iwaszkowce",
+   "osoby": [
+    ["zmarły", "Agnieszka", "Socharska", "", "25 lat", "włościanka, córka Wojciecha", "Iwaszkowce"]
+   ],
+   "uwagi": "Nazwisko: na marginesie Сохарская, w tekście raczej Сахарская; odczyt niepewny (możliwe też Сокарская). Przyczyna śmierci niepewna, prawdopodobnie suchoty."
+  },
+  {
+   "typ": "Z",
+   "nr": "125",
+   "str": [134],
+   "margines": "Величковъ",
+   "kolumny": ["13", "2"],
+   "tekst": ["… пятнадцат[?] | года … Августа | тринадцатаго … | … Борщовкѣ | … ось Дитя | именемъ Иванъ | … глистовъ", "Крестьянъ Ма | твѣя и Анны изъ | Сѣновъ[?] Величковъ | законныхъ суп | руговъ сынъ | двухъ лѣтъ отъ | роду Сатанов | скихъ прихо | жанъ", "… его … | Іоаннъ Ладыго | … | Августа | пятнадцат[?] … | …"],
+   "data": "1915-08-13",
+   "data_aktu": "1915-08-15",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Jan", "Wieliczko", "", "2 lata", "włościanin, syn Mateusza", "Borszczówka"],
+    ["ojciec", "Mateusz", "Wieliczko", "", "", "włościanin", ""],
+    ["matka", "Anna", "Wieliczko", "Sen", "", "włościanka", ""]
+   ],
+   "uwagi": "Przyczyna śmierci: robaki. Nazwisko panieńskie matki niepewne (Сѣновъ albo Сѣковъ). Forma podstawowa nazwiska Величковъ niepewna (Wieliczko albo Wieliczek)."
+  },
+  {
+   "typ": "Z",
+   "nr": "126",
+   "str": [134],
+   "margines": "Грѣковъ[?]",
+   "kolumny": ["17", "1/2"],
+   "tekst": ["… пятнадцат[?] | года … Августа | семнадцатаго … | … Борщовкѣ | … ось Дитя | именемъ Юзефа | … холерины", "Крестьянъ | Петра и Павли | ны изъ Кошал | ковъ[?] Грѣковъ[?] | законныхъ су | пруговъ дочь | полъ года отъ | роду Сатано | вскихъ прихо | жанъ", "… ее … | Іоаннъ Ладыго | … | Августа | Девятнадцат[?] … | …"],
+   "data": "1915-08-17",
+   "data_aktu": "1915-08-19",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Józefa", "Grek", "", "pół roku", "włościanka, córka Piotra", "Borszczówka"],
+    ["ojciec", "Piotr", "Grek", "", "", "włościanin", ""],
+    ["matka", "Paulina", "Grek", "Koszałka", "", "włościanka", ""]
+   ],
+   "uwagi": "Przyczyna śmierci: choleryna. Nazwisko niepewne (Грѣковъ albo Грѣновъ, Грѣповъ). Nazwisko panieńskie matki niepewne (Кошалковъ albo Комалковъ)."
+  },
+  {
+   "typ": "Z",
+   "nr": "127",
+   "str": [134],
+   "margines": "Грудецкая",
+   "kolumny": ["20", "65"],
+   "tekst": ["… пятнадцат[?] | года … Августа | двадцатого … | … Сатановкѣ | … ась Марія | изъ Ронскихъ[?] Гру | децкая бывъ пріоб | щена св. таинъ | … старости", "Крестьянка | шестидесяти | пяти лѣтъ | отъ роду Сата | новская при | хожанка | оставила | мужа Мар | тина[?] Гру | децкаго", "… ея … | Іоаннъ Ладыго | … | Августа два | дцать втор[?] … | …"],
+   "data": "1915-08-20",
+   "data_aktu": "1915-08-22",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Maria", "Grudecka", "Rońska", "65 lat", "włościanka, zamężna", "Satanówka"],
+    ["mąż", "Marcin", "Grudecki", "", "", "", ""]
+   ],
+   "uwagi": "Przyczyna śmierci: starość. Nazwisko panieńskie niepewne (Ронскихъ albo Рожскихъ). Imię męża niepewne (Мартина albo Марцина)."
+  },
+  {
+   "typ": "Z",
+   "nr": "128",
+   "str": [134],
+   "margines": "Сохарскихъ[?]",
+   "kolumny": ["21", "1"],
+   "tekst": ["… пятнадц[?] | года … Августа | двадцать первого … | … Ивашковцахъ | … ось дитя | именемъ Эмилія | … поноса", "Крестьянъ | Григорія и Маріи | изъ Стадниковъ | Сохарскихъ[?] | законныхъ суп | руговъ дочь | одного года | отъ роду | Сатановскихъ | прихожанъ", "… ее … | Іоаннъ Ладыго | … | Августа | Двадцать трет[?] … | …"],
+   "data": "1915-08-21",
+   "data_aktu": "1915-08-23",
+   "miejsce": "Iwaszkowce",
+   "osoby": [
+    ["zmarły", "Emilia", "Socharska", "", "1 rok", "włościanka, córka Grzegorza", "Iwaszkowce"],
+    ["ojciec", "Grzegorz", "Socharski", "", "", "włościanin", ""],
+    ["matka", "Maria", "Socharska", "Stadnik", "", "włościanka", ""]
+   ],
+   "uwagi": "Przyczyna śmierci: biegunka. Nazwisko niepewne (Сохарскихъ albo Сокарскихъ)."
+  },
+  {
+   "typ": "Z",
+   "nr": "129",
+   "str": [134],
+   "margines": "Заричный[?]",
+   "kolumny": ["22", "3/4"],
+   "tekst": ["… пятнадцат[?] | года … Августа | двадцать второго … | … Ксенжовкѣ[?] | … ось Дитя | именемъ Мартинъ[?] | … поноса", "Крестьянъ | Антона и Мар | гариты изъ | Сокарскихъ[?] Зари | чныхъ[?] законныхъ | супруговъ сынъ[?] | Девяти мѣся | цевъ отъ роду | Сатановскихъ | прихожанъ", "… ее … | Іоаннъ Ладыго | … | Августа | Двадцать четвер[?] … | …"],
+   "data": "1915-08-22",
+   "data_aktu": "1915-08-24",
+   "miejsce": "Ksenżówka",
+   "osoby": [
+    ["zmarły", "Marcin", "Zaryczny", "", "9 miesięcy", "włościanin, syn Antoniego", "Ksenżówka"],
+    ["ojciec", "Antoni", "Zaryczny", "", "", "włościanin", ""],
+    ["matka", "Małgorzata", "Zaryczny", "Sokarska", "", "włościanka", ""]
+   ],
+   "uwagi": "Przyczyna śmierci: biegunka. Koniec nazwiska na marginesie słabo widoczny u dołu strony; nazwisko niepewne. Imię dziecka i słowo „сынъ” niepewne (możliwe Марцинъ; w kolumnie pochówku zaimek żeński „ее”). Nazwisko panieńskie matki niepewne (Сокарскихъ albo Сохарскихъ, por. wpisy 124 i 128). Nazwa wsi niepewna."
+  }
+ ],
+ "inne": ""
+}

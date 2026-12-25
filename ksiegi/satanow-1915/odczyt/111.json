@@ -1,0 +1,187 @@
+{
+ "strony": [111, 112],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "10",
+   "str": [111],
+   "margines": "Крыштановичъ",
+   "kolumny": ["14", "46"],
+   "tekst": ["… пятнадцатаго | года … Января | Четырнадцатаго … | … Спасовкѣ | …ся отъ простуды | Иванъ Ивановъ Кры | штановичъ былъ | пріобщенъ св. таинъ | … простуды", "Крестьянинъ | сорока шести | лѣтъ отъ роду | Сатановскій | прихожанинъ | Оставилъ жену | Агнесу изъ | Чипинскихъ[?]", "… его … | Іоаннъ Ладыго | … | Января | Шестнадцатаго … | …"],
+   "data": "1915-01-14",
+   "data_aktu": "1915-01-16",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["zmarły", "Jan", "Krysztanowicz", "", "46 lat", "włościanin, syn Jana", "Spasówka"],
+    ["żona", "Agnieszka", "", "Czypińska", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie żony (Чипинскихъ) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "11",
+   "str": [111],
+   "margines": "Мервовъ",
+   "kolumny": ["19", "4"],
+   "tekst": ["… пятнадцатаго | года … Января | девятнадцатаго … | … Войтовинѣ[?] | …ось дитя име | немъ Іосифъ | … простуды", "Крестьянъ Па | вла и Ѳеодоры | изъ Калиповъ[?] | Мервовъ за | конныхъ супру | говъ сынъ четы | рехъ лѣтъ | отъ роду Са | тановскихъ | прихожанъ", "… его … | Іоаннъ Ладыго | … | Января два | дцать перваго … | …"],
+   "data": "1915-01-19",
+   "data_aktu": "1915-01-21",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["zmarły", "Józef", "Merwa", "", "4 lata", "syn Pawła", "Wojtowina"],
+    ["ojciec", "Paweł", "Merwa", "", "", "włościanin", ""],
+    ["matka", "Teodora", "Merwa", "Kalip", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko w księdze tylko w formie Мервовъ; forma podstawowa (Merwa lub Merw) niepewna. Nazwisko panieńskie matki (Калиповъ) i nazwa wsi (Войтовинѣ) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "12",
+   "str": [111],
+   "margines": "Старуховъ",
+   "kolumny": ["21", "4"],
+   "tekst": ["… пятнадцатаго | года … Января | двадцать перваго … | … Борщовкѣ[?] | …ось дите име | немъ Елена | … обжога", "Крестьянъ Іо | сифа и Розаліи | изъ Юзвовъ Ста | руховъ законныхъ | супруговъ дочь | четырехъ лѣтъ | отъ роду Са | тановскихъ | прихожанъ", "… ея … | Іоаннъ Ладыго | … | Января двад- | цать перваго … | …"],
+   "data": "1915-01-21",
+   "data_aktu": "1915-01-21",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Helena", "Staruch", "", "4 lata", "córka Józefa", "Borszczówka"],
+    ["ojciec", "Józef", "Staruch", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Staruch", "Juzwa", "", "włościanka", ""]
+   ],
+   "uwagi": "Przyczyna śmierci: oparzenie. Data pogrzebu w księdze ta sama co data śmierci. Nazwa wsi odczytana niepewnie. Nazwisko panieńskie matki w formie Юзвовъ; forma podstawowa (Juzwa lub Juźw) niepewna."
+  },
+  {
+   "typ": "Z",
+   "nr": "13",
+   "str": [111],
+   "margines": "Фельштинская",
+   "kolumny": ["4", "70"],
+   "tekst": ["… пятнадцатаго | года … февраля | четвертаго … | … М. Сатановѣ | …ась Анна Фран | цевна изъ Корса | новскихъ[?] Фельшты | нская бывъ пріобще | на св. таинъ | … старости", "Крестьянка | семидесяти | лѣтъ отъ ро | ду вдова пос | лѣ Григорія | Фельштынскаго | Сатановскаго | Костела при | хожанка оста | вила дочерей: | Юзефу Викторію | и Екатерину", "… ея … | Іоаннъ Ладыго | … | сего года фев- | раля шестого[?] … | …"],
+   "data": "1915-02-04",
+   "data_aktu": "1915-02-06",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["zmarły", "Anna", "Felsztyńska", "Korsanowska", "70 lat", "włościanka, wdowa, córka Franciszka", "Satanów"],
+    ["mąż", "Grzegorz", "Felsztyński", "", "", "", ""],
+    ["córka", "Józefa", "", "", "", "", ""],
+    ["córka", "Wiktoria", "", "", "", "", ""],
+    ["córka", "Katarzyna", "", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie (Корсановскихъ) i dzień pogrzebu odczytane niepewnie. Mąż zmarł wcześniej. Na marginesie Фельштинская, w tekście Фельштынская."
+  },
+  {
+   "typ": "Z",
+   "nr": "14",
+   "str": [111],
+   "margines": "Пипкалевъ[?]",
+   "kolumny": ["20", "24"],
+   "tekst": ["… пятнадцатаго | года … Января | двадцатаго … | … Куровкѣ | …ась Екатерина | Матѳеевна[?] изъ Грудец | кихъ[?] Пипкалева[?] бывъ | пріобщена св. таинъ | … чахотки", "Крестьянка | Двадцати четы | рехъ лѣтъ отъ | роду Сатанов | ская прихожан | ка. Оставила | мужа Андрея | Пипкаля[?] дѣтей | Александра | и Юзефа", "… ея … | Іоаннъ Ладыго | … | того же года | Января [...] … | …"],
+   "data": "1915-01-20",
+   "data_aktu": "",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["zmarły", "Katarzyna", "Pipkal", "Grudecka", "24 lata", "włościanka, córka Mateusza", "Kurówka"],
+    ["mąż", "Andrzej", "Pipkal", "", "", "", ""],
+    ["syn", "Aleksander", "", "", "", "", ""],
+    ["syn", "Józef", "", "", "", "", ""]
+   ],
+   "uwagi": "Dzień pogrzebu w styczniu zamazany, nieczytelny. Nazwisko Pipkal (możliwe też Pinkal), nazwisko panieńskie Grudecka i imię ojca odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "15",
+   "str": [112],
+   "margines": "Цѣцвѣровъ[?]",
+   "kolumny": ["24", "95"],
+   "tekst": ["… пятнадцатаго. | года … Января | Двадцатаго … | … Куровкѣ | …ась Елена | Цѣцвѣра[?] бывъ прі- | общена св. таинъ | … старости", "Крестьянка | вдова девянос | то пяти лѣтъ | отъ роду | Сатановска | прихожан- | ка", "… ея … | Іоаннъ Ладыго | … | того же года | Января двадцать[?] … | …"],
+   "data": "1915-01-20",
+   "data_aktu": "",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["zmarły", "Helena", "Cećwiera", "", "95 lat", "włościanka, wdowa", "Kurówka"]
+   ],
+   "uwagi": "Rozbieżność daty śmierci: w kolumnie liczbowej 24, w tekście dwudziestego; w polu data podano datę z tekstu. Dzień pogrzebu niepewny (Января двадцать..., dalszy ciąg nieczytelny lub pominięty). Nazwisko odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "16",
+   "str": [112],
+   "margines": "Рожекъ",
+   "kolumny": ["21", "58"],
+   "tekst": ["… пятнадцатаго | года … Января | двадцать перваго … | … Сатановкѣ | …ся Иванъ | Петровъ Рожекъ | бывъ пріобщенъ св. таинъ | … внутренней болѣзни", "Крестьянинъ | пятидесяти | восьми лѣтъ | отъ роду Сата | новскій прихо | жанинъ вдовецъ | по Ѳеклѣ изъ Со | ховъ[?] Оставилъ | дѣтей: Петронелу | Маріану Анелю | и Франциску", "… его … | Іоаннъ Ладыго | … | сего года Января | двадцать третьяго … | …"],
+   "data": "1915-01-21",
+   "data_aktu": "1915-01-23",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Jan", "Rożek", "", "58 lat", "włościanin, wdowiec, syn Piotra", "Satanówka"],
+    ["żona", "Tekla", "Rożek", "Socha", "", "", ""],
+    ["córka", "Petronela", "", "", "", "", ""],
+    ["córka", "Marianna", "", "", "", "", ""],
+    ["córka", "Aniela", "", "", "", "", ""],
+    ["córka", "Franciszka", "", "", "", "", ""]
+   ],
+   "uwagi": "Żona zmarła wcześniej; jej nazwisko panieńskie (Соховъ) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "17",
+   "str": [112],
+   "margines": "Вояковскихъ",
+   "kolumny": ["27", "5"],
+   "tekst": ["… пятнадцатаго. | года … Января | двадцать седьмого … | … Сатановкѣ | …ось дитя име | немъ Юзефа | … конвульсіи", "Крестьянъ Діо- | нисія и Антонины | изъ Смолинскихъ | Вояковскихъ за | конныхъ супру | говъ дочь пяти | лѣтъ отъ | роду Сатанов | скихъ при | хожанъ", "… ея … | Іоаннъ Ладыго | … | сего года Января | двадцать девятаго … | …"],
+   "data": "1915-01-27",
+   "data_aktu": "1915-01-29",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Józefa", "Wojakowska", "", "5 lat", "córka Dionizego", "Satanówka"],
+    ["ojciec", "Dionizy", "Wojakowski", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Wojakowska", "Smolińska", "", "włościanka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "Z",
+   "nr": "18",
+   "str": [112],
+   "margines": "Вербицкихъ[?]",
+   "kolumny": ["29", "1"],
+   "tekst": ["… пятнадцатаго | года … Января | двадцать девятаго … | … Радковцѣ[?] | …ось дите име | немъ Эмилія | … конвульсіи", "Крестьянъ | Франциска | и Бронисла | вы изъ Семков- | скихъ[?] Вербицкихъ | законныхъ суп | руговъ дочь | трехъ недѣль | отъ роду Сата | новскихъ прихо- | жанъ", "… ея … | Іоаннъ Ладыго | … | сего года Января | тридцатаго … | …"],
+   "data": "1915-01-29",
+   "data_aktu": "1915-01-30",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["zmarły", "Emilia", "Werbicka", "", "3 tygodnie", "córka Franciszka", "Radkowce"],
+    ["ojciec", "Franciszek", "Werbicki", "", "", "włościanin", ""],
+    ["matka", "Bronisława", "Werbicka", "Semkowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Wiek: w kolumnie liczbowej 1, w tekście trzy tygodnie. Nazwisko panieńskie matki (Семковскихъ) i nazwa wsi odczytane niepewnie; zapis nazwiska na marginesie niewyraźny."
+  },
+  {
+   "typ": "Z",
+   "nr": "19",
+   "str": [112],
+   "margines": "Дногорубъ[?]",
+   "kolumny": ["28", "86"],
+   "tekst": ["… пятнадцатаго | года … Января | двадцать восьмого … | … Ксенжовкѣ[?] | …ась Варѳоло | мей Дногорубъ[?] | былъ пріобщенъ св. таинъ | … старости", "Крестьянинъ | восьмидесяти | шести лѣтъ отъ | роду вдовецъ по | Аннѣ изъ Дзивуль | скихъ[?] Сатанов | скихъ прихожанъ | Оставилъ дѣтей: | Ивана Іосифа | Игнатія и Екате", "… его … | Іоаннъ Ладыго | … | сего года Января | тридцатаго … | …"],
+   "data": "1915-01-28",
+   "data_aktu": "1915-01-30",
+   "miejsce": "Ksenżówka",
+   "osoby": [
+    ["zmarły", "Bartłomiej", "Dnogorub", "", "86 lat", "włościanin, wdowiec", "Ksenżówka"],
+    ["żona", "Anna", "Dnogorub", "Dziwulska", "", "", ""],
+    ["syn", "Jan", "", "", "", "", ""],
+    ["syn", "Józef", "", "", "", "", ""],
+    ["syn", "Ignacy", "", "", "", "", ""],
+    ["córka", "Katarzyna", "", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zmarłego (możliwe też Drogorub), nazwisko panieńskie żony i nazwa wsi odczytane niepewnie. Żona zmarła wcześniej. Imię ostatniego dziecka urwane na dole strony (Екате...), zapewne Екатерину."
+  }
+ ],
+ "inne": ""
+}

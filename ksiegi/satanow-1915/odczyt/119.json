@@ -1,0 +1,189 @@
+{
+ "strony": [119, 120],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "50",
+   "str": [119],
+   "margines": "Медвѣдюковъ",
+   "kolumny": ["22", "1 1/2"],
+   "tekst": ["… пятнадцат.|года … Марта|двадцать втор. …|… Бубновкѣ[?]|… ась дитя|именемъ Маріанна|… воспаленія легкихъ", "Крестьянъ|Мартина и|Анны изъ Бу|ровъ Медвѣдю|ковъ законныхъ|супруговъ сынъ|полтора го|да отъ роду|Сатановскихъ|прихожанъ", "… его …|Іоаннъ Ладыго|…|Марта|семнадцатаго[?] …"],
+   "data": "1915-03-22",
+   "data_aktu": "",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["zmarły", "Marianna", "Medwediuk", "", "1,5 roku", "", ""],
+    ["ojciec", "Marcin", "Medwediuk", "", "", "włościanin", ""],
+    ["matka", "Anna", "Medwediuk", "Bur", "", "włościanka", ""]
+   ],
+   "uwagi": "Dopisek na marginesie w kolumnach liczbowych, słabo czytelny: «Написанное имя „Маріанна“ и[?] [...] подписью состоит[?] Настоятель». Dotyczy wpisanego imienia Marianna; w tekście «сынъ» i «Тѣло его», więc płeć i imię dziecka są wątpliwe. Dzień pogrzebu odczytany jako «семнадцатаго» (17) jest wcześniejszy niż dzień zgonu (22), dlatego data_aktu pozostawiona pusta. Nazwa miejscowości i nazwisko rodowe matki (изъ Буровъ) niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "51",
+   "str": [119],
+   "margines": "Дзиковская",
+   "kolumny": ["23", "70"],
+   "tekst": ["… пятнадцат|года … Марта|двадцать третьяго …|… Жилевкѣ[?]|… ась Анна Фра|нцевна Литвицкихъ[?]|Дзиковская бывъ|пріобщена св. таинъ|… старости", "Крестьянка|семидесяти лѣтъ|отъ роду вдова|послѣ Ивана|Дзиковскаго Са|тановская при|хожанка оста|вила дочь|Анастасію", "… ея …|Іоаннъ Ладыго|…|Марта два|дцать пятаго …"],
+   "data": "1915-03-23",
+   "data_aktu": "1915-03-25",
+   "miejsce": "Żylówka",
+   "osoby": [
+    ["zmarły", "Anna", "Dzikowska", "Litwicka", "70 lat", "włościanka, wdowa, córka Franciszka", ""],
+    ["mąż", "Jan", "Dzikowski", "", "", "", ""],
+    ["córka", "Anastazja", "", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska rodowego (Литвицкихъ) i nazwy miejscowości (Жилевка)."
+  },
+  {
+   "typ": "Z",
+   "nr": "52",
+   "str": [119],
+   "margines": "Яблонская",
+   "kolumny": ["20", "28"],
+   "tekst": ["… пятнадцат|года … Марта|двадцатаго …|… Спасовкѣ|… ась Анна Иг|натіевна изъ Но|воселецкихъ[?] Яблон|ская бывъ пріоб. св. таинъ|… воспаленія легкихъ", "Крестьянка|двадцати вось|ми лѣтъ отъ|роду Сатанов|ская прихожан|ка оставила|мужа Петра|Яблонскаго дѣ|тей Юліанна|Бронислава|и Анелю", "… ея …|Іоаннъ Ладыго|…|Марта двадцать|второго …"],
+   "data": "1915-03-20",
+   "data_aktu": "1915-03-22",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["zmarły", "Anna", "Jabłońska", "Nowosielecka", "28 lat", "włościanka, córka Ignacego", ""],
+    ["mąż", "Piotr", "Jabłoński", "", "", "", ""],
+    ["syn", "Julian", "Jabłoński", "", "", "", ""],
+    ["syn", "Bronisław", "Jabłoński", "", "", "", ""],
+    ["córka", "Aniela", "Jabłońska", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska rodowego (Новоселецкихъ)."
+  },
+  {
+   "typ": "Z",
+   "nr": "53",
+   "str": [119],
+   "margines": "Худзикъ",
+   "kolumny": ["22", "75"],
+   "tekst": ["… пятнадца.|года … Марта|двадцать второго …|… Зверховцахъ|… ся Варѳоломей|Станиславовъ Худ-|зикъ бывъ пріобщенъ св.|таинъ|… старости", "Крестьянинъ|семидесяти пяти|лѣтъ отъ роду|вдовецъ послѣ|Маріи изъ Коло|дзейскихъ Сатано|вскій прихожанинъ|оставилъ дѣтей|Ивана Антона|и Анну и Юзефу", "… ея …|Іоаннъ Ладыго|…|Марта два|дцать четверт. …"],
+   "data": "1915-03-22",
+   "data_aktu": "1915-03-24",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["zmarły", "Bartłomiej", "Chudzik", "", "75 lat", "włościanin, wdowiec, syn Stanisława", ""],
+    ["żona", "Maria", "Chudzik", "Kołodziejska", "", "", ""],
+    ["syn", "Jan", "Chudzik", "", "", "", ""],
+    ["syn", "Antoni", "Chudzik", "", "", "", ""],
+    ["córka", "Anna", "Chudzik", "", "", "", ""],
+    ["córka", "Józefa", "Chudzik", "", "", "", ""]
+   ],
+   "uwagi": "W kolumnie pogrzebu «Тѣло ея», choć zmarły jest mężczyzną."
+  },
+  {
+   "typ": "Z",
+   "nr": "54",
+   "str": [119],
+   "margines": "Драла",
+   "kolumny": ["24", "66"],
+   "tekst": ["… пятнадцат.|года … Марта|двадцать четвертаго …|… Борщовкѣ|… ась Констанція|Ивановна изъ Сѣковъ[?]|Драла бывъ пріобщена|св. таинъ|… старости.", "Крестьянка|шестидесяти|лѣтъ отъ роду|вдова послѣ Ми|хаила Дралы|Сатановская|прихожанка|оставила дѣтей|Іосифа Мари-[?]|ю Агнесу и|Анелю[?]", "… ея …|Іоаннъ Ладыго|…|Марта двад|цать шестого …"],
+   "data": "1915-03-24",
+   "data_aktu": "1915-03-26",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Konstancja", "Drala", "Sik", "66 lat", "włościanka, wdowa, córka Jana", ""],
+    ["mąż", "Michał", "Drala", "", "", "", ""],
+    ["syn", "Józef", "Drala", "", "", "", ""],
+    ["córka", "Maria", "Drala", "", "", "", ""],
+    ["córka", "Agnieszka", "Drala", "", "", "", ""],
+    ["córka", "Aniela", "Drala", "", "", "", ""]
+   ],
+   "uwagi": "Wiek w kolumnie 66, w tekście «шестидесяти» (60). Niepewne odczytanie nazwiska rodowego (изъ Сѣковъ) oraz imion córek Marii i Anieli."
+  },
+  {
+   "typ": "Z",
+   "nr": "55",
+   "str": [120],
+   "margines": "Рожковъ[?]",
+   "kolumny": ["26", "1 1/2"],
+   "tekst": ["… пятнадцат.|года … Марта|двадцать шестого …|… Александровкѣ|… ось дитя|именемъ Юлія|… тифа[?]", "Крестьянъ Пет|ра и Маріанны|изъ Гутовъ[?] Рож|ковъ[?] законныхъ су|пруговъ дочь по|лтора года отъ|роду Сатанов|скихъ прихо|жанъ", "… ея …|Іоаннъ Ладыго|…|Марта двад|цать восьмого …"],
+   "data": "1915-03-26",
+   "data_aktu": "1915-03-28",
+   "miejsce": "Aleksandrówka",
+   "osoby": [
+    ["zmarły", "Julia", "Rożek", "", "1,5 roku", "", ""],
+    ["ojciec", "Piotr", "Rożek", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Rożek", "Gut", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: «Рожковъ» lub «Ронсковъ», forma podstawowa Rożek albo Rożko. Niepewne także nazwisko rodowe matki (изъ Гутовъ) i przyczyna zgonu."
+  },
+  {
+   "typ": "Z",
+   "nr": "56",
+   "str": [120],
+   "margines": "Боровцовъ",
+   "kolumny": ["1", "4"],
+   "tekst": ["… пятнадцат|года … Апрѣля|первого …|… Куровкѣ|… ось дитя|именемъ Магдалина|… воспаленія мозга", "Крестьянъ|Ивана и Маг|далины изъ|Грудецкихъ Бо|ровцовъ закон|ныхъ супруговъ|дочь четырёхъ|лѣтъ отъ роду|Сатановскихъ|прихожанъ", "… ея …|Іоаннъ Ладыго|…|Апрѣля|третьяго …"],
+   "data": "1915-04-01",
+   "data_aktu": "1915-04-03",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["zmarły", "Magdalena", "Borowiec", "", "4 lata", "", ""],
+    ["ojciec", "Jan", "Borowiec", "", "", "włościanin", ""],
+    ["matka", "Magdalena", "Borowiec", "Grudecka", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko w dopełniaczu liczby mnogiej «Боровцовъ»; forma podstawowa Borowiec przyjęta z tej postaci."
+  },
+  {
+   "typ": "Z",
+   "nr": "57",
+   "str": [120],
+   "margines": "Грудецкихъ",
+   "kolumny": ["1", "17"],
+   "tekst": ["… пятнадцат|года … Апрѣля|первого …|… Жилевкѣ[?]|… ась дѣвица|именемъ Агнеса|бывъ пріобщена св. таинъ|…", "Крестьянъ Игна|тія и Марцелины|супруговъ|Грудецкихъ|дочь семнадца|тилѣтняя|Сатановскихъ|прихожанъ", "… ея …|Іоаннъ Ладыго|…|Апрѣля|третьяго …"],
+   "data": "1915-04-01",
+   "data_aktu": "1915-04-03",
+   "miejsce": "Żylówka",
+   "osoby": [
+    ["zmarły", "Agnieszka", "Grudecka", "", "17 lat", "panna", ""],
+    ["ojciec", "Ignacy", "Grudecki", "", "", "włościanin", ""],
+    ["matka", "Marcelina", "Grudecka", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Przyczyna zgonu niewpisana. Nazwa miejscowości (Жилевка) niepewna."
+  },
+  {
+   "typ": "Z",
+   "nr": "58",
+   "str": [120],
+   "margines": "Кобылинскихъ[?]",
+   "kolumny": ["4", "3/4"],
+   "tekst": ["… пятнадцат|года … Апрѣля|четвертаго …|… Сатановкѣ|… ось дитя|именемъ Францы|ска|… конвульсіи", "Крестьянъ Ми|хаила и Апело|ніи изъ Пилатов[?]|Копчинскихъ[?]|законныхъ су|пруговъ дочь|трехъ четвер|тей года отъ|роду Сатано|вскихъ прихожан", "… ея …|Іоаннъ Ладыго|…|Апрѣля|шестого …"],
+   "data": "1915-04-04",
+   "data_aktu": "1915-04-06",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Franciszka", "Kopczyńska", "", "9 miesięcy", "", ""],
+    ["ojciec", "Michał", "Kopczyński", "", "", "włościanin", ""],
+    ["matka", "Apolonia", "Kopczyńska", "Piłat", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie odczytane jako «Кобылинскихъ», w tekście jako «Копчинскихъ»; w wykazie osób przyjęto formę z tekstu. Nazwisko rodowe matki (изъ Пилатовъ) niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "59",
+   "str": [120],
+   "margines": "Войковичев[...]",
+   "kolumny": ["5", "3/4"],
+   "tekst": ["… пятнадцат.|года … Апрѣля|пятого …|… Борщовкѣ|… ось дитя|именемъ Викторія|… конвульсіи", "Крестьянъ Яко|ва и Анны изъ|Кухаровъ Войко|вичевъ законныхъ|супруговъ дочь|трехъ четвер|тей года отъ|роду Сатанов|скихъ прихо|жанъ", "… ея …|Іоаннъ Ладыго|…|Апрѣля|седьмого …"],
+   "data": "1915-04-05",
+   "data_aktu": "1915-04-07",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Wiktoria", "Wojkowicz", "", "9 miesięcy", "", ""],
+    ["ojciec", "Jakub", "Wojkowicz", "", "", "włościanin", ""],
+    ["matka", "Anna", "Wojkowicz", "Kuchar", "", "włościanka", ""]
+   ],
+   "uwagi": "Koniec nazwiska na marginesie ucięty u dołu strony. Nazwisko niepewne: «Войковичевъ» lub «Вонковичевъ» (Wojkowicz / Wonkowicz)."
+  }
+ ],
+ "inne": ""
+}

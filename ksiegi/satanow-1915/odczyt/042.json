@@ -1,0 +1,106 @@
+{
+ "strony": [42, 43],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "96",
+   "str": [42, 43],
+   "margines": "Лисовыковъ",
+   "kolumny": ["49", "", "3", "10"],
+   "tekst": ["… пятнадцатаго …|Мая десятаго …|… С-т-а-н-и-с-ла[въ][?] … Іоанном|Ладыго …", "… Юринец. вол. Николая|и Розаліи изъ Лынковскихъ[?]|Лисовыковъ|… с-ы-н-ъ|…ійся …|Мая третьяго …|… Иванковцахъ …", "… Иванъ Кры-|ницкій съ Маріанною|Николая Сокарско|го супругою"],
+   "data": "1915-05-03",
+   "data_aktu": "1915-05-10",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Lisowyk", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Lisowyk", "", "", "włościanin", "gmina Juryniec"],
+    ["matka", "Rozalia", "Lisowyk", "Łynkowska", "", "włościanka", "gmina Juryniec"],
+    ["chrzestny", "Jan", "Krynicki", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Sokarska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Лынковскихъ) oraz nazwiska chrzestnej (Сокарского). Końcówka imienia dziecka ściśnięta, słabo czytelna."
+  },
+  {
+   "typ": "U",
+   "nr": "97",
+   "str": [42, 43],
+   "margines": "Лютыхъ",
+   "kolumny": ["50", "", "9 | 13/22 V", "10 | 13/23 V"],
+   "tekst": ["… пятнадцатаго …|Мая десятаго …|… С-т-а-н-и-с-л-авъ[?] … Іоанном|Ладыго …", "… Кузьм. вол. Михаила|и Людвики изъ Дерешовъ[?] Лю-|тыхъ|… с-ы-н-ъ|…ійся …|Мая девятаго …|… д. Борщовкѣ …", "… Яковъ Верби-|цкій съ Алексан-|дрою Ивана Голь-|ника[?] супругою"],
+   "data": "1915-05-09",
+   "data_aktu": "1915-05-10",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Luty", "", "", "", ""],
+    ["ojciec", "Michał", "Luty", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Ludwika", "Luta", "Deresz", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jakub", "Wierzbicki", "", "", "włościanin", ""],
+    ["chrzestna", "Aleksandra", "Golnik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Późniejsze dopiski niebieskim atramentem w kolumnach dat: przy urodzeniu 13/22 V, przy chrzcie 13/23 V (zapewne przeliczenie na nowy styl). Niepewne odczytanie nazwiska panieńskiego matki (Дерешовъ) i nazwiska chrzestnej (Гольника). Nazwisko chrzestnego zapisane Вербицкій (Werbicki)."
+  },
+  {
+   "typ": "U",
+   "nr": "98",
+   "str": [42, 43],
+   "margines": "Литвицкихъ",
+   "kolumny": ["51", "", "4", "10"],
+   "tekst": ["… пятнадцатаго …|Мая десятаго …|… С-т-а-н-и-с-л-авъ[?] … Іоанном|Ладыго …", "… Юринец. вол. Леона|и Анастасіи изъ Сицинских|Литвицкихъ|… с-ы-н-ъ|…ійся …|Мая четвертаго …|… д. Подмонастырѣ …", "… Антонъ|Сицинскій съ Ане|лею Іосифа Ли-|совыка супругою"],
+   "data": "1915-05-04",
+   "data_aktu": "1915-05-10",
+   "miejsce": "Podmonasterz",
+   "osoby": [
+    ["dziecko", "Stanisław", "Litwicki", "", "", "", ""],
+    ["ojciec", "Leon", "Litwicki", "", "", "włościanin", "gmina Juryniec"],
+    ["matka", "Anastazja", "Litwicka", "Sicińska", "", "włościanka", "gmina Juryniec"],
+    ["chrzestny", "Antoni", "Siciński", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Lisowyk", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "99",
+   "str": [42, 43],
+   "margines": "Паславскихъ",
+   "kolumny": ["", "48", "23 апр.", "11"],
+   "tekst": ["… пятнадцатаго …|Мая одинадцатаго …|… В-а-н-д-а … Іоанном|Ладыго …", "… Кузьм. вол Фран-|циска и Маріи изъ Винярских[?]|Паславскихъ|… д-о-ч-ь|…аяся …|Апрѣля двадцать третья[?] …|… М. Сатановѣ …", "… Карлъ|Ѳедоровскій съ|Маріею Моло-|довскую"],
+   "data": "1915-04-23",
+   "data_aktu": "1915-05-11",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Wanda", "Pasławska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Pasławski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Pasławska", "Winiarska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Karol", "Fedorowski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Mołodowska", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Винярских), litery w środku poprawiane."
+  },
+  {
+   "typ": "U",
+   "nr": "100",
+   "str": [42, 43],
+   "margines": "Грудецкихъ",
+   "kolumny": ["", "49", "10 | 23/V", "11 | 24/V"],
+   "tekst": ["… пятнадцатаго …|Мая одинадцатаго …|… Ю-з-е-ф-а … Іоанно|Ладыго …", "… Юринец. вол. Петра|и Маріанны изъ Шоршуновъ[?]|Грудецкихъ|… д-о-ч-ь|…аяся …|Мая десятаго …|… Куровкѣ …", "… Иванъ|Побучпо[?] съ Ма-|ріанною Іоси|фа Врона[?] супру|гою."],
+   "data": "1915-05-10",
+   "data_aktu": "1915-05-11",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Grudecka", "", "", "", ""],
+    ["ojciec", "Piotr", "Grudecki", "", "", "włościanin", "gmina Juryniec"],
+    ["matka", "Marianna", "Grudecka", "Szorszun", "", "włościanka", "gmina Juryniec"],
+    ["chrzestny", "Jan", "Pobuczpo", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Wrona", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: «Выдано спр. о рожд. № 247[?] 29/IV-70» (wydano zaświadczenie o urodzeniu); daty przeliczone na nowy styl: 23/V i 24/V. Imię dziecka podkreślone na czerwono. Niepewne odczytanie nazwiska panieńskiego matki (Шоршуновъ) oraz nazwisk chrzestnych (Побучпо, Врона – plama atramentu)."
+  }
+ ],
+ "inne": ""
+}

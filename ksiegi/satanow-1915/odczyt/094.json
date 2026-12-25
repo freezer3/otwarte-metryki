@@ -1,0 +1,49 @@
+{
+ "strony": [94, 95],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "226",
+   "str": [94, 95],
+   "margines": "Дрогорубовъ",
+   "kolumny": ["117", "", "30", "30"],
+   "tekst": ["Тысяча девятьсотъ пятнадцата|го года декабря тридцатого дня|въ Сатановскомъ Римско ка|толическомъ приходскомъ ко|стелѣ окрещенъ младенецъ|именемъ Антонъ ксендзомъ|Іоанномъ Ладыго, мѣстнымъ|Настоятелемъ съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой воло|сти Антона и Анны изъ|Бартощаковъ[?] Дрогорубовъ,|законныхъ супруговъ сынъ ро|дившійся тридцатаго де|кабря сего года въ Клиmко[?]|вкѣ, Сатановскаго при|хода.", "Воспріемниками|были Войтѣхъ|Душинскій[?] съ Ан-|ною Мартина-|Додича[?] супругою"],
+   "data": "1915-12-30",
+   "data_aktu": "1915-12-30",
+   "miejsce": "",
+   "osoby": [
+    ["dziecko", "Antoni", "Drogorub", "", "", "", ""],
+    ["ojciec", "Antoni", "Drogorub", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Drogorub", "Bartoszczak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wojciech", "Duszyński", "", "", "", ""],
+    ["chrzestna", "Anna", "Dodicz", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwa miejsca urodzenia odczytana niepewnie (parafia Satanów). Niepewne odczytanie nazwiska panieńskiego matki (Бартощаковъ) oraz nazwisk chrzestnych (Душинскій, Додича)."
+  },
+  {
+   "typ": "U",
+   "nr": "227",
+   "str": [94, 95],
+   "margines": "Кошалковъ[?]",
+   "kolumny": ["118", "", "29", "30"],
+   "tekst": ["Тысяча девятьсотъ пятнадца|таго года декабря тридцать|первого дня въ Сатановскомъ|Римско-Католическомъ при|ходскомъ костёлѣ окрещенъ|младенецъ именемъ Карлъ|ксендзомъ Сигизмундомъ Кли|мчинскимъ[?] мѣстнымъ викар|нымъ съ совершеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ Кузьминской волости|Станислава и Петронели изъ|Юковъ[?] Кошалковъ[?], закон|ныхъ супруговъ сынъ, родив-|шій двадцать девятаго|сего года въ Борщовкѣ,|Сатановскаго прихода", "Воспріемниками|были Иванъ Курби[?]|на съ Маріанною|Ивана Новокскаго[?]|супругою."],
+   "data": "1915-12-29",
+   "data_aktu": "1915-12-31",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Karol", "Koszałek", "", "", "", ""],
+    ["ojciec", "Stanisław", "Koszałek", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Petronela", "Koszałek", "Juk", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Kurbina", "", "", "", ""],
+    ["chrzestna", "Marianna", "Nowokska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Data chrztu rozbieżna: w kolumnie 30, w tekście słownie 31 grudnia (przyjęto datę z tekstu). W kolumnie rodziców przy dacie urodzenia pominięto miesiąc. Niepewne odczytanie nazwiska dziecka (Кошалковъ, możliwe też Когналковъ lub Комалковъ), nazwiska panieńskiego matki (Юковъ) oraz nazwisk chrzestnych (Курбина, Новокскаго)."
+  }
+ ],
+ "inne": "Вѣрно. Настоятель Сатановскаго р. К. Костела|и Проскуровскій Деканъ|Кс. Ладыго\nПечать Сатановскаго Р. К. Приходского К[...]ла Св. Троицы."
+}

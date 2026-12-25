@@ -1,0 +1,106 @@
+{
+ "strony": [24, 25],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "51",
+   "str": [24, 25],
+   "margines": "Сѣковъ",
+   "kolumny": ["27", "", "24", "24"],
+   "tekst": ["… пятнадцатаго … | февраля двадцать четвертаго … | … | … | Б-р-о-н-и-с-л-а-в-ъ … Іоанномъ | Ладыго … | …", "Крестьянъ Кузьминской волости | Антона и Терессы изъ Воронецкихъ[?], | Сѣковъ, законныхъ супруговъ сынъ | родившійся двадцать четве- | ртаго февраля сего года | въ Борщовкѣ, Сатановска | го Прихода.", "Воспріёмниками | были: Іосифъ Вон | ковичъ съ Франци | скою Ивана Ку- | харскаго супру- | гою."],
+   "data": "1915-02-24",
+   "data_aktu": "1915-02-24",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Sieków", "", "", "", ""],
+    ["ojciec", "Antoni", "Sieków", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Teresa", "Sieków", "Woronecka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Wonkowicz", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Kucharska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki odczytane niepewnie (Воронецкихъ?). Nazwisko Сѣковъ może być dopełniaczem l. mn. od Сѣкъ (Siek); por. wpis 53, chrzestna „Анною Антона Сѣка супругою”. Nazwisko chrzestnego Вонковичъ może odpowiadać polskiemu Wąkowicz."
+  },
+  {
+   "typ": "U",
+   "nr": "52",
+   "str": [24, 25],
+   "margines": "Яворскихъ",
+   "kolumny": ["", "25", "26", "27"],
+   "tekst": ["… пятнадцатаго … | февраля двадцать седьмого … | … | … | А-н-н-а … Іоанномъ | Ладыго … | …", "крестьянъ Юринецкой волости | Станислава и Аполоніи изъ Ту | становскихъ Яворскихъ, зако | нныхъ супруговъ дочь родивша- | яся двадцать шестого февра | ля сего года въ Иванковцахъ, | Сатановскаго прихода", "Воспріёмниками | были Александръ | Яворскій съ Юзефою | Стефана Щегель | скаго супругою"],
+   "data": "1915-02-26",
+   "data_aktu": "1915-02-27",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Anna", "Jaworska", "", "", "", ""],
+    ["ojciec", "Stanisław", "Jaworski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Apolonia", "Jaworska", "Tustanowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Aleksander", "Jaworski", "", "", "", ""],
+    ["chrzestna", "Józefa", "Szczegielska", "", "", "żona Stefana", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "53",
+   "str": [24, 25],
+   "margines": "Оржеховскихъ",
+   "kolumny": ["", "26", "1 | 14/III", "1 | 14/IV[?]"],
+   "tekst": ["… пятнадцатаго … | Марта первого … | … | … | Ю-з-е-ф-а … Іоанномъ | Ладыго … | …", "Крестьянъ Юринецкой волости | Карла и Анастасіи изъ Вонкови | чевъ Оржеховскихъ, законныхъ су- | пруговъ дочь родившаяся первого | Марта сего года въ Борщовкѣ, | Сатановскаго прихода", "Воспріёмниками | были: Іосифъ Рафа | ловскій съ Анною | Антона Сѣка | супругою."],
+   "data": "1915-03-01",
+   "data_aktu": "1915-03-01",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Orzechowska", "", "", "", ""],
+    ["ojciec", "Karol", "Orzechowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anastazja", "Orzechowska", "Wonkowicz", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Rafałowski", "", "", "", ""],
+    ["chrzestna", "Anna", "Siek", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Późniejsze dopiski niebieskim atramentem w kolumnach dat: 14/III przy urodzeniu (data nowego stylu) i 14/IV[?] przy chrzcie (zapewne omyłkowo zamiast 14/III). Imię dziecka podkreślone czerwoną kredką. Nazwisko panieńskie matki Вонковичъ może odpowiadać polskiemu Wąkowicz."
+  },
+  {
+   "typ": "U",
+   "nr": "54",
+   "str": [24, 25],
+   "margines": "Олещуковъ",
+   "kolumny": ["", "27", "26. | фев | 11/III", "1."],
+   "tekst": ["… пятнадцатаго … | Марта первого … | … | … | Ю-з-е-ф-а … Іоанномъ | Ладыго … | …", "Крестьянъ Юринецкой волости | Лаврентія и Маріанны изъ | Гремосовъ[?] Олещуковъ законныхъ | супруговъ дочь родившаяся | двадцатьшестого февраля | сего года въ Бубновкѣ, Сата | новскаго прихода", "Воспріёмниками | были Іосифъ Сяра[?] | съ Анною Франца | Войташка[?] | Супругою"],
+   "data": "1915-02-26",
+   "data_aktu": "1915-03-01",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Oleszczuk", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Oleszczuk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Oleszczuk", "Gremos", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Siara", "", "", "", ""],
+    ["chrzestna", "Anna", "Wojtaszek", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem w kolumnach numerów: „Выдано | спр. о рожд. № 568[?] | 26/X[?]-67 г.” (wydano zaświadczenie o urodzeniu); przy dacie urodzenia dopisano 11/III (nowy styl). Niepewne odczytanie nazwisk: panieńskiego matki (Гремосовъ?), chrzestnego (Сяра?) i chrzestnej (Войташка?)."
+  },
+  {
+   "typ": "U",
+   "nr": "55",
+   "str": [24, 25],
+   "margines": "Марцинышенн[?][...]",
+   "kolumny": ["28", "", "3", "4"],
+   "tekst": ["… пятнадцатаго … | Марта четвертаго … | … | … | М-а-р-і-а-н-ъ … Іоанномъ | Ладыго … | …", "Крестьянъ Юринецкой волости | Іосифа и Маріанны изъ Ли- | твицкихъ Марцинышенныхъ[?] | законныхъ супруговъ сынъ | родившійся третьяго Ма | рта сего года въ Зверховцахъ | Сатановскаго прихода", "Воспріёмниками | были Іосифъ Ли | совыхъ[?] съ Агнесою[?] | Литвицкаго дѣ- | вицею."],
+   "data": "1915-03-03",
+   "data_aktu": "1915-03-04",
+   "miejsce": "Zwierchowce",
+   "osoby": [
+    ["dziecko", "Marian", "Marcinyszenny", "", "", "", ""],
+    ["ojciec", "Józef", "Marcinyszenny", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Marcinyszenny", "Litwicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Lisowy", "", "", "", ""],
+    ["chrzestna", "Agnieszka", "Litwicka", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne (Марцинышенныхъ?); koniec nazwiska na marginesie ucięty u dołu strony. Niepewne także nazwisko chrzestnego (Лисовыхъ?) i imię chrzestnej (Агнесою?)."
+  }
+ ],
+ "inne": "Житомиръ. Тип. Герценгорна[?]"
+}

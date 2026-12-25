@@ -1,0 +1,106 @@
+{
+ "strony": [6, 7],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "6",
+   "str": [6, 7],
+   "margines": "Сроковскихъ[?]",
+   "kolumny": ["2", "", "2", "3"],
+   "tekst": ["… пятнадцатого … | Января третьяго … | І-о-с-и-ф-ъ. … Іоанномъ | Ладыго …", "… Юринец. вол. Луки и | Микалины изъ Рудницкихъ | Сороковскихъ[?] | … с-ы-н-ъ | … ійся … | Января второго … | … д. Горбановкѣ …", "… | … Францискъ | Томашевичъ съ | Юзефою Рудниц- | каго вдовою"],
+   "data": "1915-01-02",
+   "data_aktu": "1915-01-03",
+   "miejsce": "Horbanówka",
+   "osoby": [
+    ["dziecko", "Józef", "Sorokowski", "", "", "", ""],
+    ["ojciec", "Łukasz", "Sorokowski", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Michalina", "Sorokowska", "Rudnicka", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Franciszek", "Tomaszewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Rudnicka", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie „Сроковскихъ”[?], w kolumnie rodziców „Сороковскихъ”[?]."
+  },
+  {
+   "typ": "U",
+   "nr": "7",
+   "str": [6, 7],
+   "margines": "Сохацкихъ",
+   "kolumny": ["3", "", "3", "4"],
+   "tekst": ["… пятнадцатаго … | Января четвертаго … | Ф-р-а-н-ц-и-с-к-ъ … Іоанномъ | Ладыго …", "… Юринец. вол. Кази- | мира и Юзефы изъ Муликовъ[?] | Сохацкихъ | … с-ы-н-ъ | … ійся … | Января третьяго … | … д. Войтовинѣ[?] …", "… | … Іосифъ Коло- | дзейскій съ Бриги- | дою Рока Новосе- | лецкаго супругою"],
+   "data": "1915-01-03",
+   "data_aktu": "1915-01-04",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Franciszek", "Sochacki", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Sochacki", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Józefa", "Sochacka", "Mulik", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Józef", "Kołodziejski", "", "", "włościanin", ""],
+    ["chrzestna", "Brygida", "Nowosielecka", "", "", "żona Rocha", ""]
+   ],
+   "uwagi": "Niepewne nazwisko panieńskie matki („Муликовъ”[?], koniec wyrazu w zgięciu kolumny) oraz nazwa miejscowości („Войтовинѣ”[?])."
+  },
+  {
+   "typ": "U",
+   "nr": "8",
+   "str": [6, 7],
+   "margines": "Лисовыкъ[?]",
+   "kolumny": ["4", "", "2", "4"],
+   "tekst": ["… пятнадцатаго … | Января четвертаго … | В-л-а-д-и-с-л-а-въ … Іоанномъ | Ладыго …", "… Юринец. вол. Войцѣ- | ха и Ѳеклы изъ Лисовыковъ | Литвицкихъ[?] | … с-ы-н-ъ | … ійся … | Января второго … | … д. Ксенжовкѣ[?] …", "… | … Иванъ Ли- | совыкъ съ Агнес- | сою Григорія Сы- | ка[?] супругою"],
+   "data": "1915-01-02",
+   "data_aktu": "1915-01-04",
+   "miejsce": "Ksienżówka",
+   "osoby": [
+    ["dziecko", "Władysław", "Litwicki", "", "", "", ""],
+    ["ojciec", "Wojciech", "Litwicki", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Tekla", "Litwicka", "Lisowyk", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Jan", "Lisowyk", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Syk", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Rozbieżność: na marginesie „Лисовыкъ”[?], a w kolumnie rodziców nazwisko ojca „Литвицкихъ”[?]; Lisowyk to nazwisko panieńskie matki. Niepewne nazwisko męża chrzestnej („Сыка”[?]) i nazwa miejscowości („Ксенжовкѣ”[?])."
+  },
+  {
+   "typ": "U",
+   "nr": "9",
+   "str": [6, 7],
+   "margines": "Фарфуровскихъ[?]",
+   "kolumny": ["", "5", "2", "4"],
+   "tekst": ["… пятнадцатаго … | Января четвертаго … | А-н-е-л-я- … Іоанномъ | Ладыго …", "… Кузьм. вол. Ивана | и Розаліи изъ Гольниковъ[?] | Фарфуровскихъ[?] | … д-о-ч-ь | … аяся … | Января второго … | … Турчинцахъ …", "… | … Михаилъ | Медзвѣдскій съ | Магдаленою | Андрея Чубана[?] суп- | ругою."],
+   "data": "1915-01-02",
+   "data_aktu": "1915-01-04",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Aniela", "Farfurowska", "", "", "", ""],
+    ["ojciec", "Jan", "Farfurowski", "", "", "włościanin", "gmina Kuźmińska"],
+    ["matka", "Rozalia", "Farfurowska", "Golnik", "", "włościanka", "gmina Kuźmińska"],
+    ["chrzestny", "Michał", "Miedźwiedzki", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Czuban", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: dziecka („Фарфуровскихъ”[?]), panieńskiego matki („Гольниковъ”[?]) i męża chrzestnej („Чубана”[?])."
+  },
+  {
+   "typ": "U",
+   "nr": "10",
+   "str": [6, 7],
+   "margines": "Лисовыкъ[?]",
+   "kolumny": ["", "6", "3", "6"],
+   "tekst": ["… пятнадцатаго … | Января шестого … | А-г-н-е-с-с-а … Іоанномъ[?] | Ладыго …", "… Юринец. вол. Ивана | и Розаліи изъ Яблонскихъ Ли- | совыковъ | … д-о-ч-ь | … аяся … | Января третьяго … | … д. Ксенжовкѣ[?] …", "… | … Иванъ Фри- | гель[?] съ Анною | Петра Яблонска- | го супругою"],
+   "data": "1915-01-03",
+   "data_aktu": "1915-01-06",
+   "miejsce": "Ksienżówka",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Lisowyk", "", "", "", ""],
+    ["ojciec", "Jan", "Lisowyk", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Rozalia", "Lisowyk", "Jabłońska", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Jan", "Frigel", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Jabłońska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewne nazwisko chrzestnego („Фригель”[?]) i nazwa miejscowości („Ксенжовкѣ”[?]); koniec nazwiska na marginesie słabo czytelny."
+  }
+ ],
+ "inne": ""
+}

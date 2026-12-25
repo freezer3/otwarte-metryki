@@ -1,0 +1,106 @@
+{
+ "strony": [8, 9],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "11",
+   "str": [8, 9],
+   "margines": "Вербицкихъ",
+   "kolumny": ["", "7", "9", "11"],
+   "tekst": ["… пятнадцатого …|Января одинадцатаго …|…|…|Э-м-и-л-і-я … Іоанномъ|Ладыго …|…", "… Кузьм. вол. Франци-|ска и Брониславы изъ Синько-|вскихъ Вербицкихъ|… д-о-ч-ь.|…алася …|Января девятого …|… Радковицы …|…", "…|… Станиславъ|Малишевскій съ|Маріанною Романа|Малишевскаго супру|гою."],
+   "data": "1915-01-09",
+   "data_aktu": "1915-01-11",
+   "miejsce": "Radkowice",
+   "osoby": [
+    ["dziecko", "Emilia", "Werbicka", "", "", "", ""],
+    ["ojciec", "Franciszek", "Werbicki", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Bronisława", "Werbicka", "Sinkowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Stanisław", "Maliszewski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Maliszewska", "", "", "żona Romana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki zapisane „Синьковскихъ”, podzielone między wiersze."
+  },
+  {
+   "typ": "U",
+   "nr": "12",
+   "str": [8, 9],
+   "margines": "Бартощановъ[?]",
+   "kolumny": ["", "8", "8", "11"],
+   "tekst": ["… пятнадцатого …|Января одинадцатаго …|…|…|А-г-н-е-с-а … Іоанномъ|Ладыго …|…", "… Антона и Анны|изъ Рожковъ Бартощановъ[?]|… д-о-ч-ь.|…алася …|Января восьмого …|… Сатановкѣ …|…", "…|… Петръ Паль[?]|съ Агнессою Ан-|тона Виняр-|скаго супругою"],
+   "data": "1915-01-08",
+   "data_aktu": "1915-01-11",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Bartoszczan[?]", "", "", "", ""],
+    ["ojciec", "Antoni", "Bartoszczan[?]", "", "", "włościanin", ""],
+    ["matka", "Anna", "Bartoszczan[?]", "Rożek[?]", "", "włościanka", ""],
+    ["chrzestny", "Piotr", "Pal[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Winiarska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka i rodziców (Бартощановъ lub Бартоцановъ) oraz nazwiska chrzestnego (Паль?). Nazwisko panieńskie matki zapisane w dopełniaczu „Рожковъ” (Rożek lub Rożko)."
+  },
+  {
+   "typ": "U",
+   "nr": "13",
+   "str": [8, 9],
+   "margines": "Садовыхъ",
+   "kolumny": ["5", "", "4", "11"],
+   "tekst": ["… пятнадцатаго …|Января одинадцатаго …|…|…|В-л-а-д-и-с-л-а-въ … Іоанномъ|Ладыго …|…", "… Юринец. вол. Іосифа|и Гонораты изъ Гольниковъ[?]|Садовыхъ|… с-ы-н-ъ|…ійся …|Января четвертаго …|… д. Борщовкѣ[?] …|…", "…|… Иванъ Зіо-|мокъ съ Анною|Ивана Кошал-[?]|ки супругою"],
+   "data": "1915-01-04",
+   "data_aktu": "1915-01-11",
+   "miejsce": "Borszczówka[?]",
+   "osoby": [
+    ["dziecko", "Władysław", "Sadowy", "", "", "", ""],
+    ["ojciec", "Józef", "Sadowy", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Honorata", "Sadowa", "Golnik[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Ziomek", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Koszałka[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Гольниковъ lub Гольбниковъ?), nazwiska chrzestnej (Кошалки?) i nazwy miejscowości (Борщовка lub Борицовка?). Nazwisko chrzestnego zapisane „Зіомокъ”."
+  },
+  {
+   "typ": "U",
+   "nr": "14",
+   "str": [8, 9],
+   "margines": "Смолинскій",
+   "kolumny": ["6", "", "10", "11"],
+   "tekst": ["… пятнадцатаго …|Января одинадцатаго …|…|…|Ю-л-і-а-н-ъ … Іоанномъ|Ладыго …|…", "… Юринец. вол. Ивана|и Анны изъ Костковъ Смолин|скихъ|… с-ы-н-ъ|…ійся …|Января девятого …|… Сатановкѣ …|…", "…|… Станиславъ|Новакъ съ Анною|Августа Смолин|скаго супругою"],
+   "data": "1915-01-09",
+   "data_aktu": "1915-01-11",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Julian", "Smoliński", "", "", "", ""],
+    ["ojciec", "Jan", "Smoliński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Smolińska", "Kostek[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Stanisław", "Nowak", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Smolińska", "", "", "żona Augusta", ""]
+   ],
+   "uwagi": "Rozbieżność daty urodzenia: w rubryce liczbowej 10, w tekście „девятого” (9) stycznia; w polu data przyjęto datę z tekstu. Nazwisko panieńskie matki zapisane w dopełniaczu „Костковъ” (Kostek lub Kostka)."
+  },
+  {
+   "typ": "U",
+   "nr": "15",
+   "str": [8, 9],
+   "margines": "Цѣцвѣръ[?]",
+   "kolumny": ["7", "", "10", "11"],
+   "tekst": ["… пятнадцатаго …|Января одинадцатаго …|…|…|И-в-а-н-ъ … Іоанномъ|Ладыго …|…", "… Юринец. вол. Антона|и Анны изъ Шкуловъ[?] Цѣцвѣ-[?]|ровъ|… с-ы-н-ъ|…ійся …|Января девятого …|… д. Бубновкѣ[?] …|…", "…|… Іосифъ|Цѣцвѣра[?] съ Фран-|цискою Михаи|ла Дындалы[?] су-|пругою"],
+   "data": "1915-01-09",
+   "data_aktu": "1915-01-11",
+   "miejsce": "Bubnówka[?]",
+   "osoby": [
+    ["dziecko", "Jan", "Cećwier[?]", "", "", "", ""],
+    ["ojciec", "Antoni", "Cećwier[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Cećwier[?]", "Szkuła[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Cećwiera[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Dyndała[?]", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Rozbieżność daty urodzenia: w rubryce liczbowej 10, w tekście „девятого” (9) stycznia; w polu data przyjęto datę z tekstu. Niepewny odczyt nazwiska dziecka (margines: Цѣцвѣръ?, u rodziców: Цѣцвѣровъ?, u chrzestnego: Цѣцвѣра?), nazwiska panieńskiego matki (Шкуловъ?), nazwiska chrzestnej (Дындалы?) i nazwy miejscowości (Бубновка?)."
+  }
+ ],
+ "inne": ""
+}

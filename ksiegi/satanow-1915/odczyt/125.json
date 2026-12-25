@@ -1,0 +1,182 @@
+{
+ "strony": [125, 126],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "80",
+   "str": [125],
+   "margines": "Щесневичъ",
+   "kolumny": ["12", "70"],
+   "tekst": ["… пятнадца|года … Мая|двѣнадцатаго …|… Зверховцахъ|…ся Николай|Францевъ Щесне|вичъ бывъ пріобщенъ|св. таинъ|… старости", "Крестьянинъ|семидесяти|лѣтъ отъ ро|ду Сатановскій|прихожанинъ|Оставилъ жену|Маріанну изъ|Карчайскихъ[?]|и дѣтей: Ка|етана[?] и Анну", "… его …|Іоаннъ Ладыго|…|Мая четыр|надцатаго …"],
+   "data": "1915-05-12",
+   "data_aktu": "1915-05-14",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["zmarły", "Mikołaj", "Szczesniewicz", "", "70 lat", "włościanin, syn Franciszka", "Zwierzchowce"],
+    ["żona", "Marianna", "Szczesniewicz", "Karczajska", "", "", ""],
+    ["syn", "Kajetan", "Szczesniewicz", "", "", "", ""],
+    ["córka", "Anna", "Szczesniewicz", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie żony (Карчайскихъ) i imię syna (Каетана) - odczyt niepewny. Przyczyna śmierci: starość."
+  },
+  {
+   "typ": "Z",
+   "nr": "81",
+   "str": [125],
+   "margines": "Олещукъ",
+   "kolumny": ["15", "16"],
+   "tekst": ["… пятнадцат|года … Мая|пятнадцатаго …|… Турчинцахъ|…ась дѣвица|Маріанна Доми|нична[?] Олещукъ|бывъ пріобщена св таинъ|… чехотки", "Крестьянка|шестнадцати|лѣтъ отъ роду|Сатановская|прихожанка", "… ея …|Іоаннъ Ладыго|…|Мая сем|надцатаго …"],
+   "data": "1915-05-15",
+   "data_aktu": "1915-05-17",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["zmarły", "Marianna", "Oleszczuk", "", "16 lat", "włościanka, panna, córka Dominika", "Turczyńce"]
+   ],
+   "uwagi": "Imię ojca (z patronimiku) - odczyt niepewny. Przyczyna śmierci: suchoty."
+  },
+  {
+   "typ": "Z",
+   "nr": "82",
+   "str": [125],
+   "margines": "Блихарская",
+   "kolumny": ["16", "66"],
+   "tekst": ["… пятнадцат|года … Мая|шестнадцатаго …|… Жилевкѣ[?]|…ась Розалія|Блихарская бывъ|пріобщена св таинъ|…", "Крестьянка|шестидесяти[?]|лѣтъ отъ ро|ду Сатановская|прихожанка|вдова послѣ|Степана Бли|харскаго оста|вила дѣтей:|Франциску|Евву и Антонину", "… ея …|Іоаннъ Ладыго|…|Мая восем|надцатаго …"],
+   "data": "1915-05-16",
+   "data_aktu": "1915-05-18",
+   "miejsce": "Żylewka",
+   "osoby": [
+    ["zmarły", "Rozalia", "Blicharska", "", "66 lat", "włościanka, wdowa", ""],
+    ["mąż", "Szczepan", "Blicharski", "", "", "nieżyjący", ""],
+    ["córka", "Franciszka", "Blicharska", "", "", "", ""],
+    ["córka", "Ewa", "Blicharska", "", "", "", ""],
+    ["córka", "Antonina", "Blicharska", "", "", "", ""]
+   ],
+   "uwagi": "Wiek: w rubryce liczbowej 66, w tekście, jak się wydaje, tylko \"шестидесяти\" (60). Nazwa miejscowości (Жилевкѣ) - odczyt niepewny. Przyczyny śmierci nie wpisano."
+  },
+  {
+   "typ": "Z",
+   "nr": "83",
+   "str": [125],
+   "margines": "Подгурскихъ",
+   "kolumny": ["20", "12"],
+   "tekst": ["… пятнадцат|года … Мая|двѣнадцатаго[?] …|… Сатановкѣ|…ось дитя|именемъ Агнеса|… простуды", "Крестьянъ|Петра и Анны|изъ Лисовыковъ[?]|Подгурскихъ|законныхъ су|пруговъ дочь|двѣнадцати|лѣтъ отъ|роду Сата|новскихъ при|хожанъ", "… ея …|Іоаннъ Ладыго|…|Мая двад|цать второго …"],
+   "data": "1915-05-20",
+   "data_aktu": "1915-05-22",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Agnieszka", "Podgurska", "", "12 lat", "córka Piotra", "Satanówka"],
+    ["ojciec", "Piotr", "Podgurski", "", "", "włościanin", ""],
+    ["matka", "Anna", "Podgurska", "Lisowyk", "", "włościanka", ""]
+   ],
+   "uwagi": "Dzień śmierci: w rubryce liczbowej 20, w tekście, jak się wydaje, \"двѣнадцатаго\" (12); przyjęto 20 ze względu na kolejność wpisów i pogrzeb 22 maja. Nazwisko panieńskie matki (Лисовыковъ) - odczyt niepewny. Przyczyna śmierci: przeziębienie."
+  },
+  {
+   "typ": "Z",
+   "nr": "84",
+   "str": [125],
+   "margines": "Биданъ[?]",
+   "kolumny": ["27", "22"],
+   "tekst": ["… пятнадц|года … Мая|двадцать седьмого …|… Зверховцахъ|…ся Антонъ Фе|ликсовъ[?] Биданъ[?]|бывъ пріобщенъ св. та|инъ|… рака", "Крестьянъ|двадцати|двухъ лѣтъ|отъ роду|юноша[?]|Сатановскій|прихожанинъ", "… его …|Іоаннъ Ладыго|…|Мая двад|цать девятаго …"],
+   "data": "1915-05-27",
+   "data_aktu": "1915-05-29",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["zmarły", "Antoni", "Bidan", "", "22 lata", "włościanin, kawaler, syn Feliksa", "Zwierzchowce"]
+   ],
+   "uwagi": "Nazwisko - ostatnia litera niepewna (Биданъ lub Бидакъ). Imię ojca (z patronimiku) - odczyt niepewny. Przyczyna śmierci: rak."
+  },
+  {
+   "typ": "Z",
+   "nr": "90",
+   "str": [126],
+   "margines": "Кобылянская",
+   "kolumny": ["13", "24"],
+   "tekst": ["… пятнадцат|года … Іюня|тринадцатаго …|… у[?] Борщовкѣ[?]|…ась Анна Фран|цсевна[?] изъ Бальни|ковъ[?] Кобылянская|бывъ пріобщена св.|таинъ … чехотки", "Крестьянка|двадцати|четырехъ лѣтъ|отъ роду Сата|новская при|хожанка|Оставила|Мужа Ивана|и дочь Елену[?]", "… ея …|Іоаннъ Ладыго|…|Іюня пят|надцатаго …"],
+   "data": "1915-06-13",
+   "data_aktu": "1915-06-15",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Anna", "Kobylańska", "Balnik", "24 lata", "włościanka, córka Franciszka", ""],
+    ["mąż", "Jan", "Kobylański", "", "", "", ""],
+    ["córka", "Helena", "Kobylańska", "", "", "", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko panieńskie (Бальниковъ), nazwa miejscowości (Борщовкѣ), imię córki (Елену) i patronimik zmarłej. Przyczyna śmierci: suchoty. Między stroną 125 a 126 brak wpisów 85-89."
+  },
+  {
+   "typ": "Z",
+   "nr": "91",
+   "str": [126],
+   "margines": "Цѣсакъ",
+   "kolumny": ["17", "18"],
+   "tekst": ["… пятнад|года … Іюня|семнадцатаго …|… Куровкѣ|…ась Аполонія|Станиславовна|Цѣсакъ бывъ прі|общена св. таинъ|… тифа", "Крестьянка|дѣвица восем|надцати лѣтъ|отъ роду|Сатанов|ская прихо|жанка", "… ея …|Іоаннъ Ладыго|…|Іюня девят|надцатаго …"],
+   "data": "1915-06-17",
+   "data_aktu": "1915-06-19",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["zmarły", "Apolonia", "Ciesak", "", "18 lat", "włościanka, panna, córka Stanisława", "Kurówka"]
+   ],
+   "uwagi": "Przyczyna śmierci: tyfus."
+  },
+  {
+   "typ": "Z",
+   "nr": "92",
+   "str": [126],
+   "margines": "Билинская",
+   "kolumny": ["14", "38"],
+   "tekst": ["… пятнадцат|года … Іюня|семнадцатаго[?] …|… Куровкѣ|…ась Юліанна|Антоновна изъ|Губерницкихъ[?] Би|линская бывъ пріобще|на св. таинъ … простуды", "Крестьянка|тридцати во|сьми лѣтъ отъ|роду Сатанов|ская прихожа|нка Оставила|мужа Франца|Билинск. и дѣ[?]|тей: Антона|Іосифа Маріан|на[?] Эвелину|и Ивана", "… ея …|Іоаннъ Ладыго|…|Іюня шест|надцатаго …"],
+   "data": "1915-06-14",
+   "data_aktu": "1915-06-16",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["zmarły", "Julianna", "Bilińska", "Gubernicka", "38 lat", "włościanka, córka Antoniego", "Kurówka"],
+    ["mąż", "Franciszek", "Biliński", "", "", "", ""],
+    ["syn", "Antoni", "Biliński", "", "", "", ""],
+    ["syn", "Józef", "Biliński", "", "", "", ""],
+    ["syn", "Marian", "Biliński", "", "", "", ""],
+    ["córka", "Ewelina", "Bilińska", "", "", "", ""],
+    ["syn", "Jan", "Biliński", "", "", "", ""]
+   ],
+   "uwagi": "Dzień śmierci: w rubryce liczbowej 14, w tekście, jak się wydaje, \"семнадцатаго\" (17); przyjęto 14, bo pogrzeb odbył się 16 czerwca. Odczyt niepewny: nazwisko panieńskie (Губерницкихъ) i imię dziecka Marian (możliwe też Marianna). Przyczyna śmierci: przeziębienie."
+  },
+  {
+   "typ": "Z",
+   "nr": "93",
+   "str": [126],
+   "margines": "Медзвѣцкихъ",
+   "kolumny": ["18", "1/2"],
+   "tekst": ["… пятнадцат|года … Іюня|восемнадцатаго …|… Турчинцахъ|…ось дитя|именемъ Казиміръ|… скарлятина", "Крестьянъ Ива|на и Каролины|изъ Витовъ[?]|Медзвѣцкихъ|законныхъ су|пруговъ сынъ|полъ года отъ|роду Сатанов|скихъ прихо|жанъ", "… ее …|Іоаннъ Ладыго|…|Іюня двад|цатого …"],
+   "data": "1915-06-18",
+   "data_aktu": "1915-06-20",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["zmarły", "Kazimierz", "Medzwiecki", "", "6 miesięcy", "syn Jana", "Turczyńce"],
+    ["ojciec", "Jan", "Medzwiecki", "", "", "włościanin", ""],
+    ["matka", "Karolina", "Medzwiecka", "Wit", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Витовъ) - odczyt niepewny. Przyczyna śmierci: szkarlatyna."
+  },
+  {
+   "typ": "Z",
+   "nr": "94",
+   "str": [126],
+   "margines": "Сокацкихъ[?]",
+   "kolumny": ["18", "7"],
+   "tekst": ["… пятнадцат|года … Іюня|восемнадцатаго …|… М. Сатановѣ|…ась дите|именемъ Брониславъ|… поноса", "Крестьянъ|Франца и Ро|заліи изъ Ива|ницкихъ[?] Сокац|кихъ[?] законныхъ|супруговъ сынъ|семи лѣтъ|отъ роду Са|тановскихъ|прихожанъ|прихожанъ", "… ее …|Іоаннъ Ладыго|…|Іюня двад|цатого …"],
+   "data": "1915-06-18",
+   "data_aktu": "1915-06-20",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["zmarły", "Bronisław", "Sokacki", "", "7 lat", "syn Franciszka", "Satanów"],
+    ["ojciec", "Franciszek", "Sokacki", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Sokacka", "Iwanicka", "", "włościanka", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko (Сокацкихъ) i nazwisko panieńskie matki (Иваницкихъ). Słowo \"прихожанъ\" widoczne powtórnie pod dolną krawędzią strony, być może z innej karty. Przyczyna śmierci: biegunka."
+  }
+ ],
+ "inne": ""
+}

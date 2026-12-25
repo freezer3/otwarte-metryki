@@ -1,0 +1,106 @@
+{
+ "strony": [40, 41],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "91",
+   "str": [40, 41],
+   "margines": "Опольскихъ",
+   "kolumny": ["", "45", "1", "21"],
+   "tekst": ["… пятнадцатаго … | Апрѣля двадцать перваго … | … | … | Я-д-в-и-г-а … Іоанномъ | Ладыго … | …", "… Кузьм. вол. Петра и | Маріи изъ Винярскихъ Ополь- | скихъ … д-о-ч-ь | …аяся … | Апрѣля перваго … | … Турчинцахъ … | …", "… | … Антоній | Винярскій съ Ста | ниславой Стани | слава Радковскаго [?] | супругою"],
+   "data": "1915-04-01",
+   "data_aktu": "1915-04-21",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Jadwiga", "Opolska", "", "", "", ""],
+    ["ojciec", "Piotr", "Opolski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Opolska", "Winiarska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Winiarski", "", "", "włościanin", ""],
+    ["chrzestna", "Stanisława", "Radkowska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne: Радковскаго lub Радловскаго. Późniejsze dopiski niebieskim atramentem: przeliczenie dat na nowy styl (+13: 14.IV, 4.V) oraz „Выслано I-БВ [?] №454363 [?] 11/I 77 г. [?]”."
+  },
+  {
+   "typ": "U",
+   "nr": "92",
+   "str": [40, 41],
+   "margines": "Домарацкихъ",
+   "kolumny": ["47", "", "23", "25"],
+   "tekst": ["… пятнадцатаго … | Апрѣля двадцать третьяго … | … | … | С-т-а-н-и-с-л-а-в, … Іоанномъ | Ладыго … | …", "… Юринец. вол. Іосифа | и Павлины изъ Каминскихъ | Домарацкихъ … с-ы-н-ъ | …ійся … | Апрѣля двадцать третьяго … | … Зверковцахъ … | …", "… | … Петръ Карпа- [?] | севичъ съ Маріанною | Аполона Копер | скаго [?] супругою"],
+   "data": "1915-04-23",
+   "data_aktu": "1915-04-25",
+   "miejsce": "Zwierkowce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Domaracki", "", "", "", ""],
+    ["ojciec", "Józef", "Domaracki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Paulina", "Domaracka", "Kamińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Karpasewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Koperska", "", "", "żona Apolona", ""]
+   ],
+   "uwagi": "Data chrztu niezgodna: w kolumnie 25, w tekście słownie „двадцать третьяго” (23, tj. dzień urodzenia); przyjęto 25 z kolumny. Nazwiska chrzestnych niepewne: Карпасевичъ (może Карнасевичъ), Коперскаго."
+  },
+  {
+   "typ": "U",
+   "nr": "93",
+   "str": [40, 41],
+   "margines": "Войталюковъ",
+   "kolumny": ["", "46", "20", "26"],
+   "tekst": ["… пятнадцатаго … | Апрѣля двадцать шестого … | … | … | Ц-е-ц-и-л-і-я … Іоанномъ | Ладыго … | …", "… Юринец. вол. Іосифа | и Анны изъ Бублясовъ [?] Войталю- | ковъ … д-о-ч-ь | …аяся … | Апрѣля двадцатаго … | … д. Бубновкѣ … | …", "… | … Войтѣхъ | Стецюкъ съ Тере- | сою своею супру- | гою"],
+   "data": "1915-04-20",
+   "data_aktu": "1915-04-26",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Cecylia", "Wojtaluk", "", "", "", ""],
+    ["ojciec", "Józef", "Wojtaluk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Wojtaluk", "Bublas", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wojciech", "Steciuk", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Steciuk", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: Бублясовъ [?]."
+  },
+  {
+   "typ": "U",
+   "nr": "94",
+   "str": [40, 41],
+   "margines": "Шондровъ [?]",
+   "kolumny": ["48", "", "28", "29"],
+   "tekst": ["… пятнадцатаго … | Апрѣля двадцать девятаго … | … | … | Б-р-о-н-и-с-л-а-в … Іоанномъ | Ладыго … | …", "… Юринец. вол. Ивана | и Анели изъ Драловъ Шондровъ [?] | … с-ы-н-ъ | …ійся … | Апрѣля двадцать восьмого … | … Зверковцахъ … | …", "… | … Войтѣхъ | Ясинскій съ Елиса- | ветой Ивана Бав- [?] | ровскаго супругой"],
+   "data": "1915-04-28",
+   "data_aktu": "1915-04-29",
+   "miejsce": "Zwierkowce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Szonder", "", "", "", ""],
+    ["ojciec", "Jan", "Szonder", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Aniela", "Szonder", "Dral", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wojciech", "Jasiński", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Bawrowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Шондровъ [?], możliwe też Szondra, Szander lub Szyndr. Nazwisko chrzestnej niepewne: Бавровскаго [?]. Późniejsze dopiski niebieskim atramentem: przeliczenie dat na nowy styl (+13: 11.V, 12) oraz „Справка 61 от 25 III 75 г. [?]”."
+  },
+  {
+   "typ": "U",
+   "nr": "95",
+   "str": [40, 41],
+   "margines": "Душински[...]",
+   "kolumny": ["", "47", "27 апр.", "3"],
+   "tekst": ["… пятнадцатаго … | Мая третьяго … | … | … | Р-о-з-а-л-і-я … Іоанномъ | Ладыго … | …", "… Кузьм. вол. Петра | и Еввы изъ Бартощаковъ [?] | Душинскихъ … д-о-ч-ь | …аяся … | Апрѣля двадцать седьмого … | … д. Клитовкѣ [?] … | …", "… | … Мартинъ | Летвицкій [?] съ | Еввою Антона | Лисовыка [?] супругой"],
+   "data": "1915-04-27",
+   "data_aktu": "1915-05-03",
+   "miejsce": "Klitówka [?]",
+   "osoby": [
+    ["dziecko", "Rozalia", "Duszyńska", "", "", "", ""],
+    ["ojciec", "Piotr", "Duszyński", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Ewa", "Duszyńska", "Bartoszczak", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Marcin", "Letwicki", "", "", "włościanin", ""],
+    ["chrzestna", "Ewa", "Lisowyk", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Koniec nazwiska na marginesie ucięty u dołu strony. Niepewne: nazwisko panieńskie matki (Бартощаковъ), nazwiska chrzestnych (Летвицкій, Лисовыка) i nazwa wsi (Клитовкѣ). Późniejszy dopisek niebieskim atramentem: „Выдано спр. о рожд. №93 [?] 9/III 66 г. [?]” z podpisem."
+  }
+ ],
+ "inne": ""
+}

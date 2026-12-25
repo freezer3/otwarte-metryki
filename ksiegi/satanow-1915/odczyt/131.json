@@ -1,0 +1,185 @@
+{
+ "strony": [131, 132],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "110",
+   "str": [131],
+   "margines": "Гребелюковъ",
+   "kolumny": ["20", "1"],
+   "tekst": ["… пятнадцат[?] | года … Іюля | двадцатого … | … Куровкѣ | …ось дитя | именемъ Маріанна | … конвульсіи", "Крестьянъ Іо|сифа и Анны | изъ Олещуковъ | Гребелюковъ за|конныхъ супру|говъ дочь одного | года отъ роду | Сатановскихъ | прихожанъ", "… ее … | Іоаннъ Ладыго | … | Іюля двад-|цать второго … | …"],
+   "data": "1915-07-20",
+   "data_aktu": "1915-07-22",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["zmarły", "Marianna", "Grebeluk", "", "1 rok", "córka Józefa", ""],
+    ["ojciec", "Józef", "Grebeluk", "", "", "włościanin", ""],
+    ["matka", "Anna", "Grebeluk", "Oleszczuk", "", "włościanka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "Z",
+   "nr": "111",
+   "str": [131],
+   "margines": "Скубашевскихъ[?]",
+   "kolumny": ["25", "1/2"],
+   "tekst": ["… пятнадцат[?] | года … Іюля | двадцать пятого … | … Юринцахъ | …ось дитя | именемъ Ванда | … холерина", "Крестьянка[?] дочь[?] | Фаддѣя и Ека|терины изъ Сви|дницкихъ Ску|башевскихъ | законныхъ су|пруговъ дочь | полъ года отъ | роду Сатанов|скихъ прихо|жанъ", "… ее … | Іоаннъ Ладыго | … | Іюля двадцать | седьмого … | …"],
+   "data": "1915-07-25",
+   "data_aktu": "1915-07-27",
+   "miejsce": "Juryńce",
+   "osoby": [
+    ["zmarły", "Wanda", "Skubaszewska", "", "pół roku", "córka Tadeusza", ""],
+    ["ojciec", "Tadeusz", "Skubaszewski", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Skubaszewska", "Świdnicka", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie niewyraźne, możliwe też Скубишевскихъ (Skubiszewska); w tekście Скубашевскихъ."
+  },
+  {
+   "typ": "Z",
+   "nr": "112",
+   "str": [131],
+   "margines": "Каминскій",
+   "kolumny": ["26", "36"],
+   "tekst": ["… пятнадцат[?] | года … Іюля | двадцать шестого … | … Александровкѣ | …ся Алоизій | Клавдій Каминскій | бывъ пріобщенъ св. таинъ | …", "Тридцати | шести лѣтъ | отъ роду | Сатановскій | прихожанинъ", "… его … | Іоаннъ Ладыго | … | Іюля двадцать | восьмого … | …"],
+   "data": "1915-07-26",
+   "data_aktu": "1915-07-28",
+   "miejsce": "Aleksandrówka",
+   "osoby": [
+    ["zmarły", "Alojzy Klaudiusz", "Kamiński", "", "36 lat", "", ""]
+   ],
+   "uwagi": "Przyczyna śmierci niewpisana."
+  },
+  {
+   "typ": "Z",
+   "nr": "113",
+   "str": [131],
+   "margines": "Щегельскихъ",
+   "kolumny": ["27", "1"],
+   "tekst": ["… пятнадцат[?] | года … Іюля | двадцать седьмого … | … Александровкѣ | …ось дитя | именемъ Геновефа | … конвульсіи", "Крестьянъ | Викентія и | Михалины | изъ Ижицкихъ[?] | Щегельскихъ | законныхъ суп|руговъ дочь | трехъ лѣтъ | отъ роду Сата|новскихъ при|хожанъ", "… ее … | Іоаннъ Ладыго | … | Іюля двадцать | девятого … | …"],
+   "data": "1915-07-27",
+   "data_aktu": "1915-07-29",
+   "miejsce": "Aleksandrówka",
+   "osoby": [
+    ["zmarły", "Genowefa", "Szczegielska", "", "3 lata", "córka Wincentego", ""],
+    ["ojciec", "Wincenty", "Szczegielski", "", "", "włościanin", ""],
+    ["matka", "Michalina", "Szczegielska", "Iżycka", "", "włościanka", ""]
+   ],
+   "uwagi": "Wiek niezgodny: w kolumnie 1, w tekście trzy lata. Nazwisko panieńskie matki (Ижицкихъ) niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "114",
+   "str": [131],
+   "margines": "Басовъ",
+   "kolumny": ["29", "3"],
+   "tekst": ["… пятнадцат[?] | года … Іюля | двадцать девятого … | … Борщовкѣ[?] | …ось дитя | именемъ Елена | … дифтерита", "Крестьянъ | Власія и Маріан|ны изъ Сиковъ[?] | Басовъ закон|ныхъ супруговъ | дочь трехъ | лѣтъ отъ ро|ду Сатанов|скихъ прихо|жанъ", "… ее … | Іоаннъ Ладыго | … | Іюля трид|цатого … | …"],
+   "data": "1915-07-29",
+   "data_aktu": "1915-07-30",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Helena", "Bas", "", "3 lata", "córka Błażeja", ""],
+    ["ojciec", "Błażej", "Bas", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Bas", "Sik", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Сиковъ) i nazwa miejscowości (Борщовкѣ) niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "115",
+   "str": [132],
+   "margines": "Юзвиковъ",
+   "kolumny": ["28", "1"],
+   "tekst": ["… пятнадцат[?] | года … Іюля | двадцать восьмого … | … Бубновкѣ | …ось дитя | именемъ Михаилъ | … поноса", "Крестьянъ | Іосифа и Юзе|фы изъ Чечевичовъ[?] | Юзвиковъ закон|ныхъ супруговъ | сынъ одного го|да отъ роду | Сатановскихъ | прихожанъ", "… ее … | Іоаннъ Ладыго | … | Іюля трид-|цатого … | …"],
+   "data": "1915-07-28",
+   "data_aktu": "1915-07-30",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["zmarły", "Michał", "Józwik", "", "1 rok", "syn Józefa", ""],
+    ["ojciec", "Józef", "Józwik", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Józwik", "Czeczewicz", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Чечевичовъ) niepewne. Nazwisko zapisane przez Ю: Юзвиковъ (Juzwik/Józwik)."
+  },
+  {
+   "typ": "Z",
+   "nr": "116",
+   "str": [132],
+   "margines": "Марчевская",
+   "kolumny": ["26", "19"],
+   "tekst": ["… пятнадцат[?] | года … Іюля | двадцать шестого … | … М. Сатановѣ | …ась дѣвица | именемъ Юзефа | бывъ пріобщена св. таинъ | … поноса", "Крестьянъ Сте|пана и Маріи | изъ Гржешовскихъ[?] | Марчевскихъ | законныхъ су|пруговъ дочь | девятнадцати | лѣтъ отъ ро|ду Сатанов|скихъ прихо|жанъ", "… ея … | Іоаннъ Ладыго | … | Августа два|дцать шестого[?] … | …"],
+   "data": "1915-07-26",
+   "data_aktu": "1915-08-26",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["zmarły", "Józefa", "Marczewska", "", "19 lat", "panna, córka Szczepana", ""],
+    ["ojciec", "Szczepan", "Marczewski", "", "", "włościanin", ""],
+    ["matka", "Maria", "Marczewska", "Grzeszowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Data pogrzebu zapisana jako 26 sierpnia, miesiąc po śmierci; prawdopodobnie pomyłka pisarza. Nazwisko panieńskie matki (Гржешовскихъ) niepewne. Siostra zmarłej w akcie 117."
+  },
+  {
+   "typ": "Z",
+   "nr": "117",
+   "str": [132],
+   "margines": "Марчевскихъ",
+   "kolumny": ["28", "14"],
+   "tekst": ["… пятнадцат[?] | года … Іюля | двадцать восьмого … | … М Сатановѣ | …ось дитя | именемъ Марцелина[?] | … поноса", "Крестьянъ | Степана и | Маріи изъ | Гржешовскихъ[?] | Марчевскихъ | дочь четырна|дцати лѣтъ | отъ роду | Сатановскихъ | прихожанъ", "… ея … | Іоаннъ Ладыго | … | Іюля двад-|цать девятого … | …"],
+   "data": "1915-07-28",
+   "data_aktu": "1915-07-29",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["zmarły", "Marcelina", "Marczewska", "", "14 lat", "córka Szczepana", ""],
+    ["ojciec", "Szczepan", "Marczewski", "", "", "włościanin", ""],
+    ["matka", "Maria", "Marczewska", "Grzeszowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Końcówka imienia zmarłej niewyraźna (Марцелина). Nazwisko panieńskie matki (Гржешовскихъ) niepewne. Siostra zmarłej w akcie 116."
+  },
+  {
+   "typ": "Z",
+   "nr": "118",
+   "str": [132],
+   "margines": "Дзеканова",
+   "kolumny": ["29", "70"],
+   "tekst": ["… пятнадцат[?] | года … Іюля | двадцать девятого … | … Бубновкѣ | …ась Агнеса | Іосифовна изъ | Нишпаковъ[?] Дзека|нова бывъ пріобщена | … старости св. таинъ", "Крестьянка | семидесяти | лѣтъ отъ | роду вдова | послѣ Ивана | Дзекана Сата|новская прихо|жанка оставила | дѣтей Нестора | Каролину Ма|рію Анну Нико|ла[?] и Ефросинію", "… ея … | Іоаннъ Ладыго | … | Іюля трид|цать первого … | …"],
+   "data": "1915-07-29",
+   "data_aktu": "1915-07-31",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["zmarły", "Agnieszka", "Dziekan", "Niszpak", "70 lat", "wdowa, włościanka, córka Józefa", ""],
+    ["mąż", "Jan", "Dziekan", "", "", "", ""],
+    ["syn", "Nestor", "Dziekan", "", "", "", ""],
+    ["córka", "Karolina", "Dziekan", "", "", "", ""],
+    ["córka", "Maria", "Dziekan", "", "", "", ""],
+    ["córka", "Anna", "Dziekan", "", "", "", ""],
+    ["syn", "Mikołaj", "Dziekan", "", "", "", ""],
+    ["córka", "Eufrozyna", "Dziekan", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie zmarłej (Нишпаковъ, możliwe też Ништаковъ) oraz imię syna Mikołaja (Никола) niepewne. Mąż nie żył już w chwili jej śmierci."
+  },
+  {
+   "typ": "Z",
+   "nr": "119",
+   "str": [132],
+   "margines": "Война",
+   "kolumny": ["1", "75"],
+   "tekst": ["… пятнадцат[?] | года … Августа | первого … | … Войтовцахъ[?] | …ась Евдокія | Тимоѳеевна изъ | Зубовъ Война бывъ | пріобщена св. таинъ | … старости", "Крестьянка | семидесяти | пяти лѣтъ | отъ роду Сата|новская прихо|жанка вдова | послѣ Петра | Войны остави|ла сына Силь|вестра и Вла|диміра", "… ея … | Іоаннъ Ладыго | … | Августа | третьяго … | …"],
+   "data": "1915-08-01",
+   "data_aktu": "1915-08-03",
+   "miejsce": "Wójtowce",
+   "osoby": [
+    ["zmarły", "Eudokia", "Wojna", "Zub", "75 lat", "wdowa, włościanka, córka Tymoteusza", ""],
+    ["mąż", "Piotr", "Wojna", "", "", "", ""],
+    ["syn", "Sylwester", "Wojna", "", "", "", ""],
+    ["syn", "Włodzimierz", "Wojna", "", "", "", ""]
+   ],
+   "uwagi": "Nazwa miejscowości (Войтовцахъ) niepewna. Mąż nie żył już w chwili jej śmierci."
+  }
+ ],
+ "inne": ""
+}

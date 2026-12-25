@@ -1,0 +1,106 @@
+{
+ "strony": [16, 17],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "31",
+   "str": [16, 17],
+   "margines": "Клюдзейскихъ[?]",
+   "kolumny": ["", "17", "7", "8"],
+   "tekst": ["… пятнадцатаго … | февраля восьмого … | … | … | Розалія … Іоанномъ | Ладыго … | …", "… Юринец. вол. Іосифа | и Маріанны изъ Муликовъ[?] Ко- | лодзейскихъ[?] | … дочь | …аяся … | февраля седьмого … | въ д. Войтовинѣ[?] … | …", "… | … Казиміръ | Сокальникъ[?] съ Роза- | ліею Мартина | Мервы супругою", ""],
+   "data": "1915-02-07",
+   "data_aktu": "1915-02-08",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Rozalia", "Kołodziejska", "", "", "", ""],
+    ["ojciec", "Józef", "Kołodziejski", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Marianna", "Kołodziejska", "Mulik", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Kazimierz", "Sokalnik", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Merwa", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie wygląda na „Клюдзейскихъ”, w kolumnie rodziców „Колодзейскихъ”; odczyt niepewny. Niepewne także: nazwisko panieńskie matki (Mulik), nazwisko chrzestnego (Sokalnik, litery poprawiane) i nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "32",
+   "str": [16, 17],
+   "margines": "Лисовыковъ[?]",
+   "kolumny": ["", "18", "8 | 21/II", "12 | 25/II"],
+   "tekst": ["… пятнадцатаго … | февраля двадцатаго … | … | … | Антонина … Іоанномъ | Ладыго … | …", "… Юринец вол. Марти- | на и Агнесы изъ Рыбовъ[?] Ли- | совыковъ[?] | … дочь | …аяся … | февраля восьмого … | въ д. Богословкѣ … | …", "… | … Степанъ | Рудницкій съ Анною | Іосифа Цымба- | люка[?] супругою", ""],
+   "data": "1915-02-08",
+   "data_aktu": "1915-02-12",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Antonina", "Lisowyk", "", "", "", ""],
+    ["ojciec", "Marcin", "Lisowyk", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Agnieszka", "Lisowyk", "Ryba", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Szczepan", "Rudnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Cymbaluk", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Data chrztu: w kolumnie liczbowej 12, w tekście słownie „двадцатаго” (20); przyjęto 12, zgodnie z dopiskiem. Niebieskim atramentem dopisano daty nowego stylu: 21/II i 25/II. Niepewny odczyt nazwisk: Lisowyk (możliwe Lisowy), Ryba (panieńskie matki), Cymbaluk."
+  },
+  {
+   "typ": "U",
+   "nr": "33",
+   "str": [16, 17],
+   "margines": "Продеусовъ",
+   "kolumny": ["15", "", "12", "12"],
+   "tekst": ["… пятнадцатаго … | февраля двѣнадцатаго … | … | … | Францискъ[?] … Іоанномъ | Ладыго … | …", "… Кузьм. вол. Франци- | ска и Анны изъ Бидановъ[?] Про- | деусовъ | … сынъ | …ійся … | февраля двадцатаго … | въ д. Борщовкѣ[?] … | …", "… | … Іосифъ Рафа- | ловскій съ Ѳеклою | Андрея Воляни- | на[?] супругою", ""],
+   "data": "1915-02-12",
+   "data_aktu": "1915-02-12",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Prodeus", "", "", "", ""],
+    ["ojciec", "Franciszek", "Prodeus", "", "", "włościanin", "gmina Kuźmińska"],
+    ["matka", "Anna", "Prodeus", "Bidan", "", "włościanka", "gmina Kuźmińska"],
+    ["chrzestny", "Józef", "Rafałowski", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Wolanin", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Data urodzenia: w kolumnie liczbowej 12, w tekście słownie „двадцатаго” (20); przyjęto 12, bo chrzest odbył się 12 lutego. Niepewny odczyt: nazwisko panieńskie matki (Bidan), nazwisko męża chrzestnej (Wolanin), nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "34",
+   "str": [16, 17],
+   "margines": "Грабовскихъ",
+   "kolumny": ["16", "", "13", "14"],
+   "tekst": ["… пятнадцатаго … | февраля четырнадцатаго … | … | … | Юліанъ … Іоанномъ | Ладыго … | …", "… Юринец. вол. Франци- | ска и Юзефы изъ Каминскихъ[?] | Грабовскихъ | … сынъ | …ійся … | февраля тринадцатаго … | въ с. Иванковцахъ … | …", "… | … Карлъ Фе- | доровскій съ Ма- | ріею Томаше- | вичъ", ""],
+   "data": "1915-02-13",
+   "data_aktu": "1915-02-14",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Julian", "Grabowski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Grabowski", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Józefa", "Grabowska", "Kamińska", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Karol", "Fedorowski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Tomaszewicz", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Kamińska) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "35",
+   "str": [16, 17],
+   "margines": "Коносовъ[?]",
+   "kolumny": ["17", "", "14", "15"],
+   "tekst": ["… пятнадцатаго … | февраля пятнадцатаго … | … | … | Юліанъ … Іоанномъ | Ладыго … | …", "… Кузьм. вол. Николая | и Антонины изъ Смолинскихъ | Коносовъ[?] | … сынъ | …ійся … | февраля четырнадцатаго … | въ с. Турчинцахъ[?] … | …", "… | … Александръ | Доничъ[?] съ Екате- | риною Ивана | Рокси[?] супругою", ""],
+   "data": "1915-02-14",
+   "data_aktu": "1915-02-15",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Julian", "Konos", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Konos", "", "", "włościanin", "gmina Kuźmińska"],
+    ["matka", "Antonina", "Konos", "Smolińska", "", "włościanka", "gmina Kuźmińska"],
+    ["chrzestny", "Aleksander", "Donicz", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Roksa", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: Konos (możliwe Kolos lub Kopos), Donicz, Roksa (w tekście dopełniacz „Рокси”), a także nazwy wsi. Atrament w dolnej części wpisu wyblakły."
+  }
+ ],
+ "inne": ""
+}
