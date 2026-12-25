@@ -1,0 +1,87 @@
+{
+ "strony": [12, 13],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "17",
+   "str": [12, 13],
+   "margines": "Кошмалковъ[?]",
+   "kolumny": ["9", "", "31", "2 фев."],
+   "tekst": ["Тысяча девятьсотъ шестнад-|цатаго года февраля второго|дня, въ Сатановскомъ Римско|Католическомъ приходскомъ|костёлѣ окрещенъ именемъ|Петръ, ксендзомъ Іоанномъ|Ладыго, мѣстнымъ настоя|телемъ, съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской во-|лости Михаила и Маріан|ны изъ Старуховъ Кошалковъ[?]|законныхъ супруговъ сынъ|родившійся тридцать пер|вого Января сего года въ|Борщовкѣ, Сатановска|го прихода", "Воспріёмниками|были: Іосифъ|Вонковичъ[?] съ|Юліею Сѣковой[?]|вдовою."],
+   "data": "1916-01-31",
+   "data_aktu": "1916-02-02",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Piotr", "Koszmalko[?]", "", "", "", ""],
+    ["ojciec", "Michał", "Koszmalko[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Koszmalko[?]", "Staruch", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Wonkowicz[?]", "", "", "", ""],
+    ["chrzestna", "Julia", "Sękowa[?]", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka wątpliwe: na marginesie Кошмалковъ[?], w kolumnie rodziców Кошалковъ[?]. Nazwiska chrzestnych odczytane niepewnie (Вонковичъ lub Войковичъ; Сѣковой)."
+  },
+  {
+   "typ": "U",
+   "nr": "18",
+   "str": [12, 13],
+   "margines": "Гольниковъ[?]",
+   "kolumny": ["10", "", "3", "7"],
+   "tekst": ["Тысяча девятьсотъ шест-|надцатаго года февраля|седьмого дня, въ Сатановс|комъ Римско-Католичес|комъ приходскомъ косце|лѣ окрещенъ младенецъ|по имени[?] Петръ, ксен|дзомъ Іоанномъ Ладыго|мѣстнымъ настоятелемъ|съ совершеніемъ всѣхъ обря-|довъ таинства.", "Крестьянъ Кузьминской|волости Ивана и Софіи|изъ Кобылянскихъ Голь-[?]|никовъ законныхъ супру-|говъ сынъ родившійся тре|тяго февраля сего года|въ Борщовкѣ, Сатановс-|каго прихода", "Воспріёмниками|были: Іосифъ|Кобылянскій|съ Ѳёклою Іоси|фа Лихвы су|пругою"],
+   "data": "1916-02-03",
+   "data_aktu": "1916-02-07",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Piotr", "Golnik[?]", "", "", "", ""],
+    ["ojciec", "Jan", "Golnik[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Zofia", "Golnik[?]", "Kobylańska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Kobylański", "", "", "", ""],
+    ["chrzestna", "Tekla", "Lichwa", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka wątpliwe: pierwsza litera w kolumnie rodziców może być Г lub П (Гольниковъ / Польниковъ); na marginesie Гольниковъ[?]. Wyraz „имени” w tekście poprawiany."
+  },
+  {
+   "typ": "U",
+   "nr": "19",
+   "str": [12, 13],
+   "margines": "Бартощаковъ[?]",
+   "kolumny": ["", "9", "4", "7"],
+   "tekst": ["Тысяча девятьсотъ шест-|надцатаго года февраля|седьмого дня, въ Сатановс|комъ Римско-Католиче|скомъ приходскомъ косце|лѣ окрещенъ младенецъ|по имени Янина ксен|дзомъ Іоанномъ Ладыго|мѣстнымъ настоя-|телемъ съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой во|лости Ивана и Еввы изъ|Заричныхъ Бартащаковъ[?]|законныхъ супруговъ дочь|родившійся четвертаго|февраля сего года въ Ксе-|нжовкѣ[?] Сатановска|го прихода", "Воспріемниками|были: Викентій|Бартощакъ|съ Розаліею Ива|на Фигеля[?] суп-|ругою."],
+   "data": "1916-02-04",
+   "data_aktu": "1916-02-07",
+   "miejsce": "Ksenżówka[?]",
+   "osoby": [
+    ["dziecko", "Janina", "Bartoszczak", "", "", "", ""],
+    ["ojciec", "Jan", "Bartoszczak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Ewa", "Bartoszczak", "Zaryczna", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wincenty", "Bartoszczak", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Figel[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „17/II 20/II | Выдано | спр.[?] о рожд. № 21 | 16/II-71г.” (wydano zaświadczenie o urodzeniu; 17/II i 20/II to zapewne daty 4 i 7 lutego według nowego stylu). Imię Янина podkreślone na czerwono. Nazwisko na marginesie Бартощаковъ[?], w kolumnie rodziców Бартащаковъ[?], u chrzestnego Бартощакъ. Nazwa miejscowości i nazwisko chrzestnej odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "20",
+   "str": [12, 13],
+   "margines": "Скубашевскихъ[?]",
+   "kolumny": ["", "10", "1", "7"],
+   "tekst": ["Тысяча девятьсотъ шест|надцатаго года февраля|седьмого дня, въ Сатановс|комъ Римско-Католичес|комъ приходскомъ косцёлѣ|окрещенъ младенецъ по|имени Юзефа, ксендзомъ|Іоанномъ Ладыго, съ совер|шеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Юринецкой|волости Антона и Ека|терины изъ Кржижевс|кихъ Скубашевскихъ[?] за|конныхъ супруговъ дочь|родившаяся первого|февраля сего года въ|Селѣ Иванковцахъ, Сата|новскаго прихода", "Воспріемника|ми были: Ста|ниславъ Уляновc|скій[?] съ Францы|скою Андрея|Тустановска|го[?] супругою"],
+   "data": "1916-02-01",
+   "data_aktu": "1916-02-07",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Józefa", "Skubaszewska[?]", "", "", "", ""],
+    ["ojciec", "Antoni", "Skubaszewski[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Skubaszewska[?]", "Krzyżewska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Stanisław", "Ulanowski[?]", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Tustanowska[?]", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Nazwisko dziecka odczytane niepewnie (Скубашевскихъ lub Скубишевскихъ). Kolumna chrzestnych wyblakła, nazwiska chrzestnych niepewne."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,87 @@
+{
+ "strony": [10, 11],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "13",
+   "str": [10, 11],
+   "margines": "Явныкъ",
+   "kolumny": ["6", "", "17", "24"],
+   "tekst": ["Тысяча девятьсотъ шест-|надцатаго года Января|двадцать четвертаго|дня, въ Сатановскомъ|Римско-Католическо[?]|приходскомъ костёлѣ|окрещенъ младенецъ по име|ни Станиславъ, ксендзом[?]|Іоанномъ Ладыго[?], мѣс|тнымъ Настоятелемъ|съ совершеніемъ всѣхъ обрядо[?]|таинства", "Крестьянъ Юринецкой во|лости Ивана и Агнесы[?]|изъ Новаковъ Явныкъ за|конныхъ супруговъ сынъ|родившійся семнадцата-|го Января сего года въ|Иванковцахъ Сатановс-|каго прихода", "Воспріёмниками|были: Иванъ|Чернявскій съ Аг|нессою Іосифа|Медвѣдя супру-|гою.", ""],
+   "data": "1916-01-17",
+   "data_aktu": "1916-01-24",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Jawnyk", "", "", "", ""],
+    ["ojciec", "Jan", "Jawnyk", "", "", "włościanin", "Iwankowce"],
+    ["matka", "Agnieszka", "Jawnyk", "Nowak", "", "włościanka", "Iwankowce"],
+    ["chrzestny", "Jan", "Czerniawski", "", "", "", ""],
+    ["chrzestna", "Agnieszka", "Medwid", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko Явныкъ odczytane jednakowo na marginesie i w kolumnie rodziców, lecz druga i czwarta litera niepewne. Imię matki w zapisie niewyraźne (Агнеса). Końce wierszy na lewej stronie częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "14",
+   "str": [10, 11],
+   "margines": "Величковъ",
+   "kolumny": ["7", "", "22", "24"],
+   "tekst": ["Тысяча девятьсотъ шест-|надцатаго года Января|двадцать четвертаго|дня, въ Сатановскомъ|Римско-Католическо[?]|приходскомъ костёлѣ|окрещенъ младенецъ|по имени Апогисіи[?], кс|Станиславомъ Клемчинс-|кимъ, мѣстнымъ викарны[?]|съ совершеніемъ всѣхъ об-|рядовъ таинства.", "Крестьянъ Кузьминской|волости Петра и Марга|риты супруговъ сынъ Ве|личковъ родившійся двад-|цать второго Января се|го года въ Борщовкѣ[?] Сата|новскаго прихода", "Воспріемниками|были Иванъ|Величку съ Ана|стасіею Миха|ила Величка суп|ругою.", ""],
+   "data": "1916-01-22",
+   "data_aktu": "1916-01-24",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "[?]", "Weliczko", "", "", "", ""],
+    ["ojciec", "Piotr", "Weliczko", "", "", "włościanin", "Borszczówka"],
+    ["matka", "Małgorzata", "Weliczko", "", "", "włościanka", "Borszczówka"],
+    ["chrzestny", "Jan", "Weliczko", "", "", "", ""],
+    ["chrzestna", "Anastazja", "Weliczko", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Imię dziecka (podkreślone w księdze) wątpliwe: litery wyglądają jak «Апогисіи» lub «Аполисіи»; dziecko płci męskiej. Nazwisko na marginesie i u rodziców «Величковъ», u chrzestnych «Величку», «Величка». Nazwisko panieńskie matki nie podane. Odczyt miejscowości Борщовка niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "15",
+   "str": [10, 11],
+   "margines": "Муликовъ[?]",
+   "kolumny": ["", "8", "22", "24"],
+   "tekst": ["Тысяча девятьсотъ шестна|дцатаго года Января двад-|цать четвертаго дня,|въ Сатановскомъ Рим-|ско-Католическомъ|приходскомъ костёлѣ|окрещенъ младенецъ по|имени Вероника кс.|Клемчинскимъ, мѣстным[?]|викарный съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой|волости Каспара и Ма|ріи изъ Новоселецкихъ[?]|Муликовъ законныхъ су-|пруговъ дочь родивша-|яся двадцать второго|Января сего года въ|Спасовкѣ Сатановс|кихъ прихожанъ.", "Воспріемниками|были: Петръ Но|воселецкій съ Юзе|фою Михаила|Яблонскаго|супругою", ""],
+   "data": "1916-01-22",
+   "data_aktu": "1916-01-24",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["dziecko", "Weronika", "Mulik", "", "", "", ""],
+    ["ojciec", "Kasper", "Mulik", "", "", "włościanin", "Spasówka"],
+    ["matka", "Maria", "Mulik", "Nowosielecka", "", "włościanka", "Spasówka"],
+    ["chrzestny", "Piotr", "Nowosielecki", "", "", "", ""],
+    ["chrzestna", "Józefa", "Jabłońska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: w kolumnie rodziców «Муликовъ», na marginesie środkowe litery niewyraźne (możliwe też «Мучниковъ», «Мушковъ»)."
+  },
+  {
+   "typ": "U",
+   "nr": "16",
+   "str": [10, 11],
+   "margines": "Медвѣдь",
+   "kolumny": ["8", "", "27", "28"],
+   "tekst": ["Тысяча девятьсотъ шестнад|цатаго года Января двад|цать восьмого дня въ Са|тановскомъ Римско Ка|толическомъ приходском[?]|костелѣ окрещенъ младе|нецъ по имени Іосифъ|ксендзомъ викарнымъ|Клемчинскимъ съ совер-|шеніемъ всѣхъ обрядовъ|таинства", "Крестьянъ Юринецкой|волости Леона[?] и Гоно|раты супруговъ Медв|ѣдевъ[?] сынъ родившій|ся двадцать седьмого|Января сего года въ Ива|нковцахъ, Сатановска|го прихода", "Воспріёмниками|были: Каспаръ|Сохарскій[?] съ|Анною Іоси-|фа Крамара|супругою", ""],
+   "data": "1916-01-27",
+   "data_aktu": "1916-01-28",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Józef", "Medwid", "", "", "", ""],
+    ["ojciec", "Leon", "Medwid", "", "", "włościanin", "Iwankowce"],
+    ["matka", "Honorata", "Medwid", "", "", "włościanka", "Iwankowce"],
+    ["chrzestny", "Kasper", "Socharski", "", "", "", ""],
+    ["chrzestna", "Anna", "Kramar", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Imię ojca (Леона) niepewne. Nazwisko chrzestnego niepewne: «Сохарскій» lub «Сикарскій», plama na słowie. Nazwisko panieńskie matki nie podane. Na marginesie «Медвѣдь», u rodziców «Медвѣдевъ»."
+  }
+ ],
+ "inne": "Житоміръ, типогр. насл. М. Розенблата."
+}

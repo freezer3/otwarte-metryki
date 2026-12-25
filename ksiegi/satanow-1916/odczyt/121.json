@@ -1,0 +1,157 @@
+{
+ "strony": [121, 122],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "81",
+   "str": [121],
+   "margines": "Паславская",
+   "kolumny": ["6", "103"],
+   "tekst": ["Тысяча девятьсотъ|шестнадцатаго го|да Іюня шестого дня|въ Иванковцахъ скон|чалась отъ старо|сти Екатерина|Власіевна изъ Ба|лицкихъ[?] Паславс|кая, бывъ пріобще|на св. таинъ.", "Крестьянка|ста трехъ лѣтъ|отъ роду вдова|послѣ Севасті|ана Паславс|каго, Сатано|вская прихо|жанка. Оста=|вила дѣтей: Ан|тона Флоріа|на и Юзефу.", "Тѣло ея вось|мого Іюня|сего года ви|карный кс.|Фіалковскій|на Сатано|вскомъ кла|дбищѣ похо|ронилъ."],
+   "data": "1916-06-06",
+   "data_aktu": "1916-06-08",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["zmarły", "Katarzyna", "Pasławska", "Balicka", "103 lata", "włościanka, wdowa, córka Błażeja", "Iwankowce"],
+    ["mąż", "Sebastian", "Pasławski", "", "", "nie żyje", ""],
+    ["syn", "Antoni", "Pasławski", "", "", "", ""],
+    ["syn", "Florian", "Pasławski", "", "", "", ""],
+    ["córka", "Józefa", "Pasławska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie (Balicka) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "82",
+   "str": [121],
+   "margines": "Пинкалевъ",
+   "kolumny": ["4", "6"],
+   "tekst": ["Тысяча девятьсотъ|шестнадцата|го года Іюня чет|вертаго дня|въ Куровкѣ ско|нчалось отъ|простуды ди|тя именемъ|Юзефа.", "Крестьянъ|Андрея и|Екатерины|изъ Яблонскихъ|Пинкалёвъ[?]|законныхъ су|пруговъ дочь|шести лѣтъ|Сатановскихъ|прихожанъ", "Тѣло ея ше|стого Іюня|сего года ви|карный кс.|Фіалковскій|на Сатано|вскомъ кла|дбищѣ похо|ронилъ."],
+   "data": "1916-06-04",
+   "data_aktu": "1916-06-06",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["zmarły", "Józefa", "Pinkalew", "", "6 lat", "", "Kurówka"],
+    ["ojciec", "Andrzej", "Pinkalew", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Pinkalew", "Jabłońska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko Pinkalew odczytane niepewnie (możliwa też forma podstawowa Pinkal lub Pinkiel)."
+  },
+  {
+   "typ": "Z",
+   "nr": "83",
+   "str": [121],
+   "margines": "Французовскій[?]",
+   "kolumny": ["12", "65"],
+   "tekst": ["Тысяча девятьсотъ|шестнадцата|го года Іюня|двѣнадцатаго|дня въ Бубновкѣ|скончался отъ|старости|Францъ Казими|ровъ Французовскій[?]|бывъ пріобщенъ|св. таинъ", "Крестьянинъ|шестидесяти|пяти лѣтъ|Сатановскій|прихожанинъ|Оставилъ|жену Марі|анну изъ Цѣ|цвировъ[?] дѣ=|тей: Анто=|на Павла Іо|сифа и Ека=|терину.", "Тѣло его три|надцатаго|Іюня сего|года вика|рный ксендзъ|Фіалковскій|на Сатано|вскомъ кла|дбищѣ похо|ронилъ."],
+   "data": "1916-06-12",
+   "data_aktu": "1916-06-13",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["zmarły", "Franciszek", "Francuzowski", "", "65 lat", "włościanin, syn Kazimierza", "Bubnówka"],
+    ["żona", "Marianna", "Francuzowska", "Cećwir", "", "", ""],
+    ["syn", "Antoni", "Francuzowski", "", "", "", ""],
+    ["syn", "Paweł", "Francuzowski", "", "", "", ""],
+    ["syn", "Józef", "Francuzowski", "", "", "", ""],
+    ["córka", "Katarzyna", "Francuzowska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zmarłego odczytane niepewnie (Francuzowski lub Franuzowski); nazwisko panieńskie żony bardzo niepewne. Na lewym marginesie znaki odręczne (ptaszki)."
+  },
+  {
+   "typ": "Z",
+   "nr": "84",
+   "str": [121],
+   "margines": "Кобылянская",
+   "kolumny": ["19", "61"],
+   "tekst": ["Тысяча девятьсотъ|шестнадцата|го года Іюня|девятнадцата|го дня въ Борщо[?]|вкѣ скончалась|отъ старости|Варвара Симо|нова изъ Воля=|ниновъ[?] Кобы|лянская бывъ|пріобщена св.|таинъ", "Крестьянка|шестидеся|ти одного го=|да Сатановс|кая прихожа|нка. Остави|ла мужа|Петра Кобы|лянскаго дѣ=|тей: Павла|Анну Екатери|ну [...] и Пав[?]|лину.", "Тѣло ея два|дцать перва|го Іюня сего|года викар|ный ксендзъ|Фіалковскій|на Сатано|вскомъ|кладбищѣ|похоронилъ"],
+   "data": "1916-06-19",
+   "data_aktu": "1916-06-21",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Barbara", "Kobylańska", "Wolanin", "61 lat", "włościanka, córka Szymona", "Borszczówka"],
+    ["mąż", "Piotr", "Kobylański", "", "", "", ""],
+    ["syn", "Paweł", "Kobylański", "", "", "", ""],
+    ["córka", "Anna", "Kobylańska", "", "", "", ""],
+    ["córka", "Katarzyna", "Kobylańska", "", "", "", ""],
+    ["córka", "Paulina", "Kobylańska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie (Wolanin) i nazwa miejscowości odczytane niepewnie. Imię jednego dziecka, między Katarzyną a Pauliną, zamazane i nieczytelne; imię Paulina niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "85",
+   "str": [122],
+   "margines": "Питаковъ[?]",
+   "kolumny": ["18", "8"],
+   "tekst": ["Тысяча девятьсотъ|шестнадцатаго|года Іюня восемна|дцатаго дня въ Ку|ровкѣ скончалось|отъ простуды|дитя именемъ|Іосифъ.", "Крестьянъ Ни|колая и Павли|ны изъ Гребе=|люковъ[?] Пита|ковъ[?] законныхъ|супруговъ сынъ|восьми лѣтъ|отъ роду Са|тановскихъ|прихожанъ", "Тѣло его два|дцатаго Ію|ня сего года|викарный|ксендзъ Фі|алковскій|на Сатановс|комъ клад|бищѣ похо|ронилъ."],
+   "data": "1916-06-18",
+   "data_aktu": "1916-06-20",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["zmarły", "Józef", "Pitak", "", "8 lat", "", "Kurówka"],
+    ["ojciec", "Mikołaj", "Pitak", "", "", "włościanin", ""],
+    ["matka", "Paulina", "Pitak", "Hrebeluk", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko odczytane niepewnie (Pitak lub Putak); nazwisko panieńskie matki niepewne (Hrebeluk lub Hrebeniuk)."
+  },
+  {
+   "typ": "Z",
+   "nr": "86",
+   "str": [122],
+   "margines": "Смолинскій",
+   "kolumny": ["1", "75"],
+   "tekst": ["Тысяча девятьсотъ|шестнадцатаго|года Іюля перва|го дня, въ Сатано|вкѣ скончался|отъ старости|Михаилъ Смо|линскій бывъ|пріобщенъ св.|таинъ", "Крестьянинъ|семидесяти|пяти лѣтъ|отъ роду Са|тановскій|прихожанинъ|Оставилъ|жену Екате|рину изъ Под|гурскихъ дѣ=|тей: Стани|слава Юзефу|и Антона", "Тѣло его вто|рого Іюля|сего года|викарный|ксендзъ Фі|алковскій|на Сата|новскомъ|кладбищѣ|похоро|нилъ."],
+   "data": "1916-07-01",
+   "data_aktu": "1916-07-02",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Michał", "Smoliński", "", "75 lat", "włościanin", "Satanówka"],
+    ["żona", "Katarzyna", "Smolińska", "Podgórska", "", "", ""],
+    ["syn", "Stanisław", "Smoliński", "", "", "", ""],
+    ["córka", "Józefa", "Smolińska", "", "", "", ""],
+    ["syn", "Antoni", "Smoliński", "", "", "", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "Z",
+   "nr": "87",
+   "str": [122],
+   "margines": "Дембицкая[?]",
+   "kolumny": ["1", "6½"],
+   "tekst": ["Тысяча девятьсотъ|шестнадцатаго|года Іюля перваго|дня въ Спасовкѣ|скончалось отъ|скарлатины|дитя именемъ|Анеля", "Крестьянъ Ива|на и Ѳеклы изъ|Скульскихъ|Дембицкихъ|законныхъ|супруговъ дочь|шести съ по|ловиною лѣтъ|Сатановскихъ|прихожанъ", "Тѣло ее треть|яго Іюля се|го года ви|карный кс.|Фіалковскій|на Сатанов|скомъ кла|дбищѣ по|хоронилъ"],
+   "data": "1916-07-01",
+   "data_aktu": "1916-07-03",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["zmarły", "Aniela", "Dembicka", "", "6 i pół roku", "", "Spasówka"],
+    ["ojciec", "Jan", "Dembicki", "", "", "włościanin", ""],
+    ["matka", "Tekla", "Dembicka", "Skulska", "", "włościanka", ""]
+   ],
+   "uwagi": "Końcówka nazwiska na marginesie słabo czytelna."
+  },
+  {
+   "typ": "Z",
+   "nr": "88",
+   "str": [122],
+   "margines": "Новоселецкая",
+   "kolumny": ["3", "46"],
+   "tekst": ["Тысяча девятьсотъ|шестнадцатаго|года Іюля треть|яго дня въ Сатано|вкѣ скончалась|отъ тифа Анна|Ивановна Гутовъ[?]|Новоселецкая|бывъ пріобщена|св. таинъ", "Крестьянка|сорока шести|лѣтъ отъ|роду Сатанов|ская прихо=|жанка вдо|ва послѣ Ива|на Новоселец|каго. Оставила|дѣтей: Анелю|[...]", "Тѣло ее пят[?]|надцатаго[?]|Іюля сего го|да викарный|ксендзъ Фі=|алковскій|на Сатанов|скомъ клад|бищѣ похо|ронилъ"],
+   "data": "1916-07-03",
+   "data_aktu": "1916-07-15",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Anna", "Nowosielecka", "Gut", "46 lat", "włościanka, wdowa, córka Jana", "Satanówka"],
+    ["mąż", "Jan", "Nowosielecki", "", "", "nie żyje", ""],
+    ["córka", "Aniela", "Nowosielecka", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie (Gut) odczytane niepewnie, zapisane bez «изъ». Dzień pochówku odczytany niepewnie jako 15 lipca, czyli 12 dni po śmierci; możliwa pomyłka pisarza lub odczytu. Dolny brzeg strony ucina drugą kolumnę: dalsze imiona dzieci nieczytelne."
+  }
+ ],
+ "inne": ""
+}

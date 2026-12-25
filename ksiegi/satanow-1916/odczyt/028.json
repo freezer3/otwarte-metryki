@@ -1,0 +1,87 @@
+{
+ "strony": [28, 29],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "49",
+   "str": [28, 29],
+   "margines": "Дембицкихъ",
+   "kolumny": ["23", "", "1", "3"],
+   "tekst": ["Тысяча девятьсотъ шест|надцатаго года апрѣля|третьяго дня, въ Сатано|вскомъ Римско Католи|ческомъ приходскомъ ко|стелѣ окрещенъ младе|нецъ именемъ Леонтина|ксендзомъ Станиславомъ|Фіалковскимъ мѣстнымъ|викарнымъ съ соверше|ніемъ всѣхъ обрядовъ таин|ства.", "Крестьянъ Юринецкой|волости Ивана и Ѳёклы[?]|изъ Севериновъ Демби-|цкихъ законныхъ су-|пруговъ дочь родив-|шаяся перваго апрѣ|ля сего года въ Спасо-|вкѣ Сатановскаго|прихода", "Воспріемника|ми были: Сте|панъ Садовскій|съ Розаліею|Станислава|Конодія[?] супругою"],
+   "data": "1916-04-01",
+   "data_aktu": "1916-04-03",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["dziecko", "Leontyna", "Dembicka", "", "", "", ""],
+    ["ojciec", "Jan", "Dembicki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Tekla", "Dembicka", "Seweryn", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szczepan", "Sadowski", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Konodij", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Dziecko wpisane w rubryce płci męskiej (nr 23), choć w tekście córka Leontyna. Imię matki (Ѳёкла) niepewne. Nazwisko chrzestnej (Конодія) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "50",
+   "str": [28, 29],
+   "margines": "Волянновъ[?]",
+   "kolumny": ["24", "", "1", "3"],
+   "tekst": ["Тысяча девятьсотъ шестна|дцатаго года апрѣля тре-|тьяго дня, въ Сатановскомъ|Римско-Католическомъ|приходскомъ костелѣ|окрещенъ младенецъ по|имени Іосифъ ксенд-|зомъ Станиславомъ|Фіалковскимъ съ совер|шеніемъ всѣхъ обрядовъ|таинства", "Крестьянъ Кузминской|волости Ивана и Павли|ны изъ Кошалковъ[?] Во-|ляниновъ законныхъ|супруговъ сынъ, родив-|шійся перваго апрѣ-|ля сего года въ Борщо|вкѣ[?] Сатановскаго|прихода", "Воспріемника|ми были: Ни|колай Гарпитъ[?]|съ Гоноратою|Михаила|Пастернака|супругою"],
+   "data": "1916-04-01",
+   "data_aktu": "1916-04-03",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Józef", "Wolanin", "", "", "", ""],
+    ["ojciec", "Jan", "Wolanin", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Paulina", "Wolanin", "Koszałko", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Harpit", "", "", "", ""],
+    ["chrzestna", "Honorata", "Pasternak", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie czytane Волянновъ[?], w tekście Воляниновъ. Niepewne: nazwisko panieńskie matki (Кошалковъ), nazwisko chrzestnego (Гарпитъ) i nazwa miejscowości (Борщовка)."
+  },
+  {
+   "typ": "U",
+   "nr": "51",
+   "str": [28, 29],
+   "margines": "Богачевъ",
+   "kolumny": ["25", "", "1", "3"],
+   "tekst": ["Тысяча девятьсотъ|шестнаддатаго го-|да апрѣля третьяго|дня въ Сатановскомъ|Римско Католическомъ|приходскомъ костелѣ|окрещенъ младенецъ по|имени Брониславъ,|ксендзомъ С. Фіалковскимъ|съ совершеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ Кузьминской|волости Николая и Ви-|кторіи изъ Юховъ[?] Бога|чевъ, законныхъ супру-|говъ сынъ, родившій-|ся перваго апрѣля|сего года въ Радковицѣ[?]|Сатановскаго прихо-|да", "Воспріемника|ми были: Нико|лай Кобылян|скій съ Фелик|сою Ивана|Повонскаго[?]|супругою."],
+   "data": "1916-04-01",
+   "data_aktu": "1916-04-03",
+   "miejsce": "Radkowica",
+   "osoby": [
+    ["dziecko", "Bronisław", "Bogacz", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Bogacz", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Wiktoria", "Bogacz", "Juch", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Kobylański", "", "", "", ""],
+    ["chrzestna", "Feliksa", "Powońska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Późniejszy dopisek ołówkiem w rubrykach dat, przeliczenie na nowy styl: 14.04.1916 (urodzenie) i 17.04.1916 (chrzest); 1 kwietnia starego stylu to 14 kwietnia, 3 kwietnia to 16 kwietnia, więc druga data jest niezgodna. Niepewne: nazwisko panieńskie matki (Юховъ), nazwisko chrzestnej (Повонскаго) i nazwa miejscowości (Радковица)."
+  },
+  {
+   "typ": "U",
+   "nr": "52",
+   "str": [28, 29],
+   "margines": "Гольшмовъ[?]",
+   "kolumny": ["", "27", "6", "7"],
+   "tekst": ["Тысяча девятьсотъ ше|стнадцатаго года ап-|рѣля седьмого дня, въ Са|тановскомъ Римско|Католическомъ при|ходскомъ костелѣ ок-|рещенъ младенецъ по|имени Эмилія, ксендзомъ|Станиславомъ Фіалко-|вскимъ, мѣстнымъ ви-|карнымъ съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Кузьмин-|ской волости Ивана|и Франциски изъ Бѣ|льскихъ[?] Гольшмовъ[?]|законныхъ супруговъ|дочь родившаяся ше|стого апрѣля сего года|въ Радковицѣ[?], Сата|новскаго прихода", "Воспріемни-|ками были|Иванъ Лихва[?]|съ Розаліею|Павла Кобыля-|нскаго супру|гою."],
+   "data": "1916-04-06",
+   "data_aktu": "1916-04-07",
+   "miejsce": "Radkowica",
+   "osoby": [
+    ["dziecko", "Emilia", "Golszm", "", "", "", ""],
+    ["ojciec", "Jan", "Golszm", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Golszm", "Bielska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Lichwa", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Kobylańska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców bardzo niepewne (Гольшмовъ, możliwe też Гольшковъ lub Гольшновъ). Niepewne także: nazwisko panieńskie matki (Бѣльскихъ), nazwisko chrzestnego (Лихва) i nazwa miejscowości (Радковица). Późniejszy dopisek fioletowym atramentem: «Видано справочка о рожд. N35 16.III 71 г.» (wydano zaświadczenie o urodzeniu). W rubrykach dat dopisane przeliczenie na nowy styl: +13 = 19 i +13 = 20."
+  }
+ ],
+ "inne": ""
+}

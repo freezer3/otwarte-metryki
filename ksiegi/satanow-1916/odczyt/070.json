@@ -1,0 +1,87 @@
+{
+ "strony": [70, 71],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "133",
+   "str": [70, 71],
+   "margines": "Греховъ",
+   "kolumny": ["", "61", "23", "25"],
+   "tekst": ["Тысяча девятьсотъ шестна|дцатаго года Сентября|двадцать пятаго дня въ|Сатановскомъ римско|Католическомъ прихо|дскомъ костёлѣ окрещенъ|младенецъ по имени|Бронислава ксендзомъ|Станиславомъ Фіал|ковскимъ мѣстнымъ|викарнымъ съ совер|шеніемъ всѣхъ обрядовъ|таинства", "Крестьянъ Кузьминской|волости Ивана и Анны[?]|изъ Яцовскихъ[?] Греховъ|законныхъ супруговъ|дочь родившаяся двад-|цать третьяго Сен-|тября сего года въ|Радковицѣ[?] Сатановс|каго прихода", "Воспріемниками|были: Антонъ|Бѣльскій съ|Юзефою Пе|тра Дрогаго[?]|супругою."],
+   "data": "1916-09-23",
+   "data_aktu": "1916-09-25",
+   "miejsce": "Radkowice",
+   "osoby": [
+    ["dziecko", "Bronisława", "Grechow", "", "", "", ""],
+    ["ojciec", "Jan", "Grechow", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Grechow", "Jacowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Bielski", "", "", "", ""],
+    ["chrzestna", "Józefa", "Drogi", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko dziecka zapisane „Греховъ” na marginesie i w kolumnie rodziców; możliwa forma podstawowa Grech. Niepewne odczyty: imię matki (Anna), jej nazwisko panieńskie (Яцовскихъ, może Янцовскихъ), nazwisko męża chrzestnej (Дрогаго) i nazwa miejscowości (Радковицѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "134",
+   "str": [70, 71],
+   "margines": "Домбровскій[?]",
+   "kolumny": ["", "62", "1", "2"],
+   "tekst": ["Тысяча девятьсотъ шест|надцатаго Октября вто-|рого дня въ Сатановскомъ|римско Католическомъ при|ходскомъ костелѣ окрещенъ|младенецъ по имени Фекла|ксендзомъ Станиславомъ|Фіалковскимъ мѣстнымъ|викарнымъ съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Кузьминской|волости Каэтана[?] и Ма|ріанны изъ Ястрембскихъ|Домбровскихъ законныхъ|супруговъ дочь родившаяся|перваго Октября сего года|въ Турчинцахъ Сатанов-|скаго прихода", "Воспріёмниками|были: Даніилъ|Зіомба съ Эмиліею|Франца Ястрем-|бскаго супру-|гою."],
+   "data": "1916-10-01",
+   "data_aktu": "1916-10-02",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Tekla", "Dombrowska", "", "", "", ""],
+    ["ojciec", "Kajetan", "Dombrowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Dombrowska", "Jastrembska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Daniel", "Ziomba", "", "", "", ""],
+    ["chrzestna", "Emilia", "Jastrembska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Końcówka nazwiska na marginesie nieczytelna (Домбровскій lub Домбровская). Imię ojca (Каэтана) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "135",
+   "str": [70, 71],
+   "margines": "Гудымовъ",
+   "kolumny": ["73", "", "4", "9"],
+   "tekst": ["Тысяча девятьсотъ шест|надцатаго года Октября|девятаго дня въ Сатанов|скомъ римско Католиче|скоприходскомъ костелѣ|окрещенъ младенецъ по|имени Владиславъ ксен|дзомъ Станиславомъ|Фіалковскимъ мѣстнымъ|викарнымъ съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Юринецкой|волости Юліана и Екате-|рины изъ Билинскихъ|Гудымовъ законныхъ суп|руговъ сынъ родившійся|четвертаго Октября|сего года въ Александ-|ровкѣ Сатановскаго|прихода", "Воспріёмниками|были: Станиславъ|Паевскій[?] съ Ро-|заліею Гуды|ма супругою"],
+   "data": "1916-10-04",
+   "data_aktu": "1916-10-09",
+   "miejsce": "Aleksandrówka",
+   "osoby": [
+    ["dziecko", "Władysław", "Gudym", "", "", "", ""],
+    ["ojciec", "Julian", "Gudym", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Gudym", "Bilińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Stanisław", "Pajewski", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Gudyma", "", "", "żona", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców zapisane „Гудымовъ” (forma podstawowa Gudym lub Gudyma), przy chrzestnej „Гудыма”; imienia jej męża nie podano. Nazwisko chrzestnego (Паевскій) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "136",
+   "str": [70, 71],
+   "margines": "Мазуровъ",
+   "kolumny": ["74", "", "5", "10"],
+   "tekst": ["Тысяча девятьсотъ шестна|дцатаго года октября де|сятаго дня въ Сатановс-|комъ римско Католиче|скомъ приходскомъ костёлѣ|окрещенъ младенецъ по|имени Брониславъ|ксендзомъ Станиславомъ|Фіалковскимъ мѣстнымъ|викарнымъ викарнымъ|съ совершеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ Юринецкой|волости Казимира|и Саломеи изъ Пальцовъ[?]|Мазуровъ законныхъ|супруговъ сынъ родив-|шійся пятаго Октя|бря сего года въ Жа[?]-|лівкѣ[?] Сатановска|го прихода", "Воспріемниками|были: Григорій|Озимокъ съ Ан-|ною Франца|Дзиковскаго[?]|супругою"],
+   "data": "1916-10-05",
+   "data_aktu": "1916-10-10",
+   "miejsce": "Żaliwka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Mazur", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Mazur", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Salomea", "Mazur", "Palec", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Grzegorz", "Ozimok", "", "", "", ""],
+    ["chrzestna", "Anna", "Dzikowska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Пальцовъ, forma podstawowa Palec lub Palc), nazwisko męża chrzestnej (Дзиковскаго) oraz nazwa miejscowości (Жалівкѣ), podana w transliteracji. Słowo „викарнымъ” powtórzone w oryginale."
+  }
+ ],
+ "inne": ""
+}

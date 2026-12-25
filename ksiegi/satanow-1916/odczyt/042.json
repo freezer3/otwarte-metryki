@@ -1,0 +1,86 @@
+{
+ "strony": [42, 43],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "77",
+   "str": [42, 43],
+   "margines": "Чечевиховъ[?]",
+   "kolumny": ["39", "", "19", "22"],
+   "tekst": ["Тысяча девятьсотъ шест-|надцатаго года Мая два|дцать второго дня въ|Сатановскомъ Римско|Католическомъ при|ходскомъ костелѣ окре|щенъ младенецъ по име|ни Иванъ, ксендзомъ Ста|ниславомъ Фіалковскимъ|съ совершеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ Юринецкой|волости Іосифа и Ма|ріанны изъ Пшикалевъ[?]|Чечевиховъ[?] законныхъ|супруговъ сынъ родив-|шійся девятнадцата|го Мая сего года въ|Бубновкѣ Сатанов|скаго прихода", "Воспріемника|ми были: Ста|ниславъ Цвец-[?]|вѣра[?] съ Анною|Матвѣя Бура[?]|го супругою"],
+   "data": "1916-05-19",
+   "data_aktu": "1916-05-22",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Jan", "Czeczewich", "", "", "", ""],
+    ["ojciec", "Józef", "Czeczewich", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Czeczewich", "Pszykal", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Stanisław", "Cwecwera", "", "", "", ""],
+    ["chrzestna", "Anna", "Bury", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Чечевиховъ lub Чечевиловъ. Niepewne także nazwisko panieńskie matki (Пшикалевъ) oraz nazwiska chrzestnych (Цвецвѣра, Бураго). Późniejsze dopiski niebieskim atramentem: daty nowego stylu 1.VI i 4.VI; „Выдано I-БВ № 448508[?] 26.01.77”."
+  },
+  {
+   "typ": "U",
+   "nr": "78",
+   "str": [42, 43],
+   "margines": "Колодзейской",
+   "kolumny": ["40", "", "22", "24"],
+   "tekst": ["Тысяча девятьсотъ ше|стнадцатаго года Мая|двадцать четвертаго|дня въ Сатановскомъ|Римско Католическомъ|приходскомъ костелѣ|окрещенъ младенецъ по|имени Іосифъ ксендзомъ|Іоанномъ Ладыго[?], мѣст|нымъ настоятелемъ|съ совершеніемъ всѣхъ|обрядовъ таинства", "Крестьянки Юринецкой|волости Франциски|Игнатіевны Колодзей|ской, незамужной ма|тери сынъ родившій|ся двадцать второго|Мая сего года въ Вой-|товинѣ[?], Сатановска|го прихода", "Воспріемниками|были: Лаврентій|Питакъ[?] съ Ма-|ріанною Куп|чинскую[?]"],
+   "data": "1916-05-22",
+   "data_aktu": "1916-05-24",
+   "miejsce": "Wójtowina",
+   "osoby": [
+    ["dziecko", "Józef", "Kołodziejski", "", "", "", ""],
+    ["matka", "Franciszka", "Kołodziejska", "", "", "włościanka, panna, córka Ignacego", "gmina Juryńce"],
+    ["chrzestny", "Wawrzyniec", "Pitak", "", "", "", ""],
+    ["chrzestna", "Marianna", "Kupczyńska", "", "", "", ""]
+   ],
+   "uwagi": "Dziecko nieślubne; pod numerem dopisek ołówkiem „незакон.”. Niepewne odczyty: nazwiska chrzestnych (Питакъ, Купчинскую), nazwa miejscowości (Войтовинѣ). Późniejsze dopiski niebieskim atramentem: daty nowego stylu 4.VI i 6.VI."
+  },
+  {
+   "typ": "U",
+   "nr": "79",
+   "str": [42, 43],
+   "margines": "Куфлёвъ[?]",
+   "kolumny": ["41", "", "22", "29"],
+   "tekst": ["Тысяча девятьсотъ ше|стнадцатаго года Мая|двадцать девятаго дня|въ Сатановскомъ Римско|Католическомъ при|ходскомъ костелѣ окре|щенъ младенецъ по име|ни Іосифъ ксендзомъ|Станиславомъ Фіалко|вскимъ съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской|волости Павла и Анны|изъ Дрогорубовъ[?] Куфлёвъ[?]|законныхъ супруговъ сынъ|родившійся двадцать|второго[?] Мая сего года|въ Турчинцахъ, Сата|новскаго прихода", "Воспріемниками|были: Іосифъ Яс-|трембскій съ|Маріею Ива-|на Матуса[?]|супругою"],
+   "data": "1916-05-22",
+   "data_aktu": "1916-05-29",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Józef", "Kufel", "", "", "", ""],
+    ["ojciec", "Paweł", "Kufel", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Kufel", "Drogorub", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Jastrzębski", "", "", "", ""],
+    ["chrzestna", "Maria", "Matus", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Куфлёвъ lub Кифлёвъ (forma podstawowa Kufel lub Kufl). Niepewne także nazwisko panieńskie matki (Дрогорубовъ) i nazwisko chrzestnej (Матуса). Słowo „второго” w dacie urodzenia wyblakłe; dzień 22 potwierdza kolumna."
+  },
+  {
+   "typ": "U",
+   "nr": "80",
+   "str": [42, 43],
+   "margines": "Вергуновъ[?]",
+   "kolumny": ["", "39", "22", "29"],
+   "tekst": ["Тысяча девятьсотъ шестна|дцатаго года Мая двад-|цать девятаго дня, въ|Сатановскомъ Римско|Католическомъ прихо|дскомъ костелѣ окре-|щенъ младенецъ по име|ни Леонарда викарнымъ|ксендзомъ Станиславомъ|Фіалковскимъ съ совер|шеніемъ всѣхъ обрядовъ|таинства", "Крестьянъ Кузьминской|волости Леона и Екате|тиры[?] изъ Слободзя-|новъ Вергуновъ[?] за-|конныхъ супруговъ|дочь родившаяся двад-|цать второго Мая се|го года въ Турчинцахъ|Сатановскаго прихода", "Воспріемника|ми были: Іосифъ|Поводзялокъ[?] съ|Маріанною|Павла Вергуна[?]|супругою"],
+   "data": "1916-05-22",
+   "data_aktu": "1916-05-29",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Leonarda", "Wergun", "", "", "", ""],
+    ["ojciec", "Leon", "Wergun", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Katarzyna", "Wergun", "Słobodzian", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Powodziałok", "", "", "", ""],
+    ["chrzestna", "Marianna", "Wergun", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka (Вергуновъ, możliwe też Верхуновъ) i nazwisko chrzestnego (Поводзялокъ, możliwe też Понодзялокъ)."
+  }
+ ],
+ "inne": ""
+}

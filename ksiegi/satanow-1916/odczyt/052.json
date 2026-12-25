@@ -1,0 +1,88 @@
+{
+ "strony": [52, 53],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "97",
+   "str": [52, 53],
+   "margines": "Лисовьсковъ[?]",
+   "kolumny": ["52", "", "30", "30"],
+   "tekst": ["Тысяча девятьсотъ шест|надцатаго года Іюня|тридцатаго дня, въ Сата|новскомъ римско Като|лическомъ приходскомъ|костелѣ окрещенъ мла|денецъ по имени Иванъ|ксендзомъ Станиславомъ|Фіалковскимъ мѣст=|нымъ викарнымъ съ совер|шеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Юринецкой|волости Мартина и|Розаліи изъ Калитовъ[?]|Лисовьсковъ[?] законныхъ|супруговъ сынъ, родив|шійся тридцатаго|Іюня сего года въ Бого|словкѣ, Сатановска|го прихода", "Воспріёмниками|были: Иванъ|Калита[?] съ Ан|тониною|Александра|Лисовьска[?]|супругою", ""],
+   "data": "1916-06-30",
+   "data_aktu": "1916-06-30",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Jan", "Lisowski", "", "", "", ""],
+    ["ojciec", "Marcin", "Lisowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Lisowska", "Kalita", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Kalita", "", "", "", ""],
+    ["chrzestna", "Antonina", "Lisowska", "", "", "żona Aleksandra", ""],
+    ["ksiądz", "Stanisław", "Fiałkowski", "", "", "wikary", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie i w tekście wygląda na „Лисовьсковъ” (może Lisowski, Lisowiek lub Lisowyk). Nazwisko panieńskie matki i chrzestnego (Kalita) odczytane z wątpliwością. Chrztu udzielił wikary."
+  },
+  {
+   "typ": "U",
+   "nr": "98",
+   "str": [52, 53],
+   "margines": "Дзиковскихъ",
+   "kolumny": ["53", "", "29 юня", "3."],
+   "tekst": ["Тысяча девятьсотъ ше|стнадцатаго года Іюля[?]|третьяго дня, въ Сата|новскомъ римско-Ка|толическомъ приходс|комъ костелѣ окре=|щенъ младенецъ по име|ни Петръ, ксендзомъ Іоа|нномъ Ладыго, мѣстнымъ|Настоятелемъ съ совер|шеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Юринецкой|волости Франциска|и Анны изъ Грудецкихъ[?]|Дзиковскихъ законныхъ|супруговъ сынъ, родивший|ся двадцать девятаго|Іюня сего года въ Жа[?]|глевкѣ[?] Сатановска|го прихода.", "Воспріемника|ми были: Кази|мира[?] Шерщунъ[?]|съ Марцелиною|Ивана Блика[?]|рскаго[?] суп|ругою.", ""],
+   "data": "1916-06-29",
+   "data_aktu": "1916-07-03",
+   "miejsce": "Żaglewka[?]",
+   "osoby": [
+    ["dziecko", "Piotr", "Dzikowski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Dzikowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Dzikowska", "Grudecka[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kazimierz", "Szerszczun[?]", "", "", "", ""],
+    ["chrzestna", "Marcelina", "Blikarska[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Грудецкихъ), nazwiska obojga chrzestnych oraz miejsce urodzenia. Miesiąc chrztu w tekście niewyraźny (Іюня/Іюля); przyjęto lipiec według nagłówka „Іюль”."
+  },
+  {
+   "typ": "U",
+   "nr": "99",
+   "str": [52, 53],
+   "margines": "Вронскихъ",
+   "kolumny": ["", "46", "29 Июня", "3"],
+   "tekst": ["Тысяча девятьсотъ шест=|надцатаго года Іюля тре=|тьяго дня въ Сатановскомъ|римско Католическомъ|приходскомъ костелѣ|окрещенъ младенецъ|по имени Бронислава|ксендзомъ Іоанномъ Ла|дыго мѣстнымъ насто|ятелемъ съ соверше|ніемъ всѣхъ обрядовъ|таинства", "Крестьянъ Кузьминской|волости Антона и Ан|ны изъ Гольниковъ[?] Врон|скихъ законныхъ су|пруговъ дочь, родив=|шаяся двадцать девятаго|юня сего года въ Радкова[?]|цѣ[?] Сатановскаго|прихода.", "Воспріёмника|ми были: Аль=|бинъ Ляменто[?]=|вскій съ Апо|лоніею Анто|на Вронскаго|супругою", ""],
+   "data": "1916-06-29",
+   "data_aktu": "1916-07-03",
+   "miejsce": "Radkowce[?]",
+   "osoby": [
+    ["dziecko", "Bronisława", "Wrońska", "", "", "", ""],
+    ["ojciec", "Antoni", "Wroński", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Wrońska", "Golnik[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Albin", "Lamentowski[?]", "", "", "", ""],
+    ["chrzestna", "Apolonia", "Wrońska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Гольниковъ), nazwisko chrzestnego (Ляментовскій) i miejsce urodzenia."
+  },
+  {
+   "typ": "U",
+   "nr": "100",
+   "str": [52, 53],
+   "margines": "Сокацкихъ",
+   "kolumny": ["54", "", "29 Июня", "3"],
+   "tekst": ["Тысяча девятьсотъ шест|надцатаго года Іюля[?]|третьяго дня, въ Сата|новскомъ римско-Ка|толическомъ приходс|комъ костелѣ окрещенъ|младенецъ по имени|Карлъ, ксендзомъ Іоан|номъ Ладыго, мѣстнымъ|Настоятелемъ съ совер|шеніемъ всѣхъ обрядовъ|таинства", "Крестьянъ Юринецкой|волости Іосифа и Ви=|кторіи изъ Марчевскихъ[?]|Сокацкихъ законныхъ|супруговъ сынъ, родивший|ся двадцать девятаго|Іюня сего года въ Юрин|цахъ Сатановска|го прихода", "Воспріемника|ми были Францъ|Билинскій[?]|съ Анною Іоси|фа Свидницка|го супругою", ""],
+   "data": "1916-06-29",
+   "data_aktu": "1916-07-03",
+   "miejsce": "Juryńce",
+   "osoby": [
+    ["dziecko", "Karol", "Sokacki", "", "", "", ""],
+    ["ojciec", "Józef", "Sokacki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Wiktoria", "Sokacka", "Marczewska[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Biliński[?]", "", "", "", ""],
+    ["chrzestna", "Anna", "Świdnicka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Марчевскихъ) i nazwisko chrzestnego (Билинскій). Miesiąc chrztu w tekście niewyraźny (Іюня/Іюля); przyjęto lipiec według nagłówka „Іюль”."
+  }
+ ],
+ "inne": ""
+}

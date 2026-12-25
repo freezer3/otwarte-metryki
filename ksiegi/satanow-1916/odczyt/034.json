@@ -1,0 +1,87 @@
+{
+ "strony": [34, 35],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "61",
+   "str": [34, 35],
+   "margines": "Михалюковъ[?]",
+   "kolumny": ["32", "", "15", "24"],
+   "tekst": ["Тысяча девятьсотъ ше|стнадцатаго года апрѣ|ля двадцать четвертаго|дня въ Сатановскомъ|Римско Католическомъ|приходскомъ костелѣ|окрещенъ младенецъ|по имени Станиславъ|ксендзомъ С. Фіалковскимъ|мѣстнымъ викарнымъ|съ совершеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ Юринецкой|волости Павла и Юзе|фы изъ Гремосовъ[?] Ми|халюковъ законныхъ|супруговъ сынъ ро-|дившійся пятнад-|цатаго апрѣля|сего года въ Бубно|вкѣ Сатановскаго|прихода", "Воспріемника|ми были: Иванъ|Михалюкъ|съ Юзефою|Іосифа|Дондаля[?]|супругою"],
+   "data": "1916-04-15",
+   "data_aktu": "1916-04-24",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Michaluk", "", "", "", ""],
+    ["ojciec", "Paweł", "Michaluk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Józefa", "Michaluk", "Gremos", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Michaluk", "", "", "", ""],
+    ["chrzestna", "Józefa", "Dondal", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Гремосовъ) i nazwisko chrzestnej (Дондаля) – odczyt niepewny. Zapis nazwiska na marginesie niewyraźny; w kolumnie rodziców Михалюковъ."
+  },
+  {
+   "typ": "U",
+   "nr": "62",
+   "str": [34, 35],
+   "margines": "Рожекову[?]",
+   "kolumny": ["", "30", "28", "1. мая"],
+   "tekst": ["Тысяча девятсотъ ше|стнадцатаго года Мая|перваго дня въ Сатановс|комъ Римско Католиче|скомъ костелѣ окрещенъ|младенецъ по имени|Антонина ксендзомъ|С. Фіалковскимъ мѣ-|стнымъ викарнымъ|съ совершеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ Юринецкой|волости Іосифа и|Марцелины изъ Рожс[?]|ковъ Смолинскихъ|законныхъ супру-|говъ дочь родившаяся|двадцать восьмого|апрѣля сего года|въ Сатановкѣ Са-|тановскаго прихода", "Воспріемника|ми были: Фра-|нцискъ Гутъ|съ Еленою|Степана|Рожка[?]|супругою"],
+   "data": "1916-04-28",
+   "data_aktu": "1916-05-01",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Antonina", "Smolińska", "", "", "", ""],
+    ["ojciec", "Józef", "Smoliński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marcelina", "Smolińska", "Rożek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Gut", "", "", "", ""],
+    ["chrzestna", "Helena", "Rożek", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie (Рожекову[?]) różni się od nazwiska rodziców w tekście (Смолинскихъ); odpowiada raczej nazwisku panieńskiemu matki. Odczyt nazwiska panieńskiego matki i nazwiska chrzestnej (Rożek) niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "63",
+   "str": [34, 35],
+   "margines": "Рожову[?]",
+   "kolumny": ["", "31", "28", "1 мая"],
+   "tekst": ["Тысяча девятьсотъ ше-|стнадцатаго года|Мая перваго дня въ|Сатановскомъ Римско|Католическомъ при|ходскомъ костелѣ|окрещенъ младенецъ|по имени Маріанна|ксендзомъ С. Фіалковс|кимъ, мѣстнымъ|викарнымъ съ совер|шеніемъ всѣхъ обря|довъ таинства", "Крестьянинъ Кузь-|минской волости|Іосифа и Варвары|изъ Яцковъ Рожовъ[?]|законныхъ супру|говъ дочь родивша|яся двадцать вось|мого апрѣля сего|года въ Турчинцахъ[?]|Сатановскаго при|хода", "Воспріемни-|ками были:|Ѳома Понед|зялокъ[?] съ Ан-|тониною|Михаила|Ястрамбскаго|супругою"],
+   "data": "1916-04-28",
+   "data_aktu": "1916-05-01",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Marianna", "Roż", "", "", "", ""],
+    ["ojciec", "Józef", "Roż", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Barbara", "Roż", "Jacek", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Tomasz", "Poniedziałek", "", "", "", ""],
+    ["chrzestna", "Antonina", "Jastrzębska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Рожовъ, możliwe też Роповъ lub Роисовъ. Nazwisko panieńskie matki (Яцковъ) może brzmieć Jacek, Jacko lub Jacków. Nazwa miejscowości i nazwisko chrzestnego – odczyt niepewny. Nazwisko chrzestnej zapisane Ястрамбскаго."
+  },
+  {
+   "typ": "U",
+   "nr": "64",
+   "str": [34, 35],
+   "margines": "Кошалковъ[?]",
+   "kolumny": ["33", "", "1", "1"],
+   "tekst": ["Тысяча девятьсотъ шест|надцатаго года Мая|перваго дня въ Сатано-|вскомъ Римско-Като|лическомъ приходскомъ|костелѣ окрещенъ|младенецъ по имени|Іосифъ ксендзомъ|Станиславомъ Фіал|ковскимъ съ соверше|ніемъ всѣхъ обрядовъ|таинства", "Крестьянъ Кузьминской|волости Валеріана|и Антонины изъ|Садовыхъ Кошалковъ[?]|законныхъ супру|говъ сынъ родивший|ся перваго мая сего|года въ Борщовкѣ[?]|Сатановскаго при|хода", "Воспріемни|ками были:|Михаилъ Са|довый съ Люд-|викою Ивана|Зіомба[?] супру|гою."],
+   "data": "1916-05-01",
+   "data_aktu": "1916-05-01",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Józef", "Koszałek", "", "", "", ""],
+    ["ojciec", "Walerian", "Koszałek", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Antonina", "Koszałek", "Sadowa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Sadowy", "", "", "", ""],
+    ["chrzestna", "Ludwika", "Ziomba", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Późniejsza notatka niebieskim atramentem w kolumnach liczbowych: «Выдано св. о рожд. II-АР[?] 5815[?] 6/III 72 г.» (wydano świadectwo urodzenia, 1972; numer i data niepewne). Nazwisko Кошалковъ niepewne, możliwe też Копалковъ. Nazwa miejscowości i nazwisko chrzestnej (Зіомба) – odczyt niepewny."
+  }
+ ],
+ "inne": ""
+}

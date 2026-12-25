@@ -1,0 +1,87 @@
+{
+ "strony": [14, 15],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "21",
+   "str": [14, 15],
+   "margines": "Новаковъ",
+   "kolumny": ["", "11", "1", "7"],
+   "tekst": ["Тысяча девятьсотъ шест=|надцатаго года февраля|седьмого дня, Сатановс[?]|комъ Римско-Католиче|скомъ приходскомъ костё|лѣ окрещенъ младенецъ по|имени Агнеса, ксендзомъ|Іоанномъ Ладыго мѣст=|нымъ настоятелемъ съ|совершеніемъ всѣхъ обрядовъ|таинства", "Крестьянъ Юринецкой воло|сти Ивана и Екатерины|изъ Чернявскихъ Новаковъ|законныхъ супруговъ дочь|родившаяся первого февра|ля сего года въ Сатановкѣ[?]|Сатановскаго прихода", "Воспріемника|ми были: Иванъ|Чернявскій съ|Марцелиною|Ильи[?] Чернявска|го супругою"],
+   "data": "1916-02-01",
+   "data_aktu": "1916-02-07",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Nowak", "", "", "", ""],
+    ["ojciec", "Jan", "Nowak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Nowak", "Czerniawska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Czerniawski", "", "", "", ""],
+    ["chrzestna", "Marcelina", "Czerniawska", "", "", "żona Eliasza", ""]
+   ],
+   "uwagi": "Późniejsze dopiski: pod datami urodzenia i chrztu daty nowego stylu „14.II” i „20.II”; na marginesie „Выдано I АП[?] № 521848 8/XII 70.” (odczyt serii i numeru niepewny). Imię dziecka podkreślone. Miejsce urodzenia (Сатановка) i imię męża chrzestnej (Илья) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "22",
+   "str": [14, 15],
+   "margines": "Трачевскихъ",
+   "kolumny": ["", "12", "5", "7"],
+   "tekst": ["Тысяча девятьсотъ шест=|надцатаго года февраля|седьмого дня, въ Сатанов=|скомъ Римско-Католи=|ческомъ приходскомъ|костёлѣ окрещенъ мла|денецъ по имени Елена,|ксендзомъ Іоанномъ Ла|дыго, мѣстнымъ насто|ятелемъ съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской|волости Петра и Марі|анны изъ Садовыхъ Тра|чевскихъ законныхъ су|пруговъ дочь, родившая|ся пятаго февраля|сего года въ Турчинцахъ|Сатановскаго при|хода", "Воспріемниками|были: Іосифъ|Трачевскій съ|Анною Анто=|на Свижаго[?]|супругою"],
+   "data": "1916-02-05",
+   "data_aktu": "1916-02-07",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Helena", "Traczewska", "", "", "", ""],
+    ["ojciec", "Piotr", "Traczewski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Traczewska", "Sadowa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Traczewski", "", "", "", ""],
+    ["chrzestna", "Anna", "Świży", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Свижаго) – odczyt niepewny. Nazwisko panieńskie matki w formie „изъ Садовыхъ” (Sadowa lub Sadowy)."
+  },
+  {
+   "typ": "U",
+   "nr": "23",
+   "str": [14, 15],
+   "margines": "Рожовъ[?]",
+   "kolumny": ["", "13", "7", "10"],
+   "tekst": ["Тысяча девятьсотъ шест=|надцатаго года февраля|десятаго дня, въ Сатановскомъ|Римско-Католическомъ|приходскомъ костёлѣ|окрещенъ младенецъ по име|ни Анеля, ксендзомъ Іоанномъ|Ладыго, мѣстнымъ настоя=|телемъ съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской|волости Степана и Ане|ли[?] изъ Вергушовъ[?] Рожовъ[?]|законныхъ супруговъ|дочь родившаяся седьмо=|го февраля сего года въ|Турчинцахъ Сатано|вскаго прихода", "Воспріёмника|ми были: Иванъ|Фарфуровскій|съ Доминикою|Станислава|Мазура суп|ругою"],
+   "data": "1916-02-07",
+   "data_aktu": "1916-02-10",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Aniela", "Roż", "", "", "", ""],
+    ["ojciec", "Szczepan", "Roż", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Aniela", "Roż", "Wergusz", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Farfurowski", "", "", "", ""],
+    ["chrzestna", "Dominika", "Mazur", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: Рожовъ lub Рожковъ (Roż / Rożek / Rożko). Nazwisko panieńskie matki (Вергушовъ) i jej imię (Анеля, możliwe też Анна) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "24",
+   "str": [14, 15],
+   "margines": "Стецюков~~ъ~~[?]",
+   "kolumny": ["11", "", "8", "11"],
+   "tekst": ["Тысяча девятьсотъ шест|надцатаго года февраля|одинадцатаго дня, въ Сата|новскомъ Римско-Катали[?]|ческомъ приходскомъ|костелѣ окрещенъ младе|нецъ именемъ Степанъ|ксендзомъ Іоанномъ Лады|го мѣстнымъ настоятелемъ|съ совершеніемъ всѣхъ обря|довъ таинства", "Крестьянъ Юринецкой|волости Войтѣха и|Терессы изъ Цѣцвѣровъ[?]|Стецюковъ законныхъ|супруговъ сынъ, родив=|шійся восьмого февра|ля сего года въ Бубнов=|кѣ, Сатановскаго при|хода.", "Воспріемника|ми были: Иванъ|Франзовскій[?]|съ Маріанною|Ивана Пѣлю|ха[?] супругою"],
+   "data": "1916-02-08",
+   "data_aktu": "1916-02-11",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Szczepan", "Steciuk", "", "", "", ""],
+    ["ojciec", "Wojciech", "Steciuk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Teresa", "Steciuk", "Cećwier", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Franzowski", "", "", "", ""],
+    ["chrzestna", "Marianna", "Pieluch", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Ostatnia litera nazwiska na marginesie poprawiana lub skreślona. Odczyt niepewny: nazwisko panieńskie matki (Цѣцвѣровъ), nazwiska chrzestnych (Франзовскій, Пѣлюха)."
+  }
+ ],
+ "inne": ""
+}

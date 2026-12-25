@@ -1,0 +1,30 @@
+{
+ "strony": [84, 85],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "161",
+   "str": [84, 85],
+   "margines": "Крышталовичева[?]",
+   "kolumny": ["", "77", "10", "20"],
+   "tekst": ["Тысяча девятьсотъ шест|надцатаго года декабря|двадцатаго дня въ Сатанов|скомъ римско Католичес|комъ приходскомъ костёлѣ|окрещенъ младенецъ по|имени Эмилія[?] ксенд-|зомъ Станиславомъ|Фіалковскимъ мѣст-|нымъ викарнымъ съ со|вершеніемъ всѣхъ обря|довъ таинства", "Крестьянъ Юринецкой|волости Петра и Ека|терины изъ Вожинс-[?]|кихъ Крышталовичевъ,|законныхъ супруговъ|дочь родившаяся два|дцатаго декабря|сего года въ Спасо-|вкѣ Сатановскаго|прихода", "Воспріемника|ми были: Павелъ|Кашубскій[?] съ|Маріею Мар-|тина Яблон|скаго супру|гою.", ""],
+   "data": "1916-12-10",
+   "data_aktu": "1916-12-20",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["dziecko", "Emilia", "Krysztalowicz", "", "", "", ""],
+    ["ojciec", "Piotr", "Krysztalowicz", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Krysztalowicz", "Wożyńska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Paweł", "Kaszubski", "", "", "", ""],
+    ["chrzestna", "Maria", "Jabłońska", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Sprzeczne daty urodzenia: w kolumnie liczbowej 10, w tekście aktu „двадцатаго декабря” (20 grudnia, tak jak data chrztu); w polu data przyjęto 10 z kolumny. Niepewne odczyty: imię dziecka (Эмилія), nazwisko panieńskie matki (Вожинскихъ, możliwe też Вожниснкихъ lub podobne), nazwisko chrzestnego (Кашубскій), końcówka nazwiska na marginesie."
+  }
+ ],
+ "inne": "Вѣрно: Настоятель Сатановскаго|Римско-Католическаго Приходскаго|Костела Св.-Тройцы, ~~Ксендзъ~~ и Проску-|ровскій Деканъ Кс. Лядыго[?]|[pieczęć:] [...] Проскуровскаго Декана"
+}

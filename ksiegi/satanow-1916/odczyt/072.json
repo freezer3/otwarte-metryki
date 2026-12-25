@@ -1,0 +1,87 @@
+{
+ "strony": [72, 73],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "137",
+   "str": [72, 73],
+   "margines": "Лисовиковъ",
+   "kolumny": ["75", "", "12", "13"],
+   "tekst": ["Тысяча девятьсотъ шест|надцатаго года Октября|тринадцатаго дня, въ Сата|новскомъ римско Католи|ческомъ приходскомъ косте-|лѣ окрещенъ младенецъ|по имени Антонъ ксенд-|зомъ Станиславомъ Фіал|ковскимъ мѣстнымъ|викарнымъ съ соверше|ніемъ всѣхъ обрядовъ|таинства", "Крестьянъ Юринецкой воло|сти Іосифа и Анели изъ|Шевцовъ Лисовиковъ|законныхъ супру-|говъ сынъ родившійся|двѣнадцатаго октя|бря сего года въ Ксе|нжовкѣ[?] Сатановс|каго прихода", "Воспріемниками|были: Казиміръ|Новоселецкій|съ Варварою|Франца Вой|цѣховскаго|супругою"],
+   "data": "1916-10-12",
+   "data_aktu": "1916-10-13",
+   "miejsce": "Księżówka[?]",
+   "osoby": [
+    ["dziecko", "Antoni", "Lisowik", "", "", "", ""],
+    ["ojciec", "Józef", "Lisowik", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Aniela", "Lisowik", "Szewców[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kazimierz", "Nowosielecki", "", "", "", ""],
+    ["chrzestna", "Barbara", "Wojciechowska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „Выдано I-БВ-392809[?] 26/II.76 г.” (wydano odpis). Nazwisko panieńskie matki zapisane w dopełniaczu „изъ Шевцовъ”: możliwe Szewc lub Szewców. Nazwa miejscowości („Ксенжовкѣ”) odczytana niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "138",
+   "str": [72, 73],
+   "margines": "Бартощаковъ[?]",
+   "kolumny": ["76", "", "10", "13"],
+   "tekst": ["Тысяча девятьсотъ ше|стнадцатаго года ок-|тября тринадцатаго|дня, въ Сатановскомъ|римско Католическомъ|приходскомъ костелѣ|окрещенъ младенецъ по|имени Станиславъ|ксендзомъ Станиславомъ|Фіалковскимъ мѣстнымъ|викарнымъ съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой|волости Викентія и|Юзефы изъ Войцѣхов-|скихъ Бартощаковъ[?]|законныхъ супруговъ|сынъ родившійся четыр[?]|надцатаго октября|сего года въ Саганов-[?]|кѣ Сатановскаго при|хода", "Воспріемниками|были: Іосифъ|Шиманскій|съ Юзефою Ми|хаила Кали|мона[?] супру|гою"],
+   "data": "1916-10-10",
+   "data_aktu": "1916-10-13",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Bartoszczak[?]", "", "", "", ""],
+    ["ojciec", "Wincenty", "Bartoszczak[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Józefa", "Bartoszczak[?]", "Wojciechowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Szymański", "", "", "", ""],
+    ["chrzestna", "Józefa", "Kalimon[?]", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Sprzeczne daty urodzenia: w kolumnie 10, w tekście „четырнадцатаго” (14) października, co byłoby po chrzcie 13 października; przyjęto datę z kolumny. Nazwisko dziecka odczytane niepewnie (Bartoszczak lub Bartoszak). Nazwisko męża chrzestnej (Kalimon) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "139",
+   "str": [72, 73],
+   "margines": "Смолинскихъ[?]",
+   "kolumny": ["77", "", "14", "16"],
+   "tekst": ["Тысяча девятьсотъ шест|надцатаго года октя|бря шестнадцатаго|дня въ Сатановскомъ|римско Католичес-|скомъ приходскомъ ко|стелѣ окрещенъ младе|нецъ по имени Калликстъ[?]|ксендзомъ Станиславомъ|Фіалковскимъ съ совер|шеніемъ всѣхъ обрядовъ|таинства", "Крестьянъ Юринецкой|волости Ивана и Анто|нина[?] изъ Савицкихъ|Сломинскихъ[?] закон-|ныхъ супруговъ сынъ|родившійся четырна|дцатаго Октября сего|года въ Сатановкѣ Са|тановскаго прихода", "Воспріемниками|были: Иванъ|Чернявскій съ|Марцелиною|Ильи Чернявска|го супругою"],
+   "data": "1916-10-14",
+   "data_aktu": "1916-10-16",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Kalikst[?]", "Słomiński[?]", "", "", "", ""],
+    ["ojciec", "Jan", "Słomiński[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Słomińska[?]", "Sawicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Czerniawski", "", "", "", ""],
+    ["chrzestna", "Marcelina", "Czerniawska", "", "", "żona Eliasza", ""]
+   ],
+   "uwagi": "Nazwisko odczytane niepewnie: na marginesie raczej „Смолинскихъ” (Smoliński), w kolumnie rodziców raczej „Сломинскихъ” (Słomiński). Imię dziecka niewyraźne, prawdopodobnie Kalikst."
+  },
+  {
+   "typ": "U",
+   "nr": "140",
+   "str": [72, 73],
+   "margines": "Паславскихъ",
+   "kolumny": ["", "63", "14", "16"],
+   "tekst": ["Тысяча девятьсотъ шест|надцатаго года октя-|бря шестнадцатаго дня|въ Сатановскомъ римско|Католическомъ прихо-|дскомъ костелѣ окре|щенъ младенецъ по|имени Казимира ксен|дзомъ Станиславомъ|Фіалковскимъ мѣст-|нымъ викарнымъ съ совер|шеніемъ всѣхъ обрядовъ|таинства", "Крестьянъ Юринецкой|волости Станислава|и Франциски изъ Камин|скихъ Паславскихъ за|конныхъ супруговъ дочь|родившаяся четырнад-|цатаго Октября сего|года въ Иванковцахъ[?]|Сатановскаго прихо|да", "Воспріемниками|были: Петръ|Корнасевичъ[?]|съ Агафіей Си-|гизмунда Ми|лискевича[?] суп|ругою."],
+   "data": "1916-10-14",
+   "data_aktu": "1916-10-16",
+   "miejsce": "Iwankowce[?]",
+   "osoby": [
+    ["dziecko", "Kazimiera", "Pasławska", "", "", "", ""],
+    ["ojciec", "Stanisław", "Pasławski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Pasławska", "Kamińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Kornasewicz[?]", "", "", "", ""],
+    ["chrzestna", "Agata[?]", "Miliskiewicz[?]", "", "", "żona Zygmunta", ""]
+   ],
+   "uwagi": "Późniejsze dopiski niebieskim atramentem: „видано[?] суд.[?] оращ.[?] N 26. 18 II 71 г.[?]” (wydano odpis) oraz pod datami przeliczenie na nowy styl: „27/X.” i „29.”. Imię chrzestnej „Агафія” oddano jako Agata. Nazwiska chrzestnych i nazwa miejscowości (możliwe też Iwanowce) odczytane niepewnie."
+  }
+ ],
+ "inne": ""
+}

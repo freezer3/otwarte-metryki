@@ -1,0 +1,87 @@
+{
+ "strony": [32, 33],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "57",
+   "str": [32, 33],
+   "margines": "Тарновскихъ",
+   "kolumny": ["29", "", "15", "17"],
+   "tekst": ["Тысяча девятьсотъ шест-|надцатаго года апрѣ|ля семнадцатаго дня, въ|Сатановскомъ Рим|ско Католическомъ|приходскомъ костелѣ|окрещенъ младенецъ|по имени Іосифъ, ксен|дзомъ Станиславомъ|Фіалковскимъ мѣст-|нымъ викарнымъ съ|совершеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ Юринецкой во|лости Лаврентія и Ма|ріанны супруговъ Тарна|вскихъ сынъ родившій|ся пятнадцатаго|апрѣля сего года|въ Бубновкѣ Сата|новскаго прихода", "Воспріемника|ми были: Иванъ|Тарнавскій|съ Саломею|Казимира|Тарновская[?]|супругою"],
+   "data": "1916-04-15",
+   "data_aktu": "1916-04-17",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Józef", "Tarnowski", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Tarnawski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Tarnawska", "", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Tarnawski", "", "", "", ""],
+    ["chrzestna", "Salomea", "Tarnowska", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Nazwisko pisane niejednolicie: na marginesie Тарновскихъ, u rodziców Тарнавскихъ, u chrzestnych Тарнавскій i Тарновская (Tarnowski / Tarnawski). Nazwiska panieńskiego matki nie podano."
+  },
+  {
+   "typ": "U",
+   "nr": "58",
+   "str": [32, 33],
+   "margines": "Шергуновъ[?]",
+   "kolumny": ["30", "", "15", "17"],
+   "tekst": ["Тысяча девятьсотъ ше|стнадцатаго года ап|рѣля семнадцатаго дня|въ Сатановскимъ Рим|ско-Католическомъ|приходскомъ костелѣ|окрещенъ младенецъ|по имени Іосифъ, ксен|дзомъ Станиславомъ|Фіалковскимъ, мѣст-|нымъ викарнымъ|съ совершеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ Юринецкой|волости Мартина|и Гонораты изъ Ози|мковъ[?] Шергуновъ[?]|законныхъ супру-|говъ сынъ родившій|ся пятнадцатаго|апрѣля сего года|въ Куровкѣ Сатано|вскаго прихода", "Воспріемника|ми были: Ка|зиміръ Шер-|гунъ[?] съ Ядви|гою Казими-|ра супругою|Озимка[?]"],
+   "data": "1916-04-15",
+   "data_aktu": "1916-04-17",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Józef", "Szergun", "", "", "", ""],
+    ["ojciec", "Marcin", "Szergun", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Honorata", "Szergun", "Ozimek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kazimierz", "Szergun", "", "", "", ""],
+    ["chrzestna", "Jadwiga", "Ozimek", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Odczyt nazwiska Szergun niepewny (możliwe Szerszun lub podobne). Nazwisko panieńskie matki i nazwisko chrzestnej (Ozimek) również niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "59",
+   "str": [32, 33],
+   "margines": "Камуницкихъ[?]",
+   "kolumny": ["", "29", "13", "17"],
+   "tekst": ["Тысяча девятьсотъ ше|стнадцатаго года|апрѣля семнадцатаго|дня, въ Сатановскомъ|Римско Католичес-|комъ приходскомъ ко|стелѣ окрещенъ младе|нецъ по имени Анна|ксендзомъ Станиславомъ|Фіалковскимъ мѣст-|нымъ викарнымъ, съ со-|вершеніемъ всѣхъ обрядовъ|таинства", "Австрійскихъ Поддан-|ныхъ Матеуша и Ан-|ны изъ Гуцаловъ[?] Ко-|муницкихъ[?] законныхъ|супруговъ дочь, родив-|шаяся тринадца|таго апрѣля сего|года въ Сатановкѣ|Сатановскаго при|хода", "Воспріемника|ми были: Михаилъ|Высокольскій|съ Ѳедорою|Ивана Глова|ча супругою"],
+   "data": "1916-04-13",
+   "data_aktu": "1916-04-17",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Anna", "Kamunicka", "", "", "", ""],
+    ["ojciec", "Mateusz", "Komunicki", "", "", "poddany austriacki", ""],
+    ["matka", "Anna", "Komunicka", "Hucał", "", "poddana austriacka", ""],
+    ["chrzestny", "Michał", "Wysokolski", "", "", "", ""],
+    ["chrzestna", "Teodora", "Głowacz", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko różnie zapisane: na marginesie Камуницкихъ, u rodziców Комуницкихъ; odczyt niepewny (możliwe Kamienicki, Kałunicki lub podobne). Nazwisko panieńskie matki niepewne (Hucał / Gucał / Rucał)."
+  },
+  {
+   "typ": "U",
+   "nr": "60",
+   "str": [32, 33],
+   "margines": "Колосовъ[?]",
+   "kolumny": ["31", "", "17", "19"],
+   "tekst": ["Тысяча девятьсотъ шестна|дцатаго года апрѣля де|вятнадцатаго дня въ Сата|новскомъ римско Катали|ческомъ приходскомъ|костелѣ окрещено дитя|имени Феликсъ ксендзомъ|Станиславомъ Фіалков|скимъ съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской|волости Феликса и|Анны изъ Повонскихъ[?]|Колосовъ[?] законныхъ|супруговъ сынъ родив-|шійся семнадцатаго|Апрѣля сего года|Турчинцахъ[?]. Сата-|новскаго прихода", "Воспріемника|ми были: Іо-|сифъ Войко-|вичъ[?] съ Маріею|Степана Зіом|бака[?] супру-|гою."],
+   "data": "1916-04-17",
+   "data_aktu": "1916-04-19",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Feliks", "Kołos", "", "", "", ""],
+    ["ojciec", "Feliks", "Kołos", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Kołos", "Powońska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Wojkowicz", "", "", "", ""],
+    ["chrzestna", "Maria", "Ziombak", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Odczyt nazwisk niepewny: Kołos (możliwe Kołosow), panieńskie matki Powońska, chrzestny Wojkowicz (możliwe Wonkowicz), chrzestna Ziombak. Nazwa miejscowości Turczyńce niepewna, zapisana bez przyimka «въ»."
+  }
+ ],
+ "inne": ""
+}

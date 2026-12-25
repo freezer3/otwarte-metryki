@@ -1,0 +1,87 @@
+{
+ "strony": [58, 59],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "109",
+   "str": [58, 59],
+   "margines": "Барановскихъ[?]",
+   "kolumny": ["", "51", "19", "30"],
+   "tekst": ["Тысяча девятьсотъ шестнад|цатаго года Іюля трид-|цатаго дня, въ Сатановс|комъ римско Католиче|скомъ костелѣ окрещенъ|младенецъ по имени Пав|лина, ксендзомъ Станис|лавомъ Фіалковскимъ|мѣстнымъ викарнымъ|съ совершеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ Юринецкой во-|лости Александра и Ека|терины изъ Камлаевъ[?]|Барановскихъ, законныхъ|супруговъ дочь родивша|яся девятнадцатаго|Іюля сего года въ М.|Сатановѣ Сатановс-|каго прихода.", "Воспріймниками[?]|были: Мартинъ|Оляновскій съ|Маріею Мар-|тина Камлая[?]|супругою"],
+   "data": "1916-07-19",
+   "data_aktu": "1916-07-30",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Paulina", "Baranowska", "", "", "", ""],
+    ["ojciec", "Aleksander", "Baranowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Baranowska", "Kamłaj", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marcin", "Olanowski", "", "", "", ""],
+    ["chrzestna", "Maria", "Kamłaj", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Камлаевъ) i nazwisko chrzestnej (Камлая, może Калиная) – odczyt niepewny. Końcówka nazwiska na marginesie niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "110",
+   "str": [58, 59],
+   "margines": "Голотовъ",
+   "kolumny": ["59", "", "26", "3[...]"],
+   "tekst": ["Тысяча девятьсотъ шест|надцатаго года, Іюля три|дцать первого дня, въ|Сатановскомъ римско|Католическомъ|приходскомъ косте-|лѣ окрещенъ младенецъ|по имени Романъ, ксенд|зомъ Станиславомъ|Фіалковскимъ, мѣстнымъ|викарнымъ съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой во-|лости Власія и Анны изъ|Мельниковъ Голотовъ за|конныхъ супруговъ сынъ|родившійся двадцать|шестого Іюля сего го-|да въ Жаглёвкѣ Сата-|новскаго прихода", "Воспріемниками|были: Францъ|Дольный съ Ека|териной Сте|пана Дзиковска-|ко супругою"],
+   "data": "1916-07-26",
+   "data_aktu": "1916-07-31",
+   "miejsce": "Żaglewka",
+   "osoby": [
+    ["dziecko", "Roman", "Gołota", "", "", "", ""],
+    ["ojciec", "Błażej", "Gołota", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Gołota", "Mielnik", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Dolny", "", "", "", ""],
+    ["chrzestna", "Katarzyna", "Dzikowska", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "W kolumnie dnia chrztu druga cyfra nieczytelna; dzień 31 według tekstu. Nazwisko zapisane tylko w formie Голотовъ; forma podstawowa Gołota (Hołota) jest domyślna. Nazwisko chrzestnej (Дзиковска-ко) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "111",
+   "str": [58, 59],
+   "margines": "Рожсовъ[?]",
+   "kolumny": ["60", "", "1", "7."],
+   "tekst": ["Тысяча девятьсотъ шестнад|цатаго года Августа седьма|го дня, въ Сатановскомъ ри|мско Католическомъ при|ходскомъ костелѣ окрещенъ|младенецъ по имени Фра-|нцискъ, ксендзомъ Ста-|ниславомъ Фіалковс-|кимъ, мѣстнымъ вика|рнымъ съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Кузьминской|волости Ивана и Екате|рины изъ Козловскихъ|Рожсовъ[?], законныхъ|супруговъ сынъ роди|вшійся первого Авгу|ста сего года въ|Турчинцахъ, Сатано|вского прихода", "Воспріемниками|были: Николай|Колоса[?] съ|Варварою|Іосифа Кра|суцкаго су|пругою."],
+   "data": "1916-08-01",
+   "data_aktu": "1916-08-07",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Franciszek", "Rożs [?]", "", "", "", ""],
+    ["ojciec", "Jan", "Rożs [?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Katarzyna", "Rożs [?]", "Kozłowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Kołosa", "", "", "", ""],
+    ["chrzestna", "Barbara", "Krasucka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Рожсовъ, może Рожковъ (Rożko) lub Ройсовъ (Rojs); sprawdzić w innych wpisach. Nazwisko chrzestnego (Колоса) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "112",
+   "str": [58, 59],
+   "margines": "Мальцовъ",
+   "kolumny": ["", "52", "5", "7."],
+   "tekst": ["Тысяча девятьсотъ шестнад|цатаго года, Августа седь|мого дня въ Сатановскомъ|римско Католическомъ|приходскомъ костелѣ|окрещенъ младенецъ по|имени Анна ксендзомъ|Станиславомъ Фіалковс|кимъ мѣстнымъ вика|рнымъ съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской|волости Карпа и Розаліи|изъ Басовъ Мальцовъ|законныхъ супруговъ|дочь родившаяся пято-|го Августа сего года|въ Борщовкѣ Сатано|вки[?] Сатановскаго|прихода.", "Воспріемника|ми были: Ан|тонъ Вирикъ[?]|съ Маріанною|Антона Голь-|ника[?] супругою"],
+   "data": "1916-08-05",
+   "data_aktu": "1916-08-07",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Anna", "Malec", "", "", "", ""],
+    ["ojciec", "Karp", "Malec", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Malec", "Bas", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Wiryk", "", "", "", ""],
+    ["chrzestna", "Marianna", "Golnik", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko zapisane tylko w formie Мальцовъ; forma podstawowa Malec jest domyślna (możliwe też Malcow). Nazwiska chrzestnych (Вирикъ, Гольника) – odczyt niepewny. Po nazwie Борщовкѣ stoi wyraz „Сатано|вки”, odczyt niepewny."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,87 @@
+{
+ "strony": [36, 37],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "65",
+   "str": [36, 37],
+   "margines": "Крыськовъ",
+   "kolumny": ["", "32", "3", "4"],
+   "tekst": ["Тысяча девятьсотъ|шестнадцатаго года|Мая четвертаго дня|въ Сатановскомъ|Римско Католиче|скомъ приходскомъ|костелѣ окрещенъ|младенецъ по име|ни Юзефа ксендзомъ|С. Фіалковскимъ|мѣстнымъ викарны[...]|съ совершеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ Юринецкой|волости Іосифа и Мар|целлины изъ Сохарскихъ|Крыськовъ, законныхъ|супруговъ дочь родив-|шаяся третьяго Мая|сего года въ Иванков=|цахъ Сатановска|го прихода", "Воспріемника|ми были: Иванъ|Крысько съ|Агнессою[?] Ка|рла Сохарскаго|супругою"],
+   "data": "1916-05-03",
+   "data_aktu": "1916-05-04",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Józefa", "Kryśko", "", "", "", ""],
+    ["ojciec", "Józef", "Kryśko", "", "", "włościanin", "gmina Juryniec"],
+    ["matka", "Marcelina", "Kryśko", "Socharska", "", "włościanka", "gmina Juryniec"],
+    ["chrzestny", "Jan", "Kryśko", "", "", "", ""],
+    ["chrzestna", "Agnieszka", "Socharska", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Imię chrzestnej (Агнессою) odczytane niepewnie. Nazwisko na marginesie i u rodziców w formie Крыськовъ, u chrzestnego Крысько."
+  },
+  {
+   "typ": "U",
+   "nr": "66",
+   "str": [36, 37],
+   "margines": "Доманскій",
+   "kolumny": ["33", "", "2", "5"],
+   "tekst": ["Тысяча девятьсотъ шестна|дцатаго года Мая пятаго|дня въ Сатановскомъ Римско|Католическомъ приходскомъ|костелѣ окрещенъ младе|нецъ по имени Брониславъ|ксендзомъ С. Фіалковскимъ|мѣстнымъ викарнымъ,|съ совершеніемъ всѣхъ обря|довъ таинства", "Крестьянъ Юринецкой|волости Фомы[?] и Анны|изъ Келевъ[?] Доманскихъ|законныхъ супруговъ сынъ|родившійся второго|Мая сего года въ Сата|новкѣ Сатановскаго|прихода", "Воспріемника|ми были: Францъ|Гутъ[?] съ Марі|анною Севасті|ана Кекеля[?]|супругою."],
+   "data": "1916-05-02",
+   "data_aktu": "1916-05-05",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Domański", "", "", "", ""],
+    ["ojciec", "Tomasz", "Domański", "", "", "włościanin", "gmina Juryniec"],
+    ["matka", "Anna", "Domańska", "Kel", "", "włościanka", "gmina Juryniec"],
+    ["chrzestny", "Franciszek", "Gut", "", "", "", ""],
+    ["chrzestna", "Marianna", "Kekel", "", "", "żona Sebastiana", ""]
+   ],
+   "uwagi": "Niepewne odczyty: imię ojca (Фомы), nazwisko panieńskie matki (Келевъ; forma podstawowa Kel lub Kiel), nazwiska chrzestnych (Гутъ, Кекеля; możliwe też Kekela)."
+  },
+  {
+   "typ": "U",
+   "nr": "67",
+   "str": [36, 37],
+   "margines": "Зіомбовъ",
+   "kolumny": ["", "33", "2", "6"],
+   "tekst": ["Тысяча девятьсотъ шест=|надцатаго года Мая шеста|го дня въ Сатановскомъ|Римско Католическомъ|приходскомъ костелѣ|окрещенъ младенецъ по|имени Анеля ксендзомъ|Станиславомъ Фіалко|вскимъ, мѣстнымъ викар|нымъ съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской|волости Исидора и Ро=|заліи изъ Зіомбовъ Зіо|мбовъ, законныхъ суп=|руговъ дочь родившая=|ся второго Мая се|го года въ Турчинцахъ|Сатановскаго прихода", "Воспріемника|ми были: Кае=|танъ Дрогій[?]|съ Эмиліею[?]|Франца Тра|чевскаго[?] суп|ругою."],
+   "data": "1916-05-02",
+   "data_aktu": "1916-05-06",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Aniela", "Ziomb", "", "", "", ""],
+    ["ojciec", "Izydor", "Ziomb", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Ziomb", "Ziomb", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kajetan", "Drogi", "", "", "", ""],
+    ["chrzestna", "Emilia", "Traczewska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki takie samo jak nazwisko ojca. Niepewne odczyty: nazwisko chrzestnego (Дрогій), imię i nazwisko chrzestnej (Эмиліею, Трачевскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "68",
+   "str": [36, 37],
+   "margines": "Дрогихъ[?]",
+   "kolumny": ["34", "", "3", "8"],
+   "tekst": ["Тысяча девятьсотъ шест|надцатаго года Мая|восьмого дня въ Сатанов|скомъ Римско-Католи|ческомъ приходскомъ|костелѣ окрещенъ мла|денецъ по имени Эмилі[...]|ксендзомъ С. Фіалковскимъ|мѣстнымъ викарнымъ|съ совершеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ Кузьминской|волости Петра и Юзе|фы изъ Вириковъ[?] Дро=|гихъ законныхъ суп=|руговъ дочь родивша|яся третьяго Мая|сего года въ Радкови|цѣ[?] Сатановскаго|прихода", "Воспріемника|ми были: Ѳео=|досій[?] Бѣлоба|ба съ Павлиною|Карла Сѣпа[?]|супругою"],
+   "data": "1916-05-03",
+   "data_aktu": "1916-05-08",
+   "miejsce": "Radkowice",
+   "osoby": [
+    ["dziecko", "Emilia", "Drogi", "", "", "", ""],
+    ["ojciec", "Piotr", "Drogi", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Józefa", "Drogi", "Wiryk", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Teodozjusz", "Białobaba", "", "", "", ""],
+    ["chrzestna", "Paulina", "Siepa", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Sprzeczność co do płci: numer 34 wpisano w kolumnie płci męskiej, a tekst podaje «дочь родившаяся»; końcówka imienia dziecka ginie w grzbiecie (Эмилі...), możliwe Emilia lub Emil/Emilian. Niepewne odczyty: nazwisko na marginesie (Дрогихъ), nazwisko panieńskie matki (Вириковъ), imię chrzestnego (Ѳеодосій), nazwisko chrzestnej (Сѣпа), nazwa miejscowości (Радковицѣ)."
+  }
+ ],
+ "inne": ""
+}

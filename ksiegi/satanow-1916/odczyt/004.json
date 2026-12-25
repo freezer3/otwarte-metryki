@@ -1,0 +1,87 @@
+{
+ "strony": [4, 5],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "1",
+   "str": [4, 5],
+   "margines": "Вытковъ",
+   "kolumny": ["", "1", "1", "1"],
+   "tekst": ["Тысяча девятьсотъ шестнадца|таго года Января перваго дня,|въ Сатановскомъ Римско-Като|лическомъ приходскомъ костелѣ|окрещено младенца по имени|Людвика, ксендзомъ Іоанномъ|Ладыго мѣстнымъ настоя-|телемъ, съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой воло-|сти Іосифа и Юзефы изъ|Новоселецкихъ Вытковъ за|конныхъ супруговъ дочь ро-|дившаяся перваго Января|сего года въ Селѣ Иванко-|вцахъ Сатановскаго|прихода.", "Воспріемниками|были: Казиміръ|Новоселецкій съ|Маріанною|Пампуховою[?]|вдовою."],
+   "data": "1916-01-01",
+   "data_aktu": "1916-01-01",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Ludwika", "Wytków", "", "", "", ""],
+    ["ojciec", "Józef", "Wytków", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Józefa", "Wytków", "Nowosielecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kazimierz", "Nowosielecki", "", "", "", ""],
+    ["chrzestna", "Marianna", "Pampuch", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie „Вытковъ”; możliwa forma podstawowa Wytek lub Wytko. Nazwisko chrzestnej (Пампуховою) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "2",
+   "str": [4, 5],
+   "margines": "Паясёвъ",
+   "kolumny": ["1", "", "1", "3"],
+   "tekst": ["Тысяча девятсотъ шестнад-|цатаго года Января трет|яго дня, въ Сатановскомъ Ри|мско-Католическомъ прихо-|дскомъ костелѣ окрещенъ|младенецъ по имени Бро-|ниславъ, ксендзомъ Іоанномъ|Ладыго, мѣстнымъ насто-|ятелемъ съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой воло-|сти Ивана и Маріанны|изъ Грабовскихъ Паясевъ|законныхъ супруговъ сынъ,|родившійся первого Ян-|варя сего года въ Сата-|новкѣ Сатановскаго|прихода", "Воспріемниками|были: Ѳома До-|манскій съ Роза|ліею Ивана Ви|нярскаго женою"],
+   "data": "1916-01-01",
+   "data_aktu": "1916-01-03",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Pajas", "", "", "", ""],
+    ["ojciec", "Jan", "Pajas", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Pajas", "Grabowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Tomasz", "Domański", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Winiarska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Na marginesie „Паясёвъ”, w kolumnie rodziców „Паясевъ”; możliwa też forma Pajasiów. Późniejszy dopisek fioletowym atramentem o wydaniu dokumentu: „Выдано | I-БВ-392683 | 10/II.78г.[?]” (rok niepewny)."
+  },
+  {
+   "typ": "U",
+   "nr": "3",
+   "str": [4, 5],
+   "margines": "Цымбалюковъ",
+   "kolumny": ["2", "", "1", "3"],
+   "tekst": ["Тысяча девятьсотъ шестна|дцатаго года Января треть|яго дня въ Сатановскомъ Рим|ско Католическомъ при|ходскомъ костелѣ окре-|щенъ по имени Брониславъ|ксендзомъ Іоанномъ Ладыго|мѣстнымъ настоятелемъ|съ совершеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ Юринецкой воло-|сти Луки и Маріи изъ Гра|бовскихъ Цымбалюковъ зако-|нныхъ супруговъ сынъ родив-|шійся первого Января се|го года въ Горбановкѣ|Сатановскаго прихода", "Воспріемниками|были Степанъ|Марчевскій съ|Маріею Ивана|Грабовскаго|супругою."],
+   "data": "1916-01-01",
+   "data_aktu": "1916-01-03",
+   "miejsce": "Horbanówka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Cymbaluk", "", "", "", ""],
+    ["ojciec", "Łukasz", "Cymbaluk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Cymbaluk", "Grabowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szczepan", "Marczewski", "", "", "", ""],
+    ["chrzestna", "Maria", "Grabowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "4",
+   "str": [4, 5],
+   "margines": "Земяковъ[?]",
+   "kolumny": ["", "2", "1", "3"],
+   "tekst": ["Тысяча девятьсотъ шест-|надцатаго года Января|третьяго дня въ Сатановс-|комъ Римско-Католичес|комъ приходскомъ костелѣ|окрещенъ младенецъ по|имени Леонтина ксен|дзомъ Іоанномъ Ладыго,|мѣстнымъ Настоятелемъ|съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Кузьминской|волости Леона и Францѣ|ски изъ Земяковъ[?] Земяковъ[?]|дочь родившаяся первого|Января сего года въ Ту-|рчинцахъ Сатановска|го прихода", "Воспріемника|ми были: Павелъ|Землякъ[?] съ Юзе-|фою Ивана Ко-|зака супругою"],
+   "data": "1916-01-01",
+   "data_aktu": "1916-01-03",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Leontyna", "Ziemiak", "", "", "", ""],
+    ["ojciec", "Leon", "Ziemiak", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Ziemiak", "Ziemiak", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Paweł", "Ziemlak", "", "", "", ""],
+    ["chrzestna", "Józefa", "Kozak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka, rodziców i chrzestnego niepewne: Ziemiak, Ziemlak lub Zelak (Земяковъ / Земляковъ / Зеляковъ); zapewne u wszystkich to samo. Nazwisko panieńskie matki zapisane tak samo jak nazwisko ojca. Dolny brzeg strony 4 uszkodzony, bez utraty tekstu."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,86 @@
+{
+ "strony": [82, 83],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "157",
+   "str": [82, 83],
+   "margines": "Смолинской",
+   "kolumny": ["", "75", "28 нояб", "5"],
+   "tekst": ["Тысяча девятьсотъ шестна|дцатаго года декабря пята|го дня въ Сатановскомъ ри|мско-Католическомъ|приходскомъ костелѣ ок|рещенъ младенецъ по имени|Маріанна, ксендзомъ Ста|ниславомъ Фіалковскомъ,|мѣстнымъ викарнымъ съ|совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянки Юринецкой|волости Елисаветы Мат-|ѳіевны Смолинской незаму|жней матери дочь роди|вшаяся двадцать вось|мого ноября сего года|въ Сатановкѣ Сатанов-|скаго прихода", "Воспріемниками|были: Илья Но-|вакъ съ Елисаве|тою Михаила|Сабадаха суп|ругою.", ""],
+   "data": "1916-11-28",
+   "data_aktu": "1916-12-05",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Marianna", "Smolińska", "", "", "", ""],
+    ["matka", "Elżbieta", "Smolińska", "", "", "włościanka, niezamężna, córka Macieja", "gmina Juryniecka"],
+    ["chrzestny", "Eliasz", "Nowak", "", "", "", ""],
+    ["chrzestna", "Elżbieta", "Sabadach", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Dziecko nieślubne; pod numerem dopisek „незакон.”. Ojciec nie podany."
+  },
+  {
+   "typ": "U",
+   "nr": "158",
+   "str": [82, 83],
+   "margines": "Рожовъ",
+   "kolumny": ["83", "", "6", "8"],
+   "tekst": ["Тысяча девятьсотъ шест-|надцатаго года декабря вось|мого дня, въ Сатановскомъ|римско Католическомъ|приходскомъ костелѣ|окрещенъ младенецъ|по имени Іосифъ,|ксендзомъ Станисла|вомъ Фіалковскимъ|мѣстнымъ викарнымъ|съ совершеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ Кузьминской во|лости Филипа и Елены|изъ Козловскихъ Рожовъ|законныхъ супруговъ сынъ|родившійся шестого|декабря сего года въ|Турчинцахъ Сатано|вскаго прихода", "Воспріемника|ми были: Францъ|Рожа съ Еввою|Козловскую|дѣвицею", ""],
+   "data": "1916-12-06",
+   "data_aktu": "1916-12-08",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Józef", "Roża", "", "", "", ""],
+    ["ojciec", "Filip", "Roża", "", "", "włościanin", "gmina Kuźmińska"],
+    ["matka", "Helena", "Roża", "Kozłowska", "", "włościanka", "gmina Kuźmińska"],
+    ["chrzestny", "Franciszek", "Roża[?]", "", "", "", ""],
+    ["chrzestna", "Ewa", "Kozłowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie i u rodziców w dopełniaczu „Рожовъ”; forma mianownika według zapisu chrzestnego „Рожа” (możliwe też „Режа”)."
+  },
+  {
+   "typ": "U",
+   "nr": "159",
+   "str": [82, 83],
+   "margines": "Зызяковъ",
+   "kolumny": ["84", "", "6", "8"],
+   "tekst": ["Тысяча девятьсотъ шест|надцатаго года декабря|восьмого дня, въ Сатановс|комъ римско Католи|ческомъ приходскомъ|костелѣ окрещенъ мла|денецъ по имени Францъ[?]|ксендзомъ Станиславомъ|Фіалковскимъ мѣст-|нымъ викарнымъ съ со|вершеніемъ всѣхъ обря-|довъ таинства", "Крестьянъ Юринецкой|волости Викентія и|Агнесы изъ Муликовъ[?]|Зызяковъ законныхъ|супруговъ сынъ|родившійся шестого|декабря сего года въ|Войтовинѣ[?], Сатано|вскаго прихода", "Воспріемника|ми были: Іосифъ|Колодій съ Ана|стасіей Ива-|на Новосилец-[?]|каго супругою", ""],
+   "data": "1916-12-06",
+   "data_aktu": "1916-12-08",
+   "miejsce": "Wojtowina[?]",
+   "osoby": [
+    ["dziecko", "Franciszek", "Zyziak", "", "", "", ""],
+    ["ojciec", "Wincenty", "Zyziak", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Agnieszka", "Zyziak", "Mulik[?]", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Józef", "Kołodij", "", "", "", ""],
+    ["chrzestna", "Anastazja", "Nowosielecka[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki („Муликовъ”), nazwisko chrzestnej i nazwa miejscowości. Koniec imienia dziecka przy krawędzi strony słabo widoczny."
+  },
+  {
+   "typ": "U",
+   "nr": "160",
+   "str": [82, 83],
+   "margines": "Дулинская[?]",
+   "kolumny": ["", "76", "14", "18"],
+   "tekst": ["Тысяча девятьсотъ шестна|дцатаго года, декабря|восемнадцатаго дня, въ|Сатановскомъ римско|Католическомъ при|ходскомъ костелѣ ок-|рещенъ младенецъ по име|ни Анна ксендзомъ Ста|ниславомъ Фіалковскимъ|мѣстнымъ викарнымъ|съ совершеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ Юринецкой|волости Каспара и|Маріи изъ Додичовъ[?] Ду-|линскихъ[?] законныхъ|супруговъ дочь родив-|шаяся четырнадцата|го декабря сего года въ|Ксенжовкѣ[?] Сатановс|каго прихода", "Воспріемника|ми были: Па|велъ Кашуб-|скій съ Маріею|Викентія|Копача суп|ругою", ""],
+   "data": "1916-12-14",
+   "data_aktu": "1916-12-18",
+   "miejsce": "Księżówka[?]",
+   "osoby": [
+    ["dziecko", "Anna", "Dulińska[?]", "", "", "", ""],
+    ["ojciec", "Kasper", "Duliński[?]", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Maria", "Dulińska[?]", "Dodicz[?]", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Paweł", "Kaszubski", "", "", "", ""],
+    ["chrzestna", "Maria", "Kopacz", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka i rodziców (możliwe też „Думинская / Думинскихъ”), nazwisko panieńskie matki, nazwa miejscowości. Późniejsze dopiski niebieskim atramentem: pod datami nowy styl „27/XII” i „31/XII”; na marginesie „Выдано спр. о рожд. № 323 25/IV 69.” (wydano zaświadczenie o urodzeniu). Imię Anna podkreślone na czerwono."
+  }
+ ],
+ "inne": ""
+}

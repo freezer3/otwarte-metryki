@@ -1,0 +1,166 @@
+{
+ "strony": [123, 124],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "89",
+   "str": [123],
+   "margines": "Питакъ",
+   "kolumny": ["12", "70"],
+   "tekst": ["Тысяча девятьсотъ|шестнадцатаго|года Іюля двѣна|дцатаго дня въ|Куровкѣ сконча|лся отъ старо|сти Иванъ Лу|кичъ Питакъ|бывъ пріобщенъ|св. таинъ", "Крестьянинъ|семидесяти|лѣтъ отъ ро|ду вдовецъ Са|тановскій|прихожанъ|Оставилъ|дѣтей: Ѳе=[?]|клу и Роза=|лію", "Тѣло его четы|рнадцатаго|Іюля сего года|викарный|ксендзъ Фіа|лковскій|на Сатано|вскомъ кла|дбищѣ похо|ронилъ."],
+   "data": "1916-07-12",
+   "data_aktu": "1916-07-14",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["zmarły", "Jan", "Pitak", "", "70 lat", "włościanin, wdowiec, syn Łukasza", "Kurówka"],
+    ["córka", "Tekla", "Pitak", "", "", "", ""],
+    ["córka", "Rozalia", "Pitak", "", "", "", ""]
+   ],
+   "uwagi": "Imię córki Tekla (Ѳекла) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "90",
+   "str": [123],
+   "margines": "Худзиковай[?]",
+   "kolumny": ["13", "1"],
+   "tekst": ["Тысяча девятьсотъ|шестнадцатаго|года Іюля три|надцатаго дня|въ Звѣрховцахъ[?]|скончалось отъ|конвульсіи ди|тя именемъ|Викторія", "Крестьянки|Розаліи Ка|зимировны|Худзикъ не|замужней|матери дочь|одного года отъ|роду Сатанов|ской прихожа|нки", "Тѣло ея пят|надцатаго|Іюля сего го|да викарный|ксендзъ Фіал|ковскій на|Сатановском|кладбищѣ|похоронилъ"],
+   "data": "1916-07-13",
+   "data_aktu": "1916-07-15",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["zmarły", "Wiktoria", "Chudzik", "", "1 rok", "córka Rozalii", ""],
+    ["matka", "Rozalia", "Chudzik", "", "", "włościanka, niezamężna, córka Kazimierza", ""]
+   ],
+   "uwagi": "Dziecko nieślubne. Na marginesie forma „Худзиковай”, w tekście „Худзикъ”. Nazwa miejscowości odczytana niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "91",
+   "str": [123],
+   "margines": "Бартощаковой[?]",
+   "kolumny": ["14", "62"],
+   "tekst": ["Тысяча девятьсотъ|шестнадцатаго|года Іюля четвер|таго дня въ Кли[?]|жовкѣ[?] скончалась|отъ старости|Анна Петровна|изъ Карасёвъ|Бартощакова|бывъ пріобщена|св. таинъ", "Крестьянка|шестидесяти|двухъ лѣтъ|отъ роду Са|тановская|прихожанка|Оставила|мужа Ивана|Бартоща|ка дѣтей:|Розалію Маріанну|Петра Елисавету|и Антонину[?]", "Тѣло ея ше|стнадцатаго|Іюля сего го|да викарный|ксендзъ Фіал|ковскій на|Сатановскомъ|кладбищѣ|похоронилъ"],
+   "data": "1916-07-14",
+   "data_aktu": "1916-07-16",
+   "miejsce": "Kliżówka",
+   "osoby": [
+    ["zmarły", "Anna", "Bartoszczak", "Karaś", "62 lata", "włościanka, córka Piotra", ""],
+    ["mąż", "Jan", "Bartoszczak", "", "", "", ""],
+    ["córka", "Rozalia", "Bartoszczak", "", "", "", ""],
+    ["córka", "Marianna", "Bartoszczak", "", "", "", ""],
+    ["syn", "Piotr", "Bartoszczak", "", "", "", ""],
+    ["córka", "Elżbieta", "Bartoszczak", "", "", "", ""],
+    ["córka", "Antonina", "Bartoszczak", "", "", "", ""]
+   ],
+   "uwagi": "W tekście dzień zgonu „четвертаго” (4), w kolumnie 14; przyjęto 14 ze względu na kolejność wpisów i pogrzeb 16 lipca. Nazwa miejscowości niepewna. Nazwisko panieńskie zapisane „изъ Карасёвъ” (Karaś lub Karasiów). Imię ostatniego dziecka (Antonina) niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "92",
+   "str": [123],
+   "margines": "Тостановскій[?]",
+   "kolumny": ["14", "84"],
+   "tekst": ["Тысяча девятьсотъ|шестнадцатаго|года Іюля четыр|надцатаго дня|въ Иванковцахъ|скончался отъ|старости Илла|рій Францевъ|Тостановскій[?]|бывъ пріобщенъ|св. таинъ.", "Крестьянинъ|восьмидесяти|четырехъ лѣтъ|отъ роду Сата|новскій при|хожанинъ|Оставилъ|жену Анну|изъ Луковскихъ[?]|дѣтей: Антона|Іосифа Юлію|Анну Аполонію", "Тѣло его ше|стнадцата|го Іюля сего|года викар|ный ксендзъ|Фіалковскій|на Сатанов|скомъ клад|бищѣ похо|ронилъ."],
+   "data": "1916-07-14",
+   "data_aktu": "1916-07-16",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["zmarły", "Hilary", "Tostanowski", "", "84 lata", "włościanin, syn Franciszka", "Iwankowce"],
+    ["żona", "Anna", "Tostanowska", "Łukowska", "", "", ""],
+    ["syn", "Antoni", "Tostanowski", "", "", "", ""],
+    ["syn", "Józef", "Tostanowski", "", "", "", ""],
+    ["córka", "Julia", "Tostanowska", "", "", "", ""],
+    ["córka", "Anna", "Tostanowska", "", "", "", ""],
+    ["córka", "Apolonia", "Tostanowska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zmarłego niepewne: Tostanowski, możliwe też Tustanowski lub Postanowski. Nazwisko panieńskie żony (Łukowska) niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "93",
+   "str": [124],
+   "margines": "Цецуверовъ[?]",
+   "kolumny": ["18", "1½"],
+   "tekst": ["Тысяча девятьсотъ|шестнадцатаго|года Іюля восемнад=|цатаго дня въ Буб|новкѣ[?] скончалось|отъ конвульсіи|дитя именемъ|Иванъ.", "Крестьянъ Ан|тона и Анели|изъ Чечевичевъ[?]|Цецуверовъ[?], за|конныхъ суп|руговъ сынъ|полтора го|да отъ роду|Сатановскихъ|прихожанъ", "Тѣло его двад=|цатаго Іюля|сего года ви|карный ксендзъ|Фіалковскій|на Сатановс|комъ кладби|щѣ похоро|нилъ."],
+   "data": "1916-07-18",
+   "data_aktu": "1916-07-20",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["zmarły", "Jan", "Cecuwer", "", "1,5 roku", "syn Antoniego", ""],
+    ["ojciec", "Antoni", "Cecuwer", "", "", "włościanin", ""],
+    ["matka", "Aniela", "Cecuwer", "Czeczewicz", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: Cecuwer, możliwe też Cicuwer lub Cekuwer. Nazwisko panieńskie matki (Czeczewicz) i nazwa miejscowości niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "94",
+   "str": [124],
+   "margines": "Ястрембская",
+   "kolumny": ["21", "34"],
+   "tekst": ["Тысяча девятьсотъ|шестнадцатаго|года Іюля двадцать|перваго дня въ Сата|новкѣ скончалась|отъ тифа Ане|ля Ивановна изъ Ро=|жковъ[?] Ястрем|бская бывъ пріоб=|щена св. таинъ", "Крестьянка|тридцать че|тырехъ лѣтъ|отъ роду Сата|новская прихо|жанка Оста|вила мужа|Мартина Яс|трембскаго|дѣтей: Іосифа|Ивана Степа|на Анелю и|Аделю.", "Тѣло ея двад=|цать треть|яго Іюля сего|года викар=|ный ксендзъ|Фіалковскій|на Сатановскомъ|кладбищѣ|похоронилъ"],
+   "data": "1916-07-21",
+   "data_aktu": "1916-07-23",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Aniela", "Jastrzembska", "Rożek", "34 lata", "włościanka, córka Jana", "Satanówka"],
+    ["mąż", "Marcin", "Jastrzembski", "", "", "", ""],
+    ["syn", "Józef", "Jastrzembski", "", "", "", ""],
+    ["syn", "Jan", "Jastrzembski", "", "", "", ""],
+    ["syn", "Szczepan", "Jastrzembski", "", "", "", ""],
+    ["córka", "Aniela", "Jastrzembska", "", "", "", ""],
+    ["córka", "Adela", "Jastrzembska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie („изъ Рожковъ”) niepewne: Rożek lub Rożko. Słowo „изъ” dopisane nad wierszem."
+  },
+  {
+   "typ": "Z",
+   "nr": "95",
+   "str": [124],
+   "margines": "Баранъ",
+   "kolumny": ["23", "36"],
+   "tekst": ["Тысяча девятьсотъ|шестнадцатаго|года Іюля двадцать|третьяго дня въ Бо=|рщовкѣ[?] скончал|ся отъ простуды|Иванъ Николаевъ|Баранъ бывъ пріоб|щенъ св. таинъ", "Крестьянинъ|тридцати ше|сти лѣтъ Са|тановскій|прихожанинъ|оставилъ же|ну Маріанну|изъ Сиковъ[?] дѣ|тей: Анну Юлію[?]|Станислава|Карла и Михаила", "Тѣло его два|дцать пято|го Іюля сего|года викар=|ный ксендзъ|Фіалковскій|на Сатанов|скомъ кла|дбищѣ похо|ронилъ."],
+   "data": "1916-07-23",
+   "data_aktu": "1916-07-25",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Jan", "Baran", "", "36 lat", "włościanin, syn Mikołaja", ""],
+    ["żona", "Marianna", "Baran", "Sik", "", "", ""],
+    ["córka", "Anna", "Baran", "", "", "", ""],
+    ["córka", "Julia", "Baran", "", "", "", ""],
+    ["syn", "Stanisław", "Baran", "", "", "", ""],
+    ["syn", "Karol", "Baran", "", "", "", ""],
+    ["syn", "Michał", "Baran", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie żony („изъ Сиковъ”) niepewne. Niepewne także imię córki Julii i nazwa miejscowości (Borszczówka, możliwe Boryszówka)."
+  },
+  {
+   "typ": "Z",
+   "nr": "96",
+   "str": [124],
+   "margines": "Новакова",
+   "kolumny": ["28", "46"],
+   "tekst": ["Тысяча девятьсотъ|шестнадцатаго|года Іюля двадцать|восьмого дня въ|Сатановкѣ скон|чалась отъ ти|фа Маріанна|Станиславовна|изъ Думанскихъ|Новакова бывъ|пріобщена св. таинъ", "Крестьянка|сорока шести|лѣтъ отъ ро|ду, Сатановская|прихожанка|Оставила мужа|Николая Но|вака дѣтей:|Анну Розалію|Марію Антони|ну и Станислав[?]", "Тѣло ея три|дцатаго Іюля|сего года ви|карный кс|Фіалковскій|на Сатановс|комъ клад|бищѣ похо|ронилъ"],
+   "data": "1916-07-28",
+   "data_aktu": "1916-07-30",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Marianna", "Nowak", "Dumańska", "46 lat", "włościanka, córka Stanisława", "Satanówka"],
+    ["mąż", "Mikołaj", "Nowak", "", "", "", ""],
+    ["córka", "Anna", "Nowak", "", "", "", ""],
+    ["córka", "Rozalia", "Nowak", "", "", "", ""],
+    ["córka", "Maria", "Nowak", "", "", "", ""],
+    ["córka", "Antonina", "Nowak", "", "", "", ""],
+    ["syn", "Stanisław", "Nowak", "", "", "", ""]
+   ],
+   "uwagi": "Końcówka imienia ostatniego dziecka nieczytelna: Stanisław, możliwe też Stanisława."
+  }
+ ],
+ "inne": ""
+}
