@@ -469,7 +469,8 @@ def test_the_catalogue_is_searched_without_polish_accents(polish, capsys):
         ("Mielec", "Mielcu"), ("Suwałki", "Suwałkach"), ("Tarnowskie Góry", "Tarnowskich Górach"), ("Dąb", "Dębie"),
         ("Zamość", "Zamościu"), ("Końskie", "Końskich"), ("Gniezno", "Gnieźnie"), ("Ełk", "Ełku"), ("Łódź", "Łodzi"),
         ("Gołąb", "Gołębiu"), ("Narew", "Narwi"), ("Kodeń", "Kodniu"), ("Kamienny Most", "Kamiennym Moście"),
-        ("Biały Kościół", "Białym Kościele"), ("Kobiele", "Kobieli"), ("Zator", "Zatorze"), ("Bydgoszcz", "Bydgoszczy"),
+        ("Biały Kościół", "Białym Kościele"), ("Kobiele", "Kobieli"), ("Opole Lubelskie", "Opolu Lubelskim"),
+        ("Zator", "Zatorze"), ("Bydgoszcz", "Bydgoszczy"),
     ],
 )  # fmt: skip
 def test_a_place_is_found_under_its_usual_name(name, written):
@@ -536,6 +537,28 @@ def test_a_town_goes_before_a_street_of_the_same_name(polish, monkeypatch, capsy
 def test_a_kind_of_record_is_found_in_the_words_of_the_archive(asked, title):
     assert katalog.pasuje(f"Turek {asked}", f"Parafia w Turku {title}")
     assert not katalog.pasuje("Turek chrzty", "Parafia w Turku Akta zgonów")
+
+
+def test_a_row_without_a_kind_is_shown_for_every_kind():
+    assert katalog.pasuje("Kutno zgony", "Akta stanu cywilnego Parafii Rzymskokatolickiej w Kutnie")
+    assert katalog.pasuje("Częstochowa zgony", "Parafia w Częstochowie. Kniga ob˝ Umerših˝")
+    assert not katalog.pasuje("Częstochowa śluby", "Parafia w Częstochowie. Kniga ob˝ Umerših˝")
+    assert katalog.pasuje("Łomża izraelicka", "Akta Okręgu Bożniczego w Łomży")
+
+
+def test_registers_we_have_are_found_by_kind_too(polish, capsys):
+    katalog.pokaz("Łęg urodzenia 1850")
+    assert "leg-1850" in capsys.readouterr().out
+
+
+def test_a_commons_register_of_several_years_keeps_the_last_one(book, monkeypatch):
+    found = {"adres": "x", "commons_id": 9, "sha1": "1", "stron": 5, "licencja": "CC0"}
+    monkeypatch.setattr(commons, "opis_pliku", lambda name: dict(found))
+    words = ["dodaj", "--id", "wies-1894", "--rok", "1894", "--do-roku", "1897", "--parafia", "Wieś", "--dzis", "Wieś"]
+    words += ["--plik", "x.pdf", "--archiwum", "Archiwum", "--sygnatura", "2"]
+    monkeypatch.setattr(sys, "argv", ["metryki", *words])
+    __main__.main()
+    assert ksiega.wczytaj("wies-1894").lata == "1894-1897"
 
 
 def test_a_book_id_means_only_this_book(polish, monkeypatch, capsys):

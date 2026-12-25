@@ -26,7 +26,7 @@ ENDINGS = {
     "cha": "sze",
     "o": "u a ie e ze zie",
     "to": "cie",
-    "ie": "ich",
+    "ie": "ich im",
     "e": "a u ach iach ich ym ego ych",
     "i": "ach iach ow iego ich",
     "y": "ach ow ego ej ych",
@@ -51,13 +51,21 @@ ENDINGS = {
 # How a word people ask with begins, and how the words of the archives for the same thing begin.
 _JEWISH = ("zydow", "izrael", "mojzesz", "bozni")
 _LUTHERAN = ("ewang", "luter", "protest")
-_BIRTHS = ("urodz", "chrzt", "chrzc", "chrzest", "natorum", "natus", "bapti", "geburt", "tauf")
-_MARRIAGES = ("malz", "slub", "zaslub", "copul", "heirat", "trauung")
-_DEATHS = ("zgon", "zejsc", "zmar", "pogrz", "umar", "mortu", "sterbe", "tod")
+_BIRTHS = ("urodz", "chrzt", "chrzc", "chrzest", "nator", "natus", "bapti", "gebur", "tauf", "rozd", "urozd", "rodivs")
+_MARRIAGES = ("malz", "slub", "zaslub", "copul", "heirat", "trauun", "brakos")
+_DEATHS = (
+    *("zgon", "zejsc", "zmar", "pogrz", "umar", "umer", "mortu", "sterb", "gestorb", "todes", "begrab", "defunct"),
+    "smert",
+)
+_KINDS = _BIRTHS + _MARRIAGES + _DEATHS
 SAME = {
     "katol": ("rzymskokatol", "katol"),
     "grecko": ("grecko", "greko", "unic"),
     "zydow": _JEWISH,
+    "izrael": _JEWISH,
+    "mojzesz": _JEWISH,
+    "unic": ("grecko", "greko", "unic"),
+    "protest": _LUTHERAN,
     "zydzi": _JEWISH,
     "ewang": _LUTHERAN,
     "luter": _LUTHERAN,
@@ -68,6 +76,7 @@ SAME = {
     "slub": _MARRIAGES,
     "zgon": _DEATHS,
     "smier": _DEATHS,
+    "zmarl": _DEATHS,
     "pogrzeb": _DEATHS,
 }
 
@@ -95,13 +104,18 @@ def _rok_pasuje(year: int, years: str) -> bool:
 def pasuje(asked: str, text: str, years: str = "", podobne: bool = False) -> bool:
     """True when every asked word is in the text, in any case ending; a year may lie inside a range of years.
 
-    With 'podobne' the beginning of a longer word is enough.
+    With 'podobne' the beginning of a longer word is enough. A text that names no kind of record may hold any of them.
     """
     words = set(re.findall(r"\w+", bez_ogonkow(text)))
+    any_kind = not any(word.startswith(_KINDS) for word in words)
     return all(
         (YEAR.fullmatch(word) and _rok_pasuje(int(word), years))
         or not words.isdisjoint(odmiany(word))
-        or any(other.startswith(same) for key, same in SAME.items() if word.startswith(key) for other in words)
+        or any(
+            (any_kind and same[0] in _KINDS) or any(other.startswith(same) for other in words)
+            for key, same in SAME.items()
+            if word.startswith(key)
+        )
         or (podobne and any(other.startswith(word) for other in words))
         for word in re.findall(r"\w+", bez_ogonkow(asked))
     )
@@ -151,7 +165,7 @@ def _zespoly(rows: list[dict[str, str]]) -> list[str]:
 
 def pokaz(asked: str) -> None:
     """Prints waiting registers of a place, and names the registers the collection already has."""
-    here = [book for book in ksiega.wszystkie() if pasuje(asked, book.nazwa_miejsca, book.lata)]
+    here = [book for book in ksiega.wszystkie() if pasuje(asked, f"{book.nazwa_miejsca} {book.plik}", book.lata)]
     if here:
         print(f"W zbiorze już są: {', '.join(book.id for book in here)}")
         if waiting := [book.id for book in here if len(book.odczyty()) < len(book.grupy())]:
