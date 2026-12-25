@@ -619,6 +619,9 @@ def test_a_full_name_tells_about_the_short_one(asked, short, monkeypatch, capsys
         ("żydowska Koło", "Koło"),
         ("Radom miasto 1880", "1880"),
         ("Kowalski Końskie 1850", "Końskich"),
+        ("Wniebowzięcia NMP Pułtusk", "Pułtusk"),
+        ("Najświętszego Serca Kielce", "Kielc"),
+        ("Małgorzata Nowak Radom 1880", "Radom"),
         ("parafia Wszystkich Świętych Kielce 1880", "Kielc"),
         ("Ducha Świętego Toruń 1880", "Toru"),
         ("Trójcy Świętej Lublin 1880", "Lublin"),
@@ -656,7 +659,15 @@ def test_years_from_to_find_every_register_that_overlaps():
 
 
 @pytest.mark.parametrize(
-    "asked", ["Maków Mazowiecki", "Święta Katarzyna 1880", "Mała Wieś 1880", "Jan Nowak Nibylandia", "Pruszcz Gdański"]
+    "asked",
+    [
+        "Maków Mazowiecki",
+        "parafia Wniebowzięcia Olkusz 1880",
+        "Święta Nibylandia 1880",
+        "Mała Wieś 1880",
+        "Jan Nowak Nibylandia",
+        "Pruszcz Gdański",
+    ],
 )
 def test_a_place_the_lists_lack_is_not_replaced_by_another(asked, monkeypatch, capsys):
     monkeypatch.setattr(katalog, "FOLDER", Path(__file__).parents[1] / "katalog")
@@ -714,6 +725,11 @@ def test_a_reading_stays_in_its_own_line(book):
     assert buduj._bez_znacznikow("a\n\nTytuł\n===") == "a Tytuł ==="
 
 
+def test_a_file_name_stays_in_its_own_line(book):
+    (book.folder / "x\n::error::y").write_text("", encoding="utf-8")
+    assert "\n" not in "".join(sprawdz.bledy(book.folder))
+
+
 def test_a_book_folder_that_is_a_link_is_refused(book, tmp_path):
     link = ksiega.KSIEGI / "inna-1890"
     link.symlink_to(book.folder.resolve(), target_is_directory=True)
@@ -765,6 +781,7 @@ def test_spellings_of_kinds_and_confessions():
     for asked, title in (("mojżeszowego", "Gmina Żydowska"), ("prawosławna", "Parafia Prawosławna")):
         assert katalog.pasuje(f"Radom wyznania {asked}", f"{title} w Radomiu")
     assert not katalog.pasuje("Radom prawosławna", "Parafia Rzymskokatolicka w Radomiu")
+    assert katalog.pasuje("Święta Anna", "Parafia św. Anny w Krakowie")
     assert katalog.pasuje("Sanok grekokatolicka", "Parafia Greckokatolicka w Sanoku")
     assert katalog.pasuje("Turek narodziny", "Turek", "", "Akta urodzeń")
     assert katalog.pasuje("Turek pochówki", "Turek", "", "Akta zgonów")
