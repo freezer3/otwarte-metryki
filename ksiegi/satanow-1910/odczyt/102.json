@@ -1,0 +1,106 @@
+{
+ "strony": [102, 103],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "246",
+   "str": [102, 103],
+   "margines": "Сликушевский[?]",
+   "kolumny": ["", "134", "24", "26"],
+   "tekst": ["… десятаго … | Декабря двадцать шестого … | … | … | Станислава … Іоанномъ | Ладыгой[?]. … | …", "… Волынской губ. Острож. у. Здолб.[?] вол. | Франца и Викторіи съ Марушевичовъ[?] Слику- | шевскихъ[?] … дочь | … аяся … | Декабря двадцать четвертого … | … м. Сатановѣ … | …", "… | … Станиславъ | Войцѣховскій съ Пет- | ронелей Экнеръ[?] | дѣвицею."],
+   "data": "1910-12-24",
+   "data_aktu": "1910-12-26",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Stanisława", "Slikuszewska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Slikuszewski", "", "", "włościanin", "gubernia wołyńska"],
+    ["matka", "Wiktoria", "Slikuszewska", "Maruszewicz", "", "włościanka", "gubernia wołyńska"],
+    ["chrzestny", "Stanisław", "Wojciechowski", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Ekner", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka i ojca (Slikuszewski; możliwe Slikuszowski), nazwiska panieńskiego matki (Maruszewicz lub Jaruszewicz) oraz nazwiska chrzestnej (Ekner). Powiat i gmina pochodzenia rodziców zapisane skrótem, odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "247",
+   "str": [102, 103],
+   "margines": "Дышкантова[?]",
+   "kolumny": ["", "135", "26", "27"],
+   "tekst": ["… десятого … | Декабря двадцать седьмого … | … | … | Франциска … Іоанномъ | Ладыгой[?] … | …", "… Юринецкой[?] вол. Петра и Су- | санны[?] съ Сохацкихъ Дышкантовъ | … дочь | … аяся … | Декабря двадцать шестого … | … Иванковцахъ … | …", "… | … Игнатій | Швальнюкъ[?] | съ Елисаветой Кар- | ла Сохацкаго супр."],
+   "data": "1910-12-26",
+   "data_aktu": "1910-12-27",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Franciszka", "Dyszkant", "", "", "", ""],
+    ["ojciec", "Piotr", "Dyszkant", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Zuzanna", "Dyszkant", "Sochacka", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Ignacy", "Szwalniuk", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Sochacka", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska chrzestnego (Szwalniuk) i imienia matki (Zuzanna; możliwe Joanna). Nazwa gminy niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "248",
+   "str": [102, 103],
+   "margines": "Лисовыкова[?]",
+   "kolumny": ["", "136.", "27", "28."],
+   "tekst": ["… десятого … | Декабря двадцать восьмого … | … | … | Агнѣса … Іоанномъ | Ладыгой[?]. … | …", "… Юринецк.[?] вол. Войтѣха и | Ѳеклы съ Летвицкихъ[?] Лисовыков[?] | … дочь | … аяся … | Декабря двадцать седьмого … | … ф. Клепковкѣ[?] … | …", "… | … Андрей За- | ричный[?] съ Маріан- | ной Ивана Лет- | вицкаго[?] супр."],
+   "data": "1910-12-27",
+   "data_aktu": "1910-12-28",
+   "miejsce": "Klepkówka",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Lisowyk", "", "", "", ""],
+    ["ojciec", "Wojciech", "Lisowyk", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Tekla", "Lisowyk", "Letwicka", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Andrzej", "Zaryczny", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Letwicka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: Lisowyk (możliwe Lisowyj), Letwicka (możliwe Litwicka), Zaryczny. Nazwa folwarku (Klepkówka) i gminy niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "249",
+   "str": [102, 103],
+   "margines": "Надкернична[?]",
+   "kolumny": ["", "137.", "29", "30."],
+   "tekst": ["… десятого … | Декабря тридцатого … | … | … | Анна … Іоанномъ | Ладыгой[?]. … | …", "… Кузьминск. вол. Исидора[?] и | Александры съ Вержбицкихъ Надкер- | ничныхъ[?] … дочь | … аяся … | Декабря двадцать девятого … | … ф. Борщовкѣ[?]. … | …", "… | … Станиславъ | Дрогій[?] съ Анной | Войцѣха Вержби- | цкаго супругою."],
+   "data": "1910-12-29",
+   "data_aktu": "1910-12-30",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Anna", "Nadkierniczna", "", "", "", ""],
+    ["ojciec", "Izydor", "Nadkierniczny", "", "", "włościanin", "gmina kuźmińska"],
+    ["matka", "Aleksandra", "Nadkierniczna", "Wierzbicka", "", "włościanka", "gmina kuźmińska"],
+    ["chrzestny", "Stanisław", "Drogi", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Wierzbicka", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Niepewne odczytanie imienia ojca (Izydor), nazwiska Nadkierniczny, nazwiska chrzestnego (Drogi) i nazwy folwarku (Borszczówka)."
+  },
+  {
+   "typ": "U",
+   "nr": "250",
+   "str": [102, 103],
+   "margines": "Смолинская[?]",
+   "kolumny": ["", "138", "19", "20"],
+   "tekst": ["… десятого … | Декабря двадцатого … | … | … | Юзефа … Іоанномъ | Ладыгой[?] … | …", "… Юринецкой[?] вол. Ивана и | Анны съ Костюковъ[?] Смолинскихъ | … дочь | … аяся … | Декабря девятнадцать … | … Сатановкѣ … | …", "… | … Исидоръ[?] Смо- | линскій съ Екате- | риной Петра Смо- | линскаго супругою"],
+   "data": "1910-12-19",
+   "data_aktu": "1910-12-20",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Smolińska", "", "", "", ""],
+    ["ojciec", "Jan", "Smoliński", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Anna", "Smolińska", "Kostiuk", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Izydor", "Smoliński", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Smolińska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Kostiuk) i imienia chrzestnego (Izydor). Nazwa gminy niepewna. Wpis poza kolejnością dat."
+  }
+ ],
+ "inne": ""
+}

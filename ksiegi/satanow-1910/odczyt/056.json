@@ -1,0 +1,106 @@
+{
+ "strony": [56, 57],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "131",
+   "str": [56, 57],
+   "margines": "Пѣтюховъ [?]",
+   "kolumny": ["", "72", "9", "11"],
+   "tekst": ["… десятаго … | Іюля одинадцатаго … | Анна … Іоанно[...] | Ладоно [?] …", "… Юринецкой [?] вол. Ильи [?] и Юзефы | изъ Войташковъ [?] Пѣтюховъ [?] | … дочь | … аяся … | Іюля девятаго … | … д. Бубновкѣ …", "… Николай | Побута, съ Фек- | лою Христофора | Бурай [?] супругою", ""],
+   "data": "1910-07-09",
+   "data_aktu": "1910-07-11",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Anna", "Pietiuch", "", "", "", ""],
+    ["ojciec", "Eliasz", "Pietiuch", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Pietiuch", "Wojtaszek", "", "włościanka", ""],
+    ["chrzestny", "Mikołaj", "Pobuta", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Buraj", "", "", "żona Krzysztofa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Пѣтюховъ lub Пѣтоховъ), imienia ojca (Ильи), nazwiska panieńskiego matki (Войташковъ) oraz nazwiska chrzestnej (Бурай)."
+  },
+  {
+   "typ": "U",
+   "nr": "132",
+   "str": [56, 57],
+   "margines": "Савчоновъ [?]",
+   "kolumny": ["", "73", "1", "11"],
+   "tekst": ["… десятаго … | Іюля одинадцатаго … | Елена … Іоанно[...] | Ладоно [?] …", "… Австр. под. Григорія [?] и Ека | терины изъ Юрово [?] Савчыновъ [?] | … дочь | … аяся … | Іюля перваго … | … Сатановкѣ …", "… Францъ | Юшкевичъ [?] съ Емил- [?] | лей [?] Станислава | Войцѣховскаго [?] супруг.", ""],
+   "data": "1910-07-01",
+   "data_aktu": "1910-07-11",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Helena", "Sawczyn", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Sawczyn", "", "", "poddany austriacki", ""],
+    ["matka", "Katarzyna", "Sawczyn", "Jurów", "", "poddana austriacka", ""],
+    ["chrzestny", "Franciszek", "Juszkiewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia", "Wojciechowska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka: na marginesie raczej Савчоновъ, w rubryce rodziców raczej Савчыновъ. Niepewne także: imię ojca, nazwisko panieńskie matki (Юрово), nazwisko chrzestnego (Юшкевичъ lub Юльевичъ), imię i nazwisko chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "133",
+   "str": [56, 57],
+   "margines": "Дудзяковъ.",
+   "kolumny": ["", "74", "10", "11"],
+   "tekst": ["… десятаго … | Іюля одинадцатаго … | Марія … Іоанно[...] | Ладоно [?] …", "… Юринецкой [?] вол. Ивана и Ан- | ны [?] изъ Грабовскихъ [?] Дудзяковъ. | … дочь | … аяся … | Іюля десятаго … | … Сатановкѣ …", "… Войтѣхъ Гра- [?] | бовскій съ Елисаве | тою Ивана Грабовс- [?] | каго супругою.", ""],
+   "data": "1910-07-10",
+   "data_aktu": "1910-07-11",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Maria", "Dudziak", "", "", "", ""],
+    ["ojciec", "Jan", "Dudziak", "", "", "włościanin", ""],
+    ["matka", "Anna", "Dudziak", "Grabowska", "", "włościanka", ""],
+    ["chrzestny", "Wojciech", "Grabowski", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Grabowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt imienia matki (Анны) oraz nazwiska Grabowski: pierwsza litera przypomina З (możliwe Зрабовскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "134",
+   "str": [56, 57],
+   "margines": "Цѣсаковъ.",
+   "kolumny": ["60", "", "9", "11"],
+   "tekst": ["… десятаго … | Іюля одинадцатаго … | Францъ … Іоанно[...] | Ладоно [?] …", "… Юринецкой [?] вол. Іосифа и Апол- | лоніи изъ Ястремскихъ [?] Цѣсаковъ | … сынъ | … ійся … | Іюля девятаго … | … Куровкѣ …", "… Петръ Побу- | та, съ Аполлоніей | Андрея Цѣсака | супругою.", ""],
+   "data": "1910-07-09",
+   "data_aktu": "1910-07-11",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Cesak", "", "", "", ""],
+    ["ojciec", "Józef", "Cesak", "", "", "włościanin", ""],
+    ["matka", "Apolonia", "Cesak", "Jastremska", "", "włościanka", ""],
+    ["chrzestny", "Piotr", "Pobuta", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Cesak", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: «Выдано спр. о рожд. N 248 29/IV 70.» (wydano zaświadczenie o urodzeniu); pod datami dopisano daty nowego stylu: 22/VII i 24/VII. Imię dziecka podkreślone na czerwono. Nazwisko Цѣсакъ możliwe także w formie Ciesak. Niepewny odczyt nazwiska panieńskiego matki."
+  },
+  {
+   "typ": "U",
+   "nr": "135",
+   "str": [56, 57],
+   "margines": "Себестьянени [?]",
+   "kolumny": ["", "75", "15", "18"],
+   "tekst": ["… десятаго … | Іюля восемнадцатаго … | Анеля … Іоанно[...] | Ладоно [?] …", "… Юринецкой [?] вол. Іосифа и | Анны изъ Гребенюковъ [?] Себестьянени [?] | … сынъ | … ійся … | Іюля пятнадцатаго … | … д. Жаглевкѣ [?] …", "… Иванъ Дзи- [?] | ковскій съ Терезою | Мартина Себестьяна [?] | супругою", ""],
+   "data": "1910-07-15",
+   "data_aktu": "1910-07-18",
+   "miejsce": "Żaglówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Sebestian", "", "", "", ""],
+    ["ojciec", "Józef", "Sebestian", "", "", "włościanin", ""],
+    ["matka", "Anna", "Sebestian", "Hrebeniuk", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Dzikowski", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Sebestian", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Sprzeczność co do płci: imię Анеля i numer w rubryce żeńskiej (75), lecz w rubryce rodziców wpisano «сынъ» i «родившійся». Końcówka nazwiska dziecka nieczytelna na marginesie i u rodziców (możliwe Себестьянскихъ lub podobne); formę Sebestian podano według wpisu męża chrzestnej. Niepewne także: nazwisko panieńskie matki, nazwisko chrzestnego i nazwa wsi (Жаглевка)."
+  }
+ ],
+ "inne": ""
+}

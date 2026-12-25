@@ -1,0 +1,106 @@
+{
+ "strony": [62, 63],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "146",
+   "str": [62, 63],
+   "margines": "Сѣковъ.",
+   "kolumny": ["66", "", "26 Іюля", "1"],
+   "tekst": ["… десятаго … | Августа перваго … | … | … | Альбинъ … Іоанномъ[?] | Ладыго[?] … | …", "… Кузьминской вол. Ивана и Ма|ріанны изъ Волковичовъ[?] Сѣковъ. | … сынъ | …ійся … | Іюля двадцать шестого … | … д. Борщовкѣ … | …", "… | … Яковъ Волко|вичъ[?], съ Елисаветою | Павла Повоискаго[?] | супругою."],
+   "data": "1910-07-26",
+   "data_aktu": "1910-08-01",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Albin", "Sików", "", "", "", ""],
+    ["ojciec", "Jan", "Sików", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Sików", "Wołkowicz", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jakub", "Wołkowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Powoiska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko dziecka zapisane „Сѣковъ” (może być forma dopełniacza od Sik / Siek). Niepewne odczytanie nazwiska matki i chrzestnego (Волкович- lub Войкович-) oraz nazwiska chrzestnej (Повоискаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "147",
+   "str": [62, 63],
+   "margines": "Пѣтюховъ[?]",
+   "kolumny": ["67", "", "24 Іюля", "1"],
+   "tekst": ["… десятаго … | Августа перваго. … | … | … | Іосифъ … Іоанномъ[?] | Ладыго[?]. … | …", "… Юринецкой вол. Казимира и | Амеліи[?] изъ Шевчуковъ Пѣтюховъ[?] | … сынъ | …ійся … | Іюля двадцать четвертаго … | … д. Бубновкѣ … | …", "… | … Фаддей Бочуля[?] | съ Агнесою Іосифа | Бочули[?] супругою."],
+   "data": "1910-07-24",
+   "data_aktu": "1910-08-01",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Józef", "Pietiuch", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Pietiuch", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Amelia", "Pietiuch", "Szewczuk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Tadeusz", "Boczula", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Boczula", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka (Пѣтюховъ, możliwe też Пѣлюховъ lub Пѣнюховъ), imienia matki (Амеліи lub Эмиліи) i nazwiska chrzestnych (Бочуля)."
+  },
+  {
+   "typ": "U",
+   "nr": "148",
+   "str": [62, 63],
+   "margines": "Яблонскихъ[?]",
+   "kolumny": ["", "81", "27 Іюля", "1"],
+   "tekst": ["… десятаго … | Августа перваго … | … | … | Анна … Іоанномъ[?] | Ладыго[?]. … | …", "… Юринецкой вол. Викентія | и Агнесы изъ Рожковъ[?] Яблонскихъ | … дочь | …ійся … | Іюля двадцать седьмого … | … с. Сатановкѣ … | …", "… | … Іосифъ Смо|линскій[?] съ Феклою[?] | Франца Зимнаго[?] | супругою."],
+   "data": "1910-07-27",
+   "data_aktu": "1910-08-01",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Anna", "Jabłońska", "", "", "", ""],
+    ["ojciec", "Wincenty", "Jabłoński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Jabłońska", "Rożek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Smoliński", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Zimna", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Рожковъ), nazwiska chrzestnego (Смолинскій) oraz imienia i nazwiska chrzestnej (Феклою, Зимнаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "149",
+   "str": [62, 63],
+   "margines": "Лихвовъ[?].",
+   "kolumny": ["68", "", "29", "1"],
+   "tekst": ["… десятаго … | Августа перваго … | … | … | Владиславъ … Іоанномъ[?] | Ладыго[?] … | …", "… Кузьминской вол. Михаила | и Феклы[?] изъ Медвѣдевъ[?] Лихвовъ[?] | … сынъ | …ійся … | Іюля двадцать девятого … | … д. Борщовкѣ. … | …", "… | … Иванъ Домб|ровскій[?] съ Анною | Викентія Барана | супругою."],
+   "data": "1910-07-29",
+   "data_aktu": "1910-08-01",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Władysław", "Lichwa", "", "", "", ""],
+    ["ojciec", "Michał", "Lichwa", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Tekla", "Lichwa", "Miedwiediew", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Dombrowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Baran", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka (Лихвовъ na marginesie; w kolumnie rodziców słabo czytelne), imienia i nazwiska panieńskiego matki (Феклы, Медвѣдевъ) oraz nazwiska chrzestnego (Домбровскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "150",
+   "str": [62, 63],
+   "margines": "Худзиковъ[?].",
+   "kolumny": ["69", "", "25", "1"],
+   "tekst": ["… десятаго … | Августа перваго … | … | … | Людвикъ … Іоанномъ[?] | Ладыго[?] … | …", "… Юринецкой вол. Петра и | Розаліи изъ Вайцѣхов.[?] Худзиковъ[?] | … сынъ | …ійся … | Іюля двадцать пятого … | … | …", "… | … Севастіянъ[?] | Лисовыкъ[?], съ Те|ресою Терентія[?] | Цымбалюка супруг."],
+   "data": "1910-07-25",
+   "data_aktu": "1910-08-01",
+   "miejsce": "",
+   "osoby": [
+    ["dziecko", "Ludwik", "Chudzik", "", "", "", ""],
+    ["ojciec", "Piotr", "Chudzik", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Chudzik", "Wajciech", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Sebastian", "Lisowyk", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Cymbaluk", "", "", "żona Terencjusza", ""]
+   ],
+   "uwagi": "Miejsce urodzenia niewpisane (puste pole po „въ с.”). Niepewne odczytanie nazwiska dziecka (Худзиковъ, możliwe też Кудзиковъ), nazwiska panieńskiego matki (Вайцѣхов., skrócone), nazwiska chrzestnego (Лисовыкъ) i imienia męża chrzestnej (Терентія)."
+  }
+ ],
+ "inne": ""
+}

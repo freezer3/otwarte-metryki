@@ -1,0 +1,106 @@
+{
+ "strony": [74, 75],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "176",
+   "str": [74, 75],
+   "margines": "Колосовъ",
+   "kolumny": ["83", "", "11", "12"],
+   "tekst": ["… десятого …|Сентября двѣнадцатого …|…|…|Константинъ … Іоанно[мъ]|Ладыго[?] …|…", "… Кузьминской вол. Ивана|и Текли изъ Домбровскихъ Колосовъ|… сынъ|… ійся …|Сентября одинадцатого …|… Турчинцахъ …|…", "…|… Феликсъ[?]|Колоса съ Анной|Іосифа Зіомба-|ка супругою."],
+   "data": "1910-09-11",
+   "data_aktu": "1910-09-12",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Konstanty", "Kołos", "", "", "", ""],
+    ["ojciec", "Jan", "Kołos", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Tekla", "Kołos", "Dąbrowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Feliks", "Kołos", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Ziombak", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko w formie dopełniacza „Колосовъ”, u chrzestnego „Колоса”: możliwa też forma Kołosa. Imię chrzestnego odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "177",
+   "str": [74, 75],
+   "margines": "Бартощаковъ[?]",
+   "kolumny": ["", "93", "12", "13"],
+   "tekst": ["… десятого …|Сентября тринадцатого …|…|…|Бронислава … Іоанно[мъ]|Ладыго[?] …|…", "… Юринецк. вол. Ивана и Ро-|заліи изъ Сохацкихъ Бартощаковъ[?]|… дочь|… аяся …|Сентября двѣнадцатого …|… сл. Ксенджовкѣ[?] …|…", "…|… Іосифъ Со-|хацкій съ Апол-|лоніей Ивана|Михалюка[?] супр."],
+   "data": "1910-09-12",
+   "data_aktu": "1910-09-13",
+   "miejsce": "Ksiendżówka",
+   "osoby": [
+    ["dziecko", "Bronisława", "Bartoszczak", "", "", "", ""],
+    ["ojciec", "Jan", "Bartoszczak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Bartoszczak", "Sochacka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Sochacki", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Michaluk", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Бартощаковъ lub Бартошаковъ (Bartoszczak / Bartoszak). Nazwisko chrzestnej (Michaluk) i nazwa miejscowości odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "178",
+   "str": [74, 75],
+   "margines": "Корнацкихъ",
+   "kolumny": ["", "94", "18", "19"],
+   "tekst": ["… десятого …|Сентября девятнадцатого …|…|…|Эмилія … Ксенд-|зомъ І. Ладыго[?] …|…", "… Кузьминск. вол. Павла и|Маріи[?] изъ Земяковъ[?] Корнацкихъ|… дочь|… аяся …|Сентября восемнадцатого …|… Турчинцахъ. …|…", "…|… Каетанъ|Домбровскій съ|Эмиліей Франца|Ястрембского[?] супр."],
+   "data": "1910-09-18",
+   "data_aktu": "1910-09-19",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Emilia", "Kornacka", "", "", "", ""],
+    ["ojciec", "Paweł", "Kornacki", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Kornacka", "Ziemiak", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kajetan", "Dąbrowski", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia", "Jastrzębska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewne: imię matki (Маріи lub Марты), jej nazwisko panieńskie (Земяковъ lub Зеляковъ) oraz nazwisko chrzestnej (Ястрембского)."
+  },
+  {
+   "typ": "U",
+   "nr": "179",
+   "str": [74, 75],
+   "margines": "Гольниковъ[?]",
+   "kolumny": ["", "95", "18", "19"],
+   "tekst": ["… десятого …|Сентября девятнадцатого …|…|…|Бронислава … Іоанно[мъ]|Ладыго[?]. …|…", "… Кузьминск. вол. Матеу-|ша и Тересы съ Драповъ[?] Гольниковъ[?]|… дочь|… аяся …|Сентября восемнадцат. …|… сл. Барцовкѣ[?]. …|…", "…|… Петръ Проде-|усъ[?] съ Анной Пав-|ла Новопьского[?]|супругою."],
+   "data": "1910-09-18",
+   "data_aktu": "1910-09-19",
+   "miejsce": "Barcówka",
+   "osoby": [
+    ["dziecko", "Bronisława", "Golnik", "", "", "", ""],
+    ["ojciec", "Mateusz", "Golnik", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Teresa", "Golnik", "Drap", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Piotr", "Prodeus", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Nowopska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka (Гольниковъ lub Гольтиковъ), nazwisko panieńskie matki (Драповъ lub Храповъ), nazwiska obojga chrzestnych (Продеусъ, Новопьского) oraz nazwa miejscowości (Барцовка lub Борщовка)."
+  },
+  {
+   "typ": "U",
+   "nr": "180",
+   "str": [74, 75],
+   "margines": "Цѣцвѣровъ[?]",
+   "kolumny": ["", "96", "18", "19"],
+   "tekst": ["… десятого …|Сентября девятнадцатого …|…|…|Юзефа … Іоанно[мъ]|Ладыго[?]. …|…", "… Юринецкой вол. Ивана|и Анны[?] съ Чечевичовъ[?] Цѣцвѣровъ[?]|… дочь|… аяся …|Сентября восемнадцатого …|… сл. Бубновкѣ[?] …|…", "…|… Николай|Чечевичъ[?] съ|Юзефой Мар-|тина[?] Францовска[?]|супругою."],
+   "data": "1910-09-18",
+   "data_aktu": "1910-09-19",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Cecwier", "", "", "", ""],
+    ["ojciec", "Jan", "Cecwier", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Cecwier", "Czeczewicz", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Czeczewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Francowska", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka (Цѣцвѣровъ), imię matki (Анны lub Анели), jej nazwisko panieńskie i nazwisko chrzestnego (Чечевичъ lub Чепевичъ), imię męża i nazwisko chrzestnej oraz nazwa miejscowości."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [26, 27],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "56",
+   "str": [26, 27],
+   "margines": "Цпецвѣровъ[?]",
+   "kolumny": ["", "30", "11", "14"],
+   "tekst": ["… десятого …|Марта четырнадцато …|…|…|Эмилія … Іоанн|Ладыго[?] …|…", "… Юринецкой вол. Кавимира[?] и|Пелагіи Цпецвѣровъ[?]|… дочь,|…аяся …|Марта одинадцатого …|въ с. Бубновкѣ[?] …|…", "…|… Николай[?]|Подута[?] съ Маріею|Адама Цпецвѣръ[?]|супругою"],
+   "data": "1910-03-11",
+   "data_aktu": "1910-03-14",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Emilia", "Cpecwier", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Cpecwier", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Pelagia", "Cpecwier", "", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Poduta", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Cpecwier", "", "", "żona Adama", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne (Цпецвѣровъ, może Шпецвѣровъ lub podobne); niepewne też imię i nazwisko chrzestnego oraz nazwa wsi. Nazwisko panieńskie matki nie podane. Imię dziecka podkreślone na czerwono. Późniejsze dopiski niebieskim atramentem: daty nowego stylu 24/III i 27/III oraz „Выдано спр. о рожд. № 423 13/II 68 г.”"
+  },
+  {
+   "typ": "U",
+   "nr": "57",
+   "str": [26, 27],
+   "margines": "Войтанюкъ[?]",
+   "kolumny": ["", "31", "1", "2"],
+   "tekst": ["… десятого …|Марта второго …|…|…|Анеля[?] … Іоанна|Ладыго[?] …|…", "… Юринецкой вол. Іоси-|фа и Анны изъ Соблевъ[?] Войтанюка[?]|… дочь|…аяся …|Марта перваго …|въ с. Бубновкѣ[?] …|…", "…|… Иванъ|Шкуна[?] съ Фран-|цискою Матвѣя|Вотули[?] супругою."],
+   "data": "1910-03-01",
+   "data_aktu": "1910-03-02",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Wojtaniuk", "", "", "", ""],
+    ["ojciec", "Józef", "Wojtaniuk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Wojtaniuk", "Sobel", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Szkuna", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Wotula", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imię dziecka (Анеля), nazwisko Войтанюкъ (może Войташокъ), nazwisko panieńskie matki, nazwiska chrzestnych oraz nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "58",
+   "str": [26, 27],
+   "margines": "Мидлюкъ[?]",
+   "kolumny": ["", "32", "16", "17"],
+   "tekst": ["… десятого …|Марта семьнадцат …|…|…|Юзефа … Іоанн|Ладыго[?] …|…", "… Юринец. вол. Александ-|ра[?] и Францишки из Вилярскихъ[?]|… дочь,|…аяся …|Марта шестнадцатого …|въ с. Сатановкѣ …|…", "…|… Романъ|Паясъ[?] съ Еввою|Павла Паяса[?] суп-|ругою."],
+   "data": "1910-03-16",
+   "data_aktu": "1910-03-17",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Midluk", "", "", "", ""],
+    ["ojciec", "Aleksander", "Midluk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Midluk", "Wilarska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Roman", "Pajas", "", "", "włościanin", ""],
+    ["chrzestna", "Ewa", "Pajas", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko dziecka stoi tylko na marginesie i jest niepewne (Мидлюкъ, może Миндлюкъ lub podobne); w kolumnie rodziców nazwiska ojca brak. Niepewne też imię ojca, nazwisko panieńskie matki i nazwisko chrzestnych. Późniejsze dopiski niebieskim atramentem: daty nowego stylu 29/III i 30/III oraz „Видано спр. о рожд. № 376[?] 13/VI[?] 67”."
+  },
+  {
+   "typ": "U",
+   "nr": "59",
+   "str": [26, 27],
+   "margines": "Вронантъ[?]",
+   "kolumny": ["", "33", "15", "17"],
+   "tekst": ["… десятого …|Марта семьнадцат …|…|…|Елена …|…|…", "… Кузминской вол. Ивана и|Анели изъ Голошновъ[?] Вронантъ[?]|… дочь,|…аяся …|Марта пятнадцатого …|въ с. Радковцы[?] …|…", "…|… Францъ[?] Ко-|белянскій[?] съ Ма-|ріею Мартина|Врогаго[?] супругою."],
+   "data": "1910-03-15",
+   "data_aktu": "1910-03-17",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Helena", "Wronant", "", "", "", ""],
+    ["ojciec", "Jan", "Wronant", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Aniela", "Wronant", "Gołoszn", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Franciszek", "Kobielański", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Wrogi", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne (Вронантъ, może Вропантъ lub podobne); niepewne też nazwisko panieńskie matki, nazwiska chrzestnych i nazwa wsi. Miejsce na imię i nazwisko księdza niewypełnione."
+  },
+  {
+   "typ": "U",
+   "nr": "60",
+   "str": [26, 27],
+   "margines": "Гребелюковъ[?]",
+   "kolumny": ["", "34", "20", "21"],
+   "tekst": ["… десятого …|Марта двадцать перваго …|…|…|Павлина … Іоанном|Ладыго[?] …|…", "… Юринецкой вол. Петра|и Анны изъ Петкачевъ[?] Гребелюковъ[?]|… дочь,|…аяся …|Марта двадцатого …|въ с. Куровкѣ[?] …|…", "…|… Кавимиръ[?]|Шромул[?] съ|Павлиною Ни-|колая Гребелюкъ[?]."],
+   "data": "1910-03-20",
+   "data_aktu": "1910-03-21",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Paulina", "Hrebeluk", "", "", "", ""],
+    ["ojciec", "Piotr", "Hrebeluk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Hrebeluk", "Petkacz", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kazimierz", "Szromul", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Hrebeluk", "", "", "przy Mikołaju", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne (Гребелюковъ, może Гребенюковъ); początek nazwiska na marginesie słabo widoczny przy dolnym brzegu strony. Niepewne też nazwisko panieńskie matki, nazwisko chrzestnego i nazwa wsi. Przy chrzestnej podano tylko „Николая”, bez określenia żona czy córka."
+  }
+ ],
+ "inne": ""
+}

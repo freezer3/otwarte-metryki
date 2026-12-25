@@ -1,0 +1,105 @@
+{
+ "strony": [18, 19],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "36",
+   "str": [18, 19],
+   "margines": "Зимныхъ[?]",
+   "kolumny": ["15", "", "20", "25"],
+   "tekst": ["… десятаго … | Февраля двадцать пятаго … | Станиславъ … Іоанномъ | Ладою[?] …", "… Юринецкой вол. Ивана и Анны | изъ Копачовъ[?] Зимныхъ | … сынъ. | … ійся … | Февраля двадцатаго … | … Сатановкѣ …", "… Николай Зим- | ный, съ Маріанною | Степана Копача[?] суп- | ругою."],
+   "data": "1910-02-20",
+   "data_aktu": "1910-02-25",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Zimny", "", "", "", ""],
+    ["ojciec", "Jan", "Zimny", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Zimny", "Kopacz", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Zimny", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kopacz", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki i nazwiska chrzestnej (Копач-, może Копаг-)."
+  },
+  {
+   "typ": "U",
+   "nr": "37",
+   "str": [18, 19],
+   "margines": "Бобелевъ[?]",
+   "kolumny": ["16", "", "22", "25"],
+   "tekst": ["… десятаго … | Февраля двадцать пятаго … | Петръ … Іоанномъ | Ладою[?] …", "… Юринецкой вол. Симона[?] | и Юзефы [...] Бобелевъ[?] [...] | … дочь | … аяся … | Февраля двадцать второго[?] … | … Клюковкѣ[?] …", "… Цайтанъ[?] Ду- | шинскій[?] съ Маріею | Каспра Душинскаго[?] | супругою"],
+   "data": "1910-02-22",
+   "data_aktu": "1910-02-25",
+   "miejsce": "Klukówka",
+   "osoby": [
+    ["dziecko", "Piotr", "Bobel", "", "", "", ""],
+    ["ojciec", "Szymon", "Bobel", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Józefa", "Bobel", "", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kajetan", "Duszyński", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Duszyńska", "", "", "żona Kaspra", ""]
+   ],
+   "uwagi": "Zapis o rodzicach poprawiany po wierzchu, słabo czytelny: niepewne imię ojca, nazwisko (Бобелевъ lub Бабелевъ) i miejscowość; nazwisko panieńskie matki nieodczytane. Sprzeczność w księdze: imię Петръ i numer w rubryce męskiej, ale w kolumnie rodziców „дочь” i „родившаяся”. Imię i nazwisko chrzestnego oraz nazwisko chrzestnej niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "38",
+   "str": [18, 19],
+   "margines": "Воронистый[?]",
+   "kolumny": ["17", "", "20", "25"],
+   "tekst": ["… десятаго … | Февраля двадцать пятаго … | Брониславъ … Іоанномъ | Ладою[?] …", "… Кузьминской вол. Ивана и | Анны изъ Кубиновъ[?] Воронистыхъ[?] | … сынъ. | … ійся … | Февраля двадцатаго … | … Борщовкѣ[?] …", "… Степанъ Яки- | ва[?], съ Розаліею | Павла Кобылянс- | каго[?] супругою."],
+   "data": "1910-02-20",
+   "data_aktu": "1910-02-25",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Woronisty", "", "", "", ""],
+    ["ojciec", "Jan", "Woronisty", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Woronisty", "Kubin", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Szczepan", "Jakiwa", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Kobylańska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko dziecka (Воронистый lub Варонистый), nazwisko panieńskie matki, nazwiska chrzestnych i miejscowość. W ostatniej rubryce dopisana ołówkiem liczba 28."
+  },
+  {
+   "typ": "U",
+   "nr": "39",
+   "str": [18, 19],
+   "margines": "Паздзерскій",
+   "kolumny": ["18", "", "23", "25"],
+   "tekst": ["… десятаго … | Февраля двадцать пятаго … | Владиславъ … Іоанномъ | Ладою[?] …", "… Юринецкой вол. Петра и Юліи[?] изъ | Тустановскихъ Паздзерскихъ. | … сынъ | … ійся … | Февраля двадцать третьяго … | … Сатановкѣ …", "… Станиславъ | Яворскій[?], съ Юзефою | Каминскою | дѣвицею."],
+   "data": "1910-02-23",
+   "data_aktu": "1910-02-25",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Władysław", "Paździerski", "", "", "", ""],
+    ["ojciec", "Piotr", "Paździerski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Julia", "Paździerska", "Tustanowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Stanisław", "Jaworski", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Kamińska", "", "", "panna", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „Выдано спр. о рожд. № 168 11/III 70.”; pod datami urodzenia i chrztu dopisano „6/III”[?] i „8/III”. Imię dziecka podkreślone na czerwono. Niepewne imię matki i nazwisko chrzestnego (Яворскій lub Дворскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "40",
+   "str": [18, 19],
+   "margines": "Столинской[?]",
+   "kolumny": ["", "22", "26", "27"],
+   "tekst": ["… десятаго … | Февраля двадцать седьмого … | Анна … Іоанномъ | Ладою[?] …", "… Юринецкой вол. Антонины[?] | Петровской[?] Столинской[?] внѣбрачн[?] | … дочь. | … аяся … | Февраля двадцать шестого … | … Сатановкѣ …", "… Симонъ[?] Гра- | бовскій, съ Антони- | ною Лаврентія[?] | Столинскаго[?] суп."],
+   "data": "1910-02-26",
+   "data_aktu": "1910-02-27",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Anna", "Stolińska", "", "", "", ""],
+    ["matka", "Antonina", "Stolińska", "", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szymon", "Grabowski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Stolińska", "", "", "żona Wawrzyńca", ""]
+   ],
+   "uwagi": "Dziecko nieślubne, ojca nie podano. Nazwisko niepewne: Столинская, możliwe też Сломинская (Słomińska). Przy matce zapisano także „Петровской”[?], znaczenie niejasne (drugie nazwisko lub określenie od imienia ojca). Niepewne imię matki, chrzestnego i męża chrzestnej."
+  }
+ ],
+ "inne": ""
+}

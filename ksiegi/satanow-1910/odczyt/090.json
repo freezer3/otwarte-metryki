@@ -1,0 +1,106 @@
+{
+ "strony": [90, 91],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "216",
+   "str": [90, 91],
+   "margines": "Топоровскихъ",
+   "kolumny": ["100", "", "8 / 13 / 21.XI", "9 / 22.XI"],
+   "tekst": ["… десятаго … | Ноября девятаго … | … | … | Михаилъ … Іоанно[мъ] | Мадыло[?] … | …", "… Ярмицкой[?] Антона и Анаста- | сіи съ Сокацкихъ[?] Топоровскихъ | … сынъ | … ійся … | Ноября восьмаго … | … Иванковцахъ … | …", "… | … Францъ | Воитра[?] съ Петро- | нелей Франца Кра- | мара[?] супругою.", ""],
+   "data": "1910-11-08",
+   "data_aktu": "1910-11-09",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Michał", "Toporowski", "", "", "", ""],
+    ["ojciec", "Antoni", "Toporowski", "", "", "włościanin", ""],
+    ["matka", "Anastazja", "Toporowska", "Sokacka", "", "włościanka", ""],
+    ["chrzestny", "Franciszek", "Woitra", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Kramar", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „Выдано | спр. о рожд. № 282 | 21.X.1970г.” (rok odczytany niepewnie). W kolumnach dat dopisane niebieskim atramentem daty nowego stylu 21.XI i 22.XI. Niepewne odczyty: nazwisko panieńskie matki (Sokacka), nazwiska chrzestnych (Woitra, Kramar), nazwa gminy."
+  },
+  {
+   "typ": "U",
+   "nr": "217",
+   "str": [90, 91],
+   "margines": "Дындаловъ[?]",
+   "kolumny": ["", "117", "11", "12"],
+   "tekst": ["… десятаго … | Ноября двѣнадцатаго … | … | … | Марія … Іоанно[мъ] | Мадыло[?] … | …", "… Кузьминской Іосифа и Юзе- | фы[?] съ Репновъ[?] Дындаловъ[?]. | … сынъ | … ійся … | Ноября одинадцатаго … | … ф. Борщовкѣ[?]. … | …", "… | … Ѳома Криво[?] | цвѣта[?] и Антони[...] | Антона Драгаго[?] | супругою.", ""],
+   "data": "1910-11-11",
+   "data_aktu": "1910-11-12",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Maria", "Dyndał", "", "", "", ""],
+    ["ojciec", "Józef", "Dyndał", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Dyndał", "Repn", "", "włościanka", ""],
+    ["chrzestny", "Tomasz", "Krywocwita", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Dragi", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "W kolumnie rodziców wpisano „сынъ” i „родившійся”, choć dziecko ma na imię Maria i jest liczone w kolumnie żeńskiej. Niepewne odczyty: nazwisko dziecka (Dyndał), imię i nazwisko panieńskie matki (Józefa, Repn), nazwiska obojga chrzestnych, imię chrzestnej, miejsce urodzenia (folwark Borszczówka)."
+  },
+  {
+   "typ": "U",
+   "nr": "218",
+   "str": [90, 91],
+   "margines": "Ясинскихъ[?]",
+   "kolumny": ["101", "", "Октября 26го", "13"],
+   "tekst": ["… десятаго … | Ноября тринадцатаго … | … | … | Казимиръ. … Іоанномъ | Мадыло[?]. … | …", "… Ярмицкой[?] вол. Станис- | лава и Антонины съ Малиновскихъ[?] | Ясинскихъ[?] | … сынъ | … ійся … | Октября двадцать шестого … | … м. Сатановѣ. … | …", "… | … Петръ Ко- | тецкій[?] съ Маріей | Станислава Савиц- | каго[?] супругою.", ""],
+   "data": "1910-10-26",
+   "data_aktu": "1910-11-13",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Kazimierz", "Jasiński", "", "", "", ""],
+    ["ojciec", "Stanisław", "Jasiński", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Jasińska", "Malinowska", "", "włościanka", ""],
+    ["chrzestny", "Piotr", "Kotecki", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Sawicka", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka (Jasiński), nazwisko panieńskie matki (Malinowska), nazwiska chrzestnych (Kotecki, Sawicka), nazwa gminy."
+  },
+  {
+   "typ": "U",
+   "nr": "219",
+   "str": [90, 91],
+   "margines": "Пакуловъ[?]",
+   "kolumny": ["", "118", "4", "14"],
+   "tekst": ["… десятаго … | Ноября четырнадцатаго … | … | … | Каролина … Іоанно[мъ] | Мадыло[?]. … | …", "… Ярмицкой[?] вол. Станислава | и Маріанны съ Кернацкихъ[?] Паку- | ловъ[?] | … дочь | … аяся … | Ноября четырнадцатаго[?] … | … Завхосцахъ[?]. … | …", "… | … Антонъ | Ясинскій[?] съ | Аполоніей Станис- | лава Крисоминскаго[?] супр[...]", ""],
+   "data": "1910-11-04",
+   "data_aktu": "1910-11-14",
+   "miejsce": "Zawchoscy",
+   "osoby": [
+    ["dziecko", "Karolina", "Pakuła", "", "", "", ""],
+    ["ojciec", "Stanisław", "Pakuła", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Pakuła", "Kiernacka", "", "włościanka", ""],
+    ["chrzestny", "Antoni", "Jasiński", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Krisomińska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Data urodzenia rozbieżna: w kolumnie liczbowej 4, w tekście raczej „четырнадцатаго” (14); przyjęto datę z kolumny. Niepewne odczyty: nazwisko dziecka (Pakuła, możliwe też Panuła), nazwisko panieńskie matki (Kiernacka), nazwiska chrzestnych (Jasiński, Krisomińska), miejsce urodzenia, nazwa gminy."
+  },
+  {
+   "typ": "U",
+   "nr": "220",
+   "str": [90, 91],
+   "margines": "Дротикъ[?]",
+   "kolumny": ["1[?]", "119", "6", "14"],
+   "tekst": ["… десятаго … | Ноября четырнадцато … | … | … | Викторія … Іоанно[мъ] | Мадыло[?]. … | …", "… Кузьминской вол. Каетан[а] | и Анны съ Комосовъ[?] Дротикъ[?] | … дочь | … аяся … | Ноября шестого … | … Ту[...]чинцахъ[?] … | …", "… | … Михаилъ | Комоса[?] съ Эми- | ліей Францы[?] | Комосы[?] супругою", ""],
+   "data": "1910-11-06",
+   "data_aktu": "1910-11-14",
+   "miejsce": "",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Drotik", "", "", "", ""],
+    ["ojciec", "Kajetan", "Drotik", "", "", "włościanin", ""],
+    ["matka", "Anna", "Drotik", "Komosa", "", "włościanka", ""],
+    ["chrzestny", "Michał", "Komosa", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia", "Komosa", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka (Drotik, możliwe też Drozik lub Droczik), nazwisko Komosa u matki i chrzestnych. Nazwa miejsca urodzenia nieczytelna w środku (Tu...czyńce?). W kolumnie męskiej znak podobny do „1”, zapewne kreska."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [54, 55],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "126",
+   "str": [54, 55],
+   "margines": "Кобылецкихъ",
+   "kolumny": ["", "67", "3", "7"],
+   "tekst": ["… десятого … | Іюля седмого … | … | … | Марія … Іоанно[?] | Ладыго[?] … | …", "… Юринецкой волости Мартина и Ека- | терины изъ Гаудзинскихъ[?] Кобылецкихъ | … дочь | …аяся … | Іюля третьяго … | … д. Сатановѣ … | …", "… | … Мартинъ Гауд- | зинскій[?] съ Анною Власія | Глоговяка[?] супру- | гою. —", ""],
+   "data": "1910-07-03",
+   "data_aktu": "1910-07-07",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Maria", "Kobylecka", "", "", "", ""],
+    ["ojciec", "Marcin", "Kobylecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Kobylecka", "Gaudzińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marcin", "Gaudziński", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Głogowiak", "", "", "żona Własija (Błażeja)", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: Gaudzińska/Gaudziński i Głogowiak. Koniec imienia księdza ukryty w zszyciu, jego nazwisko niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "127",
+   "str": [54, 55],
+   "margines": "Шолдровъ",
+   "kolumny": ["", "68", "7", "8"],
+   "tekst": ["… десятого … | Іюля восьмого. … | … | … | Адольфина … Іоанно[?] | Ладыго[?]. … | …", "… Юринецкой вол. Ивана и | Анны изъ Драловъ[?] Шолдровъ | … дочь | …аяся … | Іюля седьмого … | … Звѣрховцахъ[?] … | …", "… | … Иванъ Бав- | ровскій[?], съ Гонора- | тою Антона Ясинс- | каго супругою", ""],
+   "data": "1910-07-07",
+   "data_aktu": "1910-07-08",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Adolfina", "Szołdra", "", "", "", ""],
+    ["ojciec", "Jan", "Szołdra", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Szołdra", "Drala", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Bawrowski", "", "", "włościanin", ""],
+    ["chrzestna", "Honorata", "Jasińska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwiska Szołdra i Drala zapisane tylko w dopełniaczu liczby mnogiej (Шолдровъ, Драловъ), forma podstawowa niepewna (możliwe Szołdr, Dral). Niepewne odczytanie: Drala, Bawrowski oraz nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "128",
+   "str": [54, 55],
+   "margines": "Садовскихъ",
+   "kolumny": ["", "69", "6", "8"],
+   "tekst": ["… десятого … | Іюля восьмого … | … | … | Марія … Іоанно[?] | Ладыго[?]. … | …", "… Юринецкой вол. Каетана и | Анны изъ Целицинскихъ[?] Садовскихъ | … дочь | …аяся … | Іюля шестого … | … д. Сатановѣ … | …", "… | … Францъ | Целицинскій[?] съ Анною | Ивана Билинскаго[?] | супругою.", ""],
+   "data": "1910-07-06",
+   "data_aktu": "1910-07-08",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Maria", "Sadowska", "", "", "", ""],
+    ["ojciec", "Kajetan", "Sadowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Sadowska", "Celicińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Celiciński", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Bilińska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: Celicińska/Celiciński i Bilińska."
+  },
+  {
+   "typ": "U",
+   "nr": "129",
+   "str": [54, 55],
+   "margines": "Яблонскихъ",
+   "kolumny": ["", "70", "5", "9"],
+   "tekst": ["… десятого … | Іюля девятого … | … | … | Эмилія … Іоанно[?] | Ладыго[?] … | …", "… Юринецкой вол. Франца и | Анны изъ Рудницкихъ Яблонскихъ | … дочь | …аяся … | Іюля пятого … | … Спасовкѣ[?] … | …", "… | … Марцинъ | Яблонскій, съ Роза- | ліей Александра | Марчевскаго[?] супр.", ""],
+   "data": "1910-07-05",
+   "data_aktu": "1910-07-09",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["dziecko", "Emilia", "Jabłońska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Jabłoński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Jabłońska", "Rudnicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marcin", "Jabłoński", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Marczewska", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko chrzestnej (Marczewska lub Maczewska) oraz nazwa wsi (Spasówka lub Opasówka)."
+  },
+  {
+   "typ": "U",
+   "nr": "130",
+   "str": [54, 55],
+   "margines": "Повонскихъ[?]",
+   "kolumny": ["", "71", "8", "11"],
+   "tekst": ["… десятого … | Іюля одинадцатого … | … | … | Елена … Іоанно[?] | Ладыго[?]. … | …", "… Кузьминской вол. Петра и | Маріи изъ Дрогихъ[?] Повонскихъ[?] | … дочь | …аяся … | Іюля восьмого … | … д. Борщовкѣ[?] … | …", "… | … Иванъ Воло- | шинъ[?], съ Еленою | Андрея Дрогаго[?] | супругою.", ""],
+   "data": "1910-07-08",
+   "data_aktu": "1910-07-11",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Helena", "Powońska", "", "", "", ""],
+    ["ojciec", "Piotr", "Powoński", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Powońska", "Drogi", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Wołoszyn", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Drogi", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka: pierwsza litera na marginesie niewyraźna (Powońska, możliwe Dowońska lub Nowońska). Niepewne także: Drogi, Wołoszyn i nazwa wsi (Borszczówka)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [42, 43],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "96",
+   "str": [42, 43],
+   "margines": "Сохарскии[?]",
+   "kolumny": ["47", "\"", "12", "17"],
+   "tekst": ["… десятого …|Мая семнадцатого …|…|…|Францискъ … Іоанномъ|Ладыго[?] …|…", "… Ярмолинецкой[?] вол. Григорія[?] и|Маріанны изъ Стадниковъ Сохарс-|… сынъ|… ійся …|Мая двѣнадцатого …|… Иванковцахъ …|…", "…|… Петръ Стад|никъ, съ Елиса-|ветою Карла|Сохарскаго супр.", ""],
+   "data": "1910-05-12",
+   "data_aktu": "1910-05-17",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Franciszek", "Socharski", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Socharski", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Socharska", "Stadnik", "", "włościanka", ""],
+    ["chrzestny", "Piotr", "Stadnik", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Socharska", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Imię ojca (Григорія) odczytane niepewnie. Nazwisko rodziców na końcu wiersza niedokończone (Сохарс-). Nazwa gminy (вол.) oraz nazwisko księdza (Ладыго) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "97",
+   "str": [42, 43],
+   "margines": "Ротковъ[?]",
+   "kolumny": ["48", "\"", "20", "23"],
+   "tekst": ["… десятого …|Мая двадцать третьяго …|…|…|Станиславъ … Іоанномъ|Ладыго[?] …|…", "… Ярмолинецкой[?] вол. Войтка[?]|и Анны изъ Гутовъ[?] Ротковъ[?]|… сынъ|… ійся …|Мая двадцатого …|… Мартынковцахъ …|…", "…|… Иванъ Гутъ[?]|съ Розаліей Авгус-|ты[?] Паньыхатою[?]|супругою.", ""],
+   "data": "1910-05-20",
+   "data_aktu": "1910-05-23",
+   "miejsce": "Martynkowce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Rotko", "", "", "", ""],
+    ["ojciec", "Wojciech", "Rotko", "", "", "włościanin", ""],
+    ["matka", "Anna", "Rotko", "Gut", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Gut", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Panychata", "", "", "żona Augusta", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Rotko, możliwe też Rocko lub Rożko. Niepewne także: imię ojca (Войтка), nazwisko Gut oraz nazwisko chrzestnej i imię jej męża."
+  },
+  {
+   "typ": "U",
+   "nr": "98",
+   "str": [42, 43],
+   "margines": "Голотовъ[?]",
+   "kolumny": ["\"", "50", "22", "23"],
+   "tekst": ["… десятого …|Мая двадцать третьяго …|…|…|Анеля[?] … Іоанномъ|Ладыго[?] …|…", "… Ярмолинецкой[?] вол. Ивана и Аг-|несы[?] изъ Язиковскихъ[?] Голотовъ|… дочь|… аяся …|Мая двадцать второго …|… д. Жатевки[?] …|…", "…|… Михаилъ|Голота съ Ека-|териною Степана|Язиковскаго[?] супру-", ""],
+   "data": "1910-05-22",
+   "data_aktu": "1910-05-23",
+   "miejsce": "Żatewki[?]",
+   "osoby": [
+    ["dziecko", "Aniela", "Hołota", "", "", "", ""],
+    ["ojciec", "Jan", "Hołota", "", "", "włościanin", ""],
+    ["matka", "Agnieszka", "Hołota", "Jazikowska", "", "włościanka", ""],
+    ["chrzestny", "Michał", "Hołota", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Jazikowska", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Niepewne: imię dziecka (Анеля), imię matki (Агнеса lub Анна/Аниса), nazwisko Язиковскій oraz nazwa wsi (Жатевки, możliwe Жаневки lub Жашевки). Ostatnie słowo u chrzestnych urwane (супру-)."
+  },
+  {
+   "typ": "U",
+   "nr": "99",
+   "str": [42, 43],
+   "margines": "Величковъ",
+   "kolumny": ["49", "\"", "20", "23"],
+   "tekst": ["… десятого …|Мая двадцать третья[?] …|…|…|Бернардъ[?] … Іоанномъ|Ладыго[?] …|…", "… Кузьминск. вол. Антона|и Маріи изъ Заясовъ[?] Величковъ|… сынъ|… ійся …|Мая двадцатого …|… д. Борщовкѣ …|…", "…|… Степанъ|Грихъ[?], съ Маріею|Михаила супру-|гою", ""],
+   "data": "1910-05-20",
+   "data_aktu": "1910-05-23",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bernard", "Wieliczko", "", "", "", ""],
+    ["ojciec", "Antoni", "Wieliczko", "", "", "włościanin", ""],
+    ["matka", "Maria", "Wieliczko", "Zajas[?]", "", "włościanka", ""],
+    ["chrzestny", "Szczepan", "Hrych[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki bardzo niepewne (Заясовъ?). Nazwisko chrzestnego niepewne (Грихъ, możliwe Гринъ lub Грицъ). Nazwiska chrzestnej nie podano. Imię dziecka (Бернардъ) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "100",
+   "str": [42, 43],
+   "margines": "Мазуркевичей[?]",
+   "kolumny": ["50", "\"", "22", "23"],
+   "tekst": ["… десятого …|Мая двадцать третьяго …|…|…|Станиславъ … Іоанномъ|Ладыго[?] …|…", "… Ярмолинецкой[?] вол. Севастіана и|Анисы[?] изъ Войцѣховскихъ Мазур-|кевичовъ.|… сынъ|… ійся …|Мая двадцать второго …|… д. Клиновкѣ[?] …|…", "…|… Михаилъ|Куяновскій[?]|съ Розаліей Нико-|дима Тыхнов.[?] суп.", ""],
+   "data": "1910-05-22",
+   "data_aktu": "1910-05-23",
+   "miejsce": "Klinówka[?]",
+   "osoby": [
+    ["dziecko", "Stanisław", "Mazurkiewicz", "", "", "", ""],
+    ["ojciec", "Sebastian", "Mazurkiewicz", "", "", "włościanin", ""],
+    ["matka", "Agnieszka[?]", "Mazurkiewicz", "Wojciechowska", "", "włościanka", ""],
+    ["chrzestny", "Michał", "Kujanowski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Tychnow.[?]", "", "", "żona Nikodema", ""]
+   ],
+   "uwagi": "Niepewne: imię matki (Аниса, możliwe Агнеса lub Анна), nazwisko chrzestnego (Куяновскій, możliwe Кульчановскій lub Кухановскій), skrócone nazwisko chrzestnej (Тыхнов.) oraz nazwa wsi (Клиновка, możliwe Климковка)."
+  }
+ ],
+ "inne": ""
+}

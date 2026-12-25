@@ -1,0 +1,180 @@
+{
+ "strony": [167, 168],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "141",
+   "str": [167],
+   "margines": "Дрога",
+   "kolumny": ["15", "73"],
+   "tekst": ["… десятаго … | Ноября … пятнад- | цатаго … | … Фадковцы[?] | … ась крест. Анна изъ | Малишевскихъ[?] Дрога | … старости летъ была приоб- | щена св. Таинъ.", "Вдова жившая отъ | роду семдесятъ три года | Сатанов. Кост. прихожан. | оставила дочь Марію", "… Ея … | Іоаннъ Ладыко[?] | … | того Костела | Ноября 17 … | …"],
+   "data": "1910-11-15",
+   "data_aktu": "1910-11-17",
+   "miejsce": "Fadkowce [?]",
+   "osoby": [
+    ["zmarły", "Anna", "Droga", "Maliszewska [?]", "73 lata", "włościanka, wdowa", "Fadkowce [?]"],
+    ["córka", "Maria", "", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwy miejscowości i nazwiska panieńskiego zmarłej (Малишевскихъ?). Dzień śmierci w kolumnie poprawiany."
+  },
+  {
+   "typ": "Z",
+   "nr": "142",
+   "str": [167],
+   "margines": "Озимекъ[?]",
+   "kolumny": ["16", "82"],
+   "tekst": ["… десятаго … | Ноября … шест- | надцатаго … | … Дубиовки[?] | … ась крестьянка | Маріанна Озимекъ[?] | … старости летъ была | приобщена св. Таинъ", "Вдова жившая отъ ро- | ду восемдесятъ два года | Сатанов. Костела прихожан. | оставила дочь [...][?]", "… Ея … | Іоаннъ Ладыко[?] | … | того Костела | Ноября 18го … | …"],
+   "data": "1910-11-16",
+   "data_aktu": "1910-11-18",
+   "miejsce": "Dubiówka [?]",
+   "osoby": [
+    ["zmarły", "Marianna", "Ozimek [?]", "", "82 lata", "włościanka, wdowa", "Dubiówka [?]"]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska (Озимекъ?) i miejscowości. Imię pozostawionego dziecka nieczytelne."
+  },
+  {
+   "typ": "Z",
+   "nr": "143",
+   "str": [167],
+   "margines": "Лисовыхъ[?]",
+   "kolumny": ["16", "4"],
+   "tekst": ["… десятаго … | Ноября … шест- | надцатаго … | … Богословки | … ось дитя по име- | ни Анеля, | … болезни шкарлатин.", "Крестьянъ Мартина и | Розаліи изъ Калитовъ[?] | Лисовыхъ[?], законныхъ | супруговъ дочь, жив- | шая отъ роду четыре | года Сатановскаго | Костела прихожан.", "… Ея … | Іоаннъ Ладыко[?] | … | того Костела | Ноября 18го … | …"],
+   "data": "1910-11-16",
+   "data_aktu": "1910-11-18",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["zmarły", "Aniela", "Lisowy [?]", "", "4 lata", "włościanka", "Bogosłówka"],
+    ["ojciec", "Marcin", "Lisowy [?]", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Lisowy [?]", "Kalita [?]", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska na marginesie i w tekście (Лисовыхъ? Лисовскихъ?) oraz nazwiska panieńskiego matki."
+  },
+  {
+   "typ": "Z",
+   "nr": "144",
+   "str": [167],
+   "margines": "Михалюкъ[?]",
+   "kolumny": ["20", "58"],
+   "tekst": ["… десятаго … | Ноября … двадца- | таго … | … Сатановки | … ся кр. Севастіянъ | Михалюкъ[?] | … болезни [...], былъ приоб- | щенъ св. Таинъ", "Вдовъ[?] жившій отъ | роду пятьдесятъ во- | семь летъ. Сата- | новскаго Костела | прихожанинъ, ос- | тавилъ дѣтей Фран- | ца и Розалію.", "… Его … | Іоаннъ Ладыко[?] | … | того Костела | Ноября 22го … | …"],
+   "data": "1910-11-20",
+   "data_aktu": "1910-11-22",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Sebastian", "Michaluk [?]", "", "58 lat", "włościanin, wdowiec", "Satanówka"],
+    ["syn", "Franciszek", "", "", "", "", ""],
+    ["córka", "Rozalia", "", "", "", "", ""]
+   ],
+   "uwagi": "Zakończenie nazwiska niepewne na marginesie i w tekście (Михалюкъ?). Nazwa choroby nieczytelna."
+  },
+  {
+   "typ": "Z",
+   "nr": "145",
+   "str": [167],
+   "margines": "Мазуркевичъ",
+   "kolumny": ["21", "24"],
+   "tekst": ["… десятаго … | Ноября … двадцать | перваго … | … Клиновки[?] | … ся юноша по | имени Иванъ | … болезни чахотки | былъ приобщенъ [...]", "Крестьянъ Луки и | Маріанны изъ Во- | [...][?] Мазурке- | вичовъ, законныхъ | супруговъ сынъ, | жившій отъ роду | двадцать четыре го- | да, Сатановскаго | Костела прихож.", "… Его … | Іоаннъ Ладыко[?] | … | того Костела | Ноября 23го … | …"],
+   "data": "1910-11-21",
+   "data_aktu": "1910-11-23",
+   "miejsce": "Klinówka [?]",
+   "osoby": [
+    ["zmarły", "Jan", "Mazurkiewicz", "", "24 lata", "włościanin", "Klinówka [?]"],
+    ["ojciec", "Łukasz", "Mazurkiewicz", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Mazurkiewicz", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki nieczytelne (zaczyna się od Во- lub Бо-). Niepewny odczyt miejscowości. Ostatni wiersz przy dolnym brzegu strony częściowo ucięty."
+  },
+  {
+   "typ": "Z",
+   "nr": "146",
+   "str": [168],
+   "margines": "Дрогорубова[?]",
+   "kolumny": ["22", "54"],
+   "tekst": ["… десятаго … | Ноября … двадцать | втораго … | … Клиновки[?] | … ась кр. Петронеля | изъ Шолдровъ[?], | … болезни воспаленія плевры[?] | была приобщена св. Таинъ", "Оставшагося вдовц. | Фабіяна Дрогоруба[?], | жена жившая | отъ роду пятьдесятъ | четыре года, Сата- | новскаго Костела | прихожанка.", "… Ея … | Іоаннъ Ладыко[?] | … | того Костела | Ноября 24го … | …"],
+   "data": "1910-11-22",
+   "data_aktu": "1910-11-24",
+   "miejsce": "Klinówka [?]",
+   "osoby": [
+    ["zmarły", "Petronela", "Drogorub [?]", "Szołdra [?]", "54 lata", "włościanka", "Klinówka [?]"],
+    ["mąż", "Fabian", "Drogorub [?]", "", "", "wdowiec", ""]
+   ],
+   "uwagi": "Numer wpisu słabo widoczny w zszyciu, przyjęty z kolejności. Niepewny odczyt nazwiska na marginesie i w tekście, nazwiska panieńskiego i miejscowości."
+  },
+  {
+   "typ": "Z",
+   "nr": "147",
+   "str": [168],
+   "margines": "Цимбалистая[?]",
+   "kolumny": ["23", "4"],
+   "tekst": ["… десятаго … | Ноября … двад- | цать третьяго … | … Богословки | … ось дитя по име- | ни Анеля[?], | … болезни шкарлат.", "Крестьянъ Власія и | Маріи изъ Варто- | цаковъ[?], законныхъ | супруговъ дочь, жив- | шая отъ роду четыре | года, Сатановс- | каго Костела при- | хожан.", "… Ея … | Іоаннъ Ладыко[?] | … | того Костела | Ноября 25го … | …"],
+   "data": "1910-11-23",
+   "data_aktu": "1910-11-25",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["zmarły", "Aniela [?]", "Cymbalista [?]", "", "4 lata", "włościanka", "Bogosłówka"],
+    ["ojciec", "Błażej", "Cymbalista [?]", "", "", "włościanin", ""],
+    ["matka", "Maria", "Cymbalista [?]", "Wartocak [?]", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko tylko na marginesie, odczyt niepewny; w tekście przy rodzicach go nie podano. Niepewne imię dziecka i nazwisko panieńskie matki. Ci sami rodzice zapewne we wpisie 148."
+  },
+  {
+   "typ": "Z",
+   "nr": "148",
+   "str": [168],
+   "margines": "Цимбалистый[?]",
+   "kolumny": ["23", "6"],
+   "tekst": ["… десятаго … | Ноября … двад- | цать третьяго … | … Дубиовки[?] | … ось дитя по име- | ни Иванъ, | … болезни воспал. легкихъ[?]", "Крестьянъ Власія и Маріи | изъ Вартоцаковъ[?] | Цимбалистыхъ[?], закон- | ныхъ супруговъ сынъ жив- | шій отъ роду шесть | летъ, Сатановска- | го Костела прих.", "… Его … | Іоаннъ Ладыко[?] | … | того Костела | Нояб. 25го … | …"],
+   "data": "1910-11-23",
+   "data_aktu": "1910-11-25",
+   "miejsce": "Dubiówka [?]",
+   "osoby": [
+    ["zmarły", "Jan", "Cymbalista [?]", "", "6 lat", "włościanin", "Dubiówka [?]"],
+    ["ojciec", "Błażej", "Cymbalista [?]", "", "", "włościanin", ""],
+    ["matka", "Maria", "Cymbalista [?]", "Wartocak [?]", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska, nazwiska panieńskiego matki i miejscowości."
+  },
+  {
+   "typ": "Z",
+   "nr": "149",
+   "str": [168],
+   "margines": "Козловскій[?]",
+   "kolumny": ["24", "4"],
+   "tekst": ["… десятаго … | Ноября … двад- | цать четвертаго … | … Жилевка[?] | … ось дитя по име- | ни Іосифъ. | … болезни тифа", "Крестьянъ Мартина | Марцелины[?] изъ Гру- | [...][?] Козловс- | кихъ, законныхъ | супруговъ сынъ | жившій отъ роду | четыре года, Сата- | новскаго Костела | прихожан.", "… Его … | Іоаннъ Ладыко[?] | … | того Костела | Ноября 26го … | …"],
+   "data": "1910-11-24",
+   "data_aktu": "1910-11-26",
+   "miejsce": "Żylówka [?]",
+   "osoby": [
+    ["zmarły", "Józef", "Kozłowski", "", "4 lata", "włościanin", "Żylówka [?]"],
+    ["ojciec", "Marcin", "Kozłowski", "", "", "włościanin", ""],
+    ["matka", "Marcelina [?]", "Kozłowska", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne imię matki i miejscowość; nazwisko panieńskie matki nieczytelne (początek Гру-?). Zakończenie nazwiska na marginesie niewyraźne."
+  },
+  {
+   "typ": "Z",
+   "nr": "150",
+   "str": [168],
+   "margines": "Колоса[?]",
+   "kolumny": ["26", "48"],
+   "tekst": ["… десятаго … | Ноября … двадцать | шестаго … | … Турчинцы[?] | … ся кр. Севастіянъ | Колоса[?] | … головной боли | [...]", "Оставшейся вдовы Юзе- | фы изъ Зелковъ[?], му- | жъ жившій отъ роду со- | рокъ восемь летъ, Са- | тановскаго Костела | прихожанинъ, оста- | вилъ дѣтей Каетана[?], | Іосифа, Ивана и | Марію.", "… Его … | Іоаннъ Ладыко[?] | … | того Костела | Ноября 28го … | …"],
+   "data": "1910-11-26",
+   "data_aktu": "1910-11-28",
+   "miejsce": "Turczyńce [?]",
+   "osoby": [
+    ["zmarły", "Sebastian", "Kołosa [?]", "", "48 lat", "włościanin", "Turczyńce [?]"],
+    ["żona", "Józefa", "Kołosa [?]", "Zelek [?]", "", "wdowa", ""],
+    ["syn", "Kajetan [?]", "", "", "", "", ""],
+    ["syn", "Józef", "", "", "", "", ""],
+    ["syn", "Jan", "", "", "", "", ""],
+    ["córka", "Maria", "", "", "", "", ""]
+   ],
+   "uwagi": "Numer wpisu nieczytelny w zszyciu, przyjęty z kolejności. Niepewny odczyt nazwiska, nazwiska panieńskiego żony, imienia pierwszego syna i miejscowości. Ostatni wiersz przy dolnym brzegu strony ucięty."
+  }
+ ],
+ "inne": ""
+}

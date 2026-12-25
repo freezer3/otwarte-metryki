@@ -1,0 +1,105 @@
+{
+ "strony": [38, 39],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "86",
+   "str": [38, 39],
+   "margines": "Шкуловъ.",
+   "kolumny": ["", "45", "28", "2"],
+   "tekst": ["… десятаго …|Мая второго …|…|…|Анна … Іоанномъ|Ладою … |…", "… Юринецкой вол. Павла и|Павлины изъ Немцовъ[?] Шкуловъ|… дочь|… алась …|Апрѣля двадцать восьмого …|… д. Бубновкѣ. …|…", "…|… Казимиръ|Тымом[?] съ Анною|Григорія Францовс[?]|каго супругою"],
+   "data": "1910-04-28",
+   "data_aktu": "1910-05-02",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Anna", "Szkul", "", "", "", ""],
+    ["ojciec", "Paweł", "Szkul", "", "", "włościanin", "gmina Jurynce"],
+    ["matka", "Paulina", "Szkul", "Niemiec", "", "włościanka", "gmina Jurynce"],
+    ["chrzestny", "Kazimierz", "Tym[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Francowska[?]", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny (Шкуловъ), nazwiska panieńskiego matki (Немцовъ) oraz nazwisk obojga chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "87",
+   "str": [38, 39],
+   "margines": "Свидерской",
+   "kolumny": ["42", "", "2", "5"],
+   "tekst": ["… десятаго …|мая пятаго …|…|…|Сигизмунъ[?] …|…|…", "… Кузьминской вол.|Павлины Свидерской внѣбра-|ч … сынъ|… ійся …|Мая второго …|… д. Борщовкѣ. …|…", "…|… Иванъ Кобы-|лянскій съ Суzан-[?]|ною Ивана Голь-[?]|ника супругою."],
+   "data": "1910-05-02",
+   "data_aktu": "1910-05-05",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Zygmunt", "Świderski", "", "", "nieślubny", ""],
+    ["matka", "Paulina", "Świderska", "", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Kobylański", "", "", "włościanin", ""],
+    ["chrzestna", "Zuzanna[?]", "Golnik[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Dziecko nieślubne (внѣбрачный), ojca nie podano. Miejsce na nazwisko księdza niewypełnione. Niepewny odczyt imienia i nazwiska chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "88",
+   "str": [38, 39],
+   "margines": "Стадниковъ",
+   "kolumny": ["43", "", "6", "9"],
+   "tekst": ["… десятаго …|Мая девятаго …|…|…|Іоаннъ … Іоанно[?]|Ладою. …|…", "… Юринецкой вол. Петра и Фран-|циски изъ Середовъ[?] Стадниковъ|… сынъ|… ійся …|Мая шестого …|… Иванковцахъ …|…", "…|… Григорій Со-|харскій[?] съ Анною|Михаила Мазу-[?]|ры супругою."],
+   "data": "1910-05-06",
+   "data_aktu": "1910-05-09",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Jan", "Stadnik", "", "", "", ""],
+    ["ojciec", "Piotr", "Stadnik", "", "", "włościanin", "gmina Jurynce"],
+    ["matka", "Franciszka", "Stadnik", "Sereda[?]", "", "włościanka", "gmina Jurynce"],
+    ["chrzestny", "Grzegorz", "Socharski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Mazur[?]", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Середовъ) oraz nazwisk obojga chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "89",
+   "str": [38, 39],
+   "margines": "Гутовъ",
+   "kolumny": ["44", "", "4", "9"],
+   "tekst": ["… десятаго …|Мая девятаго …|…|…|Станиславъ … Іоанном|Ладою …|…", "… Юринецкой вол. Петра и|Анны изъ Войцѣховскихъ Гутовъ|… сынъ|… ійся …|Мая четвертаго …|… Сатановѣ. …|…", "…|… Павелъ Паля[?]|съ Маріей Ивана|Гута супругою."],
+   "data": "1910-05-04",
+   "data_aktu": "1910-05-09",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Stanisław", "Gut", "", "", "", ""],
+    ["ojciec", "Piotr", "Gut", "", "", "włościanin", "gmina Jurynce"],
+    ["matka", "Anna", "Gut", "Wojciechowska", "", "włościanka", "gmina Jurynce"],
+    ["chrzestny", "Paweł", "Pala[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Gut", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska chrzestnego (koniec słowa na linii kolumny). Pierwsza litera nazwiska rodziny na marginesie ozdobna, odczytana jako Г."
+  },
+  {
+   "typ": "U",
+   "nr": "90",
+   "str": [38, 39],
+   "margines": "Скибовъ[?]",
+   "kolumny": ["", "46", "8", "9"],
+   "tekst": ["… десятаго …|Мая девятаго …|…|…|Анеля[?] … Іоанно[?]|Ладою …|…", "… Кузьминской волости Іосифа[?]|и Маріи изъ Вуйтовъ[?] Скибовъ[?]|… дочь|… алась …|Мая восьмого …|… Турчинцахъ …|…", "…|… Павелъ|Скрыпникъ[?] съ|Розаліею[?] Михаи-|ла Ястржембского[?] супругою"],
+   "data": "1910-05-08",
+   "data_aktu": "1910-05-09",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Aniela[?]", "Skiba[?]", "", "", "", ""],
+    ["ojciec", "Józef[?]", "Skiba[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Skiba[?]", "Wujt[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Paweł", "Skrypnik[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia[?]", "Jastrzębska[?]", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko rodziny (Скибовъ; w kolumnie rodziców początek słowa poprawiany), imię dziecka, imię ojca, nazwisko panieńskie matki, nazwisko chrzestnego oraz imię i nazwisko chrzestnej."
+  }
+ ],
+ "inne": ""
+}

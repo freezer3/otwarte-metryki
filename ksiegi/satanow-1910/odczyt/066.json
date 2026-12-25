@@ -1,0 +1,106 @@
+{
+ "strony": [66, 67],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "156",
+   "str": [66, 67],
+   "margines": "Бидаковъ.",
+   "kolumny": ["73", "", "10", "15"],
+   "tekst": ["… десятого … | Аввгуста пятнадцат[?] … | … | … | Каетанъ … Іоанном[?] | Ладыго[?] … | …", "… Юринецкой вол. Фабіяна и | Анны изъ Цисевичовъ[?] Бидаковъ. | … сынъ | … ійся … | Августа десятого … | … Звѣрховцахъ[?] … | …", "… | … Антонъ | Ялинскій[?] съ Ека- | териного Каетана | Цисевича[?] супругою."],
+   "data": "1910-08-10",
+   "data_aktu": "1910-08-15",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Kajetan", "Bidak", "", "", "", ""],
+    ["ojciec", "Fabian", "Bidak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Bidak", "Cisewicz", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Jaliński", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Cisewicz", "", "", "żona Kajetana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: Cisewicz (nazwisko panieńskie matki i nazwisko chrzestnej), Jaliński (chrzestny; może Jasiński lub Jamiński). Niepewny odczyt nazwy miejscowości."
+  },
+  {
+   "typ": "U",
+   "nr": "157",
+   "str": [66, 67],
+   "margines": "Войцѣховскихъ[?]",
+   "kolumny": ["", "84.", "12", "15"],
+   "tekst": ["… десятого … | Августа пятнадцатого[?] … | … | … | Марія … Іоанном[?] | Ладыго[?] … | …", "… Юринецкой вол. Казимира и Анны | изъ Дахновскихъ[?] Войцѣховскихъ[?] | … дочь | … аяся … | Августа двѣнадцатого … | … д. Войтовинѣ[?]. … | …", "… | … Касперъ Ко- | лодзѣйскій съ Аг- | несою[?] Николая Колод- | зѣйскаго супругою."],
+   "data": "1910-08-12",
+   "data_aktu": "1910-08-15",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Maria", "Wojciechowska", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Wojciechowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Wojciechowska", "Dachnowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kasper", "Kołodziejski", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Kołodziejska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: Wojciechowski (możliwe też Wojcełowski / Wojcichowski), Dachnowska (nazwisko panieńskie matki). Niepewne imię chrzestnej (Agnieszka) i nazwa miejscowości."
+  },
+  {
+   "typ": "U",
+   "nr": "158",
+   "str": [66, 67],
+   "margines": "Воляниновъ[?]",
+   "kolumny": ["74", "", "14", "18"],
+   "tekst": ["… десятого … | Августа восемьнадцатого … | … | … | Маріанъ … Іоанном[?] | Ладыго[?]. … | …", "… Кузьминск. вол. Ѳомы и Елены[?] | изъ Мазуровъ. Воляниновъ[?] | … сынъ | … ійся … | Августа четырнадцатого … | … д. Борщовкѣ[?] … | …", "… | … Лаврентій | Садовый[?]. съ Агнесою[?] | Михаила Юни[?] | супругою."],
+   "data": "1910-08-14",
+   "data_aktu": "1910-08-18",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Marian", "Wolanin", "", "", "", ""],
+    ["ojciec", "Tomasz", "Wolanin", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Helena", "Wolanin", "Mazur", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Wawrzyniec", "Sadowy", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Junia", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: Wolanin (możliwe też Wolatin), Sadowy, Junia (nazwisko chrzestnej). Niepewne imiona matki (Helena) i chrzestnej (Agnieszka lub Aniela) oraz nazwa miejscowości."
+  },
+  {
+   "typ": "U",
+   "nr": "159",
+   "str": [66, 67],
+   "margines": "Новаковъ.",
+   "kolumny": ["", "85", "16.", "18"],
+   "tekst": ["… десятого … | Августа восемьнадцатого … | … | … | Бернарда … Іоанном[?] | Ладыго[?] … | …", "… Юринецкой[?] вол. Луки и Юзефы | изъ Подгурскихъ Новаковъ. | … дочь | … аяся … | Августа девятнадцатого[?] … | … Сатановкѣ[?]. … | …", "… | … Войтѣхъ | Новакъ, съ Юзефою | Петра Подгурска- | го супругою."],
+   "data": "1910-08-16",
+   "data_aktu": "1910-08-18",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Bernarda", "Nowak", "", "", "", ""],
+    ["ojciec", "Łukasz", "Nowak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Józefa", "Nowak", "Podgórska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wojciech", "Nowak", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Podgórska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Sprzeczne daty urodzenia: w kolumnie liczbowej 16, w tekście słownie prawdopodobnie 19 sierpnia (po dacie chrztu 18 sierpnia); przyjęto 16. Nazwa gminy i końcówka „аяся” poprawiane w rękopisie. Niepewny odczyt nazwy miejscowości."
+  },
+  {
+   "typ": "U",
+   "nr": "160",
+   "str": [66, 67],
+   "margines": "Величковъ",
+   "kolumny": ["75", "", "19", "28"],
+   "tekst": ["… десятого … | Августа двадцать восьмого … | … | … | Станиславъ … Іоанном[?] | Ладыго[?]. … | …", "… Кузьминской вол. Кон- | стантина[?] и Елены изъ Бичевскихъ[?] Величковъ | … сынъ | … ійся … | Августа девятнадцатого … | … Радковцы[?] … | …", "… | … Іосифъ Кобер- | ницкій[?] съ Анною | Антона Ялинс-[?] | каго супругою."],
+   "data": "1910-08-19",
+   "data_aktu": "1910-08-28",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Wieliczko", "", "", "", ""],
+    ["ojciec", "Konstanty", "Wieliczko", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Helena", "Wieliczko", "Biczewska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Kobernicki", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Jalińska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewny odczyt: imię ojca (Konstanty), nazwisko panieńskie matki (Biczewska), nazwiska chrzestnych Kobernicki i Jalińska (może Jasińska lub Jamińska). Nazwisko Wieliczko odtworzone z formy „Величковъ”, możliwe też Wieliczek. Niepewny odczyt nazwy miejscowości."
+  }
+ ],
+ "inne": ""
+}

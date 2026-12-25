@@ -1,0 +1,106 @@
+{
+ "strony": [40, 41],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "91",
+   "str": [40, 41],
+   "margines": "Върнсбпуцихъ[?]",
+   "kolumny": ["", "47", "6", "9"],
+   "tekst": ["… десятого …|Мая Девятого …|…|…|Елена … Іоанно[мъ]|Ладыго[?] …|…", "… Кузьминск. вол. Якова[?]|и Маріи изъ Новакихъ[?] Вържсбицки[хъ][?]|… дочь|… алая[?] …|Мая шестого …|… ф. Борщовкѣ. …|…", "…|… Степанъ|Грохъ[?], съ Маріею|Антона Вѣкъ[?]|супругою."],
+   "data": "1910-05-06",
+   "data_aktu": "1910-05-09",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Helena", "Wierzbicki[?]", "", "", "", ""],
+    ["ojciec", "Jakub[?]", "Wierzbicki[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Wierzbicka[?]", "Nowak[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Szczepan", "Groch[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Wiek[?]", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka na marginesie i w kolumnie rodziców niewyraźne, odczyt Wierzbicki niepewny. Niepewne także imię ojca, nazwisko panieńskie matki i nazwiska chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "92",
+   "str": [40, 41],
+   "margines": "Лютыхъ[?]",
+   "kolumny": ["", "48", "8", "9"],
+   "tekst": ["… десятого …|Мая девятого …|…|…|Анна … Іоанномъ|Ладыго[?]. …|…", "… Кузьминской вол. Ивана и|Ольги изъ Гальчевскихъ[?]|… дочь|… алася …|Мая восьмого …|… ф. Борщовкѣ …|…", "…|… Михаилъ|Старухъ[?], съ Пав-|линою Михаила[?]|Лютаго[?] супругою."],
+   "data": "1910-05-08",
+   "data_aktu": "1910-05-09",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Anna", "Luty[?]", "", "", "", ""],
+    ["ojciec", "Jan", "Luty[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Olga", "Luty[?]", "Halczewska[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Staruch[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Luty[?]", "", "", "żona Michała[?]", ""]
+   ],
+   "uwagi": "W kolumnie rodziców nie wpisano nazwiska ojca; nazwisko dziecka i rodziców podano według marginesu, odczyt niepewny. Niepewne także nazwisko panieńskie matki i nazwiska chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "93",
+   "str": [40, 41],
+   "margines": "Надкерничны[хъ][?]",
+   "kolumny": ["45", "", "6", "9"],
+   "tekst": ["… десятого …|Мая девятого …|…|…|Станиславъ … Іоанномъ|Ладыго[?] …|…", "… Кузьминской вол. Андрея|и Розаліи изъ Вуйтовъ[?] Надкерничных[ъ][?]|… сынъ|… ійся …|Мая шестого …|… ф. Борщовкѣ. …|…", "…|… Иванъ Ба-|ранъ, съ Теодорою[?]|Андрея Цѣцюры[?]|супругою"],
+   "data": "1910-05-06",
+   "data_aktu": "1910-05-09",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Nadkierniczny[?]", "", "", "", ""],
+    ["ojciec", "Andrzej", "Nadkierniczny[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Nadkierniczna[?]", "Wójt[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Teodora[?]", "Cieciura[?]", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Nazwisko dziecka odczytane niepewnie (Nadkierniczny). Niepewne także nazwisko panieńskie matki oraz imię i nazwisko chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "94",
+   "str": [40, 41],
+   "margines": "Щегельскихъ[?]",
+   "kolumny": ["", "49", "8", "9"],
+   "tekst": ["… десятого …|Мая Девятого …|…|…|Марія … Іоанномъ|Ладыго[?] …|…", "… Юринецкой[?] вол. Викентія и Ми-[?]|лалины[?] изъ Ильвицкихъ[?] Щегельскихъ[?]|… дочь|… алася …|Мая восьмого …|… ф. Александровкѣ …|…", "…|… Францискъ|Паславскій[?], съ Маріею|Ивана Пенкевича[?]|супругою."],
+   "data": "1910-05-08",
+   "data_aktu": "1910-05-09",
+   "miejsce": "Aleksandrówka",
+   "osoby": [
+    ["dziecko", "Maria", "Szczegielska[?]", "", "", "", ""],
+    ["ojciec", "Wincenty", "Szczegielski[?]", "", "", "włościanin", "gmina Juryńce[?]"],
+    ["matka", "[...]", "Szczegielska[?]", "Ilwicka[?]", "", "włościanka", "gmina Juryńce[?]"],
+    ["chrzestny", "Franciszek", "Pasławski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Pieńkiewicz[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię matki nieczytelne, zapisane na przełomie wierszy (końcówka „-лалины” lub podobna). Niepewne nazwisko dziecka, nazwisko panieńskie matki, nazwiska chrzestnych i nazwa gminy."
+  },
+  {
+   "typ": "U",
+   "nr": "95",
+   "str": [40, 41],
+   "margines": "Милинкевичъ[?]",
+   "kolumny": ["46", "", "10", "17"],
+   "tekst": ["… десятого …|Мая семнадцатого …|…|…|Іоаннъ … Іоанномъ|Ладыго[?] …|…", "… Юринецкой[?] вол. Викентія[?] и|Агаты[?] изъ Бобровскихъ[?] Милинкевич[?]|… сынъ|… ійся …|Мая десятого …|… Юринцахъ …|…", "…|… Иванъ Ленис-[?]|кій, съ Гоноратою|Михаила Маевс-|каго супругою."],
+   "data": "1910-05-10",
+   "data_aktu": "1910-05-17",
+   "miejsce": "Juryńce",
+   "osoby": [
+    ["dziecko", "Jan", "Milinkiewicz[?]", "", "", "", ""],
+    ["ojciec", "[...]", "Milinkiewicz[?]", "", "", "włościanin", "gmina Juryńce[?]"],
+    ["matka", "Agata[?]", "Milinkiewicz[?]", "Bobrowska[?]", "", "włościanka", "gmina Juryńce[?]"],
+    ["chrzestny", "Jan", "Leniski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Honorata", "Majewska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Imię ojca nieczytelne (w tekście odczyt „Викентія” jest tylko przypuszczeniem). Niepewne nazwisko dziecka, imię i nazwisko panieńskie matki oraz nazwisko chrzestnego."
+  }
+ ],
+ "inne": ""
+}

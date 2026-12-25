@@ -1,0 +1,186 @@
+{
+ "strony": [139, 140],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "1",
+   "str": [139],
+   "margines": "Адамошенькихъ[?]",
+   "kolumny": ["1", "2"],
+   "tekst": ["Январь | Тысяча девятьсотъ | десятого года Ян- | варя перваго дня | скончалось дитя | по имени Емилія[?] | отъ болѣзни тифа", "Крестьянъ Луки и | Антонины изъ Ко- | палевъ[?] Адамо- | шенькихъ[?], закон- | ныхъ супруговъ | дочь, имѣвшая | отъ роду два года | Сатановскаго Ко | стела прихожан.", "Тѣло Ея Ксендзъ | Іоаннъ Ладыго | настоятель то- | го костела сего | года Января треть | яго дня, на Са- | тановскомъ клад | бищѣ похоронилъ."],
+   "data": "1910-01-01",
+   "data_aktu": "1910-01-03",
+   "miejsce": "",
+   "osoby": [
+    ["zmarły", "Emilia", "Adamoszeńka", "", "2 lata", "", ""],
+    ["ojciec", "Łukasz", "Adamoszeńki", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Adamoszeńka", "Kopal", "", "włościanka", ""]
+   ],
+   "uwagi": "Miejsca zgonu nie podano. Niepewne odczytanie nazwiska (Adamoszeńki, być może Adamoszenek), imienia dziecka (Emilia) i nazwiska panieńskiego matki (Kopal)."
+  },
+  {
+   "typ": "Z",
+   "nr": "2",
+   "str": [139],
+   "margines": "Бинясъ",
+   "kolumny": ["2", "24"],
+   "tekst": ["Тысяча девятьсотъ десято | го года Января 2 дня | въ с. Сатановкѣ[?] скон | чался крестьянинъ | Станиславъ Бинясъ отъ | задышки былъ пріоб- | щенъ св. Тайнъ.", "Оставшейся вдовы | Маріанны мужъ | имѣвшій отъ роду | двадцать четыре | года Сатановскаго | Костела прихо- | жанинъ.", "Тѣло Его Ксендзъ | Іоаннъ Ладыго | Настоятель | того Костела | сего года Янва- | ря четвертаго | дня, на Сата- | новскомъ клад | бищѣ похоронилъ"],
+   "data": "1910-01-02",
+   "data_aktu": "1910-01-04",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Stanisław", "Binias", "", "24 lata", "włościanin", "Satanówka"],
+    ["żona", "Marianna", "Binias", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie miejscowości (Satanówka)."
+  },
+  {
+   "typ": "Z",
+   "nr": "3",
+   "str": [139],
+   "margines": "Зызякъ[?]",
+   "kolumny": ["4", "60"],
+   "tekst": ["Тысяча девятьсотъ де | сятого года Января | четвертаго дня | въ д. Войтовинѣ[?] | скончалась крестьян | ка Магдалена Зы- | зякъ[?], отъ головной | боли была пріобщена | св. Тайнъ", "Вдова имѣвшая | отъ роду шесть- | десятъ лѣтъ | Сатановскаго | Костела прихо- | жанка остави- | ла дѣтей Анну и | Маргариту", "Тѣло Ея Ксендзъ | Іоаннъ Ладыго | Настоятель то- | го Костела года | Января шестого | дня, на Сатановс | комъ кладбищѣ | похоронилъ"],
+   "data": "1910-01-04",
+   "data_aktu": "1910-01-06",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["zmarły", "Magdalena", "Zyziak", "", "60 lat", "włościanka, wdowa", "Wojtowina"],
+    ["córka", "Anna", "", "", "", "", ""],
+    ["córka", "Małgorzata", "", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska (Zyziak) i miejscowości (Wojtowina)."
+  },
+  {
+   "typ": "Z",
+   "nr": "4",
+   "str": [139],
+   "margines": "Войцѣховскій",
+   "kolumny": ["4", "73"],
+   "tekst": ["Тысяча девятьсотъ де- | сятого года Января | четвертаго дня, въ д. | Ксенжовкѣ[?] скончался | крестьянинъ Войцѣхъ Вой | цѣховскій, отъ порока | сердца, былъ пріобщенъ | св. Тайнъ.", "Вдовъ имѣвшій отъ | роду семьдесятъ три | года, Сатановскаго | Костела прихожа | нинъ, Оставилъ дѣ- | тей Францишку и | Викторію", "Тѣло Его Ксендзъ Іо- | аннъ Ладыго нас- | тоятель того | Костела сего года | Января шестого | дня на Сатановс | комъ кладбищѣ | похоронилъ."],
+   "data": "1910-01-04",
+   "data_aktu": "1910-01-06",
+   "miejsce": "Ksenżówka",
+   "osoby": [
+    ["zmarły", "Wojciech", "Wojciechowski", "", "73 lata", "włościanin, wdowiec", "Ksenżówka"],
+    ["córka", "Franciszka", "Wojciechowska", "", "", "", ""],
+    ["córka", "Wiktoria", "Wojciechowska", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie miejscowości (Ksenżówka)."
+  },
+  {
+   "typ": "Z",
+   "nr": "5",
+   "str": [139],
+   "margines": "Цымбалюкъ",
+   "kolumny": ["8", "45"],
+   "tekst": ["Тысяча девятьсотъ деся | того года Января вось | мого дня, въ с. Богос | ловкѣ[?] скончался | крестьянинъ Иванъ | Цымбалюкъ, отъ бо- | лѣзни ревматизму, | былъ пріобщенъ св. Тайнъ", "Оставшейся вдовы Ро- | заліи мужъ, имѣв- | шій отъ роду со- | рокъ пять лѣтъ, | Сатановскаго | Костела прихожан. | оставилъ дѣтей, Ми- | хаила, Власія[?], Фран | ца, Іосифа Ядвигу[?] | и Петронилу", "Тѣло Его Ксендзъ | Іоаннъ Ладыго Нас | тоятель того Кос | тела сего года Ян- | варя десятаго | дня на Сатановс | комъ[?] Кладбищѣ | похоронилъ"],
+   "data": "1910-01-08",
+   "data_aktu": "1910-01-10",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["zmarły", "Jan", "Cymbaluk", "", "45 lat", "włościanin", "Bogosłówka"],
+    ["żona", "Rozalia", "Cymbaluk", "", "", "wdowa", ""],
+    ["syn", "Michał", "Cymbaluk", "", "", "", ""],
+    ["syn", "Błażej", "Cymbaluk", "", "", "", ""],
+    ["syn", "Franciszek", "Cymbaluk", "", "", "", ""],
+    ["syn", "Józef", "Cymbaluk", "", "", "", ""],
+    ["córka", "Jadwiga", "Cymbaluk", "", "", "", ""],
+    ["córka", "Petronela", "Cymbaluk", "", "", "", ""]
+   ],
+   "uwagi": "Numer wpisu na marginesie nieczytelny, przyjęty z kolejności. Niepewne odczytanie miejscowości (Bogosłówka) oraz imion dzieci Błażej (Власія) i Jadwiga."
+  },
+  {
+   "typ": "Z",
+   "nr": "6",
+   "str": [140],
+   "margines": "Совѣцкихъ[?]",
+   "kolumny": ["12", "5"],
+   "tekst": ["… десятого … | Января … одинад- | цатого … | … Куровкѣ | … ось дитя по | имени Адольфъ, | … болѣзни тифа", "Крестьянина[?] Іосифа | и Маріанны изъ | Войтюковъ[?] Со- | вѣцкихъ[?], законных | супруговъ сынъ, имѣ- | вшій отъ роду пять | лѣтъ Сатановс | каго Костела прихож.", "… Его … | Іоаннъ Ладыго | … | того костела | Января 14го …"],
+   "data": "1910-01-11",
+   "data_aktu": "1910-01-14",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["zmarły", "Adolf", "Sowiecki", "", "5 lat", "", "Kurówka"],
+    ["ojciec", "Józef", "Sowiecki", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Sowiecka", "Wojtiuk", "", "włościanka", ""]
+   ],
+   "uwagi": "W kolumnie dnia zgonu 12, w tekście jedenastego stycznia; przyjęto datę z tekstu. Niepewne odczytanie nazwiska (Sowiecki) i nazwiska panieńskiego matki (Wojtiuk)."
+  },
+  {
+   "typ": "Z",
+   "nr": "7",
+   "str": [140],
+   "margines": "Скрыпникъ",
+   "kolumny": ["12", "48"],
+   "tekst": ["… десятого … | Января … двѣнад- | цатого … | … Турчинкахъ[?] | … ся крестьянинъ Иванъ | Скрыпникъ | … воспаленія легкихъ | былъ пріобщенъ св. Тайнъ", "Оставшейся вдовы | Терезы изъ Генсіоръ[?] | мужъ имѣвшій | отъ роду сорокъ ~~[...]~~ восемь | Сатановскаго Кос | тела прихожанин | оставилъ дѣтей | Ивана и Юзефу[?]", "… Его … | Іоаннъ Ладыго | … | того Костела | Января 14го …"],
+   "data": "1910-01-12",
+   "data_aktu": "1910-01-14",
+   "miejsce": "Turczynki",
+   "osoby": [
+    ["zmarły", "Jan", "Skrypnik", "", "48 lat", "włościanin", "Turczynki"],
+    ["żona", "Teresa", "Skrypnik", "Gęsior", "", "wdowa", ""],
+    ["syn", "Jan", "Skrypnik", "", "", "", ""],
+    ["córka", "Józefa", "Skrypnik", "", "", "", ""]
+   ],
+   "uwagi": "W wieku zmarłego słowo skreślone, nad nim dopisano „восемь”. Niepewne odczytanie miejscowości (Turczynki), nazwiska panieńskiego żony (Gęsior) i imienia córki (Józefa)."
+  },
+  {
+   "typ": "Z",
+   "nr": "8",
+   "str": [140],
+   "margines": "Закржевскій",
+   "kolumny": ["10", "38"],
+   "tekst": ["… десятого … | Января … деся- | того … | … м. Сатановѣ | … ся Фаддей-Граці- | анъ[?] | … болѣзни прогрессивнаго | паралича", "Австрійско-подданнаго | капитана[?] Ѳомы и | Анны изъ Чер- | нявскихъ[?] Зак- | ржевскихъ закон- | ныхъ супруговъ сынъ | имѣвшій отъ роду | тридцать восемь | лѣтъ Сатановс- | каго Костела прихож", "… Его … | Іоаннъ Ладыго | … | того Костела | Января 12го …"],
+   "data": "1910-01-10",
+   "data_aktu": "1910-01-12",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["zmarły", "Tadeusz Gracjan", "Zakrzewski", "", "38 lat", "", "Satanów"],
+    ["ojciec", "Tomasz", "Zakrzewski", "", "", "poddany austriacki", ""],
+    ["matka", "Anna", "Zakrzewska", "Czerniawska", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie drugiego imienia zmarłego (Gracjan), nazwiska panieńskiego matki (Czerniawska) i słowa „капитана” (kapitan) przy ojcu."
+  },
+  {
+   "typ": "Z",
+   "nr": "9",
+   "str": [140],
+   "margines": "Сохарскихъ[?]",
+   "kolumny": ["15", "½"],
+   "tekst": ["… десятого … | Января … пят- | надцатого … | … Иванковцахъ[?] | … ось дитя по име | ни Антонина | … болѣзни конвульсіи", "Крестьянъ Антона | и Анны[?] изъ Крыс- | ковъ[?] Сохарскихъ[?] | законныхъ суп- | руговъ дочь, имѣв- | шая отъ роду пол | года. Сатановскаго | Костела прихожан", "… Ея … | Іоаннъ Ладыго | … | того Костела | Января 17го …"],
+   "data": "1910-01-15",
+   "data_aktu": "1910-01-17",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["zmarły", "Antonina", "Socharska", "", "pół roku", "", "Iwankowce"],
+    ["ojciec", "Antoni", "Socharski", "", "", "włościanin", ""],
+    ["matka", "Anna", "Socharska", "Krysków", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska (Socharski), miejscowości (Iwankowce), imienia matki (Anna) i jej nazwiska panieńskiego (Krysków lub Krysek)."
+  },
+  {
+   "typ": "Z",
+   "nr": "10",
+   "str": [140],
+   "margines": "Драловъ[?]",
+   "kolumny": ["18", "1"],
+   "tekst": ["… десятого … | Января … восем- | надцатого … | … д. Горцовкѣ[?] | … ось дитя по | имени Іосифъ | … болѣзни конвульсіи", "Крестьянъ Мико- | лая[?] и Анны[?] изъ | Свитъ[?] Драловъ[?] | законныхъ супруг. | сынъ, имѣвшій | отъ роду одинъ | годъ. Сатановскаго | Костела прихожан", "… Его … | Іоаннъ Ладыго | … | того Костела | Января 20го …"],
+   "data": "1910-01-18",
+   "data_aktu": "1910-01-20",
+   "miejsce": "Horcówka",
+   "osoby": [
+    ["zmarły", "Józef", "Dral", "", "1 rok", "", "Horcówka"],
+    ["ojciec", "Mikołaj", "Dral", "", "", "włościanin", ""],
+    ["matka", "Anna", "Dral", "Świta", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska (Dral), miejscowości (Horcówka), imion rodziców (Mikołaj, Anna) i nazwiska panieńskiego matki (Świta)."
+  }
+ ],
+ "inne": ""
+}

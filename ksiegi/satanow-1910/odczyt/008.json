@@ -1,0 +1,106 @@
+{
+ "strony": [8, 9],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "11",
+   "str": [8, 9],
+   "margines": "Дронихъ[?]",
+   "kolumny": ["5", "", "20", "24"],
+   "tekst": ["… десятого …|Января двадцать четверта …|… Алоизій[?] … Іоанномъ|Ладыго[?] …", "… Кузьминской вол. Власія|и Розаліи изъ Кобылянскихъ Дроних[?]|… сынъ|… шійся …|Января двадцатого …|… Радковцы …", "… Иванъ Рату-|шный[?] и Еленою[?]|Андрея Дрогаго[?]|супругою."],
+   "data": "1910-01-20",
+   "data_aktu": "1910-01-24",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Alojzy", "Dronich", "", "", "", ""],
+    ["ojciec", "Błażej", "Dronich", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Dronich", "Kobylańska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Ratuszny", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Drogi", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Nazwisko dziecka na marginesie i w rubryce rodziców niepewne (Dronich?); imię dziecka (Alojzy?) i nazwiska chrzestnych (Ratuszny?, Drogi?) odczytane z wątpliwością."
+  },
+  {
+   "typ": "U",
+   "nr": "12",
+   "str": [8, 9],
+   "margines": "Франзовскихъ[?]",
+   "kolumny": ["", "7", "18", "24"],
+   "tekst": ["… десятого …|Января двадцать четверта …|… Елена … Іоанномъ|Ладыго[?] …", "… Юринецкой вол. Іосифа|и Францишки изъ Олещуковъ[?] Франзов[?]|… дочь|… аяся …|Января восемнадцатого …|… Будновки[?] …", "… Іосифъ Врона[?]|съ Маріею Шинской[?]|Романа[?] супру-|гою"],
+   "data": "1910-01-18",
+   "data_aktu": "1910-01-24",
+   "miejsce": "Budnówka",
+   "osoby": [
+    ["dziecko", "Helena", "Franzowska", "", "", "", ""],
+    ["ojciec", "Józef", "Franzowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Franzowska", "Oleszczuk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Wrona", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Szyńska", "", "", "żona Romana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Franzowska?), w rubryce rodziców jego koniec ściśnięty przy linii. Niepewne także: nazwisko panieńskie matki (Oleszczuk?), nazwiska chrzestnych (Wrona?, Szyńska?), imię męża chrzestnej (Roman?) i nazwa wsi (Budnówka?)."
+  },
+  {
+   "typ": "U",
+   "nr": "13",
+   "str": [8, 9],
+   "margines": "Гарпиковъ[?]",
+   "kolumny": ["", "8", "20", "26"],
+   "tekst": ["… десятого …|Января двадцать шеста …|… Юзефа … Іоанномъ|Ладыго[?] …", "… Кузьминской вол. Ивана|и Антонины изъ [...] Гарпиковъ[?]|… дочь|… аяся …|Января двадцатаго …|въ д. Терцовки[?] …", "… Михаилъ|Надкерничный[?] съ|Петронелею[?] Ста-|нислава Горы[?] супругою."],
+   "data": "1910-01-20",
+   "data_aktu": "1910-01-26",
+   "miejsce": "Tercówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Garpik", "", "", "", ""],
+    ["ojciec", "Jan", "Garpik", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Antonina", "Garpik", "", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Nadkerniczny", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Gora", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem: «Выдано спр. о рожд. № 133 17/II-68г.» (miesiąc w dacie dopisku niepewny) oraz daty nowego stylu pod datami urodzenia i chrztu: «2/II», «8/II». Imię dziecka podkreślone na czerwono. Nazwisko dziecka niepewne (Garpik?), w rubryce rodziców możliwe też «Гарниковъ»; nazwisko panieńskie matki nieczytelne; niepewne nazwiska chrzestnych (Nadkerniczny?, Gora?), imię chrzestnej (Petronela?) i nazwa wsi (Tercówka?)."
+  },
+  {
+   "typ": "U",
+   "nr": "14",
+   "str": [8, 9],
+   "margines": "Зимный[?]",
+   "kolumny": ["6", "", "26", "27"],
+   "tekst": ["… десятого …|Января двадцать седьмого …|… Антонъ[?] … Іоанномъ|Ладыго[?] …", "… Юринецкой вол. Ивана и Анны[?]|~~изъ~~ Смолинскихъ[?] Зимныхъ.|… сынъ|… аяся[?] …|Января двадцать шестого …|… Сатановки …", "… Ѳома До-|манскій съ Маріею|Семена Грабовскаго|супругою."],
+   "data": "1910-01-26",
+   "data_aktu": "1910-01-27",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Zimny", "", "", "", ""],
+    ["ojciec", "Jan", "Zimny", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Zimna", "Smolińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Tomasz", "Domański", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Grabowska", "", "", "żona Szymona", ""]
+   ],
+   "uwagi": "Część rubryki rodziców poprawiana ciemniejszym atramentem. Niepewne: imię matki (Anna?) i jej nazwisko panieńskie (Smolińska?), końcówka imienia dziecka."
+  },
+  {
+   "typ": "U",
+   "nr": "15",
+   "str": [8, 9],
+   "margines": "Яблонскихъ[?]",
+   "kolumny": ["", "9", "27", "28"],
+   "tekst": ["… десятого …|Января двадцать восьмо …|… Аделя[?] … Іоанномъ|Ладыго[?] …", "… Юринецкой вол. Александра и|Викторіи изъ Марчевскихъ[?] Яблонскихъ[?]|… дочь|… аяся …|Января двадцать седьмого …|въ м.[?] Сатановки …", "… Лаврентій Мар-|чевскій съ Анною Ива-|на Вишнишина[?]|супругою."],
+   "data": "1910-01-27",
+   "data_aktu": "1910-01-28",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Adela", "Jabłońska", "", "", "", ""],
+    ["ojciec", "Aleksander", "Jabłoński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Wiktoria", "Jabłońska", "Marczewska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wawrzyniec", "Marczewski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Wiszniszyn", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Dół strony lewej ucięty na zdjęciu, początek nazwiska na marginesie słabo widoczny; nazwisko dziecka (Jabłońska?) niepewne. Niepewne także: imię dziecka (Adela?), nazwisko panieńskie matki (Marczewska?) i nazwisko chrzestnej (Wiszniszyn?)."
+  }
+ ],
+ "inne": ""
+}

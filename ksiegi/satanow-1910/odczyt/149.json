@@ -1,0 +1,183 @@
+{
+ "strony": [149, 150],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "51",
+   "str": [149],
+   "margines": "Войталюковъ[?]",
+   "kolumny": ["9", "2"],
+   "tekst": ["… десятого …|Апрѣля … девя-|того …|… Бубновкѣ|… ось дитя по|имени Иванъ.|… болѣзни конвуль|сіи", "Крестьянъ Николая|и Маріанны[?] изъ|Шпильскихъ[?] Вой|талюковъ[?], закон-|ныхъ супруговъ сынъ|имѣвшій отъ роду|два года Сата-|новскаго косте|ла прихожанинъ[?]", "… Его …|Іоаннъ Ладыго[?]|…|того Костела|Апрѣля 11го …|…"],
+   "data": "1910-04-09",
+   "data_aktu": "1910-04-11",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["zmarły", "Jan", "Wojtaluk", "", "2 lata", "syn Mikołaja", "Bubnówka"],
+    ["ojciec", "Mikołaj", "Wojtaluk", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Wojtaluk", "Szpilska", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska Wojtaluk (Войталюковъ), imienia matki i jej nazwiska panieńskiego (Szpilska?)."
+  },
+  {
+   "typ": "Z",
+   "nr": "52",
+   "str": [149],
+   "margines": "Воляниновъ[?]",
+   "kolumny": ["12", "1/2"],
+   "tekst": ["… десято- …|Апрѣля … двѣнад-|цатого …|… Борщовкѣ|… ось дитя по|имени Карлъ[?]|… болѣзни конвульсіи", "Крестьянъ Миха|ила и Гонораты|изъ Вираговъ[?] Во|ляниновъ[?] закон|ныхъ супруговъ|сынъ, имѣвшій|отъ роду полгода|Сатановскаго|костела прихожа[?]", "… Его …|Іоаннъ Ладыго[?]|…|того Костела|Апрѣля 14 …|…"],
+   "data": "1910-04-12",
+   "data_aktu": "1910-04-14",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Karol", "Wolanin", "", "pół roku", "syn Michała", "Borszczówka"],
+    ["ojciec", "Michał", "Wolanin", "", "", "włościanin", ""],
+    ["matka", "Honorata", "Wolanin", "Wirag", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie imienia dziecka (Karol?), nazwiska Wolanin (Воляниновъ / Валяниновъ) i nazwiska panieńskiego matki (Wirag?)."
+  },
+  {
+   "typ": "Z",
+   "nr": "53",
+   "str": [149],
+   "margines": "Колюсова[?]",
+   "kolumny": ["14", "43"],
+   "tekst": ["… десятого …|Апрѣля … четыр-|надцатого …|… Турчинцахъ[?]|… ась крестьянка|Анела[?] изъ Себестьянских[?]|Колюсовъ[?]|… болѣзни родовъ.", "Оставшагося вдовца|Николая Колюсо[?]|жена, жена[?] имѣв|шая отъ роду со-|рокъ три года, Са|танов. костела|прихожанка оста|вила сына Ста-|нислава.", "… Ея …|Іоаннъ Ладыго[?]|…|того Костела|Апрѣля 16 …|…"],
+   "data": "1910-04-14",
+   "data_aktu": "1910-04-16",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["zmarły", "Aniela", "Kolus", "Sebestiańska", "43 lata", "włościanka", "Turczyńce"],
+    ["mąż", "Mikołaj", "Kolus", "", "", "wdowiec", ""],
+    ["syn", "Stanisław", "Kolus", "", "", "", ""]
+   ],
+   "uwagi": "Zmarła przy porodzie. Niepewne odczytanie: imię zmarłej (Aniela? może Agnieszka lub Anna), nazwisko Kolus (Колюсова / Коммосова), nazwisko panieńskie, miejscowość (Turczyńce?)."
+  },
+  {
+   "typ": "Z",
+   "nr": "54",
+   "str": [149],
+   "margines": "Цѣцвѣровъ[?]",
+   "kolumny": ["19", "2"],
+   "tekst": ["… десятого …|Апрѣля … девятн-|надцато …|… Бубновкѣ|… ось дитя по име|ни Маріанна[?], отъ|болѣзни тифа", "Крестьянъ Ста-|нислава и Анели[?]|изъ Коханскихъ|Цѣцвѣровъ[?], за-|конныхъ супругов|дочь, имѣвшая|отъ роду два года,|Сатановскаго|костела прихожан[?]", "… Ея …|Іоаннъ Ладыго[?]|…|того Костела|Апрѣля 21 …|…"],
+   "data": "1910-04-19",
+   "data_aktu": "1910-04-21",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["zmarły", "Marianna", "Ciećwier", "", "2 lata", "córka Stanisława", "Bubnówka"],
+    ["ojciec", "Stanisław", "Ciećwier", "", "", "włościanin", ""],
+    ["matka", "Aniela", "Ciećwier", "Kochańska", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko (Цѣцвѣровъ, na marginesie może Цѣцвѣковъ), imię dziecka (Marianna?) i imię matki (Aniela? może Agnieszka)."
+  },
+  {
+   "typ": "Z",
+   "nr": "55",
+   "str": [149],
+   "margines": "Войталюкова[?]",
+   "kolumny": ["28", "1/2"],
+   "tekst": ["… десятого …|Апрѣля … двадцать|восьмого …|… Бубновкѣ|… ось дитя по|имени Анна.|… болѣзни конвульсіи", "Крестьянъ Мартин.|Юстины изъ Зембовъ[?]|Войталюковъ[?], за|конныхъ супруговъ|дочь, имѣвшая|отъ роду полто-|ра года, Сатановс|каго костела прихо|жанка[?].", "… Ея …|Іоаннъ Ладыго[?]|…|того Костела|Апрѣля 30го …|…"],
+   "data": "1910-04-28",
+   "data_aktu": "1910-04-30",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["zmarły", "Anna", "Wojtaluk", "", "1,5 roku", "córka Marcina", "Bubnówka"],
+    ["ojciec", "Marcin", "Wojtaluk", "", "", "włościanin", ""],
+    ["matka", "Justyna", "Wojtaluk", "Zemba", "", "włościanka", ""]
+   ],
+   "uwagi": "Wiek rozbieżny: w kolumnie 1/2, w tekście półtora roku. Niepewne odczytanie nazwiska Wojtaluk i nazwiska panieńskiego matki (Zemba?)."
+  },
+  {
+   "typ": "Z",
+   "nr": "56",
+   "str": [150],
+   "margines": "Середова",
+   "kolumny": ["1", "75"],
+   "tekst": ["… десятого …|Мая … перво-|го …|… Климковкѣ[?]|… ась крестьянка Ане[?]|ля[?] Середова.|… болѣзни тифа, была|пріобщена св. Тайнъ", "Вдова имѣвшая отъ|роду семьдесятъ пять|лѣтъ, Сатановскаго|костела прихожан|ка, оставила дѣ-|тей Іосифа, Роза|лію, Варвару и|Еву", "… Ея …|Іоаннъ Ладыго[?]|…|того Костела|Мая 3го …|…"],
+   "data": "1910-05-01",
+   "data_aktu": "1910-05-03",
+   "miejsce": "Klimkówka",
+   "osoby": [
+    ["zmarły", "Aniela", "Sereda", "", "75 lat", "włościanka, wdowa", "Klimkówka"],
+    ["syn", "Józef", "Sereda", "", "", "", ""],
+    ["córka", "Rozalia", "Sereda", "", "", "", ""],
+    ["córka", "Barbara", "Sereda", "", "", "", ""],
+    ["córka", "Ewa", "Sereda", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie imienia zmarłej (Aniela?) i miejscowości (Климковкѣ / Клиновкѣ)."
+  },
+  {
+   "typ": "Z",
+   "nr": "57",
+   "str": [150],
+   "margines": "Курчицъ[?]",
+   "kolumny": ["4", "70"],
+   "tekst": ["… десятого …|Февраля … чет-|вертаго …|… Сатановкѣ|… ся Австрійскій|подданный Карлъ Курчиц[?]|… болѣзни ревматизма|былъ пріобщенъ св. Тайнъ", "Вдовъ имѣвшій отъ|роду семьдесятъ|лѣтъ Сатановс|каго костела при|хожанинъ оста-|вилъ дѣтей Анас|тасію и Елену.", "… Его …|Іоаннъ Ладыго[?]|…|того Костела|Февраля 6го[?] …|…"],
+   "data": "1910-02-04",
+   "data_aktu": "1910-02-06",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Karol", "Kurczyc", "", "70 lat", "poddany austriacki, wdowiec", "Satanówka"],
+    ["córka", "Anastazja", "Kurczyc", "", "", "", ""],
+    ["córka", "Helena", "Kurczyc", "", "", "", ""]
+   ],
+   "uwagi": "Zgon z lutego wpisany między wpisami majowymi. Niepewne odczytanie nazwiska (Курчицъ / Курпицъ) i dnia pogrzebu (6?)."
+  },
+  {
+   "typ": "Z",
+   "nr": "58",
+   "str": [150],
+   "margines": "Новаковъ",
+   "kolumny": ["3", "21"],
+   "tekst": ["… десятаго …|Мая … третья|яго …|… Сатановкѣ|… ся юноша по|имени Іосифъ, отъ|болѣзни чахотки былъ|пріобщенъ св. Тайнъ.", "Крестьянъ Ивана|и Францишки изъ Ко[?]|таковъ[?] Новаковъ,|законныхъ суп-|руговъ сынъ, имѣв|шій отъ роду двад-|цать одинъ годъ|Сатанов. костел.|прихожанинъ", "… Его …|Іоаннъ Ладыго[?]|…|того Костела|Мая 5го …|…"],
+   "data": "1910-05-03",
+   "data_aktu": "1910-05-05",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Józef", "Nowak", "", "21 lat", "syn Jana", "Satanówka"],
+    ["ojciec", "Jan", "Nowak", "", "", "włościanin", ""],
+    ["matka", "Franciszka", "Nowak", "Kotak", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Kotak? Potak?)."
+  },
+  {
+   "typ": "Z",
+   "nr": "59",
+   "str": [150],
+   "margines": "Гарлинкъ[?]",
+   "kolumny": ["1", "88"],
+   "tekst": ["… десятог …|Мая … перва-|го …|… Борщовкѣ.|… ась кр. Аполонія|изъ Басовъ[?] Гарлинкъ[?]|… старости лѣтъ была|пріобщена св. Тайнъ.", "Вдова имѣвшая отъ|роду восемьдесятъ|восемь лѣтъ Сата|новскаго костела|прихожанка ос|тавила дѣтей|Станислава и Анну", "… Ея …|Іоаннъ Ладыго[?]|…|того Костела|Мая 3го …|…"],
+   "data": "1910-05-01",
+   "data_aktu": "1910-05-03",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Apolonia", "Garlink", "Bas", "88 lat", "włościanka, wdowa", "Borszczówka"],
+    ["syn", "Stanisław", "Garlink", "", "", "", ""],
+    ["córka", "Anna", "Garlink", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko niepewne (Гарлинкъ / Гарлицкъ / Гарникъ), także nazwisko panieńskie (Bas?)."
+  },
+  {
+   "typ": "Z",
+   "nr": "60",
+   "str": [150],
+   "margines": "Курмановскій[?]",
+   "kolumny": ["12", "1/2"],
+   "tekst": ["… десято- …|Мая … двѣнад|цатого …|… Войтовинѣ[?]|… ось дитя по|имени Маріанна|… болѣзни коклюша", "Крестьянъ Михаила|и Розаліи изъ Рыбовъ[?]|Курмановскихъ[?],|законныхъ суп-|руговъ дочь, имѣв|шая отъ роду пол-|тора года, Сата|новскаго костела|прихожанка[?].", "… Ея …|Іоаннъ Ладыго[?]|…|того Костела|Мая 14го …|…"],
+   "data": "1910-05-12",
+   "data_aktu": "1910-05-14",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["zmarły", "Marianna", "Kurmanowska", "", "1,5 roku", "córka Michała", "Wojtowina"],
+    ["ojciec", "Michał", "Kurmanowski", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Kurmanowska", "Ryba", "", "włościanka", ""]
+   ],
+   "uwagi": "Wiek rozbieżny: w kolumnie 1/2, w tekście półtora roku. Niepewne odczytanie: nazwisko (Курмановскій / Кульмановскій), nazwisko panieńskie matki (Ryba?) i miejscowość (Wojtowina?)."
+  }
+ ],
+ "inne": ""
+}

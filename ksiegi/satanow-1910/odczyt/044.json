@@ -1,0 +1,106 @@
+{
+ "strony": [44, 45],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "101",
+   "str": [44, 45],
+   "margines": "Греньковъ[?]",
+   "kolumny": ["", "51.", "21", "24"],
+   "tekst": ["… десятого … | Мая двадцать четверт. … | … Вероника … Іоанном | Ладыно[?] …", "… Сатановской[?] вол. Исидора | … Брониславы изъ Шиманъ[?] Греньков[?] | … дочь | … аяся … | Мая двадцать перваго … | … м. Сатановѣ …", "… Александръ Стемб[?] | левскій[?], съ Магдале- | ною Севастіана | Иваницкаго супр"],
+   "data": "1910-05-21",
+   "data_aktu": "1910-05-24",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Weronika", "Greńków", "", "", "", ""],
+    ["ojciec", "Izydor", "Greńków", "", "", "włościanin", ""],
+    ["matka", "Bronisława", "Greńków", "Szyman", "", "włościanka", ""],
+    ["chrzestny", "Aleksander", "Stemblewski", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Iwanicka", "", "", "żona Sebastiana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Греньковъ lub Гриньковъ (Greńków / Hryńków, forma podstawowa może brzmieć Greńko / Hryńko). Niepewne także nazwisko panieńskie matki (Шиманъ, może skrót od Шиманскихъ), nazwisko chrzestnego i nazwa gminy (wołosti)."
+  },
+  {
+   "typ": "U",
+   "nr": "102",
+   "str": [44, 45],
+   "margines": "Калитовъ[?]",
+   "kolumny": ["", "52.", "24", "25"],
+   "tekst": ["… десятого … | Мая двадцать пятого … | … Бронислава … Іоанном | Ладыно[?] …", "… Юринецкой вол. Мартин. | … Еввы изъ Возняковъ[?] Калитов[?] | … дочь | … аяся … | Мая двадцать четвертаго … | … д.[?] Войтовин.[?] …", "… Антонъ | Колодзѣй, съ Лу- | ціей Петра Яб- | лонскаго супруг"],
+   "data": "1910-05-24",
+   "data_aktu": "1910-05-25",
+   "miejsce": "Wójtowina",
+   "osoby": [
+    ["dziecko", "Bronisława", "Kalita", "", "", "", ""],
+    ["ojciec", "Marcin", "Kalita", "", "", "włościanin", ""],
+    ["matka", "Ewa", "Kalita", "Woźniak", "", "włościanka", ""],
+    ["chrzestny", "Antoni", "Kołodziej", "", "", "włościanin", ""],
+    ["chrzestna", "Łucja", "Jabłońska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Калитовъ, możliwe też Капитовъ lub Камитовъ. Niepewne nazwisko panieńskie matki (Возняковъ) i nazwa miejscowości (Войтовин.)."
+  },
+  {
+   "typ": "U",
+   "nr": "103",
+   "str": [44, 45],
+   "margines": "Ницпаневъ[?]",
+   "kolumny": ["", "53.", "22", "25"],
+   "tekst": ["… десятого … | Мая двадцать пятого … | … Анеля[?] … Іоанном | Ладыно[?] …", "… Юринецкой вол. Михаила | … Маріанны изъ Грудецкихъ[?] Ницпанов[?] | … дочь | … аяся … | Мая двадцать второго … | … д.[?] Бубновкѣ[?] …", "… Павелъ Грудец-[?] | кій, съ Анастасіей | Николая Грудецкаго[?] | супругою"],
+   "data": "1910-05-22",
+   "data_aktu": "1910-05-25",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Nicpań", "", "", "", ""],
+    ["ojciec", "Michał", "Nicpań", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Nicpań", "Grudecka", "", "włościanka", ""],
+    ["chrzestny", "Paweł", "Grudecki", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Grudecka", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Późniejsza adnotacja niebieskim atramentem: «Выдано | спр. о рожд. № 235 | 22/III 66г.» i nieczytelny podpis; imię dziecka podkreślone na czerwono. Zakończenie nazwiska różne: na marginesie Ницпаневъ, w kolumnie rodziców raczej Ницпанов (forma podstawowa może brzmieć Nicpoń). Nazwisko Грудецкій niepewne, możliwe Рудецкій. Imię dziecka i nazwa miejscowości również odczytane z wątpliwością."
+  },
+  {
+   "typ": "U",
+   "nr": "104",
+   "str": [44, 45],
+   "margines": "Цисневичовъ",
+   "kolumny": ["", "54", "24", "25"],
+   "tekst": ["… десятого … | Мая двадцать пятого … | … Елена … Іоанно | Ладыно[?] …", "… Кузьминск. вол. Антона | … Маріи изъ Фенисовъ[?] Цисневичов | … дочь | … аяся … | Мая двадцать четвертаго … | … Юринцахъ …", "… Антонъ Са- | вицкій съ Анто- | ниною Цисне- | вичъ дѣвицею."],
+   "data": "1910-05-24",
+   "data_aktu": "1910-05-25",
+   "miejsce": "Juryńce",
+   "osoby": [
+    ["dziecko", "Helena", "Cisniewicz", "", "", "", ""],
+    ["ojciec", "Antoni", "Cisniewicz", "", "", "włościanin", ""],
+    ["matka", "Maria", "Cisniewicz", "Fenis", "", "włościanka", ""],
+    ["chrzestny", "Antoni", "Sawicki", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Cisniewicz", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Фенисовъ, może Фениковъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "105",
+   "str": [44, 45],
+   "margines": "Комалковъ[?]",
+   "kolumny": ["51", "", "28", "30."],
+   "tekst": ["… десятого … | Мая тридцатого … | … Брониславъ … Іоанном | Ладыно[?]. …", "… Кузьминск. вол. Карла | … Маріанны изъ Сѣковъ[?] Комалков[?] | … сынъ | … ійся … | Мая двадцать восьмого … | … Радковцы[?] …", "… Иванъ Юла[?], | съ Розаліей Петра | Яро[...]аго[?] супру- | гою"],
+   "data": "1910-05-28",
+   "data_aktu": "1910-05-30",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Komałków", "", "", "", ""],
+    ["ojciec", "Karol", "Komałków", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Komałków", "Siek", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Juła", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Комалковъ, możliwe też Кошалковъ lub Комарковъ (forma podstawowa może brzmieć Komałko / Koszałko). Niepewne nazwisko panieńskie matki (Сѣковъ), nazwisko chrzestnego (Юла, może Юно) i nazwa miejscowości; nazwisko chrzestnej nieczytelne (Яро...аго)."
+  }
+ ],
+ "inne": ""
+}

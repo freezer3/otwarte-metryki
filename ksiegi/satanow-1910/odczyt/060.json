@@ -1,0 +1,106 @@
+{
+ "strony": [60, 61],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "141",
+   "str": [60, 61],
+   "margines": "Пѣлюховъ[?]",
+   "kolumny": ["63", "\" 2", "20", "25"],
+   "tekst": ["… десятого …|Іюля двадцать пятого …|Илья … Іоанномъ|Ладою[?] …", "… Юринецкой вол. Іосифа и Маріан-|ны изъ Бѣлявскихъ Пѣлюховъ[?]|… сынъ|…ійся …|Іюля двадцатого …|… д. Бубновкѣ …", "…|… Иванъ Богушъ[?],|съ Эмиліею Станис-|лава Войталюка[?]|супругою."],
+   "data": "1910-07-20",
+   "data_aktu": "1910-07-25",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Eliasz", "Pieluch", "", "", "", ""],
+    ["ojciec", "Józef", "Pieluch", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Pieluch", "Bielawska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Bogusz", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia", "Wojtaluk", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Пѣлюховъ albo Пѣтюховъ (Pieluch / Pietiuch). Nazwisko chrzestnego (Bogusz) niepewne. Nazwisko Wojtaluk niepewne. W kolumnie płci żeńskiej widoczna przy znaku powtórzenia cyfra 2, znaczenie niejasne. Nazwisko księdza (Ладою) niepewne, tak samo we wszystkich wpisach na tej stronie."
+  },
+  {
+   "typ": "U",
+   "nr": "142",
+   "str": [60, 61],
+   "margines": "Михалюковъ",
+   "kolumny": ["", "79", "22", "25"],
+   "tekst": ["… десятого …|Іюля двадцать пятаго …|Марія … Іоанномъ|Ладою[?] …", "… Юринецкой вол. Ивана и|Маріанны изъ Грабовскихъ Миха-|люковъ|… дочь|…аяся …|Іюля двадцать второго …|… с. Сатановкѣ …", "…|… Иванъ Паясъ[?]|съ Маріею Ивана|Козловскаго супру-|гою."],
+   "data": "1910-07-22",
+   "data_aktu": "1910-07-25",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Maria", "Michaluk", "", "", "", ""],
+    ["ojciec", "Jan", "Michaluk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Michaluk", "Grabowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Pajas", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Kozłowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Pajas) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "143",
+   "str": [60, 61],
+   "margines": "Дзиковскихъ",
+   "kolumny": ["64", "", "24", "25"],
+   "tekst": ["… десятого …|Іюля двадцать пятого …|Іосифъ … Іоанномъ|Ладою[?] …", "… Юринецкой вол. Франца и Ан-|ны изъ Городецкихъ Дзиковскихъ|… сынъ|…ійся …|Іюля двадцать четвертаго …|… д. Жаневкѣ[?] …", "…|… Казимиръ Шер-|шунъ[?], съ Марцели-|ною[?] Ивана Блинарс-|каго[?] супругою."],
+   "data": "1910-07-24",
+   "data_aktu": "1910-07-25",
+   "miejsce": "Żaniewka",
+   "osoby": [
+    ["dziecko", "Józef", "Dzikowski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Dzikowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Dzikowska", "Horodecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kazimierz", "Szerszun", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Blinarska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwa wsi (Жаневкѣ), nazwisko chrzestnego (Szerszun), imię i nazwisko chrzestnej (Marcelina Blinarska)."
+  },
+  {
+   "typ": "U",
+   "nr": "144",
+   "str": [60, 61],
+   "margines": "Францовскихъ[?]",
+   "kolumny": ["", "80", "23", "25"],
+   "tekst": ["… десятого …|Іюля двадцать пятого …|Христина … Іоанномъ|Ладою[?] …", "… Юринецкой вол. Мартина|и Юзефы изъ Войталюковъ[?] Францовс[?]|… дочь|…аяся …|Іюля двадцать третьяго …|… д. Бубновкѣ …", "…|… Степанъ Вой-|талюкъ[?], съ Кароли-|ною Іосифа Янцовс-|каго[?] супругою."],
+   "data": "1910-07-23",
+   "data_aktu": "1910-07-25",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Krystyna", "Francowska", "", "", "", ""],
+    ["ojciec", "Marcin", "Francowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Józefa", "Francowska", "Wojtaluk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szczepan", "Wojtaluk", "", "", "włościanin", ""],
+    ["chrzestna", "Karolina", "Jancowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie Францовскихъ (może Франзовскихъ), w kolumnie rodziców koniec nazwiska nieczytelny przy linii (Францовс albo Францовъ). Nazwiska Wojtaluk i Jancowska niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "145",
+   "str": [60, 61],
+   "margines": "Подгурскихъ",
+   "kolumny": ["65", "", "28 Іюля", "1."],
+   "tekst": ["… десятого …|Августа перваго …|Іоаннъ … Іоанномъ|Ладою[?] …", "… Юринецкой волости [...] и Ан-|ны[?] изъ Смолинскихъ[?] Подгурскихъ|… сынъ,|…ійся …|Іюля двадцать восьмого …|… м. Сатановѣ …", "…|… Михаилъ|Гуть[?], съ Анною|Степана Подгурс-|каго супругою."],
+   "data": "1910-07-28",
+   "data_aktu": "1910-08-01",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Jan", "Podgurski", "", "", "", ""],
+    ["ojciec", "", "Podgurski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Podgurska", "Smolińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Gut", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Podgurska", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Imię ojca nieczytelne (krótkie słowo przed „и”). Imię matki (Anna) niepewne. Nazwisko panieńskie matki niepewne: Смолинскихъ albo Столинскихъ. Nazwisko chrzestnego (Gut) niepewne."
+  }
+ ],
+ "inne": ""
+}

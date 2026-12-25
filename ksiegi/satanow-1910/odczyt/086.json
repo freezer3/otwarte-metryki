@@ -1,0 +1,106 @@
+{
+ "strony": [86, 87],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "206",
+   "str": [86, 87],
+   "margines": "Крыпскихъ[?]",
+   "kolumny": ["", "112", "23", "24"],
+   "tekst": ["… десятого …|Октября двадцать третья[?] …|…|…|Юзефа … Іоанном|Ладою[?] …|…", "… Кузьминск[?] вол. Каменец. у.|Ивана и Анны съ Козловскихъ Крыпс-|кихъ[?]|… дочь|… аяся …|октября двадцать третья …|въ д. Войтовинѣ[?] …|…", "…|… Николай|Космоса[?] съ Анной[?]|Антона Лукаскаго[?]|супругою.", ""],
+   "data": "1910-10-23",
+   "data_aktu": "1910-10-24",
+   "miejsce": "Wójtowina",
+   "osoby": [
+    ["dziecko", "Józefa", "Krypska", "", "", "", ""],
+    ["ojciec", "Jan", "Krypski", "", "", "włościanin", ""],
+    ["matka", "Anna", "Krypska", "Kozłowska", "", "włościanka", ""],
+    ["chrzestny", "Mikołaj", "Kosmosa", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Lukaska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Data chrztu: w kolumnie 24, w tekście słownie raczej dwudziesty trzeci. Nazwisko Krypski niepewne (możliwe Kryński). Niepewne odczyty: nazwa wsi, nazwisko chrzestnego, imię i nazwisko chrzestnej. Nazwa gminy poprawiana w rękopisie."
+  },
+  {
+   "typ": "U",
+   "nr": "207",
+   "str": [86, 87],
+   "margines": "Крамаровъ[?]",
+   "kolumny": ["95", "", "23", "24"],
+   "tekst": ["… десятого …|Октября двадцать четвертаго[?] …|…|…|Іосифъ[?] … Іоанно[м]|Ладою[?] …|…", "… Юринецкой вол. Франца|и Аполоніи съ Литвицкихъ[?] Крамаров[?]|… сынъ|… ійся …|Октября двадцать третья …|въ с. Иванковцахъ …|…", "…|… Войтехъ[?]|Щепанко[?] съ Мар-|целиной[?] Іосифа|Земяна[?] супругою.", ""],
+   "data": "1910-10-23",
+   "data_aktu": "1910-10-24",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Józef", "Kramar", "", "", "", ""],
+    ["ojciec", "Franciszek", "Kramar", "", "", "włościanin", ""],
+    ["matka", "Apolonia", "Kramar", "Litwicka", "", "włościanka", ""],
+    ["chrzestny", "Wojciech", "Szczepanko", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Zeman", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczyty: imię dziecka, nazwisko panieńskie matki, imię i nazwisko chrzestnego, imię i nazwisko chrzestnej (Земяна: Zeman lub Ziemian). Nazwisko rodziców na końcu wiersza niewyraźne, przyjęte według marginesu."
+  },
+  {
+   "typ": "U",
+   "nr": "208",
+   "str": [86, 87],
+   "margines": "Столинскихъ[?]",
+   "kolumny": ["", "113", "24", "25"],
+   "tekst": ["… десятого …|Октября двадцать пятого …|…|…|Антонина[?] … Іоанно[м]|Ладою[?] …|…", "… Юринецкой вол. Михаила[?]|и Анны съ Костюковъ[?] Столинскихъ[?]|… сынъ|… ійся …|октября двадцать четверта[го] …|въ д Сатановкѣ …|…", "…|… Діонисій|Воляновскій[?] съ|Антониной Ми-|хаила Космоса[?] супр.", ""],
+   "data": "1910-10-24",
+   "data_aktu": "1910-10-25",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Antonina", "Stolińska", "", "", "", ""],
+    ["ojciec", "Michał", "Stoliński", "", "", "włościanin", ""],
+    ["matka", "Anna", "Stolińska", "Kostiuk", "", "włościanka", ""],
+    ["chrzestny", "Dionizy", "Wolanowski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Kosmosa", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Sprzeczność co do płci: numer w kolumnie żeńskiej i imię żeńskie, lecz w tekście o rodzicach \"сынъ\" i \"родившійся\". Niepewne odczyty: imię dziecka, imię ojca, nazwisko rodziny, nazwisko panieńskie matki, nazwiska chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "209",
+   "str": [86, 87],
+   "margines": "Сѣковъ[?]",
+   "kolumny": ["", "114", "30", "31"],
+   "tekst": ["… десятого …|Октября тридцать перваго …|…|…|Вероника … Іоанно[м]|Ладою[?] …|…", "… Кузьминской вол. Степана и|Анны съ Повонскихъ[?] Сѣковъ[?]|… дочь|… аяся …|Октября тридцатого …|въ д. Борщовкѣ[?] …|…", "…|… Александр|Космоса[?] съ Гоно-|ратой[?] Михаила[?]|Волянина[?] супр.", ""],
+   "data": "1910-10-30",
+   "data_aktu": "1910-10-31",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Weronika", "Sek", "", "", "", ""],
+    ["ojciec", "Szczepan", "Sek", "", "", "włościanin", ""],
+    ["matka", "Anna", "Sek", "Powońska", "", "włościanka", ""],
+    ["chrzestny", "Aleksander", "Kosmosa", "", "", "włościanin", ""],
+    ["chrzestna", "Honorata", "Wolanin", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Późniejsze dopiski fioletowym atramentem: pod datami \"12/XI\" i \"13/XI\" (daty nowego stylu) oraz \"Выдано I-БВ № 392746 20/III[?] 76 г.\" (wydano dokument; odczyt miesiąca i roku niepewny). Niepewne odczyty: nazwisko rodziny (Sek lub Sik), nazwisko panieńskie matki, nazwa wsi, nazwisko chrzestnego, imię i nazwisko chrzestnej oraz imię jej męża."
+  },
+  {
+   "typ": "U",
+   "nr": "210",
+   "str": [86, 87],
+   "margines": "Мшиискевичей[?]",
+   "kolumny": ["", "115", "30", "31"],
+   "tekst": ["… десятого …|октября тридцать перва[го] …|…|…|Елисавета … Іоанном|Ладою[?] …|…", "… Юринецкой вол. Николая|и Розаліи съ Стахурскихъ[?] Мши[...]|… дочь|… аяся …|Октября тридцатого …|въ с. Юринцахъ …|…", "…|… Петръ Ко-|нецкій[?] съ Франци-|шкой[?] Антона Бржe-|зицкаго[?] супругою.", ""],
+   "data": "1910-10-30",
+   "data_aktu": "1910-10-31",
+   "miejsce": "Juryńce",
+   "osoby": [
+    ["dziecko", "Elżbieta", "Mszyskiewicz", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Mszyskiewicz", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Mszyskiewicz", "Stachurska", "", "włościanka", ""],
+    ["chrzestny", "Piotr", "Konecki", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Brzezicka", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko rodziny bardzo niepewne: na marginesie zapis nieczytelny w środkowej części (możliwe Мшанскевичей, Минискевичей lub podobne), w kolumnie rodziców koniec nazwiska zachodzi na druk; do sprawdzenia z innymi wpisami. Niepewne odczyty także: nazwisko panieńskie matki, nazwiska chrzestnych."
+  }
+ ],
+ "inne": ""
+}

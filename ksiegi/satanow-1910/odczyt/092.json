@@ -1,0 +1,105 @@
+{
+ "strony": [92, 93],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "221",
+   "str": [92, 93],
+   "margines": "Незаконорожд[?]",
+   "kolumny": ["", "120", "13", "14"],
+   "tekst": ["… десятаго … | Ноября четырнадцатаго … | Бронислав- … Іоанн[?] | Сладоно[?]. …", "…ки Кузьминской вол. | Антонины[?] съ Котановъ[?] Кидовой[?] | … /. дочь | …аяся внѣбрачн[?] … | Ноября тринадцатаго … | … д. Борщовкѣ. …", "… Иванъ Со- | борыскій[?] съ Анной | Антона Возакань[?] | на[?] супругою", ""],
+   "data": "1910-11-13",
+   "data_aktu": "1910-11-14",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bronisława", "", "", "", "", ""],
+    ["matka", "Antonina", "Kidow", "Kotan", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Soboryski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Wozakan", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Dziecko nieślubne (na marginesie zamiast nazwiska „Незаконорожд”); przy drukowanych słowach „законныхъ супруговъ” znak odsyłacza i dopisek nad wierszem, odczyt niepewny. Końcówka imienia dziecka niedopisana, płeć żeńska według rubryki. Niepewny odczyt: imię matki Antonina, nazwiska Kidow (może Kitow), Kotan, Soboryski, Wozakan. Nazwisko księdza niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "222",
+   "str": [92, 93],
+   "margines": "Вояковскихъ[?]",
+   "kolumny": ["", "121", "10", "14"],
+   "tekst": ["… десятаго … | Ноября четырнадцатаго … | Юзефа … Іоанн[?] | Сладоно[?]. …", "… Юринецкой[?] вол. Діонизія и | Антонины съ Смолинскихъ[?] Вояковских[?] | … доч[?] | …аяся … | Ноября десятаго … | … Сатановкѣ[?] …", "… Михаилъ | Смолинскій[?] | съ Маріанной Михаи- | ла Фатовскаго[?] супругою.", ""],
+   "data": "1910-11-10",
+   "data_aktu": "1910-11-14",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Wojakowska", "", "", "", ""],
+    ["ojciec", "Dionizy", "Wojakowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Wojakowska", "Smolińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Smoliński", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Fatowska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie poprawiane, może Wojanowski; w rubryce rodziców raczej Вояковских. Nazwisko Smoliński niepewne (może Semoliński lub Smolicki), Fatowski niepewne. Miejscowość odczytana jako Satanówka, odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "223",
+   "str": [92, 93],
+   "margines": "Свинжонъ[?]",
+   "kolumny": ["", "122", "15", "16"],
+   "tekst": ["… десятаго … | Ноября шестнадцатаго … | Юзефа … Іоанн[?] | Сладоно[?]. …", "… Кузьминской вол. Антона и | Анны съ Садовыхъ Свинжонъ[?] | … дочь | …аяся … | Ноября пятнадцатаго … | … д. Борщовкѣ. …", "… Андрей | Юха[?] съ Анаста- | сіей Павла Садоваго | супругою.", ""],
+   "data": "1910-11-15",
+   "data_aktu": "1910-11-16",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Świnżon", "", "", "", ""],
+    ["ojciec", "Antoni", "Świnżon", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Świnżon", "Sadowy", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Andrzej", "Jucha", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Sadowy", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców bardzo niepewne: środkowa litera nieczytelna na marginesie i w rubryce rodziców (Свинжонъ, Свинконъ lub Свингонъ); prawdopodobnie to samo nazwisko co we wpisie 225. Nazwisko chrzestnego Jucha niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "224",
+   "str": [92, 93],
+   "margines": "Палинскихъ[?]",
+   "kolumny": ["102", "", "9", "15"],
+   "tekst": ["… десятаго … | Ноября пятнадцатаго … | Болеславъ … Іоанном[?] | Сладоно[?]. …", "… Сарновской вол. Іосифа и Ро- | заліи съ Марчевскихъ Палинскихъ[?] | … сынъ | …ійся … | Ноября девятаго … | … м. Сатановѣ …", "… Иванъ Мар- | чевскій съ Маріей | Ивана Марчевскаго | супругою.", ""],
+   "data": "1910-11-09",
+   "data_aktu": "1910-11-15",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Bolesław", "Paliński", "", "", "", ""],
+    ["ojciec", "Józef", "Paliński", "", "", "włościanin", "gmina Sarnów"],
+    ["matka", "Rozalia", "Palińska", "Marczewska", "", "włościanka", "gmina Sarnów"],
+    ["chrzestny", "Jan", "Marczewski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Marczewska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko Paliński niepewne co do środkowych liter (może Paminski)."
+  },
+  {
+   "typ": "U",
+   "nr": "225",
+   "str": [92, 93],
+   "margines": "Свинжонъ[?]",
+   "kolumny": ["103", "", "16", "17"],
+   "tekst": ["… десятаго … | Ноября семьнадцатаго … | Брониславъ … Іоанном[?] | Сладоно[?]. …", "… Кузьминской вол. Ивана | и Анны съ Кобылянскихъ Свинжонъ[?] | … сынъ | …ійся … | Ноября шестнадцатаго … | … д. Борщовкѣ. …", "… Павелъ Ко- | былянскій съ | Павлиной Антона | Гольчина[?] супругою.", ""],
+   "data": "1910-11-16",
+   "data_aktu": "1910-11-17",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Świnżon", "", "", "", ""],
+    ["ojciec", "Jan", "Świnżon", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Świnżon", "Kobylańska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Paweł", "Kobylański", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Golczyn", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców bardzo niepewne: środkowa litera nieczytelna (Свинжонъ, Свинконъ lub Свинтонъ); prawdopodobnie to samo nazwisko co we wpisie 223. Nazwisko chrzestnej (męża Antoniego) niepewne, może Golnin."
+  }
+ ],
+ "inne": ""
+}

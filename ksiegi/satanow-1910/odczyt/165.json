@@ -1,0 +1,182 @@
+{
+ "strony": [165, 166],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "131",
+   "str": [165],
+   "margines": "Яблонскій[?]",
+   "kolumny": ["13", "20"],
+   "tekst": ["… десятаго … | Октября … тринад- | цатаго … | … м. Сатановѣ | … ся юноша по | имени [...] | … болѣзни тифа[?] бывъ[?] | пріобщенъ св. Таинъ.", "Крестьянъ Осипа[?] | и Франциски изъ Ци- | цинскихъ[?] Яблонски[?] | законныхъ супруговъ | сынъ, имѣвшій отъ | роду двадцать лѣтъ | Сатановскаго кос- | тела прихож.", "… Его … | Іоаннъ Ладыко[?] | … | того Костела | Октября 15го …"],
+   "data": "1910-10-13",
+   "data_aktu": "1910-10-15",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["zmarły", "", "Jabłoński", "", "20 lat", "włościanin", "Satanów"],
+    ["ojciec", "Józef", "Jabłoński", "", "", "włościanin", ""],
+    ["matka", "Franciszka", "Jabłońska", "Cicińska", "", "włościanka", ""]
+   ],
+   "uwagi": "Imię zmarłego nieczytelne lub niewpisane (po „имени” tylko zakrętas). Nazwisko Jabłoński, imię ojca i nazwisko panieńskie matki – odczyt niepewny."
+  },
+  {
+   "typ": "Z",
+   "nr": "132",
+   "str": [165],
+   "margines": "Лисовыковъ[?]",
+   "kolumny": ["23", "3"],
+   "tekst": ["… десятаго … | Октября … двад- | цать третьяго … | … Богословкѣ | … ось дитя по | имени Аделя | … болѣзни шкарлати[?]", "Крестьянъ Александр[?] | и Антонины изъ | Рудницкихъ Ли- | совыковъ[?], закон- | ныхъ супруговъ | дочь, имѣвшая | отъ роду три года | Сатановскаго | костела прихожан.", "… Ея … | Іоаннъ Ладыко[?] | … | того Костела | Октября 25го …"],
+   "data": "1910-10-23",
+   "data_aktu": "1910-10-25",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["zmarły", "Adela", "Lisowyk", "", "3 lata", "włościanka", "Bogosłówka"],
+    ["ojciec", "Aleksander", "Lisowyk", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Lisowyk", "Rudnicka", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko Lisowyk – odczyt niepewny (możliwe Lisowik)."
+  },
+  {
+   "typ": "Z",
+   "nr": "133",
+   "str": [165],
+   "margines": "Дрогинъ[?]",
+   "kolumny": ["22", "4"],
+   "tekst": ["… десятаго … | Октября … двад- | цать второго … | … Юрчинцахъ[?] | … ось дитя по име- | ни Владиславъ | … болѣзни конвульсіи", "Крестьянъ Каэтана и | Анны изъ Колосов[?] | Дрогинъ[?], закон- | ныхъ супруговъ | сынъ, имѣвшій | отъ роду четыре | года Сатановс- | каго Костела прихож.", "… Его … | Іоаннъ Ладыко[?] | … | того Костела | Октября 24 …"],
+   "data": "1910-10-22",
+   "data_aktu": "1910-10-24",
+   "miejsce": "Jurczyńce",
+   "osoby": [
+    ["zmarły", "Władysław", "Drogin", "", "4 lata", "włościanin", "Jurczyńce"],
+    ["ojciec", "Kajetan", "Drogin", "", "", "włościanin", ""],
+    ["matka", "Anna", "Drogin", "Kołosow", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko Drogin, nazwisko panieńskie matki (Kołosow) i nazwa miejscowości – odczyt niepewny."
+  },
+  {
+   "typ": "Z",
+   "nr": "134",
+   "str": [165],
+   "margines": "Палхолковъ[?]",
+   "kolumny": ["22", "1½"],
+   "tekst": ["… десятаго … | Октября … двадцать | второго … | … Зверховкѣ[?] | … ось дитя по | имени Степанъ | … болѣзни Конвульсіи", "Крестьянъ Михаила | и Маріи изъ Локо- | тниковъ[?], закон- | ныхъ супруговъ | сынъ, имѣвшій | отъ роду полтора | года Сатановс- | каго Костела | прихожанъ", "… Его … | Іоаннъ Ладыко[?] | … | того Костела | Октября 24го …"],
+   "data": "1910-10-22",
+   "data_aktu": "1910-10-24",
+   "miejsce": "Zwierzchówka",
+   "osoby": [
+    ["zmarły", "Szczepan", "Pałchołkow", "", "1,5 roku", "włościanin", "Zwierzchówka"],
+    ["ojciec", "Michał", "Pałchołkow", "", "", "włościanin", ""],
+    ["matka", "Maria", "Pałchołkow", "Łokotnik", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko tylko na marginesie, odczyt bardzo niepewny (możliwe Pachołkow); w tekście rodziców nazwiska ojca nie widać. Nazwisko panieńskie matki i nazwa miejscowości niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "135",
+   "str": [165],
+   "margines": "Вочулева[?]",
+   "kolumny": ["28", "40"],
+   "tekst": ["… десятаго … | Октября … двад- | цать восьмого … | … Бубновкѣ[?] | … а кр. Евва изъ Не- | чеваевъ[?] Вочулева[?] | … болѣзни воспаленія легкихъ[?]", "Вдова имѣвшая | отъ роду сорокъ | лѣтъ, Сатановс- | каго Костела | прихожанка ос- | тавила дѣтей: | Антона[?], Марти- | на и Анну[?]", "… Ея … | Іоаннъ Ладыко[?] | … | того Костела | Октяб. 30го …"],
+   "data": "1910-10-28",
+   "data_aktu": "1910-10-30",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["zmarły", "Ewa", "Woczulewa", "Nieczewaj", "40 lat", "wdowa", "Bubnówka"],
+    ["syn", "Antoni", "", "", "", "", ""],
+    ["syn", "Marcin", "", "", "", "", ""],
+    ["córka", "Anna", "", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zmarłej, nazwisko panieńskie, miejscowość oraz imiona dzieci Antoni i Anna – odczyt niepewny."
+  },
+  {
+   "typ": "Z",
+   "nr": "136",
+   "str": [166],
+   "margines": "Рыбовъ[?]",
+   "kolumny": ["29", "1½"],
+   "tekst": ["… десятаго … | Октября … двад- | цать девятого … | … Богословкѣ | … ось дитя по | имени Анна, | … болѣзни шкарлати[?]", "Крестьянъ Николая | Николая и Розаліи | изъ Рудницкихъ Ры- | бовъ[?] законныхъ | супруговъ дочь, | имѣвшая отъ | роду полтора года", "… Ея … | Іоаннъ Ладыко[?] | … | того Костела | Октяб. 30го …"],
+   "data": "1910-10-29",
+   "data_aktu": "1910-10-30",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["zmarły", "Anna", "Ryb", "", "1,5 roku", "włościanka", "Bogosłówka"],
+    ["ojciec", "Mikołaj", "Ryb", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Ryb", "Rudnicka", "", "włościanka", ""]
+   ],
+   "uwagi": "Pierwsza cyfra numeru ukryta w oprawie. Imię ojca „Николая” zapisane dwukrotnie. Nazwisko Ryb (Рыбовъ) – odczyt niepewny; ci sami rodzice we wpisie 138."
+  },
+  {
+   "typ": "Z",
+   "nr": "137",
+   "str": [166],
+   "margines": "Рыбовъ[?]",
+   "kolumny": ["5", "18"],
+   "tekst": ["… десятаго … | Ноября … пятого | … | … Богословкѣ | … ся юноша по | имени Іосифъ | … болѣзни чахотки[?] бывъ[?] | пріобщенъ св. Таинъ", "Крестьянъ Игнатія и Ма- | ріанны[?] изъ Бобилевъ[?] | Рыбовъ[?], законныхъ | супруговъ сынъ, | имѣвшій отъ роду | восемнадцать лѣтъ | Сатановскаго Косте- | ла прихожанинъ.", "… Ея … | Іоаннъ Ладыко[?] | … | того Костела | Ноября 7го …"],
+   "data": "1910-11-05",
+   "data_aktu": "1910-11-07",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["zmarły", "Józef", "Ryb", "", "18 lat", "włościanin", "Bogosłówka"],
+    ["ojciec", "Ignacy", "Ryb", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Ryb", "Bobil", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko Ryb (Рыбовъ), imię matki i jej nazwisko panieńskie – odczyt niepewny. W kolumnie pochówku „Ея” mimo że zmarły jest mężczyzną."
+  },
+  {
+   "typ": "Z",
+   "nr": "138",
+   "str": [166],
+   "margines": "Рыбовъ[?]",
+   "kolumny": ["6", "4"],
+   "tekst": ["… десятаго … | Ноября … шестого | … | … Богословкѣ | … ось дитя по | имени Елена | … болѣзни шкарлати[?]", "Крестьянъ Николая | и Розаліи изъ Руд- | ницкихъ Рыбовъ[?] | законныхъ суп- | руговъ дочь, имѣв- | шая отъ роду че- | тыре года Сата- | новскаго Костел.", "… Ея … | Іоаннъ Ладыко[?] | … | того Костела | Ноября 8го …"],
+   "data": "1910-11-06",
+   "data_aktu": "1910-11-08",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["zmarły", "Helena", "Ryb", "", "4 lata", "włościanka", "Bogosłówka"],
+    ["ojciec", "Mikołaj", "Ryb", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Ryb", "Rudnicka", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko Ryb (Рыбовъ) – odczyt niepewny; ci sami rodzice we wpisie 136."
+  },
+  {
+   "typ": "Z",
+   "nr": "139",
+   "str": [166],
+   "margines": "Мопцъ[?]",
+   "kolumny": ["11", "56"],
+   "tekst": ["… десятаго … | Ноября … одинад- | цатаго … | … Юринцахъ[?] | … ся кр. Павелъ | Мопцъ[?], | … болѣзни [...] бывъ[?] | пріобщенъ св. Таинъ", "Оставшейся вдовы | Любвики[?] мужъ | имѣвшій отъ ро- | ду пятьдесятъ | шесть лѣтъ | Сатанов. Костела при- | хожанинъ оста- | вилъ сына Иван.", "… Его … | Іоаннъ Ладыко[?] | … | того Костела | Ноября 13го[?] …"],
+   "data": "1910-11-11",
+   "data_aktu": "1910-11-13",
+   "miejsce": "Juryńce",
+   "osoby": [
+    ["zmarły", "Paweł", "Mopc", "", "56 lat", "włościanin", "Juryńce"],
+    ["żona", "Ludwika", "Mopc", "", "", "wdowa", ""],
+    ["syn", "Jan", "", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko Mopc – odczyt bardzo niepewny. Imię żony, miejscowość i dzień pochówku (12 lub 13) niepewne; przyczyna śmierci nieczytelna."
+  },
+  {
+   "typ": "Z",
+   "nr": "140",
+   "str": [166],
+   "margines": "Бартощаковъ[?]",
+   "kolumny": ["12", "3"],
+   "tekst": ["… десятаго … | Ноября … двѣна- | дцатаго … | … Клитовкѣ[?] | … ось дитя по име- | ни Войтехъ[?] | … болѣзни Конвульсіи", "Крестьянъ Петра и Ека- | терины[?] изъ Мощев[?] | Бартощаковъ[?], за- | конныхъ супруговъ | сынъ, имѣвшій | отъ роду три года. | Сатановскаго Костел. | прихожанъ", "… Его … | Іоаннъ Ладыко[?] | … | того Костела | Ноября 14 …"],
+   "data": "1910-11-12",
+   "data_aktu": "1910-11-14",
+   "miejsce": "Klitówka",
+   "osoby": [
+    ["zmarły", "Wojciech", "Bartoszczak", "", "3 lata", "włościanin", "Klitówka"],
+    ["ojciec", "Piotr", "Bartoszczak", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Bartoszczak", "Moszczew", "", "włościanka", ""]
+   ],
+   "uwagi": "Numer słabo widoczny przy oprawie, ustalony z kolejności. Nazwisko Bartoszczak, imię dziecka, imię i nazwisko panieńskie matki oraz miejscowość – odczyt niepewny."
+  }
+ ],
+ "inne": ""
+}

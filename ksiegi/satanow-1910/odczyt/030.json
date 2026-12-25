@@ -1,0 +1,106 @@
+{
+ "strony": [30, 31],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "66",
+   "str": [30, 31],
+   "margines": "Сохарскій[?]",
+   "kolumny": ["\"", "36", "1", "5"],
+   "tekst": ["…десятого…|Апрѣля пятаго…|…|…|Стефанія[?]…Іоанно|Ладыго[?]…|…", "…Юринец. вол. Ивана и Ека|терины изъ Мантровъ[?] Сохарскихъ[?]|…дочь,|…алася…|Апрѣля перваго…|…Ивашковцахъ[?]…|…", "…|…Михаилъ|Щепанско[?] съ Ма-|ріею Юліана Ще-|пенскаго[?] супругою."],
+   "data": "1910-04-01",
+   "data_aktu": "1910-04-05",
+   "miejsce": "Iwaszkowce",
+   "osoby": [
+    ["dziecko", "Stefania", "Socharska", "", "", "", ""],
+    ["ojciec", "Jan", "Socharski", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Socharska", "Mantrów", "", "włościanka", ""],
+    ["chrzestny", "Michał", "Szczepański", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Szczepańska", "", "", "żona Juliana", ""]
+   ],
+   "uwagi": "Wątpliwy odczyt: imię dziecka (Stefania?), nazwisko rodziców (Socharski / Sacharski?), nazwisko panieńskie matki (Mantrów?), nazwisko chrzestnych (Szczepański / Szczepeński?) i nazwa wsi (Iwaszkowce / Iwankowce?)."
+  },
+  {
+   "typ": "U",
+   "nr": "67",
+   "str": [30, 31],
+   "margines": "Козловская",
+   "kolumny": ["\"", "37.", "3.", "5."],
+   "tekst": ["…десятого…|Апрѣля пятаго…|…|…|Юлія…Іоанном|Ладыго[?]…|…", "…Юринецкой вол. Іосифа|и Анны изъ Подгурскихъ Козловскихъ|…дочь.|…алася…|Апрѣля третьяго…|…Сатановкѣ[?]…|…", "…|…Ѳома Под-|гурскій, съ Елиса-|ветою Ивана|Грабовскаго супругою."],
+   "data": "1910-04-03",
+   "data_aktu": "1910-04-05",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Julia", "Kozłowska", "", "", "", ""],
+    ["ojciec", "Józef", "Kozłowski", "", "", "włościanin", ""],
+    ["matka", "Anna", "Kozłowska", "Podgórska", "", "włościanka", ""],
+    ["chrzestny", "Tomasz", "Podgórski", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Grabowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Wątpliwy odczyt nazwy wsi (Satanówka?)."
+  },
+  {
+   "typ": "U",
+   "nr": "68",
+   "str": [30, 31],
+   "margines": "Вильковскій[?]",
+   "kolumny": ["\"", "38", "2", "6."],
+   "tekst": ["…десятого…|Апрѣля шестого…|…|…|Аделя…Іоанном|Ладыго[?]…|…", "…Юринецкой вол. Николая|и Розаліи Вильковскихъ[?]|…дочь|…алася…|Апрѣля второго…|…Спасовкѣ[?]…|…", "…|…Петръ Кру-|ка[?], съ Марцели-|ною Казимира|Речкаго[?] супругою."],
+   "data": "1910-04-02",
+   "data_aktu": "1910-04-06",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["dziecko", "Adela", "Wilkowska", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Wilkowski", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Wilkowska", "", "", "włościanka", ""],
+    ["chrzestny", "Piotr", "Kruka", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Recka", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Wątpliwy odczyt nazwiska rodziców: pierwsza litera niepewna (Wilkowski / Bilkowski / Pińkowski?). Wątpliwe nazwiska chrzestnych (Kruka?, Recki / Reczka?) i nazwa wsi (Spasówka?). Nazwiska panieńskiego matki nie podano. Fioletowe ślady tuszu na kolumnie chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "69",
+   "str": [30, 31],
+   "margines": "Цымбалюкъ[?]",
+   "kolumny": ["\"", "39", "4.", "6."],
+   "tekst": ["…десятого…|Апрѣля шестого…|…|…|Эмилія…Іоанном|Ладыго[?]…|…", "…Юринец. вол. Іосифа и Анны|изъ Рабыхъ[?] Цымбалюковъ[?]|…дочь,|…алася…|Апрѣля четвертаго…|…~~с.~~ м.[?] Богословкѣ[?]…|…", "…|…Лука Цым-|балюкъ[?], съ Ѳеклею[?]|Мартина Лисо|выма[?] супругою."],
+   "data": "1910-04-04",
+   "data_aktu": "1910-04-06",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Emilia", "Cymbaluk", "", "", "", ""],
+    ["ojciec", "Józef", "Cymbaluk", "", "", "włościanin", ""],
+    ["matka", "Anna", "Cymbaluk", "Raba", "", "włościanka", ""],
+    ["chrzestny", "Łukasz", "Cymbaluk", "", "", "włościanin", ""],
+    ["chrzestna", "[...]", "Lisowy", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Wątpliwy odczyt: nazwisko dziecka i ojca (Cymbaluk / Cymbalok?), nazwisko panieńskie matki (Raba?), imię chrzestnej (Tekla? Ludwina?) i nazwisko jej męża (Lisowy?), nazwa miejscowości (Bogosłówka?)."
+  },
+  {
+   "typ": "U",
+   "nr": "70",
+   "str": [30, 31],
+   "margines": "Сохацкій[?]",
+   "kolumny": ["\"", "40", "6", "8"],
+   "tekst": ["…десятого…|Апрѣля восьмого…|…|…|Марія…Іоан-|номъ Ладыго[?]…|…", "…Юринецкой вол. Франца|и Розаліи изъ Иваницкихъ Сохацкихъ[?]|…дочь|…алася…|Апрѣля шестого…|…~~с.~~ м.[?] Сатановѣ…|…", "…|…Іосифъ По-|лолскій[?], съ Маріею|Ивана Иваницка|го супругою."],
+   "data": "1910-04-06",
+   "data_aktu": "1910-04-08",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Maria", "Sochacka", "", "", "", ""],
+    ["ojciec", "Franciszek", "Sochacki", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Sochacka", "Iwanicka", "", "włościanka", ""],
+    ["chrzestny", "Józef", "[...]", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Iwanicka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Początek nazwiska na marginesie słabo widoczny; wątpliwy odczyt nazwiska dziecka i ojca (Sochacki?). Nazwisko chrzestnego niepewne (По-|лолскій?, może Polański lub Podolski)."
+  }
+ ],
+ "inne": ""
+}

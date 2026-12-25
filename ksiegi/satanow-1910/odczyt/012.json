@@ -1,0 +1,106 @@
+{
+ "strony": [12, 13],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "21",
+   "str": [12, 13],
+   "margines": "Сохацкихъ[?]",
+   "kolumny": ["8", "", "30", "2"],
+   "tekst": ["… десятого … | Февраля второго … | … | … | Маріанъ … Іоанномъ | Ладыго[?] … | …", "… Юринецкой вол. Іосифа и Вик- | торіи изъ Марльскихъ[?] Сохацкихъ | … сынъ | … тся … | Января тридцатого … | … Юринцахъ … | …", "… | … Іосифъ Кат- | лай[?], съ Феклою Фран- | ца Яблонскаго суп- | ругою."],
+   "data": "1910-01-30",
+   "data_aktu": "1910-02-02",
+   "miejsce": "Juryńce",
+   "osoby": [
+    ["dziecko", "Marian", "Sochacki", "", "", "", ""],
+    ["ojciec", "Józef", "Sochacki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Wiktoria", "Sochacka", "Marlska[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Katłaj[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Jabłońska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Марльскихъ) i nazwiska chrzestnego (Катлай). Nazwisko na marginesie niewyraźne w środku i na końcu."
+  },
+  {
+   "typ": "U",
+   "nr": "22",
+   "str": [12, 13],
+   "margines": "Войцѣховскій[?]",
+   "kolumny": ["9", "", "31 | 13 II", "2 | 15 II"],
+   "tekst": ["… десятого … | Февраля второго … | … | … | Петръ … Іоанномъ | Ладыго[?] … | …", "… Юринецкой вол. Антона и | Анны изъ Фабовъ[?] Войцѣховскихъ | … сынъ | … тся … | Января тридцать перваго … | … Иванковцахъ … | …", "… | … Павелъ | Дыцкантъ[?] съ | Анною Ивана | Стадника супруг."],
+   "data": "1910-01-31",
+   "data_aktu": "1910-02-02",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Piotr", "Wojciechowski", "", "", "", ""],
+    ["ojciec", "Antoni", "Wojciechowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Wojciechowska", "Fabów[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Paweł", "Dyckant[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Stadnik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem pod datami: 13 II i 15 II (daty nowego stylu); imię Петръ podkreślone na niebiesko. Niepewny odczyt nazwiska panieńskiego matki (Фабовъ, pierwsza litera poprawiana, możliwe też Рабовъ) i nazwiska chrzestnego (Дыцкантъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "23",
+   "str": [12, 13],
+   "margines": "Дембицкихъ[?]",
+   "kolumny": ["", "14", "13[?]", "2"],
+   "tekst": ["… десятого … | Февраля второго … | … | … | Анеля[?] … Іоанномъ | Ладыго[?]. … | …", "… Юринецкой вол. Ивана и | Ѳеклы изъ Скульскихъ[?] Дембицкихъ | … дочь | … аяся … | Января тридцатого … | … Спасовкѣ … | …", "… | … Иванъ Кше- | минскій[?], съ Павли- | ною Домбровскою | дѣвицею."],
+   "data": "1910-01-30",
+   "data_aktu": "1910-02-02",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["dziecko", "Aniela[?]", "Dembicka", "", "", "", ""],
+    ["ojciec", "Jan", "Dembicki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Tekla", "Dembicka", "Skulska[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Krzemiński[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Dombrowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Dzień urodzenia w kolumnie liczbowej wygląda na 13 (poprawiany lub niewyraźny), w tekście słownie 30 stycznia; przyjęto datę z tekstu. Niepewny odczyt imienia dziecka (Анеля), nazwiska panieńskiego matki (Скульскихъ) i nazwiska chrzestnego (Кшеминскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "24",
+   "str": [12, 13],
+   "margines": "Гольниковъ[?]",
+   "kolumny": ["", "15", "1", "4"],
+   "tekst": ["… десятого … | Февраля четвертаго … | … | … | Брониславa … Іоанномъ | Ладыго[?] … | …", "… Кузьминской вол. Антона | и Маріанны изъ Басовъ[?] Гольниковъ[?] | … дочь | … аяся … | Февраля перваго … | въ д. Борщовкѣ[?] … | …", "… | … Іосифъ Дра- | га[?] съ Александрою | Ивана Гольника[?] | супругою."],
+   "data": "1910-02-01",
+   "data_aktu": "1910-02-04",
+   "miejsce": "Borszczówka[?]",
+   "osoby": [
+    ["dziecko", "Bronisława", "Golnik[?]", "", "", "", ""],
+    ["ojciec", "Antoni", "Golnik[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Golnik[?]", "Bas[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Draga[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Aleksandra", "Golnik[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny (Гольникъ, możliwe też Гольминъ), nazwiska panieńskiego matki (Басовъ), nazwiska chrzestnego (Драга) i nazwy wsi (Борщовка)."
+  },
+  {
+   "typ": "U",
+   "nr": "25",
+   "str": [12, 13],
+   "margines": "[...]еличковъ",
+   "kolumny": ["10", "", "3", "4"],
+   "tekst": ["… десятого … | Февраля четвертаго … | … | … | Юліанъ … Іоанномъ | Ладыго[?]. … | …", "… Кузьминской вол. Матвѣя[?] и | Анны изъ Олейниковъ Величковъ | … сынъ, | … тся … | Февраля третьяго … | въ д. Борщовкѣ[?]. … | …", "… | … Мартинъ Во- | снятый[?], съ Павлиною[?] | Павла Олейника | супругою"],
+   "data": "1910-02-03",
+   "data_aktu": "1910-02-04",
+   "miejsce": "Borszczówka[?]",
+   "osoby": [
+    ["dziecko", "Julian", "Wieliczko", "", "", "", ""],
+    ["ojciec", "Mateusz[?]", "Wieliczko", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Wieliczko", "Olejnik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Marcin", "Wośniaty[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina[?]", "Olejnik", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Początek nazwiska na marginesie ucięty dolną krawędzią zdjęcia. Forma podstawowa nazwiska niepewna (Величковъ: Wieliczko lub Wieliczków). Niepewny odczyt imienia ojca (Матвѣя), nazwiska chrzestnego (Воснятый), imienia chrzestnej i nazwy wsi (Борщовка)."
+  }
+ ],
+ "inne": ""
+}

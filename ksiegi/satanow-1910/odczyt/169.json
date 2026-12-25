@@ -1,0 +1,30 @@
+{
+ "strony": [169],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "151",
+   "str": [169],
+   "margines": "Ворошнятый[?]",
+   "kolumny": ["28", "48"],
+   "tekst": ["… десятаго[?] … | Ноября … двадцать | восьмого … | … Радковцахъ | …ся кр. Иванъ[?] | Ворошнятый[?] | … болѣзни тифа[?] | былъ пріобщенъ с. Таи[?]", "Оставшейся вдовы | [...] изъ [...] | мужъ, имѣвшій отъ | роду сорокъ восемь лѣтъ | Сатановскаго Косте- | ла прихожанинъ, | оставилъ дѣтей Ан- | тона, Адольфа[?], Из[?] | дру[?], Юлію и Бронис | лаву. –", "… Его … | Іоаннъ Сладко[?] | … | того Костела[?] | Ноября 30го …"],
+   "data": "1910-11-28",
+   "data_aktu": "1910-11-30",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["zmarły", "Jan", "Woroszniaty", "", "48 lat", "włościanin", "Radkowce"],
+    ["syn", "Antoni", "Woroszniaty", "", "", "", ""],
+    ["syn", "Adolf", "Woroszniaty", "", "", "", ""],
+    ["córka", "Julia", "Woroszniaty", "", "", "", ""],
+    ["córka", "Bronisława", "Woroszniaty", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zmarłego odczytane niepewnie, zarówno na marginesie, jak i w tekście (Ворошнятый?); imię Jan również niepewne. Zmarły pozostawił wdowę, której imienia i nazwiska panieńskiego nie odczytano pewnie (po „изъ” zapewne nazwisko rodowe). Między Adolfem a Julią wymienione jeszcze jedno dziecko, imię podzielone między wiersze i nieczytelne (Из-дру?), nie ujęte w wykazie osób. Imię Adolf niepewne. Przyczyna śmierci: prawdopodobnie tyfus. Nazwisko księdza niepewne, prawy brzeg kolumny częściowo zasłonięty."
+  }
+ ],
+ "inne": "ВѢРНО: | ПРОСКУРОВСКІЙ ДЕКАНЪ | Ксендзъ Ладыго[?] | [печать:] ПЕЧАТЬ ПРОСКУРОВСКАГО ДЕКАНА"
+}

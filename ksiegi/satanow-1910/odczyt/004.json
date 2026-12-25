@@ -1,0 +1,106 @@
+{
+ "strony": [4, 5],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "1",
+   "str": [4, 5],
+   "margines": "Гренькевичовъ",
+   "kolumny": ["\"", "1", "1", "3."],
+   "tekst": ["Тысяча девятсотъ десятого|января третьяго дня, въ Са|тановскомъ Римско Като|лическомъ приходскомъ|Костелѣ окрещено дитя по|имени Анастасія Ксендзомъ|Іоанномъ Слад[?] ого. насто[?]|телемъ того костела", "… Юринецкой вол. Ивана и Марiи[?]|изъ Кемеровскихъ[?] Гренкевичовъ|… дочь,|… аяся …|Января перваго …|… сп. Сатановѣ …", "…|… Іосифъ Яб-|лонскій[?], съ Анною|Ивана Билинска|го[?] супругою.", ""],
+   "data": "1910-01-01",
+   "data_aktu": "1910-01-03",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Anastazja", "Grenkiewicz", "", "", "", ""],
+    ["ojciec", "Jan", "Grenkiewicz", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Grenkiewicz", "Kemerowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Jabłoński", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Bilińska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie: Гренькевичовъ, w kolumnie rodziców: Гренкевичовъ. Niepewne odczyty: imię matki (Maria lub Marta), jej nazwisko panieńskie (Кемеровскихъ), nazwiska chrzestnych (Jabłoński, Biliński) oraz nazwisko księdza."
+  },
+  {
+   "typ": "U",
+   "nr": "2",
+   "str": [4, 5],
+   "margines": "Бартощаковъ[?]",
+   "kolumny": ["1.", "\"", "2", "6."],
+   "tekst": ["Тысяча девятсотъ десятаго|года января шестого дня, въ|Сатановскомъ Р. Католическ[...]|приходскомъ Костелѣ окрещ[...]|дитя по имени Францискъ|/Зеноній[?]/. Ксендзомъ Іоанном[...]|Слад[?] ого. настоятелемъ того|костела.", "… Юринецкой вол. Ивана и Анны[?]|изъ Мотьовъ[?] Бартощаковъ[?]|… сынъ|… шійся …|Января второго …|… Звѣдховцахъ[?] …", "…|… Антонъ Мар-|цинишинъ[?], съ Розаліею|Ивана Худзика|супругою.", ""],
+   "data": "1910-01-02",
+   "data_aktu": "1910-01-06",
+   "miejsce": "Zwiedchowce [?]",
+   "osoby": [
+    ["dziecko", "Franciszek Zenon", "Bartoszczak", "", "", "", ""],
+    ["ojciec", "Jan", "Bartoszczak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Bartoszczak", "Mot'", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Marcyniszyn", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Chudzik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka (Бартощаковъ), drugie imię w nawiasie (Zenon), imię matki i jej nazwisko panieńskie (Мотьовъ), nazwisko chrzestnego oraz nazwa wsi (Звѣдховцахъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "3",
+   "str": [4, 5],
+   "margines": "Рудницка[?]",
+   "kolumny": ["\"", "2.", "1", "6"],
+   "tekst": ["Тысяча девятсотъ десятого года|января шестого окрещено дитя|по имени Антонина Ксендз[...]|Іоанномъ Слад[?] ого настоя-|телемъ Сатановск[...]|Римско Католическаго|костела съ совершеніем[...]|всѣхъ обрядовъ таинства", "… Юринец. вол. Ивана и|Юзефы изъ Войцѣховскихъ[?] Рудницкихъ|… дочь,|… аяся …|Января перваго …|… Богословкѣ …", "…|… Иванъ Зим-|ный[?], съ Анною|Іосифа Лисовска[?]|супругою.-", ""],
+   "data": "1910-01-01",
+   "data_aktu": "1910-01-06",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Antonina", "Rudnicka", "", "", "", ""],
+    ["ojciec", "Jan", "Rudnicki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Józefa", "Rudnicka", "Wojciechowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Zimny", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Lisowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Lewa strona rozdarta i podklejona, numer wpisu i końcówka nazwiska na marginesie uszkodzone. Niepewne odczyty: nazwisko panieńskie matki (Войцѣховскихъ), nazwiska chrzestnych (Zimny, Lisowski)."
+  },
+  {
+   "typ": "U",
+   "nr": "4",
+   "str": [4, 5],
+   "margines": "Марчевскихъ",
+   "kolumny": ["2.", "\"", "4", "6."],
+   "tekst": ["Тысяча девятсотъ десято[...]|января шестого дня въ Са[...]|новскомъ Римско Катол[...]|приходскомъ Костелѣ окре[...]|дитя по имени Іосифъ|Ксендзомъ Іоанномъ Слад[?] о[...]|настоятелемъ того Костела", "… Юринецкой вол. Мартина|[...]нны[?] изъ Мысиговъ[?] Марчевскихъ|… сынъ.|… шійся …|[...]нваря четвертаго …|… Клиновкѣ[?] …", "…|… Мартинъ|Середа, съ Еввою|Антона Лисовска[?]|супругою.", ""],
+   "data": "1910-01-04",
+   "data_aktu": "1910-01-06",
+   "miejsce": "Klinówka [?]",
+   "osoby": [
+    ["dziecko", "Józef", "Marczewski", "", "", "", ""],
+    ["ojciec", "Marcin", "Marczewski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Marczewska", "Mysig", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marcin", "Sereda", "", "", "włościanin", ""],
+    ["chrzestna", "Ewa", "Lisowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców wytarte. Niepewne odczyty: imię matki (widoczna tylko końcówka, zapewne Anna), jej nazwisko panieńskie (Мысиговъ), nazwisko męża chrzestnej (Lisowski) oraz nazwa wsi (Клиновкѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "5",
+   "str": [4, 5],
+   "margines": "[...]львовъ[?]",
+   "kolumny": ["3", "\"", "3.", "6"],
+   "tekst": ["Тысяча девятсотъ десят[...]|года января шестого дня, въ|Сатановскомъ Р. Католическ[...]|приходскомъ Костелѣ окрещ[...]|[...] Юзефа[?] Ксе[...]", "… Кузьминской вол. Ивана|Феклы[?] изъ Земяковъ[?] Мильвовъ[?]|… дочь|… аяся …|Января третьяго …|… Баглцовкѣ[?] …", "…|… Степанъ По-|вонскій[?], съ Фран-|цискою Семена Зе-|ляка[?] супругою.", ""],
+   "data": "1910-01-03",
+   "data_aktu": "1910-01-06",
+   "miejsce": "[?]",
+   "osoby": [
+    ["dziecko", "Józefa", "Milw", "", "", "", ""],
+    ["ojciec", "Jan", "Milw", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Tekla", "Milw", "Zemiak", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Szczepan", "Powoński", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Zelak", "", "", "żona Szymona", ""]
+   ],
+   "uwagi": "Dół lewej strony oderwany: brak końca tekstu chrztu i początku nazwiska na marginesie. Imię dziecka (Józefa) odczytane z resztek wiersza, niepewne. Liczba 3 wpisana w kolumnie płci męskiej, lecz w kolumnie rodziców zapisano córkę (дочь, родившаяся). Niepewne odczyty: nazwisko dziecka (Мильвовъ), imię matki, jej nazwisko panieńskie (Земяковъ, być może to samo co nazwisko chrzestnej Зеляка), nazwiska chrzestnych oraz nazwa wsi (Баглцовкѣ)."
+  }
+ ],
+ "inne": ""
+}

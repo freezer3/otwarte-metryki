@@ -1,0 +1,106 @@
+{
+ "strony": [64, 65],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "151",
+   "str": [64, 65],
+   "margines": "Цемицинскій[?]",
+   "kolumny": ["70", "\"", "1", "5"],
+   "tekst": ["… десятого …|Августа пятого. …|…|…|Іоаннъ … Іоанно[мъ]|Ладыго[?]. …|…", "… Юринецкой вол. Франца и Юзе-|фа[?] изъ Иваницкихъ Цемицинскихъ[?]|… сынъ|…ійся …|Августа перваго …|… м. Сатановѣ. …|…", "…|… Антонъ|Иваницкій съ Со-|фіей Ивана Иваниц-|каго супругою.", ""],
+   "data": "1910-08-01",
+   "data_aktu": "1910-08-05",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Jan", "Cemiciński", "", "", "", ""],
+    ["ojciec", "Franciszek", "Cemiciński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Józefa", "Cemicińska", "Iwanicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Iwanicki", "", "", "włościanin", ""],
+    ["chrzestna", "Zofia", "Iwanicka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców odczytane niepewnie (Цемицинскій / Цемщинскій?). Imię matki zapisane skrótowo lub niewyraźnie, odczyt Józefa niepewny. Nazwisko księdza niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "152",
+   "str": [64, 65],
+   "margines": "Шерпунова[?]",
+   "kolumny": ["\"", "82", "6", "8"],
+   "tekst": ["… десятого …|Августа восьмого …|…|…|Павлина … Іоанно[мъ]|Ладыго[?]. …|…", "… Юринецкой вол. Казиміра и|Маріи изъ Грудецкихъ Шерпуновъ[?]|… дочь|…аяся …|Августа шестого. …|… Куровкѣ …|…", "…|… Лаврентій|Шкула[?] съ Гоно-|ратою Мартина|Шерпуна[?] супругою.", ""],
+   "data": "1910-08-06",
+   "data_aktu": "1910-08-08",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Paulina", "Szerpun", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Szerpun", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Szerpun", "Grudecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wawrzyniec", "Szkuła", "", "", "włościanin", ""],
+    ["chrzestna", "Honorata", "Szerpun", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko Szerpun odczytane niepewnie (możliwe Шерщунъ / Шершунъ). Nazwisko chrzestnego Szkuła niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "153",
+   "str": [64, 65],
+   "margines": "Дрочикъ[?].",
+   "kolumny": ["71", "\"", "5", "8"],
+   "tekst": ["… десятого …|Августа восьмого. …|…|…|Маріанъ … Іоанно[мъ]|Ладыго[?]. …|…", "… Кузьминск. вол. Ивана и|Анастасіи изъ Кошатковъ[?] Дрочикъ[?].|… сынъ.|…ійся …|Августа пятаго …|… Радковицы. …|…", "…|… Иванъ Яст-|рембскій съ Маріею|Онуфрія Вирька[?]|супругою.", ""],
+   "data": "1910-08-05",
+   "data_aktu": "1910-08-08",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Marian", "Droczyk", "", "", "", ""],
+    ["ojciec", "Jan", "Droczyk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anastazja", "Droczyk", "Koszatko", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Jastrzębski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Wirko", "", "", "żona Onufrego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Дрочикъ / Дроникъ / Дромикъ?). Nazwisko panieńskie matki oraz nazwisko chrzestnej niepewne. Nazwa wsi zapisana jako Радковицы."
+  },
+  {
+   "typ": "U",
+   "nr": "154",
+   "str": [64, 65],
+   "margines": "Чернявскій",
+   "kolumny": ["72", "\"", "7", "8"],
+   "tekst": ["… десятого …|Августа восьмого. …|…|…|Станиславъ … Іоанно[мъ]|Ладыго[?] …|…", "… Юринецкой вол. Ивана и|Анны изъ Новаковъ Чернявскихъ.|… сынъ|…ійся …|Августа седьмого. …|… Сатановкѣ. …|…", "…|… Иванъ Гра-|бовскій, съ Агнесою[?]|Ивана Явнаго[?]|супругою.", ""],
+   "data": "1910-08-07",
+   "data_aktu": "1910-08-08",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Czerniawski", "", "", "", ""],
+    ["ojciec", "Jan", "Czerniawski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Czerniawska", "Nowak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Grabowski", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Jawna", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię i nazwisko chrzestnej (Агнеса, Явный) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "155",
+   "str": [64, 65],
+   "margines": "Малишевская",
+   "kolumny": ["\"", "83", "6", "8"],
+   "tekst": ["… десятого …|Августа восьмого. …|…|…|Геновефа[?] … Іоанно-|Ладыго[?]. …|…", "… Кузьминск. вол. Михаила[?]|и Аполоніи изъ Гормашоковъ[?] Мали-|шевскихъ|… дочь|…аяся …|Августа шестой …|… Радковицы. …|…", "…|… Романъ Ма-|лишевскій съ Еленою|Станислава Ма-|лишевскаго супруг[ою]", ""],
+   "data": "1910-08-06",
+   "data_aktu": "1910-08-08",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Genowefa", "Maliszewska", "", "", "", ""],
+    ["ojciec", "Michał", "Maliszewski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Apolonia", "Maliszewska", "Hormaszok", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Roman", "Maliszewski", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Maliszewska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Imię dziecka poprawione w tekście, sylaba «ве» dopisana nad wierszem. Imię ojca i nazwisko panieńskie matki (Гормашокъ / Гармашукъ?) niepewne. Nazwa wsi zapisana jako Радковицы."
+  }
+ ],
+ "inne": ""
+}

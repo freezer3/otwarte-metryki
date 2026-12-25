@@ -1,0 +1,106 @@
+{
+ "strony": [52, 53],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "121",
+   "str": [52, 53],
+   "margines": "Франзовскихъ",
+   "kolumny": ["", "63", "26", "27"],
+   "tekst": ["… десятого … | Іюня двадцать седьмого … Эмилія … Іоанномъ | Ладыко[?] …", "… Юринецкой вол. Казиміра и | Маргариты Франзовскихъ | … дочь | … аяся … | Іюня двадцать шестого … | … д. Бубновкѣ …", "… Николай | Войташокъ[?], съ Ма- | ріею Павла Озим- | ка[?] супругою."],
+   "data": "1910-06-26",
+   "data_aktu": "1910-06-27",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Emilia", "Franzowska", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Franzowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Małgorzata", "Franzowska", "", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Wojtaszok", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Ozimek", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki nie podane. Niepewny odczyt nazwisk chrzestnych: Войташокъ (może Войташикъ/Войташекъ) i Озимка (Ozimek lub Ozimka)."
+  },
+  {
+   "typ": "U",
+   "nr": "122",
+   "str": [52, 53],
+   "margines": "Сѣцинскихъ",
+   "kolumny": ["", "64", "28", "3"],
+   "tekst": ["… десятого … | Іюля третьяго … Елена … Іоанномъ | Ладыко[?] …", "… Юринецкой вол. Мартина | и Анны изъ Новоселецкихъ Сѣцинскихъ | … дочь | … аяся … | Іюня двадцать восьмого … | … д. Войтовинѣ …", "… Іосифъ Ново- | селецкій, съ Юзефою | Казиміра Новоселец- | каго супругою"],
+   "data": "1910-06-28",
+   "data_aktu": "1910-07-03",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Helena", "Siecińska", "", "", "", ""],
+    ["ojciec", "Marcin", "Sieciński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Siecińska", "Nowosielecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Nowosielecki", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Nowosielecka", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Bliźnięta: siostra Józefa we wpisie 123. Późniejsze dopiski niebieskim atramentem w kolumnach liczbowych: daty nowego stylu 11/VII (urodzenie) i 16/VII (chrzest); „Выдано спр. о рожд. № 144 25/II 66г”; „Выдано VI-ЦР[?] № 917652 5/III-66г”."
+  },
+  {
+   "typ": "U",
+   "nr": "123",
+   "str": [52, 53],
+   "margines": "Близнецы",
+   "kolumny": ["", "65", "28", "3"],
+   "tekst": ["… десятого … | Іюля третьяго … Юзефа … Іоанномъ | Ладыко[?] …", "… Юринецкой вол. Мартина и Ан- | ны изъ Новоселецкихъ Сѣцинскихъ | … дочь | … аяся … | Іюня двадцать восьмого … | … д. Войтовинѣ …", "… Иванъ Мар- | чевскій, съ Еленою | Рафаила Кульд- | мановскаго[?] супругою"],
+   "data": "1910-06-28",
+   "data_aktu": "1910-07-03",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Józefa", "Siecińska", "", "", "", ""],
+    ["ojciec", "Marcin", "Sieciński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Siecińska", "Nowosielecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Marczewski", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Kuldmanowska", "", "", "żona Rafała", ""]
+   ],
+   "uwagi": "Bliźnięta: siostra Helena we wpisie 122. Na marginesie zamiast nazwiska słowo „Близнецы” (bliźnięta); nazwisko z kolumny rodziców. Nazwisko chrzestnej (Кульдмановскаго) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "124",
+   "str": [52, 53],
+   "margines": "Юхневичовъ",
+   "kolumny": ["", "66", "13 Іюня", "5"],
+   "tekst": ["… десятого … | Іюля пятаго … Антонина … Іоанномъ | Ладыко[?] …", "… Курлянд. губ. Елкутск.[?] у. Шлейсб.[?] вол. | Франца и Маріи изъ Карпишиныхъ[?] Юхневичей | … дочь | … аяся … | Іюня тринадцатого … | … Сатановкѣ …", "… Иванъ Карпи- | шинъ съ Юліею | Владислава Явор- | скаго[?] супругою."],
+   "data": "1910-06-13",
+   "data_aktu": "1910-07-05",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Antonina", "Juchniewicz", "", "", "", ""],
+    ["ojciec", "Franciszek", "Juchniewicz", "", "", "włościanin", "gubernia kurlandzka"],
+    ["matka", "Maria", "Juchniewicz", "Karpiszyn", "", "włościanka", "gubernia kurlandzka"],
+    ["chrzestny", "Jan", "Karpiszyn", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Jaworska", "", "", "żona Władysława", ""]
+   ],
+   "uwagi": "Margines: Юхневичовъ, kolumna rodziców: Юхневичей (różne końcówki tego samego nazwiska). Niepewny odczyt powiatu (może iłłukszański) i gminy pochodzenia rodziców, nazwiska panieńskiego matki oraz nazwiska chrzestnej (Яворскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "125",
+   "str": [52, 53],
+   "margines": "Грудецкихъ",
+   "kolumny": ["59", "", "2", "5"],
+   "tekst": ["… десятого … | Іюля пятаго … Францъ … Іоанномъ | Ладыко[?] …", "… Юринецкой вол. Павла и Роза- | ліи изъ Пѣтаховъ[?] Грудецкихъ | … сынъ | … ійся … | Іюля второго … | … Куровкѣ …", "… Михаилъ | Ницпань[?] съ Анаста- | сіей Іосифа Грудец- | каго супругою"],
+   "data": "1910-07-02",
+   "data_aktu": "1910-07-05",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Grudecki", "", "", "", ""],
+    ["ojciec", "Paweł", "Grudecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Grudecka", "Pietach", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Nicpań", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Grudecka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Пѣтаховъ, może Пѣтаковъ) i nazwiska chrzestnego (Ницпань)."
+  }
+ ],
+ "inne": ""
+}

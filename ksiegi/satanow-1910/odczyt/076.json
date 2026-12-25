@@ -1,0 +1,107 @@
+{
+ "strony": [76, 77],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "181",
+   "str": [76, 77],
+   "margines": "Сѣцинскій[?]",
+   "kolumny": ["84", "", "30 августа", "19"],
+   "tekst": ["… десятаго … | Сентября девятнадцатаго … | Павелъ … Іоанномъ | Ладано[?] …", "… Юринецкой вол. Павла и | Маріи съ Середовъ Сѣцинскихъ[?] | … сынъ | … ійся … | Августа тридцатаго … | … с. Войтовцы[?] …", "… Илія Гудо- | ванный[?] съ Анто- | ниной Степана | Нагурнаго[?] супр."],
+   "data": "1910-08-30",
+   "data_aktu": "1910-09-19",
+   "miejsce": "Wójtowce",
+   "osoby": [
+    ["dziecko", "Paweł", "Sieciński", "", "", "", ""],
+    ["ojciec", "Paweł", "Sieciński", "", "", "włościanin", "Wójtowce"],
+    ["matka", "Maria", "Siecińska", "Sereda", "", "włościanka", "Wójtowce"],
+    ["chrzestny", "Eliasz", "Gudowanny", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Nagórna", "", "", "włościanka, żona Szczepana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Сѣцинскій, możliwe też Стѣцинскій) oraz nazwisk chrzestnych: Gudowanny i Nagórny. Nazwisko księdza (Ладано) niepewne we wpisach 181-184."
+  },
+  {
+   "typ": "U",
+   "nr": "182",
+   "str": [76, 77],
+   "margines": "Тустановскій",
+   "kolumny": ["85", "", "30 августа", "12"],
+   "tekst": ["… десятаго … | Сентября двѣнадцатаго … | Романъ … Іоанномъ | Ладано[?]. …", "однодворцевъ[?] ~~Крестьянъ~~ Юринецкой вол. Викентія | и Маріи съ Водзинскихъ[?] Тустановскихъ | … сынъ | … ійся … | Августа тридцатаго … | … с. Войтовцы[?] …", "… | ~~крестьяне~~ дворяне Иванъ За- | іончекъ съ Анелей[?] | Михаила Уля- | товскаго[?] супругою"],
+   "data": "1910-08-30",
+   "data_aktu": "1910-09-12",
+   "miejsce": "Wójtowce",
+   "osoby": [
+    ["dziecko", "Roman", "Tustanowski", "", "", "", ""],
+    ["ojciec", "Wincenty", "Tustanowski", "", "", "jednodworzec", "Wójtowce"],
+    ["matka", "Maria", "Tustanowska", "Wodzińska", "", "jednodworzec", "Wójtowce"],
+    ["chrzestny", "Jan", "Zajączek", "", "", "szlachcic", ""],
+    ["chrzestna", "Aniela", "Ulatowska", "", "", "szlachcianka, żona Michała", ""]
+   ],
+   "uwagi": "Drukowane «Крестьянъ» skreślone, nad nim dopisano stan rodziców (prawdopodobnie однодворцевъ); przy chrzestnych «крестьяне» poprawione na «дворяне». Niepewny odczyt nazwiska panieńskiego matki (Водзинскихъ) oraz imienia i nazwiska chrzestnej (Анелей, Улятовскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "183",
+   "str": [76, 77],
+   "margines": "Бартошаковъ[?]",
+   "kolumny": ["86", "", "14", "15"],
+   "tekst": ["… десятаго … | Сентября пятнадцатаго … | Францъ … Іоанномъ | Ладано[?]. …", "… Юринецкой вол. Ивана | и Анастасіи изъ Пындалевъ[?] Бартоша- | ковъ[?] | … сынъ | … ійся … | Сентября четырнадцат. … | … с. Бубновкѣ. …", "… Иванъ Пен- | калъ[?] съ Михали- | ной Павла Побу- | ты[?] супругою."],
+   "data": "1910-09-14",
+   "data_aktu": "1910-09-15",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Bartoszak", "", "", "", ""],
+    ["ojciec", "Jan", "Bartoszak", "", "", "włościanin", "Bubnówka"],
+    ["matka", "Anastazja", "Bartoszak", "Pyndal", "", "włościanka", "Bubnówka"],
+    ["chrzestny", "Jan", "Penkal", "", "", "włościanin", ""],
+    ["chrzestna", "Michalina", "Pobuta", "", "", "włościanka, żona Pawła", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Бартошаковъ), nazwiska panieńskiego matki (Пындалевъ, możliwe też Тындалевъ) oraz nazwisk chrzestnych (Пенкалъ, Побуты)."
+  },
+  {
+   "typ": "U",
+   "nr": "184",
+   "str": [76, 77],
+   "margines": "Марчевскій",
+   "kolumny": ["", "97", "16", "20"],
+   "tekst": ["… десятаго … | Сентября двадцатаго … | Марія … Іоанномъ | Ладано[?]. …", "… Юринецкой вол. Лаврентія | и Анели[?] съ Цѣлицинскихъ[?] Марчев- | скихъ | … дочь | … аяся … | Сентября шестнадцатаго … | … Сатановкѣ. …", "… Касперъ Ива- | ницкій[?] съ Маріей | Ивана Марчев- | скаго супругою"],
+   "data": "1910-09-16",
+   "data_aktu": "1910-09-20",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Maria", "Marczewska", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Marczewski", "", "", "włościanin", "Satanówka"],
+    ["matka", "Aniela", "Marczewska", "Cielicińska", "", "włościanka", "Satanówka"],
+    ["chrzestny", "Kasper", "Iwanicki", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Marczewska", "", "", "włościanka, żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki bardzo niepewne (Цѣлицинскихъ?); niepewne także imię matki (Анели) i nazwisko chrzestnego (Иваницкій)."
+  },
+  {
+   "typ": "U",
+   "nr": "185",
+   "str": [76, 77],
+   "margines": "Сохацкій[?]",
+   "kolumny": ["87", "2[?]", "23 Іюля", "25 Іюля"],
+   "tekst": ["… десятаго … | Іюля двадцать пятаго … | … ~~Сатановскомъ~~ Черноостровскомъ[?] … | Сигизмундъ … Іеронимомъ[?] | Роговскимъ …", "… Юринецкой вол. Мартина | и Маріи съ Марчевскихъ Сохацкихъ | … сынъ | … ійся … | Іюля двадцать третьяго … | … м.[?] Сатановъ …", "… Стани- | славъ Пара[?] съ | Софіей Франца | Домбровск. супр."],
+   "data": "1910-07-23",
+   "data_aktu": "1910-07-25",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Zygmunt", "Sochacki", "", "", "", ""],
+    ["ojciec", "Marcin", "Sochacki", "", "", "włościanin", "Satanów"],
+    ["matka", "Maria", "Sochacka", "Marczewska", "", "włościanka", "Satanów"],
+    ["chrzestny", "Stanisław", "Para", "", "", "włościanin", ""],
+    ["chrzestna", "Zofia", "Dąbrowska", "", "", "włościanka, żona Franciszka", ""],
+    ["ksiądz", "Hieronim", "Rogowski", "", "", "ksiądz", "Czarny Ostrów"]
+   ],
+   "uwagi": "Chrzest w innym kościele: «Сатановскомъ» skreślone, nad nim dopisano prawdopodobnie «Черноостровскомъ» (Czarny Ostrów); wpis z lipca umieszczony po wrześniowych. Znak w kolumnie płci żeńskiej przypomina «2», może to kreska. Niepewny odczyt imienia księdza, nazwiska chrzestnego (Пара) oraz skrótu przed nazwą miejsca urodzenia (м. lub ст.)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [72, 73],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "171",
+   "str": [72, 73],
+   "margines": "Медвѣдевъ",
+   "kolumny": ["82", "-", "7", "8"],
+   "tekst": ["… десятаго …|Сентября восьмого …|…|…|Брониславъ … Іоанномъ|Ладою[?] …|…", "… Кузьминской вол. Ивана и|Каролины съ Вуйтовъ[?] Медвѣдевъ[?]|… сынъ|…ійся …|Сентября седьмого. …|… Турчинцахъ. …|…", "…|… Михаилъ|Медвѣдь съ Алек-|сандрою Бронис-|лава Курснаго[?] супр."],
+   "data": "1910-09-07",
+   "data_aktu": "1910-09-08",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Miedwiediew", "", "", "", ""],
+    ["ojciec", "Jan", "Miedwiediew", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Karolina", "Miedwiediew", "Wujt", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Miedwied", "", "", "włościanin", ""],
+    ["chrzestna", "Aleksandra", "Kursna", "", "", "żona Bronisława", ""]
+   ],
+   "uwagi": "Nazwisko rodziny na marginesie i u rodziców zapisane w formie Медвѣдевъ, u chrzestnego Медвѣдь (zapewne Niedźwiedź / Miedwied'). Niepewny odczyt nazwiska panieńskiego matki (Вуйтовъ) i nazwiska chrzestnej (Курснаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "172",
+   "str": [72, 73],
+   "margines": "Цѣцвѣровъ[?]",
+   "kolumny": ["-", "89", "11", "12"],
+   "tekst": ["… десятого …|Сентября двѣнадцатого …|…|…|Геноэфа … Іоанномъ|Ладою[?] …|…", "… Ярмецкой[?] вол. Бронислава|и Екатерины съ Билецкихъ Цѣцвѣровъ[?]|… дочь|…аяся …|Сентября одинадцатого …|… Бубновкѣ …|…", "…|… Николай|Войтанюкъ[?] съ|Розаліей Петра|Пѣлюха[?] супругою."],
+   "data": "1910-09-11",
+   "data_aktu": "1910-09-12",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Genowefa", "Cećwier", "", "", "", ""],
+    ["ojciec", "Bronisław", "Cećwier", "", "", "włościanin", "gmina Jarmolińce[?]"],
+    ["matka", "Katarzyna", "Cećwier", "Bilecka", "", "włościanka", "gmina Jarmolińce[?]"],
+    ["chrzestny", "Mikołaj", "Wojtaniuk", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Pieluch", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny (Цѣцвѣровъ), nazwisk chrzestnych (Войтанюкъ, Пѣлюха) oraz nazwy gminy (Ярмецкой)."
+  },
+  {
+   "typ": "U",
+   "nr": "173",
+   "str": [72, 73],
+   "margines": "Гольниковъ[?]",
+   "kolumny": ["-", "90", "11", "12"],
+   "tekst": ["… десятаго …|Сентября двѣнадцато[?] …|…|…|Розалія … Іоанномъ|Ладою[?] …|…", "… Кузьминской вол. Ивана и|Францишки съ Бильскихъ[?] Гольни-|ковъ[?]|… дочь|…аяся …|Сентября одинадцат. …|… Борщовкѣ …|…", "…|… Иванъ Ра-|тушный[?] съ Мал-|гожатой Ивана|Гръма[?] супругою."],
+   "data": "1910-09-11",
+   "data_aktu": "1910-09-12",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Rozalia", "Golnik", "", "", "", ""],
+    ["ojciec", "Jan", "Golnik", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Golnik", "Bilska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Ratuszny", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Hrym", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny (Гольниковъ lub Гольшиковъ), nazwiska panieńskiego matki (Бильскихъ) oraz nazwisk chrzestnych (Ратушный, Гръма)."
+  },
+  {
+   "typ": "U",
+   "nr": "174",
+   "str": [72, 73],
+   "margines": "Долвнюкъ[?]",
+   "kolumny": ["-", "91", "11", "12"],
+   "tekst": ["… десятаго …|Сентября двѣнадцатого …|…|…|Люкбета[?] … Іоан-|номъ Ладою[?] …|…", "… Ярмецкой[?] вол. Мартина|и Анны изъ Себестьянскихъ Доль-|нюкъ[?]|… дочь|…аяся …|Сентября одинадцатого …|… Жаневкѣ[?]. …|…", "…|… Марко[?] Себесть-|янскій съ Терезою|Мартина Себесть-|янского супругою."],
+   "data": "1910-09-11",
+   "data_aktu": "1910-09-12",
+   "miejsce": "Żaniówka[?]",
+   "osoby": [
+    ["dziecko", "Elżbieta[?]", "Dolwniuk[?]", "", "", "", ""],
+    ["ojciec", "Marcin", "Dolwniuk[?]", "", "", "włościanin", "gmina Jarmolińce[?]"],
+    ["matka", "Anna", "Dolwniuk[?]", "Sebestiańska", "", "włościanka", "gmina Jarmolińce[?]"],
+    ["chrzestny", "Marek[?]", "Sebestiański", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Sebestiańska", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie (Долвнюкъ?) i u rodziców (Дольнюкъ?) odczytane różnie, oba niepewne. Niepewne także imię dziecka (Люкбета, może Люжбета = Elżbieta), imię chrzestnego, nazwa wsi (Жаневкѣ) i gminy (Ярмецкой)."
+  },
+  {
+   "typ": "U",
+   "nr": "175",
+   "str": [72, 73],
+   "margines": "Пѣлюховъ[?]",
+   "kolumny": ["-", "92", "11", "12"],
+   "tekst": ["… десятого …|Сентября двѣнадцатого …|…|…|Аннса[?] … Іоанномъ|Ладою[?]. …|…", "… Ярмецкой[?] вол. Станислава|и Екатерины съ Грудецкихъ[?]|Пѣлюховъ[?]|… дочь|…аяся …|Сентября одинадцатою …|… Бубновкѣ …|…", "…|… Михаилъ|Шуганъ[?] съ Анной|Фомы Чайки[?]|супругою."],
+   "data": "1910-09-11",
+   "data_aktu": "1910-09-12",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Agnieszka[?]", "Pieluch", "", "", "", ""],
+    ["ojciec", "Stanisław", "Pieluch", "", "", "włościanin", "gmina Jarmolińce[?]"],
+    ["matka", "Katarzyna", "Pieluch", "Grudecka[?]", "", "włościanka", "gmina Jarmolińce[?]"],
+    ["chrzestny", "Michał", "Szugan[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Czajka[?]", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Niepewny odczyt imienia dziecka (Аннса, może Агнеса = Agnieszka), nazwiska rodziny (Пѣлюховъ lub Пѣлюковъ), nazwiska panieńskiego matki (Грудецкихъ), nazwisk chrzestnych (Шуганъ, Чайки) oraz nazwy gminy (Ярмецкой)."
+  }
+ ],
+ "inne": ""
+}

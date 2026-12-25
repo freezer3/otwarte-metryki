@@ -1,0 +1,190 @@
+{
+ "strony": [161, 162],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "111",
+   "str": [161],
+   "margines": "Токдухъ[?]",
+   "kolumny": ["16", "78"],
+   "tekst": ["… десятого … | Сентяб. … шест- | надцатого … | … Бубновки[?] | … ся крестьянин[?] | Фома[?] Токдухъ[?] | … болѣзни воспаленія лег.[?] | былъ пріобщенъ св. таинъ", "Оставшійся вдов.[?] Парас-[?] | кевіи изъ Заричныхъ[?] | мужъ жившій отъ | роду семьдесятъ | восемь лѣтъ, Сата- | новскаго Костела | прихожанинъ, ос- | тавилъ дѣтей: | Максима, Василія | и Евгенію[?]", "… Его … | Іоаннъ Ладыко[?] | … | того Костела | Сентяб. 16 … | …"],
+   "data": "1910-09-16",
+   "data_aktu": "1910-09-16",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["zmarły", "Tomasz", "Tokduch", "", "78 lat", "włościanin", "Bubnówka"],
+    ["żona", "Paraskewia", "Tokduch", "Zariczna", "", "", ""],
+    ["syn", "Maksym", "Tokduch", "", "", "", ""],
+    ["syn", "Bazyli", "Tokduch", "", "", "", ""],
+    ["córka", "Eugenia", "Tokduch", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska zmarłego (Tokduch?), jego imienia, nazwiska panieńskiego żony (Zariczna?), imienia córki i nazwy wsi. Data pogrzebu zapisana taka sama jak data śmierci."
+  },
+  {
+   "typ": "Z",
+   "nr": "112",
+   "str": [161],
+   "margines": "Новаковъ",
+   "kolumny": ["17", "1 1/2"],
+   "tekst": ["… десятого … | Сентября … сем- | надцатого … | … Сатановки | … ось дитя по | имени Антонъ[?] | … болѣзни конвульсіи", "Крестьянъ Ивана[?] и | Мартина[?] Питановъ[?] | Новаковъ, законныхъ | супруговъ сынъ жившій | отъ роду полтора года | Сатановскаго Кос- | тела прихожан.", "… Его … | Іоаннъ Ладыко[?] | … | того Костела | Сентября 19го … | …"],
+   "data": "1910-09-17",
+   "data_aktu": "1910-09-19",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Antoni", "Nowak", "", "1,5 roku", "dziecko", ""],
+    ["ojciec", "Jan", "Nowak", "", "", "włościanin", ""],
+    ["matka", "", "Nowak", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Imię i nazwisko panieńskie matki nieczytelne (w tekście jakby „Мартина Питановъ”); imię ojca i dziecka niepewne. Nazwisko zapisane w formie „Новаковъ”."
+  },
+  {
+   "typ": "Z",
+   "nr": "113",
+   "str": [161],
+   "margines": "Гольтниковъ[?]",
+   "kolumny": ["19", "1 1/2"],
+   "tekst": ["… десятого … | Сентяб. … девят- | надцатого … | … д Варцовки[?] | … ось дитя по | имени Феликсъ | … болѣзни конвульсіи", "Крестьянъ Ивана и | Александры изъ Кро-[?] | гановъ[?], законныхъ | супруговъ сынъ, жив- | шій отъ роду пол- | тора года, Сата- | новскаго Костела | прихожан.", "… Его … | Іоаннъ Ладыко[?] | … | того Костела | Сентяб. 21го … | …"],
+   "data": "1910-09-19",
+   "data_aktu": "1910-09-21",
+   "miejsce": "Warcówka",
+   "osoby": [
+    ["zmarły", "Feliks", "Goltnik", "", "1,5 roku", "dziecko", ""],
+    ["ojciec", "Jan", "Goltnik", "", "", "włościanin", ""],
+    ["matka", "Aleksandra", "Goltnik", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko tylko na marginesie, odczyt niepewny (Гольтниковъ? por. nr 120, gdzie margines podobny). Nazwisko panieńskie matki niepewne („изъ Кро-|гановъ”?). Nazwa miejscowości niepewna (Варцовка / Барцовка?)."
+  },
+  {
+   "typ": "Z",
+   "nr": "114",
+   "str": [161],
+   "margines": "Стополинска[?]",
+   "kolumny": ["21", "78"],
+   "tekst": ["… десятого … | Сентяб. … двадцать | перваго … | … Сатановки | … ась кр. Франциска изъ[?] | [...] Столинска[?] | … болѣзни желудка бы- | ла пріобщена св. таинъ", "Вдова жившая | отъ роду семьдесятъ | восемь лѣтъ, Сата- | новскаго Костела | прихожанка, ос- | тавила дѣтей: | Петра и Роза- | лію", "… Ея … | Іоаннъ Ладыко[?] | … | того Костела | Сентяб. 23го … | …"],
+   "data": "1910-09-21",
+   "data_aktu": "1910-09-23",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Franciszka", "Stopolińska", "", "78 lat", "wdowa, włościanka", "Satanówka"],
+    ["syn", "Piotr", "", "", "", "", ""],
+    ["córka", "Rozalia", "", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie jakby „Стополинска”, w tekście jakby „Столинска”. Nazwisko panieńskie nieczytelne."
+  },
+  {
+   "typ": "Z",
+   "nr": "115",
+   "str": [161],
+   "margines": "Сѣровъ[?]",
+   "kolumny": ["20", "3"],
+   "tekst": ["… десятого … | Сентяб. … двадца- | того … | … Бубновки[?] | … ось дитя по | имени Марія | … болѣзни Кашлю[?]", "Крестьянъ Якова и | Маргариты[?] изъ | Воцулевъ[?] Сѣровъ[?] | законныхъ супру- | говъ дочь, жив- | шая отъ роду три | года.", "… Ея … | Іоаннъ Ладыко[?] | … | того Костела | Сентяб. 22 … | …"],
+   "data": "1910-09-20",
+   "data_aktu": "1910-09-22",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["zmarły", "Maria", "Sier", "", "3 lata", "dziecko", ""],
+    ["ojciec", "Jakub", "Sier", "", "", "włościanin", ""],
+    ["matka", "Małgorzata", "Sier", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne („Сѣровъ” lub „Сыровъ”; może też Syr, Sirow). Imię matki i jej nazwisko panieńskie („Воцулевъ”?) niepewne; nazwa wsi niepewna."
+  },
+  {
+   "typ": "Z",
+   "nr": "116",
+   "str": [162],
+   "margines": "Войцѣховскій",
+   "kolumny": ["20", "82"],
+   "tekst": ["… десятого … | Сентяб. … двадца- | того … | … Покровки[?] | … ся кр. Адамъ | Войцѣховскій | … болѣзни парали.[?] былъ | пріобщенъ св. Таинъ", "Вдовъ жившій отъ | роду восемьдесятъ | два года, Сатанов- | скаго Костела при- | хожанинъ, оста- | вилъ дѣтей Мар- | тина, Теодора[?], Ива- | на, Софію[?] и Вик- | торію[?]", "… Его … | Іоаннъ Ладыко[?] | … | того Костела | Сентяб. 22го … | …"],
+   "data": "1910-09-20",
+   "data_aktu": "1910-09-22",
+   "miejsce": "Pokrówka",
+   "osoby": [
+    ["zmarły", "Adam", "Wojciechowski", "", "82 lata", "wdowiec, włościanin", "Pokrówka"],
+    ["syn", "Marcin", "Wojciechowski", "", "", "", ""],
+    ["syn", "Teodor", "Wojciechowski", "", "", "", ""],
+    ["syn", "Jan", "Wojciechowski", "", "", "", ""],
+    ["córka", "Zofia", "Wojciechowska", "", "", "", ""],
+    ["córka", "Wiktoria", "Wojciechowska", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne imiona dzieci: Teodor, Zofia, Wiktoria; nazwa wsi niepewna."
+  },
+  {
+   "typ": "Z",
+   "nr": "117",
+   "str": [162],
+   "margines": "Кобцевичъ[?]",
+   "kolumny": ["30", "50"],
+   "tekst": ["… десятого … | Сентяб. … тридца- | того … | … м. Сатановѣ[?] | … ась кр. Анастасія | изъ Воляновскихъ[?] | … болѣзни тифа[?], была | пріобщена св. таинъ", "Оставшагося вдовца | Петра Кобцевича[?] | жена, жившая | отъ роду пятьдесятъ | лѣтъ, Сатановс- | каго Костела | прихожанка", "… Ея … | Іоаннъ Ладыко[?] | … | того Костела | Октября 1го … | …"],
+   "data": "1910-09-30",
+   "data_aktu": "1910-10-01",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["zmarły", "Anastazja", "Kobcewicz", "Wolanowska", "50 lat", "włościanka", "Satanów"],
+    ["mąż", "Piotr", "Kobcewicz", "", "", "wdowiec", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska (Кобцевичъ?) i nazwiska panieńskiego (Воляновская?); przyczyna śmierci niepewna."
+  },
+  {
+   "typ": "Z",
+   "nr": "118",
+   "str": [162],
+   "margines": "Соханцкихъ[?]",
+   "kolumny": ["1", "12"],
+   "tekst": ["… десятого … | Октяб. … перва- | го … | … м. Сатановѣ | … ось дитя по име- | ни Станиславъ | … воспаленія легкихъ | былъ пріобщенъ св. таинъ", "Кр. Войтѣха и Анны[?] | изъ Рогальскихъ[?] Со- | ханцкихъ[?], законныхъ | супруговъ сынъ, жив- | шій отъ роду | двѣнадцать лѣтъ | Сатановскаго Кос- | тела прихожан.", "… Его … | Іоаннъ Ладыко[?] | … | того Костела | Октяб. 3го … | …"],
+   "data": "1910-10-01",
+   "data_aktu": "1910-10-03",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["zmarły", "Stanisław", "Sochancki", "", "12 lat", "dziecko", "Satanów"],
+    ["ojciec", "Wojciech", "Sochancki", "", "", "włościanin", ""],
+    ["matka", "Anna", "Sochancka", "Rogalska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne (Sochancki? Sochacki?). Imię matki (Anna lub Agnieszka) i jej nazwisko panieńskie (Rogalska?) niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "119",
+   "str": [162],
+   "margines": "Яблонская[?]",
+   "kolumny": ["4", "56"],
+   "tekst": ["… десятого … | Октября … четвер- | таго … | … Спасовки | … ась кр. Розалія | изъ Скульскихъ[?] | … болѣзни воспаленія легкихъ[?] | была пріобщена св. таинъ", "Оставшагося вдовца | Каспра Яблонскаго | жена жившая отъ | роду пятьдесятъ | шесть лѣтъ, Сата- | новскаго Костела при- | хожанка, оставила | дѣтей: Адама, Мар- | целину[?], Розалію, | Анну, Елисавету и | Агнесу[?].", "… Ея … | Іоаннъ Ладыко[?] | … | того Костела | Октяб. 6го … | …"],
+   "data": "1910-10-04",
+   "data_aktu": "1910-10-06",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["zmarły", "Rozalia", "Jabłońska", "Skulska", "56 lat", "włościanka", "Spasówka"],
+    ["mąż", "Kasper", "Jabłoński", "", "", "wdowiec", ""],
+    ["syn", "Adam", "Jabłoński", "", "", "", ""],
+    ["córka", "Marcelina", "Jabłońska", "", "", "", ""],
+    ["córka", "Rozalia", "Jabłońska", "", "", "", ""],
+    ["córka", "Anna", "Jabłońska", "", "", "", ""],
+    ["córka", "Elżbieta", "Jabłońska", "", "", "", ""],
+    ["córka", "Agnieszka", "Jabłońska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie (Скульская?) oraz imiona Marcelina i Agnieszka niepewne; margines częściowo nieczytelny."
+  },
+  {
+   "typ": "Z",
+   "nr": "120[?]",
+   "str": [162],
+   "margines": "[...]ольниковъ[?]",
+   "kolumny": ["7", "5"],
+   "tekst": ["… десятого … | Октября … седь- | мого … | … д Варцовки[?] | … ось дитя по | имени Бернардъ[?], отъ | ~~отъ~~ болѣзни дифтерита[?]", "Крестьянъ Ивана и Ма- | ріанны изъ Стасуковъ[?] | Гольниковъ[?] закон- | ныхъ супруговъ сынъ | жившій отъ ро- | ду пять лѣтъ | Сатановскаго Ко- | стела прихожан.", "… Его … | Іоаннъ Ладыко[?] | … | того Костела | Октября 9го … | …"],
+   "data": "1910-10-07",
+   "data_aktu": "1910-10-09",
+   "miejsce": "Warcówka",
+   "osoby": [
+    ["zmarły", "Bernard", "Golnik", "", "5 lat", "dziecko", ""],
+    ["ojciec", "Jan", "Golnik", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Golnik", "Stasiuk", "", "włościanka", ""]
+   ],
+   "uwagi": "Numer słabo czytelny, przyjęty z kolejności. Początek nazwiska na marginesie zasłonięty zgięciem karty; nazwisko niepewne (Гольниковъ?), być może to samo co w nr 113. Imię dziecka, nazwisko panieńskie matki i nazwa miejscowości (Варцовка / Барцовка?) niepewne."
+  }
+ ],
+ "inne": ""
+}

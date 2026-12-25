@@ -1,0 +1,106 @@
+{
+ "strony": [78, 79],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "186",
+   "str": [78, 79],
+   "margines": "Летвицкихъ[?]",
+   "kolumny": ["-", "98", "25", "26"],
+   "tekst": ["… десятого … | Сентября двадцать 6го … | Марія … Іоанно[...] | Ладько[?] …", "… Юринецкой[?] волости Мар- | тина и Анели съ Нагабовъ[?] Летвицкихъ | … дочь | …аяся … | Сентября двадцать пятаго … | … Ксенжовкѣ[?] …", "… Петръ Ду- | лынскій[?] съ Ели- | саветою Владис- | лава Бабеля[?] супр."],
+   "data": "1910-09-25",
+   "data_aktu": "1910-09-26",
+   "miejsce": "Ksenżowka",
+   "osoby": [
+    ["dziecko", "Maria", "Letwicka", "", "", "", ""],
+    ["ojciec", "Marcin", "Letwicki", "", "", "włościanin", ""],
+    ["matka", "Aniela", "Letwicka", "Nahab", "", "włościanka", ""],
+    ["chrzestny", "Piotr", "Dulyński", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Babel", "", "", "żona Władysława", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Нагабовъ), nazwiska chrzestnych (Дулынскій, może Дулинскій lub Дучинскій; Бабеля) oraz nazwa miejscowości (Ксенжовка, może Ксендзовка)."
+  },
+  {
+   "typ": "U",
+   "nr": "187",
+   "str": [78, 79],
+   "margines": "Дроникъ[?]",
+   "kolumny": ["88", "\"", "25", "26"],
+   "tekst": ["… десятого … | Сентября двадцать пятого[?] … | Станиславъ[?] … Іоанно[...] | Ладько[?] …", "… Кузьминской вол. Петра и Юзе- | фы[?] съ Вырчковъ[?] Дроникъ | … сынъ | …ійся … | Сентября двадцать пятого … | … Радковицахъ[?] …", "… Михаилъ | Новопскій[?] съ | Павлиной Карла | Сѣка[?] супругою."],
+   "data": "1910-09-25",
+   "data_aktu": "1910-09-26",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Dronik", "", "", "", ""],
+    ["ojciec", "Piotr", "Dronik", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Dronik", "Wyrczek", "", "włościanka", ""],
+    ["chrzestny", "Michał", "Nowopski", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Sik", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Data chrztu według kolumny (26); w tekście słownie raczej „двадцать пятого”, odczyt niepewny. Koniec imienia dziecka poprawiany w rękopisie. Niepewne odczyty: nazwisko panieńskie matki (Вырчковъ, może Вурчковъ), nazwiska chrzestnych (Новопскій, Сѣка) i nazwa miejscowości (Радковицахъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "188",
+   "str": [78, 79],
+   "margines": "Новоселецкій[?]",
+   "kolumny": ["89", "-", "25", "26"],
+   "tekst": ["… десятого … | Сентября двадцать шестого … | Францъ … Іоанно[...] | Ладько[?] …", "… Юринецкой[?] вол. Мартина и | Антонины съ Яблонскихъ Новоселец[?] | кихъ | … сынъ | …ійся … | Сентября двадцать пятого[?] … | … Войтовкѣ[?] …", "… Антонъ Ко- | лодзѣй съ Антон- | кой[?] Войтка Ду- | тинскаго[?] супр."],
+   "data": "1910-09-25",
+   "data_aktu": "1910-09-26",
+   "miejsce": "Wójtówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Nowosielecki", "", "", "", ""],
+    ["ojciec", "Marcin", "Nowosielecki", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Nowosielecka", "Jabłońska", "", "włościanka", ""],
+    ["chrzestny", "Antoni", "Kołodziej", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Dutyńska", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Dzień urodzenia według kolumny (25); w tekście słowo poprawiane, nieczytelne z pewnością. Niepewne odczyty: nazwisko chrzestnej (Дутинскаго, może Дулинскаго) i nazwa miejscowości (Войтовкѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "189",
+   "str": [78, 79],
+   "margines": "Яблонскій[?]",
+   "kolumny": ["\"", "99", "29", "30"],
+   "tekst": ["… десятого … | Сентября тридцатого … | Софія … Ксенд[?] | зомъ І. Ладько[?] …", "… Юринецкой[?] волости Викентія | и Маріи[?] ~~[...]~~ Блихарскихъ Яблонс | кихъ | … дочь | …аяся … | Сентября двадцать девятого … | … Жилевкѣ[?] …", "… Матвѣй | Гудзика[?] съ Анас- | тасіей Павла Бли- | харскаго супругою"],
+   "data": "1910-09-29",
+   "data_aktu": "1910-09-30",
+   "miejsce": "Żylewka",
+   "osoby": [
+    ["dziecko", "Zofia", "Jabłońska", "", "", "", ""],
+    ["ojciec", "Wincenty", "Jabłoński", "", "", "włościanin", ""],
+    ["matka", "Maria", "Jabłońska", "Blicharska", "", "włościanka", ""],
+    ["chrzestny", "Mateusz", "Gudzik", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Blicharska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Imię matki częściowo zamazane, po nim skreślone słowo; odczyt „Маріи” niepewny. Niepewne także: nazwisko chrzestnego (Гудзика, może Гудыма) i nazwa miejscowości (Жилевкѣ, może Жишовкѣ lub Жановкѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "190",
+   "str": [78, 79],
+   "margines": "Пастернаковъ[?]",
+   "kolumny": ["-", "100", "26", "28"],
+   "tekst": ["… десятого … | Сентября двадцать восьм[?] … | Вероника … Іоанно[...] | Ладько[?] …", "… Кузьминской вол. Войтка и | Вероники съ Юловъ[?] Пастернаковъ | … дочь | …аяся … | Сентября двадцать шест[?] … | … Борщовкѣ[?] …", "… Иванъ Ку- | харъ съ Павлиной | Станислава Чер- | нявскаго[?] супругою."],
+   "data": "1910-09-26",
+   "data_aktu": "1910-09-28",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Weronika", "Pasternak", "", "", "", ""],
+    ["ojciec", "Wojciech", "Pasternak", "", "", "włościanin", ""],
+    ["matka", "Weronika", "Pasternak", "Jul", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Kuchar", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Czerniawska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Юловъ), nazwisko chrzestnej (Чернявскаго, może Черневскаго lub Черничскаго) i nazwa miejscowości (Борщовкѣ, może Борзовкѣ)."
+  }
+ ],
+ "inne": ""
+}

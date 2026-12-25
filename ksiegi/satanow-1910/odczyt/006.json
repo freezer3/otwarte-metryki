@@ -1,0 +1,106 @@
+{
+ "strony": [6, 7],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "6",
+   "str": [6, 7],
+   "margines": "Бартощаковъ",
+   "kolumny": ["\"", "3.", "5.", "8."],
+   "tekst": ["… десятаго … |Января, восьмого … |… |… |Францискъ … Іоан-|номъ Лядою[?] … |…", "… Юринецкой волости Іосифа |и Елены Бартощаковъ |… сынъ |… ійся … |Января пятаго … |… с. Клиновкѣ[?] … |…", "… |… Иванъ Карась |съ Анною[?] Ивана |Бартощака супру-|гою."],
+   "data": "1910-01-05",
+   "data_aktu": "1910-01-08",
+   "miejsce": "Klinówka [?]",
+   "osoby": [
+    ["dziecko", "Franciszek", "Bartoszczak", "", "", "", ""],
+    ["ojciec", "Józef", "Bartoszczak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Helena", "Bartoszczak", "", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Karaś", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Bartoszczak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Dziecko policzone w kolumnie płci żeńskiej (3), choć w tekście „Францискъ” i „сынъ”. Niepewne: nazwa wsi (Клиновкѣ?), imię chrzestnej (Анною?), nazwisko księdza (Лядою?)."
+  },
+  {
+   "typ": "U",
+   "nr": "7",
+   "str": [6, 7],
+   "margines": "Гаясіовъ[?]",
+   "kolumny": ["\"", "4", "9", "10."],
+   "tekst": ["… десятаго … |Января, десятаго … |… |… |Марія … Іоанномъ |Лядою[?] … |…", "… Юринецкой вол. Павла и Еввы |изъ Войцѣховскихъ[?] Гаясіовъ[?] |… дочь, |… аяся … |Января девятаго … |… Сатановкѣ[?] … |…", "… |… Валерій[?] Сло-|минскій[?], съ Розаліею |Ивана Бартощака |супругою."],
+   "data": "1910-01-09",
+   "data_aktu": "1910-01-10",
+   "miejsce": "Satanówka [?]",
+   "osoby": [
+    ["dziecko", "Maria", "Gajasiów [?]", "", "", "", ""],
+    ["ojciec", "Paweł", "Gajasiów [?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Ewa", "Gajasiów [?]", "Wojciechowska [?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Walery [?]", "Słomiński [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Bartoszczak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko dziecka i rodziców (Гаясіовъ? pierwsza litera na marginesie może być też П; możliwa forma podstawowa Gajaś), nazwisko panieńskie matki, imię i nazwisko chrzestnego, nazwa wsi (Сатановкѣ?)."
+  },
+  {
+   "typ": "U",
+   "nr": "8",
+   "str": [6, 7],
+   "margines": "Мазуровъ",
+   "kolumny": ["\"", "5.", "6", "10"],
+   "tekst": ["… десятаго … |Января, десятаго … |… |… |Эмилія … Іоан-|номъ Лядою[?] … |…", "… Кузьминской вол. Станислава[?] |Доминики[?] изъ Репсовъ[?] Мазуровъ |… дочь, |… аяся … |Января шестого … |… Турчинцахъ … |…", "… |… Каетанъ Яст-|рембскій[?], съ Маріан-|ною Павла Земяна[?] |супругою. –"],
+   "data": "1910-01-06",
+   "data_aktu": "1910-01-10",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Emilia", "Mazur", "", "", "", ""],
+    ["ojciec", "Stanisław", "Mazur", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Dominika [?]", "Mazur", "Reps [?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kajetan", "Jastrzębski [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Ziemian [?]", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Niepewne: imię matki (Доминики?), jej nazwisko panieńskie (Репсовъ?), nazwiska chrzestnych (Ястрембскій?, Земяна?)."
+  },
+  {
+   "typ": "U",
+   "nr": "9",
+   "str": [6, 7],
+   "margines": "Павенскій[?]",
+   "kolumny": ["4", "\"", "10", "12."],
+   "tekst": ["… десятаго … |Января двѣнадцатого … |… |… |Фаддей … Іоанномъ[?] |Лядою[?] … |…", "… Юринецкой вол. Іосифа и Анели[?] |изъ Войтышиновъ[?] Павенскихъ[?], |… сынъ |… ійся … |Января десятаго … |… Бубновкѣ[?] … |…", "… |… Михаилъ |Земпов[?], съ Марце-|линою[?] Ивана Бли-|харскаго[?] супругою."],
+   "data": "1910-01-10",
+   "data_aktu": "1910-01-12",
+   "miejsce": "Bubnówka [?]",
+   "osoby": [
+    ["dziecko", "Tadeusz", "Paweński [?]", "", "", "", ""],
+    ["ojciec", "Józef", "Paweński [?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Aniela [?]", "Paweńska [?]", "Wojtyszyn [?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Ziempow [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina [?]", "Blicharska [?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko dziecka i rodziców (Павенскій? możliwe też Павлинскій), imię i nazwisko panieńskie matki, nazwiska obojga chrzestnych, nazwa wsi (Бубновкѣ?)."
+  },
+  {
+   "typ": "U",
+   "nr": "10",
+   "str": [6, 7],
+   "margines": "Экнеровъ[?]",
+   "kolumny": ["\"", "6", "25 декабря 1909 г.", "17"],
+   "tekst": ["… десятаго … |Января семнадцатаго … |… |… |Аделя … Іоанномъ[?] |Лядою[?]. – … |…", "~~…~~ Прусскоподданныхъ[?] Фердинанда и Праксевіи[?] |изъ Бодекъ[?] Экнеровъ[?] |… дочь, |… аяся … |Декабря двадцать пятаго … |… м. Сатановѣ, … |…", "… |… Иванъ Но-|говякъ[?], съ Юзефою |Барановскою[?] |дѣвицею –"],
+   "data": "1909-12-25",
+   "data_aktu": "1910-01-17",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Adela", "Ekner [?]", "", "", "", ""],
+    ["ojciec", "Ferdynand", "Ekner [?]", "", "", "poddany pruski", ""],
+    ["matka", "Prakseda [?]", "Ekner [?]", "Bodek [?]", "", "poddana pruska", ""],
+    ["chrzestny", "Jan", "Nogowiak [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Baranowska [?]", "", "", "panna", ""]
+   ],
+   "uwagi": "Urodzona 25 grudnia 1909, ochrzczona 17 stycznia 1910. Drukowane „Крестьянъ” przerobione odręcznie, odczytane jako „Прусскоподданныхъ” (niepewne). Niepewne: nazwisko dziecka i rodziców (Экнеровъ? możliwe też Экмеровъ; początek na marginesie słabo widoczny), imię i nazwisko panieńskie matki, nazwiska chrzestnych. Zapis „того-жъ упомянутаго выше года” to druk formularza, rok urodzenia podaje kolumna dat."
+  }
+ ],
+ "inne": ""
+}

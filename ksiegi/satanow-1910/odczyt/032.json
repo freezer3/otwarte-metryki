@@ -1,0 +1,105 @@
+{
+ "strony": [32, 33],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "71",
+   "str": [32, 33],
+   "margines": "Гуцаловъ[?]",
+   "kolumny": ["31", "", "8", "10"],
+   "tekst": ["… десятого …|Апрѣля десятого …|… Станиславъ … Іоанномъ|Владыко[?] …", "… Юринецкой вол. Михаила и|Ѳеклы изъ Зазьяновъ[?] Гуцалов[?]|… сынъ|… ійся …|Апрѣля восьмого …|… Сатановкѣ …", "… Петръ Костец[?]|съ Магдаленою|Михаила Рапача[?]|супругою.", ""],
+   "data": "1910-04-08",
+   "data_aktu": "1910-04-10",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Gucał", "", "", "", ""],
+    ["ojciec", "Michał", "Gucał", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Tekla", "Gucał", "Zazjan[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Kostec[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Rapacz[?]", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko rodowe matki (Зазьяновъ), końcówka nazwiska Гуцаловъ, nazwiska chrzestnych (Костец, Рапача)."
+  },
+  {
+   "typ": "U",
+   "nr": "72",
+   "str": [32, 33],
+   "margines": "Дейдаловъ[?]",
+   "kolumny": ["32", "", "6", "10"],
+   "tekst": ["… десятого …|Апрѣля десятого …|… Іоаннъ … Іоанномъ|Владыко[?] …", "… Юринецкой вол. Петра и|Анели[?] изъ Невядовъ[?] Дейдаловъ[?]|… сынъ|… ійся …|Апрѣля шестого …|… Шубковкѣ[?] …", "… Іосифъ Чече-|вий[?], съ Францишкою|Павла Франзовс-|кого супругою.", ""],
+   "data": "1910-04-06",
+   "data_aktu": "1910-04-10",
+   "miejsce": "Szubkówka[?]",
+   "osoby": [
+    ["dziecko", "Jan", "Dejdał[?]", "", "", "", ""],
+    ["ojciec", "Piotr", "Dejdał[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Aniela[?]", "Dejdał[?]", "Niewiad[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Czeczewij[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Franzowska[?]", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko dziecka (Дейдаловъ lub Дейдановъ), imię i nazwisko rodowe matki, nazwiska chrzestnych oraz nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "73",
+   "str": [32, 33],
+   "margines": "Рапсковъ[?]",
+   "kolumny": ["", "41", "10", "11"],
+   "tekst": ["… десятого …|Апрѣля одинадцата[?] …|… Антонина … Іоанномъ|Владыко[?]. …", "… Юринецкой вол. Ивана|и Маріанны изъ Летвицкихъ[?] Рапсковъ[?]|… дочь.|… аяся …|Апрѣля десятого …|… Подмонастырцѣ[?] …", "… Григорій Го-|ней[?], съ Анаста-|сіею Леона Лет-|вицкого[?] супругою", ""],
+   "data": "1910-04-10",
+   "data_aktu": "1910-04-11",
+   "miejsce": "Podmonasterce[?]",
+   "osoby": [
+    ["dziecko", "Antonina", "Rapsk[?]", "", "", "", ""],
+    ["ojciec", "Jan", "Rapsk[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Rapsk[?]", "Letwicka[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Grzegorz", "Honej[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Letwicka[?]", "", "", "żona Leona", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko dziecka (na marginesie i w kolumnie rodziców), nazwisko rodowe matki, nazwisko chrzestnego oraz nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "74",
+   "str": [32, 33],
+   "margines": "Садовыхъ[?]",
+   "kolumny": ["33.", "", "8", "11"],
+   "tekst": ["… десятого …|Апрѣля одинадцатого …|… Бернардъ … Іоанномъ|Владыко[?] …", "… Кузминской вол. Павла и Анас-|тасіи[?] изъ Чернисовыхъ[?] Садовыхъ[?]|… сынъ,|… ійся …|Апрѣля восьмого …|… Боринцовкѣ[?] …", "… Антон[?] Сви-|пный[?] съ Маріанною|Іосифа Вугана[?]|супругою.", ""],
+   "data": "1910-04-08",
+   "data_aktu": "1910-04-11",
+   "miejsce": "Boryńcówka[?]",
+   "osoby": [
+    ["dziecko", "Bernard", "Sadowy[?]", "", "", "", ""],
+    ["ojciec", "Paweł", "Sadowy[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anastazja[?]", "Sadowa[?]", "Czernisowa[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni[?]", "Swipny[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Wugan[?]", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko dziecka, imię i nazwisko rodowe matki, nazwiska chrzestnych oraz nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "75",
+   "str": [32, 33],
+   "margines": "Мирвовой[?]",
+   "kolumny": ["34", "", "10", "13"],
+   "tekst": ["… десятого …|Апрѣля тринадцатого …|… Іоаннъ … Іоанномъ|Владыко[?]. …", "… Городокской вол. Ма-|ріанны Мервы[?] [...]|… сынъ,|… ійся …|Апрѣля десятого …|… м. Сатановѣ …", "… Яковъ|Шкула[?], съ Валерію[?]|Михаила Марков-[?]|кого супругою", ""],
+   "data": "1910-04-10",
+   "data_aktu": "1910-04-13",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Jan", "Merwa[?]", "", "", "", ""],
+    ["matka", "Marianna", "Merwa[?]", "", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jakub", "Szkuła[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Waleria[?]", "Markowska[?]", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Ojca nie wymieniono, wpisano tylko matkę – prawdopodobnie dziecko nieślubne; słowa po nazwisku matki nieczytelne (może określenie jej stanu). Nazwisko na marginesie częściowo ucięte u dołu, odczytane jako Мирвовой[?], w kolumnie rodziców Мервы[?] – oba odczyty niepewne. Niepewne także nazwiska chrzestnych i imię chrzestnej."
+  }
+ ],
+ "inne": ""
+}

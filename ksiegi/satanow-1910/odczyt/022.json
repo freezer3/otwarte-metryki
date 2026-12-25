@@ -1,0 +1,106 @@
+{
+ "strony": [22, 23],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "46",
+   "str": [22, 23],
+   "margines": "Польтинковъ[?]",
+   "kolumny": ["22", "", "26 11/III", "28 13/III"],
+   "tekst": ["… десятого …|Февраля двадцать восьмого …|…|…|Іосифъ … Іоанномъ|Ладыго[?] …|…", "… Кузьминской вол. Антон.|и Павлины изъ Свиталя[?]|… сынъ|…ійся …|Февраля двадцать шестого …|… д. Борщовкѣ[?] …|…", "…|… Иванъ Сви-|ный[?], съ Аннею[?]|Ивана Кубины[?]|супругою."],
+   "data": "1910-02-26",
+   "data_aktu": "1910-02-28",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Józef", "Poltinek", "", "", "", ""],
+    ["ojciec", "Antoni", "Poltinek", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Paulina", "Poltinek", "Świtala", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Swinny", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Kubina", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: «Выдано спр. о рожд. № 567 26/XII 65.»; niebieskim dopisano też daty nowego stylu 11/III i 13/III. Imię dziecka podkreślone na czerwono. Nazwisko dziecka tylko na marginesie, odczyt niepewny (Польтинковъ / Польтинсовъ); w kolumnie rodziców nazwiska ojca brak. Niepewne: nazwisko panieńskie matki, nazwiska chrzestnych, imię chrzestnej, nazwa wsi i nazwisko księdza."
+  },
+  {
+   "typ": "U",
+   "nr": "47",
+   "str": [22, 23],
+   "margines": "Сѣковъ[?]",
+   "kolumny": ["23", "", "1", "3"],
+   "tekst": ["… десятого …|Марта третьяго …|…|…|Іосифъ … Іоан-|номъ Ладыго[?] …|…", "… Кузьминской вол. Люд-|вика и Анны изъ Гринковъ[?] Сѣковъ[?]|… сынъ.|…ійся …|Марта перваго …|… д. Борщовкѣ[?] …|…", "…|… Доминикъ|Черниховскій[?], съ|Анною Василія Ко-|шалки[?] супругою."],
+   "data": "1910-03-01",
+   "data_aktu": "1910-03-03",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Józef", "Siek", "", "", "", ""],
+    ["ojciec", "Ludwik", "Siek", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Siek", "Grynek", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Dominik", "Czernichowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Koszalka", "", "", "żona Bazylego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Сѣковъ lub Стьковъ (forma dopełniacza l. mn.). Niepewne także: nazwisko panieńskie matki, nazwiska chrzestnych (Кошалка / Комалка) i nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "48",
+   "str": [22, 23],
+   "margines": "Дрогорубовъ",
+   "kolumny": ["", "25", "3", "3"],
+   "tekst": ["… десятого …|Марта третьяго …|…|…|Аделя[?] … Іоанномъ|Ладыго[?] …|…", "… Юринецкой вол. Іосифа|и Агнеси[?] изъ Лисовиковъ[?] Дрогорубовъ|… дочь.|…аяся …|Марта третьяго …|… Ксенжовкѣ[?] …|…", "…|… Францъ Лит-|вицкій[?] съ Маріею|Матвѣя Мар-|чевскаго[?] супругою"],
+   "data": "1910-03-03",
+   "data_aktu": "1910-03-03",
+   "miejsce": "Ksenżówka [?]",
+   "osoby": [
+    ["dziecko", "Adela", "Drogorub", "", "", "", ""],
+    ["ojciec", "Józef", "Drogorub", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Drogorub", "Lisowik", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Litwicki", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Marczewska", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwa miejscowości bardzo niepewna (Ксенжовкѣ / Ксентовкѣ / Клинтовкѣ). Niepewne także: imię dziecka, imię i nazwisko panieńskie matki, nazwiska chrzestnych. Koniec nazwiska w kolumnie rodziców ściśnięty przy linii."
+  },
+  {
+   "typ": "U",
+   "nr": "49",
+   "str": [22, 23],
+   "margines": "Крамаровъ",
+   "kolumny": ["", "26", "5", "7"],
+   "tekst": ["… десятого …|Марта седьмого …|…|…|Марцелина … Іоанномъ|Ладыго[?] …|…", "… Юринецкой вол. Франца|и Петронели изъ Медвѣдевъ[?]|… дочь.|…аяся …|Марта пятого …|… Иванковцахъ …|…", "…|… Іосифъ Мед-|вѣдь, съ Анною Ива-|на Войтки[?]|супругою."],
+   "data": "1910-03-05",
+   "data_aktu": "1910-03-07",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Marcelina", "Kramar", "", "", "", ""],
+    ["ojciec", "Franciszek", "Kramar", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Petronela", "Kramar", "Medwedź", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Medwedź", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Wojtko", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka tylko na marginesie (forma dopełniacza l. mn.); w kolumnie rodziców nazwiska ojca brak. Nazwisko chrzestnej niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "50",
+   "str": [22, 23],
+   "margines": "Повонсит[?]",
+   "kolumny": ["24", "", "4", "7"],
+   "tekst": ["… десятого …|Марта седьмого …|…|…|Юліанъ[?] … Іоанномъ|Ладыго[?] …|…", "… Кузьминской вол. Мат-|вѣя и Варвары изъ Сташковъ[?] По-|вонситовъ[?]|… сынъ|…ійся …|Марта четвертаго …|… Борщовкѣ[?] …|…", "…|… Иванъ Ко-|шалко[?], съ Агнесою[?]|Ивана Велички[?]|супругою"],
+   "data": "1910-03-04",
+   "data_aktu": "1910-03-07",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Julian", "Powonsit", "", "", "", ""],
+    ["ojciec", "Mateusz", "Powonsit", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Barbara", "Powonsit", "Staszko", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Koszalko", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Wieliczko", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Повонсит- / Повонзит-), koniec na marginesie nieczytelny; w kolumnie rodziców dokończone nad wierszem druku. Imię dziecka niepewne (Юліанъ / Юлій). Dzień chrztu w rubryce poprawiany, w tekście «седьмого». Niepewne także: nazwisko panieńskie matki, imię i nazwisko chrzestnej, nazwisko chrzestnego (Кошалко / Комалко) i nazwa wsi."
+  }
+ ],
+ "inne": ""
+}

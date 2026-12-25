@@ -1,0 +1,106 @@
+{
+ "strony": [84, 85],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "201",
+   "str": [84, 85],
+   "margines": "Шершуновъ[?]",
+   "kolumny": ["-", "108", "17", "18"],
+   "tekst": ["… десятого …|Октября восемнадцатого …|…|…|Анна … Іоанномъ|Лядого[?]. …|…", "… Криницкой[?] вол. Іосифа и Варвары|съ Цицановъ[?] Шершуновъ[?]|… дочь|… аяся …|Октября семнадцатого …|… Куровкѣ. …|…", "…|… Войтихъ[?]|Токташ[?] съ Тек-|лей Степана Зе-|ляка[?] супругою"],
+   "data": "1910-10-17",
+   "data_aktu": "1910-10-18",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Anna", "Szerszun", "", "", "", ""],
+    ["ojciec", "Józef", "Szerszun", "", "", "włościanin", ""],
+    ["matka", "Barbara", "Szerszun", "Cican", "", "włościanka", ""],
+    ["chrzestny", "Wojciech", "Toktasz", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Zelak", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Wątpliwe odczyty: nazwisko dziecka (Шершуновъ, możliwe też Шермуновъ), nazwisko panieńskie matki (Цицановъ / Щупановъ), nazwiska chrzestnych (Токташ, Зеляка) oraz nazwa gminy."
+  },
+  {
+   "typ": "U",
+   "nr": "202",
+   "str": [84, 85],
+   "margines": "Дрогорубовъ",
+   "kolumny": ["-", "109", "12", "18"],
+   "tekst": ["… десятого …|Октября восемнадцатого …|…|…|Марія … Іоанномъ|Лядого[?]. …|…", "… Криницкой[?] вол. Ивана и Ма-|ріанны съ Костковъ[?] Дрогорубовъ|… дочь|… аяся …|Октября двѣнадцатого …|… Сатановкѣ …|…", "…|… Петръ Дро|горубъ съ Анной|Ивана Смолинска[?]|супругою"],
+   "data": "1910-10-12",
+   "data_aktu": "1910-10-18",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Maria", "Drogorub", "", "", "", ""],
+    ["ojciec", "Jan", "Drogorub", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Drogorub", "Kostek", "", "włościanka", ""],
+    ["chrzestny", "Piotr", "Drogorub", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Smolińska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Wątpliwe odczyty: nazwisko panieńskie matki (Костковъ / Костюкъ), nazwisko chrzestnej (Смолинска) oraz nazwa gminy."
+  },
+  {
+   "typ": "U",
+   "nr": "203",
+   "str": [84, 85],
+   "margines": "Маковскихъ",
+   "kolumny": ["-", "110", "18", "19"],
+   "tekst": ["… десятого …|Октября девятнадцатого …|…|…|Бронислава … Іоанномъ|Лядого[?]. …|…", "… Кузьминской вол. Ивана и|Маріанны съ Гаршиновъ[?] Маковскихъ|… дочь|… аяся …|Октября восемнадцатого …|… д. Борщовкѣ …|…", "…|… Августинъ[?]|Величко съ Роза-|ліей Касира[?] Спиха[?]|супругою."],
+   "data": "1910-10-18",
+   "data_aktu": "1910-10-19",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bronisława", "Makowska", "", "", "", ""],
+    ["ojciec", "Jan", "Makowski", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Makowska", "Garszin", "", "włościanka", ""],
+    ["chrzestny", "Augustyn", "Wieliczko", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Spicha", "", "", "żona Kaspra (?)", ""]
+   ],
+   "uwagi": "Wątpliwe odczyty: nazwisko panieńskie matki (Гаршиновъ / Гаршиновъ), imię chrzestnego (Августинъ), imię męża chrzestnej (Касира) i jej nazwisko (Спиха)."
+  },
+  {
+   "typ": "U",
+   "nr": "204",
+   "str": [84, 85],
+   "margines": "Трачевскихъ[?]",
+   "kolumny": ["94", "-", "23", "24"],
+   "tekst": ["… десятого …|Октября двадцать четвертого …|…|…|Іосифъ … Іоанномъ|Лядого[?]. …|…", "… Кузьминской вол. Ивана|и Анны съ Бабкувъ[?] Трачевскихъ|… сынъ|… ійся …|Октября двадцать третьяго …|… Турчинкахъ[?] …|…", "…|… Іосифъ Ма-|зуръ съ Антониной|Петра Швачки"],
+   "data": "1910-10-23",
+   "data_aktu": "1910-10-24",
+   "miejsce": "Turczynki",
+   "osoby": [
+    ["dziecko", "Józef", "Traczewski", "", "", "", ""],
+    ["ojciec", "Jan", "Traczewski", "", "", "włościanin", ""],
+    ["matka", "Anna", "Traczewska", "Babek", "", "włościanka", ""],
+    ["chrzestny", "Józef", "Mazur", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Szwaczka", "", "", "żona Piotra (?)", ""]
+   ],
+   "uwagi": "Wątpliwe odczyty: nazwisko na marginesie (Трачевскихъ, możliwe też Ткачевскихъ), nazwisko panieńskie matki (Бабкувъ / Бобкувъ), nazwa miejscowości (Турчинкахъ). Przy chrzestnej brak słowa „супругою”, pokrewieństwo z Piotrem Szwaczką niepodane."
+  },
+  {
+   "typ": "U",
+   "nr": "205",
+   "str": [84, 85],
+   "margines": "[...]авадскихъ",
+   "kolumny": ["-", "111", "23", "24"],
+   "tekst": ["… десятого …|Октября двадцать четверт. …|…|…|Ванда[?] … Іоанномъ|Лядого[?] …|…", "… Кузьминской вол. Брони|слава и Анны съ Калинскихъ[?] Завадских|… дочь|… аяся …|Октября двадцать третьяго …|… д. Борщовкѣ …|…", "…|… Сигизмундъ[?]|Бачинскій съ|Станиславой Ста-|нислава Радзовскаго[?] суп."],
+   "data": "1910-10-23",
+   "data_aktu": "1910-10-24",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Wanda", "Zawadzka", "", "", "", ""],
+    ["ojciec", "Bronisław", "Zawadzki", "", "", "włościanin", ""],
+    ["matka", "Anna", "Zawadzka", "Kalińska", "", "włościanka", ""],
+    ["chrzestny", "Zygmunt", "Baczyński", "", "", "włościanin", ""],
+    ["chrzestna", "Stanisława", "Radzowska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Początek nazwiska na marginesie ucięty przy dolnej krawędzi zdjęcia; w rubryce rodziców: Завадских. Wątpliwe odczyty: imię dziecka (Ванда), nazwisko panieńskie matki (Калинскихъ / Каминскихъ), imię chrzestnego (Сигизмундъ), nazwisko chrzestnej (Радзовскаго / Радковскаго)."
+  }
+ ],
+ "inne": ""
+}

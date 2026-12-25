@@ -1,0 +1,106 @@
+{
+ "strony": [80, 81],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "191",
+   "str": [80, 81],
+   "margines": "Юховъ",
+   "kolumny": ["90", "", "22", "28"],
+   "tekst": ["… десятаго … | Сентября двадцать восьмого … | Брониславъ … Іоанномъ | Ладыко[?] …", "… Кузьминской вол. Ивана и | Маріи съ Зіомбаковъ[?] Юховъ | … сынъ | …ійся … | Сентября двадцать второго … | … Радковцахъ … | …", "… Антонъ | Юха съ Маріей | Короля Кошан- | ки[?] супругою."],
+   "data": "1910-09-22",
+   "data_aktu": "1910-09-28",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Jucha", "", "", "", ""],
+    ["ojciec", "Jan", "Jucha", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Jucha", "Ziombak", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Jucha", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Koszanka", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Зіомбаковъ) i nazwiska chrzestnej (Кошанки). Imię męża chrzestnej zapisane jako „Короля”, odczytane jako Karol."
+  },
+  {
+   "typ": "U",
+   "nr": "192",
+   "str": [80, 81],
+   "margines": "Душынскихъ[?]",
+   "kolumny": ["91", "", "27", "28"],
+   "tekst": ["… десятого … | Сентября двадцать восьмого … | Францъ … Іоанномъ[?] | Ладыко[?] …", "… Юринецкой вол. Антона и | Малгожаты съ Щепаниковъ[?] Душынскихъ | … сынъ | …ійся … | Сентября двадцать седьмого … | … д.[?] Клиновкѣ[?] … | …", "… Войтѣхъ | Душынскій съ | Анѣлею[?] Ивана | Душинскаго супр."],
+   "data": "1910-09-27",
+   "data_aktu": "1910-09-28",
+   "miejsce": "Klinówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Duszyński", "", "", "", ""],
+    ["ojciec", "Antoni", "Duszyński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Małgorzata", "Duszyńska", "Szczepanik", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wojciech", "Duszyński", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Duszyńska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko panieńskie matki (Щепаниковъ lub Щепанковъ), imię chrzestnej (Анѣлею lub Антосею), nazwa wsi (Клиновка lub Климовка)."
+  },
+  {
+   "typ": "U",
+   "nr": "193",
+   "str": [80, 81],
+   "margines": "Лисовыковъ[?]",
+   "kolumny": ["", "101", "27", "28"],
+   "tekst": ["… десятого … | Сентября двадцать восьмого … | Анеля … Іоанномъ[?] | Ладыко[?] …", "… Юринецкой вол. Іосифа | и Анны съ Заричныхъ[?] Лисовыковъ[?] | … дочь | …аяся … | Сентября двадцать седьмого … | … Сатановкѣ … | …", "… Францъ Слив[?]- | вицкій[?] съ Юзефою | Ивана Лисовика[?] | супругою."],
+   "data": "1910-09-27",
+   "data_aktu": "1910-09-28",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Lisowyk", "", "", "", ""],
+    ["ojciec", "Józef", "Lisowyk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Lisowyk", "Zaryczna", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Sliwwicki", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Lisowik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: pierwsza litera nazwiska dziecka (Лисовыковъ, możliwe też Мисовыковъ lub Слисовыковъ), nazwisko panieńskie matki (Заричныхъ), nazwisko chrzestnego (Слив-вицкій, bardzo niepewne, możliwe też Лисовицкій). Nazwisko męża chrzestnej zapisane prawdopodobnie jako Лисовикъ, być może to samo co nazwisko rodziców."
+  },
+  {
+   "typ": "U",
+   "nr": "194",
+   "str": [80, 81],
+   "margines": "Повонскихъ[?]",
+   "kolumny": ["", "102", "2", "3"],
+   "tekst": ["… десятого … | Октября третьяго … | Елена … Іоанномъ[?] | Ладыко[?] …", "… Кузьминской вол. Степана | и Маріанны съ Сливовъ[?] Повонскихъ[?] | … дочь | …аяся … | Октября второго … | … д.[?] Барщовкѣ … | …", "… Иванъ Сли[?]- | ва съ Антониной | Михаила Сюка[?] | супругою."],
+   "data": "1910-10-02",
+   "data_aktu": "1910-10-03",
+   "miejsce": "Barszczówka",
+   "osoby": [
+    ["dziecko", "Helena", "Powońska", "", "", "", ""],
+    ["ojciec", "Szczepan", "Powoński", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Powońska", "Śliwa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Śliwa", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Siuk", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: rodziców (Повонскихъ, na marginesie możliwe Повонискихъ), panieńskiego matki i chrzestnego (Слива), chrzestnej (Сюка)."
+  },
+  {
+   "typ": "U",
+   "nr": "195",
+   "str": [80, 81],
+   "margines": "Кобылинскихъ[?]",
+   "kolumny": ["", "103", "2", "3"],
+   "tekst": ["… десятого … | Октября третьяго … | Елена … Іоанномъ[?] | Ладыко[?] …", "… Кузьминской[?] вол. Ивана | и Анны съ Кошанковъ[?] Кобылин- | скихъ[?] | … дочь | …аяся … | Октября третьяго[?] … | … д.[?] Барщовкѣ … | …", "… Иванъ Ба- | ранъ[?] съ Софіей | Ивана Пастер[?]- | нака супругою."],
+   "data": "1910-10-02",
+   "data_aktu": "1910-10-03",
+   "miejsce": "Barszczówka",
+   "osoby": [
+    ["dziecko", "Helena", "Kobylińska", "", "", "", ""],
+    ["ojciec", "Jan", "Kobyliński", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Kobylińska", "Koszanka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Zofia", "Pasternak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Rozbieżność daty urodzenia: w rubryce liczbowej 2, w tekście o rodzicach prawdopodobnie „третьяго” (3 października); przyjęto datę z rubryki. Niepewny odczyt nazwisk: rodziców (Кобылинскихъ lub Кобылянскихъ), panieńskiego matki (Кошанковъ), chrzestnego (Баранъ)."
+  }
+ ],
+ "inne": ""
+}

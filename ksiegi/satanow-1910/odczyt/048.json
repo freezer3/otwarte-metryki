@@ -1,0 +1,106 @@
+{
+ "strony": [48, 49],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "111",
+   "str": [48, 49],
+   "margines": "Вытковъ",
+   "kolumny": ["", "59", "2", "5"],
+   "tekst": ["… десятого … | Іюня пятаго … | … | … | Марія … Іоанно[...] | Сладою[?] …", "… Юринецкой вол. Ивана | и Софіи Вытковъ | … дочь | …аяся … | Іюня второго. … | … Иванковцахъ …", "… | … Казимиръ | Крамаръ, съ Анною | Ивана Рейлы[?] | супругою."],
+   "data": "1910-06-02",
+   "data_aktu": "1910-06-05",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Maria", "Wytków", "", "", "", ""],
+    ["ojciec", "Jan", "Wytków", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Zofia", "Wytków", "", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Kazimierz", "Kramar", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Rejła", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko rodziców może brzmieć Wytko lub Wytek (forma Вытковъ może być dopełniaczem). Nazwisko chrzestnej (Рейлы) niepewne. Nazwisko księdza niepewne. Nazwiska panieńskiego matki nie podano."
+  },
+  {
+   "typ": "U",
+   "nr": "112",
+   "str": [48, 49],
+   "margines": "Олещуковъ",
+   "kolumny": ["53", "", "4", "6"],
+   "tekst": ["… десятого … | Іюня шестого … | … | … | Ѳома … Іоанно[...] | Сладою[?] …", "… Юринецкой вол. Якова | и Софіи изъ Рапаковъ[?] Олещуковъ | … сынъ | …ійся … | Іюня четвертаго … | … Бубновкѣ. …", "… | … Степанъ | Олещукъ, съ Анною | Даніила Гребенюка | супругою"],
+   "data": "1910-06-04",
+   "data_aktu": "1910-06-06",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Tomasz", "Oleszczuk", "", "", "", ""],
+    ["ojciec", "Jakub", "Oleszczuk", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Zofia", "Oleszczuk", "Rapak", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Szczepan", "Oleszczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Hrebeniuk", "", "", "żona Daniela", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Рапаковъ) niepewne. Nazwisko księdza niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "113",
+   "str": [48, 49],
+   "margines": "Охотскихъ",
+   "kolumny": ["54", "", "6 января", "6"],
+   "tekst": ["… десятого … | Іюня шестого … | … | … | Ѳаддей … Іоанно[...] | Сладою[?] …", "~~Крестьянъ~~ Дворянъ Алоизія-Юліана и Софіи | изъ Избинскихъ[?] Охотцкихъ. | … сынъ | …ійся … | Января шестого … | … м. Сатановѣ. …", "… | … Матвѣй | Ржепицкій[?] съ Ма- | ріею Павла Стри[?] | цинскаго[?]."],
+   "data": "1910-01-06",
+   "data_aktu": "1910-06-06",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Tadeusz", "Ochocki", "", "", "", ""],
+    ["ojciec", "Alojzy Julian", "Ochocki", "", "", "szlachcic", ""],
+    ["matka", "Zofia", "Ochocka", "Izbińska", "", "szlachcianka", ""],
+    ["chrzestny", "Mateusz", "Rzepicki", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Strycińska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Dziecko urodzone 6 stycznia, ochrzczone dopiero 6 czerwca. Na marginesie Охотскихъ, w kolumnie rodziców Охотцкихъ. Drukowane „Крестьянъ” skreślone, nad nim wpisano „Дворянъ”. Nazwisko panieńskie matki i nazwiska obojga chrzestnych niepewne. Przy chrzestnej nie ma słowa „żona”, wynika to z dopełniacza „Павла”. Nazwisko księdza niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "114",
+   "str": [48, 49],
+   "margines": "Адамовичовъ",
+   "kolumny": ["", "60", "2", "7"],
+   "tekst": ["… десятого … | Іюня седьмого … | … | … | Анна … Іоанно[...] | Сладою[?] …", "… Юринецкой вол. Ивана и | Розаліи изъ Янцовскихъ[?] Адамови[...] | … дочь | …аяся … | Іюня второго … | … м. Сатановѣ. …", "… | … Николай Ко- | былецкій[?] съ Мар- | гаритою Каспра[?] | Иваницкаго супр"],
+   "data": "1910-06-02",
+   "data_aktu": "1910-06-07",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Anna", "Adamowicz", "", "", "", ""],
+    ["ojciec", "Jan", "Adamowicz", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Rozalia", "Adamowicz", "Jancowska", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Mikołaj", "Kobylecki", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Iwanicka", "", "", "żona Kacpra", ""]
+   ],
+   "uwagi": "Nazwisko w kolumnie rodziców urwane przy linii, uzupełnione według marginesu. Niepewne: nazwisko panieńskie matki, nazwisko chrzestnego oraz imię męża chrzestnej. Nazwisko księdza niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "115",
+   "str": [48, 49],
+   "margines": "Домбровскихъ",
+   "kolumny": ["55", "", "4", "8"],
+   "tekst": ["… десятого … | Іюня восьмого … | … | … | Бернаръ[?] … Іоанно[...] | Сладою[?] …", "… Кузьминской вол. Войтѣха[?] | и Франциски изъ Надкерничныхъ[?] Домбров[...] | … сынъ | …ійся … | Іюня четвертаго … | …", "… | … Іосифъ Репай[?] | Екатерины Ивана | Рапы[?] супругою"],
+   "data": "1910-06-04",
+   "data_aktu": "1910-06-08",
+   "miejsce": "",
+   "osoby": [
+    ["dziecko", "Bernard", "Dąbrowski", "", "", "", ""],
+    ["ojciec", "Wojciech", "Dąbrowski", "", "", "włościanin", "gmina kuźmińska"],
+    ["matka", "Franciszka", "Dąbrowska", "Nadkierniczna", "", "włościanka", "gmina kuźmińska"],
+    ["chrzestny", "Józef", "Repaj", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Rapa", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Miejsce urodzenia niewpisane (puste pole po „въ с.”). Nazwisko w kolumnie rodziców urwane przy linii, uzupełnione według marginesu. Niepewne: imię dziecka, imię ojca, nazwisko panieńskie matki oraz nazwiska obojga chrzestnych (możliwe, że to samo nazwisko). Nazwisko księdza niepewne."
+  }
+ ],
+ "inne": ""
+}

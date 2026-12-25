@@ -1,0 +1,106 @@
+{
+ "strony": [14, 15],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "26",
+   "str": [14, 15],
+   "margines": "Звызяновъ[?]",
+   "kolumny": ["11", "", "2", "7"],
+   "tekst": ["… десятого …|Февраля седьмого …|…|…|Іосифъ … Іоанно[?]|Ладаню[?] …|…", "… Юринецкой вол. Петра и|Маріанны изъ Рудницкихъ Вызянов[?]|… сынъ|…ійся …|Февраля второго …|… Войтовинѣ …|…", "…|… Иванъ Ябло-|нскій со Розаліею Іо-|сифа Якимыка[?] суп-|ругою."],
+   "data": "1910-02-02",
+   "data_aktu": "1910-02-07",
+   "miejsce": "Wójtowina",
+   "osoby": [
+    ["dziecko", "Józef", "Zwyzian[?]", "", "", "", ""],
+    ["ojciec", "Piotr", "Zwyzian[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Zwyzian[?]", "Rudnicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Jabłoński", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Jakimyk[?]", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie odczytano „Звызяновъ”, w kolumnie rodziców „Вызянов” (koniec słowa przy krawędzi kolumny). Nazwisko chrzestnej niepewne. Nazwisko księdza niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "27",
+   "str": [14, 15],
+   "margines": "Пѣтоховъ[?]",
+   "kolumny": ["", "16", "5", "7"],
+   "tekst": ["… десятого …|Февраля седьмого …|…|…|Агнеса … Іоанно[?]|Ладаню[?] …|…", "… Юринецкой вол. Ивана и|Маріанны изъ Цицюровъ[?] Пѣтоховы[?]|… дочь,|…аяся …|Февраля пятого …|… Бубновкѣ …|…", "…|… Казимиръ|Коханскій[?] со Агне-|сею Войцѣха[?] Цицю-[?]|вира[?] супругою."],
+   "data": "1910-02-05",
+   "data_aktu": "1910-02-07",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Pietoch[?]", "", "", "", ""],
+    ["ojciec", "Jan", "Pietoch[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Pietoch[?]", "Cyciura[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kazimierz", "Kochański[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Cyciura[?]", "", "", "żona Wojciecha[?]", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka (Пѣтоховъ, może Пѣтуховъ), nazwisko panieńskie matki, nazwisko chrzestnego oraz nazwisko chrzestnej i imię jej męża. Nazwisko chrzestnej może być to samo co panieńskie matki, lecz zapis jest nieczytelny."
+  },
+  {
+   "typ": "U",
+   "nr": "28",
+   "str": [14, 15],
+   "margines": "Команисовъ[?]",
+   "kolumny": ["12", "", "3", "7"],
+   "tekst": ["… десятого …|Февраля седьмого …|…|…|Іосифъ … Іоан-|номъ Ладаню[?] …|…", "… Кузьмин. вол. Варфоломея и Ма-|ріанны изъ Вронскихъ Команисовъ[?]|… сынъ,|…ійся …|Февраля третьяго …|… Барщовкѣ[?] …|…", "…|… Иванъ Кубенц[?]|съ Ксеніею[?] Ивана|Лихва[?] супругою."],
+   "data": "1910-02-03",
+   "data_aktu": "1910-02-07",
+   "miejsce": "Barszczówka[?]",
+   "osoby": [
+    ["dziecko", "Józef", "Komanis[?]", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Komanis[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Komanis[?]", "Wrońska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Kubenc[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Ksenia[?]", "Lichwa[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Команисовъ, może Кошанисовъ lub Комансовъ). Niepewne także: nazwa wsi, nazwisko chrzestnego (koniec słowa przy krawędzi kolumny), imię i nazwisko chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "29",
+   "str": [14, 15],
+   "margines": "Новоселецкій",
+   "kolumny": ["12", "17", "12", "17"],
+   "tekst": ["… десятого …|Февраля, седьмого …|…|…|Бронислава … Іоанно[?]|Ладаню[?] …|…", "… Юринецкой вол. Ивана и|Викторіи изъ Рагинскихъ[?] Новоселецкихъ|… дочь,|…аяся …|Февраля двѣнадцатого …|… Войтовинѣ …|…", "…|… Николай Рагинс-[?]|кій со Екатериною|Михаила Новоселец-|каго супругою."],
+   "data": "1910-02-12",
+   "data_aktu": "1910-02-17",
+   "miejsce": "Wójtowina",
+   "osoby": [
+    ["dziecko", "Bronisława", "Nowosielecka", "", "", "", ""],
+    ["ojciec", "Jan", "Nowosielecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Wiktoria", "Nowosielecka", "Ragińska[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Ragiński[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Nowosielecka", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Data chrztu sprzeczna: w kolumnie liczbowej 17, w tekście „седьмого” (7); przyjęto 17, bo urodzenie 12 lutego podano także słownie. Cyfry w kolumnach poprawiane; liczba 12 wpisana też w kolumnie płci męskiej, choć dziecko jest córką. Nazwisko panieńskie matki i nazwisko chrzestnego niepewne (Рагинскій, może Рачинскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "30",
+   "str": [14, 15],
+   "margines": "Сохарскій[?]",
+   "kolumny": ["", "18", "7", "14"],
+   "tekst": ["… десятого …|Февраля четырнадцат …|…|…|Михаилъ[?] … Іоанно[?]|Ладаню[?] …|…", "… Кузьминск. вол. Карла[?] и Ели-|заветы изъ Явн[?] [...] Сохарскихъ[?]|… сынъ|…ійся …|Февраля седьмого …|… Иванковцахъ …|…", "…|… Зигмунтъ[?] Со-|харскій[?], со Викторіею|Ивана Завадскаго[?]|супругою."],
+   "data": "1910-02-07",
+   "data_aktu": "1910-02-14",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Michał[?]", "Socharski[?]", "", "", "", ""],
+    ["ojciec", "Karol[?]", "Socharski[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Elżbieta", "Socharska[?]", "[...]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Zygmunt[?]", "Socharski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Zawadzka[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Liczba porządkowa 18 wpisana w kolumnie płci żeńskiej, choć tekst mówi o synu. Imiona rodziców i nazwisko panieńskie matki poprawiane grubszym atramentem: imię ojca niepewne, z nazwiska panieńskiego czytelny tylko początek „Явн[?]”. Nazwisko dziecka niepewne (Сохарскій, może Согарскій). Niepewne też imię dziecka, imię chrzestnego i nazwisko chrzestnej."
+  }
+ ],
+ "inne": ""
+}

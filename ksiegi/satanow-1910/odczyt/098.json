@@ -1,0 +1,106 @@
+{
+ "strony": [98, 99],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "236",
+   "str": [98, 99],
+   "margines": "Зызяковъ",
+   "kolumny": ["-", "128", "4", "5"],
+   "tekst": ["… десятого …|Декабря пятого …|…|…|Юлія … Іоанномъ|Мадейко[?] …|…", "… Ярмолинецкой[?] вол. Ивана и Аг-|нѣсы съ Слободяновъ Зызяковъ|… дочь|…аяся …|Декабря четвертаго …|… д. Войтовинѣ[?] …|…", "…|… Мартинъ|Капита[?] съ Мар-|целиной Томора[?]|Зызяка супругою.", ""],
+   "data": "1910-12-04",
+   "data_aktu": "1910-12-05",
+   "miejsce": "Wójtowina [?]",
+   "osoby": [
+    ["dziecko", "Julia", "Zyziak", "", "", "", ""],
+    ["ojciec", "Jan", "Zyziak", "", "", "włościanin", ""],
+    ["matka", "Agnieszka", "Zyziak", "Słobodzian", "", "włościanka", ""],
+    ["chrzestny", "Marcin", "Kapita [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Zyziak", "", "", "żona Tomory [?] Zyziaka", ""]
+   ],
+   "uwagi": "Niepewne: nazwa gminy, nazwisko chrzestnego (Капита?), imię męża chrzestnej, nazwa wsi oraz nazwisko księdza."
+  },
+  {
+   "typ": "U",
+   "nr": "237",
+   "str": [98, 99],
+   "margines": "Гудымовъ[?]",
+   "kolumny": ["109", "", "4", "5"],
+   "tekst": ["… десятого …|Декабря пятого …|…|…|Станиславъ … Іоанномъ|Мадейко[?] …|…", "… Ярмолинецкой[?] Николая и|Луціи[?] съ Возняковъ Гудымовъ|… сынъ|…ійся[?] …|Декабря четвертаго …|… Бубновкѣ …|…", "…|… Павелъ Ми-|халюкъ съ Михо-|линой[?] Людвика|Кекеля[?] супругою.", ""],
+   "data": "1910-12-04",
+   "data_aktu": "1910-12-05",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Gudym [?]", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Gudym [?]", "", "", "włościanin", ""],
+    ["matka", "Łucja [?]", "Gudym [?]", "Woźniak", "", "włościanka", ""],
+    ["chrzestny", "Paweł", "Michaluk", "", "", "włościanin", ""],
+    ["chrzestna", "Michalina [?]", "Kekel [?]", "", "", "żona Ludwika", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko dziecka (Гудымовъ?), imię matki, imię i nazwisko chrzestnej (Кекеля?), nazwa gminy oraz nazwisko księdza."
+  },
+  {
+   "typ": "U",
+   "nr": "238",
+   "str": [98, 99],
+   "margines": "Оржеховски[?]",
+   "kolumny": ["-", "129", "4", "5"],
+   "tekst": ["… десятого …|Декабря пятого …|…|…|Анна … Іоанномъ|Мадейко[?] …|…", "… Кузьминской вол. Карла|и Анастасіи съ Волковичовъ[?] Оржеховскихъ|… дочь|…аяся …|Декабря четвертаго …|… д. Борщовкѣ …|…", "…|… Иванъ Ястрем-|бскій[?] съ Анной Антон.|Водокальцова[?] суп-|ругою.", ""],
+   "data": "1910-12-04",
+   "data_aktu": "1910-12-05",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Anna", "Orzechowska", "", "", "", ""],
+    ["ojciec", "Karol", "Orzechowski", "", "", "włościanin", ""],
+    ["matka", "Anastazja", "Orzechowska", "Wołkowicz [?]", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Jastrzębski [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Wodokalcow [?]", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko panieńskie matki (Волковичовъ lub Войковичовъ), nazwiska chrzestnych (Ястрембскій?, Водокальцова?) oraz nazwisko księdza."
+  },
+  {
+   "typ": "U",
+   "nr": "239",
+   "str": [98, 99],
+   "margines": "Вашкевичовъ[?]",
+   "kolumny": ["-", "130", "5", "8"],
+   "tekst": ["… десятого …|Декабря восьмаго …|…|…|Ванда … Іоанномъ|Мадейко[?] …|…", "~~…~~ Австр. под. Маріана и Маріи[?]|съ Савицкихъ Вашкевичовъ|… дочь|…аяся …|Декабря пятого …|… м. Сатановѣ …|…", "…|… Антонъ|Молодовскій[?] съ|Павлиной Домб-|ровской дѣвицею", ""],
+   "data": "1910-12-05",
+   "data_aktu": "1910-12-08",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Wanda", "Waszkiewicz", "", "", "", ""],
+    ["ojciec", "Marian", "Waszkiewicz", "", "", "poddany austriacki", ""],
+    ["matka", "Maria [?]", "Waszkiewicz", "Sawicka", "", "poddana austriacka", ""],
+    ["chrzestny", "Antoni", "Mołodowski [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Dombrowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Drukowane słowo «Крестьянъ» skreślone, wpisano «Австр. под.» (poddani austriaccy). Niepewne: imię matki (Маріи lub Марты), nazwisko chrzestnego oraz nazwisko księdza."
+  },
+  {
+   "typ": "U",
+   "nr": "240",
+   "str": [98, 99],
+   "margines": "Мазуровъ",
+   "kolumny": ["-", "131", "10", "11"],
+   "tekst": ["… десятого …|Декабря одинадцатого …|…|…|Марія … Іоанномъ|Мадейко[?] …|…", "… Кузьминской вол. Ивана|и Аннѣсы[?] съ Вольскихъ Мазуровъ|… дочь|…аяся …|Декабря десятого …|… с. Тучинцахъ[?] …|…", "…|… Антонъ|Вольскій съ|Доминикой Станис-|лава Мазура супруг.", ""],
+   "data": "1910-12-10",
+   "data_aktu": "1910-12-11",
+   "miejsce": "Tuczyńce [?]",
+   "osoby": [
+    ["dziecko", "Maria", "Mazur", "", "", "", ""],
+    ["ojciec", "Jan", "Mazur", "", "", "włościanin", ""],
+    ["matka", "Agnieszka [?]", "Mazur", "Wolska", "", "włościanka", ""],
+    ["chrzestny", "Antoni", "Wolski", "", "", "włościanin", ""],
+    ["chrzestna", "Dominika", "Mazur", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewne: imię matki (Аннѣсы, zapewne Агнѣсы), nazwa wsi (Тучинцахъ?) oraz nazwisko księdza."
+  }
+ ],
+ "inne": ""
+}

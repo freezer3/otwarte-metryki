@@ -1,0 +1,106 @@
+{
+ "strony": [24, 25],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "51",
+   "str": [24, 25],
+   "margines": "Бартощакъ[?]",
+   "kolumny": ["25", "\"", "8", "9"],
+   "tekst": ["… десятаго …|Марта девятаго …|…|…|Іоаннъ … Іоан-|номъ Ладою[?] …|…", "… Юринецкой вол. Ивана|и Юзефы изъ Сабадаховъ[?] Бартощакъ[?]|… сынъ.|…ійся …|Марта восьмого …|… Клиповкѣ[?] …|…", "…|… Симеонъ[?]|Вдовъ[?], съ Ане-|лею[?] Андрея Са-|баха[?] супругою"],
+   "data": "1910-03-08",
+   "data_aktu": "1910-03-09",
+   "miejsce": "Klipówka[?]",
+   "osoby": [
+    ["dziecko", "Jan", "Bartoszczak", "", "", "", ""],
+    ["ojciec", "Jan", "Bartoszczak", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Józefa", "Bartoszczak", "Sabadach", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Szymon", "Wdow[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Sabach[?]", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Вдовъ?) niepewne. Nazwisko rodowe matki czytane Сабадахъ, nazwisko męża chrzestnej Сабахъ – może to samo nazwisko; odczyt obu niepewny. Nazwisko dziecka może brzmieć Bartoszczak lub Bartoszczuk. Nazwa wsi niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "52",
+   "str": [24, 25],
+   "margines": "Яблонская[?]",
+   "kolumny": ["\"", "27", "8", "12"],
+   "tekst": ["… десятаго …|Марта двѣнадцата[?] …|…|…|Маріанна … Іоанн|Ладою[?] …|…", "… Юринецкой вол. Адама|и Антонины изъ Бартощаковъ[?] Яб-|лонскихъ|… дочь,|…аяся …|Марта восьмого …|… Спасовкѣ[?] …|…", "…|… Иванъ Мар-|чевскій[?], съ Мар-|целиною, Адама|Мервы[?] супругою."],
+   "data": "1910-03-08",
+   "data_aktu": "1910-03-12",
+   "miejsce": "Spasówka[?]",
+   "osoby": [
+    ["dziecko", "Marianna", "Jabłońska", "", "", "", ""],
+    ["ojciec", "Adam", "Jabłoński", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Antonina", "Jabłońska", "Bartoszczak", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Jan", "Marczewski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Merwa[?]", "", "", "żona Adama", ""]
+   ],
+   "uwagi": "Końcówka nazwiska na marginesie niewyraźna. Nazwiska chrzestnych (Марчевскій, Мерва) oraz nazwa wsi niepewne. Na marginesie znak ołówkiem (pętla)."
+  },
+  {
+   "typ": "U",
+   "nr": "53",
+   "str": [24, 25],
+   "margines": "Михвовъ[?]",
+   "kolumny": ["\"", "28", "12", "13"],
+   "tekst": ["… десятаго …|Марта тринадцата[?] …|…|…|Анна … Іоанном|Ладою[?] …|…", "… Кузьминской вол. Стани|слава и Терезы изъ Храновъ[?] Михвовъ[?]|… дочь,|…аяся …|Марта двѣнадцатаго …|… Борщовкѣ[?] …|…", "…|… Матвѣй|Сядарскій[?] съ Вик-|торіею Якова Синд|зевскаго[?] супругою"],
+   "data": "1910-03-12",
+   "data_aktu": "1910-03-13",
+   "miejsce": "Borszczówka[?]",
+   "osoby": [
+    ["dziecko", "Anna", "Michwow[?]", "", "", "", ""],
+    ["ojciec", "Stanisław", "Michwow[?]", "", "", "włościanin", "gmina Kuźmińska"],
+    ["matka", "Teresa", "Michwow[?]", "Chranow[?]", "", "włościanka", "gmina Kuźmińska"],
+    ["chrzestny", "Mateusz", "Siadarski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Sindziewska[?]", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców bardzo niepewne (Михвовъ, Мазвовъ lub podobne). Niepewne także nazwisko rodowe matki, nazwiska chrzestnych i nazwa wsi. Ci sami chrzestni w akcie nr 54."
+  },
+  {
+   "typ": "U",
+   "nr": "54",
+   "str": [24, 25],
+   "margines": "Явный[?]",
+   "kolumny": ["26", "\"", "12", "14"],
+   "tekst": ["… десятаго …|Марта четырнадц. …|…|…|Петръ … Іоанн|Ладою[?]. …|…", "… Юринецкой вол. Ан-|дрея и Ѳеклы[?] Явныхъ[?]|… сынъ|…ійся …|Марта двѣнадцатаго …|… Ивановцахъ[?] …|…", "…|… Матвѣй|Сядарскій[?] съ Вик-|торіею Якова Синд|зевскаго[?] супругою."],
+   "data": "1910-03-12",
+   "data_aktu": "1910-03-14",
+   "miejsce": "Iwanowce[?]",
+   "osoby": [
+    ["dziecko", "Piotr", "Jawny[?]", "", "", "", ""],
+    ["ojciec", "Andrzej", "Jawny[?]", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Tekla[?]", "Jawna[?]", "", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Mateusz", "Siadarski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Sindziewska[?]", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne. Imię matki niepewne; nazwiska rodowego matki nie podano. Nazwiska chrzestnych i nazwa wsi niepewne. Ci sami chrzestni w akcie nr 53."
+  },
+  {
+   "typ": "U",
+   "nr": "55",
+   "str": [24, 25],
+   "margines": "Яблонская[?]",
+   "kolumny": ["\"", "29", "13", "14"],
+   "tekst": ["… десятаго …|Марта четырнадцата[?] …|…|…|Елена … Іоанном|Ладою[?] …|…", "… Юринецкой вол. Петра и Луціи[?]|изъ Никитовъ[?] Яблонскихъ[?]|… дочь|…аяся[?] …|Марта тринадцатаго …|… Войтовкѣ[?] …|…", "…|… Иванъ Они|щукъ[?], съ Ѳеодорою[?]|Павла Мервы[?]|супругою"],
+   "data": "1910-03-13",
+   "data_aktu": "1910-03-14",
+   "miejsce": "Wojtówka[?]",
+   "osoby": [
+    ["dziecko", "Helena", "Jabłońska", "", "", "", ""],
+    ["ojciec", "Piotr", "Jabłoński", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Łucja[?]", "Jabłońska", "Nikita[?]", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Jan", "Oniszczuk[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Teodora[?]", "Merwa[?]", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Końcówka nazwiska na marginesie niewyraźna. Imię i nazwisko rodowe matki, nazwiska chrzestnych, imię chrzestnej oraz nazwa wsi niepewne. Na marginesie znak ołówkiem (pętla)."
+  }
+ ],
+ "inne": ""
+}

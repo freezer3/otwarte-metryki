@@ -1,0 +1,105 @@
+{
+ "strony": [96, 97],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "231",
+   "str": [96, 97],
+   "margines": "Кошманковъ[?]",
+   "kolumny": ["107", "", "24", "28"],
+   "tekst": ["… десятого …|Ноября двадцать четвертаго …|…|… Карлъ … Іоанномъ|Сладомъ[?] …|…", "… Кузьминской вол. Антона[?]|Розаліи съ Гольниковъ[?] Кошманковъ[?]|… сынъ|родившійся …|Ноября двадцать четвертаго …|въ д. Борщовкѣ …|…", "…|… Михаилъ|Величко съ Маріей|Ивана Велички|супругою."],
+   "data": "1910-11-24",
+   "data_aktu": "1910-11-28",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Karol", "Koszmanków", "", "", "", ""],
+    ["ojciec", "Antoni", "Koszmanków", "", "", "włościanin", "gmina kuźmińska"],
+    ["matka", "Rozalia", "Koszmanków", "Golników", "", "włościanka", "gmina kuźmińska"],
+    ["chrzestny", "Michał", "Wieliczko", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Wieliczko", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: na marginesie Кошманковъ[?], w kolumnie rodziców możliwe też Кошамковъ / Коцанковъ. Nazwisko panieńskie matki (Гольниковъ) i imię ojca niepewne. Nazwisko księdza (Сладомъ) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "232",
+   "str": [96, 97],
+   "margines": "Кондрацкій[?]",
+   "kolumny": ["108", "", "25", "28"],
+   "tekst": ["… десятого …|Ноября двадцать пятаго …|…|… Иванъ … Іоанномъ|Сладомъ[?]. …|…", "… Кузьминской вол. Іосифа|и Маріи съ Шервовъ[?] Кондрацкихъ[?]|… сынъ|родившійся …|Ноября двадцать пятаго …|въ д. Борщовкѣ. …|…", "…|… Петръ Винярс-|кій[?] съ Елисаветой|Яблонской[?] дѣ|вицей."],
+   "data": "1910-11-25",
+   "data_aktu": "1910-11-28",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Jan", "Kondracki", "", "", "", ""],
+    ["ojciec", "Józef", "Kondracki", "", "", "włościanin", "gmina kuźmińska"],
+    ["matka", "Maria", "Kondracka", "Szerwów", "", "włościanka", "gmina kuźmińska"],
+    ["chrzestny", "Piotr", "Winiarski", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Jabłońska", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko Кондрацкій (na marginesie i w kolumnie rodziców), nazwisko panieńskie matki (Шервовъ), nazwiska chrzestnych (Винярскій, Яблонская)."
+  },
+  {
+   "typ": "U",
+   "nr": "233",
+   "str": [96, 97],
+   "margines": "Незаконорожд.",
+   "kolumny": ["", "125", "29", "30"],
+   "tekst": ["… десятого …|Ноября двадцать девятаго …|…|… Бронислава … Іоанномъ|Сладомъ[?] …|…", "Крестьянки Кузьминск. вол. Антоны[?]|Варфоломеевны Грѣховой[?]|… дочь|родившаяся ^внѣбрачн.[?]^ …|Ноября двадцать девятаго …|въ д. Борщовкѣ …|…", "…|… Іосифъ Вуй|тувъ[?] съ Юзефой|Ивана Сѣка[?]|супругою."],
+   "data": "1910-11-29",
+   "data_aktu": "1910-11-30",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bronisława", "", "", "", "nieślubna", ""],
+    ["matka", "Antonina", "Grzechowa", "", "", "włościanka, córka Bartłomieja", "gmina kuźmińska"],
+    ["chrzestny", "Józef", "Wujtów", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Sieka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Dziecko nieślubne; na marginesie zamiast nazwiska „Незаконорожд.”, ojca nie podano. Niepewne odczyty: imię matki (Антоны lub podobnie), jej nazwisko (Грѣховой), dopisek nad wierszem przy „родившаяся”, nazwiska chrzestnych (Вуйтувъ, Сѣка)."
+  },
+  {
+   "typ": "U",
+   "nr": "234",
+   "str": [96, 97],
+   "margines": "Скубушевскій[?]",
+   "kolumny": ["", "126", "1", "1"],
+   "tekst": ["… десятого …|Декабря перваго. …|…|… Аделя … Іоанномъ|Сладомъ[?]. …|…", "… Ярмолецкой[?] вол. Ѳаддѣя и Ека-|терины съ Свидницкихъ Скубушевскихъ[?]|… дочь|родившаяся …|Декабря перваго …|въ с. Иринцахъ[?] …|…", "…|… Иванъ Ясинс|кій[?] съ Анной Петра|Солецкаго[?] супру-|гою."],
+   "data": "1910-12-01",
+   "data_aktu": "1910-12-01",
+   "miejsce": "Iryńce",
+   "osoby": [
+    ["dziecko", "Adela", "Skubuszewska", "", "", "", ""],
+    ["ojciec", "Tadeusz", "Skubuszewski", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Skubuszewska", "Świdnicka", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Jasiński", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Solecka", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko Скубушевскій (możliwe też Скубишевскій), nazwa gminy, miejscowość (Иринцахъ), nazwiska chrzestnych (Ясинскій, Солецкій)."
+  },
+  {
+   "typ": "U",
+   "nr": "235",
+   "str": [96, 97],
+   "margines": "Чернявскихъ[?]",
+   "kolumny": ["", "127", "12", "12"],
+   "tekst": ["1909 г. марта 12го дня", "… десятого …|Декабря двѣнадцатаго …|…|… Генрика … Іоанномъ|Сладомъ[?]. …|…", "… Ярмолецкой[?] вол. Франца и Юзефы[?]|съ Фельштинскихъ[?] Чернявскихъ|… дочь|родившаяся ^тысяча девятьсотъ девятаго^ ~~того-жъ упомянутаго выше года~~|Марта двѣнадцатаго …|въ [...] Сатановѣ …|…", "…|… Александръ|Стемблевскій[?] съ|Екатериной Мар-|тина Грудзинскаго[?] суп."],
+   "data": "1909-03-12",
+   "data_aktu": "1910-12-12",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Henryka", "Czerniawska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Czerniawski", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Czerniawska", "Felsztyńska", "", "włościanka", ""],
+    ["chrzestny", "Aleksander", "Stemblewski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Grudzińska", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Dziecko urodzone 12 marca 1909, ochrzczone dopiero 12 grudnia 1910; data urodzenia dopisana pod kolumnami liczbowymi, a drukowane „того-жъ упомянутаго выше года” skreślone. Niepewne odczyty: imię matki (Юзефы), jej nazwisko panieńskie (Фельштинскихъ), nazwa gminy, nazwiska chrzestnych (Стемблевскій, Грудзинскій)."
+  }
+ ],
+ "inne": ""
+}

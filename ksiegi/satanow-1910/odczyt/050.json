@@ -1,0 +1,106 @@
+{
+ "strony": [50, 51],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "116",
+   "str": [50, 51],
+   "margines": "Сокарскихъ.",
+   "kolumny": ["56", "", "6", "8"],
+   "tekst": ["… десятого … | Іюня восьмого. … | … Францискъ … Іоанномъ | Ладою[?]. …", "… Юринецкой волости Матвѣя[?] и | Анны изъ Лисовыковъ[?] Сокарскихъ | … сынъ | …ійся … | Іюня шестого … | … Иванковцахъ …", "… Андрей Яв- | ный[?] съ Елисаве- | тою Карпа Со- | карскаго супругою.", ""],
+   "data": "1910-06-06",
+   "data_aktu": "1910-06-08",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Franciszek", "Sokarski", "", "", "", ""],
+    ["ojciec", "Mateusz", "Sokarski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Sokarska", "Lisowyk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Andrzej", "Jawny", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Sokarska", "", "", "żona Karpa", ""]
+   ],
+   "uwagi": "Niepewne odczyty: imię ojca (Матвѣя), nazwisko panieńskie matki (Лисовыковъ, por. nr 119) i nazwisko chrzestnego (Явный)."
+  },
+  {
+   "typ": "U",
+   "nr": "117",
+   "str": [50, 51],
+   "margines": "Мервовъ.",
+   "kolumny": ["57", "", "10", "13"],
+   "tekst": ["… десятого … | Іюня тринадцатого … | … Петръ … Іоанномъ | Ладою[?]. …", "… Юринецкой вол. Николая и | Францишки изъ Цымбалюковъ[?] Мервовъ[?] | … сынъ | …ійся … | Іюня десятого … | … ф. Войтовинѣ[?] …", "… Іосифъ Цымба- | люкъ съ Анелею[?] Ива- | на Цымбалюка супру- | гою", ""],
+   "data": "1910-06-10",
+   "data_aktu": "1910-06-13",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Piotr", "Merwa", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Merwa", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Merwa", "Cymbaluk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Cymbaluk", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Cymbaluk", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka w księdze tylko w dopełniaczu l. mn. (Мервовъ); mianownik Merwa lub Merw niepewny. W kolumnie rodziców nazwisko ściśnięte na końcu wiersza, słabo czytelne. Imię chrzestnej i nazwa miejscowości (ф. = folwark) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "118",
+   "str": [50, 51],
+   "margines": "Сѣковъ.",
+   "kolumny": ["", "61", "9", "13"],
+   "tekst": ["… десятого … | Іюня тринадцатого … | … Елена … Іоанномъ | Ладою[?]. …", "… Кузьминской вол. Григорія | и Агнесы изъ Колосовъ Сѣковъ | … дочь | …аяся … | Іюня девятого … | … Борщовкѣ[?] …", "… Казимиръ Вой- | цѣховскій съ Кази- | мирою Франца | Колосы супругою", ""],
+   "data": "1910-06-09",
+   "data_aktu": "1910-06-13",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Helena", "Sieka", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Sieka", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Agnieszka", "Sieka", "Kolosa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kazimierz", "Wojciechowski", "", "", "włościanin", ""],
+    ["chrzestna", "Kazimiera", "Kolosa", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka w księdze tylko w dopełniaczu l. mn. (Сѣковъ); mianownik Sieka lub Siek niepewny. Nazwa miejscowości niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "119",
+   "str": [50, 51],
+   "margines": "Лисовыковъ.",
+   "kolumny": ["58", "", "18", "20"],
+   "tekst": ["… десятого … | Іюня двадцатого … | … Петръ … Іоанномъ | Ладою[?] …", "… Юринецк. вол. Александра | и Антонины изъ Рудницкихъ Лисо[...] | … сынъ | …ійся … | Іюня восемнадцатого … | … ф. Богословкѣ[?] …", "… Иванъ Ра- | чинскій[?] съ Маріею | Власія Цымбалюка | супругою.", ""],
+   "data": "1910-06-18",
+   "data_aktu": "1910-06-20",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Piotr", "Lisowyk", "", "", "", ""],
+    ["ojciec", "Aleksander", "Lisowyk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Lisowyk", "Rudnicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Raczyński", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Cymbaluk", "", "", "żona Błażeja", ""]
+   ],
+   "uwagi": "W kolumnie rodziców nazwisko urwane na końcu wiersza (Лисо...), pełna forma z marginesu. Nazwisko chrzestnego i nazwa miejscowości (ф. = folwark) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "120",
+   "str": [50, 51],
+   "margines": "Марцинишиныхъ[?]",
+   "kolumny": ["", "62", "16", "20"],
+   "tekst": ["… десятого … | Іюня двадцатого … | … Аделя … Іоанномъ | Ладою[?]. …", "… Юринецкой вол. Симона[?] и | Анны изъ Ястрембскихъ[?] Марцинишиныхъ[?] | … дочь | …аяся … | Іюня шестнадцатого … | … Звѣрховцахъ[?] …", "… Григорій Скав- | ронскій съ Маріею | Ивана Бартощака[?] | супругою.", ""],
+   "data": "1910-06-16",
+   "data_aktu": "1910-06-20",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Adela", "Marciniszyn", "", "", "", ""],
+    ["ojciec", "Szymon", "Marciniszyn", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Marciniszyn", "Jastrzembska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Grzegorz", "Skawroński", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Bartoszczak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka (Марцинишиныхъ, możliwe też Марцишиныхъ), imię ojca (Симона, możliwe też Антона), nazwisko panieńskie matki, nazwisko chrzestnej i nazwa miejscowości."
+  }
+ ],
+ "inne": ""
+}

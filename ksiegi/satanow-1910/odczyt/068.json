@@ -1,0 +1,106 @@
+{
+ "strony": [68, 69],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "161",
+   "str": [68, 69],
+   "margines": "Рудницкихъ",
+   "kolumny": ["75", "\"", "23 11/IX", "25 8/X"],
+   "tekst": ["… десятого …|Августа двадцать третьяго[?] …|…|…|Людвикъ … Іоанномъ[?]|Сладено[?] …|…", "… Юринецкой вол. Франца и|Теклі[?] съ Марчевскихъ Рудницкихъ|… сынъ|… ійся …|Августа двадцать 3го …|… м. Сатановѣ …|…", "…|… Иванъ Мар-|чевскій съ Анелей[?]|Блажея[?] Глого-|вяка[?] супругою"],
+   "data": "1910-08-23",
+   "data_aktu": "1910-08-25",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Ludwik", "Rudnicki", "", "", "", ""],
+    ["ojciec", "Franciszek", "Rudnicki", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Tekla", "Rudnicka", "Marczewska", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Jan", "Marczewski", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Głogowiak", "", "", "żona Błażeja", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: «Выдано справ. о рожд. 271 от 21 июля 70 г.»; tą samą ręką dopisane daty nowego stylu 11/IX i 8/X (druga nie odpowiada dniowi chrztu 25 VIII). W kolumnie chrztu 25, w tekście chrztu dzień odczytany jako «двадцать третьяго». Imię matki (Tekla) i chrzestnej oraz nazwisko Głogowiak niepewne. Nazwisko księdza (Sladeno?) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "162",
+   "str": [68, 69],
+   "margines": "Горькковъ[?]",
+   "kolumny": ["76", "\"", "25", "26"],
+   "tekst": ["… десятого …|Августа двадцать шестого …|…|…|Брониславъ … Іоанномъ[?]|Сладено[?] …|…", "… Кузьминской вол. Ивана|и Анели съ Байцровъ[?] Греккова[?]|… сынъ|… ійся …|Августа двадцать пятаго …|… Радковцахъ[?] …|…", "…|… Антонъ|Бельскій съ|Анною Антона|Кошалки[?] супр"],
+   "data": "1910-08-25",
+   "data_aktu": "1910-08-26",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Gorkow", "", "", "", ""],
+    ["ojciec", "Jan", "Gorkow", "", "", "włościanin", "gmina Kuźmińska"],
+    ["matka", "Aniela", "Gorkow", "Bajcer", "", "włościanka", "gmina Kuźmińska"],
+    ["chrzestny", "Antoni", "Bielski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Koszałka", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie «Горькковъ[?]», w kolumnie rodziców «Греккова[?]»; w osobach podano formę z marginesu. Nazwisko panieńskie matki (Bajcer?) i nazwisko chrzestnej (Koszałka?) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "163",
+   "str": [68, 69],
+   "margines": "Чечевичовъ",
+   "kolumny": ["\"", "86", "28", "29"],
+   "tekst": ["… десятого …|Августа двадцать восьмого[?] …|…|…|Эмилія … Іоанномъ[?]|Сладено[?] …|…", "… Юринецкой вол. Ивана|и Марцелины съ Богулевъ[?] Че-|чевичовъ|… дочь|… аяся …|Августа двадцать восьм …|… д. Будновкѣ[?] …|…", "…|… Іосифъ Ки-[?]|мокъ[?] съ Маріей|Михаила[?] Грыма-[?]|са[?] супругою"],
+   "data": "1910-08-28",
+   "data_aktu": "1910-08-29",
+   "miejsce": "Budnówka",
+   "osoby": [
+    ["dziecko", "Emilia", "Czeczewicz", "", "", "", ""],
+    ["ojciec", "Jan", "Czeczewicz", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Marcelina", "Czeczewicz", "Bogul", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Józef", "Kimok", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Grymas", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "W kolumnie chrztu 29, w tekście chrztu dzień odczytany jako «двадцать восьмого». Niepewne: nazwisko panieńskie matki (Bogul?), nazwiska chrzestnych (Kimok?, Grymas?), imię męża chrzestnej oraz nazwa miejscowości (Budnówka?)."
+  },
+  {
+   "typ": "U",
+   "nr": "164",
+   "str": [68, 69],
+   "margines": "Барановъ",
+   "kolumny": ["77", "", "30", "30"],
+   "tekst": ["… десятого …|Августа тридцатого …|…|…|Адольфъ … Іоанномъ[?]|Сладено[?] …|…", "… Кузьминской вол. Ива-|на и Маріанны съ Сѣковъ[?]|Барановъ|… сынъ|… ійся …|Августа тридцатого …|… д. Борщовкѣ[?] …|…", "…|… Иванъ Гар-[?]|мекъ[?] съ Анною|Викентія Ба-|рана супругою"],
+   "data": "1910-08-30",
+   "data_aktu": "1910-08-30",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Adolf", "Baran", "", "", "", ""],
+    ["ojciec", "Jan", "Baran", "", "", "włościanin", "gmina Kuźmińska"],
+    ["matka", "Marianna", "Baran", "Siek", "", "włościanka", "gmina Kuźmińska"],
+    ["chrzestny", "Jan", "Garmek", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Baran", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko panieńskie matki (Siek?), nazwisko chrzestnego (Garmek?) i nazwa miejscowości (Borszczówka?)."
+  },
+  {
+   "typ": "U",
+   "nr": "165",
+   "str": [68, 69],
+   "margines": "Гушецкихъ[?]",
+   "kolumny": ["78", "", "30", "31"],
+   "tekst": ["… десятого …|Августа тридцатого …|…|…|Станиславъ … Іоанномъ[?]|Сладено[?] …|…", "… Юринецкой вол. Ѳомы|и Маріанны съ Жолкевскихъ|Гушецкихъ[?]|… сынъ|… ійся …|Августа тридцатого …|… Звѣрновцахъ[?] …|…", "…|… Іосифъ Ще-[?]|тенбскій[?] съ Ма|ріей Викентія|Коберницкаго[?] супр."],
+   "data": "1910-08-30",
+   "data_aktu": "1910-08-31",
+   "miejsce": "Zwierzynowce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Guszecki", "", "", "", ""],
+    ["ojciec", "Tomasz", "Guszecki", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Marianna", "Guszecka", "Żółkiewska", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Józef", "Szczetembski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Kobernicka", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "W kolumnie chrztu 31, w tekście chrztu «тридцатого». Niepewne: nazwisko dziecka i rodziców (Guszecki?, możliwe też Gulinecki), nazwiska chrzestnych (Szczetembski?, Kobernicka?) i nazwa miejscowości: odczytano «Звѣрновцахъ[?]», polska forma Zwierzynowce jest domysłem."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,189 @@
+{
+ "strony": [147, 148],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "41",
+   "str": [147],
+   "margines": "Чернявска",
+   "kolumny": ["30", "51"],
+   "tekst": ["… десятого …|Марта … тридца-|таго …|… Сатановкѣ|… ась крестьянка Ап-|полонія изъ Зарубецкихъ[?] Чернявск[?]|… болѣзни воспаленія легкихъ[?]|была пріобщена св. Таинъ", "Вдова имѣвшая отъ|роду пятьдесятъ одинъ|годъ Сатановскаго|Костела прихожанка|оставила дѣтей Ма-|вея[?], Ивана, Игната[?],|Анну, Екатерину|и Марію.", "… Ея …|Іоаннъ Ладыго[?]|…|того Костела|Апрѣля 1го …|…"],
+   "data": "1910-03-30",
+   "data_aktu": "1910-04-01",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Apolonia", "Czerniawska", "Zarubecka", "51 lat", "włościanka, wdowa", "Satanówka"],
+    ["syn", "Mateusz", "Czerniawski", "", "", "", ""],
+    ["syn", "Jan", "Czerniawski", "", "", "", ""],
+    ["syn", "Ignacy", "Czerniawski", "", "", "", ""],
+    ["córka", "Anna", "Czerniawska", "", "", "", ""],
+    ["córka", "Katarzyna", "Czerniawska", "", "", "", ""],
+    ["córka", "Maria", "Czerniawska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie (Zarubecka) oraz imiona synów Mateusz i Ignacy – odczyt niepewny."
+  },
+  {
+   "typ": "Z",
+   "nr": "42",
+   "str": [147],
+   "margines": "Вишнёв[?]",
+   "kolumny": ["30", "80"],
+   "tekst": ["… десятого …|Марта … трид-|цатого …|… Спасовкѣ|… ся крестьянинъ|Лаврентій Вишнев[?]|… старости лѣтъ былъ|пріобщенъ св. Таинъ", "Вдовъ имѣвшій|отъ роду восемь|десятъ лѣтъ, Са-|тановскаго Кос-|тела прихожа-|нинъ оставилъ|сына Петра", "… Его …|Іоаннъ Ладыго[?]|…|того Костела|Апрѣля 1го …|…"],
+   "data": "1910-03-30",
+   "data_aktu": "1910-04-01",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["zmarły", "Wawrzyniec", "Wiszniew", "", "80 lat", "włościanin, wdowiec", "Spasówka"],
+    ["syn", "Piotr", "Wiszniew", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zmarłego niepewne, zarówno na marginesie, jak i w tekście (Wiszniew? Bilew? Bilas?)."
+  },
+  {
+   "typ": "Z",
+   "nr": "43",
+   "str": [147],
+   "margines": "Кобылянскій",
+   "kolumny": ["1", "1"],
+   "tekst": ["… десятого …|Апрѣля … перва-|го …|… Борщовкѣ|… ось дитя по|имени Маріанъ|… болѣзни конвульсій", "Крестьянъ Павла и|Розаліи изъ Вронскихъ[?]|Кобылянскихъ за-|конныхъ супруговъ|сынъ, имѣвшій|отъ роду одинъ|годъ. Сатановс-|каго Костела|прихожанъ", "… Его …|Іоаннъ Ладыго[?]|…|того Костела|Апрѣля 3го …|…"],
+   "data": "1910-04-01",
+   "data_aktu": "1910-04-03",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Marian", "Kobylański", "", "1 rok", "włościanin", "Borszczówka"],
+    ["ojciec", "Paweł", "Kobylański", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Kobylańska", "Wrońska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Wrońska) – odczyt niepewny."
+  },
+  {
+   "typ": "Z",
+   "nr": "44",
+   "str": [147],
+   "margines": "Виронкъ[?]",
+   "kolumny": ["1", "58"],
+   "tekst": ["… десятого …|Апрѣля … перва|го …|… Борщовкѣ|… ся крестьянинъ|Лука Виронкъ[?]|… болѣзни тифа[?] былъ|пріобщенъ св. Таинъ", "Оставшійся вдовы|Мартины[?] изъ|Басовъ[?] мужъ|имѣвшій отъ|роду пятьдесятъ|лѣтъ Сатановс-|каго Костела при-|хожанинъ, оставилъ|дѣтей Ивана и|Маріанну.", "… Его …|Іоаннъ Ладыго[?]|…|того Костела|Апрѣля 3го …|…"],
+   "data": "1910-04-01",
+   "data_aktu": "1910-04-03",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Łukasz", "Wyronk", "", "58 lat", "włościanin", "Borszczówka"],
+    ["żona", "Martyna", "Wyronk", "Bas", "", "wdowa", ""],
+    ["syn", "Jan", "Wyronk", "", "", "", ""],
+    ["córka", "Marianna", "Wyronk", "", "", "", ""]
+   ],
+   "uwagi": "Wiek: w kolumnie 58, w tekście widoczne tylko „pięćdziesiąt”. Nazwisko zmarłego (Wyronk? Wironek?), imię żony i jej nazwisko panieńskie – odczyt niepewny. Przyczyna śmierci niepewna."
+  },
+  {
+   "typ": "Z",
+   "nr": "45",
+   "str": [147],
+   "margines": "Козловскій",
+   "kolumny": ["2", "88"],
+   "tekst": ["… десятого …|Апрѣля … вто-|рого …|… Шаглевкѣ[?]|… ся крестьянинъ Па-|велъ Козловскій|… старости лѣтъ былъ|пріобщенъ [...]", "Вдовъ имѣвшій отъ ро-|ду восемьдесятъ восемь|лѣтъ Сатановскаго|Костела прихожанинъ", "… Его …|Іоаннъ Ладыго[?]|…|того Костела|Апрѣля 4го …|…"],
+   "data": "1910-04-02",
+   "data_aktu": "1910-04-04",
+   "miejsce": "Szaglewka",
+   "osoby": [
+    ["zmarły", "Paweł", "Kozłowski", "", "88 lat", "włościanin, wdowiec", "Szaglewka"]
+   ],
+   "uwagi": "Nazwa miejscowości niepewna. Ostatni wiersz tekstu ucięty u dołu zdjęcia."
+  },
+  {
+   "typ": "Z",
+   "nr": "46",
+   "str": [148],
+   "margines": "Каптган[?]",
+   "kolumny": ["1", "60"],
+   "tekst": ["… десятого …|Апрѣля … перва-|го …|… м. Сатановѣ|… ся крестьянинъ|Ѳома Каптган[?]|… болѣзни кровавого по-|носа былъ пріобщ. св. Таинъ", "Оставшійся вдовы Анны|изъ Лисовыхъ[?] мужъ|имѣвшій отъ роду|шестьдесятъ лѣтъ|Сатановскаго|Костела прихожанинъ|оставилъ дѣтей|Мартина, Іосифа,|Станислава, Алек-|сандра и Екатерину.", "… Его …|Іоаннъ Ладыго[?]|…|того Костела|Апрѣля 3го …|…"],
+   "data": "1910-04-01",
+   "data_aktu": "1910-04-03",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["zmarły", "Tomasz", "Kaptgan", "", "60 lat", "włościanin", "Satanów"],
+    ["żona", "Anna", "Kaptgan", "Lisowa", "", "wdowa", ""],
+    ["syn", "Marcin", "Kaptgan", "", "", "", ""],
+    ["syn", "Józef", "Kaptgan", "", "", "", ""],
+    ["syn", "Stanisław", "Kaptgan", "", "", "", ""],
+    ["syn", "Aleksander", "Kaptgan", "", "", "", ""],
+    ["córka", "Katarzyna", "Kaptgan", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zmarłego niepewne (Kaptgan? Kapłan? Kaptan?). Nazwisko panieńskie żony niepewne. Imię Aleksander może być też odczytane jako Aleksandra."
+  },
+  {
+   "typ": "Z",
+   "nr": "47",
+   "str": [148],
+   "margines": "Грабовскій",
+   "kolumny": ["4", "1"],
+   "tekst": ["… десятого …|Апрѣля … четвер-|таго …|… Сатановкѣ|… ось дитя по|имени Францъ|… болѣзни конвульсій", "Крестьянъ Антона и|Аполлоніи изъ Худ-|зяковъ[?] Грабовскихъ,|законныхъ суп-|руговъ сынъ имѣв-|шій отъ роду одинъ|годъ Сатановскаго|Костела прихожан.", "… Его …|Іоаннъ Ладыго[?]|…|того Костела|Апрѣля 6го …|…"],
+   "data": "1910-04-04",
+   "data_aktu": "1910-04-06",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Franciszek", "Grabowski", "", "1 rok", "włościanin", "Satanówka"],
+    ["ojciec", "Antoni", "Grabowski", "", "", "włościanin", ""],
+    ["matka", "Apolonia", "Grabowska", "Chudziak", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Chudziak? Hudziak? Dudziak?)."
+  },
+  {
+   "typ": "Z",
+   "nr": "48",
+   "str": [148],
+   "margines": "Ястрембскихъ[?]",
+   "kolumny": ["6", "20"],
+   "tekst": ["… десятого …|Апрѣля … шестого|…|… Турчинцахъ[?]|… ась дѣвица по|имени Анеля[?],|… болѣзни паралича|была пріобщена св. Таинъ", "Крестьянъ Казимi-|ра и Маріанны[?] изъ|Волынь[?] Ястрем-|бскихъ, закон-|ныхъ супруговъ|дочь, имѣвшая|отъ роду двадцать|лѣтъ, Сатановс-|каго Костела|прихожанка", "… Ея …|Іоаннъ Ладыго[?]|…|того Костела|Апрѣля 8го …|…"],
+   "data": "1910-04-06",
+   "data_aktu": "1910-04-08",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["zmarły", "Aniela", "Jastrzembska", "", "20 lat", "włościanka, panna", "Turczyńce"],
+    ["ojciec", "Kazimierz", "Jastrzembski", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Jastrzembska", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Imię zmarłej (Aniela? Agnieszka?) i imię matki niepewne. Nazwisko panieńskie matki nieczytelne pewnie (Волынь? – Wołyń?), dlatego nie podano go w wykazie osób."
+  },
+  {
+   "typ": "Z",
+   "nr": "49",
+   "str": [148],
+   "margines": "Глихарскій[?]",
+   "kolumny": ["8", "4"],
+   "tekst": ["… десятого …|Апрѣля … вось-|мого …|… Шаглевкѣ[?]|… ось дитя по|имени Феликсъ|… болѣзни чахотки[?]", "Крестьянъ Іосифа|и Анны[?] изъ Ма-|зуровъ Глихарскихъ[?]|законныхъ суп-|руговъ сынъ, имѣв-|шій отъ роду че-|тыре года, Сата-|новскаго Косте-|ла прихожан.", "… Его …|Іоаннъ Ладыго[?]|…|того Костела|Апрѣля 10 …|…"],
+   "data": "1910-04-08",
+   "data_aktu": "1910-04-10",
+   "miejsce": "Szaglewka",
+   "osoby": [
+    ["zmarły", "Feliks", "Glicharski", "", "4 lata", "włościanin", "Szaglewka"],
+    ["ojciec", "Józef", "Glicharski", "", "", "włościanin", ""],
+    ["matka", "Anna", "Glicharska", "Mazur", "", "włościanka", ""]
+   ],
+   "uwagi": "Pierwsza litera nazwiska niepewna (Glicharski? Blicharski?). Imię matki (Anna? Aniela?) i nazwa miejscowości niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "50",
+   "str": [148],
+   "margines": "Фарфоуровскій[?]",
+   "kolumny": ["10", "56"],
+   "tekst": ["… десятого …|Апрѣля … деся-|того …|… Турчинцахъ[?]|… ась крестьянка|Клара[?] изъ Мосціевскихъ[?]|Фарфоуровска[?]|… болѣзни воспаленія легкихъ|была пріобщена св. Таинъ", "Оставшагося вдовца|Николая Фарфоу-|ровскаго[?] жена|имѣвшая отъ|роду пятьдесятъ|[...] лѣтъ, Сатановс-|каго Костела при-|хожанка, оставила|дѣтей Ивана, Ста-|нислава, Іосифа,|[...]", "… Ея …|Іоаннъ Ладыго[?]|…|того Костела|Апрѣля 12 …|…"],
+   "data": "1910-04-10",
+   "data_aktu": "1910-04-12",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["zmarły", "Klara", "Farfourowska", "Mościejewska", "56 lat", "włościanka", "Turczyńce"],
+    ["mąż", "Mikołaj", "Farfourowski", "", "", "wdowiec", ""],
+    ["syn", "Jan", "Farfourowski", "", "", "", ""],
+    ["syn", "Stanisław", "Farfourowski", "", "", "", ""],
+    ["syn", "Józef", "Farfourowski", "", "", "", ""]
+   ],
+   "uwagi": "Numer wpisu słabo widoczny, przyjęty z kolejności. Nazwisko (Farfourowski? Farforowski?), imię zmarłej i jej nazwisko panieńskie niepewne. Ostatni wiersz z imionami dalszych dzieci ucięty u dołu zdjęcia, nieczytelny."
+  }
+ ],
+ "inne": ""
+}

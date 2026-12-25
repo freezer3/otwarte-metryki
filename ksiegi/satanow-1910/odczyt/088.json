@@ -1,0 +1,105 @@
+{
+ "strony": [88, 89],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "211",
+   "str": [88, 89],
+   "margines": "Городыскихъ",
+   "kolumny": ["96", "", "30", "31"],
+   "tekst": ["… десятаго … | Октября тридцать перваго … | Францъ … Іоанно[...] | Ладыго[?] …", "… Юринецкой вол. Каетана | и Антонины съ Кашубскихъ[?] Городыскихъ[?] | … сынъ | … ійся … | Октября тридцатаго … | … Зверховцахъ …", "… Игнатій Во- | лянинъ[?] съ Анной | Себестьяна Вой- | цѣховскаго супругою."],
+   "data": "1910-10-30",
+   "data_aktu": "1910-10-31",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Franciszek", "Horodyski", "", "", "", ""],
+    ["ojciec", "Kajetan", "Horodyski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Horodyska", "Kaszubska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Ignacy", "Wolanin", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Wojciechowska", "", "", "żona Sebastiana", ""]
+   ],
+   "uwagi": "Nazwisko rodziców w tekście niewyraźne, możliwe też „Городовскихъ”; na marginesie „Городыскихъ”. Niepewne nazwisko panieńskie matki (Kaszubska) i nazwisko chrzestnego (Wolanin). Koniec imienia księdza ukryty w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "212",
+   "str": [88, 89],
+   "margines": "Когутовъ[?]",
+   "kolumny": ["97", "", "3", "4"],
+   "tekst": ["… десятаго … | Ноября четвертаго … | Іосифъ … Іоанно[...] | Ладыго[?] …", "… Юринецкой вол. Анто- | нины[?] съ Зарѣчныхъ[?] Когутовъ[?] | … сынъ | … ійся … | Ноября третьяго … | … д. Ксеньовкѣ[?] …", "… Викентій | Копачъ съ Амеліей[?] | Рафаила[?] Кузьма- | новскаго[?] супругою."],
+   "data": "1910-11-03",
+   "data_aktu": "1910-11-04",
+   "miejsce": "Ksieniówka",
+   "osoby": [
+    ["dziecko", "Józef", "Kogut", "", "", "", ""],
+    ["matka", "Antonina", "Kogut", "Zareczna", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wincenty", "Kopacz", "", "", "włościanin", ""],
+    ["chrzestna", "Amelia", "Kuźmanowska", "", "", "żona Rafała", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie „Когутовъ” lub „Крутовъ”, w tekście niewyraźne, może „Коуновъ”. W kolumnie rodziców odczytano tylko jedno imię, „Анто-|нины”; imię ojca pominięte albo zapis zniekształcony (może Antoni). Niepewne: nazwisko panieńskie matki, nazwa miejscowości, imię i nazwisko chrzestnej oraz imię jej męża."
+  },
+  {
+   "typ": "U",
+   "nr": "213",
+   "str": [88, 89],
+   "margines": "Бартощаковъ[?]",
+   "kolumny": ["98", "", "3", "4"],
+   "tekst": ["… десятаго … | Ноября четвертаго … | Францъ … Іоанно[...] | Ладыго[?] …", "… Юринецкой вол. Ѳомы и | Соломеи съ Колодзѣевъ Бартоща- | ковъ[?] | … сынъ | … ійся … | Ноября третьяго … | … Сатановкѣ[?] …", "… Игнатій | Колодзѣй съ Ан- | ной Ивана Ли- | совыка[?] супругою"],
+   "data": "1910-11-03",
+   "data_aktu": "1910-11-04",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Bartoszczak", "", "", "", ""],
+    ["ojciec", "Tomasz", "Bartoszczak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Salomea", "Bartoszczak", "Kołodziej", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Ignacy", "Kołodziej", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Lisowyk", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne w środkowej części (Bartoszczak, może Bartoszak); w tekście końcówka „ковъ” dopisana pod wierszem. Niepewne: nazwa miejscowości i nazwisko chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "214",
+   "str": [88, 89],
+   "margines": "Зызяковъ[?]",
+   "kolumny": ["99", "", "3", "4"],
+   "tekst": ["… десятаго … | Ноября четвертаго … | Михаилъ … Іоанном[...] | Ладыго[?] …", "… Юринецкой вол. Іосифа | и Маріи изъ Войтковъ Зызяковъ[?] | … сынъ | … ійся … | Ноября третьяго. … | … Иванковцахъ …", "… Іосифъ Рей- | ена[?] съ Анной Ан- | тона Войцѣховс- | каго супругою."],
+   "data": "1910-11-03",
+   "data_aktu": "1910-11-04",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Michał", "Zyziak", "", "", "", ""],
+    ["ojciec", "Józef", "Zyziak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Zyziak", "Wojtków", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Rejena", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Wojciechowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Pierwsza litera nazwiska dziecka niepewna (Zyziak, może Wyziak). Nazwisko chrzestnego bardzo niepewne, pierwsza litera Р, Д lub Ф. Nazwisko panieńskie matki zapisane „Войтковъ”: może Wojtek, Wojtko lub Wojtków."
+  },
+  {
+   "typ": "U",
+   "nr": "215",
+   "str": [88, 89],
+   "margines": "Кошалковъ[?]",
+   "kolumny": ["", "116", "6", "7"],
+   "tekst": ["… десятаго … | Ноября седьмого. … | Павлина … Іоанном[...] | Ладыго[?] …", "… Кузьминской вол. Михаила[?] | и Маріанны съ Старуковъ[?] Кошалковъ[?] | … дочь | … аяся … | Ноября шестого … | … д. Борщовкѣ[?] …", "… Михаилъ | Новаискій[?] съ | Маріанной Андрея | Сѣка[?] супругою"],
+   "data": "1910-11-06",
+   "data_aktu": "1910-11-07",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Paulina", "Koszałka", "", "", "", ""],
+    ["ojciec", "Michał", "Koszałka", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Koszałka", "Staruk", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Nowaiski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Sik", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: „Кошалковъ”, możliwe też „Команковъ” lub „Копалковъ”. Niepewne: nazwisko panieńskie matki (Staruk lub Staruch), nazwa miejscowości, nazwiska obojga chrzestnych. Koniec imienia ojca niewyraźny przy linii kolumny."
+  }
+ ],
+ "inne": ""
+}

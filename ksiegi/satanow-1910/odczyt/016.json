@@ -1,0 +1,106 @@
+{
+ "strony": [16, 17],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "31",
+   "str": [16, 17],
+   "margines": "Кухаровъ",
+   "kolumny": ["13", "", "11", "14"],
+   "tekst": ["… десятого …|Февраля четырнадцат …|…|…|Анеля[?] … Іоанномъ|Ладыго[?] …|…", "… Кузьминской вол. Григорія[?]|Маріанны изъ Голтлиновъ[?] Кухаровъ|… дочь|…алася …|Февраля одинадцатого …|въ с. Баржовки[?] …|…", "…|… Николай Гар-|пикъ[?] съ Александрою|Ивана Голтлина[?]|супругою", ""],
+   "data": "1910-02-11",
+   "data_aktu": "1910-02-14",
+   "miejsce": "Barżówka [?]",
+   "osoby": [
+    ["dziecko", "Aniela", "Kuchar", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Kuchar", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Kuchar", "Goltlin [?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Garpik [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Aleksandra", "Goltlin [?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Dziecko wpisane w rubryce płci męskiej (nr 13), lecz w tekście jest córka („дочь”, „родившаяся”) o imieniu odczytanym jako Aniela. Niepewne odczyty: imię ojca, nazwisko panieńskie matki, nazwisko chrzestnego, nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "32",
+   "str": [16, 17],
+   "margines": "Медвѣдѣвъ[?]",
+   "kolumny": ["", "19", "16", "18"],
+   "tekst": ["… десятого …|Февраля восемнадцат …|…|…|Юлія … Іоанномъ|Ладыго[?] …|…", "… Юринецкой[?] вол. Іосифа и Ека-|терины изъ Щепанковъ[?] Медвѣдѣвъ[?]|… дочь,|…алася …|Февраля шестнадцатого …|… Иванковцахъ …|…", "…|… Францискъ|Крамар[?] съ Сусанною|Александра Явор-|каго[?] супругою", ""],
+   "data": "1910-02-16",
+   "data_aktu": "1910-02-18",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Julia", "Medwid [?]", "", "", "", ""],
+    ["ojciec", "Józef", "Medwid [?]", "", "", "włościanin", "gmina Juryńce [?]"],
+    ["matka", "Katarzyna", "Medwid [?]", "Szczepanek [?]", "", "włościanka", "gmina Juryńce [?]"],
+    ["chrzestny", "Franciszek", "Kramar [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Zuzanna", "Jaworska [?]", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Niepewne odczyty: końcówka nazwiska dziecka (Медвѣдѣвъ / Медвѣдювъ), nazwisko panieńskie matki, nazwiska chrzestnych, nazwa gminy."
+  },
+  {
+   "typ": "U",
+   "nr": "33",
+   "str": [16, 17],
+   "margines": "Цымбалюкъ[?]",
+   "kolumny": ["", "20", "14", "21"],
+   "tekst": ["… десятого …|Февраля двадцать первого …|…|…|Анна … Іоанномъ|Ладыго[?] …|…", "… Юринецкой[?] вол. Луки и Маріи[?]|изъ Градовскихъ[?] Цимбалюковъ|… дочь|…алася …|Февраля четырнадцатого …|… Горбановки[?] …|…", "…|… Николай Шк-|ляр[?] съ Анелею[?]|Іосифа Каптал[?]|супругою", ""],
+   "data": "1910-02-14",
+   "data_aktu": "1910-02-21",
+   "miejsce": "Horbanówka [?]",
+   "osoby": [
+    ["dziecko", "Anna", "Cymbaluk", "", "", "", ""],
+    ["ojciec", "Łukasz", "Cymbaluk", "", "", "włościanin", "gmina Juryńce [?]"],
+    ["matka", "Maria [?]", "Cymbaluk", "Gradowska [?]", "", "włościanka", "gmina Juryńce [?]"],
+    ["chrzestny", "Mikołaj", "Szklar [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela [?]", "Kaptal [?]", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie z „ы”, w kolumnie rodziców z „и”. Niepewne odczyty: imię matki (ucięte na brzegu kolumny) i jej nazwisko panieńskie, nazwiska chrzestnych, imię chrzestnej, nazwa wsi i gminy."
+  },
+  {
+   "typ": "U",
+   "nr": "34",
+   "str": [16, 17],
+   "margines": "Колосовъ[?]",
+   "kolumny": ["14", "", "7", "21"],
+   "tekst": ["… десятого …|Февраля двадцать первого …|…|…|Владиславъ … Іоанномъ|Ладыго[?] …|…", "… Кузьминской вол. Каспра[?]|и Анны[?] изъ Кралевскихъ[?] Колосовъ[?]|… сынъ|…ійся …|Февраля седьмого …|… Туричинцахъ[?] …|…", "…|… Иванъ За-|силиъ[?] съ Ѳеклею[?]|Іосифа Мазура|супругою.", ""],
+   "data": "1910-02-07",
+   "data_aktu": "1910-02-21",
+   "miejsce": "Turczyńce [?]",
+   "osoby": [
+    ["dziecko", "Władysław", "Kołos [?]", "", "", "", ""],
+    ["ojciec", "Kasper [?]", "Kołos [?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna [?]", "Kołos [?]", "Kralewska [?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Zasil [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla [?]", "Mazur", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka (Колосовъ / Комосовъ), imiona rodziców, nazwisko panieńskie matki, nazwisko chrzestnego, imię chrzestnej, nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "35",
+   "str": [16, 17],
+   "margines": "Побутовъ[?]",
+   "kolumny": ["", "21", "21", "24"],
+   "tekst": ["… десятого …|Февраля двадцать 4го …|…|…|Маріанна … Іоанномъ|Ладыго[?] …|…", "… Юринецкой[?] вол. Ивана и Ан-|ны[?] изъ Цымбалюковъ Побутовъ[?]|… дочь|…алася …|Февраля двадцать первого …|… Куровка[?] …|…", "…|… Даніилъ Гребе-|нюкъ[?] съ Маріанною|Петра Згудецкаго[?]|супругою", ""],
+   "data": "1910-02-21",
+   "data_aktu": "1910-02-24",
+   "miejsce": "Kurówka [?]",
+   "osoby": [
+    ["dziecko", "Marianna", "Pobuta [?]", "", "", "", ""],
+    ["ojciec", "Jan", "Pobuta [?]", "", "", "włościanin", "gmina Juryńce [?]"],
+    ["matka", "Anna [?]", "Pobuta [?]", "Cymbaluk", "", "włościanka", "gmina Juryńce [?]"],
+    ["chrzestny", "Daniel", "Hrebeniuk [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Zgudecka [?]", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka (forma podstawowa Pobuta lub Pobut), imię matki, nazwiska chrzestnych, nazwa wsi i gminy."
+  }
+ ],
+ "inne": ""
+}

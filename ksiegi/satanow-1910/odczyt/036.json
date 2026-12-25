@@ -1,0 +1,106 @@
+{
+ "strony": [36, 37],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "81",
+   "str": [36, 37],
+   "margines": "Бартощаковъ",
+   "kolumny": ["39", "", "18", "20"],
+   "tekst": ["… десятаго …|Апрѣля двадцатаго …|…|…|Станиславъ … Іоанномъ|Ладыго[?] …|…", "… Юринецкой вол. Ивана и Ека-|терины изъ Репсковъ[?] Бартощаковъ|… сынъ|… ійся …|Апрѣля восемнадцатаго …|… д. Ксенжовкѣ[?] …|…", "…|… Мартинъ Ду-|тинскій[?] съ Еленою|Іосифа Бартощака|супругою."],
+   "data": "1910-04-18",
+   "data_aktu": "1910-04-20",
+   "miejsce": "Księżówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Bartoszczak", "", "", "", ""],
+    ["ojciec", "Jan", "Bartoszczak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Bartoszczak", "Repsk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marcin", "Dutyński", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Bartoszczak", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Репсковъ), nazwisko chrzestnego (Дутинскій lub Дудинскій), nazwa wsi (Ксенжовкѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "82",
+   "str": [36, 37],
+   "margines": "Сабадаховъ[?]",
+   "kolumny": ["", "43", "23", "27"],
+   "tekst": ["… десятаго …|Апрѣля двадцать седьмого …|…|…|Анна … Іоанномъ|Ладыго[?] …|…", "… Юринецкой вол. Петра и Аполо-|ніи изъ Сѣцинскихъ Сабадаховъ[?]|… дочь|… аяся …|Апрѣля двадцать третьяго …|… д. Ксенжовкѣ[?] …|…", "…|… Бенедиктъ|Дрогорубъ[?] съ Анною|Станислава Ясы-|нина[?] супругою."],
+   "data": "1910-04-23",
+   "data_aktu": "1910-04-27",
+   "miejsce": "Księżówka",
+   "osoby": [
+    ["dziecko", "Anna", "Sabadach", "", "", "", ""],
+    ["ojciec", "Piotr", "Sabadach", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Apolonia", "Sabadach", "Siecińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Benedykt", "Drogorub", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Jasynin", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka (Сабадаховъ, możliwe też Сабадашовъ), nazwiska chrzestnych (Дрогорубъ, Ясынина), nazwa wsi (Ксенжовкѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "83",
+   "str": [36, 37],
+   "margines": "Паплавскихъ[?]",
+   "kolumny": ["", "44", "26", "27"],
+   "tekst": ["… десятаго …|Апрѣля двадцать седьмого[?] …|…|…|Аделя … Іоанномъ|Ладыго[?] …|…", "… Юринецкой вол. Станислава и Фран-|цишки изъ Калинскихъ Паплавскихъ[?]|… дочь|… аяся …|Апрѣля двадцать шестого …|… Иванковцахъ …|…", "…|… Фаддей Ску-|бушевскій[?] съ Юліею|Петра Кармасевича[?]|супругою."],
+   "data": "1910-04-26",
+   "data_aktu": "1910-04-27",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Adela", "Papławska", "", "", "", ""],
+    ["ojciec", "Stanisław", "Papławski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Papławska", "Kalińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Tadeusz", "Skubuszewski", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Karmasewicz", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka (Паплавскихъ), nazwiska chrzestnych (Скубушевскій, Кармасевича)."
+  },
+  {
+   "typ": "U",
+   "nr": "84",
+   "str": [36, 37],
+   "margines": "Витковъ",
+   "kolumny": ["40", "", "24", "27"],
+   "tekst": ["… десятаго …|Апрѣля двадцать седьмого …|…|…|Яковъ … Іоанномъ|Ладыго[?] …|…", "… Юринецкой вол. Іосифа и Юзе-|фы изъ Новоселецкихъ Витковъ|… сынъ|… ійся …|Апрѣля двадцать четвертаго …|… Иванковцахъ …|…", "…|… Мартинъ Сѣ-|цинскій[?] съ Розаліей|Іосифа Новоселец-|каго супругою."],
+   "data": "1910-04-24",
+   "data_aktu": "1910-04-27",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Jakub", "Witek", "", "", "", ""],
+    ["ojciec", "Józef", "Witek", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Józefa", "Witek", "Nowosielecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marcin", "Sieciński", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Nowosielecka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Późniejszy dopisek: «Выдат[?] Спр. о рожд. N. 255 12/V 70 г.»; pod datami dopisano daty nowego stylu: 7/V i 10/V. Imię dziecka podkreślone na czerwono. Mianownik nazwiska niepewny: Витковъ może oznaczać Witek lub Witko. Niepewne nazwisko chrzestnego (Сѣцинскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "85",
+   "str": [36, 37],
+   "margines": "Гутовъ[?]",
+   "kolumny": ["41", "", "1", "2"],
+   "tekst": ["… десятаго …|Мая второго …|…|…|Петръ … Іоанномъ|Ладыго[?] …|…", "… Юринецкой вол. Ильи и Маріан-|ны изъ Мервовъ[?] Гутовъ[?]|… сынъ|… ійся …|Мая перваго …|… д. Войтовинѣ[?] …|…", "…|… Андрей Сло-|викъ[?] съ Анною|Игнатія Колод-|зѣйскаго супругою."],
+   "data": "1910-05-01",
+   "data_aktu": "1910-05-02",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Piotr", "Gut", "", "", "", ""],
+    ["ojciec", "Eliasz", "Gut", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Gut", "Merw", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Andrzej", "Słowik", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Kołodziejska", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Późniejszy dopisek: «Выслано спр. о рожд. N 557 18/XII 69г.»; pod datami dopisano daty nowego stylu: 14/V i 15/V. Imię dziecka podkreślone na czerwono. Niepewne odczyty: nazwisko dziecka (Гутовъ, pierwsza litera niejasna), nazwisko panieńskie matki (Мервовъ), nazwisko chrzestnego (Словикъ), nazwa wsi (Войтовинѣ)."
+  }
+ ],
+ "inne": "Городок[?]"
+}
