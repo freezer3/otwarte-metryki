@@ -1,0 +1,125 @@
+{
+ "strony": [33, 34],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "103",
+   "str": [33, 34],
+   "margines": "Пиромхаловъ[?]",
+   "kolumny": ["", "51", "18", "19"],
+   "tekst": ["Тысяча восемьсотъ девяносто Четвертого|года Апрѣля девятнадцатого дня. въ Гру|децкомъ Римско-Католическомъ приход-|скомъ Костелѣ окрещено дитя по имени|Марцелина, Ксендзомъ Антоніемъ Веде|нсомъ[?] Викарнымъ оного Костела съ совер|шеніемъ всѣхъ обрядовъ таинства.-", "Крестьянъ Франца и Петронели изъ|Островскихъ Пирмхаловъ[?], законныхъ|супруговъ дочь, родившаяся текущаго|года и м-ца восемнадцатого дня. сего при|хода въ М. Грудкѣ.-", "Воспріемниками были|Кр. Иванъ Чарнецкій съ|Домицеліею супругою|Франца Брушневского[?]"],
+   "data": "1894-04-18",
+   "data_aktu": "1894-04-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marcelina", "Pirmchał", "", "", "", ""],
+    ["ojciec", "Franciszek", "Pirmchał", "", "", "włościanin", "Gródek"],
+    ["matka", "Petronela", "Pirmchał", "Ostrowska", "", "włościanka", "Gródek"],
+    ["chrzestny", "Jan", "Czarnecki", "", "", "włościanin", ""],
+    ["chrzestna", "Domicela", "Bruszniewska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie jakby „Пиромхаловъ”, w kolumnie rodziców jakby „Пирмхаловъ”. Niepewne także nazwisko chrzestnej (Bruszniewska) i nazwisko wikarego."
+  },
+  {
+   "typ": "U",
+   "nr": "104",
+   "str": [33, 34],
+   "margines": "Винарскихъ",
+   "kolumny": ["", "52", "17", "19"],
+   "tekst": ["Тысяча восемьсотъ девяносто Четвертого|года Апрѣля девятнадцатого дня. въ Гру|децкомъ Римско-Католическомъ приход-|скомъ Костелѣ окрещено дитя по имени|Михалина, Ксендзомъ Антоніемъ Веде|нсомъ[?] Викарнымъ оного Костела съ совер|шеніемъ всѣхъ обрядовъ таинства.", "Крестьянъ, Іосифа и Розаліи изъ Жу-|ковскихъ[?] Винарскихъ, законныхъ|супруговъ дочь, родившаяся текущаго|года и м-ца Семнадцатого дня сего|прихода въ М. Грудкѣ.-", "Воспріемниками были|Кр. Антонъ Гроцкій[?] съ|Екатериною Супругою|Антона Орловского.-"],
+   "data": "1894-04-17",
+   "data_aktu": "1894-04-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Michalina", "Winarska", "", "", "", ""],
+    ["ojciec", "Józef", "Winarski", "", "", "włościanin", "Gródek"],
+    ["matka", "Rozalia", "Winarska", "Żukowska", "", "włościanka", "Gródek"],
+    ["chrzestny", "Antoni", "Grocki", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Orłowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Żukowska) i nazwiska chrzestnego (Grocki, może Trocki)."
+  },
+  {
+   "typ": "U",
+   "nr": "105",
+   "str": [33, 34],
+   "margines": "Радзюковъ[?]",
+   "kolumny": ["53", "", "19", "20"],
+   "tekst": ["Тысяча восемьсотъ девяносто Четвертого|года Апрѣля двадцатого дня. въ Грудецкомъ|Римско-Католическомъ приходскомъ Ко|стелѣ окрещено дитя по имени Вой-|цѣхъ Ксендзомъ Антоніемъ Веденсомъ[?]|Викарнымъ оного Костела съ соверше-|ніемъ всѣхъ обрядовъ таинства.", "Крестьянъ, Кузьминской Волости Варфо|ломея и Аполоніи изъ Мацюровъ[?]|Радзюковъ[?] законныхъ супруговъ сынъ|родившійся текущаго года и м-ца девят|надцатого дня сего Грудецкого при|хода въ Д. Новоселкѣ.-", "Воспріемниками были|Кр. Войцѣхъ Мацюра[?] съ|Юзефою супругою Ива-|на Радзюка[?].-"],
+   "data": "1894-04-19",
+   "data_aktu": "1894-04-20",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Wojciech", "Radziuk", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Radziuk", "", "", "włościanin", "Nowosiółka"],
+    ["matka", "Apolonia", "Radziuk", "Maciura", "", "włościanka", "Nowosiółka"],
+    ["chrzestny", "Wojciech", "Maciura", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Radziuk", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwiska Radziuk (może Radiuk) i Maciura (może Macjora) odczytane niepewnie. Rodzice z gminy (wołosti) kuźmińskiej."
+  },
+  {
+   "typ": "U",
+   "nr": "106",
+   "str": [33, 34],
+   "margines": "Манькѣвичовъ",
+   "kolumny": ["54", "", "12", "24"],
+   "tekst": ["Тысяча восемьсотъ девяносто Четвертого го|да Апрѣля двадцать Четвертого дня|въ Грудецкомъ Римско-Католическомъ|приходскомъ Костелѣ окрещено дитя|по имени Іосифъ, Ксендзомъ Антоніемъ|Веденсомъ[?] Викарнымъ оного Костела|съ Совершеніемъ всѣхъ обрядовъ таин|ства.", "Крестьянъ, Купинской Волости Анто|на и Юстины изъ Вадовскихъ[?] Мань-|кѣвичовъ законныхъ супруговъ сынъ|родившійся текущаго года и м-ца двѣ-|надцатого дня. сего Грудецкого при-|хода въ С. Олексинцѣ Польномъ.-", "Воспріемниками были|Кр. Севастьянъ Пинька-|сѣвичъ[?] съ Ядвигою супру-|гою Дворянина Стани-|слава Гучанского[?].-"],
+   "data": "1894-04-12",
+   "data_aktu": "1894-04-24",
+   "miejsce": "Oleksiniec Polny",
+   "osoby": [
+    ["dziecko", "Józef", "Mańkiewicz", "", "", "", ""],
+    ["ojciec", "Antoni", "Mańkiewicz", "", "", "włościanin", "Oleksiniec Polny"],
+    ["matka", "Justyna", "Mańkiewicz", "Wadowska", "", "włościanka", "Oleksiniec Polny"],
+    ["chrzestny", "Sebastian", "Pińkasiewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Jadwiga", "Guczańska", "", "", "żona szlachcica Stanisława", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Wadowska) oraz nazwisk chrzestnych (Pińkasiewicz, Guczańska). Rodzice z gminy (wołosti) kupińskiej."
+  },
+  {
+   "typ": "U",
+   "nr": "107",
+   "str": [33, 34],
+   "margines": "Рацибраминскихъ[?]",
+   "kolumny": ["55", "", "23", "24"],
+   "tekst": ["Тысяча восемьсотъ девяносто Четвертого года|Апрѣля двадцать Четвертого дня. въ Грудец-|комъ Римско-Католическомъ приходскомъ|Костелѣ окрещено дитя по имени Войцѣхъ|Ксендзомъ Антоніемъ Веденсомъ[?] Викар-|нымъ оного Костела съ совершеніемъ всѣхъ|обрядовъ таинства,", "Крестьянъ, Грудецкой Волости Франца и|Аполоніи изъ Быстріцкихъ[?] Рацибо-|раминскихъ[?] законныхъ супруговъ сынъ|родившійся текущаго года и м-ца двад-|цать третьяго дня, сего прихода|въ М. Грудкѣ.-", "Воспріемниками были|Кр. Іосифъ Быстріцкій[?]|съ Юліею супругою Павла|Топольницкого[?].-"],
+   "data": "1894-04-23",
+   "data_aktu": "1894-04-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Wojciech", "Raciboramiński", "", "", "", ""],
+    ["ojciec", "Franciszek", "Raciboramiński", "", "", "włościanin", "Gródek"],
+    ["matka", "Apolonia", "Raciboramińska", "Bystrzycka", "", "włościanka", "Gródek"],
+    ["chrzestny", "Józef", "Bystrzycki", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Topolnicka", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie jakby „Рацибраминскихъ”, w kolumnie rodziców jakby „Рацибораминскихъ”. Nazwiska Bystrzycki i Topolnicka także odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "108",
+   "str": [33, 34],
+   "margines": "Галецкихъ[?]",
+   "kolumny": ["", "53", "17", "24"],
+   "tekst": ["Тысяча восемьсотъ девяносто Четвертого го|да Апрѣля двадцать Четвертого дня|въ Грудецкомъ Римско-Католическомъ|приходскомъ Костелѣ окрещено дитя|по имени Эмилія, Ксендзомъ Анто|ніемъ Веденсомъ[?] Викарнымъ оно|го Костела съ совершеніемъ всѣхъ|обрядовъ таинства,", "Крестьянъ, Ивана и Викторіи изъ|Гу[...]ковъ Галецкихъ[?], законныхъ|супруговъ дочь, родившаяся текущаго|года и м-ца семнадцатого дня|сего прихода въ М. Грудкѣ.-", "Воспріемниками были|Кр. Францъ Гулька[?] съ|Аполоніею супругою|Николая Гульки[?].-"],
+   "data": "1894-04-17",
+   "data_aktu": "1894-04-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Emilia", "Galecka", "", "", "", ""],
+    ["ojciec", "Jan", "Galecki", "", "", "włościanin", "Gródek"],
+    ["matka", "Wiktoria", "Galecka", "", "", "włościanka", "Gródek"],
+    ["chrzestny", "Franciszek", "Gulka", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Gulka", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki uszkodzone przez dziurę w karcie: „Гу[...]ковъ” (być może to samo co nazwisko chrzestnych). Nazwisko rodziny (Galecki, może Ganecki) i nazwisko chrzestnych (Gulka) odczytane niepewnie."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,143 @@
+{
+ "strony": [25, 26],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "77",
+   "str": [25, 26],
+   "margines": "Шатурскихъ",
+   "kolumny": ["38.", "", "2.", "3."],
+   "tekst": ["Тысяча восемьсотъ девяносто Четвертого Года|Апрѣля третьяго дня. въ Грудецкомъ Римско|Католическомъ приходскомъ Костелѣ окреще|но дитя по имени Францъ, Ксендзомъ|Антоніемъ Веденскомъ[?] Викарнымъ она|го Костела съ совершеніемъ всѣхъ обрядовъ|таинства. —", "Крестьянъ Грудецкой Волости Іосифа и|Анжелики[?] изъ Мазуровъ Шатурскихъ|законныхъ супруговъ сынъ родившійся|текущаго года и Мца втораго дня, сего|прихода въ Д. Людвиполѣ. —", "Воспріемниками были|Кр. Антонъ Липиняров[?]|скій съ Геленою супру-|гою Ивана Ситарчука."],
+   "data": "1894-04-02",
+   "data_aktu": "1894-04-03",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Franciszek", "Szaturski", "", "", "", ""],
+    ["ojciec", "Józef", "Szaturski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anżelika", "Szaturska", "Mazur", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Lipiniarowski", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Sitarczuk", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię matki (Anżelika) i nazwisko chrzestnego (Lipiniarowski) odczytane niepewnie. Imię dziecka zapisane jako Францъ."
+  },
+  {
+   "typ": "U",
+   "nr": "78",
+   "str": [25, 26],
+   "margines": "Шараварскихъ",
+   "kolumny": ["39.", "", "31 Марта", "3."],
+   "tekst": ["Тысяча восемьсотъ девяносто Четвертого|года Апрѣля третьяго дня. въ Грудецкомъ|Римско Католическомъ приходскомъ Ко-|стелѣ окрещено дитя по имени Антонъ|Ксендзомъ Антоніемъ Веденскомъ[?] Викар-|нымъ оного Костела съ совершеніемъ|всѣхъ обрядовъ таинства. —", "Поб. Солд. Купинской[?] Волости Щепана|и Маріянны изъ Гранатовъ Шаравар-|скихъ законныхъ супруговъ сынъ ро-|дившійся текущаго года Марта трид-|цать перваго дня. сего Грудецкого при-|хода въ С. Заводинцахъ. —", "Воспріемниками были|Кр. Іосифъ Мазуръ съ Люд-|викою супругою Ивана|Дудки. —"],
+   "data": "1894-03-31",
+   "data_aktu": "1894-04-03",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Antoni", "Szarawarski", "", "", "", ""],
+    ["ojciec", "Szczepan", "Szarawarski", "", "", "żołnierz", "gmina Kupin"],
+    ["matka", "Marianna", "Szarawarska", "Granat", "", "", ""],
+    ["chrzestny", "Józef", "Mazur", "", "", "włościanin", ""],
+    ["chrzestna", "Ludwika", "Dudka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwa gminy (Купинской) odczytana niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "79",
+   "str": [25, 26],
+   "margines": "Сокальской",
+   "kolumny": ["40.", "", "30 Марта", "3"],
+   "tekst": ["Тысяча восемьсотъ девяносто Четвертого го-|да Апрѣля третьяго дня. въ Грудецкомъ Рим-|ско-Католическомъ приходскомъ Костелѣ|окрещено дитя по имени Михаилъ Ксендзомъ|Антоніемъ Веденскомъ[?] Викарнымъ о-|ного Костела съ совершеніемъ всѣхъ обрядовъ|таинства. —", "Крестьянки Кузьминской Волости Ан-|тонины изъ Карскихъ[?] Сокальской вдовы|незаконнорожденный сынъ, родившійся|текущаго года Марта тридцатого дня|сего Грудецкого прихода въ М. Кузьминѣ", "Воспріемниками были|Кр. Иванъ Грабовскій съ|Гоноратою супругою Шы-|мона Иваницкого. —"],
+   "data": "1894-03-30",
+   "data_aktu": "1894-04-03",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Michał", "Sokalski", "", "", "", ""],
+    ["matka", "Antonina", "Sokalska", "Karska", "", "włościanka, wdowa", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Grabowski", "", "", "włościanin", ""],
+    ["chrzestna", "Honorata", "Iwanicka", "", "", "żona Szymona", ""]
+   ],
+   "uwagi": "Dziecko nieślubne; ojca nie podano, nazwisko dziecka według matki. Nazwisko panieńskie matki (Karska) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "80",
+   "str": [25, 26],
+   "margines": "Ющишиныхъ[?]",
+   "kolumny": ["41.", "", "29. Марта", "3."],
+   "tekst": ["Тысяча восемьсотъ девяносто Четвертого|Года Апрѣля третьяго дня. въ Грудецкомъ|Римско-Католическомъ приходскомъ Косте-|лѣ окрещено дитя по имени Іосифъ, Ксен-|дзомъ Антоніемъ Веденскомъ[?] Викарнымъ|оного Костела съ совершеніемъ всѣхъ обрядовъ|таинства.", "Поб: Солд. Ярмолинецкой Волости Ста-|нислава и Маріянны изъ Шимонко-|новъ[?] Ющишиныхъ[?], законныхъ супру-|говъ сынъ, родившійся текущаго года Мар|та двадцать девятого дня, сего Грудецкого|прихода въ С. Жищинцахъ[?]. —", "Воспріемниками были|Кр. Францъ Кутрычъ[?] съ|Францишкою супругою|Викентія Зинковского."],
+   "data": "1894-03-29",
+   "data_aktu": "1894-04-03",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Józef", "Juszczyszyn", "", "", "", ""],
+    ["ojciec", "Stanisław", "Juszczyszyn", "", "", "żołnierz", "gmina Jarmolińce"],
+    ["matka", "Marianna", "Juszczyszyn", "Szymonkon", "", "", ""],
+    ["chrzestny", "Franciszek", "Kutrycz", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Zinkowska", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko rodziny (Ющишиныхъ), nazwisko panieńskie matki (Шимонконовъ, może Шимонковъ), nazwisko chrzestnego (Кутрычъ) i nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "81",
+   "str": [25, 26],
+   "margines": "Оліяровъ[?] —",
+   "kolumny": ["42.", "", "7.", "8."],
+   "tekst": ["Тысяча восемьсотъ девяносто Четвертого года|Апрѣля восьмого дня, въ Грудецкомъ Римско|Католическомъ приходскомъ Костелѣ окреще|но дитя по имени Алоизій, Ксендзомъ|Антоніемъ Веденскомъ[?] Викарнымъ оно|го Костела съ совершеніемъ всѣхъ обрядовъ|таинства. —", "Крестьянъ, Грудецкой Волости Шимона|и Францишки изъ Козаковъ Оліяроловъ[?]|законныхъ супруговъ сынъ родившійся|текущаго года и Мца Седьмого дня, сего|прихода въ М. Грудкѣ. —", "Воспріемниками были|Кр. Иванъ Цигельскій[?] съ|Доминцеліею[?] супругою|Казимира Загурского. —"],
+   "data": "1894-04-07",
+   "data_aktu": "1894-04-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Alojzy", "Olijarol", "", "", "", ""],
+    ["ojciec", "Szymon", "Olijarol", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Olijarol", "Kozak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Cigielski", "", "", "włościanin", ""],
+    ["chrzestna", "Domicela", "Zagórska", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie czytane Оліяровъ, w kolumnie rodziców Оліяроловъ (możliwe też Olijar). Nazwisko chrzestnego (Цигельскій) i imię chrzestnej odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "82",
+   "str": [25, 26],
+   "margines": "Колюдовъ.",
+   "kolumny": ["", "40", "7.", "9."],
+   "tekst": ["Тысяча восемьсотъ девяносто Четвертого года Апрѣ|ля девятого дня, въ Грудецкомъ Римско-Католическомъ|приходскомъ Костелѣ окрещено дитя по имени Юлія|Ксендзомъ Антоніемъ Веденскомъ[?] Викарн[...]|оного Костела съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Петра и Францишки изъ Зъембиц-|кихъ[?] Колюдовъ, законныхъ супруговъ дочь, ро|дившаяся текущаго года и Мца седьмого дня|сего прихода въ С. Бедриховцахъ. —", "Воспріемниками были|Кр. Лаврентій Перецъ[?] съ Пет-|ронелею супругою Карла|Березы. —"],
+   "data": "1894-04-07",
+   "data_aktu": "1894-04-09",
+   "miejsce": "Fredrychowce",
+   "osoby": [
+    ["dziecko", "Julia", "Koluda", "", "", "", ""],
+    ["ojciec", "Piotr", "Koluda", "", "", "włościanin", ""],
+    ["matka", "Franciszka", "Koluda", "Ziembicka", "", "włościanka", ""],
+    ["chrzestny", "Wawrzyniec", "Perec", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Bereza", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Karta rozdarta, uszkodzony koniec 4. wiersza tekstu chrztu. Nazwisko panieńskie matki (Ziembicka) i nazwisko chrzestnego (Перецъ) odczytane niepewnie. Nazwa wsi w księdze: Бедриховцы; polska forma niepewna. Nazwisko w mianowniku może brzmieć Koluda lub Kolud."
+  },
+  {
+   "typ": "U",
+   "nr": "83",
+   "str": [25, 26],
+   "margines": "Веретильниковъ.",
+   "kolumny": ["", "41.", "9.", "10."],
+   "tekst": ["Тысяча восемьсотъ девяносто Четвертого года|Апрѣля десятого дня. въ Грудецкомъ Римско-Ка-|толическомъ приходскомъ Костелѣ окрещено|дитя по имени Каролина, Ксендзомъ Анто-|ніемъ Веденскомъ[?] Викарнымъ оного [...]|ла съ совершеніемъ всѣхъ обрядовъ таинства", "Поб. Солд. Антона и Юзефы изъ Бурли-|ковъ[?] Веретильниковъ, законныхъ су-|пруговъ дочь, родившаяся текущаго года|и Мца девятого дня сего Грудецкого|при[...]ода въ Д. Людвиполѣ. —", "Воспріемниками были|Кр. Викентій Доброгорскій[?]|съ Маріянною супругою|Михаила Бурлика[?]. —"],
+   "data": "1894-04-09",
+   "data_aktu": "1894-04-10",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Karolina", "Weretilnik", "", "", "", ""],
+    ["ojciec", "Antoni", "Weretilnik", "", "", "żołnierz", ""],
+    ["matka", "Józefa", "Weretilnik", "Burlik", "", "", ""],
+    ["chrzestny", "Wincenty", "Dobrogórski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Burlik", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Karta uszkodzona (dziury) w 5. wierszu tekstu chrztu i w ostatnim wierszu kolumny rodziców. Nazwisko panieńskie matki i nazwisko chrzestnej (Burlik, może Burszik) oraz nazwisko chrzestnego odczytane niepewnie."
+  }
+ ],
+ "inne": ""
+}
