@@ -225,9 +225,8 @@ def pokaz(asked: str) -> None:
         found = [row for row in (szukaj(rest) if rest else rows) if row.get("zespol") in fonds]
         if found and places:
             town = next(book.parafia.split(",")[0] for book in ksiega.wszystkie() if book.zespol in fonds)
-            print(
-                f"Niżej ta sama parafia. Inne w tej miejscowości: python3 -m metryki katalog {' '.join(_krocej(_slowa(town)))}"
-            )
+            town = " ".join(_krocej(_slowa(town)))
+            print(f"Niżej ta sama parafia. Inne w tej miejscowości: python3 -m metryki katalog {town}")
     if not found:
         words = _pytanie(asked)
         places = _miejsca(words)
