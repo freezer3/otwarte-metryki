@@ -1,4 +1,4 @@
-# Zgony 1-50: Gródek Podolski, rzymskokatolicka, 1883
+# Zgony 1-\[1\]50: Gródek Podolski, rzymskokatolicka, 1883
 
 [Opis księgi](README.md)
 
@@ -996,7 +996,7 @@ ojciec: Wincenty Kulpa\[?\] (włościanin); matka: Franciszka Kulpa\[?\] z d. We
 
 > \[...\] ¶ Тысяча Восемсотъ восемдесятъ тре тяго года, Мая сед мого дня. въ С. Бедри ховцахъ умерло ди тя Владиславъ отъ кашля. — ¶ Крестьянъ Викентія и Францишки съ Велнянковъ\[?\] Кульповъ\[?\]. законныхъ супруговъ сынъ имѣлъ отъ ро ду шесть мѣся цовъ. ¶ Тѣло Его похо ронилъ Викарій Грудецкого косте ла кс. Іоаннъ Даргевичъ Мая девятого дня на Грудецкомъ приходскомъ кладбище. —
 
-### \[...\]02.. Franciszek Kalistwieński\[?\]
+### \[...\]02. Franciszek Kalistwieński\[?\]
 
 Skipcze · zm. 7.05.1883, pogrzeb 9.05.1883 · 73 lata, były jednodworzec, Skipcze · [skan, str. 196](https://commons.wikimedia.org/w/index.php?curid=102646272&page=196) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/z196-02)
 
@@ -1006,7 +1006,7 @@ Skipcze · zm. 7.05.1883, pogrzeb 9.05.1883 · 73 lata, były jednodworzec, Skip
 
 > \[...\] ¶ Тысяча восемсотъ во смдесять третяго года Мая седмаго дня въ с Скипчу умеръ Францъ Калиственскій\[?\] отъ старости былъ при общенъ Св таинами ¶ б Однодворецъ имѣлъ от роду семдесятъ три года оставилъ жену Людовику сыновей Войцѣ ха Іосифа Ви кѣнтого Ивана дочери Марію Теофилю. ¶ Тѣло его по хоронилъ Ви карій упомя нутого костела Кс. Іоаннъ Дар гевичъ Мая девятаго дня на Купинском кладбищѣ.
 
-### \[...\]3.. Ludwika Kalistwieńska\[?\]
+### \[...\]3. Ludwika Kalistwieńska\[?\]
 
 Skipcze · zm. 10.05.1883, pogrzeb 12.05.1883 · 65 lat, była jednodworka, wdowa, Skipcze · [skan, str. 196](https://commons.wikimedia.org/w/index.php?curid=102646272&page=196) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/z196-3)
 
@@ -1016,7 +1016,7 @@ syn: Wojciech Kalistwieński\[?\]; syn: Józef Kalistwieński\[?\]; syn: Wincent
 
 > \[...\] ¶ Тысяча восемсотъ во смдесять третяго го да Мая десятаго дня въ с Скипчу умер ла Людовика Ка лиственска\[?\] отъ старости была приобщена Св та инами. ¶ б. Однодворка имѣла от роду шесдсеятъ\[?\] пять лѣтъ вдова оставила сы новей Войцѣха Іосифа Викѣн того Ивана до чери Марію Теофилю ¶ Тѣло ее по хоронилъ Ви карій упомя нутого костела Кс. Іоаннъ Дар гевичъ Мая два надцатого дня на Купинском кладбищѣ.
 
-### \[...\]4.. Ignacy Jakubowski
+### \[...\]4. Ignacy Jakubowski
 
 Gródek · zm. 13.05.1883, pogrzeb 15.05.1883 · 80 lat, szlachcic, wdowiec, Gródek · [skan, str. 196](https://commons.wikimedia.org/w/index.php?curid=102646272&page=196) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/z196-4)
 
@@ -1418,9 +1418,9 @@ ojciec: Łukasz Ransinski\[?\] (włościanin); matka: Apolonia Ransinska\[?\] z 
 
 > Рансинскихъ\[?\] ¶ Тысяча восемсотъ во смдесятъ третяго Года Сентября второ го дня въ Чарноводахъ умерла дѣвица Гоно рата ~~\[...\]~~ отъ конвул сій ¶ Крестьянъ Лука ша и Аполоній съ Дроздовъ Рапс\[?\] зинкихъ\[?\] законыхъ супруговъ дочь имѣ ла от роду шесть лѣтъ. ¶ Тѣло ее похо ронилъ Викарій упомянутого Ко стела Кс. Іоаннъ Даргевичъ Сен тября четвер таго дня на Гру децкомъ приходс комъ Кладбищѣ.
 
-### 45. Paweł Kotlarczuk
+### \[1\]45. Paweł Kotlarczuk
 
-Gródek · zm. 7.09.1883, pogrzeb 9.09.1883 · 70 lat, włościanin · [skan, str. 205](https://commons.wikimedia.org/w/index.php?curid=102646272&page=205) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/z205-45)
+Gródek · zm. 7.09.1883, pogrzeb 9.09.1883 · 70 lat, włościanin · [skan, str. 205](https://commons.wikimedia.org/w/index.php?curid=102646272&page=205) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/z205-145)
 
 żona: Tekla Kotlarczuk z d. Michalska
 
@@ -1428,9 +1428,9 @@ Gródek · zm. 7.09.1883, pogrzeb 9.09.1883 · 70 lat, włościanin · [skan, st
 
 > Котлярчукъ ¶ Тысяча восемсотъ во емдесятъ третяго года Сентября седмаго дня въ М. Грудкѣ умеръ Павло Котлярчукъ отъ старости былъ приобщенъ Св таинами ¶ Крестянинъ имѣлъ отъ роду семдесятъ лѣтъ оставилъ жену Оеклю изъ\[?\] Михальскихъ прихожанинъ Грудецкаго Косте ла ¶ Тѣло его похо ронилъ Вика рій Грудецкаго Костела Кс. Іоаннъ Даргевичъ Сентяб ря девятого дня на Грудецкомъ приходскомъ клад бищѣ.
 
-### 46. Ludwika Mazur
+### \[1\]46. Ludwika Mazur
 
-Zawadyńce · zm. 8.09.1883, pogrzeb 10.09.1883 · 2 lata, córka Jana · [skan, str. 205](https://commons.wikimedia.org/w/index.php?curid=102646272&page=205) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/z205-46)
+Zawadyńce · zm. 8.09.1883, pogrzeb 10.09.1883 · 2 lata, córka Jana · [skan, str. 205](https://commons.wikimedia.org/w/index.php?curid=102646272&page=205) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/z205-146)
 
 ojciec: Jan Mazur (włościanin); matka: Rozalia Mazur z d. Kogut (włościanka)
 
@@ -1438,17 +1438,17 @@ ojciec: Jan Mazur (włościanin); matka: Rozalia Mazur z d. Kogut (włościanka)
 
 > Мазуровъ ¶ Тысяча восемсотъ во емдесятъ третяго года Сентября восмаго дня въ С. Завадинцахъ умерла дѣвица Лю довика отъ воспа ленія ¶ Крестянъ Ива на и Розаліи съ Когутовъ Ма зуровъ законныхъ супруговъ дочь имѣла отъ роду два года ¶ Тѣло ее по хоронилъ Ви карій упомя нутого Косте ла Кс. Іоаннъ Даргевичъ Сен тября десятого дня на Купин скомъ кладбищѣ
 
-### 47. Franciszka Grabowska
+### \[1\]47. Franciszka Grabowska
 
-Kuźmin · zm. 9.09.1883, pogrzeb 11.09.1883 · 26 lat, jednodworka, panna · [skan, str. 205](https://commons.wikimedia.org/w/index.php?curid=102646272&page=205) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/z205-47)
+Kuźmin · zm. 9.09.1883, pogrzeb 11.09.1883 · 26 lat, jednodworka, panna · [skan, str. 205](https://commons.wikimedia.org/w/index.php?curid=102646272&page=205) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/z205-147)
 
 *Uwaga: Nazwisko różnie zapisane: na marginesie „Грабскихъ” (odczyt niepewny), w tekście „Грабовска”.*
 
 > Грабскихъ\[?\] ¶ Тысяча восемсотъ во емдесятъ третяго го да Сентября девятого дня въ М. Кузминѣ умерла дѣвица Фран цишка Грабовска отъ лихорадки была приобщена Св таинами ¶ Однодворка имѣла отъ роду двадцать шесть лѣтъ дѣвица при хожанка Грудец каго костела ¶ Тѣло ее похоро нилъ Викарій упомянутого костела Кс Іо аннъ Даргевичъ Сентября одинад цатого дня на Гру децкомъ приход скомъ кладбищѣ.
 
-### 48. Emilia Baczwińska
+### \[1\]48. Emilia Baczwińska
 
-Oleksiniec Podleśny · zm. 10.09.1883, pogrzeb 12.09.1883 · 1 rok, córka Michała · [skan, str. 205](https://commons.wikimedia.org/w/index.php?curid=102646272&page=205) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/z205-48)
+Oleksiniec Podleśny · zm. 10.09.1883, pogrzeb 12.09.1883 · 1 rok, córka Michała · [skan, str. 205](https://commons.wikimedia.org/w/index.php?curid=102646272&page=205) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/z205-148)
 
 ojciec: Michał Baczwiński (jednodworzec); matka: Marianna Baczwińska z d. Gorecka
 
@@ -1456,17 +1456,17 @@ ojciec: Michał Baczwiński (jednodworzec); matka: Marianna Baczwińska z d. Gor
 
 > Бачвинский\[?\] ¶ Тысяча восемсотъ восем десятъ третяго года 10 дня Сентября въ С Олексинцу Под лесномъ умерла дѣ вица Емилія отъ ко ру ¶ Однодворцовъ Михаила и Ма ріянны съ Горец кои\[?\] Бачвенскихъ\[?\] законныхъ супру говъ дочь имѣла отъ роду одинъ годъ ¶ Тѣло ее похо ронилъ Викарій упомянутого Костела Кс Іо аннъ Даргевичъ Сентября две надцатого ~~дня~~ на Грудецкомъ приходскомъ кла дбищѣ.
 
-### 49. Józef Banas
+### \[1\]49. Józef Banas
 
-Krzemienna · zm. 14.09.1883, pogrzeb 16.09.1883 · 45 lat, włościanin · [skan, str. 205](https://commons.wikimedia.org/w/index.php?curid=102646272&page=205) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/z205-49)
+Krzemienna · zm. 14.09.1883, pogrzeb 16.09.1883 · 45 lat, włościanin · [skan, str. 205](https://commons.wikimedia.org/w/index.php?curid=102646272&page=205) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/z205-149)
 
 żona: Rozalia Banas; syn: Jan Banas; syn: Tomasz Banas; córka: Rozalia Banas; córka: Tekla Banas
 
 > Банасъ ¶ Тысяча восемсотъ восем десятъ третяго года Сентября четирнадца того дня въ С. Кре менной умеръ Іо сифъ Банасъ отъ тыфа былъ приобщенъ Св таинами. ¶ Крестянинъ имѣлъ отъ роду сорокъ пять лѣтъ оставилъ жену Розалію и сыновей Ивана Томаша дочери Розалію Оеклю прихожанинъ Грудец каго костела ¶ Тѣло его похо ронилъ Викарій упомянутого ко стела Кс. Іоаннъ Даргевичъ Сентяб ря шенадцатого дня на Грудецкомъ приходскомъ кла дбищѣ.
 
-### 50. Jan Ptasznik
+### \[1\]50. Jan Ptasznik
 
-Gródek · zm. 14.09.1883, pogrzeb 16.09.1883 · 1 rok, syn Franciszka · [skan, str. 206](https://commons.wikimedia.org/w/index.php?curid=102646272&page=206) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/z206-50)
+Gródek · zm. 14.09.1883, pogrzeb 16.09.1883 · 1 rok, syn Franciszka · [skan, str. 206](https://commons.wikimedia.org/w/index.php?curid=102646272&page=206) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/z206-150)
 
 ojciec: Franciszek Ptasznik (żołnierz urlopowany); matka: Zofia Ptasznik z d. Kolada
 

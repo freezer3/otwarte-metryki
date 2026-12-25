@@ -472,7 +472,7 @@ ojciec: Marcin Ziembicki (żołnierz); matka: Justyna \[?\] Ziembicka z d. Bodza
 
 ### 348. Piotr Kryński
 
-miejscowość nieczytelna · ur. 8.12.1883, chrzest 26.12.1883 · [skan, str. 119](https://commons.wikimedia.org/w/index.php?curid=102646272&page=119) [skan, str. 120](https://commons.wikimedia.org/w/index.php?curid=102646272&page=120) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/u119-348)
+bez miejscowości · ur. 8.12.1883, chrzest 26.12.1883 · [skan, str. 119](https://commons.wikimedia.org/w/index.php?curid=102646272&page=119) [skan, str. 120](https://commons.wikimedia.org/w/index.php?curid=102646272&page=120) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/u119-348)
 
 ojciec: Józef Kryński (jednodworzec); matka: Karolina Kryńska z d. Karczewska \[?\]; chrzestny: Kalikst Jaguszewski \[?\] (jednodworzec); chrzestna: Julia Kamińska (żona Jana)
 

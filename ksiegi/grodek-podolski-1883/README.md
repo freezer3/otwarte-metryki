@@ -4,8 +4,8 @@
 - [Chrzty 151-300](chrzty-2.md)
 - [Chrzty 301-353](chrzty-3.md)
 - [Śluby 1-94](sluby.md)
-- [Zgony 1-50](zgony.md)
-- [Zgony 51-230](zgony-2.md)
+- [Zgony 1-[1]50](zgony.md)
+- [Zgony [1]51-230](zgony-2.md)
 - [Wszystkie osoby w tabeli](osoby.tsv)
 
 - Parafia dziś: Городок, obwód chmielnicki, Ukraina
@@ -22,8 +22,7 @@
 - U: brak numerów 328, 329
 - U: numery użyte więcej niż raz 228, 229
 - M: brak numerów 55, 56
-- Z: brak numerów 101, 102, 103, 104, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154
-- Z: numery użyte więcej niż raz 45, 46, 47, 48, 49, 50, 51, 52, 53, 54
+- Z: brak numerów 101, 102, 103, 104
 
 ## Inne zapiski w księdze
 

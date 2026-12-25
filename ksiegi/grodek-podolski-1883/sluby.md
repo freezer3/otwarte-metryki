@@ -224,7 +224,7 @@ ojciec pana młodego: Jan Wojtowicz (włościanin); matka pana młodego: Francis
 
 ### 23. Marcin Ziembicki i Justyna Bedrata
 
-miejscowość nieczytelna · ślub 13.02.1883 · 27 lat, żołnierz, kawaler; 25 lat, włościanka, panna · [skan, str. 135](https://commons.wikimedia.org/w/index.php?curid=102646272&page=135) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/m135-23)
+bez miejscowości · ślub 13.02.1883 · 27 lat, żołnierz, kawaler; 25 lat, włościanka, panna · [skan, str. 135](https://commons.wikimedia.org/w/index.php?curid=102646272&page=135) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/m135-23)
 
 ojciec pana młodego: Stanisław Ziembicki (włościanin); matka pana młodego: Katarzyna Ziembicka; ojciec panny młodej: Jan Bedraty (włościanin); matka panny młodej: Marianna Bedrata z d. Kociuba; świadek: Maciej Załucki (włościanin); świadek: Wincenty Żyłowski (włościanin)
 
@@ -234,7 +234,7 @@ ojciec pana młodego: Stanisław Ziembicki (włościanin); matka pana młodego: 
 
 ### 24. Józef Zinkoski i Rozalia Wołynin
 
-miejscowość nieczytelna · ślub 13.02.1883 · 29 lat, żołnierz, kawaler, Żyszczyńce; 28 lat, włościanka, wdowa, Oleksiniec Polny · [skan, str. 135](https://commons.wikimedia.org/w/index.php?curid=102646272&page=135) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/m135-24)
+bez miejscowości · ślub 13.02.1883 · 29 lat, żołnierz, kawaler, Żyszczyńce; 28 lat, włościanka, wdowa, Oleksiniec Polny · [skan, str. 135](https://commons.wikimedia.org/w/index.php?curid=102646272&page=135) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/m135-24)
 
 ojciec pana młodego: Błażej Zinkoski (włościanin); matka pana młodego: Maria Zinkoska z d. Werstinnik; ojciec panny młodej: Jan Wandulak (włościanin); matka panny młodej: Marianna Wandulak z d. Szymczyszyna; świadek: Jakub Zinkoski (włościanin); świadek: Tymoteusz Czerniec (włościanin)
 
@@ -314,7 +314,7 @@ ojciec pana młodego: Michał Sokolski (włościanin); matka pana młodego: Mari
 
 ### 32. Wojciech Szymoniuk i Franciszka Ogrodnik
 
-miejscowość nieczytelna · ślub 20.02.1883 · 24 lata, włościanin, kawaler, Żyszczyńce; 18 lat, włościanka, panna, Czarnowody · [skan, str. 139](https://commons.wikimedia.org/w/index.php?curid=102646272&page=139) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/m139-32)
+bez miejscowości · ślub 20.02.1883 · 24 lata, włościanin, kawaler, Żyszczyńce; 18 lat, włościanka, panna, Czarnowody · [skan, str. 139](https://commons.wikimedia.org/w/index.php?curid=102646272&page=139) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/m139-32)
 
 ojciec pana młodego: Mateusz Szymoniuk (włościanin); matka pana młodego: Marianna Szymoniuk z d. Mostowa (włościanka); ojciec panny młodej: Kazimierz Ogrodnik (włościanin); matka panny młodej: Marianna Ogrodnik z d. Piotroska\[?\] (włościanka); świadek: Karol Marczuk (włościanin); świadek: Jan Wełnianka\[?\] (włościanin)
 
@@ -574,7 +574,7 @@ ojciec pana młodego: Wojciech Cisielski (włościanin); matka pana młodego: Ma
 
 ### 58. Bartłomiej Snigurski i Marianna Śmiertelna
 
-miejscowość nieczytelna · ślub 5.06.1883 · 25 lat, włościanin, kawaler; 22 lata, włościanka, panna · [skan, str. 152](https://commons.wikimedia.org/w/index.php?curid=102646272&page=152) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/m152-58)
+bez miejscowości · ślub 5.06.1883 · 25 lat, włościanin, kawaler; 22 lata, włościanka, panna · [skan, str. 152](https://commons.wikimedia.org/w/index.php?curid=102646272&page=152) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/m152-58)
 
 ojciec pana młodego: Wojciech Snigurski (włościanin); matka pana młodego: Apolonia Snigurska z d. Gulków (włościanka); ojciec panny młodej: Mikołaj Śmiertelny (włościanin); matka panny młodej: Małgorzata Śmiertelna z d. Okrainiec (włościanka); świadek: Marcin Franowicz (włościanin); świadek: Bartłomiej Kroczak (włościanin)
 
@@ -594,7 +594,7 @@ ojciec pana młodego: Franciszek Kaniecki (włościanin); matka pana młodego: A
 
 ### 60. Erazm Zarembski i Tekla Jankiewicz
 
-miejscowość nieczytelna · ślub 12.06.1883 · 28 lat, jednodworzec, wdowiec, Świrszkowce; 24 lata, jednodworka, panna, Werbiczna · [skan, str. 153](https://commons.wikimedia.org/w/index.php?curid=102646272&page=153) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/m153-60)
+bez miejscowości · ślub 12.06.1883 · 28 lat, jednodworzec, wdowiec, Świrszkowce; 24 lata, jednodworka, panna, Werbiczna · [skan, str. 153](https://commons.wikimedia.org/w/index.php?curid=102646272&page=153) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/m153-60)
 
 ojciec pana młodego: Kazimierz Zarembski (jednodworzec); matka pana młodego: Marianna Zarembska z d. Pilacka (jednodworka); ojciec panny młodej: Jan Jankiewicz (jednodworzec); matka panny młodej: Rozalia Jankiewicz z d. Kiczoska (jednodworka); świadek: Jan Sielski (jednodworzec); świadek: Piotr Czajkowski (jednodworzec)
 

@@ -934,7 +934,7 @@ ojciec: Antoni Blacharski (włościanin, gmina Kupin); matka: Teresa Blacharska 
 
 ### 244. Paulina Milsztyn
 
-miejscowość nieczytelna · ur. ?, chrzest 17.09.1883 · 19 lat, Żydówka, przed chrztem Bluma · [skan, str. 85](https://commons.wikimedia.org/w/index.php?curid=102646272&page=85) [skan, str. 86](https://commons.wikimedia.org/w/index.php?curid=102646272&page=86) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/u85-244)
+bez miejscowości · ur. ?, chrzest 17.09.1883 · 19 lat, Żydówka, przed chrztem Bluma · [skan, str. 85](https://commons.wikimedia.org/w/index.php?curid=102646272&page=85) [skan, str. 86](https://commons.wikimedia.org/w/index.php?curid=102646272&page=86) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/u85-244)
 
 ojciec: Lejzor Milsztyn (Żyd, Czarny Ostrów); matka: Dwosia Milsztyn (Żydówka, Czarny Ostrów); chrzestny: Kazimierz Puławski (ziemianin); chrzestna: Martyna Zalewska (ziemianka); ksiądz: Michał Lisiecki (proboszcz, Tynna)
 
@@ -1264,7 +1264,7 @@ ojciec: Jan Kwaśniowski (włościanin); matka: Tekla\[?\] Kwaśniowska z d. Kok
 
 ### 277. Teresa Dołgan
 
-miejscowość nieczytelna · ur. 13.10.1883, chrzest 13.10.1883 · [skan, str. 95](https://commons.wikimedia.org/w/index.php?curid=102646272&page=95) [skan, str. 96](https://commons.wikimedia.org/w/index.php?curid=102646272&page=96) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/u95-277)
+bez miejscowości · ur. 13.10.1883, chrzest 13.10.1883 · [skan, str. 95](https://commons.wikimedia.org/w/index.php?curid=102646272&page=95) [skan, str. 96](https://commons.wikimedia.org/w/index.php?curid=102646272&page=96) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/u95-277)
 
 ojciec: Ignacy Dołgan (żołnierz urlopowany); matka: Paulina Dołgan z d. Dembicka\[?\]; chrzestny: Piotr Staśgiwen\[?\] (włościanin); chrzestna: Józefa Dołgan (żona Józefa)
 
@@ -1444,7 +1444,7 @@ ojciec: Szymon\[?\] Galków (włościanin, Ludwipol); matka: Rozalia Galków z d
 
 ### 295. Katarzyna Wandulak
 
-miejscowość nieczytelna · ur. 2.11.1883, chrzest 3.11.1883 · [skan, str. 101](https://commons.wikimedia.org/w/index.php?curid=102646272&page=101) [skan, str. 102](https://commons.wikimedia.org/w/index.php?curid=102646272&page=102) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/u101-295)
+bez miejscowości · ur. 2.11.1883, chrzest 3.11.1883 · [skan, str. 101](https://commons.wikimedia.org/w/index.php?curid=102646272&page=101) [skan, str. 102](https://commons.wikimedia.org/w/index.php?curid=102646272&page=102) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/u101-295)
 
 ojciec: Piotr Wandulak (włościanin); matka: Agnieszka Wandulak z d. Wojtowy\[?\] (włościanka); chrzestny: Jan Wandulak (włościanin); chrzestna: Agnieszka Wandulak (żona Wawrzyńca)
 

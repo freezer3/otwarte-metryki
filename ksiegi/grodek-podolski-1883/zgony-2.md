@@ -1,10 +1,10 @@
-# Zgony 51-230: Gródek Podolski, rzymskokatolicka, 1883
+# Zgony \[1\]51-230: Gródek Podolski, rzymskokatolicka, 1883
 
 [Opis księgi](README.md)
 
-### 51. Wiktoria Ciastuś
+### \[1\]51. Wiktoria Ciastuś
 
-Kuźmin · zm. 16.09.1883, pogrzeb 18.09.1883 · 1 rok, córka Marcina · [skan, str. 206](https://commons.wikimedia.org/w/index.php?curid=102646272&page=206) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/z206-51)
+Kuźmin · zm. 16.09.1883, pogrzeb 18.09.1883 · 1 rok, córka Marcina · [skan, str. 206](https://commons.wikimedia.org/w/index.php?curid=102646272&page=206) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/z206-151)
 
 ojciec: Marcin Ciastuś (jednodworzec); matka: Julia Ciastuś z d. Laskoska
 
@@ -12,9 +12,9 @@ ojciec: Marcin Ciastuś (jednodworzec); matka: Julia Ciastuś z d. Laskoska
 
 > Цястусіовъ ¶ Тысяча восемсотъ во емдесятъ третяго года Сентября шенадцатого дня въ М Кузминѣ умерла дѣвица Вик торія отъ дефте рика ¶ Однодворцовъ Мартина и Ію ліи съ Ляскоской Цястусіовъ за конныхъ супруговъ дочь имѣла отъ роду одинъ годъ ¶ Тѣло ее похоро нилъ Викарій упомянутого Костела Кс. Іо аннъ Даргевичъ Сентября восем надцатого дня на Грудецкомъ при ходскомъ кладби щѣ.
 
-### 52. Jan Ciastuś
+### \[1\]52. Jan Ciastuś
 
-Kuźmin · zm. 17.09.1883, pogrzeb 19.09.1883 · 6 lat, syn Marcina · [skan, str. 206](https://commons.wikimedia.org/w/index.php?curid=102646272&page=206) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/z206-52)
+Kuźmin · zm. 17.09.1883, pogrzeb 19.09.1883 · 6 lat, syn Marcina · [skan, str. 206](https://commons.wikimedia.org/w/index.php?curid=102646272&page=206) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/z206-152)
 
 ojciec: Marcin Ciastuś (jednodworzec); matka: Julia Ciastuś z d. Laskoska
 
@@ -22,9 +22,9 @@ ojciec: Marcin Ciastuś (jednodworzec); matka: Julia Ciastuś z d. Laskoska
 
 > Цястусіовъ ¶ Тысяча восемсотъ во емдесятъ третяго года Сентября семнадцатого дня въ М. Кузминѣ умеръ младенецъ Иванъ отъ шкарлятыны. ¶ Однодворцовъ Мар тина и Іюліи съ Ляскоской Цяс тусіовъ законныхъ супруговъ сынъ имѣлъ отъ роду шесть лѣтъ. ¶ Тѣло его похо ронилъ Викарій упомянутого ко стела Кс. Іоаннъ Даргевичъ Сентября деветнадцатого дня на Грудецкомъ приходскомъ клад бищѣ.
 
-### 53. Jan Sielski
+### \[1\]53. Jan Sielski
 
-Wierzbiczna · zm. 17.09.1883, pogrzeb 19.09.1883 · 23 lata, syn Ludwika · [skan, str. 206](https://commons.wikimedia.org/w/index.php?curid=102646272&page=206) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/z206-53)
+Wierzbiczna · zm. 17.09.1883, pogrzeb 19.09.1883 · 23 lata, syn Ludwika · [skan, str. 206](https://commons.wikimedia.org/w/index.php?curid=102646272&page=206) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/z206-153)
 
 ojciec: Ludwik Sielski (jednodworzec); matka: Franciszka Sielska z d. Grzeboska
 
@@ -32,9 +32,9 @@ ojciec: Ludwik Sielski (jednodworzec); matka: Franciszka Sielska z d. Grzeboska
 
 > Сѣльскихъ ¶ Тысяча восемсотъ восем десятъ третяго года Сентября семнадцатого дня въ Д. Вербычной\[?\] умеръ Иванъ Сѣль скій отъ внутрен ной болезни ¶ Однодворцовъ Людовика и Фра нцишки съ Грже боской\[?\] Сѣльскихъ законныхъ супру говъ сынъ имѣлъ отъ роду двадцать три года. ¶ Тѣло его похо ронилъ Викарій упомянутого ко стела Кс. Іоаннъ Даргевичъ Сен тября девет надцатого дня на Грудецкомъ приходскомъ кла дбищѣ.
 
-### 54. Julian Ostrowski
+### \[1\]54. Julian Ostrowski
 
-Gródek · zm. 18.09.1883, pogrzeb 20.09.1883 · 2 tygodnie, syn Antoniego · [skan, str. 206](https://commons.wikimedia.org/w/index.php?curid=102646272&page=206) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/z206-54)
+Gródek · zm. 18.09.1883, pogrzeb 20.09.1883 · 2 tygodnie, syn Antoniego · [skan, str. 206](https://commons.wikimedia.org/w/index.php?curid=102646272&page=206) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/z206-154)
 
 ojciec: Antoni Ostrowski (żołnierz urlopowany); matka: Franciszka Ostrowska z d. Wojtowicz
 
@@ -522,7 +522,7 @@ ojciec: Józef \[...\] (włościanin); matka: Józefa \[...\] z d. Ułaszkiewicz
 
 > \[...\] ¶ Тысяча восмсотъ восм десять третяго года Но ября двадцать четвер таго дня въ Ксендзовки\[?\] Слободки умеръ мла денецъ по имени Андрей отъ дефте рика. ¶ Крестьянъ Іоси фа и Іозефы съ Улашкѣвичовъ\[?\] Іотчвишеныхъ\[?\] законныхъ супру говъ свень имѣлъ от роду два года ¶ Тѣло его похо ронилъ Вика рій упомяну того Костела КС. Іоаннъ Дар гевичъ Ноября двадцать шес таго дня на Гру децкомъ приход скомъ Кладбищѣ
 
-### \[20\]3.. Anna Bereza\[?\]
+### \[20\]3. Anna Bereza\[?\]
 
 Bedrychowce · zm. 25.11.1883, pogrzeb 27.11.1883 · 34 lata, żona żołnierza · [skan, str. 216](https://commons.wikimedia.org/w/index.php?curid=102646272&page=216) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/z216-203)
 
@@ -532,7 +532,7 @@ mąż: Kazimierz Bereza\[?\] (żołnierz dymisjonowany); syn: Mateusz Bereza\[?\
 
 > \[...\] ¶ Тысяча восмсотъ восмде сять третяго года Но ября двадцать пятаго дня въ С. Бедриховцахъ умерла Анна Бере зова от воспаленія была приобщена Св та инами. ¶ Одставнаго Сол дата жена имѣ ла от роду трид цать четыре года оставила мужа Казимира и сы новеи Матеуша Викѣнтого прихо жанка Грудецкаго костела ¶ Тѣло ее похо ронилъ Викарій упомянутои Костела КС Іоаннъ Дарге вичъ Ноября двадцать седма го дн. на Грудец комъ приходскомъ Кладбищѣ.
 
-### \[20\]4.. Józef Hołyński\[?\]
+### \[20\]4. Józef Hołyński\[?\]
 
 Gródek · zm. 26.11.1883, pogrzeb 28.11.1883 · 1 rok · [skan, str. 216](https://commons.wikimedia.org/w/index.php?curid=102646272&page=216) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1883/z216-204)
 
