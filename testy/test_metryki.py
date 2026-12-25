@@ -421,8 +421,6 @@ def test_a_register_of_a_polish_archive_is_ready_without_a_map(polish):
     assert polish.sygnatura == "1/2/0/-/5" and polish.grupy() == [[1], [2], [3]]
     assert polish.link_strony(2).endswith("/skan/-/skan/" + "b" * 64)
     assert not sprawdz.bledy(polish.folder)
-    with pytest.raises(SystemExit):  # the only register of this parish is ours now
-        katalog.pokaz("Łęg")
 
 
 def test_a_page_of_a_polish_archive_goes_all_the_way_to_the_website(polish):
@@ -470,6 +468,8 @@ def test_the_catalogue_is_searched_without_polish_accents(polish, capsys):
         ("Jelenia Góra", "Jeleniej Górze"), ("Nowe Miasto", "Nowym Mieście"), ("Nowa Wieś", "Nowej Wsi"),
         ("Mielec", "Mielcu"), ("Suwałki", "Suwałkach"), ("Tarnowskie Góry", "Tarnowskich Górach"), ("Dąb", "Dębie"),
         ("Zamość", "Zamościu"), ("Końskie", "Końskich"), ("Gniezno", "Gnieźnie"), ("Ełk", "Ełku"), ("Łódź", "Łodzi"),
+        ("Gołąb", "Gołębiu"), ("Narew", "Narwi"), ("Kodeń", "Kodniu"), ("Kamienny Most", "Kamiennym Moście"),
+        ("Biały Kościół", "Białym Kościele"), ("Kobiele", "Kobieli"), ("Zator", "Zatorze"),
     ],
 )  # fmt: skip
 def test_a_place_is_found_under_its_usual_name(name, written):
@@ -490,6 +490,44 @@ def test_a_longer_name_is_only_a_similar_one(name, other):
 def test_the_lists_in_the_repo_have_this_place(name, monkeypatch):
     monkeypatch.setattr(katalog, "FOLDER", Path(__file__).parents[1] / "katalog")
     assert any(katalog.pasuje(name, row.get("zespol", "")) for row in katalog.wiersze())
+
+
+def test_a_big_town_shows_its_parishes_first(book, monkeypatch, capsys):
+    monkeypatch.setattr(katalog, "FOLDER", Path(__file__).parents[1] / "katalog")
+    katalog.pokaz("Nowy Sącz")
+    assert "Małgorzaty" in capsys.readouterr().out
+    for asked in ("Nowy Sącz katolicka", "Lublin żydowska"):
+        katalog.pokaz(asked)
+        assert "szukajwarchiwach" in capsys.readouterr().out
+
+
+def test_a_register_of_several_years_is_offered_and_shown_with_all_of_them(polish, monkeypatch, capsys):
+    polish.do_roku = 1854
+    polish.zapisz()
+    monkeypatch.setattr(pomoc, "otwarte_zmiany", set)
+    monkeypatch.setattr(pomoc, "_juz_przyjety", lambda book, pages: False)
+    monkeypatch.setattr(commons, "zdjecie_gotowe", lambda book, page, target: target)
+    pomoc.pomoz(1, "Łęg 1853")
+    assert "year 1850-1854" in capsys.readouterr().out
+    buduj.zbuduj_wszystko()
+    assert "Łęg, rzymskokatolicka, 1850-1854" in Path("STAN.md").read_text(encoding="utf-8")
+
+
+def test_a_town_goes_before_a_street_of_the_same_name(polish, monkeypatch, capsys):
+    street = ksiega.wczytaj("wies-1887")
+    street.parafia = "Warszawa, NMP na Łęgu"
+    street.zapisz()
+    monkeypatch.setattr(pomoc, "otwarte_zmiany", set)
+    monkeypatch.setattr(pomoc, "_juz_przyjety", lambda book, pages: False)
+    monkeypatch.setattr(commons, "zdjecie_gotowe", lambda book, page, target: target)
+    pomoc.pomoz(9, "Łęg")
+    assert "wies-1887" not in capsys.readouterr().out
+
+
+def test_registers_we_have_are_named_and_not_counted_as_waiting(polish, capsys):
+    assert katalog.ile_ksiag() == 1
+    katalog.pokaz("Łęg")
+    assert "leg-1850" in capsys.readouterr().out
 
 
 def test_one_register_cannot_be_stored_twice(polish, monkeypatch):

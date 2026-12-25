@@ -75,11 +75,10 @@ def wolne(claimed: set[tuple[str, int]]) -> list[tuple[Ksiega, list[int]]]:
 
 def pomoz(count: int, where: str = "") -> None:
     """Prints everything an agent needs. The random choice keeps two helpers apart without any reservation."""
-    free = [
-        (book, pages)
-        for book, pages in wolne(otwarte_zmiany())
-        if pasuje(where, f"{book.id} {book.parafia} {book.parafia_dzis.split(',')[0]}")
-    ]
+    free = wolne(otwarte_zmiany())
+    if where:  # "Leszno" is the town first, and only then the parish "na Lesznie" in Warsaw
+        town = [pair for pair in free if pasuje(where, pair[0].miejscowosc, pair[0].lata)]
+        free = town or [pair for pair in free if pasuje(where, pair[0].nazwa_miejsca, pair[0].lata)]
     if not where:  # the registers from Polish archives come first
         free = [(book, pages) for book, pages in free if book.jednostka] or free
     random.shuffle(free)
@@ -95,7 +94,7 @@ def pomoz(count: int, where: str = "") -> None:
     print("Read this instruction first, it holds for every page group below.\n\n" + INSTRUCTION)
     for book, pages in chosen:
         name = f"{book.id}-{pages[0]:03}"
-        print(f"\n=== {name}: {book.parafia}, year {book.rok} ===")
+        print(f"\n=== {name}: {book.parafia}, year {book.lata} ===")
         for page in pages:
             picture = commons.zdjecie_gotowe(book, page, BATCH / f"{name}-page{page}.jpg")
             print(f"Page {page}: {picture.resolve()}")

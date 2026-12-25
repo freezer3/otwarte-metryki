@@ -111,7 +111,7 @@ def _opis_ksiegi(book: Ksiega, entries: list[dict], files: list[tuple[str, str]]
     parish, today, archive, unit, file = map(
         _bez_znacznikow, (book.parafia, book.parafia_dzis, book.archiwum, book.sygnatura, book.plik)
     )
-    lines = [f"# {parish}, {book.rok}", ""]
+    lines = [f"# {parish}, {book.lata}", ""]
     if entries:
         lines += [
             *(f"- [{_bez_znacznikow(title)}]({name})" for name, title in files),
@@ -162,7 +162,7 @@ def _listy(book: Ksiega, entries: list[dict]) -> list[tuple[str, str]]:
             part = chosen[start : start + PART]
             file = f"{name}.md" if start == 0 else f"{name}-{start // PART + 1}.md"
             label = f"{title} {part[0]['nr']}-{part[-1]['nr']}"
-            heading = f"# {_bez_znacznikow(f'{label}: {book.parafia}')}, {book.rok}\n\n[Opis księgi](README.md)\n\n"
+            heading = f"# {_bez_znacznikow(f'{label}: {book.parafia}')}, {book.lata}\n\n[Opis księgi](README.md)\n\n"
             ksiega.pisz(book.folder / file, heading + "\n".join(_wpis_md(book, entry) for entry in part))
             files.append((file, label))
     return files
@@ -215,7 +215,9 @@ def zbuduj_wszystko() -> str:
     for number, book in enumerate(ksiega.wszystkie()):
         entries = zbuduj_ksiege(book)
         groups, done = len(book.grupy()), len(book.odczyty())
-        books.append({"id": book.id, "parafia": book.parafia, "rok": book.rok, "wpisow": len(entries)})
+        books.append(
+            {"id": book.id, "parafia": book.parafia, "rok": book.rok, "lata": book.lata, "wpisow": len(entries)}
+        )
         books[-1] |= {
             "grup": groups,
             "gotowe": done,
@@ -283,7 +285,7 @@ def _stan(books: list[dict]) -> None:
 def _tabela_stanu(books: list[dict]) -> list[str]:
     rows = ["| Księga | Wpisy | Przeczytane grupy stron |", "|---|--:|--:|"]
     for book in sorted(books, key=lambda book: (not book["jednostka"], book["parafia"], book["rok"])):
-        name = f"[{_bez_znacznikow(book['parafia'])}, {book['rok']}](ksiegi/{book['id']}/)"
+        name = f"[{_bez_znacznikow(book['parafia'])}, {book['lata']}](ksiegi/{book['id']}/)"
         done = f"{book['gotowe']} z {book['grup']}" if book["grup"] else "czeka na mapę stron"
         rows.append(f"| {name} | {book['wpisow']} | {done} |")
     return rows
