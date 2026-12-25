@@ -26,7 +26,7 @@ def dodaj(options: argparse.Namespace) -> None:
     else:
         if not options.plik:
             raise SystemExit("podaj --plik (Wikimedia Commons) albo --jednostka (Szukaj w Archiwach)")
-        found = commons.opis_pliku(options.plik) | {"plik": options.plik}
+        found = commons.opis_pliku(options.plik) | {"plik": options.plik, "do_roku": options.do_roku}
         found.pop("adres")
     number = "jednostka" if options.jednostka else "commons_id"
     known = [book.id for book in ksiega.wszystkie() if getattr(book, number) == found[number]]

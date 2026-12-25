@@ -161,6 +161,7 @@ def _listy(book: Ksiega, entries: list[dict]) -> list[tuple[str, str]]:
         for start in range(0, len(chosen), PART):
             part = chosen[start : start + PART]
             file = f"{name}.md" if start == 0 else f"{name}-{start // PART + 1}.md"
+            title = "Urodzenia" if kind == "U" and book.jednostka else title  # civil acts, also Jewish ones
             label = f"{title} {part[0]['nr']}-{part[-1]['nr']}"
             heading = f"# {_bez_znacznikow(f'{label}: {book.parafia}')}, {book.lata}\n\n[Opis księgi](README.md)\n\n"
             ksiega.pisz(book.folder / file, heading + "\n".join(_wpis_md(book, entry) for entry in part))

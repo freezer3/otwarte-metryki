@@ -102,8 +102,9 @@ function result({ wpis, osoby }) {
   const others = osoby.filter((person) => !main.includes(person));
   const when = wpis[WPIS.data].length > 4 ? date(wpis[WPIS.data]) : wpis[WPIS.data];
   const born = key[0] === "u" && when !== wpis[WPIS.data] && wpis[WPIS.data] !== wpis[WPIS.dataAktu]; // else the day of baptism
+  const civil = key[0] === "u" && book.jednostka; // a civil act of birth, of any confession
   const homes = new Set([wpis[WPIS.miejsce], ...osoby.map((person) => person[OSOBA.miejsce])].filter(Boolean));
-  const about = [`${KINDS[key[0].toUpperCase()]}${born ? ", ur." : ""} ${when}`, [...homes].join(", "), book.parafia].filter(Boolean).join(" · ");
+  const about = [`${civil ? "urodzenie" : KINDS[key[0].toUpperCase()]}${born && !civil ? ", ur." : ""} ${when}`, [...homes].join(", "), book.parafia].filter(Boolean).join(" · ");
   const details = node("details", {},
     node("summary", {},
       node("span", { class: "kto" }, (main.length ? main : people.slice(0, 1)).map(personName).join(" i ") || wpis[WPIS.margines] || "bez nazwiska"),
