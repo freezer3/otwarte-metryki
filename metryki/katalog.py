@@ -53,6 +53,10 @@ ENDINGS = {
     "ystok": "ymstoku",
     "ystaw": "ymstawie ymstawu",
     "azd": "ezdzie",
+    "azda": "ezdzie",
+    "eja": "ei",
+    "at": "acie",
+    "zanka": "ziance",
     "iew": "wi",
     "ybor": "ymborze",
     "ien": "niu",
@@ -90,7 +94,7 @@ GENERIC = re.compile(
     r"|[^\W\d]"  # "r." after a year
 )
 # Said of many places: alone they do not say which one is meant.
-VAGUE = re.compile(r"(now|star|wielk|mal|gorn|doln)(y|a|e|i|ie)|katedr\w*|kolegiat\w*|koscieln\w*")
+VAGUE = re.compile(r"(now|star|wielk|mal|gorn|doln)(y|a|e|i|ie|ego|ej|ym)|katedr\w*|kolegiat\w*|koscieln\w*")
 # Words of the names of parishes and offices that are not the name of a town.
 _OFFICES = r"urzad|okreg\w*|bozni\w*|augsbur\w*|zbior\w*|zbor(u)?|swiet(y|a|ego|ej|ych)|nmp"
 OFFICE = re.compile("|".join([GENERIC.pattern, *CONFESSIONS, _OFFICES]))
@@ -216,16 +220,47 @@ def _lata(row: dict[str, str]) -> str:
     return " ".join(row.get(name, "") for name in ("lata", "od_roku", "do_roku"))
 
 
-def _nazwy_miejsc(rows: list[dict[str, str]]) -> set[str]:
-    """Words of the names of towns: what follows "w" in the name of a parish or office, else its own name there."""
-    towns: set[str] = set()
+def _nazwy_miejsc(rows: list[dict[str, str]]) -> tuple[set[str], set[str]]:
+    """First and second words of the names of towns, as they stand in the names of parishes and offices.
+
+    A town stands after "w", or it is the own name of the office. A patron is never a town: "św. Marii Magdaleny".
+    """
+    first: set[str] = set()
+    second: set[str] = set()
     for fond in {row.get("zespol", "") for row in rows}:
-        name = re.sub(r"[(/].*?[)/]|,? pow(\.|iat).*| - (obw|par|gmi).*|\b[śŚ]w\. \w+", " ", fond)
-        if after := re.findall(r"\b[wW]e? (\w+)(?:[ -](\w+))?", name):
-            towns.update(bez_ogonkow(word) for pair in after for word in pair)
+        name = re.sub(r"[(/].*?[)/]|,? pow(\.|iat).*| - (obw|par|gmi).*", " ", fond)
+        if not (towns := re.findall(r"\b[wW]e? (\w+)(?:[ -](\w+))?", name)):
+            own = [word for word in re.findall(r"\w+", name) if word[0].isupper()]
+            own = [word for word in own if not OFFICE.fullmatch(bez_ogonkow(word))]
+            own = own[-1:] if re.search(r"\b[śŚ]w\.|Święt", name) else own
+            towns = [(own[0], own[1] if len(own) > 1 else "")] if own else []
+        for one, two in towns:
+            one, two = bez_ogonkow(one), bez_ogonkow(two)
+            first.add(one)
+            (first if VAGUE.fullmatch(one) else second).add(two)
+    return first - {""}, second - {""}
+
+
+def _miejscowosci(words: list[str], rows: list[dict[str, str]]) -> list[list[str]]:
+    """Towns named in a question, each as one or two words, in the order of the question."""
+    first, second = _nazwy_miejsc(rows)
+    towns: list[list[str]] = []
+    before = ""  # the word before, when it may still belong to the name of a town
+    for word in words:
+        kind_of_place = word in ("miasto", "wies")
+        if re.fullmatch("sw|swiet(y|a|ego|ej|ych)", before) or (word == "kolo" and towns):  # a patron; "near"
+            before = ""
+        elif towns and [before] == towns[-1] and not kind_of_place and second & odmiany(word):
+            towns[-1].append(word)
+            before = ""
+        elif VAGUE.fullmatch(before) and first & odmiany(word):
+            towns.append([before, word])
+            before = ""
         else:
-            towns.update(bez_ogonkow(word) for word in re.findall(r"\w+", name) if word[0].isupper())
-    return {word for word in towns if not OFFICE.fullmatch(word)}
+            if not VAGUE.fullmatch(word) and not kind_of_place and first & odmiany(word):
+                towns.append([word])
+            before = word
+    return towns
 
 
 def _zespoly(rows: list[dict[str, str]]) -> list[str]:
@@ -281,36 +316,15 @@ def pokaz(asked: str) -> None:
         found, others = szukaj(asked, podobne=True), []
         if not found:  # "Biała Podlaska" may stand in the tables as "w Białej"
             years = [word for word in words if YEAR.match(word)]
-            saints = {
-                index + step
-                for index, word in enumerate(words)
-                if re.fullmatch("sw|swiet(y|a|ego|ej|ych)", word)
-                for step in (0, 1)
-            }
-            named = _nazwy_miejsc(rows)
-
-            def miejscowosci(of: list[str]) -> list[str]:
-                found = [word for word in _miejsca(of) if not VAGUE.fullmatch(word) and named & odmiany(word)]
-                return [word for word in found if word not in ("miasto", "wies")] or found
-
-            town = [word for index, word in enumerate(words) if index not in saints]
-            town = [word for index, word in enumerate(town) if word != "kolo" or not _miejsca(town[:index])]  # "near"
-            if set(miejscowosci(_krocej(town))) - {
-                "miasto",
-                "wies",
-            }:  # else the word that looks like an adjective is the town: "Nowak Piaski"
-                town = _krocej(town)
-            towns = miejscowosci(town)
-            single = [word for word in _miejsca(town) if len(word) > 2]
-            single = [word for word in single if not VAGUE.fullmatch(word)] or single
-            whole = [word for word in town if word not in years]
-            single = towns or single
-            dated = [" ".join([place, *years]) for place in single]
-            tries = [*dated[:1], " ".join(whole), *dated[1:], *single]
-            tries = [" ".join([*whole, *years]), *tries] if whole else []
-            if question := next((one for one in tries if one != asked and szukaj(one)), ""):
-                asked, found = question, szukaj(question)
-                others = [word for word in towns if word not in _slowa(asked)]
+            kinds = [word for word in words if word not in years and word not in places]
+            towns = _miejscowosci(places, rows)
+            for town in towns:
+                names = [town, [word for word in town if not VAGUE.fullmatch(word)][:1]]
+                tries = [[*name, *rest] for name in names for rest in ([*kinds, *years], years, kinds, [])]
+                if question := next((one for one in map(" ".join, tries) if szukaj(one)), ""):
+                    asked, found = question, szukaj(question)
+                    others = [" ".join([*other, *years]) for other in towns if other != town]
+                    break
         if not found and here:
             print(f"Na listach nie ma więcej pod tą nazwą. {UKRAINE}")
             return

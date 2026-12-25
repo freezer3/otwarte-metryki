@@ -619,6 +619,8 @@ def test_a_full_name_tells_about_the_short_one(asked, short, monkeypatch, capsys
         ("żydowska Koło", "Koło"),
         ("Radom miasto 1880", "1880"),
         ("Kowalski Końskie 1850", "Końskich"),
+        ("Paweł Nowak Radom 1880", "Radom"),
+        ("Magdalena Kowalska Końskie 1880", "Końskich"),
         ("akt zgonu Jan Nowak Piaski 1880", "Piask"),
         ("akta zgonów Jan Nowak wieś Piaski 1880", "Piask"),
         ("księgi kościelne Turek", "Parafii Rzymskokatolickiej Turek"),
@@ -643,6 +645,21 @@ def test_years_from_to_find_every_register_that_overlaps():
     assert katalog.pasuje("Turek 1840-1845", "Turek", "1844")
     assert katalog.pasuje("Turek 1840-1845", "Turek", "1830-1841")
     assert not katalog.pasuje("Turek 1840-1845", "Turek", "1846-1850")
+
+
+@pytest.mark.parametrize("asked", ["Maków Mazowiecki", "Jan Nowak Nibylandia", "Pruszcz Gdański"])
+def test_a_place_the_lists_lack_is_not_replaced_by_another(asked, monkeypatch, capsys):
+    monkeypatch.setattr(katalog, "FOLDER", Path(__file__).parents[1] / "katalog")
+    with pytest.raises(SystemExit):
+        katalog.pokaz(asked)
+
+
+def test_the_name_of_a_person_does_not_hide_registers_of_the_town(monkeypatch, capsys):
+    monkeypatch.setattr(katalog, "FOLDER", Path(__file__).parents[1] / "katalog")
+    katalog.pokaz("Lublin 1880")
+    town = [line for line in capsys.readouterr().out.splitlines() if "https://" in line]
+    katalog.pokaz("Jan Kowalski Lublin 1880")
+    assert [line for line in capsys.readouterr().out.splitlines() if "https://" in line] == town
 
 
 def test_a_district_with_its_own_registers_is_named_too(monkeypatch, capsys):
