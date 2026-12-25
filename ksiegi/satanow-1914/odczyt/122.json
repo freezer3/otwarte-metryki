@@ -1,0 +1,87 @@
+{
+ "strony": [122, 123],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "~~238~~ 239",
+   "str": [122, 123],
+   "margines": "Войцѣховскихъ",
+   "kolumny": ["", "137", "6", "7"],
+   "tekst": ["Тысяча девятьсотъ четырнад|цатаго года декабря седьмого|дня въ Сатановскомъ римско|католическомъ приходскомъ|костелѣ окрещенъ младенецъ|именемъ Каролина, ксендзомъ|Іоанномъ Ладыго, мѣстнымъ|настоятелемъ, съ соверше-|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой воло-|сти Антона и Анны изъ|Мазуровъ Войцѣховскихъ,|законныхъ супруговъ дочь ро-|дившаяся шестого декабря|того же года въ Богословкѣ,|Сатановскаго прихода.", "Воспріемниками|были: Іосифъ Ду-|манскій съ Анною[?]|Луки Войцѣховскаго|супругою", ""],
+   "data": "1914-12-06",
+   "data_aktu": "1914-12-07",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Karolina", "Wojciechowska", "", "", "", ""],
+    ["ojciec", "Antoni", "Wojciechowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Wojciechowska", "Mazur", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Dumański", "", "", "", ""],
+    ["chrzestna", "Anna", "Wojciechowska", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Numer 238 przekreślony i poprawiony czerwonym ołówkiem na 239. Imię chrzestnej (Анною) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "~~239~~ 240",
+   "str": [122, 123],
+   "margines": "Нагурныхъ",
+   "kolumny": ["", "138", "6", "7"],
+   "tekst": ["Тысяча девятьсотъ четырнад-|цатаго года декабря седьмого|дня въ Сатановскомъ римско-|католическомъ приходскомъ|костелѣ окрещенъ младенецъ|именемъ Эмилія, ксендзомъ|Іоанномъ Ладыго, мѣстнымъ на-|стоятелемъ, съ совершеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ Юринецкой воло-|сти Михаила и Аполо-|ніи изъ Шевцовъ, законныхъ|супруговъ дочь родившаяся|шестого декабря того же|года въ Войтовинѣ[?], Са-|тановскаго прихода.", "Воспріемниками|были: Мартинъ|Нагурный съ Роза-|ліею Ивана Му-|лика супругою", ""],
+   "data": "1914-12-06",
+   "data_aktu": "1914-12-07",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Emilia", "Nagórna", "", "", "", ""],
+    ["ojciec", "Michał", "Nagórny", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Apolonia", "Nagórna", "Szewc", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marcin", "Nagórny", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Mulik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Numer 239 przekreślony i poprawiony czerwonym ołówkiem na 240. W kolumnie rodziców brak nazwiska ojca (tylko nazwisko panieńskie matki: изъ Шевцовъ); nazwisko dziecka i rodziców wzięte z marginesu (Нагурныхъ). Nazwa miejscowości (Войтовинѣ) odczytana niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "~~240~~ 241",
+   "str": [122, 123],
+   "margines": "Крышталовичевъ",
+   "kolumny": ["", "139", "4", "7"],
+   "tekst": ["Тысяча девятьсотъ четырнад|цатаго года декабря седьмого|дня въ Сатановскомъ римско-|католическомъ приходскомъ|костелѣ окрещенъ младенецъ|Марія, ксендзомъ Іоанномъ|Ладыго, мѣстнымъ настоя-|телемъ, съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Юринецкой воло-|сти Петра и Екатерины|изъ Вощинскихъ Крышта-|ловичевъ, законныхъ супруговъ|дочь родившаяся четвертаго|октября того же года въ|Спасовкѣ, Сатановскаго при|хода.", "Воспріемниками|были: Иванъ Крже-|минскій съ Анною|Петра Яблонска-|го супругою", ""],
+   "data": "1914-10-04",
+   "data_aktu": "1914-12-07",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["dziecko", "Maria", "Krysztalowicz", "", "", "", ""],
+    ["ojciec", "Piotr", "Krysztalowicz", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Krysztalowicz", "Woszczyńska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Krzemiński", "", "", "", ""],
+    ["chrzestna", "Anna", "Jabłońska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Numer 240 przekreślony i poprawiony czerwonym ołówkiem na 241. Urodzona w październiku, ochrzczona w grudniu. Późniejsze dopiski niebieskim atramentem: przy numerze „Выдано | с пр. о рожд[?] №823 | 24 V[?]-68 г.” (wydano świadectwo urodzenia); pod datą urodzenia „13 | 17 X” (cyfra 17 poprawiana, niepewna), pod datą chrztu „20.X”; imię Марія podkreślone."
+  },
+  {
+   "typ": "U",
+   "nr": "~~241~~ 242",
+   "str": [122, 123],
+   "margines": "Щесневичевъ[?]",
+   "kolumny": ["102", "", "12", "14"],
+   "tekst": ["Тысяча девятьсотъ четырнад|цатаго года декабря четыр|надцатаго дня въ Сатанов-|скомъ римско-католическомъ|приходскомъ костелѣ окрещенъ|младенецъ именемъ Антонъ,|ксендзомъ Іоанномъ Ладыго,|мѣстнымъ настоятелемъ, съ|совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Юринецкой во-|лости Михаила и Викто-|ріи изъ Яниговъ[?] Щегель-|скихъ[?], законныхъ супруговъ|сынъ родившійся двѣнад|цатаго декабря того же|года въ Зверховцахъ, Сата-|новскаго прихода", "Воспріемниками|были: Яковъ Че-|чевичъ[?] съ Августы-|ною Андерсъ[?] дѣ-|вицею", ""],
+   "data": "1914-12-12",
+   "data_aktu": "1914-12-14",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Antoni", "Szczegielski", "", "", "", ""],
+    ["ojciec", "Michał", "Szczegielski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Wiktoria", "Szczegielska", "Janig", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jakub", "Czeczewicz", "", "", "", ""],
+    ["chrzestna", "Augustyna", "Anders", "", "", "panna", ""]
+   ],
+   "uwagi": "Numer 241 przekreślony i poprawiony czerwonym ołówkiem na 242. Nazwisko rozbieżne: na marginesie Щесневичевъ (Szczesniewicz), w kolumnie rodziców Щегельскихъ (Szczegielski); w osobach podano formę z kolumny rodziców, do sprawdzenia. Niepewne także nazwisko panieńskie matki (Яниговъ) oraz nazwiska chrzestnych (Чечевичъ, Андерсъ). Pod datą urodzenia późniejszy dopisek niebieskim atramentem „13 | 25 V[?]”."
+  }
+ ],
+ "inne": ""
+}

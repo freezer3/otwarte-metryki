@@ -1,0 +1,87 @@
+{
+ "strony": [16, 17],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "25",
+   "str": [16, 17],
+   "margines": "Войталюковъ",
+   "kolumny": ["", "", "3", "9"],
+   "tekst": ["Тысяча девятосотъ четырнадца|таго года февраля девятаго дня|въ Сатановскомъ римско-католиче|скомъ приходскомъ костелѣ окре-|щенъ младенецъ именемъ Анна,|ксендзомъ Іоанномъ Ладыга, мѣст-|нымъ настоятелемъ, съ соверше-|ніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Юринецкой во-|лости Мартина и Устины|изъ Зіомбовъ Войталю-|ковъ, законныхъ супруговъ дочь|родившаяся третьяго фев-|раля того же года въ Буб-|новкѣ, Сатановскаго прихо-|да.", "Воспріемниками|были: Казимиръ|Цѣцвѣра[?] съ Роза-|ліею Петра Пѣ-|люха[?] супругою"],
+   "data": "1914-02-03",
+   "data_aktu": "1914-02-09",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Anna", "Wojtaluk", "", "", "", ""],
+    ["ojciec", "Marcin", "Wojtaluk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Justyna", "Wojtaluk", "Ziomb", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kazimierz", "Ciećwiera", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Pieluch", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Późniejsze dopiski niebieskim atramentem: „Выдано спр. о рожд. N 287 11/IV 69 г.” (wydano zaświadczenie o urodzeniu); pod datami przeliczenie na nowy styl: 16/II i 21/II (tak w księdze; 9 lutego st. st. = 22 lutego). Imię podkreślone na czerwono. Niepewny odczyt nazwisk chrzestnych: Цѣцвѣра, Пѣлюха."
+  },
+  {
+   "typ": "U",
+   "nr": "26",
+   "str": [16, 17],
+   "margines": "Карасевъ",
+   "kolumny": ["", "", "7", "9"],
+   "tekst": ["Тысяча девятосотъ четырнадца-|таго года февраля девятаго дня|въ Сатановскомъ римско-католи|ческомъ приходскомъ костелѣ окре-|щенъ младенецъ именемъ Анеля|ксендзомъ Іоанномъ Ладыго, мѣст-|нымъ настоятелемъ, съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Юринецкой во-|лости Ивана и Маріанны|изъ Лисовиковъ[?] Карасевъ|законныхъ супруговъ дочь ро-|дившаяся седьмого февра-|ля, того же года въ Ксен-|жовкѣ[?], Сатановскаго при-|хода.", "Воспріемниками|были: Іосифъ Ма-|зуркевичъ съ Еввою|Ивана Барто-|щака супругою"],
+   "data": "1914-02-07",
+   "data_aktu": "1914-02-09",
+   "miejsce": "Księżówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Karaś", "", "", "", ""],
+    ["ojciec", "Jan", "Karaś", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Karaś", "Lisowik", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Mazurkiewicz", "", "", "", ""],
+    ["chrzestna", "Ewa", "Bartoszczak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Późniejsze dopiski niebieskim atramentem: „Выдано спр. о рожд. N 947 30/VIII[?] 68 г.” (wydano zaświadczenie o urodzeniu); pod datami przeliczenie na nowy styl: 20/II i 22/II. Imię podkreślone na czerwono. Nazwisko Карасевъ może odpowiadać formie Karaś lub Karasiew. Niepewny odczyt nazwiska panieńskiego matki (Лисовиковъ) i nazwy wsi (Ксенжовкѣ). Nazwisko chrzestnej zapisane Бартощака (Bartoszczak lub Bartoszak)."
+  },
+  {
+   "typ": "U",
+   "nr": "27",
+   "str": [16, 17],
+   "margines": "Иваницкихъ",
+   "kolumny": ["", "", "4", "11"],
+   "tekst": ["Тысяча девятосотъ четырнадца-|таго года февраля одиннацатаго|дня въ Сатановскомъ римско-ка-|толическомъ приходскомъ косте|лѣ окрещенъ младенецъ именемъ|Болеславъ, ксендзомъ Іоанномъ|Ладыго, мѣстнымъ настоя-|телемъ, съ совершеніемъ всѣхъ|обрядовъ таинства", "Сатановскихъ мѣщанъ|Севестіана и Магдалены|изъ Шиманскихъ Ива-|ницкихъ, законныхъ супру-|говъ сынъ родившійся чет|вертаго февраля, того же|года въ Сатановѣ, Сатанов|скаго прихода", "Воспріемниками|были: Іосифъ Ши-|манскій съ Анелею|Іосифа Шиман|скаго супругою"],
+   "data": "1914-02-04",
+   "data_aktu": "1914-02-11",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Bolesław", "Iwanicki", "", "", "", ""],
+    ["ojciec", "Sebastian", "Iwanicki", "", "", "mieszczanin", "Satanów"],
+    ["matka", "Magdalena", "Iwanicka", "Szymańska", "", "mieszczanka", "Satanów"],
+    ["chrzestny", "Józef", "Szymański", "", "", "", ""],
+    ["chrzestna", "Aniela", "Szymańska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "28",
+   "str": [16, 17],
+   "margines": "Низевичевъ",
+   "kolumny": ["", "", "4", "13"],
+   "tekst": ["Тысяча девятосотъ четыр-|надцатаго года февраля|тринадцатаго дня въ Сата-|новскомъ римско-католичес-|комъ приходскомъ костелѣ,|окрещенъ младенецъ именемъ|Адольфина, ксендзомъ Іоан-|номъ Ладыго, мѣстнымъ насто-|ятелемъ, съ совершеніемъ всѣхъ[?]|обрядовъ таинства.", "Крестьянъ Городокской во-|лости Антона и Домител-|лы изъ Сивцовъ[?] Низеви-|чевъ, законныхъ супруговъ|дочь родившаяся четвер-|таго февраля, того же|года въ Сатановѣ, Сата-|новскаго прихода.", "Воспріемниками|были: Францискъ|Томашевичъ съ|Констанціею|Ивана Свидниц|каго супругою"],
+   "data": "1914-02-04",
+   "data_aktu": "1914-02-13",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Adolfina", "Niziewicz", "", "", "", ""],
+    ["ojciec", "Antoni", "Niziewicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Domicela", "Niziewicz", "Siwiec", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Tomaszewicz", "", "", "", ""],
+    ["chrzestna", "Konstancja", "Świdnicka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki: Сивцовъ (Siwiec lub Siwcow). Słowo „всѣхъ” zamazane."
+  }
+ ],
+ "inne": ""
+}

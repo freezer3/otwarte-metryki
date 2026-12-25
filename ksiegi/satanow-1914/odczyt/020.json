@@ -1,0 +1,87 @@
+{
+ "strony": [20, 21],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "33",
+   "str": [20, 21],
+   "margines": "Грудецкихъ",
+   "kolumny": ["", "", "16", "18"],
+   "tekst": ["Тысяча девятьсотъ четырнад-|цатаго года февраля восемнад|цатаго дня въ Сатановскомъ|римско-католическомъ при-|ходскомъ костелѣ окрещенъ|младенецъ именемъ Анна,|ксендзомъ Іоанномъ Ладыго,|мѣстнымъ настоятелемъ, съ|совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Юринецкой воло-|сти Ивана и Маріанны|изъ Голотовъ Грудецкихъ,|законныхъ супруговъ дочь ро-|дившаяся шестнадцатаго|февраля, того же года въ|Жаглевкѣ, Сатановскаго|прихода.", "Воспріемниками|были: Михаилъ|Ницпанъ съ Ана-|стасіею Николая|Грудецкаго супру-|гою."],
+   "data": "1914-02-16",
+   "data_aktu": "1914-02-18",
+   "miejsce": "Żaglówka",
+   "osoby": [
+    ["dziecko", "Anna", "Grudecka", "", "", "", ""],
+    ["ojciec", "Jan", "Grudecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Grudecka", "Hołota", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Nicpan", "", "", "", ""],
+    ["chrzestna", "Anastazja", "Grudecka", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwa miejscowości w oryginale: Жаглевка; polska forma niepewna. Nazwisko panieńskie matki w oryginale: „изъ Голотовъ” (Hołota lub Gołota)."
+  },
+  {
+   "typ": "U",
+   "nr": "34",
+   "str": [20, 21],
+   "margines": "Михалюковъ",
+   "kolumny": ["", "", "19", "20"],
+   "tekst": ["Тысяча девятьсотъ четырнад|цатаго года февраля двадцата-|го дня въ Сатановскомъ римско-|католическомъ приходскомъ ко-|стелѣ окрещенъ младенецъ име-|немъ Анна, ксендзомъ Іоанномъ|Ладыго, мѣстнымъ настояте-|лемъ, съ совершеніемъ всѣхъ обря|довъ таинства.", "Крестьянъ Юринецкой во-|лости Франциска и Софіи|изъ Кекелевъ[?] Михалю-|ковъ законныхъ супруговъ|дочь родившаяся девятнад-|цатаго февраля того же|года въ Сатановкѣ, Сата|новскаго прихода.", "Воспріемниками|были: Ѳома Доман-|скій съ Розаліею|Андрея Лисовика|супругою."],
+   "data": "1914-02-19",
+   "data_aktu": "1914-02-20",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Anna", "Michaluk", "", "", "", ""],
+    ["ojciec", "Franciszek", "Michaluk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Zofia", "Michaluk", "Kekel", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Tomasz", "Domański", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Lisowik", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki („изъ Кекелевъ”) – odczyt niepewny. Cyfry dat urodzenia i chrztu w kolumnach poprawiane; daty zgodne z tekstem."
+  },
+  {
+   "typ": "U",
+   "nr": "35",
+   "str": [20, 21],
+   "margines": "Заричныхъ",
+   "kolumny": ["", "", "18", "21"],
+   "tekst": ["Тысяча девятьсотъ четырнад-|цатаго года февраля двадцать|перваго дня въ Сатановскомъ|римско-католическомъ приход-|скомъ костелѣ окрещенъ мла-|денецъ именемъ Іосифъ, ксен-|дзомъ Іоанномъ Ладыго, мѣст|нымъ Настоятелемъ, съ совер-|шеніемъ всѣхъ обрядовъ таин-|ства.", "Крестьянъ Юринецкой во-|лости Павла и Анны изъ|Карасевъ Заричныхъ, за-|конныхъ супруговъ сынъ ро-|дившійся восемнадцатаго|февраля того же года въ|Ксенжовкѣ, Сатановскаго|прихода.", "Воспріемниками|были: Никодимъ|Тычинскій съ|Агнесою Севестіа|на Мазура су-|пругою."],
+   "data": "1914-02-18",
+   "data_aktu": "1914-02-21",
+   "miejsce": "Księżówka",
+   "osoby": [
+    ["dziecko", "Józef", "Zaryczny", "", "", "", ""],
+    ["ojciec", "Paweł", "Zaryczny", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Zaryczna", "Karaś", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Nikodem", "Tyczyński", "", "", "", ""],
+    ["chrzestna", "Agnieszka", "Mazur", "", "", "żona Sebastiana", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem o wydaniu świadectwa: „видано свид. о рожд.[?] ІБВ[?] 289527 15 I 74”, z podpisem. Pod datami urodzenia i chrztu tym samym atramentem dopisano daty nowego stylu: 3 III i 6 III (nad nimi liczba 13 – różnica dni). Nazwisko panieńskie matki w oryginale: „изъ Карасевъ” (Karaś lub Karas)."
+  },
+  {
+   "typ": "U",
+   "nr": "36",
+   "str": [20, 21],
+   "margines": "Павлишиныхъ",
+   "kolumny": ["", "", "20", "22"],
+   "tekst": ["Тысяча девятьсотъ четырнад-|цатаго года февраля двадцать|второго дня въ Сатановскомъ|римско-католическомъ при-|ходскомъ костелѣ окрещенъ|младенецъ именемъ Діонисій[?]|ксендзомъ Іоанномъ Ладыго,|мѣстнымъ Настоятелемъ, съ|совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Кузьминской во-|лости Ивана и Агнесы|изъ Вергумовъ[?] Павлиши-|ныхъ, законныхъ супруговъ|сынъ родившійся двадца-|таго февраля того же го-|да въ Турчинцахъ, Сата-|новскаго прихода.", "Воспріемниками|были: Антонъ|Вергумъ[?] съ Люд-|викою Ивана|Зіомбака супру-|гою"],
+   "data": "1914-02-20",
+   "data_aktu": "1914-02-22",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Dionizy", "Pawliszyn", "", "", "", ""],
+    ["ojciec", "Jan", "Pawliszyn", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Agnieszka", "Pawliszyn", "Wergum", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Wergum", "", "", "", ""],
+    ["chrzestna", "Ludwika", "Ziombak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię dziecka częściowo zamazane przy brzegu karty, odczyt „Діонисій” niepewny. Nazwisko panieńskie matki i nazwisko chrzestnego (Вергумъ) – odczyt niepewny."
+  }
+ ],
+ "inne": ""
+}

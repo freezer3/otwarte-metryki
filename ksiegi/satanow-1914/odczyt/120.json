@@ -1,0 +1,86 @@
+{
+ "strony": [120, 121],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "234",
+   "str": [120, 121],
+   "margines": "Сохарскихъ",
+   "kolumny": ["99", "", "1", "2"],
+   "tekst": ["Тысяча девятьсотъ четырнад|цатаго года декабря второго|дня въ Сатановскомъ римско|католическомъ приходскомъ|костелѣ окрещенъ младенецъ|именемъ Іосифъ, ксендзомъ|Іоанномъ Ладыго, мѣстнымъ|настоятелемъ, съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой во-|лости Войтѣха и Анели|изъ Нагурныхъ Сохарскихъ|законныхъ супруговъ сынъ ро-|дившійся перваго декабря то-|го же года въ Иванковцахъ|Сатановскаго прихода", "Воспріемниками|были: Филипъ Выт-|ка съ Анастасіею|Антона Топоров-|скаго супругою"],
+   "data": "1914-12-01",
+   "data_aktu": "1914-12-02",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Józef", "Socharski", "", "", "", ""],
+    ["ojciec", "Wojciech", "Socharski", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Aniela", "Socharska", "Nagórna", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Filip", "Wytka", "", "", "", ""],
+    ["chrzestna", "Anastazja", "Toporowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Numer 234 przekreślony na czerwono i poprawiony na 235. Nazwisko panieńskie matki w oryginale: „Нагурныхъ” (Nagurna/Nagórna)."
+  },
+  {
+   "typ": "U",
+   "nr": "235",
+   "str": [120, 121],
+   "margines": "Свижа",
+   "kolumny": ["", "136", "16", "17"],
+   "tekst": ["Тысяча девятьсотъ четырнад|цатаго года декабря сем-|надцатаго дня въ Сатанов-|скомъ римско-католическомъ|приходскомъ костелѣ окрещенъ|младенецъ именемъ Людви-|ка, ксендзомъ Іоанномъ Лады-|го, мѣстнымъ настоятелемъ,|съ совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянки Кузьминской во-|лости Розаліи Свижа неза-|мужней матери дочь родив-|шаяся шестнадцатаго де|кабря того же года въ Бор-|щовкѣ Сатановскаго при-|хода", "Воспріемниками|были: Карлъ Радюк[?]|съ Маріанною Ива|на Вергуша[?] су|пругою"],
+   "data": "1914-12-16",
+   "data_aktu": "1914-12-17",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Ludwika", "Swiża", "", "", "", ""],
+    ["matka", "Rozalia", "Swiża", "", "", "włościanka, niezamężna", "gmina Kuźmińska"],
+    ["chrzestny", "Karol", "Radiuk", "", "", "", ""],
+    ["chrzestna", "Marianna", "Wergusz", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Dziecko nieślubne; pod numerem dopisek „незак.”. Numer 235 przekreślony na czerwono i poprawiony na 236. Niepewny odczyt nazwisk chrzestnych: Радюк (koniec słowa na linii kolumny, możliwe też Радют) i Вергуша (możliwe też Вергума)."
+  },
+  {
+   "typ": "U",
+   "nr": "236",
+   "str": [120, 121],
+   "margines": "Рожковъ",
+   "kolumny": ["100", "", "3", "5"],
+   "tekst": ["Тысяча девятьсотъ четыр|надцатаго года декабря пя-|таго дня въ Сатановскомъ|римско-католическомъ при|ходскомъ костелѣ окрещенъ мла|денецъ именемъ Брониславъ,|ксендзомъ Іоанномъ Ладыго,|мѣстнымъ настоятелемъ, съ|совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Юринецкой воло-|сти Войтѣха и Анны изъ|Гутовъ Рожковъ, законныхъ|супруговъ сынъ родившійся|третьяго декабря того же го|да въ Мартынковцахъ, Са|тановскаго прихода.", "Воспріемниками|были: Августъ Пе-|лихатый съ Ма-|ріанною Ивана Гу|та супругою"],
+   "data": "1914-12-03",
+   "data_aktu": "1914-12-05",
+   "miejsce": "Martynkowce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Rożek", "", "", "", ""],
+    ["ojciec", "Wojciech", "Rożek", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Anna", "Rożek", "Gut", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "August", "Pelichaty", "", "", "", ""],
+    ["chrzestna", "Marianna", "Gut", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Numer 236 przekreślony na czerwono i poprawiony na 237. Nazwiska zapisane tylko w dopełniaczu l. mn.: „Рожковъ” (Rożek lub Rożko), „Гутовъ” (Gut lub Guta); forma mianownika niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "237",
+   "str": [120, 121],
+   "margines": "Яблонскихъ",
+   "kolumny": ["101", "", "1", "7"],
+   "tekst": ["Тысяча девятьсотъ четыр|надцатаго года декабря пя|таго дня въ Сатановскомъ|римско-католическомъ при-|ходскомъ костелѣ окрещенъ мла-|денецъ именемъ Здзиславъ,|ксендзомъ Іоанномъ Лады-|го, мѣстнымъ настоятелемъ|съ совершеніемъ всѣхъ обря|довъ таинства.", "Крестьянъ Юринецкой воло-|сти Іосифа и Анели изъ|Иваницкихъ Яблонскихъ,|законныхъ супруговъ сынъ ро-|дившійся перваго декабря|того же года въ м. Сатано-|вѣ, Сатановскаго прихода", "Воспріемниками|были: Мартинъ|Иваницкій съ Яд|вигою Іосифа|Барановскаго|супругою"],
+   "data": "1914-12-01",
+   "data_aktu": "1914-12-07",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Zdzisław", "Jabłoński", "", "", "", ""],
+    ["ojciec", "Józef", "Jabłoński", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Aniela", "Jabłońska", "Iwanicka", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Marcin", "Iwanicki", "", "", "", ""],
+    ["chrzestna", "Jadwiga", "Baranowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Sprzeczna data chrztu: w kolumnie 7, w tekście „пятаго” (5 grudnia); w data_aktu podano datę z kolumny. Numer 237 przekreślony na czerwono i poprawiony na 238. Późniejszy dopisek niebieskim długopisem: przeliczenie dat na nowy styl (urodzenie „13/14 XII”[?], chrzest „20/XII”) oraz „[...] I БВ 312802[?] 18 VI 74” z podpisem (zapewne adnotacja o wydaniu odpisu)."
+  }
+ ],
+ "inne": ""
+}

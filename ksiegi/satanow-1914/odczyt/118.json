@@ -1,0 +1,87 @@
+{
+ "strony": [118, 119],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "231",
+   "str": [118, 119],
+   "margines": "Сохацкихъ",
+   "kolumny": ["", "134", "21", "23"],
+   "tekst": ["Тысяча девятьсотъ четырнад|цатаго года ноября двадцать|третьяго дня въ Сатановскомъ|римско-католическомъ приход-|скомъ костелѣ окрещенъ мла-|денецъ именемъ Марія, ксен-|дзомъ Іоанномъ Ладыго.|мѣстнымъ настоятелемъ|съ совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Юринецкой во-|лости Войтѣха и Агнесы|изъ Рогальскихъ Сохацкихъ|законныхъ супруговъ дочь родив-|шаяся двадцать перваго|ноября того же года въ Сата-|новѣ. Сатановскаго прихо|да.", "Воспріемника-|ми были: Мар-|тинъ Кобылецкій|съ Розаліею Гузинъ[?]|дѣвицею."],
+   "data": "1914-11-21",
+   "data_aktu": "1914-11-23",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Maria", "Sochacka", "", "", "", ""],
+    ["ojciec", "Wojciech", "Sochacki", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Agnieszka", "Sochacka", "Rogalska", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Marcin", "Kobylecki", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Guzin", "", "", "panna", ""]
+   ],
+   "uwagi": "Numer 230 przekreślony i poprawiony czerwonym atramentem na 231. Nazwisko chrzestnej (Гузинъ) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "232",
+   "str": [118, 119],
+   "margines": "Сковронскихъ",
+   "kolumny": ["97", "", "29", "30"],
+   "tekst": ["Тысяча девятьсотъ четырнад|цатаго года ноября тридца|таго дня въ Сатановскомъ рим-|ско-католическомъ приходскомъ|костелѣ окрещенъ младенецъ|именемъ Алоисій ксендзомъ|Іоанномъ Ладыго. мѣстнымъ|настоятелемъ съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Юринецкой во-|лости Григорія и Анны изъ|Ясинскихъ Скавронскихъ,|законныхъ супруговъ сынъ ро-|дившійся двадцать девя-|таго ноября того же года|въ Зверховцахъ. Сатанов-|скаго прихода.", "Воспріемника-|ми были: Вой-|тѣхъ Ясинскій съ|Елизаветою Ива-|на Бавровскаго[?]|супругою"],
+   "data": "1914-11-29",
+   "data_aktu": "1914-11-30",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Alojzy", "Skowroński", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Skowroński", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Anna", "Skowrońska", "Jasińska", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Wojciech", "Jasiński", "", "", "", ""],
+    ["chrzestna", "Elżbieta", "Bawrowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Numer 231 przekreślony i poprawiony czerwonym atramentem na 232. Nazwisko na marginesie: Сковронскихъ, w tekście: Скавронскихъ. Nazwisko chrzestnej (Бавровскаго) odczytane niepewnie, może Вавровскаго (Wawrowska)."
+  },
+  {
+   "typ": "U",
+   "nr": "233",
+   "str": [118, 119],
+   "margines": "Дахновскихъ",
+   "kolumny": ["", "135", "25", "30"],
+   "tekst": ["Тысяча девятьсотъ четыр-|надцатаго года ноября трид|цатаго дня въ Сатановскомъ|римско-католическомъ при-|ходскомъ костелѣ окрещенъ|младенецъ именемъ Анеля|ксендзомъ Іоанномъ Ладыго,|мѣстнымъ настоятелемъ,|съ совершеніемъ всѣхъ обря|довъ таинства", "Крестьянъ Юринецкой во-|лости Іосифа и Франциски|изъ Лышковскихъ[?] Дахнов-|скихъ законныхъ супруговъ|дочь родившаяся двадцать|пятаго ноября того же го-|да въ Иванковцахъ Са-|тановскаго прихода.", "Воспріемниками|были: Іосифъ Са-|харскій съ Ма-|ріею Николая|Мемра[?] супру-|гою"],
+   "data": "1914-11-25",
+   "data_aktu": "1914-11-30",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Aniela", "Dachnowska", "", "", "", ""],
+    ["ojciec", "Józef", "Dachnowski", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Franciszka", "Dachnowska", "Łyszkowska", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Józef", "Sacharski", "", "", "", ""],
+    ["chrzestna", "Maria", "Memra", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Numer 232 przekreślony i poprawiony czerwonym atramentem na 233. Niepewne odczytanie nazwiska panieńskiego matki (Лышковскихъ) i nazwiska chrzestnej (Мемра)."
+  },
+  {
+   "typ": "U",
+   "nr": "234",
+   "str": [118, 119],
+   "margines": "Черныхъ",
+   "kolumny": ["98", "", "23", "30."],
+   "tekst": ["Тысяча девятьсотъ четыр|надцатаго года ноября трид|цатаго дня въ Сатановскомъ|римско-католическомъ при-|ходскомъ костелѣ окрещенъ|младенецъ именемъ Ста-|ниславъ, ксендзомъ Іоан-|номъ Ладыго. мѣстнымъ|настоятелемъ, съ соверше-|ніемъ всѣхъ обрядовъ та-|инства.", "Крестьянъ Юринецкой|волости Наума и Аполо|ніи изъ Жуковскихъ Чор-|ныхъ законныхъ супруговъ|сынъ родившійся двадцать|третьяго ноября того же|года въ Юринцахъ Са-|тановскаго прихода.", "Воспріемниками|были: Михаилъ|Гуцалъ[?] съ Кларою|Лаврентія Жу-|ковскаго супругою"],
+   "data": "1914-11-23",
+   "data_aktu": "1914-11-30",
+   "miejsce": "Juryńce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Czorny", "", "", "", ""],
+    ["ojciec", "Naum", "Czorny", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Apolonia", "Czorna", "Żukowska", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Michał", "Hucał", "", "", "", ""],
+    ["chrzestna", "Klara", "Żukowska", "", "", "żona Wawrzyńca", ""]
+   ],
+   "uwagi": "Numer 233 przekreślony i poprawiony czerwonym atramentem na 234. Nazwisko na marginesie: Черныхъ, w tekście: Чорныхъ. Nazwisko chrzestnego (Гуцалъ) odczytane niepewnie."
+  }
+ ],
+ "inne": ""
+}

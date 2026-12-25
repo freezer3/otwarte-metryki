@@ -1,0 +1,87 @@
+{
+ "strony": [48, 49],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "89",
+   "str": [48, 49],
+   "margines": "Домбровскихъ",
+   "kolumny": ["", "", "31 мая", "1"],
+   "tekst": ["Тысяча девятьсотъ четырнад-|цатаго года іюня перваго дня|въ Сатановскомъ римско като|лическомъ приходскомъ косте|лѣ окрещенъ младенецъ именемъ|Адольфина, ксендзомъ Іоанномъ|Ладыго, мѣстнымъ Настоя|телемъ, съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Кузьминской во-|лости Ивана и Маріанны|изъ Воляниновъ Домбров-|скихъ, законныхъ супруговъ|дочь родившаяся тридцать|перваго мая того же года|въ Турчинцахъ Сатановска-|го прихода.", "Воспріемниками|были: Іосифъ|Драла съ Ѳеклою[?]|Лихва."],
+   "data": "1914-05-31",
+   "data_aktu": "1914-06-01",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Adolfina", "Dombrowska", "", "", "", ""],
+    ["ojciec", "Jan", "Dombrowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Dombrowska", "Wolanin", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Drala", "", "", "", ""],
+    ["chrzestna", "Tekla", "Lichwa", "", "", "", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem w kolumnach liczbowych: «Справка|на пенси-[?]|7/VI 65.» W kolumnie płci żeńskiej słaby, nieczytelny ślad liczby (31[?]). Imię chrzestnej zapisane niewyraźnie, wygląda jak «Осклою», zapewne Ѳеклою (Tekla). Podkreślenia czerwoną kredką."
+  },
+  {
+   "typ": "U",
+   "nr": "90",
+   "str": [48, 49],
+   "margines": "Явныхъ",
+   "kolumny": ["", "", "2", "2"],
+   "tekst": ["Тысяча девятьсотъ четырнад|цатаго года іюня второго|дня въ Сатановскомъ римско-|католическомъ приходскомъ|костелѣ окрещенъ младенецъ|именемъ Станиславъ, ксен-|дзомъ Іоанномъ Ладыго, мѣ|стнымъ Настоятелемъ, съ|совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Юринецкой воло-|сти Павла и Антонины|изъ Медвѣдевъ Явныхъ, за-|конныхъ супруговъ сынъ ро-|дившійся второго іюня того|же года въ Иванковцахъ|Сатановскаго прихода.", "Воспріемниками|были: Матвѣй|Величка съ Ма-|ріанною Іосифа|Кошалки супру-|гою"],
+   "data": "1914-06-02",
+   "data_aktu": "1914-06-02",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Jawny", "", "", "", ""],
+    ["ojciec", "Paweł", "Jawny", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Jawna", "Medwid", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Maciej", "Wieliczka", "", "", "", ""],
+    ["chrzestna", "Marianna", "Koszałka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki zapisane «изъ Медвѣдевъ»; forma podstawowa niepewna (Medwid, Miedwiedź lub Miedwiediew). Nazwisko chrzestnego «Величка» możliwe także jako Weliczka."
+  },
+  {
+   "typ": "U",
+   "nr": "91",
+   "str": [48, 49],
+   "margines": "Юховъ",
+   "kolumny": ["", "", "3", "4"],
+   "tekst": ["Тысяча девятьсотъ четырнад|цатаго года іюня четвертаго|дня въ Сатановскомъ римско-|католическомъ приходскомъ|костелѣ окрещенъ младенецъ|именемъ Брониславъ, ксендзомъ|Іоанномъ Ладыго, мѣстнымъ|настоятелемъ, съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской|волости Михаила и Агне|сы изъ Величковъ Юховъ,|законныхъ супруговъ сынъ ро-|дившійся третьяго іюня,|того же года въ Борщовкѣ[?],|Сатановскаго прихода.", "Воспріемниками|были: Матвѣй|Величка съ Ма-|ріанною Іосифа|Кошалки супру|гою."],
+   "data": "1914-06-03",
+   "data_aktu": "1914-06-04",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Juch", "", "", "", ""],
+    ["ojciec", "Michał", "Juch", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Agnieszka", "Juch", "Wieliczko", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Maciej", "Wieliczka", "", "", "", ""],
+    ["chrzestna", "Marianna", "Koszałka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwa miejsca urodzenia niepewna: «Борщовкѣ» lub «Борицовкѣ». Nazwisko panieńskie matki «изъ Величковъ», chrzestny zapisany «Величка»; możliwe to samo nazwisko (Wieliczko / Wieliczka). Chrzestni ci sami co we wpisie 90."
+  },
+  {
+   "typ": "U",
+   "nr": "92",
+   "str": [48, 49],
+   "margines": "Колодзейскихъ",
+   "kolumny": ["", "", "1", "5"],
+   "tekst": ["Тысяча девятьсотъ четыр|надцатаго года іюня пятаго|дня въ Сатановскомъ римско|католическомъ приходскомъ|костелѣ окрещенъ младенецъ|именемъ Геновефа, ксендзомъ|Іоанномъ Ладыго, мѣстнымъ|настоятелемъ, съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой|волости Александра и|Елизаветы изъ Яблон-|скихъ Колодзейскихъ,|законныхъ супруговъ дочь|родившаяся перваго|іюня того же года въ|Войтовинѣ[?], Сатанов-|скаго прихода.", "Воспріемника-|ми были: Іосифъ|Сохацкій съ Ро-|заліею Стани-|слава Коло-|дзейскаго су-|пругою"],
+   "data": "1914-06-01",
+   "data_aktu": "1914-06-05",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Genowefa", "Kołodziejska", "", "", "", ""],
+    ["ojciec", "Aleksander", "Kołodziejski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Elżbieta", "Kołodziejska", "Jabłońska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Sochacki", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Kołodziejska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Odczyt nazwy miejsca urodzenia niepewny («Войтовинѣ[?]»). Plama na dole wpisu, początek słowa «родившаяся» zatarty."
+  }
+ ],
+ "inne": ""
+}

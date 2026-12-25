@@ -1,0 +1,87 @@
+{
+ "strony": [88, 89],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "171",
+   "str": [88, 89],
+   "margines": "Боровцовъ",
+   "kolumny": ["", "100", "11", "13"],
+   "tekst": ["Тысяча девятьсотъ четырнадца|таго года сентября тринадца|таго дня въ Сатановскомъ рим-|ско католическомъ приходскомъ|костелѣ окрещенъ младенецъ|Аполонія, ксендзомъ Іоанномъ|Ладыго, мѣстнымъ Настояте|лемъ, съ совершеніемъ всѣхъ обря-|довъ таинства", "Крестьянъ Юринецкой волости|Ивана и Магдалены изъ Коз-|ловскихъ Боровцовъ, закон|ныхъ супруговъ дочь родивша-|яся одиннадцатаго сен|тября, того же года въ Ку|ровкѣ, Сатановскаго прихо-|да.", "Воспріемниками|были: Власій|Ястрембскій съ|Марцеллиною|Мартина Коз-|ловскаго супругою"],
+   "data": "1914-09-11",
+   "data_aktu": "1914-09-13",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Apolonia", "Borowiec", "", "", "", ""],
+    ["ojciec", "Jan", "Borowiec", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Magdalena", "Borowiec", "Kozłowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Błażej", "Jastrzębski", "", "", "", ""],
+    ["chrzestna", "Marcelina", "Kozłowska", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Numer pierwotny 170 przekreślony, poprawiony czerwonym na 171. Nazwisko w księdze tylko w dopełniaczu liczby mnogiej (Боровцовъ); mianownik Borowiec odtworzony, możliwe też Borowce."
+  },
+  {
+   "typ": "U",
+   "nr": "172",
+   "str": [88, 89],
+   "margines": "Яблонскихъ",
+   "kolumny": ["71", "", "13", "15"],
+   "tekst": ["Тысяча девятьсотъ четырнадца-|таго года сентября пятнадца-|таго дня въ Сатановскомъ рим-|ско-католическомъ приходскомъ|костелѣ окрещенъ младенецъ|именемъ Станиславъ, ксендзомъ|Іоанномъ Ладыго, мѣстнымъ|Настоятелемъ, съ соверше-|ніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Юринецкой воло-|сти Викентія и Марцели-|ны изъ Сицинскихъ Яблон-|скихъ, законныхъ супруговъ|сынъ родившійся тринадца|таго сентября того же года|въ Войтовинѣ, Сатановскаго|прихода.", "Воспріемниками|были: Казимиръ|Реткаль[?] съ Ма-|ріанною Льва|Мулика[?] супру-|гою."],
+   "data": "1914-09-13",
+   "data_aktu": "1914-09-15",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Stanisław", "Jabłoński", "", "", "", ""],
+    ["ojciec", "Wincenty", "Jabłoński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marcelina", "Jabłońska", "Sicińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kazimierz", "Retkal", "", "", "", ""],
+    ["chrzestna", "Marianna", "Mulik", "", "", "żona Lwa", ""]
+   ],
+   "uwagi": "Numer pierwotny 171 przekreślony, poprawiony czerwonym na 172. Niepewny odczyt nazwisk chrzestnych: Реткаль (Retkal), Мулика (Mulik lub Mulika)."
+  },
+  {
+   "typ": "U",
+   "nr": "173",
+   "str": [88, 89],
+   "margines": "Гарниковъ",
+   "kolumny": ["72", "", "13", "15"],
+   "tekst": ["Тысяча девятьсотъ четырнад-|цатаго года сентября пятнад|цатаго дня въ Сатановскомъ|римско-католическомъ при-|ходскомъ костелѣ окрещенъ мла|денецъ именемъ Іосифъ, ксен-|дзомъ Іоанномъ Ладыго, мѣст-|нымъ Настоятелемъ, съ совер-|шеніемъ всѣхъ обрядовъ та-|инства.", "Крестьянъ Кузьминской во-|лости Николая и Маріи|изъ Сицинскихъ Гарниковъ,|законныхъ супруговъ сынъ|родившійся тринадцата-|го сентября, того же года въ|Борщовкѣ, Сатановскаго|прихода.", "Воспріемниками|были: Иванъ Са|довый съ Маріан-|ною Григорія|Кухара супру-|гою"],
+   "data": "1914-09-13",
+   "data_aktu": "1914-09-15",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Józef", "Garnik", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Garnik", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Garnik", "Sicińska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Sadowy", "", "", "", ""],
+    ["chrzestna", "Marianna", "Kuchar", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Numer pierwotny 172 przekreślony, poprawiony czerwonym na 173. Nazwisko w księdze tylko w dopełniaczu liczby mnogiej (Гарниковъ); mianownik Garnik odtworzony."
+  },
+  {
+   "typ": "U",
+   "nr": "174",
+   "str": [88, 89],
+   "margines": "Вытковъ",
+   "kolumny": ["", "101", "11", "16"],
+   "tekst": ["Тысяча девятьсотъ четыр-|надцатаго года сентября шест|надцатаго дня въ Сатанов|скомъ римско-католическомъ|приходскомъ костелѣ окрещенъ|младенецъ именемъ Анеля,|ксендзомъ Іоанномъ Ладыго,|мѣстнымъ настоятелемъ,|съ совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Юринецкой во-|лости Филипа и Маріи|изъ Середовъ Вытковъ, за|конныхъ супруговъ дочь ро|дившаяся одиннадцата-|го сентября, того же года|въ Иванковцахъ, Сатанов|скаго прихода.", "Воспріемника-|ми были: Иванъ|Вытка съ Гоно-|ратою Леона|Медвѣдя су|пругою."],
+   "data": "1914-09-11",
+   "data_aktu": "1914-09-16",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Aniela", "Wytka", "", "", "", ""],
+    ["ojciec", "Filip", "Wytka", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Wytka", "Sereda", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Wytka", "", "", "", ""],
+    ["chrzestna", "Honorata", "Miedwiedź", "", "", "żona Leona", ""]
+   ],
+   "uwagi": "Numer pierwotny 173 przekreślony, poprawiony czerwonym na 174. Mianownik Wytka według zapisu chrzestnego (Вытка). Nazwisko chrzestnej w księdze w dopełniaczu: Медвѣдя."
+  }
+ ],
+ "inne": ""
+}

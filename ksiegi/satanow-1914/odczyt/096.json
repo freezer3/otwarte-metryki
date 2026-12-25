@@ -1,0 +1,87 @@
+{
+ "strony": [96, 97],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "186",
+   "str": [96, 97],
+   "margines": "Лихвовъ",
+   "kolumny": ["", "109", "2", "8"],
+   "tekst": ["Тысяча девятьсотъ четырнад-|цатаго года октября восьмого|дня въ Сатановскомъ римско-|католическомъ приходскомъ Ко-|стелѣ окрещенъ младенецъ име-|немъ Елена, ксендзомъ Іоан-|номъ Ладыго, мѣстнымъ На-|стоятелемъ, съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Кузьминской|волости Антона и Доро-|ты изъ Свижихъ Лихвовъ,|законныхъ супруговъ дочь родив|шаяся второго октября то-|го же года въ Борщовкѣ,|Сатановскаго прихода.", "Воспріемниками|были: Иванъ Ве-|личка съ Анаста|сіею Войтѣха|Старуха супругою"],
+   "data": "1914-10-02",
+   "data_aktu": "1914-10-08",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Helena", "Lichwa", "", "", "", ""],
+    ["ojciec", "Antoni", "Lichwa", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Dorota", "Lichwa", "Świży", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Weliczka", "", "", "", ""],
+    ["chrzestna", "Anastazja", "Staruch", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Numer 186 przekreślony, poprawiony na czerwono na 187. Formy podstawowe nazwisk Lichwa (w księdze „Лихвовъ”), Świży („Свижихъ”) i Staruch („Старуха”, dopełniacz; możliwe też Starucha) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "187",
+   "str": [96, 97],
+   "margines": "Гольниковъ",
+   "kolumny": ["", "110", "3", "8"],
+   "tekst": ["Тысяча девятьсотъ четырнад-|цатаго года октября восьмого|дня въ Сатановскомъ римско-|католическомъ приходскомъ|костелѣ окрещенъ младенецъ|именемъ Ѳекла, ксендзомъ|Іоанномъ Ладыго, мѣстнымъ|Настоятелемъ, съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Кузьминской во-|лости Казимира и Ма-|ріанны изъ Воляниновъ[?]|Гольниковъ, законныхъ су-|пруговъ дочь родившаяся|третьяго октября того|же года въ Борщовкѣ, Са-|тановскаго прихода.", "Воспріемниками|были: Іосифъ|Гольникъ съ Ан|ною Ивана|Баса супругою"],
+   "data": "1914-10-03",
+   "data_aktu": "1914-10-08",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Tekla", "Golnik", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Golnik", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Golnik", "Wolanin", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Golnik", "", "", "", ""],
+    ["chrzestna", "Anna", "Bas", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Numer 187 przekreślony, poprawiony na czerwono na 188. Nazwisko panieńskie matki (Wolanin) – odczyt niepewny. Nazwisko chrzestnej w dopełniaczu „Баса”: Bas lub Basa."
+  },
+  {
+   "typ": "U",
+   "nr": "188",
+   "str": [96, 97],
+   "margines": "Бавровскихъ",
+   "kolumny": ["", "111", "3", "8"],
+   "tekst": ["Тысяча девятьсотъ четырнад-|цатаго года октября вось-|мого дня въ Сатановскомъ|римско-католическомъ при|ходскомъ костелѣ окрещенъ|младенецъ именемъ Маріан|на, ксендзомъ Іоанномъ Ла|дыго, мѣстнымъ настояте-|лемъ, съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Юринецкой во-|лости Ивана и Елизаве-|ты изъ Ясинскихъ Бав-|ровскихъ, законныхъ супру|говъ дочь родившаяся|третьяго октября того|же года въ Зверховцахъ,|Сатановскаго прихода.", "Воспріемниками|были: Иванъ Шо-|лдра съ Агнссою[?]|Іосифа Ясинскаго|супругою"],
+   "data": "1914-10-03",
+   "data_aktu": "1914-10-08",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Marianna", "Bawrowska", "", "", "", ""],
+    ["ojciec", "Jan", "Bawrowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Elżbieta", "Bawrowska", "Jasińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Szołdra", "", "", "", ""],
+    ["chrzestna", "Agnieszka", "Jasińska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Numer 188 przekreślony, poprawiony na czerwono na 189. Imię chrzestnej zapisane niewyraźnie, odczytane jako Agnieszka."
+  },
+  {
+   "typ": "U",
+   "nr": "189",
+   "str": [96, 97],
+   "margines": "Садовыхъ",
+   "kolumny": ["", "112", "2", "8"],
+   "tekst": ["Тысяча девятьсотъ четыр-|надцатаго года октября вось|мого дня въ Сатановскомъ рим|ско-католическомъ приход|скомъ костелѣ окрещенъ мла|денецъ именемъ Адольфи-|на, ксендзомъ Іоанномъ Ла-|дыго, мѣстнымъ настояте-|лемъ, съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Кузьминской|волости Каетана и|Анны изъ Повонскихъ[?] Са|довыхъ, законныхъ супруговъ|дочь родившаяся второго|октября того же года въ|Борщовкѣ, Сатановскаго|прихода.", "Воспріемниками|были: Каетанъ|Юха съ Павли-|ною Степана|Лисовика су-|пругою."],
+   "data": "1914-10-02",
+   "data_aktu": "1914-10-08",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Adolfina", "Sadowa", "", "", "", ""],
+    ["ojciec", "Kajetan", "Sadowy", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Sadowa", "Powońska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kajetan", "Jucha", "", "", "", ""],
+    ["chrzestna", "Paulina", "Lisowik", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Numer 189 przekreślony, poprawiony na czerwono na 190. Późniejsze dopiski niebieskim atramentem: pod datami „15 X” i „21 X” (daty nowego stylu) oraz „Выдано | спр. о рож[?] №80[?] | 30 I 69г” (wydano zaświadczenie o urodzeniu, 30 stycznia 1969). Nazwisko panieńskie matki (Powońska) – odczyt niepewny."
+  }
+ ],
+ "inne": ""
+}

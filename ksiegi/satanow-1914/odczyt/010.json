@@ -1,0 +1,87 @@
+{
+ "strony": [10, 11],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "13",
+   "str": [10, 11],
+   "margines": "Мыслицкихъ",
+   "kolumny": ["", "", "13", "26"],
+   "tekst": ["Тысяча девятьсотъ четырнадца-|таго года января двадцать ше-|стаго дня въ Сатановскомъ рим-|ско-католическомъ приходскомъ|костелѣ окрещенъ младенецъ име-|немъ Елена, ксендзомъ Іоанномъ|Ладыго, мѣстнымъ настояте-|лемъ, съ совершеніемъ всѣхъ обря-|довъ таинства.", "Крестьянъ Юринецкой волости|Аполинарія и Эмиліи изъ Соко-|ловскихъ Мыслицкихъ, закон-|ныхъ супруговъ дочь родившая-|ся двадцать пятаго января|того же года въ Сатановкѣ,|Сатановскаго прихода.", "Воспріемниками|были: Иванъ Будзикъ|съ Юзефиною Алек-|сандра Марцинов-|скаго супругою"],
+   "data": "1914-01-25",
+   "data_aktu": "1914-01-26",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Helena", "Myślicka", "", "", "", ""],
+    ["ojciec", "Apolinary", "Myślicki", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Emilia", "Myślicka", "Sokołowska", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Jan", "Budzik", "", "", "", ""],
+    ["chrzestna", "Józefina", "Marcinowska", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Rozbieżność daty urodzenia: w kolumnie liczbowej 13, w tekście 25 stycznia (przyjęto datę z tekstu)."
+  },
+  {
+   "typ": "U",
+   "nr": "14",
+   "str": [10, 11],
+   "margines": "Грелюсовъ",
+   "kolumny": ["", "", "25", "26"],
+   "tekst": ["Тысяча девятьсотъ четырнадца-|таго года января двадцать шесто-|го дня въ Сатановскомъ римско-|католическомъ приходскомъ ко-|стелѣ окрещенъ младенецъ име-|немъ Эмилія, ксендзомъ Іоан-|номъ Ладыго, мѣстнымъ насто-|ятелемъ, съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Юринецкой воло-|сти Михаила и Анны изъ|Дындаловъ Грелюсовъ, за-|конныхъ супруговъ дочь родивша-|яся двадцать пятаго января|того же года въ Бубновкѣ, Са-|тановскаго прихода", "Воспріемниками|были: Иванъ Бу-|рый съ Анелею|Петра Дындалы|супругою."],
+   "data": "1914-01-25",
+   "data_aktu": "1914-01-26",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Emilia", "Grelus", "", "", "", ""],
+    ["ojciec", "Michał", "Grelus", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Anna", "Grelus", "Dyndała", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Jan", "Bury", "", "", "", ""],
+    ["chrzestna", "Aniela", "Dyndała", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "W słowie „Крестьянъ” poprawka końcówki. Nazwisko „Грелюсовъ” może odpowiadać formie Grelus lub Greluś."
+  },
+  {
+   "typ": "U",
+   "nr": "15",
+   "str": [10, 11],
+   "margines": "Ницпановъ",
+   "kolumny": ["", "", "24", "26"],
+   "tekst": ["Тысяча девятьсотъ четырнадца-|таго года января двадцать шесто-|го дня въ Сатановскомъ римско|католическомъ приходскомъ ко-|стелѣ окрещенъ младенецъ име-|немъ Анна, ксендзомъ Іоан-|номъ Ладыго, мѣстнымъ насто-|ятелемъ, съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой воло-|сти Ивана и Маріанны изъ|Чечевичевъ Ницпановъ, за-|конныхъ супруговъ дочь родив-|шаяся двадцать четверта-|го января, того же года въ Буб-|новкѣ, Сатановскаго прихо-|да.", "Воспріемниками|были: Николай|Побутъ съ Анаста-|сіею Ивана Бураго|супругою"],
+   "data": "1914-01-24",
+   "data_aktu": "1914-01-26",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Anna", "Nicpan", "", "", "", ""],
+    ["ojciec", "Jan", "Nicpan", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Marianna", "Nicpan", "Czeczewicz", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Mikołaj", "Pobut", "", "", "", ""],
+    ["chrzestna", "Anastazja", "Bury", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem w kolumnach liczbowych, o wydaniu zaświadczenia: „Выдано | спр. о рож[?] 6 II[?] | № 41[?] | 18 I 64 г.[?]” (cyfry i data niepewne)."
+  },
+  {
+   "typ": "U",
+   "nr": "16",
+   "str": [10, 11],
+   "margines": "Зимныхъ",
+   "kolumny": ["", "", "26", "26"],
+   "tekst": ["Тысяча девятьсотъ четырнад-|цатаго года января двадцать|шестого дня въ Сатановскомъ рим-|ско-католическомъ приходскомъ|костелѣ, окрещенъ младенецъ име-|немъ Анна, ксендзомъ Іоанномъ|Ладыго, мѣстнымъ настояте-|лемъ, съ совершеніемъ всѣхъ обря-[?]|довъ таинства", "Крестьянъ Юринецкой воло-|сти Андрея и Розаліи изъ|Зимныхъ Лисовиковъ, закон-|ныхъ супруговъ дочь родившая-|ся двадцать шестого янва-|ря, того же года въ Сатанов-|кѣ, Сатановскаго прихода.", "Воспріемниками|были: Иванъ Зим-|ный съ Еленою|Ивана Грабовскаго|супругою."],
+   "data": "1914-01-26",
+   "data_aktu": "1914-01-26",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Anna", "Lisowik", "", "", "", ""],
+    ["ojciec", "Andrzej", "Lisowik", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Rozalia", "Lisowik", "Zimna", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Jan", "Zimny", "", "", "", ""],
+    ["chrzestna", "Helena", "Grabowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Rozbieżność nazwiska: na marginesie „Зимныхъ” (Zimny), w kolumnie rodziców „изъ Зимныхъ Лисовиковъ”, czyli nazwisko rodziców Lisowik, a Zimna to nazwisko panieńskie matki. Na marginesie wpisano zapewne omyłkowo nazwisko panieńskie matki albo w tekście przestawiono nazwiska; dziecko podano według kolumny rodziców."
+  }
+ ],
+ "inne": ""
+}

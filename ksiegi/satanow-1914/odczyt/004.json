@@ -1,0 +1,87 @@
+{
+ "strony": [4, 5],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "1",
+   "str": [4, 5],
+   "margines": "Новоселецкихъ",
+   "kolumny": ["", "1", "1", "1"],
+   "tekst": ["Тысяча девятьсотъ четырнадца|таго года января перваго дня|въ Сатановскомъ римско катол[...]|ческомъ приходскомъ костелѣ окр[...]|щенъ младенецъ именемъ Миха|лина. ксендзомъ Іоанномъ Лады|го, мѣстнымъ Настоятелемъ, съ|совершеніемъ всѣхъ обрядовъ та-|инства.", "Крестьянъ Юринецкой волости|Іосифа и Розаліи изъ Рудницкихъ|Новоселецкихъ, законныхъ су|пруговъ дочь родившаяся того|же года и дня въ Войтовинѣ[?],|Сатановскаго прихода.", "Воспріемниками бы|ли: Войтѣхъ Ду|шинскій[?] съ Агнесою|Петра Годованнаго|супругою."],
+   "data": "1914-01-01",
+   "data_aktu": "1914-01-01",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Michalina", "Nowosielecka", "", "", "", ""],
+    ["ojciec", "Józef", "Nowosielecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Nowosielecka", "Rudnicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wojciech", "Duszyński", "", "", "", ""],
+    ["chrzestna", "Agnieszka", "Godowanny", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska chrzestnego (Душинскій lub Дулинскій) oraz nazwy miejscowości (Войтовина). Końce wierszy na str. 4 częściowo niewidoczne przy grzbiecie."
+  },
+  {
+   "typ": "U",
+   "nr": "2",
+   "str": [4, 5],
+   "margines": "Свижихъ",
+   "kolumny": ["", "2", "3", "3"],
+   "tekst": ["Тысяча девятьсотъ четырнад|цатаго года января третьяго|дня въ Сатановскомъ римско[...]|толическомъ приходскомъ косте|лѣ окрещенъ младенецъ именемъ|Адольфина, ксендзомъ Іоанно[...]|Ладыго, мѣстнымъ настоятеле[...]|съ совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Кузьминской воло-|сти Ивана и Анны изъ Кобы|лянскихъ Свижихъ, законныхъ|супруговъ дочь родившаяся то|го же года января третьяго|дня въ Борщовкѣ, Сатановскаго|прихода.", "Воспріемниками бы-|ли: Павелъ Кобы-|лянскій съ Павли-|ною Антона Голь-|ника супругою."],
+   "data": "1914-01-03",
+   "data_aktu": "1914-01-03",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Adolfina", "Świży", "", "", "", ""],
+    ["ojciec", "Jan", "Świży", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Świży", "Kobylańska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Paweł", "Kobylański", "", "", "", ""],
+    ["chrzestna", "Paulina", "Golnik", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko w księdze w dopełniaczu liczby mnogiej (Свижихъ); forma mianownika Świży (Свижій) przyjęta. Końce wierszy na str. 4 częściowo niewidoczne przy grzbiecie."
+  },
+  {
+   "typ": "U",
+   "nr": "3",
+   "str": [4, 5],
+   "margines": "Кобылецкихъ",
+   "kolumny": ["1", "", "1", "5"],
+   "tekst": ["Тысяча девятьсотъ четырна[...]|цатаго года января пятаго|дня въ Сатановскомъ римско[...]|толическомъ приходскомъ кос[...]|лѣ окрещенъ младенецъ имене[...]|Іосифъ, ксендзомъ Іоанномъ|Ладыго[?], мѣстнымъ настояте-|[...]вершеніемъ всѣхъ обря|[...]", "Крестянъ Юринецкой воло|сти Ѳомы и Маріи изъ|Янцовскихъ[?] Кобылецкихъ,|законныхъ супруговъ. сынъ ро-|дившійся перваго января|того же года въ Сатановѣ,|Сатановскаго прихода", "Воспріемниками|были: Севестіанъ|Иваницкій съ Анe-|лею Іосифа Яб-|лонскаго супругою"],
+   "data": "1914-01-01",
+   "data_aktu": "1914-01-05",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Józef", "Kobylecki", "", "", "", ""],
+    ["ojciec", "Tomasz", "Kobylecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Kobylecka", "Jancowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Sebastian", "Iwanicki", "", "", "", ""],
+    ["chrzestna", "Aniela", "Jabłońska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Karta 4 rozdarta: brak końca tekstu o chrzcie. Niepewny odczyt nazwiska panieńskiego matki (Янцовскихъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "4",
+   "str": [4, 5],
+   "margines": "Бартощаковъ",
+   "kolumny": ["", "3", "2", "5"],
+   "tekst": ["[...]", "Крестьянъ Юринецкой во|лости Мартина и Анны|изъ Лисовиковъ Бартоща-|ковъ законныхъ супруговъ дочь|родившаяся второго янва-|ря того же года въ Спасов|кѣ Сатановскаго прихода.", "Воспріемниками|были: Іосифъ Яб-|лонскій съ Юзефою|Михаила Яблон|скаго супругою"],
+   "data": "1914-01-02",
+   "data_aktu": "1914-01-05",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["dziecko", "", "Bartoszczak", "", "", "", ""],
+    ["ojciec", "Marcin", "Bartoszczak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Bartoszczak", "Lisowik", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Jabłoński", "", "", "", ""],
+    ["chrzestna", "Józefa", "Jabłońska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Karta 4 wydarta: tekst o chrzcie stracony poza pojedynczymi literami na początku wierszy; imię dziecka (córka) nieznane. Data chrztu z kolumny liczbowej, miesiąc przyjęty według sąsiednich wpisów."
+  }
+ ],
+ "inne": ""
+}

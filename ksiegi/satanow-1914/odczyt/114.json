@@ -1,0 +1,87 @@
+{
+ "strony": [114, 115],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "~~222~~ 223",
+   "str": [114, 115],
+   "margines": "Лисовиковъ",
+   "kolumny": ["", "128", "8", "16"],
+   "tekst": ["Тысяча девятьсотъ четырнад-|цатаго года ноября шестнад-|цатаго дня въ Сатановскомъ|римско-католическомъ при-|ходскомъ костелѣ окрещенъ мла-|денецъ именемъ Елена, ксен-|дзомъ Іоанномъ Ладыго, мѣст-|нымъ настоятелемъ, съ совер-|шеніемъ всѣхъ обрядовъ та-|инства.", "Крестьянъ Юринецкой воло-|сти Ивана и Маріи изъ|Лисовиковъ Лисовиковъ за-|конныхъ супруговъ дочь родив-|шаяся восьмого ноября|того же года въ Богословкѣ,|Сатановскаго прихода.", "Воспріемниками|были: Мартинъ|Лисовикъ съ Ан-|тониной Анто-|на Лисовика су-|пругой"],
+   "data": "1914-11-08",
+   "data_aktu": "1914-11-16",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Helena", "Lisowik", "", "", "", ""],
+    ["ojciec", "Jan", "Lisowik", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Maria", "Lisowik", "Lisowik", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Marcin", "Lisowik", "", "", "", ""],
+    ["chrzestna", "Antonina", "Lisowik", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Numer 222 przekreślony i poprawiony czerwonym atramentem na 223."
+  },
+  {
+   "typ": "U",
+   "nr": "~~223~~ 224",
+   "str": [114, 115],
+   "margines": "Пентаковъ",
+   "kolumny": ["", "129", "16", "17"],
+   "tekst": ["Тысяча девятьсотъ четырнад-|цатаго года ноября семнад-|цатаго дня въ Сатановскомъ|римско-католическомъ при-|ходскомъ костелѣ окрещенъ|младенецъ именемъ Анеля|ксендзомъ Іоанномъ Ладыго,|мѣстнымъ настоятелемъ, съ|совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Юринецкой во-|лости Николая и Марі-|анны изъ Совѣцкихъ[?] Пен-|таковъ законныхъ супруговъ|дочь родившаяся шестнад-|цатаго ноября того же го-|да въ Жаглевкѣ[?], Сатанов-|скаго прихода.", "Воспріемниками|были: Николай|Грудецкій съ|Агнесой[?] Антона|Грудецкаго суп-|ругой"],
+   "data": "1914-11-16",
+   "data_aktu": "1914-11-17",
+   "miejsce": "Żaglewka [?]",
+   "osoby": [
+    ["dziecko", "Aniela", "Pentak", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Pentak", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Marianna", "Pentak", "Sowiecka [?]", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Mikołaj", "Grudecki", "", "", "", ""],
+    ["chrzestna", "Agnieszka [?]", "Grudecka", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Numer 223 przekreślony i poprawiony czerwonym atramentem na 224. Niepewny odczyt nazwiska panieńskiego matki (Совѣцкихъ), nazwy miejscowości (Жаглевкѣ) i imienia chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "~~224~~ 225",
+   "str": [114, 115],
+   "margines": "Кухаровъ",
+   "kolumny": ["95", "", "16", "16"],
+   "tekst": ["Тысяча девятьсотъ четырнад-|цатаго года ноября шест-|надцатаго дня въ Сатанов-|скомъ римско-католическомъ|приходскомъ костелѣ окрещенъ|младенецъ именемъ Станис-|лавъ, ксендзомъ Іоанномъ|Ладыго, мѣстнымъ насто-|ятелемъ, съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской|волости Ивана и Фелик-|сы изъ Юховъ Кухаровъ,|законныхъ супруговъ сынъ ро-|дившійся шестнадцата-|го ноября того же года въ|Борщовкѣ, Сатановскаго|прихода", "Воспріемниками|были: Иванъ Ко-|моса[?] съ Маріей|Романа Госло-[?]|ника[?] супругой"],
+   "data": "1914-11-16",
+   "data_aktu": "1914-11-16",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Kuchar", "", "", "", ""],
+    ["ojciec", "Jan", "Kuchar", "", "", "włościanin", "gmina Kuźmińska"],
+    ["matka", "Feliksa", "Kuchar", "Juch", "", "włościanka", "gmina Kuźmińska"],
+    ["chrzestny", "Jan", "Komosa [?]", "", "", "", ""],
+    ["chrzestna", "Maria", "Goslonik [?]", "", "", "żona Romana", ""]
+   ],
+   "uwagi": "Numer 224 przekreślony i poprawiony czerwonym atramentem na 225. Niepewny odczyt nazwisk chrzestnych (Комоса, Гослоника)."
+  },
+  {
+   "typ": "U",
+   "nr": "~~225~~ 226",
+   "str": [114, 115],
+   "margines": "Нагурныхъ",
+   "kolumny": ["", "130", "15", "16"],
+   "tekst": ["Тысяча девятьсотъ четыр-|надцатаго года ноября шест-|надцатаго дня, въ Сатанов-|скомъ римско-католическомъ|приходскомъ костелѣ окре-|щенъ младенецъ именемъ|Эмилія, ксендзомъ Іо-|анномъ Ладыго, мѣстнымъ|настоятелемъ, съ соверше-|ніемъ всѣхъ обрядовъ та-|инства.", "Крестьянъ Юринецкой во-|лости Франциска и Ма-|ріи изъ Крамаровъ На-|урныхъ[?], законныхъ супру-|говъ дочь родившаяся пят-|надцатаго ноября того|же года въ Войтовинѣ[?],|Сатановскаго прихода.", "Воспріемника-|ми были: Ѳома|Зыдякъ[?] съ Розаліей|Николая Дро-|горуба[?] супругой"],
+   "data": "1914-11-15",
+   "data_aktu": "1914-11-16",
+   "miejsce": "Wojtowina [?]",
+   "osoby": [
+    ["dziecko", "Emilia", "Nagórna", "", "", "", ""],
+    ["ojciec", "Franciszek", "Nagórny", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Maria", "Nagórna", "Kramar", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Tomasz", "Zydiak [?]", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Drogorub [?]", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Numer 225 przekreślony i poprawiony czerwonym atramentem na 226. Nazwisko na marginesie: Нагурныхъ, w kolumnie rodziców wygląda na На-|урныхъ (bez г). Późniejsze dopiski niebieskim atramentem: «28 XI» (data urodzenia według nowego stylu) oraz «Выдано спр. о рож № 206 24 I-68» (wydano zaświadczenie o urodzeniu; miesiąc niepewny). Imię Эмилія i nazwisko Крамаровъ podkreślone na czerwono. Niepewny odczyt nazwisk chrzestnych (Зыдякъ, Дрогоруба) i nazwy miejscowości."
+  }
+ ],
+ "inne": ""
+}

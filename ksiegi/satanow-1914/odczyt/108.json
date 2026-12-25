@@ -1,0 +1,86 @@
+{
+ "strony": [108, 109],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "~~210~~ 211",
+   "str": [108, 109],
+   "margines": "Ицзвѣровъ[?]",
+   "kolumny": ["88", "", "2", "3"],
+   "tekst": ["Тысяча девятьсотъ четырнад-|цатаго года ноября третьяго|дня въ Сатановскомъ римско-ка-|толическомъ приходскомъ костелѣ|окрещенъ младенецъ именемъ|Станиславъ, Ксендзомъ Іоанномъ|Ладыго, мѣстнымъ настояте|лемъ, съ совершеніемъ всѣхъ обря|довъ таинства.", "Крестьянъ Юринецкой во-|лости Іосифа и Елены изъ|Новоселецкихъ Ицзвѣровъ[?],|законныхъ супруговъ сынъ ро-|дившійся второго ноября|того же года въ Бубновкѣ,|Сатановскаго прихода.", "Воспріемниками|были: Иванъ Но-|воселецкій съ Люд|викою Викентія|Муляра супру|гою"],
+   "data": "1914-11-02",
+   "data_aktu": "1914-11-03",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Iczwir[?]", "", "", "", ""],
+    ["ojciec", "Józef", "Iczwir[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Helena", "Iczwir[?]", "Nowosielecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Nowosielecki", "", "", "", ""],
+    ["chrzestna", "Ludwika", "Mular", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Numer 210 przekreślony, poprawiony czerwonym atramentem na 211. Nazwisko dziecka i ojca odczytane niepewnie, środkowe litery niejasne na marginesie i w kolumnie rodziców (Ицзвѣровъ, możliwe też Ицывѣровъ lub Цизвѣровъ); forma polska przybliżona."
+  },
+  {
+   "typ": "U",
+   "nr": "~~211~~ 212",
+   "str": [108, 109],
+   "margines": "Карась",
+   "kolumny": ["", "123", "7", "8"],
+   "tekst": ["Тысяча девятьсотъ четырнад|цатаго года ноября восьмого|дня въ Сатановскомъ римско|католическомъ приходскомъ|костелѣ окрещенъ младенецъ име|немъ Ядвига, Ксендзомъ Іо-|анномъ Ладыго, мѣстнымъ|настоятелемъ, съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянки Юринецкой во-|лости Ядвиги Антоновны|Карась незамужней ма-|тери дочь родившаяся седь|мого ноября того же года|въ Сатановкѣ, Сатанов-|скаго прихода.", "Воспріемниками|были: Иванъ Гер-[?]|манъ съ Софіею|Михалюковою"],
+   "data": "1914-11-07",
+   "data_aktu": "1914-11-08",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Jadwiga", "Karaś", "", "", "", ""],
+    ["matka", "Jadwiga", "Karaś", "", "", "włościanka, panna, córka Antoniego", "gmina Juryńce"],
+    ["chrzestny", "Jan", "German[?]", "", "", "", ""],
+    ["chrzestna", "Zofia", "Michaluk", "", "", "", ""]
+   ],
+   "uwagi": "Dziecko nieślubne; pod numerem dopisek «незак. р.». Numer 211 przekreślony, poprawiony czerwonym atramentem na 212. Nazwisko chrzestnego niepewne (Германъ), pierwsza sylaba poprawiana."
+  },
+  {
+   "typ": "U",
+   "nr": "~~212~~ 213",
+   "str": [108, 109],
+   "margines": "Заричныхъ",
+   "kolumny": ["89", "", "7", "9"],
+   "tekst": ["Тысяча девятьсотъ четырна[?]|цатаго года ноября девятаго|дня въ Сатановскомъ римско|католическомъ приходскомъ|костелѣ окрещенъ младенецъ|именемъ Мартинъ, Ксендзомъ|Іоанномъ Ладыго, мѣстнымъ|настоятелемъ, съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой во-|лости Антона и Марга|риты изъ Сохарскихъ За-|ричныхъ, законныхъ суп|руговъ сынъ родившійся|седьмого ноября того же|года въ Ксенжовкѣ[?], Сата-|новскаго прихода.", "Воспріемниками|были: Іосифъ Бар-[?]|тощакъ съ Еввою|Ивана Юзвика[?]|супругою"],
+   "data": "1914-11-07",
+   "data_aktu": "1914-11-09",
+   "miejsce": "Ksienżówka[?]",
+   "osoby": [
+    ["dziecko", "Marcin", "Zariczny", "", "", "", ""],
+    ["ojciec", "Antoni", "Zariczny", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Małgorzata", "Zariczna", "Socharska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Bartoszczak[?]", "", "", "", ""],
+    ["chrzestna", "Ewa", "Juzwik[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Numer 212 przekreślony, poprawiony czerwonym atramentem na 213. Niepewne odczytanie nazwisk chrzestnych (Бартощакъ lub Бортощакъ; Юзвика) oraz nazwy miejscowości. Końce wierszy lewej strony wchodzą w zszycie."
+  },
+  {
+   "typ": "U",
+   "nr": "~~213~~ 214",
+   "str": [108, 109],
+   "margines": "Зызаковъ[?]",
+   "kolumny": ["", "124", "7", "9"],
+   "tekst": ["Тысяча девятьсотъ четыр|надцатаго года ноября девя-|таго дня въ Сатановскомъ|римско-католическомъ при|ходскомъ костелѣ окрещенъ|младенецъ именемъ Марі|анна, Ксендзомъ Іоанномъ|Ладыго, мѣстнымъ Настоя|телемъ, съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волос-|ти Франциска и Марга-|риты изъ Зызяковъ Зызя|ковъ, законныхъ супруговъ|дочь родившаяся седьмого|ноября того же года въ|Войтовинѣ[?], Сатановскаго|прихода.", "Воспріемниками|были: Николай|Мазуръ съ Анас-|тасіею Ивана|Новоселецкаго|супругою"],
+   "data": "1914-11-07",
+   "data_aktu": "1914-11-09",
+   "miejsce": "Wojtowina[?]",
+   "osoby": [
+    ["dziecko", "Marianna", "Zyziak", "", "", "", ""],
+    ["ojciec", "Franciszek", "Zyziak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Małgorzata", "Zyziak", "Zyziak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Mazur", "", "", "", ""],
+    ["chrzestna", "Anastazja", "Nowosielecka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Numer 213 przekreślony, poprawiony czerwonym atramentem na 214. Na marginesie nazwisko wygląda na Зызаковъ, w kolumnie rodziców Зызяковъ. Nazwisko panieńskie matki takie samo jak nazwisko męża. Nazwa miejscowości niepewna."
+  }
+ ],
+ "inne": ""
+}

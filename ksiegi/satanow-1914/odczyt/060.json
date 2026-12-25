@@ -1,0 +1,87 @@
+{
+ "strony": [60, 61],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "113",
+   "str": [60, 61],
+   "margines": "Повонскихъ",
+   "kolumny": ["", "65", "3", "6"],
+   "tekst": ["Тысяча девятьсотъ четырнад|цатаго года іюля шестого|дня въ Сатановскомъ рим-|ско-католическомъ приход-|скомъ костелѣ окрещенъ мла-|денецъ именемъ Агата, ксен-|дзомъ Іоанномъ Ладыго,|мѣстнымъ Настоятелемъ|съ совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Кузьминской|волости Николая и Анε-[?]|ли изъ Куфлевъ[?] Повон-|скихъ, законныхъ супру-|говъ дочь родившаяся треть-|яго іюля того же года въ|Радковцѣ, Сатановскаго|прихода.", "Воспріемниками|были: Михаилъ|Грехъ[?] съ Анною|Антона Кошал-[?]|ки супругою."],
+   "data": "1914-07-03",
+   "data_aktu": "1914-07-06",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Agata", "Powońska", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Powoński", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Aniela", "Powońska", "Kuflew", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Grech", "", "", "", ""],
+    ["chrzestna", "Anna", "Koszałka", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Późniejsze dopiski niebieskim atramentem: daty nowego stylu 16/VII i 19/VII oraz «Выдано спр. о рожд. № 283 8/IV-69г.» (odczyt roku niepewny). Imię matki niewyraźne (Анели lub podobnie). Niepewny odczyt nazwisk: panieńskie matki Куфлевъ (możliwe Kuflew lub Kufel), chrzestny Грехъ, chrzestna Кошалки (możliwe Комалки)."
+  },
+  {
+   "typ": "U",
+   "nr": "114",
+   "str": [60, 61],
+   "margines": "Пивонскихъ",
+   "kolumny": ["49", "", "3", "6"],
+   "tekst": ["Тысяча девятьсотъ четырнад-|цатаго года іюля шестого дня|въ Сатановскомъ римско-като|лическомъ приходскомъ костелѣ|окрещенъ младенецъ именемъ|Брониславъ, ксендзомъ Іоан|номъ Ладыго, мѣстнымъ на-|стоятелемъ, съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Юринецкой во-|лости Михаила и Эми-|ліи изъ Величковъ Пи-|вонскихъ, законныхъ су-|пруговъ сынъ родившійся|третьяго іюля того же го-|да въ Борщовкѣ[?], Сата-|новскаго прихода.", "Воспріемниками|были: Иванъ Гар-|никъ[?] съ Маріею|Степана Лихвы|супругою."],
+   "data": "1914-07-03",
+   "data_aktu": "1914-07-06",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Piwoński", "", "", "", ""],
+    ["ojciec", "Michał", "Piwoński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Emilia", "Piwońska", "Wieliczko", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Garnik", "", "", "", ""],
+    ["chrzestna", "Maria", "Lichwa", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko chrzestnego Гарникъ i nazwa miejscowości Борщовкѣ. Nazwisko panieńskie matki w dopełniaczu l. mn. (Величковъ), możliwa forma Wieliczko lub Wieliczek."
+  },
+  {
+   "typ": "U",
+   "nr": "115",
+   "str": [60, 61],
+   "margines": "Смолинскихъ",
+   "kolumny": ["", "66", "6", "7"],
+   "tekst": ["Тысяча девятьсотъ четырнад-|цатаго года іюля седьмого|дня въ Сатановскомъ римско-|католическомъ приходскомъ|костелѣ окрещенъ младенецъ|именемъ Франциска, ксен-|дзомъ Іоанномъ Ладыго, мѣ-|стнымъ настоятелемъ, съ|совершеніемъ всѣхъ обрядовъ|таинства", "Крестьянъ Юринецкой во-|лости Александра и|Маріанны изъ Яблонс-|кихъ Смолинскихъ, за-|конныхъ супруговъ дочь ро-|дившаяся шестого іюля|того же года въ Сатанов-|кѣ, Сатановскаго прихода", "Воспріемниками|были: Матвѣй|Чернявскій съ|Анною Игнатія|Сохацкаго су-|пругою"],
+   "data": "1914-07-06",
+   "data_aktu": "1914-07-07",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Franciszka", "Smolińska", "", "", "", ""],
+    ["ojciec", "Aleksander", "Smoliński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Smolińska", "Jabłońska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mateusz", "Czerniawski", "", "", "", ""],
+    ["chrzestna", "Anna", "Sochacka", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Późniejsze dopiski niebieskim atramentem: daty nowego stylu 19/VII i 20/VII oraz «Выдано спр. о рожд. № 122 27/VI-62.» (odczyt numeru i daty niepewny)."
+  },
+  {
+   "typ": "U",
+   "nr": "116",
+   "str": [60, 61],
+   "margines": "Чернявскихъ",
+   "kolumny": ["", "67", "11", "13"],
+   "tekst": ["Тысяча девятьсотъ четырнад|цатаго года іюля тринад|цатаго дня въ Сатановскомъ|римско-католическомъ при-|ходскомъ костелѣ окрещенъ|младенецъ именемъ Верони-|ка, ксендзомъ Іоанномъ Ла-|дыго, мѣстнымъ Настояте-|лемъ, съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Юринецкой|волости Илія[?] и Мар-|целины изъ Смолинскихъ|Чернявскихъ, законныхъ|супруговъ дочь родившаяся|одиннадцатаго іюля|того же года въ Сатанов-|кѣ, Сатановскаго при-|хода.", "Воспріемника-|ми были: Иванъ|Новакъ съ Елиза-|ветою Ивана|Сохи супругою"],
+   "data": "1914-07-11",
+   "data_aktu": "1914-07-13",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Weronika", "Czerniawska", "", "", "", ""],
+    ["ojciec", "Eliasz", "Czerniawski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marcelina", "Czerniawska", "Smolińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Nowak", "", "", "", ""],
+    ["chrzestna", "Elżbieta", "Socha", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię ojca (Илія) odczytane niepewnie."
+  }
+ ],
+ "inne": ""
+}

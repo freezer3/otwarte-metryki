@@ -1,0 +1,87 @@
+{
+ "strony": [54, 55],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "101",
+   "str": [54, 55],
+   "margines": "Мервовъ",
+   "kolumny": ["", "", "21", "22"],
+   "tekst": ["Тысяча девятосотъ четырнадца|таго года іюня двадцать вто-|рого дня въ Сатановскомъ|римско-католическомъ при-|ходскомъ костелѣ окрещенъ мла|денецъ именемъ Іосифъ, ксен-|дзомъ Іоанномъ Ладыго, мѣ|стнымъ настоятелемъ, съ со-|вершеніемъ всѣхъ обрядовъ та-|инства.", "Крестьянъ Юринецкой во-|лости Мартина и Роза-|ліи изъ Колодзейскихъ|Мервовъ, законныхъ супру|говъ сынъ родившійся двад-|цать перваго іюня того|же года въ Войтовинѣ,|Сатановскаго прихода", "Воспріемниками|были: Казимиръ|Войцѣховскій съ|Анастасіею Ива|на Новоселецкаго|супругою"],
+   "data": "1914-06-21",
+   "data_aktu": "1914-06-22",
+   "miejsce": "Wójtowina",
+   "osoby": [
+    ["dziecko", "Józef", "Merwa", "", "", "", ""],
+    ["ojciec", "Marcin", "Merwa", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Rozalia", "Merwa", "Kołodziejska", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Kazimierz", "Wojciechowski", "", "", "", ""],
+    ["chrzestna", "Anastazja", "Nowosielecka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko w księdze tylko w dopełniaczu l. mn. (Мервовъ); forma mianownika Merwa niepewna (możliwe też Merw). Nazwa miejscowości Войтовина w formie polskiej przybliżona."
+  },
+  {
+   "typ": "U",
+   "nr": "102",
+   "str": [54, 55],
+   "margines": "Вонковичевъ",
+   "kolumny": ["", "", "21", "22"],
+   "tekst": ["Тысяча девятосотъ четырнад|цатаго года іюня двадцать вто|рого дня въ Сатановскомъ рим-|ско-католическомъ приход-|скомъ костелѣ окрещенъ мла-|денецъ именемъ Викторія,|ксендзомъ Іоанномъ Ладыго,|мѣстнымъ Настоятелемъ, съ|совершеніемъ всѣхъ обрядовъ та-|инства.", "Крестьянъ Кузьминской|волости Якова и Анны изъ|Кухаровъ Вонковичевъ|законныхъ супруговъ дочь|родившаяся двадцать|перваго іюня того же го|да въ Борщовкѣ, Сата-|новскаго прихода.", "Воспріемниками|были Яковъ Голь-|никъ съ Маріан|ною Ивана Сѣ-|ка супругою."],
+   "data": "1914-06-21",
+   "data_aktu": "1914-06-22",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Wonkowicz", "", "", "", ""],
+    ["ojciec", "Jakub", "Wonkowicz", "", "", "włościanin", "gmina kuźmińska"],
+    ["matka", "Anna", "Wonkowicz", "Kuchar", "", "włościanka", "gmina kuźmińska"],
+    ["chrzestny", "Jakub", "Golnik", "", "", "", ""],
+    ["chrzestna", "Marianna", "Sik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej w księdze w dopełniaczu: Сѣка; mianownik niepewny (Sik, Siek lub Sieka). Nazwisko panieńskie matki w dopełniaczu l. mn. (Кухаровъ): Kuchar lub Kucharów."
+  },
+  {
+   "typ": "U",
+   "nr": "103",
+   "str": [54, 55],
+   "margines": "Лисовиковъ",
+   "kolumny": ["", "", "18", "22"],
+   "tekst": ["Тысяча девятосотъ четырнад|цатаго года іюня двадцать|второго дня въ Сатановскомъ|римско-католическомъ при-|ходскомъ костелѣ, окрещенъ|младенецъ именемъ Верони-|ка, ксендзомъ Іоанномъ Лады-|го, мѣстнымъ настоятелемъ,|съ совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Юринецкой во-|лости Мартина и Роза-|ліи изъ Калитовъ Лисо-|виковъ, законныхъ супру-|говъ дочь родившаяся во-|семнадцатаго іюня то-|го же года въ Богословкѣ,|Сатановскаго прихода.", "Воспріемниками|были: Александръ|Лисовикъ, съ Ма-|ріанною Нико-|лая Рачинскаго|супругою."],
+   "data": "1914-06-18",
+   "data_aktu": "1914-06-22",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Weronika", "Lisowik", "", "", "", ""],
+    ["ojciec", "Marcin", "Lisowik", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Rozalia", "Lisowik", "Kalita", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Aleksander", "Lisowik", "", "", "", ""],
+    ["chrzestna", "Marianna", "Raczyńska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki w dopełniaczu l. mn. (Калитовъ): Kalita lub Kalit."
+  },
+  {
+   "typ": "U",
+   "nr": "104",
+   "str": [54, 55],
+   "margines": "Бобелевъ",
+   "kolumny": ["", "", "20", "22"],
+   "tekst": ["Тысяча девятосотъ четыр|надцатаго года іюня двад-|цать второго дня въ Сатанов|скомъ римско-католическомъ|приходскомъ костелѣ окре|щенъ младенецъ Юзефа,|ксендзомъ Іоанномъ Лады-|го, мѣстнымъ Настояте|лемъ, съ совершеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ Юринецкой|волости Владислава и|Елисаветы изъ Яблон-|скихъ Бобелевъ, закон-|ныхъ супруговъ дочь ро-|дившаяся двадцата-|го іюня того же года|въ Ксенжовкѣ, Сата-|новскаго прихода.", "Воспріемника-|ми были: Іосифъ|Середа съ Роза-|ліею Никодима|Тыки супругою"],
+   "data": "1914-06-20",
+   "data_aktu": "1914-06-22",
+   "miejsce": "Księżówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Bobel", "", "", "", ""],
+    ["ojciec", "Władysław", "Bobel", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Elżbieta", "Bobel", "Jabłońska", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Józef", "Sereda", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Tyka", "", "", "żona Nikodema", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem w kolumnach liczbowych: „13/3 VII[?] 5 [...] Выдано спр. о рожд.[?] № 620 6 III-68 г.” (wydano zaświadczenie o urodzeniu, 6 marca 1968). Imię Юзефа podkreślone na czerwono. Nazwisko w dopełniaczu l. mn. (Бобелевъ): Bobel lub Bobela."
+  }
+ ],
+ "inne": ""
+}

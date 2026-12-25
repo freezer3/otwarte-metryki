@@ -1,0 +1,87 @@
+{
+ "strony": [104, 105],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "~~202~~ 203",
+   "str": [104, 105],
+   "margines": "Дрогихъ",
+   "kolumny": ["", "118", "23", "26"],
+   "tekst": ["Тысяча девятьсотъ четырнад|цатаго года октября двадцать|шестого дня въ Сатановскомъ|римско-католическомъ приход|скомъ костелѣ окрещенъ младе-|нецъ именемъ Юліанна, ксендзо[?]|Іоанномъ Ладыго, мѣстнымъ на|стоятелемъ, съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Кузьминской во|лости Андрея и Елены изъ|Ферензовъ Дрогихъ, закон-|ныхъ супруговъ дочь родивша-|яся двадцать третьяго ок-|тября того же года въ Рад|ковицѣ, Сатановскаго при-|хода.", "Воспріемниками|были: Петръ Ку|харъ съ Анною|Ивана Велички|супругою."],
+   "data": "1914-10-23",
+   "data_aktu": "1914-10-26",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Julianna", "Drogi", "", "", "", ""],
+    ["ojciec", "Andrzej", "Drogi", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Helena", "Drogi", "Ferenz", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Piotr", "Kuchar", "", "", "", ""],
+    ["chrzestna", "Anna", "Wieliczka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Numer 202 przekreślony, czerwonym poprawiony na 203. Nazwisko w księdze tylko w dopełniaczu liczby mnogiej (Дрогихъ): mianownik Drogi albo Drogich. Miejscowość zapisana „Радковицѣ”, forma polska Radkowce niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "~~203~~ 204",
+   "str": [104, 105],
+   "margines": "Пастернаковъ",
+   "kolumny": ["85", "", "22", "26"],
+   "tekst": ["Тысяча девятьсотъ четырнадца|таго года октября двадцать|шестого дня въ Сатановскомъ|римско-католическомъ при-|ходскомъ костелѣ окрещенъ мла-|денецъ именемъ Альбинъ, ксен|дзомъ Іоанномъ Ладыго, мѣст|нымъ Настоятелемъ, съ совер-|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской во|лости Войтѣха и Верони-|ки изъ Юховъ Пастерна-|ковъ, законныхъ супруговъ сынъ|родившійся двадцать вто-|рого октября того же года|въ Борщовкѣ, Сатановскаго|прихода", "Воспріемниками|были: Иванъ Ви-|рикъ[?] съ Маріан-|ною Михаила|Старуха супругою"],
+   "data": "1914-10-22",
+   "data_aktu": "1914-10-26",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Albin", "Pasternak", "", "", "", ""],
+    ["ojciec", "Wojciech", "Pasternak", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Weronika", "Pasternak", "Juch", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Wiryk", "", "", "", ""],
+    ["chrzestna", "Marianna", "Starucha", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Numer 203 przekreślony, czerwonym poprawiony na 204. Późniejszy dopisek fioletowym ołówkiem lub atramentem w kolumnach liczbowych: „видано | свід. рожд. | № 63 [?] | 20 III [...]” (wydano świadectwo urodzenia; rok i podpis nieczytelne). Pod datami dopisane przeliczenie na nowy styl: „13 | XI [?] | 3 [?]” i „13 | 6 XI [?]”. Nazwisko chrzestnego Wiryk niepewne. Nazwisko panieńskie matki w dopełniaczu „Юховъ”: Juch albo Jucha."
+  },
+  {
+   "typ": "U",
+   "nr": "~~204~~ 205",
+   "str": [104, 105],
+   "margines": "Кухаровъ",
+   "kolumny": ["86", "", "25", "26"],
+   "tekst": ["Тысяча девятьсотъ четырнад|цатаго года октября двадцать|шестого дня въ Сатановскомъ рим|ско-католическомъ приходскомъ|костелѣ окрещенъ младенецъ|именемъ Степанъ ксендзомъ Іо[?]|анномъ Ладыго мѣстнымъ На|стоятелемъ, съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской во-|лости Ивана и Франциски|изъ Сѣковъ Кухаровъ закон-|ныхъ супруговъ сынъ родив-|шійся двадцать пятаго|октября того же года въ|Борщовкѣ, Сатановскаго|прихода.", "Воспріемниками|были: Михаилъ|Драла съ Феклою[?]|Іосифа Дралы|супругою"],
+   "data": "1914-10-25",
+   "data_aktu": "1914-10-26",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Szczepan", "Kuchar", "", "", "", ""],
+    ["ojciec", "Jan", "Kuchar", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Kuchar", "Sik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Drala", "", "", "", ""],
+    ["chrzestna", "Tekla", "Drala", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Numer 204 przekreślony, czerwonym poprawiony na 205. Nazwisko panieńskie matki w dopełniaczu „Сѣковъ”: Sik, Siek albo Sieka, forma niepewna. Imię chrzestnej (Tekla) niepewne, pierwsza litera niewyraźna. Drobne uszkodzenie na brzegu strony 104 przy imieniu księdza."
+  },
+  {
+   "typ": "U",
+   "nr": "~~205~~ 206",
+   "str": [104, 105],
+   "margines": "Кубиновъ",
+   "kolumny": ["", "119", "25", "26"],
+   "tekst": ["Тысяча девятьсотъ четырнад|цатаго года октября двадцать|шестого дня въ Сатановскомъ|римско-католическомъ при-|ходскомъ Костелѣ окрещенъ|младенецъ именемъ Фран-|циска, ксендзомъ Іоанномъ|Ладыго, мѣстнымъ настоя-|телемъ съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Кузьминской|волости Ивана и Юзефы|изъ Кошалковъ[?] Куби-|новъ, законныхъ супруговъ|дочь родившаяся двадцать|пятаго октября того же|года въ Борщовкѣ, Са-|тановскаго прихода.", "Воспріемниками|были: Николай|Гарникъ съ|Маріанною Ива|на Волянина|супругою."],
+   "data": "1914-10-25",
+   "data_aktu": "1914-10-26",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Franciszka", "Kubin", "", "", "", ""],
+    ["ojciec", "Jan", "Kubin", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Józefa", "Kubin", "Koszałka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Garnik", "", "", "", ""],
+    ["chrzestna", "Marianna", "Wolanin", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Numer 205 przekreślony, czerwonym poprawiony na 206. Nazwisko panieńskie matki niepewne: „Кошалковъ” lub „Комалковъ” (Koszałka, Koszałek albo Komalek). Nazwisko Kubin odtworzone z dopełniacza „Кубиновъ”, możliwe też Kubina."
+  }
+ ],
+ "inne": ""
+}

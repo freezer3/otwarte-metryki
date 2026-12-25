@@ -1,0 +1,87 @@
+{
+ "strony": [100, 101],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "195",
+   "str": [100, 101],
+   "margines": "Лисовиковъ",
+   "kolumny": ["", "114", "9", "12"],
+   "tekst": ["Тысяча девятьсотъ четырнад-|цатаго года октября двѣнадцата-|го дня въ Сатановскомъ римско-ка-|толическомъ приходскомъ косте-|лѣ окрещенъ младенецъ именемъ|Юзефа, ксендзомъ Іоанномъ|Ладыго мѣстнымъ настояте-|лемъ, съ совершеніемъ всѣхъ обря-|довъ таинства.", "Крестьянъ Юринецкой во-|лости Александра и Ан-|тонины изъ Рудницкихъ|Лисовиковъ, законныхъ су-|пруговъ дочь родившаяся де-|вятаго октября того же|года въ Богословкѣ, Сата-|новскаго прихода.", "Воспріемниками|были: Мартинъ|Бартощакъ съ|Агнесою Ивана|Зимнаго супру-|гою."],
+   "data": "1914-10-09",
+   "data_aktu": "1914-10-12",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Lisowik", "", "", "", ""],
+    ["ojciec", "Aleksander", "Lisowik", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Lisowik", "Rudnicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marcin", "Bartoszczak", "", "", "", ""],
+    ["chrzestna", "Agnieszka", "Zimna", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Numer pierwotny 194 przekreślony, poprawiony czerwonym atramentem na 195. Nazwisko chrzestnego w oryginale: Бартощакъ."
+  },
+  {
+   "typ": "U",
+   "nr": "196",
+   "str": [100, 101],
+   "margines": "Величковъ",
+   "kolumny": ["81", "", "8", "12"],
+   "tekst": ["Тысяча девятьсотъ четырнад-|цатаго года октября двѣнад-|цатаго дня въ Сатановскомъ|римско-католическомъ при-|ходскомъ костелѣ окрещенъ|младенецъ именемъ Иванъ,|ксендзомъ Іоанномъ Ладыго,|мѣстнымъ настоятелемъ, съ|совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Юринецкой во-|лости Ивана и Ѳеклы изъ|Греховъ Величковъ, закон-|ныхъ супруговъ сынъ ро-|дившійся восьмого октяб-|ря того же года въ Борщов-|кѣ, Сатановскаго прихода.", "Воспріемниками|были: Антонъ Лих-|ва съ Францишкою|Каетана Лихвы|супругою."],
+   "data": "1914-10-08",
+   "data_aktu": "1914-10-12",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Jan", "Wieliczko", "", "", "", ""],
+    ["ojciec", "Jan", "Wieliczko", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Tekla", "Wieliczko", "Grech", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Lichwa", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Lichwa", "", "", "żona Kajetana", ""]
+   ],
+   "uwagi": "Numer pierwotny 195 przekreślony, poprawiony czerwonym atramentem na 196. Nazwisko zapisane tylko w dopełniaczu l.mn. (Величковъ), mianownik może brzmieć Wieliczko lub Wieliczek; podobnie nazwisko panieńskie matki (Греховъ): Grech lub Grecha."
+  },
+  {
+   "typ": "U",
+   "nr": "197",
+   "str": [100, 101],
+   "margines": "Домбровскихъ",
+   "kolumny": ["82", "", "5", "12"],
+   "tekst": ["Тысяча девятьсотъ четыр-|надцатаго года октября двѣ-|надцатаго дня въ Сатановс-|комъ римско-католическомъ|приходскомъ костелѣ, окрещенъ|младенецъ именемъ Антонъ,|ксендзомъ Іоанномъ Ладыго,|мѣстнымъ настоятелемъ,|съ совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Кузьминской во-|лости Ивана и Розаліи|изъ Черниховскихъ Домб-|ровскихъ, законныхъ супру-|говъ сынъ родившійся пя-|таго октября того же|года въ Турчинцахъ, Са-|тановскаго прихода.", "Воспріемниками|были: Доминикъ|Зіомбакъ съ Тать-|яною Якова|Шолдры супру-|гою."],
+   "data": "1914-10-05",
+   "data_aktu": "1914-10-12",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Antoni", "Dombrowski", "", "", "", ""],
+    ["ojciec", "Jan", "Dombrowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Dombrowska", "Czernichowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Dominik", "Ziombak", "", "", "", ""],
+    ["chrzestna", "Tatiana", "Szołdra", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Numer pierwotny 196 przekreślony, poprawiony czerwonym atramentem na 197."
+  },
+  {
+   "typ": "U",
+   "nr": "198",
+   "str": [100, 101],
+   "margines": "Колодзѣйскихъ",
+   "kolumny": ["", "115", "18", "19"],
+   "tekst": ["Тысяча девятьсотъ четыр-|надцатаго года октября де-|вятнадцатаго дня въ Сата-|новскомъ римско-католичес-|комъ приходскомъ костелѣ,|окрещенъ младенецъ именемъ|Вероника, ксендзомъ Іоан-|номъ Ладыго, мѣстнымъ|настоятелемъ, съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Юринецкой|волости Николая и Агнес-|сы изъ Павлишиныхъ|Колодзѣйскихъ, закон-|ныхъ супруговъ дочь родив-|шаяся восемнадцатаго|октября, того же года въ|Войтовинѣ, Сатановска-|го прихода.", "Воспріемниками|были: Мартинъ|Калита съ Ан-|ною Анною Лав-|рентія Зыzяка[?]|супругою."],
+   "data": "1914-10-18",
+   "data_aktu": "1914-10-19",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Weronika", "Kołodziejska", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Kołodziejski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Kołodziejska", "Pawliszyn", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marcin", "Kalita", "", "", "", ""],
+    ["chrzestna", "Anna", "Zyziak", "", "", "żona Wawrzyńca", ""]
+   ],
+   "uwagi": "Numer pierwotny 197 przekreślony, poprawiony czerwonym atramentem na 198. Imię chrzestnej zapisane dwukrotnie (Анною Анною). Nazwisko chrzestnej niepewne: Zyziak lub Zyciak (Зызяка / Зыцяка)."
+  }
+ ],
+ "inne": ""
+}
