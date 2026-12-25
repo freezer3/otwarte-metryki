@@ -246,7 +246,7 @@ ojciec: Antoni Jaroszewski (włościanin, gmina Gródek); matka: Jaroszewska z d
 
 Olszynice \[?\] · ur. 10.06.1887, chrzest 14.06.1887 · [skan, str. 61](https://commons.wikimedia.org/w/index.php?curid=96149574&page=61) [skan, str. 62](https://commons.wikimedia.org/w/index.php?curid=96149574&page=62) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u61-175)
 
-ojciec: Andrzej Szulowski \[?\] (włościanin, gmina Jarmolińce); matka: Apolonia Szulowska \[?\] z d. Dudar \[?\] (włościanka, gmina Jarmolińce); chrzestny: Antoni Fedorowicz \[?\] (włościanin); chrzestna: Apolonia Lewandowska (żona Iwana)
+ojciec: Andrzej Szulowski \[?\] (włościanin, gmina Jarmolińce); matka: Apolonia Szulowska \[?\] z d. Dudar \[?\] (włościanka, gmina Jarmolińce); chrzestny: Antoni Fedorowicz \[?\] (włościanin); chrzestna: Apolonia Lewandowska (żona Jana)
 
 *Uwaga: Niepewne odczytanie nazwiska dziecka (Шулiовскихъ, możliwe też Шуліовскихъ/Шумовскихъ), nazwiska panieńskiego matki, nazwiska chrzestnego i nazwy wsi.*
 
@@ -266,7 +266,7 @@ ojciec: Wincenty Szopował (włościanin, gmina Gródek); matka: Katarzyna Szopo
 
 Gródek · ur. 12.06.1887, chrzest 14.06.1887 · [skan, str. 61](https://commons.wikimedia.org/w/index.php?curid=96149574&page=61) [skan, str. 62](https://commons.wikimedia.org/w/index.php?curid=96149574&page=62) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u61-177)
 
-ojciec: Wincenty Groński \[?\] (jednodworzec, gmina Gródek); matka: Antonina Grońska \[?\] z d. Orłowska (jednodworzec, gmina Gródek); chrzestny: Antoni Wysoczyński \[?\] (jednodworzec); chrzestna: Salomea Skomorska \[?\] (żona Iwana)
+ojciec: Wincenty Groński \[?\] (jednodworzec, gmina Gródek); matka: Antonina Grońska \[?\] z d. Orłowska (jednodworzec, gmina Gródek); chrzestny: Antoni Wysoczyński \[?\] (jednodworzec); chrzestna: Salomea Skomorska \[?\] (żona Jana)
 
 *Uwaga: Niepewne odczytanie nazwiska dziecka (Гроньскихъ lub Грольскихъ) oraz nazwisk chrzestnych.*
 
@@ -306,7 +306,7 @@ ojciec: Józef Liowel \[?\] (poddany austriacki); matka: Aniela \[?\] Liowel \[?
 
 Gródek · ur. 12.06.1887, chrzest 16.06.1887 · [skan, str. 63](https://commons.wikimedia.org/w/index.php?curid=96149574&page=63) [skan, str. 64](https://commons.wikimedia.org/w/index.php?curid=96149574&page=64) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u63-181)
 
-ojciec: Ludwik Michalski (włościanin, Gródek); matka: Józefa Michalska z d. Eksmbicka\[?\] (włościanka, Gródek); chrzestny: Mikołaj Słobodzian (włościanin); chrzestna: Marianna Orzechowska (żona Iwana)
+ojciec: Ludwik Michalski (włościanin, Gródek); matka: Józefa Michalska z d. Eksmbicka\[?\] (włościanka, Gródek); chrzestny: Mikołaj Słobodzian (włościanin); chrzestna: Marianna Orzechowska (żona Jana)
 
 *Uwaga: Nazwisko panieńskie matki niepewne: początek na końcu wiersza nieczytelny, pewna tylko końcówka „-бицкихъ”.*
 
@@ -346,7 +346,7 @@ ojciec: Piotr Trzewik\[?\] (włościanin, Bedrychowce); matka: Marianna Trzewik\
 
 Gródek · ur. 20.06.1887, chrzest 28.06.1887 · [skan, str. 63](https://commons.wikimedia.org/w/index.php?curid=96149574&page=63) [skan, str. 64](https://commons.wikimedia.org/w/index.php?curid=96149574&page=64) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u63-185)
 
-ojciec: Antoni Kubaj (włościanin, Gródek); matka: Katarzyna Kubaj z d. Szerygowska\[?\] (włościanka, Gródek); chrzestny: Jan Kazmirczuk (włościanin); chrzestna: Marianna Sidorska (żona Iwana)
+ojciec: Antoni Kubaj (włościanin, Gródek); matka: Katarzyna Kubaj z d. Szerygowska\[?\] (włościanka, Gródek); chrzestny: Jan Kazmirczuk (włościanin); chrzestna: Marianna Sidorska (żona Jana)
 
 *Uwaga: Niepewny odczyt nazwiska panieńskiego matki (Шериговскихъ). Forma podstawowa nazwiska rodziny (Кубаёвъ) może brzmieć Kubaj lub Kubaja.*
 
@@ -684,7 +684,7 @@ ojciec: Błażej Guńko (włościanin); matka: Józefa Guńko z d. Kołoda (wło
 
 Kupin · ur. 5.08.1887, chrzest 6.08.1887 · [skan, str. 75](https://commons.wikimedia.org/w/index.php?curid=96149574&page=75) [skan, str. 76](https://commons.wikimedia.org/w/index.php?curid=96149574&page=76) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u75-219)
 
-ojciec: Mikołaj Goździkiewicz (włościanin, gmina Kupin); matka: Antonina Goździkiewicz z d. Szarawarska (włościanka, gmina Kupin); chrzestny: Julian Gnat (włościanin); chrzestna: Katarzyna Zajączkowska (żona Iwana)
+ojciec: Mikołaj Goździkiewicz (włościanin, gmina Kupin); matka: Antonina Goździkiewicz z d. Szarawarska (włościanka, gmina Kupin); chrzestny: Julian Gnat (włościanin); chrzestna: Katarzyna Zajączkowska (żona Jana)
 
 *Uwaga: Nazwisko na marginesie odczytane jako Гоздикевичовъ, w rubryce rodziców Гоздзикевичовъ; pisownia niepewna. Nazwisko chrzestnego (Гнатъ) niepewne.*
 
@@ -704,7 +704,7 @@ ojciec: Jakub Czajkowski (jednodworzec); matka: Marianna Czajkowska z d. Okulska
 
 Kupin · ur. 4.08.1887, chrzest 9.08.1887 · [skan, str. 75](https://commons.wikimedia.org/w/index.php?curid=96149574&page=75) [skan, str. 76](https://commons.wikimedia.org/w/index.php?curid=96149574&page=76) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u75-221)
 
-ojciec: Józef Drozd (włościanin, gmina Kupin); matka: Marianna Drozd z d. Godym (włościanka, gmina Kupin); chrzestny: Jan Gwoździkiewicz (włościanin); chrzestna: Katarzyna Zając (żona Iwana)
+ojciec: Józef Drozd (włościanin, gmina Kupin); matka: Marianna Drozd z d. Godym (włościanka, gmina Kupin); chrzestny: Jan Gwoździkiewicz (włościanin); chrzestna: Katarzyna Zając (żona Jana)
 
 *Uwaga: Imię ojca (Осипа) i nazwisko panieńskie matki (Годымовъ) odczytane niepewnie. Nazwisko chrzestnego zapisane jako Гвоздзикевичъ, por. Гоздзикевичовъ we wpisie 219.*
 
@@ -774,7 +774,7 @@ ojciec: Franciszek Ptaszniuk\[?\] (żołnierz dymisjonowany); matka: Zofia Ptasz
 
 Gródek · ur. 19.08.1887, chrzest 20.08.1887 · [skan, str. 77](https://commons.wikimedia.org/w/index.php?curid=96149574&page=77) [skan, str. 78](https://commons.wikimedia.org/w/index.php?curid=96149574&page=78) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u77-228)
 
-ojciec: Wojciech Maziarski (włościanin); matka: Magdalena Maziarska z d. Perc\[?\] (włościanka); chrzestny: Bartłomiej Sobkowicz\[?\] (włościanin); chrzestna: Teresa Godzela\[?\] (żona Iwana)
+ojciec: Wojciech Maziarski (włościanin); matka: Magdalena Maziarska z d. Perc\[?\] (włościanka); chrzestny: Bartłomiej Sobkowicz\[?\] (włościanin); chrzestna: Teresa Godzela\[?\] (żona Jana)
 
 *Uwaga: Karta rozdarta przy zszyciu, ubytek w słowach „Седмого” i „Крестьянъ”. Niepewne: nazwisko panieńskie matki i nazwiska chrzestnych.*
 
@@ -794,7 +794,7 @@ ojciec: Stanisław Ostapów (włościanin); matka: Marianna Ostapów z d. Klimk�
 
 Gródek · ur. 22.08.1887, chrzest 23.08.1887 · [skan, str. 79](https://commons.wikimedia.org/w/index.php?curid=96149574&page=79) [skan, str. 80](https://commons.wikimedia.org/w/index.php?curid=96149574&page=80) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u79-230)
 
-ojciec: Stanisław Kroczak (włościanin, gmina Gródek); matka: Magdalena Kroczak z d. Leng (włościanka, gmina Gródek); chrzestny: Łukasz Rajtarowski (włościanin); chrzestna: Franciszka Sagodan (żona Iwana)
+ojciec: Stanisław Kroczak (włościanin, gmina Gródek); matka: Magdalena Kroczak z d. Leng (włościanka, gmina Gródek); chrzestny: Łukasz Rajtarowski (włościanin); chrzestna: Franciszka Sagodan (żona Jana)
 
 *Uwaga: Nazwisko panieńskie matki (Ленговъ) i nazwisko chrzestnej (Сагодана) niepewne.*
 
@@ -972,7 +972,7 @@ ojciec: Piotr Szkarupa (włościanin); matka: Teresa Szkarupa (włościanka); ch
 
 Gródek · ur. 20.09.1887, chrzest 24.09.1887 · [skan, str. 88](https://commons.wikimedia.org/w/index.php?curid=96149574&page=88) [skan, str. 89](https://commons.wikimedia.org/w/index.php?curid=96149574&page=89) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u88-247)
 
-ojciec: Franciszek Iwanicki (jednodworzec, gmina Gródek); matka: Aleksandra Iwanicka z d. Ilnicka; chrzestny: Antoni Chołodziński (jednodworzec); chrzestna: Franciszka Płazińska (żona Iwana)
+ojciec: Franciszek Iwanicki (jednodworzec, gmina Gródek); matka: Aleksandra Iwanicka z d. Ilnicka; chrzestny: Antoni Chołodziński (jednodworzec); chrzestna: Franciszka Płazińska (żona Jana)
 
 *Uwaga: Niepewny odczyt nazwiska panieńskiego matki (Ильницкихъ) i nazwiska chrzestnego (Холодзинскій).*
 
@@ -1082,7 +1082,7 @@ ojciec: Ludwik Żukowski (włościanin); matka: Antonina Żukowska z d. Janczews
 
 Ludwipol · ur. 3.10.1887, chrzest 4.10.1887 · [skan, str. 90](https://commons.wikimedia.org/w/index.php?curid=96149574&page=90) [skan, str. 91](https://commons.wikimedia.org/w/index.php?curid=96149574&page=91) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u90-258)
 
-ojciec: Jan Sitarczuk (włościanin); matka: Helena Sitarczuk z d. Malecka; chrzestny: Eustachy Targowski (szlachcic); chrzestna: Magdalena Jarmołowicz (żona Iwana)
+ojciec: Jan Sitarczuk (włościanin); matka: Helena Sitarczuk z d. Malecka; chrzestny: Eustachy Targowski (szlachcic); chrzestna: Magdalena Jarmołowicz (żona Jana)
 
 *Uwaga: Nazwisko panieńskie matki odczytane niepewnie (Малецкихъ?). Karta przedarta przy grzbiecie, tekst czytelny.*
 
@@ -1210,7 +1210,7 @@ ojciec: Jan Zagurski (włościanin); matka: Teresa Zagurska z d. Kroczak; chrzes
 
 Olszczyńce \[?\] · ur. 11.10.1887, chrzest 18.10.1887 · [skan, str. 96](https://commons.wikimedia.org/w/index.php?curid=96149574&page=96) [skan, str. 97](https://commons.wikimedia.org/w/index.php?curid=96149574&page=97) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u96-271)
 
-ojciec: Karol Wrona (jednodworzec, gmina Jarmolińce); matka: Marianna Wrona z d. Raciborzyńska \[?\]; chrzestny: Mateusz Wrona (jednodworzec); chrzestna: Emilia Fijałkowska (żona Iwana)
+ojciec: Karol Wrona (jednodworzec, gmina Jarmolińce); matka: Marianna Wrona z d. Raciborzyńska \[?\]; chrzestny: Mateusz Wrona (jednodworzec); chrzestna: Emilia Fijałkowska (żona Jana)
 
 *Uwaga: Niepewny odczyt nazwiska panieńskiego matki (Рациборжинскихъ) i nazwy wsi urodzenia.*
 
@@ -1220,7 +1220,7 @@ ojciec: Karol Wrona (jednodworzec, gmina Jarmolińce); matka: Marianna Wrona z d
 
 Gródek · ur. 15.10.1887, chrzest 18.10.1887 · [skan, str. 96](https://commons.wikimedia.org/w/index.php?curid=96149574&page=96) [skan, str. 97](https://commons.wikimedia.org/w/index.php?curid=96149574&page=97) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u96-272)
 
-ojciec: Bartłomiej Śnigurski (włościanin, gmina Gródek); matka: Marianna Śnigurska z d. Snigortelna \[?\]; chrzestny: Jan Czerniecki (włościanin); chrzestna: Katarzyna Gnot \[?\] (żona Iwana)
+ojciec: Bartłomiej Śnigurski (włościanin, gmina Gródek); matka: Marianna Śnigurska z d. Snigortelna \[?\]; chrzestny: Jan Czerniecki (włościanin); chrzestna: Katarzyna Gnot \[?\] (żona Jana)
 
 *Uwaga: Nazwisko panieńskie matki bardzo niepewne (końcówka nieczytelna); niepewne nazwisko chrzestnej (Гнота).*
 

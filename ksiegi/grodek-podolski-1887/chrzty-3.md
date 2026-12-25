@@ -16,7 +16,7 @@ ojciec: Jan Hikawy (włościanin, gmina Sarnów\[?\], powiat płoskirowski); mat
 
 Bedrychowce · ur. 22.11.1887, chrzest 22.11.1887 · [skan, str. 106](https://commons.wikimedia.org/w/index.php?curid=96149574&page=106) [skan, str. 107](https://commons.wikimedia.org/w/index.php?curid=96149574&page=107) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u106-301)
 
-ojciec: Jan Biłous (włościanin); matka: Małgorzata Biłous z d. Marczuk (włościanka); chrzestny: Piotr Milecki (włościanin); chrzestna: Paulina Olechowska (żona Iwana)
+ojciec: Jan Biłous (włościanin); matka: Małgorzata Biłous z d. Marczuk (włościanka); chrzestny: Piotr Milecki (włościanin); chrzestna: Paulina Olechowska (żona Jana)
 
 *Uwaga: Niepewny odczyt nazwiska panieńskiego matki (Марчуковъ) oraz nazwisk chrzestnych (Милецкій, Олеховского).*
 
@@ -46,7 +46,7 @@ ojciec: Franciszek Paczosik (włościanin, gmina Gródek); matka: Marianna Paczo
 
 Gródek · ur. 18.11.1887, chrzest 22.11.1887 · [skan, str. 106](https://commons.wikimedia.org/w/index.php?curid=96149574&page=106) [skan, str. 107](https://commons.wikimedia.org/w/index.php?curid=96149574&page=107) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u106-304)
 
-ojciec: Ignacy Ostap (włościanin, gmina Gródek); matka: Agnieszka Ostap z d. Leng (włościanka, gmina Gródek); chrzestny: Paweł Kołodziej (włościanin); chrzestna: Marianna Bognik (żona Iwana)
+ojciec: Ignacy Ostap (włościanin, gmina Gródek); matka: Agnieszka Ostap z d. Leng (włościanka, gmina Gródek); chrzestny: Paweł Kołodziej (włościanin); chrzestna: Marianna Bognik (żona Jana)
 
 *Uwaga: Niepewny odczyt nazwiska panieńskiego matki (Ленговъ) oraz nazwisk chrzestnych (Колодзѣй, Богника).*
 
@@ -66,7 +66,7 @@ ojciec: Antoni Sobkowicz (włościanin); matka: Klara Sobkowicz z d. Perc (wło�
 
 Kuźmin · ur. 21.11.1887, chrzest 24.11.1887 · [skan, str. 106](https://commons.wikimedia.org/w/index.php?curid=96149574&page=106) [skan, str. 107](https://commons.wikimedia.org/w/index.php?curid=96149574&page=107) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u106-306)
 
-ojciec: Jan Galarus (żołnierz); matka: Antonina Galarus z d. Sarnowska; chrzestny: Karol Sarnowski (włościanin); chrzestna: Karolina Sarnowska (żona Iwana)
+ojciec: Jan Galarus (żołnierz); matka: Antonina Galarus z d. Sarnowska; chrzestny: Karol Sarnowski (włościanin); chrzestna: Karolina Sarnowska (żona Jana)
 
 *Uwaga: Niepewny odczyt nazwiska rodziny (Галярусовъ). Karta przedziurawiona, uszkodzone pojedyncze litery (m.in. w słowie Побилетного).*
 
@@ -86,7 +86,7 @@ ojciec: Ksawery Wełniak (włościanin); matka: Barbara Wełniak z d. Kulpa (wł
 
 Gródek · ur. 26.11.1887, chrzest 27.11.1887 · [skan, str. 108](https://commons.wikimedia.org/w/index.php?curid=96149574&page=108) [skan, str. 109](https://commons.wikimedia.org/w/index.php?curid=96149574&page=109) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u108-308)
 
-matka: Anna Rualicka\[?\] (jednodworka, córka Iwana); chrzestny: Jan Baran (włościanin); chrzestna: Katarzyna Bystralicka\[?\] (wdowa)
+matka: Anna Rualicka\[?\] (jednodworka, córka Jana); chrzestny: Jan Baran (włościanin); chrzestna: Katarzyna Bystralicka\[?\] (wdowa)
 
 *Uwaga: Dziecko nieślubne. Nazwisko matki niepewne: środek wyrazu nieczytelny (Ру-…ицкой), możliwe Rusnicka, Rudnicka lub podobne. Nazwisko chrzestnej (Быстр-…ицкою) także niepewne.*
 
@@ -126,7 +126,7 @@ ojciec: Roch Ilnicki (jednodworzec); matka: Krystyna Ilnicka z d. Niedzielska (j
 
 Zawadyńce · ur. 22.11.1887, chrzest 29.11.1887 · [skan, str. 108](https://commons.wikimedia.org/w/index.php?curid=96149574&page=108) [skan, str. 109](https://commons.wikimedia.org/w/index.php?curid=96149574&page=109) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u108-312)
 
-ojciec: Michał Ogrodnik (włościanin); matka: Katarzyna Ogrodnik z d. Granat (włościanka); chrzestny: Antoni Kasproszyn\[?\] (włościanin); chrzestna: Teresa Granat (żona Iwana)
+ojciec: Michał Ogrodnik (włościanin); matka: Katarzyna Ogrodnik z d. Granat (włościanka); chrzestny: Antoni Kasproszyn\[?\] (włościanin); chrzestna: Teresa Granat (żona Jana)
 
 *Uwaga: Karta przedziurawiona, ubytki pojedynczych liter w tekście (uzupełnienia w nawiasach kwadratowych). Nazwisko chrzestnego niepewne.*
 
@@ -316,7 +316,7 @@ ojciec: Józef Bielski (włościanin, gmina Kuźmin); matka: Rozalia Bielska z d
 
 Gródek · ur. 11.12.1887, chrzest 12.12.1887 · [skan, str. 116](https://commons.wikimedia.org/w/index.php?curid=96149574&page=116) [skan, str. 117](https://commons.wikimedia.org/w/index.php?curid=96149574&page=117) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u116-331)
 
-ojciec: Franciszek Baran (włościanin, Gródek); matka: Domicela Baran z d. Rudnicka (włościanka, Gródek); chrzestny: Kasper Jalnowski (włościanin); chrzestna: Rozalia Baran (żona Iwana)
+ojciec: Franciszek Baran (włościanin, Gródek); matka: Domicela Baran z d. Rudnicka (włościanka, Gródek); chrzestny: Kasper Jalnowski (włościanin); chrzestna: Rozalia Baran (żona Jana)
 
 *Uwaga: Niepewny odczyt nazwiska chrzestnego (Яльновскій?) oraz nazwiska panieńskiego matki (Рудницкихъ?). Niepewne słowo po nazwisku księdza.*
 
@@ -326,7 +326,7 @@ ojciec: Franciszek Baran (włościanin, Gródek); matka: Domicela Baran z d. Rud
 
 Kupin · ur. 9.12.1887, chrzest 13.12.1887 · [skan, str. 116](https://commons.wikimedia.org/w/index.php?curid=96149574&page=116) [skan, str. 117](https://commons.wikimedia.org/w/index.php?curid=96149574&page=117) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u116-332)
 
-ojciec: Marcin Sawiczewski (żołnierz, Kupin); matka: Domicela Sawiczewska z d. Sitarczuk (Kupin); chrzestny: Józef Hrebela (włościanin); chrzestna: Marianna Sikirka (żona Iwana)
+ojciec: Marcin Sawiczewski (żołnierz, Kupin); matka: Domicela Sawiczewska z d. Sitarczuk (Kupin); chrzestny: Józef Hrebela (włościanin); chrzestna: Marianna Sikirka (żona Jana)
 
 *Uwaga: Ojciec: żołnierz urlopowany (побилетный). Niepewny odczyt nazwisk: Ситарчуковъ, Гребеля, Сикирки.*
 

@@ -224,7 +224,7 @@ ojciec: Ludwik Rogulski (włościanin); matka: Rozalia Rogulska z d. Ganczar; ch
 
 Jaromirka · ur. 3.01.1887, chrzest 18.01.1887 · [skan, str. 9](https://commons.wikimedia.org/w/index.php?curid=96149574&page=9) [skan, str. 10](https://commons.wikimedia.org/w/index.php?curid=96149574&page=10) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u9-23)
 
-ojciec: Tadeusz Gorczyca (włościanin, gmina Kupin); matka: Małgorzata Gorczyca z d. Mazur; chrzestny: Paweł Perczak (włościanin); chrzestna: Katarzyna Mazur (żona Iwana)
+ojciec: Tadeusz Gorczyca (włościanin, gmina Kupin); matka: Małgorzata Gorczyca z d. Mazur; chrzestny: Paweł Perczak (włościanin); chrzestna: Katarzyna Mazur (żona Jana)
 
 *Uwaga: Nazwisko chrzestnego Перчакъ i nazwa gminy (Купинская) – odczyt niepewny.*
 
@@ -304,7 +304,7 @@ ojciec: Michał Gwoździakiewicz (włościanin, gmina Kupin); matka: Aniela Gwo�
 
 Gródek · ur. 28.01.1887, chrzest 29.01.1887 · [skan, str. 13](https://commons.wikimedia.org/w/index.php?curid=96149574&page=13) [skan, str. 14](https://commons.wikimedia.org/w/index.php?curid=96149574&page=14) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u13-31)
 
-ojciec: Franciszek Raciboroszyński (były jednodworzec); matka: Apolonia Raciboroszyńska z d. Bestrznycka; chrzestny: Zachariasz Ilnicki (były jednodworzec); chrzestna: Katarzyna Bilecka (żona Iwana)
+ojciec: Franciszek Raciboroszyński (były jednodworzec); matka: Apolonia Raciboroszyńska z d. Bestrznycka; chrzestny: Zachariasz Ilnicki (były jednodworzec); chrzestna: Katarzyna Bilecka (żona Jana)
 
 *Uwaga: Niepewny odczyt nazwiska rodziców (Рациборошинскихъ, być może Рациборожинскихъ / Raciborzyński), nazwiska panieńskiego matki (Бестрзныцкихъ, być może Bystrzycka) oraz nazwiska chrzestnej (Билецкого lub Бинецкого).*
 
@@ -704,7 +704,7 @@ ojciec: Stanisław Mazur (włościanin, Zawadyńce); matka: Franciszka Mazur z d
 
 Gródek · ur. 22.02.1887, chrzest 23.02.1887 · [skan, str. 25](https://commons.wikimedia.org/w/index.php?curid=96149574&page=25) [skan, str. 26](https://commons.wikimedia.org/w/index.php?curid=96149574&page=26) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u25-71)
 
-ojciec: Bartłomiej Sobkowicz (żołnierz, Gródek); matka: Franciszka Sobkowicz z d. Sikulska\[?\] (Gródek); chrzestny: Sylwester Owsiak\[?\] (włościanin); chrzestna: Magdalena Juszczyszyn\[?\] (żona Iwana)
+ojciec: Bartłomiej Sobkowicz (żołnierz, Gródek); matka: Franciszka Sobkowicz z d. Sikulska\[?\] (Gródek); chrzestny: Sylwester Owsiak\[?\] (włościanin); chrzestna: Magdalena Juszczyszyn\[?\] (żona Jana)
 
 *Uwaga: Niepewny odczyt nazwiska panieńskiego matki (Сикульскихъ\[?\]) oraz nazwisk chrzestnych (Овсякъ\[?\], Ющишина\[?\]).*
 
@@ -784,7 +784,7 @@ ojciec: Paweł Topolnicki (były jednodworzec, gmina Gródek); matka: Julia Topo
 
 Gródek · ur. 28.02.1887, chrzest 1.03.1887 · [skan, str. 29](https://commons.wikimedia.org/w/index.php?curid=96149574&page=29) [skan, str. 30](https://commons.wikimedia.org/w/index.php?curid=96149574&page=30) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u29-79)
 
-ojciec: Wawrzyniec Fedoszczuk (włościanin, gmina Gródek); matka: Marianna Fedoszczuk z d. Lenga (włościanka, gmina Gródek); chrzestny: Antoni Lenga (włościanin); chrzestna: Julia Lenga (żona Iwana)
+ojciec: Wawrzyniec Fedoszczuk (włościanin, gmina Gródek); matka: Marianna Fedoszczuk z d. Lenga (włościanka, gmina Gródek); chrzestny: Antoni Lenga (włościanin); chrzestna: Julia Lenga (żona Jana)
 
 > Федощуковъ ¶ Тысяча восемсотъ восемдесятъ Седмого Года Марта Перваго дня, въ Грудецкомъ Римско-Католическомъ Приходскомъ Костелѣ окрещено дитя по имени Антонъ Ксендзомъ Алоизіемъ Матковскимъ Настоятелемъ оного Костела съ совершеніемъ всѣхъ обрядовъ Таинства. ¶ Крестьянъ Грудецкой Волости Лаврентія и Маріянны съ Ленговъ Федощуковъ законныхъ Супруговъ Сынъ родившійся сего Года Мѣсяца Февраля двадцать восьмого дня, сего Прихода въ М. Грудкѣ. ¶ Воспріемниками были Кр. Антонъ Ленга съ Юліею Супругою Ивана Ленги.
 
@@ -1142,7 +1142,7 @@ ojciec: Andrzej Owsiak (włościanin); matka: Marcelina Owsiak z d. K\[...\]wska
 
 Czarnowody · ur. 5.04.1887, chrzest 6.04.1887 · [skan, str. 41](https://commons.wikimedia.org/w/index.php?curid=96149574&page=41) [skan, str. 42](https://commons.wikimedia.org/w/index.php?curid=96149574&page=42) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u41-115)
 
-ojciec: Wincenty Karwacki (włościanin); matka: Agnieszka Karwacka z d. Proszstienna \[?\] (włościanka); chrzestny: Mateusz Stasyszyn \[?\] (włościanin); chrzestna: Anastazja Sorokata \[?\] (żona Iwana Sorokatego)
+ojciec: Wincenty Karwacki (włościanin); matka: Agnieszka Karwacka z d. Proszstienna \[?\] (włościanka); chrzestny: Mateusz Stasyszyn \[?\] (włościanin); chrzestna: Anastazja Sorokata \[?\] (żona Jana Sorokatego)
 
 *Uwaga: Nazwisko panieńskie matki niepewne (zapis na przełomie wierszy: „Прош|стѣнныхъ”). Nazwisko chrzestnego niepewne.*
 
@@ -1300,7 +1300,7 @@ ojciec: Stanisław Gudym (włościanin); matka: Petronela Gudym z d. Owsiak (wł
 
 Gródek · ur. 20.04.1887, chrzest 21.04.1887 · [skan, str. 45](https://commons.wikimedia.org/w/index.php?curid=96149574&page=45) [skan, str. 46](https://commons.wikimedia.org/w/index.php?curid=96149574&page=46) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u45-131)
 
-ojciec: Wincenty Tiutiunik (włościanin); matka: Katarzyna Tiutiunik z d. Owsiak (włościanka); chrzestny: Wojciech Chmielowski (włościanin); chrzestna: Apolonia Słobodzian (żona Iwana)
+ojciec: Wincenty Tiutiunik (włościanin); matka: Katarzyna Tiutiunik z d. Owsiak (włościanka); chrzestny: Wojciech Chmielowski (włościanin); chrzestna: Apolonia Słobodzian (żona Jana)
 
 *Uwaga: Nazwisko chrzestnego (Хмѣловскій) – odczyt niepewny.*
 
@@ -1320,7 +1320,7 @@ ojciec: Jan Nowosielski (włościanin, gmina Gródek); matka: Franciszka Nowosie
 
 Ludwipol · ur. 20.04.1887, chrzest 26.04.1887 · [skan, str. 47](https://commons.wikimedia.org/w/index.php?curid=96149574&page=47) [skan, str. 48](https://commons.wikimedia.org/w/index.php?curid=96149574&page=48) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u47-133)
 
-ojciec: Józef Muzyka (włościanin); matka: Józefa Muzyka z d. Burlik (włościanka); chrzestny: Michał Burlik (włościanin); chrzestna: Marianna Horczyca (żona Iwana)
+ojciec: Józef Muzyka (włościanin); matka: Józefa Muzyka z d. Burlik (włościanka); chrzestny: Michał Burlik (włościanin); chrzestna: Marianna Horczyca (żona Jana)
 
 *Uwaga: Niepewny odczyt nazwiska panieńskiego matki i chrzestnego (Бурликъ) oraz nazwiska chrzestnej (Горчицы). Nazwisko dziecka w księdze w formie Музыковъ; mianownik Muzyka przyjęty z tej formy.*
 
@@ -1360,7 +1360,7 @@ ojciec: Józef Leng (włościanin, gmina Gródek); matka: Rozalia Leng z d. Kowa
 
 Gródek · ur. 25.04.1887, chrzest 28.04.1887 · [skan, str. 47](https://commons.wikimedia.org/w/index.php?curid=96149574&page=47) [skan, str. 48](https://commons.wikimedia.org/w/index.php?curid=96149574&page=48) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u47-137)
 
-ojciec: Józef Zarzycki (jednodworzec); matka: Honorata Zarzycka z d. Bilecka (jednodworzec); chrzestny: Zachariasz Ilnicki (jednodworzec); chrzestna: Honorata Charaszewska (żona Iwana)
+ojciec: Józef Zarzycki (jednodworzec); matka: Honorata Zarzycka z d. Bilecka (jednodworzec); chrzestny: Zachariasz Ilnicki (jednodworzec); chrzestna: Honorata Charaszewska (żona Jana)
 
 *Uwaga: Niepewny odczyt nazwiska dziecka (Заржицкихъ, możliwe też Заремицкихъ), nazwiska panieńskiego matki (Билецкихъ) i nazwiska chrzestnej (Харашевского).*
 
@@ -1400,7 +1400,7 @@ ojciec: Franciszek Konopka (mieszczanin, powiat biłgorajski, gubernia lubelska)
 
 Gródek · ur. 1.05.1887, chrzest 2.05.1887 · [skan, str. 49](https://commons.wikimedia.org/w/index.php?curid=96149574&page=49) [skan, str. 50](https://commons.wikimedia.org/w/index.php?curid=96149574&page=50) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u49-141)
 
-ojciec: Wojciech Owsiak (włościanin, gmina Gródek); matka: Salomea Owsiak z d. Zagórska (włościanka, gmina Gródek); chrzestny: Łukasz Granowski (włościanin); chrzestna: Marianna Baran (żona Iwana)
+ojciec: Wojciech Owsiak (włościanin, gmina Gródek); matka: Salomea Owsiak z d. Zagórska (włościanka, gmina Gródek); chrzestny: Łukasz Granowski (włościanin); chrzestna: Marianna Baran (żona Jana)
 
 > Овсяковъ. — ¶ Тысяча восемсотъ восемдесятъ Седмого Года Мая второго дня, въ Грудецкомъ Римско-Католическомъ Приходскомъ Костелѣ окрещено дитя по имени Станиславъ Ксендзомъ Алоизіемъ Матковскимъ Настоятелемъ оного Костела съ совершеніемъ всѣхъ обрядовъ таинства. — ¶ Крестьянъ Грудецкой Волости Войцѣха и Саломеи съ Загурскихъ Овсяковъ законныхъ Супруговъ Сынъ, родившійся сего Года и Мѣсяца Мая Первого дня, сего Прихода въ М. Грудкѣ. — ¶ Воспріемниками были Крест: Лука Грановскій съ Маріянною Супругою Ивана Барана. —
 
@@ -1428,7 +1428,7 @@ ojciec: Jan Kruszewski\[?\] (włościanin); matka: Anna Kruszewska\[?\] z d. Wro
 
 Oleksiniec Polny\[?\] · ur. 30.04.1887, chrzest 3.05.1887 · [skan, str. 49](https://commons.wikimedia.org/w/index.php?curid=96149574&page=49) [skan, str. 50](https://commons.wikimedia.org/w/index.php?curid=96149574&page=50) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u49-144)
 
-ojciec: Gomer\[?\] Hawryszczuk\[?\] (włościanin, gmina Jarmolińce); matka: Anna Hawryszczuk\[?\] z d. Forman (włościanka, gmina Jarmolińce); chrzestny: Jan Proskurowski (włościanin); chrzestna: Anna Kuczer (żona Iwana)
+ojciec: Gomer\[?\] Hawryszczuk\[?\] (włościanin, gmina Jarmolińce); matka: Anna Hawryszczuk\[?\] z d. Forman (włościanka, gmina Jarmolińce); chrzestny: Jan Proskurowski (włościanin); chrzestna: Anna Kuczer (żona Jana)
 
 *Uwaga: Karta uszkodzona (dziury) na początku tekstu o rodzicach i na końcu pierwszego wiersza tekstu chrztu. Nazwisko rodziny niepewne: Hawryszczuk lub Hawryluk. Niepewne imię ojca i przydomek wsi. Nazwisko chrzestnej może brzmieć Kuczer lub Kuczera.*
 

@@ -4,13 +4,13 @@
 |---|--:|--:|
 | [Gródek Podolski, rzymskokatolicka, 1887](ksiegi/grodek-podolski-1887/) | 584 | 91 z 91 |
 | [Gródek Podolski, rzymskokatolicka, 1881](ksiegi/grodek-podolski-1881/) | 0 | 0 z 103 |
-| [Gródek Podolski, rzymskokatolicka, 1882](ksiegi/grodek-podolski-1882/) | 0 | czeka na mapę stron |
+| [Gródek Podolski, rzymskokatolicka, 1882](ksiegi/grodek-podolski-1882/) | 0 | 0 z 131 |
 | [Gródek Podolski, rzymskokatolicka, 1883](ksiegi/grodek-podolski-1883/) | 0 | 0 z 109 |
-| [Gródek Podolski, rzymskokatolicka, 1884](ksiegi/grodek-podolski-1884/) | 0 | czeka na mapę stron |
-| [Gródek Podolski, rzymskokatolicka, 1886](ksiegi/grodek-podolski-1886/) | 0 | czeka na mapę stron |
-| [Gródek Podolski, rzymskokatolicka, 1888](ksiegi/grodek-podolski-1888/) | 0 | czeka na mapę stron |
-| [Gródek Podolski, rzymskokatolicka, 1890](ksiegi/grodek-podolski-1890/) | 0 | czeka na mapę stron |
-| [Gródek Podolski, rzymskokatolicka, 1892](ksiegi/grodek-podolski-1892/) | 0 | czeka na mapę stron |
+| [Gródek Podolski, rzymskokatolicka, 1884](ksiegi/grodek-podolski-1884/) | 0 | 0 z 94 |
+| [Gródek Podolski, rzymskokatolicka, 1886](ksiegi/grodek-podolski-1886/) | 0 | 0 z 103 |
+| [Gródek Podolski, rzymskokatolicka, 1888](ksiegi/grodek-podolski-1888/) | 0 | 0 z 103 |
+| [Gródek Podolski, rzymskokatolicka, 1890](ksiegi/grodek-podolski-1890/) | 0 | 0 z 97 |
+| [Gródek Podolski, rzymskokatolicka, 1892](ksiegi/grodek-podolski-1892/) | 0 | 0 z 96 |
 | [Gródek Podolski, rzymskokatolicka, 1893](ksiegi/grodek-podolski-1893/) | 0 | czeka na mapę stron |
 | [Gródek Podolski, rzymskokatolicka, 1894](ksiegi/grodek-podolski-1894/) | 0 | czeka na mapę stron |
 | [Gródek Podolski, rzymskokatolicka, 1906](ksiegi/grodek-podolski-1906/) | 0 | czeka na mapę stron |
@@ -29,8 +29,8 @@
 | [Satanów, rzymskokatolicka, 1885](ksiegi/satanow-1885/) | 0 | czeka na mapę stron |
 | [Satanów, rzymskokatolicka, 1886](ksiegi/satanow-1886/) | 0 | czeka na mapę stron |
 | [Satanów, rzymskokatolicka, 1887](ksiegi/satanow-1887/) | 0 | czeka na mapę stron |
-| [Satanów, rzymskokatolicka, 1888](ksiegi/satanow-1888/) | 0 | 0 z 84 |
-| [Satanów, rzymskokatolicka, 1889](ksiegi/satanow-1889/) | 0 | 0 z 97 |
+| [Satanów, rzymskokatolicka, 1888](ksiegi/satanow-1888/) | 0 | 0 z 72 |
+| [Satanów, rzymskokatolicka, 1889](ksiegi/satanow-1889/) | 0 | 0 z 88 |
 | [Satanów, rzymskokatolicka, 1890](ksiegi/satanow-1890/) | 0 | czeka na mapę stron |
 | [Satanów, rzymskokatolicka, 1891](ksiegi/satanow-1891/) | 0 | czeka na mapę stron |
 | [Satanów, rzymskokatolicka, 1892](ksiegi/satanow-1892/) | 0 | czeka na mapę stron |
