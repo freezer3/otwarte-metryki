@@ -139,6 +139,11 @@ def ile_ksiag() -> int:
     return sum("/jednostka/" in row.get("link", "") and row["link"] not in ours for row in wiersze())
 
 
+def ile_zespolow() -> int:
+    """Parishes and offices in the list of whole fonds."""
+    return sum("/zespol/-/" in row.get("link", "") for row in wiersze())
+
+
 def jednostka(number: int) -> dict[str, str] | None:
     return next((row for row in wiersze() if row.get("link", "").endswith(f"/jednostka/{number}")), None)
 
