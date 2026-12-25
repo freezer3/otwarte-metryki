@@ -1,0 +1,105 @@
+{
+ "strony": [32, 33],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "71",
+   "str": [32, 33],
+   "margines": "Гольниковъ",
+   "kolumny": ["", "31", "17", "18"],
+   "tekst": ["… тринадцатаго …|Марта восемнадцатаго …|…|…|Юзефа … Іоанномъ|Ладыго …|…", "… Юринецкой волости Антона и|Анны, изъ Надкрыничныхъ, Гольниковъ,|… дочь,|… аяся …|Марта семнадцатаго …|… Борщовкѣ …|…", "…|… Михаилъ Над-|крыничный съ Марі-|яною, Варѳаломея|Кошалки[?], супругою"],
+   "data": "1913-03-17",
+   "data_aktu": "1913-03-18",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Golnik", "", "", "", ""],
+    ["ojciec", "Antoni", "Golnik", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Golnik", "Nadkryniczna", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Nadkryniczny", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Koszałka", "", "", "żona Bartłomieja", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem w kolumnach dat: 30/III, 31/III (daty nowego stylu) oraz „Выс. справка[?] 5/IV 65”. Nazwisko chrzestnej (Кошалки) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "72",
+   "str": [32, 33],
+   "margines": "Зимныхъ",
+   "kolumny": ["", "32", "18", "19"],
+   "tekst": ["… тринадцатаго …|Марта девятнадцатаго …|…|…|Анеля … Іоанномъ|Ладыго …|…", "… Юринецкой волости Власія и|Маріи, изъ Смолинскихъ, Зимныхъ,|… дочь,|… аяся …|Марта восемнадцатаго …|… Сатановкѣ …|…", "…|… Антонъ Зим-|ный съ Екатериною,|Петра Смолинскаго,|супругою"],
+   "data": "1913-03-18",
+   "data_aktu": "1913-03-19",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Zimna", "", "", "", ""],
+    ["ojciec", "Błażej", "Zimny", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Zimna", "Smolińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Zimny", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Smolińska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "73",
+   "str": [32, 33],
+   "margines": "Матвѣевой незак.",
+   "kolumny": ["", "33", "15", "19"],
+   "tekst": ["… тринадцатаго …|Марта девятнадцатаго …|…|…|Анна … Іоанномъ|Ладыго …|…", "… ки Юринецкой волости Розаліи|Ивановны Матвѣевой дѣ-|~~законныхъ супруговъ~~ вицы дочь,|… аяся …|Марта пятнадцатаго …|… м. Сатановѣ …|…", "…|… Ѳома Кобы-|лецкій съ Маргари-|тою, Ивана Зимна-|го, супругою"],
+   "data": "1913-03-15",
+   "data_aktu": "1913-03-19",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Anna", "Matwiejewa", "", "", "", ""],
+    ["matka", "Rozalia", "Matwiejewa", "", "", "panna, włościanka, córka Jana", "gmina Juryńce"],
+    ["chrzestny", "Tomasz", "Kobylecki", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Zimna", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Dziecko nieślubne (na marginesie „незак.”); ojca nie podano. Drukowane „законныхъ супруговъ” skreślone."
+  },
+  {
+   "typ": "U",
+   "nr": "74",
+   "str": [32, 33],
+   "margines": "Фарфуровскихъ",
+   "kolumny": ["41", "", "16", "19"],
+   "tekst": ["… тринадцатаго …|Марта девятнадцатаго …|…|…|Іосифъ … Іоанномъ|Ладыго …|…", "… Кузьминской волости Ивана и|Розаліи, изъ Гольниковъ, Фарфуровскихъ,|… сынъ,|… ійся …|Марта шеснадцатаго …|… Турчинцахъ …|…", "…|… Каетанъ Цес-|невичъ[?] съ Магда-|ленною Чубонъ[?]|вдовою."],
+   "data": "1913-03-16",
+   "data_aktu": "1913-03-19",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Józef", "Farfurowski", "", "", "", ""],
+    ["ojciec", "Jan", "Farfurowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Farfurowska", "Golnik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kajetan", "Cesniewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Czubon", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwiska chrzestnych (Цесневичъ, Чубонъ) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "75",
+   "str": [32, 33],
+   "margines": "Надкрыничных[?]",
+   "kolumny": ["", "34", "22", "24"],
+   "tekst": ["… тринадцатаго …|Марта двадцать четвертаго …|…|…|Юзефа … Іоанномъ|Ладыго …|…", "… Кузьминской волости Михаила|и Антонины[?], изъ Цисневичевъ[?], Надкрыничныхъ,|… дочь,|… аяся …|Марта ~~второго~~ двадцать второго …|… Борщовкѣ …|…", "…|… Петръ Про-|деусъ съ Анною,|Антона Гольника,|супругою."],
+   "data": "1913-03-22",
+   "data_aktu": "1913-03-24",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Nadkryniczna", "", "", "", ""],
+    ["ojciec", "Michał", "Nadkryniczny", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Antonina", "Nadkryniczna", "Cisniewicz", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Piotr", "Prodeus", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Golnik", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Imię matki zatarte i uszkodzone, odczyt „Antonina” niepewny; jej nazwisko panieńskie (Цисневичевъ) również niepewne. Koniec nazwiska na marginesie ucięty przy dolnej krawędzi strony. W dacie urodzenia skreślone „второго”, poprawione na „двадцать второго”."
+  }
+ ],
+ "inne": ""
+}

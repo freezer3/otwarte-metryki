@@ -1,0 +1,106 @@
+{
+ "strony": [53, 54],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "121",
+   "str": [53, 54],
+   "margines": "Греховъ",
+   "kolumny": ["64", "", "7", "10"],
+   "tekst": ["… тринадцатаго … | Іюня десятаго … | … | … | Алоисій … Іоанномъ | Ладыго … | …", "… Кузьминской волости Антона и | Анны, изъ Кубиновъ, Греховъ, | … сынъ, | … ійся … | Іюня седьмого … | … Радковицѣ[?] … | …", "… | … Иванъ Юха | съ Маріею, Карпа[?] | Кошалки[?], супру- | гою"],
+   "data": "1913-06-07",
+   "data_aktu": "1913-06-10",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Alojzy", "Grech", "", "", "", ""],
+    ["ojciec", "Antoni", "Grech", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Grech", "Kubin", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Jucha", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Koszałka", "", "", "żona Karpa", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie można czytać Греховъ lub Гроховъ, w kolumnie rodziców Греховъ. Niepewne odczytanie imienia i nazwiska męża chrzestnej (Карпа Кошалки) oraz nazwy wsi (Радковицѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "122",
+   "str": [53, 54],
+   "margines": "Сороковскихъ",
+   "kolumny": ["", "58", "14", "14"],
+   "tekst": ["… тринадцатаго … | Іюня четырнадцатаго … | … | … | Анеля … Іоанномъ | Ладыго … | …", "… Юринецкой волости Луки и | Михалины, изъ Рудницкихъ, Сороковскихъ, | … дочь, | … аяся … | Іюня четырнадцатаго … | … Горбановкѣ … | …", "… | … Николай Зим- | ный[?] съ Маріею, | Николая Бинков- | скаго, супругою"],
+   "data": "1913-06-14",
+   "data_aktu": "1913-06-14",
+   "miejsce": "Horbanówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Sorokowska", "", "", "", ""],
+    ["ojciec", "Łukasz", "Sorokowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Michalina", "Sorokowska", "Rudnicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Zimny", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Binkowska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska chrzestnego (Зимный)."
+  },
+  {
+   "typ": "U",
+   "nr": "123",
+   "str": [53, 54],
+   "margines": "Кобцевичевъ",
+   "kolumny": ["65", "", "12", "23"],
+   "tekst": ["… тринадцатаго … | Іюня двадцать третьяго … | … | … | Антонъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Петра и | Маріи, изъ Курницкихъ, Кобцевичевъ, | … сынъ, | … ійся … | Іюня двѣнадцатаго … | … м. Сатановѣ … | …", "… | … Иванъ Кур- | ницкій съ Антони- | ною, Франца Ясин- | скаго, супругою"],
+   "data": "1913-06-12",
+   "data_aktu": "1913-06-23",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Antoni", "Kobcewicz", "", "", "", ""],
+    ["ojciec", "Piotr", "Kobcewicz", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Kobcewicz", "Kurnicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Kurnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Jasińska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "124",
+   "str": [53, 54],
+   "margines": "Палясевъ",
+   "kolumny": ["", "59", "21", "23"],
+   "tekst": ["… тринадцатаго … | Іюня двадцать, третьяго … | … | … | Марія … Іоанномъ | Ладыго … | …", "… Юринецкой волости Ивана | и Розаліи, изъ Побутовъ, Палясевъ, | … дочь, | … аяся … | Іюня двадцать перваго … | … Сатановкѣ … | …", "… | … Власій Па- | лясь съ Евою, Пав- | ла Паляся, супру- | гою."],
+   "data": "1913-06-21",
+   "data_aktu": "1913-06-23",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Maria", "Palaś", "", "", "", ""],
+    ["ojciec", "Jan", "Palaś", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Palaś", "Pobuta", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Błażej", "Palaś", "", "", "włościanin", ""],
+    ["chrzestna", "Ewa", "Palaś", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Papier uszkodzony przy nazwie wsi (początek słowa Сатановкѣ częściowo zatarty). Forma podstawowa nazwiska panieńskiego matki niepewna (Побутовъ: Pobuta lub Pobut)."
+  },
+  {
+   "typ": "U",
+   "nr": "125",
+   "str": [53, 54],
+   "margines": "Совѣцкихъ",
+   "kolumny": ["66", "", "21", "23"],
+   "tekst": ["… тринадцатаго … | Іюня двадцать, третье[...] … | … | … | Антонъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Станислава и | Фран[...][?], изъ Маргутовъ, Совѣцкихъ, | … сынъ, | … ійся … | Іюня двадцать перваго … | … Куровкѣ … | …", "… | … Осипъ[?] Рожек[?] | съ Анною, Ивана | Маргута, супру- | гою"],
+   "data": "1913-06-21",
+   "data_aktu": "1913-06-23",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Sowiecki", "", "", "", ""],
+    ["ojciec", "Stanisław", "Sowiecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "", "Sowiecka", "Margut", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Rożek", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Margut", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię matki zatarte przez uszkodzenie papieru, być może Franciszka. Niepewne odczytanie imienia i nazwiska chrzestnego (Осипъ Рожек). Uszkodzenie także w dacie chrztu słownej, dzień 23 potwierdza kolumna liczbowa."
+  }
+ ],
+ "inne": ""
+}

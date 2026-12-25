@@ -1,0 +1,106 @@
+{
+ "strony": [91, 92],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "216",
+   "str": [91, 92],
+   "margines": "Гутовъ",
+   "kolumny": ["", "102", "16", "17"],
+   "tekst": ["… тринадцатаго … | Ноября семнадцатаго … | … | … | Антонина … Іоанномъ | Ладыго … | …", "… Юринецкой волости Ивана и | Маріи, изъ Войцѣховскихъ, Гутовъ, | … дочь, | … аяся … | Ноября шестнадцатаго … | … Сатановкѣ … | …", "… | … Симонъ | Костюкъ съ Розаліею, | Антона Винярскаго, | супругою"],
+   "data": "1913-11-16",
+   "data_aktu": "1913-11-17",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Antonina", "Gut", "", "", "", ""],
+    ["ojciec", "Jan", "Gut", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Gut", "Wojciechowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szymon", "Kostiuk", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Winiarska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko w księdze tylko w formie „Гутовъ”; forma podstawowa Gut lub Guta (por. „Иліи Гуты” we wpisie 220)."
+  },
+  {
+   "typ": "U",
+   "nr": "217",
+   "str": [91, 92],
+   "margines": "Рожковъ",
+   "kolumny": ["", "103", "11", "17"],
+   "tekst": ["… тринадцатаго … | Ноября семнадцатаго … | … | … | Юліанна … Іоанномъ | Ладыго … | …", "… Юринецкой волости Петра и | Маріи, изъ Гутовъ, Рожковъ, | … дочь, | … аяся … | Ноября одиннадцатаго … | … Александровкѣ … | …", "… | … Іосифъ Доман- | скій съ Анною, Вой- | тѣха Ронски[?], | супругою"],
+   "data": "1913-11-11",
+   "data_aktu": "1913-11-17",
+   "miejsce": "Aleksandrówka",
+   "osoby": [
+    ["dziecko", "Julianna", "Rożek", "", "", "", ""],
+    ["ojciec", "Piotr", "Rożek", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Rożek", "Gut", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Domański", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Ronska", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwisko w księdze tylko w formie „Рожковъ”; forma podstawowa Rożek lub Rożko niepewna. Nazwisko panieńskie matki „изъ Гутовъ”: Gut lub Guta. Nazwisko chrzestnej (Ронски) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "218",
+   "str": [91, 92],
+   "margines": "Колодзеевъ",
+   "kolumny": ["115", "", "9", "18"],
+   "tekst": ["… тринадцатаго … | Ноября восемнадцатаго … | … | … | Іосифъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Ивана и | Франциски, изъ Новоселецкихъ, Колодзеевъ, | … сынъ, | … ійся … | Ноября девятаго … | … Спасовкѣ … | …", "… | … Іосифъ Ново- | селецкій съ Анною, | Мартина Новоселец- | каго, супругою"],
+   "data": "1913-11-09",
+   "data_aktu": "1913-11-18",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["dziecko", "Józef", "Kołodziej", "", "", "", ""],
+    ["ojciec", "Jan", "Kołodziej", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Kołodziej", "Nowosielecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Nowosielecki", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Nowosielecka", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "219",
+   "str": [91, 92],
+   "margines": "Цѣцвѣровъ",
+   "kolumny": ["", "104", "15", "18"],
+   "tekst": ["… тринадцатаго … | Ноября восемнадцатаго … | … | … | Маріанна … Іоанномъ[?] | Ладыго … | …", "… Юринецкой волости Петра и | Анны изъ Озимковъ[?], Цѣцвѣровъ, | … дочь, | … аяся … | Ноября пятнадцатаго … | … Голубновкѣ[?] … | …", "… | … Станиславъ | Цѣцвѣра съ Фран- | цискою, Франца Цѣц- | вѣры, супругою"],
+   "data": "1913-11-15",
+   "data_aktu": "1913-11-18",
+   "miejsce": "",
+   "osoby": [
+    ["dziecko", "Marianna", "Cećwiera", "", "", "", ""],
+    ["ojciec", "Piotr", "Cećwiera", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Cećwiera", "Ozimek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Stanisław", "Cećwiera", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Cećwiera", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem w kolumnach liczbowych: „Выдано спр. о рож[?] №674[?] 20 III-68 г” (wydano zaświadczenie o urodzeniu). Imię dziecka podkreślone na czerwono. Początek nazwy miejscowości uszkodzony, czytelne „...убновкѣ”; odczyt „Голубновкѣ” niepewny. Nazwisko panieńskie matki (Озимковъ) niepewne, możliwe też „Озишковъ”. Imię księdza częściowo zasłonięte naprawą karty."
+  },
+  {
+   "typ": "U",
+   "nr": "220",
+   "str": [91, 92],
+   "margines": "Мазуровъ",
+   "kolumny": ["116", "", "14", "19"],
+   "tekst": ["… тринадцатаго[?] … | Ноября девятнадцатаго … | … | … | Іосифъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Ивана и | [...]ны[?], изъ Мервовъ[?], Мазуровъ, | … сынъ, | … ійся … | Ноября четырнадцатаго … | … Войтовинѣ[?] … | …", "… | … Антонъ Вой- | цѣховскій съ Маріан- | ною, Иліи Гуты, | супругою"],
+   "data": "1913-11-14",
+   "data_aktu": "1913-11-19",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Józef", "Mazur", "", "", "", ""],
+    ["ojciec", "Jan", "Mazur", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "", "Mazur", "Merwa", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Wojciechowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Guta", "", "", "żona Eliasza", ""]
+   ],
+   "uwagi": "Karta uszkodzona i podklejona: imię matki nieczytelne, widoczna tylko końcówka (być może „-ны”). Nazwisko panieńskie matki (Мервовъ) i nazwa miejscowości (Войтовинѣ) odczytane niepewnie."
+  }
+ ],
+ "inne": ""
+}

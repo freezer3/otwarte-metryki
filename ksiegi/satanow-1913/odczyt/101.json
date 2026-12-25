@@ -1,0 +1,30 @@
+{
+ "strony": [101, 102],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "241",
+   "str": [101, 102],
+   "margines": "Зимныхъ",
+   "kolumny": ["", "111", "13", "30"],
+   "tekst": ["… тринадцатаго … | Декабря тридцатаго … | … | … | Аделя … Іоанномъ | Ладыго … | …", "… Юринецкой волости Антона | и Екатерины, изъ Литвицкихъ[?], Зимныхъ, | … дочь, | … шаяся … | Декабря тринадцатаго … | … Сатановкѣ … | …", "… | … Станиславъ | Зимный съ Маріанною, | Власія Зимнаго, | супругою", ""],
+   "data": "1913-12-13",
+   "data_aktu": "1913-12-30",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Adela", "Zimna", "", "", "", ""],
+    ["ojciec", "Antoni", "Zimny", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Zimna", "Litwicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Stanisław", "Zimny", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Zimna", "", "", "włościanka, żona Błażeja", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Литвицкихъ) – odczyt niepewny. Imię męża chrzestnej w oryginale: Власій (Błażej)."
+  }
+ ],
+ "inne": "Вѣрно: Проскуровскій Деканъ и | Настоятель Сатановскаго | Римско-Католическаго Приходскаго | Костела Св. Тройцы, Ксендзъ Ладыго\n[печать:] ПЕЧАТЬ ПРОСКУРОВСКАГО ДЕКАНА"
+}

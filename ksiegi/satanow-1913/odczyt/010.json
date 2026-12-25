@@ -1,0 +1,106 @@
+{
+ "strony": [10, 11],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "16",
+   "str": [10, 11],
+   "margines": "Чечевичевъ[?]",
+   "kolumny": ["", "7", "16", "17"],
+   "tekst": ["… тринадцатаго … | Января семнадцатаго … | … | … | Юзефа … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Ивана и | Марцеллины, изъ Чечевичевъ[?], Чечевичевъ[?] | … дочь | …аяся … | Января шеснадцатаго … | … Бубновкѣ … | …", "… | … Іосифъ | Пѣнюхъ[?] съ Маріею, | Михаила Гранюса[?], | супругою", ""],
+   "data": "1913-01-16",
+   "data_aktu": "1913-01-17",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Czeczewicz", "", "", "", ""],
+    ["ojciec", "Jan", "Czeczewicz", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marcelina", "Czeczewicz", "Czeczewicz", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Pieniuch", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Granius", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Чечевичевъ lub Чегевичевъ; nazwisko panieńskie matki zapisane tak samo jak nazwisko męża. Niepewne także nazwiska chrzestnych: Пѣнюхъ, Гранюса."
+  },
+  {
+   "typ": "U",
+   "nr": "17",
+   "str": [10, 11],
+   "margines": "Пѣнтаковъ[?]",
+   "kolumny": ["10", "", "15", "17"],
+   "tekst": ["… тринадцатаго … | Января семнадцатаго … | … | … | Павелъ … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Франциска | и Розаліи, изъ Михалюковъ, Пѣнтаковъ | … сынъ | …ійся … | Января пятнадцатаго … | … Жаглевкѣ[?] … | …", "… | … Александръ | Михалюкъ съ Екате- | риною, Ивана | Пѣнтака, супругою", ""],
+   "data": "1913-01-15",
+   "data_aktu": "1913-01-17",
+   "miejsce": "Żaglówka[?]",
+   "osoby": [
+    ["dziecko", "Paweł", "Pientak", "", "", "", ""],
+    ["ojciec", "Franciszek", "Pientak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Pientak", "Michaluk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Aleksander", "Michaluk", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Pientak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie mało czytelne (wygląda jak Пюнтановъ), odczytane według kolumny rodziców. Nazwa wsi niepewna: Жаглевкѣ lub Жагиевкѣ."
+  },
+  {
+   "typ": "U",
+   "nr": "18",
+   "str": [10, 11],
+   "margines": "Грековъ",
+   "kolumny": ["11", "", "18", "20"],
+   "tekst": ["… тринадцатаго … | Января двадцатаго … | … | … | Юліянъ … Іоан- | номъ Ладыго … | …", "… Кузьминской волости Михаила | и Маріянны, изъ Рудницкихъ, Грековъ | … сынъ | …ійся … | Января восемнадцатаго … | … Радковицѣ[?] … | …", "… | … Иванъ Юха | съ Анною, Антона | Бѣльскаго, супру- | гою.", ""],
+   "data": "1913-01-18",
+   "data_aktu": "1913-01-20",
+   "miejsce": "Radkowce[?]",
+   "osoby": [
+    ["dziecko", "Julian", "Grek", "", "", "", ""],
+    ["ojciec", "Michał", "Grek", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Grek", "Rudnicka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Jucha", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Bielska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Końcówka nazwy wsi niepewna (Радковицѣ lub Радковцѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "19",
+   "str": [10, 11],
+   "margines": "Гутовъ",
+   "kolumny": ["12", "", "18", "20"],
+   "tekst": ["… тринадцатаго … | Января двадцатаго … | … | … | Іосифъ … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Ивана и | Ѳеклы, изъ Паляевъ[?], Гутовъ | … сынъ | …ійся … | Января восемнадцатаго … | … Сатановкѣ … | …", "… | … Иванъ Паляй[?] | съ Екатериною, | Іосифа Гуцалы, | супругою.", ""],
+   "data": "1913-01-18",
+   "data_aktu": "1913-01-20",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józef", "Gut", "", "", "", ""],
+    ["ojciec", "Jan", "Gut", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Tekla", "Gut", "Palaj", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Palaj", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Gucała", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki i nazwisko chrzestnego niepewne (Паляевъ / Паляй lub Палясь). Nazwisko Гутовъ może odpowiadać formie Gut lub Guta. Drobne uszkodzenie papieru, podklejone."
+  },
+  {
+   "typ": "U",
+   "nr": "20",
+   "str": [10, 11],
+   "margines": "Скрытницкихъ[?]",
+   "kolumny": ["", "8", "16", "20"],
+   "tekst": ["… тринадцатаго … | Января двадцатаго … | … | … | Аделя … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Франциска и | Екатерины[?], изъ Литвицкихъ[?], Скрыницкихъ[?] | … дочь | …аяся … | Января шеснадцатаго … | … Войтовинѣ[?] … | …", "… | … Павелъ Коз- | ловскій съ Юзефою | Горчаковской", ""],
+   "data": "1913-01-16",
+   "data_aktu": "1913-01-20",
+   "miejsce": "Wojtowina[?]",
+   "osoby": [
+    ["dziecko", "Adela", "Skrynicka", "", "", "", ""],
+    ["ojciec", "Franciszek", "Skrynicki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Skrynicka", "Litwicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Paweł", "Kozłowski", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Gorczakowska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie różni się od kolumny rodziców: na marginesie jakby Скрытницкихъ lub Скрытниковъ (koniec ucięty u dołu strony), u rodziców Скрыницкихъ. Imię matki zatarte i podklejone, odczyt Екатерины niepewny. Nazwisko panieńskie matki (Литвицкихъ) i nazwa wsi niepewne."
+  }
+ ],
+ "inne": ""
+}

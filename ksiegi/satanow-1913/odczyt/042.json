@@ -1,0 +1,106 @@
+{
+ "strony": [42, 43],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "96",
+   "str": [42, 43],
+   "margines": "Пелихатыхъ",
+   "kolumny": ["", "46", "16", "18"],
+   "tekst": ["… тринадцатаго … | Апрѣля восемнадцатаго … | … | … | Франциска … Іоанномъ | Ладыго … | …", "… Юринецкой волости Августа | и Розаліи, изъ Роженовъ[?], Пелихатыхъ, | … дочь, | … алася … | Апрѣля шеснадцатаго … | … Куровкѣ … | …", "… | … Войтѣхъ | Роженъ съ Маріею, | Даніила Гребелюка[?], | супругою"],
+   "data": "1913-04-16",
+   "data_aktu": "1913-04-18",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Franciszka", "Pelichaty", "", "", "", ""],
+    ["ojciec", "August", "Pelichaty", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Pelichaty", "Rożen", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wojciech", "Rożen", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Grebeluk", "", "", "żona Daniela", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem w kolumnach: „Выдано | спр. о рож. №586 | 29 II-68” oraz pod datą urodzenia „29 IV” (data według nowego stylu). Niepewne odczytanie nazwiska męża chrzestnej (Гребелюка) i nazwiska panieńskiego matki (Роженовъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "97",
+   "str": [42, 43],
+   "margines": "Садовыхъ",
+   "kolumny": ["51", "", "19", "21"],
+   "tekst": ["… тринадцатаго … | Апрѣля двадцать перваго … | … | … | Антонъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Іосифа | и Гонораты, изъ Гольниковъ[?], Садовыхъ, | … сынъ, | … ійся … | Апрѣля девятнадцатаго … | … Борщовкѣ … | …", "… | … Иванъ Кошал-[?] | ка съ Юзефою, Іоси- | фа Трачевскаго, супру- | гою."],
+   "data": "1913-04-19",
+   "data_aktu": "1913-04-21",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Sadowy", "", "", "", ""],
+    ["ojciec", "Józef", "Sadowy", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Honorata", "Sadowy", "Golnik", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Koszałka", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Traczewska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Гольниковъ) i nazwiska chrzestnego (Кошалка)."
+  },
+  {
+   "typ": "U",
+   "nr": "98",
+   "str": [42, 43],
+   "margines": "Дольныхъ",
+   "kolumny": ["", "47", "17", "21"],
+   "tekst": ["… тринадцатаго … | Апрѣля двадцать перваго … | … | … | Владислава … Іоанномъ | Ладыго … | …", "… Юринецкой волости Мартина | и Анны, изъ Себестіянскихъ, Дольныхъ, | … дочь, | … алася … | Апрѣля семнадцатаго … | … Жаглевкѣ[?] … | …", "… | … Маркъ Себе- | стіянскій съ Тере- | сою, Марка Себестіян- | скаго, супругою"],
+   "data": "1913-04-17",
+   "data_aktu": "1913-04-21",
+   "miejsce": "Żaglówka",
+   "osoby": [
+    ["dziecko", "Władysława", "Dolny", "", "", "", ""],
+    ["ojciec", "Marcin", "Dolny", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Dolny", "Sebestiańska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marek", "Sebestiański", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Sebestiańska", "", "", "żona Marka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwy miejscowości (Жаглевкѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "99",
+   "str": [42, 43],
+   "margines": "Карасевъ",
+   "kolumny": ["52", "", "19", "21"],
+   "tekst": ["… тринадцатаго … | Апрѣля двадцать перваго … | … | … | Станиславъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Іосифа и | Анастасіи, изъ Войцѣховскихъ, Карасевъ, | … сынъ, | … ійся … | Апрѣля девятнадцатаго … | … Ксенжовкѣ[?] … | …", "… | … Іосифъ Сере- | да съ Маріею, Ан- | тона Юзвика[?], | супругою"],
+   "data": "1913-04-19",
+   "data_aktu": "1913-04-21",
+   "miejsce": "Ksenżówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Karaś", "", "", "", ""],
+    ["ojciec", "Józef", "Karaś", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anastazja", "Karaś", "Wojciechowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Sereda", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Juzwik", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko zapisane tylko w formie „Карасевъ”; forma podstawowa Karaś niepewna (możliwe też Karasiew). Początek nazwy miejscowości zamazany, odczytanie niepewne (Ксенжовкѣ). Niepewne nazwisko męża chrzestnej (Юзвика)."
+  },
+  {
+   "typ": "U",
+   "nr": "100",
+   "str": [42, 43],
+   "margines": "Лютыхъ",
+   "kolumny": ["53", "", "21", "22"],
+   "tekst": ["… тринадцатаго … | Апрѣля двадцать второго … | … | … | Адольфъ … Іоанномъ | Ладыго … | …", "… Кузьминской волости Михаила | и [...], изъ Дорешовъ[?], Лютыхъ, | … сынъ, | … ійся … | Апрѣля двадцать перваго … | … Борщовкѣ … | …", "… | … Иванъ Лю- | тыхъ съ Маріею, | Ивана Надкрынич-[?] | наго супругою"],
+   "data": "1913-04-21",
+   "data_aktu": "1913-04-22",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Adolf", "Luty", "", "", "", ""],
+    ["ojciec", "Michał", "Luty", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "", "Luty", "Doresz", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Luty", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Nadkryniczny", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię matki zamazane, nieczytelne (zaczyna się prawdopodobnie na „А”). Niepewne odczytanie nazwiska panieńskiego matki (Дорешовъ) i nazwiska męża chrzestnej (Надкрыничнаго). Nazwisko chrzestnego zapisane w formie „Лютыхъ”."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [34, 35],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "76",
+   "str": [34, 35],
+   "margines": "Кудмановскихъ",
+   "kolumny": ["", "35", "23", "24"],
+   "tekst": ["… тринадцатаго … | Марта двадцать четвертаго … | … | … | Агнеса … Іоанномъ | Ладыго … | …", "… Юринецкой волости Михаила | и Розаліи, изъ Рыбовъ, Кудмановскихъ, | … дочь, | … аяся … | Марта двадцать третьяго … | … Войтовинѣ[?] … | …", "… | … Николай | Кудмановскій съ | Агнесою, Григорія | Сѣки[?], супругою"],
+   "data": "1913-03-23",
+   "data_aktu": "1913-03-24",
+   "miejsce": "Wójtowina",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Kudmanowska", "", "", "", ""],
+    ["ojciec", "Michał", "Kudmanowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Kudmanowska", "Ryb", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Kudmanowski", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Sieka", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Сѣки) i nazwa wsi (Войтовинѣ) – odczyt niepewny. Nazwisko panieńskie matki w formie „изъ Рыбовъ” (Ryb lub Ryba)."
+  },
+  {
+   "typ": "U",
+   "nr": "77",
+   "str": [34, 35],
+   "margines": "Целицинскихъ[?]",
+   "kolumny": ["42", "", "20", "24"],
+   "tekst": ["… тринадцатаго … | Марта двадцать четвертаго … | … | … | Іосифъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Войтѣха | и Маріи, изъ Гребелюковъ[?], Целицинскихъ[?], | … сынъ, | … ійся … | Марта двадцатаго … | … м. Сатановѣ … | …", "… | … Александръ | Иваницкій съ Марі- | ею, Ивана Грин- | кевича, супругою"],
+   "data": "1913-03-20",
+   "data_aktu": "1913-03-24",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Józef", "Celicyński", "", "", "", ""],
+    ["ojciec", "Wojciech", "Celicyński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Celicyńska", "Grebeluk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Aleksander", "Iwanicki", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Hrynkiewicz", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka – odczyt niepewny (Целицинскихъ, możliwe też Цешицинскихъ lub Цемцинскихъ). Nazwisko panieńskie matki (Гребелюковъ) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "78",
+   "str": [34, 35],
+   "margines": "Лисовиковъ[?]",
+   "kolumny": ["43", "", "23", "24"],
+   "tekst": ["… тринадцатаго … | Марта двадцать четвертаго … | … | … | Станиславъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Ивана и | Розаліи, изъ Яблонскихъ, Лисовиковъ[?], | … сынъ, | … ійся … | Марта двадцать третьяго … | … Ксенжовкѣ … | …", "… | … Антонъ Ма- | зуркевичъ съ Анною, | Петра Яблонскаго, | супругою"],
+   "data": "1913-03-23",
+   "data_aktu": "1913-03-24",
+   "miejsce": "Księżówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Lisowik", "", "", "", ""],
+    ["ojciec", "Jan", "Lisowik", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Lisowik", "Jabłońska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Mazurkiewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Jabłońska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko dziecka – odczyt niepewny: Лисовиковъ lub Лисовиновъ (Lisowik / Lisowin)."
+  },
+  {
+   "typ": "U",
+   "nr": "79",
+   "str": [34, 35],
+   "margines": "Колосовъ[?]",
+   "kolumny": ["44", "", "20", "24"],
+   "tekst": ["… тринадцатаго … | Марта двадцать четвертаго … | … | … | Леонъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Николая | и Антонины, изъ Смолинскихъ, Колосовъ[?], | … сынъ, | … ійся … | Марта двадцатаго … | … Юрчинцахъ[?] … | …", "… | … Симонъ Гра- | бовскій съ Антониною, | Лаврентія Смо- | линскаго, супругою"],
+   "data": "1913-03-20",
+   "data_aktu": "1913-03-24",
+   "miejsce": "Jurczyńce",
+   "osoby": [
+    ["dziecko", "Leon", "Kołos", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Kołos", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Kołos", "Smolińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szymon", "Grabowski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Smolińska", "", "", "żona Wawrzyńca", ""]
+   ],
+   "uwagi": "Nazwisko dziecka – odczyt niepewny: Колосовъ lub Комосовъ (Kołos / Komos). Początek nazwy wsi uszkodzony: Юрчинцахъ lub Турчинцахъ (Jurczyńce / Turczyńce). W dacie chrztu słowo „двадцать” poprawiane w rękopisie."
+  },
+  {
+   "typ": "U",
+   "nr": "80",
+   "str": [34, 35],
+   "margines": "Смолинскихъ",
+   "kolumny": ["", "36", "25", "29"],
+   "tekst": ["… тринадцатаго … | Марта двадцать девятаго … | … | … | Аделя … Іоанномъ | Ладыго … | …", "… Юринецкой волости Михаила | и Анны[?], изъ Костковъ[?], Смолинскихъ, | … дочь, | … аяся … | Марта двадцать пятаго … | … Сатановкѣ … | …", "… | … Степанъ Ро- | жекъ съ Агнесою, | Антона Виняр- | скаго, супругою"],
+   "data": "1913-03-25",
+   "data_aktu": "1913-03-29",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Adela", "Smolińska", "", "", "", ""],
+    ["ojciec", "Michał", "Smoliński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Smolińska", "Kostek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szczepan", "Rożek", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Winiarska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Późniejsze dopiski na str. 34: pod datami „7/IV” i „11/IV” (daty nowego stylu) oraz „Выдано | Спр. о рожд | № 163 | 2/III 66 г.[?]” (wydano zaświadczenie o urodzeniu). Na str. 35 u dołu niebieski dopisek, ucięty: „выд. [...] | № [...]”. Imię matki w miejscu uszkodzonym, odczyt niepewny; nazwisko panieńskie matki (Костковъ: Kostek lub Kostka) niepewne."
+  }
+ ],
+ "inne": ""
+}

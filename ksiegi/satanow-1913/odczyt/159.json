@@ -1,0 +1,195 @@
+{
+ "strony": [159, 160],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "161",
+   "str": [159],
+   "margines": "Себестіонская",
+   "kolumny": ["23", "32"],
+   "tekst": ["… тринадцат. … Ноября … двадцать | третьяго … | … Жаглевкѣ[?] | …ась Маріанна Игна | тьевна Себестіанская | … чехотки, бывъ пріоб- | щена св. Таинъ", "Крестьянка три- | дцати двухъ лѣтъ | отъ роду Сатанов- | ская прихожанка | оставила мужа | Григорія и дѣтей: | Франциска, Ѳому | и Агнесу.", "… ея … | Іоаннъ Ладыго | … | Ноября двадцать | четвертаго … | …"],
+   "data": "1913-11-23",
+   "data_aktu": "1913-11-24",
+   "miejsce": "Żaglówka",
+   "osoby": [
+    ["zmarły", "Marianna", "Sebestiańska", "", "32 lata", "włościanka, córka Ignacego", "Żaglówka"],
+    ["mąż", "Grzegorz", "Sebestiański", "", "", "", ""],
+    ["syn", "Franciszek", "Sebestiański", "", "", "", ""],
+    ["syn", "Tomasz", "Sebestiański", "", "", "", ""],
+    ["córka", "Agnieszka", "Sebestiańska", "", "", "", ""]
+   ],
+   "uwagi": "Na marginesie nazwisko Себестіонская, w tekście Себестіанская. Odczyt nazwy wsi (Жаглевкѣ) niepewny."
+  },
+  {
+   "typ": "Z",
+   "nr": "162",
+   "str": [159],
+   "margines": "Колосовъ",
+   "kolumny": ["22", "1"],
+   "tekst": ["… тринадцат. … | Ноября … двадцать | второго … | … Турчинцахъ | …ось дитя именемъ | Леонъ | … конвульсіи", "Крестьянъ Николая | и Антонины, | изъ Смолинскихъ[?] | Колосовъ, закон- | ныхъ супруговъ сынъ | одного года отъ | роду Сатановскихъ | прихожанъ", "… его … | Іоаннъ Ладыго | … | Ноября двадцать | третьяго … | …"],
+   "data": "1913-11-22",
+   "data_aktu": "1913-11-23",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["zmarły", "Leon", "Kolos", "", "1 rok", "syn włościan", "Turczyńce"],
+    ["ojciec", "Mikołaj", "Kolos", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Kolos", "Smolińska", "", "włościanka", ""]
+   ],
+   "uwagi": "Odczyt nazwiska panieńskiego matki (Смолинскихъ) niepewny. Nazwisko Колосовъ może być odczytane także jako Комосовъ."
+  },
+  {
+   "typ": "Z",
+   "nr": "163",
+   "str": [159],
+   "margines": "Продеусовъ",
+   "kolumny": ["19", "2"],
+   "tekst": ["… тринадцат. … | Ноября … девятна- | дцатаго … | … Борщовкѣ | …ось дитя именемъ | Іосифъ | … скарлатины", "Крестьянъ Петра | и Маріи, изъ Надкры | ничныхъ, Продеусовъ[?] | законныхъ супру- | говъ сынъ двухъ лѣтъ | отъ роду Сатанов- | скихъ прихожанъ", "… его … | Іоаннъ Ладыго | … | Ноября двадца- | таго … | …"],
+   "data": "1913-11-19",
+   "data_aktu": "1913-11-20",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Józef", "Prodeus", "", "2 lata", "syn włościan", "Borszczówka"],
+    ["ojciec", "Piotr", "Prodeus", "", "", "włościanin", ""],
+    ["matka", "Maria", "Prodeus", "Nadkryniczna", "", "włościanka", ""]
+   ],
+   "uwagi": "Odczyt nazwiska Продеусовъ niepewny w środkowych literach."
+  },
+  {
+   "typ": "Z",
+   "nr": "164",
+   "str": [159],
+   "margines": "Домбровская",
+   "kolumny": ["1", "74"],
+   "tekst": ["… тринадцат. … | Декабря … | перваго … | … Турчинцахъ | …ась Маріанна Войтѣ- | ховна Домбровская | … старости, бывъ пріоб- | щена св. Таинъ", "Крестьянка семиде- | сяти четырехъ лѣтъ | отъ роду Сатановская | прихожанка Оста- | вила мужа Ивана | и дѣтей: Ѳеклу, | Іосифа, Екатерину, | Анну и Ивана", "… ея … | Іоаннъ Ладыго | … | Декабря | третьяго … | …"],
+   "data": "1913-12-01",
+   "data_aktu": "1913-12-03",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["zmarły", "Marianna", "Dombrowska", "", "74 lata", "włościanka, córka Wojciecha", "Turczyńce"],
+    ["mąż", "Jan", "Dombrowski", "", "", "", ""],
+    ["córka", "Tekla", "Dombrowska", "", "", "", ""],
+    ["syn", "Józef", "Dombrowski", "", "", "", ""],
+    ["córka", "Katarzyna", "Dombrowska", "", "", "", ""],
+    ["córka", "Anna", "Dombrowska", "", "", "", ""],
+    ["syn", "Jan", "Dombrowski", "", "", "", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "Z",
+   "nr": "165",
+   "str": [159],
+   "margines": "Винярская",
+   "kolumny": ["2", "60"],
+   "tekst": ["… тринадцат. … | Декабря … | второго … | … Сатановкѣ | …ась Екатерина | Винярская | … старости, бывъ пріоб- | [...]", "Крестьянка шести | десяти лѣтъ отъ | роду, вдова послѣ | Ивана Винярскаго | оставила дѣтей: | Петра, Франциску | и Антона", "… ея … | Іоаннъ Ладыго | … | Декабря | третьяго … | …"],
+   "data": "1913-12-02",
+   "data_aktu": "1913-12-03",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Katarzyna", "Winiarska", "", "60 lat", "włościanka, wdowa", "Satanówka"],
+    ["mąż", "Jan", "Winiarski", "", "", "", ""],
+    ["syn", "Piotr", "Winiarski", "", "", "", ""],
+    ["córka", "Franciszka", "Winiarska", "", "", "", ""],
+    ["syn", "Antoni", "Winiarski", "", "", "", ""]
+   ],
+   "uwagi": "Ostatni wiersz pierwszej kolumny tekstu ucięty dolną krawędzią strony. Mąż zmarł wcześniej."
+  },
+  {
+   "typ": "Z",
+   "nr": "166",
+   "str": [160],
+   "margines": "Дрогихъ[?]",
+   "kolumny": ["5", "3"],
+   "tekst": ["… тринадцат. … | Декабря … | пятаго … | … Борщовкѣ | …ось дитя именемъ | Доминикъ | … скарлатины", "Крестьянъ Петра | и Розаліи, изъ | Сѣковъ, Дрогихъ[?], | законныхъ супру- | говъ сынъ трехъ | лѣтъ отъ роду | Сатановскихъ | прихожанъ", "… его … | Іоаннъ Ладыго | … | Декабря | шестого … | …"],
+   "data": "1913-12-05",
+   "data_aktu": "1913-12-06",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Dominik", "Drogi", "", "3 lata", "syn włościan", "Borszczówka"],
+    ["ojciec", "Piotr", "Drogi", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Drogi", "Sik", "", "włościanka", ""]
+   ],
+   "uwagi": "Odczyt nazwiska Дрогихъ niepewny (możliwe też Дрошхъ lub podobne); nazwisko panieńskie matki Сѣковъ może brzmieć Sik lub Siek."
+  },
+  {
+   "typ": "Z",
+   "nr": "167",
+   "str": [160],
+   "margines": "Домбровская",
+   "kolumny": ["7", "60"],
+   "tekst": ["… тринадцат. … | Декабря … | седьмого … | … Турчинцахъ | …ась Елена Марти- | новна, изъ Чудаковъ[?], Домбровская | … старости, бывъ пріо- | бщена св. Таинъ", "Крестьянка шестиде- | сяти лѣтъ отъ роду | Сатановская прихо- | жанка, вдова пос- | лѣ Ивана. Остави- | ла дѣтей: Войтѣ- | ха, Анастасію, | Екатерину, Ан- | тонину и Агафію", "… ея … | Іоаннъ Ладыго | … | Декабря | восьмого … | …"],
+   "data": "1913-12-07",
+   "data_aktu": "1913-12-08",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["zmarły", "Helena", "Dombrowska", "Czudak", "60 lat", "włościanka, wdowa, córka Marcina", "Turczyńce"],
+    ["mąż", "Jan", "Dombrowski", "", "", "", ""],
+    ["syn", "Wojciech", "Dombrowski", "", "", "", ""],
+    ["córka", "Anastazja", "Dombrowska", "", "", "", ""],
+    ["córka", "Katarzyna", "Dombrowska", "", "", "", ""],
+    ["córka", "Antonina", "Dombrowska", "", "", "", ""],
+    ["córka", "Agata", "Dombrowska", "", "", "", ""]
+   ],
+   "uwagi": "Odczyt nazwiska panieńskiego (Чудаковъ) niepewny. Mąż zmarł wcześniej."
+  },
+  {
+   "typ": "Z",
+   "nr": "168",
+   "str": [160],
+   "margines": "Литв[...]",
+   "kolumny": ["12", "77"],
+   "tekst": ["… тринадцат. … | Декабря … | двѣнадцатаго … | … д. Ксенжовкѣ[?] | …ся Михаилъ | Литвицкій | … старости, бывъ пріобщенъ | св. Таинъ", "Крестьянинъ семи- | десяти семи лѣтъ | отъ роду Сатановскій | прихожанинъ, вдо- | вецъ послѣ Маріанны | изъ Масловъ. Оста- | вилъ дѣтей: Мар- | тина, Агнесу и | Петронилу", "… ея … | Іоаннъ Ладыго | … | Декабря три- | надцатаго … | …"],
+   "data": "1913-12-12",
+   "data_aktu": "1913-12-13",
+   "miejsce": "Ksenżówka",
+   "osoby": [
+    ["zmarły", "Michał", "Litwicki", "", "77 lat", "włościanin, wdowiec", "Ksenżówka"],
+    ["żona", "Marianna", "Litwicka", "Masło", "", "", ""],
+    ["syn", "Marcin", "Litwicki", "", "", "", ""],
+    ["córka", "Agnieszka", "Litwicka", "", "", "", ""],
+    ["córka", "Petronela", "Litwicka", "", "", "", ""]
+   ],
+   "uwagi": "Margines uszkodzony (wydarty papier), koniec nazwiska zniszczony. Odczyt nazwy wsi niepewny. Nazwisko panieńskie żony z formy Масловъ (Masło lub Masłow). W rubryce pochówku „ея” zamiast „его”. Żona zmarła wcześniej."
+  },
+  {
+   "typ": "Z",
+   "nr": "[...]",
+   "str": [160],
+   "margines": "Кошалковъ[?]",
+   "kolumny": ["12", "1 1/2"],
+   "tekst": ["… тринадцат. … | Декабря … | двѣнадцатаго … | … Радковицѣ[?] | …ось дитя именемъ | Юзефа | … Коклюша", "Крестьянъ Карла | и Маріанны, изъ | Сѣковъ, Кошалковъ[?], | законныхъ супруговъ | дочь полтора года | отъ роду Сатанов- | скихъ прихожанъ", "… ея … | Іоаннъ Ладыго | … | Декабря три- | надцатаго … | …"],
+   "data": "1913-12-12",
+   "data_aktu": "1913-12-13",
+   "miejsce": "Radkowice",
+   "osoby": [
+    ["zmarły", "Józefa", "Koszałka", "", "1,5 roku", "córka włościan", "Radkowice"],
+    ["ojciec", "Karol", "Koszałka", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Koszałka", "Sik", "", "włościanka", ""]
+   ],
+   "uwagi": "Numer wpisu zniszczony (wydarty papier); z kolejności wynika 169. Odczyt nazwiska Кошалковъ niepewny (możliwe Кошалко, Кошалка lub Кошмаковъ); nazwisko panieńskie matki Сѣковъ może brzmieć Sik lub Siek. Odczyt nazwy wsi niepewny."
+  },
+  {
+   "typ": "Z",
+   "nr": "170",
+   "str": [160],
+   "margines": "Побутовъ",
+   "kolumny": ["15", "9 мѣс"],
+   "tekst": ["… тринадцатаго … | Декабря … | пятнадцатаго … | … Куровкѣ | …ось дитя именемъ | Францискъ | … конвульсіи", "Крестьянъ Петра | и Розаліи, изъ Мыр- | гутовъ[?], Побутовъ, | законныхъ супру- | говъ сынъ девяти | мѣсяцевъ отъ ро- | ду Сатановскихъ | прихожанъ", "… его … | Іоаннъ Ладыго | … | Декабря шестна- | дцатаго … | …"],
+   "data": "1913-12-15",
+   "data_aktu": "1913-12-16",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["zmarły", "Franciszek", "Pobuta", "", "9 miesięcy", "syn włościan", "Kurówka"],
+    ["ojciec", "Piotr", "Pobuta", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Pobuta", "Myrgut", "", "włościanka", ""]
+   ],
+   "uwagi": "Odczyt nazwiska panieńskiego matki (Мыргутовъ) niepewny. Nazwisko z formy Побутовъ (Pobuta lub Pobut)."
+  }
+ ],
+ "inne": ""
+}

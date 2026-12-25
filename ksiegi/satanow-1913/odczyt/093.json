@@ -1,0 +1,106 @@
+{
+ "strony": [93, 94],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "221",
+   "str": [93, 94],
+   "margines": "Грековъ",
+   "kolumny": ["117", "", "23", "24"],
+   "tekst": ["… тринадцатаго … | Ноября двадцать четвертаго … | … | … | Алоисій … Іоанномъ | Ладыго … | …", "… Юринецкой волости Степана | и Маріи, изъ Повопскихъ[?], Грековъ, | … сынъ, | …ійся … | Ноября двадцать третьяго … | … Борщовкѣ … | …", "… | … Иванъ Велич- | ка съ Маріею, Ан- | тона Велички, суп- | ругою"],
+   "data": "1913-11-23",
+   "data_aktu": "1913-11-24",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Alojzy", "Grek", "", "", "", ""],
+    ["ojciec", "Szczepan", "Grek", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Grek", "Powopska[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Wieliczka", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Wieliczka", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Повопскихъ? Повонскихъ?). Nazwisko w księdze w formie Грековъ; możliwa też forma Greków."
+  },
+  {
+   "typ": "U",
+   "nr": "222",
+   "str": [93, 94],
+   "margines": "Гарниковъ",
+   "kolumny": ["118", "", "23", "24"],
+   "tekst": ["… тринадцатаго … | Ноября двадцать четвертаго … | … | … | Маріанъ … Іоанномъ | Ладыго … | …", "… Кузьминской волости Каетана | и Франциски, изъ Домбровскихъ[?], Гарниковъ, | … сынъ, | …ійся … | Ноября двадцать третьяго … | … Борщовкѣ … | …", "… | … Иванъ Зіомба | съ Ѳеклою, Ивана | Велички, супругою"],
+   "data": "1913-11-23",
+   "data_aktu": "1913-11-24",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Marian", "Garnik", "", "", "", ""],
+    ["ojciec", "Kajetan", "Garnik", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Garnik", "Dombrowska[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Ziomba", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Wieliczka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne, początek poprawiany (Домбровскихъ?). Późniejsze dopiski niebieskim atramentem: pod numerem «Вислано[?] | VI-ур[?] 929975 | 21/IV[?] 65 г.»; pod datami przeliczenie na nowy styl «6/XII 7/XII», niżej «справки[?] 7/IV[?] 65 г.». Numer i imię matki podkreślone na czerwono. Nazwisko w księdze w formie Гарниковъ; możliwa też forma Garników."
+  },
+  {
+   "typ": "U",
+   "nr": "223",
+   "str": [93, 94],
+   "margines": "Зыряковъ[?]",
+   "kolumny": ["", "105", "23", "24"],
+   "tekst": ["… тринадцатаго … | Ноября двадцать четвертаго … | … | … | Анна … Іоанномъ | Ладыго … | …", "… Юринецкой волости Иліи и Ма- | ріи, изъ Сицинскихъ, Зыряковъ[?], | … дочь, | …аяся … | Ноября двадцать третьяго … | … Войтовинѣ[?] … | …", "… | … Варѳоломей | Зырякъ[?] съ Анною, | Мартина Ясуника[?], | супругою"],
+   "data": "1913-11-23",
+   "data_aktu": "1913-11-24",
+   "miejsce": "Wojtowina[?]",
+   "osoby": [
+    ["dziecko", "Anna", "Zyrak[?]", "", "", "", ""],
+    ["ojciec", "Eliasz", "Zyrak[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Zyrak[?]", "Sicińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Bartłomiej", "Zyrak[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Jasunik[?]", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Зыряковъ, Зыцяковъ lub Зындковъ; środkowe litery nieczytelne jednoznacznie. Nazwisko męża chrzestnej i nazwa miejscowości także niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "224",
+   "str": [93, 94],
+   "margines": "Петровскій",
+   "kolumny": ["119", "", "24", "26"],
+   "tekst": ["… тринадцатаго … | Ноября двадцать шестого … | … | … | Іосифъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Леона и Фран- | циски, изъ Жолкевскихъ, Петровскихъ, | … сынъ, | …ійся … | Ноября двадцать четвертаго … | … Зверховцахъ[?] … | …", "… | … Ѳома Гру- | шецкій[?] съ Гоноратою, | Антона Ясинскаго, | супругою"],
+   "data": "1913-11-24",
+   "data_aktu": "1913-11-26",
+   "miejsce": "Zwierzchowce[?]",
+   "osoby": [
+    ["dziecko", "Józef", "Piotrowski", "", "", "", ""],
+    ["ojciec", "Leon", "Piotrowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Piotrowska", "Żółkiewska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Tomasz", "Gruszecki[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Honorata", "Jasińska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Początek nazwy miejscowości uszkodzony (podklejone miejsce), odczyt niepewny. Nazwisko chrzestnego niepewne (Грушецкій?)."
+  },
+  {
+   "typ": "U",
+   "nr": "225",
+   "str": [93, 94],
+   "margines": "Колодѣевъ[?]",
+   "kolumny": ["", "106", "26", "27"],
+   "tekst": ["… тринадцатаго … | Ноября двадцать седьмо[...] … | … | … | Марія … Іоанномъ | Ладыго … | …", "… Юринецкой волости Станислава и | [...] изъ[?] Калитовъ[?], Колодѣевъ[?], | … дочь, | …аяся … | Ноября двадцать шестого … | … Спасовкѣ … | …", "… | … Іосифъ Барто- | щакъ[?] съ Екатериною, | Петра Крыштановича[?], | супругою."],
+   "data": "1913-11-26",
+   "data_aktu": "1913-11-27",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["dziecko", "Maria", "Kołodziej[?]", "", "", "", ""],
+    ["ojciec", "Stanisław", "Kołodziej[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "", "Kołodziej[?]", "Kalita[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Bartoszczak[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Krysztanowicz[?]", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Imię matki nieczytelne: karta uszkodzona i podklejona. Nazwisko dziecka niepewne (Колодѣевъ lub Колодзѣевъ); niepewne także nazwisko panieńskie matki oraz nazwiska chrzestnych (Бартощакъ lub Бартошакъ; Крыштановичъ lub Крышталовичъ)."
+  }
+ ],
+ "inne": ""
+}

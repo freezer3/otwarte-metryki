@@ -1,0 +1,105 @@
+{
+ "strony": [63, 64],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "146",
+   "str": [63, 64],
+   "margines": "Кржеминскихъ",
+   "kolumny": ["78", "", "1", "4"],
+   "tekst": ["… тринадцатаго … | Августа четвертаго … | Брониславъ … Іоанномъ | Ладыго …", "… Юринецкой волости Ивана и Ека|терины, изъ Свидницкихъ, Кржеминскихъ, | … сынъ, | …ій … | Августа перваго … | … Зверховцахъ …", "… Иванъ | Кржеминскій | съ Петронилею, | Познанского | дѣвицею"],
+   "data": "1913-08-01",
+   "data_aktu": "1913-08-04",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Krzemiński", "", "", "", ""],
+    ["ojciec", "Jan", "Krzemiński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Krzemińska", "Świdnicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Krzemiński", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Poznańska", "", "", "panna", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "147",
+   "str": [63, 64],
+   "margines": "Голотовъ",
+   "kolumny": ["79", "", "9", "11"],
+   "tekst": ["… тринадцатаго … | Августа одиннадцатаго … | Антонъ … Іоанномъ | Ладыго …", "… Юринецкой волости Ивана и | Агнесы, изъ Яблонскихъ, Голотовъ, | … сынъ, | …ійся … | Августа девятаго … | … Ксенжовкѣ …", "… Михаилъ | Голота съ Роза|ліею, Михаила | Блихарскаго | супругою"],
+   "data": "1913-08-09",
+   "data_aktu": "1913-08-11",
+   "miejsce": "Księżówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Gołota", "", "", "", ""],
+    ["ojciec", "Jan", "Gołota", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Gołota", "Jabłońska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Gołota", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Blicharska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "148",
+   "str": [63, 64],
+   "margines": "Дзиковскихъ",
+   "kolumny": ["", "69", "1", "11"],
+   "tekst": ["… тринадцатаго … | Августа одиннадцатаго … | Анеля … Іоанномъ | Ладыго …", "… Юринецкой волости Франциска и | Анны, изъ Грудецкихъ, Дзиковскихъ, | … дочь, | …аяся … | Августа перваго … | … Жагевкѣ[?] …", "… Казимиръ | Шершунъ[?] съ | Анелею, Ивана | Блихарскаго, | супругою"],
+   "data": "1913-08-01",
+   "data_aktu": "1913-08-11",
+   "miejsce": "Żagiewka",
+   "osoby": [
+    ["dziecko", "Aniela", "Dzikowska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Dzikowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Dzikowska", "Grudecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kazimierz", "Szerszun", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Blicharska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska chrzestnego (Шершунъ) i nazwy miejscowości (Жагевкѣ lub Жалевкѣ). Pierwsza litera nazwiska na marginesie poprawiana."
+  },
+  {
+   "typ": "U",
+   "nr": "149",
+   "str": [63, 64],
+   "margines": "Незак. р. Вытка",
+   "kolumny": ["80", "", "9", "11"],
+   "tekst": ["… тринадцатаго … | Августа одиннадцатаго … | Николай … Іоанномъ | Ладыго …", "…ки Юринецкой волости Анны | Ивановны Вытко, | незамужней ~~законныхъ супруговъ~~ матери сынъ, | …ійся … | Августа девятаго … | … Иванковцахъ …", "… Иванъ Стад|никъ съ Казими|рою, Павла Выт|ки, супругою"],
+   "data": "1913-08-09",
+   "data_aktu": "1913-08-11",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Wytka", "", "", "", ""],
+    ["matka", "Anna", "Wytka", "", "", "włościanka, niezamężna, córka Jana", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Stadnik", "", "", "włościanin", ""],
+    ["chrzestna", "Kazimiera", "Wytka", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Dziecko nieślubne (na marginesie „Незак. р.”). Nazwisko na marginesie Вытка, w kolumnie rodziców Вытко. Drukowane słowa „законныхъ супруговъ” skreślone, nad nimi wpisano „незамужней”."
+  },
+  {
+   "typ": "U",
+   "nr": "150",
+   "str": [63, 64],
+   "margines": "Подгурскихъ",
+   "kolumny": ["81", "", "4", "11"],
+   "tekst": ["… тринадцатаго … | Августа одиннадцатаго … | Антонъ … Іоанномъ | Ладыго …", "… Юринецкой волости Ивана и | Галины[?], изъ Михалюковъ[?], Подгурскихъ, | … сынъ, | …ійся … | Августа четвертаго … | … Сатановкѣ …", "… Михаилъ | Гутъ съ Агнесою, | Иліи Подгурска|го, супругою."],
+   "data": "1913-08-04",
+   "data_aktu": "1913-08-11",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Podgórski", "", "", "", ""],
+    ["ojciec", "Jan", "Podgórski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Halina", "Podgórska", "Michaluk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Gut", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Podgórska", "", "", "żona Eliasza", ""]
+   ],
+   "uwagi": "Imię matki rozmazane, odczyt „Галины” bardzo niepewny; nazwisko panieńskie matki (Михалюковъ) również niepewne."
+  }
+ ],
+ "inne": ""
+}

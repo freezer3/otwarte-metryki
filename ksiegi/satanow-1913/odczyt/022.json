@@ -1,0 +1,106 @@
+{
+ "strony": [22, 23],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "46",
+   "str": [22, 23],
+   "margines": "Дрогихъ (Домбровскихъ)",
+   "kolumny": ["27", "", "17 13/20", "20"],
+   "tekst": ["… тринадцатаго …|Февраля двадцатаго …|…|…|Францискъ … Іоанномъ|Ладыго …|…", "… Кузьминской волости Станисла-|ва и Анели[?], изъ Домбровскихъ, Дрогихъ|… сынъ|…ійся …|Февраля семнадцатаго …|… Радковицѣ …|…", "…|… Иванъ Ястрембскій[?]|съ Юзефою, Ива-|на Козака, супру-|гою"],
+   "data": "1913-02-17",
+   "data_aktu": "1913-02-20",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Franciszek", "Drogi", "", "", "", ""],
+    ["ojciec", "Stanisław", "Drogi", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Aniela", "Drogi", "Dąbrowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Jastrzębski", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Kozak", "", "", "żona Jana Kozaka", ""]
+   ],
+   "uwagi": "Na marginesie nazwisko Дрогихъ dopisane obok nazwiska Домбровскихъ ujętego w nawias; Домбровскихъ to według tekstu nazwisko panieńskie matki. Nazwisko dziecka może brzmieć Drogi lub Drohi (w tekście podkreślone). W kolumnie urodzenia pod liczbą 17 dopisane 13/20. Imię matki i nazwisko chrzestnego (Ястрембскій) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "47",
+   "str": [22, 23],
+   "margines": "Адамовичевъ",
+   "kolumny": ["28", "", "~~22~~ 18", "~~24~~ 20"],
+   "tekst": ["… тринадцатаго …|Февраля двадцатаго …|…|…|Станиславъ … Іоанномъ|Ладыго …|…", "… Юринецкой волости Ивана и|Розаліи, изъ Лицовскихъ[?], Адамовичевъ|… сынъ|…ійся …|Февраля восемнадцатаго …|… м. Сатановѣ …|…", "…|… ~~Іосифъ~~ Нико-|лай ~~Козловскій~~ Кобы-|лецкій съ Маріею|Кобылецкою"],
+   "data": "1913-02-18",
+   "data_aktu": "1913-02-20",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Stanisław", "Adamowicz", "", "", "", ""],
+    ["ojciec", "Jan", "Adamowicz", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Adamowicz", "Licowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Kobylecki", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Kobylecka", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Daty urodzenia i chrztu poprawione z 22 i 24 na 18 i 20. Skreślony pierwotny zapis chrzestnego: Іосифъ Козловскій. Nazwisko panieńskie matki (Лицовскихъ) – odczyt niepewny, możliwe też Лищовскихъ lub Яцовскихъ."
+  },
+  {
+   "typ": "U",
+   "nr": "48",
+   "str": [22, 23],
+   "margines": "Рожковъ",
+   "kolumny": ["29", "", "22", "24"],
+   "tekst": ["… тринадцатаго …|Февраля двадцать четвертаго …|…|…|Петръ … Іоанномъ|Ладыго …|…", "… Кузьминской волости Ивана|и Екатерины, изъ Козловскихъ, Рожковъ|… сынъ|…ійся …|Февраля двадцать второго …|… Турчинцахъ …|…", "…|… Іосифъ Козлов-|скій съ Анною Коз-|ловскою, дѣвицею"],
+   "data": "1913-02-22",
+   "data_aktu": "1913-02-24",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Piotr", "Rożek", "", "", "", ""],
+    ["ojciec", "Jan", "Rożek", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Katarzyna", "Rożek", "Kozłowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Kozłowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Kozłowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko zapisane jako Рожковъ (dopełniacz l. mn.); forma podstawowa Rożek lub Rożko, na marginesie możliwy też odczyt Розковъ."
+  },
+  {
+   "typ": "U",
+   "nr": "49",
+   "str": [22, 23],
+   "margines": "Р-у-д-н-и-ц-к-и-х близнецы",
+   "kolumny": ["30", "", "23", "24"],
+   "tekst": ["… тринадцатаго …|Февраля двадцать четвертаго …|…|…|Мартинъ … Іоанномъ|Ладыго …|…", "… Юринецкой волости Петра и Ро-|заліи, изъ Подгурскихъ, Рудницкихъ|… сынъ|…ійся …|Февраля двадцать третьяго …|… Богословкѣ …|…", "…|… Александръ|Лисовикъ съ Агнесою,|Іосифа Колодзѣя[?],|супругою"],
+   "data": "1913-02-23",
+   "data_aktu": "1913-02-24",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Marcin", "Rudnicki", "", "", "", ""],
+    ["ojciec", "Piotr", "Rudnicki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Rudnicka", "Podgórska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Aleksander", "Lisowik", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Kołodziej", "", "", "żona Józefa Kołodzieja", ""]
+   ],
+   "uwagi": "Bliźnięta z nr 50 (Anna); nazwisko i dopisek близнецы na marginesie wspólne dla obu wpisów. Nazwisko chrzestnej (Колодзѣя) – odczyt niepewny. Pierwsza litera nazwy wsi uszkodzona, odczytana według wpisu nr 50."
+  },
+  {
+   "typ": "U",
+   "nr": "50",
+   "str": [22, 23],
+   "margines": "Р-у-д-н-и-ц-к-и-х близнецы",
+   "kolumny": ["", "20", "23", "24"],
+   "tekst": ["… тринадцатаго …|Февраля двадцать четве[...]таго …|…|…|Анна … Іоанномъ|Ладыго …|…", "… Юринецкой волости Петра и|Роз[...] изъ Подгурскихъ, Рудницкихъ|… дочь|…аяся …|Февраля двадцать третьяго …|… Богословкѣ …|…", "…|… Иванъ Лисо-|викъ съ Анною,|Станислава Ли-|совика, супругою"],
+   "data": "1913-02-23",
+   "data_aktu": "1913-02-24",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Anna", "Rudnicka", "", "", "", ""],
+    ["ojciec", "Piotr", "Rudnicki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Rudnicka", "Podgórska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Lisowik", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Lisowik", "", "", "żona Stanisława Lisowika", ""]
+   ],
+   "uwagi": "Bliźnięta z nr 49 (Marcin); nazwisko i dopisek близнецы na marginesie wspólne dla obu wpisów. Imię matki częściowo zatarte, uzupełnione według wpisu nr 49."
+  }
+ ],
+ "inne": ""
+}

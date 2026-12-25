@@ -1,0 +1,106 @@
+{
+ "strony": [8, 9],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "11",
+   "str": [8, 9],
+   "margines": "Юховъ",
+   "kolumny": ["7", "", "11", "13"],
+   "tekst": ["… тринадцатаго … | Января тринадцатаго … | … | … | Иванъ … Іоан- | номъ Ладыго … | …", "… Кузьминской волости Антона | и Маріянны, изъ Гольниковъ[?], Юховъ | … сынъ | …ійся … | Января одиннадцатаго … | … Радковицѣ … | …", "… | … Иванъ Юха | съ Анною, Антона | Граха[?], супругою"],
+   "data": "1913-01-11",
+   "data_aktu": "1913-01-13",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Jan", "Jucha", "", "", "", ""],
+    ["ojciec", "Antoni", "Jucha", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Jucha", "Golnik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Jucha", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Grach", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Гольниковъ) i nazwisko chrzestnej (Граха) - odczyt niepewny. Miejscowość zapisana jako „Радковицѣ”."
+  },
+  {
+   "typ": "U",
+   "nr": "12",
+   "str": [8, 9],
+   "margines": "Гарниковъ",
+   "kolumny": ["8", "", "11", "13"],
+   "tekst": ["… тринадцатаго … | Января тринадцатаго … | … | … | Алоисій … Іоан- | номъ Ладыго … | …", "… Кузьминской волости Ивана и | Антонины, изъ Лихвовъ[?], Гарниковъ | … сынъ | …ійся … | Января одиннадцатаго … | … Борщовкѣ[?] … | …", "… | … Михаилъ | Павенскій[?] съ | Францискою, Кае- | тана Павенскаго[?], | супругою."],
+   "data": "1913-01-11",
+   "data_aktu": "1913-01-13",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Alojzy", "Garnik", "", "", "", ""],
+    ["ojciec", "Jan", "Garnik", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Antonina", "Garnik", "Lichwa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Pawęski", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Pawęska", "", "", "żona Kajetana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Лихвовъ), nazwisko chrzestnych (Павенскій; możliwe też Paweński) i nazwa miejscowości (Борщовкѣ lub Борицовкѣ) - odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "13",
+   "str": [8, 9],
+   "margines": "Ястрембскихъ",
+   "kolumny": ["9", "", "11", "14"],
+   "tekst": ["… тринадцатаго … | Января четырнадцатаго … | … | … | Иванъ … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Франциска | и Павлины, изъ Гудымовъ[?], Ястрембскихъ | … сынъ | …ійся … | Января одиннадцатаго … | … Куровкѣ … | …", "… | … Сигизмундъ | Бочуля[?] съ Кароли- | ною, Максима Ба- | рона, супругою"],
+   "data": "1913-01-11",
+   "data_aktu": "1913-01-14",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Jan", "Jastrzębski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Jastrzębski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Paulina", "Jastrzębska", "Gudyma", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Zygmunt", "Boczula", "", "", "włościanin", ""],
+    ["chrzestna", "Karolina", "Baron", "", "", "żona Maksyma", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Гудымовъ) i nazwisko chrzestnego (Бочуля) - odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "14",
+   "str": [8, 9],
+   "margines": "Палюховъ[?]",
+   "kolumny": ["", "5", "13", "15"],
+   "tekst": ["… тринадцатаго … | Января пятнадцатаго … | … | … | Агнеса … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Ивана и | Розаліи, изъ Мыргутовъ[?], Палюховъ[?] | … дочь | …аяся … | Января тринадцатаго … | … Бубновкѣ … | …", "… | … Степанъ | Чевичъ[?] съ Гоноратою, | Якова Сяры[?], | супругою"],
+   "data": "1913-01-13",
+   "data_aktu": "1913-01-15",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Paluch", "", "", "", ""],
+    ["ojciec", "Jan", "Paluch", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Paluch", "Myrgut", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szczepan", "Czewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Honorata", "Siara", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko dziecka (Палюховъ, możliwe też Полюховъ), nazwisko panieńskie matki (Мыргутовъ), nazwiska chrzestnych (Чевичъ, możliwe też Чечевичъ; Сяры). Początek nazwy miejscowości częściowo uszkodzony."
+  },
+  {
+   "typ": "U",
+   "nr": "15",
+   "str": [8, 9],
+   "margines": "Рожковъ",
+   "kolumny": ["", "6", "11", "15"],
+   "tekst": ["… тринадцатаго … | Января пятнадцатаго … | … | … | Елена … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Николая и | Анн[...] [...] Подгурскихъ, Рожковъ | … дочь | …аяся … | Января одиннадцатаго … | … Сатановкѣ … | …", "… | … Петръ Под- | гурскій съ Юліаною, | Ѳомы[?] Подгурскаго, | супругою."],
+   "data": "1913-01-11",
+   "data_aktu": "1913-01-15",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Helena", "Rożek", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Rożek", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Rożek", "Podgórska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Podgórski", "", "", "włościanin", ""],
+    ["chrzestna", "Julianna", "Podgórska", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Imię matki uszkodzone (starty papier), widoczny tylko początek „Анн...” - odczyt Anna niepewny. Nazwisko Рожковъ może odpowiadać formie Rożek lub Rożko. Imię męża chrzestnej (Ѳомы) niepewne."
+  }
+ ],
+ "inne": ""
+}

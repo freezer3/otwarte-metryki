@@ -1,0 +1,106 @@
+{
+ "strony": [89, 90],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "211",
+   "str": [89, 90],
+   "margines": "Новаковъ",
+   "kolumny": ["112", "", "3", "10"],
+   "tekst": ["… тринадцатаго … | Ноября десятаго … | … | … | Іосифъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Станислава | и Анны, изъ Смолинскихъ, Новаковъ, | … сынъ, | … ійся … | Ноября третьяго … | … Сатановкѣ … | …", "… | … Иванъ Смо- | линскій съ Маріею, | Власія Паляся[?], супру- | гою."],
+   "data": "1913-11-03",
+   "data_aktu": "1913-11-10",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józef", "Nowak", "", "", "", ""],
+    ["ojciec", "Stanisław", "Nowak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Nowak", "Smolińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Smoliński", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Palas", "", "", "żona Własija (Błażeja)", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Паляся) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "212",
+   "str": [89, 90],
+   "margines": "Воляниновъ",
+   "kolumny": ["", "100", "7", "10"],
+   "tekst": ["… тринадцатаго … | Ноября десятаго … | … | … | Анна … Іоанномъ | Ладыго … | …", "… Кузьминской волости Михаила | и Гонораты, изъ Повонскихъ[?], Воляниновъ, | … дочь, | … аяся … | Ноября седьмого … | … Борщовкѣ … | …", "… | … Андрей Ба- | рабашъ[?] съ Алексан- | дрою, Ивана Голяни- | ка[?], супругою"],
+   "data": "1913-11-07",
+   "data_aktu": "1913-11-10",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Anna", "Wolanin", "", "", "", ""],
+    ["ojciec", "Michał", "Wolanin", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Honorata", "Wolanin", "Powońska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Andrzej", "Barabasz", "", "", "włościanin", ""],
+    ["chrzestna", "Aleksandra", "Golanik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Повонскихъ) oraz nazwisk chrzestnych (Барабашъ, Голяника)."
+  },
+  {
+   "typ": "U",
+   "nr": "213",
+   "str": [89, 90],
+   "margines": "Зимныхъ",
+   "kolumny": ["", "101", "8", "14"],
+   "tekst": ["… тринадцатаго … | Ноября четырнадцатаго … | … | … | Розалія … Іоанномъ | Ладыго … | …", "… Юринецкой волости Ивана и Аг- | несы, изъ Смолинскихъ, Зимныхъ, | … дочь, | … аяся … | Ноября восьмого … | … Сатановкѣ … | …", "… | … Симонъ Гра- | бовскій съ Розаліею, | Антона Винярскаго[?], | супругою"],
+   "data": "1913-11-08",
+   "data_aktu": "1913-11-14",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Rozalia", "Zimna", "", "", "", ""],
+    ["ojciec", "Jan", "Zimny", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Zimna", "Smolińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szymon", "Grabowski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Winiarska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Винярскаго) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "214",
+   "str": [89, 90],
+   "margines": "Новоселецкихъ",
+   "kolumny": ["113", "", "13", "17"],
+   "tekst": ["… тринадцатаго … | Ноября семнадцатаго … | … | … | Станиславъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Іосифа и Аг- | несы, изъ Яблонскихъ, Новосельцкихъ[?], | … сынъ, | … ійся … | Ноября[?] тринадцатаго … | … Сатановкѣ … | …", "… | … Станиславъ | Лисовикъ[?] съ Петро- | нелею, Ивана Войцѣ- | ховскаго, супругою"],
+   "data": "1913-11-13",
+   "data_aktu": "1913-11-17",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Nowosielecki", "", "", "", ""],
+    ["ojciec", "Józef", "Nowosielecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Nowosielecka", "Jabłońska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Stanisław", "Lisowik", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Wojciechowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Pisownia nazwiska: na marginesie Новоселецкихъ, w kolumnie rodziców prawdopodobnie Новосельцкихъ lub Новоселѣцкихъ (odczyt niepewny). Nazwisko chrzestnego (Лисовикъ) niepewne. Karta uszkodzona przy miesiącu i miejscu urodzenia."
+  },
+  {
+   "typ": "U",
+   "nr": "215",
+   "str": [89, 90],
+   "margines": "Гутовъ",
+   "kolumny": ["114", "", "10", "17"],
+   "tekst": ["… тринадцатаго … | Ноября семнадцатаго … | … | … | Степанъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Михаила | и [...] изъ Подгурскихъ, Гутовъ, | … сынъ, | … ійся … | Ноября десятаго … | … Сатановкѣ … | …", "… | … Илія Подгур- | скій съ Павлиною, | Ивана Подгурскаго, | супругою"],
+   "data": "1913-11-10",
+   "data_aktu": "1913-11-17",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Szczepan", "Gut", "", "", "", ""],
+    ["ojciec", "Michał", "Gut", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "", "Gut", "Podgórska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Eliasz", "Podgórski", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Podgórska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię matki nieczytelne – karta uszkodzona w tym miejscu. Nazwisko w dopełniaczu l.mn. (Гутовъ); forma podstawowa Gut lub Guta."
+  }
+ ],
+ "inne": ""
+}

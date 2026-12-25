@@ -1,0 +1,106 @@
+{
+ "strony": [81, 82],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "191",
+   "str": [81, 82],
+   "margines": "Богачевъ",
+   "kolumny": ["102", "", "22 сент.", "1"],
+   "tekst": ["… тринадцатаго … | Октября перваго … | … | … | Алоисій … Іоанномъ | Ладыго … | …", "… Кузьминской волости Николая | и Викторіи, изъ Юховъ, Богачевъ, | … сынъ, | … ійся … | Сентября двадцать второго … | … Радковцы[?] … | …", "… | … Феликсъ Ма- | лишевскій съ Юліею, | Николая Кобылян- | скаго, супругою"],
+   "data": "1913-09-22",
+   "data_aktu": "1913-10-01",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Alojzy", "Bogacz", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Bogacz", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Wiktoria", "Bogacz", "Juch", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Feliks", "Maliszewski", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Kobylańska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców zapisane w dopełniaczu „Богачевъ”: możliwe Bogacz lub Bogaczew. Nazwisko panieńskie matki „Юховъ”: Juch lub Jucha. Końcówka nazwy wsi niepewna. Nazwisko chrzestnej (Кобылянскаго) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "192",
+   "str": [81, 82],
+   "margines": "Калодзѣйскихъ[?]",
+   "kolumny": ["", "90", "22 сент.", "1"],
+   "tekst": ["… тринадцатаго … | Октября перваго … | … | … | Юзефа … Іоанномъ | Ладыго … | …", "… Юринецкой волости Антона | и Розаліи, изъ Новоселецкихъ, Колодзѣйскихъ, | … дочь, | … аяся … | Сентября двадцать второго … | … Войтовинѣ[?] … | …", "… | … Мартинъ | Мерва съ Роза- | ліей, Игнатія | Колодзѣйскаго, | супругою"],
+   "data": "1913-09-22",
+   "data_aktu": "1913-10-01",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Józefa", "Kołodziejska", "", "", "", ""],
+    ["ojciec", "Antoni", "Kołodziejski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Kołodziejska", "Nowosielecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marcin", "Merwa", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Kołodziejska", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem w kolumnach dat: „Видано | спр. а/зап[?] №62[?] | 6 III 68 г.” (wydano zaświadczenie, 6 III 1968; numer niepewny). Imiona Юзефа, Антона i Розаліи podkreślone na czerwono. Na marginesie pierwsza samogłoska nazwiska wygląda na „а” (Калодзѣйскихъ), w kolumnie rodziców Колодзѣйскихъ."
+  },
+  {
+   "typ": "U",
+   "nr": "193",
+   "str": [81, 82],
+   "margines": "Ясинскихъ",
+   "kolumny": ["103", "", "26 сент.", "1"],
+   "tekst": ["… тринадцатаго … | Октября перваго … | … | … | Станиславъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Іосифа и | Агафіи, изъ Войцѣховскихъ, Ясинскихъ, | … сынъ, | … ійся … | Сентября двадцать шестого … | … Зверховцахъ … | …", "… | … Ѳома Гру- | шецкій съ Елиза- | ветой, Ивана | Бавровскаго[?], | супругою"],
+   "data": "1913-09-26",
+   "data_aktu": "1913-10-01",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Jasiński", "", "", "", ""],
+    ["ojciec", "Józef", "Jasiński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agafia", "Jasińska", "Wojciechowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Tomasz", "Gruszecki", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Bawrowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Бавровскаго) odczytane niepewnie. Imię matki Агафія odpowiada polskiemu Agata."
+  },
+  {
+   "typ": "U",
+   "nr": "194",
+   "str": [81, 82],
+   "margines": "Пѣлюховъ[?]",
+   "kolumny": ["", "91", "18 сент.", "1"],
+   "tekst": ["… тринадцатаго … | Октября перваго … | … | … | Аделя … І[...] | Ладыго … | …", "… Юринецкой волости Казимира | и Саломеи, изъ Тарнавскихъ, Пѣлюховъ[?], | … дочь, | … аяся … | [...]ября восемнадцатаго … | … [...]убновкѣ[?] … | …", "… | … Лаврентій | Тарнавскій съ Па- | влиной, Павла | Шкулы[?], супругою"],
+   "data": "1913-09-18",
+   "data_aktu": "1913-10-01",
+   "miejsce": "[...]ubnówka[?]",
+   "osoby": [
+    ["dziecko", "Adela", "Pieluch", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Pieluch", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Salomea", "Pieluch", "Tarnawska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wawrzyniec", "Tarnawski", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Szkuła", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Karta uszkodzona i podklejona: zasłonięte imię księdza, początek nazwy miesiąca i początek nazwy wsi (możliwe Dubnówka). Miesiąc urodzenia według kolumny dat (сент.). Nazwisko dziecka niepewne: Пѣлюховъ lub Пылюховъ (Pieluch, Pyluch). Nazwisko chrzestnej (Шкулы) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "195",
+   "str": [81, 82],
+   "margines": "Блихарскихъ",
+   "kolumny": ["", "92", "4", "5"],
+   "tekst": ["… тринадцатаго … | Октября пятаго … | … | … | Марцелина … Іоанномъ | Ладыго … | …", "… Юринецкой волости Ивана и Аг- | несы, изъ Яблонскихъ, Блихарскихъ, | … дочь, | … аяся … | Октября четвертаго … | … Жаглевкѣ[?] … | …", "… | … Иванъ Бли- | харскій съ Анной, | Франциска Дзи- | ковскаго[?], супругою"],
+   "data": "1913-10-04",
+   "data_aktu": "1913-10-05",
+   "miejsce": "Żaglówka[?]",
+   "osoby": [
+    ["dziecko", "Marcelina", "Blicharska", "", "", "", ""],
+    ["ojciec", "Jan", "Blicharski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Blicharska", "Jabłońska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Blicharski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Dzikowska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwa wsi (Жаглевкѣ) oraz nazwisko chrzestnej (Дзиковскаго) odczytane niepewnie. Karta częściowo zabrudzona przy początku tekstu o rodzicach."
+  }
+ ],
+ "inne": ""
+}

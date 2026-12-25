@@ -1,0 +1,105 @@
+{
+ "strony": [75, 76],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "176",
+   "str": [75, 76],
+   "margines": "Пѣлюховъ",
+   "kolumny": ["94", "", "29 Авг.", "1"],
+   "tekst": ["… тринадцатаго … | Сентября, перваго … | … | … | Августъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Іосифа | и Маріи, изъ Бѣлявскихъ, Пѣлюховъ, | … сынъ, | …ійся … | Августа двадцать девятаго … | … Бубновкѣ … | …", "… | … Иванъ Гралюкъ[?] | съ Францишкою, Сте- | пана Чечевича, | супругою"],
+   "data": "1913-08-29",
+   "data_aktu": "1913-09-01",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "August", "Pieluch", "", "", "", ""],
+    ["ojciec", "Józef", "Pieluch", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Pieluch", "Bielawska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Graluk", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Czeczewicz", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Гралюкъ) niepewne, koniec słowa przy linii kolumny. Nazwisko dziecka zapisane w formie Пѣлюховъ."
+  },
+  {
+   "typ": "U",
+   "nr": "177",
+   "str": [75, 76],
+   "margines": "Баранъ незак.",
+   "kolumny": ["", "83", "28 авг.", "1"],
+   "tekst": ["… тринадцатаго … | Сентября, перваго … | … | … | Юзефа … Іоанномъ | Ладыго … | …", "…ки Юринецкой волости Анны | Михайловны Баранъ, неза- | мужней матери дочь, ~~законныхъ супруговъ~~ | …аяся … | Августа двадцать восьмого … | … Борщовкѣ … | …", "… | … Іосифъ Витъ[?] | съ Юліею, Ивана | Кошалки[?], супру- | гою."],
+   "data": "1913-08-28",
+   "data_aktu": "1913-09-01",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Baran", "", "", "", ""],
+    ["matka", "Anna", "Baran", "", "", "włościanka, panna, córka Michała", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Wit", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Koszałka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Dziecko nieślubne (na marginesie dopisek „незак.”). Nazwiska chrzestnych niepewne: Витъ, Кошалки (możliwe też Комалки)."
+  },
+  {
+   "typ": "U",
+   "nr": "178",
+   "str": [75, 76],
+   "margines": "Завадзкихъ",
+   "kolumny": ["95", "", "1 Ноября 1912", "7"],
+   "tekst": ["… тринадцатаго … | Сентября, седьмого … | … | … | Владиславъ … Іоанномъ | Ладыго … | …", "Австрійскихъ подданныхъ Брони- | ~~Крестьянъ~~ слава и Анны изъ | Каминскихъ, Завадзкихъ, | … сынъ, | …ійся ~~того-жъ упомянутаго выше года~~ тысяча девятьсотъ двѣ- | надцатаго года Ноября перваго … | … Борщовкѣ … | …", "… | … Клавдій Ка- | минскій съ Ан- | тониною, Стани- | слава Ясинскаго, су- | пругою"],
+   "data": "1912-11-01",
+   "data_aktu": "1913-09-07",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Władysław", "Zawadzki", "", "", "", ""],
+    ["ojciec", "Bronisław", "Zawadzki", "", "", "poddany austriacki", ""],
+    ["matka", "Anna", "Zawadzka", "Kamińska", "", "poddana austriacka", ""],
+    ["chrzestny", "Klaudiusz", "Kamiński", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Jasińska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Dziecko urodzone w 1912 r., ochrzczone dopiero we wrześniu 1913 r."
+  },
+  {
+   "typ": "U",
+   "nr": "179",
+   "str": [75, 76],
+   "margines": "Медвѣдевъ",
+   "kolumny": ["96", "", "6", "8"],
+   "tekst": ["… тринадцатаго … | Сентября, восьмого … | … | … | Лонгинъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Леона и | Гонораты, изъ Мазуркевичевъ, Медвѣдевъ, | … сынъ, | …ійся … | [...]тября шестого … | … Иванковцахъ … | …", "… | … Николай Мер- | ва[?] съ Розаліею, Іосифа | Сахарскаго[?], супру- | гою"],
+   "data": "1913-09-06",
+   "data_aktu": "1913-09-08",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Longin", "Miedwiediew", "", "", "", ""],
+    ["ojciec", "Leon", "Miedwiediew", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Honorata", "Miedwiediew", "Mazurkiewicz", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Merwa", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Sacharska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Początek nazwy miesiąca urodzenia zakryty naklejonym paskiem papieru; wrzesień wynika z zachowanej końcówki i daty chrztu. Nazwiska chrzestnych niepewne: Мерва, Сахарскаго. Nazwisko rodziny w formie Медвѣдевъ, możliwa też forma podstawowa Miedwiedź."
+  },
+  {
+   "typ": "U",
+   "nr": "180",
+   "str": [75, 76],
+   "margines": "Воляниновъ",
+   "kolumny": ["97", "", "6", "8"],
+   "tekst": ["… тринадцатаго … | Сентября, восьмого … | … | … | Аполинарій … Іоанномъ | Ладыго … | …", "… Кузьминской волости Игнатія и | Анны, изъ Гольниковъ[?], Воляниновъ, | … сынъ, | …ійся … | Сентября шестого … | … Борщовкѣ … | …", "… | … Іосифъ Драла[?] | съ Разаліею[?], Ивана | Свижаго[?], супру- | гою."],
+   "data": "1913-09-06",
+   "data_aktu": "1913-09-08",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Apolinary", "Wolanin", "", "", "", ""],
+    ["ojciec", "Ignacy", "Wolanin", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Wolanin", "Golnik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Drala", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Świży", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Гольниковъ), nazwisko chrzestnego (Драла, możliwe Драпа lub Грала) i chrzestnej (Свижаго). Papier przy imieniu matki uszkodzony i podklejony."
+  }
+ ],
+ "inne": ""
+}

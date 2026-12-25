@@ -1,0 +1,104 @@
+{
+ "strony": [97, 98],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "231",
+   "str": [97, 98],
+   "margines": "Побутовъ",
+   "kolumny": ["", "107", "12", "15"],
+   "tekst": ["… тринадцатаго … | Декабря пятнадцатаго … | … | … | Варвара … Іоанномъ | Ладыго … | …", "… Юринецкой волости Ѳомы[?] и Апо- | лоніи, изъ Цѣсаковъ[?], Побутовъ, | … дочь, | … алася … | Декабря двѣнадцатаго … | … Куровкѣ … | …", "… | … Варѳоломей | Побутъ съ Маріанною, | Франциска Гребелю- | ка, супругою."],
+   "data": "1913-12-12",
+   "data_aktu": "1913-12-15",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Barbara", "Pobut", "", "", "", ""],
+    ["ojciec", "Tomasz", "Pobut", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Apolonia", "Pobut", "Cisak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Bartłomiej", "Pobut", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Grebeluk", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Imię ojca (Ѳомы) i nazwisko panieńskie matki (Цѣсаковъ, możliwe też Цѣсаповъ) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "232",
+   "str": [97, 98],
+   "margines": "Новосѣлецкий[?]",
+   "kolumny": ["125", "", "17", "20"],
+   "tekst": ["… тринадцатаго … | Декабря двадцатаго … | … | … | Владиславъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Іосифа и Ро- | заліи, изъ Вытковъ[?], Новоселецкихъ, | … сынъ, | … ійся … | Декабря семнадцатаго … | … Войтовинѣ[?] … | …", "… | … Войтѣхъ Ко- | пачъ съ Францискою, | Ивана Колодзѣя, | супругою"],
+   "data": "1913-12-17",
+   "data_aktu": "1913-12-20",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Władysław", "Nowosielecki", "", "", "", ""],
+    ["ojciec", "Józef", "Nowosielecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Nowosielecka", "Wytek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wojciech", "Kopacz", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Kołodziej", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Вытковъ) i nazwa miejscowości (Войтовинѣ) – odczyt niepewny. Końcówka i środkowe samogłoski nazwiska na marginesie niepewne (Nowosielecki, możliwe Nowosielicki)."
+  },
+  {
+   "typ": "U",
+   "nr": "233",
+   "str": [97, 98],
+   "margines": "Дрогихъ[?]",
+   "kolumny": ["", "108", "9", "22"],
+   "tekst": ["… тринадцатаго … | Декабря двадцать второго … | … | … | Геновефа … Іоанномъ | Ладыго … | …", "… Кузьминской волости Михаила | и Анны, изъ Ткачевскихъ, Дрогихъ[?], | … дочь, | … алася … | Декабря девятаго … | … Турчинцахъ … | …", "… | … Іосифъ Ястремб- | скій съ Агнесою | Ткачъ"],
+   "data": "1913-12-09",
+   "data_aktu": "1913-12-22",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Genowefa", "Droga", "", "", "", ""],
+    ["ojciec", "Michał", "Drogi", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Droga", "Tkaczewska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Jastrzębski", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Tkacz", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko rodziny (Дрогихъ) – odczyt niepewny; forma mianownika Drogi/Droga utworzona z dopełniacza liczby mnogiej, możliwe też nieodmienne Drogich."
+  },
+  {
+   "typ": "U",
+   "nr": "234",
+   "str": [97, 98],
+   "margines": "незак. Медвѣдевый[?]",
+   "kolumny": ["", "109", "20", "23"],
+   "tekst": ["… тринадцатаго … | Декабря двадцать третьяго … | … | … | Маріанна … Іоанномъ | Ладыго … | …", "…ки Кузьминской волости | Анны Мартиновны Медвѣдь | ~~законныхъ супруговъ~~ незамужней матери ~~дочь~~ дочь, | … ~~ійся~~ алася … | Декабря двадцатаго … | … Бубновкѣ[?] … | …", "… | … Иванъ Марчев- | скій съ Маріанною, | Ивана Бочули[?], супру- | гою"],
+   "data": "1913-12-20",
+   "data_aktu": "1913-12-23",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Marianna", "Medwid", "", "", "", ""],
+    ["matka", "Anna", "Medwid", "", "", "włościanka, córka Marcina", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Marczewski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Boczula", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Dziecko nieślubne (na marginesie „незак.”), matka niezamężna. Nazwisko na marginesie (Медвѣдевый) różni się od zapisu w kolumnie rodziców (Медвѣдь). Nazwisko chrzestnej (Бочули) i nazwa miejscowości (Бубновкѣ) – odczyt niepewny. Poprawki w tekście: „дочь” i „алася”."
+  },
+  {
+   "typ": "U",
+   "nr": "235",
+   "str": [97, 98],
+   "margines": "незак. Ладишскій[?]",
+   "kolumny": ["126", "", "22", "24"],
+   "tekst": ["… тринадцатаго … | Декабря двадцать четвер[...]о … | … | … | Іосифъ … Іоанномъ | Ладыго … | …", "…ки Юринецкой волости | Анны[?] Войтѣховны Ладишской[?] | ~~законныхъ супруговъ~~ незамужней матери сынъ | … ійся … | Декабря двадцать второго … | … Сатановкѣ … | …", "… | … Юліянъ Ка- | минскій съ Агне- | сою, Подгурскаго[?] | дѣвицею."],
+   "data": "1913-12-22",
+   "data_aktu": "1913-12-24",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józef", "Ladiszski", "", "", "", ""],
+    ["matka", "Anna", "Ladiszska", "", "", "włościanka, córka Wojciecha", "gmina Juryńce"],
+    ["chrzestny", "Julian", "Kamiński", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Podgórska", "", "", "panna", ""]
+   ],
+   "uwagi": "Dziecko nieślubne (na marginesie „незак.”), matka niezamężna. Imię matki zatarte, odczyt niepewny (Анны, możliwe też Агнесы). Nazwisko matki i dziecka niepewne (Ладишской, możliwe Ладыжской lub Ладанской). Karta uszkodzona i podklejona, część słowa „четвертаго” nieczytelna."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,105 @@
+{
+ "strony": [36, 37],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "81",
+   "str": [36, 37],
+   "margines": "Дзиковскихъ",
+   "kolumny": ["", "37", "24", "29"],
+   "tekst": ["… тринадцатаго …|Марта двадцать девятаго …|Маріянна … Іоанномъ|Ладыго …", "… Кузьминской волости Антона|и Магдалины, изъ Себестіанскихъ, Дзиковскихъ,|… дочь,|… алася …|Марта двадцать четвертаго …|… Жагиевкѣ[?] …", "… Іосифъ Себесті-|анскій съ Екатериною,|Степана Дзиковска-|го, супругою"],
+   "data": "1913-03-24",
+   "data_aktu": "1913-03-29",
+   "miejsce": "Żagiewka[?]",
+   "osoby": [
+    ["dziecko", "Marianna", "Dzikowska", "", "", "", ""],
+    ["ojciec", "Antoni", "Dzikowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Magdalena", "Dzikowska", "Sebestiańska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Sebestiański", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Dzikowska", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Nazwa miejscowości urodzenia (Жагиевкѣ) odczytana niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "82",
+   "str": [36, 37],
+   "margines": "Продеусовъ",
+   "kolumny": ["45", "", "29", "30"],
+   "tekst": ["… тринадцатаго …|Марта тридцатаго …|Антонъ … Іоанномъ|Ладыго …", "… Кузьминской волости Франциска|и Анны, изъ Сѣковъ[?], Продеусовъ,|… сынъ,|… ійся …|Марта двадцать девятаго …|… Борщовкѣ …", "… Іосифъ Рафа-|ловскій съ Анастасіею,|Карла Оржиховскаго,|супругою"],
+   "data": "1913-03-29",
+   "data_aktu": "1913-03-30",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Prodeus", "", "", "", ""],
+    ["ojciec", "Franciszek", "Prodeus", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Prodeus", "Sęk[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Rafałowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Orzychowska", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (изъ Сѣковъ) odczytane niepewnie; możliwa forma Siek."
+  },
+  {
+   "typ": "U",
+   "nr": "83",
+   "str": [36, 37],
+   "margines": "Рыпницкихъ",
+   "kolumny": ["", "38", "27|февр.", "31"],
+   "tekst": ["… тринадцатаго …|Марта тридцать перваго …|Казимира … Іоанномъ|Ладыго …", "… Сарновецкой волости Симона|и Стефаніи, изъ Кудрицкихъ[?], Рыпницкихъ,|… дочь,|… алася …|Февраля двадцать седьмого …|… с.м.[?] Сатановкѣ …", "… Ѳеодоръ Юліянъ|Горецкій съ Маріею|Горецкого дѣвицею"],
+   "data": "1913-02-27",
+   "data_aktu": "1913-03-31",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Kazimiera", "Rypnicka", "", "", "", ""],
+    ["ojciec", "Szymon", "Rypnicki", "", "", "włościanin", "gmina Sarnowiecka"],
+    ["matka", "Stefania", "Rypnicka", "Kudrycka[?]", "", "włościanka", "gmina Sarnowiecka"],
+    ["chrzestny", "Teodor Julian", "Gorecki", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Gorecka", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (изъ Кудрицкихъ) odczytane niepewnie. Skrót przed nazwą miejscowości niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "84",
+   "str": [36, 37],
+   "margines": "Мацкевичовъ",
+   "kolumny": ["", "39", "26|8/IV-", "30|12/IV"],
+   "tekst": ["… тринадцатаго …|Марта тридцатаго …|Анеля … Іоанномъ|Ладыго …", "… Юринецкой волости Николая|и Елисаветы, изъ Лисовиковъ[?], Мацкевичевъ,|… дочь,|… алася …|Марта двадцать шестого …|… Ксенжовкѣ[?] …", "… Иванъ Карась|съ Елисаветою,|Владислава Бобеля,|супругою"],
+   "data": "1913-03-26",
+   "data_aktu": "1913-03-30",
+   "miejsce": "Księżówka[?]",
+   "osoby": [
+    ["dziecko", "Aniela", "Mackiewicz", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Mackiewicz", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Elżbieta", "Mackiewicz", "Lisowik[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Karaś", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Bobel", "", "", "żona Władysława", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: «Выдано|спр о рожд. №193|25/IV-67г.» (wydano zaświadczenie o urodzeniu); pod datami dopisano daty nowego stylu: 8/IV i 12/IV. Imię dziecka podkreślone na czerwono. Na marginesie Мацкевичовъ, w tekście Мацкевичевъ. Nazwisko panieńskie matki i nazwa miejscowości odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "85",
+   "str": [36, 37],
+   "margines": "Цымбалюкъ|незак.",
+   "kolumny": ["", "40", "1|Апрѣля", "3|Апрѣля"],
+   "tekst": ["… тринадцатаго …|Апрѣля перваго …|~~Францишекъ[?]~~ Анеля … Іоанномъ|Ладыго …|читать, какъ исправлено,|[...]", "… Юринецкой волости Маріи изъ|ярмолаховъ[?] Цымбалюковой вдовы|~~…~~ дочь,|… алася …|Апрѣля перваго …|… Богословкѣ …", "… Александръ|Лисовикъ[?] съ Анною,|Іосифа Цымбалюка,|супругою."],
+   "data": "1913-04-01",
+   "data_aktu": "1913-04-03",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Cymbaluk", "", "", "", ""],
+    ["matka", "Maria", "Cymbaluk", "Jarmołach[?]", "", "wdowa", "gmina Juryńce"],
+    ["chrzestny", "Aleksander", "Lisowik[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Cymbaluk", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Dziecko nieślubne (незак.), ojca nie podano; druk «законныхъ супруговъ» skreślony. Imię dziecka poprawione: skreślone Францишекъ[?], wpisano Анеля; pod wpisem uwaga o poprawce, jej dalszy ciąg ucięty u dołu strony. Data chrztu niezgodna: w kolumnie 3 kwietnia, w tekście 1 kwietnia (Апрѣля перваго); przyjęto datę z kolumny. Nazwisko panieńskie matki i nazwisko chrzestnego odczytane niepewnie."
+  }
+ ],
+ "inne": ""
+}

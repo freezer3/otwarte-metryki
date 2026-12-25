@@ -1,0 +1,106 @@
+{
+ "strony": [30, 31],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "66",
+   "str": [30, 31],
+   "margines": "Михалюковъ",
+   "kolumny": ["", "28", "7", "10"],
+   "tekst": ["… тринадцатаго …|Марта десятаго …|…|… Юзефа … Іоанномъ|Ладыго …|…", "… Юринецкой волости Ивана и|Маріи, изъ Грабовскихъ, Михалюковъ,|… дочь,|… аяся …|Марта седьмого …|… Сатановкѣ …|…", "…|… Иванъ Па-|ясь[?] съ Маріею,|Антона Грабов-|скаго, супругою"],
+   "data": "1913-03-07",
+   "data_aktu": "1913-03-10",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Michaluk", "", "", "", ""],
+    ["ojciec", "Jan", "Michaluk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Michaluk", "Grabowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Pajas", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Grabowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Паясь) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "67",
+   "str": [30, 31],
+   "margines": "Цѣцвѣровъ",
+   "kolumny": ["", "29", "9", "10"],
+   "tekst": ["… тринадцатаго …|Марта десятаго …|…|… Анеля … Іоанномъ|Ладыго …|…", "… Юринецкой волости Іосифа и|Анны, изъ Матусовъ, Цѣцвѣровъ,|… дочь,|… аяся …|Марта девятаго …|… Бубновкѣ …|…", "…|… Ѳома Бу-|рый[?] съ Бригидою,|Михаила Чечеви-|ча[?], супругою."],
+   "data": "1913-03-09",
+   "data_aktu": "1913-03-10",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Cećwer", "", "", "", ""],
+    ["ojciec", "Józef", "Cećwer", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Cećwer", "Matus", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Tomasz", "Bury", "", "", "włościanin", ""],
+    ["chrzestna", "Brygida", "Czeczewicz", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko dziecka w dopełniaczu (Цѣцвѣровъ), forma polska niepewna. Nazwiska chrzestnych (Бурый, Чечевича) odczytane niepewnie; drugie może brzmieć Czeczewica."
+  },
+  {
+   "typ": "U",
+   "nr": "68",
+   "str": [30, 31],
+   "margines": "Пѣлюховъ",
+   "kolumny": ["39", "", "3", "10"],
+   "tekst": ["… тринадцатаго …|Марта десятаго …|…|… Іосифъ … Іоанномъ|Ладыго …|…", "… Юринецкой волости Ивана и|Маріянны, изъ Пѣлюховъ, Пѣлюховъ,|… сынъ,|… ійся …|Марта третьяго …|… Бубновкѣ …|…", "…|… Казимиръ|Коханскій съ|Маріянною, Якова|Бочули[?], супругою"],
+   "data": "1913-03-03",
+   "data_aktu": "1913-03-10",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Józef", "Pieluch", "", "", "", ""],
+    ["ojciec", "Jan", "Pieluch", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Pieluch", "Pieluch", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kazimierz", "Kochański", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Boczula", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki takie samo jak nazwisko męża. Nazwisko chrzestnej (Бочули) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "69",
+   "str": [30, 31],
+   "margines": "Винярскихъ",
+   "kolumny": ["40", "", "12", "13"],
+   "tekst": ["… тринадцатаго …|Марта тринадцатаго …|…|… Брониславъ … Іоанномъ|Ладыго …|…", "… Юринецкой волости Петра и|Розаліи, изъ Козловскихъ, Винярскихъ,|… сынъ,|… ійся …|Марта двѣнадцатаго …|… Сатановкѣ …|…", "…|… Иванъ Новакъ|съ Анастасіею, Ни-|колая Козловскаго,|супругою"],
+   "data": "1913-03-12",
+   "data_aktu": "1913-03-13",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Winiarski", "", "", "", ""],
+    ["ojciec", "Piotr", "Winiarski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Winiarska", "Kozłowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Nowak", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Kozłowska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Imię księdza częściowo zatarte."
+  },
+  {
+   "typ": "U",
+   "nr": "70",
+   "str": [30, 31],
+   "margines": "Щепанковъ",
+   "kolumny": ["", "30", "14", "17"],
+   "tekst": ["… тринадцатаго …|Марта семнадцатаго …|…|… Агнеса … Іоанномъ|Ладыго …|…", "… Юринецкой волости Войтѣха|и Анны[?], изъ Душинскихъ[?], Щепанковъ,|… дочь,|… аяся …|Марта Четырнадцатаго …|… Иванковцахъ …|…", "…|… Александръ|Крамаръ съ Маріею,|Григорія Сохарскаго[?],|супругою"],
+   "data": "1913-03-14",
+   "data_aktu": "1913-03-17",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Szczepanek", "", "", "", ""],
+    ["ojciec", "Wojciech", "Szczepanek", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Szczepanek", "Duszyńska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Aleksander", "Kramar", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Socharska", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Karta uszkodzona przy grzbiecie: imię matki (Анны) częściowo zatarte, odczyt niepewny. Niepewne także nazwisko panieńskie matki (Душинскихъ) i nazwisko chrzestnej (Сохарскаго). Nazwisko dziecka w dopełniaczu (Щепанковъ), możliwa też forma Szczepanko."
+  }
+ ],
+ "inne": ""
+}

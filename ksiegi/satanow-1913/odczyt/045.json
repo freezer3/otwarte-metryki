@@ -1,0 +1,106 @@
+{
+ "strony": [45, 46],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "101",
+   "str": [45, 46],
+   "margines": "Лисовиковъ",
+   "kolumny": ["", "48", "26", "28"],
+   "tekst": ["… тринадцатаго … | Апрѣля двадцать восьмого … | … | … | Анна … Іоанномъ | Ладыго … | …", "… Юринецкой волости Іосифа | и Александры, изъ Шійковъ[?], Лисовиковъ, | … дочь, | …аяся … | Апрѣля двадцать шестого … | … Ксенжовкѣ … | …", "… | … Никодимъ Тхо-[?] | чинскій съ Анастасіею, | Іосифа Карася, супру- | гою."],
+   "data": "1913-04-26",
+   "data_aktu": "1913-04-28",
+   "miejsce": "Księżówka",
+   "osoby": [
+    ["dziecko", "Anna", "Lisowik", "", "", "", ""],
+    ["ojciec", "Józef", "Lisowik", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Aleksandra", "Lisowik", "Szyjko", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Nikodem", "Tchoczyński", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Karaś", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „Выдано спр. о рож. №227[?] 25 I-68 г.” (wydano odpis), dalsze cyfry niepewne. Imię dziecka podkreślone na czerwono. Niepewny odczyt nazwiska panieńskiego matki (Шійковъ) i nazwiska chrzestnego (Тхочинскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "102",
+   "str": [45, 46],
+   "margines": "Паясевъ[?]",
+   "kolumny": ["54", "", "1", "5"],
+   "tekst": ["… тринадцатаго … | Мая пятаго … | … | … | Францискъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Степана | и Маріи, изъ Костковъ, Паясевъ, | … сынъ, | …ійся … | Мая перваго … | … Сатановкѣ … | …", "… | … Иванъ Смо- | линскій съ Антони- | ною, Діонисія Вой-[?] | ковскаго, супругою."],
+   "data": "1913-05-01",
+   "data_aktu": "1913-05-05",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Pajas", "", "", "", ""],
+    ["ojciec", "Szczepan", "Pajas", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Pajas", "Kostek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Smoliński", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Wojkowska", "", "", "żona Dionizego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Паясевъ) i nazwiska chrzestnej (Войковскаго). Nazwisko panieńskie matki w formie „Костковъ”: Kostek lub Kostko."
+  },
+  {
+   "typ": "U",
+   "nr": "103",
+   "str": [45, 46],
+   "margines": "Вербицкихъ",
+   "kolumny": ["", "49", "2", "5"],
+   "tekst": ["… тринадцатаго … | (У)[?] Мая пятаго … | … | … | Юліанна … Іоанномъ | Ладыго … | …", "… Кузьминской волости Войтѣха и | Анны, изъ Надкрыничныхъ, Вербицкихъ, | … дочь, | …аяся … | Мая второго … | … Борщовкѣ … | …", "… | … Иванъ Величко | съ Ѳеодорою[?], Андрея | Цѣцвѣры[?], супругою"],
+   "data": "1913-05-02",
+   "data_aktu": "1913-05-05",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Julianna", "Werbicka", "", "", "", ""],
+    ["ojciec", "Wojciech", "Werbicki", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Werbicka", "Nadkryniczna", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Weliczko", "", "", "włościanin", ""],
+    ["chrzestna", "Teodora", "Cećwira", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „Выдано спр. о рож. 854[?] 11 VI 68 г.” (wydano odpis). Imię dziecka podkreślone na niebiesko. Przed datą chrztu litera w nawiasie, niepewna. Niepewny odczyt imienia i nazwiska chrzestnej (Ѳеодорою, Цѣцвѣры)."
+  },
+  {
+   "typ": "U",
+   "nr": "104",
+   "str": [45, 46],
+   "margines": "Михалюковъ",
+   "kolumny": ["", "50", "2", "5"],
+   "tekst": ["… тринадцатаго … | Мая пятаго … | … | … | Анна … Іоанномъ | Ладыго … | …", "… Юринецкой волости Павла и | Юзефы, изъ Грелюсовъ[?], Михалюковъ, | … дочь, | …аяся … | Мая второго … | … Бубновкѣ … | …", "… | … Іосифъ Дын- | дала[?] съ Маріанною, | Мельниковою | дѣвицею"],
+   "data": "1913-05-02",
+   "data_aktu": "1913-05-05",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Anna", "Michaluk", "", "", "", ""],
+    ["ojciec", "Paweł", "Michaluk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Józefa", "Michaluk", "Grelus", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Dyndała", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Melnik", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Грелюсовъ) i nazwiska chrzestnego (Дындала). Początek nazwy wsi częściowo zamazany."
+  },
+  {
+   "typ": "U",
+   "nr": "105",
+   "str": [45, 46],
+   "margines": "Марчевскихъ",
+   "kolumny": ["55", "", "26 Апр.", "5"],
+   "tekst": ["… тринадцат[...] … | Мая пятаго, … | … | … | Станиславъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Ивана и | Маріи[?], изъ Дальновскихъ[?], Марчевскихъ, | … сынъ, | …ійся … | Апрѣля двадцать шестого … | … м. Сатановѣ … | …", "… | … Варѳоломей | Грабовскій съ Екате- | риною, Александра | Барановскаго, супру- | гою."],
+   "data": "1913-04-26",
+   "data_aktu": "1913-05-05",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Stanisław", "Marczewski", "", "", "", ""],
+    ["ojciec", "Jan", "Marczewski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Marczewska", "Dalnowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Bartłomiej", "Grabowski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Baranowska", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Imię matki zamazane, odczyt „Маріи” niepewny; niepewne także jej nazwisko panieńskie (Дальновскихъ). Koniec słowa „тринадцатаго” zatarty."
+  }
+ ],
+ "inne": ""
+}

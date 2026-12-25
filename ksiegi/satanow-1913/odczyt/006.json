@@ -1,0 +1,106 @@
+{
+ "strony": [6, 7],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "6",
+   "str": [6, 7],
+   "margines": "Лисовиковъ",
+   "kolumny": ["", "3", "1", "6"],
+   "tekst": ["… тринадцатаго … | Января шестого … | … | … | Каролина … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Мартина | и Розаліи, изъ Калитовъ[?], Лисовиковъ | … дочь | … аяся … | Января перваго … | … Богословкѣ … | …", "… | … Александръ | Лисовикъ съ Маріею, | Николая Доманска- | го, супругою"],
+   "data": "1913-01-01",
+   "data_aktu": "1913-01-06",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Karolina", "Lisowik", "", "", "", ""],
+    ["ojciec", "Marcin", "Lisowik", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Lisowik", "Kalita", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Aleksander", "Lisowik", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Domańska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Późniejsza adnotacja fioletowym atramentem w kolumnach liczbowych: „13”, „Выдано | спр [?] № 25 | 17 I 69”; imię dziecka podkreślone. Nazwisko panieńskie matki (Калитовъ) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "7",
+   "str": [6, 7],
+   "margines": "Бартощаковъ",
+   "kolumny": ["4", "", "4", "6"],
+   "tekst": ["… тринадцатаго … | Января шестого … | … | … | Іосифъ … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Ивана | и Анастасіи, изъ Пепкалевъ[?], Бартощаковъ | … сынъ | … ійся … | Января четвертаго … | … Бубновкѣ … | …", "… | … Мартинъ | Цѣцвѣра[?] съ Маріею, | Ивана Ницпона[?] | супругою"],
+   "data": "1913-01-04",
+   "data_aktu": "1913-01-06",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Józef", "Bartoszczak", "", "", "", ""],
+    ["ojciec", "Jan", "Bartoszczak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anastazja", "Bartoszczak", "Pepkal [?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marcin", "Cećwiera [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Nicpoń [?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Пепкалевъ, może Пенкалевъ) oraz nazwiska chrzestnych (Цѣцвѣра, Ницпона)."
+  },
+  {
+   "typ": "U",
+   "nr": "8",
+   "str": [6, 7],
+   "margines": "Пѣлюховъ",
+   "kolumny": ["5", "", "20 Дек. 1912 г.", "6"],
+   "tekst": ["… тринадцатаго … | Января, шестого … | … | … | Ѳома … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Казимира | и Анны[?], изъ Бочулевъ, Пѣлюховъ | … сынъ | … ійся ~~…~~ прошлаго 1912 года | Декабря двадцатаго … | … Бубновкѣ … | …", "… | … Иванъ Пѣ- | люхъ съ Агнесою, | Ѳаддѣя Бочули, | супругою"],
+   "data": "1912-12-20",
+   "data_aktu": "1913-01-06",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Tomasz", "Pieluch", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Pieluch", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna [?]", "Pieluch", "Boczula", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Pieluch", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Boczula", "", "", "żona Tadeusza", ""]
+   ],
+   "uwagi": "Urodzony w poprzednim roku (1912); druk „того-жъ упомянутаго выше года” skreślony i poprawiony. Imię matki niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "9",
+   "str": [6, 7],
+   "margines": "Пѣтаковъ",
+   "kolumny": ["6", "", "3", "6"],
+   "tekst": ["… тринадцатаго … | Января, шестого … | … | … | Мартинъ … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Николая и | Павлины, изъ Гребелюковъ, Пѣтаковъ | … сынъ | … ійся … | Января третьяго … | … с.[?] Куровкѣ … | …", "… | … Станиславъ | Новакъ съ Маріею, | Станислава Гре- | белюка, супругою"],
+   "data": "1913-01-03",
+   "data_aktu": "1913-01-06",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Marcin", "Pietak", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Pietak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Paulina", "Pietak", "Grebeluk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Stanisław", "Nowak", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Grebeluk", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Karta uszkodzona i podklejona przy nazwie miejscowości; przed „Куровкѣ” ślad nieczytelnego znaku."
+  },
+  {
+   "typ": "U",
+   "nr": "10",
+   "str": [6, 7],
+   "margines": "Блихарскихъ",
+   "kolumny": ["", "4", "31 Дек. 1912 г.", "6"],
+   "tekst": ["… тринадцатаго … | Января, шест[...] … | … | … | Юзефа … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Ивана и | М[...]и, изъ Войталюковъ[?], Блихарскихъ | … дочь | … аяся ~~…~~ прошлаго 1912 … | Декабря тридцать перваго … | … Бубновкѣ … | …", "… | … Николай Че- | чевичъ[?] съ Анною | Франциска Декана[?] | супругою"],
+   "data": "1912-12-31",
+   "data_aktu": "1913-01-06",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Blicharska", "", "", "", ""],
+    ["ojciec", "Jan", "Blicharski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "M[...]", "Blicharska", "Wojtaluk [?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Czeczewicz [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Dekan [?]", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Urodzona w poprzednim roku (1912); druk „того-жъ упомянутаго выше” skreślony i poprawiony. Karta uszkodzona: imię matki nieczytelne (widoczne początkowe М i końcowe и), słowo „шестого” częściowo zatarte. Niepewne nazwisko panieńskie matki i nazwiska chrzestnych."
+  }
+ ],
+ "inne": ""
+}

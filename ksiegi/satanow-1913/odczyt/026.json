@@ -1,0 +1,106 @@
+{
+ "strony": [26, 27],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "56",
+   "str": [26, 27],
+   "margines": "Литвицкихъ",
+   "kolumny": ["", "22", "26", "27"],
+   "tekst": ["Тысяча девятьсотъ тринадца|таго года, Февраля двадцать|седьмого дня въ Сатанов-|скомъ Римско-Католичес-|комъ приходскомъ Костелѣ|окрещенъ младенецъ именемъ|Адель[?] Ксендзомъ Іоанномъ|Ладыго, мѣстнымъ Настоя-|телемъ, съ совершеніемъ|всѣхъ обрядовъ Таинства", "… Юринецкой волости Леона и|Анастасіи, изъ Сицинскихъ, Литвицкихъ|… дочь,|… алася …|Февраля двадцать шестого …|… Монастырской Слободкѣ …", "… Іосифъ Лисо-|викъ[?] съ Маріею,|Ивана Рожки,|супругою"],
+   "data": "1913-02-26",
+   "data_aktu": "1913-02-27",
+   "miejsce": "Słobódka Monasterska",
+   "osoby": [
+    ["dziecko", "Adela", "Litwicka", "", "", "", ""],
+    ["ojciec", "Leon", "Litwicki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anastazja", "Litwicka", "Sicińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Lisowik", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Rożka", "", "", "żona Iwana (Jana)", ""]
+   ],
+   "uwagi": "Zakończenie imienia dziecka niepewne (Адель / Аделя). Nazwisko chrzestnego niepewne: Lisowik lub Lisowin; por. wpis 58, „Іосифа Лисовика”. Nazwisko męża chrzestnej w dopełniaczu: „Рожки”."
+  },
+  {
+   "typ": "U",
+   "nr": "57",
+   "str": [26, 27],
+   "margines": "Драловъ",
+   "kolumny": ["", "23", "1", "3"],
+   "tekst": ["Тысяча девятьсотъ тринад-|цатаго года Марта третья-|го дня въ Сатановскомъ Рим-|ско-Католическомъ Приходскомъ|Костелѣ окрещенъ младенецъ|именемъ Бронислава, Ксен-|дзомъ Іоанномъ Ладыго, мѣ-|стнымъ Настоятелемъ, съ|совершеніемъ всѣхъ обрядовъ|Таинства.", "… Кузьминской волости Михаила|и Анели, изъ Свижихъ[?], Драловъ|… дочь,|… алася …|Марта перваго …|… Борщовкѣ …", "… Иванъ Ку-|харъ съ Павлиною,|Михаила Надкры-|ничнаго, супругою"],
+   "data": "1913-03-01",
+   "data_aktu": "1913-03-03",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bronisława", "Dral", "", "", "", ""],
+    ["ojciec", "Michał", "Dral", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Aniela", "Dral", "Świży", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Kuchar", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Nadkryniczna", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne („Свижихъ”). Pod numerami kolumn nagłówek miesiąca „Мартъ”. Późniejsze dopiski: „14/III” (data nowego stylu); „Выдано спр. о рожд. 704[?] 12/XII-67 г.[?]” (wydano zaświadczenie o urodzeniu, 1967). Imię dziecka podkreślone czerwoną kredką."
+  },
+  {
+   "typ": "U",
+   "nr": "58",
+   "str": [26, 27],
+   "margines": "Зыцяковъ[?]",
+   "kolumny": ["", "24", "4", "5"],
+   "tekst": ["Тысяча девятьсотъ тринадца-|таго года, Марта пятаго дня|въ Сатановскомъ Римско-Ка-|толическомъ Приходскомъ Ко-|стелѣ окрещенъ младенецъ|именемъ Веронина[?], Ксендзомъ|Іоанномъ Ладыго, мѣстнымъ|Настоятелемъ, съ совершеніемъ|всѣхъ обрядовъ Таинства", "… Юринецкой волости Варѳоло-|мея и Агнесы, изъ Середовъ, Зыцяковъ[?],|… дочь,|… алася …|Марта четвертаго …|… Войтовинѣ …", "… Матвѣй Си-|цинскій съ Анною,|Іосифа Лисовика[?],|супругою"],
+   "data": "1913-03-04",
+   "data_aktu": "1913-03-05",
+   "miejsce": "Wójtowina",
+   "osoby": [
+    ["dziecko", "Weronika", "Zyciak", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Zyciak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Zyciak", "Sereda", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mateusz", "Siciński", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Lisowik", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: Зыцяковъ, możliwe też Зызяковъ. Imię dziecka wygląda na „Веронина”, zapewne Weronika. Nazwisko męża chrzestnej niepewne: Lisowik lub Lisowin. Późniejsze dopiski: „17/III” (data nowego stylu); „Выдано III-УР[?] № 0665153[?] 2/III[?]-67 г.” (wydano odpis, 1967). Imię dziecka podkreślone czerwoną kredką."
+  },
+  {
+   "typ": "U",
+   "nr": "59",
+   "str": [26, 27],
+   "margines": "Зіомбаковъ[?]",
+   "kolumny": ["", "25", "3", "5"],
+   "tekst": ["Тысяча девятьсотъ тринадца|таго года Марта пятаго|дня въ Сатановскомъ Римско-|-Католическомъ Приходскомъ|Костелѣ окрещенъ младенецъ|именемъ Маріянна, Ксен-|дзомъ Іоанномъ Ладыго,|мѣстнымъ Настоятелемъ, съ|совершеніемъ всѣхъ обрядовъ|Таинства", "… Кузьминской волости Власія|и Марцелины, изъ Побутовъ, Зіомбаковъ[?],|… дочь,|… алася …|Марта третьяго …|… Борщовкѣ …", "… Казимиръ Ко-|шалка съ Маріею,|Ивана Велички,|супругою"],
+   "data": "1913-03-03",
+   "data_aktu": "1913-03-05",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Marianna", "Ziombak", "", "", "", ""],
+    ["ojciec", "Błażej", "Ziombak", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marcelina", "Ziombak", "Pobuta", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kazimierz", "Koszałka", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Wieliczka", "", "", "żona Iwana (Jana)", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: Зіомбаковъ, możliwe też Зіольбаковъ (na marginesie). Nazwisko panieńskie matki tylko w dopełniaczu l.mn. „Побутовъ”: Pobuta lub Pobut. Początek nazwy wsi rozmazany."
+  },
+  {
+   "typ": "U",
+   "nr": "60",
+   "str": [26, 27],
+   "margines": "Сохарскихъ",
+   "kolumny": ["", "26", "3", "6"],
+   "tekst": ["Тысяча девятьсотъ тринадца-|таго года Марта Шестого[?]|дня, въ Сатановскомъ Рим-|ско-Католическомъ Приходскомъ|Костелѣ, окрещенъ младенецъ|именемъ Елена, Ксендзомъ|Іоанномъ Ладыго, мѣстнымъ|Настоятелемъ, съ совершеніемъ|всѣхъ обрядовъ Таинства", "… Юринецкой волости Іосифа и|Агнесы[?], изъ Колодзѣевъ, Сохарскихъ,|… дочь,|… алася …|Марта третьяго …|… Иванковцахъ …", "… Матѳій Со-|харскій съ Агнесою,|Михаила Метры,|супругою"],
+   "data": "1913-03-03",
+   "data_aktu": "1913-03-06",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Helena", "Socharska", "", "", "", ""],
+    ["ojciec", "Józef", "Socharski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Socharska", "Kołodziej", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Maciej", "Socharski", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Metra", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Imię matki rozmazane, odczyt niepewny (Агнесы). Nazwisko męża chrzestnej w dopełniaczu: „Метры”."
+  }
+ ],
+ "inne": ""
+}

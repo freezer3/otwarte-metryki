@@ -1,0 +1,106 @@
+{
+ "strony": [38, 39],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "86",
+   "str": [38, 39],
+   "margines": "Побутовъ",
+   "kolumny": ["46", "", "2", "3"],
+   "tekst": ["… тринадцатаго … | Апрѣля третьяго … | Францискъ … Іоанномъ | Ладыго …", "… Юринецкой волости Петра и | Розаліи, изъ Ястрембскихъ, Побутовъ, | … сынъ, | … ійся … | Апрѣля второго … | … Куровкѣ …", "… Іосифъ Цѣ- | сакъ съ Анною, | Ивана Мыргуты[?], | супругою"],
+   "data": "1913-04-02",
+   "data_aktu": "1913-04-03",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Pobut", "", "", "", ""],
+    ["ojciec", "Piotr", "Pobut", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Pobut", "Jastrzębska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Ciesak", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Myrguta", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko rodziny tylko w dopełniaczu (Побутовъ), mianownik Pobut lub Pobuta. Niepewne odczytanie nazwiska chrzestnej (Мыргуты)."
+  },
+  {
+   "typ": "U",
+   "nr": "87",
+   "str": [38, 39],
+   "margines": "Сохарскихъ",
+   "kolumny": ["", "41", "2", "3"],
+   "tekst": ["… тринадцатаго … | Апрѣля третьяго … | Франциска … Іоанномъ | Ладыго …", "… Юринецкой волости Матѳія | и Анны, изъ Лисовиковъ, Сохарскихъ, | … дочь, | … аяся … | Апрѣля второго … | … Иванковцахъ …", "… Андрей Яв- | ный съ Агнесою, | Іосифа Сохарскаго, | супругою."],
+   "data": "1913-04-02",
+   "data_aktu": "1913-04-03",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Franciszka", "Socharska", "", "", "", ""],
+    ["ojciec", "Maciej", "Socharski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Socharska", "Lisowik", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Andrzej", "Jawny", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Socharska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "88",
+   "str": [38, 39],
+   "margines": "Величковъ[?]",
+   "kolumny": ["47", "", "3", "4"],
+   "tekst": ["… тринадцатаго … | Апрѣля четвертаго … | Викторъ … Іоанномъ | Ладыго …", "… Кузьминской волости Антона и | Маріанны, изъ Греховъ, Величковъ, | … сынъ, | … ійся … | Апрѣля третьяго … | … Борщовкѣ …", "… Иванъ Грехъ | съ Анною, Антона | Водокальцева[?], су- | пругою"],
+   "data": "1913-04-03",
+   "data_aktu": "1913-04-04",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Wiktor", "Wieliczko", "", "", "", ""],
+    ["ojciec", "Antoni", "Wieliczko", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Wieliczko", "Grech", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Grech", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Wodokalcew", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie napisane niewyraźnie (początek można czytać także Ва-), w kolumnie rodziców Величковъ; mianownik Wieliczko lub Wieliczek. Niepewne odczytanie nazwiska chrzestnej (Водокальцева)."
+  },
+  {
+   "typ": "U",
+   "nr": "89",
+   "str": [38, 39],
+   "margines": "Новоселецкихъ",
+   "kolumny": ["", "42", "4", "6"],
+   "tekst": ["… тринадцатаго … | Апрѣля шестого … | Юзефа … Іоанном[ъ?] | Ладыго …", "… Юринецкой волости Мартина | и Антонины, изъ Яблонскихъ[?], Новоселецкихъ, | … дочь, | … аяся … | Апрѣля четвертаго … | … Войтовинѣ …", "… Іосифъ Новосе- | лецкій съ Розаліею, | Антона Питака[?], | супругою"],
+   "data": "1913-04-04",
+   "data_aktu": "1913-04-06",
+   "miejsce": "Wójtowina",
+   "osoby": [
+    ["dziecko", "Józefa", "Nowosielecka", "", "", "", ""],
+    ["ojciec", "Marcin", "Nowosielecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Nowosielecka", "Jabłońska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Nowosielecki", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Pitak", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Яблонскихъ) i nazwiska chrzestnej (Питака). Imię księdza częściowo zatarte plamą."
+  },
+  {
+   "typ": "U",
+   "nr": "90",
+   "str": [38, 39],
+   "margines": "Середовъ",
+   "kolumny": ["", "43", "6", "7"],
+   "tekst": ["… тринадцатаго … | Апрѣля седьмого … | Аделя … Іоанномъ | Ладыго …", "… Юринецкой волости Іосифа и | Аполоніи[?], изъ Копачевъ, Середовъ, | … дочь, | … аяся … | Апрѣля шестого … | … Войтовинѣ …", "… Варѳоломей | Годованный съ | Агнесою, Антона | Сицинскаго, супругою."],
+   "data": "1913-04-06",
+   "data_aktu": "1913-04-07",
+   "miejsce": "Wójtowina",
+   "osoby": [
+    ["dziecko", "Adela", "Sereda", "", "", "", ""],
+    ["ojciec", "Józef", "Sereda", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Apolonia", "Sereda", "Kopacz", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Bartłomiej", "Godowanny", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Sicińska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Późniejsze dopiski niebieskim atramentem: pod datami urodzenia i chrztu daty nowego stylu „19/IV” i „20/IV”; obok „Выдано спр о рожд №161 17/III 27[?]” (wydano zaświadczenie o urodzeniu, rok niepewny). Imię matki częściowo zatarte plamą. Pod wpisem chrzestnych blade, nieczytelne ślady fioletowego atramentu."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [87, 88],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "206",
+   "str": [87, 88],
+   "margines": "Колосовъ",
+   "kolumny": ["108", "", "25", "28"],
+   "tekst": ["… тринадцатаго … | Октября двадцать восьмого … | … | … | Брониславъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Антона и | Брониславы, изъ Винярскихъ, Колосовъ, | … сынъ, | … ійся … | Октября двадцать пятаго … | … Турчинцахъ … | …", "… | … Иванъ Крже- | минскій съ Викторіею, | Кароля[?] Винярскаго, | супругою"],
+   "data": "1913-10-25",
+   "data_aktu": "1913-10-28",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Kołos", "", "", "", ""],
+    ["ojciec", "Antoni", "Kołos", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Bronisława", "Kołos", "Winiarska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Krzemiński", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Winiarska", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Imię męża chrzestnej (Karol) odczytane niepewnie. Nazwisko w księdze w dopełniaczu l. mn. (Колосовъ), możliwa też forma Kołosow."
+  },
+  {
+   "typ": "U",
+   "nr": "207",
+   "str": [87, 88],
+   "margines": "Зыцяковъ[?]",
+   "kolumny": ["109", "", "1", "3"],
+   "tekst": ["… тринадцатаго … | Ноября третьяго … | … | … | Станиславъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Ивана и | Агнеси, изъ Мазуркевичевъ, Зыцяковъ[?], | … сынъ, | … ійся … | Ноября перваго … | … Войтовинѣ[?] … | …", "… | … Іосифъ | Мазуркевичъ съ Ма- | ріею, Леона Мули- | ка[?], супругою"],
+   "data": "1913-11-01",
+   "data_aktu": "1913-11-03",
+   "miejsce": "Wojtowina[?]",
+   "osoby": [
+    ["dziecko", "Stanisław", "Zyciak[?]", "", "", "", ""],
+    ["ojciec", "Jan", "Zyciak[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Zyciak[?]", "Mazurkiewicz", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Mazurkiewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Mulik[?]", "", "", "żona Leona", ""]
+   ],
+   "uwagi": "Nazwisko dziecka (Зыцяковъ) odczytane niepewnie. Niepewne także nazwisko chrzestnej (Mulik) i nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "208",
+   "str": [87, 88],
+   "margines": "Павенскихъ",
+   "kolumny": ["", "99", "1", "3"],
+   "tekst": ["… тринадцатаго … | Ноября третьяго … | … | … | Анна … Іоанномъ | Ладыго … | …", "… Юринецкой волости Іосифа и До- | роты, изъ Олениковъ[?], Павенскихъ, | … дочь, | … аяся … | Ноября перваго … | … Бубновкѣ … | …", "… | … Францискъ | Дындала[?] съ Марі- | анною Грелюсовою[?]"],
+   "data": "1913-11-01",
+   "data_aktu": "1913-11-03",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Anna", "Paweńska", "", "", "", ""],
+    ["ojciec", "Józef", "Paweński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Dorota", "Paweńska", "Olenik[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Dyndała[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Grelus[?]", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska rodowego matki (Olenik) oraz nazwisk chrzestnych (Dyndała, Grelus). W imieniu matki poprawka atramentem."
+  },
+  {
+   "typ": "U",
+   "nr": "209",
+   "str": [87, 88],
+   "margines": "Доманскихъ",
+   "kolumny": ["110", "", "1", "3"],
+   "tekst": ["… тринадцатаго … | Ноября третьяго … | … | … | Станиславъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Ѳомы и | Анны, изъ Кекелевъ[?], Доманскихъ, | … сынъ, | … ійся … | Ноября перваго … | … [...]атановкѣ … | …", "… | … Францискъ | Михалюковъ[?] съ Ма- | ріею, Николая Новака, | супругою"],
+   "data": "1913-11-01",
+   "data_aktu": "1913-11-03",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Domański", "", "", "", ""],
+    ["ojciec", "Tomasz", "Domański", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Domańska", "Kekel[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Michaluk[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Nowak", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Pierwsza litera nazwy wsi uszkodzona, Satanówka z kontekstu. Niepewne odczytanie nazwiska rodowego matki (Kekel) i nazwiska chrzestnego (Михалюковъ lub Михалаковъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "210",
+   "str": [87, 88],
+   "margines": "Корпацкихъ[?]",
+   "kolumny": ["111", "", "8", "10"],
+   "tekst": ["… тринадцатаго … | Ноября десятаго … | … | … | Леонъ … Іоанномъ | Ладыго … | …", "… Кузьминской волости Павла и | Маріи, [...] Земяковъ[?], Корпацкихъ[?], | … сынъ, | … ійся … | Ноября восьмого … | … Турчинцахъ … | …", "… | … Каетанъ Дом- | бровскій съ Эмиліею, | Франциска Ястремб- | скаго, супругою"],
+   "data": "1913-11-08",
+   "data_aktu": "1913-11-10",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Leon", "Korpacki[?]", "", "", "", ""],
+    ["ojciec", "Paweł", "Korpacki[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Korpacka[?]", "Ziemiak[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kajetan", "Dąbrowski", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia", "Jastrzębska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Karta uszkodzona przy imieniu i nazwisku rodowym matki, odczyt Ziemiak niepewny. Nazwisko dziecka: Корпацкихъ lub Корнацкихъ (Korpacki / Kornacki)."
+  }
+ ],
+ "inne": ""
+}

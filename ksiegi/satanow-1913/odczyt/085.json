@@ -1,0 +1,106 @@
+{
+ "strony": [85, 86],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "201",
+   "str": [85, 86],
+   "margines": "Бартощаковъ",
+   "kolumny": ["106", "", "18", "20"],
+   "tekst": ["… тринадцатаго … | Октября двадцатаго … | … | … | Брониславъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Ивана и | Анны, изъ Смолинскихъ, Бартощаковъ, | … сынъ, | … ійся … | Октября восемнадцатаго … | … Сатановкѣ … | …", "… | … Романъ | Паясъ[?] съ Агнесою, | Ястрембскаго | вдовою"],
+   "data": "1913-10-18",
+   "data_aktu": "1913-10-20",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Bartoszczak", "", "", "", ""],
+    ["ojciec", "Jan", "Bartoszczak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Bartoszczak", "Smolińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Roman", "Pajas", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Jastrzębska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Паясъ) odczytane niepewnie. Imienia zmarłego męża chrzestnej nie podano."
+  },
+  {
+   "typ": "U",
+   "nr": "202",
+   "str": [85, 86],
+   "margines": "Лютыхъ",
+   "kolumny": ["107", "", "19", "20"],
+   "tekst": ["… тринадцатаго … | Октября двадцатаго … | … | … | Станиславъ … Іоанномъ | Ладыго … | …", "… Кузьминской волости Ивана и | Александры, изъ Галичевскихъ, Лютыхъ, | … сынъ, | … ійся … | Октября девятнадцатаго … | … Борщовкѣ … | …", "… | … Яковъ Вер- | бицкій съ Маріею, | Михаила Старуха[?], | супругою"],
+   "data": "1913-10-19",
+   "data_aktu": "1913-10-20",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Luty", "", "", "", ""],
+    ["ojciec", "Jan", "Luty", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Aleksandra", "Luty", "Haliczewska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jakub", "Werbicki", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Starucha", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Старуха) odczytane niepewnie. Późniejszy dopisek fioletowym atramentem, częściowo nieczytelny: \"Выдано[?] | справка[?] о рожд[?] | 164 г.[?] | от 18 [...] 731[?]\"; pod datami przeliczenie na nowy styl: \"13[?] / 2 XI\" i \"3 XI\"."
+  },
+  {
+   "typ": "U",
+   "nr": "203",
+   "str": [85, 86],
+   "margines": "Муликовъ",
+   "kolumny": ["", "96", "26", "27"],
+   "tekst": ["… тринадцатаго … | Октября двадцать седьмого … | … | … | Анеля … Іоанномъ | Ладыго … | …", "… Юринецкой волости Ѳомы и | Маріи, изъ Капитовъ[?], Муликовъ, | … дочь, | … аяся … | Октября двадцать шестого … | … Войтовинѣ[?] … | …", "… | … Ѳома Зы- | зякъ[?] съ Агнесою, | Іосифа Капиты[?], | супругою."],
+   "data": "1913-10-26",
+   "data_aktu": "1913-10-27",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Aniela", "Mulik", "", "", "", ""],
+    ["ojciec", "Tomasz", "Mulik", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Mulik", "Kapita", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Tomasz", "Zyziak", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Kapita", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko panieńskie matki i nazwisko chrzestnej (Капита, możliwe też Калита), nazwisko chrzestnego (Зызякъ) oraz nazwa wsi (Войтовинѣ). Nazwisko na marginesie i imię dziecka podkreślone później. Późniejszy dopisek fioletowym atramentem: \"Выдана | спр. про нар | № 259 | 26.[...] 70 р.[?]\"; pod datami przeliczenie na nowy styl: \"8.XI\" i \"9.XI\"."
+  },
+  {
+   "typ": "U",
+   "nr": "204",
+   "str": [85, 86],
+   "margines": "Сахарскихъ[?]",
+   "kolumny": ["", "97", "24", "27"],
+   "tekst": ["… тринадцатаго … | Октября двадцать седьмого … | … | … | Анна … Іо[...] | Ладыго … | …", "… Юринецкой волости Ивана и Вик- | торіи, изъ Лисовиковъ, Сахарскихъ, | … дочь, | … аяся … | Октября двадцать четвертаго … | … Иванковцахъ … | …", "… | … Карлъ Сахар- | скій съ Агнесою, Іосифа | Сахарскаго, супругою"],
+   "data": "1913-10-24",
+   "data_aktu": "1913-10-27",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Anna", "Sacharska", "", "", "", ""],
+    ["ojciec", "Jan", "Sacharski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Wiktoria", "Sacharska", "Lisowik", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Karol", "Sacharski", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Sacharska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Zapis nazwiska na marginesie niewyraźny, pisownia ustalona według kolumny rodziców. Imię księdza częściowo zakryte uszkodzeniem karty. Późniejszy dopisek fioletowym atramentem: \"Выдана | спр. о рожд | № 142 | 25/II 66 г[?]\"; pod datami przeliczenie na nowy styl: \"6/XI\" i \"9/XI\"."
+  },
+  {
+   "typ": "U",
+   "nr": "205",
+   "str": [85, 86],
+   "margines": "Бидаковъ",
+   "kolumny": ["", "98", "24", "28"],
+   "tekst": ["… тринадцатаго … | Октября двадцать восьм[...] … | … | … | Филомена … Іоанномъ | Ладыго … | …", "… Юринецкой волости Феликса и | Анаста[...], изъ Домбровскихъ[?], Бидаковъ, | … дочь, | … аяся … | Октября двадцать четвертаго … | … Зверховцахъ … | …", "… | … Иванъ Крже- | минскій съ Аполо- | ніею, Станислава | Кржеминскаго, | супругою."],
+   "data": "1913-10-24",
+   "data_aktu": "1913-10-28",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Filomena", "Bidak", "", "", "", ""],
+    ["ojciec", "Feliks", "Bidak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anastazja", "Bidak", "Dąbrowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Krzemiński", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Krzemińska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Karta uszkodzona: końcówka imienia matki (Анаста[...]) i dnia chrztu nieczytelna; dzień chrztu potwierdza kolumna liczbowa (28). Pierwsza litera nazwiska panieńskiego matki niepewna (Домбровскихъ, możliwe też Гомбровскихъ)."
+  }
+ ],
+ "inne": ""
+}

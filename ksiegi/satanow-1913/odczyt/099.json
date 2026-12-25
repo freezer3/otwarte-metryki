@@ -1,0 +1,106 @@
+{
+ "strony": [99, 100],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "236",
+   "str": [99, 100],
+   "margines": "Крамаровъ",
+   "kolumny": ["127", "", "22", "26"],
+   "tekst": ["… тринадцатаго … | Декабря двадцать шестого … | … | … | Іосифъ … Іоанномъ | Ладыго … | …", "… Александра и Анаста- | сіи, изъ Суховолевъ, Крамаровъ, | … сынъ, | … ійся … | Декабря двадцать второго … | … Иванковцахъ … | …", "… | … Войтѣхъ | Щепанко съ Маріею, | Николая Реймы, | супругою"],
+   "data": "1913-12-22",
+   "data_aktu": "1913-12-26",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Józef", "Kramar", "", "", "", ""],
+    ["ojciec", "Aleksander", "Kramar", "", "", "włościanin", ""],
+    ["matka", "Anastazja", "Kramar", "Suchowola", "", "włościanka", ""],
+    ["chrzestny", "Wojciech", "Szczepanko", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Rejma", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki zapisane w dopełniaczu l. mn. „Суховолевъ”, forma podstawowa niepewna (Suchowola / Suchowolew). Nazwisko męża chrzestnej „Реймы” – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "237",
+   "str": [99, 100],
+   "margines": "Скубашевскихъ[?]",
+   "kolumny": ["128", "", "2 Нояб.", "26"],
+   "tekst": ["… тринадцатаго … | Декабря двадцать шестого … | … | … | Генрихъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Фаддея[?] и Ека- | терины, изъ Свидницкихъ, Скубашевскихъ, | … дочь, | … алая[?] … | Ноября второго … | … Юринцахъ … | …", "… | … Аполонъ | Комерскій[?] съ Вик- | торіею, Іосифа Со- | хацкого, супругою"],
+   "data": "1913-11-02",
+   "data_aktu": "1913-12-26",
+   "miejsce": "Juryńce",
+   "osoby": [
+    ["dziecko", "Henryk", "Skubaszewski", "", "", "", ""],
+    ["ojciec", "Tadeusz", "Skubaszewski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Skubaszewska", "Świdnicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Apolon", "Komerski", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Sochacka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Sprzeczność w księdze co do płci: imię Генрихъ i numer w rubryce męskiej (128), lecz w rubryce rodziców zapisano „дочь” (córka). Pisownia nazwiska na marginesie niepewna, w rubryce rodziców „Скубашевскихъ”. Imię ojca (Фаддея) i nazwisko chrzestnego (Комерскій) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "238",
+   "str": [99, 100],
+   "margines": "Величковъ[?]",
+   "kolumny": ["129", "", "24", "26"],
+   "tekst": ["… тринадцатаго … | Декабря двадцать шестого … | … | … | Иванъ … Іоанномъ | Ладыго … | …", "… Кузьминской волости Матвѣя | и Анны, изъ Сѣковъ[?], Величковъ, | … сынъ, | … ійся … | Декабря двадцати четвертаго … | … Борщовкѣ … | …", "… | … Михаилъ | Юха съ Аполоніею, | Мартина Воляны-[?] | на, супругою"],
+   "data": "1913-12-24",
+   "data_aktu": "1913-12-26",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Jan", "Wieliczko", "", "", "", ""],
+    ["ojciec", "Mateusz", "Wieliczko", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Wieliczko", "Sik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Jucha", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Wolanin", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie nieczytelne w szczegółach (możliwe także „Валичковъ”), w rubryce rodziców „Величковъ”; forma podstawowa Wieliczko lub Wieliczek. Nazwisko panieńskie matki (Сѣковъ, może Сяковъ) i nazwisko męża chrzestnej (Волянына / Волянина) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "239",
+   "str": [99, 100],
+   "margines": "Сяровъ",
+   "kolumny": ["130", "", "4", "26"],
+   "tekst": ["… тринадцатаго … | Декабря двадцать шестого … | … | … | Николай … Іоанномъ | Ладыго … | …", "… Юринецкой волости Павла и | Маріанны, изъ Гудымовъ[?], Сяровъ, | … сынъ | … | Декабря двадцать четвертаго … | … Бубновкѣ[?] … | …", "… | … Михаилъ | Ницпанъ[?] съ Маріан- | ною, Франциска | Сяры, супругою"],
+   "data": "1913-12-24",
+   "data_aktu": "1913-12-26",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Siara", "", "", "", ""],
+    ["ojciec", "Paweł", "Siara", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Siara", "Gudym", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Nicpan", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Siara", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Rozbieżność daty urodzenia: w rubryce liczbowej „4”, w tekście „двадцать четвертаго” (24 grudnia); przyjęto datę z tekstu. Nazwa miejscowości częściowo zatarta, pierwsza litera niepewna (Бубновка / Дубновка). Nazwisko panieńskie matki (Гудымовъ, może Губымовъ) i nazwisko chrzestnego (Ницпанъ) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "240",
+   "str": [99, 100],
+   "margines": "Мнишковъ",
+   "kolumny": ["~~1~~[?]", "110", "18", "31"],
+   "tekst": ["… тринадцатаго … | Декабря тридцать пер[...] … | … | … | Анна … Іоанномъ | Ладыго … | …", "Дворянъ Тита=Степана и Маріи=Фран- | ~~Крестьянъ~~ циски, изъ Ярошин- | ски[...], Мнишковъ, | … дочь, | … алася … | Декабря восемнадцатаго … | … Куровкѣ … | …", "… | ~~крестьяне~~ | Людовикъ Залѣскій[?] | съ Софіею Вишневскою, | супругою, Витольда"],
+   "data": "1913-12-18",
+   "data_aktu": "1913-12-31",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Anna", "Mniszek", "", "", "", ""],
+    ["ojciec", "Tytus Szczepan", "Mniszek", "", "", "szlachcic", ""],
+    ["matka", "Maria Franciszka", "Mniszek", "Jaroszyńska", "", "szlachcianka", ""],
+    ["chrzestny", "Ludwik", "Zaleski", "", "", "", ""],
+    ["chrzestna", "Zofia", "Wiszniewska", "", "", "żona Witolda", ""]
+   ],
+   "uwagi": "Drukowane słowa „Крестьянъ” i „крестьяне” skreślone, nad pierwszym wpisano „Дворянъ”. Papier przetarty: zatarte zakończenie dnia chrztu („пер[ваго]”, w rubryce 31) i końcówka nazwiska panieńskiego matki („Ярошински[...]”). Nazwisko chrzestnego (Залѣскій) – odczyt niepewny. W rubryce męskiej przekreślony znak."
+  }
+ ],
+ "inne": ""
+}

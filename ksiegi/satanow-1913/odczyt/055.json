@@ -1,0 +1,106 @@
+{
+ "strony": [55, 56],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "126",
+   "str": [55, 56],
+   "margines": "Домбровскихъ",
+   "kolumny": ["", "60", "21", "23"],
+   "tekst": ["… тринадцатаго …|Іюня двадцать третьяго …|…|…|Елена … Іоанномъ|Ладыго …|…", "… Кузьминской волости Антона|и Юзефы, изъ Вольскихъ, Домбровскихъ,|… дочь,|… аяся …|Іюня двадцать перваго …|… Турчинцахъ …|…", "…|… Иванъ Колоса[?]|съ Розаліею, Ивана|Худзика, супругою."],
+   "data": "1913-06-21",
+   "data_aktu": "1913-06-23",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Helena", "Dombrowska", "", "", "", ""],
+    ["ojciec", "Antoni", "Dombrowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Józefa", "Dombrowska", "Wolska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Kolosa", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Chudzik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne: Колоса lub Комоса."
+  },
+  {
+   "typ": "U",
+   "nr": "127",
+   "str": [55, 56],
+   "margines": "Новоселецкихъ",
+   "kolumny": ["67", "", "23", "25"],
+   "tekst": ["… тринадцатаго …|Іюня двадцать пятаго …|…|…|Станиславъ … Іоанномъ|Ладыго …|…", "… Юринецкой волости Мартина и|Анны, изъ Зъуяковъ[?], Новоселецкихъ,|… сынъ,|… ійся …|Іюня двадцать третьяго …|… Войтовинѣ[?] …|…", "…|… Иванъ Коло-|дзей съ Анною Си-|цинскою вдовою"],
+   "data": "1913-06-23",
+   "data_aktu": "1913-06-25",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Stanisław", "Nowosielecki", "", "", "", ""],
+    ["ojciec", "Marcin", "Nowosielecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Nowosielecka", "Zujak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Kołodziej", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Sicińska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki bardzo niepewne (Зъуяковъ, może Зыряковъ lub Зъзяковъ). Nazwa miejscowości niepewna: Войтовинѣ."
+  },
+  {
+   "typ": "U",
+   "nr": "128",
+   "str": [55, 56],
+   "margines": "Ястрембскихъ",
+   "kolumny": ["68", "", "15", "27"],
+   "tekst": ["… тринадцатаго …|Іюня двадцать седьмого …|…|…|Иванъ … Іоанномъ|Ладыго …|…", "… Кузьминской волости Ивана и|Анели, изъ Ястрембскихъ, Ястрембскихъ,|… сынъ,|… ійся …|Іюня пятнадцатаго …|… Турчинцахъ …|…", "…|… Михаилъ Мед-|вѣдь съ Анною,|Ивана Трачевскаго,|супругою"],
+   "data": "1913-06-15",
+   "data_aktu": "1913-06-27",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Jan", "Jastrembski", "", "", "", ""],
+    ["ojciec", "Jan", "Jastrembski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Aniela", "Jastrembska", "Jastrembska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Miedwiedź", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Traczewska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki takie samo jak nazwisko ojca."
+  },
+  {
+   "typ": "U",
+   "nr": "129",
+   "str": [55, 56],
+   "margines": "Винярскихъ",
+   "kolumny": ["", "61", "27", "30"],
+   "tekst": ["… тринадцатаго …|Іюня тридцатаго …|…|…|Павлина … Іоанномъ|Ладыго …|…", "… Юринецкой волости Іосифа и Ели-|заветы, изъ Ясуниковъ[?], Винярскихъ,|… дочь,|… аяся …|Іюня двадцать седьмого …|… Сатановкѣ …|…", "…|… Стефанъ Саха[?]|съ Францискою Алексан-|дра Гута, супругою."],
+   "data": "1913-06-27",
+   "data_aktu": "1913-06-30",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Paulina", "Winiarska", "", "", "", ""],
+    ["ojciec", "Józef", "Winiarski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Elżbieta", "Winiarska", "Jasunik", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szczepan", "Sacha", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Gut", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Niepewne nazwisko panieńskie matki (Ясуниковъ) i nazwisko chrzestnego (Саха lub Соха). Nazwisko chrzestnej w dopełniaczu Гута: Gut lub Guta. Przed nazwą miejscowości druk zatarty."
+  },
+  {
+   "typ": "U",
+   "nr": "130",
+   "str": [55, 56],
+   "margines": "Кошалковъ",
+   "kolumny": ["", "62", "25", "30"],
+   "tekst": ["… тринадцатаго …|Іюня тридцатаго …|…|…|Клара … Іоанномъ|Ладыго …|…", "… Кузьминской волости Войтѣха и|Антоніи[?], изъ Годованыхъ, Кошалковъ,|… дочь,|… аяся …|Іюня двадцать пятаго …|… Борщовкѣ …|…", "…|… Іосифъ Ко-|шалка съ Доротою,|Антона Лихвы,|супругою."],
+   "data": "1913-06-25",
+   "data_aktu": "1913-06-30",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Klara", "Koszałka", "", "", "", ""],
+    ["ojciec", "Wojciech", "Koszałka", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Antonina", "Koszałka", "Godowana", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Koszałka", "", "", "włościanin", ""],
+    ["chrzestna", "Dorota", "Lichwa", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Imię matki zatarte, odczyt niepewny (Антоніи). Plamy na obu stronach wpisu."
+  }
+ ],
+ "inne": ""
+}

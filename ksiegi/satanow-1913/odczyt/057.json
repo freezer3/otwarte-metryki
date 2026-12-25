@@ -1,0 +1,107 @@
+{
+ "strony": [57, 58],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "131",
+   "str": [57, 58],
+   "margines": "Себестіанскихъ",
+   "kolumny": ["", "63", "1", "7"],
+   "tekst": ["… тринадцатаго …|Іюля седьмого …|…|…|Маріанна … Іоанномъ|Ладыго …|…", "… Юринецкой волости Іосифа и Ан-|ны, изъ Гребелюковъ, Себестіанскихъ,|… дочь,|… аяся …|Іюля перваго …|… Жаглевкѣ …|…", "…|… Казимиръ|Гребелюкъ съ Маг-|даленною, Антона|Дзиговскаго, супругою."],
+   "data": "1913-07-01",
+   "data_aktu": "1913-07-07",
+   "miejsce": "Żaglówka",
+   "osoby": [
+    ["dziecko", "Marianna", "Sebestiańska", "", "", "", ""],
+    ["ojciec", "Józef", "Sebestiański", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Sebestiańska", "Grebeluk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kazimierz", "Grebeluk", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Dzigowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "W kolumnach liczbowych nagłówek miesiąca „Іюль” oraz późniejszy dopisek niebieskim atramentem: „Выдано спр. о рож. № 746 4 IV” (wydano zaświadczenie o urodzeniu). Nazwa wsi zapisana „Жаглевкѣ”; polska forma niepewna. Nazwisko chrzestnej (Дзиговскаго) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "132",
+   "str": [57, 58],
+   "margines": "Вытковъ",
+   "kolumny": ["69", "", "4", "7"],
+   "tekst": ["… тринадцатаго …|Іюля седьмого …|…|…|Станиславъ … Іоанномъ|Ладыго …|…", "… Юринецкой волости Іосифа и Пет-|ронилии, изъ Сыхарскихъ[?], Вытковъ,|… сынъ,|… ійся …|Іюля четвертаго …|… Иванковцахъ …|…", "…|… Іосифъ Сыхар-[?]|скій съ Петронилиею,|Франца Сыхарскаго[?],|супругою."],
+   "data": "1913-07-04",
+   "data_aktu": "1913-07-07",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Wytek", "", "", "", ""],
+    ["ojciec", "Józef", "Wytek", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Petronela", "Wytek", "Sycharska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Sycharski", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Sycharska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „выд. с-о III.Яр № 984968 13/V-59” i podpis (wydano świadectwo; odczyt częściowo niepewny). Nazwisko w dopełniaczu l. mn. „Вытковъ” – możliwe formy Wytek lub Wytków. Nazwisko Sycharski – druga litera niepewna (możliwe Sucharski)."
+  },
+  {
+   "typ": "U",
+   "nr": "133",
+   "str": [57, 58],
+   "margines": "Смолинскихъ",
+   "kolumny": ["70", "", "3", "7"],
+   "tekst": ["… тринадцатаго …|Іюля седьмого …|…|…|Болеславъ … Іоанномъ|Ладыго …|…", "… Юринецкой волости Петра и|Екатерины, изъ Сыховъ[?], Смолинскихъ,|… сынъ,|… ійся …|Іюля третьяго …|… Сатановкѣ …|…", "…|… Францискъ|Смолинскій съ Анною,|Августа Смолинска-|го, супругою"],
+   "data": "1913-07-03",
+   "data_aktu": "1913-07-07",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Bolesław", "Smoliński", "", "", "", ""],
+    ["ojciec", "Piotr", "Smoliński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Smolińska", "Sych", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Smoliński", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Smolińska", "", "", "żona Augusta", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki „Сыховъ” – odczyt niepewny (Sych, możliwe też Such)."
+  },
+  {
+   "typ": "U",
+   "nr": "134",
+   "str": [57, 58],
+   "margines": "Лисовиковъ",
+   "kolumny": ["", "64", "5", "7"],
+   "tekst": ["… тринадцатаго …|Іюля седьмого …|…|…|Анна … Іоанномъ|Ладыго …|…", "… Юринецкой волости Павла и|Розаліи, изъ Бавровскихъ[?], Лисовиковъ,|… дочь,|… аяся …|Іюля пятаго …|… [?]ерховцахъ[?] …|…", "…|… Францъ Сков-|ронскій съ Генове-|фою, Войтѣха|Сковронскаго, супру-|гою"],
+   "data": "1913-07-05",
+   "data_aktu": "1913-07-07",
+   "miejsce": "Wierzchowce",
+   "osoby": [
+    ["dziecko", "Anna", "Lisowik", "", "", "", ""],
+    ["ojciec", "Paweł", "Lisowik", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Lisowik", "Bawrowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Skowroński", "", "", "włościanin", ""],
+    ["chrzestna", "Genowefa", "Skowrońska", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Późniejsze dopiski niebieskim atramentem: daty nowego stylu „18/VII” (urodzenie) i „20/VII” (chrzest) oraz „Выдано спр. о рожд. № 538 21/II-68 г.” (wydano zaświadczenie o urodzeniu; miesiąc niepewny). Imię podkreślone na czerwono. Początek nazwy wsi uszkodzony i zaklejony – Wierzchowce (Верховцахъ) to odczyt prawdopodobny. Nazwisko panieńskie matki „Бавровскихъ” niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "135",
+   "str": [57, 58],
+   "margines": "Янишевскихъ",
+   "kolumny": ["71", "", "26 Нояб. 1912", "19"],
+   "tekst": ["… тринадцатаго …|Іюля девятнадцата[...] …|…|…|Здзиславъ … Пя-|сецкимъ …|…", "Дворянъ Подольской губерніи Ямполь-|~~Крестьянъ~~ скаго уѣзда Николая и|Ирины[?] изъ Марешовъ[?], Янишевскихъ,|… сынъ,|… ійся тысяча девятьсотъ|~~того-жъ упомянутаго выше года~~|двѣнадцатаго года Ноября двадцать шестого …|… м. Сатановѣ …|…|Читать такъ, какъ исправлено", "…|~~крестьяне~~ Валентъ|Игнатовичъ съ|Юліею Игна-|товичъ"],
+   "data": "1912-11-26",
+   "data_aktu": "1913-07-19",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Zdzisław", "Janiszewski", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Janiszewski", "", "", "szlachcic", "powiat jampolski, gubernia podolska"],
+    ["matka", "Irena", "Janiszewska", "Maresz", "", "szlachcianka", "powiat jampolski, gubernia podolska"],
+    ["chrzestny", "Walenty", "Ignatowicz", "", "", "", ""],
+    ["chrzestna", "Julia", "Ignatowicz", "", "", "", ""],
+    ["ksiądz", "", "Piasecki", "", "", "", ""]
+   ],
+   "uwagi": "Urodzony 26 listopada 1912, ochrzczony dopiero w lipcu 1913. Imię matki uszkodzone i zamazane – „Ирина” (Irena) bardzo niepewne. Nazwisko panieńskie matki „Марешовъ” niepewne (Maresz). Chrztu udzielił ks. Piasecki, nie ks. Jan Ładygo. Formularz poprawiony ręcznie, z adnotacją „Читать такъ, какъ исправлено”."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [49, 50],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "111",
+   "str": [49, 50],
+   "margines": "Козловскихъ",
+   "kolumny": ["58", "", "23", "25"],
+   "tekst": ["… тринадцатаго … | Мая двадцать пятаго … | … | … | Бернардъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Павла и | Луцины, изъ Козловскихъ, Козловскихъ, | … сынъ, | …ійся … | Мая двадцать третьяго … | … Ксенжовкѣ … | …", "… | … Іосифъ Совиц[?]- | кій съ Агнесою, | Якова Найверска- | го супругою"],
+   "data": "1913-05-23",
+   "data_aktu": "1913-05-25",
+   "miejsce": "Księżówka",
+   "osoby": [
+    ["dziecko", "Bernard", "Kozłowski", "", "", "", ""],
+    ["ojciec", "Paweł", "Kozłowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Łucyna", "Kozłowska", "Kozłowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Sowicki", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Najwerska", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne: Совицкій lub Совѣцкій (Sowicki / Sowiecki)."
+  },
+  {
+   "typ": "U",
+   "nr": "112",
+   "str": [49, 50],
+   "margines": "Маевскихъ",
+   "kolumny": ["", "54", "13 Апр.", "25"],
+   "tekst": ["… тринадцатаго … | Мая двадцать пятаго … | … | … | Елена … Іоанномъ | Ладыго … | …", "… Юринецкой волости Михаила | и Гонораты, изъ Винярскихъ, Маевскихъ, | … дочь, | …аяся … | Апрѣля тринадцатаго … | … Юринцахъ … | …", "… | … Иванъ Ясин- | скій съ Ѳеофилиею[?], | Ивана Милискеви- | ча[?], супругою"],
+   "data": "1913-04-13",
+   "data_aktu": "1913-05-25",
+   "miejsce": "Juryńce",
+   "osoby": [
+    ["dziecko", "Helena", "Majewska", "", "", "", ""],
+    ["ojciec", "Michał", "Majewski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Honorata", "Majewska", "Winiarska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Jasiński", "", "", "włościanin", ""],
+    ["chrzestna", "Teofila", "Miliskiewicz", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne: Милискевичъ (Miliskiewicz)."
+  },
+  {
+   "typ": "U",
+   "nr": "113",
+   "str": [49, 50],
+   "margines": "Рыдкевичевъ[?]",
+   "kolumny": ["", "55", "23", "26"],
+   "tekst": ["… тринадцатаго … | Мая двадцать шестого … | … | … | Іоанна … Іоанномъ | Ладыго … | …", "… Кузьминской волости Іосифа | и Юзефы, изъ Сыровецкихъ, Рыдкевичевъ[?], | … дочь, | …аяся … | Мая третьяго … | … Радковицѣ[?] … | …", "… | … Брониславъ | Ляментовскій[?] съ | Эмиліею, Лаза- | рія Винярскаго | супругою"],
+   "data": "1913-05-23",
+   "data_aktu": "1913-05-26",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Joanna", "Rydkiewicz", "", "", "", ""],
+    ["ojciec", "Józef", "Rydkiewicz", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Józefa", "Rydkiewicz", "Syrowiecka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Bronisław", "Lamentowski", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia", "Winiarska", "", "", "żona Łazarza", ""]
+   ],
+   "uwagi": "Rozbieżna data urodzenia: w kolumnie 23, w tekście „Мая третьяго” (3 maja), zapewne opuszczono „двадцать”; w polu data podano datę z kolumny. Nazwisko dziecka niepewne: Рыдкевичъ lub Радкевичъ (Rydkiewicz / Radkiewicz). Niepewne też nazwisko chrzestnego i nazwa miejscowości."
+  },
+  {
+   "typ": "U",
+   "nr": "114",
+   "str": [49, 50],
+   "margines": "Сохарскихъ[?]",
+   "kolumny": ["59", "", "24", "26"],
+   "tekst": ["… тринадцатаго … | Мая двадцать шестого … | … | … | Петръ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Антона | и Агнесы, изъ Крыськовъ, Сахарскихъ[?], | … сынъ, | …ійся … | Мая двадцать четвертаго … | … Иванковцахъ … | …", "… | … Антонъ | Сахарскій[?] съ Сусан- | ною, Александра | Яворскаго, супру- | гою."],
+   "data": "1913-05-24",
+   "data_aktu": "1913-05-26",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Piotr", "Sacharski", "", "", "", ""],
+    ["ojciec", "Antoni", "Sacharski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Sacharska", "Kryśków", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Sacharski", "", "", "włościanin", ""],
+    ["chrzestna", "Zuzanna", "Jaworska", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie raczej Сохарскихъ, w tekście Сахарскихъ (Sacharski / Socharski). Nazwisko panieńskie matki w dopełniaczu „Крыськовъ”: Kryśków lub Kryśko. Początek nazwy miejscowości zamazany."
+  },
+  {
+   "typ": "U",
+   "nr": "115",
+   "str": [49, 50],
+   "margines": "Гуцаловъ",
+   "kolumny": ["", "56", "24", "26"],
+   "tekst": ["… тринадцатаго … | Мая двадцать шестого … | … | … | Анна … Іоанномъ | Ладыго … | …", "… Юринецкой волости Казимира и | Петронели[?], изъ Рожковъ, Гуцаловъ, | … дочь, | …аяся … | Мая двадцать четвертаго … | … Сатановкѣ … | …", "… | … Иванъ Соха | съ Маріею, Ивана | Войцѣховскаго, | супругою"],
+   "data": "1913-05-24",
+   "data_aktu": "1913-05-26",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Anna", "Gucał", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Gucał", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Petronela", "Gucał", "Rożek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Socha", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Wojciechowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię matki zamazane, odczyt Petronela niepewny. Nazwiska w dopełniaczu: „Гуцаловъ” (Gucał lub Gucało), „Рожковъ” (Rożek lub Rożko). Na lewej stronie zamazany koniec pierwszych wierszy."
+  }
+ ],
+ "inne": ""
+}

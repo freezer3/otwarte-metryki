@@ -1,0 +1,106 @@
+{
+ "strony": [69, 70],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "161",
+   "str": [69, 70],
+   "margines": "Павальчуковъ",
+   "kolumny": ["87", "", "17", "18"],
+   "tekst": ["… тринадцатаго … | Августа восемнадцатаго … | … | … | Николай … Іоанномъ | Ладыго … | …", "… Юринецкой волости Степана и | Агнесы, изъ Сикарскихъ[?], Павальчуковъ, | … сынъ, | … ійся … | Августа семнадцатаго … | … Иванковцахъ … | …", "… | … Александръ | Яворскій съ Анною, | Каспара Сикарска-[?] | го, супругою."],
+   "data": "1913-08-17",
+   "data_aktu": "1913-08-18",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Pawalczuk", "", "", "", ""],
+    ["ojciec", "Szczepan", "Pawalczuk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Pawalczuk", "Sikarska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Aleksander", "Jaworski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Sikarska", "", "", "żona Kaspra", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki i nazwisko chrzestnej niepewne: Сикарск- albo Сахарск- (Sikarska / Sacharska). Nazwisko dziecka: Павальчуковъ, możliwe też Павельчуковъ."
+  },
+  {
+   "typ": "U",
+   "nr": "162",
+   "str": [69, 70],
+   "margines": "Гудымовъ",
+   "kolumny": ["88", "", "17", "18"],
+   "tekst": ["… тринадцатаго … | Августа восемнадцатаго … | … | … | Брониславъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Николая и | Луцины, изъ Возняковъ, Гудымовъ, | … сынъ, | … ійся … | Августа семнадцатаго … | … Бубновкѣ … | …", "… | … Францискъ | Гудыма съ Анною, | Іосифа Сяры[?], | супругою"],
+   "data": "1913-08-17",
+   "data_aktu": "1913-08-18",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Gudyma", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Gudyma", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Łucyna", "Gudyma", "Woźniak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Gudyma", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Siara", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „Выдано | св. о рожд.[?] | 26.V.72 г.” (dzień i miesiąc niepewne); pod datami dopisane daty nowego stylu: 30.VIII i 1.IX. Nazwisko chrzestnej (Сяры) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "163",
+   "str": [69, 70],
+   "margines": "Колодзѣйскихъ",
+   "kolumny": ["89", "", "19", "20"],
+   "tekst": ["… тринадцатаго … | Августа двадцатаго … | … | … | Юліянъ … | … | …", "… Юринецкой волости Михаила и | Агнесы, изъ Колодзѣйскихъ, Войцѣховскихъ, | … сынъ, | … ійся … | Августа девятнадцатаго … | … Войтовинѣ … | …", "… | … Викентій Яб- | лонскій съ Елизаве- | тою, Станислава | Питуры, супругою"],
+   "data": "1913-08-19",
+   "data_aktu": "1913-08-20",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Julian", "Wojciechowski", "", "", "", ""],
+    ["ojciec", "Michał", "Wojciechowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Wojciechowska", "Kołodziejska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wincenty", "Jabłoński", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Pitura", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Rozbieżność nazwiska: na marginesie Колодзѣйскихъ (nazwisko panieńskie matki), w tekście rodzice noszą nazwisko Войцѣховскихъ. Miejsce na nazwisko księdza pozostawiono puste."
+  },
+  {
+   "typ": "U",
+   "nr": "164",
+   "str": [69, 70],
+   "margines": "Иваницкихъ Близнецы",
+   "kolumny": ["", "75", "19", "20"],
+   "tekst": ["… тринадцатаго … | Августа двадцатаго … | … | … | Агнеса … Іоанномъ[?] | Ладыго … | …", "Сатановскихъ мѣщанъ Якова и | ~~Крестьянъ~~ Розаліи, изъ Мазур- | кевичевъ, Иваницкихъ, | … дочь, | … аяся … | Августа девятнадцатаго … | [...] Сатановѣ … | …", "… | … Севестіанъ | Иваницкій съ Аг- | несою, Іосифа Иваниц- | каго, супругою"],
+   "data": "1913-08-19",
+   "data_aktu": "1913-08-20",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Iwanicka", "", "", "", ""],
+    ["ojciec", "Jakub", "Iwanicki", "", "", "mieszczanin", "Satanów"],
+    ["matka", "Rozalia", "Iwanicka", "Mazurkiewicz", "", "mieszczanka", "Satanów"],
+    ["chrzestny", "Sebastian", "Iwanicki", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Iwanicka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Bliźnięta: wpisy 164 i 165 (wspólny zapis na marginesie „Иваницкихъ Близнецы”). Późniejszy dopisek niebieskim atramentem: „Выдано: | II-БВ N 292886 | 22.09.1981г.” Strony częściowo zaklejone, kilka liter zasłoniętych."
+  },
+  {
+   "typ": "U",
+   "nr": "165",
+   "str": [69, 70],
+   "margines": "Иваницкихъ Близнецы",
+   "kolumny": ["", "76", "19", "20"],
+   "tekst": ["… тринадцатаго … | Августа двадцатаго … | … | … | Анеля … Іоанномъ | Ладыго … | …", "Сатановскихъ мѣщанъ Якова и | ~~Крестьянъ~~ Розаліи, изъ Мазур- | кевичевъ, Иваницкихъ, | … дочь, | … аяся … | Августа девятнадцатаго … | … м. Сатановѣ … | …", "… | … Мартинъ | Маргевскій[?] съ Марга- | ритою, Каспара | Иваницкаго, супру- | гою"],
+   "data": "1913-08-19",
+   "data_aktu": "1913-08-20",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Aniela", "Iwanicka", "", "", "", ""],
+    ["ojciec", "Jakub", "Iwanicki", "", "", "mieszczanin", "Satanów"],
+    ["matka", "Rozalia", "Iwanicka", "Mazurkiewicz", "", "mieszczanka", "Satanów"],
+    ["chrzestny", "Marcin", "Margiewski", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Iwanicka", "", "", "żona Kaspra", ""]
+   ],
+   "uwagi": "Bliźnięta: wpisy 164 i 165 (wspólny zapis na marginesie „Иваницкихъ Близнецы”). Nazwisko chrzestnego niepewne: Маргевскій, możliwe też Марчевскій (Marczewski). Uszkodzenie papieru zasłania kilka liter nazwiska panieńskiego matki."
+  }
+ ],
+ "inne": ""
+}

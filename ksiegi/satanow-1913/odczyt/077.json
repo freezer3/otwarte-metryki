@@ -1,0 +1,106 @@
+{
+ "strony": [77, 78],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "181",
+   "str": [77, 78],
+   "margines": "Старуховъ",
+   "kolumny": ["98", "", "5 авг.", "8"],
+   "tekst": ["… тринадцатаго … | Сентября восьмаго … | … | … | Іосифъ … Іоанномъ | Ладыго … | …", "… Кузьминской волости Михаила и | Маріи, изъ Лихвовъ, Старуховъ, | … сынъ, | … ійся … | Августа пятаго … | … Борщовкѣ … | …", "… | … Войтѣхъ [?] Пас- | тернакъ съ Доротою, | Антона Лихвы, | супругою."],
+   "data": "1913-08-05",
+   "data_aktu": "1913-09-08",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Józef", "Staruch", "", "", "", ""],
+    ["ojciec", "Michał", "Staruch", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Staruch", "Lichwa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Wojciech", "Pasternak", "", "", "włościanin", ""],
+    ["chrzestna", "Dorota", "Lichwa", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko w dopełniaczu l. mn. (Старуховъ), forma podstawowa Staruch przyjęta z odmiany. Imię chrzestnego odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "182",
+   "str": [77, 78],
+   "margines": "Кобылецкій",
+   "kolumny": ["99", "", "7", "9"],
+   "tekst": ["… тринадцатаго … | Сентября девятаго … | … | … | Брониславъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Мартина и | Екатерины, изъ Грудзинскихъ, Кобылецкихъ, | … сынъ, | … ійся … | Сентября седьмого … | … м. Сатановѣ … | …", "… | … Яковъ Грудзин- | скій съ Домици- [?] | лою [?], Антона Ни- | звича [?], супругою"],
+   "data": "1913-09-07",
+   "data_aktu": "1913-09-09",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Bronisław", "Kobylecki", "", "", "", ""],
+    ["ojciec", "Marcin", "Kobylecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Kobylecka", "Grudzińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jakub", "Grudziński", "", "", "włościanin", ""],
+    ["chrzestna", "Domicela", "Nizwicz", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Imię i nazwisko chrzestnej (Domicela Nizwicz) odczytane niepewnie; w nazwisku litera poprawiana."
+  },
+  {
+   "typ": "U",
+   "nr": "183",
+   "str": [77, 78],
+   "margines": "Грабовскій",
+   "kolumny": ["100", "", "12", "15"],
+   "tekst": ["… тринадцатаго … | Сентября двѣнадцатаго … | … | … | Станиславъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Іосифа и | Агнесы, изъ Гутовъ, Грабовскихъ, | … сынъ, | … ійся … | Сентября двѣнадцатаго … | … Сатановкѣ … | …", "… | … Михаилъ | Костко съ Павли- | ною, Ивана Под- | гускаго [?], супругою"],
+   "data": "1913-09-12",
+   "data_aktu": "1913-09-15",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Grabowski", "", "", "", ""],
+    ["ojciec", "Józef", "Grabowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Grabowska", "Gut", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Kostko", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Podguska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Data chrztu rozbieżna: w kolumnie 15, w tekście słownie 12 września (двѣнадцатаго); przyjęto 15 z kolumny. Nazwisko chrzestnej (Podguska) odczytane niepewnie. Nazwisko panieńskie matki w dopełniaczu l. mn. (Гутовъ), możliwe Gut lub Guta."
+  },
+  {
+   "typ": "U",
+   "nr": "184",
+   "str": [77, 78],
+   "margines": "Войцѣховскій",
+   "kolumny": ["101", "", "12", "15"],
+   "tekst": ["… тринадцатаго … | Сентября пятнадцатаго … | … | … | Францискъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Луки и | Агнесы, изъ Пинкалевъ [?], Войцѣховскихъ, | … сынъ, | … ійся … | [...]тября двѣнадцатаго … | … Богословкѣ … | …", "… | … Іосифъ Доман- | скій съ Маріею, Ни- | колая Доманскаго, | супругою"],
+   "data": "1913-09-12",
+   "data_aktu": "1913-09-15",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Wojciechowski", "", "", "", ""],
+    ["ojciec", "Łukasz", "Wojciechowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Wojciechowska", "Pinkal", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Domański", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Domańska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Strona podklejona, początek nazwy miesiąca urodzenia zakryty. Nazwisko panieńskie matki (Пинкалевъ, Pinkal lub Pinkel) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "185",
+   "str": [77, 78],
+   "margines": "Бартощако[...]",
+   "kolumny": ["", "84", "9", "15"],
+   "tekst": ["… тринадцатаго … | Сентября пятнадцат[...] … | … | … | Антонина … Іоанномъ | Ладыго … | …", "… Юринецкой волости Антона | и Анны, изъ Ронсковъ [?], Бартощаковъ, | … дочь, | … аяся … | Сентября девятаго … | … Сатановкѣ … | …", "… | … Ѳома Доманскій | съ Розаліею, Петра | Доманскаго, супру- | гою."],
+   "data": "1913-09-09",
+   "data_aktu": "1913-09-15",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Antonina", "Bartoszczak", "", "", "", ""],
+    ["ojciec", "Antoni", "Bartoszczak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Bartoszczak", "Ronsk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Tomasz", "Domański", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Domańska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem o wydaniu świadectwa: \"Свид. I БВ 359701 [?] 4 IX [?] 74 г.\"; w kolumnach dat dopisane tym samym atramentem \"13/21 IX\" [?] i \"13/28 IX\" (15 września starego stylu = 28 września nowego stylu). Koniec nazwiska na marginesie ucięty. Nazwisko panieńskie matki (Ронсковъ) odczytane niepewnie."
+  }
+ ],
+ "inne": ""
+}

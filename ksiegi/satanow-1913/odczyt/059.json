@@ -1,0 +1,106 @@
+{
+ "strony": [59, 60],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "136",
+   "str": [59, 60],
+   "margines": "Лихвовъ",
+   "kolumny": ["72", "", "1", "7"],
+   "tekst": ["… тринадцатаго … | Іюля седьмого … | … Станиславъ … Іоанномъ | Ладыго …", "… Кузьминской волости Степана | и Маріанны, изъ Сѣковъ[?], Лихвовъ, | … сынъ, | … ійся … | Іюля перваго … | … Боризовкѣ …", "… Иванъ Воро- | нистый съ Анною, | Викентія Кошал- | ки, супругою"],
+   "data": "1913-07-01",
+   "data_aktu": "1913-07-07",
+   "miejsce": "Boryzówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Lichwa", "", "", "", ""],
+    ["ojciec", "Szczepan", "Lichwa", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Lichwa", "Siek", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Woronisty", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Koszałka", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwiska rodziców tylko w dopełniaczu l. mn. (Лихвовъ, Сѣковъ); formy Lichwa (możliwe też Lichw) i Siek (możliwe też Sik, Sieka) niepewne. Nazwa wsi w zapisie: Боризовка, forma polska niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "137",
+   "str": [59, 60],
+   "margines": "Земяковъ[?]",
+   "kolumny": ["", "65", "11", "14"],
+   "tekst": ["… тринадцатаго … | Іюля четырнадцатаго … | … Елена … Іоанномъ | Ладыго …", "… Кузьминской волости Петра | и Анны, изъ Ястрембскихъ, Земяковъ[?], | … дочь, | … аяся … | Іюля одиннадцатаго … | … Турчинцахъ …", "… Григорій | Комоса[?] съ Маргари- | тою, Ивана Куфеля, | супругою."],
+   "data": "1913-07-11",
+   "data_aktu": "1913-07-14",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Helena", "Ziemiak", "", "", "", ""],
+    ["ojciec", "Piotr", "Ziemiak", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Ziemiak", "Jastrzębska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Grzegorz", "Komosa", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Kufel", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Земяковъ lub Земляковъ (Ziemiak albo Ziemlak). Nazwisko chrzestnego niepewne: Комоса lub Колоса."
+  },
+  {
+   "typ": "U",
+   "nr": "138",
+   "str": [59, 60],
+   "margines": "Костковъ",
+   "kolumny": ["73", "", "13", "14"],
+   "tekst": ["… тринадцатаго … | Іюля четырнадцатаго … | … Брониславъ … Іоанномъ | Ладыго …", "… Юринецкой волости Михаила и | Антонины, изъ Дахновскихъ[?], Костковъ, | … сынъ, | … ійся … | Іюля тринадцатаго … | … Сатановкѣ …", "… Михаилъ | Смолинскій съ Агне- | сою, Антона Ви- | нярскаго, супругою"],
+   "data": "1913-07-13",
+   "data_aktu": "1913-07-14",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Kostka", "", "", "", ""],
+    ["ojciec", "Michał", "Kostka", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Kostka", "Dachnowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Smoliński", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Winiarska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko tylko w dopełniaczu l. mn. (Костковъ); mianownik Kostka niepewny (możliwe też Kostek, Kostko). Nazwisko panieńskie matki niepewne: Дахновскихъ lub Даяновскихъ."
+  },
+  {
+   "typ": "U",
+   "nr": "139",
+   "str": [59, 60],
+   "margines": "Пѣлюховъ",
+   "kolumny": ["74", "", "10", "14"],
+   "tekst": ["… тринадцатаго … | Іюля четырнадцатаго … | … Илія … Іоанномъ | Ладыго …", "… Юринецкой волости Карла и | Ядвиги, изъ Францовскихъ, Пѣлюховъ, | … сынъ, | … ійся … | Іюля десятаго … | … Дубновкѣ[?] …", "… Михаилъ | Грелюсъ[?] съ Вар- | варою, Михаила | Францовскаго, су- | пругою."],
+   "data": "1913-07-10",
+   "data_aktu": "1913-07-14",
+   "miejsce": "Dubnówka",
+   "osoby": [
+    ["dziecko", "Eliasz", "Pieluch", "", "", "", ""],
+    ["ojciec", "Karol", "Pieluch", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Jadwiga", "Pieluch", "Francowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Grelus", "", "", "włościanin", ""],
+    ["chrzestna", "Barbara", "Francowska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko tylko w dopełniaczu l. mn. (Пѣлюховъ); mianownik Pieluch niepewny (możliwe też Pielucha). Nazwisko chrzestnego Грелюсъ niepewne. Pierwsza litera nazwy wsi zatarta."
+  },
+  {
+   "typ": "U",
+   "nr": "140",
+   "str": [59, 60],
+   "margines": "Щесневичевъ[?]",
+   "kolumny": ["", "66", "22", "28"],
+   "tekst": ["… тринадцатаго … | Іюля двадцать восьмого[?] … | … Маріанна … Іоанномъ | Ладыго …", "… Юринецкой волости Николая и | Павлины[?], изъ Свидерскихъ, Щесневичевъ, | … дочь, | … аяся … | Іюля двадцать второго … | … Зверховцахъ …", "… Кипріянъ | Кашубскій съ Юліею, | Іосифа Щегельскаго, | супругою"],
+   "data": "1913-07-22",
+   "data_aktu": "1913-07-28",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Marianna", "Szczesniewicz", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Szczesniewicz", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Paulina", "Szczesniewicz", "Świderska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Cyprian", "Kaszubski", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Szczegielska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Imię matki zamazane, odczyt Павлины (Paulina) bardzo niepewny. Środkowe litery nazwiska na marginesie niewyraźne, odczyt według kolumny rodziców. Końcówka dnia chrztu w tekście zatarta, dzień 28 potwierdza kolumna liczbowa."
+  }
+ ],
+ "inne": ""
+}

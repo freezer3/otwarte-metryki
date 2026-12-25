@@ -1,0 +1,106 @@
+{
+ "strony": [40, 41],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "91",
+   "str": [40, 41],
+   "margines": "Домбровскихъ",
+   "kolumny": ["", "44", "4", "7"],
+   "tekst": ["… тринадцатаго … | Апрѣля седьмого … | … | … | Адольфина … Іоанномъ | Ладыго … | …", "… Кузьминской волости Іосифа | [и] Анны, изъ Косиноцкихъ[?], Домбровскихъ, | … дочь, | … аяся … | Апрѣля четвертаго … | … Радковицѣ … | …", "… | … Иванъ Дро- | гій съ Анною, | Антона Любель- | скаго, супругою."],
+   "data": "1913-04-04",
+   "data_aktu": "1913-04-07",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Adolfina", "Dąbrowska", "", "", "", ""],
+    ["ojciec", "Józef", "Dąbrowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Dąbrowska", "Kosinocka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Drogi", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Lubelska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki odczytane niepewnie (Косиноцкихъ / Косиноцкихъ lub Косигоцкихъ). Nazwa wsi zapisana „Радковицѣ”; polska forma Radkowce przypuszczalna. Spójnik „и” przed imieniem matki ukryty w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "92",
+   "str": [40, 41],
+   "margines": "Мервовъ",
+   "kolumny": ["", "45", "7", "15"],
+   "tekst": ["… тринадцатаго … | Апрѣля пятнадцатаго … | … | … | Анна … Іоанномъ | Ладыго … | …", "… Юринецкой волости Антона | и Маріанны, изъ Бартощаковъ, Мервовъ, | … дочь, | … аяся … | Апрѣля седьмого … | … Войтовинѣ … | …", "… | … Иванъ Бар- | тощакъ съ Розаліей, | Ивана Бартощака, | супругою"],
+   "data": "1913-04-07",
+   "data_aktu": "1913-04-15",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Anna", "Merwa", "", "", "", ""],
+    ["ojciec", "Antoni", "Merwa", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Merwa", "Bartoszczak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Bartoszczak", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Bartoszczak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko rodziny tylko w dopełniaczu l. mn. („Мервовъ”); forma mianownika Merwa niepewna (możliwe też Merw)."
+  },
+  {
+   "typ": "U",
+   "nr": "93",
+   "str": [40, 41],
+   "margines": "Городыскихъ",
+   "kolumny": ["48", "", "14", "16"],
+   "tekst": ["… тринадцатаго … | Апрѣля шеснадцатаго … | … | … | Іосифъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Каетана | и Антонины, изъ Кошубскихъ[?], Городыскихъ, | … сынъ, | … ійся … | Апрѣля четырнадцатаго … | … Зверховцахъ … | …", "… | … Михаилъ Худ- | зикъ съ Анною, | Севестіана Войцѣ- | ховскаго, супругою"],
+   "data": "1913-04-14",
+   "data_aktu": "1913-04-16",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Józef", "Horodyski", "", "", "", ""],
+    ["ojciec", "Kajetan", "Horodyski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Horodyska", "Koszubska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Chudzik", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Wojciechowska", "", "", "żona Sebastiana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki odczytane niepewnie (Кошубскихъ, możliwe Кочубскихъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "94",
+   "str": [40, 41],
+   "margines": "Чечевичевъ",
+   "kolumny": ["49", "", "13", "16"],
+   "tekst": ["… тринадцатаго … | Апрѣля шеснадцатаго … | … | … | Іосифъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Рафаила | и Маріи Чечевичевъ, | … сынъ, | … ійся … | Апрѣля тринадцатаго … | … Бубновкѣ … | …", "… | … Антонъ По- | венскій[?] съ Юзефою, | Іосифа Чечевича, | супругою"],
+   "data": "1913-04-13",
+   "data_aktu": "1913-04-16",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Józef", "Czeczewicz", "", "", "", ""],
+    ["ojciec", "Rafał", "Czeczewicz", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Czeczewicz", "", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Powieński", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Czeczewicz", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki nie zostało podane w akcie. Nazwisko chrzestnego odczytane niepewnie (По-венскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "95",
+   "str": [40, 41],
+   "margines": "Мазуровъ",
+   "kolumny": ["50", "", "15", "16"],
+   "tekst": ["… тринадцатаго … | Апрѣля шеснадцатаго … | … | … | Иванъ … Іоанномъ | Ладыго … | …", "… Кузьминской волости Іосифа | и Ѳеклы[?], изъ Трачевскихъ, Мазуровъ, | … сынъ, | … ійся … | Апрѣля пятнадцатаго … | … Турчинцахъ … | …", "… | … Каспаръ Ко- | люса[?] съ Маргари- | тою, Ивана Куфля[?], | супругою."],
+   "data": "1913-04-15",
+   "data_aktu": "1913-04-16",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Jan", "Mazur", "", "", "", ""],
+    ["ojciec", "Józef", "Mazur", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Tekla", "Mazur", "Traczewska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kasper", "Kolusa", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Kufel", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię matki zamazane i uszkodzone, odczyt Tekla niepewny. Nazwisko chrzestnego niepewne (Колюса, możliwe Комоса), podobnie nazwisko chrzestnej (Куфля; mianownik Kufel lub Kufla)."
+  }
+ ],
+ "inne": ""
+}

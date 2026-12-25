@@ -1,0 +1,179 @@
+{
+ "strony": [141, 142],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "71",
+   "str": [141],
+   "margines": "Новоселецкихъ",
+   "kolumny": ["1", "4"],
+   "tekst": ["… тринадцатая[?] … | Іюля … | перваго … | … Войтовинѣ | … ось дитя именемъ | Анеля | … простуды", "Крестьянъ Іосифа | и Розаліи изъ Вит-[?] | ковъ Новоселецкихъ | законныхъ супру- | говъ дочь четырехъ | лѣтъ отъ роду Са- | тановскихъ при- | хожанъ", "… ея … | Іоаннъ Ладыго | … | Іюля третьяго | …"],
+   "data": "1913-07-01",
+   "data_aktu": "1913-07-03",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["zmarły", "Aniela", "Nowosielecka", "", "4 lata", "włościanka", "Wojtowina"],
+    ["ojciec", "Józef", "Nowosielecki", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Nowosielecka", "Witek", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko rodowe matki (Витковъ) odczytane niepewnie, początek wyrazu niewyraźny."
+  },
+  {
+   "typ": "Z",
+   "nr": "72",
+   "str": [141],
+   "margines": "Паевскихъ",
+   "kolumny": ["12", "1"],
+   "tekst": ["… тринадцатая[?] … | Іюля … двѣ- | надцатаго … | … Войтовинѣ | … ось дитя име- | немъ Юліанна | … грыжи", "Крестьянъ | и Екате- | рины, изъ Билин- | скихъ Паевскихъ | законныхъ супру- | говъ дочь одного го- | да отъ роду Сата- | новскихъ прихо- | жанъ", "… ея … | Іоаннъ Ладыго | … | Іюля тринад- | цатаго … | …"],
+   "data": "1913-07-12",
+   "data_aktu": "1913-07-13",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["zmarły", "Julianna", "Pajewska", "", "1 rok", "włościanka", "Wojtowina"],
+    ["ojciec", "", "Pajewski", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Pajewska", "Bilińska", "", "włościanka", ""]
+   ],
+   "uwagi": "W księdze zostawiono puste miejsce na imię ojca. Nazwisko rodowe matki (Билинскихъ) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "73",
+   "str": [141],
+   "margines": "Стадниковъ",
+   "kolumny": ["13", "1"],
+   "tekst": ["… тринадцат. … | Іюля … тринад- | цатаго … | … Спасовкѣ | … ось дитя име- | немъ Юзефа | … конвульсіи", "Крестьянъ Павла | и Розаліи, изъ Мер-[?] | вовъ[?], Стадниковъ | законныхъ супру- | говъ дочь одного | года отъ роду | Сатановскихъ | прихожанъ", "… ея … | Іоаннъ Ладыго | … | Іюля пятнад- | цатаго … | …"],
+   "data": "1913-07-13",
+   "data_aktu": "1913-07-15",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["zmarły", "Józefa", "Stadnik", "", "1 rok", "włościanka", "Spasówka"],
+    ["ojciec", "Paweł", "Stadnik", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Stadnik", "Merwa", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko rodowe matki (Мервовъ) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "74",
+   "str": [141],
+   "margines": "Завадзкихъ",
+   "kolumny": ["18", "2"],
+   "tekst": ["… тринадцат. … | Іюля … восем- | надцатаго … | … Барщовкѣ[?] | … ось дитя име- | немъ Елена | … чехотки", "Крестьянъ Бронис- | лава и Анны, изъ | Каминскихъ За- | вадскихъ закон- | ныхъ супруговъ | дочь двухъ лѣтъ | отъ роду Сата- | новскихъ прихо- | жанъ", "… ея … | Іоаннъ Ладыго | … | Іюля девятнад- | цатаго … | …"],
+   "data": "1913-07-18",
+   "data_aktu": "1913-07-19",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Helena", "Zawadzka", "", "2 lata", "włościanka", "Borszczówka"],
+    ["ojciec", "Bronisław", "Zawadzki", "", "", "włościanin", ""],
+    ["matka", "Anna", "Zawadzka", "Kamińska", "", "włościanka", ""]
+   ],
+   "uwagi": "Na marginesie Завадзкихъ, w tekście Завадскихъ."
+  },
+  {
+   "typ": "Z",
+   "nr": "75",
+   "str": [141],
+   "margines": "Кошалко",
+   "kolumny": ["19", "30"],
+   "tekst": ["… тринадцат. … | Іюля … девят- | надцатаго … | … Борщовкѣ | … ась Маріанна Войтѣхов-[?] | на, изъ Цыцвѣровъ[?] Кошалко | … чехотки, бывъ пріобще- | на св. таинъ[?]", "Крестьянка трид- | цати лѣтъ отъ | роду, Сатановская | прихожанка. | Оставила му- | жа Ивана | Кошалко", "… ея … | Іоаннъ Ладыго | … | Іюля двадцатаго | …"],
+   "data": "1913-07-19",
+   "data_aktu": "1913-07-20",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Marianna", "Koszałko", "Cycwir", "30 lat", "włościanka, córka Wojciecha", "Borszczówka"],
+    ["mąż", "Jan", "Koszałko", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko rodowe zmarłej (Цыцвѣровъ) odczytane niepewnie, por. wpis 76. Ostatni wiersz pierwszej kolumny częściowo ucięty u dołu strony."
+  },
+  {
+   "typ": "Z",
+   "nr": "76",
+   "str": [142],
+   "margines": "Цыцвѣровъ[?]",
+   "kolumny": ["21", "1"],
+   "tekst": ["… тринадцат. … | Іюля … двадцать | перваго … | … Бубновкѣ | … ось дитя именемъ | Владиславъ | … чехотки", "Крестьянъ Кази- | мира и Пелагіи, | изъ Каминскихъ | Цыцвѣровъ[?] закон- | ныхъ супруговъ | сынъ, одного года | отъ роду Сата- | новскій прихо- | жанинъ", "… его … | Іоаннъ Ладыго | … | Іюля двадцать | второго … | …"],
+   "data": "1913-07-21",
+   "data_aktu": "1913-07-22",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["zmarły", "Władysław", "Cycwir", "", "1 rok", "włościanin", "Bubnówka"],
+    ["ojciec", "Kazimierz", "Cycwir", "", "", "włościanin", ""],
+    ["matka", "Pelagia", "Cycwir", "Kamińska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko Цыцвѣровъ odczytane niepewnie (środkowe litery)."
+  },
+  {
+   "typ": "Z",
+   "nr": "77",
+   "str": [142],
+   "margines": "",
+   "kolumny": ["26", "48"],
+   "tekst": ["… тринадцат. … | Іюля … двадцать | шестого … | … Иванковцахъ | … ся Антонъ Станисла- | вовъ | … чехотки, бывъ пріоб- | щенъ св. таинъ.", "Крестьянинъ сорока | восьми лѣтъ отъ | роду, Сатановскій | прихожанинъ | Оставилъ жену | Доминикію изъ", "… его … | Іоаннъ Ладыго | … | Іюля двадцать | седьмого … | …"],
+   "data": "1913-07-26",
+   "data_aktu": "1913-07-27",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["zmarły", "Antoni", "", "", "48 lat", "włościanin, syn Stanisława", "Iwankowce"],
+    ["żona", "Dominika", "", "", "", "", ""]
+   ],
+   "uwagi": "Nazwiska zmarłego nie wpisano ani na marginesie, ani w tekście; „Станиславовъ” to zapewne patronimik. Nazwisko rodowe żony po „изъ” również niewpisane."
+  },
+  {
+   "typ": "Z",
+   "nr": "78",
+   "str": [142],
+   "margines": "Пѣлюховъ[?]",
+   "kolumny": ["1", "1½"],
+   "tekst": ["… тринадцат. … | Августа … | перваго … | … Бубновкѣ | … ось дитя именемъ | Францискъ | … коклюша", "Крестьянъ Викен- | тия и Розаліи, изъ | Пѣлюховъ[?], Пѣлюховъ[?] | законныхъ супру- | говъ сынъ полтора | года отъ роду Са- | тановскихъ при- | хожанъ", "… его … | Іоаннъ Ладыго | … | Августа | третьяго … | …"],
+   "data": "1913-08-01",
+   "data_aktu": "1913-08-03",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["zmarły", "Franciszek", "Pieluch", "", "1,5 roku", "włościanin", "Bubnówka"],
+    ["ojciec", "Wincenty", "Pieluch", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Pieluch", "Pieluch", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko Пѣлюховъ odczytane niepewnie; nazwisko rodowe matki zapisane tak samo jak nazwisko ojca."
+  },
+  {
+   "typ": "Z",
+   "nr": "79",
+   "str": [142],
+   "margines": "Повонскихъ",
+   "kolumny": ["3", "2"],
+   "tekst": ["… тринадцат. … | Августа … | третьяго … | … Борщовкѣ | … ось дитя именемъ | Юліянъ | … дифтерита", "Крестьянъ Степа- | на и Маріянны, | изъ Лихвовъ[?], Повон- | скихъ законныхъ | супруговъ сынъ | двухъ лѣтъ отъ | роду Сатановскихъ | прихожанъ", "… его … | Іоаннъ Ладыго | … | Августа | пятаго … | …"],
+   "data": "1913-08-03",
+   "data_aktu": "1913-08-05",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Julian", "Powoński", "", "2 lata", "włościanin", "Borszczówka"],
+    ["ojciec", "Szczepan", "Powoński", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Powońska", "Lichwa", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko rodowe matki (Лихвовъ) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "80",
+   "str": [142],
+   "margines": "Щепанковъ[?]",
+   "kolumny": ["5", "½[?]"],
+   "tekst": ["… тринадцат. … | Августа … | пятаго … | … Иванковцахъ | … ось дитя име- | немъ Агнеса | … дѣтскаго поноса", "Крестьянъ Войтѣха | и Анны, изъ Душин-[?] | скихъ Щепанковъ[?] | законныхъ супруговъ | дочь полугода отъ | роду Сатановс- | кихъ прихожанъ", "… ея … | Іоаннъ Ладыго | … | Августа | шестого … | …"],
+   "data": "1913-08-05",
+   "data_aktu": "1913-08-06",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["zmarły", "Agnieszka", "Szczepanek", "", "pół roku", "włościanka", "Iwankowce"],
+    ["ojciec", "Wojciech", "Szczepanek", "", "", "włościanin", ""],
+    ["matka", "Anna", "Szczepanek", "Duszyńska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko Щепанковъ (możliwe też Цепанковъ; forma podstawowa Szczepanek lub Szczepanko) i nazwisko rodowe matki (Душинскихъ) odczytane niepewnie. Cyfra wieku uszkodzona, wiek według tekstu."
+  }
+ ],
+ "inne": ""
+}

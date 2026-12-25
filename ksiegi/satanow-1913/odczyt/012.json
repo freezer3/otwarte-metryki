@@ -1,0 +1,106 @@
+{
+ "strony": [12, 13],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "21",
+   "str": [12, 13],
+   "margines": "Лисовиковъ",
+   "kolumny": ["", "9", "13", "20"],
+   "tekst": ["… тринадцатаго … | Января двадцатаго … | … | … | Вероника … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Ивана и | Маріи, изъ Лисовиковъ, Лисовиковъ | … дочь | …аяся … | Января тринадцатаго … | … Богословкѣ … | …", "… | … Михаилъ | Лисовикъ съ Ана- | стасіею Заіончикъ[?]"],
+   "data": "1913-01-13",
+   "data_aktu": "1913-01-20",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Weronika", "Lisowik", "", "", "", ""],
+    ["ojciec", "Jan", "Lisowik", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Lisowik", "Lisowik", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Lisowik", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Zajączyk[?]", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne (Заіончикъ?). Nazwisko panieńskie matki takie samo jak nazwisko ojca."
+  },
+  {
+   "typ": "U",
+   "nr": "22",
+   "str": [12, 13],
+   "margines": "Чернявскихъ",
+   "kolumny": ["", "10", "21", "27"],
+   "tekst": ["… тринадцатаго … | Января двадцать седьмого … | … | … | Юзефа … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Ивана и | Анны, изъ Новаковъ, Чернявскихъ | … дочь | …аяся … | Января двадцать перваго … | … Сатановкѣ … | …", "… | … Иванъ Явный[?] | съ Екатериною, | Ивана Новака, | супругою"],
+   "data": "1913-01-21",
+   "data_aktu": "1913-01-27",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Czerniawska", "", "", "", ""],
+    ["ojciec", "Jan", "Czerniawski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Czerniawska", "Nowak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Jawny[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Nowak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne (Явный?)."
+  },
+  {
+   "typ": "U",
+   "nr": "23",
+   "str": [12, 13],
+   "margines": "Топоровскихъ",
+   "kolumny": ["13", "", "21", "27"],
+   "tekst": ["… тринадцатаго … | Января двадцать седьмого … | … | … | Іосифъ … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Антона и | Анастасіи, изъ Сахарскихъ[?], Топоровскихъ | … сынъ | …ійся … | Января двадцать перваго … | … Иванковцахъ … | …", "… | … Францискъ | Крамаръ съ Еввою, | Романа Крамара, | супругою"],
+   "data": "1913-01-21",
+   "data_aktu": "1913-01-27",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Józef", "Toporowski", "", "", "", ""],
+    ["ojciec", "Antoni", "Toporowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anastazja", "Toporowska", "Sacharska[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Kramar", "", "", "włościanin", ""],
+    ["chrzestna", "Ewa", "Kramar", "", "", "żona Romana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Сахарскихъ?)."
+  },
+  {
+   "typ": "U",
+   "nr": "24",
+   "str": [12, 13],
+   "margines": "Рудницкихъ",
+   "kolumny": ["", "11", "26", "27"],
+   "tekst": ["… тринадцатаго … | Января двадцать седьмого … | … | … | Анастасія … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Григорія и | Анны, изъ Бурыхъ, Рудницкихъ | … дочь | …аяся … | Января двадцать шестого … | … Спасовкѣ … | …", "… | … Иванъ Зари- | чный съ Маріею | Середа[?], вдовою"],
+   "data": "1913-01-26",
+   "data_aktu": "1913-01-27",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["dziecko", "Anastazja", "Rudnicka", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Rudnicki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Rudnicka", "Bury", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Zaryczny", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Sereda[?]", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne (Середа?). Pierwsza litera nazwy miejscowości uszkodzona."
+  },
+  {
+   "typ": "U",
+   "nr": "25",
+   "str": [12, 13],
+   "margines": "Костковъ",
+   "kolumny": ["", "12", "21", "27"],
+   "tekst": ["… тринадцатаго … | Января двадцать седьм[...] … | … | … | Агнеса … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Антона и | Антоніи[?], изъ[?] Душинскихъ[?], Костковъ | … дочь | …аяся … | Января двадцать перваго … | … Покровкѣ … | …", "… | … Иванъ Войцѣ- | ховскій съ Агнесою, | Ивана Ронска[?], | супругою"],
+   "data": "1913-01-21",
+   "data_aktu": "1913-01-27",
+   "miejsce": "Pokrówka",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Kostek[?]", "", "", "", ""],
+    ["ojciec", "Antoni", "Kostek[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina[?]", "Kostek[?]", "Duszyńska[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Wojciechowski", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Ronsk[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Karta uszkodzona: imię matki zatarte i niepewne (Антоніи?), nazwisko panieńskie matki niepewne (Душинскихъ?). Nazwisko rodziny zapisane tylko w dopełniaczu l.mn. (Костковъ), mianownik może brzmieć Kostek, Kostka lub Kostko. Nazwisko chrzestnej niepewne (Ронска?). Dzień chrztu w tekście uszkodzony, data z kolumny liczbowej."
+  }
+ ],
+ "inne": ""
+}

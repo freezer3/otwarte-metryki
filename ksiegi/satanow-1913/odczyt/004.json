@@ -1,0 +1,106 @@
+{
+ "strony": [4, 5],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "1",
+   "str": [4, 5],
+   "margines": "Яблонскихъ",
+   "kolumny": ["1", "", "1", "2"],
+   "tekst": ["Тысяча девятьсотъ тринадц[...]|таго года, Января второго дня|въ Сатановскомъ Римско-Катол[...]|ческомъ приходскомъ Костелѣ|окрещенъ младенецъ именемъ|Іосифъ Ксендзомъ Іоанномъ Ла|дыго, мѣстнымъ Настоятел[...]|съ совершеніемъ всѣхъ обрядовъ|таинства.", "… Юринецкой волости|Франциска и Анны, изъ Рудницкихъ, Яблон|скихъ|… сынъ|… ійся …|Января перваго …|… Спасовкѣ …", "… Антонъ Ко-|лодѣй съ Еввою,|Іосифа Рудницкаго,|супругою"],
+   "data": "1913-01-01",
+   "data_aktu": "1913-01-02",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["dziecko", "Józef", "Jabłoński", "", "", "", ""],
+    ["ojciec", "Franciszek", "Jabłoński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Jabłońska", "Rudnicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Kołodziej", "", "", "włościanin", ""],
+    ["chrzestna", "Ewa", "Rudnicka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Końce wierszy lewej strony ukryte w zszyciu. Nazwisko chrzestnego w oryginale: Колодѣй."
+  },
+  {
+   "typ": "U",
+   "nr": "2",
+   "str": [4, 5],
+   "margines": "Домирацкихъ",
+   "kolumny": ["", "1", "1", "2"],
+   "tekst": ["Тысяча девятьсотъ тринадцат[...]|го года, Января второго дня въ|Сатановскомъ Римско-Католиче-|скомъ приходскомъ Костелѣ окр[...]|щенъ младенецъ именемъ|Янина Ксендзомъ Іоанномъ Ла|дыго, мѣстнымъ Настоятел[...]|съ совершеніемъ всѣхъ обря|довъ таинства.", "… Юринецкой волости|Іосифа и Павлины Домирацкихъ|… дочь|… аяся …|Января перваго …|… Сатановкѣ …", "… Иванъ Мар-|чевскій съ Марiян-|ною, Юліяна Ка-|минскаго, супругою."],
+   "data": "1913-01-01",
+   "data_aktu": "1913-01-02",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Janina", "Domiracka", "", "", "", ""],
+    ["ojciec", "Józef", "Domiracki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Paulina", "Domiracka", "", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Marczewski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kamińska", "", "", "żona Juliana", ""]
+   ],
+   "uwagi": "Nazwiska panieńskiego matki nie podano. Końce wierszy lewej strony ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "3",
+   "str": [4, 5],
+   "margines": "Рожковъ",
+   "kolumny": ["2", "", "2", "6"],
+   "tekst": ["Тысяча девятьсотъ тринадцат[...]|го года, Января шестого дня въ|Сатановскомъ Римско-Католи[...]|скомъ Костелѣ / приходско[...]|окрещенъ младенецъ имен[...]|Францискъ, Ксендзомъ Іоан|номъ Ладыго, мѣстным[...]|Настоятелемъ, съ совершені[...]|всѣхъ обрядовъ таинст[...]", "… Юринецкой вол. Войтѣха|и Анны, изъ Войцѣховскихъ, Рожковъ|… сынъ|… ійся …|Января второго …|… Александровкѣ …", "… Іосифъ Ду-|манскій съ Марiян-|ною, Петра Рож-|ки, супругою."],
+   "data": "1913-01-02",
+   "data_aktu": "1913-01-06",
+   "miejsce": "Aleksandrówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Rożko", "", "", "", ""],
+    ["ojciec", "Wojciech", "Rożko", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Rożko", "Wojciechowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Dumański", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Rożko", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko w mianowniku niepewne: w księdze „Рожковъ” (rodzice, margines) i „Рожки” (mąż chrzestnej), możliwe też Rożek lub Rożka. Słowo „Юринецкой” poprawiane w oryginale. Końce wierszy lewej strony ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "4",
+   "str": [4, 5],
+   "margines": "Тычинскихъ",
+   "kolumny": ["3", "", "3", "6"],
+   "tekst": ["Тысяча девятьсотъ тринадц[...]|таго года, Января шестого дня въ|Сатановскомъ Римско-Католиче|скомъ приходскомъ Костелѣ окре|щенъ младенецъ именемъ Франц[...]|Ксендзомъ Іоанномъ Лад[...]|стнымъ Настоятелемъ, съ совер|шеніемъ всѣхъ обрядовъ таинства.", "… Юринецкой волости Никодима|и Розаліи, изъ Боблевъ[?], Тычинскихъ|… сынъ|… ійся …|Января третьяго …|… Ксенжовкѣ …", "… Іосифъ Ма-|зуркевичъ съ Ели-|саветою, Влади-|слава Бобеля[?], суп-|ругою."],
+   "data": "1913-01-03",
+   "data_aktu": "1913-01-06",
+   "miejsce": "Księżówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Tyczyński", "", "", "", ""],
+    ["ojciec", "Nikodem", "Tyczyński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Tyczyńska", "Bobel", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Mazurkiewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Bobel", "", "", "żona Władysława", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Боблевъ) i nazwisko chrzestnej (Бобеля) – odczyt niepewny. Imię dziecka częściowo ukryte w zszyciu (Франц...), odczytane jako Franciszek. Papier uszkodzony i podklejony."
+  },
+  {
+   "typ": "U",
+   "nr": "5",
+   "str": [4, 5],
+   "margines": "Копачевъ",
+   "kolumny": ["", "2", "2", "6"],
+   "tekst": ["Тысяча девятьсотъ тринадцата|го года, Января шестого д[...] въ|Сатановскомъ Римско-Католиче-|скомъ приходскомъ Костелѣ окре|щенъ младенецъ именемъ Адел[...][?]|Ксендзомъ Іоанномъ Ладыго, мѣ|стнымъ Настоятелемъ, съ сове[...]|шеніемъ всѣхъ обрядовъ таинства", "… Юринецкой волости Луки и Ека-|тер[...] [...] Мазуркевичъ, Копачовъ,|… дочь|… аяся …|Января второго …|… Войтовинѣ[?] …", "… Іосифъ Середа|съ Бригидою, Роха[?]|Новоселецкаго,|супругою."],
+   "data": "1913-01-02",
+   "data_aktu": "1913-01-06",
+   "miejsce": "Wojtowina [?]",
+   "osoby": [
+    ["dziecko", "Adela [?]", "Kopacz", "", "", "", ""],
+    ["ojciec", "Łukasz", "Kopacz", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Kopacz", "Mazurkiewicz", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Sereda", "", "", "włościanin", ""],
+    ["chrzestna", "Brygida", "Nowosielecka", "", "", "żona Rocha [?]", ""]
+   ],
+   "uwagi": "Imię dziecka podkreślone na czerwono, koniec ukryty w zszyciu (Адел...): Adela lub Adelina/Adelajda. Margines: Копачевъ, w kolumnie rodziców: Копачовъ. Imię matki częściowo zatarte. Nazwa miejscowości i imię męża chrzestnej niepewne. Późniejszy dopisek fioletowym atramentem: „выдано спр. о рожд. № 83[?] 12/I-68.”; pod datami przeliczenie na nowy styl: „15/I-” i „19/I-”."
+  }
+ ],
+ "inne": ""
+}

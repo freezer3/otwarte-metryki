@@ -1,0 +1,106 @@
+{
+ "strony": [51, 52],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "116",
+   "str": [51, 52],
+   "margines": "Костковъ",
+   "kolumny": ["", "57", "20", "26"],
+   "tekst": ["… тринадцатаго … | Мая двадцать шестого … | … | … | Юзефа … Іоанномъ | Ладыго … | …", "… Юринецкой волости Симона и | Франциски, изъ Гутовъ, Костковъ, | … дочь, | … аяся … | Мая двадцатаго … | … Сатановкѣ … | …", "… | … Іосифъ Кост- | ковъ съ Розаліею, | Антона Винярс- | каго, супругою"],
+   "data": "1913-05-20",
+   "data_aktu": "1913-05-26",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Kostków", "", "", "", ""],
+    ["ojciec", "Szymon", "Kostków", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Kostków", "Gutów", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Kostków", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Winiarska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwiska Костковъ i Гутовъ mogą być formą dopełniacza od Kostek/Kostko i Gut (Guty); zachowano rdzeń jak w zapisie."
+  },
+  {
+   "typ": "U",
+   "nr": "117",
+   "str": [51, 52],
+   "margines": "Сохарскихъ",
+   "kolumny": ["60", "", "1", "2"],
+   "tekst": ["… тринадцатаго … | Іюня второго … | … | … | Іосифъ … Іоанномъ | Ладыго … | …", "… Кузьминской волости Іосифа и | Маріанны, изъ Скрыпниковъ, Сохарскихъ, | … сынъ, | … ійся … | Іюня перваго … | … Турчинцахъ … | …", "… | … Каетанъ | Ястрембскій съ | Агнесою, Ивана | Мазура, супру- | гою."],
+   "data": "1913-06-01",
+   "data_aktu": "1913-06-02",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Józef", "Socharski", "", "", "", ""],
+    ["ojciec", "Józef", "Socharski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Socharska", "Skrypnik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kajetan", "Jastrzębski", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Mazur", "", "", "żona Jana", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "118",
+   "str": [51, 52],
+   "margines": "Рудницкихъ",
+   "kolumny": ["61", "", "25 мая", "3"],
+   "tekst": ["… тринадцатаго … | Іюня третьяго … | … | … | Карлъ … Іоанномъ | Ладыго … | …", "… Юринецкой волости Власія и Ели- | заветы, изъ Иваницкихъ, Рудницкихъ, | … сынъ, | … ійся … | Мая двадцать пятаго … | … м. Сатановѣ … | …", "… | … Иванъ Руд- | ницкій съ Констан- | ціею, Станислава | Иваницкаго, супру- | гою"],
+   "data": "1913-05-25",
+   "data_aktu": "1913-06-03",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Karol", "Rudnicki", "", "", "", ""],
+    ["ojciec", "Błażej", "Rudnicki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Elżbieta", "Rudnicka", "Iwanicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Rudnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Konstancja", "Iwanicka", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "119",
+   "str": [51, 52],
+   "margines": "Сковронскихъ",
+   "kolumny": ["62", "", "1", "3"],
+   "tekst": ["… тринадцатаго … | Іюня третьяго … | … | … | Ѳаддѣй … Іоанномъ | Ладыго … | …", "… Юринецкой волости Франциска и | Антонины, изъ Бартощаковъ[?], Сковронскихъ, | … сынъ, | … ійся … | Іюня перваго … | … [...]верховцахъ[?] … | …", "… | … Иванъ Бар- | тощакъ[?] съ Анною, | Григорія Сковрон- | скаго, супругою"],
+   "data": "1913-06-01",
+   "data_aktu": "1913-06-03",
+   "miejsce": "",
+   "osoby": [
+    ["dziecko", "Tadeusz", "Skowroński", "", "", "", ""],
+    ["ojciec", "Franciszek", "Skowroński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Skowrońska", "Bartoszczak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Bartoszczak", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Skowrońska", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Początek nazwy miejsca urodzenia uszkodzony; czytelne „верховцахъ”, być może Wierzchowce. Niepewny odczyt nazwiska Bartoszczak (Бартощакъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "120",
+   "str": [51, 52],
+   "margines": "Воляниновъ",
+   "kolumny": ["63", "", "7", "9"],
+   "tekst": ["… тринадцат[...] … | Іюня девятаго … | … | … | Карлъ … Іоанномъ | Ладыго … | …", "… Кузьминской волости Николая и | К[...] изъ Старуховъ, Воляниновъ, | … сынъ, | … ійся … | Іюня седьмого … | … Борщовкѣ … | …", "… | … Казимиръ | Гольникъ съ Маріан- | ною, Антона | Гольника, супру- | гою."],
+   "data": "1913-06-07",
+   "data_aktu": "1913-06-09",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Karol", "Wolanin", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Wolanin", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "", "Wolanin", "Staruch", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kazimierz", "Golnik", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Golnik", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Imię matki zatarte wskutek uszkodzenia papieru, widoczna początkowa litera К. Nazwisko panieńskie matki może brzmieć Staruch lub Starucha."
+  }
+ ],
+ "inne": ""
+}

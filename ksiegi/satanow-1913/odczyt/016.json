@@ -1,0 +1,106 @@
+{
+ "strony": [16, 17],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "31",
+   "str": [16, 17],
+   "margines": "Домбровскихъ",
+   "kolumny": ["17", "", "4", "6"],
+   "tekst": ["… тринадцатаго … | Февраля … шестого … | … | … | Карлъ … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Войтѣха[?] и | Франциски, изъ Надкрыничныхъ[?], Домбровскихъ | … сынъ | … ійся … | Февраля четвертаго (~~дня~~) … | … Турчинцахъ … | …", "… | … Іосифъ | Рожа съ Францискою, | Симона Земяка[?], | супругою."],
+   "data": "1913-02-04",
+   "data_aktu": "1913-02-06",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Karol", "Dąbrowski", "", "", "", ""],
+    ["ojciec", "Wojciech", "Dąbrowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Dąbrowska", "Nadkryniczna", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Roża", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Ziemiak", "", "", "żona Szymona", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imię ojca (Войтѣха), nazwisko panieńskie matki (Надкрыничныхъ) i nazwisko chrzestnej (Земяка)."
+  },
+  {
+   "typ": "U",
+   "nr": "32",
+   "str": [16, 17],
+   "margines": "Бартощаковъ",
+   "kolumny": ["", "15", "5", "7"],
+   "tekst": ["… тринадцатаго … | февраля … седьмого … | … | … | Агнеса … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Іосифа и | Юзефы, изъ Чечевичевъ, Бартощаковъ | … дочь | … аяся … | Февраля пятаго … | … Бубновкѣ … | …", "… | … Рафаилъ Чече- | вичъ съ Екатериною, | Матѳія Чечевича, | супругою"],
+   "data": "1913-02-05",
+   "data_aktu": "1913-02-07",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Bartoszczak", "", "", "", ""],
+    ["ojciec", "Józef", "Bartoszczak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Józefa", "Bartoszczak", "Czeczewicz", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Rafał", "Czeczewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Czeczewicz", "", "", "żona Macieja", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "33",
+   "str": [16, 17],
+   "margines": "Гольниковъ",
+   "kolumny": ["18", "", "4", "7"],
+   "tekst": ["… тринадцатаго … | Февраля … седьмого … | … | … | Алоисій … Іоан- | номъ Ладыго … | …", "… Кузьминской волости Ивана и | Франциски, изъ Бѣльскихъ, Гольниковъ | … сынъ | … ійся … | Февраля четвертаго … | … Борщовкѣ … | …", "… | … Иванъ Ратуш- | ный съ Розаліею Пав- | ла Кобылянскаго, | супругою."],
+   "data": "1913-02-04",
+   "data_aktu": "1913-02-07",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Alojzy", "Golnik", "", "", "", ""],
+    ["ojciec", "Jan", "Golnik", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Golnik", "Bielska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Ratuszny", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Kobylańska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "34",
+   "str": [16, 17],
+   "margines": "Тхоржевскихъ",
+   "kolumny": ["", "16", "7", "10"],
+   "tekst": ["… тринадцатаго … | Февраля … девятаго … | … | … | Аделя[?] … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Михаила | и Ѳеклы, изъ Дахновскихъ[?], Тхоржевскихъ | … дочь | … аяся … | Февраля седьмого … | … м. Сатановѣ … | …", "… | … Иванъ Марчев- | скій съ Екатериною | Александра Марчев- | скаго супругою"],
+   "data": "1913-02-07",
+   "data_aktu": "1913-02-10",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Adela", "Tchorzewska", "", "", "", ""],
+    ["ojciec", "Michał", "Tchorzewski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Tekla", "Tchorzewska", "Dachnowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Marczewski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Marczewska", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Rozbieżna data chrztu: w kolumnie 10, w tekście „девятаго” (9 lutego). Niepewne odczytanie imienia dziecka (Аделя) i nazwiska panieńskiego matki (Дахновскихъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "35",
+   "str": [16, 17],
+   "margines": "Доремовъ[?]",
+   "kolumny": ["", "17", "6", "10"],
+   "tekst": ["… тринадцатаго … | Февраля девятаго … | … | … | Эмилія … Іоанномъ | Ладыго … | …", "… Кузьминской волости Ивана и | Па[...] изъ Воляниковъ[?], Доремовъ[?] | … дочь | … | Февраля шестого … | … Борщовкѣ … | …", "… | … Иванъ Воля- | никъ[?] съ Александрою, | Ивана Гольника, | супругою."],
+   "data": "1913-02-06",
+   "data_aktu": "1913-02-10",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Emilia", "Dorem", "", "", "", ""],
+    ["ojciec", "Jan", "Dorem", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "", "Dorem", "Wolanik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Wolanik", "", "", "włościanin", ""],
+    ["chrzestna", "Aleksandra", "Golnik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię matki zatarte i uszkodzone, czytelny tylko początek „Па” (niepewny). Nazwisko dziecka niepewne (Доремовъ lub Доришовъ). Niepewne nazwisko Волян[и]къ (możliwe Волянинъ) u matki i chrzestnego. Rozbieżna data chrztu: w kolumnie 10, w tekście „девятаго” (9 lutego). Końcówka po „родивш” niewpisana."
+  }
+ ],
+ "inne": ""
+}

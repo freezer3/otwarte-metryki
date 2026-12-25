@@ -1,0 +1,106 @@
+{
+ "strony": [67, 68],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "156",
+   "str": [67, 68],
+   "margines": "Тустановскихъ",
+   "kolumny": ["85", "", "15 февр. 1912", "15"],
+   "tekst": ["… тринадцатаго … | Августа пятнадцатаго … | Сигизмундъ … Іоанномъ | Ладыго …", "… Юринецкой волости Викентія и | Маріи, изъ Водзинскихъ[?], Тустановскихъ, | … сынъ, | …ійся ~~того-жъ упомянутаго выше года~~ тысяча девятьсотъ двѣна- | дцатаго года Февраля пятнадцатаго … | … Юринцахъ …", "… Маріанъ Уля- | товскій[?] съ Анелею, | Улятовскаго[?] | дѣвицею"],
+   "data": "1912-02-15",
+   "data_aktu": "1913-08-15",
+   "miejsce": "Juryńce",
+   "osoby": [
+    ["dziecko", "Zygmunt", "Tustanowski", "", "", "", ""],
+    ["ojciec", "Wincenty", "Tustanowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Tustanowska", "Wodzińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marian", "Ulatowski", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Ulatowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Dziecko urodzone 15 lutego 1912, ochrzczone dopiero 15 sierpnia 1913; drukowane słowa o roku skreślone i poprawione odręcznie. Niepewny odczyt nazwiska panieńskiego matki (Водзинскихъ, może Вадзинскихъ) oraz nazwiska chrzestnych (Улятовскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "157",
+   "str": [67, 68],
+   "margines": "Земляковъ",
+   "kolumny": ["", "72", "11", "18"],
+   "tekst": ["… тринадцатаго … | Августа восемнадцатаго … | Аделя … Іоанномъ | Ладыго …", "… Кузьминской волости Ивана и | Юзефы, изъ Земляковъ, Земляковъ, | … дочь, | …аяся … | Августа одиннадцатаго … | … Турчинцахъ …", "… Станиславъ | Дрогій[?] съ Маріею, | Варѳоломея Земля- | ка, супругою"],
+   "data": "1913-08-11",
+   "data_aktu": "1913-08-18",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Adela", "Ziemlak", "", "", "", ""],
+    ["ojciec", "Jan", "Ziemlak", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Józefa", "Ziemlak", "Ziemlak", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Stanisław", "Drogi", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Ziemlak", "", "", "żona Bartłomieja", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki takie samo jak nazwisko ojca. Niepewny odczyt nazwiska chrzestnego (Дрогій)."
+  },
+  {
+   "typ": "U",
+   "nr": "158",
+   "str": [67, 68],
+   "margines": "Билинскихъ",
+   "kolumny": ["86", "", "17", "18"],
+   "tekst": ["… тринадцатаго … | Августа восемнадцатаго … | Брониславъ … Іоанномъ | Ладыго …", "… Юринецкой волости Франциска | и Юліи, изъ Коберницкихъ, Билинскихъ, | … сынъ, | …ійся … | Августа семнадцатаго … | … Зверховцахъ …", "… Иванъ Кобер- | ницкій съ Викторіею, | Людвика Котец- | каго[?], супругою"],
+   "data": "1913-08-17",
+   "data_aktu": "1913-08-18",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Biliński", "", "", "", ""],
+    ["ojciec", "Franciszek", "Biliński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Julia", "Bilińska", "Kobernicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Kobernicki", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Kotecka", "", "", "żona Ludwika", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska chrzestnej (Котецкаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "159",
+   "str": [67, 68],
+   "margines": "Литвицкихъ",
+   "kolumny": ["", "73", "15", "18"],
+   "tekst": ["… тринадцатаго … | Августа восемнадцатаго … | Бронислава … Іоанномъ | Ладыго …", "… Юринецкой волости Ивана | и Маріанны, изъ Зилинскихъ[?], Литвицкихъ, | … дочь, | …аяся … | Августа пятнадцатаго … | … Ксенжовкѣ …", "… Діонисій | Заричный съ Анто- | ниною, Мартина | Душинскаго[?], супругою."],
+   "data": "1913-08-15",
+   "data_aktu": "1913-08-18",
+   "miejsce": "Ksienżówka",
+   "osoby": [
+    ["dziecko", "Bronisława", "Litwicka", "", "", "", ""],
+    ["ojciec", "Jan", "Litwicki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Litwicka", "Zilińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Dionizy", "Zaryczny", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Duszyńska", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Karta podklejona przy nazwie miesiąca i miejscowości, początek słów słabo czytelny. Niepewny odczyt nazwiska panieńskiego matki (Зилинскихъ, może Зелинскихъ) i nazwiska chrzestnej (Душинскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "160",
+   "str": [67, 68],
+   "margines": "Колодзѣйскихъ",
+   "kolumny": ["", "74", "17", "18"],
+   "tekst": ["… тринадцатаго … | Августа восемнадцатаго … | Елена … Іоанномъ | Ладыго …", "… Юринецкой волости Мартина и | А[...]іи[?], изъ Марчевскихъ, Колодзѣйскихъ, | … дочь, | …аяся … | Августа семнадцатаго … | … Войтовинѣ[?] …", "… Александръ | Колодзѣйскій съ Ро- | заліею, Ивана Яблон- | скаго[?], супругою."],
+   "data": "1913-08-17",
+   "data_aktu": "1913-08-18",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Helena", "Kołodziejska", "", "", "", ""],
+    ["ojciec", "Marcin", "Kołodziejski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "", "Kołodziejska", "Marczewska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Aleksander", "Kołodziejski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Jabłońska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię matki zatarte i uszkodzone, zaczyna się na А, kończy na -іи (może Антонія lub Анастасія). Niepewny odczyt nazwiska chrzestnej (Яблонскаго) i nazwy miejscowości (Войтовинѣ)."
+  }
+ ],
+ "inne": ""
+}
