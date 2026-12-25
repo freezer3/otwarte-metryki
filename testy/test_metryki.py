@@ -1,12 +1,14 @@
+import csv
 import io
 import json
+import subprocess
 import sys
 from pathlib import Path
 
 import pytest
 
 from metryki import __main__, buduj, commons, czytaj, ksiega, mapa, pomoc, sprawdz
-from metryki.model import LimitReached, Odpowiedz
+from metryki.model import BadAnswer, LimitReached, Odpowiedz
 
 BOOK = {
     "id": "wies-1887", "parafia": "Wieś, rzymskokatolicka", "parafia_dzis": "Wieś", "rok": 1887, "archiwum": "Archiwum",
@@ -43,7 +45,7 @@ def test_pages_are_grouped_by_what_stands_on_them():
 
 
 def test_a_helper_gives_an_answer_and_the_lists_follow(book, capsys):
-    answer(book)
+    answer(book, miejsce="Wi\u00adeś")
     pomoc.oddaj("wies-1887-003", "some-model", "low")
     assert "odczyt wies-1887: 003" in capsys.readouterr().out
     assert sprawdz.bledy(book.folder) == [] and sprawdz.uwagi(book) == []
@@ -52,8 +54,9 @@ def test_a_helper_gives_an_answer_and_the_lists_follow(book, capsys):
     text = (book.folder / "chrzty.md").read_text(encoding="utf-8")
     assert "### 1. Jan Nowak" in text and "ur. 2.01.1887, chrzest 5.01.1887" in text
     assert "окрещено дитя Иванъ" in text and "curid=7&page=3" in text and "#wies-1887/u3-1" in text
-    people = json.loads(Path("strona/dane/osoby.json").read_text(encoding="utf-8"))
-    assert people[1] == ["Nowak", "Lis", "Anna", "matka", 1887, "Wieś", 0, "u3-1", "Новакъ"]
+    [found] = json.loads(Path("strona/dane/wpisy.json").read_text(encoding="utf-8"))
+    assert found[:6] == [0, "u3-1", "1887-01-02", "1887-01-05", "Wieś", "Новакъ"]
+    assert found[6][1] == ["matka", "Anna", "Nowak", "Lis", ""]
 
 
 @pytest.mark.parametrize(
@@ -68,6 +71,12 @@ def test_a_helper_gives_an_answer_and_the_lists_follow(book, capsys):
         {"tekst": [""]},
         {"uwagi": "<script>alert(1)</script>"},
         {"uwagi": "[zobacz](https://example.com)"},
+        {"tekst": ["htt-|ps://example.com"]},
+        {"tekst": ["[skan]: //example.com"]},
+        {"uwagi": "a\u202eb"},
+        {"tekst": ["  "]},
+        {"data": "1887-02-29"},
+        {"data": "\u0661\u0668\u0668\u0667-01-02"},
         {"uwagi": "zobacz WWW.example.com"},
         {"uwagi": "\ud800"},
         {"str": [3.0]},
@@ -227,3 +236,66 @@ def test_help_works_in_a_windows_pipe(book, monkeypatch):
     __main__.main()
     out.flush()
     assert "Słobodzian" in out.buffer.getvalue().decode("utf-8")
+
+
+def test_brackets_from_a_reading_never_become_a_link(book):
+    answer(book, tekst=["[Skan] Новакъ[?](вдова)"])
+    pomoc.oddaj("wies-1887-003", "some-model", "low")
+    buduj.zbuduj_wszystko()
+    text = (book.folder / "chrzty.md").read_text(encoding="utf-8")
+    assert "\\[Skan\\] Новакъ\\[?\\](вдова)" in text
+
+
+def test_a_spreadsheet_gets_no_formulas_and_no_open_quotes(book):
+    people = [["dziecko", "=1+1", '"Nowak', "", "", "", ""], ["ojciec", "Jan", "Nowak", "", "", "", ""]]
+    answer(book, osoby=people)
+    pomoc.oddaj("wies-1887-003", "some-model", "low")
+    buduj.zbuduj_wszystko()
+    with (book.folder / "osoby.tsv").open(encoding="utf-8-sig", newline="") as table:
+        rows = list(csv.reader(table, delimiter="\t"))
+    assert len(rows) == 3 and rows[1][4:6] == ["'=1+1", '"Nowak']
+
+
+def test_a_hidden_folder_is_refused_and_never_built(book, monkeypatch):
+    ksiega.pisz(Path("ksiegi/.ukryta-1887/ksiega.json"), json.dumps(BOOK | {"id": "../uciekla"}))
+    monkeypatch.setattr(sys, "argv", ["metryki", "sprawdz"])
+    with pytest.raises(SystemExit) as refused:
+        __main__.main()
+    assert ".ukryta" in str(refused.value)
+    buduj.zbuduj_wszystko()
+    assert not Path("uciekla").exists()
+
+
+@pytest.mark.parametrize("name", ["", "wies-1887", "Wies-1888", "wies-1887/odczyt", "../inne-1888"])
+def test_adding_a_book_never_touches_another_one(book, monkeypatch, name):
+    ksiega.pisz(book.folder / "odczyt" / "003.json", "{}")
+    monkeypatch.setattr(commons, "opis_pliku", lambda title: pytest.fail("asked Commons before checking the name"))
+    words = ["dodaj", "--id", name, "--plik", "a.pdf", "--rok", "1888", "--parafia", "W", "--dzis", "W"]
+    monkeypatch.setattr(sys, "argv", ["metryki", *words, "--archiwum", "A", "--sygnatura", "1"])
+    with pytest.raises(SystemExit):
+        __main__.main()
+    assert (book.folder / "odczyt" / "003.json").exists()
+
+
+def test_the_owner_of_a_claim_is_told_how_to_go_on(book, monkeypatch):
+    calls = model(monkeypatch, {"wpisy": [], "inne": ""})
+    monkeypatch.setattr(pomoc, "otwarte_zmiany", lambda: {("wies-1887", pomoc.WHOLE)})
+    monkeypatch.setattr(sys, "argv", ["metryki", "czytaj", "wies-1887"])
+    with pytest.raises(SystemExit) as told:
+        __main__.main()
+    assert "--takze-zajete" in str(told.value) and not calls
+    monkeypatch.setattr(sys, "argv", ["metryki", "czytaj", "wies-1887", "--takze-zajete", "--ile", "2"])
+    __main__.main()
+    assert len(calls) == 2
+
+
+@pytest.mark.parametrize(
+    "bad", [{"strony": ["U"]}, {"strony": {"page 1": "U"}}, subprocess.TimeoutExpired("claude", 1)]
+)
+def test_a_strange_answer_costs_one_batch_of_the_map(book, monkeypatch, bad):
+    (book.folder / "mapa.tsv").unlink()
+    monkeypatch.setattr(mapa, "BATCH", 4)
+    model(monkeypatch, bad, bad, bad, {"strony": {str(page): "Z" for page in (5, 6, 7, 8)}})
+    with pytest.raises(BadAnswer):
+        mapa.zrob_mape(book, 1)
+    assert sorted(book.mapa()) == [5, 6, 7, 8]

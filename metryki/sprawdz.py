@@ -3,19 +3,21 @@
 from __future__ import annotations
 
 import re
+import unicodedata
 from collections import Counter
 from collections.abc import Iterator
 from pathlib import Path
 
 from metryki import ksiega
-from metryki.ksiega import PAGE_KINDS, Ksiega
+from metryki.ksiega import PAGE_KINDS, Ksiega, ciagly
 
 LAST_YEAR = 1920  # a child named in the youngest entry would be over 105 today
 READER = {"model", "effort", "dnia"}
-MARKUP = re.compile(r"<\s*[a-z/!]|https?:|www\.|javascript:|\[[^\]]*\]\(|\w@\w+\.\w", re.I)
+MARKUP = re.compile(r"<\s*[a-z/!]|https?:|www\.|javascript:|//|\w@\w+\.\w", re.I)
 KEYS = {"typ", "nr", "str", "margines", "kolumny", "tekst", "data", "data_aktu", "miejsce", "osoby", "uwagi"}
 TEXTS = KEYS - {"str", "kolumny", "tekst", "osoby"}
-DATE = re.compile(r"(\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01]))?")
+DATE = re.compile(r"(\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01]))?", re.A)
+SHORT_MONTHS = {"02": 29, "04": 30, "06": 30, "09": 30, "11": 30}
 MOST_PAGES = 5000
 BOOK_ID = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*-\d{4}")
 OPEN_LICENCES = ("Public domain", "CC0")
@@ -29,8 +31,8 @@ def _bledy_wpisu(entry: object, pages: list[int]) -> list[str]:
         problems.append("pole nie jest tekstem")
     elif entry["typ"] not in ("U", "M", "Z"):
         problems.append("typ ma być U, M albo Z")
-    elif not (DATE.fullmatch(entry["data"]) and DATE.fullmatch(entry["data_aktu"])):
-        problems.append("data ma mieć postać RRRR-MM-DD")
+    elif not (_data(entry["data"]) and _data(entry["data_aktu"])):
+        problems.append("data ma mieć postać RRRR-MM-DD i istnieć w kalendarzu")
     if not all(_lista_tekstow(entry[key]) for key in ("kolumny", "tekst")):
         problems.append("kolumny i tekst mają być listami tekstów")
     if (
@@ -43,6 +45,13 @@ def _bledy_wpisu(entry: object, pages: list[int]) -> list[str]:
     if not isinstance(people, list) or not all(_lista_tekstow(person) and len(person) == 7 for person in people):
         problems.append("osoby mają być listą list po 7 tekstów")
     return problems
+
+
+def _data(text: str) -> bool:
+    """Empty, or a day of the Julian calendar, which has a 29 February in 1900 too."""
+    if not DATE.fullmatch(text):
+        return False
+    return not text or int(text[8:]) <= SHORT_MONTHS.get(text[5:7], 31) - (text[5:7] == "02" and int(text[:4]) % 4 > 0)
 
 
 def _lista_tekstow(value: object) -> bool:
@@ -74,9 +83,13 @@ def _teksty(value: object) -> Iterator[str]:
 
 def _bledy_tekstu(value: object) -> list[str]:
     texts = list(_teksty(value))
-    wrong = ["jest link albo znacznik HTML, a księga ich nie zawiera"] if any(map(MARKUP.search, texts)) else []
-    if any("\ud800" <= letter <= "\udfff" for text in texts for letter in text):
-        wrong.append("jest znak, którego nie da się zapisać")
+    wrong = []
+    if any(MARKUP.search(form) for text in texts for form in (text, ciagly(text))):  # also a link cut in two lines
+        wrong.append("jest link albo znacznik HTML, a księga ich nie zawiera")
+    if any(
+        unicodedata.category(letter) in ("Cc", "Cf", "Cs") for text in texts for letter in text if letter not in "\n\t"
+    ):
+        wrong.append("jest niewidoczny znak sterujący")
     return wrong
 
 
@@ -92,7 +105,7 @@ def bledy_odczytu(book: Ksiega, pages: list[int], reading: dict) -> list[str]:
         return wrong
     wrong += _bledy_tekstu(reading)
     for entry in reading["wpisy"]:
-        if not any(entry["tekst"]):
+        if not any(map(str.strip, entry["tekst"])):
             wrong.append(f"wpis {entry['nr']}: brak tekstu z księgi")
         if not entry["osoby"]:
             wrong.append(f"wpis {entry['nr']}: brak osób")
@@ -106,12 +119,12 @@ def _bledy_opisu(book: Ksiega) -> list[str]:
     """Wrong data of the book itself. Later steps build paths and links from it."""
     numbers = (book.rok, book.commons_id, book.stron)
     texts = [value for name, value in vars(book).items() if name not in ("rok", "commons_id", "stron")]
-    if any(type(number) is not int for number in numbers) or not 0 < book.stron < MOST_PAGES:
+    if any(type(number) is not int for number in numbers) or not 0 < book.stron < MOST_PAGES or book.commons_id < 1:
         return ["rok, commons_id i stron mają być liczbami"]
     if any(not isinstance(text, str) or "\n" in text for text in texts):
         return ["pola opisu mają być tekstem w jednej linii"]
     wrong = _bledy_tekstu(texts)
-    if book.rok > LAST_YEAR:
+    if not 1500 < book.rok <= LAST_YEAR:
         wrong.append(f"bierzemy księgi najpóźniej z {LAST_YEAR} roku")
     if book.licencja not in OPEN_LICENCES:
         wrong.append("skany muszą być w domenie publicznej albo na CC0")
@@ -177,8 +190,13 @@ def uwagi_wpisow(book: Ksiega, entries: list[dict]) -> list[str]:
 def uwagi(book: Ksiega) -> list[str]:
     """Places worth a second look in the whole book, with gaps in the numbers of entries."""
     readings = book.odczyty()
+    empty = [
+        f"str. {reading['strony'][0]}: brak wpisów, choć mapa je zapowiada"
+        for reading in readings
+        if not reading["wpisy"]
+    ]
     entries = [entry for reading in readings for entry in reading["wpisy"]]
-    notes = uwagi_wpisow(book, entries)
+    notes = empty + uwagi_wpisow(book, entries)
     if len(readings) < len(book.grupy()):
         return notes  # an unfinished book has gaps for a plain reason
     for kind in "UMZ":

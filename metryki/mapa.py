@@ -2,11 +2,12 @@
 
 from __future__ import annotations
 
-from concurrent.futures import ThreadPoolExecutor, as_completed
+import subprocess
+from concurrent.futures import CancelledError, ThreadPoolExecutor, as_completed
 
 from metryki import commons
 from metryki.ksiega import PAGE_KINDS, Ksiega
-from metryki.model import BadAnswer, zapytaj
+from metryki.model import BadAnswer, LimitReached, zapytaj
 
 MODEL, EFFORT, BATCH = "claude-sonnet-5-6", "low", 12
 INSTRUCTION = """You sort photographs of pages of a Russian Empire Catholic parish register. A page number is given
@@ -34,20 +35,27 @@ def zrob_mape(book: Ksiega, workers: int = 8) -> dict[int, str]:
         for _ in range(3):
             try:
                 answer = zapytaj(INSTRUCTION, pictures, MODEL, EFFORT).tresc["strony"]
-            except (BadAnswer, KeyError):
+                found = {int(page): kind for page, kind in answer.items() if kind in PAGE_KINDS}
+            except (BadAnswer, KeyError, ValueError, TypeError, AttributeError, subprocess.TimeoutExpired):
                 continue
-            found = {int(page): kind for page, kind in answer.items() if kind in PAGE_KINDS}
             if set(found) == set(pages):
                 return found
         raise BadAnswer(f"no map for pages {pages}")
 
     commons.pobierz(book)
+    problem = None
     with ThreadPoolExecutor(workers) as pool:
         running = [pool.submit(sort, pages) for pages in batches]
-        try:
-            for future in as_completed(running):
+        for future in as_completed(running):
+            try:
                 kinds |= future.result()
                 book.zapisz_mape(kinds)
-        finally:
-            pool.shutdown(cancel_futures=True)
+            except CancelledError:
+                continue
+            except (BadAnswer, LimitReached) as error:
+                problem = error
+                if isinstance(error, LimitReached):
+                    pool.shutdown(wait=False, cancel_futures=True)
+    if problem:
+        raise problem
     return kinds

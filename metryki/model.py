@@ -12,6 +12,8 @@ import time
 from dataclasses import dataclass
 from pathlib import Path
 
+from metryki.ksiega import bez_ukrytych
+
 
 class LimitReached(RuntimeError):
     """The plan has no room left; the run stops and can be started again later."""
@@ -45,7 +47,7 @@ def _parse(text: str) -> dict:
     if not match:
         raise BadAnswer(text[:300])
     try:
-        return json.loads(match[0])
+        return json.loads(bez_ukrytych(match[0]))
     except json.JSONDecodeError as error:
         raise BadAnswer(f"{error}: {text[:200]}") from error
 
@@ -60,7 +62,7 @@ def zapytaj(instruction: str, pages: list[tuple[int, Path]], model: str, effort:
         command,
         input=question,
         capture_output=True,
-        text=True,
+        encoding="utf-8",
         cwd=tempfile.gettempdir(),
         env=os.environ | {"DISABLE_PROMPT_CACHING": "1"},  # every page is sent once, a cache would only cost
         timeout=1200,

@@ -85,6 +85,16 @@ class Ksiega:
         return [reading for path in paths if (reading := self.odczyt(path))]
 
 
+def bez_ukrytych(text: str) -> str:
+    """Drops soft hyphens and zero-width signs, which models sometimes put inside words."""
+    return re.sub("[\u00ad\u200b\u2060\ufeff]", "", text)
+
+
+def ciagly(cell: str) -> str:
+    """A text column as running text: words split over two lines are joined, the line ends disappear."""
+    return re.sub(r"\s*\|\s*", " ", re.sub(r"[-=]\s*\|\s*", "", cell)).strip()
+
+
 def pisz(path: Path, text: str) -> None:
     """The same bytes on every system, Windows included."""
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -98,7 +108,7 @@ def wczytaj(book_id: str) -> Ksiega:
 
 
 def wszystkie() -> list[Ksiega]:
-    return [wczytaj(path.parent.name) for path in sorted(KSIEGI.glob("*/ksiega.json"))]
+    return [wczytaj(path.parent.name) for path in sorted(KSIEGI.glob("[!.]*/ksiega.json"))]
 
 
 def write_json(path: Path, content: object) -> None:

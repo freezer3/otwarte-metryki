@@ -5,6 +5,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import re
 import shutil
 import time
 import urllib.error
@@ -97,6 +98,8 @@ def zdjecie_gotowe(book: Ksiega, number: int, target: Path) -> Path:
         query |= {"format": "json", "formatversion": "2"}
         with _open(API + urllib.parse.urlencode(query)) as answer:
             address = json.load(answer)["query"]["pages"][0]["imageinfo"][0]["thumburl"]
+        # for a photograph slightly narrower than asked, the API names a much smaller ready one
+        address = re.sub(r"/page(\d+)-\d+px-", rf"/page\1-{READY_WIDTH}px-", address)
         target.parent.mkdir(parents=True, exist_ok=True)
         with _open(address) as answer:
             target.write_bytes(answer.read())

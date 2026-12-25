@@ -101,7 +101,7 @@ def oddaj(name: str, model: str, effort: str) -> None:
         raise SystemExit(f"{name}: no such page group. Use the name printed by 'pomoz'.")
     source, target = BATCH / f"{name}.json", sciezka(book, pages)
     try:
-        answer = json.loads(source.read_text(encoding="utf-8"))
+        answer = json.loads(ksiega.bez_ukrytych(source.read_text(encoding="utf-8")))
     except (OSError, ValueError) as error:
         raise SystemExit(f"{source}: {error}") from None
     if not isinstance(answer, dict) or set(answer) != {"wpisy", "inne"}:

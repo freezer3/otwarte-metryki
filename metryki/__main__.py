@@ -12,15 +12,20 @@ from metryki.model import BadAnswer, LimitReached
 
 
 def dodaj(options: argparse.Namespace) -> None:
+    folder = ksiega.KSIEGI / options.id
+    if not sprawdz.BOOK_ID.fullmatch(options.id) or folder.exists():
+        raise SystemExit(
+            f"{options.id}: potrzebna nowa nazwa w postaci parafia-rok, małymi literami, bez polskich znaków"
+        )
     found = commons.opis_pliku(options.plik)
     found.pop("adres")
-    known = [book.id for book in ksiega.wszystkie() if book.commons_id == found["commons_id"] or book.id == options.id]
+    known = [book.id for book in ksiega.wszystkie() if book.commons_id == found["commons_id"]]
     if known:
         raise SystemExit(f"ta księga już jest: {known[0]}")
     names = {name: getattr(options, name) for name in ("id", "plik", "parafia", "rok", "archiwum", "sygnatura")}
     ksiega.Ksiega(**names, parafia_dzis=options.dzis, pomijamy=options.pomijamy, **found).zapisz()
-    if problems := sprawdz.bledy(ksiega.KSIEGI / options.id):
-        shutil.rmtree(ksiega.KSIEGI / options.id)
+    if problems := sprawdz.bledy(folder):
+        shutil.rmtree(folder)
         raise SystemExit("\n".join(problems))
     catalogue = Path("katalog.tsv")
     rows = catalogue.read_text(encoding="utf-8").splitlines(keepends=True)
@@ -49,17 +54,27 @@ def przeczytaj(options: argparse.Namespace) -> None:
         if name in pomoc.zarezerwowane() and not options.takze_zajete:
             raise SystemExit(f"{name}: tę księgę ktoś już czyta (zajete.txt)")
         jobs = pomoc.nieprzeczytane(book, claimed)
+        unread = len(pomoc.nieprzeczytane(book, set()))
+        if unread and not jobs:
+            raise SystemExit(
+                f"{name}: {unread} grup czeka, ale są zajęte w otwartej zmianie. Twoja? Dodaj --takze-zajete"
+            )
+        jobs = jobs[: options.ile]
         try:
             failed = czytaj.czytaj_ksiege(
                 book, jobs, options.naraz, lambda line: print(line, flush=True), czytaj.MODEL, czytaj.EFFORT
             )
         except LimitReached as limit:
             raise SystemExit(f"LIMIT planu: {limit}. Uruchom to samo później, zacznie od brakujących.") from None
+        if failed == 0 and options.ile is None:
+            commons.sprzataj(book)
         print(f"{name} gotowe, nieudanych grup stron: {failed}", flush=True)
 
 
 def sprawdzaj(options: argparse.Namespace) -> None:
-    folders = [ksiega.KSIEGI / name for name in options.id] or sorted(ksiega.KSIEGI.glob("[!.]*"))
+    folders = [ksiega.KSIEGI / name for name in options.id] or sorted(
+        path for path in ksiega.KSIEGI.iterdir() if path.name != ".DS_Store"
+    )
     problems = [problem for folder in folders for problem in sprawdz.bledy(folder)]
     if problems:
         raise SystemExit("\n".join(problems))
@@ -86,6 +101,7 @@ def main() -> None:
     read = commands.add_parser("czytaj", help="odczyt słowo w słowo przez Claude Code")
     read.add_argument("id", nargs="+")
     read.add_argument("--naraz", type=int, default=4)
+    read.add_argument("--ile", type=int, help="najwyżej tyle grup stron")
     read.add_argument("--takze-zajete", action="store_true", help="czytaj też to, co jest zajęte")
     read.set_defaults(run=przeczytaj)
     help_ = commands.add_parser("pomoz", help="weź małą paczkę wolnych stron do przeczytania")

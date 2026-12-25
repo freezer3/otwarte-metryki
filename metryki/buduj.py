@@ -2,28 +2,24 @@
 
 from __future__ import annotations
 
+import csv
+import io
 import json
 import re
 from pathlib import Path
 
 from metryki import ksiega, sprawdz
-from metryki.ksiega import Ksiega
+from metryki.ksiega import Ksiega, ciagly
 
 SECTIONS = {"U": ("chrzty", "Chrzty"), "M": ("sluby", "Śluby"), "Z": ("zgony", "Zgony")}
 EVENTS = {"U": ("ur.", "chrzest"), "M": ("ślub", ""), "Z": ("zm.", "pogrzeb")}
 MAIN_ROLES = {"U": ("dziecko",), "M": ("pan młody", "panna młoda"), "Z": ("zmarły", "zmarła")}
-FAMILY = ("dziecko", "ojciec", "matka", "pan młody", "panna młoda", "zmarły", "zmarła")
 COLUMNS = ["id", "typ", "data", "rola", "imie", "nazwisko", "panienskie", "wiek", "stan", "miejsce_osoby", "miejsce"]
 COLUMNS += ["skan"]
 SITE = Path("strona")
 WWW = "https://freezer3.github.io/otwarte-metryki/"
 PART = 150  # entries in one file: GitHub does not show texts over 512 KB
 COUNTER = re.compile(r"(<!-- licznik -->).*?(<!-- /licznik -->)", re.S)
-
-
-def ciagly(cell: str) -> str:
-    """A text column as running text: words split over two lines are joined, the line ends disappear."""
-    return re.sub(r"\s*\|\s*", " ", re.sub(r"[-=]\s*\|\s*", "", cell)).strip()
 
 
 def data_pl(date: str) -> str:
@@ -62,7 +58,7 @@ def _osoba(person: list[str]) -> str:
 
 
 def _bez_znacznikow(text: str) -> str:
-    return re.sub(r"([\\`*_<>#])", r"\\\1", text).replace("[?]", "\\[?\\]").replace("[...]", "\\[...\\]")
+    return re.sub(r"([\\`*_<>#\[\]|])", r"\\\1", text)
 
 
 def _wpis_md(book: Ksiega, entry: dict) -> str:
@@ -86,8 +82,16 @@ def _wpis_md(book: Ksiega, entry: dict) -> str:
     return "\n\n".join(parts) + "\n"
 
 
+def _komorka(field: str) -> str:
+    """A table cell that a spreadsheet will never run as a formula."""
+    plain = re.sub(r"\s+", " ", field)
+    return f"'{plain}" if plain.startswith(("=", "+", "-", "@")) else plain
+
+
 def _tabela(rows: list[list[str]]) -> str:
-    return "".join("\t".join(re.sub(r"\s+", " ", field) for field in row) + "\n" for row in rows)
+    out = io.StringIO()
+    csv.writer(out, delimiter="\t", lineterminator="\n").writerows([[_komorka(field) for field in row] for row in rows])
+    return out.getvalue()
 
 
 def _slowa(text: str) -> bool:
@@ -98,11 +102,14 @@ def _slowa(text: str) -> bool:
 def _opis_ksiegi(book: Ksiega, entries: list[dict], files: list[tuple[str, str]]) -> str:
     groups, readings = book.grupy(), book.odczyty()
     readers = ", ".join(sorted({reading["czytal"]["model"] for reading in readings}))
-    lines = [f"# {book.parafia}, {book.rok}", ""]
+    parish, today, archive, unit, file = map(
+        _bez_znacznikow, (book.parafia, book.parafia_dzis, book.archiwum, book.sygnatura, book.plik)
+    )
+    lines = [f"# {parish}, {book.rok}", ""]
     if entries:
         lines += [*(f"- [{title}]({name})" for name, title in files), "- [Wszystkie osoby w tabeli](osoby.tsv)", ""]
-    lines += [f"- Parafia dziś: {book.parafia_dzis}", f"- Archiwum: {book.archiwum}, sygnatura {book.sygnatura}"]
-    lines += [f"- Skany: [{book.plik}]({book.link}), {book.stron} stron, {book.licencja}"]
+    lines += [f"- Parafia dziś: {today}", f"- Archiwum: {archive}, sygnatura {unit}"]
+    lines += [f"- Skany: [{file}]({book.link}), {book.stron} stron, {book.licencja}"]
     lines += [f"- Przeczytane: {len(readings)} z {len(groups)} grup stron" if groups else "- Czeka na mapę stron"]
     if "M" in book.pomijamy:
         lines += [
@@ -141,7 +148,7 @@ def _listy(book: Ksiega, entries: list[dict]) -> list[tuple[str, str]]:
             part = chosen[start : start + PART]
             file = f"{name}.md" if start == 0 else f"{name}-{start // PART + 1}.md"
             label = f"{title} {part[0]['nr']}-{part[-1]['nr']}"
-            heading = f"# {label}: {book.parafia}, {book.rok}\n\n[Opis księgi](README.md)\n\n"
+            heading = f"# {_bez_znacznikow(f'{label}: {book.parafia}')}, {book.rok}\n\n[Opis księgi](README.md)\n\n"
             ksiega.pisz(book.folder / file, heading + "\n".join(_wpis_md(book, entry) for entry in part))
             files.append((file, label))
     return files
@@ -167,26 +174,11 @@ def _na_strone(book: Ksiega, entries: list[dict]) -> list[dict]:
     ]
 
 
-def _wiersze_indeksu(book: Ksiega, number: int, entries: list[dict]) -> list[list]:
-    rows = []
-    for entry in entries:
-        year = int((entry["data"] or entry["data_aktu"] or str(book.rok))[:4])
-        margin = ciagly(entry["margines"])  # the family of the entry, not of its godparents and witnesses
-        for role, first, last, maiden, *_ in entry["osoby"]:
-            rows.append(
-                [
-                    last,
-                    maiden,
-                    first,
-                    role,
-                    year,
-                    entry["miejsce"],
-                    number,
-                    entry["klucz"],
-                    margin if role in FAMILY else "",
-                ]
-            )
-    return rows
+def _do_wyszukiwarki(number: int, book: Ksiega, entry: dict) -> list:
+    """One entry of dane/wpisy.json. The order of fields is described in strona/szukaj.js."""
+    first = entry["data"] or entry["data_aktu"] or str(book.rok)
+    people = [[role, name, last, maiden, home] for role, name, last, maiden, _, _, home in entry["osoby"]]
+    return [number, entry["klucz"], first, entry["data_aktu"], entry["miejsce"], ciagly(entry["margines"]), people]
 
 
 def zbuduj_wszystko() -> str:
@@ -196,19 +188,21 @@ def zbuduj_wszystko() -> str:
         old.unlink()
     index: list[list] = []
     books: list[dict] = []
+    people = 0
     for number, book in enumerate(ksiega.wszystkie()):
         entries = zbuduj_ksiege(book)
         groups, done = len(book.grupy()), len(book.odczyty())
         books.append({"id": book.id, "parafia": book.parafia, "rok": book.rok, "wpisow": len(entries)})
         books[-1] |= {"grup": groups, "gotowe": done, "commons": book.commons_id, "plik": book.plik}
-        books[-1] |= {"archiwum": book.archiwum, "sygnatura": book.sygnatura}
-        index += _wiersze_indeksu(book, number, entries)
+        books[-1] |= {"archiwum": book.archiwum, "sygnatura": book.sygnatura, "pomijamy": book.pomijamy}
+        index += [_do_wyszukiwarki(number, book, entry) for entry in entries]
+        people += sum(len(entry["osoby"]) for entry in entries)
         if entries:
             ksiega.pisz(data / f"{book.id}.json", json.dumps(_na_strone(book, entries), ensure_ascii=False))
     ksiega.pisz(data / "ksiegi.json", json.dumps(books, ensure_ascii=False))
-    ksiega.pisz(data / "osoby.json", json.dumps(index, ensure_ascii=False, separators=(",", ":")))
+    ksiega.pisz(data / "wpisy.json", json.dumps(index, ensure_ascii=False, separators=(",", ":")))
     _stan(books)
-    totals = _podsumowanie(books, len(index))
+    totals = _podsumowanie(books, people)
     for name, words in totals.items():
         if Path(name).exists():
             text = Path(name).read_text(encoding="utf-8")
@@ -246,7 +240,7 @@ def _podsumowanie(books: list[dict], people: int) -> dict[str, str]:
 def _stan(books: list[dict]) -> None:
     rows = ["# Co jest przeczytane", "", "| Księga | Wpisy | Przeczytane grupy stron |", "|---|--:|--:|"]
     for book in sorted(books, key=lambda book: (not book["gotowe"], book["parafia"], book["rok"])):
-        name = f"[{book['parafia']}, {book['rok']}](ksiegi/{book['id']}/)"
+        name = f"[{_bez_znacznikow(book['parafia'])}, {book['rok']}](ksiegi/{book['id']}/)"
         done = f"{book['gotowe']} z {book['grup']}" if book["grup"] else "czeka na mapę stron"
         rows.append(f"| {name} | {book['wpisow']} | {done} |")
     ksiega.pisz(Path("STAN.md"), "\n".join(rows) + "\n")
