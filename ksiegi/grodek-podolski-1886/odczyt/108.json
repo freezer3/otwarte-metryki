@@ -1,0 +1,125 @@
+{
+ "strony": [108, 109],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "313",
+   "str": [108, 109],
+   "margines": "Внуковскихъ[?].",
+   "kolumny": ["", "143", "8", "9"],
+   "tekst": ["Тысяча восемьсотъ восемдесятъ Шестого Го|да Ноября девятого дня, въ Грудецкомъ|Римско-Католическомъ Приходскомъ|Костелѣ окрещено дитя по имени|Анна Кс. Викентіемъ Жураковскимъ|Настоятелемъ оного Костела съ совер|шеніемъ всѣхъ обрядовъ Таинства. —", "Крестьянъ Титуса и Людвики съ|Бурликовъ[?] Внуковскихъ[?] законныхъ|Супруговъ дочь родившаяся Ноября|восьмого дня сего Года въ Д. Людвипо-|лѣ Грудецкого Прихода. —", "Воспріемниками были|Кр. Францъ Федоровичъ|съ Розаліею супругою Іо-|сифа Лясніовского[?]. —"],
+   "data": "1886-11-08",
+   "data_aktu": "1886-11-09",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Anna", "Wnukowska", "", "", "", ""],
+    ["ojciec", "Tytus", "Wnukowski", "", "", "włościanin", "Ludwipol"],
+    ["matka", "Ludwika", "Wnukowska", "Burlik", "", "włościanka", "Ludwipol"],
+    ["chrzestny", "Franciszek", "Fedorowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Laśniowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: Wnukowski (na marginesie możliwe też Wyszkowski lub podobne), Burlik (nazwisko panieńskie matki) i Laśniowska (chrzestna)."
+  },
+  {
+   "typ": "U",
+   "nr": "314",
+   "str": [108, 109],
+   "margines": "Мазуровичовъ.",
+   "kolumny": ["", "144", "7", "9"],
+   "tekst": ["Тысяча восемьсотъ восемдесятъ Шестого Го|да Ноября девятого дня, въ Грудецкомъ|Римско-Католическомъ Приходскомъ|Костелѣ окрещено дитя по имени|Агнѣшка[?] Кс. Викентіемъ Жураков|скимъ Настоятелемъ оного Костела|съ совершеніемъ всѣхъ обрядовъ Та-|инства. —", "Крестьянъ Николая и Маріянны съ|Рудницкихъ Мазуровичовъ закон|ныхъ супруговъ дочь родившаяся Но|ября седмого дня сего Года въ М. Груд|кѣ. —", "Воспріемниками были|Кр. Войцѣхъ Зьемовскій[?]|съ Францишкою супру-|гою Федора Росотока[?]"],
+   "data": "1886-11-07",
+   "data_aktu": "1886-11-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Mazurowicz", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Mazurowicz", "", "", "włościanin", "Gródek"],
+    ["matka", "Marianna", "Mazurowicz", "Rudnicka", "", "włościanka", "Gródek"],
+    ["chrzestny", "Wojciech", "Ziemowski", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Rosotok", "", "", "żona Teodora", ""]
+   ],
+   "uwagi": "Niepewny odczyt imienia dziecka (Agnieszka) oraz nazwisk chrzestnych: Ziemowski i Rosotok."
+  },
+  {
+   "typ": "U",
+   "nr": "315",
+   "str": [108, 109],
+   "margines": "Барановъ.",
+   "kolumny": ["", "145", "6", "9"],
+   "tekst": ["Тысяча восемьсотъ восемдесятъ Шестого|Года Ноября девятого дня въ Грудецкомъ|Римско-Католическомъ Приходскомъ|Костелѣ окрещено дитя по имени Ма|ріянна Кс. Викентіемъ Жураковскимъ|Настоятелемъ оного Костела съ совер|шеніемъ всѣхъ обрядовъ Таинства. —", "Крестьянъ Адама и Магдалены съ|Пацановъ[?] Барановъ законныхъ Су|пруговъ дочь, родившаяся Ноября ше|стого дня сего Года въ М. Грудкѣ. —", "Воспріемниками были|Кр. Антонъ Баранъ|съ Юзефою Супругою|Мацѣя Загурского. —"],
+   "data": "1886-11-06",
+   "data_aktu": "1886-11-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Baran", "", "", "", ""],
+    ["ojciec", "Adam", "Baran", "", "", "włościanin", "Gródek"],
+    ["matka", "Magdalena", "Baran", "Pacan", "", "włościanka", "Gródek"],
+    ["chrzestny", "Antoni", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Zagurska", "", "", "żona Macieja", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki: Pacan."
+  },
+  {
+   "typ": "U",
+   "nr": "316",
+   "str": [108, 109],
+   "margines": "Солодковскихъ[?].",
+   "kolumny": ["", "146", "4", "10"],
+   "tekst": ["Тысяча восемьсотъ восемдесятъ Шестого Года|Ноября десятого дня, въ Грудецкомъ Рим-|ско Католическомъ Приходскомъ Костелѣ|окрещено дитя по имени Мартина[?]|Кс. Викентіемъ Жураковскимъ Насто|ятелемъ оного Костела съ совершеніемъ|всѣхъ обрядовъ Таинства. —", "Крестьянъ Мартина и Евы съ Сокаль-|скихъ Солодковскихъ[?] законныхъ Супру|говъ дочь родившаяся сего Года Ноября|Четвертого дня сего Прихода въ М. Груд-|кѣ. —", "Воспріемниками были|Кр. Андрей Пацанъ[?] съ|Теклею супругою Ива-|на Смѣловского[?]. —"],
+   "data": "1886-11-04",
+   "data_aktu": "1886-11-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Martyna", "Sołodkowska", "", "", "", ""],
+    ["ojciec", "Marcin", "Sołodkowski", "", "", "włościanin", "Gródek"],
+    ["matka", "Ewa", "Sołodkowska", "Sokalska", "", "włościanka", "Gródek"],
+    ["chrzestny", "Andrzej", "Pacan", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Śmiełowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny: Sołodkowski (środek wyrazu nieczytelny, na marginesie wygląda nieco inaczej), a także imienia dziecka (Martyna, koniec wyrazu w zszyciu) i nazwisk chrzestnych: Pacan, Śmiełowska."
+  },
+  {
+   "typ": "U",
+   "nr": "317",
+   "str": [108, 109],
+   "margines": "Островскихъ",
+   "kolumny": ["171", "", "12", "13"],
+   "tekst": ["Тысяча восемьсотъ восемдесятъ Шестого Го-|да Ноября тринадцатого дня, въ Грудец-|комъ Римско-Католическомъ Приходскомъ|Костелѣ окрещено дитя по имени Іосифъ[?]|Кс. Викентіемъ Жураковскимъ Настоя-|телемъ оного Костела съ совершеніемъ|всѣхъ обрядовъ Таинства. —", "Кобилетного[?] Солд: Грудецкой Волости|Антона и Францишки съ Войтови[?]|чевъ Островскихъ законныхъ Супру-|говъ Сынъ родившійся сего Года Ноября|двѣнадцатого дня сего Прихода въ М.|Грудкѣ. —", "Воспріемниками были|Кр. Францъ Пачолекъ[?]|съ Люціею супругою Ще-|пана Кольчына[?] —"],
+   "data": "1886-11-12",
+   "data_aktu": "1886-11-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Ostrowski", "", "", "", ""],
+    ["ojciec", "Antoni", "Ostrowski", "", "", "żołnierz", "Gródek"],
+    ["matka", "Franciszka", "Ostrowska", "Wojtowicz", "", "", "Gródek"],
+    ["chrzestny", "Franciszek", "Pachołek", "", "", "włościanin", ""],
+    ["chrzestna", "Łucja", "Kolczyn", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Niepewny odczyt imienia dziecka (Józef, koniec wyrazu w zszyciu), nazwiska panieńskiego matki (Wojtowicz) i nazwisk chrzestnych (Pachołek lub Paczołek, Kolczyn). Pierwsze słowo określające ojca niepewne, zapewne żołnierz na urlopie (билетный)."
+  },
+  {
+   "typ": "U",
+   "nr": "318",
+   "str": [108, 109],
+   "margines": "Федоровичовъ. —",
+   "kolumny": ["", "147", "10", "13"],
+   "tekst": ["Тысяча восемьсотъ восемдесятъ Шестого Года|Ноября тринадцатого дня, въ Грудецкомъ|Римско-Католическомъ Приходскомъ Ко-|стелѣ окрещено дитя по имени Эми-|лія, Кс. Викентіемъ Жураковскимъ На|стоятелемъ оного Костела съ соверше|ніемъ всѣхъ обрядовъ Таинства. —", "Крестьянъ, Франца и Екатерины съ|Смигурскихъ[?] Федоровичовъ законныхъ|супруговъ дочь родившаяся сего Года Ноя-|бря десятого дня сего Прихода въ Д.|Людвиполѣ. —", "Воспріемниками были|Кр. Казимиръ Федоро|вичъ съ Екатериною|супругою Ивана Линьк[?]"],
+   "data": "1886-11-10",
+   "data_aktu": "1886-11-13",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Emilia", "Fedorowicz", "", "", "", ""],
+    ["ojciec", "Franciszek", "Fedorowicz", "", "", "włościanin", "Ludwipol"],
+    ["matka", "Katarzyna", "Fedorowicz", "Śmigurska", "", "włościanka", "Ludwipol"],
+    ["chrzestny", "Kazimierz", "Fedorowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Lińk[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Śmigurska, papier uszkodzony w pobliżu) oraz nazwiska chrzestnej (koniec wyrazu przy linii kolumny nieczytelny)."
+  }
+ ],
+ "inne": ""
+}

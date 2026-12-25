@@ -1,0 +1,125 @@
+{
+ "strony": [38, 39],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "103",
+   "str": [38, 39],
+   "margines": "Громотова[?]",
+   "kolumny": ["57", "", "28", "28"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого Го|да Марта двадцать восьмого дня въ|Грудецкомъ Римско Католическомъ При-|ходскомъ Костелѣ окрѣщено дитя и-|менемъ Юліянъ Кс. Викентіемъ Шу-|раковскимъ[?] Настоятелемъ оного Костела|съ совершеніемъ всѣхъ обрядовъ Таин-|ства. —", "Крестьянъ Купинской Волости Нико-|лая и Аполоніи съ Федащуковъ[?]|Громотовъ[?] законныхъ Супруговъ|Сынъ родившійся Марта двадцать|восьмого дня сего Года въ С. Завадынь-|цахъ[?] Грудецкого Прихода. —", "Воспріемниками были|Кр. Иванъ Федащукъ[?]|съ Екатериною Лысого[?]. —"],
+   "data": "1886-03-28",
+   "data_aktu": "1886-03-28",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Julian", "Gromot", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Gromot", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Apolonia", "Gromot", "Fedaszczuk", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Jan", "Fedaszczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Łysa", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko rodziców niepewne: Gromot lub Gramot (Громотовъ / Грамотовъ). Niepewne też nazwisko Fedaszczuk (możliwe Федоищукъ, Феданчукъ), nazwisko chrzestnej (Лысого?) oraz odczyt nazwy wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "104",
+   "str": [38, 39],
+   "margines": "Брушлевскихъ[?]",
+   "kolumny": ["58", "", "18", "29"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого|года Марта двадцать девятого дня|въ Грудецкомъ Римско-Католическомъ|Приходскомъ Костелѣ окрѣщено|дитя именемъ Іосифъ Кс. Викен-|тіемъ Шураковскимъ[?] Настоятелемъ|оного Костела съ совершеніемъ всѣхъ|обрядовъ Таинства. —", "Крестьянъ Ярмолинецкой Волости|Францишка и Маріянны съ Вей-|няковъ[?] Брушлевскихъ[?] законныхъ|Супруговъ Сынъ родившійся Марта|восемнадцатого дня сего Года въ С. Оле-|ксинцу[?] Подлесьемъ[?] Грудецкого При-|хода. —", "Воспріемниками были|Од. Иванъ Фіялковскій|съ Маріянною Тхо-|ржевскою[?]. —"],
+   "data": "1886-03-18",
+   "data_aktu": "1886-03-29",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Józef", "Bruszlewski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Bruszlewski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Marianna", "Bruszlewska", "Wejniak", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Fijałkowski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Marianna", "Tchorzewska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko rodziców niepewne: Bruszlewski, możliwe Bruszniewski lub Bruszilewski. Nazwisko panieńskie matki niepewne (Wejniak lub Wielniak). Niepewny odczyt nazwy wsi i nazwiska chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "105",
+   "str": [38, 39],
+   "margines": "Буковскихъ. —",
+   "kolumny": ["59", "", "17", "29"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого|года Марта двадцать девятого дня въ|Грудецкомъ Римско-Католическомъ При-|ходскомъ Костелѣ окрѣщено дитя и-|менемъ Іосифъ Кс. Викентіемъ Шу-|раковскимъ[?] Настоятелемъ оного Ко-|стела съ совершеніемъ всѣхъ обрядовъ|Таинства. —", "Крестьянъ Грудецкой Волости Мартина|и Агнѣшки съ Козѣіовъ[?] Буковскихъ|законныхъ супруговъ Сынъ родившій-|ся Марта семнадцатого дня сего|года въ М. Грудкѣ. —", "Воспріемниками были|Кр. Иванъ Пачасекъ[?]|съ Магдаленною Кра-|чаковою[?]. —"],
+   "data": "1886-03-17",
+   "data_aktu": "1886-03-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Bukowski", "", "", "", ""],
+    ["ojciec", "Marcin", "Bukowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Bukowska", "Koziej", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Paczasek", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Kraczak", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Козѣіовъ, może Kozieł) oraz nazwisk chrzestnych: Paczasek (może Paczosek) i Kraczak (może Kroczak)."
+  },
+  {
+   "typ": "U",
+   "nr": "106",
+   "str": [38, 39],
+   "margines": "Тромбовъ Вей-|няковъ[?]",
+   "kolumny": ["", "47", "16", "29"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого Го-|да Марта двадцать девятого дня въ Гру-|децкомъ Римско-Католическомъ Приход-|скомъ Костелѣ окрѣщено дитя име-|немъ Юзефа Кс. Викентіемъ Шураков-|скимъ[?] Настоятелемъ оного Костела съ|совершеніемъ всѣхъ обрядовъ Таинства", "Побилетного Солд. Леона и Фран-|цишки съ Колацкихъ[?] Тромбовъ-|Вейняковъ[?] законныхъ Супру-|говъ дочь родившаясь Марта шест-|надцатого дня сего Года въ С. Ольшын-|цахъ[?] Грудецкого Прихода. —", "Воспріемниками были|Кр. Доминикъ Велибон-|ка[?] съ Магдаленною|Сиротовою. —"],
+   "data": "1886-03-16",
+   "data_aktu": "1886-03-29",
+   "miejsce": "Olszyńce [?]",
+   "osoby": [
+    ["dziecko", "Józefa", "Tromb-Wejniak", "", "", "", ""],
+    ["ojciec", "Leon", "Tromb-Wejniak", "", "", "żołnierz urlopowany", ""],
+    ["matka", "Franciszka", "Tromb-Wejniak", "Kolacka", "", "", ""],
+    ["chrzestny", "Dominik", "Welibonka", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Sirota", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko podwójne; forma podstawowa pierwszego członu niepewna (Tromb lub Tromba, Trąba), drugi człon Wejniak lub Wielniak. Niepewne także: nazwisko panieńskie matki (Kolacka), nazwisko chrzestnego (Welibonka) i nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "107",
+   "str": [38, 39],
+   "margines": "Каспрышыныхъ[?]",
+   "kolumny": ["60", "", "18", "19"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого|года Марта девятнадцатого дня въ|Грудецкомъ Римско-Католическомъ|Приходскомъ Костелѣ окрѣщено дитя|именемъ Іосифъ Кс. Викентіемъ|Шураковскимъ[?] Настоятелемъ оного|Костела съ совершеніемъ всѣхъ обря-|довъ Таинства. —", "Крестьянъ Купинской Волости Анто-|на и Антонины съ Огродниковъ|Каспрышыныхъ[?] законныхъ Су-|пруговъ Сынъ родившійся Марта|восемнадцатого дня сего Года въ С. Яро-|миркѣ[?] Грудецкого Прихода. —", "Воспріемниками были|Кр. Казимиръ Мазуръ|съ Екатериною Огрод-|никовою. —"],
+   "data": "1886-03-18",
+   "data_aktu": "1886-03-19",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Józef", "Kaspryszyn", "", "", "", ""],
+    ["ojciec", "Antoni", "Kaspryszyn", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Antonina", "Kaspryszyn", "Ogrodnik", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Kazimierz", "Mazur", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Ogrodnik", "", "", "", ""]
+   ],
+   "uwagi": "Końcówka nazwiska rodziców niepewna (Kaspryszyn, może Kasprzyszyn lub podobnie). Niepewny odczyt nazwy wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "108",
+   "str": [38, 39],
+   "margines": "Перцовъ. —",
+   "kolumny": ["", "48", "18", "19"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого Го-|да Марта девятнадцатого дня въ Гру-|децкомъ Римско-Католическомъ Приход-|скомъ Костелѣ окрѣщено дитя име-|немъ Анѣлія[?] Кс. Викентіемъ Шу-|раковскимъ[?] Настоятелемъ оного|Костела съ совершеніемъ всѣхъ обря-|довъ Таинства. —", "Крестьянъ Лаврентія и Анны съ|Шаланскихъ[?] Перцовъ законныхъ|Супруговъ дочь родившаясь Марта|восемнадцатого дня сего Года въ С.|Бедрыковцахъ Грудецкого При-|хода. —", "Воспріемниками были|Кр. Мартинъ Шалан-|скій[?] съ Павлиною Куль-|повою[?]. —"],
+   "data": "1886-03-18",
+   "data_aktu": "1886-03-19",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Aniela", "Perc", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Perc", "", "", "włościanin", ""],
+    ["matka", "Anna", "Perc", "Szalańska", "", "włościanka", ""],
+    ["chrzestny", "Marcin", "Szalański", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Kulpa", "", "", "", ""]
+   ],
+   "uwagi": "Forma podstawowa nazwiska rodziców niepewna (Перцовъ: Perc lub Perec). Nazwisko panieńskie matki i chrzestnego niepewne: Szalański lub Szamański. Niepewne też imię dziecka (Анѣлія) i nazwisko chrzestnej (Kulpa). Drobne uszkodzenia papieru u dołu strony."
+  }
+ ],
+ "inne": ""
+}

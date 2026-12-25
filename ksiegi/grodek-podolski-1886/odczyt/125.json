@@ -1,0 +1,99 @@
+{
+ "strony": [125, 126],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "1",
+   "str": [125],
+   "margines": "Вальковъ.",
+   "kolumny": ["19."],
+   "tekst": ["… Шестого | … Января | девятнадцатого | … Грудецкомъ | … Настоя- | тель оного Кс. Викен- | тій Жураковскій[?] | … 5го | … 12го | … 19го | … Января …", "Крестьянинъ Антонъ | Вальковъ вдовъ по | 2му браку лѣтъ 46 | изъ Слободки Олексинец- | кой съ Кр. Маріянною | Косметюхово[?] вдова | по 1му браку изъ С. Оле- | ксинца Польного лѣтъ | 42. обоихъ сего | Костела …", "Кр. Томаша и Ма- | ріянны Вальковъ | … Кр. Лаврентія и | Домицеліи Бед- | нарзовъ[?] | … Крестьянахъ | Гомеръ[?] Гзулъ[?] | Михаилъ Марчукъ | …"],
+   "data": "1886-01-19",
+   "data_aktu": "1886-01-19",
+   "miejsce": "Słobódka Oleksiniecka",
+   "osoby": [
+    ["pan młody", "Antoni", "Walków", "", "46 lat", "włościanin, wdowiec", "Słobódka Oleksiniecka"],
+    ["panna młoda", "Marianna", "Kosmetiuch", "", "42 lata", "włościanka, wdowa", "Oleksiniec Polny"],
+    ["ojciec pana młodego", "Tomasz", "Walków", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Walków", "", "", "włościanka", ""],
+    ["ojciec panny młodej", "Wawrzyniec", "Bednarz", "", "", "włościanin", ""],
+    ["matka panny młodej", "Domicela", "Bednarz", "", "", "włościanka", ""],
+    ["świadek", "Gomer", "Gzul", "", "", "włościanin", ""],
+    ["świadek", "Michał", "Marczuk", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Pan młody wdowiec po 2. małżeństwie, panna młoda wdowa po 1. małżeństwie; Kosmetiuch to zapewne nazwisko po pierwszym mężu, odczyt niepewny. Niepewny odczyt nazwiska rodziców panny młodej (Bednarz) oraz imienia i nazwiska świadka (Gomer Gzul). Nazwisko Walków może być formą dopełniacza (Walek, Walko)."
+  },
+  {
+   "typ": "M",
+   "nr": "2",
+   "str": [125],
+   "margines": "Ленговъ.",
+   "kolumny": ["19."],
+   "tekst": ["… Шестого | … Января | девятнадцатого | … Грудецкомъ | … Настоя- | тель оного Кс. Викен- | тій Жураковскій[?] | … 5го | … 12го | … 19го | … Января …", "Крестьяне: Францъ | Ленга холостъ | лѣтъ 23. и Текля | Зьвловска[?] дѣвица | лѣтъ 21. обоихъ | изъ М. Грудка | сего Костела …", "Кр. Якова и Розаліи | съ Марковскихъ Лен- | говъ | … Кр. Николая и Юзе- | фы съ Грабовскихъ | Зьвловскихъ[?] | … Кре[...]нахъ | Мартинъ Зьвловскій[?] | Михаилъ Марчукъ | …"],
+   "data": "1886-01-19",
+   "data_aktu": "1886-01-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Franciszek", "Lenga", "", "23 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Tekla", "Źwłowska", "", "21 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Jakub", "Lenga", "", "", "włościanin", ""],
+    ["matka pana młodego", "Rozalia", "Lenga", "Markowska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Mikołaj", "Źwłowski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Józefa", "Źwłowska", "Grabowska", "", "włościanka", ""],
+    ["świadek", "Marcin", "Źwłowski", "", "", "włościanin", ""],
+    ["świadek", "Michał", "Marczuk", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Nazwisko panny młodej, jej rodziców i świadka Marcina odczytane bardzo niepewnie (Źwłowski?), do sprawdzenia na zdjęciu. Dziura w papierze w słowie przed nazwiskami świadków."
+  },
+  {
+   "typ": "M",
+   "nr": "3",
+   "str": [126],
+   "margines": "Черныхъ.",
+   "kolumny": ["19."],
+   "tekst": ["… Шестого | … Января | девятнадцатого | … Грудецкомъ | … Настоя- | тель оного Кс. Викен- | тій Жураковскій[?] | … 5го | … 12го | … 19го | … Января …", "Крестьяне: Казимиръ | Черный вдовъ по 1му | браку и Варвара Зив- | лова[?] вдова по 2му бра- | ку ему 43 лѣтъ ей | 43 обоихъ изъ д. Но- | восіолки сего Косте- | ла прихожанъ | ~~прихожанъ~~ …", "Кр. Войцѣха и Анны | съ Тадеушовъ[?] Чер- | ныхъ | … Кр. Якова и Гоно- | раты Андрейковъ | … Крестьянахъ | Францъ Радюкъ[?] | Янъ Аташокъ[?] | …"],
+   "data": "1886-01-19",
+   "data_aktu": "1886-01-19",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["pan młody", "Kazimierz", "Czerny", "", "43 lata", "włościanin, wdowiec", "Nowosiółka"],
+    ["panna młoda", "Barbara", "Ziwlowa", "", "43 lata", "włościanka, wdowa", "Nowosiółka"],
+    ["ojciec pana młodego", "Wojciech", "Czerny", "", "", "włościanin", ""],
+    ["matka pana młodego", "Anna", "Czerny", "Tadeusz", "", "włościanka", ""],
+    ["ojciec panny młodej", "Jakub", "Andrejków", "", "", "włościanin", ""],
+    ["matka panny młodej", "Honorata", "Andrejków", "", "", "włościanka", ""],
+    ["świadek", "Franciszek", "Radiuk", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Ataszok", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Pan młody wdowiec po 1. małżeństwie, panna młoda wdowa po 2. małżeństwie; jej nazwisko (Ziwlowa?) to zapewne nazwisko po poprzednim mężu, odczyt niepewny. Niepewne także: nazwisko panieńskie matki pana młodego (Tadeusz), nazwiska świadków (Radiuk, Ataszok) i wiek pana młodego (43). Andrejków może być formą dopełniacza (Andrejko, Andrejek). Drukowane słowo „прихожанъ” skreślone."
+  },
+  {
+   "typ": "M",
+   "nr": "4",
+   "str": [126],
+   "margines": "Дроздовъ.",
+   "kolumny": ["19."],
+   "tekst": ["… Шестого | … Января | девятнадцатого | … Грудецкомъ | … Настоя- | тель оного Кс. Викен- | тій Жураковскій[?] | … 5го | … 12го | … 19го | … Января …", "Крестьяне: Францъ | Дрозда холостъ | лѣтъ 22 и Юзефа | Сикиркова[?] дѣвица | лѣтъ 23 обоихъ | изъ М. Купина | сего Костела …", "Кр. Михаила и Екате- | рины съ Гнаповъ[?] | Дроздовъ | … Кр. Франца и | Павлины съ Домбицъ- | кихъ[?] Сикирковъ[?] | … Крестьянахъ | Казимиръ Дроздъ | Викентій Ситар- | чукъ[?] | …"],
+   "data": "1886-01-19",
+   "data_aktu": "1886-01-19",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["pan młody", "Franciszek", "Drozda", "", "22 lata", "włościanin, kawaler", "Kupin"],
+    ["panna młoda", "Józefa", "Sikirka", "", "23 lata", "włościanka, panna", "Kupin"],
+    ["ojciec pana młodego", "Michał", "Drozda", "", "", "włościanin", ""],
+    ["matka pana młodego", "Katarzyna", "Drozda", "Gnap", "", "włościanka", ""],
+    ["ojciec panny młodej", "Franciszek", "Sikirka", "", "", "włościanin", ""],
+    ["matka panny młodej", "Paulina", "Sikirka", "Dombicka", "", "włościanka", ""],
+    ["świadek", "Kazimierz", "Drozd", "", "", "włościanin", ""],
+    ["świadek", "Wincenty", "Sitarczuk", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Nazwisko pana młodego zapisane „Дрозда”, świadka „Дроздъ”. Niepewny odczyt nazwisk: Sikirka (może Sikirko lub Sikorka), Gnap, Dombicka, Sitarczuk."
+  }
+ ],
+ "inne": ""
+}

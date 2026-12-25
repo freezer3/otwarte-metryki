@@ -1,0 +1,125 @@
+{
+ "strony": [10, 11],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "19",
+   "str": [10, 11],
+   "margines": "Цѣсельскихъ",
+   "kolumny": ["", "10", "10", "19"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого Года|Января девятнадцатого дня въ Грудец-|комъ Римско-Католическомъ Приходскомъ|Костелѣ окрѣщено дитя именемъ|Вероника Кс. Викентіемъ Шураков-|скимъ Настоятелемъ оного Костела|съ совершеніемъ всѣхъ обрядовъ Таин-|ства.", "Крестьянъ Казимира и Маріянны съ|Грановскихъ Цѣсельскихъ законныхъ|Супруговъ дочь, родившаясь Января деся-|того дня сего Года въ М. Грудкѣ.", "Воспріемниками были|Кр. Габріель Слободзянъ|съ Маріянною Скоповскою[?]."],
+   "data": "1886-01-10",
+   "data_aktu": "1886-01-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Weronika", "Cieselska", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Cieselski", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Cieselska", "Granowska", "", "włościanka", ""],
+    ["chrzestny", "Gabriel", "Słobodzian", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Skopowska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Skopowska) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "20",
+   "str": [10, 11],
+   "margines": "Буковскихъ",
+   "kolumny": ["", "11", "18", "19"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого Го-|да Января девятнадцатого дня въ Гру-|децкомъ Римско-Католическомъ Приход-|скомъ Костелѣ окрѣщено дитя именемъ|Агнѣшка Кс. Викентіемъ Шураков-|скимъ Настоятелемъ оного Костела|съ совершеніемъ всѣхъ обрядовъ Таинства.", "Крестьянъ Ивана и Софіи съ Леньговъ[?]|Буковскихъ законныхъ Супруговъ дочь|родившаясь Января восемнадцатого|дня сего Года въ М. Грудкѣ.", "Воспріемниками были|Кр. Станиславъ Крочакъ[?]|съ Юзефою Свиталовою[?]."],
+   "data": "1886-01-18",
+   "data_aktu": "1886-01-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Bukowska", "", "", "", ""],
+    ["ojciec", "Jan", "Bukowski", "", "", "włościanin", ""],
+    ["matka", "Zofia", "Bukowska", "Leńga", "", "włościanka", ""],
+    ["chrzestny", "Stanisław", "Kroczak", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Świtała", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Leńga) oraz nazwisk chrzestnych (Kroczak, Świtała)."
+  },
+  {
+   "typ": "U",
+   "nr": "21",
+   "str": [10, 11],
+   "margines": "Попѣліовъ",
+   "kolumny": ["10", "", "10", "19"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого|Года Января девятнадцатого дня, въ Гру-|децкомъ Римско-Католическомъ Приход-|скомъ Костелѣ, окрѣщено дитя именемъ|Брониславъ Кс. Викентіемъ Шу-|раковскимъ Настоятелемъ оного Ко-|стела съ совершеніемъ всѣхъ обря-|довъ Таинства.", "Однодворцевъ Ярмолинецкой Волости|Якова и Маріянны съ Зѣлиньскихъ|Попѣліовъ законныхъ Супруговъ|Сынъ родившійся Января десятого дня|сего Года въ С. Олехнинцу[?] Подлеснымъ[?]|Грудецкого Прихода.", "Воспріемниками были.|Од. Станиславъ Піот-|ровскій съ Викторіею|Вильчиньскою[?]."],
+   "data": "1886-01-10",
+   "data_aktu": "1886-01-19",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Bronisław", "Popiel", "", "", "", ""],
+    ["ojciec", "Jakub", "Popiel", "", "", "jednodworzec", "gmina Jarmolińce"],
+    ["matka", "Marianna", "Popiel", "Zielińska", "", "", "gmina Jarmolińce"],
+    ["chrzestny", "Stanisław", "Piotrowski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Wiktoria", "Wilczyńska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwa miejscowości (Oleksiniec Podleśny) i nazwisko chrzestnej (Wilczyńska) odczytane niepewnie. Nazwisko rodziny może brzmieć także Popiel lub Popiela (zapis: Попѣліовъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "22",
+   "str": [10, 11],
+   "margines": "Огродниковъ",
+   "kolumny": ["", "12", "19", "20"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого Года|Января двадцатого дня въ Грудецкомъ|Римско-Католическомъ Приходскомъ|Костелѣ окрѣщено дитя именемъ|Агнѣшка Кс. Викентіемъ Шура-|ковскимъ Настоятелемъ оного Косте-|ла съ совершеніемъ всѣхъ обрядовъ|Таинства.", "Крестьянъ Матвея и Екатерины съ Си-[?]|тарчуковъ[?] Огродниковъ законныхъ|Супруговъ дочь, родившаясь Января|девятнадцатого дня сего Года въ С. За-|вадынцахъ[?] Грудецкого Прихода.", "Воспріемниками были|Кр. Иванъ Гранатъ съ|Екатериною Огродни-|ковою."],
+   "data": "1886-01-19",
+   "data_aktu": "1886-01-20",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Ogrodnik", "", "", "", ""],
+    ["ojciec", "Mateusz", "Ogrodnik", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Ogrodnik", "Sitarczuk", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Granat", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Ogrodnik", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki odczytane niepewnie (Sitarczuk, może Satarczuk). Imię ojca w oryginale: Матвей (Mateusz lub Maciej)."
+  },
+  {
+   "typ": "U",
+   "nr": "23",
+   "str": [10, 11],
+   "margines": "Бурликовъ[?]",
+   "kolumny": ["11", "", "20", "21"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого|Года Января двадцать Первого дня въ|Грудецкомъ Римско-Католическомъ При-|ходскомъ Костелѣ, окрѣщено дитя име-|немъ Антонъ Кс. Викентіемъ Шу-|раковскимъ Настоятелемъ оного [...]|ла съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Грудецкой Волости Игнатія|и Ельзбѣты съ Лисовскихъ Бурли-[?]|ковъ законныхъ Супруговъ Сынъ родив-|шійся Января двадцатого дня сего Года|въ Д. Людвиполѣ[?] Грудецкого Прихода.", "Воспріемниками были|Кр. Антонъ Линыкъ[?]|съ Терессою Богате-[?]|ровою."],
+   "data": "1886-01-20",
+   "data_aktu": "1886-01-21",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Antoni", "Burlik", "", "", "", ""],
+    ["ojciec", "Ignacy", "Burlik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Elżbieta", "Burlik", "Lisowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Linyk", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Bogater", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie Бурликовъ, w kolumnie rodziców możliwe też Бузликовъ. Niepewne nazwiska chrzestnych (Linyk, Bogater) i nazwa miejscowości. Karta uszkodzona (dziura) przy końcu tekstu chrztu i przy nazwie miejscowości."
+  },
+  {
+   "typ": "U",
+   "nr": "24",
+   "str": [10, 11],
+   "margines": "Люшніовскихъ[?]",
+   "kolumny": ["12", "", "17", "23"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого Го-|да Января двадцать третяго дня въ Гру-|децкомъ Римско-Католическомъ При-|ходскомъ Костелѣ окрѣщено дитя и-|менемъ Марцелій Кс. Викентіемъ|Шураковскимъ Настоятелемъ он[...] Ко-[?]|стела съ совершеніемъ всѣхъ обрядовъ Та-|инства.", "Побилетного Солд.[?] Грудецкой Волости|Каспра и Францишки съ Гольиньскихъ[?]|Люшніовскихъ[?] законныхъ супру-|говъ Сынъ родившійся Января Семнад-|[...]го дня сего Года въ М. Грудкѣ.", "Воспріемниками были|Кр. Іосифъ[?] Люшніов-[?]|скій съ Францишкою|Сивцовою[?]."],
+   "data": "1886-01-17",
+   "data_aktu": "1886-01-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marceli", "Luszniowski", "", "", "", ""],
+    ["ojciec", "Kasper", "Luszniowski", "", "", "żołnierz urlopowany", "gmina Gródek"],
+    ["matka", "Franciszka", "Luszniowska", "Golińska", "", "", "gmina Gródek"],
+    ["chrzestny", "Józef", "Luszniowski", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Siwiec", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska rodziny (Luszniowski, może Loszniowski), nazwiska panieńskiego matki (Golińska), imienia chrzestnego (Józef) i nazwiska chrzestnej (Siwiec). Karta uszkodzona i podklejona przy końcu wpisu; dzień urodzenia potwierdza kolumna liczbowa (17)."
+  }
+ ],
+ "inne": ""
+}

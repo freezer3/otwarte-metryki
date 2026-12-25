@@ -1,0 +1,125 @@
+{
+ "strony": [6, 7],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "7",
+   "str": [6, 7],
+   "margines": "Зарѣмыцкихъ [?]",
+   "kolumny": ["", "4", "4", "6"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого|года Января шестого дня въ Грудецкомъ|Римско-Католическомъ Приходскомъ|Костелѣ окрещено дитя именемъ|Маріянна Кс. Викентіемъ Змура-|ковскимъ [?] Настоятелемъ оного Костела|съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Томаша и Маріянны съ Пав-|люковъ Зарѣмыцкихъ [?] законныхъ Су-|пруговъ дочь родившаяся Января Четвер-|того дня сего года въ М. Кузминѣ Грудец-|кого Прихода. —", "Воспріемниками были|Кр. Казимиръ Антон-|чукъ съ Розаліею Сѣрба-|тюковою. [?] —"],
+   "data": "1886-01-04",
+   "data_aktu": "1886-01-06",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Marianna", "Zaremycka", "", "", "", ""],
+    ["ojciec", "Tomasz", "Zaremycki", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Zaremycka", "Pawluk", "", "włościanka", ""],
+    ["chrzestny", "Kazimierz", "Antończuk", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Serbatiuk", "", "", "", ""]
+   ],
+   "uwagi": "Odczyt nazwiska rodziny (Zaremycki) niepewny, możliwe Zarembicki lub podobne; niepewne także nazwisko chrzestnej (Serbatiuk)."
+  },
+  {
+   "typ": "U",
+   "nr": "8",
+   "str": [6, 7],
+   "margines": "Литыньскихъ. —",
+   "kolumny": ["", "5", "1", "6"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого|года Января шестого дня, въ Грудецкомъ|Римско-Католическомъ Приходскомъ Ко-|стелѣ окрещено дитя именемъ Каро-|лина Кс. Викентіемъ Змураковскимъ [?]|Настоятелемъ оного Костела съ совер-|шеніемъ всѣхъ обрядовъ таинства", "Однодворцевъ Ивана и Анѣлии съ Бя-|лобрыльскихъ [?] Литыньскихъ закон-|ныхъ Супруговъ дочь родившаяся Января|первого дня сего года въ С. Новомъ По-|рѣчу Грудецкого Прихода. —", "Воспріемниками были|Од. Иванъ Залевскій съ|Брыгидою Сикорскою —"],
+   "data": "1886-01-01",
+   "data_aktu": "1886-01-06",
+   "miejsce": "Nowe Porzecze",
+   "osoby": [
+    ["dziecko", "Karolina", "Lityńska", "", "", "", ""],
+    ["ojciec", "Jan", "Lityński", "", "", "jednodworzec", ""],
+    ["matka", "Aniela", "Lityńska", "Białobrylska", "", "jednodworka", ""],
+    ["chrzestny", "Jan", "Zalewski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Brygida", "Sikorska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Białobrylska, możliwe Białobrzeska lub podobne)."
+  },
+  {
+   "typ": "U",
+   "nr": "9",
+   "str": [6, 7],
+   "margines": "Залуцкихъ —",
+   "kolumny": ["4", "", "5", "7"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого|года Января Седмого дня въ Грудецкомъ|Римско-Католическомъ Приходскомъ Ко-|стелѣ окрещено дитя именемъ Иванъ|Кс. Викентіемъ Змураковскимъ [?] Настоя-|телемъ оного Костела съ совершеніемъ|всѣхъ обрядовъ Таинства. —", "Крестьянъ Грудецкой Волости Франца и|Маріянны съ Струсовскихъ [?] Залуцкихъ|законныхъ Супруговъ Сынъ родившійся|Января пятого дня сего года въ М. Груд-|кѣ. —", "Воспріемниками были|Кр. Францъ Залуцкій|съ Ельжбѣтою Чарнецкою."],
+   "data": "1886-01-05",
+   "data_aktu": "1886-01-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Załucki", "", "", "", ""],
+    ["ojciec", "Franciszek", "Załucki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Załucka", "Strusowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Załucki", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Czarnecka", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Strusowska)."
+  },
+  {
+   "typ": "U",
+   "nr": "10",
+   "str": [6, 7],
+   "margines": "Банасовъ. —",
+   "kolumny": ["", "6", "6", "7"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого|года Января Седмого дня въ Грудецкомъ|Римско-Католическомъ Приходскомъ|Костелѣ окрѣщено дитя именемъ|Маріянна Кс. Викентіемъ Змурако-|скимъ [?] Настоятелемъ оного Костела съ [?]|совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Еліяша и Терессы съ Перцовъ|Банасовъ законныхъ Супруговъ дочь ро-|дившаяся Января шестого дня сего года|въ С. Кременной Грудецкого Прихода. —", "Воспріемниками были|Кр. Войцѣхъ Перецъ съ|Маріянною Цвитин-|ховскою. [?] —"],
+   "data": "1886-01-06",
+   "data_aktu": "1886-01-07",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Marianna", "Banas", "", "", "", ""],
+    ["ojciec", "Eliasz", "Banas", "", "", "włościanin", ""],
+    ["matka", "Teresa", "Banas", "Perec", "", "włościanka", ""],
+    ["chrzestny", "Wojciech", "Perec", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Cwitynchowska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne (Cwitynchowska, możliwe Ćwityńkowska lub podobne). Brzeg strony 6 uszkodzony."
+  },
+  {
+   "typ": "U",
+   "nr": "11",
+   "str": [6, 7],
+   "margines": "Мирзывовъ [?] —",
+   "kolumny": ["5", "", "11", "12"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого|года Января двенадцатого дня въ Гру-|децкомъ Римско-Католическомъ При-|ходскомъ Костелѣ окрѣщено дитя име-|немъ Францъ Кс. Викентіемъ Зму-|раковскимъ [?] Настоятелемъ оного Косте-|ла съ совершеніемъ всѣхъ обрядовъ таин-|ства. —", "Крестьянъ Грудецкой Волости Антона и|Францишки съ Михальскихъ Мирзы-|вовъ [?] законныхъ Супруговъ Сынъ ро-|дившійся Января одинадцатого дня|сего года въ М. Грудкѣ. —", "Воспріемниками были|Кр. Викентій Мирзива [?]|съ Людвикою Шатур-|скою. [?] —"],
+   "data": "1886-01-11",
+   "data_aktu": "1886-01-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Mirzywa", "", "", "", ""],
+    ["ojciec", "Antoni", "Mirzywa", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Mirzywa", "Michalska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Mirzywa", "", "", "włościanin", ""],
+    ["chrzestna", "Ludwika", "Szaturska", "", "", "", ""]
+   ],
+   "uwagi": "Odczyt nazwiska rodziny (Mirzywa) niepewny; niepewne także nazwisko chrzestnej (Szaturska). Brzeg strony 6 uszkodzony, koniec tekstu chrztu częściowo naddarty."
+  },
+  {
+   "typ": "U",
+   "nr": "12",
+   "str": [6, 7],
+   "margines": "Борытовъ. [?] —",
+   "kolumny": ["", "7", "11", "12"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого го-|да Января двенадцатого дня въ Грудецкомъ|Римско-Католическомъ Приходскомъ Косте-|лѣ окрѣщено дитя именемъ Екатерина|Кс. Викентіемъ Змураковскимъ [?] Настояте-|лемъ оного Костела съ совершеніемъ всѣхъ [?]|обрядовъ таинства. —", "Крестьянъ Станислава и Терессы съ Сло-|бодзяновъ Борытовъ [?] законныхъ Супру-|говъ дочь родившаяся Января одинадца-|того дня сего года въ М. Грудкѣ. —", "Воспріемниками были|Кр. Иванъ Янчура [?] съ Ге-|леною Вицковскою. [?] —"],
+   "data": "1886-01-11",
+   "data_aktu": "1886-01-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Boryta", "", "", "", ""],
+    ["ojciec", "Stanisław", "Boryta", "", "", "włościanin", ""],
+    ["matka", "Teresa", "Boryta", "Słobodzian", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Janczura", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Wickowska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko rodziny w księdze tylko w dopełniaczu (Борытовъ), forma podstawowa Boryta lub Boryt niepewna; niepewne także nazwiska chrzestnych (Janczura, Wickowska). Brzeg strony 6 uszkodzony."
+  }
+ ],
+ "inne": ""
+}

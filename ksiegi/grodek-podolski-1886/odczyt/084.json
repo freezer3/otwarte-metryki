@@ -1,0 +1,125 @@
+{
+ "strony": [84, 85],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "241",
+   "str": [84, 85],
+   "margines": "Гоеровъ близнецы.",
+   "kolumny": ["132", "", "17", "17"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого|года Августа Семнадцатого дня|въ Грудецкомъ Римско-Католическомъ|Приходскомъ Костелѣ окрещено одно|изъ близнецовъ именемъ Іоаннъ[?]|Кс. Викентіемъ Мазраковскимъ[?] На-|стоятелемъ оного Костела съ совер-|шеніемъ всѣхъ обрядовъ таинства.", "Австрійскихъ Подданныхъ Фран-|ца и Маріи съ Мольчанъ[?] Гоеровъ|законныхъ Супруговъ близнецы|Сыновья родившіесь Августа сем-|надцатого дня сего Года въ М. Грудкѣ", "Воспріемниками были|Дворяне Игнатій Жми-|гродзкій[?] съ Маріею Ка-|миньского. —"],
+   "data": "1886-08-17",
+   "data_aktu": "1886-08-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Goer", "", "", "", ""],
+    ["ojciec", "Franciszek", "Goer", "", "", "poddany austriacki", ""],
+    ["matka", "Maria", "Goer", "Molczan", "", "poddana austriacka", ""],
+    ["chrzestny", "Ignacy", "Żmigrodzki", "", "", "szlachcic", ""],
+    ["chrzestna", "Maria", "Kamińska", "", "", "szlachcianka", ""]
+   ],
+   "uwagi": "Bliźnięta (nr 241 i 242); nazwisko na marginesie i tekst o rodzicach wspólne dla obu wpisów. Niepewne odczyty: imię dziecka (Іоаннъ), nazwisko rodziców (Goer), nazwisko panieńskie matki (Molczan), nazwisko chrzestnego (Żmigrodzki)."
+  },
+  {
+   "typ": "U",
+   "nr": "242",
+   "str": [84, 85],
+   "margines": "Гоеровъ близнецы.",
+   "kolumny": ["133", "", "17", "17"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого Го-|да Августа Семнадцатого дня, въ Грудец-|комъ Римско-Католическомъ Приходскомъ|Костелѣ окрещено второе изъ близне-|цовъ именемъ Константинъ Кс. Ви-|кентіемъ Мазраковскимъ[?] Настоятелемъ|оного Костела съ совершеніемъ всѣхъ|обрядовъ таинства. —", "Австрійскихъ Подданныхъ Фран-|ца и Маріи съ Мольчанъ[?] Гоеровъ|законныхъ Супруговъ близнецы|Сыновья родившіесь Августа сем-|надцатого дня сего Года въ М. Грудкѣ", "Воспріемниками были|Дворяне Иванъ Ка-|миньскій съ Олимпіею[?]|Сабиньского[?]. —"],
+   "data": "1886-08-17",
+   "data_aktu": "1886-08-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Konstanty", "Goer", "", "", "", ""],
+    ["ojciec", "Franciszek", "Goer", "", "", "poddany austriacki", ""],
+    ["matka", "Maria", "Goer", "Molczan", "", "poddana austriacka", ""],
+    ["chrzestny", "Jan", "Kamiński", "", "", "szlachcic", ""],
+    ["chrzestna", "Olimpia", "Sabińska", "", "", "szlachcianka", ""]
+   ],
+   "uwagi": "Bliźnięta (nr 241 i 242); nazwisko na marginesie i tekst o rodzicach wspólne dla obu wpisów. Niepewne odczyty: nazwisko rodziców (Goer), nazwisko panieńskie matki (Molczan), imię i nazwisko chrzestnej (Olimpia Sabińska)."
+  },
+  {
+   "typ": "U",
+   "nr": "243",
+   "str": [84, 85],
+   "margines": "Курковъ. —",
+   "kolumny": ["", "110", "15", "17"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого|Года Августа Семнадцатого дня въ|Грудецкомъ Римско Католическомъ При-|ходскомъ Костелѣ окрещено дитя|именемъ Маріянна Кс. Викентіемъ|Мазраковскимъ[?] Настоятелемъ оного|Костела съ совершеніемъ всѣхъ обрядовъ|таинства. —", "Крестьянъ Франца и Петрунеліи|съ Михальскихъ Курковъ законныхъ|супруговъ дочь родившаясь Августа|Пятнадцатого дня сего Года въ М. Груд-|кѣ. —", "Воспріемниками были|Кр. Иванъ Баранъ съ|Саліомеею Барановою."],
+   "data": "1886-08-15",
+   "data_aktu": "1886-08-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Kurek", "", "", "", ""],
+    ["ojciec", "Franciszek", "Kurek", "", "", "włościanin", ""],
+    ["matka", "Petronela", "Kurek", "Michalska", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Salomea", "Baran", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko zapisane tylko w dopełniaczu l. mn. (Курковъ); mianownik może brzmieć Kurek albo Kurka / Kurko."
+  },
+  {
+   "typ": "U",
+   "nr": "244",
+   "str": [84, 85],
+   "margines": "Загурскихъ.",
+   "kolumny": ["134", "", "14", "17"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого Го-|да Августа Семнадцатого дня въ Гру-|децкомъ Римско-Католическомъ Приход-|скомъ Костелѣ окрещено дитя име-|немъ Лаврентій Кс. Викентіемъ Маз-|раковскимъ[?] Настоятелемъ оного Косте-|ла съ совершеніемъ всѣхъ обрядовъ|таинства. —", "Крестьянъ Грудецкой Волости Лукаша|и Францишки съ Малецкихъ[?] Загур-|скихъ законныхъ супруговъ Сынъ ро-|дившійся Августа четырнадцатого|дня сего Года въ М. Грудкѣ. —", "Воспріемниками были|Кр Щепанъ Загур-|скій съ Магдаленною|Крочаковою[?]. —"],
+   "data": "1886-08-14",
+   "data_aktu": "1886-08-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Wawrzyniec", "Zagórski", "", "", "", ""],
+    ["ojciec", "Łukasz", "Zagórski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Zagórska", "Malecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Szczepan", "Zagórski", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Kroczak", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Malecka) i nazwisko chrzestnej (Крочаковою)."
+  },
+  {
+   "typ": "U",
+   "nr": "245",
+   "str": [84, 85],
+   "margines": "Генсіоровскихъ.",
+   "kolumny": ["135", "", "8", "17"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого|Года Августа Семнадцатого дня въ Гру-|децкомъ Римско-Католическомъ Приход-|скомъ Костелѣ окрещено дитя име-|немъ Іосифъ Кс. Викентіемъ Мазра-|ковскимъ[?] Настоятелемъ оного Косте-|ла съ совершеніемъ всѣхъ обрядовъ|таинства. —", "Отставного Солд. Грудецкой Волости|Казимира и Маріянны съ Беліовъ[?]|Генсіоровскихъ законныхъ супруговъ|Сынъ родившійся Августа восьмого|дня сего Года въ М. Грудкѣ. —", "Воспріемниками были|Кр. Францъ Коковскій[?]|съ Петрунеліею Ко-|ковского[?]. —"],
+   "data": "1886-08-08",
+   "data_aktu": "1886-08-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Gęsiorowski", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Gęsiorowski", "", "", "żołnierz dymisjonowany", "gmina Gródek"],
+    ["matka", "Marianna", "Gęsiorowska", "Bel", "", "", ""],
+    ["chrzestny", "Franciszek", "Kokowski", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Kokowska", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (съ Беліовъ, forma mianownika niepewna) oraz nazwisko chrzestnych (Kokowski, możliwe też Konowski)."
+  },
+  {
+   "typ": "U",
+   "nr": "246",
+   "str": [84, 85],
+   "margines": "Зиньковскихъ.",
+   "kolumny": ["", "111", "18", "20"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого Го-|да Августа двадцатого дня въ Грудецкомъ|Римско-Католическомъ Приходскомъ Ко-|стелѣ окрещено дитя именемъ Ека-|терина Кс. Викентіемъ Мазраков-|скимъ[?] Настоятелемъ оного Косте-|ла съ совершеніемъ всѣхъ обрядовъ|таинства. —", "Крестьянъ Казимира и Анастазіи съ|Цегеньковъ[?] Зиньковскихъ закон-|ныхъ супруговъ дочь родившаясь Ав-|густа восемнадцатого дня сего Года|въ С. Лившѣвцахъ[?] Грудецкого|Прихода. —", "Воспріемниками были|Кр. Михаилъ Велиляко[?]|съ Доминцеліею[?] Гловац-|кого. —"],
+   "data": "1886-08-18",
+   "data_aktu": "1886-08-20",
+   "miejsce": "Lewszowce [?]",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Zińkowska", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Zińkowski", "", "", "włościanin", ""],
+    ["matka", "Anastazja", "Zińkowska", "Cegieńko", "", "włościanka", ""],
+    ["chrzestny", "Michał", "Wielilako", "", "", "włościanin", ""],
+    ["chrzestna", "Domicela", "Głowacka", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwa wsi urodzenia (parafia Gródek), nazwisko panieńskie matki (съ Цегеньковъ), nazwisko chrzestnego (Велиляко) i imię chrzestnej (Domicela)."
+  }
+ ],
+ "inne": ""
+}

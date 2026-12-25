@@ -1,0 +1,98 @@
+{
+ "strony": [127, 128],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "5",
+   "str": [127],
+   "margines": "Цебржыньскихъ",
+   "kolumny": ["19"],
+   "tekst": ["… Шестого | … Января | девятнадцатого | … Грудецкомъ | … Настоя- | тель оного Кс. Викен- | тій Жураковскій | … 5го | … | 12го | … 19го | … Января …", "Кабинетный Солд.[?] | Іосифъ[?] Цебржынь- | скій холостъ лѣтъ | 29 изъ С. Олешинца[?] | Подлесного[?] и Однодвор | ка Анна Бендашев- | ска дѣвица лѣтъ | 18. изъ М. Купина | обоихъ сего Ко- | стела …", "Од. Матвея и Юзефы | съ Надаховскихъ[?] | Цебржыньскихъ | … Од. Войцѣха и Ма- | ріянны съ Мрыгын-[?] | скихъ Бендашевскихъ | … Однодворцахъ | Кариъ[?] Бендашев- | скимъ Игнатіо | Вележыньскимъ[?] | …"],
+   "data": "1886-01-19",
+   "data_aktu": "1886-01-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Józef", "Cebrzyński", "", "29 lat", "żołnierz, kawaler", "Oleszyniec"],
+    ["panna młoda", "Anna", "Bendaszewska", "", "18 lat", "jednodworzec, panna", "Kupin"],
+    ["ojciec pana młodego", "Mateusz", "Cebrzyński", "", "", "jednodworzec", ""],
+    ["matka pana młodego", "Józefa", "Cebrzyńska", "Nadachowska", "", "", ""],
+    ["ojciec panny młodej", "Wojciech", "Bendaszewski", "", "", "jednodworzec", ""],
+    ["matka panny młodej", "Marianna", "Bendaszewska", "Mrygińska", "", "", ""],
+    ["świadek", "Karol", "Bendaszewski", "", "", "jednodworzec", ""],
+    ["świadek", "Ignacy", "Wieleżyński", "", "", "jednodworzec", ""]
+   ],
+   "uwagi": "Odczyt niepewny: określenie stanu i imię pana młodego (Józef), jego miejscowość (Oleszyniec), nazwiska panieńskie matek (Nadachowska, Mrygińska), imię świadka Bendaszewskiego (Karol?) oraz nazwisko świadka Wieleżyńskiego. Pan młody z miejscowości Oleszyniec, panna młoda z Kupina; jako miejsce podano miejsce ślubu."
+  },
+  {
+   "typ": "M",
+   "nr": "6",
+   "str": [127],
+   "margines": "Собковичовъ",
+   "kolumny": ["26"],
+   "tekst": ["… Шестого | … Января двад- | цать Шестого | … Грудецкомъ | … Настоя- | тель оного Кс. Викен- | тій Жураковскій | … 12го | … | 19го | … 26го | … Января …", "Крестьяне: Антонъ | Собковичъ холостъ | лѣтъ 18, изъ д Клен-[?] | зновки[?] и Клара Пер | цова дѣвица лѣтъ | 20 изъ С. Бедрыховецъ | обоихъ Сего Ко- | стела …", "Кресть: Матвея и Ма- | ріянны съ Зылов-[?] | скихъ Собковичовъ | … Кр. Станислава и | Терезы[?] съ Шендеровъ[?] | Перцовъ | … Крестьянахъ | Николаю Сагады-[?] | нъ Янъ Гурскъ[?] | …"],
+   "data": "1886-01-26",
+   "data_aktu": "1886-01-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Antoni", "Sobkowicz", "", "18 lat", "włościanin, kawaler", "Klenznówka"],
+    ["panna młoda", "Klara", "Perc", "", "20 lat", "włościanka, panna", "Bedrychowce"],
+    ["ojciec pana młodego", "Mateusz", "Sobkowicz", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Sobkowicz", "Zyłowska", "", "", ""],
+    ["ojciec panny młodej", "Stanisław", "Perc", "", "", "włościanin", ""],
+    ["matka panny młodej", "Teresa", "Perc", "Szender", "", "", ""],
+    ["świadek", "Mikołaj", "Sagadyn", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Gursk", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Odczyt niepewny: miejscowość pana młodego (Klenznówka?), nazwiska panieńskie matek (Zyłowska, Szender), imię matki panny młodej (Teresa) oraz nazwiska świadków (Sagadyn, Gursk). Nazwisko panny młodej w formie „Перцова”, rodziców „Перцовъ” – możliwe Perc lub Perec. Dziura w papierze przy słowie „Крестьянахъ”. Jako miejsce podano miejsce ślubu."
+  },
+  {
+   "typ": "M",
+   "nr": "7",
+   "str": [128],
+   "margines": "Павлюкова",
+   "kolumny": ["26"],
+   "tekst": ["… Шестого | … Января двад- | цать шестого | … Грудецкомъ | … Настоя- | тель оного Кс. Викен- | тій Жураковскій | … 12го | … | 19го | … 26го | … Января …", "Крестьяне: Францъ | Павлюкъ холостъ | лѣтъ 23. изъ д. Людви[?] | поля и Францишка | Радзюкова[?] дѣвица | лѣтъ 22 изъ М. Купи- | на обоихъ сего | Костела …", "Крестьянки Юстыны | Павлюковой незакон | норожденный | ~~…~~ сынъ | … Кр. Андрея и Ма- | ріянны съ Горчы-[?] | цовъ Радзюковъ[?] | … Крестьянахъ | Якимъ Пашко | Юзефъ Павлюкъ. | …"],
+   "data": "1886-01-26",
+   "data_aktu": "1886-01-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Franciszek", "Pawluk", "", "23 lata", "włościanin, kawaler", "Ludwipol"],
+    ["panna młoda", "Franciszka", "Radziuk", "", "22 lata", "włościanka, panna", "Kupin"],
+    ["matka pana młodego", "Justyna", "Pawluk", "", "", "włościanka", ""],
+    ["ojciec panny młodej", "Andrzej", "Radziuk", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marianna", "Radziuk", "Horczyca", "", "", ""],
+    ["świadek", "Joachim", "Paszko", "", "", "włościanin", ""],
+    ["świadek", "Józef", "Pawluk", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Pan młody nieślubny syn Justyny Pawluk; drukowane słowa „законныхъ супруговъ” przekreślone. Odczyt niepewny: miejscowość pana młodego (Ludwipol), nazwisko panny młodej (Radziuk lub Raduk), nazwisko panieńskie jej matki (Horczyca). Jako miejsce podano miejsce ślubu."
+  },
+  {
+   "typ": "M",
+   "nr": "8",
+   "str": [128],
+   "margines": "Чепурныхъ[?]",
+   "kolumny": ["26"],
+   "tekst": ["… Шестого | … Января двад- | цать Шестого | … Грудецкомъ | … Настоя- | тель оного Кс. Викен- | тій Жураковскій | … 12го | … | 19го | … 26го | … Января …", "Крестьяне: Петръ | Чепурный холостъ | лѣтъ 19. изъ С. Мод- | рыголовъ[?] Сказинец-[?] | кого Костела, и Роза- | лія Мазурова дѣ- | вица лѣтъ 18. изъ | С. Бедрыховецъ Гру- | децкого Костела …", "Кр. Шымона и Марiян | ны Чепурныхъ | … Кр. Стефана и Каро- | лины съ Биньковскихъ[?] | Мазуровъ | … Крестьянахъ | Фабіянъ Котвин-[?] | скимъ Максимъ | Мазуръ | …"],
+   "data": "1886-01-26",
+   "data_aktu": "1886-01-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Piotr", "Czepurny", "", "19 lat", "włościanin, kawaler", "Modrygłowy"],
+    ["panna młoda", "Rozalia", "Mazur", "", "18 lat", "włościanka, panna", "Bedrychowce"],
+    ["ojciec pana młodego", "Szymon", "Czepurny", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Czepurna", "", "", "", ""],
+    ["ojciec panny młodej", "Szczepan", "Mazur", "", "", "włościanin", ""],
+    ["matka panny młodej", "Karolina", "Mazur", "Bińkowska", "", "", ""],
+    ["świadek", "Fabian", "Kotwiński", "", "", "włościanin", ""],
+    ["świadek", "Maksym", "Mazur", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Pan młody z parafii zapisanej jako „Сказинецкого Костела” (odczyt niepewny). Odczyt niepewny: miejscowość pana młodego (Modrygłowy?), nazwisko panieńskie matki panny młodej (Bińkowska), nazwisko świadka Kotwińskiego, końcówka nazwiska na marginesie. Nazwiska panieńskiego matki pana młodego nie podano. Ojciec panny młodej zapisany jako „Стефанъ”. Jako miejsce podano miejsce ślubu."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,125 @@
+{
+ "strony": [22, 23],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "55",
+   "str": [22, 23],
+   "margines": "Навойскихъ.",
+   "kolumny": ["29", "", "13", "16"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого|года Февраля Шестнадцатого дня въ|Грудецкомъ Римско-Католическомъ При-|ходскомъ Костелѣ окрѣщено дитя име-|немъ Антонъ Кс. Викентіемъ Жура-|ковскимъ Настоятелемъ оного Косте-|ла съ совершеніемъ всѣхъ обрядовъ Та-|инства.", "Побилетного Солд.[?] Грудецкой Волости|Мартина и Маріянны съ Гараськовъ[?]|Навойскихъ законныхъ Супруговъ Сынъ|родившійся Февраля тринадцатого|дня сего года въ М. Грудкѣ.", "Воспріемниками были|Кр. Іосифъ Коштони-|стый[?] съ Розаліею|Мирзвовою[?]."],
+   "data": "1886-02-13",
+   "data_aktu": "1886-02-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Nawojski", "", "", "", ""],
+    ["ojciec", "Marcin", "Nawojski", "", "", "żołnierz", "gmina gródecka"],
+    ["matka", "Marianna", "Nawojska", "Garaśków", "", "", ""],
+    ["chrzestny", "Józef", "Kosztonisty", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Mirzwa", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska rodowego matki (Гараськовъ) oraz nazwisk chrzestnych (Коштонистый, Мирзвовою). Ojciec: żołnierz „побилетный” (urlopowany), skrót „Солд.” niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "56",
+   "str": [22, 23],
+   "margines": "Калистыньскихъ близнецы.",
+   "kolumny": ["30", "", "18", "19"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого|года Февраля девятнадцатого дня въ Гру-|децкомъ Римско-Католическомъ Приход-|скомъ Костелѣ окрѣщено одно изъ бли-|знцовъ[?] именемъ Антонъ Кс. Викентіемъ|Жураковскимъ Настоятелемъ оного|Костела съ совершеніемъ всѣхъ обрядовъ|Таинства.", "Однодворцевъ Купинской Волости Го-|сифа[?] и Малгоржаты съ Жлобиц-|кихъ[?] Калистыньскихъ законныхъ|Супруговъ близнецы сыновя родив-|шіеся Февраля восемнадцатого дня|сего года въ С. Скибчу[?] Грудецкого При-|хода.", "Воспріемниками были|Од. Войцѣхъ Калистынь-|скій съ Екатериною Виль-|чиньскою[?]."],
+   "data": "1886-02-18",
+   "data_aktu": "1886-02-19",
+   "miejsce": "Skipcze",
+   "osoby": [
+    ["dziecko", "Antoni", "Kalistyński", "", "", "", ""],
+    ["ojciec", "Józef", "Kalistyński", "", "", "jednodworzec", "gmina kupińska"],
+    ["matka", "Małgorzata", "Kalistyńska", "Żłobicka", "", "", ""],
+    ["chrzestny", "Wojciech", "Kalistyński", "", "", "jednodworzec", ""],
+    ["chrzestna", "Katarzyna", "Wilczyńska", "", "", "", ""]
+   ],
+   "uwagi": "Bliźnięta: brat Szymon, wpis nr 57; nazwisko na marginesie i tekst o rodzicach wspólne dla obu wpisów. Niepewne odczytanie: imię ojca (Józef), nazwisko rodowe matki (Жлобицкихъ), nazwisko chrzestnej (Вильчиньскою) i nazwa wsi (Скибчу)."
+  },
+  {
+   "typ": "U",
+   "nr": "57",
+   "str": [22, 23],
+   "margines": "Калистыньскихъ близнецы.",
+   "kolumny": ["31", "", "18", "19"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого Го-|да Февраля девятнадцатого дня въ Гру-|децкомъ Римско-Католическомъ Приход-|скомъ Костелѣ окрѣщено второе изъ|близнцовъ[?] именемъ Шымонъ Кс.|Викентіемъ Жураковскимъ Настояте-|лемъ оного Костела съ совершеніемъ всѣхъ|обрядовъ Таинства.", "Однодворцевъ Купинской Волости Го-|сифа[?] и Малгоржаты съ Жлобиц-|кихъ[?] Калистыньскихъ законныхъ|Супруговъ близнецы сыновя родив-|шіеся Февраля восемнадцатого дня|сего года въ С. Скибчу[?] Грудецкого При-|хода.", "Воспріемниками были|Од. Антонъ Маляр-|скій[?] съ Маріянною Во-|лянскою[?]."],
+   "data": "1886-02-18",
+   "data_aktu": "1886-02-19",
+   "miejsce": "Skipcze",
+   "osoby": [
+    ["dziecko", "Szymon", "Kalistyński", "", "", "", ""],
+    ["ojciec", "Józef", "Kalistyński", "", "", "jednodworzec", "gmina kupińska"],
+    ["matka", "Małgorzata", "Kalistyńska", "Żłobicka", "", "", ""],
+    ["chrzestny", "Antoni", "Malarski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Marianna", "Wolańska", "", "", "", ""]
+   ],
+   "uwagi": "Bliźnięta: brat Antoni, wpis nr 56; nazwisko na marginesie i tekst o rodzicach wspólne dla obu wpisów. Niepewne odczytanie: imię ojca (Józef), nazwisko rodowe matki (Жлобицкихъ), nazwiska chrzestnych (Малярскій, Волянскою) i nazwa wsi (Скибчу)."
+  },
+  {
+   "typ": "U",
+   "nr": "58",
+   "str": [22, 23],
+   "margines": "Внуковскихъ[?].",
+   "kolumny": ["32", "", "15", "20"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого|года Февраля двадцатого дня въ Грудец-|комъ Римско-Католическомъ Приходскомъ|Костелѣ окрѣщено дитя именемъ Юліянъ[?]|Кс. Викентіемъ Жураковскимъ Настояте-|лемъ оного Костела съ совершеніемъ всѣхъ|обрядовъ Таинства.", "Крестьянъ Грудецкой Волости Людвика и|Екатерины съ Гановичевъ[?] Внуковскихъ[?]|законныхъ Супруговъ Сынъ родившійся Фев-|раля Пятнадцатого дня сего года въ М.|Грудкѣ.", "Воспріемниками были|Кр. Антонъ Вържбиц-|кій[?] съ Антониною Би-|ляковою[?]."],
+   "data": "1886-02-15",
+   "data_aktu": "1886-02-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julian", "Wnukowski", "", "", "", ""],
+    ["ojciec", "Ludwik", "Wnukowski", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Katarzyna", "Wnukowska", "Hanowicz", "", "", ""],
+    ["chrzestny", "Antoni", "Wierzbicki", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Bilak", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imię dziecka (Юліянъ, koniec wiersza przy zszyciu), nazwisko rodziny (Внуковскихъ, możliwe też Вицковскихъ), nazwisko rodowe matki (Гановичевъ, możliwe też Ganowicz) i nazwiska chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "59",
+   "str": [22, 23],
+   "margines": "Грозовъ.",
+   "kolumny": ["33", "", "23", "23"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шестого|года Февраля двадцать третьяго дня въ|Грудецкомъ Римско-Католическомъ Приход-|скомъ Костелѣ окрѣщено дитя именемъ|Иванъ Кс. Викентіемъ Жураковскимъ|Настоятелемъ оного Костела съ соверше-|ніемъ всѣхъ обрядовъ Таинства.", "Мѣщанъ Г. Проскурова Войцѣха и Ана-|стазіи съ Дедовъ[?] Грозовъ законныхъ|Супруговъ Сынъ родившійся Февраля|двадцать третьяго дня сего года въ М.[?]|Кузьминѣ Грудецкого Прихода.", "Воспріемниками были|Кр. Иванъ Шендера[?] съ|Мартыною[?] Свидерскою"],
+   "data": "1886-02-23",
+   "data_aktu": "1886-02-23",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Jan", "Groza", "", "", "", ""],
+    ["ojciec", "Wojciech", "Groza", "", "", "mieszczanin", "Płoskirów"],
+    ["matka", "Anastazja", "Groza", "Deda", "", "", ""],
+    ["chrzestny", "Jan", "Szendera", "", "", "włościanin", ""],
+    ["chrzestna", "Martyna", "Świderska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko w księdze tylko w dopełniaczu l. mn. (Грозовъ); mianownik Groza lub Groz. Tak samo nazwisko rodowe matki (Дедовъ): Deda lub Ded, odczytanie niepewne. Niepewne też nazwisko chrzestnego (Шендера) i imię chrzestnej (Мартыною)."
+  },
+  {
+   "typ": "U",
+   "nr": "60",
+   "str": [22, 23],
+   "margines": "Яцышиныхъ[?].",
+   "kolumny": ["34", "", "20", "23"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ Шест[...]|Февраля двадцать третьяго дня въ Гру-|децкомъ Римско-Католическомъ Приходскомъ|Костелѣ окрѣщено дитя именемъ|Станиславъ Кс. Викентіемъ Жура-|ковскимъ Настоятелемъ оного Костела|съ совершеніемъ всѣхъ обрядовъ Таин-|[...]", "[...]янъ Ярмолинецкой Волости|Михаила и Анны съ Тромбовъ[?]|Яцышиныхъ[?] законныхъ Супру-|говъ Сынъ родившійся Февраля двад-|цатого дня сего года въ С. Жвищын-|цяхъ[?] Грудецкого Прихода.|[...]", "Воспріемниками были|Кр. Григорій Бурбуцкій[?]|съ Францишкою Тром-|бовою[?]."],
+   "data": "1886-02-20",
+   "data_aktu": "1886-02-23",
+   "miejsce": "Żwiszczyńce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Jacyszyn", "", "", "", ""],
+    ["ojciec", "Michał", "Jacyszyn", "", "", "włościanin", "gmina jarmoliniecka"],
+    ["matka", "Anna", "Jacyszyn", "Tromba", "", "", ""],
+    ["chrzestny", "Grzegorz", "Burbucki", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Tromba", "", "", "", ""]
+   ],
+   "uwagi": "Karta uszkodzona i podklejona przy zszyciu: brak końca pierwszego wiersza i zakończenia tekstu chrztu, początek słowa o stanie rodziców nieczytelny (zapewne Крестьянъ). Niepewne odczytanie: nazwisko rodziny (Яцышиныхъ, możliwe Яцвишиныхъ), nazwisko rodowe matki i chrzestnej (Тромбовъ, Тромбовою), nazwisko chrzestnego (Бурбуцкій) i nazwa wsi (Жвищынцяхъ)."
+  }
+ ],
+ "inne": ""
+}
