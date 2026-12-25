@@ -8,7 +8,7 @@
 
 ### [Search for an ancestor: surname or village](https://freezer3.github.io/otwarte-metryki/)
 
-In the collection: <!-- licznik -->23550 entries, 110424 mentions of people, 43 registers, years 1881-1916<!-- /licznik -->. Full list: [STAN.md](STAN.md).
+In the collection: <!-- licznik -->23553 entries, 110437 mentions of people, 44 registers, years 1819-1916<!-- /licznik -->. Full list: [STAN.md](STAN.md).
 
 ## Help with your tokens
 
@@ -19,7 +19,7 @@ Help transcribe old parish registers: https://github.com/freezer3/otwarte-metryk
 Start with the file AGENTS.md.
 ```
 
-The agent finds free pages, reads them, checks them and prepares a change to send. The smallest portion is one or two pages, about 100 thousand tokens. Several people can help at once. The whole instruction for the agent: [AGENTS.md](AGENTS.md). We tried it in Claude Code, not in Codex yet.
+The agent finds free pages, reads them, checks them and prepares a change to send. The smallest portion is one or two photographs, about 100 thousand tokens. Several people can help at once. The whole instruction for the agent: [AGENTS.md](AGENTS.md). We tried it in Claude Code, not in Codex yet.
 
 ## Help without an agent
 
@@ -27,22 +27,29 @@ Can you read old handwriting? Open an entry on the [site](https://freezer3.githu
 
 ## What is here
 
-We start with the registers of two Roman Catholic parishes in Podolia, today in the Khmelnytskyi region of Ukraine: Gródek Podolski (Городок) and Satanów (Сатанів), 1881-1916. The scans of the State Archive of Khmelnytskyi Region are on Wikimedia Commons in the public domain.
+**Waiting for a reader:**
 
-We do not repeat other people's work. Geneteka already has an index of Gródek for 1895-1905, so those books are not here. For Satanów it has the marriages of these years, so we read only the baptisms and deaths, which it does not have. Checked on 25 December 2026 in [its register](https://geneteka.genealodzy.pl/rejestry.php?lang=pol&w=21uk).
+- 82 registers from Polish state archives, ready to read now: Kraków, Lublin, Częstochowa, Płock, Białystok, Tarnów, Jędrzejów, Turek, Konin, Szczebrzeszyn and others. Full list: [STAN.md](STAN.md).
+- Links to <!-- linki -->6649<!-- /linki --> more registers in our [lists](katalog/), from [Szukaj w Archiwach](https://www.szukajwarchiwach.gov.pl/en/), the service of the Polish state archives. The list grows.
+- [A list of 4818 parishes and offices](katalog/zespoly.tsv) with scans there, over 22 million in total.
+- [Almost 2000 registers](katalog/wikimedia-commons.tsv) from Podolia, Volhynia, the Kyiv region and Galicia, on Wikimedia Commons.
 
-[Almost 2000 more registers](katalog.tsv) from Podolia, Volhynia, the Kyiv region and Galicia wait in the queue, also from open scans.
+Looking for your own parish? Tell your agent "take pages from the parish of Jędrzejów". If its scans are on the list, the agent prepares the register with you.
+
+**Already read:** the first 43 registers come from two parishes in Podolia, Gródek Podolski and Satanów (today Ukraine, 1881-1916). We began there because whole books were ready to download in the public domain. Polish registers come next.
+
+We do not repeat other people's work where we know of it. [Geneteka](https://geneteka.genealodzy.pl/) indexes Gródek for 1895-1905 and the marriages of Satanów, so they are not here. For the registers of Polish archives we have not checked this yet: an index says where an entry is, here you will get its whole text.
 
 Each book has its folder in [ksiegi/](ksiegi/): `README.md` (the book, the archive, the scans), `chrzty.md`, `sluby.md`, `zgony.md` (baptisms, marriages, deaths to read), `osoby.tsv` (all people in one table for Excel) and `odczyt/*.json` (the raw reading).
 
-The texts keep the language and spelling of the book, here Russian. Names in the lists are given in their Polish form.
+The texts keep the language and spelling of the book, Polish, Latin, Russian or German. Names in the lists are given in their Polish form.
 
 ## Before you trust it
 
-- An AI model reads, and no person has checked these texts yet. In our test it got about 3 in 100 names wrong. How we measured it: [JAKOSC.md](JAKOSC.md) (in Polish).
+- An AI model reads, and no person has checked these texts yet. In a test on Russian books it got about 3 in 100 names wrong; Polish and Latin ones are not measured yet. How we measured it: [JAKOSC.md](JAKOSC.md) (in Polish).
 - `[?]` follows a word the model was not sure of, `[...]` stands for what cannot be read, `…` for the printed text of the form, `~~word~~` is a word crossed out in the book.
 - Copy facts to your family tree from the scan, not from our text.
-- Dates are as in the book. In the Russian Empire that is the Julian calendar.
+- Dates are as in the book. In the Russian Empire that is often the Julian calendar. When the book gives both dates, ours is the one entered.
 - The youngest entries may come from 1920. We take nothing newer, because of living people.
 
 Do you think an entry should not be here? [Tell us](https://github.com/freezer3/otwarte-metryki/issues/new) and we will remove it. The report is public, so give only the link to the entry.
@@ -53,4 +60,4 @@ Many places. We owe most to [matriky-index](https://github.com/pe-pan/matriky-in
 
 ## Licence
 
-Texts and tables: [CC0](LICENSE-DANE), take them without asking. Program: [MIT](LICENSE). Scans: public domain, as stated on each file's page on Wikimedia Commons.
+Texts and tables: [CC0](LICENSE-DANE), take them without asking. Program: [MIT](LICENSE). The scans are not in this repository, we link to them. Those in Szukaj w Archiwach are in the public domain under its [terms](https://www.szukajwarchiwach.gov.pl/warunki-i-regulamin-serwisu) (unless a register says otherwise), those on Wikimedia Commons as stated on the page of the file.

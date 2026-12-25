@@ -13,7 +13,7 @@
 - Przeczytane: 89 z 89 grup stron
 - Śluby z tej księgi są już w indeksie [Geneteki](https://geneteka.genealodzy.pl/), więc ich nie czytamy
 - Czytał model: claude-opus-5-6. Człowiek tego nie sprawdził, więc zajrzyj do skanu.
-- Daty są takie jak w księdze. W zaborze rosyjskim to kalendarz juliański: nasza data jest późniejsza
+- Daty są takie jak w księdze, według kalendarza juliańskiego: nasza data jest późniejsza
   o 12 dni, a od marca 1900 roku o 13 dni.
 
 ## Inne zapiski w księdze
