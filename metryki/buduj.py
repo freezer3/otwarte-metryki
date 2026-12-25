@@ -67,11 +67,12 @@ def _wpis_md(book: Ksiega, entry: dict) -> str:
     dates = f"{first} {data_pl(entry['data'])}"
     if second and entry["data_aktu"]:
         dates += f", {second} {data_pl(entry['data_aktu'])}"
-    place = entry["miejsce"] or "miejscowość nieczytelna"
+    place = entry["miejsce"] or "bez miejscowości"
     scans = " ".join(f"[skan, str. {page}]({book.link_strony(page)})" for page in entry["str"])
     link = f"[na stronie]({WWW}#{book.id}/{entry['klucz']})"
     details = "; ".join(filter(None, (", ".join(filter(None, person[4:])) for person in main)))
-    title = f"{entry['nr'] or 'bez numeru'}. {' i '.join(nazwa(person) for person in main) or 'osoby nieczytelne'}"
+    names = " i ".join(nazwa(person) for person in main) or "osoby nieczytelne"
+    title = f"{entry['nr'].rstrip('.') or 'bez numeru'}. {names}"
     others = "; ".join(_osoba(person) for person in entry["osoby"] if person not in main)
     texts = [ciagly(text) for text in [entry["margines"], *entry["tekst"]]]
     parts = [f"### {_bez_znacznikow(title)}"]

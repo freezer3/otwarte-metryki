@@ -52,7 +52,9 @@ export function przygotuj(entries, books) {
     const place = words(wpis[WPIS.miejsce]);
     const parish = parishes[wpis[WPIS.ksiega]];
     const margin = words(wpis[WPIS.margines]);
-    const people = wpis[WPIS.osoby].map((osoba) => {
+    // An entry with no person that could be read is still found by the margin and the village.
+    const listed = wpis[WPIS.osoby].length ? wpis[WPIS.osoby] : [[GLOWNI[0], "", "", "", ""]];
+    const people = listed.map((osoba) => {
       const first = words(osoba[OSOBA.imie]);
       const names = [...first, ...words(osoba[OSOBA.nazwisko]), ...words(osoba[OSOBA.panienskie])];
       const family = RODZINA.includes(osoba[OSOBA.rola]) ? margin : [];

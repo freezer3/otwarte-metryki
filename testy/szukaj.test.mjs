@@ -117,6 +117,10 @@ test("the village comes before the rest of its parish", () => {
   assert.deepEqual(found("Mazur Gródek Podolski"), [["Gródek", TA_SAMA], ["Kupin", PARAFIA]]);
   assert.deepEqual(found("Mazur Kupin"), [["Kupin", TA_SAMA]]);
 });
+test("an entry without people is found by its margin and place", () => {
+  const cut = przygotuj([[0, "u9-1", "1881", "", "Kupin", "Новакъ", []]], books);
+  for (const query of ["Nowak", "Kupin", "Gródek"]) assert.equal(szukaj(cut, query).length, 1, query);
+});
 test("words for the kind of entry work as a filter", () => {
   assert.deepEqual(keys("Słobodzian zgon"), ["z12-4"]);
   assert.deepEqual(keys("Gulka ślub wieś Kupin"), ["m7-1"]);

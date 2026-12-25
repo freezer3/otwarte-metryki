@@ -76,7 +76,7 @@ class Ksiega:
         """One stored reading, or None when the file is not a JSON object with a reader."""
         try:
             content = json.loads(path.read_text(encoding="utf-8"))
-        except (OSError, ValueError):
+        except (OSError, ValueError, RecursionError):
             return None
         return content if isinstance(content, dict) and isinstance(content.get("czytal"), dict) else None
 

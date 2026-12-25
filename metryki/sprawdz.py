@@ -21,6 +21,10 @@ DATE = re.compile(r"(\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01]))?", re.A)
 SHORT_MONTHS = {"02": 29, "04": 30, "06": 30, "09": 30, "11": 30}
 MOST_PAGES = 5000
 BOOK_ID = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*-\d{4}")
+ROLES = set(
+    "dziecko,ojciec,matka,chrzestny,chrzestna,asysta,pan młody,panna młoda,ojciec pana młodego,matka pana młodego,"
+    "ojciec panny młodej,matka panny młodej,świadek,zmarły,zmarła,mąż,żona,syn,córka,ksiądz".split(",")
+)
 OPEN_LICENCES = ("Public domain", "CC0")
 
 
@@ -34,7 +38,7 @@ def _bledy_wpisu(entry: object, pages: list[int]) -> list[str]:
         problems.append("typ ma być U, M albo Z")
     elif not (_data(entry["data"]) and _data(entry["data_aktu"])):
         problems.append("data ma mieć postać RRRR-MM-DD i istnieć w kalendarzu")
-    elif re.search(r"\d{5}", re.sub(r"\W", "", entry["nr"])):
+    elif re.search(r"\d{5}", re.sub(r"[\[\]?]", "", entry["nr"])):
         problems.append("numer wpisu ma mieć najwyżej 4 cyfry")
     if not all(_lista_tekstow(entry[key]) for key in ("kolumny", "tekst")):
         problems.append("kolumny i tekst mają być listami tekstów")
@@ -73,7 +77,7 @@ def bledy_formatu(content: object, pages: list[int]) -> list[str]:
 
 def _bez_nawiasow(number: str) -> str:
     """[1]90 is a number with a guessed digit, [...]01 has a lost one and says nothing about its place."""
-    return "" if "..." in number else re.sub(r"\W", "", number)
+    return "" if "..." in number else re.sub(r"~~.*?~~|[\[\]?\s]", "", number)
 
 
 def _numer(entry: dict) -> int:
@@ -117,7 +121,7 @@ def bledy_odczytu(book: Ksiega, pages: list[int], reading: dict) -> list[str]:
     for entry in reading["wpisy"]:
         if not any(map(str.strip, entry["tekst"])):
             wrong.append(f"wpis {entry['nr']}: brak tekstu z księgi")
-        if not entry["osoby"] and not entry["uwagi"].strip():
+        if not any("".join(person[1:4]).strip() for person in entry["osoby"]) and not entry["uwagi"].strip():
             wrong.append(f"wpis {entry['nr']}: brak osób bez wyjaśnienia w polu uwagi")
         years = [int(date[:4]) for date in (entry["data"], entry["data_aktu"]) if date]
         if max(years, default=book.rok) > LAST_YEAR:
@@ -153,7 +157,7 @@ def bledy(folder: Path) -> list[str]:
     try:
         book = ksiega.wczytaj(folder.name)
         problems = _bledy_opisu(book) if book.id == folder.name else ["id w ksiega.json inne niż nazwa folderu"]
-    except (OSError, ValueError, TypeError) as error:
+    except (OSError, ValueError, TypeError, RecursionError) as error:
         return [f"{folder.name}: nie da się wczytać ksiega.json albo mapa.tsv ({error})"]
     if problems:
         return [f"{folder.name}: {problem}" for problem in problems]
@@ -186,11 +190,13 @@ def uwagi_wpisow(book: Ksiega, entries: list[dict]) -> list[str]:
     """The book gives a date twice, in a narrow column and in words. Places where the two readings differ."""
     notes = []
     for entry in entries:
+        if strange := sorted({person[0] for person in entry["osoby"]} - ROLES):
+            notes.append(f"{entry['typ']} {entry['nr']} (str. {entry['str'][0]}): nieznana rola {', '.join(strange)}")
         if not entry["osoby"]:
             notes.append(f"{entry['typ']} {entry['nr']} (str. {entry['str'][0]}): nie dało się odczytać osób")
         name = f"{entry['typ']} {entry['nr']} (str. {entry['str'][0]})"
         cells, pairs = entry["kolumny"], []
-        if entry["typ"] == "U" and len(cells) >= 4:
+        if entry["typ"] == "U" and len(cells) >= 2:
             pairs = [("urodzenia", cells[-2], entry["data"]), ("chrztu", cells[-1], entry["data_aktu"])]
         elif entry["typ"] == "Z" and cells:
             pairs = [("zgonu", cells[0], entry["data"])]
