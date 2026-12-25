@@ -48,37 +48,26 @@ ENDINGS = {
 }
 
 
-# How a word people ask with begins, and how the words of the archives for the same thing begin.
-_JEWISH = ("zydow", "izrael", "mojzesz", "bozni")
-_LUTHERAN = ("ewang", "luter", "protest")
-_BIRTHS = ("urodz", "chrzt", "chrzc", "chrzest", "nator", "natus", "bapti", "gebur", "tauf", "rozd", "urozd", "rodivs")
-_MARRIAGES = ("malz", "slub", "zaslub", "copul", "heirat", "trauun", "brakos")
-_DEATHS = (
-    *("zgon", "zejsc", "zmar", "pogrz", "umar", "umer", "mortu", "sterb", "gestorb", "todes", "begrab", "defunct"),
-    "smert",
-)
-_KINDS = _BIRTHS + _MARRIAGES + _DEATHS
-SAME = {
-    "katol": ("rzymskokatol", "katol"),
-    "grecko": ("grecko", "greko", "unic"),
-    "zydow": _JEWISH,
-    "izrael": _JEWISH,
-    "mojzesz": _JEWISH,
-    "unic": ("grecko", "greko", "unic"),
-    "protest": _LUTHERAN,
-    "zydzi": _JEWISH,
-    "ewang": _LUTHERAN,
-    "luter": _LUTHERAN,
-    "urodz": _BIRTHS,
-    "chrzest": _BIRTHS,
-    "chrzt": _BIRTHS,
-    "malzen": _MARRIAGES,
-    "slub": _MARRIAGES,
-    "zgon": _DEATHS,
-    "smier": _DEATHS,
-    "zmarl": _DEATHS,
-    "pogrzeb": _DEATHS,
+# Words people ask with, whole, so that the towns Słubice and Żydowo stay towns, and how the archives' words begin.
+KINDS = {
+    r"urodz(iny|en|enia|eni|onych)|chrz(est|ty|tu|tow|ciny)": (
+        *("urodz", "chrzt", "chrzc", "chrzest", "nator", "natus", "bapti", "gebur", "tauf", "rozd", "urozd", "rodivs"),
+    ),
+    r"malzenstw(o|a)?|slub(y|u|ow)?|zaslubin(y)?": (
+        *("malz", "slub", "zaslub", "copul", "heirat", "trauun", "getraut", "brakos"),
+    ),
+    r"zgon(y|u|ow)|smierc(i)?|pogrzeb(y|u|ow)?|zmarl(i|ych)|zejsc(ia|ie)?": (
+        *("zgon", "zejsc", "zeysc", "zmar", "pogrz", "umar", "umer", "smert", "mortu", "sterb", "gestorb", "tod"),
+        *("begrab", "defunct"),
+    ),
 }
+CONFESSIONS = {
+    r"zydowsk\w+|zydzi|zydow|izraelick\w+|mojzeszow\w+": ("zydow", "izrael", "mojzesz", "bozni"),
+    r"(rzymsko)?katolick\w+|katolicy": ("rzymskokatol", "katol"),
+    r"grecko\w*|unic(k\w+|i)": ("grecko", "greko", "unic"),
+    r"ewangelic\w+|lutera\w+|protestan\w+": ("ewang", "luter", "protest"),
+}
+_ANY_KIND = tuple(start for starts in KINDS.values() for start in starts)
 
 
 def bez_ogonkow(text: str) -> str:
@@ -101,24 +90,31 @@ def _rok_pasuje(year: int, years: str) -> bool:
     return bool(found) and min(found) <= year <= max(found)
 
 
-def pasuje(asked: str, text: str, years: str = "", podobne: bool = False) -> bool:
+def _slowa(text: str) -> list[str]:
+    return re.findall(r"\w+", bez_ogonkow(text))
+
+
+def pasuje(asked: str, text: str, years: str = "", title: str = "", podobne: bool = False) -> bool:
     """True when every asked word is in the text, in any case ending; a year may lie inside a range of years.
 
-    With 'podobne' the beginning of a longer word is enough. A text that names no kind of record may hold any of them.
+    A kind of record is looked for only in the title of the register, never in the name of a parish. A title that names
+    no kind may hold any of them. With 'podobne' the beginning of a longer word is enough.
     """
-    words = set(re.findall(r"\w+", bez_ogonkow(text)))
-    any_kind = not any(word.startswith(_KINDS) for word in words)
-    return all(
-        (YEAR.fullmatch(word) and _rok_pasuje(int(word), years))
-        or not words.isdisjoint(odmiany(word))
-        or any(
-            (any_kind and same[0] in _KINDS) or any(other.startswith(same) for other in words)
-            for key, same in SAME.items()
-            if word.startswith(key)
-        )
-        or (podobne and any(other.startswith(word) for other in words))
-        for word in re.findall(r"\w+", bez_ogonkow(asked))
-    )
+    words, titled = set(_slowa(text)), _slowa(title)
+    no_kind = not any(word.startswith(_ANY_KIND) for word in titled)
+
+    def fits(word: str) -> bool:
+        if YEAR.fullmatch(word) and _rok_pasuje(int(word), years) or not words.isdisjoint(odmiany(word)):
+            return True
+        for pattern, starts in KINDS.items():
+            if re.fullmatch(pattern, word):
+                return no_kind or any(other.startswith(starts) for other in titled)
+        for pattern, starts in CONFESSIONS.items():
+            if re.fullmatch(pattern, word):
+                return any(other.startswith(starts) for other in words)
+        return podobne and any(other.startswith(word) for other in words)
+
+    return all(fits(word) for word in _slowa(asked))
 
 
 def wiersze() -> Iterator[dict[str, str]]:
@@ -170,16 +166,24 @@ def _zespoly(rows: list[dict[str, str]]) -> list[str]:
 
 def pokaz(asked: str) -> None:
     """Prints waiting registers of a place, and names the registers the collection already has."""
-    here = [book for book in ksiega.wszystkie() if pasuje(asked, f"{book.nazwa_miejsca} {book.plik}", book.lata)]
+    here = [book for book in ksiega.wszystkie() if pasuje(asked, book.nazwa_miejsca, book.lata, book.tytul)]
     if here:
         print(f"W zbiorze już są: {', '.join(book.id for book in here)}")
         if waiting := [book.id for book in here if len(book.odczyty()) < len(book.grupy())]:
             print(f"Są w nich wolne strony: python3 -m metryki pomoz --gdzie {waiting[0]}")
     ours = _nasze()
     rows = [row for row in wiersze() if not ours.keys() & {row.get("link"), row.get("plik")}]
-    found = [row for row in rows if pasuje(asked, _nazwy(row), _lata(row))]
-    if not found and (found := [row for row in rows if pasuje(asked, _nazwy(row), _lata(row), podobne=True)]):
-        print(f"Nie ma tu dokładnie takiej nazwy: {asked}. Podobne:")
+
+    def szukaj(words: str, podobne: bool = False) -> list[dict[str, str]]:
+        title = [row.get("tytul") or row.get("plik", "") for row in rows]
+        return [row for row, name in zip(rows, title) if pasuje(words, _nazwy(row), _lata(row), name, podobne)]
+
+    found = szukaj(asked)
+    if not found and not here:  # "Biała Podlaska" may stand in the tables as "w Białej"
+        first = _slowa(asked)[:1]
+        found = szukaj(asked, podobne=True) or (szukaj(first[0]) if first else [])
+        if found:
+            print(f"Nic nie pasuje dokładnie do: {asked}. Najbliższe:")
     if not found:
         if here:
             print("Na listach nie ma więcej.")

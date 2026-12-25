@@ -25,12 +25,12 @@
 | [Bydgoszcz, ewangelicko-unijna, 1841](ksiegi/bydgoszcz-ewangelicko-unijna-1841/) | 0 | 0 z 114 |
 | [Bydgoszcz, ewangelicko-unijna, 1849](ksiegi/bydgoszcz-ewangelicko-unijna-1849/) | 0 | 0 z 156 |
 | [Bydgoszcz, ewangelicko-unijna, 1856](ksiegi/bydgoszcz-ewangelicko-unijna-1856/) | 0 | 0 z 171 |
-| [Czyżew, rzymskokatolicka, 1838](ksiegi/czyzew-1838/) | 0 | 0 z 77 |
-| [Czyżew, rzymskokatolicka, 1866](ksiegi/czyzew-1866/) | 0 | 0 z 97 |
-| [Czyżew, rzymskokatolicka, 1894](ksiegi/czyzew-1894/) | 0 | 0 z 132 |
 | [Częstochowa, św. Zygmunta, rzymskokatolicka, 1831](ksiegi/czestochowa-sw-zygmunta-1831/) | 0 | 0 z 183 |
 | [Częstochowa, św. Zygmunta, rzymskokatolicka, 1844](ksiegi/czestochowa-sw-zygmunta-1844/) | 0 | 0 z 187 |
 | [Częstochowa, św. Zygmunta, rzymskokatolicka, 1856](ksiegi/czestochowa-sw-zygmunta-1856/) | 0 | 0 z 115 |
+| [Czyżew, rzymskokatolicka, 1838](ksiegi/czyzew-1838/) | 0 | 0 z 77 |
+| [Czyżew, rzymskokatolicka, 1866](ksiegi/czyzew-1866/) | 0 | 0 z 97 |
+| [Czyżew, rzymskokatolicka, 1894](ksiegi/czyzew-1894/) | 0 | 0 z 132 |
 | [Gąbin, rzymskokatolicka, 1839](ksiegi/gabin-1839/) | 0 | 0 z 130 |
 | [Gąbin, rzymskokatolicka, 1856](ksiegi/gabin-1856/) | 0 | 0 z 89 |
 | [Gąbin, rzymskokatolicka, 1875](ksiegi/gabin-1875/) | 0 | 0 z 175 |
@@ -40,17 +40,17 @@
 | [Karczew, rzymskokatolicka, 1837](ksiegi/karczew-1837/) | 0 | 0 z 64 |
 | [Karczew, rzymskokatolicka, 1860](ksiegi/karczew-1860/) | 0 | 0 z 97 |
 | [Karczew, rzymskokatolicka, 1892](ksiegi/karczew-1892/) | 0 | 0 z 109 |
-| [Konin, rzymskokatolicka, 1827](ksiegi/konin-1827/) | 0 | 0 z 67 |
-| [Konin, rzymskokatolicka, 1846](ksiegi/konin-1846/) | 0 | 0 z 72 |
-| [Konin, rzymskokatolicka, 1864](ksiegi/konin-1864/) | 0 | 0 z 81 |
-| [Kraków, Wszystkich Świętych, rzymskokatolicka, 1817](ksiegi/krakow-wszystkich-swietych-1817/) | 0 | 0 z 70 |
-| [Kraków, Wszystkich Świętych, rzymskokatolicka, 1833](ksiegi/krakow-wszystkich-swietych-1833/) | 0 | 0 z 55 |
-| [Kraków, Wszystkich Świętych, rzymskokatolicka, 1849](ksiegi/krakow-wszystkich-swietych-1849/) | 0 | 0 z 32 |
-| [Kraków, szpital św. Łazarza, rzymskokatolicka, 1852](ksiegi/krakow-szpital-sw-lazarza-1852/) | 0 | 0 z 31 |
-| [Kraków, św. Mikołaja, rzymskokatolicka, 1837](ksiegi/krakow-sw-mikolaja-1837/) | 0 | 0 z 48 |
 | [Kłobuck, rzymskokatolicka, 1835](ksiegi/klobuck-1835/) | 0 | 0 z 125 |
 | [Kłobuck, rzymskokatolicka, 1850](ksiegi/klobuck-1850/) | 0 | 0 z 102 |
 | [Kłobuck, rzymskokatolicka, 1871](ksiegi/klobuck-1871/) | 0 | 0 z 110 |
+| [Konin, rzymskokatolicka, 1827](ksiegi/konin-1827/) | 0 | 0 z 67 |
+| [Konin, rzymskokatolicka, 1846](ksiegi/konin-1846/) | 0 | 0 z 72 |
+| [Konin, rzymskokatolicka, 1864](ksiegi/konin-1864/) | 0 | 0 z 81 |
+| [Kraków, szpital św. Łazarza, rzymskokatolicka, 1852](ksiegi/krakow-szpital-sw-lazarza-1852/) | 0 | 0 z 31 |
+| [Kraków, św. Mikołaja, rzymskokatolicka, 1837](ksiegi/krakow-sw-mikolaja-1837/) | 0 | 0 z 48 |
+| [Kraków, Wszystkich Świętych, rzymskokatolicka, 1817](ksiegi/krakow-wszystkich-swietych-1817/) | 0 | 0 z 70 |
+| [Kraków, Wszystkich Świętych, rzymskokatolicka, 1833](ksiegi/krakow-wszystkich-swietych-1833/) | 0 | 0 z 55 |
+| [Kraków, Wszystkich Świętych, rzymskokatolicka, 1849](ksiegi/krakow-wszystkich-swietych-1849/) | 0 | 0 z 32 |
 | [Lublin, katedra św. Jana, rzymskokatolicka, 1832](ksiegi/lublin-katedra-sw-jana-1832/) | 0 | 0 z 161 |
 | [Lublin, katedra św. Jana, rzymskokatolicka, 1856](ksiegi/lublin-katedra-sw-jana-1856/) | 0 | 0 z 194 |
 | [Lublin, katedra św. Jana, rzymskokatolicka, 1887](ksiegi/lublin-katedra-sw-jana-1887/) | 0 | 0 z 143 |
@@ -63,15 +63,15 @@
 | [Piątek, rzymskokatolicka, 1892](ksiegi/piatek-1892/) | 0 | 0 z 111 |
 | [Piątek, rzymskokatolicka, 1898](ksiegi/piatek-1898/) | 0 | 0 z 101 |
 | [Piątek, rzymskokatolicka, 1903](ksiegi/piatek-1903/) | 0 | 0 z 113 |
+| [Płock, św. Bartłomieja, rzymskokatolicka, 1833](ksiegi/plock-sw-bartlomieja-1833/) | 0 | 0 z 168 |
+| [Płock, św. Bartłomieja, rzymskokatolicka, 1851](ksiegi/plock-sw-bartlomieja-1851/) | 0 | 0 z 95 |
+| [Płock, św. Bartłomieja, rzymskokatolicka, 1868](ksiegi/plock-sw-bartlomieja-1868/) | 0 | 0 z 111 |
 | [Pułtusk, rzymskokatolicka, 1869](ksiegi/pultusk-1869/) | 0 | 0 z 133 |
 | [Pułtusk, rzymskokatolicka, 1876](ksiegi/pultusk-1876/) | 0 | 0 z 183 |
 | [Pułtusk, rzymskokatolicka, 1879](ksiegi/pultusk-1879/) | 0 | 0 z 174 |
 | [Puńsk, rzymskokatolicka, 1828](ksiegi/punsk-1828/) | 0 | 0 z 137 |
 | [Puńsk, rzymskokatolicka, 1854](ksiegi/punsk-1854/) | 0 | 0 z 166 |
 | [Puńsk, rzymskokatolicka, 1867](ksiegi/punsk-1867/) | 0 | 0 z 153 |
-| [Płock, św. Bartłomieja, rzymskokatolicka, 1833](ksiegi/plock-sw-bartlomieja-1833/) | 0 | 0 z 168 |
-| [Płock, św. Bartłomieja, rzymskokatolicka, 1851](ksiegi/plock-sw-bartlomieja-1851/) | 0 | 0 z 95 |
-| [Płock, św. Bartłomieja, rzymskokatolicka, 1868](ksiegi/plock-sw-bartlomieja-1868/) | 0 | 0 z 111 |
 | [Szczebrzeszyn, rzymskokatolicka, 1850](ksiegi/szczebrzeszyn-1850/) | 0 | 0 z 186 |
 | [Szczebrzeszyn, rzymskokatolicka, 1878](ksiegi/szczebrzeszyn-1878/) | 0 | 0 z 134 |
 | [Szczebrzeszyn, rzymskokatolicka, 1889](ksiegi/szczebrzeszyn-1889/) | 0 | 0 z 147 |

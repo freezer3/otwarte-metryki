@@ -255,7 +255,7 @@ def _podsumowanie(books: list[dict], people: int) -> dict[str, str]:
     read = [book for book in books if book["wpisow"]]
     entries = sum(book["wpisow"] for book in read)
     years = (
-        "-".join(map(str, sorted({min(book["rok"] for book in read), max(book["rok"] for book in read)})))
+        "-".join(map(str, sorted({min(book["rok"] for book in read), max(int(book["lata"][-4:]) for book in read)})))
         if read
         else "-"
     )
@@ -280,9 +280,14 @@ def _stan(books: list[dict]) -> None:
     ksiega.pisz(Path("STAN.md"), "\n".join(rows) + "\n")
 
 
+def _alfabet(name: str) -> str:
+    """Puts Polish letters where a Polish reader looks for them: ł after l, not after z."""
+    return name.casefold().translate({ord(letter): plain + "\uffff" for letter, plain in zip("ąćęłńóśźż", "acelnoszz")})
+
+
 def _tabela_stanu(books: list[dict]) -> list[str]:
     rows = ["| Księga | Wpisy | Przeczytane grupy stron |", "|---|--:|--:|"]
-    for book in sorted(books, key=lambda book: (not book["jednostka"], book["parafia"], book["rok"])):
+    for book in sorted(books, key=lambda book: (not book["jednostka"], _alfabet(book["parafia"]), book["rok"])):
         name = f"[{_bez_znacznikow(book['parafia'])}, {book['lata']}](ksiegi/{book['id']}/)"
         done = f"{book['gotowe']} z {book['grup']}" if book["grup"] else "czeka na mapę stron"
         rows.append(f"| {name} | {book['wpisow']} | {done} |")
