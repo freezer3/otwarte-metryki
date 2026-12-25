@@ -1,0 +1,106 @@
+{
+ "strony": [81, 82],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "179",
+   "str": [81, 82],
+   "margines": "Марцинышина[?]",
+   "kolumny": ["", "92", "12", "17"],
+   "tekst": ["Тысяча девятьсотъ пятого года Сен|тября семнадцатого дня въ Саланов[?]|скомъ Римско Католическомъ приходскомъ|Костелѣ окрещенъ младенецъ по имени|Адольфина, ксендзомъ Іоанномъ Лодыго[?],|Настоятелемъ того Костела съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости|Юсифа и Маріи съ Летвицкихъ[?],|Марцинышиныхъ[?], законныхъ|супруговъ дочь, родившаяся того[?]|упомянутого выше года Сентября|двѣнадцатого дня въ д Зверхов|цахъ, Сатановскаго прихода", "Воспріемниками|были крестьяне:|Станиславъ Паку[?]|ла съ Александрой|Димитрія Вико[?]|ляна[?] супругой."],
+   "data": "1905-09-12",
+   "data_aktu": "1905-09-17",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Adolfina", "Marcyniszyn", "", "", "", ""],
+    ["ojciec", "Józef", "Marcyniszyn", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Marcyniszyn", "Letwicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Stanisław", "Pakuła", "", "", "włościanin", ""],
+    ["chrzestna", "Aleksandra", "Wikolan", "", "", "żona Dymitra", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: Marcyniszyn (margines i kolumna rodziców), Letwicka (panieńskie matki), Pakuła, a zwłaszcza Wikolan (chrzestna)."
+  },
+  {
+   "typ": "U",
+   "nr": "180",
+   "str": [81, 82],
+   "margines": "Дрогомъ[?]",
+   "kolumny": ["", "93", "16", "18"],
+   "tekst": ["Тысяча девятьсотъ пятого года Сентяб|ря восемнадцатого дня въ Сатановскомъ|Римско Католическомъ приходскомъ Кос|телѣ окрещенъ младенецъ по имени Ан|тонина, ксендзомъ Іоанномъ Лодыго[?],|Настоятелемъ того Костела съ совершені|емъ всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской волости Кае|тана и Анны съ Климосовъ[?], Дрогомъ[?],|законныхъ супруговъ дочь, родившая|ся тогоже упомянутого выше года|Сентября шестнадцатого дня,|въ с. Турчинцахъ, Сатановска|го прихода", "Воспріемниками|были крестьяне:|Якімъ[?] Зіомбакъ[?]|съ Розаліей Исидора|Зіомбака[?] супругой"],
+   "data": "1905-09-16",
+   "data_aktu": "1905-09-18",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Antonina", "Drogom", "", "", "", ""],
+    ["ojciec", "Kajetan", "Drogom", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Drogom", "Klimos", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Joachim", "Ziombak", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Ziombak", "", "", "żona Izydora", ""]
+   ],
+   "uwagi": "Bardzo niepewne nazwisko dziecka i rodziców (Drogom; możliwe też inne zakończenie, np. Drogoń, Drohomy). Niepewne: panieńskie matki (Klimos), imię chrzestnego (Joachim lub Jacek/Hiacynt) i nazwisko Ziombak."
+  },
+  {
+   "typ": "U",
+   "nr": "181",
+   "str": [81, 82],
+   "margines": "Летовицкая[?]",
+   "kolumny": ["", "94", "17", "18"],
+   "tekst": ["Тысяча девятьсотъ пятого года Сентября|восемнадцатого дня въ Сатановскомъ Рим|ско Католическомъ приходскомъ Кос|телѣ окрещенъ младенецъ по имени Ро|залія, ксендзомъ Іоанномъ Лодыго[?], Нас|тоятелемъ того Костела съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости Ива|на и Маріи Летвицкихъ[?], закон|ныхъ супруговъ дочь, родившаяся|тогоже упомянутого выше года|Сентября семнадцатого дня въ д.|Клеиовкѣ[?], Сатановскаго прихода", "Воспріемниками|были крестьяне:|Діонисій Заричный[?]|съ Екатериной Мато[?]|уша[?] Дрогорубъ[?] супру|гой"],
+   "data": "1905-09-17",
+   "data_aktu": "1905-09-18",
+   "miejsce": "Kleiowka",
+   "osoby": [
+    ["dziecko", "Rozalia", "Letwicka", "", "", "", ""],
+    ["ojciec", "Jan", "Letwicki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Letwicka", "", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Dionizy", "Zariczny", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Drogorub", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie raczej Летовицкая, w kolumnie rodziców raczej Летвицкихъ. Niepewna nazwa wsi (Клеиовка), nazwiska chrzestnych (Zariczny, Drogorub) oraz imię męża chrzestnej (Mateusz). Nazwiska panieńskiego matki nie podano."
+  },
+  {
+   "typ": "U",
+   "nr": "182",
+   "str": [81, 82],
+   "margines": "Земяковъ[?]",
+   "kolumny": ["", "95", "16", "18"],
+   "tekst": ["Тысяча девятьсотъ пятого года Сентября|восемнадцатого дня въ Сатановскомъ Римско|Католическомъ приходскомъ Костелѣ|окрещенъ младенецъ по имени Францис|ка, ксендзомъ Іоанномъ Лодыго[?] Нас[...]|ятелемъ того Костела съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской волости Ан[?]|тона и Антонины[?] Земяковъ[?], законныхъ|супруговъ дочь, родившаяся тогоже|упомянутого выше года Сентября|шестнадцатого дня, въ с. Турчинцахъ,|Сатановскаго прихода", "Воспріемниками|были крестьяне:|Иванъ Ястрембскій[?]|съ Агнессой Степана[?]|Вили[?] супругой."],
+   "data": "1905-09-16",
+   "data_aktu": "1905-09-18",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Franciszka", "Ziemiak", "", "", "", ""],
+    ["ojciec", "Antoni", "Ziemiak", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Antonina", "Ziemiak", "", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Jastrzembski", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Wili", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Niepewne nazwisko dziecka i rodziców (Ziemiak lub Ziemlak), imiona obojga rodziców oraz nazwiska chrzestnych (Jastrzembski, Wili). Karta przedarta, ubytek kilku liter. Nazwiska panieńskiego matki nie podano."
+  },
+  {
+   "typ": "U",
+   "nr": "183",
+   "str": [81, 82],
+   "margines": "Березовская",
+   "kolumny": ["", "96", "11", "18"],
+   "tekst": ["Тысяча девятьсотъ пятого года Сентяб|ря восемнадцатого дня въ Сатановскомъ|Римско Католическомъ прихо[...]скомъ|Костелѣ окрещенъ младенецъ по имени|Марія, ксендзомъ Іоанномъ Лодыго[?],|Настоятелемъ того Костела съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской волости Кле|ментія и Станиславы съ Михальскихъ[?],|Березовскихъ, законныхъ супруговъ дочь,|родившаяся тогоже упомянуто|го выше года Сентября одинадцато|го дня въ с. Радковцахъ, Сатанов|скаго прихода", "Воспріемниками|были крестьяне:|Карлъ Вержбицкій[?]|съ Мартиной[?] Кри[?]|телиговой[?]."],
+   "data": "1905-09-11",
+   "data_aktu": "1905-09-18",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Maria", "Berezowska", "", "", "", ""],
+    ["ojciec", "Klemens", "Berezowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Stanisława", "Berezowska", "Michalska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Karol", "Wierzbicki", "", "", "włościanin", ""],
+    ["chrzestna", "Martyna", "Kryteligowa", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Niepewne: panieńskie matki (Michalska), nazwisko chrzestnego (Wierzbicki), imię chrzestnej, a zwłaszcza jej nazwisko (Критeлиговой, odczyt przybliżony). Karta przedarta, ubytek kilku liter."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [102, 103],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "229",
+   "str": [102, 103],
+   "margines": "Рожковъ",
+   "kolumny": ["", "121", "9", "12"],
+   "tekst": ["Тысяча девятьсотъ пятого года | Ноября двѣнадцатого дня въ Сатанов- | скомъ Римско Католическомъ приход- | скомъ Костелѣ окрещенъ младенецъ | по имени Анеля, ксендзомъ Іоанномъ | Лядыго[?] Настоятелемъ того Костела | съ совершеніем всѣхъ обрядовъ таинства", "Крестьян Юринецкой волости Войцѣ- | ха и Анны съ Гутовъ[?], Рожков, законныхъ | супруговъ дочь, родившаяся того же | упомянутого выше года Ноября | девятого дня въ с Мартынковцахъ[?], | Сатановского прихода", "Воспріемниками | были крестьяне: | Шимонъ[?] Костык | съ Розаліей Авгус- | тина Неледомого[?] | супругой"],
+   "data": "1905-11-09",
+   "data_aktu": "1905-11-12",
+   "miejsce": "Martynkowce",
+   "osoby": [
+    ["dziecko", "Aniela", "Rożek", "", "", "", ""],
+    ["ojciec", "Wojciech", "Rożek", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Rożek", "Gut", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szymon", "Kostyk", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Neledomy", "", "", "żona Augustyna", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Гутовъ), nazwiska chrzestnej (Неледомого), imienia chrzestnego i miejscowości; forma podstawowa nazwiska dziecka może brzmieć Rożek lub Rożko."
+  },
+  {
+   "typ": "U",
+   "nr": "230",
+   "str": [102, 103],
+   "margines": "Лисовыковъ",
+   "kolumny": ["", "122", "11", "13"],
+   "tekst": ["Тысяча девятьсотъ пятого года Нояб- | ря тринадцатого дня въ Сатановском | Римско Католическом приходском | Костелѣ окрещенъ младенецъ по име- | ни Станислава, ксендзом Іоанном | Лядыго[?] Настоятелем того Косте- | ла съ совершеніем всѣхъ обрядовъ Таинства", "Крестьян Юринецкой волости | Войцѣха и Феклы[?] съ Летыцкихъ[?], | Лисовыков, законныхъ супруговъ | дочь, родившаяся того же упомя- | нутого выше года Ноября оди- | надцатого дня, въ д: Ксентов- | кѣ[?], Сатановского прихода", "Воспріемниками | были крестьяне: | Лаврентій Зарич- | ный[?] съ Еленой[?] | Каспра Зарич- | наго[?] супругой"],
+   "data": "1905-11-11",
+   "data_aktu": "1905-11-13",
+   "miejsce": "Ksentówka",
+   "osoby": [
+    ["dziecko", "Stanisława", "Lisowyk", "", "", "", ""],
+    ["ojciec", "Wojciech", "Lisowyk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Tekla", "Lisowyk", "Letycka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wawrzyniec", "Zaryczny", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Zaryczna", "", "", "żona Kaspra", ""]
+   ],
+   "uwagi": "Imię dziecka podkreślone czerwoną kredką. Niepewny odczyt imienia i nazwiska panieńskiego matki (Летыцкихъ), nazwiska chrzestnych (Заричный), imienia chrzestnej oraz nazwy wsi (Ксентовкѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "231",
+   "str": [102, 103],
+   "margines": "Сѣковъ",
+   "kolumny": ["", "123", "12", "13"],
+   "tekst": ["Тысяча девятьсотъ пятого года Нояб- | ря тринадцатого дня въ Сатановскомъ | Римско Католическом приходском | Костелѣ окрещенъ младенецъ по | имени Бронислава, ксендзом | Іоанном Лядыго[?] Настоятелем того | Костела съ совершеніем всѣхъ | обрядов таинства", "Крестьян Кузьминской волости Ивана | и Маріи съ Воньковичовъ[?], Сѣковъ, | законныхъ супруговъ дочь, родив- | шаяся того же упомянутого | выше года Ноября двѣнадцатого | дня въ д Борщовкѣ[?], Сатановского прихода", "Воспріемниками | были крестьяне: | Іосиф Вронскій | съ Антониной | Іосифа Сѣка | супругой"],
+   "data": "1905-11-12",
+   "data_aktu": "1905-11-13",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bronisława", "Siek", "", "", "", ""],
+    ["ojciec", "Jan", "Siek", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Siek", "Wońkowicz", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Wroński", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Siek", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Воньковичовъ) i nazwy wsi (Борщовкѣ); forma podstawowa nazwiska dziecka może brzmieć Siek lub Sieka."
+  },
+  {
+   "typ": "U",
+   "nr": "232",
+   "str": [102, 103],
+   "margines": "Войталюковъ[?]",
+   "kolumny": ["", "124", "13", "15"],
+   "tekst": ["Тысяча девятьсотъ пятого года Нояб- | ря пятнадцатого дня въ Сатановском | Римско Католическом приходском | Костелѣ окрещенъ младенецъ по имени | Аделя ксендзомъ Іоанном Лядыго[?] | Настоятелем того Костела съ совер- | шеніем всѣхъ обрядов таинства", "Крестьян Юринецкой волости Мар- | тина и Фелиціи[?] съ Зёмбовъ[?], Войта- | люковъ[?], законныхъ супруговъ дочь, | родившаяся того же упомяну- | того выше года Ноября три- | надцатого дня въ д Гутовкѣ[?], | Сатановского прихода", "Воспріемниками | были крестьяне: | Войцѣх[?] Войта- | люк[?] съ Розаліей | Петра Кыено- | га[?] супругой"],
+   "data": "1905-11-13",
+   "data_aktu": "1905-11-15",
+   "miejsce": "Gutówka",
+   "osoby": [
+    ["dziecko", "Adela", "Wojtaluk", "", "", "", ""],
+    ["ojciec", "Marcin", "Wojtaluk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Felicja", "Wojtaluk", "Ziomb", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wojciech", "Wojtaluk", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "[?]", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Papier przedarty na obu stronach. Niepewny odczyt nazwiska dziecka (Войталюковъ, możliwe też Войтолюковъ), imienia i nazwiska panieńskiego matki (Зёмбовъ), imienia chrzestnego, nazwiska chrzestnej (Кыенога?) i nazwy wsi (Гутовкѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "233",
+   "str": [102, 103],
+   "margines": "Колодзѣйовъ[?]",
+   "kolumny": ["109", "", "14", "15"],
+   "tekst": ["Тысяча девятьсотъ пятого года Ноября | пятнадцатого дня въ Сатановском | Римско Католическом приходском | Костелѣ окрещенъ младенецъ по имени | Станиславъ, ксендзом Іоанном Лядыго[?], | Настоятелем того Костела съ совер- | шеніем всѣхъ обрядов таинства", "Крестьян Юринецкой волости Антона | и [...]іи[?] съ Новоселецкихъ[?], Колодзѣйовъ[?], | законныхъ супруговъ сынъ, родив- | шийся того же упомянутого выше | года Ноября четырнадцатого дня | въ д Войтовинѣ[?], Сатановско- | го прихода", "Воспріемниками | были крестьяне: | Адам Колодзѣй[?] | съ Агнесой[?] Вой- | цѣха Лучинскаго[?] | супругой"],
+   "data": "1905-11-14",
+   "data_aktu": "1905-11-15",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Stanisław", "Kołodziej", "", "", "", ""],
+    ["ojciec", "Antoni", "Kołodziej", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "[?]", "Kołodziej", "Nowosielecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Adam", "Kołodziej", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Łuczyńska", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Dziura w papierze w miejscu imienia matki: widoczna tylko końcówka, może Розаліи (Rozalia). Niepewny odczyt nazwiska panieńskiego matki (Новоселецкихъ), nazwiska dziecka, imienia i nazwiska chrzestnej (Лучинскаго) i nazwy wsi (Войтовинѣ)."
+  }
+ ],
+ "inne": ""
+}

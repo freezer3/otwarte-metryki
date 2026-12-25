@@ -1,0 +1,87 @@
+{
+ "strony": [49, 50],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "105",
+   "str": [49, 50],
+   "margines": "Чечевичовъ",
+   "kolumny": ["53.", "", "11.", "13"],
+   "tekst": ["Тысяча девятьсотъ пятого года|Мая тринадцатого дня въ Сатанов|скомъ Римско Католическомъ приход-|скомъ Костелѣ окрещенъ младенецъ|по имени Іоаннъ, Ксендзомъ Іоанномъ|Ладыго Настоятелемъ того Костела|съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости Ива|на и Францишки съ Пѣлюховъ[?], Че|чевичовъ законныхъ супруговъ сынъ,|родившійся тогожъ упомянутого|выше года Мая одинадцатого дня|въ д Бубновкѣ, Сатановскаго прихода", "Воспріемниками|были крестьяне:|Павелъ Чечевичъ съ Павли|ною Павла Шкулы[?]|супругою."],
+   "data": "1905-05-11",
+   "data_aktu": "1905-05-13",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Jan", "Czeczewicz", "", "", "", ""],
+    ["ojciec", "Jan", "Czeczewicz", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Czeczewicz", "Pieluch", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Paweł", "Czeczewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Szkuła", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Пѣлюховъ) i nazwisko chrzestnej (Шкулы) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "106",
+   "str": [49, 50],
+   "margines": "Цѣсаковъ[?]",
+   "kolumny": ["54.", "", "12", "14"],
+   "tekst": ["Тысяча девятьсотъ пятого года|Мая четырнадцатого дня въ Сатановскомъ|Римско Католическомъ приходскомъ Кос|телѣ окрещенъ младенецъ по имени|Іосифъ, ксендзомъ Іоанномъ Ла|дыго Настоятелемъ того Костела|съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости Стани|слава и Іоанны съ Сольцкихъ[?], Цѣса|ковъ[?] законныхъ супруговъ сынъ, ро|дившійся тогожъ упомянутого вы|ше года Мая двѣнадцатого дня въ с.|Куровкѣ, Сатановскаго прихода", "Воспріемниками|были крестьяне:|Иванъ Грудецкій[?] съ|Каролиною Каетана|Озимка[?] супругою."],
+   "data": "1905-05-12",
+   "data_aktu": "1905-05-14",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Józef", "Ciesak", "", "", "", ""],
+    ["ojciec", "Stanisław", "Ciesak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Joanna", "Ciesak", "Solcka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Grudecki", "", "", "włościanin", ""],
+    ["chrzestna", "Karolina", "Ozimek", "", "", "żona Kajetana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka (Цѣсаковъ) – odczyt niepewny, pierwsza litera może być И. Niepewne także nazwisko panieńskie matki (Сольцкихъ) oraz nazwiska chrzestnych (Грудецкій, Озимка)."
+  },
+  {
+   "typ": "U",
+   "nr": "107",
+   "str": [49, 50],
+   "margines": "Рыбовъ[?]",
+   "kolumny": ["", "53.", "10.|23/V", "15|28/V"],
+   "tekst": ["Тысяча девятьсотъ пятого года|Мая пятнадцатого дня въ Сатановскомъ|Римско Католическомъ приходскомъ|Костелѣ окрещенъ младенецъ по имени|Анеля ксендзомъ Іоанномъ Ладыго, Нас|тоятелемъ того Костела съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости Викен|тія и Анны[?] съ Яблонскихъ, Рыбовъ[?]|законныхъ супруговъ дочь, родивша|яся тогожъ упомянутого выше|года Мая десятого дня въ д. Богослов|кѣ, Сатановскаго прихода", "Воспріемниками|были крестьяне:|Александръ Лисоввыкъ[?]|съ Юзефою Михаила Яб|лонскаго супругою."],
+   "data": "1905-05-10",
+   "data_aktu": "1905-05-15",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Ryba", "", "", "", ""],
+    ["ojciec", "Wincenty", "Ryba", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Ryba", "Jabłońska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Aleksander", "Lisowyk", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Jabłońska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem: daty według nowego stylu 23/V i 28/V oraz notatka \"[...] справ[?] 23/III 65г.\" (zapewne o wydaniu zaświadczenia w 1965 r.); imię Анеля podkreślone. Nazwisko dziecka (Рыбовъ, na marginesie możliwe też Рабовъ), imię matki i nazwisko chrzestnego (Лисоввыкъ) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "108",
+   "str": [49, 50],
+   "margines": "Побутовъ[?]",
+   "kolumny": ["55.", "", "16.", "17"],
+   "tekst": ["Тысяча девятьсотъ пятого года|Мая семнадцатого дня въ Сатановскомъ|Римско Католическомъ приходскомъ Кос|телѣ окрещенъ младенецъ по [...] І[?]о|сифъ[?], Ксендзомъ Іоанномъ Ладыго|Настоятелемъ того Костела съ совер|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости Ивана|и Юстины съ Ястремскихъ[?], Побу|товъ[?], законныхъ супруговъ сынъ, ро|дившійся[?] тогожъ упомянутого выше|года Мая шестнадцатого дня въ с|Куровкѣ, Сатановскаго прихода", "Воспріемниками|были крестьяне:|Войцѣхъ Пѣнтакъ[?]|съ Антоніею Стани|слава Побуты[?] супругою"],
+   "data": "1905-05-16",
+   "data_aktu": "1905-05-17",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Józef", "Pobuta", "", "", "", ""],
+    ["ojciec", "Jan", "Pobuta", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Justyna", "Pobuta", "Jastrzemska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wojciech", "Pientak", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Pobuta", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Karta przedarta w miejscu imienia dziecka: widoczne tylko końcowe litery, imię Józef niepewne. Nazwisko dziecka (Побутовъ) – odczyt niepewny; niepewne także nazwisko panieńskie matki (Ястремскихъ) i nazwisko chrzestnego (Пѣнтакъ)."
+  }
+ ],
+ "inne": ""
+}

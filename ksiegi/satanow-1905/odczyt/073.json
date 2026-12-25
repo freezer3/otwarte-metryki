@@ -1,0 +1,106 @@
+{
+ "strony": [73, 74],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "159",
+   "str": [73, 74],
+   "margines": "Громосовъ[?]",
+   "kolumny": ["80", "", "21", "22"],
+   "tekst": ["Тысяча девятьсотъ пятого года авгус|та двадцать второго дня въ Сатановскомъ|Римско Католическомъ приходскомъ|Костелѣ окрещенъ младенецъ по имени|Іосифъ, ксендзомъ Іоанномъ Ладыго[?]|Настоятелемъ того Костела съ совер|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости Ми|хаила и Анны[?] съ Дындатовъ[?], Громо-|совъ[?], законныхъ супруговъ сынъ, родив|шійся тогоже упомянутого выше|года августа двадцать первого дня|въ д. Бубновкѣ[?], Сатановскаго прихода", "Воспріемниками|были крестьяне:|Петръ Дындюта[?]|съ Ядвигой Карла[?]|Петюра[?] супругою"],
+   "data": "1905-08-21",
+   "data_aktu": "1905-08-22",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Józef", "Gromos", "", "", "", ""],
+    ["ojciec", "Michał", "Gromos", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Gromos", "Dyndat", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Dyndiuta", "", "", "włościanin", ""],
+    ["chrzestna", "Jadwiga", "Petiura", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: Gromos (margines i kolumna rodziców), nazwiska panieńskiego matki (Dyndat), nazwisk chrzestnych (Dyndiuta, Petiura), a także imienia matki, imienia męża chrzestnej i nazwy wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "160",
+   "str": [73, 74],
+   "margines": "Мацировъ[?]",
+   "kolumny": ["", "80", "21", "22"],
+   "tekst": ["Тысяча девятьсотъ пятого года авгус|та двадцать второго дня въ Сатановскомъ|Римско Католическомъ приходскомъ|Костелѣ окрещенъ младенецъ по име|ни Езалія[?], ксендзомъ Іоанномъ|Ладыго[?] Настоятелемъ того Костела съ|совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости Нико|лая и Маріи съ Сохацкихъ[?], Маци|ровъ[?], законныхъ супруговъ дочь, ро|дившаяся тогоже упомянутого|выше года августа двадцать|первого дня, въ с. Иванковцахъ,|Сатановскаго прихода", "Воспріемниками|были крестьяне:|Петръ Дышкантъ[?]|съ Францишкой|Петра Стад|ника супругою"],
+   "data": "1905-08-21",
+   "data_aktu": "1905-08-22",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Ezalia", "Macir", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Macir", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Macir", "Sochacka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Dyszkant", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Stadnik", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewny odczyt: imię dziecka (Езалія, może Rozalia), nazwisko Macir (możliwe też Maszir), nazwisko panieńskie matki Sochacka, nazwisko chrzestnego Dyszkant."
+  },
+  {
+   "typ": "U",
+   "nr": "161",
+   "str": [73, 74],
+   "margines": "Ковянюковъ[?]",
+   "kolumny": ["81", "", "22", "24"],
+   "tekst": ["Тысяча девятьсотъ пятого года Авгус|та двадцать четвертого дня въ Сата|новскомъ Римско Католическомъ приход|скомъ Костелѣ окрещенъ младенецъ по|имени Венедиктъ, ксендзомъ Іоан|номъ Ладыго[?] Настоятелемъ того Костела|съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской волости|Ивана и Маргариты съ Рахатов|скихъ[?], Ковянюковъ[?], законныхъ суп|руговъ сынъ, родившійся тогоже|упомянутого выше года августа двад|цать второго дня, въ д. Борщовкѣ[?]|Сатановскаго прихода", "Воспріемниками|были крестьяне:|Антонъ Мад[...][?]|[...] съ Маріей|Гилярія[?] Босса[?]|супругою"],
+   "data": "1905-08-22",
+   "data_aktu": "1905-08-24",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Benedykt", "Kowianiuk", "", "", "", ""],
+    ["ojciec", "Jan", "Kowianiuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Małgorzata", "Kowianiuk", "Rachatowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Mad[...]", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Boss", "", "", "żona Hilarego", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko Kowianiuk (w kolumnie rodziców zapis mało czytelny), nazwisko panieńskie matki Rachatowska, imię męża chrzestnej i nazwisko Boss, nazwa wsi. Nazwisko chrzestnego, podzielone między dwa wiersze, odczytane tylko w części."
+  },
+  {
+   "typ": "U",
+   "nr": "162",
+   "str": [73, 74],
+   "margines": "Вирзюковъ[?]",
+   "kolumny": ["82", "", "23", "24"],
+   "tekst": ["Тысяча девятьсотъ пятого года авгус|та двадцать четвертого дня въ Сатанов|скомъ Римско Католическомъ приход|скомъ Костелѣ окрещенъ младенецъ|по имени Кароль[?], ксендзомъ [...]|Ладыго[?] Настоятелемъ того Костела съ со|вершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской волости Ива|на и Маріи съ Новонскихъ[?], Вирзюковъ[?], за|конныхъ супруговъ сынъ, родившійся|тогоже упомянутого выше года ав|густа[?] двадцать третьяго дня въ д. Бор|щовкѣ[?], Сатановскаго прихода", "Воспріемниками|были крестьяне:|Войцехъ[?] Пастер|накъ[?] съ Розаліей|Антона Свисто[?]|супругою"],
+   "data": "1905-08-23",
+   "data_aktu": "1905-08-24",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Karol", "Wirziuk", "", "", "", ""],
+    ["ojciec", "Jan", "Wirziuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Wirziuk", "Nowońska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Wojciech", "Pasternak", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Swisto", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Karta przedziurawiona i przetarta: imię księdza nieczytelne, słowo „августа” uszkodzone. Niepewny odczyt: imię dziecka Karol, nazwisko Wirziuk (w kolumnie rodziców możliwe też Wiryk), imię ojca, nazwisko panieńskie matki Nowońska, imię i nazwisko chrzestnego, nazwisko Swisto, nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "163",
+   "str": [73, 74],
+   "margines": "Величковъ",
+   "kolumny": ["", "81", "15", "28"],
+   "tekst": ["Тысяча девятьсотъ пятого года авгус|та двадцать восьмого дня въ Сатановскомъ|Римско Католическомъ приходскомъ|Костелѣ окрещенъ младенецъ по име|ни Марія, ксендзомъ Іоанномъ|Ладыго[?] Настоятелемъ того Костела|съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской волости|Константина и Елены[?] съ Бичевскихъ[?]|Величковъ, законныхъ супруговъ дочь,|родившаяся тогоже упомянутого|выше года августа пятнадца|того дня, въ д. Радковцахъ[?],|Сатановскаго прихода", "Воспріемниками|были крестьяне:|Станиславъ|Дзикъ[?] съ Маріей|Антона Быст|рицкаго[?] супругою"],
+   "data": "1905-08-15",
+   "data_aktu": "1905-08-28",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Maria", "Wieliczko", "", "", "", ""],
+    ["ojciec", "Konstanty", "Wieliczko", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Helena", "Wieliczko", "Biczewska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Stanisław", "Dzik", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Bystrzycka", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Karta przedziurawiona w imieniu ojca (Конст...нтина). Nazwisko zapisane tylko w dopełniaczu liczby mnogiej (Величковъ): możliwe Wieliczko lub Wieliczek. Niepewny odczyt: imię matki, jej nazwisko panieńskie Biczewska, nazwiska chrzestnych Dzik i Bystrzycka, nazwa wsi."
+  }
+ ],
+ "inne": ""
+}

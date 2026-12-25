@@ -1,0 +1,106 @@
+{
+ "strony": [60],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "",
+   "str": [60],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["Крестьянъ Кузьминской волости Викен|тія и Агнеты съ Гайдомаховъ[?], Трачев[?]|скихъ[?], законныхъ супруговъ сынъ, ро|дившійся тогожъ упомянутого|выше года, Іюня второго дня, въ с.|Журчинцахъ[?], Сатановскаго прихода", "Воспріемниками|были крестьяне:|Иванъ Ястржембскій[?]|съ Анастасіей Іоси|фа Камосы[?] супругой."],
+   "data": "1905-06-02",
+   "data_aktu": "",
+   "miejsce": "Żurczyńce",
+   "osoby": [
+    ["dziecko", "", "Traczewski", "", "", "syn Wincentego", ""],
+    ["ojciec", "Wincenty", "Traczewski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Agnieszka", "Traczewska", "Hajdomach", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Jastrzębski", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Kamosa", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Tylko prawa strona wpisu: brak numeru, imienia dziecka i daty chrztu (lewa strona nie została podana). Niepewne odczyty: nazwisko rodziców Traczewski, nazwisko panieńskie matki Hajdomach, nazwiska chrzestnych Jastrzębski i Kamosa, miejscowość Żurczyńce."
+  },
+  {
+   "typ": "U",
+   "nr": "",
+   "str": [60],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["Крестьянъ Юринецкой волости Марти|на и Гонораты съ Озимковъ[?], Шершу[?]|новъ[?], законныхъ супруговъ дочь, родив|шійся тогожъ упомянутого выше|года Іюня двѣнадцатого дня, въ с.|Куровкѣ, Сатановскаго прихода", "Воспріемниками|были крестьяне:|Казиміръ Одимокъ[?]|съ Агнессой Антона|Гудзимы[?] супругой."],
+   "data": "1905-06-12",
+   "data_aktu": "",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "", "Szerszun", "", "", "córka Marcina", ""],
+    ["ojciec", "Marcin", "Szerszun", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Honorata", "Szerszun", "Ozimek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kazimierz", "Odimok", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Hudzima", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Tylko prawa strona wpisu: brak numeru, imienia dziecka i daty chrztu (lewa strona nie została podana). Niepewne odczyty: nazwisko rodziców Szerszun, nazwisko panieńskie matki Ozimek, nazwiska chrzestnych Odimok (może Ozimok, to samo co panieńskie matki) i Hudzima."
+  },
+  {
+   "typ": "U",
+   "nr": "",
+   "str": [60],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["Крестьянъ Юринецкой волости Ива|на и Варвары съ Калитовъ[?], Новосельц[?]|кихъ[?], законныхъ супруговъ дочь, родив|шаяся тогожъ упомянутого выше|года, Іюня тринадцатого дня, въ д.|Войтовинѣ[?], Сатановскаго прихода", "Воспріемниками|были дворяне:|Іосифъ Уштовскій[?]|съ Генріетой Кри[?]|цкій[?] – дѣвицей"],
+   "data": "1905-06-13",
+   "data_aktu": "",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "", "Nowosielecka", "", "", "córka Jana", ""],
+    ["ojciec", "Jan", "Nowosielecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Barbara", "Nowosielecka", "Kalita", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Usztowski", "", "", "szlachcic", ""],
+    ["chrzestna", "Henrieta", "Krycka", "", "", "szlachcianka, panna", ""]
+   ],
+   "uwagi": "Tylko prawa strona wpisu: brak numeru, imienia dziecka i daty chrztu (lewa strona nie została podana). Niepewne odczyty: nazwisko rodziców Nowosielecki, nazwisko panieńskie matki Kalita, miejscowość Wojtowina; nazwiska chrzestnych Usztowski i Krycka bardzo niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "",
+   "str": [60],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["Крестьянъ Юринецкой волости|Ивана и Маріи съ Цецюровъ[?], Ницпановъ[?],|законныхъ супруговъ дочь, родившая|ся тогожъ упомянутого выше года|Іюня двѣнадцатого[?] дня, въ д. Буб[?]|новкѣ[?], Сатановскаго прихода", "Воспріемниками|были крестьяне:|Войцехъ Стецюкъ съ|Францишкой Іоси|фа Франзовскаго[?]|супругой"],
+   "data": "1905-06-12",
+   "data_aktu": "",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "", "Nicpan", "", "", "córka Jana", ""],
+    ["ojciec", "Jan", "Nicpan", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Nicpan", "Ceciura", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wojciech", "Steciuk", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Franzowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Tylko prawa strona wpisu: brak numeru, imienia dziecka i daty chrztu (lewa strona nie została podana). Dziura w papierze przy nazwie miejscowości; Bubnówka niepewna. Dzień urodzenia niepewny: 12 lub 19 czerwca. Nazwisko rodziców Nicpan i panieńskie matki Ceciura bardzo niepewne; nazwisko chrzestnej Franzowska niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "",
+   "str": [60],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["Крестьянъ Кузьминской волости|Викентія и Варвары Волянюковъ[?],|законн[...] супруговъ сынъ, родившій|ся тогожъ упомянутого выше года|Іюня семнадцатого дня, въ д. Бок[?]|іовкѣ[?], Сатановскаго прихода", "Воспріемниками|были крестьяне:|Людвикъ Драла[?] съ|Маріей Ивана Гов[?]|ника[?] супругой."],
+   "data": "1905-06-17",
+   "data_aktu": "",
+   "miejsce": "Bokijówka",
+   "osoby": [
+    ["dziecko", "", "Wolaniuk", "", "", "syn Wincentego", ""],
+    ["ojciec", "Wincenty", "Wolaniuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Barbara", "Wolaniuk", "", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Ludwik", "Drala", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Hownik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Tylko prawa strona wpisu: brak numeru, imienia dziecka i daty chrztu (lewa strona nie została podana). Nazwiska panieńskiego matki nie podano. Dziura w papierze w słowie «законныхъ». Niepewne odczyty: nazwisko rodziców Wolaniuk, nazwiska chrzestnych Drala i Hownik, miejscowość Bokijówka."
+  }
+ ],
+ "inne": ""
+}

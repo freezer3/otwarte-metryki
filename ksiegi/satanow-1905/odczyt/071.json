@@ -1,0 +1,106 @@
+{
+ "strony": [71, 72],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "154",
+   "str": [71, 72],
+   "margines": "Потопальницкій[?]",
+   "kolumny": ["79.", "\"", "8.", "15"],
+   "tekst": ["Тысяча девятьсотъ пятого года авгус|та пятнадцатого дня въ Сатановскомъ|Римско Католическомъ приходскомъ|Костелѣ окрещенъ младенецъ по имени|Брониславъ, ксендзомъ Іоанномъ Ладыго[?]|Настоятелемъ того Костела съ|совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости Фе|ликса и Анны съ Васильковскихъ Пто|потьницкихъ[?] законныхъ супруговъ сынъ,|родившійся тогоже упомянутого|выше года августа восьмого дня|въ сп.[?] Сатановѣ", "Воспріемниками|были крестьяне:|Ѳома Пшервор[?]|скій[?] съ Юліей Евге|нія[?] Овсяка суп|ругой."],
+   "data": "1905-08-08",
+   "data_aktu": "1905-08-15",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Bronisław", "Potopalnicki", "", "", "", ""],
+    ["ojciec", "Feliks", "Potopalnicki", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Anna", "Potopalnicka", "Wasilkowska", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Tomasz", "Przeworski", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Owsiak", "", "", "żona Eugeniusza", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: margines czytany „Потопальницкій”, kolumna rodziców „Птопотьницкихъ” (możliwe też Potopelnicki, Potocznicki). Niepewne nazwisko chrzestnego (Przeworski) oraz imię męża chrzestnej (Eugeniusz)."
+  },
+  {
+   "typ": "U",
+   "nr": "155",
+   "str": [71, 72],
+   "margines": "Михаспоковъ[?]",
+   "kolumny": ["\"", "76.", "16.", "17"],
+   "tekst": ["Тысяча девятьсотъ пятого года авгус|та семнадцатого дня въ Сатановскомъ|Римско Католическомъ приходскомъ Кос|телѣ окрещенъ младенецъ по имени Ма|рія, ксендзомъ Іоанномъ Ладыго[?] Насто|ятелемъ того Костела съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости Фран|циска и Софіи съ Кекеліовъ[?], Миха|споковъ[?], законныхъ супруговъ дочь, ро|дившаяся тогоже упомянутого|выше года августа шестнадцато|го дня, въ с. Сатановкѣ, Сата|новскаго прихода", "Воспріемниками|были крестьяне:|Романъ Паляса[?] съ|Анной Ѳомы Дусман[?]|скаго супругой"],
+   "data": "1905-08-16",
+   "data_aktu": "1905-08-17",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Maria", "Michaspok", "", "", "", ""],
+    ["ojciec", "Franciszek", "Michaspok", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Zofia", "Michaspok", "Kekel", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Roman", "Palasa", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Dusmańska", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: dziecka i rodziców (Michaspok, możliwe Michasiok lub Michaluk), panieńskiego matki (Kekel), chrzestnego (Palasa) i chrzestnej (Dusmańska)."
+  },
+  {
+   "typ": "U",
+   "nr": "156",
+   "str": [71, 72],
+   "margines": "Подгурская[?]",
+   "kolumny": ["\"", "77.", "16.", "18."],
+   "tekst": ["Тысяча девятьсотъ пятого года авгус|та восемнадцатого дня въ Сатановскомъ|Римско Католическомъ приходскомъ Кос|телѣ окрещенъ младенецъ по имени Анна,|ксендзомъ Іоанномъ Ладыго[?] Настояте|лемъ того Костела съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости Пет|ра и Анны съ Лисовыхъ[?], Подгур|скихъ, законныхъ супруговъ дочь, родив|шаяся тогоже упомянутого выше|года августа шестнадцатого дня,|въ с. Сатановкѣ, Сатановскаго прихода", "Воспріемниками|были крестьяне:|Николай Розенъ[?]|съ Ѳеклой Фран|циска Зимного[?]|супругой."],
+   "data": "1905-08-16",
+   "data_aktu": "1905-08-18",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Anna", "Podgurska", "", "", "", ""],
+    ["ojciec", "Piotr", "Podgurski", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Anna", "Podgurska", "Lisowa", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Mikołaj", "Rozen", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Zimna", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: panieńskiego matki (Лисовыхъ, możliwe Lisowy lub Lisowyk), chrzestnego (Rozen) i chrzestnej (Zimna). Końcówka nazwiska na marginesie niewyraźna."
+  },
+  {
+   "typ": "U",
+   "nr": "157",
+   "str": [71, 72],
+   "margines": "Жуковская",
+   "kolumny": ["\"", "78.", "21.", "21."],
+   "tekst": ["Тысяча девятьсотъ пятого года авгус|та двадцать первого дня въ Сатановскомъ|Римско Католическомъ приходскомъ|Костелѣ окрещенъ младенецъ по имени|Анна, ксендзомъ Іоанномъ Ладыго[?]|Настоятелемъ того Костела съ соверше[?]|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости|Николая и Маріи съ Новоселецкихъ[?],|Жуковскихъ, законныхъ супруговъ|дочь, родившаяся тогоже упомя|нутого[?] выше года августа двад|цать первого дня, въ с. Юринцахъ,|Сатановскаго прихода", "Воспріемниками|были крестьяне:|Мартинъ Дудзякъ[?]|съ Розаліей Ивана|Цымбалюка супру|гой"],
+   "data": "1905-08-21",
+   "data_aktu": "1905-08-21",
+   "miejsce": "Juryńce",
+   "osoby": [
+    ["dziecko", "Anna", "Żukowska", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Żukowski", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Maria", "Żukowska", "Nowosielecka", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Marcin", "Dudziak", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Cymbaluk", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Karta przedziurawiona, uszkodzone pojedyncze słowa. Niepewne nazwisko panieńskie matki (Nowosielecka, możliwe Nowosielska) i nazwisko chrzestnego (Dudziak)."
+  },
+  {
+   "typ": "U",
+   "nr": "158",
+   "str": [71, 72],
+   "margines": "Ястрембская[?]",
+   "kolumny": ["\"", "79.", "20", "21."],
+   "tekst": ["Тысяча девятьсотъ пятого года августа|двадцать первого дня въ Сатановскомъ Рим|ско Католическомъ приходскомъ[?] Косте|лѣ окрещенъ младенецъ по имени|Анна, ксендзомъ Іоанномъ Ладыго[?]|Настоятелемъ того Костела съ совер|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости Іоси|фа и Юзефы съ Войтюковъ[?], Ястрембс|кихъ, законныхъ супруговъ дочь, родив|шаяся тогоже упомянутого выше|года августа двадцатого дня, въ с.|Куровкѣ, Сатановскаго прихода", "Воспріемниками|были крестьяне:|Казиміръ Ницкій[?]|съ Анной Іосифа|Шегута[?] супру|гой."],
+   "data": "1905-08-20",
+   "data_aktu": "1905-08-21",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Anna", "Jastrzembska", "", "", "", ""],
+    ["ojciec", "Józef", "Jastrzembski", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Józefa", "Jastrzembska", "Wojtiuk", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Kazimierz", "Nicki", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Szeguta", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Karta przedziurawiona, uszkodzone pojedyncze słowa. Niepewne odczytanie: imię ojca (Józef), nazwisko panieńskie matki (Wojtiuk), nazwisko chrzestnego (Nicki) i chrzestnej (Szeguta)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [104, 105],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "234",
+   "str": [104, 105],
+   "margines": "Чернявскихъ[?].",
+   "kolumny": ["110", "", "17", "17"],
+   "tekst": ["Тысяча девятьсотъ пятого года Нояб|ря семнадцатого дня въ Сатановскомъ|Римско Католическомъ приходскомъ|Костелѣ окрещенъ младенецъ по имени|Антонъ, ксендзомъ Іоанномъ Ладыго,|Настоятелемъ того Костела съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости Ивана|и Марцелины съ Смотинскихъ[?], Чер|нявскихъ, законныхъ супруговъ сынъ,|родившійся того же упомянутого|выше года Ноября семнадцатого|дня въ с. Сатановкѣ, Сата|новскаго прихода", "Воспріемниками|были крестьяне:|Александръ Смо[?]|тинскій[?] съ Маріей|Василія Зимкаго[?]|супругою"],
+   "data": "1905-11-17",
+   "data_aktu": "1905-11-17",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Czerniawski", "", "", "", ""],
+    ["ojciec", "Jan", "Czerniawski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marcelina", "Czerniawska", "Smotińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Aleksander", "Smotiński", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Zimka", "", "", "żona Wasyla", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki i nazwiska chrzestnego (Смотинскій, może Слотинскій) oraz nazwiska chrzestnej (Зимкаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "235",
+   "str": [104, 105],
+   "margines": "Грудецкихъ[?].",
+   "kolumny": ["", "125", "17", "20"],
+   "tekst": ["Тысяча девятьсотъ пятого года Ноября|двадцатого дня въ Сатановскомъ Римско|Католическомъ приходскомъ Костелѣ|окрещенъ младенецъ по имени Екате|рина, ксендзомъ Іоанномъ Ладыго,|Настоятелемъ того Костела съ совер|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости Ви|кентія и Розаліи съ Бендарскихъ[?],|Грудецкихъ, законныхъ супруговъ|дочь, родившаяся того же упомя|нутого выше года Ноября сем|надцатого дня въ д. Исаковкѣ[?],|Сатановскаго прихода", "Воспріемниками|были крестьяне:|Иванъ Бендарскій[?]|съ Агнесою Іоси|фа Мазура|супругою"],
+   "data": "1905-11-17",
+   "data_aktu": "1905-11-20",
+   "miejsce": "Isakówka[?]",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Grudecka", "", "", "", ""],
+    ["ojciec", "Wincenty", "Grudecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Grudecka", "Bendarska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Bendarski", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Mazur", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem: „Выдана Спр. о рожд N 286 11/II 66[?]”; pod datami dopisano daty nowego stylu: 30/XI i 3/XII. Imię dziecka podkreślone. Niepewne odczytanie nazwiska panieńskiego matki i nazwiska chrzestnego (Бендарскій, może Бенярскій lub Беднарскій) oraz nazwy wsi (Исаковкѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "236",
+   "str": [104, 105],
+   "margines": "Чернявскихъ.",
+   "kolumny": ["", "126", "11", "21"],
+   "tekst": ["Тысяча девятьсотъ пятого года Нояб|ря двадцать первого дня въ Сатановскомъ|Римско Католическомъ приходскомъ|Костелѣ окрещенъ младенецъ по имени|Марцелина, ксендзомъ Іоанномъ Ладыго,|Настоятелемъ того Костела съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости|Франциска и Юзефы съ Фельштинскихъ,|Чернявскихъ, законныхъ супруговъ|дочь, родившаяся того же упомяну|того выше года Ноября одинадцатого|дня въ м. Сатановѣ", "Воспріемниками|были крестьяне:|Онуфрій Фельштин|скій съ Агнесою|Іосифа Калитая[?]|супругою"],
+   "data": "1905-11-11",
+   "data_aktu": "1905-11-21",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Marcelina", "Czerniawska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Czerniawski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Józefa", "Czerniawska", "Felsztyńska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Onufry", "Felsztyński", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Kalitaj", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska chrzestnej (Калитая, może Калита)."
+  },
+  {
+   "typ": "U",
+   "nr": "237",
+   "str": [104, 105],
+   "margines": "Бобѣевъ[?]",
+   "kolumny": ["111", "", "22", "24"],
+   "tekst": ["Тысяча девятьсотъ пятого года Нояб|ря двадцать четвертого дня въ Сатанов|скомъ Римско Католическомъ приходскомъ|Костелѣ окрещенъ младенецъ по имени|Іоаннъ, ксендзомъ Іоанномъ Ладыго,|Настоятелемъ того Костела съ сов[...]|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости|Владислава и Елисаветы съ|Яблонскихъ, Бобѣевъ[?], законныхъ|супруговъ сынъ, родившійся|того же упомянутого выше года|Ноября двадцать второго дня въ д. Кали[?]|новкѣ[?], Сатановскаго прихода", "Воспріемниками|были крестьянинъ|Войцехъ Зулинскій[?]|съ дворянкою Ане|ліей Усятовскою[?]"],
+   "data": "1905-11-22",
+   "data_aktu": "1905-11-24",
+   "miejsce": "Kalinówka[?]",
+   "osoby": [
+    ["dziecko", "Jan", "Bobiej", "", "", "", ""],
+    ["ojciec", "Władysław", "Bobiej", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Elżbieta", "Bobiej", "Jabłońska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wojciech", "Zuliński", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Usiatowska", "", "", "szlachcianka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska rodziny (Бобѣевъ, może Бобіевъ lub Бобчевъ), nazwisk obojga chrzestnych oraz nazwy wsi. Karta przedziurawiona, uszkodzone pojedyncze słowa."
+  },
+  {
+   "typ": "U",
+   "nr": "238",
+   "str": [104, 105],
+   "margines": "Вацловскихъ[?]",
+   "kolumny": ["", "127", "23", "24"],
+   "tekst": ["Тысяча девятьсотъ пятого года Нояб|ря двадцать четвертого дня въ Сатановскомъ|Римско Католическомъ приход[...]омъ Кос|телѣ окрещенъ младенецъ по имени Ане|лія, ксендзомъ Іоанномъ Ладыго Насто|ятелемъ того Костела съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской волости|Іосифа и Маріи съ Кухаровъ, Вацло[?]|в[...]ихъ, законныхъ супруговъ|дочь, родившаяся того же|упомянутого выше года Нояб|ря двадцать третьяго дня въ д.[?]|Борщовкѣ, Сатановскаго прихода", "Воспріемниками|были крестьяне:|Григорій Кухаръ|и Агнесса[?] Пет|ра Кидзы[?] суп|ругою"],
+   "data": "1905-11-23",
+   "data_aktu": "1905-11-24",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Wacłowska", "", "", "", ""],
+    ["ojciec", "Józef", "Wacłowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Wacłowska", "Kuchar", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Grzegorz", "Kuchar", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Kidza", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: w kolumnie rodziców uszkodzone przez dziurę w karcie, na marginesie czytane jako Вацловскихъ. Niepewne odczytanie nazwiska chrzestnej (Кидзы)."
+  }
+ ],
+ "inne": ""
+}

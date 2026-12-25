@@ -1,0 +1,86 @@
+{
+ "strony": [3, 4],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "1",
+   "str": [3, 4],
+   "margines": "Сѣковой.",
+   "kolumny": ["", "1.", "31 Декаб-|ря|1904 года.", "1."],
+   "tekst": ["Тысяча девятьсотъ пятаго года,|Января перваго дня, въ Сатано[...]|скомъ Римско-Католическомъ|Приходскомъ Костелѣ окреще[...]|младенецъ по имени Юлія,|Ксендзомъ Іоаномъ Ладыго[?]|Настоятелемъ того Кост[...]|ла, съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянки Анны Андреевой|Сѣкъ дочь, родившаяся тысяча девять-|сотъ четвертаго года, Декабря|тридцать перваго дня въ д.|Борщовкѣ, Сатановскаго прихода.", "Воспріемниками|были крестьяне:|Николай Гарникъ[?]|съ Францискою|Ивана Садоваго|супругою."],
+   "data": "1904-12-31",
+   "data_aktu": "1905-01-01",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Julia", "Sik", "", "", "", ""],
+    ["matka", "Anna", "Sik", "", "", "włościanka, córka Andrzeja", ""],
+    ["chrzestny", "Mikołaj", "Garnik", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Sadowa", "", "", "włościanka, żona Jana", ""]
+   ],
+   "uwagi": "Dziecko nieślubne: podana tylko matka. Na marginesie „Сѣковой”, w tekście „Сѣкъ” (możliwa też lekcja Siek). Nazwisko chrzestnego niepewne (Гарникъ lub podobnie). Prawy brzeg strony 3 uszkodzony, końce wierszy nieczytelne."
+  },
+  {
+   "typ": "U",
+   "nr": "2",
+   "str": [3, 4],
+   "margines": "Матусовъ",
+   "kolumny": ["1.", "", "30 Де-|кабря|1904 года.", "2"],
+   "tekst": ["Тысяча девятьсотъ пятаго|года, Января второго дня, въ|Сатановскомъ Римско-Като-|лическомъ Приходскомъ Кос-|телѣ окрещенъ младенецъ|по имени Михаилъ, Ксендзомъ|Іоанномъ Ладыго[?], Настоя-|телемъ того Костела, съ|совершеніемъ всѣхъ обря-|довъ таинства.", "Крестьянъ Кузьминской Волос-|ти Ивана и Агнессы съ Колосовъ[?],|Матусовъ, законныхъ супруговъ|сынъ, родившаяся тысяча де-|вятьсотъ четвертаго года|Декабря тридцатаго дня|въ с. Турчинцахъ[?], Сатановс-|каго прихода", "Воспріемниками|были крестьяне:|Иванъ Мазуръ съ|Маріею Басовой|вдовою."],
+   "data": "1904-12-30",
+   "data_aktu": "1905-01-02",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Michał", "Matus", "", "", "", ""],
+    ["ojciec", "Jan", "Matus", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Agnieszka", "Matus", "Kołos", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Mazur", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Bas", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Колосовъ lub Комосовъ). Nazwa miejscowości niepewna. Forma podstawowa nazwisk Matus i Bas odtworzona z form „Матусовъ”, „Басовой” (możliwe Basowa). W oryginale „сынъ, родившаяся”."
+  },
+  {
+   "typ": "U",
+   "nr": "3",
+   "str": [3, 4],
+   "margines": "Цѣсаковъ[?]",
+   "kolumny": ["", "2.", "3.", "3."],
+   "tekst": ["Тысяча девятьсотъ пятаго года,|Января третьяго дня, въ Сата-|новскомъ Римско-Католическомъ|Приходскомъ Костелѣ окреще[...]|младенецъ по имени Магда-|лена, Ксендзомъ Іоан[...]|Ладыго[?], Настоятелемъ [...]|Костела, съ совершеніемъ [...]|обрядовъ таинства.", "Крестьянъ Юринецкой во-|лости Игнатія и Маріи|съ Озимковъ[?], Цѣсиковъ[?],|законныхъ супруговъ дочь, ро-|дившаяся тогожъ упомяну-|[...] выше года, Января|третьяго дня, въ с. Куро-|вкѣ, Сатановскаго прихода", "Воспріемниками|были крестьяне:|Иванъ Побута|съ Валеріею Ми-|хаила Цѣсика[?]|супругою."],
+   "data": "1905-01-03",
+   "data_aktu": "1905-01-03",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Magdalena", "Cisik", "", "", "", ""],
+    ["ojciec", "Ignacy", "Cisik", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Cisik", "Ozimek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Pobuta", "", "", "włościanin", ""],
+    ["chrzestna", "Waleria", "Cisik", "", "", "włościanka, żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie raczej „Цѣсаковъ”, w kolumnie rodziców „Цѣсиковъ”, u chrzestnej „Цѣсика” (możliwe Cisak, Ciesik). Nazwisko panieńskie matki niepewne (Озимковъ lub Озямковъ). Strona 3 oddarta z prawej, część słów utracona; na stronie 4 dziura przy oprawie."
+  },
+  {
+   "typ": "U",
+   "nr": "4",
+   "str": [3, 4],
+   "margines": "Лисовыковъ",
+   "kolumny": ["2.", "", "4.", "5."],
+   "tekst": ["Тысяча девятьсотъ пя[...]|года, Января пятаго дня, въ [...]|новскомъ Римско-Кат[...]|Приходскомъ Косте[...]|младенецъ по имени [...]|Ксендзомъ Іоанномъ [...]|Настоятелемъ того [...]|съ совершеніемъ всѣхъ обр[...]", "Крестьянъ Юринецкой волос-|ти Іосифа и Анны съ Зарич-[?]|ныхъ Лисовыковъ, законныхъ|супруговъ сынъ, родившійся|тогожъ упомянутаго вы-|ше года, Января четвер-|таго дня въ д. Ксенжовкѣ[?],|Сатановскаго Прихода.", "Воспріемниками|были крестьяне:|Мартинъ Мар-|чевскій съ Юзефою|Ивана Лисо-|выка супру-|гою."],
+   "data": "1905-01-04",
+   "data_aktu": "1905-01-05",
+   "miejsce": "Ksienżówka",
+   "osoby": [
+    ["dziecko", "", "Lisowyk", "", "", "", ""],
+    ["ojciec", "Józef", "Lisowyk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Lisowyk", "Zaryczna", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marcin", "Marczewski", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Lisowyk", "", "", "włościanka, żona Jana", ""]
+   ],
+   "uwagi": "Imię dziecka (syn) utracone: strona 3 oddarta z prawej, widoczny tylko ślad pierwszej litery. Nazwisko panieńskie matki niepewne (Заричныхъ lub Зариныхъ). Nazwa miejscowości niepewna."
+  }
+ ],
+ "inne": ""
+}

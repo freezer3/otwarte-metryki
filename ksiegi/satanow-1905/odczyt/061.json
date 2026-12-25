@@ -1,0 +1,105 @@
+{
+ "strony": [61, 62],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "129",
+   "str": [61, 62],
+   "margines": "Лотковскихъ[?]",
+   "kolumny": ["\"", "65", "15", "19"],
+   "tekst": ["Тысяча девятьсотъ пятого года Іюня|девятнадцатого дня въ Сатановскомъ Римс|ко Католическомъ приходскомъ Костелѣ|окрещенъ младенецъ по имени Элеонора,|ксендзомъ Іоанномъ Лодыго, Настояте|лемъ того Костела съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости Миха|ила и Анели съ Михасевичовъ[?], Лот[?]|ковскихъ, законныхъ супруговъ дочь, ро|дившаяся тогоже упомянутого|выше года Іюня пятнадцатого|дня, въ с. Иванковцахъ, Сатановскаго прихода", "Воспріемниками|были крестьяне:|Николай Михасе|вичъ[?] съ Анеліей Ан|тона Скобузинскаго[?]|супругой."],
+   "data": "1905-06-15",
+   "data_aktu": "1905-06-19",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Eleonora", "Lotkowska", "", "", "", ""],
+    ["ojciec", "Michał", "Lotkowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Aniela", "Lotkowska", "Michasiewicz", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Michasiewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Skobuzińska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: Лотковскихъ lub Лонковскихъ/Лынковскихъ (Lotkowski / Lonkowski / Łynkowski). Niepewne także nazwisko Michasiewicz oraz nazwisko chrzestnej (Skobuziński lub Skoluziński)."
+  },
+  {
+   "typ": "U",
+   "nr": "130",
+   "str": [61, 62],
+   "margines": "Сабадаховъ[?]",
+   "kolumny": ["\"", "66", "19", "19"],
+   "tekst": ["Тысяча девятьсотъ пятого года Іюня де|вятнадцатого дня въ Сатановскомъ Римско|Католическомъ приходскомъ Костелѣ|окрещенъ младенецъ по имени Анеля,|ксендзомъ Іоанномъ Лодыго Настоя|телемъ того Костела съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости Іоси|фа и Магдалены съ Закшевскихъ[?], Сабада|ховъ, законныхъ супруговъ дочь, родив|шаяся тогоже упомянутого выше|года, Іюня девятнадцатого дня, въ д.|Ксенцовкѣ[?], Сатановскаго прихода", "Воспріемниками|были дворяне:|Мечеславъ Остров[?]|скій съ Анеліей|Унятовской[?]"],
+   "data": "1905-06-19",
+   "data_aktu": "1905-06-19",
+   "miejsce": "Ksencowka",
+   "osoby": [
+    ["dziecko", "Aniela", "Sabadach", "", "", "", ""],
+    ["ojciec", "Józef", "Sabadach", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Magdalena", "Sabadach", "Zakszewska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mieczysław", "Ostrowski", "", "", "szlachcic", ""],
+    ["chrzestna", "Aniela", "Uniatowska", "", "", "szlachcianka", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie mniej wyraźne, odczytane w zgodzie z kolumną rodziców. Niepewne: nazwisko panieńskie matki (Zakszewska), nazwiska chrzestnych (Ostrowski; Uniatowska lub Ulatowska) i nazwa wsi (Ксенцовка lub Ксендзовка)."
+  },
+  {
+   "typ": "U",
+   "nr": "131",
+   "str": [61, 62],
+   "margines": "Заіончковъ",
+   "kolumny": ["65", "\"", "2 Ок|тября|1903 го|да", "20"],
+   "tekst": ["Тысяча девятьсотъ пятого года Іюня двад|цатого дня въ Сатановскомъ Римско|Католическомъ приходскомъ Костелѣ|окрещенъ младенецъ по имени Фаддѣй[?],|ксендзомъ Іоанномъ Лодыго Насто|ятелемъ того Костела съ соверше|ніемъ всѣхъ обрядовъ таинства", "Дворянъ Калишской[?] губерніи Ивана-|Ѳеодора и Ядвиги-Елисаветы урожден|Брокъ[?], Заіончковъ, законныхъ супру|говъ сынъ, родившійся Тысяча девять|сотъ третьяго года Октября|второго дня, въ м. Сатановѣ", "Воспріемниками|были дворяне:|Викентій Броква[?]|съ Софіей Кази|міра Романскаго[?]|супругой"],
+   "data": "1903-10-02",
+   "data_aktu": "1905-06-20",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Tadeusz", "Zajączek", "", "", "", ""],
+    ["ojciec", "Jan Teodor", "Zajączek", "", "", "szlachcic", "gubernia kaliska"],
+    ["matka", "Jadwiga Elżbieta", "Zajączek", "Brok", "", "szlachcianka", "gubernia kaliska"],
+    ["chrzestny", "Wincenty", "Brokwa", "", "", "szlachcic", ""],
+    ["chrzestna", "Zofia", "Romańska", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Dziecko urodzone 2 października 1903, ochrzczone dopiero w 1905. Nazwisko Заіончковъ może odpowiadać formie Zajączek lub Zajączkow(ski). Niepewne: nazwisko panieńskie matki (Брокъ / Брокль / Брокенъ) i nazwisko chrzestnego (Броква / Брокка), być może to samo nazwisko; niepewne też Romański i nazwa guberni."
+  },
+  {
+   "typ": "U",
+   "nr": "132",
+   "str": [61, 62],
+   "margines": "Величковой",
+   "kolumny": ["\"", "67", "28", "29"],
+   "tekst": ["Тысяча девятьсотъ пятого года Іюня|двадцать девятого дня въ Сатановскомъ|Римско Католическомъ приходскомъ|Костелѣ окрещенъ по имени Паулина,|ксендзомъ Іоанномъ Лодыго Настоятелемъ|того Костела съ соверше[...]|всѣхъ обрядовъ таинства", "Крестьянки Кузьминской волости|Анны Величковой дочь, родившаяся|тогоже упомянутого выше года,|Іюня двадцать восьмого дня, въ д.|Бонцовкѣ[?], Сатановскаго прихода", "Воспріемниками|были крестьяне:|Михаилъ Свицкій[?]|съ Францишкой Иг|натія Ковонскаго[?]|супругой"],
+   "data": "1905-06-28",
+   "data_aktu": "1905-06-29",
+   "miejsce": "Boncowka",
+   "osoby": [
+    ["dziecko", "Paulina", "Wieliczko", "", "", "", ""],
+    ["matka", "Anna", "Wieliczko", "", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Świcki", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Kowońska", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Dziecko nieślubne, ojca nie podano. Karta uszkodzona (dziura i rozdarcie) w tekście o chrzcie i pod nazwą wsi. Nazwa wsi bardzo niepewna. Niepewne nazwiska chrzestnych: Свицкій lub Свирскій; Ковонскаго lub Новонскаго. Nazwisko matki Величкова może odpowiadać także formie Wieliczek."
+  },
+  {
+   "typ": "U",
+   "nr": "133",
+   "str": [61, 62],
+   "margines": "Сабадаховъ",
+   "kolumny": ["66", "\"", "2", "3"],
+   "tekst": ["Тысяча девятьсотъ пятого года Іюля|третьяго дня въ Сатановском[...] Римско|Католическомъ приходскомъ Кос|телѣ окрещенъ младенецъ по имени|Антонъ, ксендзомъ Іоанномъ|Лодыго Настоятелемъ того Костела|съ совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости Андрея|Іос[?][...] и Агнесы[?] Іосифовой[?] Сабадаховъ,|законныхъ супруговъ сынъ, родившійся то|гоже упомянутого выше года Іюля|второго дня, въ д. Ксенцовкѣ[?], Сатанов|скаго прихода", "Воспріемниками|были дворяне:|Фаддѣй Петровиц[?]|кій съ Маріей Пет|ровицкой[?]"],
+   "data": "1905-07-02",
+   "data_aktu": "1905-07-03",
+   "miejsce": "Ksencowka",
+   "osoby": [
+    ["dziecko", "Antoni", "Sabadach", "", "", "", ""],
+    ["ojciec", "Andrzej", "Sabadach", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Sabadach", "", "", "córka Józefa", "gmina Juryńce"],
+    ["chrzestny", "Tadeusz", "Pietrowicki", "", "", "szlachcic", ""],
+    ["chrzestna", "Maria", "Pietrowicka", "", "", "szlachcianka", ""]
+   ],
+   "uwagi": "Karta uszkodzona (dziura): imię ojcowskie Andrzeja nieczytelne, zaczyna się prawdopodobnie od Іос-. Niepewne: imię i imię ojcowskie matki, nazwisko chrzestnych (Pietrowicki lub Pietrożycki) oraz nazwa wsi, ta sama co we wpisie 130. Nazwiska panieńskiego matki nie podano."
+  }
+ ],
+ "inne": ""
+}

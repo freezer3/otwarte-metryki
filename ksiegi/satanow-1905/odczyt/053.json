@@ -1,0 +1,106 @@
+{
+ "strony": [53, 54],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "114",
+   "str": [53, 54],
+   "margines": "Кудзмановскихъ[?]",
+   "kolumny": ["", "58", "26", "27"],
+   "tekst": ["Тысяча девятьсотъ пятого года Мая двадцать|седьмого дня въ Сатановскомъ Римско Католичес|комъ Приходскомъ окрещенъ младенецъ по имени|Анеля[?], Ксендзомъ Іоанномъ Лодыго, Настояте|лемъ того Костела съ совершеніемъ всѣхъ|обрядовъ Таинства.", "Крестьянъ Юринецкой волости Матеуша|и Гонораты съ Середовъ[?], Кудзмановскихъ[?], закон|ныхъ супруговъ дочь, родившаяся того же|упомянутого выше года Мая двадцать|шестого дня въ д Войтовинѣ[?], Сатановскаго прихода", "Воспріемниками|были крестьяне:|Казиміръ Мазуръ съ Ва|леріею Кудзмановскою[?]", ""],
+   "data": "1905-05-26",
+   "data_aktu": "1905-05-27",
+   "miejsce": "Wojtowina[?]",
+   "osoby": [
+    ["dziecko", "Aniela", "Kudzmanowska", "", "", "", ""],
+    ["ojciec", "Mateusz", "Kudzmanowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Honorata", "Kudzmanowska", "Sereda", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kazimierz", "Mazur", "", "", "włościanin", ""],
+    ["chrzestna", "Waleria", "Kudzmanowska", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Odczyt nazwiska Kudzmanowski niepewny (możliwe Kuźmanowski lub Kudmanowski); niepewne też imię dziecka (Aniela), nazwisko panieńskie matki (Sereda) i nazwa wsi. W tekście chrztu brak słowa „Костелѣ”."
+  },
+  {
+   "typ": "U",
+   "nr": "115",
+   "str": [53, 54],
+   "margines": "Свинсицкъ[?]",
+   "kolumny": ["57", "", "26", "28"],
+   "tekst": ["Тысяча девятьсотъ пятого года Мая двадцать|восьмого дня въ Сатановскомъ Римско Католичес|комъ Приходскомъ Костелѣ окрещенъ младенецъ по|имени Карлъ[?], Ксендзомъ Іоанномъ Лодыго, Нас|тоятелемъ того Костела съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости Антона и|Розаліи съ Здрочихъ[?], Свинсихъ[?], закон|ныхъ супруговъ сынъ, родившійся того же|упомянутого выше года Мая двадцать|шестого дня въ д Борщовкѣ, Сатановскаго прихода", "Воспріемниками|были крестьяне:|Іосифъ Огнѣвскій[?]|съ Анастасіею Карла[?]|Лихвы[?] супругою.", ""],
+   "data": "1905-05-26",
+   "data_aktu": "1905-05-28",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Karol[?]", "Swinsicki[?]", "", "", "", ""],
+    ["ojciec", "Antoni", "Swinsicki[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Swinsicka[?]", "Zdrocha[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Ogniewski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Lichwa[?]", "", "", "żona Karola[?]", ""]
+   ],
+   "uwagi": "Nazwisko rodziny bardzo niepewne: na marginesie jakby „Свинсицкъ”, w kolumnie rodziców krótsza forma, jakby „Свинсихъ” (możliwe też Свинскихъ). Niepewne również imię dziecka, nazwisko panieńskie matki oraz nazwiska chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "116",
+   "str": [53, 54],
+   "margines": "Побутовъ[?]",
+   "kolumny": ["", "59", "25", "29"],
+   "tekst": ["Тысяча девятьсотъ пятого года Мая|двадцать девятого дня въ Сатановскомъ|Римско Католическомъ приходскомъ Кос|телѣ окрещенъ младенецъ по имени|Эмилія, ксендзомъ Іоанномъ Лодыго|Настоятелемъ того Костела съ совер|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской волости,|Андрея и Констанціи съ Садовыхъ,|Побутовъ[?] законныхъ супруговъ дочь,|родившаяся того же упомянуто|го выше года Мая двадцать|пятого дня въ д. Борщовкѣ, Сатанов|скаго прихода", "Воспріемниками|были крестьяне:|Иванъ Садовый съ|Юзефою, Павла|Чернявскаго супру|гою.", ""],
+   "data": "1905-05-25",
+   "data_aktu": "1905-05-29",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Emilia", "Pobuta[?]", "", "", "", ""],
+    ["ojciec", "Andrzej", "Pobuta[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Konstancja", "Pobuta[?]", "Sadowa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Sadowy", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Czerniawska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko rodziny zapisane tylko w dopełniaczu liczby mnogiej („Побутовъ”); forma podstawowa Pobuta lub Pobut niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "117",
+   "str": [53, 54],
+   "margines": "Крезелевскихъ[?]",
+   "kolumny": ["", "60", "14", "29"],
+   "tekst": ["Тысяча девятьсотъ пятого года Мая двад|цать девятого дня въ Сатановскомъ Римско|Католическомъ приходскомъ Костелѣ окре|щенъ младенецъ двухъ именъ: Антонина –|Доминика, ксендзомъ Іоан[...] [...]ды|го, Настоятелемъ того Костела съ соверше|ніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Кузьминской волости,|Николая и Маріи съ Иваницкихъ[?],|Крезелевскихъ[?], законныхъ супруговъ|дочь, родившаяся того же упомяну|того выше года, Мая четырнад|цатого дня, въ с. Турчинцахъ, Сата|новскаго прихода.", "Воспріемниками|были крестьяне:|Антонъ Вольскій[?]|съ Пелагіею Лявен[?]|товскою[?].", ""],
+   "data": "1905-05-14",
+   "data_aktu": "1905-05-29",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Antonina Dominika", "Krezelewska[?]", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Krezelewski[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Krezelewska[?]", "Iwanicka[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Wolski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Pelagia", "Lawentowska[?]", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Karta przedarta, uszkodzone imię i nazwisko księdza. Niepewny odczyt nazwiska rodziny (Krezelewski), nazwiska panieńskiego matki i nazwisk chrzestnych (Wolski lub Welski; Lawentowska lub podobnie)."
+  },
+  {
+   "typ": "U",
+   "nr": "118",
+   "str": [53, 54],
+   "margines": "Волянювъ[?]",
+   "kolumny": ["58", "", "26", "29"],
+   "tekst": ["Тысяча девятьсотъ пятого года Мая|двадцать девятого дня въ Сатан[...]|Римско Католическомъ приходскомъ Кос|телѣ окрещенъ младенецъ по имени|Антонъ, ксендзомъ Іоанномъ Лодыго, Нас|тоятелемъ того Костела съ соверше|ніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Кузьминской волости|[...] и Аполоніи Воляню[?]|ковъ[?], законныхъ супруговъ сынъ, родив|шійся того же упомянутого выше|года Мая двадцать шестого дня,|въ д Борщовкѣ, Сатановскаго прихода", "Воспріемниками|были крестьяне:|Матеушъ Велич[?]|ка[?] съ Паулиною,|Каспра Костосы[?]|супругою.", ""],
+   "data": "1905-05-26",
+   "data_aktu": "1905-05-29",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Wolaniuk[?]", "", "", "", ""],
+    ["ojciec", "", "Wolaniuk[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Apolonia", "Wolaniuk[?]", "", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mateusz", "Wieliczka[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Kostosa[?]", "", "", "żona Kacpra", ""]
+   ],
+   "uwagi": "Karta przedarta: imię ojca nieczytelne (widoczna tylko końcówka, jakby „-ма”). Nazwisko rodziny niepewne: na marginesie jakby „Волянювъ”, w kolumnie rodziców „Воляню|ковъ” lub podobnie. Nazwiska panieńskiego matki nie widać. Nazwiska chrzestnych niepewne."
+  }
+ ],
+ "inne": ""
+}

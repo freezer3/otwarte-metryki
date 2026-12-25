@@ -1,0 +1,87 @@
+{
+ "strony": [13, 14],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "21",
+   "str": [13, 14],
+   "margines": "Телинскихъ",
+   "kolumny": ["\"", "9.", "20. Декабря 1904 года", "30."],
+   "tekst": ["Тысяча девятьсотъ пятаго года,|Января тридцатаго дня, въ Са|тановскомъ Римско-Католи-|ческомъ Приходскомъ Косте-|лѣ окрещенъ младенецъ по име-|ни Аполонія, Ксендзомъ Іоан|номъ Ладыго, Настоятелемъ|того Костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Юринецкой воло-|сти Антона и Франциски|съ Щегельскихъ, Телинскихъ,|законныхъ супруговъ дочь, родив-|шаяся Тысяча девятьсотъ|четвертаго года, Декабря|двадцатаго дня въ с. Звер-|ховцахъ Сатановскаго При-|хода.", "Воспріемника-|ми были кресть-|яне: Іосифъ Са-|вицкій съ Юзе-|фою Щегельс-|кою."],
+   "data": "1904-12-20",
+   "data_aktu": "1905-01-30",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Apolonia", "Telińska", "", "", "", ""],
+    ["ojciec", "Antoni", "Teliński", "", "", "włościanin", "gmina Jurińce"],
+    ["matka", "Franciszka", "Telińska", "Szczegielska", "", "włościanka", "gmina Jurińce"],
+    ["chrzestny", "Józef", "Sawicki", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Szczegielska", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Urodzona w grudniu 1904, ochrzczona w styczniu 1905. Nazwisko na marginesie mniej wyraźne, możliwe też Темнскихъ/Телинскихъ; w kolumnie rodziców Телинскихъ."
+  },
+  {
+   "typ": "U",
+   "nr": "22",
+   "str": [13, 14],
+   "margines": "Зёмбовъ",
+   "kolumny": ["\"", "10.", "28.", "30."],
+   "tekst": ["Тысяча девятьсотъ пятаго го|да, Января тридцатаго дня,|въ Сатановскомъ Римско-Ка-|толическомъ Приходскомъ|Костелѣ окрещенъ младенецъ|по имени Анна, Ксендзомъ|Іоанномъ Ладыго, Настояте-|лемъ того Костела, съ соверше-|ніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Кузьминской во-|лости Лаврентія и Роза-|ліи съ Кошалковъ[?], Зёмбовъ,|законныхъ супруговъ дочь,|родившаяся тогожъ упо-|мянутаго выше года, Ян-|варя двадцать восьма-|го дня въ д. Борщовкѣ Са-|тановскаго Прихода.", "Воспріемни-|ками были крес-|тьяне: Варфо-|ломей Кошалка[?]|съ Еленою Ѳомы[?]|Волянина[?] суп-|ругою."],
+   "data": "1905-01-28",
+   "data_aktu": "1905-01-30",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Anna", "Ziomb", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Ziomb", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Ziomb", "Koszałka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Bartłomiej", "Koszałka", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Wolanin", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Nazwisko Зёмбовъ może odpowiadać polskiemu Ziąb/Zięba. Niepewny odczyt nazwiska panieńskiego matki i chrzestnego (Кошалка) oraz imienia i nazwiska męża chrzestnej (Ѳома Волянинъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "23",
+   "str": [13, 14],
+   "margines": "Вѣличковъ",
+   "kolumny": ["\"", "11.", "29.", "30."],
+   "tekst": ["Тысяча девятьсотъ пятаго го-|да, Января тридцатаго дня, въ|Сатановско Римско-Католи-|ческомъ Приходскомъ Костелѣ|окрещенъ младенецъ по имени|Юлія, Ксендзомъ Іоанномъ Лады-|го, Настоятелемъ того Косте-|ла съ совершеніемъ всѣхъ обря-|довъ таинства.", "Крестьянъ Кузьминской|волости Ивана и Агнес-|сы Вѣличковъ, законныхъ|супруговъ дочь, родившая-|ся тогожъ упомянута-|го выше года, Января двад-|цать девятаго дня въ д.|Борщовкѣ Сатановска-|го Прихода.", "Воспріемни|ками были крес-|тьяне: Андрій|Волянинъ[?] съ|Варварою|Повойскою[?]."],
+   "data": "1905-01-29",
+   "data_aktu": "1905-01-30",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Julia", "Wieliczko", "", "", "", ""],
+    ["ojciec", "Jan", "Wieliczko", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Agnieszka", "Wieliczko", "", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Andrzej", "Wolanin", "", "", "włościanin", ""],
+    ["chrzestna", "Barbara", "Powojska", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Prawdopodobnie bliźnięta z wpisem nr 24 (ci sami rodzice, ta sama data i miejsce urodzenia), choć tekst tego nie mówi. Nazwiska panieńskiego matki nie podano. Forma podstawowa nazwiska niepewna: Wieliczko lub Wieliczek. Niepewny odczyt nazwisk chrzestnych: Волянинъ, Повойскою (możliwe też Повольскою)."
+  },
+  {
+   "typ": "U",
+   "nr": "24",
+   "str": [13, 14],
+   "margines": "Вѣличковъ",
+   "kolumny": ["\"", "12.", "29.", "30."],
+   "tekst": ["Тысяча девятьсотъ пятаго год[...]|Января тридцатаго дня, въ Са-|тановскомъ Римско-Католи-|ческомъ Приходскомъ Косте|лѣ окрещенъ младенец[...]|имени Агнесса, Ксендзом[...]|Іоанномъ Ладыго, Настоя|телемъ того Костела съ|совершеніемъ всѣхъ обря|довъ таинства.", "[...]тьянъ Кузьминской|волости Ивана и Агнес-|сы Величковъ, законныхъ|супруговъ дочь, родивша-|яся тогожъ упомяну-|[...]го выше года, Янва-|ря двадцать девята-|го дня въ д. Борщовкѣ|Сатановскаго Прихода", "Воспріемни-|ками были крес-|тьяне: Іосифъ|Думанскій[?]|съ Маріею|Оленичевою[?]."],
+   "data": "1905-01-29",
+   "data_aktu": "1905-01-30",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Wieliczko", "", "", "", ""],
+    ["ojciec", "Jan", "Wieliczko", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Agnieszka", "Wieliczko", "", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Dumański", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Olenicz", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Prawdopodobnie bliźnięta z wpisem nr 23 (ci sami rodzice, ta sama data i miejsce urodzenia), choć tekst tego nie mówi. Na marginesie Вѣличковъ, w kolumnie rodziców Величковъ. Forma podstawowa nazwiska niepewna: Wieliczko lub Wieliczek. Nazwiska panieńskiego matki nie podano. Niepewny odczyt nazwisk chrzestnych: Думанскій (możliwe też Думанскій/Гуманскій), Оленичевою. Karta uszkodzona przy zszyciu i podklejona, część liter zasłonięta."
+  }
+ ],
+ "inne": ""
+}

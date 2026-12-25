@@ -1,0 +1,87 @@
+{
+ "strony": [11, 12],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "17",
+   "str": [11, 12],
+   "margines": "Кидовъ",
+   "kolumny": ["11.", "\"", "24.", "24."],
+   "tekst": ["Тысяча девятьсотъ пятаго|года, Января двадцать чет-|вертаго дня, въ Сатановс-|комъ Римско Католическомъ|Приходскомъ Костелѣ окре-|щенъ младенецъ по имени|Іосифъ, Ксендзомъ Іоан-|номъ Ладыго, Настояте-|лемъ того Костела, съ совер-|шеніемъ всѣхъ обрядовъ та-|инства.", "Крестьянъ Юринецкой волос-|ти Николая и Анны Кидовъ,|законныхъ супруговъ сынъ,|родившійся тогожъ|упомянутаго выше года|Января двадцать чет-|вертаго дня дня въ|д. Борщовкѣ, Сата|новскаго Прихода.", "Воспріемни-|ками были крес-|тьяне: Иг-|натій Во-|лянинъ съ|Анною Юхо-|вою"],
+   "data": "1905-01-24",
+   "data_aktu": "1905-01-24",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Józef", "Kidów", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Kidów", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Kidów", "", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Ignacy", "Wolanin", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Juchów", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko rodowe matki nie podane. Nazwisko „Кидовъ” może odpowiadać formie Kid; „Юховою” – formie Juch. Słowo „дня” napisane dwukrotnie."
+  },
+  {
+   "typ": "U",
+   "nr": "18",
+   "str": [11, 12],
+   "margines": "Дрогихъ",
+   "kolumny": ["\"", "7.", "24.", "25."],
+   "tekst": ["Тысяча девятьсотъ пятаго|года, Января двадцать пятаго|дня, въ Сатановскомъ Римско-|Католическомъ Приходскомъ|Костелѣ окрещенъ младе-|нецъ по имени Кароли-|на Ксендзомъ Іоанномъ|Ладыго Настоятелемъ|того Костела съ соверше-|ніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Кузьминс-|кой волости Ивана|и Анастазіи съ Ко-|шалковъ[?] Дрогихъ, за-|конныхъ супруговъ|дочь, родившійся то-|гожъ упомянутаго|выше года, Января|двадцать четверта-|го дня въ с. Радковцахъ[?] Сата-|новскаго Прихода.", "Воспріемни-|ками были|крестьяне:|Карлъ Кошал-|ка[?] съ Маріею|Онофрея Ви-|рыка[?] Суп-|ругою."],
+   "data": "1905-01-24",
+   "data_aktu": "1905-01-25",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Karolina", "Drogi", "", "", "", ""],
+    ["ojciec", "Jan", "Drogi", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anastazja", "Drogi", "Koszałka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Karol", "Koszałka", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Wiryk", "", "", "żona Onufrego", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko rodowe matki i chrzestnego (Кошалка), nazwisko chrzestnej (Вирыка – Wiryk lub Wiryka), nazwa wsi (Радковцы). Nazwisko dziecka w formie „Дрогихъ”, mianownik niepewny (Drogi lub Drohich)."
+  },
+  {
+   "typ": "U",
+   "nr": "19",
+   "str": [11, 12],
+   "margines": "Войцѣховскихъ",
+   "kolumny": ["\"", "8.", "23.", "30."],
+   "tekst": ["Тысяча девятьсотъ пятаго го-|да, Января тридцатаго дня,|въ Сатановскомъ Римско-|Католическомъ Приходс-|комъ Костелѣ окрещенъ мла-|денецъ по имени Марія[?]|Ксендзомъ Іоанномъ Ладыго|Настоятелемъ того Косте-|ла съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Куявской[?]|волости, Каменецкаго|Уѣзда Іосифа и Миха-|лины съ Гельштенскихъ[?]|Войцѣховскихъ, закон-|[...] супруговъ дочь, родив-|шаяся тогожъ упомя-|нутаго выше года, Ян-|варя двадцать третьяго|дня въ м. Сатановѣ.", "Воспріемни-|ками были|крестьяне:|Карлъ Роль-|скій[?] съ Сте-|фаніею Рын-|ницкою[?]."],
+   "data": "1905-01-23",
+   "data_aktu": "1905-01-30",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Maria", "Wojciechowska", "", "", "", ""],
+    ["ojciec", "Józef", "Wojciechowski", "", "", "włościanin", "powiat kamieniecki"],
+    ["matka", "Michalina", "Wojciechowska", "Gelszteńska", "", "włościanka", "powiat kamieniecki"],
+    ["chrzestny", "Karol", "Rolski", "", "", "włościanin", ""],
+    ["chrzestna", "Stefania", "Rynnicka", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Karta uszkodzona: rozdarcie przy końcu imienia dziecka (Марія) i na początku wiersza w kolumnie rodziców. Niepewne odczyty: nazwisko rodowe matki (Гельштенскихъ), nazwiska chrzestnych (Рольскій, Рынницкою), nazwa gminy (Куявской)."
+  },
+  {
+   "typ": "U",
+   "nr": "20",
+   "str": [11, 12],
+   "margines": "Юховъ",
+   "kolumny": ["12.", "\"", "24", "30."],
+   "tekst": ["Тысяча девятьсотъ п[...]та[...]|года, Января тридцатаго|дня, въ Сатановскомъ Рим-|ско-Католическомъ Приход-|скомъ Костелѣ окрещенъ|младенецъ по имени Ста-|ниславъ, Ксендзомъ Іо-|анномъ Ладыго, Настоя-|телемъ того Костела съ|совершеніемъ всѣхъ обрядовъ та-|инства.", "[...]тьянъ Кузьминской|волости Викентія и|Маріи съ Колосовъ[?]|Юховъ, законныхъ супруговъ|сынъ, родившійся то-|гожъ упомянутаго выше|года, Января двадцать|четвертаго дня въ с. Тур-|чинцахъ[?] Сатановскаго|прихода.", "Воспріемни-|ками были|Крестьяне:|Филиппъ Ко-|лоса[?] съ Ма-|ріею Коло-|совой[?]"],
+   "data": "1905-01-24",
+   "data_aktu": "1905-01-30",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Juchów", "", "", "", ""],
+    ["ojciec", "Wincenty", "Juchów", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Juchów", "Kolosa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Filip", "Kolosa", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Kolosa", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Karta uszkodzona: rozdarcie w pierwszym wierszu obu stron. Niepewne odczyty: nazwisko rodowe matki i chrzestnych (Колоса; możliwe też Komosa), nazwa wsi (Турчинцы). Nazwisko „Юховъ” może odpowiadać formie Juch."
+  }
+ ],
+ "inne": ""
+}

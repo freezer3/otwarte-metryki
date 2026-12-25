@@ -1,0 +1,106 @@
+{
+ "strony": [95, 96],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "214",
+   "str": [95, 96],
+   "margines": "Цицюровъ[?]",
+   "kolumny": ["104", "", "7", "19"],
+   "tekst": ["Тысяча девятьсотъ пятаго года Ок|тября девятнадцатого дня въ Сатанов|скомъ Римско Католическомъ приход|скомъ Костелѣ окрещенъ младенецъ по|имени Францискъ ксендзомъ Іоан|номъ Лодыго[?] Настоятелемъ того Костела съ|совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости Мар|тина и Анны съ Возняковъ[?], Цицюровъ[?]|законныхъ супруговъ сынъ, родившійся|тогоже упомянутого выше года|Октября седьмого дня, въ д Бубнов|кѣ[?], Сатановскаго прихода", "Воспріемниками|были крестьяне:|Мацѣй[?] Бурый[?]|съ Еленою[?] Якова|Цицюры[?] супругою"],
+   "data": "1905-10-07",
+   "data_aktu": "1905-10-19",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Ciciura", "", "", "", ""],
+    ["ojciec", "Marcin", "Ciciura", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Ciciura", "Woźniak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Maciej", "Bury", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Ciciura", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska Ciciura (Цицюровъ) na marginesie i w tekście, nazwiska panieńskiego matki (Woźniak), nazwy wsi (Bubnówka) oraz imion i nazwisk chrzestnych (Maciej Bury, Helena)."
+  },
+  {
+   "typ": "U",
+   "nr": "215",
+   "str": [95, 96],
+   "margines": "Моцеровъ[?]",
+   "kolumny": ["105", "", "16", "22"],
+   "tekst": ["Тысяча девятьсотъ пятаго года Октяб|ря двадцать второго дня въ Сатановскомъ|Римско Католическомъ приходскомъ Кос|телѣ окрещенъ младенецъ по имени Па|велъ, ксендзомъ Іоанномъ Лодыго[?] Нас|тоятелемъ того Костела съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости Михаила[?]|и Агнесы съ Ковитовъ[?], Моцеровъ[?],|законныхъ супруговъ сынъ, родившійся|тогоже упомянутого выше года|Октября шестнадцатого дня въ с|Иванковцахъ, Сатановскаго прихода", "Воспріемниками|были крестьяне:|Петръ[?] Дышкантъ[?]|съ Маріей Игна|тія Витка[?] суп|ругою"],
+   "data": "1905-10-16",
+   "data_aktu": "1905-10-22",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Paweł", "Mocer", "", "", "", ""],
+    ["ojciec", "Michał", "Mocer", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Mocer", "Kowit", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Dyszkant", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Witek", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska Mocer (Моцеровъ), imienia ojca (Michał), nazwiska panieńskiego matki (Kowit) oraz chrzestnych (Piotr Dyszkant, Witek lub Witka)."
+  },
+  {
+   "typ": "U",
+   "nr": "216",
+   "str": [95, 96],
+   "margines": "Гребелюковъ[?]",
+   "kolumny": ["", "111", "25", "26"],
+   "tekst": ["Тысяча девятьсотъ пятаго года Октября|двадцать шестого дня въ Сатановскомъ Рим|ско Католическомъ приходскомъ Косте|лѣ окрещенъ младенецъ по имени Ан|на ксендзомъ Іоанномъ Лодыго[?] Насто|ятелемъ того Костела съ совершені|емъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости, Григо|рія и Розаліи съ Явныхъ[?], Гребелю|ковъ[?], законныхъ супруговъ дочь, родив|шаяся тогоже упомянутого выше|года Октября двадцать пятого|дня, въ с. Куровкѣ[?], Сатановскаго прихода", "Воспріемниками|были крестьяне:|Иванъ Пенкаль[?]|съ Розаліей Авгус|тина Пѣлехатаго[?]|супругою"],
+   "data": "1905-10-25",
+   "data_aktu": "1905-10-26",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Anna", "Grebeluk", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Grebeluk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Grebeluk", "Jawny", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Penkal", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Pielechaty", "", "", "żona Augustyna", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska Grebeluk (Гребелюковъ), nazwiska panieńskiego matki (съ Явныхъ), nazwy wsi (Kurówka) oraz nazwisk chrzestnych (Penkal, Pielechaty)."
+  },
+  {
+   "typ": "U",
+   "nr": "217",
+   "str": [95, 96],
+   "margines": "Иловяковъ[?]",
+   "kolumny": ["", "112", "18", "27"],
+   "tekst": ["Тысяча девятьсотъ пятаго года Октября|двадцать седьмого дня въ Сатановскомъ|Римско Католическомъ приходскомъ|Костелѣ окрещенъ младенецъ по имени|Аделя, ксендзомъ Іоанно[...] Лодыго[?]|Настоятелемъ того Костела съ совер|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости Николая|и Каролины съ Садовскихъ, Иловяковъ[?],|законныхъ супруговъ дочь, родившаяся|тогоже упомянутого выше года Ок|тября восемнадцатого дня, въ м. Сатановѣ", "Воспріемниками|были крестьяне:|Марціянъ[?] Касилай[?]|съ Маргаритой|Петра[?] Ивовицкаго[?] супругою"],
+   "data": "1905-10-18",
+   "data_aktu": "1905-10-27",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Adela", "Iłowiak", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Iłowiak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Karolina", "Iłowiak", "Sadowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marcjan", "Kasiłaj", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Iwowicka", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska Iłowiak (Иловяковъ; pierwsza litera niejasna, możliwe też np. Głowiak) oraz chrzestnych (Marcjan Kasiłaj, Iwowicka, imię męża Piotr). Karta przedarta, ubytek w wierszu z nazwiskiem księdza i w dacie urodzenia."
+  },
+  {
+   "typ": "U",
+   "nr": "218",
+   "str": [95, 96],
+   "margines": "Гуцаловъ[?]",
+   "kolumny": ["106", "", "24", "28"],
+   "tekst": ["Тысяча девятьсотъ пятаго года Октября|двадцать восьмого дня въ Сат[...]скомъ|Римско Католическомъ приходской[?]|Костелѣ окрещенъ младенецъ по имени|Касп[?]іянъ[?] ксендзомъ Іоанномъ Лоды|го[?] Настоятелемъ того Костела съ совер|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости Казиміра и Пет|рунели[?] съ Конековъ[?], Гуцаловъ[?], законныхъ|супруговъ сынъ, родившійся тогоже упомя|нутого выше года Октября двадцать четвер|того дня въ с. Сатановкѣ, Сатановскаго прихода", "Воспріемниками|были крестьяне:|Станиславъ Подгурскій съ|Розаліей Петра Вишнев[?]|скаго супругою"],
+   "data": "1905-10-24",
+   "data_aktu": "1905-10-28",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Kasjan", "Gucał", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Gucał", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Petronela", "Gucał", "Koniek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Stanisław", "Podgórski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Wiszniewska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewny odczyt imienia dziecka (Каспіянъ? – może Kasjan lub Kasper), nazwiska Gucał (Гуцаловъ), imienia matki (Petronela), jej nazwiska panieńskiego (Koniek) i nazwiska chrzestnej (Wiszniewska). Karta przedarta, ubytki w tekście. Przy prawym brzegu strony 95 drobny nieczytelny dopisek pionowy."
+  }
+ ],
+ "inne": ""
+}

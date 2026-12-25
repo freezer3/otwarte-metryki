@@ -1,0 +1,106 @@
+{
+ "strony": [55],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "",
+   "str": [55],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["Крестьянъ Юринецкой волости Матеуша|и Гонораты съ Середовъ[?], Кудмановскихъ[?], закон|ныхъ супруговъ дочь, родившаяся тогожъ|упомянутого выше года Мая двадцать|шестого дня въ д. Волтовинъ[?], Сатановскаго прихода", "Воспріемниками|были крестьяне:|Казимиръ Мазуръ съ Ва|леріею Кудмановского[?]", ""],
+   "data": "1905-05-26",
+   "data_aktu": "",
+   "miejsce": "Wołtowin [?]",
+   "osoby": [
+    ["dziecko", "", "Kudmanowska", "", "", "", ""],
+    ["ojciec", "Mateusz", "Kudmanowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Honorata", "Kudmanowska", "Sereda", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kazimierz", "Mazur", "", "", "włościanin", ""],
+    ["chrzestna", "Waleria", "Kudmanowska", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Tylko prawa strona wpisu; brak lewej strony z numerem, imieniem dziecka (córka) i datą chrztu. Niepewny odczyt nazwisk Kudmanowski (może Kudlanowski lub podobnie) i Sereda oraz nazwy wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "",
+   "str": [55],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["Крестьянъ Кузьминской волости Антона и|Розаліи съ Дрочихъ[?], Свистихъ[?], закон|ныхъ супруговъ сынъ, родившійся тогожъ|упомянутого выше года Мая двадцать|шестого дня въ д. Борщовкѣ, Сатановскаго прихода", "Воспріемниками|были крестьяне:|Іосифъ Ольвинскій[?]|съ Анастасіею Карла[?]|Лихвы[?] супругою.", ""],
+   "data": "1905-05-26",
+   "data_aktu": "",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "", "Swisty [?]", "", "", "", ""],
+    ["ojciec", "Antoni", "Swisty [?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Swisty [?]", "Droczy [?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Olwiński [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Lichwa [?]", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Tylko prawa strona wpisu; brak lewej strony z numerem, imieniem dziecka (syn) i datą chrztu. Odczyt nazwiska rodziców, nazwiska panieńskiego matki i nazwisk chrzestnych bardzo niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "",
+   "str": [55],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["Крестьянъ Кузьминской волости,|Андрея и Констанціи съ Садовыхъ,|Полужовъ[?] законныхъ супруговъ дочь,|родившаяся тогожъ упомянуто|го выше года Мая двадцать|пятого дня въ д. Борщовкѣ, Сатанов|скаго прихода", "Воспріемниками|были крестьяне:|Иванъ Садовый съ|Юзефою, Павла|Чернявскаго супру|гою.", ""],
+   "data": "1905-05-25",
+   "data_aktu": "",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "", "Poluż [?]", "", "", "", ""],
+    ["ojciec", "Andrzej", "Poluż [?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Konstancja", "Poluż [?]", "Sadowa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Sadowy", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Czerniawska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Tylko prawa strona wpisu; brak lewej strony z numerem, imieniem dziecka (córka) i datą chrztu. Niepewny odczyt nazwiska rodziców (Полужовъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "",
+   "str": [55],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["Крестьянъ Кузьминской волости,|Николая и Маріи съ Иваницкихъ,|Крыжевскихъ[?], законныхъ супруговъ|дочь, родившаяся тогожъ упомяну|того выше года, Мая четырнад|цатого дня въ с. Турчинцахъ, Сата|новскаго прихода.", "Воспріемниками|были крестьяне:|Антонъ Вольскій[?]|съ Пелагіею Лявен[?]|товскою.", ""],
+   "data": "1905-05-14",
+   "data_aktu": "",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "", "Kryżewska [?]", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Kryżewski [?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Kryżewska [?]", "Iwanicka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Wolski [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Pelagia", "Lawentowska [?]", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Tylko prawa strona wpisu; brak lewej strony z numerem, imieniem dziecka (córka) i datą chrztu. Niepewny odczyt nazwiska rodziców i nazwisk chrzestnych. Karta uszkodzona (dziura) przy początku wiersza 5."
+  },
+  {
+   "typ": "U",
+   "nr": "",
+   "str": [55],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["Крестьянъ Кузьминской волости|Мар[...]на[?] и Аполоніи Велян[?]|ковъ[?], законныхъ супруговъ сынъ, родив|шійся тогожъ упомянутого выше|года Мая двадцать шестого дня,|въ д. Борщовкѣ, Сатановскаго прихода", "Воспріемниками|были крестьяне:|Матеушъ Велян[?]|ка[?] съ Паулиною,|Каспра Костосы[?]|супругою.", ""],
+   "data": "1905-05-26",
+   "data_aktu": "",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "", "Welanka [?]", "", "", "", ""],
+    ["ojciec", "Mar[...]", "Welanka [?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Apolonia", "Welanka [?]", "", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mateusz", "Welanka [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Kostosa [?]", "", "", "żona Kaspra", ""]
+   ],
+   "uwagi": "Tylko prawa strona wpisu; brak lewej strony z numerem, imieniem dziecka (syn) i datą chrztu. Imię ojca uszkodzone dziurą w karcie (może Marcin lub Marian). Nazwiska panieńskiego matki nie podano. Niepewny odczyt nazwiska rodziców i nazwiska męża chrzestnej."
+  }
+ ],
+ "inne": ""
+}

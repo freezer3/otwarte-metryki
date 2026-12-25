@@ -1,0 +1,106 @@
+{
+ "strony": [110, 111],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "249",
+   "str": [110, 111],
+   "margines": "Груде[?]цкій[?]",
+   "kolumny": ["115", "", "29", "30"],
+   "tekst": ["Тысяча девятьсотъ пятого года Ноября|тридцатого дня въ Сатановскомъ Рим|ско Католическомъ приходскомъ Косте|лѣ окрещенъ младенецъ по имени Ни|колай, ксендзомъ Іоанномъ Лодыго[?]|Настоятелемъ того Костела съ совер|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости, Ма|цѣя и Розаліи съ Яблонскихъ[?], Грудец|кихъ[?], законныхъ супруговъ сынъ, родив|шійся тогоже упомянутого вы|ше года Ноября двадцать девятого|дня, въ д. Жагилевкѣ[?], Сатанов|скаго прихода", "Воспріемниками|были крестьяне:|Николай Грудец|кій[?] съ Маріею|Викентія Яблон|скаго супругою"],
+   "data": "1905-11-29",
+   "data_aktu": "1905-11-30",
+   "miejsce": "Żagilówka",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Grudecki", "", "", "", ""],
+    ["ojciec", "Maciej", "Grudecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Grudecka", "Jabłońska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Grudecki", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Jabłońska", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Grudecki, możliwe Gródecki lub podobne; nazwisko panieńskie matki (Jabłońska) i nazwa wsi (Żagilówka) odczytane z wątpliwością."
+  },
+  {
+   "typ": "U",
+   "nr": "250",
+   "str": [110, 111],
+   "margines": "Стефанскій[?]",
+   "kolumny": ["116", "", "7 Нояб|ря", "1"],
+   "tekst": ["Тысяча девятьсотъ пятого года Декаб|ря первого дня въ Сатановскомъ Римско|Католическомъ приходскомъ Костелѣ|окрещенъ младенецъ по имени Фло|ріанъ, ксендзомъ Іоанномъ Лодыго[?]|Настоятелемъ того Костела съ совер|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Сарновской волости, Пет|ра и Антонины съ Лозинскихъ[?], Сте|фанскихъ, законныхъ супруговъ сынъ,|родившійся тогоже упомянутого|выше года Ноября седьмого дня,|въ д. Александровкѣ, Сатанов|скаго прихода", "Воспріемниками|были дворяне:|Іосифъ Звиногрод|кій[?] съ Іозефою|Урбанскою[?]"],
+   "data": "1905-11-07",
+   "data_aktu": "1905-12-01",
+   "miejsce": "Aleksandrówka",
+   "osoby": [
+    ["dziecko", "Florian", "Stefański", "", "", "", ""],
+    ["ojciec", "Piotr", "Stefański", "", "", "włościanin", "gmina Sarnów"],
+    ["matka", "Antonina", "Stefańska", "Łozińska", "", "włościanka", "gmina Sarnów"],
+    ["chrzestny", "Józef", "Zwinogrodzki", "", "", "szlachcic", ""],
+    ["chrzestna", "Józefa", "Urbańska", "", "", "szlachcianka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Łozińska) oraz nazwiska chrzestnych (Zwinogrodzki, Urbańska) odczytane z wątpliwością; zapis nazwiska na marginesie niewyraźny."
+  },
+  {
+   "typ": "U",
+   "nr": "251",
+   "str": [110, 111],
+   "margines": "Колтова[?]",
+   "kolumny": ["", "135", "30 Но|ября", "2"],
+   "tekst": ["Тысяча девятьсотъ пятого года Декабря|второго дня въ Сатановскомъ Римско Като|лическомъ приходскомъ Костелѣ окрещенъ|младенецъ по имени Анна, ксендзомъ|Іоанномъ Лодыго[?] Настоятелемъ|того Костела съ совершеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ Юринецкой волости, Мар|тина и Евелины[?] съ Зызаковъ[?], Кол|товъ[?], законныхъ супруговъ дочь,|родившаяся тогоже упомяну|того выше года Ноября трид|цатого дня, въ д. Колтовщинѣ[?], Са|тановскаго прихода", "Воспріемниками|были крестьяне:|Павелъ Слущинскій[?]|съ Розаліею|Ивана Яблонскаго[?]|супругою"],
+   "data": "1905-11-30",
+   "data_aktu": "1905-12-02",
+   "miejsce": "Kołtowszczyzna",
+   "osoby": [
+    ["dziecko", "Anna", "Kołtow", "", "", "", ""],
+    ["ojciec", "Marcin", "Kołtow", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Ewelina", "Kołtow", "Zyzak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Paweł", "Słuszczyński", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Jabłońska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Kołtow, możliwe Kołt, Kowtun lub podobne); wątpliwe także: imię matki, jej nazwisko panieńskie (Zyzak), nazwa wsi oraz nazwiska chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "252",
+   "str": [110, 111],
+   "margines": "Повгуновъ[?]",
+   "kolumny": ["117", "", "6", "6"],
+   "tekst": ["Тысяча девятьсотъ пятого года Де|кабря шестого дня въ Сатановскомъ Рим|ско Католическомъ приходскомъ Костелѣ|окрещенъ младенецъ по имени [...]|ксендзомъ Іоанномъ Лодыго[?] Настояте|лемъ того Костела съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости, Павла|и Михалины съ Галецкихъ[?], Повгуновъ[?],|законныхъ супруговъ сынъ, родившій|ся тогоже упомянутого выше го|да Декабря шестого дня, въ д. Бубнов|кѣ[?], Сатановскаго прихода", "Воспріемниками|были крестьяне:|Адамъ Цѣцвѣра[?]|съ Анною Іосифа|Ковтатюка[?] суп|ругою"],
+   "data": "1905-12-06",
+   "data_aktu": "1905-12-06",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "", "Powgun", "", "", "", ""],
+    ["ojciec", "Paweł", "Powgun", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Michalina", "Powgun", "Galecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Adam", "Cicwira", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Kowtatiuk", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Imię dziecka (chłopiec) nieczytelne z powodu dziury w karcie. Nazwisko dziecka bardzo niepewne (Powgun, możliwe Towgun, Tobgun lub podobne); wątpliwe także nazwisko panieńskie matki, nazwiska chrzestnych i nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "253",
+   "str": [110, 111],
+   "margines": "Сикорский[?]",
+   "kolumny": ["", "136", "6", "11"],
+   "tekst": ["Тысяча девятьсотъ пятого года Декабря|одинадцатого дня въ Сатановскомъ Рим[?]|ско Католическомъ приходскомъ Костелѣ|окрещенъ младенецъ по имени Марія|ксендзомъ Іоанномъ Лодыго[?] Настоятелемъ|того Костела съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости|[...] и Агнесы съ Сикорскихъ[?], Си|корскихъ[?], законныхъ супруговъ дочь, родив|шаяся тогоже упомянутого выше года|Декабря шестого дня, въ с. Иванковцахъ,|Сатановскаго прихода", "Воспріемниками|были крестьяне:|Мацѣй Сикорскій[?]|съ Агнесою Іосифа|Сикорскаго[?] супругою"],
+   "data": "1905-12-06",
+   "data_aktu": "1905-12-11",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Maria", "Sikorska", "", "", "", ""],
+    ["ojciec", "", "Sikorski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Sikorska", "Sikorska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Maciej", "Sikorski", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Sikorska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Imię ojca uszkodzone przez dziurę w karcie, nieczytelne. Nazwisko Sikorski niepewne (możliwe Sokorski, Sochorski lub podobne); to samo nazwisko zapisane jako panieńskie matki i u chrzestnych."
+  }
+ ],
+ "inne": ""
+}

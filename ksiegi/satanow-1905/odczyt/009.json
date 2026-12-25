@@ -1,0 +1,87 @@
+{
+ "strony": [9, 10],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "13",
+   "str": [9, 10],
+   "margines": "Сохацкихъ",
+   "kolumny": ["8", "", "7", "11"],
+   "tekst": ["Тысяча девятьсотъ пятаго го|да, Января одинадцатаго дня,|въ Сатановскомъ Римско-|Католическомъ Приходс|комъ Костелѣ окрещенъ мла-|денецъ по имени Станис-|лавъ, Ксендзомъ Іоанномъ|Ладыго, Настоятелемъ то-|го Костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Юринецкой во|лости Ивана и Ядвиги|Сохацкихъ, законныхъ|супруговъ ~~[...]~~ сынъ, родив-|шійся тогожъ упо|мянутаго выше го-|да Января седьмого|дня въ м. Сатановѣ", "Воспріемни-|ками были крес-|тьяне:|Викентій|Марчевскій[?] съ|Юзефою Со-|хацкой."],
+   "data": "1905-01-07",
+   "data_aktu": "1905-01-11",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Stanisław", "Sochacki", "", "", "", ""],
+    ["ojciec", "Jan", "Sochacki", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Jadwiga", "Sochacka", "", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Wincenty", "Marczewski", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Sochacka", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki nie podane. Nazwisko chrzestnego (Marczewski) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "14",
+   "str": [9, 10],
+   "margines": "Карасёвъ",
+   "kolumny": ["9", "", "11", "13"],
+   "tekst": ["Тысяча девятьсотъ пята|го года, Января тринадца-|таго дня въ Сатановскомъ|Римско-Католическомъ При-|ходскомъ Костелѣ окрещенъ|младенецъ по имени Ан-|тонъ Ксендзомъ Іоанномъ|Ладыго, Настоятелемъ то-|го Костела съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой|волости Ивана и Ма-|ріи съ Лисовыковъ, Ка-|расёвъ, законныхъ суп-|руговъ сынъ, родившій|ся тогожъ упомя-|нутаго выше года,|Января одинадцата-|го дня въ д. Клиновкѣ[?]|Сатановскаго Прихода.", "Воспріем-|никами бы-|ли кресть|яне: Нико-|димъ Войтко[?]|съ Розаліею Іо-|сифа Мазур-|кевича суп-|ругою."],
+   "data": "1905-01-11",
+   "data_aktu": "1905-01-13",
+   "miejsce": "Klinówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Karasiow", "", "", "", ""],
+    ["ojciec", "Jan", "Karasiow", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Maria", "Karasiow", "Lisowyk", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Nikodem", "Wojtko", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Mazurkiewicz", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska chrzestnego (Войтко) i nazwy wsi (Клиновка). Nazwisko dziecka i rodziców w formie Карасёвъ, możliwa też forma podstawowa Karaś."
+  },
+  {
+   "typ": "U",
+   "nr": "15",
+   "str": [9, 10],
+   "margines": "Винярскихъ",
+   "kolumny": ["", "6", "17", "18"],
+   "tekst": ["Тысяча девятьсотъ пятаго|года, Января восемнадца-|таго дня, въ Сатановскомъ|Римско-Католическомъ|Приходскомъ Костелѣ|окрещенъ младенецъ по|имени Юзефа, Ксен[...]|Іоанномъ Ладыго, Настоя|телемъ того Костела съ|совершеніемъ всѣхъ обрядовъ та|инства.", "Крестьянъ Юринецкой|волости Петра и Роза|ліи съ Лисовыковъ, Ви-|нярскихъ законныхъ|супруговъ дочь, родивша-|яся тогожъ упомянутаго|выше[?] года, января сем-|надцатаго дня въ с. Са-|тановкѣ, Сатановскаго|Прихода.", "Воспріемника|ми были кресть-|яне: Іосифъ Би-|гняк[?] съ Розаліею|Ивана Фран-|зовскаго супру-|гою"],
+   "data": "1905-01-17",
+   "data_aktu": "1905-01-18",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Winiarska", "", "", "", ""],
+    ["ojciec", "Piotr", "Winiarski", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Rozalia", "Winiarska", "Lisowyk", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Józef", "Bigniak", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Franzowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Karta rozdarta, ubytek tekstu w słowie „Ксендзомъ” i uszkodzone słowo „выше”. Nazwisko chrzestnego (Бигняк) odczytane bardzo niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "16",
+   "str": [9, 10],
+   "margines": "Дындаловъ",
+   "kolumny": ["10", "", "23", "24"],
+   "tekst": ["Тысяча девятьсотъ пята[...]да,|Января двадцать четвер|таго дня, въ Сатановскомъ|Римско-Католическомъ При|ходскомъ Костелѣ окрещенъ|младенецъ по имени Иванъ[?],|Ксендзомъ Іоан. Ладыго, Нас|тоятелемъ того Костела съ|совершеніемъ всѣхъ обрядовъ|таинства.", "[...]тьянъ Юринецкой|волости Петра и Агне[?]|сы съ Нѣвядовъ[?], Дын-|даловъ, законныхъ супру|говъ сынъ, родившійся|тогожъ упомянута-|го выше года, Января|двадцать третьяго дня|въ д. Бубновкѣ Сатановс-|каго прихода.", "Воспріемни|ками были крес-|тьяне: Іосифъ|Чечевичъ[?] съ|Агатою|Антона Гу|дыма супру|гою."],
+   "data": "1905-01-23",
+   "data_aktu": "1905-01-24",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Jan", "Dyndał", "", "", "", ""],
+    ["ojciec", "Piotr", "Dyndał", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Agnieszka", "Dyndał", "Niewiad", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Józef", "Czeczewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Agata", "Hudyma", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Karta uszkodzona, ubytki na początku tekstu w obu kolumnach. Imię dziecka poprawiane, odczyt Иванъ niepewny. Niepewne także: nazwisko panieńskie matki (Нѣвядовъ), imię matki i nazwisko chrzestnego (Чечевичъ)."
+  }
+ ],
+ "inne": ""
+}

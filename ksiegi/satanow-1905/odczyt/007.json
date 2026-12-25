@@ -1,0 +1,87 @@
+{
+ "strony": [7, 8],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "9",
+   "str": [7, 8],
+   "margines": "Колодзѣёвъ",
+   "kolumny": ["5", "", "6", "9"],
+   "tekst": ["Тысяча девятьсотъ пятаго года,|Января девятаго дня, въ Сата|новскомъ Римско-Католичес-|комъ Приходскомъ Костелѣ|окрещенъ младенецъ по име-|ни Іосифъ, Ксендзомъ|Іоанномъ Ладыго, Настояте|лемъ того Костела, съ соверше-|ніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Юринецкой волости|Николая и Агнессы съ Павли-|шиныхъ[?] Колодзѣёвъ закон-|ныхъ супруговъ сынъ, родив-|шійся тогожъ упомяну-|таго выше года, Янва-|ря шестого дня въ д.|Войтовинѣ[?] Саганов-|скаго Прихода.", "Воспріемни-|ками были крес-|тьяне: Іосифъ|Калита съ|Агнессою Пет-|ра Новосилец-|каго супругою"],
+   "data": "1905-01-06",
+   "data_aktu": "1905-01-09",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Józef", "Kołodziej", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Kołodziej", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Kołodziej", "Pawliszyn", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Kalita", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Nowosielecka", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Imię dziecka poprawiane, napisane grubszym pismem. Niepewne odczytanie nazwiska panieńskiego matki (Павлишиныхъ) i nazwy miejscowości (Войтовинѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "10",
+   "str": [7, 8],
+   "margines": "Зіомбаковъ",
+   "kolumny": ["", "5", "8", "9"],
+   "tekst": ["Тысяча девятьсотъ пятаго го-|да, Января девятаго дня, въ|Сатановскомъ Римско-Ка|толическомъ Приходскомъ|Костелѣ окрещенъ младе-|нецъ по имени Марія,|Ксендзомъ Іоанномъ Лады-|го, Настоятелемъ того Кос-|тела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Кузьминс-|кой волости Исидора и|Розаліи Зіомбаковъ, за-|конныхъ супруговъ дочь,|родившаяся тогожъ|упомянутаго выше|года, Января восмого|дня въ с. Турчинцахъ|Сатановскаго При-|хода.", "Воспріемника-|ми были кресть|яне: Каетанъ|Дроній[?] съ|Розаліею Да-|ніила Зіом-|бака супру-|гою."],
+   "data": "1905-01-08",
+   "data_aktu": "1905-01-09",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Maria", "Ziombak", "", "", "", ""],
+    ["ojciec", "Izydor", "Ziombak", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Ziombak", "", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kajetan", "Droni", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Ziombak", "", "", "żona Daniela", ""]
+   ],
+   "uwagi": "Na marginesie litera „м” w nazwisku dopisana nad wierszem. Nazwisko panieńskie matki nie podane. Niepewne odczytanie nazwiska chrzestnego (Дроній)."
+  },
+  {
+   "typ": "U",
+   "nr": "11",
+   "str": [7, 8],
+   "margines": "Чевычовъ[?]",
+   "kolumny": ["6", "", "9", "9"],
+   "tekst": ["Тысяча девятьсотъ пятаго|года, Января девятаго дня, въ|Сатановскомъ Римско-Като-|лическомъ Приходскомъ Кос-|телѣ окрещенъ младенецъ|по имени Адольфъ, Ксенд-|зомъ Іоанномъ Ладыго, Нас-|тоятелемъ того Ко[...]|съ совершеніемъ всѣхъ обря-|довъ таинства.", "Крестьянъ Юринецкой|волости Степана и|Францишки съ Пѣлю-|ховъ[?], Чечевичовъ[?], закон-|ныхъ супруговъ сынъ,|родившійся тогожъ|упомянутаго выше го-|[...] Января девятаго|дня въ д. Бубновкѣ|Сатановскаго Прихода.", "Воспріемника-|ми были крестья-|не: Иванъ Пѣлюхъ[?]|съ Емиліею|Станислава|Войталюка[?]|супругою"],
+   "data": "1905-01-09",
+   "data_aktu": "1905-01-09",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Adolf", "Czeczewicz", "", "", "", ""],
+    ["ojciec", "Szczepan", "Czeczewicz", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Czeczewicz", "Pieluch", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Pieluch", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia", "Wojtaluk", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Karta rozdarta, ubytek tekstu na obu stronach. Nazwisko dziecka i rodziców niepewne: margines Чевычовъ[?], w kolumnie rodziców Чечевичовъ[?]. Niepewne także nazwiska Пѣлюхъ i Войталюкъ."
+  },
+  {
+   "typ": "U",
+   "nr": "12",
+   "str": [7, 8],
+   "margines": "Колосовъ",
+   "kolumny": ["7", "", "7", "10"],
+   "tekst": ["Тысяча девятьсотъ пятаго|года, Января десятаго дня|въ Сатановскомъ Римско[?]|Католическомъ Приход-|скомъ Костелѣ окрещенъ|младенецъ по имени Ста-|ниславъ, Ксендзомъ Іоан|номъ Ладыго, Настояте-|лемъ того Костела, съ со-|вершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Кузьминской|волости Гаспра и Аг-[?]|[...]ы Колосовъ, закон-|ныхъ супруговъ сынъ,|родившійся тогожъ|упомянутаго выше го-|да, Января седмого|дня въ с. Турчинцахъ|Сатановскаго При-|хода.", "Воспріемни-|ками были крес-|тьяне: Степанъ|Колоса съ|Маріею Ко-|лосовой."],
+   "data": "1905-01-07",
+   "data_aktu": "1905-01-10",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Kolos", "", "", "", ""],
+    ["ojciec", "Kasper", "Kolos", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Agnieszka", "Kolos", "", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Szczepan", "Kolos", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Kolos", "", "", "", ""]
+   ],
+   "uwagi": "Karta rozdarta: imię matki częściowo zniszczone (Аг[...]ы), odczyt Agnieszka jest domysłem (możliwa też Agata). Nazwisko panieńskie matki nie podane. Nazwisko chrzestnego zapisane „Колоса”, możliwa forma Kolosa."
+  }
+ ],
+ "inne": ""
+}

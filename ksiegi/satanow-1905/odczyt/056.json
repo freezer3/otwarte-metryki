@@ -1,0 +1,106 @@
+{
+ "strony": [56, 57],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "119",
+   "str": [56, 57],
+   "margines": "Каталиковъ[?]",
+   "kolumny": ["59", "", "29", "29"],
+   "tekst": ["Тысяча девятьсотъ пятого года Мая|двадцять девятого дня въ Сатановскомъ|Римско Католическомъ приходскомъ Кос|телѣ окрещенъ младенецъ, по имени|Бернардъ, ксендзомъ Іоанномъ Ла|дыго, Настоятелемъ того Костела съ|совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской волости,|Варфоломея и Маріяны Каталиковъ[?],|законныхъ супруговъ сынъ, родившій|ся тогоже упомянутого выше|года Мая двадцать девятого дня|въ д. Борщовкѣ, Сатановскаго прихода", "Воспріемниками|были крестьяне:|Карлъ Стахъ[?] съ Люд|викою Величковою[?]."],
+   "data": "1905-05-29",
+   "data_aktu": "1905-05-29",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bernard", "Katalik", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Katalik", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Katalik", "", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Karol", "Stach", "", "", "włościanin", ""],
+    ["chrzestna", "Ludwika", "Wieliczko", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne (Каталиковъ lub Коталиковъ, Команковъ); nazwisko panieńskie matki nie podane. Nazwiska chrzestnych niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "120",
+   "str": [56, 57],
+   "margines": "Возняковъ[?]",
+   "kolumny": ["60", "", "31 мая", "2"],
+   "tekst": ["Тысяча девятьсотъ пятого года Іюня|второго дня въ Сатановскомъ Римско Ка|толическомъ приходскомъ Костелѣ окре|щенъ младенецъ по имени Шимонъ,|ксендзомъ Іоанномъ Ладыго, Насто|ятелемъ того костела съ соверше|ніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости,|Ильи[?] и Маріи съ Слуцкихъ[?], Возня|ковъ[?], законныхъ супруговъ сынъ, родив|шійся тогоже упомянутого|выше года Мая тридцать|первого дня, въ д. Козтовкѣ[?],|Сатановскаго прихода", "Воспріемниками|были крестьяне:|Іосифъ Жолита[?]|съ Маріею Павла|Слуцкаго[?] супругою."],
+   "data": "1905-05-31",
+   "data_aktu": "1905-06-02",
+   "miejsce": "Koztówka[?]",
+   "osoby": [
+    ["dziecko", "Szymon", "Woźniak", "", "", "", ""],
+    ["ojciec", "Eliasz", "Woźniak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Woźniak", "Słucka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Żolita", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Słucka", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko dziecka i rodziców (Возняковъ lub Возяковъ), imię ojca, nazwisko panieńskie matki (Слуцкихъ lub Слушскихъ, Сцутскихъ), to samo nazwisko chrzestnej, nazwisko chrzestnego oraz nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "121",
+   "str": [56, 57],
+   "margines": "Надіовъ[?]",
+   "kolumny": ["", "61", "3", "4"],
+   "tekst": ["Тысяча девятьсотъ пятого года|Іюня четвертого дня въ Сатановскомъ|Римско Католическомъ приходскомъ|Костелѣ окрещенъ младенецъ по имени|Антонина, ксендзомъ Іоанномъ Лады|го, Настоятелемъ того Костела съ совер|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости,|Степана и Маріи съ Костковъ[?],|Надіовъ[?] законныхъ супруговъ дочь,|родившаяся тогоже упомянуто|го выше года, Іюня третьяго|дня, въ с. Сатановкѣ, Сатановскаго прихода", "Воспріемниками|были крестьяне:|Михаилъ Корчинскій[?]|съ Анною, Михаила|Смотинскаго[?] супру|гою."],
+   "data": "1905-06-03",
+   "data_aktu": "1905-06-04",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Antonina", "Nadij", "", "", "", ""],
+    ["ojciec", "Szczepan", "Nadij", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Nadij", "Kostek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Korczyński", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Smotyńska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko dziecka i rodziców (Надіовъ lub Падіовъ, Палѣіовъ), nazwisko panieńskie matki (Костковъ) i nazwiska chrzestnych. Numer w rubryce płci żeńskiej (61) odczytany niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "122",
+   "str": [56, 57],
+   "margines": "Явныхъ[?]",
+   "kolumny": ["61", "", "26 Мая", "5"],
+   "tekst": ["Тысяча девятьсотъ пятого года Іюня|пятого дня въ Сатановскомъ Римско|Католическомъ приходскомъ Костелѣ|окрещенъ младенецъ по имени Стани|славъ, ксендзомъ Іоанномъ Лады[...]|телемъ того Костела съ совершені|емъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости Ан|дрея и Теклы[?] съ Казимирковъ, Явныхъ[?]|законныхъ супруговъ сынъ, родив|шійся тогоже упомянутого вы|ше года[?] Мая двадцать шестого|дня въ с. Иванковцахъ, Сатановска|го прихода", "Воспріемниками|были крестьяне:|Карлъ Казимирковъ|съ Анною Петра|Стаяка[?] суп|ругою."],
+   "data": "1905-05-26",
+   "data_aktu": "1905-06-05",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Jawny", "", "", "", ""],
+    ["ojciec", "Andrzej", "Jawny", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Tekla", "Jawny", "Kazimirek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Karol", "Kazimirek", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Stajak", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Karta przedziurawiona, część tekstu uszkodzona na obu stronach. Niepewne: nazwisko dziecka i rodziców (Явныхъ lub Явныцъ, Явнюкъ), imię matki, nazwisko chrzestnej (Стаяка lub Стаяха)."
+  },
+  {
+   "typ": "U",
+   "nr": "123",
+   "str": [56, 57],
+   "margines": "Радкевичовъ[?]",
+   "kolumny": ["62", "", "3", "6"],
+   "tekst": ["Тысяча девятьсотъ пятого года Іюня|шестого дня въ Сатановскомъ Римско|Католическомъ приходскомъ Костелѣ|окрещенъ младенецъ по имени Алоизій,|ксендзомъ Іоанномъ Ладыго, Настоя|телемъ того Костела съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Кузьминской волости|[...] и Юзефы съ Сурвецкихъ[?], Радке|вичовъ[?], законныхъ супруговъ сынъ,|родившійся тогоже упомянутого|выше года Іюня третьяго дня въ|д. Радковцахъ, Сатановскаго прихода", "Воспріемниками|были крестьяне:|Михаилъ Орлин|скій[?] съ Паулиною|Осыпа[?] Лямен|товскаго[?] супругою."],
+   "data": "1905-06-03",
+   "data_aktu": "1905-06-06",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Alojzy", "Radkiewicz", "", "", "", ""],
+    ["ojciec", "", "Radkiewicz", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Józefa", "Radkiewicz", "Surwecka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Orliński", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Lamentowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Karta przedziurawiona i podklejona; imię ojca uszkodzone, nieczytelne. Niepewne: nazwisko dziecka i rodziców (Радкевичовъ lub Гадкевичовъ), nazwisko panieńskie matki, nazwiska chrzestnych, imię męża chrzestnej oraz nazwa wsi."
+  }
+ ],
+ "inne": ""
+}
