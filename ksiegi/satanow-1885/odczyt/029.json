@@ -1,0 +1,106 @@
+{
+ "strony": [29, 30],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "66",
+   "str": [29, 30],
+   "margines": "Марчевскихъ",
+   "kolumny": ["", "36", "8", "9"],
+   "tekst": ["Тысяча Восемсотъ Восемдесятъ пята|го года Апрѣля девятаго дня въ Сата|новскомъ Римско Католическомъ при|ходскомъ Костелѣ окрещено дитя|именемъ Марія Ксендзомъ Стани|славомъ Цихоцкимъ Настоятелемъ|того Костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестъ: Юринецкой Волости Андре|я и Іозефы съ Грабовскихъ Марчев=|скихъ закон: супру: дочь, родивша|ясь тогожъ упомянутаго выше|года Апрѣля восьмаго дня|въ М: Сатановѣ.", "Воспріемниками были|Мѣщанинъ Леонардъ|Корецкій съ Крестъ. Ида[?]|ліею[?] Константина|Винера супругою"],
+   "data": "1885-04-08",
+   "data_aktu": "1885-04-09",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Maria", "Marczewska", "", "", "", ""],
+    ["ojciec", "Andrzej", "Marczewski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Józefa", "Marczewska", "Grabowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Leonard", "Korecki", "", "", "mieszczanin", ""],
+    ["chrzestna", "Idalia", "Winer", "", "", "włościanka, żona Konstantego", ""]
+   ],
+   "uwagi": "Imię chrzestnej niepewne: zapis na przełomie wierszy „Ида|ліею”, pierwsza litera drugiego wiersza niewyraźna."
+  },
+  {
+   "typ": "U",
+   "nr": "67",
+   "str": [29, 30],
+   "margines": "Верещинскихъ",
+   "kolumny": ["31", "", "10 Марта", "15"],
+   "tekst": ["Тысяча Восемсотъ Восемдесятъ пята|го года Апрѣля пятнадцатаго дня въ|Сатановскомъ Римско Католическомъ|приходскомъ Костелѣ окрещено дитя|именемъ Конрадъ, Ксендзомъ Стани|славомъ Цихоцкимъ Настоятелемъ|того Костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Мѣщанъ Волынской Губерніи Заслав|скаго Уѣзда Викентія и Маріи съ Сте|фановичовъ Верещинскихъ законныхъ|супру: сынъ родившійся тогожъ упомя|нутаго Выше года Марта десятаго|дня въ Д: Александровкѣ Сатановска|го прихода.", "Воспріемниками были|Дворяне Викторъ Сте|фановичъ съ Станисла|вою Густава Винка[?]|супругою."],
+   "data": "1885-03-10",
+   "data_aktu": "1885-04-15",
+   "miejsce": "Aleksandrówka",
+   "osoby": [
+    ["dziecko", "Konrad", "Wereszczyński", "", "", "", ""],
+    ["ojciec", "Wincenty", "Wereszczyński", "", "", "mieszczanin", "powiat zasławski, gubernia wołyńska"],
+    ["matka", "Maria", "Wereszczyńska", "Stefanowicz", "", "mieszczanka", "powiat zasławski, gubernia wołyńska"],
+    ["chrzestny", "Wiktor", "Stefanowicz", "", "", "szlachcic", ""],
+    ["chrzestna", "Stanisława", "Wink", "", "", "szlachcianka, żona Gustawa", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne: w tekście w dopełniaczu „Винка”, mianownik może brzmieć Wink lub Winko."
+  },
+  {
+   "typ": "U",
+   "nr": "68",
+   "str": [29, 30],
+   "margines": "Вирыковъ",
+   "kolumny": ["32", "", "15", "15"],
+   "tekst": ["Тысяча Восемсотъ Восемдесятъ пята|го года Апрѣля пятнадцатаго дня въ|Сатановскомъ Римско Католическомъ|приходскомъ Костелѣ окрещено дитя|именемъ Иванъ, Ксендзомъ Стани|славомъ Цихоцкимъ Настоятелемъ|того Костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестъ: Кузьминской Волости Луки|и Маріи съ Басовъ[?] Вирыковъ закон:|супру: сынъ, родившійся тогожъ|упомянутаго выше года Апрѣ|ля пятнадцатаго дня въ Д:|Борщовкѣ Сатановскаго|прихода.", "Воспріемниками были|Крестъ: Станиславъ|Гольникъ[?] съ Викторі|ею Андрея Воляни|на супругою."],
+   "data": "1885-04-15",
+   "data_aktu": "1885-04-15",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Jan", "Wiryk", "", "", "", ""],
+    ["ojciec", "Łukasz", "Wiryk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Wiryk", "Bas", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Stanisław", "Golnik", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Wolanin", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki („Басовъ”) i nazwiska chrzestnego („Гольникъ”). Nazwisko dziecka w dopełniaczu liczby mnogiej „Вирыковъ”, mianownik Wiryk lub Wiryka."
+  },
+  {
+   "typ": "U",
+   "nr": "69",
+   "str": [29, 30],
+   "margines": "Медвѣдіовъ",
+   "kolumny": ["33", "", "16", "16"],
+   "tekst": ["Тысяча Восемсотъ Восемдесятъ пя|таго года Апрѣля шеснадцатаго|дня въ Сатановскомъ Римско Като|лическомъ приходскомъ Костелѣ|окрещено дитя именемъ Павелъ|Ксендзомъ Станиславомъ Цихоцкимъ|Настоятелемъ того Костела съ совер|шеніемъ всѣхъ обрядовъ таинства", "Крестъ: Юринецкой Волости Пав|ла и Анастазіи Медвѣдіовъ за|конныхъ супру: сынъ, родившійся|тогожъ упомянутаго выше года|Апрѣля шеснадцатаго дня въ|С: Иванковцахъ Сатановскаго|прихода.", "Воспріемниками были|Крестъ: Лука Медвѣдь|съ Маріею Войцѣха|Медвѣдя супругою"],
+   "data": "1885-04-16",
+   "data_aktu": "1885-04-16",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Paweł", "Miedwiedź", "", "", "", ""],
+    ["ojciec", "Paweł", "Miedwiedź", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anastazja", "Miedwiedź", "", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Łukasz", "Miedwiedź", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Miedwiedź", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwiska panieńskiego matki nie podano. Nazwisko w zapisie rosyjskim „Медвѣдь”, w polskich źródłach możliwa forma Niedźwiedź."
+  },
+  {
+   "typ": "U",
+   "nr": "70",
+   "str": [29, 30],
+   "margines": "Дрогихъ[?]",
+   "kolumny": ["34", "", "16", "16"],
+   "tekst": ["Тысяча Восемсотъ Восемдесятъ пя|таго года Апрѣля шеснадцатаго|дня въ Сатановскомъ Римско Като|лическомъ приходскомъ Костелѣ о|крещено дитя именемъ Антонъ|Ксендзомъ Станиславомъ Цихоцкимъ|Настоятелемъ того Костела съ|совершеніемъ всѣхъ обрядовъ|таинства.", "Крестъ: Кузьминской Волости Пет|ра и Маріи съ Кошалковъ Дрогихъ|законныхъ супруговъ сынъ, ро|дившійся тогожъ упомянута|го выше года Апрѣля шеснадца|таго дня въ С: Радковицѣ[?] Сата|новскаго прихода", "Воспріемниками бы|ли Крестъ: Антонъ|Кошалка, съ Викто|ріею Казиміра Дро|гаго супругою."],
+   "data": "1885-04-16",
+   "data_aktu": "1885-04-16",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Antoni", "Drogi", "", "", "", ""],
+    ["ojciec", "Piotr", "Drogi", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Drogi", "Koszałka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Koszałka", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Drogi", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Karta przedziurawiona, uszkodzona pierwsza litera imienia matki („[М]аріи”). Nazwa wsi niepewna: „Радковицѣ”, zapewne Radkowce."
+  }
+ ],
+ "inne": ""
+}

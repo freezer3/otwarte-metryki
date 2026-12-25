@@ -1,0 +1,105 @@
+{
+ "strony": [71, 72],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "171",
+   "str": [71, 72],
+   "margines": "Комосовъ",
+   "kolumny": ["97", "", "10", "17"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ пятаго|года Сентября семнадцатаго дня въ|Сатановскомъ Римско Католическомъ|приходскомъ Костелѣ окрещено дитя|именемъ Павелъ Ксендзомъ Стани|славомъ Цихоцкимъ Настоятелемъ|того Костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестъ: Кузьминской Волости Ивана|и Францишки Комосовъ законныхъ|супруговъ сынъ, родившійся тогожъ|упомянутаго выше года Сентября|десятаго дня въ С: Турчинцахъ|Сатановскаго прихода", "Воспріемниками были|Крестъ: Михаилъ Ястремб|скій съ Францишкою|Ксавераго Винярскаго|супругою."],
+   "data": "1885-09-10",
+   "data_aktu": "1885-09-17",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Paweł", "Komos", "", "", "", ""],
+    ["ojciec", "Jan", "Komos", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Komos", "", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Jastrzębski", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Winiarska", "", "", "żona Ksawerego", ""]
+   ],
+   "uwagi": "Nazwisko zapisane w dopełniaczu l. mn. („Комосовъ”); forma podstawowa Komos przyjęta, możliwe też Komosow. Nazwisko panieńskie matki nie podane."
+  },
+  {
+   "typ": "U",
+   "nr": "172",
+   "str": [71, 72],
+   "margines": "незаконно-рожд[?]",
+   "kolumny": ["", "75", "18", "18"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ пятаго|года Сентября восемнадцатаго дня,|въ Сатановскомъ Римско Католичес|комъ приходскомъ Костелѣ окреще|но дитя именемъ Марія, Ксендзомъ|Станиславомъ Цихоцкимъ Настоя|телемъ того Костела съ совершеніемъ|всѣхъ обрядов таинства.", "Крестъ: Кузьминской Волости Софі|и Кошалковой незаконно-рожден|ная дочь, родившаяся тогожъ упо|мянутаго выше года Сентября|восемнадцатаго дня въ Д: Борщов|кѣ Сатановскаго прихода.", "Воспріемниками были|Крестъ: Іосифъ Кошал|ка съ Анною Севестьяна|Сѣка[?] супругою."],
+   "data": "1885-09-18",
+   "data_aktu": "1885-09-18",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Maria", "Koszałka", "", "", "nieślubna", ""],
+    ["matka", "Zofia", "Koszałka", "", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Koszałka", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Sieka", "", "", "żona Sebastiana", ""]
+   ],
+   "uwagi": "Dziecko nieślubne; na marginesie zamiast nazwiska adnotacja o nieślubnym urodzeniu, nazwisko dziecka podano za matką. Nazwisko chrzestnej („Сѣка”) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "173",
+   "str": [71, 72],
+   "margines": "Вольскихъ",
+   "kolumny": ["", "76", "21", "21"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ пятаго|года Сентября двадцать перваго дня|въ Сатановскомъ Римско Католическомъ|приходскомъ Костелѣ окрещено дитя|именемъ Анна, Ксендзомъ Станисла|вомъ Цихоцкимъ Настоятелемъ того|Костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестъ: Кузьминской Волости Мацея|и Анѣли съ Ястрембскихъ Вольскихъ|закон: супру: дочь, родившаяся тогожъ|упомянутаго выше года Сентября|двадцать перваго дня въ С: Тур|чинцахъ Сатановскаго Прихода.", "Воспріемниками были|Крестъ: Михаилъ Ястремб|скій съ Агнѣшкою Ма|цѣя Ястрембскаго су|пругою."],
+   "data": "1885-09-21",
+   "data_aktu": "1885-09-21",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Anna", "Wolska", "", "", "", ""],
+    ["ojciec", "Maciej", "Wolski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Aniela", "Wolska", "Jastrzębska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Jastrzębski", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Jastrzębska", "", "", "żona Macieja", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "174",
+   "str": [71, 72],
+   "margines": "Вытковъ",
+   "kolumny": ["", "77", "25", "26"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ пятаго|года Сентября двадцать шестаго дня|въ Сатановскомъ Римско Католичес|комъ приходскомъ Костелѣ окрещено|дитя именемъ Ѳекля, Ксендзомъ|Станиславомъ Цихоцкимъ Настоя|телемъ того Костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестъ: Юринецкой Волости Мар|тина и Петрунели съ Кудманов|скихъ[?] Вытковъ закон: супру: дочь|родившаяся тогожъ упомянутаго|выше года Сентября двадцать|пятаго дня въ С: Иванковцахъ Са|тановскаго прихода", "Воспріемниками были|Крестъ: Доминикъ Дыш|кантъ, съ Анною Мыт|рофона Польскаго су|пругою."],
+   "data": "1885-09-25",
+   "data_aktu": "1885-09-26",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Tekla", "Wytek", "", "", "", ""],
+    ["ojciec", "Marcin", "Wytek", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Petronela", "Wytek", "Kudmanowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Dominik", "Dyszkant", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Polska", "", "", "żona Mitrofana", ""]
+   ],
+   "uwagi": "Nazwisko zapisane w dopełniaczu l. mn. („Вытковъ”); forma podstawowa niepewna: Wytek lub Wytko. Nazwisko panieńskie matki („Кудмановскихъ”) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "175",
+   "str": [71, 72],
+   "margines": "Камлаіовъ[?]",
+   "kolumny": ["98", "", "9", "30"],
+   "tekst": ["Тысяча восемсотъ восемдесятъ пятаго|года Сентября тридцатаго дня въ|Сатановскомъ Римско Католическомъ|приходскомъ Костелѣ окрещено дитя|именемъ Станиславъ, Ксендзомъ Ста|ниславомъ Цихоцкимъ Настоятелемъ|того Костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестъ: Юринецкой Волости Ѳомы|и Анны[?] Камлаіовъ[?] законныхъ|супруговъ сынъ, родившійся|тогожъ упомянутаго выше|года Сентября девятаго дня|въ М: Сатановѣ.", "Воспріемниками были|Крестъ: Мартинъ Мар|чевскій, съ Юзефою Фран|ца Иваницкаго супру|гою."],
+   "data": "1885-09-09",
+   "data_aktu": "1885-09-30",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Stanisław", "Kamłaj", "", "", "", ""],
+    ["ojciec", "Tomasz", "Kamłaj", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Kamłaj", "", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marcin", "Marczewski", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Iwanicka", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko odczytane niepewnie („Камлаіовъ”), forma podstawowa Kamłaj domyślna. Końcówka imienia matki uszkodzona (dziura w papierze). Późniejszy dopisek fioletowym atramentem w kolumnach liczbowych, odczyt niepewny: „св-о IV-УР[?] № 390733[?] 3-V-1961” (zapewne wydanie świadectwa urodzenia). Nazwisko panieńskie matki nie podane."
+  }
+ ],
+ "inne": ""
+}
