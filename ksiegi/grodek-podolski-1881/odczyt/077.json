@@ -1,0 +1,125 @@
+{
+ "strony": [77, 78],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "217",
+   "str": [77],
+   "margines": "Сакальскихъ",
+   "kolumny": ["13", "13"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|года Сентября три|надцатого дня въ|Грудецкомъ Римско|Католическомъ при|ходскомъ Костелѣ|окрещенъ младе|нецъ Францъ|Кс. Іоанномъ Дар|гевичемъ Вика|ріемъ упомянутаго|костела съ совер|шеніемъ всѣхъ об|рядовъ таинства", "Кр Подолской|Губ. Грудец|кой Волости|Варѳоломѣя|и Маріянны|съ Бурлико|вой[?] Сокаль|скихъ законныхъ|супруговъ сынъ|родившійся|Сентября три|надцатого дня|въ М. Грудкѣ", "Воспріемни|ками были|Крестьяне|Мартинъ|Букоскій съ|Малгоржатою|Игнатія|Сокальскаго|женою."],
+   "data": "1881-09-13",
+   "data_aktu": "1881-09-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Sokalski", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Sokalski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Sokalska", "Burlik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Marcin", "Bukoski", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Sokalska", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie: Сакальскихъ, w kolumnie rodziców: Сокальскихъ. Nazwisko panieńskie matki (Бурликовой) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "218",
+   "str": [77],
+   "margines": "Сцѣлсцинскихъ[?]",
+   "kolumny": ["9", "13"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|года Сентября|тринадцатого|дня въ Грудецкомъ|Римско Католи|ческомъ приход|скомъ Костелѣ|окрещенъ Мла|денецъ Петръ|Кс. Викѣнтіемъ|Жураковскимъ|Настоятелемъ|упомянутого|костела съ совер|шеніемъ всѣхъ|обрядовъ таинства", "б. Однодворцевъ|Подолской Гу|бер. Ярмо|линецкой|Волости Ми|хаила и Юо|зефы[?] Ме|дынской|Сцѣлсцин|скихъ[?] закон|ныхъ супру|говъ сынъ ро|дившійся Сен|тября девя|того дня въ С|Олексинцу|Подлесномъ", "Воспріем|никами|были Однод|ворцы Ан|тонъ Поли|кѣвичъ[?] съ Ѳе|клею Игна|тія Ме|диньскаго|женою."],
+   "data": "1881-09-09",
+   "data_aktu": "1881-09-13",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Piotr", "Scielsciński [?]", "", "", "", ""],
+    ["ojciec", "Michał", "Scielsciński [?]", "", "", "jednodworzec", "gmina Jarmolińce"],
+    ["matka", "Józefa", "Scielscińska [?]", "Medyńska", "", "", "gmina Jarmolińce"],
+    ["chrzestny", "Antoni", "Polikiewicz [?]", "", "", "jednodworzec", ""],
+    ["chrzestna", "Tekla", "Medyńska", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców odczytane niepewnie (Сцѣлсцинскихъ; możliwe też Сцѣлещинскихъ). Nazwisko chrzestnego niepewne. Nazwisko Medyński zapisane w dwóch formach: Медынской i Мединьскаго."
+  },
+  {
+   "typ": "U",
+   "nr": "219",
+   "str": [77],
+   "margines": "Колюдовъ",
+   "kolumny": ["12", "13"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ пер|ваго года Сентяб|ря тринадцатого|дня въ Грудецкомъ|Римско Католи|ческомъ приход|скомъ Костелѣ|окрещена дѣви|ца Маріянна|Кс. Іоанномъ|Даргевичемъ|Викаріемъ упо|мянутого Косте|ла съ совершеніемъ|всѣхъ обрядовъ та|инства.", "Кр Ивана|и Анаста|зіи съ Шопо|валовой[?] Ко|людовъ за|конныхъ супру|говъ дочь ро|дившаяся|Сентября|двинадца|того дня въ|С Бедри|ковцахъ[?]", "Воспріем|никами бы|ли Кресть|яне Иванъ|Шендера|съ Анною|Карла Бе|резы[?] женою."],
+   "data": "1881-09-12",
+   "data_aktu": "1881-09-13",
+   "miejsce": "Bedrykowce [?]",
+   "osoby": [
+    ["dziecko", "Marianna", "Koluda [?]", "", "", "", ""],
+    ["ojciec", "Jan", "Koluda [?]", "", "", "włościanin", ""],
+    ["matka", "Anastazja", "Koluda [?]", "Szopował [?]", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Szendera", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Bereza [?]", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Nazwisko zapisane tylko w dopełniaczu liczby mnogiej (Колюдовъ), mianownik Koluda lub Kolud niepewny. Nazwisko panieńskie matki, nazwisko chrzestnej i nazwa wsi odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "220",
+   "str": [78],
+   "margines": "Илницкихъ",
+   "kolumny": ["Авгу|ста|31.", "13"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|года Сентября|тринадцатого|дня въ Грудецкомъ|Римско Католи|ческомъ приходском|костелѣ окрещенъ|Младенецъ Зыг|мундъ Кс Іоанномъ|Даргевичемъ Ви|каріемъ упомя|нутого костела|съ совершеніемъ|всѣхъ обрядовъ та|инства.", "б. Однодворцевъ|Подолской|Губер Грудец|кой Волости|Захарія и|Анѣли съ|Голынской[?]|Илницкихъ|законныхъ|супруговъ сынъ|родившійся|Августа три|дцать перваго|дня въ М Гру|дкѣ.", "Воспріем|никами бы|ли Кобилист[?]|Солдатъ Кас|перъ Люш|ніоскій[?] съ|Екатериною|Антона|Врублевскаго|женою."],
+   "data": "1881-08-31",
+   "data_aktu": "1881-09-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Zygmunt", "Ilnicki", "", "", "", ""],
+    ["ojciec", "Zachariasz", "Ilnicki", "", "", "jednodworzec", "gmina Gródek"],
+    ["matka", "Aniela", "Ilnicka", "Hołyńska [?]", "", "", "gmina Gródek"],
+    ["chrzestny", "Kacper", "Lusznioski [?]", "", "", "żołnierz", ""],
+    ["chrzestna", "Katarzyna", "Wróblewska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Голынской, możliwe też Голвинской) i nazwisko chrzestnego odczytane niepewnie. Słowo przed «Солдатъ» niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "221",
+   "str": [78],
+   "margines": "Буйницкихъ",
+   "kolumny": ["15", "16"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|года Сентября|шеснадцатого дня|въ Грудецкомъ|Римско Като|лическомъ приход|скомъ Костелѣ|окрещена дѣвица|Юлія Кс. Іоанномъ|Даргевичемъ Ви|каріемъ упомя|нутого костела|съ совершеніемъ|всѣхъ обрядовъ та|инства.", "Мѣщанъ|Котинского[?]|общества|Мартына|и Францишки|съ Тома|шевскихъ|Буйницкихъ|законныхъ су|пруговъ дочь|родившаяся|Сентября|пятнадцатого|дня въ С Кор|жигу Новомъ[?]", "Воспріем|никами бы|ли Варѳоло|мей Скопос|кій[?] съ Фран|цишкою|Ѳіодора Піо|троскаго|женою."],
+   "data": "1881-09-15",
+   "data_aktu": "1881-09-16",
+   "miejsce": "Korżyg Nowy [?]",
+   "osoby": [
+    ["dziecko", "Julia", "Bujnicka", "", "", "", ""],
+    ["ojciec", "Marcin", "Bujnicki", "", "", "mieszczanin", ""],
+    ["matka", "Franciszka", "Bujnicka", "Tomaszewska", "", "mieszczanka", ""],
+    ["chrzestny", "Bartłomiej", "Skoposki [?]", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Piotroska", "", "", "żona Teodora", ""]
+   ],
+   "uwagi": "Nazwa wsi, nazwa gminy mieszczańskiej (Котинского) i nazwisko chrzestnego odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "222",
+   "str": [78],
+   "margines": "Юшчишиныхъ[?]",
+   "kolumny": ["15", "16"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|года Сентября шес|надцатого дня въ|Грудецкомъ Римс|ко католическомъ|приходскомъ ко|стелѣ окрещенъ|Младенецъ (Ви)|Андрей Кс. Ви|кѣнтіемъ Жура|ковскимъ На|стоятелемъ|упомянутого|костела съ совер|шеніемъ всѣхъ|обрядовъ таинства", "Кр Подоль|ской Губер|Грудецкой|Волости|Іосифа и|Юзефы съ|Улашкѣви|човой[?] Юш|чишиныхъ[?]|законныхъ|супруговъ сынъ|родившійся|Сентября пя|тнадцатого|дня въ Ксендзо|вой Слободкѣ.", "Воспріем|никами|были Крестья|не Андрей|Овсякъ съ|Францишк|кою Тома|ша Овся|ка женою."],
+   "data": "1881-09-15",
+   "data_aktu": "1881-09-16",
+   "miejsce": "Księża Słobódka",
+   "osoby": [
+    ["dziecko", "Andrzej", "Juszczyszyn [?]", "", "", "", ""],
+    ["ojciec", "Józef", "Juszczyszyn [?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Juszczyszyn [?]", "Ułaszkiewicz [?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Andrzej", "Owsiak", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Owsiak", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców oraz nazwisko panieńskie matki odczytane niepewnie. Przed imieniem dziecka w nawiasie «(Ви)», zapewne pomyłka pisarza. Imię chrzestnego częściowo uszkodzone dziurą w papierze."
+  }
+ ],
+ "inne": ""
+}

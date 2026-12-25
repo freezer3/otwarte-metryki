@@ -1,0 +1,125 @@
+{
+ "strony": [97, 98],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "277",
+   "str": [97],
+   "margines": "Зинкоскихъ",
+   "kolumny": ["20", "23"],
+   "tekst": ["Тысяча восмсотъ|восмдесяти перваго|года Ноября двад|цать третяго|дня въ Грудецкомъ|Римско Католи|ческомъ Приход|скомъ Костелѣ|окрещенъ младе|нецъ Францъ|Кс. Іоанномъ Дор|гевичемъ[?] Викарі|емъ упомянутого|Костела съ совер|шеніемъ всѣхъ|обрядовъ таинства", "Кр Подолской|Губер Ярмо|линицкой Во|лости Яко|ва и Маріян|ны съ Вел|нянковой[?]|Зинкоскихъ|законныхъ|супруговъ сынъ|родившійся|Ноября двад|цатого дня|въ С. Жищ-|чинцахъ", "Воспріем|никами бы|ли крестья|нѣ Иванъ|Тромба съ|Екатериною|Іосифа Вел|нянки[?] же|ною.", ""],
+   "data": "1881-11-20",
+   "data_aktu": "1881-11-23",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Franciszek", "Zinkoski", "", "", "", ""],
+    ["ojciec", "Jakub", "Zinkoski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Marianna", "Zinkoska", "Wełnianka", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Tromba", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Wełnianka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko zapisane jako „Зинкоскихъ” (bez „в”), możliwe Zinkowski. Niepewny odczyt nazwiska panieńskiego matki i nazwiska chrzestnej (Wełnianka)."
+  },
+  {
+   "typ": "U",
+   "nr": "278",
+   "str": [97],
+   "margines": "Дедовъ",
+   "kolumny": ["23", "23"],
+   "tekst": ["Тысяча восмсотъ|восмдесяти перваго|года Ноября двад|цать третяго|дня въ Грудецкомъ|Римско Католи|ческомъ Приходскомъ|Костелѣ окрещенъ|младенецъ Иванъ|Кс. Іоанномъ Дор|гевичемъ[?] Ви|каріемъ упомя|нутого Костела|съ совершеніемъ|всѣхъ обрядовъ|таинства.", "Кр Подоль|ской Губер|Кузминской|Волости|Ивана и Ю|зефы съ|Огродніко|вой Дедовъ|законныхъ|супруговъ сынъ|родившійся|Ноября двад|цать третя|го дня въ С.|Бедриховцахъ", "Воспріем|никами бы|ли крестъ|янѣ Петръ|Калиновс|кій съ Мал|горжатою|Ивана За|гурского[?]|женою.", "Ксн[?]"],
+   "data": "1881-11-23",
+   "data_aktu": "1881-11-23",
+   "miejsce": "Fredrychowce[?]",
+   "osoby": [
+    ["dziecko", "Jan", "Ded", "", "", "", ""],
+    ["ojciec", "Jan", "Ded", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Józefa", "Ded", "Ogrodnik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Piotr", "Kalinowski", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Zagórska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko w obu miejscach „Дедовъ”; forma podstawowa Ded lub Dziad niepewna. Nazwa miejscowości w oryginale „Бедриховцахъ” (Bedrychowce), polska forma niepewna. W ostatniej kolumnie krótki, niejasny dopisek. Niepewny odczyt nazwiska chrzestnej (Zagórska)."
+  },
+  {
+   "typ": "U",
+   "nr": "279",
+   "str": [97],
+   "margines": "Копыцяковъ",
+   "kolumny": ["24.", "24."],
+   "tekst": ["Тысяча восмсотъ|восмдесяти перваго|года Ноября двад|цать четвертого|дня въ Грудецкомъ|Римско Католи|ческомъ Приход|скомъ Костелѣ|окрещенъ Младе|нецъ Иванъ Кс.|Іоанномъ Дорге|вичемъ[?] Викарі|емъ упомянутого|Костела съ совер|шеніемъ всѣхъ|обрядовъ таин|ства.", "Побилетного|Солдата По|долской Губер|ніи Грудец|кой Волости|Михаила|и Анны съ|Букоской[?]|Копыця|ковъ закон|ныхъ супру|говъ сынъ ро|дившійся Но|ября двад|цать четвер|того дня въ М.|Грудкѣ.", "Воспріемни|ками были|крестьянѣ|Бладжей Ко|талка[?] съ|Зофіею|Ивана Сло|бодзяна|женою", ""],
+   "data": "1881-11-24",
+   "data_aktu": "1881-11-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Kopyciak", "", "", "", ""],
+    ["ojciec", "Michał", "Kopyciak", "", "", "żołnierz urlopowany", "gmina Gródek"],
+    ["matka", "Anna", "Kopyciak", "Bukoska", "", "", "gmina Gródek"],
+    ["chrzestny", "Błażej", "Kotalka", "", "", "włościanin", ""],
+    ["chrzestna", "Zofia", "Słobodzian", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Bukoska, możliwe Bukowska) i nazwiska chrzestnego (Kotalka). Dziurki w papierze przy tekście chrztu."
+  },
+  {
+   "typ": "U",
+   "nr": "280",
+   "str": [98],
+   "margines": "Верстинниковъ[?]",
+   "kolumny": ["23", "24."],
+   "tekst": ["Тысяча восмсотъ|восмдесяти перваго|года Ноября двад|цать четвертого|дня въ Грудецкомъ|Римско Католи|ческомъ Приход|скомъ Костелѣ|окрещенъ Младе|нецъ Андрей|Кс Іоанномъ Дор|гевичемъ[?] Вика|ріемъ упомяну|того Костела съ|совершеніемъ|всѣхъ обрядовъ|таинства.", "Кр Подолской|Губер Грудец|кой Волости|Лаврентія|и Елисаветы|съ Горчыцовой[?]|Верстин|никовъ[?] закон|ныхъ супруговъ|сынъ родивші|ся Ноября два|дцать тре|тяго дня въ|Д. Людвиполѣ[?]", "Воспріем|никами бы|ли кресть|янѣ Миха|илъ Бурликъ|съ Маріяною|Петра Ра|домскаго же|ною.", ""],
+   "data": "1881-11-23",
+   "data_aktu": "1881-11-24",
+   "miejsce": "Ludwipol[?]",
+   "osoby": [
+    ["dziecko", "Andrzej", "Werstinnik[?]", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Werstinnik[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Elżbieta", "Werstinnik[?]", "Gorczyca[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Michał", "Burlik", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Radomska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Werstinnik, możliwe Werstiuk lub podobne), nazwiska panieńskiego matki (Gorczyca) i nazwy wsi (Ludwipol)."
+  },
+  {
+   "typ": "U",
+   "nr": "281",
+   "str": [98],
+   "margines": "Паславскихъ",
+   "kolumny": ["23", "24."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ пер|ваго года Нояб|ря двадцать чет|вертого дня въ|Грудецкомъ|Римско Католи|ческомъ Приход|скомъ Костелѣ|окрещенъ мла|денецъ Францъ|Кс. Іоанномъ Дор|гевичемъ[?] Вика|ріемъ упомяну|того Костела съ|совершеніемъ|всѣхъ обрядовъ та|инства.", "б. Однодвор|Подольской|Губер Ярмо|линецкой|Волости Па|вла и Іоан|ны съ Вро|новой[?] Пас|лавскихъ за|конныхъ суп|руговъ сынъ|родившійся|Ноября двад|цать третя|го дня въ С|Жищинцахъ", "Воспріем|никами бы|ли Однодвор|цы Войцѣхъ|Войтоскій[?]|съ Стефані|ною Павла|Рациборов|скаго[?] женою", ""],
+   "data": "1881-11-23",
+   "data_aktu": "1881-11-24",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Franciszek", "Pasławski", "", "", "", ""],
+    ["ojciec", "Paweł", "Pasławski", "", "", "były jednodworzec", "gmina Jarmolińce"],
+    ["matka", "Joanna", "Pasławska", "Wrona[?]", "", "", "gmina Jarmolińce"],
+    ["chrzestny", "Wojciech", "Wojtoski[?]", "", "", "jednodworzec", ""],
+    ["chrzestna", "Stefania", "Raciborowska[?]", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Wrona) oraz nazwisk chrzestnych (Wojtoski, możliwe Wojtowski; Raciborowska, możliwe Raciborska)."
+  },
+  {
+   "typ": "U",
+   "nr": "282",
+   "str": [98],
+   "margines": "Овсяковъ",
+   "kolumny": ["23", "24."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ пер|ваго года Нояб|ря двадцать чет|вертого дня въ|Грудецкомъ Римс|ко Католическомъ|Приходскомъ Ко|стелѣ окрещенъ|Младенецъ Фра|нецъ Кс. Іоанномъ|Доргевичемъ[?] Ви|каріемъ упомяну|того Костела съ|совершеніемъ всѣхъ|обрядовъ таинства", "Кр Подолской|Губ. Грудецкой|Волости Іоси|фа и Фран|цишки съ Гор|банюковой[?]|Овсяковъ за|конныхъ суп|руговъ сынъ|родившійся|Ноября двад|цать третяго|дня въ Ксен|дзовой Слобо|дки.", "Воспріем[?]|никами бы|ли крестья|нѣ Маріянъ|Овсякъ съ Го|норатою Ни|колая Гра|бовскаго же|ною.", ""],
+   "data": "1881-11-23",
+   "data_aktu": "1881-11-24",
+   "miejsce": "Słobódka Księdzowa",
+   "osoby": [
+    ["dziecko", "Franciszek", "Owsiak", "", "", "", ""],
+    ["ojciec", "Józef", "Owsiak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Owsiak", "Horbaniuk[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Marian", "Owsiak", "", "", "włościanin", ""],
+    ["chrzestna", "Honorata", "Grabowska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Horbaniuk lub Gorbaniuk). Dziurki w papierze w kolumnie chrzestnych, uszkodzone słowo „Воспріем”."
+  }
+ ],
+ "inne": ""
+}

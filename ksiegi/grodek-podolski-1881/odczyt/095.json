@@ -1,0 +1,125 @@
+{
+ "strony": [95, 96],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "271",
+   "str": [95],
+   "margines": "Ѳедощуковъ[?]",
+   "kolumny": ["14", "17"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|года Ноября семнад|цатого дня въ Груд|децкомъ Римско|католическомъ|приходскомъ косте|лѣ окрещена дѣ|вица Соломея|Кс. Іоанномъ Дар|гевичемъ Вика|ріемъ упомянутого|костела съ совер|шеніемъ всѣхъ|обрядовъ таинства", "Кр. Карла|и Маріянны|съ Ленговои[?]|Федощуковъ[?]|законныхъ су|пруговъ дочь|родившаяся|Ноября че|тырнадца|того дня въ|М. Грудкѣ", "Воспріем|никами бы|ли Крестья|нъ Иванъ|Лысаковскій[?]|съ Анною Ба|ртка[?] Тка|шника[?] же|ною."],
+   "data": "1881-11-14",
+   "data_aktu": "1881-11-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Salomea", "Fedoszczuk", "", "", "", ""],
+    ["ojciec", "Karol", "Fedoszczuk", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Fedoszczuk", "Lengowa", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Łysakowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Tkasznik", "", "", "żona Bartka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: dziecka i ojca (Fedoszczuk lub Fedoczuk), panieńskiego matki (Lengowa), chrzestnego (Łysakowski) i chrzestnej (Tkasznik); imię męża chrzestnej poprawiane w tekście, odczyt Bartek niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "272",
+   "str": [95],
+   "margines": "Галецкихъ",
+   "kolumny": ["18", "19"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|года Ноября девят|надцатого дня|въ Грудецкомъ|Римско католи|ческомъ приход|скомъ костелѣ|окрещена дѣви|ца Маріянна|Кс. Іоанномъ|Даргевичемъ|Викаріемъ упо|мянутого косте|ла съ соверше|ніемъ всѣхъ об|рядовъ таинства", "Крестьянъ|Станислова|и Анны съ|Снигурскихъ|Галецкихъ|законныхъ|супруговъ|дочь родивша|яся Ноября|восмнадца|того дня въ|Каспогвои[?]|Слободка[?].", "Воспріем|никами бы|ли Крестья|нъ Иванъ|Рудницкій|съ Розаліею|Петра Цѣ|беня[?] женою."],
+   "data": "1881-11-18",
+   "data_aktu": "1881-11-19",
+   "miejsce": "Kaspogwoj Słobodka[?]",
+   "osoby": [
+    ["dziecko", "Marianna", "Galecka", "", "", "", ""],
+    ["ojciec", "Stanisław", "Galecki", "", "", "włościanin", ""],
+    ["matka", "Anna", "Galecka", "Śnigurska", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Rudnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Cebeń", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwy miejsca urodzenia (Каспогвои Слободка?) oraz nazwiska chrzestnej (Cebeń?)."
+  },
+  {
+   "typ": "U",
+   "nr": "273",
+   "str": [95],
+   "margines": "Миржвовъ[?]",
+   "kolumny": ["19", "19"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ пер|вого года Ноября|девятнадцатого|дня въ Грудецкомъ|Римско католи|ческомъ приход|скомъ костелѣ|окрещена дѣвица|Маріянна Кс.|Іоанномъ Дар|гевичемъ Викарі|емъ упомянутого|костела съ совер|шеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ|Варфоломея|и Еввы съ|Сагадиновои[?]|Миржвовъ[?]|законныхъ|супруговъ|дочь родивша|яся Ноября|девятнад|цатого дня въ|М. Грудкѣ", "Воспріем|никами|были Кре|стьянъ Иванъ|Малиноскій[?]|съ Петруне|лією Гри|горія Ма|лецкаго|женою."],
+   "data": "1881-11-19",
+   "data_aktu": "1881-11-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Mirżwa", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Mirżwa", "", "", "włościanin", ""],
+    ["matka", "Ewa", "Mirżwa", "Sagadyn", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Malinowski", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Malecka", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka (Mirżwa), nazwiska panieńskiego matki (Sagadyn) i nazwiska chrzestnego (w tekście Малиноскій). Dziury w karcie przy lewym brzegu tekstu."
+  },
+  {
+   "typ": "U",
+   "nr": "274",
+   "str": [96],
+   "margines": "Курашкѣвичовъ",
+   "kolumny": ["Августа 6", "21."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|года Ноября двад|цать первого дня|въ Грудецкомъ Рим|ско Католичес|комъ приходскомъ|костелѣ окре|щена дѣвица|Маріянна Кс|Іоанномъ Дарге|вичемъ Викаріемъ|упомянутого ко|стела съ совер|шеніемъ всѣхъ|обрядовъ таинства", "б. Однодворцевъ|Ивана и Ю|зефы урож|денной Горо|децкои Ку|рашкѣвичовъ|законныхъ су|пруговъ дочь|родившаяся|Августа|шестого|дня въ М.|Кузминѣ", "Воспріем|никами бы|ли Кресть|янъ Мат|вѣи Внуков|скій[?] съ Ка|ролиною|Станисла|ва Воицѣ|ховскаго же|ною."],
+   "data": "1881-08-06",
+   "data_aktu": "1881-11-21",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Marianna", "Kuraszkiewicz", "", "", "", ""],
+    ["ojciec", "Jan", "Kuraszkiewicz", "", "", "były jednodworzec", ""],
+    ["matka", "Józefa", "Kuraszkiewicz", "Horodecka", "", "była jednodworka", ""],
+    ["chrzestny", "Mateusz", "Wnukowski", "", "", "włościanin", ""],
+    ["chrzestna", "Karolina", "Wojciechowska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Dziecko urodzone 6 sierpnia, ochrzczone dopiero 21 listopada. Niepewne odczytanie nazwiska chrzestnego (Wnukowski)."
+  },
+  {
+   "typ": "U",
+   "nr": "275",
+   "str": [96],
+   "margines": "Галковъ",
+   "kolumny": ["18", "22"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|года Ноября двад|цать второго|дня въ Грудецкомъ|Римско католи|ческомъ приходс|комъ костелѣ|окрещенъ мла|денецъ Францъ|Кс. Іоанномъ|Даргевичемъ Ви|каріемъ упомя|нутого костела|съ совершеніемъ|всѣхъ обрядовъ та|инства.", "Одставного|Салдата Подоль|скои Губерни|Грудецкои|Волости Ива|на и Елены|съ Рувинскои[?]|Галковъ за|конныхъ суп|руговъ сынъ|родившіися|Ноября во|семнадцатого|дня въ Д. Ли|виполе[?].", "Воспріем|никами бы|ли Кресть|янъ Петръ|Рувинскій[?]|съ Еленою|Матвѣя|Зварыча|женою."],
+   "data": "1881-11-18",
+   "data_aktu": "1881-11-22",
+   "miejsce": "Liwipol[?]",
+   "osoby": [
+    ["dziecko", "Franciszek", "Galek", "", "", "", ""],
+    ["ojciec", "Jan", "Galek", "", "", "żołnierz dymisjonowany", "gmina Gródek"],
+    ["matka", "Helena", "Galek", "Ruwińska", "", "", ""],
+    ["chrzestny", "Piotr", "Ruwiński", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Zwarycz", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko zapisane tylko w dopełniaczu liczby mnogiej (Галковъ): możliwe Galek, Gałek lub Gałka. Niepewne odczytanie nazwiska Ruwińska/Ruwiński i nazwy wsi urodzenia (Ливиполе?)."
+  },
+  {
+   "typ": "U",
+   "nr": "276",
+   "str": [96],
+   "margines": "Жиловскихъ",
+   "kolumny": ["21.", "22."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|года Ноября двад|цать второго|дня въ Грудецкомъ|Римско католи|ческомъ приход|скомъ костелѣ|окрещенъ мла|денецъ Иванъ|Кс. Іоанномъ|Даргевичемъ|Викаріемъ упо|мянутого косте|ла съ совершеніемъ|всѣхъ обрядовъ та|инства.", "Кр. Подоль|скои Губер|Грудецкои|Волости Я|кова и Ан|ны съ Поля|ховои[?] Жы|ловскихъ|законныхъ|супруговъ сынъ|родившіися|Ноября двад|цать первого|дня въ М.|Грудкѣ", "Воспріем|никами|были Кресть|янъ Мат|вѣи Жылов|скій съ Те|розіею Вои|цѣха Жы|ловского[?]|женои."],
+   "data": "1881-11-21",
+   "data_aktu": "1881-11-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Żyłowski", "", "", "", ""],
+    ["ojciec", "Jakub", "Żyłowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Żyłowska", "Polach", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mateusz", "Żyłowski", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Żyłowska", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Na marginesie Жиловскихъ, w tekście Жыловскихъ. Niepewne odczytanie nazwiska panieńskiego matki (Polach lub Polak). Karta uszkodzona (dziury) w kolumnie chrzestnych."
+  }
+ ],
+ "inne": "[...][?]"
+}

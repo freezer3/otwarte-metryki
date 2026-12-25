@@ -1,0 +1,125 @@
+{
+ "strony": [23, 24],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "61",
+   "str": [23],
+   "margines": "Березовъ",
+   "kolumny": ["1", "2"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|года Марта втораго|дня въ Грудецкомъ|Римско Католи|ческомъ Приходскомъ|костелѣ окрещена|дѣвица Викторія|Кс. Іоанномъ|Даргевичемъ Ви|каріемъ упомяну|таго Костела|съ совершеніемъ|всѣхъ обрядовъ та|инства", "Кр Михаила|и Екатерины|съ Навроцкой|Березовъ за|конныхъ суп|руговъ дочь ро|дившаяся|Марта пер|ваго дня въ|С. Бедриков|цахъ", "Воспріемни|ками были|Крестьяни|Иванъ Шен|дера[?] съ Те|резіею То|маша Бере|зы женою", ""],
+   "data": "1881-03-01",
+   "data_aktu": "1881-03-02",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Bereza", "", "", "", ""],
+    ["ojciec", "Michał", "Bereza", "", "", "włościanin", "Bedrykowce"],
+    ["matka", "Katarzyna", "Bereza", "Nawrocka", "", "włościanka", "Bedrykowce"],
+    ["chrzestny", "Jan", "Szendera", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Bereza", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Шендера) odczytane niepewnie. Nazwisko rodziny zapisane w dopełniaczu l. mn. „Березовъ”; forma Bereza według zapisu przy chrzestnej („Томаша Березы”)."
+  },
+  {
+   "typ": "U",
+   "nr": "62",
+   "str": [23],
+   "margines": "Зѣмбицкихъ",
+   "kolumny": ["1", "2"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ пер|ваго Года Марта|втораго дня въ Гру|децкомъ Римско|Католическомъ|Приходскомъ|Костелѣ окре|щена дѣвица|Викторія Кс.|Іоанномъ Дарге|вичемъ Викаріемъ|упомянутаго Ко|стела съ соверше|ніемъ всѣхъ обря|довъ таинства", "Кр. Томаша|и Францишк|ки съ Пѣрон|хайловой[?]|Зѣмбицкихъ|законныхъ|супруговъ дочь|родившаяся|Марта пер|ваго дня въ|М. Грудкѣ", "Воспріем|никами бы|ли Крестья|нѣ Адамъ|Зборовскій|съ Елисаветою|Матвея|Коталки[?]|женою", "Рим[?]"],
+   "data": "1881-03-01",
+   "data_aktu": "1881-03-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Ziembicka", "", "", "", ""],
+    ["ojciec", "Tomasz", "Ziembicki", "", "", "włościanin", "Gródek"],
+    ["matka", "Franciszka", "Ziembicka", "Pieronchajło [?]", "", "włościanka", "Gródek"],
+    ["chrzestny", "Adam", "Zborowski", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Kotałka [?]", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki („Пѣронхайловой”) i nazwisko chrzestnej („Коталки”) odczytane niepewnie. W ostatniej kolumnie krótki, niejasny dopisek (Рим?)."
+  },
+  {
+   "typ": "U",
+   "nr": "63",
+   "str": [23],
+   "margines": "Весолоскихъ",
+   "kolumny": ["2", "3"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|Года Марта тре|тяго дня въ Гру|децкомъ Римско|Католическомъ|Приходскомъ Ко|стелѣ окрещена|дѣвица по Имени|Антонина Кс.|Іоанномъ Дарге|вичемъ Викаріемъ|упомянутаго Косте|ла съ совершеніемъ|всѣхъ обрядовъ таин|ства.", "б Однодвор|цовъ Ивана|и Юліи съ|Чеснѣвичо|вой[?] Весо|лоскихъ за|конныхъ супру|говъ дочь родив|шаяся Марта|втораго дня|въ М. Кузминѣ[?]", "Воспріем|никами|были Однод|ворцы Иванъ|Янковскій|съ Марянною|Ивана Ста|ниславскаго|женою.", ""],
+   "data": "1881-03-02",
+   "data_aktu": "1881-03-03",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Antonina", "Wesołoska", "", "", "", ""],
+    ["ojciec", "Jan", "Wesołoski", "", "", "były jednodworzec", "Kuźmin"],
+    ["matka", "Julia", "Wesołoska", "Czesniewicz [?]", "", "była jednodworka", "Kuźmin"],
+    ["chrzestny", "Jan", "Jankowski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Marianna", "Stanisławska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki („Чеснѣвичовой”) i nazwa miejscowości („Кузминѣ”) odczytane niepewnie. Nazwisko zapisane bez „в”: Весолоскихъ (Wesołoski, może Wesołowski). Dziury w papierze przy kolumnie z datą chrztu i przy imieniu dziecka."
+  },
+  {
+   "typ": "U",
+   "nr": "64",
+   "str": [24],
+   "margines": "Зѣлинскихъ",
+   "kolumny": ["фев|рал|28.", "3."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|Года Марта тре|тяго дня въ Грудец|комъ Римско Ка|толическомъ При|ходскомъ Костелѣ|окрещена дѣвица|Емилія Кс.|Іоанномъ Дарге|вичемъ Викаріемъ|упомянутаго Ко|стела съ соверше|ніемъ всѣхъ обря|довъ таинства", "б Однодворцовъ|Якова и Апо|лоніи съ Ду|наевской[?]|Зѣлинскихъ|законныхъ суп|руговъ дочь ро|дившаяся Фе|враля двадцать|восмаго дня въ|С. Олексинцу|Подлѣсномъ", "Воспріем|никами бы|ли Однодвор|цы Иванъ|Цѣлещин|скій[?] съ Мар|іянною Ан|тона Тржцин|скаго[?] женою.", ""],
+   "data": "1881-02-28",
+   "data_aktu": "1881-03-03",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Emilia", "Zielińska", "", "", "", ""],
+    ["ojciec", "Jakub", "Zieliński", "", "", "były jednodworzec", "Oleksiniec Podleśny"],
+    ["matka", "Apolonia", "Zielińska", "Dunajewska [?]", "", "była jednodworka", "Oleksiniec Podleśny"],
+    ["chrzestny", "Jan", "Cieleszczyński [?]", "", "", "jednodworzec", ""],
+    ["chrzestna", "Marianna", "Trzcińska [?]", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki („Дунаевской”) oraz nazwiska chrzestnych („Цѣлещинскій”, „Тржцинскаго”) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "65",
+   "str": [24],
+   "margines": "Люпніоскихъ[?]",
+   "kolumny": ["6", "8."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|Года Марта вос|маго дня въ Грудец|комъ Римско Ка|толическомъ При|ходскомъ Костелѣ|окрещенъ Младе|нецъ Францъ|Кс Іоанномъ Дар|гевичемъ Викаріемъ|упомянутаго Кос|тела съ совершеніемъ|всѣхъ обрядовъ та|инства.", "Кр Ивана|и Петруне|лій съ Вой|товичовой[?]|Люпніоскихъ[?]|законныхъ суп|руговъ сынъ ро|дившійся Мар|та шестаго|дня въ М.|Грудкѣ", "Воспріем|никами бы|ли Кресть|янѣ Михаилъ|Марчукъ съ|Францишк|кою Лукаша|Грановскаго[?]|женою.", ""],
+   "data": "1881-03-06",
+   "data_aktu": "1881-03-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Lupnioski [?]", "", "", "", ""],
+    ["ojciec", "Jan", "Lupnioski [?]", "", "", "włościanin", "Gródek"],
+    ["matka", "Petronela", "Lupnioska [?]", "Wojtowicz [?]", "", "włościanka", "Gródek"],
+    ["chrzestny", "Michał", "Marczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Granowska [?]", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne na marginesie i w kolumnie rodziców: Люпніоскихъ, możliwe też Люшніоскихъ (Luśnioski / Lusznioski). Niepewne także nazwisko panieńskie matki („Войтовичовой”) i nazwisko chrzestnej („Грановскаго”)."
+  },
+  {
+   "typ": "U",
+   "nr": "66",
+   "str": [24],
+   "margines": "Попѣліовъ",
+   "kolumny": ["фев|рал|28.", "8."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|Года Марта вос|маго дня въ Грудец|комъ Римско Като|лическомъ При|ходскомъ Костелѣ|окрещена дѣвица|по Имени Юзефа|Кс. Іоанномъ|Даргевичемъ Ви|каріемъ упомя|нутаго Костела|съ совершеніемъ|всѣхъ обрядовъ|таинства", "б. Однодворцовъ|Іосифа и Фра|нцишки съ|Чеховской[?]|Попѣліовъ|законныхъ суп|руговъ дочь|родившаяся|Февраля двад|цать восмаго|дня въ М.|Грудкѣ", "Воспріем|никами бы|ли Однодвор|цы Іосифъ|Бударецкій[?]|съ Аполоніею|Піотросно[?]|вовою[?].", ""],
+   "data": "1881-02-28",
+   "data_aktu": "1881-03-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józefa", "Popiel", "", "", "", ""],
+    ["ojciec", "Józef", "Popiel", "", "", "były jednodworzec", "Gródek"],
+    ["matka", "Franciszka", "Popiel", "Czechowska [?]", "", "była jednodworka", "Gródek"],
+    ["chrzestny", "Józef", "Budarecki [?]", "", "", "jednodworzec", ""],
+    ["chrzestna", "Apolonia", "Piotrosno... [?]", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej („Піотросно|вовою”) bardzo niepewne; niepewne też nazwisko chrzestnego („Бударецкій”) i panieńskie matki („Чеховской”). Nazwisko rodziny zapisane w dopełniaczu l. mn. „Попѣліовъ” (Popiel). Dziura w papierze przy słowie „Однодворцы”."
+  }
+ ],
+ "inne": ""
+}

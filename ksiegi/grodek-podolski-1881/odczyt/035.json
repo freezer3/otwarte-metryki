@@ -1,0 +1,125 @@
+{
+ "strony": [35, 36],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "97",
+   "str": [35],
+   "margines": "Малецкій",
+   "kolumny": ["23", "23"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ первого|года Апрѣля|двадцать тре|тяго дня въ Грудец|комъ Римско Ка|толическомъ|Приходскомъ|Костелѣ окре|щенъ Младенецъ|Войцѣхъ Кс.|Іоанномъ Дар|гевичемъ Вика|ріемъ упомяну|того Костела|съ совершеніемъ|всѣхъ обрядовъ|таинства.", "Кр Матвея|и Луціи съ|Шендеровъ|Малецкихъ|законныхъ|супруговъ|сынъ родив|шійся Апрѣ|ля двадцать|третяго|дня въ Грудец|комъ прихо|дѣ въ С. Бед|риховцахъ", "Воспріем|никами бы|ли Крестья|нѣ Лаврен|тій Шенде|ра съ Магда|леною Ви|кентого|Гловацкаго|женою."],
+   "data": "1881-04-23",
+   "data_aktu": "1881-04-23",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Wojciech", "Malecki", "", "", "", ""],
+    ["ojciec", "Mateusz", "Malecki", "", "", "włościanin", "Bedrychowce"],
+    ["matka", "Łucja", "Malecka", "Szender", "", "włościanka", "Bedrychowce"],
+    ["chrzestny", "Wawrzyniec", "Szendera", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Głowacka", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki zapisane „съ Шендеровъ”, chrzestny zapisany jako „Шендера” – możliwa forma Szendera także u matki."
+  },
+  {
+   "typ": "U",
+   "nr": "98",
+   "str": [35],
+   "margines": "Галецкихъ",
+   "kolumny": ["23", "24"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перва|года Апрѣля двад|цать четвертаго|дня въ Грудецкомъ|Римско Катол|ческомъ приход|скомъ Костелѣ|окрещена дѣви|ца Викторія|Кс. Іоанномъ|Даргевичемъ Ви|каріемъ упомя|нутого Костела|съ совершеніемъ|всѣхъ обрядовъ та|инства.", "Крестьянъ|Петра и|Маріянны|съ Лозинской|Галецкихъ|законныхъ|супруговъ дочь|родившаяся|Апрѣля двад|цать третя|го дня въ Гру|децкомъ при|ходѣ въ Ксен|дзовой сло|бодки", "Воспріем|никами бы|ли Крестья|нѣ Иванъ|Козыра съ|Розаліею|Матеуша|Будуся же|ною.", "Ка[?]"],
+   "data": "1881-04-23",
+   "data_aktu": "1881-04-24",
+   "miejsce": "Księża Słobódka",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Galecka", "", "", "", ""],
+    ["ojciec", "Piotr", "Galecki", "", "", "włościanin", "Księża Słobódka"],
+    ["matka", "Marianna", "Galecka", "Łozińska", "", "włościanka", "Księża Słobódka"],
+    ["chrzestny", "Jan", "Kozyra", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Buduś", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej odczytane z dopełniacza „Будуся” – forma mianownika (Buduś / Budusia) niepewna. W ostatniej kolumnie krótki, niejasny dopisek „Ка[?]”."
+  },
+  {
+   "typ": "U",
+   "nr": "99",
+   "str": [35],
+   "margines": "Городвскихъ[?]",
+   "kolumny": ["23", "26"],
+   "tekst": ["Тысяча восмсотъ во|смдесятъ первого года|Апрѣля двадцать ше|стаго дня въ Грудец|комъ Римско Католи|ческомъ Приходскомъ|Костелѣ окрещенъ|Младенецъ Вой|цѣхъ Кс. Іоанномъ|Даргевичемъ Ви|каріемъ упомя|нутого Костела съ|совершеніемъ всѣхъ|обрядовъ таинства.", "б Однодворцовъ|Франца и|Малгоржаты|съ Веголовской[?]|Городвскихъ[?]|законныхъ|супруговъ сынъ|родившійся|Апрѣля двад|цать третяго|дня въ М|Кузминѣ", "Воспріем|никами бы|ли Однодвор|цы Феликсъ|Свидерскій|съ Феклею[?]|Михаила|Сѣлскаго[?] же|ною"],
+   "data": "1881-04-23",
+   "data_aktu": "1881-04-26",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Wojciech", "Horodwski[?]", "", "", "", ""],
+    ["ojciec", "Franciszek", "Horodwski[?]", "", "", "były jednodworzec", "Kuźmin"],
+    ["matka", "Małgorzata", "Horodwska[?]", "Wegołowska[?]", "", "była jednodworka", "Kuźmin"],
+    ["chrzestny", "Feliks", "Świderski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Tekla[?]", "Sielska[?]", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie i w tekście „Городвскихъ[?]”, możliwe też Городовскихъ / Городецкихъ. Niepewne także nazwisko panieńskie matki oraz imię i nazwisko chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "100",
+   "str": [36],
+   "margines": "Брушинская[?]",
+   "kolumny": ["21", "26"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ первого|года Апрѣля двадцать|шестого дня въ Гру|децкомъ Римско Ка|толическомъ приход|скомъ Костелѣ ок|рещена дѣвица|по имени Мар|іянна Кс. Іоанномъ|Даргевичемъ Ви|каріемъ упомяну|того Костела съ|совершеніемъ всѣхъ|обрядовъ таинства", "б. Однодворцовъ|Франца и До|мицели съ|Голѣньской[?]|Брушинскихъ[?]|законныхъ|супруговъ дочь|родившаяся|Апрѣля двад|цать первого|дня въ М Гру|дкѣ", "Воспріем|никами|были Ка|зимиръ Ро|говскій съ|Маріянною|Василія|Мандрыка[?]|женою."],
+   "data": "1881-04-21",
+   "data_aktu": "1881-04-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Bruszyńska[?]", "", "", "", ""],
+    ["ojciec", "Franciszek", "Bruszyński[?]", "", "", "były jednodworzec", "Gródek"],
+    ["matka", "Domicela", "Bruszyńska[?]", "Goleńska[?]", "", "była jednodworka", "Gródek"],
+    ["chrzestny", "Kazimierz", "Rogowski", "", "", "", ""],
+    ["chrzestna", "Marianna", "Mandryka[?]", "", "", "żona Bazylego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka (Брушинская / Брушенская), nazwiska panieńskiego matki i nazwiska chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "101",
+   "str": [36],
+   "margines": "Свитановъ",
+   "kolumny": ["26", "27"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ первого|года Апрѣля двад|цать седмого дня|въ Грудецкомъ Римс|ко Католическомъ|Приходскомъ Косте|лѣ окрещенъ Мла|денецъ Марце|лій Кс Іоанномъ|Даргевичемъ Ви|каріемъ упомяну|того Костела съ|совершеніемъ|всѣхъ обрядовъ|таинства.", "Кр Станис|лава и Юзе|фы съ Миро|вовой[?] Сви|тановъ за|конныхъ супру|говъ сынъ ро|дившійся|Апрѣля два|дцать шесто|го дня въ М.|Грудкѣ", "Воспріем|никами бы|ли Кресть|янѣ Петръ|Миронва[?] съ|Маріянною|Якова Миро[?]|вы женою."],
+   "data": "1881-04-26",
+   "data_aktu": "1881-04-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marceli", "Switan", "", "", "", ""],
+    ["ojciec", "Stanisław", "Switan", "", "", "włościanin", "Gródek"],
+    ["matka", "Józefa", "Switan", "Mirowa[?]", "", "włościanka", "Gródek"],
+    ["chrzestny", "Piotr", "Mironwa[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Mirowa[?]", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki i nazwiska chrzestnych niepewne: zapisane „Мирововой[?]”, „Миронва[?]”, „Мировы[?]” – być może to samo nazwisko."
+  },
+  {
+   "typ": "U",
+   "nr": "102",
+   "str": [36],
+   "margines": "Гудымовъ",
+   "kolumny": ["26", "27"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перво|го года Апрѣля|двадцать седмого|дня въ Грудецкомъ|Римско Като|лическомъ при|ходскомъ Костелѣ|окрещенъ младе|нецъ Петръ|Кс Іоанномъ Дар|гевичемъ Викаріемъ|упомянутого|Костела съ совер|шеніемъ всѣхъ|обрядовъ таин|ства", "По билетнаго[?]|Салдата Ива|на и Тере|зіи съ Овей|ковой[?] Гуды|мовъ законныхъ|супруговъ сынъ|родившійся|Апрѣля двад|цать шестого|дня въ Ксен|дзовой сло|бодки", "Воспріем|никами|были Крест|янѣ Мат|вей Кома[...]|ка[?] съ Апо|лоніею Ива|на Сивца|женою."],
+   "data": "1881-04-26",
+   "data_aktu": "1881-04-27",
+   "miejsce": "Księża Słobódka",
+   "osoby": [
+    ["dziecko", "Piotr", "Gudym", "", "", "", ""],
+    ["ojciec", "Jan", "Gudym", "", "", "żołnierz urlopowany", "Księża Słobódka"],
+    ["matka", "Teresa", "Gudym", "Owejko[?]", "", "", "Księża Słobódka"],
+    ["chrzestny", "Mateusz", "Koma[...]ka[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Siwiec", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego uszkodzone przez dziurę w karcie. Nazwisko panieńskie matki niepewne („съ Овейковой[?]”). Nazwisko Гудымовъ może też odpowiadać formie Gudyma / Hudyma."
+  }
+ ],
+ "inne": ""
+}

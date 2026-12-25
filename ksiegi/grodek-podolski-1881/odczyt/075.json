@@ -1,0 +1,125 @@
+{
+ "strony": [75, 76],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "211",
+   "str": [75],
+   "margines": "Галянтовъ",
+   "kolumny": ["3", "6"],
+   "tekst": ["Тысяча восем|сотъ восмдесятъ|перваго года Сен|тября шестаго|дня в Грудецкомъ|Римско Католи|ческомъ приход|скомъ костелѣ|окрещенъ Мла|денецъ Станис|лавъ-Степанъ [?]|Кс. Іоанномъ Дор|гевичемъ [?] Вика|ріемъ упомя|нутого Косте|ла съ соверше|ніемъ всѣхъ об|рядовъ таинства", "Кр Подольской|Губер Купи|нской Воло|сти Марти|на и Павли|ны съ Ста|ховой [?] Га|лянтовъ|законныхъ суп|руговъ сынъ|родившійся|Сентября|третяго|дня въ С|Яромир|кѣ", "Воспріем|никами|были Кре|стьяне|Иванъ Лы|саковскій|съ Домице|лею Олек|сы Джуг|ля [?] женою."],
+   "data": "1881-09-03",
+   "data_aktu": "1881-09-06",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Stanisław Szczepan", "Galant", "", "", "", ""],
+    ["ojciec", "Marcin", "Galant", "", "", "włościanin", "Jaromirka"],
+    ["matka", "Paulina", "Galant", "Stachowa [?]", "", "włościanka", "Jaromirka"],
+    ["chrzestny", "Jan", "Łysakowski", "", "", "włościanin", ""],
+    ["chrzestna", "Domicela", "Dżugla [?]", "", "", "żona Oleksego", ""]
+   ],
+   "uwagi": "Drugie imię dziecka (Степанъ) odczytane niepewnie. Nazwisko panieńskie matki niepewne (Стаховой lub Стаковой). Nazwisko chrzestnej niepewne (Джугля). Gmina: Kupin."
+  },
+  {
+   "typ": "U",
+   "nr": "212",
+   "str": [75],
+   "margines": "Крушевскій [?]",
+   "kolumny": ["Авгу|ста|29", "6"],
+   "tekst": ["Тысяча восемсотъ во|семдесятъ перваго|года Сентября шес|таго дня въ Грудец|комъ Римско Като|лическомъ приходс|комъ Костелѣ окре|щенъ Младенецъ|Иванъ Кс Іоаномъ|Доргевичемъ [?] Ви|каріемъ упомяну|того костела съ со|вершеніемъ всѣхъ|обрядовъ таинства", "б. Однодворцовъ|Подольской Губ.|Кузминской|Волости Вла|дыслава и|Викторіи съ|Сѣльской [?] Кру|шевскихъ [?]|законныхъ супру|говъ сынъ, родив|шійся Августа|двадцать девя|таго дня въ М.|Кузминѣ", "Воспріемни|ками были|Однодворцы|Шимонъ Оль|шескій [?] съ|Ѳеклею Ми|хаила Сѣль|скаго женою."],
+   "data": "1881-08-29",
+   "data_aktu": "1881-09-06",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Jan", "Kruszewski [?]", "", "", "", ""],
+    ["ojciec", "Władysław", "Kruszewski [?]", "", "", "były jednodworzec", "Kuźmin"],
+    ["matka", "Wiktoria", "Kruszewska [?]", "Sielska [?]", "", "była jednodworka", "Kuźmin"],
+    ["chrzestny", "Szymon", "Olszeski [?]", "", "", "jednodworzec", ""],
+    ["chrzestna", "Tekla", "Sielska [?]", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: w kolumnie rodziców zapis niewyraźny na przełomie wierszy (Кру|шевскихъ lub Кн|шевскихъ), na marginesie prawdopodobnie Крушевскій. Nazwisko chrzestnego niepewne (Ольшескій). W ostatniej kolumnie u dołu drobny nieczytelny dopisek (ста [?])."
+  },
+  {
+   "typ": "U",
+   "nr": "213",
+   "str": [75],
+   "margines": "Велнянковъ [?]",
+   "kolumny": ["3", "6"],
+   "tekst": ["Тысяча восемсотъ|восмдесятъ перваго|года Сентября|шестаго дня въ|Грудецкомъ Римс|ко Католическомъ|приходскомъ ко|стелѣ окрещена|дѣвица Маріян|на Кс. Викен|тіемъ Жура|ковскимъ Нас|тоятелемъ упо|мянутого косте|ла съ совершеніемъ|всѣхъ обрядовъ|таинства", "Крестьянъ|Адама и Іо|зефы съ Ка|линовской [?]|Велнянковъ [?]|законныхъ су|пруговъ дочь|родившаяся|Сентября|третяго дня|въ М. Груд|кѣ", "Воспріем|никами бы|ли крестья|не Іосифъ|Копыцякъ [?]|съ Францишь|кою Марти|на Борбыты [?]|женою."],
+   "data": "1881-09-03",
+   "data_aktu": "1881-09-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Wełnianko [?]", "", "", "", ""],
+    ["ojciec", "Adam", "Wełnianko [?]", "", "", "włościanin", "Gródek"],
+    ["matka", "Józefa", "Wełnianko [?]", "Kalinowska [?]", "", "włościanka", "Gródek"],
+    ["chrzestny", "Józef", "Kopyciak [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Borbyta [?]", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne (Велнянковъ [?], na marginesie i w kolumnie rodziców zapis niewyraźny). Nazwisko panieńskie matki niepewne (Калиновской lub Калиповской). Nazwiska chrzestnych niepewne (Копыцякъ, Борбыта). Dziury w papierze przy lewym brzegu tekstu."
+  },
+  {
+   "typ": "U",
+   "nr": "214",
+   "str": [76],
+   "margines": "Мирзвовъ [?]",
+   "kolumny": ["2", "6."],
+   "tekst": ["Тысяча восемсотъ|восмдесятъ перваго|года Сентября шес|таго дня въ Грудец|комъ Римско като|лическомъ приход|скомъ костелѣ окре|щена дѣвица Ан|на Кс Викентіемъ|Жураковскимъ|Настоятелемъ|упомянутого косте|ла съ совершеніемъ|всѣхъ обрядовъ та|инства.", "Кр Антона|и Францишь|ки съ Михаль|ской Мирзъ|вовъ [?] законныхъ|супруговъ дочь|родившаяся|Сентября|втораго дня|въ М. Грудкѣ", "Воспріемни|ками были|крестьяне|Петръ Га|лянтъ съ Ю|стиною Сте|пана Ницъ|вича [?] женою"],
+   "data": "1881-09-02",
+   "data_aktu": "1881-09-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Anna", "Mirzwa [?]", "", "", "", ""],
+    ["ojciec", "Antoni", "Mirzwa [?]", "", "", "włościanin", "Gródek"],
+    ["matka", "Franciszka", "Mirzwa [?]", "Michalska", "", "włościanka", "Gródek"],
+    ["chrzestny", "Piotr", "Galant", "", "", "włościanin", ""],
+    ["chrzestna", "Justyna", "Nicwicz [?]", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne (Мирзвовъ [?]). Nazwisko chrzestnej niepewne (Ницъвича [?])."
+  },
+  {
+   "typ": "U",
+   "nr": "215",
+   "str": [76],
+   "margines": "Боярскій",
+   "kolumny": ["8.", "9."],
+   "tekst": ["Тысяча восемсотъ|восмдесятъ перваго|года Сентября|девятого дня въ|Грудецкомъ Римс|ко Католическомъ|приходскомъ ко|стелѣ окрещенъ|Младенецъ Болес|лавъ [?] Кс. Іоанномъ|Доргевичемъ [?] Ви|каріемъ упомя|нутого костела|съ совершеніемъ|всѣхъ обрядовъ|таинства.", "Иностран|цовъ Австрій|скихъ Іосифа|и Камиліи|съ Новакос|кой [?] Бояр|скихъ закон|ныхъ супру|говъ сынъ,|родившійся|Сентября|восмаго дня|въ С Скипчу", "Воспріем|никами бы|ли Дворяне|Юліянъ Бо|рухоскій [?] съ|Павлиною|Крушевень|скою [?] вдовою."],
+   "data": "1881-09-08",
+   "data_aktu": "1881-09-09",
+   "miejsce": "Skipcze",
+   "osoby": [
+    ["dziecko", "Bolesław [?]", "Bojarski", "", "", "", ""],
+    ["ojciec", "Józef", "Bojarski", "", "", "poddany austriacki", "Skipcze"],
+    ["matka", "Kamila", "Bojarska", "Nowakoska [?]", "", "poddana austriacka", "Skipcze"],
+    ["chrzestny", "Julian", "Boruchoski [?]", "", "", "szlachcic", ""],
+    ["chrzestna", "Paulina", "Kruszeweńska [?]", "", "", "szlachcianka, wdowa", ""]
+   ],
+   "uwagi": "Bliźnię z nr 216 (dopisek близнецы na marginesie nr 216). Imię dziecka poprawiane, z dopiskami między wierszami («боле», «славъ»); odczyt Bolesław niepewny. Nazwisko panieńskie matki niepewne (Новакоской lub Навакоской). Nazwiska chrzestnych niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "216",
+   "str": [76],
+   "margines": "Боярскій близнецы",
+   "kolumny": ["8", "9"],
+   "tekst": ["Тысяча восемсотъ|восмдесятъ пер|ваго года Сентяб|ря девятого|дня въ Грудец|комъ Римско|католическомъ|приходскомъ|костелѣ окре|щена дѣвица|Маріянна|Кс. Іоанномъ Дор|гевичемъ [?] Вика|ріемъ упомяну|того костела съ|совершеніемъ|всѣхъ обрядовъ|таинства", "Иностран|цовъ Авст|рійскихъ|Іосифа и|Камиліи|съ Новакос|кой [?] Бояр|скихъ закон|ныхъ супру|говъ дочь ро|дившаяся|Сентября|восмаго дня|въ С Скип|чу.", "Воспріем|никами|были Дворя|не Кази|миръ Бу|янчы[...]|съ Станис|лавою Вѣр|жевскою [?]|дѣвицею"],
+   "data": "1881-09-08",
+   "data_aktu": "1881-09-09",
+   "miejsce": "Skipcze",
+   "osoby": [
+    ["dziecko", "Marianna", "Bojarska", "", "", "", ""],
+    ["ojciec", "Józef", "Bojarski", "", "", "poddany austriacki", "Skipcze"],
+    ["matka", "Kamila", "Bojarska", "Nowakoska [?]", "", "poddana austriacka", "Skipcze"],
+    ["chrzestny", "Kazimierz", "Bujanczy[...] [?]", "", "", "szlachcic", ""],
+    ["chrzestna", "Stanisława", "Wierzewska [?]", "", "", "szlachcianka, panna", ""]
+   ],
+   "uwagi": "Bliźnię z nr 215 (na marginesie dopisek близнецы). Koniec nazwiska chrzestnego uszkodzony przez dziurę w papierze. Nazwisko chrzestnej niepewne (Вѣржевскою [?]). Nazwisko panieńskie matki niepewne."
+  }
+ ],
+ "inne": "Мѣсяцъ Сентябрь 1881 года"
+}

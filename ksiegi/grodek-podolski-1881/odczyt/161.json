@@ -1,0 +1,116 @@
+{
+ "strony": [161, 162],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "73",
+   "str": [161],
+   "margines": "Бляхарскихъ",
+   "kolumny": ["2.", "1."],
+   "tekst": ["Тысяча восем|сотъ Восемде|сятъ Перваго|года, Апрѣля|втораго дня|въ М. Купинѣ|умеръ младе|нецъ по имени|Петръ. отъ|кашлю. –", "Крестьянъ|Антона и Те|резіи урож|денной Внуков[?]|ской, Бляхар|скихъ. закон|ныхъ супру|говъ сынъ и|мѣлъ отъ ро|ду одинъ годъ –", "Тѣло Его похо|ронилъ Викарій|упомянутого|Костела Кс|Іоаннъ Дарге|вичъ. Апрѣля|Четвертого|дня, на Ку|пинскомъ|кладбище"],
+   "data": "1881-04-02",
+   "data_aktu": "1881-04-04",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Piotr", "Blacharski", "", "1 rok", "włościanin", ""],
+    ["ojciec", "Antoni", "Blacharski", "", "", "włościanin", ""],
+    ["matka", "Teresa", "Blacharska", "Wnukowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki odczytane niepewnie (Внуковской). Pochowany na cmentarzu w Kupinie."
+  },
+  {
+   "typ": "Z",
+   "nr": "74",
+   "str": [161],
+   "margines": "Якубоскихъ",
+   "kolumny": ["6", "Мцовъ 6."],
+   "tekst": ["Тысяча восем|сотъ, восемде|сятъ Перваго|Года Апрѣля|шестого дня|въ С. Порожи|чу Новомъ[?]|умеръ Мла|денецъ по и|мени Павло|отъ воспале|нія. –", "Крестьянъ|Іосифа и Пе|трунелій у|рожденной|Пачосиковой[?]|Якубоскихъ.|законныхъ су|пруговъ. сынъ.|имѣлъ отъ|роду шесть|Мѣсяцовъ.", "Тѣло его по|хоронилъ Ви|карій упомя|нутого Косте|ла Кс. Іоаннъ|Даргевичъ|Апрѣля вос|мого дня, на|Грудецкомъ|кладбище"],
+   "data": "1881-04-06",
+   "data_aktu": "1881-04-08",
+   "miejsce": "Porożycz Nowy",
+   "osoby": [
+    ["zmarły", "Paweł", "Jakubowski", "", "6 miesięcy", "włościanin", ""],
+    ["ojciec", "Józef", "Jakubowski", "", "", "włościanin", ""],
+    ["matka", "Petronela", "Jakubowska", "Paczosik", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko w księdze zapisane bez «в»: Якубоскихъ. Nazwisko panieńskie matki (Пачосиковой) i nazwa miejscowości odczytane niepewnie. Pod wpisem w ostatniej kolumnie drobny nieczytelny znak."
+  },
+  {
+   "typ": "Z",
+   "nr": "75",
+   "str": [161],
+   "margines": "Маргошыныхъ",
+   "kolumny": ["6", "32"],
+   "tekst": ["Тысяча во|семсотъ, во|семдесятъ|Перваго года|Апрѣля ше|стого дня, въ|С. Жыщин|цахъ. умерла|Іосифа уро|жденна Шу|ліовска. отъ|воспаленія|была приобще|на св. тайна|ми. –", "Крестьянка|имѣла отъ|роду трид–|цать два го|да прихожан|ка упомяну|того Косте|ла оставила|Мужа Ви|кентого, Мар|гошыного,|сына Ивана,|дочъ Еленну", "Тѣло Его по|хоронилъ Ви|карій упомя|нутого Косте|ла Кс. Іоаннъ|Даргевичъ|Апрѣля вос|мого дня на|Грудецкомъ|Приходскомъ|кладбище"],
+   "data": "1881-04-06",
+   "data_aktu": "1881-04-08",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Józefa", "Margoszyn", "Szulowska", "32 lata", "włościanka", ""],
+    ["mąż", "Wincenty", "Margoszyn", "", "", "włościanin", ""],
+    ["syn", "Jan", "Margoszyn", "", "", "", ""],
+    ["córka", "Helena", "Margoszyn", "", "", "", ""]
+   ],
+   "uwagi": "Forma podstawowa nazwiska niepewna: w księdze Маргошыныхъ / Маргошыного (możliwe też Margoszyny). W trzeciej kolumnie «Его», choć zmarła jest kobietą."
+  },
+  {
+   "typ": "Z",
+   "nr": "76",
+   "str": [162],
+   "margines": "Скочылясовъ",
+   "kolumny": ["8", "5 мцовъ"],
+   "tekst": ["Тысяча во|семсотъ, во|семдесятъ|Перваго года|Апрѣля вос|мого дня, въ.|С. Жыщинцахъ|умеръ Мла|денецъ по Име|ни Андрей|отъ воспале|нія. –", "Крестьянъ|Войцѣха и|Петрунелій|урожденной|Зинькоской|Скочылясовъ,|законныхъ|супруговъ|сынъ имѣлъ|отъ роду пять|мѣсяцовъ.", "Тѣло его по|хоронилъ Ви|карій упомя|нутого Кос|тела Кс. Іо|аннъ Дарге|вичъ Апрѣля|десятого дня|на Грудецкомъ|приходскомъ|кладбище"],
+   "data": "1881-04-08",
+   "data_aktu": "1881-04-10",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Andrzej", "Skoczylas", "", "5 miesięcy", "włościanin", ""],
+    ["ojciec", "Wojciech", "Skoczylas", "", "", "włościanin", ""],
+    ["matka", "Petronela", "Skoczylas", "Zinkowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki w księdze zapisane bez «в»: Зинькоской. Końcówki wierszy trzeciej kolumny częściowo niewidoczne przy grzbiecie księgi."
+  },
+  {
+   "typ": "Z",
+   "nr": "77",
+   "str": [162],
+   "margines": "Шуліовскихъ",
+   "kolumny": ["8.", "62"],
+   "tekst": ["Тысяча во|семсотъ во|семдесятъ|Перваго года|Апрѣля вос|мого дня въ|С. Жыщин|цахъ умеръ|Иванъ Шу|ліовскій отъ|ядухи былъ|приобщенъ|св. тайна|ми. –", "Крестьянинъ|имѣлъ отъ|роду шесть|десятъ два|года, прихо|жанинъ Гру|децкого Косте|ла, оставилъ|жену Анну|сына Анто|на дочери|Маріянну,|Кляру. –", "Тѣло его по|хоронилъ Ви|карій упомя|нутого Кос|тела Кс. Іо|аннъ Дарге|вичъ. Апрѣля|десятого дня|на Грудецкомъ|приходскомъ|кладбище –"],
+   "data": "1881-04-08",
+   "data_aktu": "1881-04-10",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Jan", "Szulowski", "", "62 lata", "włościanin", ""],
+    ["żona", "Anna", "Szulowska", "", "", "", ""],
+    ["syn", "Antoni", "Szulowski", "", "", "", ""],
+    ["córka", "Marianna", "Szulowska", "", "", "", ""],
+    ["córka", "Klara", "Szulowska", "", "", "", ""]
+   ],
+   "uwagi": "Końcówki wierszy trzeciej kolumny częściowo niewidoczne przy grzbiecie księgi."
+  },
+  {
+   "typ": "Z",
+   "nr": "78",
+   "str": [162],
+   "margines": "Букоскихъ",
+   "kolumny": ["9", "2"],
+   "tekst": ["Тысяча во|семсотъ, во|семдесятъ|Перваго года|Апрѣля девя|того дня въ|М. Грудкѣ у|мерла дѣвица,|по имени|Маріянна,|отъ Конвуль|сій. –", "Крестьянъ|Франца и|Аполоній|урожденный|Пискоржо[?]|вой, Букос|кихъ. закон|ныхъ супру|говъ дочъ. и|мѣла отъ|роду два года", "Тѣло Ее похо|ронилъ Вика|рій упомяну|того Костела|Кс. Іоаннъ Дар|гевичъ Апрѣ|ля одинадца|того дня на|Грудецкомъ|приходскомъ|кладбище"],
+   "data": "1881-04-09",
+   "data_aktu": "1881-04-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Marianna", "Bukowska", "", "2 lata", "włościanka", ""],
+    ["ojciec", "Franciszek", "Bukowski", "", "", "włościanin", ""],
+    ["matka", "Apolonia", "Bukowska", "Piskorz", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko w księdze zapisane bez «в»: Букоскихъ. Nazwisko panieńskie matki odczytane niepewnie (Пискоржовой). Trzecia kolumna uszkodzona (dziury w papierze), końcówki wierszy częściowo niewidoczne przy grzbiecie księgi."
+  }
+ ],
+ "inne": ""
+}

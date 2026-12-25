@@ -1,0 +1,125 @@
+{
+ "strony": [37, 38],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "103",
+   "str": [37],
+   "margines": "Бурликовъ",
+   "kolumny": ["28", "30"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ первого|года Апреля трид|цатого дня въ Гру|децкомъ Римско|Католическомъ|приходскомъ Ко|стелѣ окрещена|дѣвица Екате|рина Кс. Іоанномъ|Доргевичемъ[?] Ви|каріемъ упомяну|того костела съ|совершеніемъ|всѣхъ обрядов та|инства.", "Кр Франка|и Антони|ны съ Ма|цѣіовои[?]|Бурликовъ|законныхъ|супруговъ дочь|родившаяся|Апреля двад|цать восмого|дня въ Грудец|комъ прихо|дѣ въ Д|Людвиполѣ[?]", "Воспріем|никами бы|ли Кресть|янѣ Ви|кентій Ва|тарчукъ[?]|съ Розаліею|Андрея|Бурлика|женою."],
+   "data": "1881-04-28",
+   "data_aktu": "1881-04-30",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Burlik", "", "", "", ""],
+    ["ojciec", "Franciszek", "Burlik", "", "", "włościanin", "Ludwipol"],
+    ["matka", "Antonina", "Burlik", "Maciejowa", "", "włościanka", "Ludwipol"],
+    ["chrzestny", "Wincenty", "Watarczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Burlik", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska chrzestnego (Ватарчукъ, może Витарчукъ lub Ситарчукъ), nazwiska panieńskiego matki (Мацѣіовои) oraz nazwy wsi (Людвиполѣ). Imię ojca zapisane jako „Франка”."
+  },
+  {
+   "typ": "U",
+   "nr": "104",
+   "str": [37],
+   "margines": "Тржевиковъ[?]",
+   "kolumny": ["29", "30"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ первого|года Апреля трид|цатого дня въ Гру|децкомъ Римско|Католическомъ|приходскомъ косте|лѣ окрещена дѣви|ца Антонина|Кс. Іоанномъ Дор|гевичемъ[?] Викаріемъ|упомянутого кос|тела съ совершені|емъ всѣхъ обрядовъ|таинства", "Кр Игнатія|и Петруне|ліи съ Дедо|вои[?] Трже|виковъ[?] за|конныхъ суп|руговъ дочь ро|дившаяся Ап|реля двад|цать девятого|дня в с. Бед|риховцахъ", "Воспріем|никами бы|ли Кресть|янѣ Петръ|Милецкій[?]|съ Маріян|ною Фран|ца Перца[?]|женою."],
+   "data": "1881-04-29",
+   "data_aktu": "1881-04-30",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Antonina", "Trzewik", "", "", "", ""],
+    ["ojciec", "Ignacy", "Trzewik", "", "", "włościanin", "Bedrychowce"],
+    ["matka", "Petronela", "Trzewik", "Dedowa", "", "włościanka", "Bedrychowce"],
+    ["chrzestny", "Piotr", "Milecki", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Perc", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny (Тржевиковъ), nazwiska panieńskiego matki (Дедовои) oraz nazwisk chrzestnych (Милецкій, Перца)."
+  },
+  {
+   "typ": "U",
+   "nr": "105",
+   "str": [37],
+   "margines": "Марчуковъ",
+   "kolumny": ["Апреля 30", "1."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ пер|вого года Мая|первого дня въ|Грудецкомъ Римс|ко Католическомъ|приходскомъ ко|стелѣ окрещена|дѣвица по Имени|Екатерина|Кс. Іоанномъ|Доргевичемъ[?] Ви|каріемъ упомя|нутого костела|съ совершеніемъ|всѣхъ обрядовъ|таинства", "По билетного[?]|солдата Іо|сифа и Фра|нцишки съ|Навроцкои|Марчуковъ|законныхъ|супруговъ|дочь, родив|шаяся Ап|реля трид|цатого дня|въ Грудецкомъ|приходѣ в|с. Бедри|ховцахъ", "Воспріем|никами бы|ли Шымонъ|Солодкоскій[?]|съ Розаліею|Франца|Марчука|женою"],
+   "data": "1881-04-30",
+   "data_aktu": "1881-05-01",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Marczuk", "", "", "", ""],
+    ["ojciec", "Józef", "Marczuk", "", "", "żołnierz urlopowany", "Bedrychowce"],
+    ["matka", "Franciszka", "Marczuk", "Nawrocka", "", "", "Bedrychowce"],
+    ["chrzestny", "Szymon", "Sołodkoski", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Marczuk", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska chrzestnego (Солодкоскій, może Sołodkowski)."
+  },
+  {
+   "typ": "U",
+   "nr": "106",
+   "str": [38],
+   "margines": "Надаховскій[?]",
+   "kolumny": ["Апреля 24", "3"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ пер|вого года Мая|третяго дня|въ Грудецкомъ|Римско Като|лическомъ при|ходскомъ Ко|стелѣ окрещенъ|Младенецъ|Войцѣхъ Кс.|Іоанномъ Дор|гевичемъ[?] Ви|каріемъ упомя|нутого костела|съ совершеніемъ|всѣхъ обрядовъ|таинства", "б. Однодвор|цовъ Ивана|и Маріян|ны съ Пав|люкоскои[?]|Надахов|скихъ[?] закон|ныхъ супру|говъ сынъ, ро|дившійся|Апреля|двадцать|четвертого|дня въ Грудец|комъ прихо|дѣ въ с Оле|ксинцу под|лесномъ[?]", "Воспріем|никами|были Одно|ворцы Иванъ|Гилѣвичъ[?]|съ Анною|Франца|Сцѣлсецин|скаго[?] женою"],
+   "data": "1881-04-24",
+   "data_aktu": "1881-05-03",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Wojciech", "Nadachowski", "", "", "", ""],
+    ["ojciec", "Jan", "Nadachowski", "", "", "były jednodworzec", "Oleksiniec Podleśny"],
+    ["matka", "Marianna", "Nadachowska", "Pawlukoska", "", "była jednodworka", "Oleksiniec Podleśny"],
+    ["chrzestny", "Jan", "Gilewicz", "", "", "jednodworzec", ""],
+    ["chrzestna", "Anna", "Scielsecińska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: Надаховскихъ, Павлюкоскои (może Pawlukowska), Гилѣвичъ (może Bilewicz) i szczególnie nazwiska chrzestnej (Сцѣлсецинскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "107",
+   "str": [38],
+   "margines": "Чвирскихъ[?]",
+   "kolumny": ["2", "4."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ пер|вого года Мая чет|вертого дня въ Гру|децкомъ Римско|Католическомъ|приходскомъ ко|стелѣ окрещенъ|Младенецъ Ста|ниславъ Кс.|Іоанномъ Дор|гевичемъ[?] Вика|ріемъ упомяну|того костела съ|совершеніемъ|всѣхъ обрядовъ та|инства.", "Кр Антона|и Павлины|съ Сивцовои[?]|Чверскихъ[?]|законныхъ су|пруговъ сынъ|родившійся|Мая вто|рого дня въ|М. Грудкѣ", "Воспріем|никами|были Габ|ріель Сло|бодзянъ съ|Феклею|Николая|Слободзяна|женою."],
+   "data": "1881-05-02",
+   "data_aktu": "1881-05-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Ćwirski", "", "", "", ""],
+    ["ojciec", "Antoni", "Ćwirski", "", "", "włościanin", "Gródek"],
+    ["matka", "Paulina", "Ćwirska", "Siwcowa", "", "włościanka", "Gródek"],
+    ["chrzestny", "Gabriel", "Słobodzian", "", "", "", ""],
+    ["chrzestna", "Tekla", "Słobodzian", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko rodziny na marginesie Чвирскихъ, w kolumnie rodziców raczej Чверскихъ; odczyt niepewny. Niepewne też nazwisko panieńskie matki (Сивцовои)."
+  },
+  {
+   "typ": "U",
+   "nr": "108",
+   "str": [38],
+   "margines": "Шендеровъ",
+   "kolumny": ["6", "6"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ первого|года Мая шестого|дня въ Грудецкомъ|Римско Католичес|комъ приходскомъ|Костелѣ окрещенъ|Младенецъ Ста|ниславъ Кс. Іоанномъ|Доргевичемъ[?] Вика|ріемъ упомянутого|костела съ соверше|ніемъ всѣхъ обря|довъ таинства", "Кр Ивана|и Домицели|съ Шоповало|вои[?] Шенде|ровъ законныхъ|супруговъ сынъ|родившійся|Мая шестого|дня въ Грудец|комъ прихо|дѣ въ с. Бед|риховцахъ", "Воспріем|никами|были Кре|стьянѣ|Иванъ Коля|да[?] съ Фран|цишкою Ши|мона[?] Шенде|ры женою"],
+   "data": "1881-05-06",
+   "data_aktu": "1881-05-06",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Szender", "", "", "", ""],
+    ["ojciec", "Jan", "Szender", "", "", "włościanin", "Bedrychowce"],
+    ["matka", "Domicela", "Szender", "Szopowałowa", "", "włościanka", "Bedrychowce"],
+    ["chrzestny", "Jan", "Kolada", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Szendera", "", "", "żona Szymona", ""]
+   ],
+   "uwagi": "Dziury w papierze w kolumnie chrzestnych; imię męża chrzestnej (Шимона) częściowo uszkodzone. Nazwisko rodziny Шендеровъ, przy chrzestnej forma Шендеры (Szender lub Szendera). Niepewne nazwisko panieńskie matki (Шоповаловои) i nazwisko chrzestnego (Коляда)."
+  }
+ ],
+ "inne": "ста[?]"
+}

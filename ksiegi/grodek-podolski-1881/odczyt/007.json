@@ -1,0 +1,125 @@
+{
+ "strony": [7, 8],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "13",
+   "str": [7],
+   "margines": "Думиховъ",
+   "kolumny": ["13.", "11", "12"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ пер|ваго Года Января|двинадцатого дня|въ Грудецкомъ|Римско Католи|ческомъ Приходскомъ|Костелѣ окре|щена дѣвица по|Имени Марце|лина Кс. Іоанномъ|Даргевичемъ Ви|каріемъ упомя|нутого Костела|съ совершеніемъ|всѣхъ обрядовъ|таинства.", "Крестьянъ|Антона и|Домицели|урожденной|Буковской|Думиховъ|законныхъ су|пруговъ дочь|родившаяся|Января оди|надцатого|дня въ Грудец|комъ Приходѣ|въ М. Грудкѣ", "Воспріем|никами бы|ли Крестья|нѣ Иванъ|Паіонкъ[?] съ|Екатериною|Варфоломея|Слободяна[?]|женою.", ""],
+   "data": "1881-01-11",
+   "data_aktu": "1881-01-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marcelina", "Dumich", "", "", "", ""],
+    ["ojciec", "Antoni", "Dumich", "", "", "włościanin", ""],
+    ["matka", "Domicela", "Dumich", "Bukowska", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Pajonk", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Słobodzian", "", "", "żona Bartłomieja", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Паіонкъ) i zapis nazwiska chrzestnej (Слободянъ / Слободзянъ) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "14",
+   "str": [7],
+   "margines": "Колацкихъ",
+   "kolumny": ["14.", "10.", "12."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ пер|ваго Года Января|двинадцатого дня|въ Грудецкомъ При|ходскомъ Римско|Католическомъ|Костелѣ окрещенъ|Младенецъ по Име|ни Викѣнтій|Кс. Іоанномъ Дар|гевичемъ Викаріемъ|упомянутого Кос|тела съ совершеніемъ|всѣхъ обрядовъ та|инства.", "Крестьянъ|Игнатія и|Францишки|урожденной|Гнаповой[?]|Колацкихъ|законныхъ|супруговъ сынъ|родившійся|Января деся|того дня въ Гру|децкомъ при|ходѣ въ С.|Жищинцахъ.", "Воспріем|никами бы|ли Крестья|нѣ Иванъ|Гнаповъ[?] съ|Екатериною|Ивана Вел|нянки[?] женою.", ""],
+   "data": "1881-01-10",
+   "data_aktu": "1881-01-12",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Wincenty", "Kolacki", "", "", "", ""],
+    ["ojciec", "Ignacy", "Kolacki", "", "", "włościanin", "Żyszczyńce"],
+    ["matka", "Franciszka", "Kolacka", "Gnap", "", "włościanka", "Żyszczyńce"],
+    ["chrzestny", "Jan", "Gnap", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Welnianka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki i nazwisko chrzestnego (Гнаповъ) odczytane niepewnie, możliwe też Гнатовъ; nazwisko chrzestnej (Велнянка) niepewne. W ostatniej kolumnie drobny, nieczytelny znak."
+  },
+  {
+   "typ": "U",
+   "nr": "15",
+   "str": [7],
+   "margines": "Жыловскихъ[?]",
+   "kolumny": ["15.", "11.", "13."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ пер|ваго Года Января|тринадцатого|дня въ Грудецкомъ|Римско Католи|ческомъ Приходс|комъ Костелѣ|окрещенъ Младе|нецъ по Имени|Францъ Кс. Іо|анномъ Дарге|вичемъ Викаріемъ|упомянутого Кос|тела съ соверше|ніемъ всѣхъ обрядовъ|таинства", "Крестьянъ|Викѣнтого|и Маріянны|урожденной|Зѣмбицкой[?]|Жыловскихъ|законныхъ суп|руговъ сынъ|родившійся|Января оди|надцатого|дня въ Грудец|комъ приходѣ|въ М. Грудкѣ", "Воспріем|никами бы|ли Крестья|нѣ Казимиръ|Генсіорос|кій[?] съ Мал|горжатою|Игнатія|Сокалскаго|женою.", ""],
+   "data": "1881-01-11",
+   "data_aktu": "1881-01-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Żyłowski", "", "", "", ""],
+    ["ojciec", "Wincenty", "Żyłowski", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Żyłowska", "Ziembicka", "", "włościanka", ""],
+    ["chrzestny", "Kazimierz", "Gensiorowski", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Sokalska", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Początek nazwiska na marginesie niewyraźny (poprawiany), odczytany według kolumny rodziców. Nazwisko chrzestnego zapisane jako Генсіороскій, zapewne Gensiorowski (Gąsiorowski); nazwisko panieńskie matki niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "16",
+   "str": [8],
+   "margines": "Чуловскихъ",
+   "kolumny": ["16", "14", "18"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|Года Января восем|надцатого дня|въ Грудецкомъ|Римско Католи|ческомъ приход|скомъ Костелѣ|окрещена дѣви|ца по Имени|Гонората Кс.|Іоанномъ Дарге|вичемъ Викаріемъ|упомянутого Ко|стела съ соверше|ніемъ всѣхъ обря|довъ таинства", "б. Однодворцовъ|Ивана и Роза|ліи урожденной|Фіялковской|Чуловскихъ|законныхъ су|пруговъ дочь|родившаяся|Января четыр|надцатого дня|въ Грудецкомъ|приходѣ въ|С. Жищин|цахъ", "Воспріемни|ками были|Дворянинъ|Иванъ Фіял|ковскій съ|Анною Але|ксандра Ор|лоскаго[?] женою.", ""],
+   "data": "1881-01-14",
+   "data_aktu": "1881-01-18",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Honorata", "Czułowska", "", "", "", ""],
+    ["ojciec", "Jan", "Czułowski", "", "", "były jednodworzec", "Żyszczyńce"],
+    ["matka", "Rozalia", "Czułowska", "Fijałkowska", "", "była jednodworka", "Żyszczyńce"],
+    ["chrzestny", "Jan", "Fijałkowski", "", "", "szlachcic", ""],
+    ["chrzestna", "Anna", "Orłowska", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Nazwisko męża chrzestnej zapisane jako Орлоскаго, zapewne Orłowski; odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "17",
+   "str": [8],
+   "margines": "Сикорскихъ",
+   "kolumny": ["17.", "1", "18"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|Года Января восем|надцатого дня въ|Грудецкомъ Римс|ко Католическомъ|приходскомъ Косте|лѣ окрещенна|дѣвица по Имени|Каролина Кс. Іо|анномъ Даргеви|чемъ Викаріемъ|упомянутого Кос|тела съ соверше|ніемъ всѣхъ обря|довъ таинства", "б. Однодворцовъ|Андрея и Іо|зефы[?] урож|денной Люш|ніовской Си|корскихъ за|конныхъ супру|говъ дочь родив|шаяся Января|перваго дня|въ Грудецкомъ|приходѣ въ|М. Кузминѣ", "Воспріем|никами бы|ли Однодвор|цы Григорій|Люшніоскій|съ Юліею|Мартына|Цѣсту ся[?]|женою.", ""],
+   "data": "1881-01-01",
+   "data_aktu": "1881-01-18",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Karolina", "Sikorska", "", "", "", ""],
+    ["ojciec", "Andrzej", "Sikorski", "", "", "były jednodworzec", "Kuźmin"],
+    ["matka", "Józefa", "Sikorska", "Luszniowska", "", "była jednodworka", "Kuźmin"],
+    ["chrzestny", "Grzegorz", "Luszniowski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Julia", "[?]", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Цѣсту ся?) nieczytelne, do sprawdzenia w oryginale. Imię matki odczytane niepewnie. Nazwisko chrzestnego zapisane jako Люшніоскій, nazwisko panieńskie matki jako Люшніовская."
+  },
+  {
+   "typ": "U",
+   "nr": "18",
+   "str": [8],
+   "margines": "Люшніовскихъ",
+   "kolumny": ["18.", "18", "18"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ пер|ваго Года Янва|ря восемнадцатого|дня въ Грудецкомъ|Римско Католи|ческомъ Приходс|комъ Костелѣ|окрещенъ Младе|нецъ по Имени|Иванъ Кс. Іоа|нномъ Даргеви|чемъ Викаріемъ|упомянутого Косте|ла съ совершеніемъ|всѣхъ обрядовъ та|инства.", "Крестьянъ|Тымуша[?] и|Людовики|урожденной|Бурликовой[?]|Люшніоскихъ|законныхъ суп|руговъ сынъ|родившійся|Января восем|надцатого|дня въ Грудец|комъ приходѣ|въ Д. Людви|попѣ[?].", "Воспріем|никами бы|ли Крестья|нѣ Іосифъ|Галка[?] съ|Юліею|Ивана Рей|теровскаго[?]|женою.", ""],
+   "data": "1881-01-18",
+   "data_aktu": "1881-01-18",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Jan", "Luszniowski", "", "", "", ""],
+    ["ojciec", "Tymusz", "Luszniowski", "", "", "włościanin", "Ludwipol"],
+    ["matka", "Ludwika", "Luszniowska", "Burlik", "", "włościanka", "Ludwipol"],
+    ["chrzestny", "Józef", "Gałka", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Rejterowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Na marginesie Люшніовскихъ, w kolumnie rodziców Люшніоскихъ. Niepewny odczyt: imię ojca (Тымушъ, może Tymoteusz lub Tomasz), nazwisko panieńskie matki (Бурликова), nazwisko chrzestnego (Галка lub Голка), nazwisko chrzestnej (uszkodzenie papieru) oraz nazwa wsi (Ludwipol?)."
+  }
+ ],
+ "inne": ""
+}

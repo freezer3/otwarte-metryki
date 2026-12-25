@@ -1,0 +1,125 @@
+{
+ "strony": [57, 58],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "163",
+   "str": [57],
+   "margines": "Врублiовъ",
+   "kolumny": ["6", "12."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|года Іюля двѣнад|цатого дня въ Гру|децкомъ Римско|католическомъ|приходскомъ косте|лѣ окрещена дѣви|ца Доминика|Кс. Іоанномъ Дар|гевичемъ Вика|ріемъ упомяну|того Костела|съ совершеніемъ|всѣхъ обрядовъ|таинства", "Кр Григорія|и Елены съ|Колеснико|вой[?] Вруб|ліовъ закон|ныхъ супру|говъ дочь, ро|дившаяся|Іюля шес|того дня|въ Д. Па|пирни.", "Воспріем|никами бы|ли крестья|не Станис|лавъ Мизер|ный[?] съ Елен|ною Проко|па Столяра|женою", ""],
+   "data": "1881-07-06",
+   "data_aktu": "1881-07-12",
+   "miejsce": "Papiernia",
+   "osoby": [
+    ["dziecko", "Dominika", "Wrublów", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Wrublów", "", "", "włościanin", "Papiernia"],
+    ["matka", "Helena", "Wrublów", "Kolesnikow", "", "włościanka", "Papiernia"],
+    ["chrzestny", "Stanisław", "Mizerny", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Stolar", "", "", "żona Prokopa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Колесникова) i nazwisko chrzestnego (Мизерный). Nazwisko dziecka w dopełniaczu „Врубліовъ”, możliwa forma podstawowa Wrubel."
+  },
+  {
+   "typ": "U",
+   "nr": "164",
+   "str": [57],
+   "margines": "Высочвенскихъ[?]",
+   "kolumny": ["5", "12"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ пер|ваго года Іюля|двѣнадцатого|дня въ Грудецкомъ|Римско Като|лическомъ при|ходскомъ Косте|лѣ окрещенъ|младенецъ[?] ~~дѣвица~~ Домини|къ Кс Іоанномъ|Даргевичемъ Ви|каріемъ упомя|нутого Костела|съ совершеніемъ|всѣхъ обрядовъ та|инства.", "б. Однодвор|Игнатія|и Анны съ|Муравской|Высочвень|скихъ[?] закон|ныхъ супру|говъ сынъ|родившійся|Іюля пятого|дня въ Сло|бодки Куз|минской", "Воспріем|никами|были Одно|ворцы Иванъ|Цѣтусь[?]|съ Маріянною|Струцинь|скою[?] вдовою.", "Гре[?]"],
+   "data": "1881-07-05",
+   "data_aktu": "1881-07-12",
+   "miejsce": "Słobódka Kuźmińska",
+   "osoby": [
+    ["dziecko", "Dominik", "Wysoczwieński", "", "", "", ""],
+    ["ojciec", "Ignacy", "Wysoczwieński", "", "", "były jednodworzec", "Słobódka Kuźmińska"],
+    ["matka", "Anna", "Wysoczwieńska", "Murawska", "", "", "Słobódka Kuźmińska"],
+    ["chrzestny", "Jan", "Cietuś", "", "", "jednodworzec", ""],
+    ["chrzestna", "Marianna", "Strucińska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: Высочвенскихъ (rodzice i margines), Цѣтусь (chrzestny), Струциньскою (chrzestna). Słowo „младенецъ” dopisane nad „дѣвица”; dziecko to syn. W ostatniej kolumnie słaby, nieczytelny dopisek, być może „Гре”."
+  },
+  {
+   "typ": "U",
+   "nr": "165",
+   "str": [57],
+   "margines": "Малецкихъ",
+   "kolumny": ["9.", "12."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|года Іюля двѣнад|цатого дня въ Гру|децкомъ Римско|Католическомъ при|ходскомъ Костелѣ ок|рещена дѣвица Ели|савета Кс Іоанномъ|Даргевичемъ Ви|каріемъ упомяну|того Костела съ со|вершеніемъ всѣхъ|обрядовъ таинства", "Кр Ивана и|Францишки|съ Буковской|Малецкихъ|законныхъ|супруговъ дочь|родившаяся|Іюля девя|того дня въ|М. Грудкѣ", "Воспріем|никами|были Крестя|Иванъ Копы|цякъ[?] съ Елен|ною Нико|лая Войто|вича женою.", ""],
+   "data": "1881-07-09",
+   "data_aktu": "1881-07-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Elżbieta", "Malecka", "", "", "", ""],
+    ["ojciec", "Jan", "Malecki", "", "", "włościanin", "Gródek"],
+    ["matka", "Franciszka", "Malecka", "Bukowska", "", "włościanka", "Gródek"],
+    ["chrzestny", "Jan", "Kopyciak", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Wojtowicz", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Dziurka w karcie częściowo zasłania dzień chrztu (12), potwierdzony w tekście. Niepewne odczytanie nazwiska chrzestnego (Копыцякъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "166",
+   "str": [58],
+   "margines": "Жвелоскихъ[?]",
+   "kolumny": ["14.", "16"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|года Іюля шеснад|цатого дня въ Гру|децкомъ Римско|католическомъ|приходскомъ Ко|стелѣ окреще|дѣвица Марiя|нна Кс. Іоанномъ|Даргевичемъ Ви|каріемъ упомя|нутого Костела|съ совершеніемъ|всѣхъ обрядовъ|таинства.", "Кр Войцѣха|и Терезіи|съ Малецкой|Жвелоскихъ[?]|законныхъ|супруговъ|дочь родив|шаяся Іюля|четырнадца|того дня въ|М. Грудкѣ", "Воспріем|никами бы|ли крестья|не Мартинъ|Жвеловскій[?]|съ Маріянною|Николая Ма|зуровича же|ною.", ""],
+   "data": "1881-07-14",
+   "data_aktu": "1881-07-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Żweloska", "", "", "", ""],
+    ["ojciec", "Wojciech", "Żweloski", "", "", "włościanin", "Gródek"],
+    ["matka", "Teresa", "Żweloska", "Malecka", "", "włościanka", "Gródek"],
+    ["chrzestny", "Marcin", "Żwelowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Mazurowicz", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko rodziców i na marginesie zapisane bez „в” (Жвелоскихъ), u chrzestnego Жвеловскій; zapewne to samo nazwisko. Samogłoska po „Жв/Ж” niepewna, możliwe też Жыло(в)скій (Żyłowski)."
+  },
+  {
+   "typ": "U",
+   "nr": "167",
+   "str": [58],
+   "margines": "Мазуровъ",
+   "kolumny": ["15", "19"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|года Іюля девят|надцатого дня въ|Грудецкомъ Римс|ко Католическомъ|приходскомъ Ко|стелѣ окрещена|дѣвица Марiян|на Кс. Іоанномъ|Даргевичемъ Ви|каріемъ упомя|нутого Костела|съ совершеніемъ|всѣхъ обрядовъ|таинства.", "Кр Станис|лава и Фран|цишки съ|Каспровой[?]|Мазуровъ|законныхъ|супруговъ|дочь родив|шаяся Іюля|пятнадца|того дня въ|в Завадин|цахъ.", "Воспріем|никами бы|ли Кресть|яне Лаврен|тій Шара|варскій съ|Екатериною|Андрея Кас|пралъною[?]|женою.", ""],
+   "data": "1881-07-15",
+   "data_aktu": "1881-07-19",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Marianna", "Mazur", "", "", "", ""],
+    ["ojciec", "Stanisław", "Mazur", "", "", "włościanin", "Zawadyńce"],
+    ["matka", "Franciszka", "Mazur", "Kasprowa", "", "włościanka", "Zawadyńce"],
+    ["chrzestny", "Wawrzyniec", "Szarawarski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Kaspral", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Каспровой, forma podstawowa niepewna) i nazwisko chrzestnej (Каспралъною). Słowo „въ” powtórzone w oryginale."
+  },
+  {
+   "typ": "U",
+   "nr": "168",
+   "str": [58],
+   "margines": "Радюковъ",
+   "kolumny": ["16", "19."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|года Іюля девятнад|цатого дня въ Гру|децкомъ Римско|католическомъ|приходскомъ Косте|лѣ окрещенъ Мла|денецъ Алексѣй|Кс. Іоанномъ Дар|гевичемъ Вика|ріемъ упомянутого|Костела съ соверше|ніемъ всѣхъ обрядовъ|таинства.", "Кр Франца|и Анаста|зіи съ Бѣл|ской Радю|ковъ законныхъ|супруговъ|сынъ родив|шійся Іюля|шеснадцатого|дня въ Д.|Новосіолки", "Воспріем|никами|были Кресть|яне Антонъ|Скотынян|скій[?] съ Гоно|ратою [...]|на Бѣлскаго|женою.", ""],
+   "data": "1881-07-16",
+   "data_aktu": "1881-07-19",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Aleksy", "Radiuk", "", "", "", ""],
+    ["ojciec", "Franciszek", "Radiuk", "", "", "włościanin", "Nowosiółka"],
+    ["matka", "Anastazja", "Radiuk", "Bielska", "", "włościanka", "Nowosiółka"],
+    ["chrzestny", "Antoni", "Skotyniański", "", "", "włościanin", ""],
+    ["chrzestna", "Honorata", "Bielska", "", "", "żona Bielskiego", ""]
+   ],
+   "uwagi": "Imię męża chrzestnej nieczytelne (plama i uszkodzenie karty), zakończone na „-на”. Niepewne odczytanie nazwiska chrzestnego (Скотынянскій)."
+  }
+ ],
+ "inne": ""
+}

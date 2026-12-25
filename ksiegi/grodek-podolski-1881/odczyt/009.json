@@ -1,0 +1,125 @@
+{
+ "strony": [9, 10],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "19",
+   "str": [9],
+   "margines": "Шатурскихъ",
+   "kolumny": ["17", "18"],
+   "tekst": ["Тысяча восмсотъ|восмдсятъ перваго|года Января во|семнадцатого дня|въ Грудецкомъ|Римско Католи|ческомъ приход|скомъ Костелѣ|окрещена дѣви|ца по Имени|Антонина Кс|Іоанномъ Дарге|вичемъ Викаріемъ|упомянутого|костела съ совер|шеніемъ всѣхъ|обрядовъ таинства.", "Кр Гаспера|и Агнѣшки[?]|урожденной|Мазуровой|Шатурскихъ|законныхъ суп|руговъ дочь ро|дившаяся|Января сем|надцатого дня|въ Грудец|комъ прихо|дѣ въ Д.|Людвиполю", "Воспріем|никами бы|ли Кресть|янѣ Матвей|Шатурскій|съ Екатери|ною Ивана|Шостака|женою.", ""],
+   "data": "1881-01-17",
+   "data_aktu": "1881-01-18",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Antonina", "Szaturska", "", "", "", ""],
+    ["ojciec", "Kasper", "Szaturski", "", "", "włościanin", "Ludwipol"],
+    ["matka", "Agnieszka", "Szaturska", "Mazur", "", "włościanka", "Ludwipol"],
+    ["chrzestny", "Mateusz", "Szaturski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Szostak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię matki odczytane niepewnie (Agnieszka?)."
+  },
+  {
+   "typ": "U",
+   "nr": "20",
+   "str": [9],
+   "margines": "Малиновскихъ",
+   "kolumny": ["17", "18"],
+   "tekst": ["Тысяча восмсотъ|восмдсятъ пер|ваго года Января|восмнадцатого|дня въ Грудецкомъ|Римско Католи|ческомъ приходс|комъ Костелѣ ок|рещенъ Младе|нецъ по Имени|Антонъ Кс Іо|анномъ Дарге|вичемъ Вика|ріемъ упомяну|того Костела съ|совершеніемъ всѣхъ|обрядовъ таинства", "Кр Якова и|Магдалены|урожденной|Козачыновой[?]|Малиновс|кихъ законныхъ|супруговъ сынъ|родившійся|Января сем|надцатого|дня въ Гру|децкомъ при|ходѣ въ М.|Грудкю.", "Воспріем|никами бы|ли Крестья|нѣ Казимиръ|Копоскій[?] съ|Маріяною|Войцѣха|Малиновска|го женою.", ""],
+   "data": "1881-01-17",
+   "data_aktu": "1881-01-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Malinowski", "", "", "", ""],
+    ["ojciec", "Jakub", "Malinowski", "", "", "włościanin", "Gródek"],
+    ["matka", "Magdalena", "Malinowska", "Kozaczyn [?]", "", "włościanka", "Gródek"],
+    ["chrzestny", "Kazimierz", "Koposki [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Malinowska", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Козачыновой?) i nazwisko chrzestnego (Копоскій? Коноскій?) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "21",
+   "str": [9],
+   "margines": "Гаварскихъ",
+   "kolumny": ["13", "18"],
+   "tekst": ["Тысяча восмсотъ|восмдсятъ перваго|года Января восм|надцатого дня въ|Грудецкомъ Римс|ко Католическомъ|приходскомъ Кос|телѣ окрещенъ|Младенецъ по Име|ни Антонъ Кс.|Іоанномъ Дарге|вичемъ Викаріемъ|упомянутого|костела съ совер|шеніемъ всѣхъ|обрядовъ таинст|ва.", "Отставнаго|салдата Іо|сифа и Гоно|раты урож|денной Кит|линской Га|варскихъ|законныхъ суп|руговъ сынъ|родившійся|Января три|надцатого|дня въ Грудец|комъ приходѣ|въ С. Пордни[?]|чу Новомъ", "Воспріем|никами бы|ли Однодворцы|Андрей Кит|линскій съ|Евгеніею|Корчаковою[?]|дѣвицею.", ""],
+   "data": "1881-01-13",
+   "data_aktu": "1881-01-18",
+   "miejsce": "Pordnicz Nowy [?]",
+   "osoby": [
+    ["dziecko", "Antoni", "Gawarski", "", "", "", ""],
+    ["ojciec", "Józef", "Gawarski", "", "", "żołnierz dymisjonowany", "Pordnicz Nowy [?]"],
+    ["matka", "Honorata", "Gawarska", "Kitlińska", "", "", "Pordnicz Nowy [?]"],
+    ["chrzestny", "Andrzej", "Kitliński", "", "", "jednodworzec", ""],
+    ["chrzestna", "Eugenia", "Korczak [?]", "", "", "panna, jednodworka", ""]
+   ],
+   "uwagi": "Nazwa wsi (Пордничу Новомъ?) i nazwisko chrzestnej odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "22",
+   "str": [10],
+   "margines": "Каспрышвеныхъ[?] [...]",
+   "kolumny": ["23", "25"],
+   "tekst": ["Тысяча восмсотъ|восмдсятъ перваго|года Января двад|цать пятаго дня|въ Грудецкомъ Ри|мско Католичес|комъ приходскомъ|Костелѣ окрещенъ|Младенецъ по Име|ни Карлъ Кс.|Іоанномъ Дарге|вичемъ Викаріемъ|упомянутого кос|тела съ соверше|ніемъ всѣхъ обря|довъ таинства", "Побилетнаго|Солдата Анд|рея и Екате|рины урож|денной Мазу|ровой Касп|рышвеныхъ[?]|законныхъ суп|руговъ сынъ|родившійся|Января двад|цать третяго|дня въ С. Яро|мѣркѣ", "Воспріем|никами бы|ли Крестья|нѣ Варѳоло|мей Вавринъ[?]|съ Маріяною|Григорія Ты|хона женою.", ""],
+   "data": "1881-01-23",
+   "data_aktu": "1881-01-25",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Karol", "Kaspryszwen [?]", "", "", "", ""],
+    ["ojciec", "Andrzej", "Kaspryszwen [?]", "", "", "żołnierz urlopowany", "Jaromirka"],
+    ["matka", "Katarzyna", "Kaspryszwen [?]", "Mazur", "", "", "Jaromirka"],
+    ["chrzestny", "Bartłomiej", "Wawryn [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Tychon", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Nazwisko rodziny odczytane niepewnie (Каспрышвеныхъ? Каспрышеныхъ?). Na marginesie obok nazwiska drobny dopisek inną ręką, nieczytelny. Nazwisko chrzestnego niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "23",
+   "str": [10],
+   "margines": "Личняровскихъ [...]",
+   "kolumny": ["20", "25"],
+   "tekst": ["Тысяча восм-|сотъ восмдесятъ|перваго года Ян|варя двадцать пя|того дня въ Грудец|комъ Римско Ка|толическомъ при|ходскомъ Косте|лѣ окрещенъ|Младенецъ по Име|ни Викентій|Кс. Іоанномъ Дар|гевичемъ Вика|ріемъ упомяну|того костела съ|совершеніемъ|всѣхъ обрядъ та|инства.", "Кр Ивана|и Магдалены|урожденной|Томашеской[?]|Личняровскихъ|законныхъ су|пруговъ сынъ|родившійся|Января двад|цатого дня въ|Грудецкомъ|приходѣ въ|Ксендзовой[?]|Слободки.", "Воспріемни|ками были|Крестьянѣ|Петръ Паго|сикъ[?] съ Фран|цишкою Пав|ла Личня|ровскаго же|ною.", ""],
+   "data": "1881-01-20",
+   "data_aktu": "1881-01-25",
+   "miejsce": "Słobódka Księża [?]",
+   "osoby": [
+    ["dziecko", "Wincenty", "Liczniarowski", "", "", "", ""],
+    ["ojciec", "Jan", "Liczniarowski", "", "", "włościanin", "Słobódka Księża [?]"],
+    ["matka", "Magdalena", "Liczniarowska", "Tomaszeska [?]", "", "włościanka", "Słobódka Księża [?]"],
+    ["chrzestny", "Piotr", "Pagosik [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Liczniarowska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Na marginesie obok nazwiska drobny dopisek inną ręką, nieczytelny. Nazwisko panieńskie matki, nazwisko chrzestnego i nazwa miejscowości (Ксендзовой Слободки?) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "24",
+   "str": [10],
+   "margines": "Богатеровъ",
+   "kolumny": ["16", "25"],
+   "tekst": ["Тысяча восмсотъ|восмдсятъ перваго|года Января двад|цать пятого дня|въ Грудецкомъ Ри|мско Католичес|комъ приходскомъ|Костелѣ окрещена|дѣвица по Имени|младенецъ Фра|нцъ Кс. Іоа|номъ Даргеви|чемъ Викаріемъ|упомянутого|костела съ со|вершеніемъ|всѣхъ обрядовъ|таинства.", "Кр Анто|на и Тере|зіи урожден|ной Линю|вой[?] Богате|ровъ законныхъ|супруговъ|сынъ родив|шійся Янва|ря шеснадца|того дня въ|Грудецкомъ|приходѣ въ|Д. Людви|полѣ", "Воспріем|никами бы|ли Кресть|янѣ Иванъ|Галка съ|Екатериною|Франца|Федорови|ча женою.", ""],
+   "data": "1881-01-16",
+   "data_aktu": "1881-01-25",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Franciszek", "Bogater", "", "", "", ""],
+    ["ojciec", "Antoni", "Bogater", "", "", "włościanin", "Ludwipol"],
+    ["matka", "Teresa", "Bogater", "Liniow [?]", "", "włościanka", "Ludwipol"],
+    ["chrzestny", "Jan", "Galka", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Fedorowicz", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "W tekście chrztu najpierw „окрещена дѣвица”, pod spodem dopisane i podkreślone „младенецъ”; w kolumnie rodziców „сынъ”, więc dziecko to chłopiec. Nazwisko panieńskie matki odczytane niepewnie. Dziury w papierze w kolumnie chrzestnych."
+  }
+ ],
+ "inne": ""
+}

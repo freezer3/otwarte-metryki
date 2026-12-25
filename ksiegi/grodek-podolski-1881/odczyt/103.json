@@ -1,0 +1,125 @@
+{
+ "strony": [103, 104],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "295",
+   "str": [103],
+   "margines": "Поликѣвичовъ",
+   "kolumny": ["12", "13"],
+   "tekst": ["Тысяча восмьсотъ|восмдесятъ первого|года Декабря три|надцатого дня въ|Грудецкомъ Римс|ко Католическомъ|приходскомъ Ко|стелѣ окрещена|дѣвица Фран|цишка Кс Іоа|номъ Даргевичемъ|Викаріемъ упо|мянутого косте|ла съ соверше|ніемъ всѣхъ обря|довъ таинства", "б. Однодвор|Казимира|и Еввы съ Ста|ниславской[?]|Поликѣвичовъ|законныхъ|супруговъ|дочь родив|шаяся Декаб|ря двѣнад|цатого дня|въ М Куз|минѣ", "Воспріем|никами бы|ли Однодвор|цы Иванъ|Янкоскій[?]|съ Екате|риною Ян|коскою[?] вдо|вою."],
+   "data": "1881-12-12",
+   "data_aktu": "1881-12-13",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Franciszka", "Polikiewicz", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Polikiewicz", "", "", "jednodworzec", "Kuźmin"],
+    ["matka", "Ewa", "Polikiewicz", "Stanisławska", "", "", "Kuźmin"],
+    ["chrzestny", "Jan", "Jankoski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Katarzyna", "Jankoska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Stanisławska) i nazwisko chrzestnych (Jankoski/Jankowski) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "296",
+   "str": [103],
+   "margines": "Вишнѣроскихъ[?]",
+   "kolumny": ["13", "15"],
+   "tekst": ["Тысяча восмьсотъ|восмдесятъ первого|года Декабря пят|надцатого дня въ|Грудецкомъ Римс|ко Католическомъ|приходскомъ косте|лѣ окрещенъ мла|денецъ Францъ[?]|Кс. Іоанномъ|Даргевичемъ Ви|каріемъ упомя|нутого костела|съ совершеніемъ|всѣхъ обрядовъ|таинства.", "Кр Подоль|ской Губер|Грудецкой|Волости|Іосифа и|Людвики|съ Внуков[?]|кои[?] Виш|няровскихъ[?]|законныхъ|супруговъ|сынъ родив|шійся Декабря|тринадцатого|дня въ Кендзо|вой слободкѣ", "Воспріем|никами|были кре|стьянѣ Вар|ѳоломей[?]|Собковичъ|съ Анною|Внуковскою"],
+   "data": "1881-12-13",
+   "data_aktu": "1881-12-15",
+   "miejsce": "Kiendzowa Słobódka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Wiszniarowski", "", "", "", ""],
+    ["ojciec", "Józef", "Wiszniarowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Ludwika", "Wiszniarowska", "Wnukowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Bartłomiej", "Sobkowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Wnukowska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie „Вишнѣроскихъ[?]”, w kolumnie rodziców „Вишняровскихъ[?]” – odczyt niepewny. Niepewne także: imię dziecka (Францъ), nazwisko panieńskie matki, imię chrzestnego i nazwa miejscowości (Кендзовая слободка). W ostatniej kolumnie dopisek, odczyt niepewny: „ра[?]”."
+  },
+  {
+   "typ": "U",
+   "nr": "297",
+   "str": [103],
+   "margines": "Люсніовскихъ[?]",
+   "kolumny": ["14", "20"],
+   "tekst": ["Тысяча восмьсотъ|восмдесятъ первого|года Декабря двад|цатого дня въ Гру|децкомъ Римско|католическомъ|приходскомъ ко|стелѣ окрещена|дѣвица Эюзе|фа[?] Кс. Іоанномъ|Даргевичемъ Ви|каріемъ упомя|нутого костела|съ совершеніемъ|всѣхъ обрядовъ|таинства", "б. Однодвор|Ивана и|Маріянны|съ Весоло[?]|ской Люс|ніоскихъ[?]|законныхъ|супруговъ|дочь родив|шаяся Дека|бря четыр|надцатого|дня въ М.|Кузминѣ", "Воспріем|никами бы|ли Однодвор|цы Іосифъ|Грабовскій|съ Маріян|ною Карла|Сарновского[?]|женою"],
+   "data": "1881-12-14",
+   "data_aktu": "1881-12-20",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Józefa", "Luśniowska", "", "", "", ""],
+    ["ojciec", "Jan", "Luśniowski", "", "", "jednodworzec", "Kuźmin"],
+    ["matka", "Marianna", "Luśniowska", "Wesołowska", "", "", "Kuźmin"],
+    ["chrzestny", "Józef", "Grabowski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Marianna", "Sarnowska", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie „Люсніовскихъ[?]”, w kolumnie rodziców „Люсніоскихъ[?]”. Niepewne: imię dziecka (Эюзефа – Józefa lub Euzefa), nazwisko panieńskie matki (Весолоская), nazwisko chrzestnej. Dziurki w karcie przy lewym brzegu tekstu."
+  },
+  {
+   "typ": "U",
+   "nr": "298",
+   "str": [104],
+   "margines": "Буковскихъ",
+   "kolumny": ["20", "22"],
+   "tekst": ["Тысяча восмьсотъ|восмдесятъ первого|года Декабря двад|цать второго дня|въ Грудецкомъ Римс|ко Католическомъ|приходскомъ ко|стелѣ окрещена|дѣвица Викто|рія Кс. Іоанномъ|Даргевичемъ Ви|каріемъ упомя|нутого костела|съ совершеніемъ|всѣхъ обрядовъ та|инства.", "Крестьянъ|Петра и|Анели съ|Внукоской[?]|Буковскихъ|законныхъ|супруговъ|дочь родивша|яся Декабря|двадцатого|дня въ М.|Грудкѣ.", "Воспріем|никами бы|ли Кресть|янѣ Анд|рей Горчица[?]|съ Петруне|лію Миха|ила Вну|ковского[?] же|ною."],
+   "data": "1881-12-20",
+   "data_aktu": "1881-12-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Bukowska", "", "", "", ""],
+    ["ojciec", "Piotr", "Bukowski", "", "", "włościanin", "Gródek"],
+    ["matka", "Aniela", "Bukowska", "Wnukowska", "", "włościanka", "Gródek"],
+    ["chrzestny", "Andrzej", "Gorczyca", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Wnukowska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki zapisane „Внукоской[?]”; nazwiska chrzestnych (Горчица, Внуковского) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "299",
+   "str": [104],
+   "margines": "Бочниковъ[?]",
+   "kolumny": ["23", "24"],
+   "tekst": ["Тысяча восмьсотъ|восмдесятъ первого|года Декабря двад|цать четвертого|дня въ Грудецкомъ|Римско Католи|ческомъ приходс|комъ костелѣ ок|рещенъ Младенецъ|Станиславъ Кс.|Іоанномъ Даргеви|чемъ Викаріемъ|упомянутого косте|ла съ совершеніемъ|всѣхъ обрядовъ та|инства.", "Побилетного|Салдата По|дольской Губер|Грудецкой Во|лости Стани|слава и Вик|торіи съ Коп|цѣвичовой[?]|Бочниковъ[?]|законныхъ суп|руговъ сынъ|родившійся|Декабря двад|цать третього|дня въ М Груд|кѣ.", "Воспріемни|ками были|Крестьянѣ|Павло Сови|ческій[?] съ|Екатериною|Антона|Ганѣвского[?]|женою."],
+   "data": "1881-12-23",
+   "data_aktu": "1881-12-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Bocznik", "", "", "", ""],
+    ["ojciec", "Stanisław", "Bocznik", "", "", "żołnierz urlopowany", "Gródek"],
+    ["matka", "Wiktoria", "Bocznik", "Kopciewicz", "", "", "Gródek"],
+    ["chrzestny", "Paweł", "Sowiczeski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Ganiewska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko rodziny (Бочниковъ, możliwe też Богниковъ), nazwisko panieńskie matki (Копцѣвичовой) oraz nazwiska chrzestnych (Совическій, Ганѣвского)."
+  },
+  {
+   "typ": "U",
+   "nr": "300",
+   "str": [104],
+   "margines": "Редкѣвичовъ[?]",
+   "kolumny": ["23", "27"],
+   "tekst": ["Тысяча восмьсотъ|восмдесятъ первого|года Декабря двад|цать седмого дня|въ Грудецкомъ Ри|мско Католичес|комъ приходскомъ|Костелѣ окрещенъ|Младенецъ Иванъ|Кс Іоанномъ Дар|гевичемъ Вика|ріемъ упомянутого|костела съ совер|шеніемъ всѣхъ|обрядовъ таин|ства.", "Побилетного|Салдата По|дольской Губер|Ярмолинецкой|Волости Фло|ріана и Мар|іянны съ Ме|двѣнской[?]|Редкѣвичовъ[?]|законныхъ су|пруговъ сынъ|родившійся|Декабря двад|цать третього|дня въ С. Олек|синцу Под|лесномъ", "Воспріем|никами бы|ли Однодвор|цы Иванъ|Цѣлсоц[...]|скій[?] съ Апо|лонією Яко|ва Зѣлинь|ского[?] женою."],
+   "data": "1881-12-23",
+   "data_aktu": "1881-12-27",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Jan", "Redkiewicz", "", "", "", ""],
+    ["ojciec", "Florian", "Redkiewicz", "", "", "żołnierz urlopowany", "gmina Jarmolińce"],
+    ["matka", "Marianna", "Redkiewicz", "Miedwieńska", "", "", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Cielsoc[...]ski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Apolonia", "Zielińska", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego uszkodzone przez dziurę w karcie, odczyt częściowy i niepewny. Niepewne także: nazwisko rodziny (Редкѣвичовъ, możliwe Радкѣвичовъ), nazwisko panieńskie matki (Медвѣнской) i nazwisko chrzestnej."
+  }
+ ],
+ "inne": ""
+}

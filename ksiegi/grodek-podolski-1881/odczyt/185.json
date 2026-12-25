@@ -1,0 +1,116 @@
+{
+ "strony": [185, 186],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "145",
+   "str": [185],
+   "margines": "Радюковъ",
+   "kolumny": ["22.", "Мцовъ 1."],
+   "tekst": ["Тысяча во|семсотъ, восем|десятъ Перво|го года, Авгус|та двадцать|втораго дня|въ М. Купинѣ|умеръ Мла|денецъ Апо|линарій, отъ|Конвулсій", "Крестьянъ|Андрея и|Маріянны|урожденной|Горчыцовой[?]|Радюковъ, за|конныхъ су|пруговъ сынъ|имѣлъ отъ|роду одинъ|Мѣсяцъ. —", "Тѣло его похо|ронилъ Вика|рій упомя|нутого Кос|тела Кс. Іоанъ|Даргевичъ|Августа двад|цать Четвер|того дня, на|Купинскомъ|кладбище"],
+   "data": "1881-08-22",
+   "data_aktu": "1881-08-24",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Apolinary", "Radiuk", "", "1 miesiąc", "włościanin", "Kupin"],
+    ["ojciec", "Andrzej", "Radiuk", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Radiuk", "Horczyca", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Горчыцовой) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "146",
+   "str": [185],
+   "margines": "Галѣцкихъ[?]",
+   "kolumny": ["24", "48"],
+   "tekst": ["Тысяча восем|сотъ, восемде|сятъ Первого|Года, Августа|двадцать Чет|вертого дня,|въ С. Завадин|цахъ. умеръ|Павло Галѣц|кій. отъ вос|паленія. —", "Крестьянинъ|имѣлъ отъ|роду Сорокъ|восемъ Лѣтъ|прихожанинъ|Грудецкого Кос|тела, Оста|вилъ жену|Агнѣшку|сыновей Ивана,|Лаврентія,|Николая, дочь|Викторію. —", "Тѣло его похо|ронилъ Вика|рій упомяну|того Костела|Кс. Іоаннъ|Даргевичъ Ав|густа двадцать|шестого дня|на Купинскомъ|кладбище"],
+   "data": "1881-08-24",
+   "data_aktu": "1881-08-26",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["zmarły", "Paweł", "Halecki", "", "48 lat", "włościanin", "Zawadyńce"],
+    ["żona", "Agnieszka", "Halecka", "", "", "wdowa", ""],
+    ["syn", "Jan", "Halecki", "", "", "", ""],
+    ["syn", "Wawrzyniec", "Halecki", "", "", "", ""],
+    ["syn", "Mikołaj", "Halecki", "", "", "", ""],
+    ["córka", "Wiktoria", "Halecka", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko odczytane niepewnie: w tekście Галѣцкій, na marginesie Галѣцкихъ lub Галъцкихъ. U dołu trzeciej kolumny dopisek ołówkiem: «кон[?]»."
+  },
+  {
+   "typ": "Z",
+   "nr": "147",
+   "str": [185],
+   "margines": "Дѣдовъ[?]",
+   "kolumny": ["2", "1"],
+   "tekst": ["Тысяча восем|сотъ, восемде|сятъ Первого|Года. Сентября|второго дня, въ|Ксендзовой|Слободкѣ умер|ла дѣвица Ви|кторія, отъ|Кашля. —", "Крестьянъ Ан|тона и Марце|лины урож|денной Буков|ской Дедовъ,|законныхъ су|пруговъ дочь|имѣла отъ|роду одинъ|годъ. —", "Тѣло ее похо|ронилъ Вика|рій Грудецко|го Костела|Кс. Іоаннъ Дар|гевичъ Сентя|бря Четвер|того дня, на|Грудецкомъ|приходскомъ|кладбище"],
+   "data": "1881-09-02",
+   "data_aktu": "1881-09-04",
+   "miejsce": "Słobódka Księdzowa",
+   "osoby": [
+    ["zmarły", "Wiktoria", "Ded", "", "1 rok", "włościanka", "Słobódka Księdzowa"],
+    ["ojciec", "Antoni", "Ded", "", "", "włościanin", ""],
+    ["matka", "Marcelina", "Ded", "Bukowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: w tekście Дедовъ, na marginesie odczyt niejasny (Дѣдовъ lub Дедовъ); możliwa forma Ded, Did lub Dziad. Karta przedziurawiona, bez utraty tekstu."
+  },
+  {
+   "typ": "Z",
+   "nr": "148",
+   "str": [186],
+   "margines": "Квасніовскихъ",
+   "kolumny": ["2.", "2."],
+   "tekst": ["Тысяча восем|сотъ, восемде|сятъ Первого|года, Сентября|второго дня,|въ М. Грудкѣ.|умерла дѣви|ца по Имени|Маріянна, отъ|воспаленія —", "Крестьянъ|Ивана и Ѳеклы[?]|урожденной|Кокоской[?] Ква|сніоскихъ. за|конныхъ су-|пруговъ дочь|имѣла отъ|роду два|года. —", "Тѣло ее похо|ронилъ Вика|рій упомяну|того Косте[...]|Кс. Іоанъ Да[...]|гевичъ. Сентя|бря Четвер-|того дня, на|Грудецкомъ п[...]|ходскомъ Кла[...]|бище. —"],
+   "data": "1881-09-02",
+   "data_aktu": "1881-09-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Marianna", "Kwaśniowska", "", "2 lata", "włościanka", "Gródek"],
+    ["ojciec", "Jan", "Kwaśniowski", "", "", "włościanin", ""],
+    ["matka", "Tekla", "Kwaśniowska", "Kokoska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko różnie zapisane: na marginesie Квасніовскихъ, w tekście Квасніоскихъ. Imię matki (Ѳеклы) i jej nazwisko panieńskie (Кокоской, może Kokowska) niepewne. Końce wierszy trzeciej kolumny ukryte w grzbiecie księgi."
+  },
+  {
+   "typ": "Z",
+   "nr": "149",
+   "str": [186],
+   "margines": "Сикирковъ",
+   "kolumny": ["2.", "Мцовъ 6."],
+   "tekst": ["Тысяча восем|сотъ, восемде|сятъ Первого|Года, Сентяб|ря второго|дня, въ М. Ку|пинѣ, умеръ|младенецъ|Феликсъ отъ|воспаленія.", "Крестьянъ|Ивана и Ма|ріянны урож|денной Гнапо|вой[?] Сикир-|ковъ. закон|ныхъ супру|говъ сынъ, и|мѣлъ отъ. ро|ду шесть|мѣсяцовъ", "Тѣло его похо|ронилъ Викар[...]|упомянуто|го Костела Кс[...]|Іоаннъ Дарге|вичъ, Сентяб|ря Четверто|го дня, на|Купинском[...]|кладбище"],
+   "data": "1881-09-02",
+   "data_aktu": "1881-09-04",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Feliks", "Sikirka", "", "6 miesięcy", "włościanin", "Kupin"],
+    ["ojciec", "Jan", "Sikirka", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Sikirka", "Hnap", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Гнаповой) odczytane niepewnie. Forma podstawowa nazwiska Сикирковъ niepewna: Sikirka lub Sikirko. Końce wierszy trzeciej kolumny ukryte w grzbiecie księgi."
+  },
+  {
+   "typ": "Z",
+   "nr": "150",
+   "str": [186],
+   "margines": "Значныхъ",
+   "kolumny": ["7", "18."],
+   "tekst": ["Тысяча восем|сотъ, восемде|сятъ Первого|Года, Сентяб|ря Седмого|дня, въ С. Чар|ныводахъ, у|мерла дѣви|ца Анна, отъ|воспаленія|была Пріоб|щена Св. та|инами. —", "Крестьянъ|Антона и|Анны урож|денной Козѣ|іовой[?]. Знач-|ныхъ. закон|ныхъ супру|говъ дочь, и|мѣла отъ ро|ду восемнад|цать Лѣтъ", "Тѣло ее Похо|ронилъ Вика|рій упомяну|того Косте[...]|Кс. [...]нъ Да[...]|гевичъ. Сент[...]|бря девятог[...]|дня, на Груд[...]|комъ прихо[...]|скомъ клад|бище. —"],
+   "data": "1881-09-07",
+   "data_aktu": "1881-09-09",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["zmarły", "Anna", "Znaczna", "", "18 lat", "panna", "Czarnowody"],
+    ["ojciec", "Antoni", "Znaczny", "", "", "włościanin", ""],
+    ["matka", "Anna", "Znaczna", "Kozij", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Козѣіовой) odczytane niepewnie. Dziury w karcie uszkodziły imię księdza i początek ostatniego wiersza; końce wierszy trzeciej kolumny ukryte w grzbiecie księgi."
+  }
+ ],
+ "inne": ""
+}

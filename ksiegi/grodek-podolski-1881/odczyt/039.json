@@ -1,0 +1,125 @@
+{
+ "strony": [39, 40],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "109",
+   "str": [39],
+   "margines": "Козачинскихъ[?]",
+   "kolumny": ["6", "7."],
+   "tekst": ["Тысяча восем-|сотъ восмдесятъ|перваго Года Мая|Седмаго дня въ Груд|децкомъ Римско|католическомъ|приходскомъ ко|стелѣ окрещенъ|Младенецъ Ста|ниславъ Кс. Іоа|номъ Доргевичемъ|Викаріемъ упо|мянутою Кос|тела съ соверше|ніемъ всѣхъ обря|довъ таинства", "Кр Николая|и Антонины|съ Кинчыко[?]|вон Козачын|скихъ закон|ныхъ супру|говъ сынъ ро|дившійся|Мая шестаго|дня въ Грудец|комъ прихо|дѣ въ М.|Грудкѣ", "Воспріем|никами бы|ли Кресть|янѣ Іосифъ|Кинчыкъ[?] съ|Петрунеле|ю Михаи|ла Внуков|скаго женою", ""],
+   "data": "1881-05-06",
+   "data_aktu": "1881-05-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Kozaczyński", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Kozaczyński", "", "", "włościanin", "Gródek"],
+    ["matka", "Antonina", "Kozaczyńska", "Kinczyk", "", "", "Gródek"],
+    ["chrzestny", "Józef", "Kinczyk", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Wnukowska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Odczyt nazwiska Kinczyk (matka z domu i chrzestny) niepewny. Na marginesie Козачинскихъ, w kolumnie rodziców Козачынскихъ."
+  },
+  {
+   "typ": "U",
+   "nr": "110",
+   "str": [39],
+   "margines": "Задорожныхъ[?]",
+   "kolumny": ["8", "8."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|Года Мая восмаго|дня въ Грудецкомъ|Римско Католи|ческомъ приходс|комъ Костелѣ|окрещенъ Младе|нецъ Станиславъ|Кс. Іоанномъ Дор|гевичемъ Викаріемъ|упомянутою ко|стела съ соверше|ніемъ всѣхъ обря|довъ таинства", "По билѣтнаго[?]|Солдата Лю|довика и Фра|нцишки съ|Котлярчуковъ|Задорожныхъ|законныхъ суп|руговъ сынъ ро|дившійся Мая|восмаго дня|въ Грудецкомъ|приходѣ въ|Д. Людвиполю", "Воспріем|никами бы|ли Кресть|янѣ Иванъ|Ситарчукъ|съ Петрунелiею|Томаша|Котлярчука|женою.", ""],
+   "data": "1881-05-08",
+   "data_aktu": "1881-05-08",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Stanisław", "Zadorożny", "", "", "", ""],
+    ["ojciec", "Ludwik", "Zadorożny", "", "", "żołnierz", "Ludwipol"],
+    ["matka", "Franciszka", "Zadorożny", "Kotlarczuk", "", "", "Ludwipol"],
+    ["chrzestny", "Jan", "Sitarczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Kotlarczuk", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Określenie ojca przed słowem „Солдата” odczytane niepewnie (zapewne żołnierz urlopowany, „билетный”)."
+  },
+  {
+   "typ": "U",
+   "nr": "111",
+   "str": [39],
+   "margines": "Ситарчуковъ",
+   "kolumny": ["8", "10"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ восма|го Года Мая десятаго|дня въ Грудецкомъ|Римско Католи|ческомъ приходс|комъ костелѣ|окрещена дѣвица|по Имени Домице|ля Кс. Іоанномъ|Доргевичемъ Ви|каріемъ упомя|нутого косте|ла съ соверше|ніемъ всѣхъ об|рядовъ таинства", "Кр Викен|того и Каро|лины съ Дроз|довской Си|тарчуковъ|законныхъ суп|руговъ дочь ро|дившейся Ма|я восмаго|дня въ Грудец|комъ прихо|дѣ въ Д. Лю|двиполѣ[?]", "Воспріем|никами бы|ли крестья|нѣ Войцѣхъ|Корчакъ[?] съ|Евою Мат|вея Ситар|чука женою", "ла[?]"],
+   "data": "1881-05-08",
+   "data_aktu": "1881-05-10",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Domicela", "Sitarczuk", "", "", "", ""],
+    ["ojciec", "Wincenty", "Sitarczuk", "", "", "włościanin", "Ludwipol"],
+    ["matka", "Karolina", "Sitarczuk", "Drozdowska", "", "", "Ludwipol"],
+    ["chrzestny", "Wojciech", "Korczak", "", "", "włościanin", ""],
+    ["chrzestna", "Ewa", "Sitarczuk", "", "", "żona Macieja", ""]
+   ],
+   "uwagi": "W tekście chrztu rok zapisany omyłkowo „восмдесятъ восмаго”; przyjęto 1881 według księgi i sąsiednich wpisów. Nazwisko chrzestnego Korczak odczytane niepewnie. Imię męża chrzestnej: Матвей (Maciej lub Mateusz). W ostatniej kolumnie krótki, nieczytelny dopisek."
+  },
+  {
+   "typ": "U",
+   "nr": "112",
+   "str": [40],
+   "margines": "Тржцинскихъ[?]",
+   "kolumny": ["Апрѣ|ля|27.", "10."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|Года Мая десятого|дня въ Грудецкомъ|Римско Католи|ческомъ Приходс|комъ Костелѣ ок|рещена дѣвица|Теофилія Кс.|Іоанномъ Дорге|вичемъ Викаріемъ|упомянутоне[?]|костела съ совер|шеніемъ всѣхъ|обрядовъ таинства", "б. Однодворцовъ|Станислова|и Павлины|Трощинскихъ[?]|законныхъ|супруговъ дочь|родившаяся|Апрѣля два|дцать сед|маго дня въ|Грудецкомъ|приходѣ въ|С. Яромиркѣ", "Воспріем|никами бы|ли Однодвор|цы Антонъ|Горватъ съ|Крыстыною|Феликса|Садовскаго|женою", ""],
+   "data": "1881-04-27",
+   "data_aktu": "1881-05-10",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Teofila", "Trzcińska", "", "", "", ""],
+    ["ojciec", "Stanisław", "Trzciński", "", "", "były jednodworzec", "Jaromirka"],
+    ["matka", "Paulina", "Trzcińska", "", "", "", "Jaromirka"],
+    ["chrzestny", "Antoni", "Horwat", "", "", "jednodworzec", ""],
+    ["chrzestna", "Krystyna", "Sadowska", "", "", "żona Feliksa", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie Тржцинскихъ (Trzciński), w kolumnie rodziców raczej Трощинскихъ (Troszczyński). Nazwiska panieńskiego matki nie podano."
+  },
+  {
+   "typ": "U",
+   "nr": "113",
+   "str": [40],
+   "margines": "Гвоздзикѣвичовъ",
+   "kolumny": ["5.", "10"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|Года Мая деся|того дня въ Грудец|комъ Римско Ка|толическомъ При|ходскомъ Косте|лѣ окрещенъ|Младенецъ (Иванъ)[?]|Иванъ Кс. Іоанномъ|Доргевичемъ Ви|каріемъ упомя|нутого костела|съ совершеніемъ|всѣхъ обрядовъ та|инства.", "Крестьянъ|Ивана и Ека|терины|урожденой|Горчвицовой[?]|Гвоздзики|вичовъ закон|ныхъ супру|говъ сынъ|родившійся|Мая пятого|дня въ Гру|децкомъ при|ходѣ въ М.|Купинѣ.", "Воспріем|никами|были кре|стьянѣ|Иванъ За|яцъ съ Те|резіею Ко|зачвенскою[?]", ""],
+   "data": "1881-05-05",
+   "data_aktu": "1881-05-10",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Jan", "Gwoździkiewicz", "", "", "", ""],
+    ["ojciec", "Jan", "Gwoździkiewicz", "", "", "włościanin", "Kupin"],
+    ["matka", "Katarzyna", "Gwoździkiewicz", "Gorczwic", "", "", "Kupin"],
+    ["chrzestny", "Jan", "Zając", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Kozaczwieńska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Горчвицовой lub Горчвецовой, może Горчинцовой). Nazwisko chrzestnej niepewne, może Kozaczyńska. Na marginesie Гвоздзикѣвичовъ, w kolumnie rodziców Гвоздзикивичовъ. Imię dziecka zapisane dwa razy, za pierwszym razem w nawiasie."
+  },
+  {
+   "typ": "U",
+   "nr": "114",
+   "str": [40],
+   "margines": "Малецкихъ",
+   "kolumny": ["9", "10."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|Года Мая десятого|дня въ Грудецкомъ Ри|мско католическомъ|приходскомъ костелѣ|окрещена дѣвица|Юлія Кс. Іоанномъ|Доргевичемъ Ви|каріемъ упомяну|того костела съ со|вершеніемъ|всѣхъ обрядовъ|таинства.", "Кр Іосифа|и Юліи съ|Крочаковой[?]|Малецкихъ|законныхъ|супруговъ дочь|родившаяся|Мая девятого|дня въ М|Грудкѣ", "Воспріем|никами бы|ли крестья|нѣ Григор[...]|Малецкій|съ Маріянною|Бладися[?] За|гурскаго женою", ""],
+   "data": "1881-05-09",
+   "data_aktu": "1881-05-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Malecka", "", "", "", ""],
+    ["ojciec", "Józef", "Malecki", "", "", "włościanin", "Gródek"],
+    ["matka", "Julia", "Malecka", "Kroczak", "", "", "Gródek"],
+    ["chrzestny", "Grzegorz", "Malecki", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Zagórska", "", "", "żona Władysława", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Kroczak). Koniec imienia chrzestnego uszkodzony dziurą w papierze. Imię męża chrzestnej zapisane niewyraźnie (Бладися), zapewne Władysław."
+  }
+ ],
+ "inne": ""
+}

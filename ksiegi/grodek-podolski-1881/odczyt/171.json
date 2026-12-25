@@ -1,0 +1,112 @@
+{
+ "strony": [171, 172],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "103",
+   "str": [171],
+   "margines": "Яшчышыныхъ",
+   "kolumny": ["15", "23"],
+   "tekst": ["Тысяча восем|сотъ, восемде|сятъ перваго|года, Мая пят|надцатого|дня, въ С. Жы|щинцахъ у|меръ Блажей|отъ тыфа|былъ пріобщенъ|Св. таинами", "Крестьянинъ|имѣлъ отъ|роду двадцать|три года при|хожанинъ Гру|децкого косте|ла Яшчы-|шынъ. Оста|вилъ жену|Анну, урож|денну Скочыля|сову[?]. и сына|Павла.", "Тѣло Его по|хоронилъ Ви|карій упомя|нутого Косте|ла Кс. Іоаннъ|Даргевичъ|Мая Семнад|цатого дня|на Грудецкомъ|приходскомъ|кладбище"],
+   "data": "1881-05-15",
+   "data_aktu": "1881-05-17",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Błażej", "Jaszczyszyn", "", "23 lata", "włościanin", "Żyszczyńce"],
+    ["żona", "Anna", "Jaszczyszyn", "Skoczylas", "", "", ""],
+    ["syn", "Paweł", "Jaszczyszyn", "", "", "", ""]
+   ],
+   "uwagi": "Na marginesie nazwisko w formie „Яшчышыныхъ”, w tekście „Яшчышынъ”. Końcówka nazwiska panieńskiego żony („Скочылясову”) niepewna. Przyczyna śmierci: tyfus."
+  },
+  {
+   "typ": "Z",
+   "nr": "104",
+   "str": [171],
+   "margines": "Марчуковъ",
+   "kolumny": ["18", "50"],
+   "tekst": ["Тысяча восем|сотъ, восемде|сятъ перваго|года, Мая во|семнадцато|го дня, въ С. Бед|риховцахъ|умерла Апо|лонія, урож|денна Надвор|на, отъ ядухи|была пріобще|на Св. таинами.", "Крестьянка|имѣла отъ|роду пядесять|лѣтъ, прихо|жанка упо|мянутого|костела, оста|вила Мужа|Якова, Марчу|ка, сыновей|Станислава,|Франца, дочь|Маріянну,", "Тѣло ее похо|ронилъ Вика|рій упомя|нутого Косте|ла Кс. Іоаннъ|Даргевичъ Мая|двадцатого|дня, на Гру|децкомъ при|ходскомъ клад|бище. —"],
+   "data": "1881-05-18",
+   "data_aktu": "1881-05-20",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["zmarły", "Apolonia", "Marczuk", "Nadworna", "50 lat", "włościanka", "Bedrychowce"],
+    ["mąż", "Jakub", "Marczuk", "", "", "", ""],
+    ["syn", "Stanisław", "Marczuk", "", "", "", ""],
+    ["syn", "Franciszek", "Marczuk", "", "", "", ""],
+    ["córka", "Marianna", "Marczuk", "", "", "", ""]
+   ],
+   "uwagi": "Na marginesie nazwisko w formie „Марчуковъ”, w tekście „Марчука”. W prawej kolumnie pod wpisem dopisane „ска”, o niejasnym odniesieniu (być może do nazwiska panieńskiego). Przyczyna śmierci: duszność (ядуха)."
+  },
+  {
+   "typ": "Z",
+   "nr": "105",
+   "str": [171],
+   "margines": "Шейнеровъ",
+   "kolumny": ["18.", "Мцовъ 3."],
+   "tekst": ["Тысяча восем|сотъ восемде|сятъ перваго|года Мая во|семнадцато|го дня, въ М.|Купинѣ умер|ла дѣвица|по имени|Мартына отъ|конвулсій.", "Однодворцовъ|Романа и|Антонины|урожденной|Натрашев-[?]|ской Шейне|ровъ. закон|ныхъ супру|говъ дочь, и|мѣла отъ|роду три Мѣся|ца. —", "Тѣло ее похо|ронилъ Вика|рій упомяну|того Костела|Кс. Іоаннъ Дар|гевичъ. Мая|двадцатого|дня, на Купин|скомъ кладби|ще. —"],
+   "data": "1881-05-18",
+   "data_aktu": "1881-05-20",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Martyna", "Szejner", "", "3 miesiące", "córka Romana", "Kupin"],
+    ["ojciec", "Roman", "Szejner", "", "", "jednodworzec", ""],
+    ["matka", "Antonina", "Szejner", "Natraszewska", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki („Натрашевской”) – odczyt niepewny, pierwsza litera wątpliwa. Przyczyna śmierci: konwulsje."
+  },
+  {
+   "typ": "Z",
+   "nr": "106",
+   "str": [172],
+   "margines": "Значныхъ",
+   "kolumny": ["20.", "16."],
+   "tekst": ["Тысяча восем|сотъ восемде|сятъ перваго|года, Мая двад|цатого дня,|въ С. Чарныво|дахъ умерла|дѣвица по име|ни Ѳекла|отъ воспале|нія, была прі|общена Св. та|инами. —", "Крестьянъ|Антона и Ан|ны урожден|ной Козіповой[?],|Значныхъ. за|конныхъ суп|руговъ дочь и|мѣла отъ|роду шеснад|цать лѣтъ", "Тѣло Ее похо|ронилъ Вика|рій упомяну|того Косте|ла. Кс. Іоаннъ|Даргевичъ Мая|двадцать вто|рого дня на|Грудецкомъ|приходскомъ|кладбище"],
+   "data": "1881-05-20",
+   "data_aktu": "1881-05-22",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["zmarły", "Tekla", "Znaczna", "", "16 lat", "panna, córka Antoniego", "Czarnowody"],
+    ["ojciec", "Antoni", "Znaczny", "", "", "włościanin", ""],
+    ["matka", "Anna", "Znaczna", "Kozip[?]", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki („Козіповой”) – odczyt niepewny, środkowe litery wątpliwe. Nazwisko zapisane tylko w dopełniaczu liczby mnogiej („Значныхъ”), forma mianownika przyjęta jako Znaczny/Znaczna. Prawy brzeg ostatniej kolumny częściowo ukryty w grzbiecie. Przyczyna śmierci: zapalenie."
+  },
+  {
+   "typ": "Z",
+   "nr": "107",
+   "str": [172],
+   "margines": "Ластовичовъ",
+   "kolumny": ["20.", "28."],
+   "tekst": ["Тысяча восем|сотъ, восемде|сятъ перваго|года, Мая двад|цатого дня въ|М. Грудкѣ умер|ла Маріянна|Ластовичова|отъ воспале|нія была прі|общена Св. та|инами. —", "Крестьянка|имѣла отъ|роду двадцать|восемъ лѣтъ|покрытка|прихожан|ка упомяну|того Костела|оставила дочь|Анну. —", "Тѣло Ее похо|ронилъ Вика|рій упомяну|того Костела|Кс. Іоаннъ Дар|гевичъ Мая|двадцать вто|рого дня, на|Грудецкомъ|приходскомъ|кладбище. —"],
+   "data": "1881-05-20",
+   "data_aktu": "1881-05-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Marianna", "Łastowicz", "", "28 lat", "włościanka, pokrytka", "Gródek"],
+    ["córka", "Anna", "", "", "", "", ""]
+   ],
+   "uwagi": "Zmarła określona jako „покрытка” (niezamężna matka); córka Anna zatem nieślubna, jej nazwiska nie podano. Prawy brzeg ostatniej kolumny częściowo ukryty w grzbiecie. Przyczyna śmierci: zapalenie."
+  },
+  {
+   "typ": "Z",
+   "nr": "108",
+   "str": [172],
+   "margines": "Мѣльничукъ",
+   "kolumny": ["21.", "52."],
+   "tekst": ["Тысяча восем|сотъ, восемде|сятъ перваго|года, Мая двад|цать перво|го дня, въ С.|Яромиркѣ|умеръ Андрей|Мѣльничукъ.|отъ ядухи былъ|пріобщенъ Св|таинами", "Отставной|Солдатъ и|мѣлъ отъ|роду пядесятъ.|два года, при|хожанинъ|Грудецкого|костела|вдовъ. —", "Тѣло его по|хоронилъ Ви|карій упомя|нутого Ко|стела, Кс. Іо[?]|аннъ Даргеви[?]|Мая двадца[?]|третяго|дня на Купин|скомъ клад|бище. —"],
+   "data": "1881-05-21",
+   "data_aktu": "1881-05-23",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["zmarły", "Andrzej", "Mielniczuk", "", "52 lata", "żołnierz dymisjonowany, wdowiec", "Jaromirka"]
+   ],
+   "uwagi": "Prawa kolumna uszkodzona dziurkami, a jej prawy brzeg ukryty w grzbiecie; końcówki wierszy częściowo nieczytelne. Przyczyna śmierci: duszność (ядуха)."
+  }
+ ],
+ "inne": ""
+}

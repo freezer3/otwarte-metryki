@@ -1,0 +1,125 @@
+{
+ "strony": [59, 60],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "169",
+   "str": [59],
+   "margines": "Сивцовъ",
+   "kolumny": ["17.", "19."],
+   "tekst": ["Тысяча восмьсотъ|восмдесятъ перваго|года Іюля девятнад|цатаго дня въ Груд|децкомъ Римско Ка|толическомъ При|ходскомъ Костелѣ|окрещенъ Младе|нецъ Іосифъ|Кс Іоанномъ Дор|гевичемъ Вика|ріемъ упомянутаго|Костела съ совер|шеніемъ всѣхъ об|рядовъ таинства", "Кр Павла|и Маріян|ны съ Трж.|цинской[?]|Сивцовъ за|конныхъ суп|руговъ сынъ|родившійся|Іюня[?] семнад|цатого дня|въ М Груд|кѣ.", "Воспріем|никами|были Кресть|янѣ Іосифъ|Тентероба[?]|съ Іозефою|Франца|Левандов|скаго женою.", ""],
+   "data": "1881-07-17",
+   "data_aktu": "1881-07-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Siwców", "", "", "", ""],
+    ["ojciec", "Paweł", "Siwców", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Siwców", "Trzcińska", "", "", ""],
+    ["chrzestny", "Józef", "Tenteroba", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Lewandowska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Трж.цинской) i nazwisko chrzestnego (Тентероба) – odczyt niepewny. Miesiąc urodzenia w tekście wygląda na „Іюня”; datę przyjęto według kolumn liczbowych i miesiąca chrztu (lipiec)."
+  },
+  {
+   "typ": "U",
+   "nr": "170",
+   "str": [59],
+   "margines": "Радомскихъ",
+   "kolumny": ["16.", "19."],
+   "tekst": ["Тысяча восмьсотъ|восмдесятъ перваго|года Іюля девят|надцатаго дня|въ Грудецкомъ|Римско Католи|ческомъ Приход|комъ Костелѣ ок|рещена дѣвица|Юлія Кс Іоа|номъ Доргевичемъ|Викаріемъ упо|мянутаго Косте|ла съ совершеніем|всѣхъ обрядовъ та|инства.", "Кр. Станис|лава и Зо|фіи съ Бѣ|ляковой|Радомскихъ|законныхъ|супруговъ|дочь родив|шаяся Іюля|шеснадца|таго дня въ|М Грудкѣ", "Воспріем|никами|были Кресть|янѣ Мат|вей Загур|скій съ Іозе|фою Ивана|Ясничи[?] женою", "дочь[?]"],
+   "data": "1881-07-16",
+   "data_aktu": "1881-07-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Radomska", "", "", "", ""],
+    ["ojciec", "Stanisław", "Radomski", "", "", "włościanin", ""],
+    ["matka", "Zofia", "Radomska", "Bielak", "", "", ""],
+    ["chrzestny", "Mateusz", "Zagórski", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Jasnicza", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Ясничи) – odczyt niepewny. Nazwisko panieńskie matki w formie „Бѣляковой”, możliwe też Bielakowa. W ostatniej kolumnie krótki dopisek, prawdopodobnie „дочь”."
+  },
+  {
+   "typ": "U",
+   "nr": "171",
+   "str": [59],
+   "margines": "Кржечковскихъ[?]",
+   "kolumny": ["5.", "26"],
+   "tekst": ["Тысяча восмьсотъ|восмдесятъ перваго|года Іюля двадцать|шестаго дня въ|Грудецкомъ Римс|ко Католическомъ|Приходскомъ Косте|лѣ окрещена дѣви|ца Маріянна|Кс Іоанномъ Дор|гевичемъ Вика|ріемъ упомянутаго|Костела съ совер|шеніемъ всѣхъ об|рядовъ таинства.", "Одставного|Солдата Кар|ла и Іоанны|съ Мѣдзвѣц|кой[?] Кржеч|ковскихъ[?]|законныхъ|супруговъ|дочь родивша|яся Іюля пя|таго дня въ|М. Купи|нѣ.", "Воспріем|никами|были Однод|вор Николай|Косовскій|съ Петруне|ліею Ивана|Ильницкаго|женою.", ""],
+   "data": "1881-07-05",
+   "data_aktu": "1881-07-26",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Marianna", "Krzeczkowska", "", "", "", ""],
+    ["ojciec", "Karol", "Krzeczkowski", "", "", "żołnierz dymisjonowany", ""],
+    ["matka", "Joanna", "Krzeczkowska", "Miedzwiecka", "", "", ""],
+    ["chrzestny", "Mikołaj", "Kosowski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Petronela", "Ilnicka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko rodziny (Кржечковскихъ) – odczyt niepewny na marginesie i w tekście, możliwe też Krzyczkowski lub Krzynkowski. Nazwisko panieńskie matki (Мѣдзвѣцкой) – odczyt niepewny. Karta przedziurawiona, bez utraty tekstu."
+  },
+  {
+   "typ": "U",
+   "nr": "172",
+   "str": [60],
+   "margines": "Вальковъ",
+   "kolumny": ["24", "26"],
+   "tekst": ["Тысяча восмьсотъ|восмдесятъ перваго|года Іюля двадцать|шестаго дня въ Гру|децкомъ Римско Ка|толическомъ При|ходскомъ Костелѣ|окрещенъ Младе|нецъ Николай|Кс. Іоанномъ Дор|гевичемъ Вика|ріемъ упомяну|таго Костела съ со|вершеніемъ всѣхъ|обрядовъ таинства.", "Кр Антона|и (Маріянны)|Марцелины|съ Томковой[?]|Вальковъ за|конныхъ супру|говъ сынъ ро|дившійся|Іюля двад|цать четвер|таго дня въ|Слободки|Олексинецкой", "Воспріем|никами бы|ли Кресть|янѣ Петръ|Безрукій|съ Феклою|Олексы Му|зыки женою", ""],
+   "data": "1881-07-24",
+   "data_aktu": "1881-07-26",
+   "miejsce": "Słobódka Oleksiniecka",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Walków", "", "", "", ""],
+    ["ojciec", "Antoni", "Walków", "", "", "włościanin", ""],
+    ["matka", "Marcelina", "Walków", "Tomków", "", "", ""],
+    ["chrzestny", "Piotr", "Bezruki", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Muzyka", "", "", "żona Oleksego", ""]
+   ],
+   "uwagi": "Imię matki: „Маріянны” ujęte w nawias (zapewne unieważnione), dalej „Марцелины”. Nazwisko panieńskie matki (Томковой) – odczyt niepewny. Nazwisko rodziny może brzmieć Walków lub Walek/Walko."
+  },
+  {
+   "typ": "U",
+   "nr": "173",
+   "str": [60],
+   "margines": "Кропельницкихъ",
+   "kolumny": ["24", "26."],
+   "tekst": ["Тысяча восмьсотъ|восмдесятъ перваго|года Іюля двад|цать шестаго дня|въ Грудецкомъ|Римско Католи|ческомъ Приход|скомъ Костелѣ|окрещена дѣвица|Анна Кс Іоа|номъ Доргевичемъ|Викаріемъ упо|мянутаго Косте|ла съ соверше|ніемъ всѣхъ обря|довъ таинства", "б. Однодвор|Ивана и Ан|ны съ Биниц|кой[?] Кро|пельницкихъ|законныхъ|супруговъ|дочь, родив|шаяся Іюля|двадцать|четвертаго|дня въ М.|Грудкѣ", "Воспріем|никами|были однод|ворцы Іосифъ|Морый[?] съ|Елисаветою|Бѣнецкого[?]|дѣвицею", ""],
+   "data": "1881-07-24",
+   "data_aktu": "1881-07-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Anna", "Kropielnicka", "", "", "", ""],
+    ["ojciec", "Jan", "Kropielnicki", "", "", "były jednodworzec", ""],
+    ["matka", "Anna", "Kropielnicka", "Binicka", "", "", ""],
+    ["chrzestny", "Józef", "Mory", "", "", "jednodworzec", ""],
+    ["chrzestna", "Elżbieta", "Bieniecka", "", "", "panna", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko panieńskie matki (Биницкой), nazwisko chrzestnego (Морый) i nazwisko chrzestnej (Бѣнецкого)."
+  },
+  {
+   "typ": "U",
+   "nr": "174",
+   "str": [60],
+   "margines": "Ленговъ",
+   "kolumny": ["22", "26"],
+   "tekst": ["Тысяча восмьсотъ|восмдесятъ перваго|года Іюля двадцать|шестаго дня въ|Грудецкомъ Римс|ко Католическомъ|Приходскомъ Косте|лѣ окрещена дѣ|вица Анна|Кс. Іоанномъ Дор|гевичемъ Викарі|емъ упомянутаго|Костела съ соверше|ніемъ всѣхъ обря|довъ таинства", "Кр Іосифа|и Юліи съ|Жлобицкой[?]|Лѣнговъ за|конныхъ супру|говъ дочь, родив|шаяся Іюля|двадцать вто|раго дня въ|М. Грудкѣ", "Воспріем|никами|были Кресть|янѣ Иванъ|Буковскій|съ Маріян|ною Фран|ца Пачос[?]|ка женою", ""],
+   "data": "1881-07-22",
+   "data_aktu": "1881-07-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Anna", "Lengów", "", "", "", ""],
+    ["ojciec", "Józef", "Lengów", "", "", "włościanin", ""],
+    ["matka", "Julia", "Lengów", "Żłobicka", "", "", ""],
+    ["chrzestny", "Jan", "Bukowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Paczosek", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Na marginesie „Ленговъ”, w tekście „Лѣнговъ”; możliwa polska forma Lęg/Leng. Nazwisko panieńskie matki (Жлобицкой) – odczyt niepewny. Nazwisko chrzestnej (Пачос…ка) uszkodzone przez rozdarcie karty, odczyt niepewny."
+  }
+ ],
+ "inne": ""
+}

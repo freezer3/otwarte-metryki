@@ -1,0 +1,125 @@
+{
+ "strony": [47, 48],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "133",
+   "str": [47],
+   "margines": "Кузнѣръ",
+   "kolumny": ["11", "13"],
+   "tekst": ["Тысяча восемьсотъ|восмдесятъ перваго|Года Іюня три|надцатого дня|въ Грудецкомъ|Римско Като|лическомъ при|ходскомъ косте|лѣ окрещена|дѣвица Анто|нина Кс. Іоаномъ|Даргевичемъ[?]|Викаріемъ упо|мянутого косте|ла съ совершеніемъ|всѣхъ обрядовъ|таинства", "Австрійскихъ|Подданыхъ|Андрея и Ма|рыанны урро|жденной|Барановой|Кузнѣръ|законыхъ су|пруговъ дочь|родившаяся|Іюня оди|надцатого|дня въ М|Грудкѣ", "Воспріем|никами бы|ли Однодвор|Антонъ|Совицкій[?]|съ Магдален|ного Миха|ила Трой|на[?] женого", ""],
+   "data": "1881-06-11",
+   "data_aktu": "1881-06-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antonina", "Kuźnier", "", "", "", ""],
+    ["ojciec", "Andrzej", "Kuźnier", "", "", "poddany austriacki", ""],
+    ["matka", "Marianna", "Kuźnier", "Baran", "", "poddana austriacka", ""],
+    ["chrzestny", "Antoni", "Sowicki", "", "", "jednodworzec", ""],
+    ["chrzestna", "Magdalena", "Trojan", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne: Sowicki lub Sawicki. Nazwisko chrzestnej niepewne (zapis „Трой|на”, może Trojan lub Trojna). Nazwisko panieńskie matki zapisane „Барановой” (Baran lub Baranowa)."
+  },
+  {
+   "typ": "U",
+   "nr": "134",
+   "str": [47],
+   "margines": "Загурскихъ",
+   "kolumny": ["11", "14"],
+   "tekst": ["Тысяча восемьсотъ|восмдесятъ перваго|Года Іюня четыр|надцатого дня въ|Грудецкомъ Римс|ко Католичес|комъ приходс|комъ костелѣ|окрещена дѣви|ца Антонина|Кс. Іоанномъ Дар|гевичемъ[?] Вика|ріемъ упомянутого|костела съ совер|шеніемъ всѣхъ|обрядовъ таинства", "Кр Лукаша|и Францы|шки съ Ма|лецкой[?]|Загурскихъ|законныхъ|супруговъ дочь|родившаяся|Іюня одинад|цатого дня|въ М Грудкѣ", "Воспріем|никами бы|ли Кресть|янѣ Иванъ|Лѣнга[?] съ|Францыш|кого Барто|ша Балиц|кого женого.", "[...]"],
+   "data": "1881-06-11",
+   "data_aktu": "1881-06-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antonina", "Zagórska", "", "", "", ""],
+    ["ojciec", "Łukasz", "Zagórski", "", "", "włościanin", ""],
+    ["matka", "Franciszka", "Zagórska", "Malecka", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Lenga", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Balicka", "", "", "żona Bartosza", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: Malecka lub Masiecka. Nazwisko chrzestnego niepewne (Лѣнга). W ostatniej kolumnie, przy dole wpisu, krótki nieczytelny dopisek."
+  },
+  {
+   "typ": "U",
+   "nr": "135",
+   "str": [47],
+   "margines": "Пташниковъ",
+   "kolumny": ["11", "14"],
+   "tekst": ["Тысяча восемсотъ|восмдесятъ перваго|Года Іюня четыр|надцатого дня въ|Грудецкомъ Римс|ко Католическомъ|приходскомъ ко|стелѣ окрещена|дѣвица Анто|нина Кс. Іоаномъ|Даргевичемъ[?] Ви|каріемъ упомяну|того костела съ со|вершеніемъ в|сѣхъ обрядовъ та|инства", "Кр Петра|и Францы|шки съ Ко|пѣцяковой[?]|Пташниковъ|законныхъ|супруговъ дочь|родившаяся|Іюня одинад|цатого дня|въ М. Груд|кѣ", "Воспріем|никами|были Ви|кентій|Пташникъ|съ Францы|шкого Шы|мона Шан|дары[?] женого", ""],
+   "data": "1881-06-11",
+   "data_aktu": "1881-06-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antonina", "Ptasznik", "", "", "", ""],
+    ["ojciec", "Piotr", "Ptasznik", "", "", "włościanin", ""],
+    ["matka", "Franciszka", "Ptasznik", "Kopeciak", "", "włościanka", ""],
+    ["chrzestny", "Wincenty", "Ptasznik", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Szandara", "", "", "żona Szymona", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Копѣцяковой: Kopeciak lub Kopieciak). Nazwisko chrzestnej niepewne: Szandara lub Szendera. Dziurki w papierze przy kolumnie dat."
+  },
+  {
+   "typ": "U",
+   "nr": "136",
+   "str": [48],
+   "margines": "Ковальчуковъ",
+   "kolumny": ["12", "14"],
+   "tekst": ["Тысяча восемсотъ|восмдесятъ перваго|Года Іюня четырнад|цатого дня въ Грудец|комъ Римско Като|лическомъ приходс|комъ костелѣ окре|щена дѣвица|Францишка|Кс. Іоанномъ Дар|гевичемъ[?] Викаріемъ|упомянутого ко|стела съ соверше|ніемъ всѣхъ обря|довъ таинства", "Кр Андрея|и Екатерины|съ Банасовой[?]|Ковалчуковъ|законыхъ суп|руговъ дочь ро|дившаяся Ію|ня двинадца|того дня въ|с. Яромиркѣ", "Воспріем|никами бы|ли Крестья|нѣ Петръ|Галянтъ[?]|съ Маріян|ного Павла|Рогалского|женого.", ""],
+   "data": "1881-06-12",
+   "data_aktu": "1881-06-14",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Franciszka", "Kowalczuk", "", "", "", ""],
+    ["ojciec", "Andrzej", "Kowalczuk", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Kowalczuk", "Banas", "", "włościanka", ""],
+    ["chrzestny", "Piotr", "Galant", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Rogalska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Na marginesie „Ковальчуковъ”, w kolumnie rodziców „Ковалчуковъ”. Nazwisko panieńskie matki niepewne (Банасовой: Banas lub Banaś). Nazwisko chrzestnego niepewne (Галянтъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "137",
+   "str": [48],
+   "margines": "Овсяковъ",
+   "kolumny": ["11", "14"],
+   "tekst": ["Тысяча восемсотъ|восмдесятъ перваго|года Іюня четыр|надцатого дня въ|Грудецкомъ Римс|ко Католическомъ|приходскомъ косте|лѣ окрещена дѣви|ца Антонина|Кс. Іоанномъ Дарге|вичемъ[?] Викаріемъ|упомянутого косте|ла съ совершеніемъ|всѣхъ обрядовъ та|инства.", "Кр Войцѣха|и Саломеи съ|Загурскихъ|Овсяковъ|законыхъ суп|руговъ дочь,|родившаяся|Іюня одинад|цатого дня|въ Ксендзо|вой Слободки", "Воспріем|никами бы|ли Кресть|янѣ Степанъ|Загурскій съ|Феклею Ива|на Смульска|го[?] женого.", ""],
+   "data": "1881-06-11",
+   "data_aktu": "1881-06-14",
+   "miejsce": "Ksendzowa Słobódka",
+   "osoby": [
+    ["dziecko", "Antonina", "Owsiak", "", "", "", ""],
+    ["ojciec", "Wojciech", "Owsiak", "", "", "włościanin", ""],
+    ["matka", "Salomea", "Owsiak", "Zagórska", "", "włościanka", ""],
+    ["chrzestny", "Szczepan", "Zagórski", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Smulska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne: Smulska lub Sigulska."
+  },
+  {
+   "typ": "U",
+   "nr": "138",
+   "str": [48],
+   "margines": "Загурскихъ",
+   "kolumny": ["1", "15"],
+   "tekst": ["Тысяча восемьсотъ|восмдесятъ перваго|Года Іюня пятнад|цатого дня въ Гру|децкомъ Римско|Католическомъ|приходскомъ ко|стелѣ окрещена|дѣвица Фран|цишка Кс. Іоа|номъ Даргеви|чемъ[?] Викаріемъ|упомянутого ко|стела съ соверше|ніемъ всѣхъ обря|довъ таинства", "Кр Павла|и Маріяны|съ Калинов|ской Загур|скихъ за|коныхъ суп|руговъ дочь|родившаяся|Іюня пер|ваго дня въ|М. Грудкѣ", "Воспріем|никами бы|ли Кресть|янѣ Мар|тинъ Сивецъ[?]|съ Розаліею|Матеуша|Будуся[?] же|ного.", ""],
+   "data": "1881-06-01",
+   "data_aktu": "1881-06-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszka", "Zagórska", "", "", "", ""],
+    ["ojciec", "Paweł", "Zagórski", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Zagórska", "Kalinowska", "", "włościanka", ""],
+    ["chrzestny", "Marcin", "Siwiec", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Buduś", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne (Сивецъ), obok uszkodzenie papieru. Nazwisko chrzestnej niepewne (Будуся: Buduś lub Budus)."
+  }
+ ],
+ "inne": ""
+}

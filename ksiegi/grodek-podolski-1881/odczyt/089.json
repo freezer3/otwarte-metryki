@@ -1,0 +1,124 @@
+{
+ "strony": [89, 90],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "253",
+   "str": [89],
+   "margines": "К~~х~~еллеровъ [?]",
+   "kolumny": ["12", "21"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|года Октября|двадцать перваго|дня въ Грудецкомъ|Римско Католи|ческомъ приход|скомъ костелѣ|окрещенъ младе|нецъ Теодоръ|Кс. Іоанномъ Дор|гевичемъ[?] Вика|ріемъ упомяну|таго костела съ со|вершеніемъ всѣхъ|обрядовъ таинства.", "Инностран|цовъ Австрій|скихъ поддан|ныхъ Петра|и Розаліи|К~~х~~еллеровъ[?]|законныхъ|супруговъ сынъ|родившійся|Октября|двинадцатаго|дня въ С. Но|вомъ Пор|ычу[?].", "Воспріем|никами бы|ли Австрій|скіи Подан.|Іосифъ За|кржевскій|съ Викторіею|Теодора Піо|тровского|женою."],
+   "data": "1881-10-12",
+   "data_aktu": "1881-10-21",
+   "miejsce": "Nowy Porycz [?]",
+   "osoby": [
+    ["dziecko", "Teodor", "Keller", "", "", "", ""],
+    ["ojciec", "Piotr", "Keller", "", "", "poddany austriacki", ""],
+    ["matka", "Rozalia", "Keller", "", "", "poddana austriacka", ""],
+    ["chrzestny", "Józef", "Zakrzewski", "", "", "poddany austriacki", ""],
+    ["chrzestna", "Wiktoria", "Piotrowska", "", "", "żona Teodora", ""]
+   ],
+   "uwagi": "Nazwisko poprawiane na marginesie i w kolumnie rodziców (druga litera przekreślona lub nadpisana), odczyt Keller/Kneller/Cheller niepewny. Późniejszy dopisek pod wpisem: „Фамилія „Келлеръ“[?] | исправлена по опред. Конс-ріи[?] 21 | Января[?] 1904 г. З. № 48 - 1904. | Засѣдатель Кс. Г. Дембров[...]“ (sprostowanie nazwiska z 1904 r.). Nazwa miejscowości niepewna. Nazwisko panieńskie matki nie podane."
+  },
+  {
+   "typ": "U",
+   "nr": "254",
+   "str": [89],
+   "margines": "Орловскихъ",
+   "kolumny": ["20.", "25."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|года Октября|двадцать пятаго|дня въ Грудецкомъ|Римско Католи|ческомъ приход|скомъ костелѣ|окрещена дѣви|ца Юлія Кс.|Іоанномъ Дорге|вичемъ[?] Викаріемъ|упомянутаго ко|стела съ соверше|ніемъ всѣхъ обря|довъ таинства.", "Одставного|Салдата|Ивана и Фра|нцишки|съ Загурской[?]|Орловскихъ|законныхъ су|пруговъ дочь,|родившаяся|Октября|двадцатаго|дня въ М.|Грудкѣ.", "Воспріемни|ками были|Однодворцы|Иванъ Ор|лоскій съ|Юлією Ви|кѣнтого Пта|шника женою"],
+   "data": "1881-10-20",
+   "data_aktu": "1881-10-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Orłowska", "", "", "", ""],
+    ["ojciec", "Jan", "Orłowski", "", "", "żołnierz dymisjonowany", ""],
+    ["matka", "Franciszka", "Orłowska", "Zagórska [?]", "", "", ""],
+    ["chrzestny", "Jan", "Orłoski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Julia", "Ptasznik", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Загурской[?]). Nazwisko chrzestnego zapisane „Орлоскій“, zapewne Orłowski. W ostatniej kolumnie, przy dolnym brzegu wpisu, drobny dopisek: „сте[?]“."
+  },
+  {
+   "typ": "U",
+   "nr": "255",
+   "str": [89],
+   "margines": "Юшчишиною [?]",
+   "kolumny": ["24.", "25."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|года Октября двад|цать пятого дня|въ Грудецкомъ Ри|мско Католи|ческомъ приход|скомъ костелѣ|окрещена дѣви|ца Францишка|Кс. Іоанномъ|Доргевичемъ[?]|Викаріемъ упо|мянутого косте|ла съ совершені|емъ всѣхъ обря|довъ таинства", "Крестьянки|Луціи[?] Ю|шчишиной[?]|незаконно|прожившей[?]|дочь родив|шаяся Ок|тября дви|надцатого|дня въ М.|Грудкѣ", "Воспріем|никами|были Кре|стьянѣ|Каѣтанъ|Задорожный[?]|съ Марыян|ною Шос|таковою."],
+   "data": "1881-10-24",
+   "data_aktu": "1881-10-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszka", "Juszczyszyn [?]", "", "", "", ""],
+    ["matka", "Łucja [?]", "Juszczyszyn [?]", "", "", "włościanka", ""],
+    ["chrzestny", "Kajetan", "Zadorożny [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Szostak [?]", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Dziecko nieślubne, ojciec nie podany. Sprzeczna data urodzenia: w kolumnie 24, w tekście „двинадцатого“ (12) października; przyjęto datę z kolumny. Nazwisko i imię matki niepewne. Nazwisko chrzestnej może brzmieć także Szostakowa. Dziury w karcie nie zasłaniają istotnego tekstu."
+  },
+  {
+   "typ": "U",
+   "nr": "256",
+   "str": [90],
+   "margines": "Тржевиковъ",
+   "kolumny": ["24", "25"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|года Октября двад|цать пятаго дня|въ Грудецкомъ|Римско Католи|ческомъ приход|скомъ костелѣ|окрещена дѣви|ца Ѳекля Кс.|Іоанномъ Дорге|вичемъ[?] Вика|ріемъ упомянутаго|костела съ совер|шеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ|Петра и|Маріянны|урожденой|Колодовой[?]|Тржевиковъ|законныхъ су|пруговъ дочь|родившаяся|Октября|двадцать чет|вертаго дня|въ с. Бедри|ковцахъ", "Воспріемни|ками были|крестьянѣ|Иванъ Мар|чукъ съ Елен|ною Пет|ра Липец|каго[?] женою."],
+   "data": "1881-10-24",
+   "data_aktu": "1881-10-25",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Tekla", "Trzewik", "", "", "", ""],
+    ["ojciec", "Piotr", "Trzewik", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Trzewik", "Kołoda [?]", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Marczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Lipecka [?]", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Колодовой[?], możliwe też Комодовой). Nazwisko chrzestnej niepewne (Липецкаго[?], możliwe też Минецкаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "257",
+   "str": [90],
+   "margines": "Томковыхъ",
+   "kolumny": ["22", "25."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ пер|ваго года Октяб|ря двадцать пя|таго дня въ Гру|децкомъ Римско|Католическомъ|приходскомъ|костелѣ окрещен|дѣвица Мар|ıянна Кс. Іоа|номъ Доргеви|чемъ[?] Викаріемъ|упомянутого|костела съ совер|шеніемъ всѣхъ|обрядовъ таинства", "Крестьян|Николая|и Анны съ|Бартошо|вой[?] Томко|выхъ закон|ныхъ супру|говъ дочь ро|дившаяся|Октября|двадцать|второго дня|въ Слободки|Олексинца", "Воспріем|никами бы|ли крестья|нѣ Іосифъ|Антоховъ[?]|съ Маріяною|Степана|Мѣсиковою[?]|женою."],
+   "data": "1881-10-22",
+   "data_aktu": "1881-10-25",
+   "miejsce": "Słobódka Oleksiniec",
+   "osoby": [
+    ["dziecko", "Marianna", "Tomków [?]", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Tomków [?]", "", "", "włościanin", ""],
+    ["matka", "Anna", "Tomków [?]", "Bartosz [?]", "", "włościanka", ""],
+    ["chrzestny", "Józef", "Antochów [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Mesik [?]", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Forma podstawowa nazwiska dziecka niepewna: Томковыхъ może oznaczać Tomków, Tomko lub Tomkowy. Nazwisko panieńskie matki (Бартошовой[?]) i nazwiska chrzestnych (Антоховъ[?], Мѣсиковою[?]) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "258",
+   "str": [90],
+   "margines": "Бляхарскихъ",
+   "kolumny": ["18", "25."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ перваго|года Октября двад|цать пятаго дня|въ Грудецкомъ Ри|мско Католичес|комъ приходскомъ|костелѣ окрещена|дѣвица Гоно|рата Кс. Іоа|номъ Доргеви|чемъ[?] Викаріемъ|упомянутого|костела съ совер|шеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ|Антона|и Терезіи|съ Януков|ской[?] Бля|харскихъ|законыхъ су|пруговъ дочь|родившаяся|Октября|восмнадца|таго дня въ|М. Купинѣ.", "Воспріем|никами|были Кре|стьянѣ|Матвѣй|Савическій[?]|съ Екатери|ною Ивана|Гвоздзик[...]|вича[?] женою."],
+   "data": "1881-10-18",
+   "data_aktu": "1881-10-25",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Honorata", "Blacharska", "", "", "", ""],
+    ["ojciec", "Antoni", "Blacharski", "", "", "włościanin", ""],
+    ["matka", "Teresa", "Blacharska", "Janukowska [?]", "", "włościanka", ""],
+    ["chrzestny", "Mateusz", "Sawicki [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Gwoździkiewicz [?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Януковской[?]). Nazwisko chrzestnego zapisane jakby „Савическій“, odczyt niepewny. Nazwisko chrzestnej częściowo uszkodzone przez dziurę w karcie, odczyt niepewny."
+  }
+ ],
+ "inne": ""
+}

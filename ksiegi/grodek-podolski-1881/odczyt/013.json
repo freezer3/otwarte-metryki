@@ -1,0 +1,124 @@
+{
+ "strony": [13, 14],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "31",
+   "str": [13],
+   "margines": "Бурбуцкихъ",
+   "kolumny": ["31.", "Янва|ря|30", "3"],
+   "tekst": ["Тысяча восмисотъ|восмдесятъ перваго|года февраля тре|тяго дня въ Грудец|комъ Римско Ка|толическомъ при|ходскомъ Костелѣ|окрещенъ Младе|нецъ по Имени Ка|роль[?] Кс. Іоанномъ|Даргевичемъ Ви|каріемъ упомя|нутаго Костела|съ совершеніемъ|всѣхъ обрядовъ|таинства.", "Кр Григорія|и Евы съ Шу|ліовской Бур|буцкихъ за|конныхъ суп|руговъ сынъ|родившійся|Января трид|цатого дня|въ Грудецкомъ|приходѣ въ|С. Жищин|цахъ", "Воспріем|никами бы|ли Крестья|нѣ Игнатій|Генсіорскій[?]|съ Еленою|Петра Шу|ліовскаго|женою", ""],
+   "data": "1881-01-30",
+   "data_aktu": "1881-02-03",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Karol", "Burbucki", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Burbucki", "", "", "włościanin", "Żyszczyńce"],
+    ["matka", "Ewa", "Burbucka", "Szuliowska", "", "włościanka", "Żyszczyńce"],
+    ["chrzestny", "Ignacy", "Gensiorski", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Szuliowska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Imię dziecka (Karol) i nazwisko chrzestnego (Генсіорскій) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "32",
+   "str": [13],
+   "margines": "Горбанюковъ",
+   "kolumny": ["32", "Янва|ря|30", "3."],
+   "tekst": ["Тысяча восмисотъ|восмдесятъ перваго|года февраля тре|тяго дня въ Грудец|комъ Римско Ка|толическомъ при|ходскомъ костелѣ|окрещенъ Младе|нецъ Иванъ Кс.|Іоанномъ Даргеви|чемъ Викаріемъ|упомянутаго Ко|стела съ соверше|ніемъ всѣхъ обря|довъ таинства", "Кр Антона|и Іозефы|урожденной|Радомской|Горбанюковъ|законныхъ суп|руговъ сынъ|родившійся|Января трид|цатого дня въ|М Грудкѣ", "Воспріем|никами бы|ли кресть|янѣ Касперъ|Загурскій съ|Теофилею|Шуліовскаго|вдовою", "дец[?]"],
+   "data": "1881-01-30",
+   "data_aktu": "1881-02-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Horbaniuk", "", "", "", ""],
+    ["ojciec", "Antoni", "Horbaniuk", "", "", "włościanin", "Gródek"],
+    ["matka", "Józefa", "Horbaniuk", "Radomska", "", "włościanka", "Gródek"],
+    ["chrzestny", "Kasper", "Zagórski", "", "", "włościanin", ""],
+    ["chrzestna", "Teofila", "Szuliowska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "W ostatniej kolumnie, u dołu wpisu, drobny nieczytelny dopisek (дец?)."
+  },
+  {
+   "typ": "U",
+   "nr": "33",
+   "str": [13],
+   "margines": "Стефанковой",
+   "kolumny": ["33", "3", "4."],
+   "tekst": ["Тысяча восмисотъ|восмдесятъ пер|ваго года февра|ля четвертаго|дня въ Грудецкомъ|Римско Като|лическомъ при|ходскомъ Косте|лѣ окрещенъ|Младенецъ по Име|ни Блажей|Кс. Іоанномъ Дар|гевичемъ Вика|ріемъ упомяну|того Костела съ|совершеніемъ|всѣхъ обрядовъ|таинства", "Крестьянки|Екатерины|Стефанко|вой незаконо|прожившій[?]|сынъ родив|шійся фев|раля тре|тяго дня|въ Грудец|комъ прихо|дѣ въ С|Кременной", "Воспріемни|ками были|крестьянѣ|Томашъ|Рачокъ[?] съ|Іюліею Ни|киты Шкра|бута женою.", ""],
+   "data": "1881-02-03",
+   "data_aktu": "1881-02-04",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Błażej", "Stefanko", "", "", "", ""],
+    ["matka", "Katarzyna", "Stefanko", "", "", "włościanka", "Krzemienna"],
+    ["chrzestny", "Tomasz", "Raczok", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Szkrabut", "", "", "żona Nikity", ""]
+   ],
+   "uwagi": "Dziecko nieślubne; ojca nie podano. Nazwisko matki w formie żeńskiej Стефанковой (możliwe też Stefankow, Stefankowa). Nazwisko chrzestnego (Рачокъ) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "34",
+   "str": [14],
+   "margines": "Цѣбѣнговъ[?]",
+   "kolumny": ["34.", "3", "5."],
+   "tekst": ["Тысяча восмисотъ|восмдесятъ пер|ваго года февра|ля пятаго дня|въ Грудецкомъ|Римско Католи|ческомъ приходс|комъ Костелѣ|окрещен Младе|нецъ Блажей|Кс. Іоанномъ|Даргевичемъ|Викаріемъ упо|мянутаго Кос|тела съ соверше|ніемъ всѣхъ обря|довъ таинства", "Кр Петра|и Розаліи|съ Галковой[?]|Цѣбѣнговъ[?]|законныхъ|супруговъ сынъ|родившійся|февраля|третяго|дня въ Груде|цкомъ при|ходѣ въ Клин|довой[?] Слобод|ки.", "Воспріем|никами бы|ли Кресть|янѣ Варфо|ломей Соб|ковичъ съ Ан|ною Стани|слава Га|лецкаго|женою.", ""],
+   "data": "1881-02-03",
+   "data_aktu": "1881-02-05",
+   "miejsce": "Klindowa Słobódka",
+   "osoby": [
+    ["dziecko", "Błażej", "Cebeng", "", "", "", ""],
+    ["ojciec", "Piotr", "Cebeng", "", "", "włościanin", "Klindowa Słobódka"],
+    ["matka", "Rozalia", "Cebeng", "Galkow", "", "włościanka", "Klindowa Słobódka"],
+    ["chrzestny", "Bartłomiej", "Sobkowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Galecka", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: Цѣбѣнговъ lub Цѣбѣніовъ (Cebeng / Cebeń). Nazwisko panieńskie matki (Галковой; Galkow, Galko lub Galka) i nazwa miejscowości (Клиндовой Слободки) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "35",
+   "str": [14],
+   "margines": "Слободзяновъ",
+   "kolumny": ["35", "3", "5."],
+   "tekst": ["Тысяча восмисотъ|восмдесятъ пер|ваго года фев|раля пятаго|дня въ Грудец|комъ Римско|Католическомъ|Приходскомъ|Костелѣ окре|щенъ Младенецъ|Иванъ Кс. Іоа|номъ Даргеви|чемъ Викаріемъ|упомянутаго|Костела съ совер|шеніемъ всѣхъ|обрядовъ таинства", "Побилетнаго[?]|Салдата|Якова и|Агнѣшки|съ Войто|вичовой Сло|бодзяновъ|законныхъ суп|руговъ сынъ|родившійся|февраля|третяго дня|въ М. Груд|кѣ", "Воспріем|никами бы|ли Кресть|янѣ Викѣн|тій Загур|скій съ Со|фіею Якова|Слободзяна|женою.", ""],
+   "data": "1881-02-03",
+   "data_aktu": "1881-02-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Słobodzian", "", "", "", ""],
+    ["ojciec", "Jakub", "Słobodzian", "", "", "żołnierz urlopowany", "Gródek"],
+    ["matka", "Agnieszka", "Słobodzian", "Wojtowicz", "", "", "Gródek"],
+    ["chrzestny", "Wincenty", "Zagórski", "", "", "włościanin", ""],
+    ["chrzestna", "Zofia", "Słobodzian", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Określenie ojca (Побилетнаго Салдата) odczytane niepewnie w pierwszym słowie."
+  },
+  {
+   "typ": "U",
+   "nr": "36",
+   "str": [14],
+   "margines": "Крочаковъ",
+   "kolumny": ["36", "7", "8"],
+   "tekst": ["Тысяча восмисотъ|восмдесятъ перваго|года февраля ~~пятаго~~[?] 8го[?]|дня въ Грудецкомъ|Римско Католи|ческомъ приходс|комъ Костелѣ|окрещенъ Младенецъ|Блажей Кс. Іоаномъ|Даргевичемъ Ви|каріемъ упомяну|таго Костела съ со|вершеніемъ всѣхъ|обрядовъ таинства", "Одставнаго|Салдата Сте|пана и Мар|іянны съ|Вишняров|ской[?] Кроча|ковъ законныхъ|супруговъ|сынъ родивши|ся февраля|седмаго дня въ|Д Людвипо|лѣ.", "Воспріем|никами|были Кресть|янѣ Матвѣй[?]|Шагурскій[?]|съ Екатери[?]|ною Миха|ила Кар-|пинскаго|женою.", ""],
+   "data": "1881-02-07",
+   "data_aktu": "1881-02-08",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Błażej", "Kroczak", "", "", "", ""],
+    ["ojciec", "Szczepan", "Kroczak", "", "", "żołnierz dymisjonowany", "Ludwipol"],
+    ["matka", "Marianna", "Kroczak", "Wiszniarowska", "", "", "Ludwipol"],
+    ["chrzestny", "Mateusz", "Szagurski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Karpińska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Dzień chrztu w tekście poprawiany, nad wierszem dopisano 8; kolumna podaje 8. Imię i nazwisko chrzestnego poprawiane atramentem, odczyt niepewny (Шагурскій, może Загурскій – Zagórski). Dziura w papierze przy imieniu chrzestnej. Nazwisko panieńskie matki niepewne."
+  }
+ ],
+ "inne": ""
+}

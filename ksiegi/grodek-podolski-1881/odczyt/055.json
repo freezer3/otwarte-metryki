@@ -1,0 +1,125 @@
+{
+ "strony": [55, 56],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "157",
+   "str": [55],
+   "margines": "Тржцинскихъ[?]",
+   "kolumny": ["157", "25", "30"],
+   "tekst": ["Тысяча восемсотъ|восемдесятъ первого|Года Іюня (двадцать|девятого) дня трид|цатого дня въ Гру|децкомъ Римско|католическомъ при|ходскомъ Костелѣ|окрещенъ младе|нецъ Петръ Кс.|Іоанномъ Даргеви|чемъ Викаріемъ|упомянутого Косте|ла съ совершеніемъ|всѣхъ обрядовъ та|инства.", "б. Однодворцевъ|Франца и|Екатерины|съ Редкѣвичо|вой Тржцинь|скихъ[?] законныхъ|супруговъ сынъ|родившійся|Іюня двад|цать пята|го дня въ с.|Олексинцу|Подлесномъ", "Воспріем|никами бы|ли Однодвор|цы Антонъ|Бруминѣвскій[?]|съ Антониною|Луки Андру|шкѣвича[?] же|ною.", ""],
+   "data": "1881-06-25",
+   "data_aktu": "1881-06-30",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Piotr", "Trzciński", "", "", "", ""],
+    ["ojciec", "Franciszek", "Trzciński", "", "", "jednodworzec", ""],
+    ["matka", "Katarzyna", "Trzcińska", "Redkiewicz", "", "", ""],
+    ["chrzestny", "Antoni", "Bruminiewski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Antonina", "Andruszkiewicz", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Тржцинскихъ, możliwe też Трощинскихъ (Troszczyński). Niepewne nazwiska chrzestnych: Bruminiewski, Andruszkiewicz. W tekście chrztu obok trzydziestego dnia wpisano też „двадцать девятого” (w nawiasie); data chrztu według kolumny: 30. Rodzice zapisani jako byli jednodworcy (б.)."
+  },
+  {
+   "typ": "U",
+   "nr": "158",
+   "str": [55],
+   "margines": "Поликѣвичовъ",
+   "kolumny": ["158", "1", "5"],
+   "tekst": ["Тысяча восемсотъ|восемдесятъ первого|Года Іюля пятого|дня въ Грудецкомъ|Римско Католиче|комъ приходскомъ|Костелѣ окрещенъ|Младенецъ Петръ|Кс. Іоанномъ Дар|гевичемъ Вика|ріемъ упомянутого|Костела съ соверше|ніемъ всѣхъ обря|довъ таинства", "б. Однодвор|Франца и|Аполоніи|съ Мошлев|ской[?] Поли|кѣвичовъ за|конныхъ супру|говъ сынъ ро|дившійся|Іюля пер|вого дня въ|с. Лисово|дахъ.", "Воспріемни|ками были|однодворцы|Николай Кри|жановскій|съ Каролиною|Томаша|Опольскаго|женою", "тель[?]"],
+   "data": "1881-07-01",
+   "data_aktu": "1881-07-05",
+   "miejsce": "Lisowody",
+   "osoby": [
+    ["dziecko", "Piotr", "Polikiewicz", "", "", "", ""],
+    ["ojciec", "Franciszek", "Polikiewicz", "", "", "jednodworzec", ""],
+    ["matka", "Apolonia", "Polikiewicz", "Moszlewska", "", "", ""],
+    ["chrzestny", "Mikołaj", "Kryżanowski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Karolina", "Opolska", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Мошлевской, możliwe też Машлевской). W ostatniej kolumnie, na dole, pojedyncze krótkie słowo o niejasnym znaczeniu. Rodzice zapisani jako byli jednodworcy (б.)."
+  },
+  {
+   "typ": "U",
+   "nr": "159",
+   "str": [55],
+   "margines": "Квасницовъ",
+   "kolumny": ["159", "4", "5"],
+   "tekst": ["Тысяча восемсотъ|восемдесятъ первого|Года Іюля пятого|дня въ Грудецкомъ|Римско Католи|ческомъ приходс|комъ Костелѣ|окрещена дѣвица|Розалія Кс. Іоа|номъ Даргевичемъ|Викаріемъ упо|мянутого Косте|ла съ совершеніемъ|всѣхъ обрядовъ|таинства", "Кр Петра|и Юзефы съ|Ганчаровой|Квасницовъ|законныхъ суп|руговъ дочь ро|дившаяся|Іюля четвер|того дня въ|в. Яромир|кѣ.", "Воспріем|никами бы|ли Крестья|нѣ Адамъ|Мацѣтынъ[?]|съ Еленною|Матвея|Ковалчука|женою.", ""],
+   "data": "1881-07-04",
+   "data_aktu": "1881-07-05",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Rozalia", "Kwasnica", "", "", "", ""],
+    ["ojciec", "Piotr", "Kwasnica", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Kwasnica", "Ganczar", "", "", ""],
+    ["chrzestny", "Adam", "Macietyn", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Kowalczuk", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne (Мацѣтынъ). Mianownik nazwiska dziecka odtworzony z formy Квасницовъ (możliwe też Kwasnic)."
+  },
+  {
+   "typ": "U",
+   "nr": "160",
+   "str": [56],
+   "margines": "Гульковъ",
+   "kolumny": ["160", "5", "6"],
+   "tekst": ["Тысяча восемсотъ|восемдесятъ первого|Года Іюля шестого|дня въ Грудецкомъ|Римско Катони|ческомъ приходскомъ|Костелѣ окрещена|дѣвица Анаста|зія Кс. Іоанномъ|Даргевичемъ Ви|каріемъ упомя|нутого Костела|съ совершеніемъ|всѣхъ обрядовъ|таинства.", "Кр Лукаша|и Маріяны|съ Козѣіовой[?]|Гульковъ за|конныхъ су|пруговъ дочь|родившая|ся Іюля пя|того дня въ|Ксендзовой[?]|Слободка", "Воспріем|никами бы|ли Крестья|нѣ Иванъ|Гулька съ|Петрунеліею|Войцѣха|Дудара же|ною.", ""],
+   "data": "1881-07-05",
+   "data_aktu": "1881-07-06",
+   "miejsce": "Słobódka Ksendzowa",
+   "osoby": [
+    ["dziecko", "Anastazja", "Gulka", "", "", "", ""],
+    ["ojciec", "Łukasz", "Gulka", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Gulka", "Kozij", "", "", ""],
+    ["chrzestny", "Jan", "Gulka", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Dudar", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Козѣіовой). Nazwa miejscowości niepewna w pierwszym słowie (Ксендзовой Слободка)."
+  },
+  {
+   "typ": "U",
+   "nr": "161",
+   "str": [56],
+   "margines": "Колюдовъ",
+   "kolumny": ["161", "6", "7"],
+   "tekst": ["Тысяча восемсотъ|восемдесятъ первого|Года Іюля седмого|дня въ Грудецкомъ|Римско Катони|ческомъ приходс|комъ Костелѣ|окрещена дѣви|ца Юлія Кс.|Іоанномъ Дарге|вичемъ Викаріемъ|упомянутого|Костела съ совер|шеніемъ всѣхъ|обрядовъ таинства", "Кр Блажея|и Петруне|ліи съ Вну|коской[?] Ко|людовъ за|конныхъ суп|руговъ дочь|родившаяся|Іюля шестого|дня въ М.|Грудкѣ.", "Воспріем|никами бы|ли Крестья|нѣ Шымонъ|Колюда съ|Саломеею|Антона|Барана же|ною.", ""],
+   "data": "1881-07-06",
+   "data_aktu": "1881-07-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Koluda", "", "", "", ""],
+    ["ojciec", "Błażej", "Koluda", "", "", "włościanin", ""],
+    ["matka", "Petronela", "Koluda", "Wnukoska", "", "", ""],
+    ["chrzestny", "Szymon", "Koluda", "", "", "włościanin", ""],
+    ["chrzestna", "Salomea", "Baran", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: Внукоской, być może zamiast Внуковской (Wnukowska)."
+  },
+  {
+   "typ": "U",
+   "nr": "162",
+   "str": [56],
+   "margines": "Милецкихъ",
+   "kolumny": ["162", "8", "8"],
+   "tekst": ["Тысяча восемсотъ|восемдесятъ первого|Года Іюля восмого|дня въ Грудецкомъ|Римско Като|лическомъ при|ходскомъ Косте|лѣ окрещена|дѣвица Вик|торія Кс. Іоа|нномъ Даргеви|чемъ Викаріемъ|упомянутого|Костела съ совер|шеніемъ всѣхъ|обрядовъ таинства", "Кр Петра|и Еленны съ|Собковой|Милецкихъ|законныхъ|супруговъ|дочь родив|шаяся Іюля|восмого дня|въ с. Бедри|ковцахъ.", "Воспріем|никами|были Кре|стьянѣ|Игнатій|Тржевикъ[?]|съ Луциною[?]|Матвея|Милецкого[?]|женою.", ""],
+   "data": "1881-07-08",
+   "data_aktu": "1881-07-08",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Milecka", "", "", "", ""],
+    ["ojciec", "Piotr", "Milecki", "", "", "włościanin", ""],
+    ["matka", "Helena", "Milecka", "Sobek", "", "", ""],
+    ["chrzestny", "Ignacy", "Trzewik", "", "", "włościanin", ""],
+    ["chrzestna", "Łucyna", "Milecka", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Тржевикъ) i imię chrzestnej (Луциною) niepewne. Papier uszkodzony w kolumnie chrzestnych; końcówka nazwiska Милецкого słabo czytelna. Nazwisko panieńskie matki od formy Собковой (możliwe też Sobko)."
+  }
+ ],
+ "inne": ""
+}
