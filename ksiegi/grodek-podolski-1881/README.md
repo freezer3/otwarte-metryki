@@ -18,6 +18,7 @@
 
 ## Do sprawdzenia ze skanem
 
+- U 147 (str. 51): dzień chrztu w kolumnie 2\[...\], w tekście 1881-06-21
 - U 197 (str. 69): nie dało się odczytać osób
 - U 45 (str. 74): data 1874-06-22 poza rokiem księgi 1881
 - U 46. (str. 74): data 1874-07-04 poza rokiem księgi 1881
