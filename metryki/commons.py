@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import shutil
@@ -18,7 +19,6 @@ CLIENT = {"User-Agent": "OtwarteMetryki/0.1 (https://github.com/freezer3/otwarte
 READING_WIDTH = 1350
 READY_WIDTH = 1280  # Commons keeps ready pictures only in a few widths
 API = "https://commons.wikimedia.org/w/api.php?"
-OPEN_LICENCES = ("Public domain", "CC0")
 
 
 def _open(url: str):
@@ -62,9 +62,14 @@ def pobierz(book: Ksiega) -> Path:
     if not path.exists():
         CACHE.mkdir(parents=True, exist_ok=True)
         part = path.with_suffix(".part")
+        checksum = hashlib.sha1()
         with _open(opis_pliku(book.plik)["adres"]) as answer, part.open("wb") as target:
-            shutil.copyfileobj(answer, target)
-        part.rename(path)
+            while block := answer.read(1 << 20):
+                checksum.update(block)
+                target.write(block)
+        if checksum.hexdigest() != book.sha1:
+            raise OSError(f"{book.plik}: pobrany plik ma inną sumę kontrolną niż w ksiega.json")
+        part.replace(path)
     return path
 
 

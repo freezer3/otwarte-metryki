@@ -35,6 +35,7 @@ class Ksiega:
     sha1: str
     stron: int
     licencja: str
+    pomijamy: str = ""  # page kinds that another free index already has
 
     @property
     def folder(self) -> Path:
@@ -63,6 +64,13 @@ class Ksiega:
         rows = [f"{page}\t{kind}\t{PAGE_KINDS[kind]}" for page, kind in sorted(kinds.items())]
         pisz(self.folder / "mapa.tsv", "strona\trodzaj\topis\n" + "\n".join(rows) + "\n")
 
+    def grupy(self) -> list[list[int]]:
+        """Pages to read together. Empty until every page has its kind."""
+        kinds = self.mapa()
+        if len(kinds) < self.stron:
+            return []
+        return zadania({page: "P" if kind in self.pomijamy else kind for page, kind in kinds.items()})
+
     @staticmethod
     def odczyt(path: Path) -> dict | None:
         """One stored reading, or None when the file is not a JSON object with a reader."""
@@ -73,13 +81,16 @@ class Ksiega:
         return content if isinstance(content, dict) and isinstance(content.get("czytal"), dict) else None
 
     def odczyty(self) -> list[dict]:
-        return [reading for path in sorted((self.folder / "odczyt").glob("*.json")) if (reading := self.odczyt(path))]
+        paths = sorted((self.folder / "odczyt").glob("*.json"), key=lambda path: (len(path.stem), path.stem))
+        return [reading for path in paths if (reading := self.odczyt(path))]
 
 
 def pisz(path: Path, text: str) -> None:
     """The same bytes on every system, Windows included."""
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_bytes(text.encode())
+    part = path.with_name(path.name + ".part")
+    part.write_bytes(text.encode())
+    os.replace(part, path)
 
 
 def wczytaj(book_id: str) -> Ksiega:

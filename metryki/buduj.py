@@ -12,6 +12,7 @@ from metryki.ksiega import Ksiega
 SECTIONS = {"U": ("chrzty", "Chrzty"), "M": ("sluby", "Śluby"), "Z": ("zgony", "Zgony")}
 EVENTS = {"U": ("ur.", "chrzest"), "M": ("ślub", ""), "Z": ("zm.", "pogrzeb")}
 MAIN_ROLES = {"U": ("dziecko",), "M": ("pan młody", "panna młoda"), "Z": ("zmarły", "zmarła")}
+FAMILY = ("dziecko", "ojciec", "matka", "pan młody", "panna młoda", "zmarły", "zmarła")
 COLUMNS = ["id", "typ", "data", "rola", "imie", "nazwisko", "panienskie", "wiek", "stan", "miejsce_osoby", "miejsce"]
 COLUMNS += ["skan"]
 SITE = Path("strona")
@@ -95,7 +96,7 @@ def _slowa(text: str) -> bool:
 
 
 def _opis_ksiegi(book: Ksiega, entries: list[dict], files: list[tuple[str, str]]) -> str:
-    groups, readings = ksiega.zadania(book.mapa()), book.odczyty()
+    groups, readings = book.grupy(), book.odczyty()
     readers = ", ".join(sorted({reading["czytal"]["model"] for reading in readings}))
     lines = [f"# {book.parafia}, {book.rok}", ""]
     if entries:
@@ -103,6 +104,10 @@ def _opis_ksiegi(book: Ksiega, entries: list[dict], files: list[tuple[str, str]]
     lines += [f"- Parafia dziś: {book.parafia_dzis}", f"- Archiwum: {book.archiwum}, sygnatura {book.sygnatura}"]
     lines += [f"- Skany: [{book.plik}]({book.link}), {book.stron} stron, {book.licencja}"]
     lines += [f"- Przeczytane: {len(readings)} z {len(groups)} grup stron" if groups else "- Czeka na mapę stron"]
+    if "M" in book.pomijamy:
+        lines += [
+            "- Śluby z tej księgi są już w indeksie [Geneteki](https://geneteka.genealodzy.pl/), więc ich nie czytamy"
+        ]
     if readers:
         lines += [f"- Czytał model: {readers}. Człowiek tego nie sprawdził, więc zajrzyj do skanu."]
     lines += ["- Daty są takie jak w księdze. W zaborze rosyjskim to kalendarz juliański: nasza data jest późniejsza"]
@@ -145,8 +150,10 @@ def _listy(book: Ksiega, entries: list[dict]) -> list[tuple[str, str]]:
 def zbuduj_ksiege(book: Ksiega) -> list[dict]:
     entries = wpisy(book)
     files = _listy(book, entries)
+    table = book.folder / "osoby.tsv"
+    table.unlink(missing_ok=True)
     if entries:
-        ksiega.pisz(book.folder / "osoby.tsv", "\ufeff" + _tabela([COLUMNS, *_wiersze_osob(book, entries)]))
+        ksiega.pisz(table, "\ufeff" + _tabela([COLUMNS, *_wiersze_osob(book, entries)]))
     ksiega.pisz(book.folder / "README.md", _opis_ksiegi(book, entries, files))
     return entries
 
@@ -164,9 +171,21 @@ def _wiersze_indeksu(book: Ksiega, number: int, entries: list[dict]) -> list[lis
     rows = []
     for entry in entries:
         year = int((entry["data"] or entry["data_aktu"] or str(book.rok))[:4])
-        margin = ciagly(entry["margines"])
+        margin = ciagly(entry["margines"])  # the family of the entry, not of its godparents and witnesses
         for role, first, last, maiden, *_ in entry["osoby"]:
-            rows.append([last, maiden, first, role, year, entry["miejsce"], number, entry["klucz"], margin])
+            rows.append(
+                [
+                    last,
+                    maiden,
+                    first,
+                    role,
+                    year,
+                    entry["miejsce"],
+                    number,
+                    entry["klucz"],
+                    margin if role in FAMILY else "",
+                ]
+            )
     return rows
 
 
@@ -179,7 +198,7 @@ def zbuduj_wszystko() -> str:
     books: list[dict] = []
     for number, book in enumerate(ksiega.wszystkie()):
         entries = zbuduj_ksiege(book)
-        groups, done = len(ksiega.zadania(book.mapa())), len(book.odczyty())
+        groups, done = len(book.grupy()), len(book.odczyty())
         books.append({"id": book.id, "parafia": book.parafia, "rok": book.rok, "wpisow": len(entries)})
         books[-1] |= {"grup": groups, "gotowe": done, "commons": book.commons_id, "plik": book.plik}
         books[-1] |= {"archiwum": book.archiwum, "sygnatura": book.sygnatura}

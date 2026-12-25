@@ -5,13 +5,58 @@ from __future__ import annotations
 import re
 from collections import Counter
 from collections.abc import Iterator
+from pathlib import Path
 
-from metryki.czytaj import bledy_formatu
-from metryki.ksiega import Ksiega, zadania
+from metryki import ksiega
+from metryki.ksiega import PAGE_KINDS, Ksiega
 
 LAST_YEAR = 1920  # a child named in the youngest entry would be over 105 today
 READER = {"model", "effort", "dnia"}
-MARKUP = re.compile(r"<\s*[a-zA-Z/!]|https?:|javascript:|\[[^\]]*\]\(")
+MARKUP = re.compile(r"<\s*[a-z/!]|https?:|www\.|javascript:|\[[^\]]*\]\(|\w@\w+\.\w", re.I)
+KEYS = {"typ", "nr", "str", "margines", "kolumny", "tekst", "data", "data_aktu", "miejsce", "osoby", "uwagi"}
+TEXTS = KEYS - {"str", "kolumny", "tekst", "osoby"}
+DATE = re.compile(r"(\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01]))?")
+MOST_PAGES = 5000
+BOOK_ID = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*-\d{4}")
+OPEN_LICENCES = ("Public domain", "CC0")
+
+
+def _bledy_wpisu(entry: object, pages: list[int]) -> list[str]:
+    if not isinstance(entry, dict) or set(entry) != KEYS:
+        return ["złe pola"]
+    problems = []
+    if not all(isinstance(entry[key], str) for key in TEXTS):
+        problems.append("pole nie jest tekstem")
+    elif entry["typ"] not in ("U", "M", "Z"):
+        problems.append("typ ma być U, M albo Z")
+    elif not (DATE.fullmatch(entry["data"]) and DATE.fullmatch(entry["data_aktu"])):
+        problems.append("data ma mieć postać RRRR-MM-DD")
+    if not all(_lista_tekstow(entry[key]) for key in ("kolumny", "tekst")):
+        problems.append("kolumny i tekst mają być listami tekstów")
+    if (
+        not isinstance(entry["str"], list)
+        or not entry["str"]
+        or not all(type(page) is int and page in pages for page in entry["str"])
+    ):
+        problems.append("zły numer strony")
+    people = entry["osoby"]
+    if not isinstance(people, list) or not all(_lista_tekstow(person) and len(person) == 7 for person in people):
+        problems.append("osoby mają być listą list po 7 tekstów")
+    return problems
+
+
+def _lista_tekstow(value: object) -> bool:
+    return isinstance(value, list) and all(isinstance(part, str) for part in value)
+
+
+def bledy_formatu(content: object, pages: list[int]) -> list[str]:
+    """Reasons why an answer cannot be stored. An empty list means the shape is right, not that the reading is."""
+    if not isinstance(content, dict) or not isinstance(content.get("wpisy"), list):
+        return ["brak listy wpisów"]
+    problems = [] if isinstance(content.get("inne"), str) else ["pole inne ma być tekstem"]
+    for number, entry in enumerate(content["wpisy"], 1):
+        problems += [f"wpis {number} z kolei: {problem}" for problem in _bledy_wpisu(entry, pages)]
+    return problems
 
 
 def _numer(entry: dict) -> int:
@@ -27,6 +72,14 @@ def _teksty(value: object) -> Iterator[str]:
             yield from _teksty(part)
 
 
+def _bledy_tekstu(value: object) -> list[str]:
+    texts = list(_teksty(value))
+    wrong = ["jest link albo znacznik HTML, a księga ich nie zawiera"] if any(map(MARKUP.search, texts)) else []
+    if any("\ud800" <= letter <= "\udfff" for text in texts for letter in text):
+        wrong.append("jest znak, którego nie da się zapisać")
+    return wrong
+
+
 def bledy_odczytu(book: Ksiega, pages: list[int], reading: dict) -> list[str]:
     """What keeps one reading out of the collection."""
     if set(reading) != {"strony", "czytal", "wpisy", "inne"} or reading["strony"] != pages:
@@ -37,8 +90,7 @@ def bledy_odczytu(book: Ksiega, pages: list[int], reading: dict) -> list[str]:
     wrong = bledy_formatu({"wpisy": reading["wpisy"], "inne": reading["inne"]}, pages)
     if wrong:
         return wrong
-    if any(MARKUP.search(text) for text in _teksty(reading)):
-        wrong.append("w tekście jest link albo znacznik HTML, a księga ich nie zawiera")
+    wrong += _bledy_tekstu(reading)
     for entry in reading["wpisy"]:
         if not any(entry["tekst"]):
             wrong.append(f"wpis {entry['nr']}: brak tekstu z księgi")
@@ -50,16 +102,50 @@ def bledy_odczytu(book: Ksiega, pages: list[int], reading: dict) -> list[str]:
     return wrong
 
 
-def bledy(book: Ksiega) -> list[str]:
-    problems = []
-    groups = {f"{pages[0]:03}.json": pages for pages in zadania(book.mapa())}
-    for path in sorted((book.folder / "odczyt").glob("*")):
+def _bledy_opisu(book: Ksiega) -> list[str]:
+    """Wrong data of the book itself. Later steps build paths and links from it."""
+    numbers = (book.rok, book.commons_id, book.stron)
+    texts = [value for name, value in vars(book).items() if name not in ("rok", "commons_id", "stron")]
+    if any(type(number) is not int for number in numbers) or not 0 < book.stron < MOST_PAGES:
+        return ["rok, commons_id i stron mają być liczbami"]
+    if any(not isinstance(text, str) or "\n" in text for text in texts):
+        return ["pola opisu mają być tekstem w jednej linii"]
+    wrong = _bledy_tekstu(texts)
+    if book.rok > LAST_YEAR:
+        wrong.append(f"bierzemy księgi najpóźniej z {LAST_YEAR} roku")
+    if book.licencja not in OPEN_LICENCES:
+        wrong.append("skany muszą być w domenie publicznej albo na CC0")
+    kinds = book.mapa()
+    if any(kind not in PAGE_KINDS for kind in kinds.values()) or not set(kinds) <= set(range(1, book.stron + 1)):
+        wrong.append("mapa ma nieznany rodzaj strony albo stronę spoza księgi")
+    return wrong
+
+
+def bledy(folder: Path) -> list[str]:
+    """Everything wrong in one book folder. Nothing in the folder is trusted."""
+    if not BOOK_ID.fullmatch(folder.name):
+        return [f"{folder.name}: nazwa folderu ma mieć postać parafia-rok"]
+    try:
+        book = ksiega.wczytaj(folder.name)
+        problems = _bledy_opisu(book) if book.id == folder.name else ["id w ksiega.json inne niż nazwa folderu"]
+    except (OSError, ValueError, TypeError) as error:
+        return [f"{folder.name}: nie da się wczytać ksiega.json albo mapa.tsv ({error})"]
+    if problems:
+        return [f"{folder.name}: {problem}" for problem in problems]
+    groups = {f"{pages[0]:03}.json": pages for pages in book.grupy()}
+    for path in sorted((folder / "odczyt").glob("*")):
         reading = book.odczyt(path)
         if path.name not in groups or reading is None:
             wrong = ["nazwa pliku spoza mapy księgi albo niepoprawny JSON"]
         else:
             wrong = bledy_odczytu(book, groups[path.name], reading)
-        problems += [f"{book.id}/{path.name}: {problem}" for problem in wrong]
+        problems += [f"{folder.name}/{path.name}: {problem}" for problem in wrong]
+    known = {"ksiega.json", "mapa.tsv", "odczyt", "README.md", "osoby.tsv"}
+    problems += [
+        f"{folder.name}/{path.name}: nieznany plik"
+        for path in folder.iterdir()
+        if path.name not in known and not re.fullmatch(r"(chrzty|sluby|zgony)(-\d+)?\.md", path.name)
+    ]
     return problems
 
 
@@ -93,7 +179,7 @@ def uwagi(book: Ksiega) -> list[str]:
     readings = book.odczyty()
     entries = [entry for reading in readings for entry in reading["wpisy"]]
     notes = uwagi_wpisow(book, entries)
-    if len(readings) < len(zadania(book.mapa())):
+    if len(readings) < len(book.grupy()):
         return notes  # an unfinished book has gaps for a plain reason
     for kind in "UMZ":
         numbers = Counter(_numer(entry) for entry in entries if entry["typ"] == kind)

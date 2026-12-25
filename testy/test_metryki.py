@@ -1,9 +1,12 @@
+import io
 import json
+import sys
 from pathlib import Path
 
 import pytest
 
-from metryki import buduj, czytaj, ksiega, pomoc, sprawdz
+from metryki import __main__, buduj, commons, czytaj, ksiega, mapa, pomoc, sprawdz
+from metryki.model import LimitReached, Odpowiedz
 
 BOOK = {
     "id": "wies-1887", "parafia": "Wieś, rzymskokatolicka", "parafia_dzis": "Wieś", "rok": 1887, "archiwum": "Archiwum",
@@ -43,7 +46,7 @@ def test_a_helper_gives_an_answer_and_the_lists_follow(book, capsys):
     answer(book)
     pomoc.oddaj("wies-1887-003", "some-model", "low")
     assert "odczyt wies-1887: 003" in capsys.readouterr().out
-    assert sprawdz.bledy(book) == [] and sprawdz.uwagi(book) == []
+    assert sprawdz.bledy(book.folder) == [] and sprawdz.uwagi(book) == []
     assert [pages for _, pages in pomoc.wolne(set())] == [[5, 6], [7]]
     assert buduj.zbuduj_wszystko().startswith("1 wpis, 2 wzmianki o osobach, 1 księga")
     text = (book.folder / "chrzty.md").read_text(encoding="utf-8")
@@ -65,6 +68,9 @@ def test_a_helper_gives_an_answer_and_the_lists_follow(book, capsys):
         {"tekst": [""]},
         {"uwagi": "<script>alert(1)</script>"},
         {"uwagi": "[zobacz](https://example.com)"},
+        {"uwagi": "zobacz WWW.example.com"},
+        {"uwagi": "\ud800"},
+        {"str": [3.0]},
         {"nr": 1},
         {"kolumny": None},
         {"str": 3},
@@ -90,7 +96,7 @@ def test_a_file_from_a_stranger_never_breaks_the_check(book):
     for name, text in {"003.json": "[", "005.json": "[]", "007.json": '{"czytal": {}}', "x.json": "{}"}.items():
         ksiega.pisz(folder / name, text)
     ksiega.pisz(folder / "900.json", json.dumps({"czytal": {"model": "m"}}))
-    assert len(sprawdz.bledy(book)) == 5
+    assert len(sprawdz.bledy(book.folder)) == 5
 
 
 def test_groups_claimed_in_open_pull_requests_are_skipped(book):
@@ -117,4 +123,107 @@ def test_a_young_book_without_dates_is_refused(book):
 
 
 def test_format_check_accepts_the_example():
-    assert czytaj.bledy_formatu({"wpisy": [entry()], "inne": ""}, [3, 4]) == []
+    assert sprawdz.bledy_formatu({"wpisy": [entry()], "inne": ""}, [3, 4]) == []
+
+
+@pytest.mark.parametrize(
+    "changes",
+    [
+        {"id": "../../uciekla"},
+        {"rok": 1950},
+        {"rok": "1887"},
+        {"licencja": "CC BY-SA 4.0"},
+        {"parafia": "<img src=x>"},
+        {"parafia": "Wieś\n# Nagłówek"},
+        {"stron": 10**12},
+        {"nowe": "pole"},
+    ],
+)
+def test_a_wrong_book_description_is_refused(book, changes):
+    ksiega.pisz(book.folder / "ksiega.json", json.dumps(BOOK | changes))
+    assert sprawdz.bledy(book.folder)
+
+
+def test_a_wrong_map_or_a_strange_file_is_refused(book):
+    assert sprawdz.bledy(book.folder) == []
+    ksiega.pisz(book.folder / "program.py", "")
+    assert len(sprawdz.bledy(book.folder)) == 1
+    ksiega.pisz(book.folder / "mapa.tsv", "strona\trodzaj\n999\tQ\n")
+    assert sprawdz.bledy(book.folder) and sprawdz.bledy(Path("ksiegi/bez-opisu-1887"))
+
+
+def test_nothing_is_read_before_the_map_is_complete_nor_when_another_index_has_it(book):
+    book.pomijamy = "M"
+    assert book.grupy() == [[3, 4], [5, 6]]
+    book.zapisz_mape({1: "T", 3: "UL"})
+    assert book.grupy() == []
+
+
+def model(monkeypatch, *steps):
+    """A fake model: each step is an answer or an error, the last one repeats."""
+    calls = []
+
+    def ask(instruction, pictures, name, effort):
+        step = steps[min(len(calls), len(steps) - 1)]
+        calls.append(pictures)
+        if isinstance(step, Exception):
+            raise step
+        return Odpowiedz(step, name, 1, 1, 0.1, 1.0)
+
+    monkeypatch.setattr(czytaj, "zapytaj", ask)
+    monkeypatch.setattr(mapa, "zapytaj", ask)
+    monkeypatch.setattr(commons, "pobierz", lambda book: None)
+    monkeypatch.setattr(commons, "powiekszona", lambda book, page: page)
+    monkeypatch.setattr(commons, "miniatura", lambda book, page: page)
+    return calls
+
+
+def test_every_finished_reading_is_kept_when_a_later_page_fails(book, monkeypatch):
+    good, told = {"wpisy": [], "inne": ""}, []
+    calls = model(monkeypatch, {"wpisy": [entry(osoby=[])], "inne": ""}, good, OSError("uszkodzone zdjęcie"), good)
+    failed = czytaj.czytaj_ksiege(book, book.grupy(), 1, told.append, "m", "low")
+    stored = sorted(path.name for path in (book.folder / "odczyt").iterdir())
+    assert failed == 1 and stored == ["003.json", "007.json"] and len(calls) == 4
+    assert "OSError" in " ".join(told)
+
+
+def test_a_plan_limit_stops_without_losing_what_is_done(book, monkeypatch):
+    calls = model(monkeypatch, {"wpisy": [], "inne": ""}, LimitReached("5h"))
+    with pytest.raises(LimitReached):
+        czytaj.czytaj_ksiege(book, book.grupy(), 1, print, "m", "low")
+    assert len(calls) == 2 and [p.name for p in (book.folder / "odczyt").iterdir()] == ["003.json"]
+
+
+def test_a_map_continues_after_a_limit(book, monkeypatch):
+    (book.folder / "mapa.tsv").unlink()
+    monkeypatch.setattr(mapa, "BATCH", 4)
+    kinds = [{"strony": {str(p): "Z" for p in pages}} for pages in ((1, 2, 3, 4), (5, 6, 7, 8))]
+    model(monkeypatch, kinds[0], LimitReached("5h"))
+    with pytest.raises(LimitReached):
+        mapa.zrob_mape(book, 1)
+    assert sorted(book.mapa()) == [1, 2, 3, 4]
+    model(monkeypatch, kinds[1])
+    assert len(mapa.zrob_mape(book, 1)) == 8
+
+
+def test_a_reading_already_in_the_collection_is_not_given_again(book, monkeypatch):
+    monkeypatch.setattr(pomoc, "otwarte_zmiany", set)
+    monkeypatch.setattr(pomoc, "_juz_przyjety", lambda book, pages: True)
+    with pytest.raises(SystemExit):
+        pomoc.pomoz(1)
+
+
+def test_a_whole_book_can_be_claimed(book):
+    assert pomoc.wolne(pomoc.zajete_w_tytulach(["odczyt wies-1887: całość"])) == []
+
+
+def test_help_works_in_a_windows_pipe(book, monkeypatch):
+    out = io.TextIOWrapper(io.BytesIO(), encoding="cp1252")
+    monkeypatch.setattr(sys, "stdout", out)
+    monkeypatch.setattr(sys, "argv", ["metryki", "pomoz"])
+    monkeypatch.setattr(pomoc, "otwarte_zmiany", set)
+    monkeypatch.setattr(pomoc, "_juz_przyjety", lambda book, pages: False)
+    monkeypatch.setattr(commons, "zdjecie_gotowe", lambda book, page, target: target)
+    __main__.main()
+    out.flush()
+    assert "Słobodzian" in out.buffer.getvalue().decode("utf-8")

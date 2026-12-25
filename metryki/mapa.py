@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 
 from metryki import commons
 from metryki.ksiega import PAGE_KINDS, Ksiega
@@ -43,7 +43,11 @@ def zrob_mape(book: Ksiega, workers: int = 8) -> dict[int, str]:
 
     commons.pobierz(book)
     with ThreadPoolExecutor(workers) as pool:
-        for found in pool.map(sort, batches):
-            kinds |= found
-    book.zapisz_mape(kinds)
+        running = [pool.submit(sort, pages) for pages in batches]
+        try:
+            for future in as_completed(running):
+                kinds |= future.result()
+                book.zapisz_mape(kinds)
+        finally:
+            pool.shutdown(cancel_futures=True)
     return kinds
