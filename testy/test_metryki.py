@@ -471,7 +471,8 @@ def test_the_catalogue_is_searched_without_polish_accents(polish, capsys):
         ("Zamość", "Zamościu"), ("Końskie", "Końskich"), ("Gniezno", "Gnieźnie"), ("Ełk", "Ełku"), ("Łódź", "Łodzi"),
         ("Gołąb", "Gołębiu"), ("Narew", "Narwi"), ("Kodeń", "Kodniu"), ("Kamienny Most", "Kamiennym Moście"),
         ("Biały Kościół", "Białym Kościele"), ("Kobiele", "Kobieli"), ("Opole Lubelskie", "Opolu Lubelskim"),
-        ("Zator", "Zatorze"), ("Skórzec", "Skórcu"), ("Nur", "Nurze"), ("Łobez", "Łobzie"), ("Bydgoszcz", "Bydgoszczy"),
+        ("Zator", "Zatorze"), ("Skórzec", "Skórcu"), ("Nur", "Nurze"), ("Chodel", "Chodlu"),
+        ("Łobez", "Łobzie"), ("Bydgoszcz", "Bydgoszczy"),
     ],
 )  # fmt: skip
 def test_a_place_is_found_under_its_usual_name(name, written):
@@ -602,6 +603,8 @@ def test_a_full_name_tells_about_the_short_one(asked, short, monkeypatch, capsys
     [
         ("parafia św. Mikołaja w Tarnowie", "w Tarnowie"),
         ("Nowe Skalmierzyce", "Skalmierzyce"),
+        ("Świętochłowice Lipiny", "Świętochłowicach"),
+        ("USC Skalmierzyce miasto", "Skalmierzyce"),
         ("Nowy Dwór Mazowiecki", "Nowym Dworze"),
     ],
 )
@@ -610,6 +613,12 @@ def test_the_nearest_answer_is_about_the_town(asked, town, monkeypatch, capsys):
     katalog.pokaz(asked)
     rows = [line for line in capsys.readouterr().out.splitlines() if "https://" in line]
     assert len(rows) < 61 and town in rows[0]
+
+
+def test_a_place_with_few_rows_tells_about_ukrainian_names(monkeypatch, capsys):
+    monkeypatch.setattr(katalog, "FOLDER", Path(__file__).parents[1] / "katalog")
+    katalog.pokaz("Kamieniec Podolski")
+    assert katalog.UKRAINE in capsys.readouterr().out
 
 
 def test_years_from_to_find_every_register_that_overlaps():
