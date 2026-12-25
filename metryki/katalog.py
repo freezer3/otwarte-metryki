@@ -206,13 +206,13 @@ def pokaz(asked: str) -> None:
 
     found = szukaj(asked)
     if not found and here:  # the other registers of the same parish, whatever the archive calls the town
-        rest = " ".join(word for word in _pytanie(asked) if word not in _miejsca(_pytanie(asked)))
+        words = _pytanie(asked)
+        places = _miejsca(words)
+        rest = " ".join(word for word in words if word not in places)
         fonds = {book.zespol for book in ksiega.wszystkie() if pasuje(asked, book.nazwa_miejsca)}
         found = [row for row in (szukaj(rest) if rest else rows) if row.get("zespol") in fonds]
-        if found:
-            print(
-                f"Niżej ta sama parafia. Inne w tej miejscowości: python3 -m metryki katalog {_miejsca(_pytanie(asked))[0]}"
-            )
+        if found and places:
+            print(f"Niżej ta sama parafia. Inne w tej miejscowości: python3 -m metryki katalog {places[0]}")
     if not found:
         words = _pytanie(asked)
         places = _miejsca(words)
