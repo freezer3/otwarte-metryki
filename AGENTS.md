@@ -123,7 +123,7 @@ python3 -m metryki katalog Jędrzejów 1850
 whole parishes, also those whose registers are not in our lists yet: open the link and choose "Lista jednostek".
 The name may be in the nominative and without Polish accents, a year finds registers of several years too. Registers we
 already have are named in the first line. For a big town it prints its parishes first: add a word from a name, a
-confession (`Lublin żydowska`), a kind (`Turek urodzenia`) or a year. Rows
+confession (`Lublin żydowska`), a kind (`Turek urodzenia`), a year or years (`Turek 1840-1845`). Rows
 that do not say what kind of records they hold are shown for every kind.
 
 ### From Szukaj w Archiwach (Polish state archives)

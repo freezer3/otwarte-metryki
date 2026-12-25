@@ -65,7 +65,7 @@ def _z_archiwum(options: argparse.Namespace) -> dict:
     if row and options.rok != int(first):
         raise SystemExit(f"podaj --rok {first}, bo to księga z lat {row['lata']}")
     return {
-        "plik": row.get("tytul") or options.parafia,
+        "plik": f"{row['zespol']}. {row['tytul']}" if row else options.parafia,
         "archiwum": row.get("archiwum", ""),
         "sygnatura": row.get("sygnatura", ""),
         "do_roku": int(last or 0),

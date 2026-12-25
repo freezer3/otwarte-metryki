@@ -67,6 +67,8 @@ CONFESSIONS = {
     r"grecko\w*|unic(k\w+|i)": ("grecko", "greko", "unic"),
     r"ewangelic\w+|lutera\w+|protestan\w+": ("ewang", "luter", "protest"),
 }
+# Words that say nothing about the place: "parafia Turek" is Turek.
+GENERIC = re.compile(r"parafi\w*|gmin(a|y|ie)|ksieg\w*|metryk\w*|akt(a|ow)?|rok(u)?|lata|w|we|z|ze|i|o")
 _ANY_KIND = tuple(start for starts in KINDS.values() for start in starts)
 
 
@@ -85,13 +87,26 @@ def odmiany(name: str) -> set[str]:
     return forms
 
 
-def _rok_pasuje(year: int, years: str) -> bool:
+def _lata_pasuja(first: int, last: int, years: str) -> bool:
+    """True when the asked years and the years of the register overlap."""
     found = [int(number) for number in YEAR.findall(years)]
-    return bool(found) and min(found) <= year <= max(found)
+    return bool(found) and min(found) <= last and first <= max(found)
 
 
 def _slowa(text: str) -> list[str]:
     return re.findall(r"\w+", bez_ogonkow(text))
+
+
+def _pytanie(asked: str) -> list[str]:
+    """Words of a question that say what is looked for; a range of years stays one word."""
+    words = re.findall(r"\b1[5-9]\d\d ?- ?1[5-9]\d\d\b|\w+", bez_ogonkow(asked))
+    return [word for word in words if not GENERIC.fullmatch(word)] or words
+
+
+def _miejsca(words: list[str]) -> list[str]:
+    """The words of a question that are neither years nor a kind nor a confession."""
+    known = [*KINDS, *CONFESSIONS]
+    return [word for word in words if not YEAR.match(word) and not any(re.fullmatch(one, word) for one in known)]
 
 
 def pasuje(asked: str, text: str, years: str = "", title: str = "", podobne: bool = False) -> bool:
@@ -104,7 +119,9 @@ def pasuje(asked: str, text: str, years: str = "", title: str = "", podobne: boo
     no_kind = not any(word.startswith(_ANY_KIND) for word in titled)
 
     def fits(word: str) -> bool:
-        if YEAR.fullmatch(word) and _rok_pasuje(int(word), years) or not words.isdisjoint(odmiany(word)):
+        if span := YEAR.findall(word):
+            return _lata_pasuja(int(span[0]), int(span[-1]), years) or word in words
+        if not words.isdisjoint(odmiany(word)):
             return True
         for pattern, starts in KINDS.items():
             if re.fullmatch(pattern, word):
@@ -114,7 +131,7 @@ def pasuje(asked: str, text: str, years: str = "", title: str = "", podobne: boo
                 return any(other.startswith(starts) for other in words)
         return podobne and any(other.startswith(word) for other in words)
 
-    return all(fits(word) for word in _slowa(asked))
+    return all(fits(word) for word in _pytanie(asked))
 
 
 def wiersze() -> Iterator[dict[str, str]]:
@@ -161,16 +178,21 @@ def _zespoly(rows: list[dict[str, str]]) -> list[str]:
         years = [int(year) for row in same for year in YEAR.findall(_lata(row))]
         span = f", lata {min(years)}-{max(years)}" if years else ""
         lines.append(f"{name}, ksiąg: {units}{span}" if units else f"{name}, lista w serwisie{span}")
-    return lines
+    return lines if len(lines) <= SHOWN else [*lines[:SHOWN], f"i {len(lines) - SHOWN} innych"]
 
 
-def pokaz(asked: str) -> None:
-    """Prints waiting registers of a place, and names the registers the collection already has."""
+def _pokaz_nasze(asked: str) -> bool:
     here = [book for book in ksiega.wszystkie() if pasuje(asked, book.nazwa_miejsca, book.lata, book.tytul)]
     if here:
         print(f"W zbiorze już są: {', '.join(book.id for book in here)}")
         if waiting := [book.id for book in here if len(book.odczyty()) < len(book.grupy())]:
             print(f"Są w nich wolne strony: python3 -m metryki pomoz --gdzie {waiting[0]}")
+    return bool(here)
+
+
+def pokaz(asked: str) -> None:
+    """Prints waiting registers of a place, and names the registers the collection already has."""
+    here = _pokaz_nasze(asked)
     ours = _nasze()
     rows = [row for row in wiersze() if not ours.keys() & {row.get("link"), row.get("plik")}]
 
@@ -179,22 +201,36 @@ def pokaz(asked: str) -> None:
         return [row for row, name in zip(rows, title) if pasuje(words, _nazwy(row), _lata(row), name, podobne)]
 
     found = szukaj(asked)
-    if not found and not here:  # "Biała Podlaska" may stand in the tables as "w Białej"
-        first = _slowa(asked)[:1]
-        found = szukaj(asked, podobne=True) or (szukaj(first[0]) if first else [])
-        if found:
-            print(f"Nic nie pasuje dokładnie do: {asked}. Najbliższe:")
+    if not found and here:
+        print("Na listach nie ma więcej.")
+        return
     if not found:
-        if here:
-            print("Na listach nie ma więcej.")
-            return
+        words = _pytanie(asked)
+        places = _miejsca(words)
         known = {word for row in rows for word in re.findall(r"[a-z]{4,}", bez_ogonkow(_nazwy(row)))}
-        near = [close for word in bez_ogonkow(asked).split() for close in difflib.get_close_matches(word, known, 6)]
-        hint = f" Podobne słowa w spisie: {', '.join(near)}." if near else ""
-        raise SystemExit(
-            f"Nic nie pasuje do: {asked}.{hint} Spróbuj też nazwy parafii zamiast wsi. "
-            "Księgi z dzisiejszej Ukrainy mają tu nazwy ukraińskie, na przykład Сатанів."
+        near = [close for word in places for close in difflib.get_close_matches(word, known, 6)]
+        hint = f"Nic nie pasuje dokładnie do: {asked}." + (
+            f" Podobne słowa w spisie: {', '.join(near)}." if near else ""
         )
+        found = szukaj(asked, podobne=True)
+        if not found:  # "Biała Podlaska" may stand in the tables as "w Białej": the rarest word, first with the year
+            places = [
+                word for word in places if not re.search("[sc]k(i|a|ie)$", word)
+            ] or places  # "Biała", not "Podlaska"
+            for rest in ([word for word in words if YEAR.match(word)], []):
+                tries = [question for word in places if (question := " ".join([word, *rest])) != asked]
+                hits = [(len(rows_found), question) for question in tries if (rows_found := szukaj(question))]
+                if hits:
+                    asked = min(hits)[1]
+                    found = szukaj(asked)
+                    break
+        if not found:
+            raise SystemExit(
+                f"{hint} Spróbuj też nazwy parafii zamiast wsi. "
+                "Księgi z dzisiejszej Ukrainy mają tu nazwy ukraińskie, na przykład Сатанів."
+            )
+        print(f"{hint} Najbliższe, {asked}:")
+        _pokaz_nasze(asked)
     if len(found) > SHOWN:
         print("\n".join([f"Pasuje {len(found)} ksiąg i zespołów:", *_zespoly(found), ""]))
         print(f"Pierwsze {SHOWN}. Dopisz słowo z nazwy powyżej, wyznanie albo rok, a lista będzie krótsza.")
