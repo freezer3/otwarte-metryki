@@ -1,0 +1,100 @@
+{
+ "strony": [165, 166],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "1",
+   "str": [165],
+   "margines": "Пшонковъ",
+   "kolumny": ["10."],
+   "tekst": ["… втораго … Января | десятого | … Грудецкомъ | … Кс. Іоаннъ | Даргевичъ[?] Викарій | упомянутого косте | ла. | … третяго | … шестаго … | десятаго … | … Января …", "Крестьянъ Варѳо | ломея Пшонкій хо | лоста лѣтъ двадцать | двохъ съ Крестьян | кою Юлією[?] Ша | турскою дѣвицею | лѣтъ восемнадца | ти обѣихъ съ М | Грудка упомя | нутого Костела …", "Кр Якова и Мар | іянны съ Драчков | ской Пшонковъ | … Крестьян | Станислава и Фра | нцишки съ Загур | ской Шатурскихъ | … Крестьяне | Матвея За | гурскаго и | Мартына | Жвеловскаго[?] | На …"],
+   "data": "1882-01-10",
+   "data_aktu": "1882-01-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Bartłomiej", "Pszonka", "", "22 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Julia", "Szaturska", "", "18 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Jakub", "Pszonka", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Pszonka", "Draczkowska", "", "", ""],
+    ["ojciec panny młodej", "Stanisław", "Szaturski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Franciszka", "Szaturska", "Zagurska", "", "", ""],
+    ["świadek", "Maciej", "Zagurski", "", "", "włościanin", ""],
+    ["świadek", "Marcin", "Żwełowski", "", "", "włościanin", ""],
+    ["ksiądz", "Jan", "Dargiewicz", "", "", "wikary", "Gródek"]
+   ],
+   "uwagi": "Nazwisko pana młodego zapisane w kolumnie 2 jako „Пшонкій”, na marginesie i u rodziców „Пшонковъ”. Niepewne odczyty: imię panny młodej (Julia), nazwisko świadka Żwełowski (może Żwełowski/Żwełowski w innej pisowni) i nazwisko księdza Dargiewicz."
+  },
+  {
+   "typ": "M",
+   "nr": "2",
+   "str": [165],
+   "margines": "Слободзяновъ",
+   "kolumny": ["17."],
+   "tekst": ["… втораго … Янва | ря семнадцатого | … Грудецкомъ | … Кс. Викен | тій Жураковскій | Настоятель упомя | нутого костела. | … третяго | … десятого … | семнадцатого … | … Января …", "Крестьянъ Пет | ра Слободзяна хо | лоста лѣтъ двадцать | двохъ съ М. Грудка | съ Крестьянкою | Розалією Бана | совою дѣвицею | лѣтъ шестнадцати[?] | съ С Кременной | обѣихъ Грудецкаго | Костела. …", "Кр Якова и Ели | саветы съ Зѣм | бицкой Слободзя | новъ | … Крестьян | Томаша и Мар | іянны Банасовъ | … Кресть | янъ Ивана | Гнота[?] и Ан | тона Виш | няровскаго[?] …"],
+   "data": "1882-01-17",
+   "data_aktu": "1882-01-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Piotr", "Słobodzian", "", "22 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Rozalia", "Banas", "", "16 lat", "włościanka, panna", "Krzemienna"],
+    ["ojciec pana młodego", "Jakub", "Słobodzian", "", "", "włościanin", ""],
+    ["matka pana młodego", "Elżbieta", "Słobodzian", "Zembicka", "", "", ""],
+    ["ojciec panny młodej", "Tomasz", "Banas", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marianna", "Banas", "", "", "", ""],
+    ["świadek", "Jan", "Gnot", "", "", "włościanin", ""],
+    ["świadek", "Antoni", "Wiszniarowski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Wiek panny młodej niepewny (zapis nieczytelny, prawdopodobnie 16 lat). Niepewne nazwiska świadków: Gnot, Wiszniarowski. Nazwisko panieńskie matki panny młodej nie podane."
+  },
+  {
+   "typ": "M",
+   "nr": "3",
+   "str": [166],
+   "margines": "Тржцинскихъ[?]",
+   "kolumny": ["17"],
+   "tekst": ["… втораго … Ноября[?] | семнадцатого | … Грудецкомъ | … Кс. Викен | тій Жураковскій | Настоятель упомя | нутого Костела | … третяго | … десятого … | семнадцатого … | … Января …", "б. Однодворцовъ Викен | тія Тржциньскаго[?] | холоста лѣтъ двадцать | двохъ съ крестьянкою | Антониною Слободзя | новою дѣвицею лѣтъ | семнадцати обѣихъ | съ М. Грудка упомя | нутого Костела …", "Од: Матвея и Ан | ны съ Пневской[?] | Тржциньскихъ[?] | … Крестьян | Николая и Катерины[?] | съ Зѣмбицкой Слободзя | новъ. | … Крестьян | Франца Леван | довскаго Отстав | наго Салдата Фа | біяна Солюмов | скаго[?] …"],
+   "data": "1882-01-17",
+   "data_aktu": "1882-01-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Wincenty", "Trzciński", "", "22 lata", "były jednodworzec, kawaler", "Gródek"],
+    ["panna młoda", "Antonina", "Słobodzian", "", "17 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Maciej", "Trzciński", "", "", "jednodworzec", ""],
+    ["matka pana młodego", "Anna", "Trzcińska", "Pniewska", "", "", ""],
+    ["ojciec panny młodej", "Mikołaj", "Słobodzian", "", "", "włościanin", ""],
+    ["matka panny młodej", "Katarzyna", "Słobodzian", "Zembicka", "", "", ""],
+    ["świadek", "Franciszek", "Lewandowski", "", "", "włościanin", ""],
+    ["świadek", "Fabian", "Solumowski", "", "", "żołnierz dymisjonowany", ""]
+   ],
+   "uwagi": "W dacie ślubu wpisano miesiąc wyglądający na „Ноября” (listopad), lecz zapowiedzi są ze stycznia, a wpis stoi między ślubami z 17 stycznia; przyjęto styczeń. Niepewne odczyty: Trzciński, Pniewska (nazwisko panieńskie matki pana młodego), imię matki panny młodej (Katarzyna), nazwisko świadka Solumowski."
+  },
+  {
+   "typ": "M",
+   "nr": "4",
+   "str": [166],
+   "margines": "Гранатовъ",
+   "kolumny": ["17"],
+   "tekst": ["… втораго … Января | семнадцатого | … Грудецкомъ | … Кс. Викен | нтій Жураковскій | Настоятель упомяну | таго Костела | … третяго | … десятого … | семнадцатого … | … Январъ …", "Крестьянъ Петра Гра | ната холоста лѣтъ | двадцать шести съ С | Завадинецъ съ Крестьян | кою Петрунелею Чар | нѣцкою дѣвицею лѣтъ | двадцати съ М Груд | ка обѣихъ Грудецка | го Костела …", "Кр. Мартина и Те | резіи съ Бѣляковъ[?] | Гранатовъ | … Крестьян | Якова и Варвары | съ Лагадиновъ[?] Чар | нѣцкихъ | … Крестьян | Ивана Слободзя | на Казимира | Граната …"],
+   "data": "1882-01-17",
+   "data_aktu": "1882-01-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Piotr", "Granat", "", "26 lat", "włościanin, kawaler", "Zawadyńce"],
+    ["panna młoda", "Petronela", "Czarniecka", "", "20 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Marcin", "Granat", "", "", "włościanin", ""],
+    ["matka pana młodego", "Teresa", "Granat", "Bielak", "", "", ""],
+    ["ojciec panny młodej", "Jakub", "Czarniecki", "", "", "włościanin", ""],
+    ["matka panny młodej", "Barbara", "Czarniecka", "Lagadin", "", "", ""],
+    ["świadek", "Jan", "Słobodzian", "", "", "włościanin", ""],
+    ["świadek", "Kazimierz", "Granat", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne nazwiska panieńskie matek: Bielak („съ Бѣляковъ”) i Lagadin („съ Лагадиновъ”)."
+  }
+ ],
+ "inne": "Грудецкаго Костела | о бракосочетавшихся за 1882 годъ."
+}

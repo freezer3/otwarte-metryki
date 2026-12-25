@@ -1,0 +1,121 @@
+{
+ "strony": [205, 206],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "7",
+   "str": [205],
+   "margines": "Колюдовъ",
+   "kolumny": ["11", "65"],
+   "tekst": ["Тысяча восем|сотъ восмдесятъ|втораго года|Января одинод|цатаго дня въ С.|Бедриховцахъ[?]|умеръ Андрей|Колюда отъ|ядухи былъ|приобщенъ Св|таинами.", "Крестьянинъ|имѣлъ отъ ро|ду шедесятъ|пять лѣтъ|прихожанинъ|Грудецкаго|костела оста|вилъ Жену|Маріянну|сыновей Ива|на Игнатій|Дочери Тере|зію Мар|сянну[?].", "Тѣло его по|хоронилъ Ви|карій упомя|нутого Косте|ла Кс Іоанъ|Даргевичъ|Января три|надцатого|дня На Гру|децкомъ При|ходскомъ кла|дбищѣ.|ско[?]"],
+   "data": "1882-01-11",
+   "data_aktu": "1882-01-13",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["zmarły", "Andrzej", "Koluda", "", "65 lat", "włościanin", "Bedrychowce"],
+    ["żona", "Marianna", "Koluda", "", "", "wdowa", ""],
+    ["syn", "Jan", "Koluda", "", "", "", ""],
+    ["syn", "Ignacy", "Koluda", "", "", "", ""],
+    ["córka", "Teresa", "Koluda", "", "", "", ""],
+    ["córka", "Marcjanna", "Koluda", "", "", "", ""]
+   ],
+   "uwagi": "Na marginesie „Колюдовъ”, w tekście „Колюда”. Imię ostatniej córki (Мар|сянну) odczytane niepewnie: Marcjanna lub Marianna. Nazwa wsi zapisana niewyraźnie. Pod tekstem trzeciej kolumny dopisek, zapewne „ско”."
+  },
+  {
+   "typ": "Z",
+   "nr": "8",
+   "str": [205],
+   "margines": "Кржевинскихъ",
+   "kolumny": ["11", "40"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ вто|раго года Янва|ря одинадцато|го дня въ М Груд|дкѣ[?] умеръ Иванъ|Кржевинскій|отъ воспале|нія былъ при|общенъ Св таи|нами.", "Крестьянинъ|имѣлъ отъ ро|ду сорокъ|лѣтъ прихо|жанинъ Гру|децкаго Косте|ла оставилъ|Жену Соло|мею и Дочь|Маріянну.", "Тѣло его по|хоронилъ На|стоятель|упомянутаго|костела|Кс Викентій|Жураковскій|Января три|надцатого|дня на Грудец|комъ приходскомъ|кладбищѣ"],
+   "data": "1882-01-11",
+   "data_aktu": "1882-01-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Jan", "Krzewiński", "", "40 lat", "włościanin", "Gródek"],
+    ["żona", "Salomea", "Krzewińska", "", "", "wdowa", ""],
+    ["córka", "Marianna", "Krzewińska", "", "", "", ""]
+   ],
+   "uwagi": "W tekście nazwisko poprawiane w środku (Крж-)."
+  },
+  {
+   "typ": "Z",
+   "nr": "9",
+   "str": [205],
+   "margines": "Шуліовскихъ[?]",
+   "kolumny": ["13", "1"],
+   "tekst": ["Тысяча восем|сотъ восмдесятъ|втораго года|Января три|надцатого дня|въ С Жищин|цахъ умеръ|Младенецъ Ни|колай отъ вос|паленій", "Крестьянъ|Петра и Яни|ны[?] съ Зинко|скои[?] Шуліо|вскихъ закон|ныхъ супруговъ|сынъ имѣлъ|отъ роду одинъ|годъ.", "Тѣло его похо|ронилъ Вика|рій упомяну|того Костела|Кс. Іоаннъ Дар|гевичъ Января|пятнадца|того дня на|Грудецкомъ|приходскомъ|кладбищѣ."],
+   "data": "1882-01-13",
+   "data_aktu": "1882-01-15",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Mikołaj", "Szuliowski", "", "1 rok", "syn Piotra", "Żyszczyńce"],
+    ["ojciec", "Piotr", "Szuliowski", "", "", "włościanin", ""],
+    ["matka", "Janina", "Szuliowska", "Zinkoska", "", "włościanka", ""]
+   ],
+   "uwagi": "Imię matki (Яни|ны?) i jej nazwisko panieńskie (Зинко|скои) odczytane niepewnie. Nazwisko Шуліовскихъ być może do odczytania także jako Шумовскихъ (Szumowski)."
+  },
+  {
+   "typ": "Z",
+   "nr": "10",
+   "str": [206],
+   "margines": "Тржцинскихъ[?]",
+   "kolumny": ["14", "4"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ вто|раго года Янва|ря четырнадца|того дня ~~въ Гру|децкомъ~~[?] въ С.|Старомъ Пор|ѣчьу[?] умерла|дѣвица Фран|цишка отъ|кашля.", "б. Однодворцовъ|Ивана и Ви|кторіи съ|Кулчыцкои[?]|Тропцинскихъ[?]|законныхъ су|пруговъ дочь|имѣла отъ|роду четыре|года.", "Тѣло ее по|хоронилъ Ви|карій Грудец|каго костела|Кс Іоаннъ Дар|гевичъ Янва|ря шестнадца|того дня на|Грудецкомъ|приходскомъ|кладбищѣ."],
+   "data": "1882-01-14",
+   "data_aktu": "1882-01-16",
+   "miejsce": "Stare Porzecze",
+   "osoby": [
+    ["zmarły", "Franciszka", "Trzciński", "", "4 lata", "córka Jana", "Stare Porzecze"],
+    ["ojciec", "Jan", "Trzciński", "", "", "jednodworzec", ""],
+    ["matka", "Wiktoria", "Trzcińska", "Kulczycka", "", "jednodworzec", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie jakby „Тржцинскихъ”, w tekście jakby „Тропцинскихъ”. Nazwisko panieńskie matki (Кулчыцкои) i nazwa wsi odczytane niepewnie. Słowa „въ Грудецкомъ” ujęte w tekście w znaki, zapewne jako zbędne. Ojciec określony jako były („б.”) jednodworzec."
+  },
+  {
+   "typ": "Z",
+   "nr": "11",
+   "str": [206],
+   "margines": "Галковъ",
+   "kolumny": ["15", "2"],
+   "tekst": ["Тысяча восем|сотъ восмдесятъ|втораго года Ян|варя пятнад|цатого дня въ|Ксендзовои Сло|будки умеръ|младенецъ|Николай отъ|крупы.", "Крестьян|Станисла|ва и Анны|съ Снигур|скои[?] Гал|ковъ закон|ныхъ супру|говъ сынъ|имѣлъ от|роду два года", "Тѣло его по|хоронилъ|Викарій Гру|децкаго ко|стела Кс. Іо|аннъ Дарге|вичъ Янва|ря семнад|цатого дня|на Грудец|комъ приход|скомъ кладб|ищѣ."],
+   "data": "1882-01-15",
+   "data_aktu": "1882-01-17",
+   "miejsce": "Słobódka Księdzowa",
+   "osoby": [
+    ["zmarły", "Mikołaj", "Galk", "", "2 lata", "syn Stanisława", "Słobódka Księdzowa"],
+    ["ojciec", "Stanisław", "Galk", "", "", "włościanin", ""],
+    ["matka", "Anna", "Galk", "Snigurska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko zapisane tylko w dopełniaczu liczby mnogiej (Галковъ); mianownik może brzmieć Galk, Galka lub Galek. Nazwisko panieńskie matki (Снигур|скои) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "12",
+   "str": [206],
+   "margines": "Личняровскихъ",
+   "kolumny": ["18", "46"],
+   "tekst": ["Тысяча восем|сотъ восмдеся|тъ втораго го|да Января во|семнадцатого|дня въ Ксендзо|вои Слободки|умеръ Павло|Личняровскій|отъ воспале|нія былъ при|общенъ Св та|инами", "Крестьянинъ|имѣлъ отъ|роду сорокъ|шесть лѣтъ|прихожанинъ|Грудецкаго|костела ос|тавилъ Жену|Францишк|ку Дочери|Екатерину|Маріянну|Ѳеклю Ан|тонину|Терезію|и Марцелину", "Тѣло его по|хоронилъ|Викарій упо|мянутого|костела Кс.|Іоаннъ Дар|гевичъ Янва|ря двадца|того дня на|Грудецкомъ|приходскомъ|кладбищѣ."],
+   "data": "1882-01-18",
+   "data_aktu": "1882-01-20",
+   "miejsce": "Słobódka Księdzowa",
+   "osoby": [
+    ["zmarły", "Paweł", "Liczniarowski", "", "46 lat", "włościanin", "Słobódka Księdzowa"],
+    ["żona", "Franciszka", "Liczniarowska", "", "", "wdowa", ""],
+    ["córka", "Katarzyna", "Liczniarowska", "", "", "", ""],
+    ["córka", "Marianna", "Liczniarowska", "", "", "", ""],
+    ["córka", "Tekla", "Liczniarowska", "", "", "", ""],
+    ["córka", "Antonina", "Liczniarowska", "", "", "", ""],
+    ["córka", "Teresa", "Liczniarowska", "", "", "", ""],
+    ["córka", "Marcelina", "Liczniarowska", "", "", "", ""]
+   ],
+   "uwagi": ""
+  }
+ ],
+ "inne": ""
+}

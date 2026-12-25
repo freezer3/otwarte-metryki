@@ -1,0 +1,99 @@
+{
+ "strony": [187, 188],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "45",
+   "str": [187],
+   "margines": "Загурскихъ",
+   "kolumny": ["20"],
+   "tekst": ["… втораго … Іюня | двадцатого | … Грудецкомъ | … Кс Іоаннъ | Даргевичъ Викарій | упомянутого Костела | … шеснадцатого | … 23 … | двадцать седмаго … | … Мая …", "Крестьянъ Ивана | Загурскаго холоста | лѣтъ двадцать че | тырохъ съ кресть | янкою Терезіею | Крочаковою дѣви | цею лѣтъ двадца | ти обоихъ[?] съ М | Грудка упомяну | того Костела | …", "Кр Матеуша | и Эіозефы[?] съ Пас | лавской[?] Загурс | кихъ … | … Крестьянъ | Варѳоломея и Елен | ны[?] съ Перцовъ | Крочаковъ | … Кресть | янъ Франца | Коморскаго | Павла Кроча | ка. | ми[?] | …"],
+   "data": "1882-06-20",
+   "data_aktu": "1882-06-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Zagórski", "", "24 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Teresa", "Kroczak", "", "20 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Mateusz", "Zagórski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Józefa", "Zagórska", "Pasławska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Bartłomiej", "Kroczak", "", "", "włościanin", ""],
+    ["matka panny młodej", "Helena", "Kroczak", "Perc", "", "włościanka", ""],
+    ["świadek", "Franciszek", "Komorski", "", "", "włościanin", ""],
+    ["świadek", "Paweł", "Kroczak", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczyty: wiek panny młodej (po „двадцати” słowo niepewne: „обоихъ” albo „одной”, czyli 20 lub 21 lat), nazwisko panieńskie matki pana młodego (Pasławska), imię matki panny młodej (Helena), nazwisko panieńskie matki panny młodej (Perc)."
+  },
+  {
+   "typ": "M",
+   "nr": "46",
+   "str": [187],
+   "margines": "Гульковъ[?]",
+   "kolumny": ["20"],
+   "tekst": ["… втораго … Іюня | двадцатого | … Грудецкомъ | … Кс. Іоаннъ | Даргевичъ Викарій | упомянутого Косте | ла | … 30 Мая | … шестаго … | тринадцатого … | … Іюня …", "Крестьянъ Анто | на Гульки холос | та лѣтъ двадцать | съ С Завадинецъ | съ Крестьянкою | Анною Бурлико | вою дѣвицею лѣтъ | восмнадцати съ | Д. Модвиполя[?] | обоихъ упомянутого | Костела. | …", "Крестьянъ Павла | и Антонины съ | Мазуровой[?] Гуль | ковъ … | … Крестьянъ | Франца и Анто | нины съ[?] Бурли | ковъ | … Кресть | янъ Андрея | Мазура Вар | ѳоломея Кор | чака | …"],
+   "data": "1882-06-20",
+   "data_aktu": "1882-06-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Antoni", "Gulka", "", "20 lat", "włościanin, kawaler", "Zawadyńce"],
+    ["panna młoda", "Anna", "Burlik", "", "18 lat", "włościanka, panna", "Modwipol [?]"],
+    ["ojciec pana młodego", "Paweł", "Gulka", "", "", "włościanin", ""],
+    ["matka pana młodego", "Antonina", "Gulka", "Mazur", "", "włościanka", ""],
+    ["ojciec panny młodej", "Franciszek", "Burlik", "", "", "włościanin", ""],
+    ["matka panny młodej", "Antonina", "Burlik", "", "", "włościanka", ""],
+    ["świadek", "Andrzej", "Mazur", "", "", "włościanin", ""],
+    ["świadek", "Bartłomiej", "Korczak", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt miejscowości panny młodej („Д. Модвиполя”, może Ludwipol). Nazwiska panieńskiego matki panny młodej w zapisie nie widać; przed „Бурликовъ” nieczytelna poprawka. Nazwisko świadka Korczak (Корчака) odczytane literalnie; w sąsiednim wpisie nr 45 występuje Kroczak."
+  },
+  {
+   "typ": "M",
+   "nr": "47",
+   "str": [188],
+   "margines": "Щавиньскихъ",
+   "kolumny": ["29."],
+   "tekst": ["… втораго … Іюня | двадцать девятого | … Грудецкомъ | … Кс Викен | тій Жураковскій | Настоятель упомя | нутого Костела | … двадцатого | … 27 … | двадцать девятого … | … Іюня …", "Крестьянъ Анто | на Щавиньскаго вдов | ца по 2му браку лѣтъ | сорокъ два съ С. | Лѣшковецъ[?] Солоб | ковецкаго Костела | прихожанина съ Кр | Маріянною Сулков[?] | скою покриткою | лѣтъ тридцати съ | Жищинецъ Грудецка | го Костела. | …", "Кр Доминика | и Маріянны | Щавиньскихъ | … | … Крестьянъ | Михаила и Фра | нцишки Сулков[?] | скихъ | … Кресть | янъ Павла | Годзелюка[?] и | Ивана Щепа | новаго. | …"],
+   "data": "1882-06-29",
+   "data_aktu": "1882-06-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Antoni", "Szczawiński", "", "42 lata", "włościanin, wdowiec", "Leszkowce [?]"],
+    ["panna młoda", "Marianna", "Sulkowska [?]", "", "30 lat", "włościanka", "Żyszczyńce"],
+    ["ojciec pana młodego", "Dominik", "Szczawiński", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Szczawińska", "", "", "włościanka", ""],
+    ["ojciec panny młodej", "Michał", "Sulkowski [?]", "", "", "włościanin", ""],
+    ["matka panny młodej", "Franciszka", "Sulkowska [?]", "", "", "włościanka", ""],
+    ["świadek", "Paweł", "Godzeluk [?]", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Szczepanowy", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Pan młody: wdowiec po drugim małżeństwie, parafianin kościoła w Sołobkowcach. Panna młoda określona jako „покритка” (panna z nieślubnym dzieckiem). Niepewny odczyt nazwiska panny młodej i jej rodziców (Сулковск- albo Сумовск-/Суловск-), nazwiska świadka Godzeluk oraz miejscowości pana młodego. Nazwisk panieńskich matek nie podano."
+  },
+  {
+   "typ": "M",
+   "nr": "48",
+   "str": [188],
+   "margines": "Тржевиковъ",
+   "kolumny": ["4."],
+   "tekst": ["… втораго … Іюля | четвертаго | … Грудецкомъ | … Кс Іоаннъ | Даргевичъ Вика | рій упомянутого | Костела | … 27. | … 29 Іюня … | четвертаго … | … Іюля …", "Крестьянъ Стани | слава Тржевика | вдовца по 1му браку | лѣтъ тридцать шес[?] | ти съ Крестьянкою | Терезіею Козѣ | ровою дѣвицею | лѣтъ тридцать | четыре обоихъ | съ С. Бедриховецъ | Грудецкаго Кос | тела. | …", "Кр Франца и | Екатерины съ | Малецкой[?] Трже | виковъ … | … Крестьянъ | Ѳомы и Марія | нны съ Слоцяковъ[?] | Козѣровъ | … Кресть | янъ Ивана | Перца Нико | лая Гловац | каго. | …"],
+   "data": "1882-07-04",
+   "data_aktu": "1882-07-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Stanisław", "Trzewik", "", "36 lat", "włościanin, wdowiec", "Bedrychowce"],
+    ["panna młoda", "Teresa", "Kozier", "", "34 lata", "włościanka, panna", "Bedrychowce"],
+    ["ojciec pana młodego", "Franciszek", "Trzewik", "", "", "włościanin", ""],
+    ["matka pana młodego", "Katarzyna", "Trzewik", "Malecka [?]", "", "włościanka", ""],
+    ["ojciec panny młodej", "Tomasz", "Kozier", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marianna", "Kozier", "Słociak [?]", "", "włościanka", ""],
+    ["świadek", "Jan", "Perc", "", "", "włościanin", ""],
+    ["świadek", "Mikołaj", "Głowacki", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Pan młody: wdowiec po pierwszym małżeństwie. Niepewne odczyty: wiek pana młodego (36 lat), nazwiska panieńskie matek (Malecka, Słociak)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,90 @@
+{
+ "strony": [104, 105],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "205",
+   "str": [104],
+   "margines": "Тустоновскій [?]",
+   "kolumny": ["5", "8"],
+   "tekst": ["Тысяча восем|сотъ восмдесятъ|втораго года|Августа вос|маго дня въ Гру|децкомъ Римс|ко Католи|ческомъ при|ходскомъ Кос|телѣ окрещена|дѣвица До|миника Кс.|Викѣнті|емъ Жура|ковскимъ|Настояте|лемъ упомя|нутого Кос|тела со совер|шеніемъ всѣхъ|обрядовъ та|инства", "б. Однодвор|цовъ Ста|нислава|и Маріян|ны съ Яку|боскихъ [?]|Туста|носкихъ [?]|законныхъ|супруговъ|дочь родив|шаяся|Августа|пятаго|дня въ М|Купинѣ", "Воспріем|никами|были од|нодворцы|Антонъ|Карчынь|скій [?] съ До|мицелею|Туминь|скою [?] вдовою.", "[...]"],
+   "data": "1882-08-05",
+   "data_aktu": "1882-08-08",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Dominika", "Tustanowska", "", "", "", ""],
+    ["ojciec", "Stanisław", "Tustanowski", "", "", "były jednodworzec", "Kupin"],
+    ["matka", "Marianna", "Tustanowska", "Jakubowska", "", "była jednodworka", "Kupin"],
+    ["chrzestny", "Antoni", "Karczyński", "", "", "jednodworzec", ""],
+    ["chrzestna", "Domicela", "Tumińska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie z „о” w środku (Тустоновскій), w kolumnie rodziców „Тустаноскихъ”, bez „в”; przyjęto Tustanowski. Nazwisko panieńskie matki zapisane „Якубоскихъ”, przyjęto Jakubowska. Nazwisko chrzestnego niepewne: Karczyński, możliwe też Karczweński. W kolumnie podpisów świadków krótki nieczytelny dopisek."
+  },
+  {
+   "typ": "U",
+   "nr": "206",
+   "str": [104],
+   "margines": "Горбанюковъ",
+   "kolumny": ["6", "8"],
+   "tekst": ["Тысяча восем|сотъ восмдесятъ|втораго года|Августа вос|маго дня въ Гру|децкомъ Римс|ко Католичес|комъ приход|скомъ Костелѣ|окрещенъ Мла|денецъ Иванъ|Кс. Викѣнті|емъ Жураков|скимъ Настоя|телемъ упомя|нутаго Косте|ла со соверше|ніемъ всѣхъ|обрядовъ та|инства.", "Крестьянъ|Подольской|Губ. того же [?]|уѣзда Грудец|кой Волости|Адама и|Маріянны|съ Кинчы|ковъ [?] Горба|нюковъ за|конныхъ су|пруговъ сынъ|родившійся|Августа|шестаго|дня 1882 го|да въ М|Грудкѣ", "Воспріем|никами|были Кре|стьяне|Варѳоло|мей Мир|жва [?] съ|Евою Вар|ѳоломея|Миржвы [?]|женою", ""],
+   "data": "1882-08-06",
+   "data_aktu": "1882-08-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Horbaniuk", "", "", "", ""],
+    ["ojciec", "Adam", "Horbaniuk", "", "", "włościanin", "Gródek"],
+    ["matka", "Marianna", "Horbaniuk", "Kinczyk", "", "włościanka", "Gródek"],
+    ["chrzestny", "Bartłomiej", "Mirżwa", "", "", "włościanin", ""],
+    ["chrzestna", "Ewa", "Mirżwa", "", "", "żona Bartłomieja", ""]
+   ],
+   "uwagi": "Bliźnięta: siostra Marianna, wpis nr 207. Nazwisko panieńskie matki niepewne: Kinczyk, możliwe też Kinczwek (por. nr 207). Nazwisko chrzestnych niepewne (Миржва). W kolumnach liczbowych, przy otworze w karcie, nieczytelny drobny znak."
+  },
+  {
+   "typ": "U",
+   "nr": "207",
+   "str": [105],
+   "margines": "Близнѣцы [?]",
+   "kolumny": ["6", "8"],
+   "tekst": ["Тысяча восем|сотъ восмдесятъ|втораго года|Августа вос|маго дня въ Гру|децкомъ Римс|ко Католичес|комъ приход|скомъ Косте|лѣ окрещена|дѣвица Мар|іянна Кс.|Викѣнтіемъ|Жураковскимъ|Настояте|лемъ упомя|нутого Кос|тела со совер|шеніемъ всѣхъ|обрядовъ та|инства.", "Крестьянъ|Адама и|Маріян|ны съ Кин|чыковъ [?] Гор|банюковъ|законныхъ су|пруговъ дочь|родивша|яся Авгу|ста шес|таго дня|въ М. Гру|дкѣ", "Воспріем|никами|были Кре|стьяне|Николай|Слободзянъ|съ Луцією|Степана|Киньчыка [?]|женою.", ""],
+   "data": "1882-08-06",
+   "data_aktu": "1882-08-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Horbaniuk", "", "", "", ""],
+    ["ojciec", "Adam", "Horbaniuk", "", "", "włościanin", "Gródek"],
+    ["matka", "Marianna", "Horbaniuk", "Kinczyk", "", "włościanka", "Gródek"],
+    ["chrzestny", "Mikołaj", "Słobodzian", "", "", "włościanin", ""],
+    ["chrzestna", "Łucja", "Kińczyk", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Bliźnięta: brat Jan, wpis nr 206. Na marginesie zamiast nazwiska słowo „bliźnięta”. Nazwisko panieńskie matki i nazwisko chrzestnej niepewne: Kinczyk / Kińczyk, możliwe też Kinczwek."
+  },
+  {
+   "typ": "U",
+   "nr": "208",
+   "str": [105],
+   "margines": "Лавселль [?]",
+   "kolumny": ["9", "15"],
+   "tekst": ["Тысяча восем|сотъ восмде|сятъ втораго|года Августа|пятнадцатого|дня въ Грудецкомъ|Римско Като|лическомъ При|ходскомъ Косте|лѣ окрещена|дѣвица двохъ|Именъ Евге|нія Іоганна|Кс Іоанномъ|Даргевичемъ [?]|Викаріемъ упо|мянутого Ко|стела со совер|шеніемъ всѣхъ|обрядовъ таинства.", "Австрій|скихъ под|даныхъ Іо|сифа и Анѣ|ли [?] съ Му|равицкой [?]|Лавселль [?]|законныхъ|супруговъ|дочь родив|шаяся Авгу|ста девя|того дня въ|С. Лысо|водахъ", "Воспріем|никами|были Дво|ряне Игна|тій Журов|скій съ Це|цыліею|Евгенія Жу|ровска же|ною. Присут|ствовали|Дворяне|Алфредъ|Журовскій|съ Маріею|Журовскою|дѣвицею.", ""],
+   "data": "1882-08-09",
+   "data_aktu": "1882-08-15",
+   "miejsce": "Łysowody",
+   "osoby": [
+    ["dziecko", "Eugenia Joanna", "Lawsell", "", "", "", ""],
+    ["ojciec", "Józef", "Lawsell", "", "", "poddany austriacki", "Łysowody"],
+    ["matka", "Aniela", "Lawsell", "Murawicka", "", "poddana austriacka", "Łysowody"],
+    ["chrzestny", "Ignacy", "Żurowski", "", "", "szlachcic", ""],
+    ["chrzestna", "Cecylia", "Żurowska", "", "", "żona Eugeniusza", ""],
+    ["asysta", "Alfred", "Żurowski", "", "", "szlachcic", ""],
+    ["asysta", "Maria", "Żurowska", "", "", "panna", ""],
+    ["ksiądz", "Jan", "Dargiewicz", "", "", "wikariusz", "Gródek"]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców bardzo niepewne, na marginesie i w kolumnie rodziców: Lawsell, możliwe też Lawsal lub Lawsam; sprawdzić na zdjęciu. Niepewne także imię matki (Aniela), jej nazwisko panieńskie (Murawicka) i nazwisko wikariusza (Dargiewicz lub Darczewicz)."
+  }
+ ],
+ "inne": ""
+}

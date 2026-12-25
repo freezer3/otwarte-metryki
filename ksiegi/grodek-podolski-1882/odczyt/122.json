@@ -1,0 +1,88 @@
+{
+ "strony": [122, 123],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "241",
+   "str": [122],
+   "margines": "Лотчинскихъ[?]",
+   "kolumny": ["20", "22"],
+   "tekst": ["Тысяча восем|сотъ восмде|сят втораго|Года Сентября|двадцать вто|раго дня въ Гру|децкомъ Рим|ско Католи|ческомъ при|ходскомъ ко|стелѣ окреще|на дѣвица Ека|терина Кс.|Іоанномъ Дар|чевичемъ Ви|каріемъ упо|мянутаго|костела со со|вершеніемъ|всехъ обрядовъ|таинства", "Крестьянъ|Михаила|и Агнѣшки|съ Цихон|ской Лот[?]|чвенскихъ[?]|законыхъ|супруговъ|дочь родив|шаяся Сен|тября|двадцатаго|дня въ М|Грудкѣ", "Воспріе|мниками|были од|надворцы|Францъ|Бруткѣв|скій[?] съ Ма|ріянною|Ивана Мо|роза же|ною."],
+   "data": "1882-09-20",
+   "data_aktu": "1882-09-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Łotczyński", "", "", "", ""],
+    ["ojciec", "Michał", "Łotczyński", "", "", "włościanin", ""],
+    ["matka", "Agnieszka", "Łotczyńska", "Cichońska", "", "włościanka", ""],
+    ["chrzestny", "Franciszek", "Brutkiewski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Marianna", "Moroz", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka wątpliwe: na marginesie Лотчинскихъ[?], w kolumnie rodziców Лотчвенскихъ[?]; możliwe też Łoszczyński lub Leszczyński. Nazwisko chrzestnego Бруткѣвскій niepewne. W kolumnie podpisów u dołu widoczne słowo „ятель”[?], bez jasnego związku z wpisem."
+  },
+  {
+   "typ": "U",
+   "nr": "242",
+   "str": [122],
+   "margines": "Савицкихъ",
+   "kolumny": ["25", "26"],
+   "tekst": ["Тысяча восем|сотъ восем|десятъ вто|раго Года Сен|тября двад|цать шестаго|дня въ Грудец|комъ Римско|Католическомъ|приходскомъ|костелѣ ок|рещена дѣви|ца Маріян|на Кс. Іоанномъ|Дарчевичемъ|Викаріемъ упо|мянутой ко|стела со совер|шеніемъ всѣхъ|обрядовъ таинства", "Побилет|наго Салда|та Павла|и Теофи|ли съ Ра|домской|Савицкихъ|законыхъ|супруговъ|дочь родив|шаяся Сен|тября|двадцать|пятаго|дня въ М|Грудкѣ", "Воспріе|мниками|были Сал|датъ Фа|біянъ Со|люмоскій[?]|съ Еленною|Каспра|Загурскаго|женою."],
+   "data": "1882-09-25",
+   "data_aktu": "1882-09-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Sawicka", "", "", "", ""],
+    ["ojciec", "Paweł", "Sawicki", "", "", "żołnierz urlopowany", ""],
+    ["matka", "Teofila", "Sawicka", "Radomska", "", "", ""],
+    ["chrzestny", "Fabian", "Solumoski", "", "", "żołnierz", ""],
+    ["chrzestna", "Helena", "Zagórska", "", "", "żona Kaspra", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego Солюмоскій niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "243",
+   "str": [123],
+   "margines": "Загурскихъ",
+   "kolumny": ["24", "26"],
+   "tekst": ["Тысяча во|смсотъ восем|десятъ вто|раго Года Сен|тября двад|цать шестаго|дня въ Грудец|комъ Римско|Католическомъ|приходскомъ|костелѣ окре|щена дѣви|ца Маріянна|Кс. Викѣнті|емъ Жураков|скимъ Насто|ятелемъ упо|мянутого|костела съ|совершеніемъ|всѣхъ обрядовъ|таинства", "Побилетнаго|Салдата|Матвея|и Агнѣш|ки съ Загур|ской За|гурскихъ|законыхъ|супруговъ|дочь родив|шаяся|Сентября|двадцать|четвертаго|дня въ М|Грудкѣ", "Воспріем|никами|были Кре|стьянѣ|Викѣнтій|Баранъ|съ Іозефою|Каспра|Жвиове[?]|каго женою."],
+   "data": "1882-09-24",
+   "data_aktu": "1882-09-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Zagórska", "", "", "", ""],
+    ["ojciec", "Maciej", "Zagórski", "", "", "żołnierz urlopowany", ""],
+    ["matka", "Agnieszka", "Zagórska", "Zagórska", "", "", ""],
+    ["chrzestny", "Wincenty", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Żwiowecka", "", "", "włościanka, żona Kaspra", ""],
+    ["ksiądz", "Wincenty", "Żurakowski", "", "", "proboszcz", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki takie samo jak nazwisko ojca (Загурская). Nazwisko chrzestnej Жвиовекаго niepewne, możliwe Żwilowska lub podobne."
+  },
+  {
+   "typ": "U",
+   "nr": "244",
+   "str": [123],
+   "margines": "Мушвінскихъ[?]",
+   "kolumny": ["Сентяб. 20.", "3."],
+   "tekst": ["Тысяча восем|сотъ восмдесятъ|втораго Года Ок|тября третяго|дня въ Грудецкомъ|Римско Католи|ческомъ приходс|комъ костелѣ ок|рещенъ младенецъ|Карлъ Кс. Іоанномъ|Дарчевичемъ Ви|каріемъ упомя|нутой костела|со совершені|емъ всѣхъ об|рядовъ таинства", "б. Однодворцевъ|Подолской Гу|бер. Проску|ровскаго у|ѣзда Куз|минской Во|лости Ми|хаила и|Юліи съ|Сикорской|Мутвенс[?]|кихъ закон|ныхъ супру|говъ сынъ родив|шійся Сентя|бря двадца|того дня|1882 года въ|С. Кремен|ной.", "Воспіем|никами бы|ли Однодвор|цы Нико|лай Войцѣ|ховскій съ|Гоноратою|Станисла|ва Янчес[?]|каго женою."],
+   "data": "1882-09-20",
+   "data_aktu": "1882-10-03",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Karol", "Muszwiński", "", "", "", ""],
+    ["ojciec", "Michał", "Muszwiński", "", "", "były jednodworzec", "gmina Kuźmin, powiat płoskirowski"],
+    ["matka", "Julia", "Muszwińska", "Sikorska", "", "", "gmina Kuźmin, powiat płoskirowski"],
+    ["chrzestny", "Mikołaj", "Wojciechowski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Honorata", "Janczeska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko dziecka wątpliwe: na marginesie Мушвінскихъ[?], w kolumnie rodziców Мутвенскихъ[?]; możliwe też Mutwiński. Nazwisko chrzestnej Янческаго niepewne. Urodzony we wrześniu, wpisany pod październikiem."
+  }
+ ],
+ "inne": ""
+}

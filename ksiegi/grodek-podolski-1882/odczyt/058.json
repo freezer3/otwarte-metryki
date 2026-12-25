@@ -1,0 +1,88 @@
+{
+ "strony": [58, 59],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "113",
+   "str": [58],
+   "margines": "Мазуровъ.",
+   "kolumny": ["113", "1", "2"],
+   "tekst": ["Тысяча восем|сотъ восемде|сятъ втораго|Года Мая вто|раго дня въ Гру|децкомъ Римс|ко Католичес|комъ приходс|комъ костелѣ|окрещена|дѣвица Фран|цишка Кс.|Викентіемъ|Жураковскимъ|Настоятелемъ|упомянутого|Костела съ совер|шеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ|Іосифа и|Екатерины|съ Каспры|шиной[?] Ма|зуровъ за|конныхъ су|пруговъ дочь|родившая|ся Мая пер|ваго дня|въ С. Зава|динцахъ", "Воспріем|никами бы|ли Солдатъ|Андрей|Огродникъ|съ Агнѣш|кого Нико|лая Огрод|ника женой.", "[?]"],
+   "data": "1882-05-01",
+   "data_aktu": "1882-05-02",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Franciszka", "Mazur", "", "", "", ""],
+    ["ojciec", "Józef", "Mazur", "", "", "włościanin", "Zawadyńce"],
+    ["matka", "Katarzyna", "Mazur", "Kasprzyszyna", "", "włościanka", "Zawadyńce"],
+    ["chrzestny", "Andrzej", "Ogrodnik", "", "", "żołnierz", ""],
+    ["chrzestna", "Agnieszka", "Ogrodnik", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Каспры|шиной[?]); możliwe też inne odczytanie, np. Kaspryszyn. W ostatniej kolumnie, przy dolnej linii wpisu, nieczytelny krótki znak."
+  },
+  {
+   "typ": "U",
+   "nr": "114",
+   "str": [58],
+   "margines": "Собковичовъ",
+   "kolumny": ["114", "1", "2"],
+   "tekst": ["Тысяча восем|сотъ восемдесятъ|втораго Года|Мая втораго|дня въ Грудец|комъ Римско Ка|толическомъ при|ходскомъ косте|лѣ окрещенъ|Младенецъ Ста|ниславъ Кс.|Викентіемъ|Жураковскимъ|Настоятелемъ|упомянутого|костела съ совер|шеніемъ всѣхъ|обрядовъ таин|ства.", "Побилетного|Солдата По|дольской Гу|берніи того|же уѣзда Гру|децкой Воло|сти Варфо|ломея и Фра|нцишки съ|Смульской[?]|Собковичовъ|законныхъ су|пруговъ сынъ|родившійся|Мая перваго|дня въ Ксендзо|вой Слободкѣ", "Воспріемни|ками были|крестьянѣ|Петръ Цѣ|бень[?] съ Лю|довикого Іо|сифа Люш|няровскаго[?]|женого.", ""],
+   "data": "1882-05-01",
+   "data_aktu": "1882-05-02",
+   "miejsce": "Ksiendzowa Słobódka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Sobkowicz", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Sobkowicz", "", "", "żołnierz urlopowany", "gmina Gródek"],
+    ["matka", "Franciszka", "Sobkowicz", "Smulska", "", "", ""],
+    ["chrzestny", "Piotr", "Cebeń", "", "", "włościanin", ""],
+    ["chrzestna", "Ludwika", "Luszniarowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: matki z domu (Смульской[?]), chrzestnego (Цѣбень[?]) i chrzestnej (Люшняровскаго[?])."
+  },
+  {
+   "typ": "U",
+   "nr": "115",
+   "str": [59],
+   "margines": "Радомскихъ",
+   "kolumny": ["115", "1", "2"],
+   "tekst": ["Тысяча восем|сотъ восемдесятъ|втораго Года|Мая втораго|дня въ Грудец|комъ Римско Ка|толическомъ|приходскомъ|Костелѣ окре|щена дѣвица|Вероника|Кс. Іоанномъ|Даргевичемъ[?]|Викаріемъ упо|мянутого косте|ла съ соверше|ніемъ всѣхъ об|рядовъ таинства.", "Крестьянъ|Петра и|Маріяны|съ Сагодино|вой[?] Радом|скихъ закон|ныхъ супру|говъ дочь ро|дившаяся|Мая перваго|дня въ М.|Грудкѣ", "Воспріем|никами бы|ли Крестья|нѣ Матвей|Будусъ[?] съ|Антониного|Пискоркого|вдового.", ""],
+   "data": "1882-05-01",
+   "data_aktu": "1882-05-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Weronika", "Radomska", "", "", "", ""],
+    ["ojciec", "Piotr", "Radomski", "", "", "włościanin", "Gródek"],
+    ["matka", "Marianna", "Radomska", "Sagodin", "", "włościanka", "Gródek"],
+    ["chrzestny", "Mateusz", "Budus", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Piskorka", "", "", "wdowa", ""],
+    ["ksiądz", "Jan", "Dargiewicz", "", "", "wikariusz", "Gródek"]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: matki z domu (Сагодиновой[?]), chrzestnego (Будусъ[?]) i księdza (Даргевичемъ[?]). Nazwisko chrzestnej w narzędniku (Пискоркого), mianownik może brzmieć Piskorka lub Piskorska."
+  },
+  {
+   "typ": "U",
+   "nr": "116",
+   "str": [59],
+   "margines": "Буртаковъ",
+   "kolumny": ["116", "2", "3"],
+   "tekst": ["Тысяча восем|сотъ восемдесятъ|втораго Года Мая|третяго дня|въ Грудецкомъ|Римско Като|лическомъ при|ходскомъ Косте|лѣ окрещена|дѣвица Соло|мея Кс Викен|тіемъ Жураков|скимъ Настоя|телемъ упомя|нутого Косте|ла съ соверше|ніемъ всѣхъ об|рядовъ таин|ства.", "Крестьянъ|Войцѣха и|Анастазіи|съ Коталю|вой[?] Бурта|ковъ закон|ныхъ супру|говъ дочь ро|дившаяся|Мая втораго|дня въ М|Грудкѣ.", "Воспріем|никами бы|ли Крестья|нѣ Шымонъ|Велнянка[?]|съ Екатери|ного Якова|Загурского|женого.", ""],
+   "data": "1882-05-02",
+   "data_aktu": "1882-05-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Salomea", "Burtak", "", "", "", ""],
+    ["ojciec", "Wojciech", "Burtak", "", "", "włościanin", "Gródek"],
+    ["matka", "Anastazja", "Burtak", "Kotal", "", "włościanka", "Gródek"],
+    ["chrzestny", "Szymon", "Wełnianka", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Zagórska", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: matki z domu (Коталювой[?], możliwe Kotal lub Kotaluk) i chrzestnego (Велнянка[?])."
+  }
+ ],
+ "inne": ""
+}

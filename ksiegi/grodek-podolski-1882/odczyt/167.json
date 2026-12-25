@@ -1,0 +1,99 @@
+{
+ "strony": [167, 168],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "5",
+   "str": [167],
+   "margines": "Чвірскихъ [?]",
+   "kolumny": ["24."],
+   "tekst": ["… втораго … Января | двадцать четвертаго | … Грудецкомъ | … Кс. Викен | тій Жураковскій | Настоятель упомя | нутого костела | … десятого | … семнадцатого … | двадцать четвертаго … | … Января …", "Крестьянъ Петра | Чвірскаго [?] холоста | лѣтъ двадцати съ | крестьянкою Іози | фою Пташниковою | дѣвицею лѣтъ восем | надцати обѣихъ съ | М. Грудка упомя | нутого костела | …", "Кр Франца и Ію | зефы съ Чарнецкихъ [?] | Чвірскихъ [?] | … Крестьянъ | Ивана и Агнешки | съ Дедовой [?] Пташ | никовъ | … Крестьянъ | Петра Пташ | ника Симіона | Шендеры [?] | Спод [?] | …"],
+   "data": "1882-01-24",
+   "data_aktu": "1882-01-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Piotr", "Ćwirski", "", "20 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Józefa", "Ptasznik", "", "18 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Franciszek", "Ćwirski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Józefa", "Ćwirska", "Czarnecka", "", "", ""],
+    ["ojciec panny młodej", "Jan", "Ptasznik", "", "", "włościanin", ""],
+    ["matka panny młodej", "Agnieszka", "Ptasznik", "Deda", "", "", ""],
+    ["świadek", "Piotr", "Ptasznik", "", "", "włościanin", ""],
+    ["świadek", "Szymon", "Szendera", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska pana młodego (Чвірскій / Чверскій), nazwisk panieńskich obu matek (Czarnecka, Deda) oraz nazwiska świadka Szendera. Pod świadkami krótki nieczytelny dopisek."
+  },
+  {
+   "typ": "M",
+   "nr": "6",
+   "str": [167],
+   "margines": "Улашкѣвичовъ",
+   "kolumny": ["24."],
+   "tekst": ["… втораго … Января | двадцать четвертаго | … Грудецкомъ | … Кс. Іоаннъ | Даргевичъ [?] Викарій | упомянутого косте | ла | … десятого | … семнадцатого … | двадцать четвертаго … | … Января …", "Крестьянъ Іосифа | Улашкѣвича холоста | лѣтъ двадцать пять | съ Крестьянкою Маг | даленною Белскою | дѣвицею лѣтъ восем | надцати обѣихъ съ | М. Грудка упомя | нутого костела. | …", "Кр Франца и Роза | ліи съ Загурской | Улашкѣвичовъ | … крестьянъ | Франца и Маріян | ны съ Кульповъ [?] | Белскихъ | … Крестьянъ | Петръ Кокос [?] | кій Станиславъ | Крочакъ [?]. | …"],
+   "data": "1882-01-24",
+   "data_aktu": "1882-01-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Józef", "Ułaszkiewicz", "", "25 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Magdalena", "Bielska", "", "18 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Franciszek", "Ułaszkiewicz", "", "", "włościanin", ""],
+    ["matka pana młodego", "Rozalia", "Ułaszkiewicz", "Zagórska", "", "", ""],
+    ["ojciec panny młodej", "Franciszek", "Bielski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marianna", "Bielska", "Kulpa", "", "", ""],
+    ["świadek", "Piotr", "Kokoski", "", "", "włościanin", ""],
+    ["świadek", "Stanisław", "Kroczak", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki panny młodej (Кульповъ) oraz nazwisk świadków (Кокоскій, Крочакъ)."
+  },
+  {
+   "typ": "M",
+   "nr": "7",
+   "str": [168],
+   "margines": "Рудницкихъ",
+   "kolumny": ["24."],
+   "tekst": ["… втораго … Января | двадцать четвертаго | … Грудецкомъ | … Кс. Іоаннъ | Даргевичъ [?] Викарій | упомянутого костела | … третяго | … десятого … | семнадцатого … | … Января …", "Крестьянъ Антона | Рудницкаго холоста | лѣтъ двадцать двохъ | съ М Купина | съ крестьянкою | Агнешкою Ситар | чуковою дѣвицею | лѣтъ девятнадцати | съ Д. Людвиполя | обѣихъ Грудецка | го костела | …", "Крестьянъ Юлія | на и Каролины съ | Мазуровой [?] Рудниц | кихъ … Крестьянъ | Ивана и Елены съ | Котлярчуковъ [?] Си | тарчуковъ | … Крестьянъ | Антона Гноча [?] | Антона Бля | харского. | …"],
+   "data": "1882-01-24",
+   "data_aktu": "1882-01-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Antoni", "Rudnicki", "", "22 lata", "włościanin, kawaler", "Kupin"],
+    ["panna młoda", "Agnieszka", "Sitarczuk", "", "19 lat", "włościanka, panna", "Ludwipol"],
+    ["ojciec pana młodego", "Julian", "Rudnicki", "", "", "włościanin", ""],
+    ["matka pana młodego", "Karolina", "Rudnicka", "Mazur", "", "", ""],
+    ["ojciec panny młodej", "Jan", "Sitarczuk", "", "", "włościanin", ""],
+    ["matka panny młodej", "Helena", "Sitarczuk", "Kotlarczuk", "", "", ""],
+    ["świadek", "Antoni", "Gnocz", "", "", "włościanin", ""],
+    ["świadek", "Antoni", "Blacharski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Słowa «съ М Купина» dopisane nad wierszem przy panu młodym. Niepewny odczyt nazwisk panieńskich matek (Мазуровой, Котлярчуковъ) i nazwiska świadka Гноча. Jako miejsce podano miejsce ślubu."
+  },
+  {
+   "typ": "M",
+   "nr": "8",
+   "str": [168],
+   "margines": "Старжѣнскихъ [?]",
+   "kolumny": ["24."],
+   "tekst": ["… втораго … Января | двадцать четвертаго | … Грудецкомъ | … Кс Іоаннъ | Даргевичъ [?] Викарій | упомянутого костела. | … третяго | … десятого … | семнадцатого … | … Января …", "Крестьянъ Бенедик | та Старжвенского [?] | холоста лѣтъ двадцать | три съ Крестьянкою | Францишкою Заяцо | вою дѣвицею лѣтъ два | дцати обѣихъ съ М | Купина Грудецка | го костела. | …", "Кр Антона и Ека | терины съ Рудни | цкой Старжвен [?] | скихъ … съ Крестьянъ | Францишка и Іюзе | фы съ Капелюшныхъ [?] | Заяцовъ | … Кресть | янъ Войцѣха | Старжвенского [?] | Якимъ Паш | ко. | …"],
+   "data": "1882-01-24",
+   "data_aktu": "1882-01-24",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["pan młody", "Benedykt", "Starzwieński", "", "23 lata", "włościanin, kawaler", "Kupin"],
+    ["panna młoda", "Franciszka", "Zając", "", "20 lat", "włościanka, panna", "Kupin"],
+    ["ojciec pana młodego", "Antoni", "Starzwieński", "", "", "włościanin", ""],
+    ["matka pana młodego", "Katarzyna", "Starzwieńska", "Rudnicka", "", "", ""],
+    ["ojciec panny młodej", "Franciszek", "Zając", "", "", "włościanin", ""],
+    ["matka panny młodej", "Józefa", "Zając", "Kapeluszna", "", "", ""],
+    ["świadek", "Wojciech", "Starzwieński", "", "", "włościanin", ""],
+    ["świadek", "Joachim", "Paszko", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska pana młodego: na marginesie Старжѣнскихъ [?], w tekście Старжвенского [?] (możliwe Starzeński / Starzwieński). Niepewne nazwisko panieńskie matki panny młodej (Капелюшныхъ). Karta przedziurawiona przy świadkach."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,87 @@
+{
+ "strony": [138, 139],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "273",
+   "str": [138],
+   "margines": "Трҗициньскихъ[?]",
+   "kolumny": ["4.", "4."],
+   "tekst": ["Тысяча восем|сотъ восмде|сятъ втораго|года Ноября|четвертаго|дня въ М.П.[?]|Грудецкомъ|Римско Като|лическомъ при|ходскомъ Ко|стелѣ окре|щена дѣвица|Каролина|Кс. Іоаномъ|Даргевичемъ|Викаріемъ|упомянутого|костела съ со|вершеніемъ|всѣхъ обрядовъ|таинства", "б. Однодвор|цовъ Пет|ра и Анны[?]|съ Планцвин[?]|скихъ Трҗи[?]|циньскихъ[?]|законыхъ|супруговъ|дочь родив|шаяся Но|ября чет|вертаго|дня въ М.|Грудкѣ", "Воспріем|никами|были одно|ворцы Іо|сифъ Быст|рыяцкій[?] съ|Павлиного|Ивана Ост|роскаго[?]|женого.", ""],
+   "data": "1882-11-04",
+   "data_aktu": "1882-11-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Karolina", "Trzycińska[?]", "", "", "", ""],
+    ["ojciec", "Piotr", "Trzyciński[?]", "", "", "były jednodworzec", ""],
+    ["matka", "Anna[?]", "Trzycińska[?]", "Plancwińska[?]", "", "", ""],
+    ["chrzestny", "Józef", "Bystryjacki[?]", "", "", "jednodworzec", ""],
+    ["chrzestna", "Paulina", "Ostroska[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne na marginesie i w kolumnie rodziców (Trzyciński / Trzciński?). Niepewne także: imię matki i jej nazwisko panieńskie oraz nazwiska chrzestnych (Bystryjacki / Bystrzycki?, Ostroska / Ostrowska?)."
+  },
+  {
+   "typ": "U",
+   "nr": "274.",
+   "str": [138],
+   "margines": "Вавропскоскихъ[?]",
+   "kolumny": ["3", "4."],
+   "tekst": ["Тысяча восем|сотъ восмде|сятъ втораго|года Ноября|четвертаго|дня въ Грудец|комъ Римско|католическомъ|приходскомъ|костелѣ ок|рещена дѣвица|Соломея Кс.|Іоанномъ|Даргевичемъ|Викаріемъ|упомянутого|костела съ со|вершеніемъ|всѣхъ обря|довъ таинства", "Мѣщанъ|Казимира|и Екатери|ны съ Ко|нопки[?]|Вавропс[?]|коскихъ|законыхъ|супруговъ|дочь родив|шаяся Но|ября тре|тяго дня|въ М. Гру|дкѣ", "Воспріем|никами|были Мѣ|щаны Сте|панъ Буй|лыкъ[?] съ Ма|ртыного[?]|Антоніо|го Ноцкаго[?]|женого.", ""],
+   "data": "1882-11-03",
+   "data_aktu": "1882-11-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Salomea", "Wawropskoska[?]", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Wawropskoski[?]", "", "", "mieszczanin", ""],
+    ["matka", "Katarzyna", "Wawropskoska[?]", "Konopka[?]", "", "mieszczanka", ""],
+    ["chrzestny", "Szczepan", "Bujłyk[?]", "", "", "mieszczanin", ""],
+    ["chrzestna", "Marta[?]", "Nocka[?]", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne na marginesie i w kolumnie rodziców (Wawropskoski / Wawrzkowski?). Niepewne także: nazwisko panieńskie matki, nazwisko chrzestnego, imię i nazwisko chrzestnej (Marta / Martyna?). Dziurki w papierze przy marginesie."
+  },
+  {
+   "typ": "U",
+   "nr": "275",
+   "str": [139],
+   "margines": "Грабовскихъ",
+   "kolumny": ["5", "7."],
+   "tekst": ["Тысяча восем|сотъ восмде|сятъ втораго|года Ноября|седмаго дня|въ Грудецкомъ|Римско Ка|толическомъ|приходскомъ|костелѣ ок|рещена дѣ|вица Фран|цишка Кс.|Іоанномъ|Даргевичемъ|Викаріемъ|упомянутого|костела съ со|вершеніемъ|всѣхъ обрядовъ|таинства", "Крестьянъ|Ивана и|Маріянны|съ Дозорцовъ[?]|Грабовскихъ|законныхъ|супруговъ|дочь родив|шаяся Но|ября пя|таго дня|въ М. Груд|кѣ.", "Воспріем|никами бы|ли Кресть|яни Викен|тій Било|усъ[?] съ Юзе|фою Мар|тина Ми|рҗвы[?] же|ного.", ""],
+   "data": "1882-11-05",
+   "data_aktu": "1882-11-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszka", "Grabowska", "", "", "", ""],
+    ["ojciec", "Jan", "Grabowski", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Grabowska", "Dozorca[?]", "", "włościanka", ""],
+    ["chrzestny", "Wincenty", "Biłous[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Mirzwa[?]", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko panieńskie matki (Dozorca / Dozorec?) oraz nazwiska chrzestnych (Biłous; Mirzwa / Mierzwa?)."
+  },
+  {
+   "typ": "U",
+   "nr": "276",
+   "str": [139],
+   "margines": "Барановъ",
+   "kolumny": ["4", "7."],
+   "tekst": ["Тысяча восем|сотъ восмде|сятъ втораго|года Ноября|седмаго дня|въ Грудецкомъ|Римско Като|лическомъ|приходскомъ|костелѣ ок|рещенъ мла|денецъ Карлъ|Кс. Іоанномъ|Даргевичемъ|Викаріемъ|упомянутого|костела съ со|вершеніемъ|всѣхъ обрядовъ|таинства", "Крестьянъ|Подольской|Губ. того|же уѣзда Гру|децкой Во|лости Яко|ва и Юстыни[?]|ны съ Кро|чаковъ[?] Ба|рановъ за|конныхъ|супруговъ|сынъ родив|шійся Но|ября чет|вертаго|дня того|же года 1882|въ М. Груд|кѣ.", "Воспріем|никами|были Кре|стьяни|Иванъ Ба|ранъ съ Апо|лоніею Ива|на Войто|вича женою", ""],
+   "data": "1882-11-04",
+   "data_aktu": "1882-11-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Karol", "Baran", "", "", "", ""],
+    ["ojciec", "Jakub[?]", "Baran", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Justyna[?]", "Baran", "Kroczak[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Wojtowicz", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne: imię ojca, imię matki i jej nazwisko panieńskie (Kroczak / Krochak?)."
+  }
+ ],
+ "inne": ""
+}

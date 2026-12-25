@@ -1,0 +1,87 @@
+{
+ "strony": [112, 113],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "221",
+   "str": [112],
+   "margines": "Тромбовъ",
+   "kolumny": ["20", "22"],
+   "tekst": ["Тысяча восем|сотъ восмьде|сятъ втораго|Года Августа|двадцать вто|раго дня въ Гру|децкомъ Римс|ко Католичес|комъ приход|скомъ Косте|лѣ окрещена|дѣвица Мар|іянна Кс. Ви|кѣнтіемъ|Жураковскимъ|Настоятелемъ|упомянутаго|костела съ со|вершеніемъ в|сѣхъ обрядовъ|таинства.", "Крестьянъ|Казимира|и Анны|съ Бурбуц|кои[?] Тром|бовъ закон|ныхъ суп|руговъ дочь|родившая|ся Августа|двадцатаго|дня въ С|Жищин|цахъ.", "Воспріем|никами|были кре|стьянѣ|Иванъ Два|ка[?] съ Ека|териною|Казимира|Зинкоскаго|женою."],
+   "data": "1882-08-20",
+   "data_aktu": "1882-08-22",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Marianna", "Tromb", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Tromb", "", "", "włościanin", ""],
+    ["matka", "Anna", "Tromb", "Burbucka", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Dwaka", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Zinkoska", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Nazwisko w dopełniaczu l. mn. „Тромбовъ”; forma mianownika (Tromb lub Tromba) niepewna. Nazwisko panieńskie matki (Burbucka) i nazwisko chrzestnego (Dwaka, może Dyka) – odczyt niepewny. W ostatniej kolumnie, przy dolnej linii wpisu, krótki dopisek, nieczytelny (może „ра”)."
+  },
+  {
+   "typ": "U",
+   "nr": "222",
+   "str": [112],
+   "margines": "Грозовъ",
+   "kolumny": ["22.", "24."],
+   "tekst": ["Тысяча восем|сотъ восмдесятъ|втораго Года въ|Грудецкомъ Ри|мско Католичес|комъ приходскомъ|костелѣ окре|щенъ Младенецъ|Феликсъ Кс.|Іоанномъ Дар|гевичемъ Ви|каріемъ упо|мянутаго ко|стела съ совер|шеніемъ всѣхъ|обрядовъ та|инства.", "б. Однодвор|цовъ Подоль|ской Губер.|Проскуров|скаго уѣзда|Кузминской|Волости|Войцѣха|и Анаста|зіи съ Дедо|вои[?] Грозовъ|законныхъ|супруговъ|сынъ родив|шійся Авгу|ста двадцать|втораго дня|1882 года въ|М. Кузми|нѣ.", "Воспріем|никами|были Одно|ворцы Фра|нцъ Галя|русъ[?] съ Мар|тыною|Рока Сви|дерскаго|женою."],
+   "data": "1882-08-22",
+   "data_aktu": "1882-08-24",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Feliks", "Groza", "", "", "", ""],
+    ["ojciec", "Wojciech", "Groza", "", "", "były jednodworzec", "gmina Kuźmin"],
+    ["matka", "Anastazja", "Groza", "Dedowa", "", "była jednodworka", "gmina Kuźmin"],
+    ["chrzestny", "Franciszek", "Galarus", "", "", "jednodworzec", ""],
+    ["chrzestna", "Martyna", "Świderska", "", "", "żona Rocha", ""]
+   ],
+   "uwagi": "Nazwisko w dopełniaczu l. mn. „Грозовъ”; forma mianownika (Groza lub Groz) niepewna. Nazwisko panieńskie matki („съ Дедовои”, może Deda) i nazwisko chrzestnego (Галярусъ) – odczyt niepewny. W tekście chrztu brak dnia i miesiąca; data chrztu z kolumny liczbowej."
+  },
+  {
+   "typ": "U",
+   "nr": "223",
+   "str": [113],
+   "margines": "Радомскихъ",
+   "kolumny": ["22", "26"],
+   "tekst": ["Тысяча восем|сотъ восмдесятъ|втораго Года|Августа двад|цать шестаго|дня въ Грудец|комъ Римско|Католичес|комъ Приход|скомъ Костелѣ|окрещена дѣ|вица Екате|рина Кс Іоа|нномъ Дарге|вичемъ Вика|ріемъ упомя|нутаго косте|ла съ соверше|ніемъ всѣхъ об|рядовъ таинства", "Побилет|наго сол|дата Ива|на и Роза|ліи съ Сви|тановои[?]|Радомс|кихъ закон|ныхъ суп|руговъ дочь|родившай|ся Августа|двадцать|втораго|дня въ М|Грудкѣ.", "Воспріем|никами|были Кре|стьянѣ|Николай|Гпра[?] съ|Еленною|Викѣнтаго|Загурскаго|женою."],
+   "data": "1882-08-22",
+   "data_aktu": "1882-08-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Radomska", "", "", "", ""],
+    ["ojciec", "Jan", "Radomski", "", "", "żołnierz urlopowany", ""],
+    ["matka", "Rozalia", "Radomska", "Switanowa", "", "", ""],
+    ["chrzestny", "Mikołaj", "Gira", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Zagurska", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne (wygląda jak „Гпра”, może Гира lub Гѣра). Nazwisko panieńskie matki („съ Свитановои”, może Świtan) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "224",
+   "str": [113],
+   "margines": "Шклярскихъ",
+   "kolumny": ["25.", "26"],
+   "tekst": ["Тысяча восем|сотъ восмде|сятъ втораго|Года Августа|двадцать шес|таго дня въ Гру|децкомъ Римс|ско Католичес|комъ Приходскомъ|Костелѣ окре|щенъ Младенецъ|Антонъ Кс.|Іоанномъ Дар|гевичемъ Ви|каріемъ упо|мянутаго ко|стела съ совер|шеніемъ всѣхъ|обрядовъ та|инства", "Крестьянъ|Подольской|Губ. Проску|ровскаго у|ѣзда Ярмо|линѣцкой|Волости|Михаила|и Евы съ|Зинкоскои|Шклярс|кихъ закон|ныхъ супру|говъ сынъ|родившійся|Августа два|дцать пятаго|дня 1882 года|въ С Жи|щинцахъ.", "Воспріем|никами|были кре|стьянѣ|Иванъ Ку|трышъ[?]|съ Анною|Станис|лова Шу|ліовскаго[?]|женою."],
+   "data": "1882-08-25",
+   "data_aktu": "1882-08-26",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Antoni", "Szklarski", "", "", "", ""],
+    ["ojciec", "Michał", "Szklarski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Ewa", "Szklarska", "Zinkoska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Kutrysz", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Szuliowska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwiska chrzestnych (Kutrysz, Szuliowska – może Szulikowska) – odczyt niepewny."
+  }
+ ],
+ "inne": ""
+}

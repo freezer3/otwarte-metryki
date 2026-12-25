@@ -1,0 +1,88 @@
+{
+ "strony": [128, 129],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "253",
+   "str": [128],
+   "margines": "Внуковскихъ",
+   "kolumny": ["5", "10."],
+   "tekst": ["Тысяча восем|сотъ восемдесятъ|втораго Года Ок|тября десятого|дня въ Грудецкомъ|Римско Католи|ческомъ приход|скомъ Костелѣ|окрещена двви|ца двохъ именъ|Марія Викто|рія Кс. Викен|тіемъ Жураков|скимъ Настоя|телемъ упомя|нутого Костела|съ совершеніемъ|всѣхъ обрядовъ|таинства.", "Мѣщанъ|Карла и|Леоноры[?]|съ Полянь|скои Вну|ковскихъ|законыхъ|супруговъ|дочь родив|шаяся Ок|тября пя|таго дня|въ М Груд|кѣ.", "Воспріем|никами бы|ли Дворяни|Зигизмундъ|Хмѣловскій|съ Маріею|Іосифа|Внуковс|каго женою.", ""],
+   "data": "1882-10-05",
+   "data_aktu": "1882-10-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Maria Wiktoria", "Wnukowska", "", "", "", ""],
+    ["ojciec", "Karol", "Wnukowski", "", "", "mieszczanin", ""],
+    ["matka", "Leonora", "Wnukowska", "Polańska", "", "mieszczanka", ""],
+    ["chrzestny", "Zygmunt", "Chmielowski", "", "", "szlachcic", ""],
+    ["chrzestna", "Maria", "Wnukowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Imię matki niepewne: Leonora lub Leonarda. Nazwisko panieńskie matki zapisane „Полянь|скои” (Polańska lub Polańska/Poleńska – odczyt niepewny). Miesiąc urodzenia i chrztu według tekstu: październik."
+  },
+  {
+   "typ": "U",
+   "nr": "254",
+   "str": [128],
+   "margines": "Сивцовъ",
+   "kolumny": ["11", "12."],
+   "tekst": ["Тысяча восем|сотъ восемде|сятъ втораго|Года Октября|двинадцатого|дня въ Грудец|комъ Римско|Католическомъ|приходскомъ|Костелѣ окре|щенъ Младе|нецъ Лука|Кс. Викѣнті|емъ Журавов[?]|скимъ Насто|ятелемъ у|помянутого|Костела съ|совершеніемъ|всѣхъ обрядовъ|таинства", "Крестьянъ|Подолской|Губер. то|го же уѣзда|Грудецкои|Волости|Григорія|и Магдален|ны съ Кинь|чыковъ[?] Сив|цовъ закон|ныхъ супру|говъ сынъ|родившійся|Октября|одинадца|того дня|1882 года|въ М Груд|кѣ.", "Воспріем|никами бы|ли Кресть|янѣ Вардо|ломей Ми|кива[?] съ|Антониною|Николая|Козачынь|скаго женою.", "ка[?]"],
+   "data": "1882-10-11",
+   "data_aktu": "1882-10-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Łukasz", "Siwiec", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Siwiec", "", "", "włościanin", ""],
+    ["matka", "Magdalena", "Siwiec", "Kińczyk", "", "włościanka", ""],
+    ["chrzestny", "Bartłomiej", "Mikiwa", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Kozaczyńska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki („Киньчыковъ”) i nazwisko chrzestnego („Микива”) – odczyt niepewny. Nazwisko dziecka zapisane w dopełniaczu „Сивцовъ”; możliwa forma Siwiec lub Siwców. W ostatniej kolumnie dopisek „ка” o niejasnym znaczeniu, przy kolumnie dat znak „√”."
+  },
+  {
+   "typ": "U",
+   "nr": "255",
+   "str": [129],
+   "margines": "Паіонковъ",
+   "kolumny": ["12", "13"],
+   "tekst": ["Тысяча восем|сотъ восемдесятъ|втораго Года|Октября три|надцатого дня|въ Грудецкомъ|Римско Като|лическомъ При|ходскомъ Косте|лѣ окрещена дѣ|вица Терезія|К. Викѣнтіемъ|Жураковскимъ|Настоятелемъ|упомянутого|Костела съ совер|шеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ|Ивана и Ан|ны съ Слѣп|цюковъ[?] Па|іонковъ за|конныхъ суп|руговъ дочь|родившая|ся Октяб|ря двинад|цатого дня|въ М Грудкѣ.", "Воспріем|никами бы|ли крестья|нѣ Антон|Свитана съ|Малгоржа|тою Нико|лая Смѣр|телнаго же|ною.", ""],
+   "data": "1882-10-12",
+   "data_aktu": "1882-10-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teresa", "Pająk", "", "", "", ""],
+    ["ojciec", "Jan", "Pająk", "", "", "włościanin", ""],
+    ["matka", "Anna", "Pająk", "Ślepciuk", "", "włościanka", ""],
+    ["chrzestny", "Antoni", "Świtana", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Śmiertelna", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki („Слѣпцюковъ”) – odczyt niepewny. Nazwisko dziecka zapisane „Паіонковъ” (Pająk, możliwe też Pajonk)."
+  },
+  {
+   "typ": "U",
+   "nr": "256",
+   "str": [129],
+   "margines": "Колацкихъ",
+   "kolumny": ["12.", "14."],
+   "tekst": ["Тысяча восем|сотъ восемде|сятъ втораго|Года Октября|четирнадца|того дня въ Гру|децкомъ Римс|ко Католичес|комъ Приход|скомъ Косте|лѣ окрещенъ|Младенецъ|Матеушъ|Кс. Іоанномъ|Даргевичемъ|Викаріемъ|упомянутого|Костела съ со|вершеніемъ|всѣхъ обрядовъ|таинства", "Крестьянъ|Подолской|Губер Про|скуровского|уѣзда Ярмо|линѣцкои|Волости|Каспра и|Розаліи съ|Шымоню|ковъ Кола|цкихъ за|конныхъ|супруговъ|сынъ родив|шійся Октяб|ря двинад|цатого дня|1882 года|въ С Жи|щинцахъ", "Воспріем|никами|были Кре|стьянѣ|Іосифъ|Велнян|ка[?] съ Ека|териною|Мѣсѣты[?]|Шеяна[?]|женою.", ""],
+   "data": "1882-10-12",
+   "data_aktu": "1882-10-14",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Mateusz", "Kołacki", "", "", "", ""],
+    ["ojciec", "Kasper", "Kołacki", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Kołacka", "Szymoniuk", "", "włościanka", ""],
+    ["chrzestny", "Józef", "Wełnianka", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Szejan", "", "", "żona Mikity", ""],
+    ["ksiądz", "Jan", "Dargiewicz", "", "", "wikary", "Gródek"]
+   ],
+   "uwagi": "Nazwisko chrzestnego („Велнянка”) oraz imię i nazwisko męża chrzestnej („Мѣсѣты Шеяна”) – odczyt niepewny; imię męża odczytane jako Mikita tylko przypuszczalnie."
+  }
+ ],
+ "inne": ""
+}

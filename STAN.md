@@ -3,9 +3,9 @@
 | Księga | Wpisy | Przeczytane grupy stron |
 |---|--:|--:|
 | [Gródek Podolski, rzymskokatolicka, 1881](ksiegi/grodek-podolski-1881/) | 578 | 103 z 103 |
+| [Gródek Podolski, rzymskokatolicka, 1882](ksiegi/grodek-podolski-1882/) | 619 | 131 z 131 |
 | [Gródek Podolski, rzymskokatolicka, 1883](ksiegi/grodek-podolski-1883/) | 677 | 109 z 109 |
 | [Gródek Podolski, rzymskokatolicka, 1887](ksiegi/grodek-podolski-1887/) | 584 | 91 z 91 |
-| [Gródek Podolski, rzymskokatolicka, 1882](ksiegi/grodek-podolski-1882/) | 0 | 0 z 131 |
 | [Gródek Podolski, rzymskokatolicka, 1884](ksiegi/grodek-podolski-1884/) | 0 | 0 z 94 |
 | [Gródek Podolski, rzymskokatolicka, 1886](ksiegi/grodek-podolski-1886/) | 0 | 0 z 103 |
 | [Gródek Podolski, rzymskokatolicka, 1888](ksiegi/grodek-podolski-1888/) | 0 | 0 z 103 |

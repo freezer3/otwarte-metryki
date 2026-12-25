@@ -1,0 +1,87 @@
+{
+ "strony": [42, 43],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "81",
+   "str": [42],
+   "margines": "Шараварскихъ",
+   "kolumny": ["22", "29"],
+   "tekst": ["Тысяча восем|сотъ восемдесятъ|втораго года|Марта двадцать|девятаго дня|въ Грудецкомъ|Римско Католи|ческомъ Приход|скомъ Костелѣ|окрещенъ мла|денецъ Алек|сандръ Кс. Іоа|номъ Даргеви|чемъ Викаріемъ|упомянутаго|костела съ со|вершеніемъ|всѣхъ обрядовъ|таинства.", "Крестьянъ|Подольской|Губерніи|тогожъ уѣзда[?]|Купинской|Волости|Іосифа и|Маріянны|съ Ортвинъ[?]|скихъ Ша|раварскихъ|законныхъ|супруговъ|сынъ родив|шійся Мар|та двадцать|втораго дня|въ с. Зава|динцахъ.", "Воспріем|никами|были Кре|стьяне|Иванъ Вав|риковъ съ|Антони|ною Шимо|на Шара|варскаго|женою."],
+   "data": "1882-03-22",
+   "data_aktu": "1882-03-29",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Aleksander", "Szarawarski", "", "", "", ""],
+    ["ojciec", "Józef", "Szarawarski", "", "", "włościanin", "Zawadyńce"],
+    ["matka", "Marianna", "Szarawarska", "Ortwińska", "", "włościanka", "Zawadyńce"],
+    ["chrzestny", "Jan", "Wawryków", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Szarawarska", "", "", "żona Szymona", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Ортвинскихъ) odczytane niepewnie. Nazwisko chrzestnego zapisane „Вавриковъ”, może to być forma od Wawryk. W kolumnie podpisów u dołu krótki dopisek, nieczytelny (może „ста”)."
+  },
+  {
+   "typ": "U",
+   "nr": "82",
+   "str": [42],
+   "margines": "Генсіоровскихъ.",
+   "kolumny": ["19", "29"],
+   "tekst": ["Тысяча восем|сотъ восемдесятъ|втораго года|Марта двадцать|девятаго дня въ|Грудецкомъ|Римско Като|лическомъ При|ходскомъ Косте|лѣ окрещена|дѣвица Юлія|Кс. Іоанномъ|Даргевичемъ|Викаріемъ у|помянутаго|Костела съ со|вершеніемъ|всѣхъ обрядовъ|таинства.", "Побилет|наго Салда|та Кази|мира и|Маріянны|съ Беца[?]|ліовой[?] Ген|сіоровскихъ|законныхъ|супруговъ|дочь родив|шаяся[?] Мар|та девят|надцатаго|дня въ М.|Грудкѣ.", "Воспріем|никами бы|ли Кресть|яне Ви|кентій|Жвеловскій[?]|съ Малгоржа|тою Игна|тія Сохаль|скаго женою."],
+   "data": "1882-03-19",
+   "data_aktu": "1882-03-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Gensiorowska", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Gensiorowski", "", "", "żołnierz urlopowany", "Gródek"],
+    ["matka", "Marianna", "Gensiorowska", "Becal", "", "", "Gródek"],
+    ["chrzestny", "Wincenty", "Żwełowski", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Sochalska", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Бецаліовой) odczytane niepewnie. Nazwisko chrzestnego (Жвеловскій) niepewne, możliwe też Żwiłowski. Nazwisko chrzestnej może brzmieć Sokalska."
+  },
+  {
+   "typ": "U",
+   "nr": "83",
+   "str": [43],
+   "margines": "Трэпсвиковъ[?]",
+   "kolumny": ["30", "30"],
+   "tekst": ["Тысяча восем|сотъ восемдесятъ|втораго года|Марта трид|цатаго дня въ|Грудецкомъ|Римско Като|лическомъ При|ходскомъ Косте|лѣ окрещенъ|младенецъ Иванъ|Кс. Іоанномъ|Даргевичемъ|Викаріемъ|упомянутаго|Костела съ со|вершеніемъ|всѣхъ обрядовъ|таинства.", "Крестьянъ|Подолской|Губерніи|Проскуров|скаго уѣзда|Кузминской|Волости|Матвея|и Анны съ|Колюдовъ[?]|Трэпсвиковъ[?]|законныхъ|супруговъ|сынъ родив|шійся Мар|та тридца|таго дня въ|с. Бедрихов|цахъ", "Воспріем|никами|были Кре|стьяне|Иванъ Пе|рецъ[?] съ Пет|рунелею|Игнатія|Трэпсвика[?]|женою."],
+   "data": "1882-03-30",
+   "data_aktu": "1882-03-30",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Jan", "Trepswik", "", "", "", ""],
+    ["ojciec", "Mateusz", "Trepswik", "", "", "włościanin", "Bedrychowce"],
+    ["matka", "Anna", "Trepswik", "Koluda", "", "włościanka", "Bedrychowce"],
+    ["chrzestny", "Jan", "Perec", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Trepswik", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Nazwisko rodziny odczytane niepewnie: Трэпсвиковъ, możliwe też Трэпевиковъ lub Трэнсвиковъ. Nazwisko panieńskie matki (Колюдовъ) i nazwisko chrzestnego (Перецъ, może Пероцъ) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "84",
+   "str": [43],
+   "margines": "Павлюковъ",
+   "kolumny": ["29", "30"],
+   "tekst": ["Тысяча восем|сотъ восемдесятъ|втораго года|Марта тридца|таго дня въ Гру|децкомъ Римс|ко Католичес|комъ Приходскомъ|Костелѣ окре|щена дѣвица|Павлина Кс.|Іоанномъ Дар|гевичемъ Ви|каріемъ упомя|нутаго Костела|съ совершеніемъ|всѣхъ обрядовъ|таинства.", "Крестьянъ|Іосифа и|Маріянны|съ Гаіовской[?]|Павлюковъ|законныхъ|супруговъ дочь|родившаяся|Марта двад|цать девя|таго дня въ|Д. Модвипо|лѣ[?].", "Воспріем|никами бы|ли Кресть|яне Кази|миръ Бога|тберъ[?] съ|Екатериною|Франца|Федоровича|женою."],
+   "data": "1882-03-29",
+   "data_aktu": "1882-03-30",
+   "miejsce": "Modwipol",
+   "osoby": [
+    ["dziecko", "Paulina", "Pawluk", "", "", "", ""],
+    ["ojciec", "Józef", "Pawluk", "", "", "włościanin", "Modwipol"],
+    ["matka", "Marianna", "Pawluk", "Gajowska", "", "włościanka", "Modwipol"],
+    ["chrzestny", "Kazimierz", "Bogatber", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Fedorowicz", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwa wsi (Д. Модвиполѣ) odczytana niepewnie, forma polska nieustalona. Nazwisko chrzestnego (Богатберъ, może Богатыръ) i nazwisko panieńskie matki (Гаіовской) niepewne."
+  }
+ ],
+ "inne": ""
+}

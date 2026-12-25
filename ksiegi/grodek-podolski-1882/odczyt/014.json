@@ -1,0 +1,87 @@
+{
+ "strony": [14, 15],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "25",
+   "str": [14],
+   "margines": "Гульковъ",
+   "kolumny": ["18", "19"],
+   "tekst": ["Тысяча восем|сотъ восемдесятъ|втораго Года|Января девят|надцатого дня|въ Грудецкомъ|приходскомъ|Римско Като|лическомъ при|ходскомъ Косте|лѣ окрещенъ|Младенецъ по|имени Петръ|Кс. Іоанномъ|Даргевичемъ[?]|Викаріемъ у|помянутого|Костела съ со|вершеніемъ|всѣхъ обрядовъ|таинства", "Кр Подоль|ской Губер|того же уѣз|да Грудец|кой Волости|Іосифа и|Варвары|съ Личняров[?]|скихъ Гуль|ковъ закон|ныхъ супру|говъ сынъ ро|дившійся|сего же Года|Января во|семнадцатого|дня въ Ксен|дговой Сло|бодки", "Воспріем|никами|были Кре|стьяне|Иванъ Ви|шняровскій[?]|съ Іюзефою|Луки Пи|туха женою"],
+   "data": "1882-01-18",
+   "data_aktu": "1882-01-19",
+   "miejsce": "Słobódka Księdzowa",
+   "osoby": [
+    ["dziecko", "Piotr", "Gulków", "", "", "", ""],
+    ["ojciec", "Józef", "Gulków", "", "", "włościanin", ""],
+    ["matka", "Barbara", "Gulków", "Liczniarowska", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Wiszniarowski", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Pituch", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska rodowego matki (Личняровскихъ, może Вишняровскихъ), nazwiska chrzestnego (Вишняровскій) oraz nazwiska wikariusza (Даргевичъ). Forma Гульковъ może być dopełniaczem liczby mnogiej od Гулько/Гулекъ. W ostatniej kolumnie, tuż nad linią oddzielającą wpis 26, dopisek „Кого”."
+  },
+  {
+   "typ": "U",
+   "nr": "26",
+   "str": [14],
+   "margines": "Вильчинскихъ",
+   "kolumny": ["19", "21"],
+   "tekst": ["Тысяча восем|сотъ восемде|сятъ втораго|года Января|двадцать пер|ваго дня въ Гру|децкомъ Римско|Католическомъ|приходскомъ|Костелѣ окре|щена дѣвица|Францишка|Кс. Викенті|емъ Жураков|скимъ Насто|ятелемъ упо|мянутои Ко|стела съ совер|шеніемъ всѣхъ|обрядовъ таинства", "Дворіянъ|Феликса|и Викторіи|съ Бѣнѣц[?]|кой Виль|чинскихъ|законныхъ|супруговъ|дочь родивша|яся Янва|ря девят|надцатого|дня въ С|Олексин|цу подлес|номъ", "Воспріем|никами|были Однод|ворцы Иванъ|Цѣлещинъ|скій[?] съ Ан|тониною|Матеуша|Мадвинскаго[?]|женою."],
+   "data": "1882-01-19",
+   "data_aktu": "1882-01-21",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Franciszka", "Wilczyńska", "", "", "", ""],
+    ["ojciec", "Feliks", "Wilczyński", "", "", "szlachcic", ""],
+    ["matka", "Wiktoria", "Wilczyńska", "Bieniecka", "", "szlachcianka", ""],
+    ["chrzestny", "Jan", "Cieleszczyński", "", "", "jednodworzec", ""],
+    ["chrzestna", "Antonina", "Madwińska", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska rodowego matki (Бѣнѣцкой) oraz nazwisk chrzestnych (Цѣлещинъскій, może Цѣлесцинъскій; Мадвинскаго, może Медвинскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "27",
+   "str": [15],
+   "margines": "Цястусіовъ",
+   "kolumny": ["18", "24"],
+   "tekst": ["Тысяча восем|сотъ восемдесятъ|втораго Года|Января двад|цать четвер|таго дня въ Гру|децкомъ Римс|ко Католичес|комъ приходс|комъ Костелѣ|окрещена Дѣ|вица Викто|рія Кс. Викѣ|нтіемъ Жура|ковскимъ На|стоятелемъ|упомянутого|Костела съ со|вершеніемъ|всѣхъ обрядовъ|таинства", "б. Однодвор|цовъ Марти|на и Юліи|съ Лясков[?]|кой Цясту|сіовъ закон|ныхъ супру|говъ дочь ро|дившаяся|Января|восемнадца|того дня въ|Слободки|Олексинец|кой. I Куз|минской.", "Воспріем|никами бы|ли Однодво|рцы Іосифъ|Корженіов|скій съ Мал|горжатою|Франца|Городец|каго[?] женою."],
+   "data": "1882-01-18",
+   "data_aktu": "1882-01-24",
+   "miejsce": "Słobódka Oleksiniecka",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Ciastuś", "", "", "", ""],
+    ["ojciec", "Marcin", "Ciastuś", "", "", "były jednodworzec", ""],
+    ["matka", "Julia", "Ciastuś", "Laskowska", "", "była jednodworka", ""],
+    ["chrzestny", "Józef", "Korzeniowski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Małgorzata", "Horodecka", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko Цястусіовъ zapisane w dopełniaczu liczby mnogiej; forma podstawowa Ciastuś przyjęta z zastrzeżeniem. Niepewne odczytanie nazwiska rodowego matki (Лясковкой, może Лясекской) i nazwiska chrzestnej (Городецкаго, może Городвескаго). Po nazwie Słobódka Oleksiniecka dopisano „I Кузминской” (Kuźmińska)."
+  },
+  {
+   "typ": "U",
+   "nr": "28",
+   "str": [15],
+   "margines": "Сагадиновъ",
+   "kolumny": ["21", "24"],
+   "tekst": ["Тысяча восем|сотъ восемде|сятъ втораго|Года Января|двадцать чет|вертаго дня въ|Грудецкомъ Ри|мско Католи|ческомъ приход|скомъ Костелѣ|окрещенъ|Младенецъ по|имени Иванъ|Кс. Іоанномъ|Даргевичемъ[?]|Викаріемъ упо|мянутого Косте|ла съ совершені|емъ всѣхъ обрядовъ|таинства", "Крестьянъ|Подолской|Губерніи|того же уѣзда|Грудецкой|Волости|Якова и Ана|стазіи съ|Жвиловской[?]|Сагадиновъ|законныхъ|супруговъ|сынъ родив|шійся сего|же Года Ян|варя двад|цать перваго|дня въ М.|Грудкѣ.", "Воспріем|никами|были Кре|стьяне|Лука Жви|ловскій[?]|съ Іюзефою|Николая|Бурлика|женою."],
+   "data": "1882-01-21",
+   "data_aktu": "1882-01-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Sagadin", "", "", "", ""],
+    ["ojciec", "Jakub", "Sagadin", "", "", "włościanin", ""],
+    ["matka", "Anastazja", "Sagadin", "Żwiłowska", "", "włościanka", ""],
+    ["chrzestny", "Łukasz", "Żwiłowski", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Burlik", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko Сагадиновъ zapisane w dopełniaczu liczby mnogiej; forma podstawowa Sagadin (może Sagadyn). Niepewne odczytanie nazwiska Жвиловская/Жвиловскій (może Жыловская/Жыловскій). Nazwisko chrzestnej: Бурлика, forma podstawowa Burlik lub Burlika."
+  }
+ ],
+ "inne": ""
+}

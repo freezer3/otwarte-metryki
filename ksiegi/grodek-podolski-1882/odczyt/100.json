@@ -1,0 +1,87 @@
+{
+ "strony": [100, 101],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "197",
+   "str": [100],
+   "margines": "Рокошовъ[?]",
+   "kolumny": ["Іюля 27.", "1."],
+   "tekst": ["Тысяча восем|сотъ восмдесятъ|втораго года Ав|густа перваго|дня въ Грудецкомъ|Римско Католи|приходскомъ Ко|стелѣ окрещена|Дѣвица Анна|Кс. Іоанномъ Дар|гевичемъ[?] Вика|ріемъ упомяну|того Костела съ|совершеніемъ|всѣхъ обрядовъ|таинства", "Крестьянъ|Ивана и Іо|зефы съ Чер|ковой[?] Роко|шов[?] закон|ныхъ супру|говъ дочь ро|дившаяся|Іюля двад|цать седма|го дня въ Д|Папирни", "Воспріем|никами бы|ли Кресть|янъ Петръ|(Мостовой)|Бѣлый съ|Маріянною|Петра Мо|стоваго же|ною."],
+   "data": "1882-07-27",
+   "data_aktu": "1882-08-01",
+   "miejsce": "Papiernia",
+   "osoby": [
+    ["dziecko", "Anna", "Rokosz", "", "", "", ""],
+    ["ojciec", "Jan", "Rokosz", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Rokosz", "Czerkowa", "", "włościanka", ""],
+    ["chrzestny", "Piotr", "Biały", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Mostowa", "", "", "żona Piotra Mostowego", ""]
+   ],
+   "uwagi": "Odczyt nazwiska dziecka niepewny: Rokosz lub Rokot (Рокошовъ / Рокотовъ). Nazwisko panieńskie matki niepewne (Черковой). Przy chrzestnym Piotrze Białym w nawiasie dopisane drugie nazwisko: Мостовой."
+  },
+  {
+   "typ": "U",
+   "nr": "198",
+   "str": [100],
+   "margines": "Пинкасѣвичовъ",
+   "kolumny": ["Іюля 29.", "1."],
+   "tekst": ["Тысяча восем|сотъ восмсотъ|восмдесятъ|втораго года|Августа пер|ваго дня въ Гру|децкомъ Римс|ко Католичес|комъ приход|скомъ Косте|лѣ окрещенъ|Младенецъ|Владимиръ|Кс. Іоанномъ|Даргевичемъ[?]|Викаріемъ|упомянутого|Костела съ со|вершеніемъ|всѣхъ обря|довъ таинства", "б. Однодворцев[?]|Подольской|Губ. Проску|ровскаго уѣзда|Ярмолинец|кой Волости|Себестіяна|и Екатери|ны съ Чехов|ской Пинь|касѣвичовъ|законныхъ|супруговъ|сынъ родив|шійся Іюля|двадцать|девятого|дня 1882 го|да въ С|Жищинцахъ", "Воспріем|никами бы|ли Однод|ворцы Іо|сифъ Попель[?]|съ Зофіею|Виткоскою|дѣвицею."],
+   "data": "1882-07-29",
+   "data_aktu": "1882-08-01",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Włodzimierz", "Pinkasiewicz", "", "", "", ""],
+    ["ojciec", "Sebastian", "Pinkasiewicz", "", "", "były jednodworzec", "gmina Jarmolińce, powiat płoskirowski"],
+    ["matka", "Katarzyna", "Pinkasiewicz", "Czechowska", "", "", "gmina Jarmolińce, powiat płoskirowski"],
+    ["chrzestny", "Józef", "Popiel", "", "", "jednodworzec", ""],
+    ["chrzestna", "Zofia", "Witkoska", "", "", "panna", ""]
+   ],
+   "uwagi": "W tekście chrztu omyłkowo powtórzone „восмсотъ”. Nazwisko na marginesie Пинкасѣвичовъ, w kolumnie rodziców Пинькасѣвичовъ. Odczyt nazwiska chrzestnego (Popiel) niepewny. W ostatniej kolumnie nieczytelny drobny znak."
+  },
+  {
+   "typ": "U",
+   "nr": "199",
+   "str": [101],
+   "margines": "Овсяковъ",
+   "kolumny": ["Іюля 27", "1."],
+   "tekst": ["Тысяча восем|сотъ восмде|сятъ втораго|года Августа|перваго дня въ|Грудецкомъ|Римско Като|лическомъ при|ходскомъ Косте|лѣ окрещенъ|Младенецъ Ви|кѣнтій Кс.|Іоанномъ Дар|гевичемъ[?] Ви|каріемъ упо|мянутаго|Костела съ со|вершеніемъ|всѣхъ обрядовъ|таинства", "Побилетнаго|Салдата По|дольской Губ.|того же уѣзда|Грудецкой|Волости|Томаша и|Францишки|съ Козачвень[?]|ской Овся|ковъ закон|ныхъ супру|говъ сынъ|родившій|ся Іюля|двадцать|седмаго дня|1882 года|въ Ксендзо|вой Слобод|ки", "Воспріем|никами бы|ли Кресть|янъ Антонъ|Іоничвешвень[?]|съ Еленною|Викѣнтого|Плюты же|ною."],
+   "data": "1882-07-27",
+   "data_aktu": "1882-08-01",
+   "miejsce": "Słobódka Księdzowa",
+   "osoby": [
+    ["dziecko", "Wincenty", "Owsiak", "", "", "", ""],
+    ["ojciec", "Tomasz", "Owsiak", "", "", "żołnierz urlopowany", "gmina Gródek"],
+    ["matka", "Franciszka", "Owsiak", "Kozaczweńska[?]", "", "", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Ioniczweszweń[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Pluta", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Bardzo niepewny odczyt nazwiska chrzestnego (Іоничвешвень) oraz nazwiska panieńskiego matki (Козачвеньской); sprawdzić z oryginałem."
+  },
+  {
+   "typ": "U",
+   "nr": "200",
+   "str": [101],
+   "margines": "Дедовъ",
+   "kolumny": ["Іюля 28.", "1."],
+   "tekst": ["Тысяча восем|сотъ восмде|сятъ втораго|года Августа|перваго дня въ|Грудецкомъ Ри|мско Католи|ческомъ при|ходскомъ косте|лѣ окрещенъ|Младенецъ|Викѣнтій|Кс. Викѣнті|емъ Жураков|скимъ Насто|ятелемъ у|помянутого|Костела съ|совершеніемъ|всѣхъ обрядовъ|таинства", "Крестьянъ|Подольской|Губ. того же|уѣзда Гру|децкой Во|лости Ан|тона и Ма|ріянны съ|Букоской|Дедовъ за|конныхъ су|пруговъ сынъ|родившій|ся Іюля два|дцать вос|маго дня [?]|1882 года|въ Ксендзо|вой Слобод|ки", "Воспріем|никами|были Кре|стьяне|Антонъ|Марчукъ съ|Агнѣшкою|Мартина|Котлярчу|ка женою."],
+   "data": "1882-07-28",
+   "data_aktu": "1882-08-01",
+   "miejsce": "Słobódka Księdzowa",
+   "osoby": [
+    ["dziecko", "Wincenty", "Ded", "", "", "", ""],
+    ["ojciec", "Antoni", "Ded", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Ded", "Bukoska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Marczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Kotlarczuk", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko zapisane jako Дедовъ (dopełniacz l. mn.); forma podstawowa może brzmieć Ded lub Did. Chrzcił proboszcz ks. Wincenty Żurakowski, poprzednie wpisy na tych stronach – wikariusz."
+  }
+ ],
+ "inne": ""
+}

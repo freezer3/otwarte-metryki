@@ -1,0 +1,77 @@
+{
+ "strony": [201, 202],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "73",
+   "str": [201],
+   "margines": "Корницкихъ[?]",
+   "kolumny": ["7."],
+   "tekst": ["… втораго … Ноября|седмаго|… Грудецкомъ|… Кс Іоаннъ|Даргевичъ[?] Викарій|упомянутого Косте|ла|… семнадцатого|… 24. …|тридцатого …|… Октября …", "Крестьянъ Григорія|Корнацкаго вдов|ца по 1му браку|лѣтъ сорока съ С|Яромирки съ Кре|стьянкою Маг|даленною Загур|скою дѣвицею|лѣтъ двадцать одинъ|съ М Грудка обо|ихъ упомянутого|костела. …", "Кр. Мартина и|Анны съ Тыхо|новъ[?] Корнац|кихъ …|… Крестья|Антона и Агаѳіи[?]|съ Гѣровъ[?] Загур|скихъ|… Кресть|яне Сельвест|ра Овсяка|Якова Лен|ги[?].|Журминъ[?]|…"],
+   "data": "1882-11-07",
+   "data_aktu": "1882-11-07",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["pan młody", "Grzegorz", "Kornacki", "", "40 lat", "włościanin, wdowiec", "Jaromirka"],
+    ["panna młoda", "Magdalena", "Zagórska", "", "21 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Marcin", "Kornacki", "", "", "włościanin", ""],
+    ["matka pana młodego", "Anna", "Kornacka", "Tychon[?]", "", "włościanka", ""],
+    ["ojciec panny młodej", "Antoni", "Zagórski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Agata[?]", "Zagórska", "Gier[?]", "", "włościanka", ""],
+    ["świadek", "Sylwester", "Owsiak", "", "", "włościanin", ""],
+    ["świadek", "Jakub", "Lenga[?]", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie wygląda na „Корницкихъ”, w tekście „Корнацкаго”, „Корнацкихъ”. Niepewne: imię matki panny młodej, nazwiska panieńskie obu matek (Тыхоновъ, Гѣровъ) i nazwisko świadka Jakuba. Pod świadkami dopisek lub podpis inną ręką, odczyt niepewny („Журминъ”). Pan młody z Jaromirki, panna młoda z miasteczka Gródek; miejsce podano według pana młodego."
+  },
+  {
+   "typ": "M",
+   "nr": "74",
+   "str": [201],
+   "margines": "Бляхарскихъ",
+   "kolumny": ["7."],
+   "tekst": ["… втораго … Ноября|седмаго|… Грудецкомъ|… Кс Іоаннъ|Даргевичъ[?] Вика|рій упомянутаго|костела|… 24.|… 31. Октября …|перваго …|… Ноября. …", "Побилетного Сол|дата Іосифа|Бляхарскаго хо|лоста лѣтъ двад|цать восемь съ|Крестьянкою|Елисаветою Гна|повою дѣвицею|лѣтъ двадцать|двохъ обоихъ съ М|Купина Грудецка|го костела|…", "Крестьянъ Анто|на и Петрунелій|съ Мѣльниковъ|Бляхарскихъ|… Крестьян|Антона и Юзефы|съ Горвецовъ[?] Гна|повъ|… Кресть|яне Матвея|Савчевскаго[?]|Ивана Рома|новскаго.|…"],
+   "data": "1882-11-07",
+   "data_aktu": "1882-11-07",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["pan młody", "Józef", "Blacharski", "", "28 lat", "żołnierz urlopowany, kawaler", "Kupin"],
+    ["panna młoda", "Elżbieta", "Gnap", "", "22 lata", "włościanka, panna", "Kupin"],
+    ["ojciec pana młodego", "Antoni", "Blacharski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Petronela", "Blacharska", "Mielnik", "", "włościanka", ""],
+    ["ojciec panny młodej", "Antoni", "Gnap", "", "", "włościanin", ""],
+    ["matka panny młodej", "Józefa", "Gnap", "Horwec[?]", "", "włościanka", ""],
+    ["świadek", "Mateusz", "Sawczewski[?]", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Romanowski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko panieńskie matki panny młodej (Горвецовъ) i nazwisko świadka Mateusza (Савчевскаго)."
+  },
+  {
+   "typ": "M",
+   "nr": "75",
+   "str": [202],
+   "margines": "Мацюровъ[?]",
+   "kolumny": ["7."],
+   "tekst": ["… втораго … Ноября|седмаго|… Грудецкомъ|… Кс Іоаннъ|Даргевичъ[?] Викарій|упомянутого Косте|ла|… десятого|… семнадцатого …|двадцать четвертого …|… Октября. …", "Крестьянъ Николая|Мацюры вдов|ца по 1му браку|лѣтъ тридцать|пять съ Крестьян|кою Маріянною|Банасовою дѣ|вицею лѣтъ девят|надцать обоихъ|съ В Кременной|Грудецкаго Костела|…", "Кр. Томаша и|Юзефы съ Бана|совъ Мацюровъ|… Крестья|Іосифа и Розаліи|съ Олсяровъ[?] Бана|совъ|… Побилет|ного Солдата|Войцѣха|Пташника|Іосифа Ше|верскаго[?].|Мій[?]|…"],
+   "data": "1882-11-07",
+   "data_aktu": "1882-11-07",
+   "miejsce": "Kremenna",
+   "osoby": [
+    ["pan młody", "Mikołaj", "Maciura", "", "35 lat", "włościanin, wdowiec", "Kremenna"],
+    ["panna młoda", "Marianna", "Banas", "", "19 lat", "włościanka, panna", "Kremenna"],
+    ["ojciec pana młodego", "Tomasz", "Maciura", "", "", "włościanin", ""],
+    ["matka pana młodego", "Józefa", "Maciura", "Banas", "", "włościanka", ""],
+    ["ojciec panny młodej", "Józef", "Banas", "", "", "włościanin", ""],
+    ["matka panny młodej", "Rozalia", "Banas", "Olsiar[?]", "", "włościanka", ""],
+    ["świadek", "Wojciech", "Ptasznik", "", "", "żołnierz urlopowany", ""],
+    ["świadek", "Józef", "Szewerski[?]", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko panieńskie matki panny młodej (Олсяровъ) i nazwisko świadka Józefa (Шеверскаго). Pod świadkami krótki dopisek inną ręką, nieczytelny („Мій”?). Matka pana młodego z domu Banas, to samo nazwisko nosi panna młoda."
+  }
+ ],
+ "inne": "Что сіи Метрическіе Копіи съ подлинною|Книгою [...] во всемъ сходны и неподлежатъ|никакому сомнѣнію въ томъ собственно|ручнымъ подписомъ и приложеніемъ Ко|стельной печати удостовѣряю Января|15[?] дня 1883 года|Настоятель Грудецкаго Костела|Ксендзъ Жураковскій[?]|Вѣрно. — Каменецкій Уѣздный[?]|Деканъ Каноникъ Н. Городницкій[?]|[pieczęć:] SIGILLUM ECCLESIAE PAROCHIALIS GRODECENSIS[?]|[pieczęć:] SIGIL. [...] CATH. [...] CAM. POD. [?]|[margines:] № 4й[?]"
+}

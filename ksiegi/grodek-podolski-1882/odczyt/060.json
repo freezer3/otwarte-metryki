@@ -1,0 +1,87 @@
+{
+ "strony": [60, 61],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "117",
+   "str": [60],
+   "margines": "Найнеровъ",
+   "kolumny": ["Апре[?] 20.", "3."],
+   "tekst": ["Тысяча восем|сотъ восемдесятъ|втораго года Мая|третяго дня|въ Грудецкомъ|Римско Католи|ческомъ Приход|скомъ Костелѣ|окрещенъ мла|денецъ Антонъ|Кс. Іоанномъ Дар|гевичемъ Вика|ріемъ упомяну|того Костела съ|совершеніемъ|всѣхъ обрядовъ|таинства.", "Инностран|цовъ Австрій|скихъ подда|ныхъ Фран|ца и Павли|ны Найне|ровъ закон|ныхъ супру|говъ сынъ ро|дившійся|Апрѣля|двадцатого|дня въ М.|Купинѣ.", "Воспріем|никами бы|ли Однодвор|цы Францъ|Биньковскій[?]|съ Маріянною|Твехона[?]|Кисиньдос[?]|каго[?] женою.", "кив—[?]"],
+   "data": "1882-04-20",
+   "data_aktu": "1882-05-03",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Antoni", "Najner", "", "", "", ""],
+    ["ojciec", "Franciszek", "Najner", "", "", "poddany austriacki", ""],
+    ["matka", "Paulina", "Najner", "", "", "poddana austriacka", ""],
+    ["chrzestny", "Franciszek", "Bińkowski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Marianna", "Kisińdoska", "", "", "żona Tychona", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Биньковскій) odczytane niepewnie. Imię męża chrzestnej (Твехона, może Тихона) i jego nazwisko (Кисиньдоскаго) bardzo niepewne. W ostatniej kolumnie, tuż nad linią oddzielającą wpis 118, krótki nieczytelny dopisek."
+  },
+  {
+   "typ": "U",
+   "nr": "118",
+   "str": [60],
+   "margines": "Шуліовскихъ",
+   "kolumny": ["5", "6"],
+   "tekst": ["Тысяча восем|сотъ восемдесятъ|втораго года Мая|шестаго дня въ|Грудецкомъ Римс|ко Католичес|комъ Приходскомъ|костелѣ окре|щена дѣвица|Домицеля|Кс. Іоанномъ|Даргевичемъ|Викаріемъ у|помянутого|костела съ со|вершеніемъ|всѣхъ обрядовъ|таинства.", "Крестьянъ|Ивана и Те|резіи съ Шы|монюковъ|Шуліовскихъ|законныхъ|супруговъ|дочь родив|шаяся Мая|пятаго дня|въ с. Жи|щинцахъ", "Воспріем|никами бы|ли Кресть|яне Иванъ|Шуліовскій|съ Маріянною|Шимона[?]|Бендереви|ча женою.", ""],
+   "data": "1882-05-05",
+   "data_aktu": "1882-05-06",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Domicela", "Szuliowska", "", "", "", ""],
+    ["ojciec", "Jan", "Szuliowski", "", "", "włościanin", ""],
+    ["matka", "Teresa", "Szuliowska", "Szymoniuk", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Szuliowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Benderewicz", "", "", "żona Szymona", ""]
+   ],
+   "uwagi": "Imię męża chrzestnej (Шимона) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "119",
+   "str": [61],
+   "margines": "Близнецы[?]",
+   "kolumny": ["6", "7."],
+   "tekst": ["Тысяча восем|сотъ восемдесятъ|втораго года|Мая седмаго|дня въ Грудец|комъ Римско|Католическомъ|приходскомъ|костелѣ окре|щенъ Младенецъ|Станиславъ|Кс. Іоанномъ|Даргевичемъ|Викаріемъ упо|мянутого кос|тела съ соверше|ніемъ всѣхъ об|рядовъ таинства", "Крестьянъ|Подольской|Губерніи то|гоже уѣзда|Грудецкой|Волости|Викѣнтого|и Петруне|ліи съ Бла|жекои[?] Гор|банюковъ|законныхъ|супруговъ|сынъ родив|шійся Мая|шестаго дня|въ М. Гру|дкѣ.", "Воспріем|никами бы|ли Кресть|яне Мат|вей Кошал|ка съ Марян|ною Мат|вея Горба|нюка женою.", ""],
+   "data": "1882-05-06",
+   "data_aktu": "1882-05-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Horbaniuk", "", "", "", ""],
+    ["ojciec", "Wincenty", "Horbaniuk", "", "", "włościanin", ""],
+    ["matka", "Petronela", "Horbaniuk", "Błażek", "", "włościanka", ""],
+    ["chrzestny", "Mateusz", "Koszałka", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Horbaniuk", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Bliźnięta: brat Anny z wpisu 120. Na marginesie zamiast nazwiska słowo „Близнецы” (bliźnięta), nazwisko Горбанюковъ stoi na marginesie przy wpisie 120. Nazwisko panieńskie matki (Блажекои) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "120",
+   "str": [61],
+   "margines": "Горбанюковъ",
+   "kolumny": ["6", "7."],
+   "tekst": ["Тысяча восем|сотъ восемдесятъ|втораго года|Мая седмаго|дня въ Грудец|комъ Римско Ка|толическомъ|приходскомъ ко|стелѣ окрещена|дѣвица Анна|Кс Іоанномъ|Даргевичемъ|Викаріемъ упо|мянутого косте|ла съ соверше|ніемъ всѣхъ|обрядовъ таин|ства.", "Крестьянъ|Викѣнтого|и Петрунеліи|съ Блаже|кои[?] Горбаню|ковъ законыхъ|супруговъ|дочь родив|шаяся Мая|шестаго|дня въ М|Грудкѣ", "Воспріем|никами были|Крестьяне|Станиславъ|Горбанюкъ съ|Розаліею|Варѳоломея|Мирдивы[?]|женою.", ""],
+   "data": "1882-05-06",
+   "data_aktu": "1882-05-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Anna", "Horbaniuk", "", "", "", ""],
+    ["ojciec", "Wincenty", "Horbaniuk", "", "", "włościanin", ""],
+    ["matka", "Petronela", "Horbaniuk", "Błażek", "", "włościanka", ""],
+    ["chrzestny", "Stanisław", "Horbaniuk", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Mirdywa", "", "", "żona Bartłomieja", ""]
+   ],
+   "uwagi": "Bliźnięta: siostra Stanisława z wpisu 119. Nazwisko panieńskie matki (Блажекои) i nazwisko chrzestnej (Мирдивы) odczytane niepewnie."
+  }
+ ],
+ "inne": ""
+}

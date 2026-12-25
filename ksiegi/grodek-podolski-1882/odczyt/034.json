@@ -1,0 +1,87 @@
+{
+ "strony": [34, 35],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "65",
+   "str": [34],
+   "margines": "Зѣмбицкихъ",
+   "kolumny": ["11", "12"],
+   "tekst": ["Тысяча восем|сотъ восмдесятъ|втораго Года|Марта двѣнад|цатого дня въ|Грудецкомъ Ри|мско Католи|ческомъ Приход|скомъ Костелѣ|окрещенъ мла|денецъ Іосифъ|Кс. Викѣнтіемъ|Жураковскимъ|Настоятелемъ|упомянутого|Костела съ совер|шеніемъ всѣхъ|обрядовъ таин|ства.", "Крестьянъ|Подольской|Губер. того|же уѣзда|Грудецкой|Волости|Венедикта|и Юліи съ|Залуцкой|Зѣмбиц|кихъ закон|ныхъ супру|говъ сынъ,|родившійся|Марта оди|надцатого|дня въ М|Грудкѣ.", "Воспріемни|ками были|Крестьянѣ|Иванъ Гуль|ка съ Юзе|фою Анд|рея Шатур[?]|скаго женою."],
+   "data": "1882-03-11",
+   "data_aktu": "1882-03-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Zięmbicki", "", "", "", ""],
+    ["ojciec", "Benedykt", "Zięmbicki", "", "", "włościanin", "Gródek"],
+    ["matka", "Julia", "Zięmbicka", "Załucka", "", "włościanka", "Gródek"],
+    ["chrzestny", "Jan", "Hulka", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Szaturska", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Шатурскаго) odczytane niepewnie. W ostatniej kolumnie, przy dolnej linii wpisu, krótki nieczytelny dopisek."
+  },
+  {
+   "typ": "U",
+   "nr": "66",
+   "str": [34],
+   "margines": "Банасовъ",
+   "kolumny": ["12", "14."],
+   "tekst": ["Тысяча восем|сотъ восмдесятъ|втораго Года|Марта четыр|надцатого дня|въ Грудецкомъ|Римско Като|лическомъ При|ходскомъ Косте|лѣ окрещена|дѣвица Юзе|фа Кс. Викѣ|нтіемъ Жура|ковскимъ На|стоятелемъ|упомянутого|Костела съ со|вершеніемъ|всѣхъ обрядовъ|таинства", "Крестьянъ|Викѣнтого|и Домицели|съ Дедовой[?]|Банасовъ|законныхъ|супруговъ дочь|родившая|ся Марта|двѣнадца|того дня въ|с. Кремен|ной.", "Воспріем|никами бы|ли Кресть|янѣ Нико|лай Банасъ|съ Розаліею|Ивана Шен|деровскаго[?]"],
+   "data": "1882-03-12",
+   "data_aktu": "1882-03-14",
+   "miejsce": "Kremienna",
+   "osoby": [
+    ["dziecko", "Józefa", "Banas", "", "", "", ""],
+    ["ojciec", "Wincenty", "Banas", "", "", "włościanin", "Kremienna"],
+    ["matka", "Domicela", "Banas", "Dedowa", "", "włościanka", "Kremienna"],
+    ["chrzestny", "Mikołaj", "Banas", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Szenderowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Дедовой; forma podstawowa może brzmieć Ded lub Did) oraz nazwisko chrzestnej (Шендеровскаго; zakończenie niewyraźne) odczytane niepewnie. Przy chrzestnej brak czytelnego słowa „żona”; pokrewieństwo z Janem przyjęte według wzoru innych wpisów."
+  },
+  {
+   "typ": "U",
+   "nr": "67",
+   "str": [35],
+   "margines": "Янковскихъ",
+   "kolumny": ["12", "14."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ вто|раго Года Марта|четырнадцатого|дня въ Грудец|комъ Римско Ка|толическомъ|Приходскомъ|Костелѣ окре|щена дѣвица|Ѳекля Кс Ви|кѣнтіемъ Жу|раковскимъ|Настоятелемъ|упомянутого|Костела съ сове|ршеніемъ всѣхъ|обрядовъ таин|ства.", "б. Однодворцевъ|Іосифа и|Анны съ|Винницкой|Янковскихъ|законныхъ|супруговъ дочь|родившаяся|Марта двѣ|надцатого|дня въ М|Кузминѣ.", "Воспріем|никами бы|ли Однодвор|Викѣнтій|Сіольскій[?] съ|Ѳеклею Іо|сифа Стани|словскаго|женою."],
+   "data": "1882-03-12",
+   "data_aktu": "1882-03-14",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Tekla", "Jankowska", "", "", "", ""],
+    ["ojciec", "Józef", "Jankowski", "", "", "były jednodworzec", "Kuźmin"],
+    ["matka", "Anna", "Jankowska", "Winnicka", "", "była jednodworka", "Kuźmin"],
+    ["chrzestny", "Wincenty", "Siolski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Tekla", "Stanisłowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Сіольскій) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "68",
+   "str": [35],
+   "margines": "Личняровскихъ",
+   "kolumny": ["13.", "16"],
+   "tekst": ["Тысяча восем|сотъ восмдесятъ|втораго Года Мар|та шеснадцатого|дня въ Грудецкомъ|Римско Католи|ческомъ Приход|скомъ Костелѣ|окрещенъ мла|денецъ Іосифъ|Кс. Викѣнтіемъ|Жураковскимъ|Настоятелемъ|упомянутого|Костела съ совер|шеніемъ всѣхъ|обрядовъ таин|ства", "Крестьянъ|Подольской|Губер того|же уѣзда Гру|децкой Воло|сти Стани|слова и Ага|ты съ Мазу|ровой Лич|няровскихъ|законныхъ|супруговъ сынъ|родившійся|Марта три|надцатого|дня въ Ксендзо|в[?] Слободки", "Воспріем|никами бы|ли Кресть|янѣ Иванъ|Питухъ[?] съ|Юзефою|Воицѣха|Овсяка[?] же|ною."],
+   "data": "1882-03-13",
+   "data_aktu": "1882-03-16",
+   "miejsce": "Słobódka Księdzowa",
+   "osoby": [
+    ["dziecko", "Józef", "Liczniarowski", "", "", "", ""],
+    ["ojciec", "Stanisław", "Liczniarowski", "", "", "włościanin", "Słobódka Księdzowa"],
+    ["matka", "Agata", "Liczniarowska", "Mazur", "", "włościanka", "Słobódka Księdzowa"],
+    ["chrzestny", "Jan", "Pituch", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Owsiak", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwiska chrzestnych (Питухъ, Овсяка) oraz zapis nazwy miejscowości (Ксендзов… Слободки) odczytane niepewnie. Nazwisko panieńskie matki zapisane jako „Мазуровой”; forma podstawowa Mazur lub Mazurowa."
+  }
+ ],
+ "inne": ""
+}

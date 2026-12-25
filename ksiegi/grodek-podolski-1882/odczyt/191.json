@@ -1,0 +1,99 @@
+{
+ "strony": [191, 192],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "53",
+   "str": [191],
+   "margines": "Вилчевскихъ[?]",
+   "kolumny": ["15"],
+   "tekst": ["… втораго … Авгус|та пятнадцатого|… Грудецкомъ|… Кс. Викѣн|тій Жураковскій|Настоятель упомя|нутого Костела|… перваго|… восмаго …|пятнадцатого …|… Августа …", "Дворянъ двохъ именъ|Болеслава Іосифа|Вилчевскаго холо|ста лѣтъ двадцать|восми съ С. Кужиле|ва[?] Миньковецкаго|прихода съ Дворян|кою двохъ именъ Ма|ріею Анною Аб|гаревичъ дѣвицею|лѣтъ двадцать три|съ С. Олексинца Поль|наго Грудецкаго Костела|…", "Дворянъ Франца|и Рафалины[?] съ|Лубковской[?] Вил|чевскихъ …|… Дворянъ|Франца и Саломеи[?]|съ Пржесецкой[?] Аб|гаревичовъ|… Дворянъ|Михаилъ|Зѣленевскій[?]|Юліянъ Квят|ковскій|скаго|…"],
+   "data": "1882-08-15",
+   "data_aktu": "1882-08-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Bolesław Józef", "Wilczewski", "", "28 lat", "szlachcic, kawaler", "Kużelowa"],
+    ["panna młoda", "Maria Anna", "Abgarewicz", "", "23 lata", "szlachcianka, panna", "Oleksiniec Polny"],
+    ["ojciec pana młodego", "Franciszek", "Wilczewski", "", "", "szlachcic", ""],
+    ["matka pana młodego", "Rafalina", "Wilczewska", "Lubkowska", "", "szlachcianka", ""],
+    ["ojciec panny młodej", "Franciszek", "Abgarewicz", "", "", "szlachcic", ""],
+    ["matka panny młodej", "Salomea", "Abgarewicz", "Przesiecka", "", "szlachcianka", ""],
+    ["świadek", "Michał", "Zieleniewski", "", "", "szlachcic", ""],
+    ["świadek", "Julian", "Kwiatkowski", "", "", "szlachcic", ""]
+   ],
+   "uwagi": "Margines częściowo w zszyciu, odczyt niepewny. Wątpliwe odczyty: nazwiska panieńskie matek (Lubkowska, Przesiecka), imiona Rafalina i Salomea, świadek Zieleniewski, wieś Kużelowa (parafia Mińkowce). Pod świadkami osobno dopisane „скаго”, zapewne poprawka końcówki nazwiska."
+  },
+  {
+   "typ": "M",
+   "nr": "54",
+   "str": [191],
+   "margines": "Сагадиновъ",
+   "kolumny": ["5"],
+   "tekst": ["… втораго … Сентяб|ря пятаго|… Грудецкомъ|… Кс. Іоаннъ|Даргевичъ[?] Вика|рій упомянутого|костела.|… восмаго|… пятнадцатого …|двадцать втораго …|… Августа …", "Крестьянъ Ива|на Сагадина хо|лоста лѣтъ два|дцать пяти съ|крестьянкою|Розаліею Ноц|кою дѣвицею|лѣтъ шеснадца|ти обѣихъ съ М|Грудка упомяну|того костела.|…", "Кр Франца и|Юзефы съ Вы|шынскихъ[?] Сага|диновъ …|… крестьян|Антона и Ядви|ги съ Белской[?]|Ноцкихъ|… кресть|янъ Павла|Сагадина|Франца За|гурскаго|…"],
+   "data": "1882-09-05",
+   "data_aktu": "1882-09-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Sagadin", "", "25 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Rozalia", "Nocka", "", "16 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Franciszek", "Sagadin", "", "", "włościanin", ""],
+    ["matka pana młodego", "Józefa", "Sagadin", "Wyszyńska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Antoni", "Nocki", "", "", "włościanin", ""],
+    ["matka panny młodej", "Jadwiga", "Nocka", "Bielska", "", "włościanka", ""],
+    ["świadek", "Paweł", "Sagadin", "", "", "włościanin", ""],
+    ["świadek", "Franciszek", "Zagórski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Wątpliwe odczyty: nazwiska panieńskie matek (Wyszyńska, Bielska) oraz nazwisko wikarego (Dargiewicz)."
+  },
+  {
+   "typ": "M",
+   "nr": "55",
+   "str": [192],
+   "margines": "Сикорскихъ",
+   "kolumny": ["12."],
+   "tekst": ["… втораго … Сентяб|ря двинадцатого|… Грудецкомъ|… Кс. Викѣн|тій Жураковскій|Настоятель упо|мянутого Костела.|… пятаго|… восмаго …|двинадцатого …|… Сентября …", "б. Однодворцовъ|Ивана Сикор|скаго вдовца по|1му браку лѣтъ|пядесятъ седми|съ Юзефою Вру|левскою[?] вдовою|по 1му браку лѣтъ|тридцать пяти|обѣихъ съ М. Груд|ка упомянутого Ко|стела.|…", "Од: Петра и|Маріянны съ|Бандурской[?]|Сикорскихъ|… однодвор|Ивана и Маріян|ны съ Янкѣвичовъ[?]|Волянскихъ|… Однодвор|цовъ Іосифа|Орловскаго|Войцѣха|Сикорскаго|…"],
+   "data": "1882-09-12",
+   "data_aktu": "1882-09-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Sikorski", "", "57 lat", "jednodworzec, wdowiec", "Gródek"],
+    ["panna młoda", "Józefa", "Wrulewska", "Wolańska", "35 lat", "jednodworka, wdowa", "Gródek"],
+    ["ojciec pana młodego", "Piotr", "Sikorski", "", "", "jednodworzec", ""],
+    ["matka pana młodego", "Marianna", "Sikorska", "Bandurska", "", "", ""],
+    ["ojciec panny młodej", "Jan", "Wolański", "", "", "jednodworzec", ""],
+    ["matka panny młodej", "Marianna", "Wolańska", "Jankiewicz", "", "", ""],
+    ["świadek", "Józef", "Orłowski", "", "", "jednodworzec", ""],
+    ["świadek", "Wojciech", "Sikorski", "", "", "jednodworzec", ""]
+   ],
+   "uwagi": "Oboje owdowiali po pierwszym małżeństwie. Panna młoda zapisana pod nazwiskiem Врулевская (odczyt niepewny, może Wróblewska), zapewne po pierwszym mężu; jej rodzice to Wolańscy. Wątpliwe także nazwiska panieńskie matek (Bandurska, Jankiewicz)."
+  },
+  {
+   "typ": "M",
+   "nr": "56",
+   "str": [192],
+   "margines": "Терлецкихъ",
+   "kolumny": ["19."],
+   "tekst": ["… втораго … Сентяб|ря девятнадцатого|… Грудецкомъ|… Кс. Ви|кѣнтій Жураков|ски Настоятель у|помянутого Костела|… восмаго|… двинадцатого …|девятнадцатого …|… Сентября …", "Одставнаго Сал|дата Людовика|Терлецкаго холо|ста лѣтъ двадцать|седми съ С Караб|чіева[?] Тинѣнскаго|прихода съ Однодвор|Маріянною Фо|лютовскою[?] дѣвицею|лѣтъ двадцати съ|М. Купина Гру|децкаго Костела|…", "Однодворцовъ Ти|мофея и Людови|ки съ Войнаров|кой[?] Терлецкихъ|… однодвор|Франца и Роза|ліи съ Кропѣвни|цкой[?] Фолютовскихъ[?]|… Однодвор|цовъ Петра|Гляза[?] Пет|ра Яндреѣв|скаго[?]|…"],
+   "data": "1882-09-19",
+   "data_aktu": "1882-09-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Ludwik", "Terlecki", "", "27 lat", "żołnierz dymisjonowany, kawaler", "Karabczyjów"],
+    ["panna młoda", "Marianna", "Folutowska", "", "20 lat", "jednodworka, panna", "Kupin"],
+    ["ojciec pana młodego", "Tymoteusz", "Terlecki", "", "", "jednodworzec", ""],
+    ["matka pana młodego", "Ludwika", "Terlecka", "Wojnarowska", "", "", ""],
+    ["ojciec panny młodej", "Franciszek", "Folutowski", "", "", "jednodworzec", ""],
+    ["matka panny młodej", "Rozalia", "Folutowska", "Kropiwnicka", "", "", ""],
+    ["świadek", "Piotr", "Glaza", "", "", "jednodworzec", ""],
+    ["świadek", "Piotr", "Jandrzejewski", "", "", "jednodworzec", ""]
+   ],
+   "uwagi": "Wątpliwe odczyty: nazwisko panny młodej (Фолютовская, może Фолютавская), nazwiska panieńskie matek (Wojnarowska, Kropiwnicka), świadkowie Glaza (może Glaz) i Jandrzejewski, wieś Karabczyjów (parafia Tynna)."
+  }
+ ],
+ "inne": ""
+}

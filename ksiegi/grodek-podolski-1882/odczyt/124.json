@@ -1,0 +1,88 @@
+{
+ "strony": [124, 125],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "245",
+   "str": [124],
+   "margines": "Малиновскихъ",
+   "kolumny": ["5", "5"],
+   "tekst": ["Тысяча восем|сотъ восмдесятъ|втораго года|Октября пя|таго дня въ Гру|децкомъ Рим|ско Католичес|комъ Приход|комъ Костелѣ|окрещенъ Мла|денецъ Франц[?]|Кс Іоанномъ|Даргевичемъ[?] Ви|каріемъ упо|мянутого Ко|стела съ совер|шеніемъ всѣхъ|обрядовъ та|инства.", "Крестьянъ|Подолской|Губер то|гожъ уѣзда|Грудецкой|Волости|Войцѣха|и Маріянны|съ Якубов[?]|кои Мали|новскихъ|законныхъ|супруговъ|сынъ родив|шійся Октяб|ря пятаго|дня 1882 года|въ М. Грудкѣ", "Воспріем|никами|были Кре|стьянѣ|Иванъ Ма|линовскій|съ Екатери|ною Бене|дикта Чар|нѣцкаго же|ною.", "Гре[?]"],
+   "data": "1882-10-05",
+   "data_aktu": "1882-10-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Malinowski", "", "", "", ""],
+    ["ojciec", "Wojciech", "Malinowski", "", "", "włościanin", "Gródek"],
+    ["matka", "Marianna", "Malinowska", "Jakubow[?]", "", "włościanka", "Gródek"],
+    ["chrzestny", "Jan", "Malinowski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Czarniecka", "", "", "żona Benedykta", ""],
+    ["ksiądz", "Jan", "Dargiewicz[?]", "", "", "wikariusz", "Gródek"]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (zapis „съ Якубов[?]|кои”, może Jakubowska). Imię dziecka zapisane niewyraźnie na końcu wiersza, odczytane jako Franciszek. Nazwisko wikariusza niepewne. W kolumnie podpisów, przy linii między wpisami 245 i 246, krótki nieczytelny dopisek."
+  },
+  {
+   "typ": "U",
+   "nr": "246",
+   "str": [124],
+   "margines": "Мазуровъ",
+   "kolumny": ["4.", "7."],
+   "tekst": ["Тысяча восем|сотъ восмдесятъ|втораго года ок|тября седмаго|дня въ Грудецкомъ|Римско Като|лическомъ При|ходскомъ Косте|лѣ окрещена|дѣвица Ека|терина Кс.|Викѣнтіемъ|Жураковскимъ|Настояте|лемъ упомя|нутого Косте|ла съ соверше|ніемъ всѣхъ|обрядовъ та|инства.", "Крестьянъ|Карла и|Розаліи съ|Курковъ|Мазуровъ|законныхъ|супруговъ|дочь родив|шаяся Ок|тября чет|вертаго|дня въ Кин|дзовой[?] Сло|бодки.", "Воспріем|никами|были Кре|стьянѣ|Лука Стру|совскій съ|Екатери|ною Ива|на Шос|така же|ною.", ""],
+   "data": "1882-10-04",
+   "data_aktu": "1882-10-07",
+   "miejsce": "Kindzowa Słobodka[?]",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Mazur", "", "", "", "Kindzowa Słobodka[?]"],
+    ["ojciec", "Karol", "Mazur", "", "", "włościanin", "Kindzowa Słobodka[?]"],
+    ["matka", "Rozalia", "Mazur", "Kurek[?]", "", "włościanka", "Kindzowa Słobodka[?]"],
+    ["chrzestny", "Łukasz", "Strusowski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Szostak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki zapisane w dopełniaczu „съ Курковъ”; forma podstawowa niepewna (Kurek lub Kurka). Nazwa miejscowości niepewna: „Кин|дзовой Сло|бодки”."
+  },
+  {
+   "typ": "U",
+   "nr": "247",
+   "str": [125],
+   "margines": "Гымоновъ[?]",
+   "kolumny": ["7.", "7."],
+   "tekst": ["Тысяча восем|сотъ восмде|сятъ втораго|года Октября|седмаго дня въ|Грудецкомъ|Римско Като|лическомъ При|ходскомъ Косте|лѣ окрещена|дѣвица Фра|нцишка Кс|Викѣнті|емъ Жураков|скимъ Насто|ятелемъ упо|мянутого Ко|стела съ совер|шеніемъ всѣхъ|обрядовъ таин|ства.", "Крестьянъ|Шымона|и Ѳекли|съ Белской|Гымоновъ[?]|законныхъ|супруговъ|дочь родив|шаяся ок|тября|седмаго|дня въ Д|Новосіол|ки.", "Воспріем|никами|были Сал|датъ Ка|зимиръ|Белскій|съ Анною|Станисла|ва Белскаго|женою.", ""],
+   "data": "1882-10-07",
+   "data_aktu": "1882-10-07",
+   "miejsce": "Nowosiółki",
+   "osoby": [
+    ["dziecko", "Franciszka", "Gymon[?]", "", "", "", "Nowosiółki"],
+    ["ojciec", "Szymon", "Gymon[?]", "", "", "włościanin", "Nowosiółki"],
+    ["matka", "Tekla", "Gymon[?]", "Belska", "", "włościanka", "Nowosiółki"],
+    ["chrzestny", "Kazimierz", "Belski", "", "", "żołnierz", ""],
+    ["chrzestna", "Anna", "Belska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie i w kolumnie rodziców odczytane jako „Гымоновъ”, pierwsze litery niejasne (możliwe też Tymon)."
+  },
+  {
+   "typ": "U",
+   "nr": "248",
+   "str": [125],
+   "margines": "Копацяковъ[?]",
+   "kolumny": ["7.", "8."],
+   "tekst": ["Тысяча восем|сотъ восмде|сятъ втораго|года Октября|восмаго дня въ|Грудецкомъ|Римско Като|лическомъ При|ходскомъ Ко|стелѣ окре|щенъ Младе|нецъ Мате|ушъ. Кс. Ви|кѣнтіемъ Жу|раковскимъ|Настоятелемъ|упомянутого|Костела съ со|вершеніемъ|всѣхъ обрядовъ|таинства.", "Побилет|наго Салда|та Подоль|ской Губер|того же у|ѣзда Грудец|кой Волости|Ивана и|Маріянны съ|Крочаковъ[?]|Копацяковъ[?]|законныхъ|супруговъ|сынъ, родив|шійся октя|бря седмаго|дня 1882 года|въ Д Людви|полѣ.", "Воспріем|никами|были Кре|стьянѣ|Томашъ|Денсюкъ[?]|съ Юзефою|Мартина|Левандов|скаго женою.", ""],
+   "data": "1882-10-07",
+   "data_aktu": "1882-10-08",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Mateusz", "Kopaciak[?]", "", "", "", "Ludwipol"],
+    ["ojciec", "Jan", "Kopaciak[?]", "", "", "żołnierz urlopowany", "Ludwipol"],
+    ["matka", "Marianna", "Kopaciak[?]", "Kroczak[?]", "", "", "Ludwipol"],
+    ["chrzestny", "Tomasz", "Densiuk[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Lewandowska", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: środkowe litery niejasne na marginesie i w kolumnie rodziców (Kopaciak lub Kopyciak). Niepewne także nazwisko panieńskie matki i nazwisko chrzestnego."
+  }
+ ],
+ "inne": ""
+}

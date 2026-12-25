@@ -1,0 +1,87 @@
+{
+ "strony": [44, 45],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "85",
+   "str": [44],
+   "margines": "Багвенскихъ",
+   "kolumny": ["27", "30."],
+   "tekst": ["Тысяча восемсотъ|восемдесять|втораго Года|Марта тридца|того дня въ Гру|децкомъ Римско|Католическомъ|Приходскомъ|Костелѣ окре|щена дѣвица|Емилія Кс. Іо|анномъ Дарге|вичемъ Вика|ріемъ упомяну|того костела|съ совершеніемъ|всѣхъ обрядовъ|таинства", "б. однодвор|Михаила|и Маріяны|съ Горецкой|Багвенскихъ|законныхъ|супруговъ|доч., родив|шаяся Мар|та двадцать|седмаго дня|въ с Олек|синцу Под|лесномъ", "Воспріем|никами бы|ли однодвор|цы Яковъ|Зѣлинскій|съ Франци|шкою Мар|тина Го|рецкаго же|ною."],
+   "data": "1882-03-27",
+   "data_aktu": "1882-03-30",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Emilia", "Bagwieńska", "", "", "", ""],
+    ["ojciec", "Michał", "Bagwieński", "", "", "jednodworzec", ""],
+    ["matka", "Marianna", "Bagwieńska", "Gorecka", "", "", ""],
+    ["chrzestny", "Jakub", "Zieliński", "", "", "jednodworzec", ""],
+    ["chrzestna", "Franciszka", "Gorecka", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Ojciec zapisany jako były jednodworzec (б. однодвор). Chrzcił wikariusz ks. Jan Dargiewicz."
+  },
+  {
+   "typ": "U",
+   "nr": "86",
+   "str": [44],
+   "margines": "Кострвицкихъ[?]",
+   "kolumny": ["31.", "31."],
+   "tekst": ["Тысяча восем|сотъ восемдесятъ|втораго Года|Марта тридцать|перваго дня въ|Грудецкомъ Римс|кокатолическомъ|Приходскомъ Ко|стелѣ окрещенъ|Младенецъ Юл|ліанъ[?] Кс. Іоанномъ|Даргевичемъ|Викаріемъ упо|мянутого кос|тела съ совер|шеніемъ всѣхъ|обрядовъ таин|ства", "б однодворцевъ|Подольской|Губер. того|же уѣзда Гру|децкой Волос|ти Людови|ка и Павли|ны съ Би|нѣцкой[?] Ко|стрвицкихъ[?]|законныхъ|супруговъ|сынъ, родив|шійся Марта|тридцать|перваго дня|въ М. Груд|кѣ.", "Воспріем|никами бы|ли Крестья|нѣ Степанъ|Бильвекъ[?] съ|Юліею|Викѣнтого|Пташника|женою."],
+   "data": "1882-03-31",
+   "data_aktu": "1882-03-31",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julian", "Kostrwicki[?]", "", "", "", ""],
+    ["ojciec", "Ludwik", "Kostrwicki[?]", "", "", "jednodworzec", "gmina Gródek"],
+    ["matka", "Paulina", "Kostrwicka[?]", "Biniecka[?]", "", "", ""],
+    ["chrzestny", "Szczepan", "Bilwek[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Ptasznik", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Rodzice zapisani jako byli jednodworcy (б однодворцевъ). Niepewny odczyt nazwiska dziecka i rodziców (Кострвицкихъ, możliwe też Kostrzycki lub Kostrowicki), nazwiska panieńskiego matki oraz nazwiska chrzestnego. Chrzcił wikariusz ks. Jan Dargiewicz."
+  },
+  {
+   "typ": "U",
+   "nr": "87",
+   "str": [45],
+   "margines": "Горецкихъ",
+   "kolumny": ["Мар. 27", "1."],
+   "tekst": ["Тысяча восемсотъ|восемдесять вто|раго Года Апри|ля перваго дня|въ Грудецкомъ|Римско Католи|ческомъ приходс|комъ Костелѣ|окрещена дѣвица|Емилія Кс. Іо|анномъ Дарге|вичемъ Викарі|мъ упомянутои|Костела съ совер|шеніемъ всѣхъ|обрядовъ таинства", "б. однодворцевъ|Франца и|Каролины|съ Рацибо|ровинской[?]|Горецкихъ|законныхъ|супруговъ|дочь родив|шаяся Марта|двадцать|седмаго дня|въ с Олек|синцу Под|лесномъ", "Воспріемни|ками были|однодворцы|Андрей Жу|ковскій съ|Маріянною|Ивана Тех|мохи[?] женою."],
+   "data": "1882-03-27",
+   "data_aktu": "1882-04-01",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Emilia", "Gorecka", "", "", "", ""],
+    ["ojciec", "Franciszek", "Gorecki", "", "", "jednodworzec", ""],
+    ["matka", "Karolina", "Gorecka", "Raciborowińska[?]", "", "", ""],
+    ["chrzestny", "Andrzej", "Żukowski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Marianna", "Techmocha[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Rodzice zapisani jako byli jednodworcy (б. однодворцевъ). Niepewny odczyt nazwiska panieńskiego matki (możliwe Raciborowska lub Raciborzyńska; w środku słowa poprawka) i nazwiska chrzestnej. Chrzcił wikariusz ks. Jan Dargiewicz."
+  },
+  {
+   "typ": "U",
+   "nr": "88",
+   "str": [45],
+   "margines": "Блашковъ",
+   "kolumny": ["Мар. 30", "4."],
+   "tekst": ["Тысяча восем|сотъ восемде|сятъ втораго|Года Апрѣля|четьвертаго дня|въ Грудецкомъ|Римско Като|лическомъ при|ходскомъ косте|лѣ окрещенъ|Младенецъ Іо|сифъ К. Викѣн|тіемъ Жура|ковскимъ На|стоятелемъ|упомянутаго|костела съ со|вершеніемъ всѣхъ|обрядовъ та|инства.", "Крестьянъ|Подолской|Губерніи то|го же уѣзда|Кутыньской[?]|Волости —|Ивана и|Екатерины|съ Мазуро|вой Блаш|ковъ закон|ныхъ супру|говъ сынъ ро|дившійся|Марта три|дцатого дня|въ с Зава|динцахъ", "Воспріем|никами бы|ли Крестья|нѣ Францъ|Мазуръ съ|съ Малгоржа|тою Стра|хуляковою[?]|дѣвицею."],
+   "data": "1882-03-30",
+   "data_aktu": "1882-04-04",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Józef", "Błaszków", "", "", "", ""],
+    ["ojciec", "Jan", "Błaszków", "", "", "włościanin", "gmina Kutyń[?]"],
+    ["matka", "Katarzyna", "Błaszków", "Mazur", "", "włościanka", ""],
+    ["chrzestny", "Franciszek", "Mazur", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Strachulak[?]", "", "", "panna", ""]
+   ],
+   "uwagi": "Forma nazwiska dziecka może odpowiadać polskiemu Błaszków lub Błaszko. Niepewny odczyt nazwiska chrzestnej i nazwy gminy. Słowo „съ” zapisane dwukrotnie w kolumnie chrzestnych. Chrzcił proboszcz ks. Wincenty Żurakowski."
+  }
+ ],
+ "inne": ""
+}

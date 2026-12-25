@@ -1,0 +1,99 @@
+{
+ "strony": [185, 186],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "41",
+   "str": [185],
+   "margines": "Малецкихъ",
+   "kolumny": ["30"],
+   "tekst": ["… втораго … Мая | тридцатого | … Грудецкомъ | … Кс Іоаннъ | Даргевичъ Вика | рій упомянутого | костела | … девятого | … шеснадцатого … | двадцать четвертого … | … Мая. …", "Крестьянъ Ива | на Малецкаго | холоста лѣтъ двад | цать четирохъ | съ Крестьянкою | Домицелею Га | новою дѣвицею | лѣтъ восмнадца | ти обѣихъ съ М. | Грудка тогодже[?] | костела. | …", "Кр Шымона и | Маріянны съ Пас | тернаковъ Ма | лецкихъ | … Кресть | Петра и Агни | шки съ Улашки[?] | вичовъ Гановъ | … Кресть | янъ Григорія | Малецкаго | Собестіяна | Роговскаго | Копія[?] | …"],
+   "data": "1882-05-30",
+   "data_aktu": "1882-05-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Malecki", "", "24 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Domicela", "Gan", "", "18 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Szymon", "Malecki", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Malecka", "Pasternak", "", "", ""],
+    ["ojciec panny młodej", "Piotr", "Gan", "", "", "włościanin", ""],
+    ["matka panny młodej", "Agnieszka", "Gan", "Ułaszkiewicz", "", "", ""],
+    ["świadek", "Grzegorz", "Malecki", "", "", "włościanin", ""],
+    ["świadek", "Sebastian", "Rogowski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Nazwisko panny młodej (Ган-) i nazwisko panieńskie jej matki (Улашкивичовъ) – odczyt niepewny. Pod świadkami dopisane jedno słowo, odczyt niepewny (Копія?)."
+  },
+  {
+   "typ": "M",
+   "nr": "42",
+   "str": [185],
+   "margines": "Калиствянскихъ[?]",
+   "kolumny": ["30"],
+   "tekst": ["… втораго … Мая | тридцатого | … Грудецкомъ | … Кс. Ви | кѣнтій Жураков | скій Настоятель | упомянутого костела. | … шеснадцатого | … 23 … | двадцать седмаго … | … Мая. …", "Одставнаго Сол | дата Войцѣха | Калиствянскаго[?] | холоста лѣтъ три | дцать пяти съ | Австрійскою под | даною Анною | Пелля[?] дѣвицею | лѣтъ двадцать че | тирохъ обѣихъ съ | С. Скипче упомяну | того костела. | …", "Однодворцовъ Фра | нца и Людовики | съ Томашевскихъ[?] | Калиствянскихъ[?] | … Австр под. | Антона и Екате | рины Пелліовъ[?] | … Однод | ворцовъ Ви | кѣнтого Об | рамскаго[?] Іо | сифа Кали | ствянскаго[?]. | …"],
+   "data": "1882-05-30",
+   "data_aktu": "1882-05-30",
+   "miejsce": "Skipcze",
+   "osoby": [
+    ["pan młody", "Wojciech", "Kalistwiański", "", "35 lat", "żołnierz dymisjonowany, kawaler", "Skipcze"],
+    ["panna młoda", "Anna", "Pella", "", "24 lata", "poddana austriacka, panna", "Skipcze"],
+    ["ojciec pana młodego", "Franciszek", "Kalistwiański", "", "", "jednodworzec", ""],
+    ["matka pana młodego", "Ludwika", "Kalistwiańska", "Tomaszewska", "", "", ""],
+    ["ojciec panny młodej", "Antoni", "Pella", "", "", "poddany austriacki", ""],
+    ["matka panny młodej", "Katarzyna", "Pella", "", "", "", ""],
+    ["świadek", "Wincenty", "Obramski", "", "", "jednodworzec", ""],
+    ["świadek", "Józef", "Kalistwiański", "", "", "jednodworzec", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko pana młodego (Калиствянскій lub Калиственскій), nazwisko panny młodej (Пелля / Пелліовъ), nazwisko świadka Obramskiego oraz nazwisko panieńskie matki pana młodego. Nazwiska panieńskiego matki panny młodej nie podano."
+  },
+  {
+   "typ": "M",
+   "nr": "43",
+   "str": [186],
+   "margines": "Залуцкихъ",
+   "kolumny": ["6"],
+   "tekst": ["… втораго … Іюня | шестого | … Грудецкомъ | … Кс Іоаннъ | Даргевичъ Викарій | упомянутого Косте | ла. | … девятого | … шеснадцатого … | двадцать третяго … | … Мая. …", "Крестьянъ Стани | слава Залуцкаго | холоста лѣтъ двад | цати съ Крестьян | кою Маріянною | Шостаковою дѣ | вицею лѣтъ восм | надцати обѣихъ | съ М Грудка | упомянутого Ко | стела. | …", "Кр Лукаша и | Францишки съ | Музыковъ Залуц | кихъ … | … Крестья | Каспра и Фран | цишки съ Зѣмбиц | кои[?] Шостаковъ | … Кресть | янъ Войцѣха | Буртака[?] Ве | недикта Зѣм | бицкаго | …"],
+   "data": "1882-06-06",
+   "data_aktu": "1882-06-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Stanisław", "Załucki", "", "20 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Marianna", "Szostak", "", "18 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Łukasz", "Załucki", "", "", "włościanin", ""],
+    ["matka pana młodego", "Franciszka", "Załucka", "Muzyka", "", "", ""],
+    ["ojciec panny młodej", "Kasper", "Szostak", "", "", "włościanin", ""],
+    ["matka panny młodej", "Franciszka", "Szostak", "Ziembicka", "", "", ""],
+    ["świadek", "Wojciech", "Burtak", "", "", "włościanin", ""],
+    ["świadek", "Benedykt", "Ziembicki", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Nazwisko świadka Буртака – odczyt niepewny."
+  },
+  {
+   "typ": "M",
+   "nr": "44",
+   "str": [186],
+   "margines": "Веселовскихъ",
+   "kolumny": ["13."],
+   "tekst": ["… втораго … Іюня | тринадцатого | … Грудецкомъ | … Кс Іоаннъ | Даргевичъ Викарій | упомянутого Кос | тела. | … 30 Мая | … шестаго … | тринадцатого … | … Іюня. …", "б. Однодворцовъ Іо | сифа Веселовска | го холоста лѣтъ | двадцать трохъ | съ Однодворкою Мар | іянною Сѣлскою | дѣвицею лѣтъ | двадцати обѣихъ | съ М Кузмина | упомянутого Косте | ла. | …", "Од. Ивана и Ю | ліи съ Щеснѣви[?] | човъ Веселовскихъ | … Однодвор | Франца и Анны | съ Лозиньскои[?] Сѣль | скихъ | … Однодвор | цовъ Ивана Ян | ковскаго Ми | хаила Сѣль | скаго. | …"],
+   "data": "1882-06-13",
+   "data_aktu": "1882-06-13",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["pan młody", "Józef", "Wesołowski", "", "23 lata", "były jednodworzec, kawaler", "Kuźmin"],
+    ["panna młoda", "Marianna", "Sielska", "", "20 lat", "jednodworka, panna", "Kuźmin"],
+    ["ojciec pana młodego", "Jan", "Wesołowski", "", "", "jednodworzec", ""],
+    ["matka pana młodego", "Julia", "Wesołowska", "Szczęśniewicz", "", "", ""],
+    ["ojciec panny młodej", "Franciszek", "Sielski", "", "", "jednodworzec", ""],
+    ["matka panny młodej", "Anna", "Sielska", "Łozińska", "", "", ""],
+    ["świadek", "Jan", "Jankowski", "", "", "jednodworzec", ""],
+    ["świadek", "Michał", "Sielski", "", "", "jednodworzec", ""]
+   ],
+   "uwagi": "Nazwiska panieńskie matek (Щеснѣвичовъ, Лозиньскои) – odczyt niepewny. Nazwisko panny młodej zapisane jako Сѣлскою, jej rodziców i świadka jako Сѣльскихъ, Сѣльскаго."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,147 @@
+{
+ "strony": [239, 240],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "131",
+   "str": [239],
+   "margines": "Банасовъ",
+   "kolumny": ["4.", "32"],
+   "tekst": ["Тысяча восемсотъ|восмдесять вто|раго Года Августа|четвертаго дня|въ с Кременои|умерла Екате|рина съ Столяровъ|отъ родовъ была|приобщена Св|таинами.", "Крестьянка|имѣла отроду|тридцать два|года прихо|жанка Грудец|каго Костела|Оставила Му|жа Николая|Банаса и сы|на Іосифа", "Тѣло ее Похо|ронилъ Насто|ятель Грудец|каго Костела|Кс. Викентій|Жураковскій|Августа шес|таго дня на Гру|децкомъ приход|скомъ кладбищѣ"],
+   "data": "1882-08-04",
+   "data_aktu": "1882-08-06",
+   "miejsce": "Kremenna",
+   "osoby": [
+    ["zmarły", "Katarzyna", "Banas", "Stolar", "32 lata", "włościanka", "Kremenna"],
+    ["mąż", "Mikołaj", "Banas", "", "", "", ""],
+    ["syn", "Józef", "Banas", "", "", "", ""]
+   ],
+   "uwagi": "Przyczyna śmierci: poród. Na marginesie „Банасовъ”, w tekście „Банаса”. Nazwisko panieńskie zapisane „съ Столяровъ” (Stolar lub Stolarów). Końce wierszy ostatniej kolumny częściowo zasłonięte przy grzbiecie."
+  },
+  {
+   "typ": "Z",
+   "nr": "132",
+   "str": [239],
+   "margines": "Гульковъ",
+   "kolumny": ["4.", "20"],
+   "tekst": ["Тысяча восемсотъ|восмдесять вто|раго Года Августа|четвертаго дня|въ Ксендзвои[?] Сло|бодки умеръ Гри|горіи отъ воспа|ленія былъ при|общенъ Св таинами", "Одставного|Солдата Яко|ва и Маріянны|съ Гѣровъ[?] Гуль|ковъ законныхъ|супруговъ сынъ|имѣлъ отро|ду двадцать|лѣтъ", "Тѣло его Похо|ронилъ Насто|ятель упомя|нутого Костела|К. Викѣнтій|Жураковскій|Августа шес|таго дня на Гру|децкомъ приход|скомъ кладбищѣ"],
+   "data": "1882-08-04",
+   "data_aktu": "1882-08-06",
+   "miejsce": "Słobódka Księża",
+   "osoby": [
+    ["zmarły", "Grzegorz", "Gulko", "", "20 lat", "", "Słobódka Księża"],
+    ["ojciec", "Jakub", "Gulko", "", "", "żołnierz dymisjonowany", ""],
+    ["matka", "Marianna", "Gulko", "Gier", "", "", ""]
+   ],
+   "uwagi": "Przyczyna śmierci: zapalenie. Nazwisko zapisane „Гульковъ”; forma podstawowa może brzmieć Gulko lub Gulka. Nazwisko panieńskie matki („съ Гѣровъ”) i nazwa miejscowości („Ксендзвои Слободки”) – odczyt niepewny. Końce wierszy ostatniej kolumny częściowo zasłonięte przy grzbiecie."
+  },
+  {
+   "typ": "Z",
+   "nr": "133",
+   "str": [239],
+   "margines": "Генсіоровскій",
+   "kolumny": ["4.", "Мцов 6"],
+   "tekst": ["Тысяча восемсотъ|восмдесять вто|раго Года Августа|четвертаго дня|въ М. Грудкѣ умер|ла дѣвица Юлія|отъ холеры", "Побилетного|Солдата Кази|мира и Мар|іянны съ Беца|ліовъ[?] Генсіо|ровскихъ за|конныхъ супруговъ|дочь имѣла отъ|роду шесть мцовъ", "Тѣло ее Похоро|нилъ Викарій|упомянутои Ко|стела Кс. Іоаннъ|Даргевичъ Ав|густа шестаго|дня на Грудец|комъ приходском|кладбищѣ."],
+   "data": "1882-08-04",
+   "data_aktu": "1882-08-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Julia", "Gensiorowska", "", "6 miesięcy", "panna", "Gródek"],
+    ["ojciec", "Kazimierz", "Gensiorowski", "", "", "żołnierz urlopowany", ""],
+    ["matka", "Marianna", "Gensiorowska", "Becal", "", "", ""]
+   ],
+   "uwagi": "Przyczyna śmierci: cholera. Nazwisko panieńskie matki („съ Бецаліовъ”) – odczyt niepewny. Końce wierszy ostatniej kolumny częściowo zasłonięte przy grzbiecie."
+  },
+  {
+   "typ": "Z",
+   "nr": "134",
+   "str": [239],
+   "margines": "Швымонюковъ[?]",
+   "kolumny": ["6", "21."],
+   "tekst": ["Тысяча восемсотъ|восмдесять втора|го Года Августа|шестаго дня въ|с Жищинцахъ|умеръ Францъ|отъ чиходки[?] былъ|приобщенъ Св|таинами.", "Крестьянъ Іо|сифа и Агнѣ|шки съ Зинко|скои[?] Швымоню|ковъ[?] законныхъ|супруговъ сынъ|имѣлъ отроду|двадцать одинъ|годъ", "Тѣло его Похо|ронилъ Викарій|упомянутои Ко|стела Кс Іоаннъ|Даргевич Авгу|ста восмаго|дня на Грудец|комъ приходс|комъ кладбищѣ"],
+   "data": "1882-08-06",
+   "data_aktu": "1882-08-08",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Franciszek", "Szwymoniuk", "", "21 lat", "włościanin", "Żyszczyńce"],
+    ["ojciec", "Józef", "Szwymoniuk", "", "", "włościanin", ""],
+    ["matka", "Agnieszka", "Szwymoniuk", "Zinkoska", "", "włościanka", ""]
+   ],
+   "uwagi": "Przyczyna śmierci: suchoty (zapis „чиходки”, odczyt niepewny). Nazwisko – odczyt niepewny: Швымонюковъ lub Шымонюковъ (Szymoniuk). Nazwisko panieńskie matki zapisane „съ Зинкоскои”, odczyt niepewny (może Zinkowska). Dziury w karcie i końce wierszy ostatniej kolumny częściowo zasłonięte."
+  },
+  {
+   "typ": "Z",
+   "nr": "135",
+   "str": [240],
+   "margines": "Кльцовъ[?]",
+   "kolumny": ["6", "4."],
+   "tekst": ["Тысяча восемсотъ|восмдесять втораго|Года Августа шес|таго дня въ с Олек|синцу Подлѣскомъ|умеръ младенец|Францъ отъ|дефтерика", "Иностранцовъ|Австрійский|Карла и Ан|ны съ Кридна|новскои[?] Кл|ьцовъ[?] законныхъ|супруговъ сынъ|имѣлъ отроду|четыре Года", "Тѣло его Похо|ронилъ Вика|рій упомяну|того Костела|Кс. Іоаннъ Дар|гевичъ Августа|восмаго дня|на Грудецкомъ|приходскомъ|кладбищѣ."],
+   "data": "1882-08-06",
+   "data_aktu": "1882-08-08",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["zmarły", "Franciszek", "Klc", "", "4 lata", "", "Oleksiniec Podleśny"],
+    ["ojciec", "Karol", "Klc", "", "", "poddany austriacki", ""],
+    ["matka", "Anna", "Klc", "Kridnanowska", "", "poddana austriacka", ""]
+   ],
+   "uwagi": "Przyczyna śmierci: dyfteryt. Nazwisko bardzo niepewne: na marginesie „Кльцовъ” lub „Кѣцовъ”, w tekście „Кльцовъ” lub „Кѣцовъ” (Klc, Kiec?). Nazwisko panieńskie matki („съ Криднановскои”) – odczyt niepewny."
+  },
+  {
+   "typ": "Z",
+   "nr": "136",
+   "str": [240],
+   "margines": "Пшонковъ",
+   "kolumny": ["6", "1."],
+   "tekst": ["Тысяча восемсотъ|восмдесять вто|раго Года Августа|шестаго дня въ|с Чарныводахъ|умеръ младенецъ|Иванъ отъ каш|ля", "Крестьянъ|Ивана и Роза|ліи съ Копы|цяковъ[?] Пшон|ковъ законныхъ|супруговъ сынъ|имѣлъ отроду|одинъ Годъ", "Тѣло его Похо|ронилъ Вика|рій упомяну|того Костела|Кс Іоаннъ Дар|гевичъ Августа|восмаго дня|на Грудецкомъ|приходскомъ кла|дбищѣ. Ксенд[?] [...]"],
+   "data": "1882-08-06",
+   "data_aktu": "1882-08-08",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["zmarły", "Jan", "Pszonka", "", "1 rok", "włościanin", "Czarnowody"],
+    ["ojciec", "Jan", "Pszonka", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Pszonka", "Kopyciak", "", "włościanka", ""]
+   ],
+   "uwagi": "Przyczyna śmierci: kaszel. Nazwisko zapisane „Пшонковъ”; forma podstawowa może brzmieć Pszonka lub Pszonko. Nazwisko panieńskie matki („съ Копыцяковъ”) – odczyt niepewny. Na końcu ostatniej kolumny dopisek nieczytelny."
+  },
+  {
+   "typ": "Z",
+   "nr": "137",
+   "str": [240],
+   "margines": "Слободзяновъ",
+   "kolumny": ["8.", "1."],
+   "tekst": ["Тысяча восемсотъ|восмдесять вто|раго Года Августа|восмаго дня въ|М. Грудкѣ умеръ|младенецъ Иванъ|отъ холеры", "Побилетного|Салдата Габ|ріеля и Іюзе|фы съ Цѣсель|скои[?] Слободзя|новъ законныхъ|супруговъ сынъ|имѣлъ отроду|одинъ годъ.", "Тѣло его Похо|ронилъ Викарій|упомянутого|Костела Кс|Іоаннъ Дарге|вичъ Августа|десятого дня|на Грудецкомъ|приходскомъ|кладбищѣ"],
+   "data": "1882-08-08",
+   "data_aktu": "1882-08-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Jan", "Słobodzian", "", "1 rok", "", "Gródek"],
+    ["ojciec", "Gabriel", "Słobodzian", "", "", "żołnierz urlopowany", ""],
+    ["matka", "Józefa", "Słobodzian", "Ciesielska", "", "", ""]
+   ],
+   "uwagi": "Przyczyna śmierci: cholera. Nazwisko panieńskie matki („съ Цѣсельскои”) – odczyt niepewny."
+  },
+  {
+   "typ": "Z",
+   "nr": "138",
+   "str": [240],
+   "margines": "Шаварскій",
+   "kolumny": ["8.", "Мцов 4."],
+   "tekst": ["Тысяча восемсотъ|восмдесять втораго|Года Августа восма|го дня въ с Кременой|умеръ младенецъ|Іосифъ отъ воспа|ленія", "Крестьянъ Іо|сифа и Фран|цишки съ Де|довои[?] Шавар|скихъ законныхъ|супруговъ сынъ|имѣлъ отроду|четыре мѣсяца", "Тѣло его Похоро|нилъ Викарій у|помянутои Ко|стела Кс Іоаннъ|Даргевичъ Августа|десятого дня на|Грудецкомъ приход|скомъ кладбищѣ"],
+   "data": "1882-08-08",
+   "data_aktu": "1882-08-10",
+   "miejsce": "Kremenna",
+   "osoby": [
+    ["zmarły", "Józef", "Szawarski", "", "4 miesiące", "włościanin", "Kremenna"],
+    ["ojciec", "Józef", "Szawarski", "", "", "włościanin", ""],
+    ["matka", "Franciszka", "Szawarska", "Dedowa", "", "włościanka", ""]
+   ],
+   "uwagi": "Przyczyna śmierci: zapalenie. Nazwisko panieńskie matki („съ Дедовои”) – odczyt niepewny. Końcówka nazwiska na marginesie niewyraźna (Шаварскій lub Шаварскихъ)."
+  }
+ ],
+ "inne": ""
+}

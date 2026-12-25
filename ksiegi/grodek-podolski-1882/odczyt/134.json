@@ -1,0 +1,89 @@
+{
+ "strony": [134, 135],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "265",
+   "str": [134],
+   "margines": "Рогульскихъ",
+   "kolumny": ["20", "24"],
+   "tekst": ["Тысяча восем|сотъ восмдесятъ|втораго года|Октября двад|цать четвер|таго дня въ Гру|децкомъ Римс|ко Католичес|комъ Приходс|комъ Костелѣ|окрещена дѣ|вица Ганора|та Кс. Викен|тіемъ Жураков|скимъ Насто|ятелемъ упо|мянутого Ко|стела съ совер|шеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ|Павла и|Маріянны|съ Михаль|ской Рогу|льскихъ|законныхъ|супруговъ|дочь родив|шаяся Ок|тября два|дцатого|дня въ С.|Яромир|кѣ", "Воспріем|никами|были Кре|стьянѣ|Варѳоло|мей Нико|лаевъ[?] съ|францишк[?]|кого[?] Сте|пана Ква|сницкаго[?]|женою.", ""],
+   "data": "1882-10-20",
+   "data_aktu": "1882-10-24",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Honorata", "Rogulska", "", "", "", ""],
+    ["ojciec", "Paweł", "Rogulski", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Rogulska", "Michalska", "", "włościanka", ""],
+    ["chrzestny", "Bartłomiej", "Nikołajew", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Kwaśnicka", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Imię dziecka zapisane „Ганората” (Honorata). Niepewne odczytanie nazwisk chrzestnych: „Николаевъ” i „Квасницкаго”."
+  },
+  {
+   "typ": "U",
+   "nr": "266",
+   "str": [134],
+   "margines": "Сивцовъ",
+   "kolumny": ["22", "25"],
+   "tekst": ["Тысяча восем|сотъ восмде|сятъ втораго|года Октября|двадцать пя|таго дня въ Гру|децкомъ Римс|ко Католичес|комъ Приходс|комъ Костелѣ|окрещена дѣ|вица Екате|рина Кс. Ви|кѣнтіемъ|Жураковскимъ|Настоятелемъ|упомянутого|Костела съ совер|шеніемъ всѣхъ|обрядовъ таин|ства.", "Крестьянъ|Антона|и Маріян|ны съ Лен|говъ[?] Сив|цовъ зако|нныхъ супру|говъ дочь ро|дившаяся|Октября|двадцать|втораго|дня въ М.|Грудкѣ", "Воспріем|никами бы|ли Кресть|янѣ Павло|Пташникъ|съ Юліею|Іосифа|Ленчидис[?]|ного[?]", "[...]"],
+   "data": "1882-10-22",
+   "data_aktu": "1882-10-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Siwiec", "", "", "", ""],
+    ["ojciec", "Antoni", "Siwiec", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Siwiec", "Leng", "", "włościanka", ""],
+    ["chrzestny", "Paweł", "Ptasznik", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Lenczyd[?]", "", "", "żona Józefa[?]", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki („Ленговъ”) i nazwisko chrzestnej („Ленчидис|ного”) odczytane niepewnie; koniec zapisu chrzestnej może zawierać słowo „женою”. Forma podstawowa nazwiska rodziny (Siwiec) odtworzona z dopełniacza „Сивцовъ”. W ostatniej kolumnie nieczytelny krótki znak lub dopisek; na marginesie znak ołówkiem."
+  },
+  {
+   "typ": "U",
+   "nr": "267",
+   "str": [135],
+   "margines": "Олеяржовъ",
+   "kolumny": ["26", "26"],
+   "tekst": ["Тысяча восем|сотъ восмде|сятъ втораго|года Октября|двадцать шес|таго дня въ Гру|децкомъ Римс|ко Католичес|комъ Приход|скомъ Косте|лѣ окрещенъ|младенецъ|Иванъ Кс.|Іоанномъ|Доргевичемъ[?]|Викаріемъ у|помянутого Ко|стела съ совер|шеніемъ всѣхъ|обрядовъ таин|ства", "Крестянъ|Подолской|Губер того|же уѣзда|Грудецкой|Волости|Томаша|и Малгоржа|ты съ Ояр-[?]|ровской[?]|Олеяржовъ|законныхъ|супруговъ|сынъ родив|шійся октя|бря двад|цать шестаго|дня въ 1882|года въ М.|Грудкѣ", "Воспріем|никами|были Кре|стьянѣ|Варѳоло|мей Балиц|кій съ Ана|стазіею|Ивана Бу|ковскаго|женою.", ""],
+   "data": "1882-10-26",
+   "data_aktu": "1882-10-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Olejarz", "", "", "", ""],
+    ["ojciec", "Tomasz", "Olejarz", "", "", "włościanin", ""],
+    ["matka", "Małgorzata", "Olejarz", "Ojarowska[?]", "", "włościanka", ""],
+    ["chrzestny", "Bartłomiej", "Balicki", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Bukowska", "", "", "żona Jana", ""],
+    ["ksiądz", "Jan", "Dorgiewicz[?]", "", "", "wikariusz", "Gródek"]
+   ],
+   "uwagi": "Nazwisko panieńskie matki odczytane niepewnie („Ояр-|ровской” lub podobnie). Chrztu udzielił wikariusz; jego nazwisko niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "268",
+   "str": [135],
+   "margines": "Тржецѣскихъ[?]",
+   "kolumny": ["1", "26"],
+   "tekst": ["Тысяча восем|сотъ восмде|сятъ втораго|года Октября|двадцать шес|таго дня въ Гру|децкомъ Римс|ко Католичес|комъ Приходс|комъ Костелѣ|окрещена дѣ|вица двохъ|именъ Марія|Терезія Кс.|Іоанномъ Дор|гевичемъ[?] Вика|ріемъ упомяну|того Костела съ|совершеніемъ|всѣхъ обрядовъ та|инства.", "Дворянъ|Подолской|Губер Каме|нецкаго уѣзда|Ивана Лю|довиковаго[?]|и Зофіи съ|Погорецкихъ|Тржецѣс|кихъ закон|ныхъ суп-|руговъ дочь|родившаяся|Октября|перваго дня|въ С. Чар|новодахъ", "Воспріем|никами|были Ка|питанъ|Теодоръ|Тржецѣс|кій съ Дво|рянкою|Еленною|Погорец|кою дѣви|цею.", ""],
+   "data": "1882-10-01",
+   "data_aktu": "1882-10-26",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Maria Teresa", "Trzecieska", "", "", "", ""],
+    ["ojciec", "Jan", "Trzecieski", "", "", "szlachcic, syn Ludwika[?]", ""],
+    ["matka", "Zofia", "Trzecieska", "Pogorecka", "", "szlachcianka", ""],
+    ["chrzestny", "Teodor", "Trzecieski", "", "", "kapitan", ""],
+    ["chrzestna", "Helena", "Pogorecka", "", "", "szlachcianka, panna", ""],
+    ["ksiądz", "Jan", "Dorgiewicz[?]", "", "", "wikariusz", "Gródek"]
+   ],
+   "uwagi": "Zapis nazwiska na marginesie odczytany niepewnie, zwłaszcza środek i końcówka; w kolumnie rodziców „Тржецѣс|кихъ”. Słowo po imieniu ojca („Лю|довиковаго”) niepewne, przyjęte jako imię dziadka. Chrztu udzielił wikariusz; jego nazwisko niepewne."
+  }
+ ],
+ "inne": ""
+}

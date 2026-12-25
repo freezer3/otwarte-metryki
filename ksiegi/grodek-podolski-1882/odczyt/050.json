@@ -1,0 +1,87 @@
+{
+ "strony": [50, 51],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "97",
+   "str": [50],
+   "margines": "Свитановъ",
+   "kolumny": ["10", "12"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ вто|раго года Апреля|двинадцатого дня|въ Грудецкомъ|Римско Като|лическомъ при|ходскомъ костелѣ|окрещена дѣви|ца Еленна Кс.|Іоанномъ Дарге|вичемъ Вика|ріемъ упомяну|таго Костела|съ совершеніемъ|всѣхъ обрядовъ|таинства.", "Крестьянъ|Франца|и Юліи съ|Квасновс[?]|кои Свита|новъ закон|ныхъ супру|говъ дочъ, ро|дившаяся|Апреля де|сятого дня|въ М. Груд|кѣ.", "Воспріем|никами бы|ли Кресть|янѣ Яковъ|Ленга[?] съ Еле|нною Викен|того Загур|скаго женою."],
+   "data": "1882-04-10",
+   "data_aktu": "1882-04-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Helena", "Świtan", "", "", "", ""],
+    ["ojciec", "Franciszek", "Świtan", "", "", "włościanin", ""],
+    ["matka", "Julia", "Świtan", "Kwasnowska", "", "włościanka", ""],
+    ["chrzestny", "Jakub", "Lenga", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Zagurska", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Квасновской, możliwe też Кваснiовской) i nazwiska chrzestnego (Ленга). W ostatniej kolumnie u dołu dopisek „Кен” [?], znaczenie niejasne."
+  },
+  {
+   "typ": "U",
+   "nr": "98",
+   "str": [50],
+   "margines": "Личняровскій",
+   "kolumny": ["12", "13"],
+   "tekst": ["Тысяча восм|сотъ восмдесятъ|втораго года|Апреля три|надцатого дня|въ Грудецкомъ|Римско Като|лическомъ при|ходскомъ косте|лѣ окрещенъ|Младенецъ Пав|ло Кс. Іоанномъ|Даргевичемъ|Викаріемъ упо|мянутого косте|ла съ соверше|ніемъ всѣхъ об|рядовъ таинства", "Крестьянъ|Подольской|Губерніи того|же уѣзда Гру|децкои Воло|сти Павла|и Францишки[?]|кіи[?] съ Лич|няровскихъ|законныхъ|супруговъ|сынъ, родив|шійся Апре|ля двинад|цатого дня|въ Ксендзо|вои слободкѣ", "Воспріем|никами бы|ли крестья|нѣ Викен|тій Плюта|съ Оршулею|Антона|Зюлчвешве[?]|ного женою."],
+   "data": "1882-04-12",
+   "data_aktu": "1882-04-13",
+   "miejsce": "Słobódka Księdzowa",
+   "osoby": [
+    ["dziecko", "Paweł", "Liczniarowski", "", "", "", ""],
+    ["ojciec", "Paweł", "Liczniarowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Liczniarowska", "", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Pluta", "", "", "włościanin", ""],
+    ["chrzestna", "Urszula", "", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko męża chrzestnej Urszuli (Antoniego) nieczytelne, odczyt „Зюлчвешвеного” bardzo wątpliwy, dlatego nie podano go w osobach. Nazwisko dziecka niepewne w środku (Личняровскій / Линчаровскій?). Nazwiska panieńskiego matki nie odczytano; zapis przy imieniu matki niejasny."
+  },
+  {
+   "typ": "U",
+   "nr": "99",
+   "str": [51],
+   "margines": "Солодкоскій",
+   "kolumny": ["11", "13"],
+   "tekst": ["Тысяча восм|сотъ восмдесятъ|втораго года Ап|реля тринадца|того дня въ Гру|децкомъ Римско|Католическомъ|приходскомъ ко|стелѣ окрещена|дѣвица Агнѣш|ка Кс. Іоаномъ|Даргевичемъ|Викаріемъ упо|мянутого косте|ла съ соверше|ніемъ всѣхъ об|рядовъ таинства", "Крестьянъ|Мартина|и Еввы съ Со|кальскои[?]|Солодкоскихъ|законныхъ|супруговъ|дочъ, родив|шаяся Апре|ля одинад|цатого дня|въ М. Грудкѣ", "Воспріемни|ками были|крестьянѣ|Томашъ Ко|валскій съ|Маріянною|Ивана Оре|ховскаи[?] же|ною."],
+   "data": "1882-04-11",
+   "data_aktu": "1882-04-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Sołodkoska", "", "", "", ""],
+    ["ojciec", "Marcin", "Sołodkoski", "", "", "włościanin", ""],
+    ["matka", "Ewa", "Sołodkoska", "Sokalska", "", "włościanka", ""],
+    ["chrzestny", "Tomasz", "Kowalski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Orechowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko zapisane bez „в” (Солодкоскій), możliwa forma Sołodkowski. Niepewny odczyt nazwiska panieńskiego matki (Сокальской) i nazwiska chrzestnej (Ореховская)."
+  },
+  {
+   "typ": "U",
+   "nr": "100",
+   "str": [51],
+   "margines": "Марчуковъ[?]",
+   "kolumny": ["15", "16"],
+   "tekst": ["Тысяча восм|сотъ восмдесятъ|втораго года|Апреля шес|надцатого дня|въ Грудецкомъ|Римско Като|лическомъ при|ходскомъ косте|лѣ окрещена|дѣвица Іюзефа|Кс. Іоанномъ|Даргевичемъ Ви|каріемъ упомя|нутого костела|съ совершеніемъ|всѣхъ обрядовъ|таинства.", "Крестьянъ|Игнатія и|Павлины съ|Перцовои[?]|Марчуковъ|законныхъ|супруговъ|дочъ родивша|яся Апреля|пятнадца|того дня въ|в Бедри|ховцахъ", "Воспріем|никами бы|ли Крестья|нѣ Петръ|Мича[?] съ Пет|рунелією|Игнатія|Тржевика[?]|женою."],
+   "data": "1882-04-15",
+   "data_aktu": "1882-04-16",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Józefa", "Marczuk", "", "", "", ""],
+    ["ojciec", "Ignacy", "Marczuk", "", "", "włościanin", ""],
+    ["matka", "Paulina", "Marczuk", "Perc", "", "włościanka", ""],
+    ["chrzestny", "Piotr", "Micza", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Trzewik", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie niewyraźne w środku (możliwe Мазуковъ / Марчуковъ), w kolumnie rodziców Марчуковъ. Niepewne odczyty: nazwisko panieńskie matki (Перцовой), chrzestnego (Мича) i chrzestnej (Тржевика). Przyimek „въ” powtórzony w oryginale."
+  }
+ ],
+ "inne": ""
+}

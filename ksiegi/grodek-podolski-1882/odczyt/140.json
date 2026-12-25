@@ -1,0 +1,87 @@
+{
+ "strony": [140, 141],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "277",
+   "str": [140],
+   "margines": "Левандоскихъ",
+   "kolumny": ["5", "7."],
+   "tekst": ["Тысяча восем|сотъ восмдe|сятъ втораго|Года Ноября|седмаго дня|въ Грудецкомъ|Римско Като|лическомъ при|ходскомъ Ко|стелѣ окре|щенъ Младе|нецъ Іосифъ|Кс. Іоанномъ|Даргевичемъ|Викаріемъ|упомянутого|костела съ|совершеніемъ|всѣхъ обрядовъ|таинства", "Крестьянъ|Подольской|Губ. того|же уѣзда|Грудецкой|Волости|Франца|и Юзефы|съ Тржцин|скихъ[?] Ле|вандоскихъ|законныхъ|супруговъ|сынъ родив|шійся Но|ября пя|таго дня|сего Года 1882|въ М Груд|кѣ.", "Воспріем|никами|были Кре|стьянѣ|Матеушъ|Будусъ[?] съ|Аполоніею|Франца|Букоского|женого.", ""],
+   "data": "1882-11-05",
+   "data_aktu": "1882-11-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Lewandoski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Lewandoski", "", "", "włościanin", "Gródek"],
+    ["matka", "Józefa", "Lewandoska", "Trzcińska", "", "włościanka", "Gródek"],
+    ["chrzestny", "Mateusz", "Budus", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Bukoska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Тржцинскихъ?) i nazwiska chrzestnego (Будусъ?). Nazwiska Lewandoski i Bukoski zapisane bez „w” przed „ski”."
+  },
+  {
+   "typ": "U",
+   "nr": "278",
+   "str": [140],
+   "margines": "Бедратыхъ",
+   "kolumny": ["1", "7."],
+   "tekst": ["Тысяча восем|сотъ восмде|сятъ втора|го Года Нояб|ря седмаго|дня въ Грудец|комъ Римс|ко Катали|ческомъ При|ходскомъ Ко|стелѣ окре|щена дѣви|ца Анеля|Кс. Іоанномъ|Даргевичемъ|Викаріемъ|упомянутого|Костела съ со|вершеніемъ|всѣхъ обрядовъ|таинства", "Крестьянъ|Ивана и|Елены|съ Котляр|чуковъ Бед|ратыхъ|законныхъ|супруговъ|дочь (имѣ|ла отроду)|родивша|яся Нояб|ря перва|го дня въ|в Жищ|чинцахъ[?]", "Воспріем|никами|были Кре|стьянѣ|Петръ|Шумовскій|съ Розаліею|Варфоло|мея Каш|теляна|женого.", "[...][?]"],
+   "data": "1882-11-01",
+   "data_aktu": "1882-11-07",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Aniela", "Bedrata", "", "", "", ""],
+    ["ojciec", "Jan", "Bedraty", "", "", "włościanin", "Żyszczyńce"],
+    ["matka", "Helena", "Bedrata", "Kotlarczuk", "", "włościanka", "Żyszczyńce"],
+    ["chrzestny", "Piotr", "Szumowski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Kasztelan", "", "", "żona Bartłomieja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwy wsi (Жищчинцахъ?). Po słowach „имѣла отроду” nie wpisano wieku. W ostatniej kolumnie krótki nieczytelny dopisek."
+  },
+  {
+   "typ": "U",
+   "nr": "279",
+   "str": [141],
+   "margines": "Галярусовъ",
+   "kolumny": ["5", "8."],
+   "tekst": ["Тысяча восем|сотъ восмдесятъ|втораго Года|Ноября вос-|маго дня въ Гру|децкомъ Римс|ко Католичес|комъ Приходс|комъ Костелѣ|окрещена дѣ|вица Юлія|Кс Іоанномъ|Даргевичемъ|викаріемъ у|помянутого|костела съ со|вершеніемъ|всѣхъ обрядовъ|таинства", "б. Однодвор|цовъ Игна|тія и Ми|халины съ|Водзянской[?]|Галярусовъ|законныхъ|супруговъ|дочь (имѣла|отъ роду)|родившая|ся Ноября|пятаго дня|въ М. Куз|минѣ.", "Воспріем|никами бы|ли Однодвор|цы Григорій|Люсніовскій[?]|съ Юліею|Мартина|Цястуха[?]|женого.", ""],
+   "data": "1882-11-05",
+   "data_aktu": "1882-11-08",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Julia", "Galarus", "", "", "", ""],
+    ["ojciec", "Ignacy", "Galarus", "", "", "były jednodworzec", "Kuźmin"],
+    ["matka", "Michalina", "Galarus", "Wodziańska", "", "była jednodworka", "Kuźmin"],
+    ["chrzestny", "Grzegorz", "Lusniowski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Julia", "Ciastuch", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Водзянской?) oraz nazwisk chrzestnych (Люсніовскій?, Цястуха?). Po słowach „имѣла отъ роду” nie wpisano wieku."
+  },
+  {
+   "typ": "U",
+   "nr": "280",
+   "str": [141],
+   "margines": "Марчуковъ",
+   "kolumny": ["8", "9."],
+   "tekst": ["Тысяча восем|сотъ восмде|сятъ втораго|Года Ноября|девятого дня|въ Грудецкомъ|Римско Ка|толическомъ|приходскомъ|костелѣ ок|рещенъ Мла|денецъ Теодоръ|Кс Іоанномъ|Даргевичемъ|Викаріемъ|упомянутого|Костела съ|совершеніемъ|всѣхъ обрядовъ|таинства", "Крестьянъ|Подолской|Губер Прос|куровскаго|уѣзда Куз|миньской|волости|Мартина|и Малгоржа|ты съ Ко|вальчуковъ|Марчуковъ|законныхъ|супруговъ|сынъ (имѣлъ|родившій|ся Ноября|восмого дня|сего Года 1882|въ в Бед|риховцахъ", "Воспріем|никами|были Крес|тьянѣ Иванъ|Ковалчукъ|съ Луциного[?]|Петра Мар|чука женои.", ""],
+   "data": "1882-11-08",
+   "data_aktu": "1882-11-09",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Teodor", "Marczuk", "", "", "", ""],
+    ["ojciec", "Marcin", "Marczuk", "", "", "włościanin", "Bedrychowce"],
+    ["matka", "Małgorzata", "Marczuk", "Kowalczuk", "", "włościanka", "Bedrychowce"],
+    ["chrzestny", "Jan", "Kowalczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Łucja", "Marczuk", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Imię chrzestnej zapisane niewyraźnie (Луциного?), odczytane jako Łucja. Po słowie „имѣлъ” nie wpisano wieku. Nazwisko Kowalczuk zapisane dwojako: Ковальчуковъ (matka) i Ковалчукъ (chrzestny)."
+  }
+ ],
+ "inne": ""
+}

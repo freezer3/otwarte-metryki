@@ -1,0 +1,87 @@
+{
+ "strony": [68, 69],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "133",
+   "str": [68],
+   "margines": "Тхоржевскихъ",
+   "kolumny": ["18", "23"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ втора|го года Мая двад|цать третяго|дня въ Грудецкомъ|Римско Католи|ческомъ Приходс|комъ Костелѣ ок|рещенъ Младе|нецъ Брониc|лавъ Кс. Іоанномъ|Даргевичемъ|Викаріемъ|упомянутого|костела съ совер|шеніемъ всѣхъ|обрядовъ таинства", "б. Однодвор|Подольской|Губер Прос|куровскаго|уѣзда Ярмо|линецкой|Волости Ми|хаила и Ма|ріянны съ|Надахов|ской Тхо|ржевскихъ|законныхъ|супруговъ сынъ|родившійся|Мая восмнад|цатого дня въ|в. Олексинцу|Подлѣсномъ", "Воспріем|никами бы|ли Однодвор|цы Фліоріянъ|Редкѣвичь съ|Анѣлею|Ивана Нада|ховскаго|женою."],
+   "data": "1882-05-18",
+   "data_aktu": "1882-05-23",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Bronisław", "Tchorzewski", "", "", "", ""],
+    ["ojciec", "Michał", "Tchorzewski", "", "", "były jednodworzec", "włość Jarmolińce, powiat płoskirowski"],
+    ["matka", "Marianna", "Tchorzewska", "Nadachowska", "", "", ""],
+    ["chrzestny", "Florian", "Redkiewicz", "", "", "jednodworzec", ""],
+    ["chrzestna", "Aniela", "Nadachowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Редкѣвичь) odczytane niepewnie. Skrót „б.” przed „Однодвор” odczytano jako „były”."
+  },
+  {
+   "typ": "U",
+   "nr": "134",
+   "str": [68],
+   "margines": "Ленговъ",
+   "kolumny": ["21", "23"],
+   "tekst": ["Тысяча восм|сотъ восмдесятъ|втораго года|Мая двадцать|третяго дня въ|Грудецкомъ Римс|ко Католическомъ|Приходскомъ Ко|стелѣ окрещена|дѣвица Еленна|Кс. Іоанномъ|Даргевичемъ Ви|каріемъ упомя|нутого Костела|съ совершеніемъ|всѣхъ обрядовъ|таинства.", "Крестьянъ|Ивана и|Юзефы съ|Низѣвичовой[?]|Ленговъ за|конныхъ суп|руговъ дочь ро|дившаяся|Мая двад|цать пер|ваго дня въ|М. Грудкѣ.", "Воспріемни|ками были|крестьянѣ|Мартинъ|Котлярчукъ|съ Францѣш|кою Ивана|Низѣвича|женою."],
+   "data": "1882-05-21",
+   "data_aktu": "1882-05-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Helena", "Leng", "", "", "", ""],
+    ["ojciec", "Jan", "Leng", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Leng", "Niziewicz", "", "włościanka", ""],
+    ["chrzestny", "Marcin", "Kotlarczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Niziewicz", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Ostatnia cyfra numeru wpisu poprawiana. Nazwisko panieńskie matki odczytane niepewnie (Низѣвичовой), porównane z nazwiskiem chrzestnej (Низѣвича). Nazwisko ojca zapisane tylko w dopełniaczu liczby mnogiej (Ленговъ), możliwa forma Leng lub Lengow."
+  },
+  {
+   "typ": "U",
+   "nr": "135",
+   "str": [69],
+   "margines": "Свитановъ",
+   "kolumny": ["19", "23"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ вто|раго года Мая|двадцать третя|го дня въ Грудец|комъ Римско Ка|толическомъ При|ходскомъ Косте|лѣ окрещенъ|Младенецъ Иванъ|Кс. Иванномъ|Даргевичемъ Ви|каріемъ упомя|нутого Косте|ла съ соверше|ніемъ всѣхъ об|рядовъ таинства", "Крестьянъ|Подольской|Губерніи то|го же уѣзда|Грудецкой|Волости|Іосифа и Пет|рунели съ|Копыцяко|вой[?] Свита|новъ закон|ныхъ супру|говъ сынъ ро|дившійся|Мая девят|надцатого|дня въ М|Грудкѣ.", "Воспріем|никами бы|ли Иностра|нецъ Австрій|скій Иванъ|Гондекъ[?] съ|Юзефою|Людовика|Михальскаго|женою."],
+   "data": "1882-05-19",
+   "data_aktu": "1882-05-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Świtan", "", "", "", ""],
+    ["ojciec", "Józef", "Świtan", "", "", "włościanin", "włość Gródek"],
+    ["matka", "Petronela", "Świtan", "Kopyciak", "", "włościanka", "włość Gródek"],
+    ["chrzestny", "Jan", "Gondek", "", "", "poddany austriacki", ""],
+    ["chrzestna", "Józefa", "Michalska", "", "", "żona Ludwika", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Копыцяковой) i nazwisko chrzestnego (Гондекъ) odczytane niepewnie. Nazwisko rodziny zapisane tylko w dopełniaczu liczby mnogiej (Свитановъ), możliwa forma Świtan lub Switan."
+  },
+  {
+   "typ": "U",
+   "nr": "136",
+   "str": [69],
+   "margines": "Марчуковъ",
+   "kolumny": ["17", "25"],
+   "tekst": ["Тысяча восм|сотъ восмдесятъ|втораго года|Мая двадцать|пятаго дня въ|Грудецкомъ|Римско Като|лическомъ При|ходскомъ Косте|лѣ окрещенъ|младенецъ|Станиславъ|Кс. Іоанномъ|Даргевичемъ|Викаріемъ|упомянутого|костела съ совер|шеніемъ всѣхъ|обрядовъ та|инства.", "Крестьянъ|Подольской|Губерніи|того же уѣзда|Грудецкой|Волости|Ивана и Ан|тонины съ|Слободзяно|вой Марчу|ковъ законныхъ|супруговъ сынъ|родившійся|Мая семнад|цатого дня|въ М. Груд|дкѣ.", "Воспріемни|ками были|крестьянѣ|Станиславъ|Тинѣнскій[?]|съ Варварою|Степана|Тужанскаго|женою."],
+   "data": "1882-05-17",
+   "data_aktu": "1882-05-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Marczuk", "", "", "", ""],
+    ["ojciec", "Jan", "Marczuk", "", "", "włościanin", "włość Gródek"],
+    ["matka", "Antonina", "Marczuk", "Słobodzian", "", "włościanka", "włość Gródek"],
+    ["chrzestny", "Stanisław", "Tynieński", "", "", "włościanin", ""],
+    ["chrzestna", "Barbara", "Tużańska", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Тинѣнскій) odczytane niepewnie."
+  }
+ ],
+ "inne": ""
+}

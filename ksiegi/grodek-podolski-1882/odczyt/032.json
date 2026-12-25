@@ -1,0 +1,87 @@
+{
+ "strony": [32, 33],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "61",
+   "str": [32],
+   "margines": "Дударовъ",
+   "kolumny": ["8", "9"],
+   "tekst": ["Тысяча восем|сотъ восемдесятъ|втораго Года|Марта девятаго|дня въ Грудец|комъ Римскока|толическомъ при|ходскомъ Косте|лѣ окрещена|дѣвица Фран|цишка Кс. Ви|кентіемъ Жу|раковскимъ|Настоятелемъ|упомянутаго|Костела съ со|вершеніемъ|всѣхъ обрядовъ|таинства.", "Крестьянъ|Войцѣха|и Петруне|ліи съ Но|восельскои[?]|Дударовъ|законныхъ|супруговъ|дочь родив|шаяся Мар|та восмаго|дня въ Д. Мѣ[?]|двиполе[?]", "Воспріем|никами бы|ли Кресть|яне Игна|тій Линокъ[?]|съ Аполоніею|Ивана Ле|вандовскаго|женою."],
+   "data": "1882-03-08",
+   "data_aktu": "1882-03-09",
+   "miejsce": "Medwipole [?]",
+   "osoby": [
+    ["dziecko", "Franciszka", "Dudar", "", "", "", ""],
+    ["ojciec", "Wojciech", "Dudar", "", "", "włościanin", ""],
+    ["matka", "Petronela", "Dudar", "Nowosielska", "", "włościanka", ""],
+    ["chrzestny", "Ignacy", "Linok", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Lewandowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Nowosielska), nazwisko chrzestnego (Linok) i nazwa wsi urodzenia (Д. Мѣдвиполе). Chrztu udzielił proboszcz ks. Wincenty Żurakowski."
+  },
+  {
+   "typ": "U",
+   "nr": "62",
+   "str": [32],
+   "margines": "Козѣіовъ",
+   "kolumny": ["10", "10"],
+   "tekst": ["Тысяча восем|сотъ восемдесятъ|втораго Года Мар|та десятаго|дня въ Грудец|комъ Римско Ка|толическомъ|приходскомъ|Костелѣ окре|щенъ Младе|нецъ Иванъ|Кс. Іоанномъ|Даргевичемъ|Викаріемъ|упомянутаго|Костела съ со|вершеніемъ|всѣхъ обрядовъ|таинства", "Крестьянъ|Подолской|Губерніи|того же у|ѣзда Гру|децкой Во|лости Іоси|фа и Кля|ры съ За|гурской|Козѣіовъ|законыхъ|супруговъ|сынъ родив|шійся Мар|та десятаго|дня въ М.|Грудкѣ.", "Воспріем|никами бы|ли Кресть|яне Яковъ|Сагадинъ[?] съ|Іюзефою|Антона|Олеяра[?] же|ною."],
+   "data": "1882-03-10",
+   "data_aktu": "1882-03-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Koziej", "", "", "", ""],
+    ["ojciec", "Józef", "Koziej", "", "", "włościanin", ""],
+    ["matka", "Klara", "Koziej", "Zagórska", "", "włościanka", ""],
+    ["chrzestny", "Jakub", "Sagadin", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Olejar", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk chrzestnych (Sagadin, Olejar). Nazwisko dziecka zapisane „Козѣіовъ”, forma polska Koziej przypuszczalna. Chrztu udzielił wikariusz ks. Jan Dargiewicz."
+  },
+  {
+   "typ": "U",
+   "nr": "63",
+   "str": [33],
+   "margines": "Мирзъвовъ[?]",
+   "kolumny": ["10", "11"],
+   "tekst": ["Тысяча восем|сотъ восемдесятъ|втораго Года|Марта одинад|цатаго дня въ|Грудецкомъ Ри|мско Католи|ческомъ при|ходскомъ Косте|лѣ окрещена|дѣвица Іюзе|фа Кс. Іоанномъ|Даргевичемъ|Викаріемъ упо|мянутаго Кос|тела съ совер|шеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ|Андрея и|Розаліи съ|Окраинцо|вой Мирзъ[?]|вовъ закон|ныхъ супру|говъ дочь ро|дившаяся|Марта|десятаго|дня въ М.|Грудкѣ.", "Воспріем|никами бы|ли Крестья|не Казимиръ|Вишняро|вскій[?] съ Евою|Антона|Свидерскаго|женою."],
+   "data": "1882-03-10",
+   "data_aktu": "1882-03-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józefa", "Mirzw [?]", "", "", "", ""],
+    ["ojciec", "Andrzej", "Mirzw [?]", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Mirzw [?]", "Okrainiec", "", "włościanka", ""],
+    ["chrzestny", "Kazimierz", "Wiszniarowski", "", "", "włościanin", ""],
+    ["chrzestna", "Ewa", "Świderska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: środkowe litery niewyraźne na marginesie i w tekście (Мирзъвовъ lub Миржковъ?). Nazwisko panieńskie matki zapisane „Окраинцовой”. Nazwisko chrzestnego (Wiszniarowski) niepewne. Chrztu udzielił wikariusz ks. Jan Dargiewicz."
+  },
+  {
+   "typ": "U",
+   "nr": "64",
+   "str": [33],
+   "margines": "Чверскихъ",
+   "kolumny": ["11", "12"],
+   "tekst": ["Тысяча восем|сотъ восемдесятъ|втораго Года|Марта двѣнад|цатаго дня въ|Грудецкомъ Ри|мско Католи|ческомъ при|ходскомъ Косте|лѣ окрещенъ|Младенецъ|Іюліянъ Кс.|Іоанномъ Дар|гевичемъ Ви|каріемъ упомя|нутаго Костела|съ совершеніемъ|всѣхъ обрядовъ|таинства.", "Крестьянъ|Подолской Гу|бер. того же|уѣзда Гру|децкой Во|лости То|маша и|Маріянны|съ Перцовой|Чверскихъ|законныхъ|супруговъ|сынъ родив|шійся Мар|та одинад|цатаго дня|въ М. Груд|кѣ.", "Воспріем|никами бы|ли Кресть|яне Викен|тій Чверс|кій съ Іюзе|фою Кази|мира Пер|ца женою."],
+   "data": "1882-03-11",
+   "data_aktu": "1882-03-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julian", "Czwerski", "", "", "", ""],
+    ["ojciec", "Tomasz", "Czwerski", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Czwerska", "Perc", "", "włościanka", ""],
+    ["chrzestny", "Wincenty", "Czwerski", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Perc", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki zapisane „Перцовой”, chrzestna: żona Kazimierza „Перца” (możliwa forma Perec lub Pierzec). Chrztu udzielił wikariusz ks. Jan Dargiewicz."
+  }
+ ],
+ "inne": ""
+}

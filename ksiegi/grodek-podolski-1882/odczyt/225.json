@@ -1,0 +1,150 @@
+{
+ "strony": [225, 226],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "76",
+   "str": [225],
+   "margines": "Шейдеровъ",
+   "kolumny": ["5.", "1."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ втораго|года Мая пятаго|дня въ С. Бедриков|цахъ умеръ Мла|денецъ Станис|лавъ отъ кашля.", "Крестьянъ|Ивана и До|мицеліи съ|Шоповаловой[?]|Шендеровъ|законныхъ су|пруговъ сынъ|имѣлъ отроду|одинъ годъ.", "Тѣло его похо|ронилъ Вика|рій Грудецкаго|костела Кс.|Іоаннъ Дарге|вичъ Мая сед|маго дня на Гру|децкомъ при|ходскомъ клад|бищѣ.."],
+   "data": "1882-05-05",
+   "data_aktu": "1882-05-07",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["zmarły", "Stanisław", "Szender", "", "1 rok", "", ""],
+    ["ojciec", "Jan", "Szender", "", "", "włościanin", ""],
+    ["matka", "Domicela", "Szender", "Szopowałow", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie: Шейдеровъ (lub Шендеровъ), w tekście: Шендеровъ. Nazwisko panieńskie matki (Шоповаловой) odczytane niepewnie. Przyczyna śmierci: kaszel."
+  },
+  {
+   "typ": "Z",
+   "nr": "77",
+   "str": [225],
+   "margines": "Стефанковъ[?]",
+   "kolumny": ["6.", "5"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ втора|го года Мая шес|таго дня въ С Кре|менной умеръ|Младенецъ Лу|ка отъ оспы", "Крестьянки|Екатерины|Стефанко|вой незакон|но прожившій[?]|сынъ имѣлъ|отроду пять|лѣтъ", "Тѣло его похо|ронилъ Вика|рій упомяну|таго костела|Кс Іоаннъ Дар|гевичъ Мая вос|маго дня на Гру|децкомъ приход|скомъ кладбищѣ"],
+   "data": "1882-05-06",
+   "data_aktu": "1882-05-08",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["zmarły", "Łukasz", "Stefanków", "", "5 lat", "", ""],
+    ["matka", "Katarzyna", "Stefanków", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Dziecko nieślubne. Końcówka nazwiska na marginesie niepewna; w tekście: Стефанковой. Przyczyna śmierci: ospa."
+  },
+  {
+   "typ": "Z",
+   "nr": "78",
+   "str": [225],
+   "margines": "Загурскихъ",
+   "kolumny": ["7.", "90."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ втораго|года Мая седмаго|дня въ М. Грудкѣ|умерла Розалія|съ Янчуровой[?] отъ|старости была|приобщена Св та|иннами.", "Крестьянка|имѣла отроду|девеносто лѣтъ|вдова Загур|ска прихожанка|Грудецкаго косте|ла оставила|сыновъи Ивана|Матвея Доче|ра Еву Маріян|ну Юзефу", "Тѣло ее похо|ронилъ Насто|ятель Грудецка|го костела Кс.|Викентій Жер|раковскій[?] Мая|девятаго дня|на Грудецкомъ|приходскомъ|кладбищѣ."],
+   "data": "1882-05-07",
+   "data_aktu": "1882-05-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Rozalia", "Zagórska", "Janczur", "90 lat", "włościanka, wdowa", "Gródek"],
+    ["syn", "Jan", "Zagórski", "", "", "", ""],
+    ["syn", "Mateusz", "Zagórski", "", "", "", ""],
+    ["córka", "Ewa", "Zagórska", "", "", "", ""],
+    ["córka", "Marianna", "Zagórska", "", "", "", ""],
+    ["córka", "Józefa", "Zagórska", "", "", "", ""],
+    ["ksiądz", "Wincenty", "Żerakowski", "", "", "proboszcz", "Gródek"]
+   ],
+   "uwagi": "Nazwisko panieńskie zmarłej (Янчуровой) odczytane niepewnie. Nazwisko proboszcza niepewne, częściowo w zagięciu karty. Nazwiska dzieci nie podano w akcie, przyjęto po matce; córki mogły nosić nazwiska mężów. Przyczyna śmierci: starość."
+  },
+  {
+   "typ": "Z",
+   "nr": "79",
+   "str": [225],
+   "margines": "Банасовъ",
+   "kolumny": ["8.", "4."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ втораго|года Мая восмаго|дня въ С Кремен|ной умеръ Мла|денецъ Варфоло|мей отъ оспы", "Крестьянъ|Матвея и Ви|кторіи съ Ме|дыцкой[?] Бана|совъ законныхъ|супруговъ сынъ|имѣлъ отроду|четыре года", "Тѣло его похо|ронилъ Викарій|упомянутой косте|ла Кс. Іоаннъ|Даргевичъ Мая|десятаго дня на|Грудецкомъ при|ходскомъ кладби|щѣ."],
+   "data": "1882-05-08",
+   "data_aktu": "1882-05-10",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["zmarły", "Bartłomiej", "Banas", "", "4 lata", "", ""],
+    ["ojciec", "Mateusz", "Banas", "", "", "włościanin", ""],
+    ["matka", "Wiktoria", "Banas", "Medycka", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Медыцкой) odczytane niepewnie. Ostatnia kolumna uszkodzona dziurkami i częściowo w zagięciu karty. Przyczyna śmierci: ospa."
+  },
+  {
+   "typ": "Z",
+   "nr": "80",
+   "str": [226],
+   "margines": "Рудницкихъ",
+   "kolumny": ["11.", "57."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ втораго|года Мая одинадца|того дня въ М Ку|пинѣ умерла|Аполонія уроди|денна Ковалiова[?]|от старости была|приобщена Св та|инами", "Крестьянка|имѣла отроду|пядесятъ семь|лѣтъ вдова|Рудницка|прихожанка|Грудецкаго косте|ла Оставила|Дочери Анаста|зію Екатерину", "Тѣло ее похоро|нилъ Викарій|Грудецкаго Косте|ла Кс. Іоаннъ|Даргевичъ Мая|тринадцатого|дня на Купинь|скомъ кладбищѣ"],
+   "data": "1882-05-11",
+   "data_aktu": "1882-05-13",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Apolonia", "Rudnicka", "Kowal", "57 lat", "włościanka, wdowa", "Kupin"],
+    ["córka", "Anastazja", "Rudnicka", "", "", "", ""],
+    ["córka", "Katarzyna", "Rudnicka", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie zmarłej (Ковалiова) niepewne, możliwe też Kowalów. Nazwiska córek nie podano w akcie, przyjęto po matce; mogły nosić nazwiska mężów. Pod wpisem w ostatniej kolumnie dopisek inną ręką, odczyt niepewny: „Копи[?]”. Przyczyna śmierci: starość."
+  },
+  {
+   "typ": "Z",
+   "nr": "81",
+   "str": [226],
+   "margines": "Федощуковъ",
+   "kolumny": ["12.", "2."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ втораго|года Мая двинадца|того дня въ М. Груд|кѣ умерла дѣви|ца Викторія|отъ оспы", "Крестьянъ Ива|на и Петру|неліи съ Овсій|ковой[?] Федо|щуковъ закон|ныхъ супруговъ|дочь имѣла отъ|роду два года", "Тѣло ее похоро|нилъ Викарій|упомянутого|Костела Кс Іо|аннъ Даргевичъ|Мая четырнад|цатого дня на|Грудецкомъ при|ходскомъ кладбищѣ"],
+   "data": "1882-05-12",
+   "data_aktu": "1882-05-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Wiktoria", "Fedoszczuk", "", "2 lata", "", ""],
+    ["ojciec", "Jan", "Fedoszczuk", "", "", "włościanin", ""],
+    ["matka", "Petronela", "Fedoszczuk", "Owsijków", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Овсійковой) odczytane niepewnie. Przyczyna śmierci: ospa."
+  },
+  {
+   "typ": "Z",
+   "nr": "82",
+   "str": [226],
+   "margines": "Рэнзицкихъ[?]",
+   "kolumny": ["13.", "5"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ втораго|года Мая тринад|цатого дня въ С.|Чарныводахъ умер|младенецъ Степанъ|отъ оспы", "Крестьянъ Іо|сифа и Дороты|съ Ориховской|Рэнзицкихъ[?]|законыхъ супру|говъ сынъ имѣлъ|отъ роду пять|лѣтъ", "Тѣло его похо|ронилъ Викарій|упомянутого|костела Кс Іо|аннъ Даргевичъ|Мая пѣтнад|цатого дня на|Грудецкомъ при|ходскомъ кладби|щѣ."],
+   "data": "1882-05-13",
+   "data_aktu": "1882-05-15",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["zmarły", "Szczepan", "Renzicki", "", "5 lat", "", ""],
+    ["ojciec", "Józef", "Renzicki", "", "", "włościanin", ""],
+    ["matka", "Dorota", "Renzicka", "Orzechowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko rodziny odczytane niepewnie (Рэнзицкихъ lub Ржезицкихъ, tj. Rzezicki). Nazwisko panieńskie matki zapisane: Ориховской. Przyczyna śmierci: ospa."
+  },
+  {
+   "typ": "Z",
+   "nr": "83",
+   "str": [226],
+   "margines": "Ленговъ",
+   "kolumny": ["13", "5."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ втора|го года Мая трина|дцатого дня въ М|Грудкѣ умерла|дѣвица Іюзефа|отъ воспаленія", "Крестьянъ|Франца и Ан|ны съ Кинлы|ковой[?] Ленговъ|законыхъ супру|говъ дочь имѣла|отроду пять|лѣтъ", "Тѣло ее похо|ронилъ Вика|рій упомянутого|Костела Кс Іо|аннъ Даргевичъ|Мая пѣтнад|цатого дня на|Грудецкомъ при|ходскомъ кладбищѣ"],
+   "data": "1882-05-13",
+   "data_aktu": "1882-05-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Józefa", "Leng", "", "5 lat", "", ""],
+    ["ojciec", "Franciszek", "Leng", "", "", "włościanin", ""],
+    ["matka", "Anna", "Leng", "Kinłyk", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko rodziny może brzmieć też Lengów. Nazwisko panieńskie matki (Кинлыковой) odczytane niepewnie. Numer wpisu częściowo uszkodzony dziurką. Przyczyna śmierci: zapalenie."
+  }
+ ],
+ "inne": ""
+}

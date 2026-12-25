@@ -1,0 +1,87 @@
+{
+ "strony": [114, 115],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "225",
+   "str": [114],
+   "margines": "Зборовскихъ",
+   "kolumny": ["27", "29"],
+   "tekst": ["Тысяча восем|сотъ восмде|сятъ второго|года Августа|двадцать де|вятого дня|въ Грудецкомъ|Римско Като|лическомъ При|ходскомъ Ко|стелѣ окре|щенъ Младе|нецъ Павло|Кс. Іоанномъ|Даргевичемъ|Викаріемъ у|помянутого|Костела съ со|вершеніемъ|всѣхъ обрядовъ|таинства", "Крестьянъ|Подолской|Губер того|же уѣзда|Грудецкой|Волости|Адама и|Маріянны|съ Улано[?]|вичовъ[?] Збо|ровскихъ|законныхъ|супруговъ|сынъ родив|шійся Ав|густа двад|цать седмо|го дня 1882|Года въ М|Грудкѣ", "Воспріем|никами|были Кре|стьянѣ|Петръ Ко|коскій[?] съ|Франци|шкою То|маша Зѣм|бицкого[?] дѣ|ною[?].", "ков[?] –"],
+   "data": "1882-08-27",
+   "data_aktu": "1882-08-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Paweł", "Zborowski", "", "", "", ""],
+    ["ojciec", "Adam", "Zborowski", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Zborowska", "Ulanowicz", "", "włościanka", ""],
+    ["chrzestny", "Piotr", "Kokoski", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Ziembicka", "", "", "włościanka, przy Tomaszu", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Улановичовъ), nazwisko chrzestnego (Кокоскій) i nazwisko chrzestnej (Зѣмбицкого). Słowo określające stosunek chrzestnej do Tomasza niejasne: może „дѣною” (córka?) lub „женою” (żona). W ostatniej kolumnie krótki dopisek, odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "226",
+   "str": [114],
+   "margines": "Колюдовъ",
+   "kolumny": ["28", "29"],
+   "tekst": ["Тысяча восем|сотъ восмде|сятъ второго|года Августа|двадцать|девятого дня|въ Грудецкомъ|Римско Ка|толическомъ|приходскомъ|Костелѣ окре|щена дѣвица|Петрунеля|Кс. Іоанномъ|Даргевичемъ|Викаріемъ|упомянутого|Костела съ со|вершеніемъ всѣхъ|обрядовъ таин|ства", "Крестьянъ|Григорія|и Іозефы|съ Малец|кихъ Ко|людовъ за|конныхъ су|пруговъ дочь|родившая|ся Августа|двадцать|восмаго дня|въ С. Бедри|ховцахъ.", "Воспріем|никами|были Кре|стьянѣ|Иванъ Би|лоусъ съ Ма|ріянною|Викѣнтого|Колюдъ[?]|женою.", ""],
+   "data": "1882-08-28",
+   "data_aktu": "1882-08-29",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Petronela", "Koluda", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Koluda", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Koluda", "Malecka", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Biłous", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Koluda", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwisko w księdze tylko w dopełniaczu (Колюдовъ); forma mianownika Koluda niepewna, możliwe też Kolud. Końcówka nazwiska przy chrzestnej niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "227",
+   "str": [115],
+   "margines": "Велнянковъ",
+   "kolumny": ["29", "30"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ вто|раго года Авгус|та тридцатого|дня въ Грудецкомъ|Римско Католи|ческомъ Приходс|комъ Костелѣ|окрещена дѣви|ца Агнѣшка|Кс. Іоанномъ|Даргевичемъ|Викаріемъ упо|мянутого Кос|тела съ совер|шеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ|Шимона и|Екатерины|съ Цихонской[?]|Велнянковъ|законныхъ|супруговъ дочь|родившая|ся Августа|двадцать де|вятого дня|въ М Грудкѣ", "Воспріем|никами бы|ли Кресть|янѣ Стани|славъ Баранъ|съ Еленою|Викѣнтого|Загурскаго[?]|женою.", ""],
+   "data": "1882-08-29",
+   "data_aktu": "1882-08-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Welnianka", "", "", "", ""],
+    ["ojciec", "Szymon", "Welnianka", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Welnianka", "Cichońska", "", "włościanka", ""],
+    ["chrzestny", "Stanisław", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Zagórska", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwisko w księdze tylko w dopełniaczu (Велнянковъ); forma mianownika Welnianka niepewna, możliwe też Welnianek lub Welniank. Niepewne odczyty: nazwisko panieńskie matki (Цихонской) i nazwisko chrzestnej (Загурскаго, może Зачурскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "228",
+   "str": [115],
+   "margines": "Рудницкихъ",
+   "kolumny": ["28", "30"],
+   "tekst": ["Тысяча восем|сотъ восмде|сятъ второго|года Августа|тридцатого|дня въ Грудец|комъ Римско|Католичес|комъ Приход|скомъ Приход/|скомъ/ Косте|лѣ окрещена|дѣвица Роза|лія Кс. Іоанномъ|Даргевичемъ|Викаріемъ у|помянутого|Костела съ со|вершеніемъ|всѣхъ обрядовъ|таинства", "Крестьянъ|Варѳоло|мея и Ека|терины|съ Марчу|ковъ Руд|ницкихъ|законныхъ|супруговъ|дочь родив|шаяся Ав|густа двад|цать вос|маго дня|въ С Бед|риховцахъ", "Воспріем|никами|были Кре|стьянѣ|Иванъ Руд|ницкій съ|Екатериною|Игнатія|Белскаго|женою.", ""],
+   "data": "1882-08-28",
+   "data_aktu": "1882-08-30",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Rozalia", "Rudnicka", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Rudnicki", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Rudnicka", "Marczuk", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Rudnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Bielska", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Słowo „Приходскомъ” zapisane dwa razy, powtórzenie ujęte przez pisarza w kreski."
+  }
+ ],
+ "inne": ""
+}

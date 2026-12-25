@@ -1,0 +1,87 @@
+{
+ "strony": [144, 145],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "285",
+   "str": [144],
+   "margines": "Киньчковъ[?]",
+   "kolumny": ["15", "16."],
+   "tekst": ["Тысяча восем|сотъ восмдесять|втораго Года|Ноября шес|надцатого дня|въ Грудецкомъ|Римско Като|лическомъ При|ходскомъ Ко|стелѣ окре|щенъ Младе|нецъ Иванъ|Кс. Іоанномъ|Даргевичемъ|Викаріемъ у|помянутаго|Костела съ со|вершеніемъ|всѣхъ обрядовъ|таинства", "Крестьянъ|подольской|Губ. той же|уѣзда Грудец|кой Волости|Войцѣха|и Екатери|ны съ Федо|ровичовъ|Киньчковъ[?]|законныхъ|супруговъ|сынъ родив|шійся Но|ября пят|надцатого|дня 1882 года|въ М Груд|кѣ.", "Воспріем|никами|были Кре|стьяне|Варфоло|мей Виш|няровскій[?]|съ Анною|Станисла|ва Жвелов|скаго[?] женою.", ""],
+   "data": "1882-11-15",
+   "data_aktu": "1882-11-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Kińczków", "", "", "", ""],
+    ["ojciec", "Wojciech", "Kińczków", "", "", "włościanin", "Gródek"],
+    ["matka", "Katarzyna", "Kińczków", "Fedorowicz", "", "włościanka", "Gródek"],
+    ["chrzestny", "Bartłomiej", "Wiszniarowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Żwełowska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Киньчковъ, możliwe też Киньчиковъ lub Киньчеков; końcówka -овъ może być dopełniaczem liczby mnogiej (Kińczyk, Kińczek). Niepewne także nazwiska chrzestnych: Вишняровскій i Жвеловскаго."
+  },
+  {
+   "typ": "U",
+   "nr": "286",
+   "str": [144],
+   "margines": "Внуковскихъ",
+   "kolumny": ["15", "16"],
+   "tekst": ["Тысяча восем|сотъ восмдесять|втораго Года|Ноября шестнад|цатого дня въ|Грудецкомъ|Римско Като|лическомъ При|ходскомъ Кос|телѣ окре|щенъ младе|нецъ Стани|славъ Кс. Іоа|номъ Дарге|вичемъ Вика|ріемъ упомя|нутой Косте|ла съ соверше|ніемъ всѣхъ|обрядовъ та|инства", "Побилетно[?]|Солдата По|дольской Губ|того же уѣзда|Грудецкой|Волости|Варфоломея|и Маріянны|съ Мирововъ[?]|Внуковскихъ|законныхъ|супруговъ|сынъ [...]|родившійся|Ноября пят|надцатого|дня 1882 года|въ М Груд|кѣ.", "Воспріем|никами бы|ли Кресть|яне Людо|викъ Внуков|скій съ Елен|ною Амб|рожаго Ма|туса женою.", ""],
+   "data": "1882-11-15",
+   "data_aktu": "1882-11-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Wnukowski", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Wnukowski", "", "", "żołnierz", "Gródek"],
+    ["matka", "Marianna", "Wnukowska", "Mirow", "", "", "Gródek"],
+    ["chrzestny", "Ludwik", "Wnukowski", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Matus", "", "", "żona Ambrożego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (съ Мирововъ[?]). Po słowie „сынъ” w kolumnie rodziców wyraz nieczytelny. Nazwisko chrzestnej podane w dopełniaczu męża (Матуса): Matus lub Matusa."
+  },
+  {
+   "typ": "U",
+   "nr": "287",
+   "str": [145],
+   "margines": "Чверковъ",
+   "kolumny": ["18", "21."],
+   "tekst": ["Тысяча восем|сотъ восмдесять|втораго Года|Ноября двад-|цать перваго|дня въ Грудец|комъ Римско|Католическомъ|Приходскомъ|Костелѣ окре|щена дѣвица|Елисавета|Кс. Викѣнтіемъ|Жураковскимъ|Настоятелемъ|упомянутого|Костела съ со|вершеніемъ|всѣхъ обрядовъ|таинства", "Крестьянъ|Михаила|и Антони|ны съ Кап|танчуковъ[?]|Чверковъ|законныхъ|супруговъ|дочь, родив|шаяся Нояб|ря восемнад|цатого дня|въ Д Папѣр|ни", "Воспріем-|никами бы|ли Кресть|яне Вар|фоломей|Мандзій[?]|съ Іосифою|Ивана Ро|куша[?] женою.", ""],
+   "data": "1882-11-18",
+   "data_aktu": "1882-11-21",
+   "miejsce": "Papiernia",
+   "osoby": [
+    ["dziecko", "Elżbieta", "Czwerków", "", "", "", ""],
+    ["ojciec", "Michał", "Czwerków", "", "", "włościanin", "Papiernia"],
+    ["matka", "Antonina", "Czwerków", "Kaptańczuk", "", "włościanka", "Papiernia"],
+    ["chrzestny", "Bartłomiej", "Mandzij", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Rokusz", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko Чверковъ może być dopełniaczem liczby mnogiej (Czwerk, Czwerko); por. wpis 288, gdzie chrzestna to żona Piotra „Чверки”. Niepewne: nazwisko panieńskie matki (Каптанчуковъ, możliwe też Кантанчуковъ) oraz nazwiska chrzestnych Мандзій i Рокуша. Kolumna podpisów częściowo zasłonięta."
+  },
+  {
+   "typ": "U",
+   "nr": "288",
+   "str": [145],
+   "margines": "Думиховъ[?]",
+   "kolumny": ["18", "21."],
+   "tekst": ["Тысяча восем|сотъ восмде|сять втораго|Года Ноября|двадцать пер|ваго дня въ Гру|децкомъ Римс|ко Католичес|комъ Приход|скомъ Косте|лѣ окрещена|дѣвица Ека|терина Кс.|Викѣнтіемъ|Жураковскимъ|Настоятелемъ|упомянутого|Костела съ со|вершеніемъ|всѣхъ обрядовъ|таинства", "Крестьянъ|Юліяна|и Кляры|съ Явныхъ[?]|Думиховъ[?]|законныхъ|супруговъ|дочь родив|шаяся Но|ября восем|надцатого|дня въ Д|Папирни", "Воспріем|никами|были Гри|горій Вру|бель съ Мар|янною|Петра|Чверки же|ною.", ""],
+   "data": "1882-11-18",
+   "data_aktu": "1882-11-21",
+   "miejsce": "Papiernia",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Dumich", "", "", "", ""],
+    ["ojciec", "Julian", "Dumich", "", "", "włościanin", "Papiernia"],
+    ["matka", "Klara", "Dumich", "Jawna", "", "włościanka", "Papiernia"],
+    ["chrzestny", "Grzegorz", "Wrubel", "", "", "", ""],
+    ["chrzestna", "Marianna", "Czwerka", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko Думиховъ niepewne, może być dopełniaczem liczby mnogiej (Dumich) lub formą Dumichów. Nazwisko panieńskie matki bardzo niepewne (съ Явныхъ[?]). Nazwisko męża chrzestnej w dopełniaczu „Чверки”; por. Чверковъ we wpisie 287. Kolumna podpisów częściowo zasłonięta."
+  }
+ ],
+ "inne": "Ка[?]"
+}

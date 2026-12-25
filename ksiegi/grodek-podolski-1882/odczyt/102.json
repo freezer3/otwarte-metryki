@@ -1,0 +1,89 @@
+{
+ "strony": [102, 103],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "201",
+   "str": [102],
+   "margines": "Чаплинскихъ",
+   "kolumny": ["Іюля 23", "2"],
+   "tekst": ["Тысяча восемсотъ[?]|восемдесятъ вто|раго года Авгу|ста втораго|дня въ Грудец|комъ Римско|Католическомъ|приходскомъ|Костелѣ окре|щенъ Младе|нецъ 2хъ именъ|Аполинарій|Станиславъ|Кс Викѣнті|емъ Жураков|скимъ Насто|ятелемъ упо|мянутого|Костела съ со|вершеніемъ|всѣхъ обрядовъ|таинства.", "Мѣщанъ|Виктора|и Филими|ны[?] съ За|торской|Чаплинь|скихъ за|конныхъ|супруговъ|сынъ родив|шійся Іюля|двадцать|третяго|дня 1882|года въ М|Кузминѣ", "Воспріем|никами|были Ви|кѣнтій|Роговскій|съ Магда|леною Ива|на Ярму|ловича же|ною.", ""],
+   "data": "1882-07-23",
+   "data_aktu": "1882-08-02",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Apolinary Stanisław", "Czapliński", "", "", "", ""],
+    ["ojciec", "Wiktor", "Czapliński", "", "", "mieszczanin", "Kuźmin"],
+    ["matka", "Filomena", "Czaplińska", "Zatorska", "", "mieszczanka", "Kuźmin"],
+    ["chrzestny", "Wincenty", "Rogowski", "", "", "", ""],
+    ["chrzestna", "Magdalena", "Jarmułowicz", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię matki zapisane niewyraźnie („Филимины”?), odczytane jako Filomena – niepewne. Chrztu udzielił proboszcz ks. Wincenty Żurakowski. W ostatniej kolumnie, przy linii między wpisami 201 i 202, dopisek „Ко”."
+  },
+  {
+   "typ": "U",
+   "nr": "202",
+   "str": [102],
+   "margines": "Колюдовъ",
+   "kolumny": ["6", "7."],
+   "tekst": ["Тысяча восем|сотъ восемде|сятъ втораго|года Августа|седмаго дня|въ Грудецкомъ|Римско Като|лическомъ|приходскомъ|Костели ок|рещена дѣви|ца Анѣля|Кс. Викѣнті|емъ Жураков|скимъ Насто|ятелемъ упо|мянутои Ко|стела съ совер|шеніемъ всѣхъ|обрядовъ таин|ства", "Крестьянъ|Ивана и|Маріяны|съ Остров|скои Колю|довъ закон|ныхъ супру|говъ дочь ро|дившаяся|Августа|шестаго|дня въ С|Бедрихов|цахъ.", "Воспріем|никами|были Кре|стьянѣ|Томашъ|Внуковс|кій съ Фек|лею Ивана|Перца же|ною.", ""],
+   "data": "1882-08-06",
+   "data_aktu": "1882-08-07",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Aniela", "Koluda", "", "", "", ""],
+    ["ojciec", "Jan", "Koluda", "", "", "włościanin", "Bedrychowce"],
+    ["matka", "Marianna", "Koluda", "Ostrowska", "", "włościanka", "Bedrychowce"],
+    ["chrzestny", "Tomasz", "Wnukowski", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Perc", "", "", "włościanka, żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko rodziny zapisane tylko w dopełniaczu l. mn. („Колюдовъ”); mianownik Koluda lub Kolud – niepewny. Imię chrzestnej zapisane „Феклею” (Tekla), pierwsza litera niewyraźna. Nazwisko chrzestnej w dopełniaczu „Перца” – Perc lub Perec."
+  },
+  {
+   "typ": "U",
+   "nr": "203",
+   "str": [103],
+   "margines": "Мошніовскихъ[?]",
+   "kolumny": ["1.", "8."],
+   "tekst": ["Тысяча восем|сотъ восемде|сятъ втораго|года Августа|восмаго дня|въ Грудецкомъ|Римско Като|лическомъ При|ходскомъ Косте|лѣ окрещенъ|Младенецъ|Мартинъ|Кс Іоанномъ|Дарчевичемъ[?]|Викаріемъ у|помянутого|костела съ со|вершеніемъ|всѣхъ обрядовъ|таинства", "Крестьянъ|подолской|Губер того|же уѣзда|Грудецкои|Волости|Тытуса|и Людови|ки съ Бур|ликовъ[?] Мо|шніовскихъ[?]|законныхъ|супруговъ|сынъ родив|шійся Авгу|ста первого|дня 1882 года|въ Д. Людви|поле.", "Воспріем|никами|были Кре|стьянѣ|Іосифъ|Галка съ|Розаліею|Іосифа|Мошніов|ского[?] женою", ""],
+   "data": "1882-08-01",
+   "data_aktu": "1882-08-08",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Marcin", "Moszniowski", "", "", "", ""],
+    ["ojciec", "Tytus", "Moszniowski", "", "", "włościanin", "Ludwipol"],
+    ["matka", "Ludwika", "Moszniowska", "Burlik", "", "włościanka", "Ludwipol"],
+    ["chrzestny", "Józef", "Gałka", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Moszniowska", "", "", "włościanka, żona Józefa", ""],
+    ["ksiądz", "Jan", "Darczewicz", "", "", "wikary", "Gródek"]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: początek na marginesie i w tekście można czytać „Мо-” albo „Лю-/Ло-” (Moszniowski / Luszniowski). Nazwisko panieńskie matki (Burlik) i nazwisko wikarego (Darczewicz lub Dargiewicz) niepewne. Nazwisko chrzestnego „Галка” – Gałka lub Galka."
+  },
+  {
+   "typ": "U",
+   "nr": "204",
+   "str": [103],
+   "margines": "Рачковъ",
+   "kolumny": ["3", "8."],
+   "tekst": ["Тысяча восем|сотъ восемде|сятъ втораго|года Августа|восмаго дня въ|Грудецкомъ|Римско Като|лическомъ При|ходскомъ Косте|лѣ окрещена|дѣвица Анѣ|ля Кс Іоан|номъ Дарче|вичемъ[?] Вика|ріемъ упомя|нутого Косте|ла съ соверше|ніемъ всѣхъ|обрядовъ та|инства", "Кресть|янъ Кар|ла и Мар|янны съ|Скулскои|Рачковъ|законныхъ|супруговъ|дочь родив|шаяся Ав|густа тре|тяго дня|въ С. Кре|меннои", "Воспріем|никами|были Кре|стьянѣ|Шымонъ|Валивод3|кій[?] съ Мар|янною|Якова Чай|ковскаи[?]|женою.", ""],
+   "data": "1882-08-03",
+   "data_aktu": "1882-08-08",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Aniela", "Raczek", "", "", "", ""],
+    ["ojciec", "Karol", "Raczek", "", "", "włościanin", "Krzemienna"],
+    ["matka", "Marianna", "Raczek", "Skulska", "", "włościanka", "Krzemienna"],
+    ["chrzestny", "Szymon", "Waliwodzki", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Czajkowska", "", "", "włościanka, żona Jakuba", ""],
+    ["ksiądz", "Jan", "Darczewicz", "", "", "wikary", "Gródek"]
+   ],
+   "uwagi": "Nazwisko rodziny zapisane tylko w dopełniaczu l. mn. („Рачковъ”); mianownik Raczek lub Raczko – niepewny. Nazwiska chrzestnego (Waliwodzki) i chrzestnej (Czajkowska) oraz wikarego (Darczewicz lub Dargiewicz) – odczyt niepewny."
+  }
+ ],
+ "inne": ""
+}

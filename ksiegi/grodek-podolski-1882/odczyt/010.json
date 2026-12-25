@@ -1,0 +1,91 @@
+{
+ "strony": [10, 11],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "17",
+   "str": [10],
+   "margines": "Марчуковъ",
+   "kolumny": ["14", "15"],
+   "tekst": ["Тысяча восм|сотъ восмдє|сятъ втораго|года Января|пятнадцатого|дня въ Грудец|комъ Римско|Католичес|комъ приход|скомъ Косте|лѣ окрещенъ|Младенецъ|Павло Кс.|Іоанномъ Дор|гевичемъ[?] Ви|каріемъ упо|мянутои Ко|стела съ совер|шеніемъ всѣхъ|обрядовъ таин|ства.", "Кр. Подоль|скои Губер|Проскуров|скаго уѣзда|Кузминскои|Волости|Ивана и|Францѣш|ки съ Колю|довои Мар|чуковъ за|конныхъ су|пруговъ сынъ,|родившійся|сего года|Января|четирнад|цатого дня|въ С. Бедри|ховцахъ.", "Воспріем|никами|были Кре|стянѣ|Григорій|Колюда съ|Маріяною|Петра|Тржевика[?]|женою."],
+   "data": "1882-01-14",
+   "data_aktu": "1882-01-15",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Paweł", "Marczuk", "", "", "", ""],
+    ["ojciec", "Jan", "Marczuk", "", "", "włościanin", "Bedrychowce"],
+    ["matka", "Franciszka", "Marczuk", "Koluda", "", "", "Bedrychowce"],
+    ["chrzestny", "Grzegorz", "Koluda", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Trzewik", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Тржевика) odczytane niepewnie. Nazwisko dziecka zapisane w dopełniaczu: Марчуковъ. Nazwisko wikariusza (Доргевичъ / Даргевичъ) niepewne. W ostatniej kolumnie, przy dolnej krawędzi wpisu, dopisek „Гру”[?]."
+  },
+  {
+   "typ": "U",
+   "nr": "18",
+   "str": [10],
+   "margines": "Сѣльскихъ[?]",
+   "kolumny": ["13", "17"],
+   "tekst": ["Тысяча во|смсотъ восм|десятъ [первого]|втораго года|въ Грудецкомъ|Римско Като|лическомъ при|ходскомъ Косте|лѣ окрещенъ|Младенец по име|ни Иванъ|Кс. Іоанномъ|Даргевичемъ[?]|Викаріемъ у|помянутои Ко|стела съ совер|шеніемъ всѣхъ|обрядовъ таин|ства.", "б. Однодвор|цовъ Подоль|скои Губерн.|Проскуров|скаго уѣзда|Кузминскои|Волости|Николая и|Антонины|съ Городис|кои[?] Сѣль|скихъ закон|ныхъ супругов|сынъ родив|шійся сего же|года Января|тринадцатого|дня въ М.|Кузминѣ", "Воспріем|никами|были Однод|ворцы Ми|хаилъ|Сіольскій|съ Малгоржа|тою Фран|ца Горо|дыского|женою."],
+   "data": "1882-01-13",
+   "data_aktu": "1882-01-17",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Jan", "Sielski", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Sielski", "", "", "były jednodworzec", "Kuźmin"],
+    ["matka", "Antonina", "Sielska", "Horodyska", "", "", "Kuźmin"],
+    ["chrzestny", "Michał", "Siolski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Małgorzata", "Horodyska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko rodziny: na marginesie i przy rodzicach Сѣльскихъ (odczyt niepewny), u chrzestnego Сіольскій; być może to samo nazwisko (Sielski / Siolski). Nazwisko panieńskie matki Городиской, u chrzestnej Городыского. W tekście chrztu słowo „первого” ujęte w nawias i zastąpione przez „втораго”; miesiąca i dnia chrztu w tekście nie podano, dzień z kolumny, miesiąc z daty urodzenia i sąsiednich wpisów."
+  },
+  {
+   "typ": "U",
+   "nr": "19",
+   "str": [11],
+   "margines": "Загурскихъ",
+   "kolumny": ["14", "17"],
+   "tekst": ["Тысяча восм|сотъ восмде|сятъ втораго|года Января сем|надцатого дня|въ Грудецкомъ|Римско Като|лическомъ при|ходскомъ Косте|лѣ окрещенъ|Младенецъ|Адольфъ Кс.|Іоанномъ Дор|гевичемъ[?] Ви|каріемъ упо|мянутои Ко|стела съ совер|шеніемъ всѣхъ|обрядовъ таин|ства.", "Кр Подоль|скои Губер|того же у|ѣзда Грудец|кои Волости|Франца и|Юліи съ Ва|гадиновои[?]|Загурскихъ|законыхъ|супруговъ|сынъ родив|шійся сего|же года Ян|варя четир|надцатого|дня въ М.|Грудкѣ", "Воспріем|никами|были Кре|стьянѣ|Казимиръ|Роговскій|съ Агнѣшкою|Матвея|Внуковска|го женою"],
+   "data": "1882-01-14",
+   "data_aktu": "1882-01-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adolf", "Zagórski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Zagórski", "", "", "włościanin", "Gródek"],
+    ["matka", "Julia", "Zagórska", "Wagadin[?]", "", "", "Gródek"],
+    ["chrzestny", "Kazimierz", "Rogowski", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Wnukowska", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Вагадиновои) odczytane niepewnie; imię matki (Юліи) również niezbyt wyraźne."
+  },
+  {
+   "typ": "U",
+   "nr": "20",
+   "str": [11],
+   "margines": "Тржецѣскихъ",
+   "kolumny": ["Ноя|бря.|1.|1881.", "17"],
+   "tekst": ["Тысяча восм|сотъ восмде|сятъ втораго|года Января|семнадцатого|дня въ Грудец|комъ Римско|Католическомъ|приходскомъ|Костелѣ окре|щена дѣвица|двохъ Именъ|Янина Ма|рія Кс Ви|кѣнтіемъ|Жураковскимъ|Настояте|лемъ упомя|нутого Косте|ла съ соверше|ніемъ всѣхъ об|рядовъ таин|ства", "Дворянъ По|долскои Губе|рніи Каме|нецкаго уѣз|да Ивана|Людовиково|го[?] и Софіи|съ Погорец|кихъ Тржс|цѣскихъ|законыхъ|супруговъ|дочь родивша|яя Тысяча|восмсотъ в|смдесятъ|первого года|Ноября пер|вого дня въ|С. Чарно|водахъ", "Воспріем|никами были|Дворянѣ Ле|ополдъ Дмо|ховскій съ|Емиліею Лю|довика Тржс|цѣского женою|Присутство|вали Баронъ|Александръ|фонъ Бюловъ[?]|Горовъ[?] съ Ма|ріею Теодора|Тржецѣского|женою Зигиз|мундъ Ман|дзелевскій[?]|съ Маріею|Свидерскою|дѣвицею"],
+   "data": "1881-11-01",
+   "data_aktu": "1882-01-17",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Janina Maria", "Trzecieski", "", "", "", ""],
+    ["ojciec", "Jan", "Trzecieski", "", "", "szlachcic, syn Ludwika", "Czarnowody"],
+    ["matka", "Zofia", "Trzecieska", "Pogorecka", "", "szlachcianka", "Czarnowody"],
+    ["chrzestny", "Leopold", "Dmochowski", "", "", "szlachcic", ""],
+    ["chrzestna", "Emilia", "Trzecieska", "", "", "żona Ludwika", ""],
+    ["asysta", "Aleksander", "von Bülow Gorow[?]", "", "", "baron", ""],
+    ["asysta", "Maria", "Trzecieska", "", "", "żona Teodora", ""],
+    ["asysta", "Zygmunt", "Mandzelewski[?]", "", "", "", ""],
+    ["asysta", "Maria", "Świderska", "", "", "panna", ""]
+   ],
+   "uwagi": "Urodzona 1 listopada 1881, ochrzczona w styczniu 1882. Nazwisko rodziny na marginesie Тржецѣскихъ, w tekście pisane też jakby Тржсцѣскихъ. Drugi człon nazwiska barona (Горовъ) oraz nazwisko Мандзелевскій odczytane niepewnie. Słowo po imieniu ojca (Людовикового) odczytane niepewnie, przyjęte jako „syn Ludwika”."
+  }
+ ],
+ "inne": ""
+}

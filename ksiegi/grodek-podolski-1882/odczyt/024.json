@@ -1,0 +1,87 @@
+{
+ "strony": [24, 25],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "45",
+   "str": [24],
+   "margines": "Слимаковъ",
+   "kolumny": ["Апри|ля|10|1881.", "9"],
+   "tekst": ["Тысяча восем|сотъ восемде|сять втораго|Года февраля|девятого дня|въ Грудецкомъ|Римско Като|лическомъ при|ходскомъ Ко|стели окре|щенъ Младе|нецъ Иванъ|Кс. Іоанномъ|Дарчевичемъ [?]|Викаріемъ|упомянутого|костела съ со|вершеніемъ|всѣхъ обрядовъ|таинства.", "Крестьянъ|Подолской Гу|берніи Про|скуровскаго|уѣзда Ярмо|линецкой|Волости|Войцѣха [?] и|Анны съ|Сарандюковъ [?]|Слимаковъ|законныхъ|супруговъ|сынъ, родив|шійся Апри|ля десятого|дня 1881.|года въ С|Юлексинцу [?]|Подлесномъ", "Воспріем|никами|были Кре|стьянѣ|Николай|Слимакъ съ|Анною|Николая|Терлецкаго|женою.", ""],
+   "data": "1881-04-10",
+   "data_aktu": "1882-02-09",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Jan", "Slimak", "", "", "", ""],
+    ["ojciec", "Wojciech", "Slimak", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Anna", "Slimak", "Saranduk", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Mikołaj", "Slimak", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Terlecka", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Chrzest ok. 10 miesięcy po urodzeniu (ur. 10 kwietnia 1881). Niepewny odczyt imienia ojca (Wojciech), nazwiska panieńskiego matki (Сарандюковъ) i nazwy wsi (Юлексинцу Подлесномъ). W ostatniej kolumnie, przy dolnej krawędzi wpisu, krótki nieczytelny dopisek."
+  },
+  {
+   "typ": "U",
+   "nr": "46",
+   "str": [24],
+   "margines": "Шемейковъ",
+   "kolumny": ["11", "12."],
+   "tekst": ["Тысяча восем|сотъ восемдесять|втораго Года|февраля два|надцатого дня|въ Грудецкомъ|Римско Като|лическомъ при|ходскомъ косте|ли окрещенъ|Младенецъ Ію|ліанъ Кс. Іоа|нномъ Дарчеви|чемъ [?] викаріем|упомянутого ко|стела съ совер|шеніемъ всѣхъ|обрядовъ таинст|ва...", "Кр Подоль|ской Губер|того же уѣзда|Грудецкой|Волости|Матвея|и Фекли [?]|съ Пагосико [?]|вой Шемей|ковъ законныхъ|супруговъ сынъ|родившійся|февраля|одинадцатого|дня 1882 года|въ С Чарны|водахъ", "Воспріем|никами бы|ли Кресть|янѣ Нико|лай Пушка|съ Маріян|ною Пет|ра Мирявы [?]|женою.", ""],
+   "data": "1882-02-11",
+   "data_aktu": "1882-02-12",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Julian", "Szemejko", "", "", "", ""],
+    ["ojciec", "Mateusz", "Szemejko", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Tekla", "Szemejko", "Pagosik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Puszka", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Mirawa", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewny odczyt imienia matki (Фекли) i jej nazwiska panieńskiego (Пагосиковой) oraz nazwiska chrzestnej (Мирявы). Forma podstawowa nazwiska rodziny (w księdze: Шемейковъ) może brzmieć Szemejko lub Szemejek."
+  },
+  {
+   "typ": "U",
+   "nr": "47",
+   "str": [25],
+   "margines": "Галковъ",
+   "kolumny": ["13", "14."],
+   "tekst": ["Тысяча восем|сотъ восемдесять|втораго Года|февраля четир|надцатого дня|въ Грудецкомъ|Римско Като|лическомъ при|ходскомъ косте|лѣ окрещена|дѣвица по Имени|Юлія Кс. Іоа|нномъ Дарче|вичемъ [?] Вика|ріемъ упомя|нутого Костела|съ совершеніемъ|всѣхъ обрядовъ|таинства.", "Крестьянъ|Михаила|и Анны|съ Парс|нюковой [?]|Галковъ за|конныхъ суп|руговъ дочь,|родившаяся|февраля|тринадца|того дня въ|Д. Людви|поле.", "Воспріем|никами|были Кре|стьянѣ|Титусъ [?]|Люшнiов|скій [?] съ Ека|териною|Франца|Федорови|ча женою.", ""],
+   "data": "1882-02-13",
+   "data_aktu": "1882-02-14",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Julia", "Galek", "", "", "", ""],
+    ["ojciec", "Michał", "Galek", "", "", "włościanin", ""],
+    ["matka", "Anna", "Galek", "Parseniuk", "", "włościanka", ""],
+    ["chrzestny", "Tytus", "Luszniowski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Fedorowicz", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Парснюковой, możliwe też Паренюковой) oraz imienia i nazwiska chrzestnego (Титусъ Люшнiовскій). Forma podstawowa nazwiska rodziny (w księdze: Галковъ) może brzmieć Galek, Galka lub Gałka."
+  },
+  {
+   "typ": "U",
+   "nr": "48",
+   "str": [25],
+   "margines": "Лысыхъ",
+   "kolumny": ["13.", "14."],
+   "tekst": ["Тысяча восем|сотъ восемде|сять втораго|Года февраля|четирнадца|того дня въ Гру|децкомъ Римс|ко Католичес|комъ приходс|комъ Косте|лѣ окрещенъ|Младенецъ|Иванъ Кс Іо|анномъ Дар|чевичемъ [?] Ви|каріемъ упо|мянутого ко|стела съ со|вершеніемъ|всѣхъ обрядовъ|таинства", "Кр Подоль|ской Губер|Проскуров|скаго уѣзда|Ярмолинец|кой Волости|Іосифа и|Екатерины|съ Катте|ляновой [?]|Лысыхъ|законныхъ|супруговъ|сынъ, родив|шійся Февра|ля тринад|цатого дня|1882. Года|въ С. Жили|чинцахъ [?].", "Воспріем|никами бы|ли Кресть|янѣ Мате|ушъ Шымо|нюкъ съ Ма|ріянною|Іосифа|Скочыля|са [?] женою.", ""],
+   "data": "1882-02-13",
+   "data_aktu": "1882-02-14",
+   "miejsce": "Żylińce",
+   "osoby": [
+    ["dziecko", "Jan", "Łysy", "", "", "", ""],
+    ["ojciec", "Józef", "Łysy", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Katarzyna", "Łysa", "Kattelan", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Mateusz", "Szymoniuk", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Skoczylas", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Каттеляновой) i nazwy wsi (Жиличинцахъ lub Жишчинцахъ; utożsamienie z Żylińcami niepewne)."
+  }
+ ],
+ "inne": ""
+}

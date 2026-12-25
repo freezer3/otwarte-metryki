@@ -1,0 +1,154 @@
+{
+ "strony": [257, 258],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "202",
+   "str": [257],
+   "margines": "Рокошовъ",
+   "kolumny": ["6", "Мцов[?] 4."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ вто|раго Года Декаб|ря шестаго дня|въ Д. Папирни|умерла дѣвица|Анна отъ кон|вулсіи", "Крестьянъ|Ивана и Іо|зефы съ Чвер[?]|ковъ[?] Рокошов|ъ законныхъ су|пруговъ дочь|имѣла отро|ду четыре|мѣсяца.", "Тѣло ее похо|ронилъ Вика|рій упомянут[...]|Костела Кс.|Іоаннъ Дарге[?]|вичь Декабря|восмаго дня|на Грудецком[...]|приходскомъ|кладбищѣ."],
+   "data": "1882-12-06",
+   "data_aktu": "1882-12-08",
+   "miejsce": "Papiernia",
+   "osoby": [
+    ["zmarły", "Anna", "Rokosz", "", "4 miesiące", "córka Jana, panna", "Papiernia"],
+    ["ojciec", "Jan", "Rokosz", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Rokosz", "Czwerk", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Чверковъ) niepewne. Końce wierszy ostatniej kolumny częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "Z",
+   "nr": "203",
+   "str": [257],
+   "margines": "Кубаіовъ",
+   "kolumny": ["6", "3."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ вто|раго Года Декаб|ря шестаго дня|въ М. Грудкѣ|умерла дѣвица|Розалія отъ|кору.", "Крестьянъ|Антона и|Екатерины|съ Шуловс[?]|кои Кубаіовъ|законныхъ су|пруговъ дочь|имѣла отро|ду три года", "Тѣло ее похо|ронилъ Вика|рій упомяну|того костела|Кс. Іоаннъ Дар|гевичь Декаб|ря восмаго|дня на Грудец|комъ приход|скомъ кладбищ[...]"],
+   "data": "1882-12-06",
+   "data_aktu": "1882-12-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Rozalia", "Kubaj", "", "3 lata", "córka Antoniego, panna", "Gródek"],
+    ["ojciec", "Antoni", "Kubaj", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Kubaj", "Szulowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Шуловской) niepewne. Końce wierszy ostatniej kolumny częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "Z",
+   "nr": "204",
+   "str": [257],
+   "margines": "Зинкоскихъ",
+   "kolumny": ["8.", "75."],
+   "tekst": ["Тысяча восем|сотъ восмдесятъ|втораго года|Декабря восмаго|дня въ с Жиштин[?]|цахъ умеръ Бла|жеи Зинькоскій|отъ старости|былъ приобщенъ|св таинами.", "Крестьянинъ|имѣлъ отъ|роду семде|сятъ пять|лѣтъ прихо|жанинъ Гру|децкаго костела|Оставилъ же|ну Маріяну|сыновеи Ви|кѣнтого Іо|сифа дочери|Варвару Апо|лонію", "Тѣло его по|хоронилъ|Викарій упо|мянутого ко|стела Кс. Іо|аннъ Дарге|вичь Декабря|десятого дня|на Грудец|комъ приход|скомъ кладби|щѣ."],
+   "data": "1882-12-08",
+   "data_aktu": "1882-12-10",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Błażej", "Zińkoski", "", "75 lat", "włościanin", "Żyszczyńce"],
+    ["żona", "Marianna", "Zińkoska", "", "", "", ""],
+    ["syn", "Wincenty", "Zińkoski", "", "", "", ""],
+    ["syn", "Józef", "Zińkoski", "", "", "", ""],
+    ["córka", "Barbara", "Zińkoska", "", "", "", ""],
+    ["córka", "Apolonia", "Zińkoska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko w tekście „Зинькоскій”, na marginesie „Зинкоскихъ” (zapewne Zińkowski). Nazwa wsi (Жиштинцахъ) odczytana niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "205",
+   "str": [257],
+   "margines": "Овсяковъ",
+   "kolumny": ["8.", "45."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ вто|раго года Декабря|восмаго дня въ|Ксендзовои Сло|бодки умерла|Людовика отъ|плевры была|приобщена св|таинами.", "Крестьянка|имѣла отроду|сорокъ пять|лѣтъ прихожан|ка Грудецкаго|костела Остави|ла мужа Блаожея[?]|Овсяка сыновеи|Ивана Андрея|дочери Маріяну|Екатерину Агнѣшку[?]|Розалію", "Тѣло ее похо|ронилъ Викарі[...]|упомянутого ко|стела Кс. Іоаннъ|Даргевичь Де|кабря десятого|дня на Грудец|комъ приходско[...]|кладбищѣ."],
+   "data": "1882-12-08",
+   "data_aktu": "1882-12-10",
+   "miejsce": "Słobódka Księdzowa",
+   "osoby": [
+    ["zmarły", "Ludwika", "Owsiak", "", "45 lat", "włościanka", "Słobódka Księdzowa"],
+    ["mąż", "Błażej", "Owsiak", "", "", "", ""],
+    ["syn", "Jan", "Owsiak", "", "", "", ""],
+    ["syn", "Andrzej", "Owsiak", "", "", "", ""],
+    ["córka", "Marianna", "Owsiak", "", "", "", ""],
+    ["córka", "Katarzyna", "Owsiak", "", "", "", ""],
+    ["córka", "Agnieszka", "Owsiak", "", "", "", ""],
+    ["córka", "Rozalia", "Owsiak", "", "", "", ""]
+   ],
+   "uwagi": "Imię męża (Błażej) i imię córki Agnieszki odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "206",
+   "str": [258],
+   "margines": "Яворскихъ[?]",
+   "kolumny": ["9.", "40"],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ вто|раго Года Декаб|ря девятого|дня въ М Груд|кѣ умерла А[?]|Домицеля|отъ воспаленія|была приобщена|Св таинами", "Мѣщанка|имѣла отъ|роду сорокъ|лѣтъ прихо|жанка Гру|децкаго кос|тела Оста|вила Мужа|Ивана Явор|скаго Дочь|Екатерину", "Тѣло ее по|хоронилъ Ви|карій Грудец|каго Костела|Кс. Іоаннъ Дар|гевичь Дека|бря одинад|цатого дня|на Грудец|комъ приход|скомъ кладби|щѣ."],
+   "data": "1882-12-09",
+   "data_aktu": "1882-12-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Domicela", "Jaworska", "", "40 lat", "mieszczanka", "Gródek"],
+    ["mąż", "Jan", "Jaworski", "", "", "", ""],
+    ["córka", "Katarzyna", "Jaworska", "", "", "", ""]
+   ],
+   "uwagi": "Początek numeru i część marginesu ukryte w zszyciu; numer uzupełniony z kolejności. Przed imieniem zmarłej na końcu wiersza znak podobny do litery „А”, znaczenie niejasne."
+  },
+  {
+   "typ": "Z",
+   "nr": "207",
+   "str": [258],
+   "margines": "Брылинск[...][?]",
+   "kolumny": ["15.", "70"],
+   "tekst": ["Тысяча восем|сотъ восмдесятъ|втораго года|Декабря пят|надцатого дня|въ М. Купинѣ|умерла Екате|рина съ Добро|волскои отъ ста|рости была при|общена Св та|инами.", "б Однодворка[?]|имѣла от|роду семде|сятъ лѣтъ|прихожанка|Грудецкаго|костела ос|тавила Му|жа Михаи|ла Брылин|скаго", "Тѣло ее по|хоронилъ|Викаріи упо|мянутого ко|стела Кс Іо|аннъ Дарге|вичь Декабря|семнадцатого|дня на Купи|нскомъ кладбищѣ|приход[...]"],
+   "data": "1882-12-15",
+   "data_aktu": "1882-12-17",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Katarzyna", "Brylińska", "Dobrowolska", "70 lat", "jednodworzec", "Kupin"],
+    ["mąż", "Michał", "Bryliński", "", "", "", ""]
+   ],
+   "uwagi": "Początek numeru i margines częściowo ukryte w zszyciu; numer uzupełniony z kolejności. Stan zmarłej (zapewne „była jednodworka”) odczytany niepewnie. Słowo „приход[...]” dopisane pod ostatnim wierszem trzeciej kolumny."
+  },
+  {
+   "typ": "Z",
+   "nr": "208",
+   "str": [258],
+   "margines": "Буртаковъ[?]",
+   "kolumny": ["16", "2"],
+   "tekst": ["Тысяча восем|сотъ восмдесятъ|втораго года|Декабря шеснад|цатого дня въ М|Грудкѣ умерла|дѣвица Екатерина|отъ кору.", "Крестьянъ Вои|цѣха и Анас|тазіи съ Ко|шалковъ[?] Бур|таковъ закон|ныхъ супруговъ|дочь имѣла от|роду два года", "Тѣло ее похоро|нилъ Викаріи|упомянутого ко|стела Кс Іоаннъ|Даргевичь Дека|бря восмнадца|того дня на Гру|децкомъ приход|скомъ кладбищѣ."],
+   "data": "1882-12-16",
+   "data_aktu": "1882-12-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Katarzyna", "Burtak", "", "2 lata", "córka Wojciecha, panna", "Gródek"],
+    ["ojciec", "Wojciech", "Burtak", "", "", "włościanin", ""],
+    ["matka", "Anastazja", "Burtak", "Koszałek", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Кошалковъ) niepewne, możliwe też Koszałko. Początek numeru i margines częściowo ukryte w zszyciu; numer uzupełniony z kolejności."
+  },
+  {
+   "typ": "Z",
+   "nr": "209",
+   "str": [258],
+   "margines": "Каз[...][?]",
+   "kolumny": ["16", "1."],
+   "tekst": ["Тысяча восмсотъ|восмдесятъ вто|раго Года Декаб|ря шеснадцатого|дня въ М. Груд|кѣ умеръ мла|денецъ Андрей|отъ кору.", "Крестьянъ|Петра и Ка|миліи съ Ли|соскои Каз|мирчыковъ[?]|законныхъ суп|руговъ сынъ|имѣлъ от роду|одинъ годъ", "Тѣло его по|хоронилъ Ви|каріи упомя|нутого костела|Кс. Іоаннъ Дар|гевичь Декабря|восмнадцатого|дня на Грудец|комъ приходскомъ|кладбищѣ."],
+   "data": "1882-12-16",
+   "data_aktu": "1882-12-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Andrzej", "Kazmirczyk", "", "1 rok", "syn Piotra", "Gródek"],
+    ["ojciec", "Piotr", "Kazmirczyk", "", "", "włościanin", ""],
+    ["matka", "Kamila", "Kazmirczyk", "Lisoska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko (Казмирчыковъ) odczytane niepewnie; margines w większości ukryty w zszyciu i nie potwierdza odczytu. Nazwisko panieńskie matki zapisane „Лисоскои” (zapewne Lisowska). Numer uzupełniony z kolejności."
+  }
+ ],
+ "inne": ""
+}

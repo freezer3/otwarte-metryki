@@ -1,0 +1,87 @@
+{
+ "strony": [120, 121],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "237",
+   "str": [120],
+   "margines": "Марцинишиныхъ",
+   "kolumny": ["11", "12"],
+   "tekst": ["Тысяча восем|сотъ восмдесятъ|втораго года|Сентября две|надцатого|дня въ Грудец|комъ Римско|Католическомъ|Приходскомъ|Костелѣ окре|щена дѣвица|Петрунеля|Кс. Викѣнтi|емъ Жураков|скимъ Насто|ятелемъ упо|мянутого Ко|стела съ совер|шенiемъ всѣхъ|обрядовъ таин|ства.", "Крестьянъ|Ивана и|Агнѣшки|съ Грана|товъ [?] Мар|цинишы|ныхъ закон|ныхъ суп|руговъ дочь|родивша|яся Сентяб|ря одинод|цатого|дня въ С|Скипчу.", "Воспрiем|никами|были Кре|стьянѣ|Шимонъ [?]|Коваль съ|Параскою|Луки Гав|рилового|женою.", ""],
+   "data": "1882-09-11",
+   "data_aktu": "1882-09-12",
+   "miejsce": "Skipcze",
+   "osoby": [
+    ["dziecko", "Petronela", "Marciniszyn", "", "", "", ""],
+    ["ojciec", "Jan", "Marciniszyn", "", "", "włościanin", ""],
+    ["matka", "Agnieszka", "Marciniszyn", "Granat", "", "włościanka", ""],
+    ["chrzestny", "Szymon", "Kowal", "", "", "włościanin", ""],
+    ["chrzestna", "Paraska", "Gawryłowy", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Гранатовъ) oraz imię chrzestnego (Шимонъ) odczytane niepewnie. Nazwisko chrzestnej zapisane w dopełniaczu przy mężu (Луки Гаврилового), forma podstawowa niepewna. W ostatniej kolumnie przy dolnej linii wpisu drobny nieczytelny dopisek."
+  },
+  {
+   "typ": "U",
+   "nr": "238",
+   "str": [120],
+   "margines": "Тустановскихъ",
+   "kolumny": ["7.", "12."],
+   "tekst": ["Тысяча восем|сотъ восмде|сятъ втораго|года Сентября|двинадцатого|дня въ Грудец|комъ Римско|Католическомъ|Приходскомъ Ко|стелѣ окрещенъ|Младенецъ Ни|колай Кс. Iо|анномъ Дор|гевичемъ [?] Ви|карiемъ упо|мянутого Ко|стела съ совер|шенiемъ всѣхъ|обрядовъ таин|ства.", "б Однодворц.|Подолской|Губер того|же уѣзда Ку|пинской Во|лости Мат|вея и Луцы|ны съ Нос|ковской|Тустанов|скихъ закон|ныхъ супру|говъ сынъ ро|дившiйся|Сентября|седмаго дня|1882 года|въ М Ку|пинѣ.", "Воспрiем|никами|были Од|нодворцы|Викѣнтiй|Тустанов|скiй съ Пет|рунелiею|Iосифа|Михай|лового же|ною.", ""],
+   "data": "1882-09-07",
+   "data_aktu": "1882-09-12",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Tustanowski", "", "", "", ""],
+    ["ojciec", "Mateusz", "Tustanowski", "", "", "były jednodworzec", "gmina Kupin"],
+    ["matka", "Lucyna", "Tustanowska", "Noskowska", "", "była jednodworka", "gmina Kupin"],
+    ["chrzestny", "Wincenty", "Tustanowski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Petronela", "Michajłowy", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej zapisane w dopełniaczu przy mężu (Iосифа Михайлового), forma podstawowa niepewna. Nazwisko wikariusza (Доргевичъ) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "239",
+   "str": [121],
+   "margines": "Козыровъ",
+   "kolumny": ["12", "14."],
+   "tekst": ["Тысяча восем|сотъ восмдесятъ|втораго года|Сентября че|тирнадцатого|дня въ Грудец|комъ Римско|Католическомъ|Приходскомъ|Костелѣ окре|щенъ Младенецъ|Францъ Кс.|Викѣнтiемъ|Жураковскимъ|Настояте|лемъ упомя|нутого Косте|ла съ соверше|нiемъ всѣхъ об|рядовъ таинства.", "Крестьянъ|Подолской|Губ. Проску|ровскаго у|ѣзда Куз|минской [?]|Волости|Ивана и Маг|далены съ|Борытовъ [?]|Козыровъ|законныхъ|супруговъ|сынъ родив|шiйся Сентяб|ря двинад|цатого дня|1882. года въ|Бедриков|цахъ.", "Воспрiем|никами|были Кре|стьянѣ|Павло Со|кальскiй съ|Анною Лу|каша Дов|гана же|ною.", ""],
+   "data": "1882-09-12",
+   "data_aktu": "1882-09-14",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Franciszek", "Kozyr", "", "", "", ""],
+    ["ojciec", "Jan", "Kozyr", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Magdalena", "Kozyr", "Boryta", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Paweł", "Sokalski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Dowgan", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Борытовъ) odczytane niepewnie, możliwa forma podstawowa Boryta lub Boryt. Nazwa gminy (Кузминской) niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "240",
+   "str": [121],
+   "margines": "Гнаповъ",
+   "kolumny": ["16", "17."],
+   "tekst": ["Тысяча восем|сотъ восмдесятъ|втораго года|Сентября сем|надцатого дня|въ Грудецкомъ|Римско Като|лическомъ При|ходскомъ Кос|телѣ окрещенъ|Младенецъ|Iосифъ Кс.|Iоанномъ Дор|гевичемъ [?] Ви|карiемъ упо|мянутого Ко|стела съ со|вершенiемъ|всѣхъ обрядовъ|таинства", "Крестьянъ|Подолской|Губер того|же уѣзда|Купинской|Волости|Юлiяна [?]|и Анны съ|Сикирковъ [?]|Гнаповъ|законныхъ|супруговъ|сынъ родив|шiйся Сентяб|ря шеснадца|того дня|1882. года|въ М Купи|нѣ.", "Воспрiем|никами|были Кре|стьянѣ|Антонъ|Блякарс|кiй съ Ан|ною Ива|на Сикир|ки женою.", ""],
+   "data": "1882-09-16",
+   "data_aktu": "1882-09-17",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Józef", "Gnap", "", "", "", ""],
+    ["ojciec", "Julian", "Gnap", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Anna", "Gnap", "Sikirka", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Antoni", "Blakarski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Sikirka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię ojca (Юлiянъ) oraz nazwisko panieńskie matki (Сикирковъ) odczytane niepewnie; nazwisko matki zgodne z nazwiskiem męża chrzestnej (Сикирки). Nazwisko wikariusza (Доргевичъ) odczytane niepewnie."
+  }
+ ],
+ "inne": ""
+}

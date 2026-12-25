@@ -1,0 +1,87 @@
+{
+ "strony": [146, 147],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "289",
+   "str": [146],
+   "margines": "Галиковъ[?]",
+   "kolumny": ["18", "21"],
+   "tekst": ["Тысяча восем|сотъ восмдесятъ|втораго года|Ноября двад|цать перваго|дня въ Грудец|комъ Римско|католическомъ|приходскомъ|костелѣ ок|рещена дѣви|ца Екатери|на. Кс Іоанномъ|Даргевичемъ|Викаріемъ|упомянутого|костела со со|вершеніемъ|всѣхъ обрядовъ|таинства.", "Крестьянъ|Франца и|Екатерины|съ Мосто|вои[?] Гали[?]|ковъ закон|ныхъ супру|говъ дочь[?] ро|дившаяся|Ноября|восемнад|цатого дня|въ С. Жи|щинцахъ.", "Воспріем|никами|были Кре|стьяни|Іосифъ Вел|нянка[?] съ|Екатериною|Іосифа Ле[?]|саковска|го женою.", ""],
+   "data": "1882-11-18",
+   "data_aktu": "1882-11-21",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Galik", "", "", "", ""],
+    ["ojciec", "Franciszek", "Galik", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Galik", "Mostowa", "", "włościanka", ""],
+    ["chrzestny", "Józef", "Welnianka", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Lesakowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Galik lub Galak (margines „Галиковъ”, w kolumnie rodziców możliwe także „Галаковъ”). Niepewne też nazwisko panieńskie matki (Mostowa) oraz nazwiska chrzestnych: Welnianka i Lesakowska (możliwe Lisakowska)."
+  },
+  {
+   "typ": "U",
+   "nr": "290",
+   "str": [146],
+   "margines": "Гнотовъ[?]",
+   "kolumny": ["20", "22"],
+   "tekst": ["Тысяча восем|сотъ восмде|сятъ втораго|года Ноября|двадцать вто|раго дня въ|Грудецкомъ|Римско Като|лическомъ при|ходскомъ кос|телѣ окрещенъ|Младенецъ Ни|колай Кс. Іоа|номъ Дарге|вичемъ Вика|ріемъ упомяну|того костела|съ совершеніемъ|всѣхъ обрядовъ|таинства", "Крестьянъ|Подолской|Губ. того же|уѣзда Грудец|кои Волости|Ивана и Ека|терины съ|Слободзяновъ|Гнотовъ за|конныхъ су|пруговъ сынъ|(имъ)[?] ро|дившійся|Ноября двад|цатого дня|1882 года|въ М Груд|кѣ.", "Воспріем|никами|были Кре|стьянѣ|Иванъ Сло|бодзянъ|съ Юзефою|Николая|Бурлика[?]|женою", ""],
+   "data": "1882-11-20",
+   "data_aktu": "1882-11-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Gnot", "", "", "", ""],
+    ["ojciec", "Jan", "Gnot", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Gnot", "Słobodzian", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Słobodzian", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Burlik", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie słabo czytelne; w kolumnie rodziców „Гнотовъ” (Gnot). Nazwisko chrzestnej niepewne: Burlik lub Burlika. Wyraz w nawiasie po „сынъ” niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "291",
+   "str": [147],
+   "margines": "Борытовъ[?]",
+   "kolumny": ["21", "23"],
+   "tekst": ["Тысяча восем|сотъ восмде|сятъ втораго|года Ноября|двадцать тре|тяго дня въ|Грудецкомъ|Римско Ка|толическомъ|приходскомъ|костелѣ окре|щенъ Младенецъ|Николаи Кс.|Іоанномъ Дар|гевичемъ Ви|каріемъ упо|мянутого ко|стела съ совер|шеніемъ всѣхъ|обрядовъ таин|ства.", "Крестьянъ|Подольской|Губ. того же|уѣзда Грудец|кои Волости|Франца и|Екатерины|съ Козѣювъ[?]|Борытовъ[?]|законныхъ|супруговъ|сынъ родив|шійся Но|ября двад|цать пер|ваго дня 1882|года въ М|Грудкѣ", "Воспріем|никами бы|ли кресть|янѣ Антонъ|Чарнецкій|съ Юзефою|Франца|Гановича[?]|женою.", ""],
+   "data": "1882-11-21",
+   "data_aktu": "1882-11-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Boryt", "", "", "", ""],
+    ["ojciec", "Franciszek", "Boryt", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Boryt", "Koziej", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Czarnecki", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Ganowicz", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewne odczyty nazwisk: dziecka (Boryt, możliwe Boret), panieńskiego matki (Koziej lub Kozij) i chrzestnej (Ganowicz)."
+  },
+  {
+   "typ": "U",
+   "nr": "292",
+   "str": [147],
+   "margines": "Бурбуцкихъ[?]",
+   "kolumny": ["22", "25"],
+   "tekst": ["Тысяча восем|сотъ восмде|сятъ втораго|года Ноября|двадцать пя|таго дня въ|Грудецкомъ|Римско Като|лическомъ при|ходскомъ ко|стелѣ окре|щенъ младе|нецъ Павло|Кс. Іоанномъ|Даргевичемъ|Викаріемъ|упомянутого|костела со|вершеніемъ|всѣхъ обрядовъ|таинства", "Крестьян|Подолской|Губ. Проску|ровскаго у|ѣзда Ярмо|линецкои|Волости|Григорія и|Евы съ Шу|ліовскои[?]|Бурбуцкихъ[?]|законныхъ су|пруговъ сынъ|родившій|ся Ноября|двадцать|втораго|дня 1882 года|въ С Жищ|чинцахъ", "Воспріем|никами|были Кре|стьянѣ|Михаилъ|Ягичвишвенъ[?]|съ Франци|шкою Иг-|натія Ген|сіора женою", ""],
+   "data": "1882-11-22",
+   "data_aktu": "1882-11-25",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Paweł", "Burbucki", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Burbucki", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Ewa", "Burbucka", "Szulowska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Michał", "[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Gensior", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego nieczytelne, zapis w przybliżeniu „Ягичвишвенъ”. Niepewne: nazwisko dziecka (Burbucki, możliwe Burducki) i panieńskie matki (Szulowska, możliwe Tulowska)."
+  }
+ ],
+ "inne": "то"
+}

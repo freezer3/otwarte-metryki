@@ -1,0 +1,87 @@
+{
+ "strony": [6, 7],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "9",
+   "str": [6],
+   "margines": "Колюдовъ",
+   "kolumny": ["8", "9"],
+   "tekst": ["Тысяча восем|сотъ восемде|сять втораго|года Января|девятаго дня|въ Грудецкомъ|Римско Като|лическомъ при|ходскомъ Ко|стелѣ окре|щенъ Младе|нецъ Севѣр|венъ[?] Кс Іоа|нномъ Доргеви|чемъ Викаріемъ|упомянутого|костела съ со|вершеніемъ|всѣхъ обрядовъ|таинства.", "Крестьянъ|Подольской|Губерніи|проскуров|скаго уѣзда|Кузминской|Волости|Ивана и|Анны съ Бе|реговой[?] Ко|людовъ за|конныхъ су|пруговъ сынъ|родивший|ся того же|года Янва|ря восьмаго|дня въ с Бе|дриховцахъ.", "Воспріем|никами|были Кре|стьяне|Варѳоло|мей Рудни|цкій съ Ма|ріянною|Петра|Трасвика[?]|женою."],
+   "data": "1882-01-08",
+   "data_aktu": "1882-01-09",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Seweryn[?]", "Koludów", "", "", "", ""],
+    ["ojciec", "Jan", "Koludów", "", "", "włościanin", "gmina Kuźmin, powiat płoskirowski"],
+    ["matka", "Anna", "Koludów", "Beregowa[?]", "", "włościanka", "gmina Kuźmin, powiat płoskirowski"],
+    ["chrzestny", "Bartłomiej", "Rudnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Traswik[?]", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Imię dziecka zapisane niewyraźnie, prawdopodobnie Seweryn. Wątpliwy odczyt nazwiska panieńskiego matki (Береговой?) oraz nazwiska męża chrzestnej (Трасвика?). Nazwisko Колюдовъ może być formą dopełniacza od Koluda."
+  },
+  {
+   "typ": "U",
+   "nr": "10",
+   "str": [6],
+   "margines": "Корчаковскихъ",
+   "kolumny": ["8", "10"],
+   "tekst": ["Тысяча восем|сотъ восемде|сять втораго|года Января|десятаго дня|въ Грудецкомъ|римско Като|лическомъ при|ходскомъ Ко|стелѣ окре|щена дѣвица|Францишк|ка Кс. Іоанномъ|Доргевичемъ|Викаріемъ у|помянутого|костела съ совер|шеніемъ всѣхъ|обрядовъ та|инства.", "Побилет|наго солда|та фран|ца и Мар|янны съ|Тхоржев|ской Корча|ковскихъ|законныхъ су|пруговъ дочь,|родившая|ся Января|восьмаго дня|въ С. Олек|синцу Под|лесномъ", "Воспріем|никами|были Однод|ворцы Иванъ|Врублевскій|съ Клярою|Леона Кре|нтовскаго|женою."],
+   "data": "1882-01-08",
+   "data_aktu": "1882-01-10",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Franciszka", "Korczakowska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Korczakowski", "", "", "żołnierz biletowy", ""],
+    ["matka", "Marianna", "Korczakowska", "Tchorzewska", "", "", ""],
+    ["chrzestny", "Jan", "Wróblewski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Klara", "Krentowska[?]", "", "", "żona Leona", ""]
+   ],
+   "uwagi": "Wątpliwy odczyt nazwiska chrzestnej (Крентовскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "11",
+   "str": [7],
+   "margines": "Слободзяновъ",
+   "kolumny": ["9", "10"],
+   "tekst": ["Тысяча восем|сотъ восемдесять|втораго года|Января десятаго|дня въ Грудец|комъ Римско Ка|толическомъ|приходскомъ|Костелѣ окре|щена дѣвица|Агнѣшка Кс|Іоанномъ Дор|гевичемъ Ви|каріемъ упо|мянутого Ко|стела съ совер|шеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ|Ивана и|Маріянны|съ Козачвен|ской Слобо|дзяновъ за|конныхъ суп|руговъ дочь.|родившая|ся Января|девятаго|дня въ М.|Грудкѣ", "Воспріем|никами|были Кре|стьяне|Лаврентій|Козачвенскій|съ Екатери|ною Ивана|Гнота же|ною."],
+   "data": "1882-01-09",
+   "data_aktu": "1882-01-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Słobodzian", "", "", "", ""],
+    ["ojciec", "Jan", "Słobodzian", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Słobodzian", "Kozaczweńska[?]", "", "włościanka", ""],
+    ["chrzestny", "Wawrzyniec", "Kozaczweński[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Gnot[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Wątpliwy odczyt nazwiska panieńskiego matki i nazwiska chrzestnego (Козачвенскій, może Козачевскій lub Козачинскій) oraz nazwiska męża chrzestnej (Гнота)."
+  },
+  {
+   "typ": "U",
+   "nr": "12",
+   "str": [7],
+   "margines": "Бинѣцкихъ[?]",
+   "kolumny": ["4", "10"],
+   "tekst": ["Тысяча восем|сотъ восемде|сятъ втораго|года Января|десятаго дня|въ Грудецкомъ|Римско Като|лическомъ при|ходскомъ Ко|стелѣ окре|щена дѣвица|по имени Ка|ролина Кс.|Іоанномъ Дор|гевичемъ Ви|каріемъ упомя|нутого Костела|съ совершеніемъ|всѣхъ обрядовъ та|инства", "б. Однодво|рцовъ Ивана|и Екатери|ны съ Рад|коской[?] Би|нѣцкихъ[?]|законныхъ|супруговъ дочь|родившая|ся Янва|ря четвер|таго дня въ|М. Груд|кѣ", "Воспріем|никами|были Дво|ряне Фе|ликсъ Виль|чвенскій[?] съ|Александ|рою Шимо|на Загур|скаго жено|ю."],
+   "data": "1882-01-04",
+   "data_aktu": "1882-01-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Karolina", "Biniecka[?]", "", "", "", ""],
+    ["ojciec", "Jan", "Biniecki[?]", "", "", "były jednodworzec", ""],
+    ["matka", "Katarzyna", "Biniecka[?]", "Radkoska[?]", "", "", ""],
+    ["chrzestny", "Feliks", "Wilczweński[?]", "", "", "szlachcic", ""],
+    ["chrzestna", "Aleksandra", "Zagórska", "", "", "szlachcianka, żona Szymona", ""]
+   ],
+   "uwagi": "Wątpliwy odczyt nazwiska rodziny (Бинѣцкихъ, może Биньицкихъ lub Быньицкихъ), nazwiska panieńskiego matki (Радкоской, może Radkowska) i nazwiska chrzestnego (Вильчвенскій, może Wilczyński)."
+  }
+ ],
+ "inne": ""
+}
