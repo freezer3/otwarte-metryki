@@ -21,8 +21,8 @@
 - U 27 (str. 11): dzień urodzenia w kolumnie 22, w tekście 1883-01-21
 - U: brak numerów 328, 329
 - U: numery użyte więcej niż raz 228, 229
-- M: brak numerów 55, 56, 75, 76
-- Z: brak numerów 29, 30, 31, 32, 33, 101, 102, 103, 104, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 190, 191, 192, 193, 194, 200, 201, 202, 203, 204
+- M: brak numerów 55, 56
+- Z: brak numerów 101, 102, 103, 104, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154
 - Z: numery użyte więcej niż raz 45, 46, 47, 48, 49, 50, 51, 52, 53, 54
 
 ## Inne zapiski w księdze

@@ -74,6 +74,7 @@ def test_a_helper_gives_an_answer_and_the_lists_follow(book, capsys):
         {"uwagi": "https&#58;&#47;&#47;example.com"},
         {"uwagi": "jan@moja-poczta.pl"},
         {"nr": "9999999999"},
+        {"nr": "99[9]999"},
         {"tekst": ["htt-|ps://example.com"]},
         {"tekst": ["[skan]: //example.com"]},
         {"uwagi": "a\u202eb"},
@@ -330,3 +331,8 @@ def test_a_broken_picture_costs_one_batch_of_the_map(book, monkeypatch):
     with pytest.raises(BadAnswer, match="broken picture"):
         mapa.zrob_mape(book, 1)
     assert sorted(book.mapa()) == [5, 6, 7, 8]
+
+
+def test_guessed_digits_leave_no_gap_in_the_numbers(book):
+    entries = [entry(nr=number) for number in ("1", "[2]", "3.", "[...]4")]
+    assert [sprawdz._numer(one) for one in entries] == [1, 2, 3, 0]
