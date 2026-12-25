@@ -44,6 +44,10 @@ ENDINGS = {
     "ol": "ele",
     "ost": "oscie",
     "iele": "ieli",
+    "rzec": "rcu rca",
+    "ur": "urze",
+    "bez": "bzie",
+    "sien": "snie",
     "ystok": "ymstoku",
     "ystaw": "ymstawie ymstawu",
 }
@@ -111,6 +115,14 @@ def _miejsca(words: list[str]) -> list[str]:
     """The words of a question that are neither years nor a kind nor a confession."""
     known = [*KINDS, *CONFESSIONS]
     return [word for word in words if not YEAR.match(word) and not any(re.fullmatch(one, word) for one in known)]
+
+
+def _krocej(words: list[str]) -> list[str]:
+    """The question without what archives often leave out: "Piotrków Trybunalski" is "Piotrków" there."""
+    kept = [word for word in words if not re.fullmatch(".*[sc]k(i|a|ie)", word) or word not in _miejsca([word])]
+    if kept and kept[0] in ("miasto", "wies"):
+        kept = kept[1:]
+    return kept if _miejsca(kept) else words
 
 
 def pasuje(asked: str, text: str, years: str = "", title: str = "", podobne: bool = False) -> bool:
@@ -212,7 +224,10 @@ def pokaz(asked: str) -> None:
         fonds = {book.zespol for book in ksiega.wszystkie() if pasuje(asked, book.nazwa_miejsca)}
         found = [row for row in (szukaj(rest) if rest else rows) if row.get("zespol") in fonds]
         if found and places:
-            print(f"Niżej ta sama parafia. Inne w tej miejscowości: python3 -m metryki katalog {places[0]}")
+            town = next(book.parafia.split(",")[0] for book in ksiega.wszystkie() if book.zespol in fonds)
+            print(
+                f"Niżej ta sama parafia. Inne w tej miejscowości: python3 -m metryki katalog {' '.join(_krocej(_slowa(town)))}"
+            )
     if not found:
         words = _pytanie(asked)
         places = _miejsca(words)
@@ -222,14 +237,18 @@ def pokaz(asked: str) -> None:
             f" Podobne słowa w spisie: {', '.join(near)}." if near else ""
         )
         found = szukaj(asked, podobne=True)
-        if (
-            not found
-        ):  # "Biała Podlaska" may stand in the tables as "w Białej": the first word, with the year if it can be
-            weak = "miasto|wies|.*[sc]k(i|a|ie)"  # "Biała", not "Podlaska"
-            places = [word for word in places if not re.fullmatch(weak, word)] or places
-            for rest in ([word for word in words if YEAR.match(word)], []):
-                tries = [question for word in places if (question := " ".join([word, *rest])) != asked]
-                if question := next(filter(szukaj, tries), ""):
+        if not found:  # "Biała Podlaska" may stand in the tables as "w Białej"
+            years = [word for word in words if YEAR.match(word)]
+            saints = {
+                index + step for index, word in enumerate(words) if re.match("sw$|swiet", word) for step in (0, 1)
+            }
+            town = _krocej([word for index, word in enumerate(words) if index not in saints])
+            single = [word for word in _miejsca(town) if len(word) > 2]
+            single.sort(key=lambda word: bool(re.match("(now|star|wielk|mal|gorn|doln)", word)))  # said of many places
+            for rest in (years, []):
+                tries = [" ".join([word for word in town if word not in years] + rest)]
+                tries += [" ".join([word, *rest]) for word in single]
+                if question := next((one for one in tries if one != asked and szukaj(one)), ""):
                     asked, found = question, szukaj(question)
                     break
         if not found and here:
@@ -240,6 +259,9 @@ def pokaz(asked: str) -> None:
         print(f"{hint} Najbliższe, {asked}:")
         if not here:
             _pokaz_nasze(asked)
+    shorter = " ".join(_krocej(_pytanie(asked)))
+    if shorter != " ".join(_pytanie(asked)) and (more := len(szukaj(shorter))) > len(found):
+        print(f"Pod krótszą nazwą jest więcej ({more}): python3 -m metryki katalog {shorter}")
     if len(found) > SHOWN:
         print("\n".join([f"Pasuje {len(found)} ksiąg i zespołów:", *_zespoly(found), ""]))
         print(f"Pierwsze {SHOWN}. Dopisz słowo z nazwy powyżej, wyznanie albo rok, a lista będzie krótsza.")

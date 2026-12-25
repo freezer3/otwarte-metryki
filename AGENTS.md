@@ -172,4 +172,4 @@ A register of several years also gets `--do-roku` with the last one. The second 
 ## Changing the code
 
 `uv run pytest`, `uv run ruff check`, `uv run ruff format --check`, `node --test testy/*.mjs`. Python 3.9 without any
-package must be enough for `pomoz`, `oddaj`, `sprawdz` and `buduj`.
+package must be enough for `pomoz`, `oddaj`, `katalog`, `dodaj`, `sprawdz` and `buduj`.
