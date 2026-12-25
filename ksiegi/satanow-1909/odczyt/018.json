@@ -1,0 +1,106 @@
+{
+ "strony": [18, 19],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "36",
+   "str": [18, 19],
+   "margines": "Сѣковъ",
+   "kolumny": ["\"", "18", "18", "21"],
+   "tekst": ["… девятаго …|Февраля двадцать перваго …|… Маріанна … Іоан-|номъ Лабыго …", "… Кузьминской волости Кар|ла и Павлины изъ Дрочилъ[?] Сѣковъ|… дочь|… аяся …|Февраля восемьнадцатаго …|… д Борщовкѣ …", "… Семенъ Бор|щовецкій, съ Анною|Матфея Велички|супругою"],
+   "data": "1909-02-18",
+   "data_aktu": "1909-02-21",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Marianna", "Sików", "", "", "", ""],
+    ["ojciec", "Karol", "Sików", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Paulina", "Sików", "Droczyło", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Szymon", "Borszczowiecki", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Wieliczka", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko „Сѣковъ” może być formą dopełniacza (Sik / Siek / Sików) – forma podstawowa niepewna. Nazwisko panieńskie matki („Дрочилъ”) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "37",
+   "str": [18, 19],
+   "margines": "Паіевскихъ[?]",
+   "kolumny": ["\"", "19", "10", "22"],
+   "tekst": ["… девятаго …|Февраля двадцать второго …|… Юзефа … Іоан-|номъ Лабыго …", "… Юринецкой волости Фран|циска и Агаты изъ Тржеснѣвскихъ[?]|Паіевскихъ[?]|… дочь|… аяся …|Февраля десятаго …|… м. Сатановѣ …", "… Иванъ Бере|линскій[?] съ Апполо-|ніею Паславскою[?]|дѣвицею"],
+   "data": "1909-02-10",
+   "data_aktu": "1909-02-22",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Józefa", "Pajewska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Pajewski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agata", "Pajewska", "Trześniewska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Bereliński", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Pasławska", "", "", "panna", ""]
+   ],
+   "uwagi": "Odczyt nazwisk niepewny: rodziny (Pajewski / Palewski / Gajewski), panieńskiego matki (Trześniewska), chrzestnego (Bereliński / Berliński) i chrzestnej (Pasławska)."
+  },
+  {
+   "typ": "U",
+   "nr": "38",
+   "str": [18, 19],
+   "margines": "Грабовскихъ",
+   "kolumny": ["19", "\"", "19", "22"],
+   "tekst": ["… девятаго …|Февраля двадцать второго …|… Францискъ … Іоан-|номъ Лабыго …", "… Юринецкой волости|Антона и Апполоніи изъ Дубзяновъ[?]|Грабовскихъ|… сынъ|… ійся …|Февраля девятнадцаго …|… Сатановкѣ …", "… Павелъ Кос-|текъ съ Маріею|Антона Гута|супругою"],
+   "data": "1909-02-19",
+   "data_aktu": "1909-02-22",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Grabowski", "", "", "", ""],
+    ["ojciec", "Antoni", "Grabowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Apolonia", "Grabowska", "Dubzian", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Paweł", "Kostek", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Guta", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki („Дубзяновъ”) – odczyt niepewny. Nazwisko chrzestnej może brzmieć Gut lub Guta."
+  },
+  {
+   "typ": "U",
+   "nr": "39",
+   "str": [18, 19],
+   "margines": "Думанскихъ",
+   "kolumny": ["\"", "20.", "11.", "22"],
+   "tekst": ["… девятаго …|Февраля двадцать второго …|… Юзефа … Іанномъ|Ладыго[?] …", "… Юринецкой волости Ѳо-|мы и Анны изъ Кѣкемовъ[?] Думанс-|кихъ|… дочь|… аяся …|Февраля одиннадцатаго …|… Сатановкѣ …", "… Іосифъ Кѣ|кель[?] съ Анною Ива|на Зимнаго суп-|ругою"],
+   "data": "1909-02-11",
+   "data_aktu": "1909-02-22",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Dumańska", "", "", "", ""],
+    ["ojciec", "Tomasz", "Dumański", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Dumańska", "Kikem", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Kikel", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Zimny", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem w kolumnach dat: „24/II 7/III” (daty według nowego stylu) oraz „Выдано спр. о рожд № 165 [...]” z nieczytelną datą – wydano zaświadczenie o urodzeniu. Imię dziecka podkreślone na czerwono. Nazwisko panieńskie matki („Кѣкемовъ”) i nazwisko chrzestnego („Кѣкель”) niepewne; możliwe, że to to samo nazwisko (Kikel / Kiekel)."
+  },
+  {
+   "typ": "U",
+   "nr": "40",
+   "str": [18, 19],
+   "margines": "Деремовъ[?]",
+   "kolumny": ["\"", "21", "10", "22"],
+   "tekst": ["… девятаго …|Февраля двадцать второго …|… Маріанна … Іан-|номъ Лабыго …", "… Кузьминской волости|Ивана и Павлины изъ Аолениковъ[?] Дере|мовъ[?]|… дочь|… аяся …|Февраля десятаго …|… д. Борщовкѣ …", "… Николай|Гарникъ[?] съ Маріан-|ною Ивана Ратуш[?]|на супругою"],
+   "data": "1909-02-10",
+   "data_aktu": "1909-02-22",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Marianna", "Derem", "", "", "", ""],
+    ["ojciec", "Jan", "Derem", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Paulina", "Derem", "[...]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Garnik", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Ratuszny", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne (Derem / Deresz: „Деремовъ” lub „Дерешовъ”). Nazwisko panieńskie matki niepewne, w przybliżeniu „Аолениковъ” (może Olenik / Aleinik). Nazwiska chrzestnych niepewne (Garnik; Ratuszny / Ratuszyn). Papier miejscami uszkodzony i podklejony, część druku zakryta."
+  }
+ ],
+ "inne": ""
+}

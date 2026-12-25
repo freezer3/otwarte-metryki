@@ -1,0 +1,105 @@
+{
+ "strony": [50, 51],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "116",
+   "str": [50, 51],
+   "margines": "Баровъ",
+   "kolumny": ["55", "", "21", "3"],
+   "tekst": ["… девятаго … | Іюня третьяго … | … | … | Казиміръ … Іоан- | номъ Лабыго[?] … | …", "~~Крестьянъ~~ Дворянъ Радомской Губерніи Ивана-Ви | кентія и Елены Юліи[?] изъ Неймаркъ Баровъ | … сынъ | … ійся … | Мая двадцать перваго … | … м. Сатановѣ … | …", "… | ~~крестьяне~~ дворяне Адамъ Баръ | съ Луциною Ней- | маркъ"],
+   "data": "1909-05-21",
+   "data_aktu": "1909-06-03",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Kazimierz", "Bar", "", "", "", ""],
+    ["ojciec", "Jan Wincenty", "Bar", "", "", "szlachcic", "gubernia radomska"],
+    ["matka", "Helena Julia", "Bar", "Neimark", "", "szlachcianka", "gubernia radomska"],
+    ["chrzestny", "Adam", "Bar", "", "", "szlachcic", ""],
+    ["chrzestna", "Lucyna", "Neimark", "", "", "szlachcianka", ""]
+   ],
+   "uwagi": "Drukowane „Крестьянъ” i „крестьяне” skreślone, nadpisano „Дворянъ” i „дворяне”. Drugie imię matki (Julia) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "117",
+   "str": [50, 51],
+   "margines": "Новаковъ",
+   "kolumny": ["", "62", "20", "21"],
+   "tekst": ["… девятаго … | Іюня двадцать перваго … | … | … | Марцелина … Іоан- | номъ Лабыго[?] … | …", "… Юринецкой волости Ивана и | Францисеи[?] изъ Пѣтаковъ[?] Новаковъ | … дочь | … аяся … | Іюня двадцатаго … | … Сатановкѣ … | …", "… | … Матфей Цуры[?] | ма съ Маріанною | Николая Новака | супругою"],
+   "data": "1909-06-20",
+   "data_aktu": "1909-06-21",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Marcelina", "Nowak", "", "", "", ""],
+    ["ojciec", "Jan", "Nowak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Nowak", "Pietak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mateusz", "Curyma", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Nowak", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska chrzestnego (Цурыма, może Цыма lub Губыма) i nazwiska panieńskiego matki (Пѣтаковъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "118",
+   "str": [50, 51],
+   "margines": "Цицаловъ[?]",
+   "kolumny": ["56", "", "20", "21"],
+   "tekst": ["… девятаго … | Іюня двадцать перваго … | … | … | Петръ … Іоан- | номъ Лабыго[?] … | …", "… Юринецкой волости Кази | міра и Петрониллы изъ Рожковъ Цицаловъ[?] | … сынъ | … ійся … | Іюня двадцатаго … | … Сатановкѣ … | …", "… | … Николай Ро | жекъ съ Анною Пет- | ра Бурачка[?] суп- | ругою"],
+   "data": "1909-06-20",
+   "data_aktu": "1909-06-21",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Piotr", "Cical", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Cical", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Petronela", "Cical", "Rożek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Rożek", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Buraczek", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne (Цицаловъ, może Цуцаловъ lub Щицаловъ); niepewne też nazwisko chrzestnej (Бурачка). Późniejszy dopisek niebieskim atramentem: „Выдано спр. о рожд № 246 25/III-69г.”; pod datami dopisano daty nowego stylu: 3/VII i 4/VII. Imię dziecka podkreślone na czerwono."
+  },
+  {
+   "typ": "U",
+   "nr": "119",
+   "str": [50, 51],
+   "margines": "Соларскихъ",
+   "kolumny": ["", "63", "20", "21"],
+   "tekst": ["… девятаго … | Іюня двадцать перваго … | … | … | Антонина … Іоан- | номъ Лабыго[?] … | …", "… Юринецкой волости | Антона и Агнессы изъ Крыськовъ Солар | скихъ | … дочь | … аяся … | Іюня двадцатаго … | … Иванковцахъ … | …", "… | … Антонъ Солар | скій съ Маріанною | Войтѣха Повелиц[?] | ка супругою."],
+   "data": "1909-06-20",
+   "data_aktu": "1909-06-21",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Antonina", "Solarska", "", "", "", ""],
+    ["ojciec", "Antoni", "Solarski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Solarska", "Kryśków", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Solarski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Powelicka", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne (Повелицка, może Повелюка). Nazwisko panieńskie matki zapisane „изъ Крыськовъ”, forma podstawowa może brzmieć Kryśko lub Krysiek."
+  },
+  {
+   "typ": "U",
+   "nr": "120",
+   "str": [50, 51],
+   "margines": "Хубзиковой[?]",
+   "kolumny": ["57", "", "21", "22"],
+   "tekst": ["… девятаго … | Іюня двадцать второго … | … | … | Иванъ … Іоан- | номъ Лабыго[?] … | …", "Кресть~~янъ~~ Австрійско подданной | Розаліи Хубзикъ[?] | ~~законныхъ супруговъ~~ внѣбрачный сынъ | … ійся … | Іюня двадцать перваго … | … м. Сатановѣ … | …", "… | … Петръ Виняр | скій съ Магдаленною | Войцѣха Кляровска[?] | го супругою"],
+   "data": "1909-06-21",
+   "data_aktu": "1909-06-22",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Jan", "Chubzik", "", "", "", ""],
+    ["matka", "Rozalia", "Chubzik", "", "", "poddana austriacka", ""],
+    ["chrzestny", "Piotr", "Winiarski", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Klarowska", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Dziecko nieślubne; ojca nie podano. Drukowane „законныхъ супруговъ” skreślone, nadpisano „внѣбрачный”. Pierwsza litera nazwiska matki niepewna (Хубзикъ, może Кубзикъ); niepewne nazwisko chrzestnej (Кляровскаго)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [44, 45],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "101",
+   "str": [44, 45],
+   "margines": "Новаковъ",
+   "kolumny": ["50", "\"", "20", "26"],
+   "tekst": ["… девятаго …|Мая двадцать шестого …|…|…|Іосифъ … Іоан-|номъ Ладыго …|…", "… Юринецкой волости Іосифа|и Анели изъ Душынскихъ Новаковъ|… сынъ|…ійся …|Мая двадцатаго …|… Сатановкѣ …|…", "…|… Войтѣхъ|Душынскій съ Ма|ріею Каспра Душын|скаго супругою"],
+   "data": "1909-05-20",
+   "data_aktu": "1909-05-26",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józef", "Nowak", "", "", "", ""],
+    ["ojciec", "Józef", "Nowak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Aniela", "Nowak", "Duszyńska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wojciech", "Duszyński", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Duszyńska", "", "", "żona Kaspra", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "102",
+   "str": [44, 45],
+   "margines": "Иваницкихъ",
+   "kolumny": ["\"", "52", "15", "28"],
+   "tekst": ["… девятаго …|Мая двадцать восьмого …|…|…|Софія … Іоан|номъ Ладыго …|…", "~~Крестьянъ~~ Мѣщанъ Антона и|Викторіи изъ Садовскихъ Иваницкихъ|… дочь|…аяся …|Мая пятнадцатаго …|… м. Сатановѣ …|…", "…|… Касперъ Ива|ницкій съ Софіею|Ивана Иваницкаго|супругою"],
+   "data": "1909-05-15",
+   "data_aktu": "1909-05-28",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Zofia", "Iwanicka", "", "", "", ""],
+    ["ojciec", "Antoni", "Iwanicki", "", "", "mieszczanin", ""],
+    ["matka", "Wiktoria", "Iwanicka", "Sadowska", "", "mieszczanka", ""],
+    ["chrzestny", "Kasper", "Iwanicki", "", "", "włościanin", ""],
+    ["chrzestna", "Zofia", "Iwanicka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Drukowane słowo „Крестьянъ” przekreślone, wpisano „Мѣщанъ”."
+  },
+  {
+   "typ": "U",
+   "nr": "103",
+   "str": [44, 45],
+   "margines": "Озимковъ",
+   "kolumny": ["\"", "53", "26", "28"],
+   "tekst": ["… девятаго …|Мая двадцать восьмого …|…|…|Марія … Іоан-|номъ Ладыго …|…", "… Юринецкой волости Кастана[?]|и Варвары изъ Коланскихъ[?] Озимковъ|… дочь|…аяся …|Мая двадцать шестого …|… Куровкѣ …|…", "…|… Станиславъ|Цѣсакъ[?] съ Юзефою|Павла Чегевша[?]|супругою"],
+   "data": "1909-05-26",
+   "data_aktu": "1909-05-28",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Maria", "Ozimek", "", "", "", ""],
+    ["ojciec", "Kajetan", "Ozimek", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Barbara", "Ozimek", "Kolańska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Stanisław", "Ciesak", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Czegiewsz", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Imię ojca zapisane jakby „Кастана”, zapewne Kajetan. Niepewne odczyty: nazwisko panieńskie matki (Kolańska), nazwiska chrzestnych (Ciesak, Czegiewsz). Forma podstawowa nazwiska Ozimek (Ozimków) wywiedziona z dopełniacza."
+  },
+  {
+   "typ": "U",
+   "nr": "104",
+   "str": [44, 45],
+   "margines": "Побутовъ",
+   "kolumny": ["\"", "54", "21", "28"],
+   "tekst": ["… девятаго …|Мая двадцать восьмого …|…|…|Михалина … Іан-|номъ Ладыго …|…", "… Юринецкой волости Петра|и Констанціи изъ Ястрембскихъ По-|бутовъ|… дочь|…аяся …|Мая двадцать перваго …|… Куровкѣ …|…", "…|… Иванъ Пенкалъ[?]|съ Розаліею Григорія|Гребенюка[?] супругою"],
+   "data": "1909-05-21",
+   "data_aktu": "1909-05-28",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Michalina", "Pobut", "", "", "", ""],
+    ["ojciec", "Piotr", "Pobut", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Konstancja", "Pobut", "Jastrzębska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Penkal", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Grebeniuk", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Niepewne odczyty nazwisk chrzestnych: Penkal, Grebeniuk. Forma podstawowa nazwiska Pobut (możliwe też Pobuta) wywiedziona z dopełniacza."
+  },
+  {
+   "typ": "U",
+   "nr": "105",
+   "str": [44, 45],
+   "margines": "Старуховъ[?]",
+   "kolumny": ["\"", "55", "29", "31"],
+   "tekst": ["… девятаго …|Мая тридцать перваго …|…|…|Розалія … Іоан-|номъ Ладыго …|…", "… Кузьминской волости Миха-|ила и Маріанны изъ Миховъ[?] Стару-|ховъ[?]|… дочь|…ая …|Мая двадцать девятаго …|… Борщовкѣ …|…", "…|… Войтѣхъ Пас|тернакъ съ Павли|ною Станислава|Чернявскаго супругою"],
+   "data": "1909-05-29",
+   "data_aktu": "1909-05-31",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Rozalia", "Staruch", "", "", "", ""],
+    ["ojciec", "Michał", "Staruch", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Staruch", "Mich", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Wojciech", "Pasternak", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Czerniawska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka i rodziców (Staruch) oraz nazwiska panieńskiego matki (Mich). Przy lewym dolnym brzegu strony 44 drobny nieczytelny znak."
+  }
+ ],
+ "inne": ""
+}

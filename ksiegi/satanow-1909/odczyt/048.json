@@ -1,0 +1,106 @@
+{
+ "strony": [48, 49],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "111",
+   "str": [48, 49],
+   "margines": "Побутовъ",
+   "kolumny": ["51", "", "1", "3"],
+   "tekst": ["… девятаго …|Іюня третьяго …|…|… Мартинъ … Іоан-|номъ Лабыго …|…", "… Юринецкой волости Сомы [?]|и Ѳеклы изъ Рожковъ Побутовъ|… сынъ|… ійся …|Іюня перваго …|… Куровкѣ …", "… Станиславъ|Совѣцкій [?] съ Анною|Іосифа Губыты [?]|супругою"],
+   "data": "1909-06-01",
+   "data_aktu": "1909-06-03",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Marcin", "Побут", "", "", "", ""],
+    ["ojciec", "Soma [?]", "Pobut", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Tekla", "Pobut", "Rożek", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Stanisław", "Sowiecki [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Gubyta [?]", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Imię ojca niepewne (Сомы, może Ѳомы – Tomasz). Nazwiska chrzestnych niepewne: Совѣцкій, Губыты."
+  },
+  {
+   "typ": "U",
+   "nr": "112",
+   "str": [48, 49],
+   "margines": "Завадскихъ",
+   "kolumny": ["52", "", "8", "4"],
+   "tekst": ["… девятаго …|Іюня четвертаго …|…|… Станиславъ … Іоан-|номъ Лабыго …|…", "… Австрійско-подданныхъ|Бронислава и Анны изъ Калинкихъ [?]|Завадскихъ|… сынъ|… ійся …|Мая восьмого …|… д. Александровкѣ …", "… Иванъ Кур-|ницкій съ Викторіею|Людвика Котецкаго [?]|супругою"],
+   "data": "1909-05-08",
+   "data_aktu": "1909-06-04",
+   "miejsce": "Aleksandrówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Zawadzki", "", "", "", ""],
+    ["ojciec", "Bronisław", "Zawadzki", "", "", "włościanin, poddany austriacki", ""],
+    ["matka", "Anna", "Zawadzka", "Kalinka [?]", "", "włościanka, poddana austriacka", ""],
+    ["chrzestny", "Jan", "Kurnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Kotecka [?]", "", "", "żona Ludwika", ""]
+   ],
+   "uwagi": "Urodzony w maju, ochrzczony w czerwcu. Nazwisko panieńskie matki niepewne (Калинкихъ, może Калинскихъ). Nazwisko chrzestnej niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "113",
+   "str": [48, 49],
+   "margines": "Новаковъ",
+   "kolumny": ["53", "", "4", "7"],
+   "tekst": ["… девятаго …|Іюня седьмого …|…|… Антонъ … Іоан-|номъ Лабыго …|…", "… Юринецкой волости Ильи|и Маріанны изъ Пѣтаковъ [?] Новаковъ|… сынъ|… ійся …|Іюня четвертаго …|… Сатановкѣ …", "… Иванъ Новакъ|съ Маріею Николая|Новака супругою"],
+   "data": "1909-06-04",
+   "data_aktu": "1909-06-07",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Nowak", "", "", "", ""],
+    ["ojciec", "Eliasz", "Nowak", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Marianna", "Nowak", "Pietak [?]", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Jan", "Nowak", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Nowak", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Пѣтаковъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "114",
+   "str": [48, 49],
+   "margines": "Колодзѣйскихъ [?]",
+   "kolumny": ["54", "", "5", "7"],
+   "tekst": ["… девятаго …|Іюня седьмого …|…|… Владиславъ … Іоан-|номъ Лабыго …|…", "… Юринецкой волости Николая|и Агнессы изъ Павлишиныхъ Колодзѣйскихъ [?]|… сынъ|… ійся …|Іюня пятаго …|… д. Войтовинѣ [?] …", "… Казиміръ Вой-|цѣховскій съ Анаста|сіею Ивана Новоселец-|каго супругою"],
+   "data": "1909-06-05",
+   "data_aktu": "1909-06-07",
+   "miejsce": "Wojtowina [?]",
+   "osoby": [
+    ["dziecko", "Władysław", "Kołodziejski [?]", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Kołodziejski [?]", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Agnieszka", "Kołodziejska [?]", "Pawliszyn", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Kazimierz", "Wojciechowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Nowosielecka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Końcówka nazwiska rodziców ściśnięta przy krawędzi kolumny, odczyt niepewny. Nazwa miejscowości niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "115",
+   "str": [48, 49],
+   "margines": "Костековъ",
+   "kolumny": ["", "61", "6", "7"],
+   "tekst": ["… девятаго …|Іюня седьмого …|…|… Анна … Іоан-|номъ Лабыго …|…", "… Юринецкой волости Шымона и|Франциски изъ Гутовъ [?] Костыковъ|… дочь|… аяся …|Іюня шестого …|… Сатановкѣ …", "… Іосифъ Кос-|тыкъ съ Анною Вой|тѣха Рожка суп-|ругою"],
+   "data": "1909-06-06",
+   "data_aktu": "1909-06-07",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Anna", "Kostyk", "", "", "", ""],
+    ["ojciec", "Szymon", "Kostyk", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Franciszka", "Kostyk", "Gut [?]", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Józef", "Kostyk", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Rożek", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Na marginesie Костековъ, w tekście Костыковъ. Nazwisko panieńskie matki niepewne (Гутовъ). Imię dziecka wpisane w miejscu wytartym lub zabrudzonym."
+  }
+ ],
+ "inne": ""
+}

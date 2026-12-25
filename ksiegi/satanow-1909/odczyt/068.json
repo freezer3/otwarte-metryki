@@ -1,0 +1,106 @@
+{
+ "strony": [68, 69],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "161",
+   "str": [68, 69],
+   "margines": "Войталюковъ",
+   "kolumny": ["", "84", "8", "9"],
+   "tekst": ["… девятаго … | Августа девятаго … | … | Діонисія … Іоан- | номъ Лабыго …", "… Юринецкой волости | Станислава и Емиліи изъ Билявскихъ | Войталюковъ | … дочь | … аяся … | Августа восьмого … | … Бубновкѣ …", "… Степанъ Вой | талюкъ съ Маріею | Іосифа Билявска- | го супругою"],
+   "data": "1909-08-08",
+   "data_aktu": "1909-08-09",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Dionizja", "Wojtaluk", "", "", "", ""],
+    ["ojciec", "Stanisław", "Wojtaluk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Emilia", "Wojtaluk", "Bilawska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szczepan", "Wojtaluk", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Bilawska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "162",
+   "str": [68, 69],
+   "margines": "Стецюковъ",
+   "kolumny": ["78", "", "8", "9"],
+   "tekst": ["… девятаго … | Августа девятаго … | … | Алоизій … Іоан | номъ Лабыго …", "… Юринецкой волости Вой | цѣха и Тересы изъ Цѣцвѣровъ Стецю- | ковъ | … сынъ | … ійся … | Августа восьмого … | … Бубновкѣ …", "… Иванъ Пѣлюх[?] | съ Анною Михаила | Равенскаго[?] супругою"],
+   "data": "1909-08-08",
+   "data_aktu": "1909-08-09",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Alojzy", "Steciuk", "", "", "", ""],
+    ["ojciec", "Wojciech", "Steciuk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Teresa", "Steciuk", "Cećwier", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Pieluch", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Rawieńska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Późniejsze dopiski niebieskim atramentem: pod datą urodzenia „21/VIII” (data nowego stylu); w kolumnach „Выд. спр. о рожд. № 566 26/X[?]-67 г.” (wydano zaświadczenie o urodzeniu). Nazwisko chrzestnego (Пѣлюх) niepewne, koniec przy linii kolumny. Nazwisko chrzestnej poprawiane w pierwszych literach, odczyt niepewny (Равенскаго lub Павенскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "163",
+   "str": [68, 69],
+   "margines": "Гребелюковъ[?]",
+   "kolumny": ["", "85", "6", "9"],
+   "tekst": ["… девятаго … | Августа девятаго … | … | Анна … Іоан- | номъ Лабыго …", "… Юринецкой волости Миха | ила и Маріанны изъ Войталюковъ Гребе-[?] | люковъ | … дочь | … аяся … | Августа восьмого … | … Бубновкѣ …", "… Іосифъ Пазен-[?] | скій съ Магдаленною | Матфея Цубыты[?] | супругою"],
+   "data": "1909-08-08",
+   "data_aktu": "1909-08-09",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Anna", "Hrebeluk", "", "", "", ""],
+    ["ojciec", "Michał", "Hrebeluk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Hrebeluk", "Wojtaluk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Pazeński", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Cubyta", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Rozbieżność daty urodzenia: w kolumnie 6, w tekście słownie 8 sierpnia (восьмого); przyjęto datę z tekstu. Imię matki i koniec nazwiska poprawiane. Odczyt nazwiska dziecka (Гребелюковъ) niezupełnie pewny; nazwiska chrzestnych (Пазенскій, Цубыты) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "164",
+   "str": [68, 69],
+   "margines": "Побутовъ",
+   "kolumny": ["79", "", "6", "9"],
+   "tekst": ["… девятаго … | Августа девятаго … | … | Степанъ … Іоан- | номъ Лабыго …", "… Юринецкой волости Ѳомы | и Анны изъ Озимковъ[?] Побутовъ | … сынъ | … ійся … | Августа шестого … | … д. Куровкѣ …", "… Карлъ Пѣ | люхъ[?] съ Еввою Ива | на Побуты супру | гою"],
+   "data": "1909-08-06",
+   "data_aktu": "1909-08-09",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Szczepan", "Pobuta", "", "", "", ""],
+    ["ojciec", "Tomasz", "Pobuta", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Pobuta", "Ozimek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Karol", "Pieluch", "", "", "włościanin", ""],
+    ["chrzestna", "Ewa", "Pobuta", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Озимковъ) i nazwisko chrzestnego (Пѣлюхъ) niepewne. Naklejka zasłania część druku, tekst odręczny nienaruszony."
+  },
+  {
+   "typ": "U",
+   "nr": "165",
+   "str": [68, 69],
+   "margines": "Цѣцвѣровъ",
+   "kolumny": ["", "86", "6", "9"],
+   "tekst": ["… девятаго … | Августа девятаго … | … | Елена … Іоан- | номъ Лабыго …", "… Кузьминской волости | Казиміра и Анна изъ Сѣковъ Цѣцвѣровъ | … (сынъ) дочь | … ійся … | Августа шестого … | … д. Борщовкѣ …", "… Андрей Цѣц- | вѣра съ Еленою | Карла Сѣка | супругою"],
+   "data": "1909-08-06",
+   "data_aktu": "1909-08-09",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Helena", "Cećwier", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Cećwier", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Cećwier", "Siek", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Andrzej", "Cećwier", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Siek", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "W tekście najpierw omyłkowo „сынъ” (ujęte w nawias), obok dopisano „дочь”; końcówka „ійся” pozostała w rodzaju męskim. Dziecko jest płci żeńskiej (nr 86 w kolumnie żeńskiej). Nazwisko chrzestnego zapisane „Цѣцвѣра”. Plama na początku słowa „родившійся”."
+  }
+ ],
+ "inne": ""
+}

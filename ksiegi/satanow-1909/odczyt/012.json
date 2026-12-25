@@ -1,0 +1,106 @@
+{
+ "strony": [12, 13],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "21",
+   "str": [12, 13],
+   "margines": "Ясинскихъ",
+   "kolumny": ["11.", "", "21", "1"],
+   "tekst": ["… девятаго …|Февраля перваго …|…|…|Викентій … Іан-|номъ Лабыго …|…", "… Юринецкой волости Станис-|лава и Антонины изъ Малиновскихъ|Ясинскихъ|… Сынъ|…ійся …|Января двадцать перваго …|… м. Сатановѣ …|…", "…|… Павелъ Ко-|шубскій[?] съ Эмиліею|Григорія Курницка-|го[?] супругою"],
+   "data": "1909-01-21",
+   "data_aktu": "1909-02-01",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Wincenty", "Jasiński", "", "", "", ""],
+    ["ojciec", "Stanisław", "Jasiński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Jasińska", "Malinowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Paweł", "Koszubski", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia", "Kurnicka", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Późniejsze dopiski: „Выслано II-АВ № 548179 24/VI-69г.” (odczyt sygnatury niepewny); pod datami przeliczenie na nowy styl: 3/II i 14/II. Nazwiska chrzestnych (Кошубскій, Курницкаго) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "22",
+   "str": [12, 13],
+   "margines": "Лисовыковъ",
+   "kolumny": ["", "11", "31.", "1"],
+   "tekst": ["… девятаго …|Февраля перваго …|…|…|Юзефа … Іоан-|номъ Лабыго …|…", "… Юринецкой волости Мар-|тина и Розаліи изъ Калитовъ Лисовиковъ[?]|… дочь|…аяся …|Января тридцать перваго …|… Богословкѣ …|…", "…|… Власій Цым-|балюкъ съ Антони|ною Александра Ли|совыка супругою"],
+   "data": "1909-01-31",
+   "data_aktu": "1909-02-01",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Lisowyk", "", "", "", ""],
+    ["ojciec", "Marcin", "Lisowyk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Lisowyk", "Kalita", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Błażej", "Cymbaluk", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Lisowyk", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie „Лисовыковъ”, w kolumnie rodziców raczej „Лисовиковъ”. Nazwisko panieńskie matki w dopełniaczu l.mn. („изъ Калитовъ”): Kalita lub Kalit."
+  },
+  {
+   "typ": "U",
+   "nr": "23",
+   "str": [12, 13],
+   "margines": "Юховъ[?]",
+   "kolumny": ["12", "", "23", "1"],
+   "tekst": ["… девятаго …|Февраля перваго …|…|…|Антонъ … Іоан-|номъ Лабыго …|…", "… Кузьминской волости|Викентія и Маріанны изъ Колосовъ[?]|Юховъ[?]|… сынъ|…ійся …|Января двадцать третьяго …|… д. Борщовкѣ …|…", "…|… Антонъ|Вольскій[?] съ Анелею|Филиппа Колюсы[?]|супругою"],
+   "data": "1909-01-23",
+   "data_aktu": "1909-02-01",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Juch", "", "", "", ""],
+    ["ojciec", "Wincenty", "Juch", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Juch", "Kolosa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Wolski", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Kolusa", "", "", "żona Filipa", ""]
+   ],
+   "uwagi": "Odczyt nazwiska dziecka niepewny: Юховъ, możliwe też Юсовъ lub Юзовъ. Nazwisko panieńskie matki (Колосовъ lub Колюсовъ) i nazwisko chrzestnej (Колюсы lub Колосы) niepewne, być może to samo nazwisko. Nazwisko chrzestnego: Вольскій lub Вальскій."
+  },
+  {
+   "typ": "U",
+   "nr": "24",
+   "str": [12, 13],
+   "margines": "Тронеровъ[?]",
+   "kolumny": ["", "12.", "24.", "1."],
+   "tekst": ["… девятаго …|Февраля перваго …|…|…|Маріанна … Іоан-|номъ Лабыго …|…", "… Юринецкой волости Вой-|тѣха и Розаліи изъ Кудмановскихъ[?]|Тронеровъ[?]|… дочь|…аяся …|Января двадцать четвертаго …|… д. Войтовинѣ[?] …|…", "…|… Илья Зызякъ[?]|съ Агатою Викен-|тія Зызяка[?] суп-|ругою"],
+   "data": "1909-01-24",
+   "data_aktu": "1909-02-01",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Marianna", "Troner", "", "", "", ""],
+    ["ojciec", "Wojciech", "Troner", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Troner", "Kudmanowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Eliasz", "Zyziak", "", "", "włościanin", ""],
+    ["chrzestna", "Agata", "Zyziak", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Odczyt nazwisk niepewny: Тронеровъ (możliwe Троперовъ), nazwisko panieńskie matki Кудмановскихъ (możliwe Кубмановскихъ), chrzestni Зызякъ. Nazwa wsi (Войтовинѣ) niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "25",
+   "str": [12, 13],
+   "margines": "Ястрамбскихъ[?]",
+   "kolumny": ["13", "", "1", "2"],
+   "tekst": ["… девятаго …|Февраля второго …|…|…|Іосифъ … Іоан-|номъ Лабыго …|…", "… Кузьминской волости Ива-|на и Маріи изъ Зыляковъ[?] Ястремб-|скихъ|… Сынъ|…ійся …|Февраля перваго …|… Рабковицѣ[?] …|…", "…|… Станиславъ|Дрогій[?] съ Анастасі-|ею Ивана Дрогаго[?]|супругою"],
+   "data": "1909-02-01",
+   "data_aktu": "1909-02-02",
+   "miejsce": "Rabkowica",
+   "osoby": [
+    ["dziecko", "Józef", "Jastrzębski", "", "", "", ""],
+    ["ojciec", "Jan", "Jastrzębski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Jastrzębska", "Zylak", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Stanisław", "Drogi", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Drogi", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Późniejsze dopiski: „Выдано свид. о рожд. № 1028 12/XII-68г.”; pod datami przeliczenie na nowy styl: 14/II i 15/II; imię dziecka podkreślone na czerwono. Nazwisko na marginesie raczej „Ястрамбскихъ”, w kolumnie rodziców „Ястрембскихъ”. Nazwisko panieńskie matki (Зыляковъ), nazwisko chrzestnych (Дрогій) i nazwa wsi (Рабковицѣ) – odczyt niepewny. Karta lekko uszkodzona przy zszyciu."
+  }
+ ],
+ "inne": ""
+}

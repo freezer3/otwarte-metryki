@@ -1,0 +1,106 @@
+{
+ "strony": [96, 97],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "231",
+   "str": [96, 97],
+   "margines": "Винярскихъ",
+   "kolumny": ["", "118", "26 мая", "1"],
+   "tekst": ["… девятаго …|Іюня перваго …|…|…|Станислава … Іоан-|номъ Ладыго …|…", "… Юринецкой волости Люд-|вика и Маріи изъ Довгальскихъ Ви|нярскихъ|… (сынъ) дочь|…ійся …|Мая двадцать шестого …|… м. Сатановѣ …|…", "…|… Матѳей Ваш|кевичъ съ Милали[?]|ною Николая Вин[?]|чынскаго супругою"],
+   "data": "1909-05-26",
+   "data_aktu": "1909-06-01",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Stanisława", "Winiarska", "", "", "", ""],
+    ["ojciec", "Ludwik", "Winiarski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Winiarska", "Dowgalska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mateusz", "Waszkiewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Melania", "Winczyńska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Słowo „сынъ” ujęte w nawias i poprawione na „дочь”; końcówka „родившійся” pozostała męska. Wpis z maja/czerwca umieszczony wśród wpisów listopadowych. Imię chrzestnej (zapis „Милалиною”) i nazwisko jej męża (Винчынскаго) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "232",
+   "str": [96, 97],
+   "margines": "Надкерничныхъ",
+   "kolumny": ["", "119", "26", "29"],
+   "tekst": ["… девятаго …|Ноября двадцать девятаго …|…|…|Франциска … Іоан-|номъ Ладыго …|…", "… Кузьминской волости Іоси|фа и Александры изъ Вербицкихъ|Наткерничныхъ[?]|… дочь|…аяся …|Ноября двадцать шестого …|… д. Борщовкѣ …|…", "…|… Войтѣхъ|Вербицкій съ Маріею|Петра Вонковича[?]|супругою"],
+   "data": "1909-11-26",
+   "data_aktu": "1909-11-29",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Franciszka", "Nadkierniczna", "", "", "", ""],
+    ["ojciec", "Józef", "Nadkierniczny", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Aleksandra", "Nadkierniczna", "Werbicka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Wojciech", "Werbicki", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Wonkowicz", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie „Надкерничныхъ”, w kolumnie rodziców prawdopodobnie „Наткерничныхъ”. Nazwisko męża chrzestnej (Вонковича) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "233",
+   "str": [96, 97],
+   "margines": "Соларскихъ",
+   "kolumny": ["", "120", "26", "29"],
+   "tekst": ["… девятаго …|Ноября двадцать девятаго …|…|…|Юзефа … Іоан-|номъ Ладыго …|…", "… Юринецкой волости|Николая и Маріанны изъ Рудницкихъ|Соларскихъ|… дочь|…аяся …|Ноября двадцать шестого …|… с. Иванковцахъ …|…", "…|… Іосифъ Зы-|зякъ[?] съ Анною Вой|тѣха Щепанки[?] су|пругою"],
+   "data": "1909-11-26",
+   "data_aktu": "1909-11-29",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Józefa", "Solarska", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Solarski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Solarska", "Rudnicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Zyziak", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Szczepanka", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwiska chrzestnych (Зызякъ, Щепанки) – odczyt niepewny; forma mianownika drugiego nazwiska (Szczepanka lub Szczepanek) niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "234",
+   "str": [96, 97],
+   "margines": "Озимковъ",
+   "kolumny": ["114", "", "28", "29"],
+   "tekst": ["… девятаго …|Ноября двадцать девятаго …|…|…|Станиславъ … Іоан-|номъ Ладыго …|…", "… Юринецкой волости Марти|на и Гонораты изъ Озимковъ Озимковъ|… сынъ|…ійся …|Ноября двадцать восьмого …|… с. Куровкѣ …|…", "…|… Казиміръ|Озимокъ съ Марі-|ею Казиміра Гре-[?]|белюка[?] супругою"],
+   "data": "1909-11-28",
+   "data_aktu": "1909-11-29",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Ozimek", "", "", "", ""],
+    ["ojciec", "Marcin", "Ozimek", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Honorata", "Ozimek", "Ozimek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kazimierz", "Ozimek", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Hrebeluk", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Nazwisko rodowe matki takie samo jak nazwisko ojca. Nazwisko męża chrzestnej (Гребелюка) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "235",
+   "str": [96, 97],
+   "margines": "Лисавыковъ[?]",
+   "kolumny": ["", "121", "24", "29"],
+   "tekst": ["… девятаго …|Ноября двадцать девятаго …|…|…|Каролина … Іоан-|номъ Ладыго …|…", "… Юринецкой волости Мар-|цина[?] и Людвики изъ Рыбовъ[?] Лисо-|выковъ|… дочь|…аяся …|Ноября двадцать четвертаго …|… Богословкѣ …|…", "…|… Григорій Кухаръ[?]|съ Маріею Петра|Гавонскаго[?] супру|гою"],
+   "data": "1909-11-24",
+   "data_aktu": "1909-11-29",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Karolina", "Lisowyk", "", "", "", ""],
+    ["ojciec", "Marcin", "Lisowyk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Ludwika", "Lisowyk", "Ryba", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Grzegorz", "Kuchar", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Gawońska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie prawdopodobnie „Лисавыковъ”, w kolumnie rodziców „Лисовыковъ”. Imię ojca, nazwisko rodowe matki (Рыбовъ) oraz nazwiska chrzestnych (Кухаръ, Гавонскаго) – odczyt niepewny. Karta miejscami uszkodzona przy grzbiecie."
+  }
+ ],
+ "inne": ""
+}

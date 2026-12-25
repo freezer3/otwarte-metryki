@@ -1,0 +1,106 @@
+{
+ "strony": [90, 91],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "216",
+   "str": [90, 91],
+   "margines": "Бартощаковъ",
+   "kolumny": ["104", "", "16", "18"],
+   "tekst": ["… девятаго …|Октября восемьнадцатаго …|… Владиславъ … Іоан-|номъ Лабыго …", "… Юринецкой волости|Ивана и Анны Бартощаковъ|… сынъ|…ійся …|Октября шестнадцатаго …|… Спасовкѣ …", "… Павелъ Со-|харскій[?] съ Розаліею|Іосифа Бартоща-|ка супругою", ""],
+   "data": "1909-10-16",
+   "data_aktu": "1909-10-18",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["dziecko", "Władysław", "Bartoszczak", "", "", "", ""],
+    ["ojciec", "Jan", "Bartoszczak", "", "", "włościanin", "Spasówka"],
+    ["matka", "Anna", "Bartoszczak", "", "", "włościanka", "Spasówka"],
+    ["chrzestny", "Paweł", "Socharski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Bartoszczak", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki nie podane. Nazwisko chrzestnego (Сохарскій) odczytane niepewnie. Gmina juryniecka."
+  },
+  {
+   "typ": "U",
+   "nr": "217",
+   "str": [90, 91],
+   "margines": "Надкерничныхъ",
+   "kolumny": ["105", "", "16", "20"],
+   "tekst": ["… девятаго …|Октября двадцатаго …|… Іосифъ … Іоан-|номъ Лабыго …", "… Кузьминской волости|Михаила и Павлины из Воляниковъ[?] Над-|керничныхъ|… сынъ|…ійся …|Октября шестнадцатаго …|… д. Борщовкѣ …", "… Іосифъ Дра-|ла[?] съ Анелею Миха-|ила Дралы[?] супру|гою", ""],
+   "data": "1909-10-16",
+   "data_aktu": "1909-10-20",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Józef", "Nadkierniczny", "", "", "", ""],
+    ["ojciec", "Michał", "Nadkierniczny", "", "", "włościanin", "Borszczówka"],
+    ["matka", "Paulina", "Nadkierniczna", "Wolanik", "", "włościanka", "Borszczówka"],
+    ["chrzestny", "Józef", "Drala", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Drala", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Воляниковъ) odczytane niepewnie, możliwe też Воляниновъ. Nazwisko chrzestnych niepewne: Драла lub Дреала. Gmina kuźmińska."
+  },
+  {
+   "typ": "U",
+   "nr": "218",
+   "str": [90, 91],
+   "margines": "Довгальскихъ",
+   "kolumny": ["106", "", "20", "25"],
+   "tekst": ["… девятаго …|Октября двадцать пятаго …|… Мечиславъ[?] … Іоан-|номъ Лабыго …", "… Сарновской волости Кар-|ла и Елисаветы изъ Коберницкихъ[?]|Довгальскихъ|… сынъ|…ійся …|Октября двадцатаго …|… Звѣряовцахъ[?] …", "… Андрей Роман-|скій съ Еленою Нико-|лая Телявскаго[?]|супругою", ""],
+   "data": "1909-10-20",
+   "data_aktu": "1909-10-25",
+   "miejsce": "Zwierzchowce [?]",
+   "osoby": [
+    ["dziecko", "Mieczysław", "Dowgalski", "", "", "", ""],
+    ["ojciec", "Karol", "Dowgalski", "", "", "włościanin", "Zwierzchowce [?]"],
+    ["matka", "Elżbieta", "Dowgalska", "Kobernicka", "", "włościanka", "Zwierzchowce [?]"],
+    ["chrzestny", "Andrzej", "Romański", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Telawska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwa wsi (Звѣряовцахъ lub Звѣрховцахъ), nazwisko panieńskie matki (Коберницкихъ), nazwisko chrzestnej (Телявскаго). Imię dziecka zapisane niewyraźnie, prawdopodobnie Мечиславъ. Gmina sarnowska."
+  },
+  {
+   "typ": "U",
+   "nr": "219",
+   "str": [90, 91],
+   "margines": "Витовъ",
+   "kolumny": ["107", "", "24", "25"],
+   "tekst": ["… девятаго …|Октября двадцать пятаго …|… Бернардъ … Іоан-|номъ Лабыго …", "… Кузьминской волости Пав-|ла и Розаліи изъ Сѣковъ Витовъ|… сынъ|…ійся …|Октября двадцать четвертаго …|… д. Борщовкѣ …", "… Иванъ Кухаръ[?]|съ Юзефою Ивана|Сѣка супругою", ""],
+   "data": "1909-10-24",
+   "data_aktu": "1909-10-25",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bernard", "Wit", "", "", "", ""],
+    ["ojciec", "Paweł", "Wit", "", "", "włościanin", "Borszczówka"],
+    ["matka", "Rozalia", "Wit", "Siek", "", "włościanka", "Borszczówka"],
+    ["chrzestny", "Jan", "Kuchar", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Siek", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Кухаръ) odczytane niepewnie. Forma podstawowa nazwisk Wit (Витовъ) i Siek (Сѣковъ, Сѣка) ustalona z form dopełniacza; możliwe też Siek/Sieka. Gmina kuźmińska."
+  },
+  {
+   "typ": "U",
+   "nr": "220",
+   "str": [90, 91],
+   "margines": "Рогальскихъ",
+   "kolumny": ["108", "", "20", "26"],
+   "tekst": ["… девятаго …|Октября двадцать шестого …|… Иванъ … Іоан-|номъ Лабыго …", "… Юринецкой волости|Николая и Агнессы изъ Марчев-|скихъ[?] Рогальскихъ|… сынъ|…ійся …|Октября двадцатаго …|… м. Сатановѣ …", "… Войтѣхъ|Рогальскій съ Вик-|торіею Антона|Иваницкаго супругою", ""],
+   "data": "1909-10-20",
+   "data_aktu": "1909-10-26",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Jan", "Rogalski", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Rogalski", "", "", "włościanin", "Satanów"],
+    ["matka", "Agnieszka", "Rogalska", "Marczewska", "", "włościanka", "Satanów"],
+    ["chrzestny", "Wojciech", "Rogalski", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Iwanicka", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Марчевскихъ) odczytane niepewnie. Drobne zabrudzenia na druku formularza. Gmina juryniecka."
+  }
+ ],
+ "inne": ""
+}

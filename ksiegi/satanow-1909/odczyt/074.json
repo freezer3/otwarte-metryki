@@ -1,0 +1,106 @@
+{
+ "strony": [74, 75],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "176",
+   "str": [74, 75],
+   "margines": "Войталюковъ",
+   "kolumny": ["87", "", "20", "24"],
+   "tekst": ["… девятаго … | Августа двадцать четвертаго … | … | … | Брониславъ … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Ѳеидра[?] | и Антонины изъ Загурскихъ[?] Вой- | талюковъ | … сынъ | …ійся … | Августа двадцатаго … | … Бубновкѣ … | …", "… | … Войтѣхъ | Войталюкъ съ Ека | териною Павла Фран | зовскаго супругою"],
+   "data": "1909-08-20",
+   "data_aktu": "1909-08-24",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Wojtaluk", "", "", "", ""],
+    ["ojciec", "Teodor", "Wojtaluk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Wojtaluk", "Zagórska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wojciech", "Wojtaluk", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Franzowska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Imię ojca (Ѳеидра = Teodor?) i nazwisko panieńskie matki (Загурскихъ) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "177",
+   "str": [74, 75],
+   "margines": "Шкуловъ",
+   "kolumny": ["88", "", "23", "24"],
+   "tekst": ["… девятаго … | Августа двадцать четвертаго … | … | … | Степанъ … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Ми | хаила и Антонины изъ Побутовъ[?] | Шкуловъ | … сынъ | …ійся … | Августа двадцать третьяго … | … Бубновкѣ … | …", "… | … Иванъ Войта- | люкъ съ Сусанною Фран | ца Дендалы[?] супругою"],
+   "data": "1909-08-23",
+   "data_aktu": "1909-08-24",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Szczepan", "Szkuł", "", "", "", ""],
+    ["ojciec", "Michał", "Szkuł", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Szkuł", "Pobuta", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Wojtaluk", "", "", "włościanin", ""],
+    ["chrzestna", "Zuzanna", "Dendała", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Późniejsze dopiski niebieskim atramentem: pod datami nowy styl „5.IX.” i „6.IX.”; w poprzek kolumn „Выдано I-БВ-344312[?] 18/VIII.76” (wydano odpis). Forma podstawowa nazwiska dziecka (Szkuł lub Szkuła) niepewna. Niepewny odczyt nazwiska panieńskiego matki (Побутовъ) i nazwiska chrzestnej (Дендалы)."
+  },
+  {
+   "typ": "U",
+   "nr": "178",
+   "str": [74, 75],
+   "margines": "Францовскихъ[?]",
+   "kolumny": ["", "90", "20", "24"],
+   "tekst": ["… девятаго … | Августа двадцать четвертаго … | … | … | Марія … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Миха | ила и Варвары изъ Ястрембскихъ Фран | зовскихъ | … дочь | …аяся … | Августа двадцатаго … | … Бубновкѣ … | …", "… | … Карлъ[?] Пѣлюхъ[?] | съ Маріею Михаила | Ястрембскаго | супругою"],
+   "data": "1909-08-20",
+   "data_aktu": "1909-08-24",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Maria", "Franzowska", "", "", "", ""],
+    ["ojciec", "Michał", "Franzowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Barbara", "Franzowska", "Jastrzębska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Karol", "Pieluch", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Jastrzębska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie odczytane niepewnie (Францовскихъ lub Франзовскихъ), w kolumnie rodziców „Франзовскихъ”. Imię i nazwisko chrzestnego (Карлъ Пѣлюхъ) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "179",
+   "str": [74, 75],
+   "margines": "Ольшевскихъ",
+   "kolumny": ["89", "", "23", "24"],
+   "tekst": ["… девятаго … | Августа двадцать четвертаго … | … | … | Петръ … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Вар | ѳоломея и Франциски изъ Гуца- | ловъ Ольшевскихъ | … сынъ | …ійся … | Августа двадцать третьяго … | … д. Войтовинѣ[?] … | …", "… | … Мартинъ Гу | цалъ съ Агнессою Ада | ма Пѣтака[?] супру | гою"],
+   "data": "1909-08-23",
+   "data_aktu": "1909-08-24",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Piotr", "Olszewski", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Olszewski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Olszewska", "Hucał", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marcin", "Hucał", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Pietak", "", "", "żona Adama", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Пѣтака) i nazwa miejscowości (Войтовинѣ) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "180",
+   "str": [74, 75],
+   "margines": "Мишьковъ[?]",
+   "kolumny": ["", "91", "18", "21"],
+   "tekst": ["… девятаго … | Августа двадцать перваго … | … | … | Франциска … Іоан- | номъ Ладыго … | …", "… Помѣщиковъ с. Куровки Тита | Степана и Маріи Франциски урож- | денной Ярошинской[?] Мишьковъ[?] | … дочь | …аяся … | Августа восемнадцатаго … | … Куровкѣ … | …", "… | ~~крестьяне~~ дворяне Сигизмундъ | Червинскій съ Вандою | Залѣскою дѣвицею"],
+   "data": "1909-08-18",
+   "data_aktu": "1909-08-21",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Franciszka", "Miszek", "", "", "", ""],
+    ["ojciec", "Tytus Szczepan", "Miszek", "", "", "ziemianin", "Kurówka"],
+    ["matka", "Maria Franciszka", "Miszek", "Jaroszyńska", "", "ziemianka", "Kurówka"],
+    ["chrzestny", "Zygmunt", "Czerwiński", "", "", "szlachcic", ""],
+    ["chrzestna", "Wanda", "Zaleska", "", "", "panna, szlachcianka", ""]
+   ],
+   "uwagi": "Nazwisko rodziny (Мишьковъ?) odczytane niepewnie na marginesie i w kolumnie rodziców; forma podstawowa Miszek lub Miszko niepewna. Nazwisko panieńskie matki (Ярошинской) – odczyt niepewny. W druku słowo „крестьяне” przy chrzestnych przekreślone, nad nim „дворяне”. Karta w tym miejscu uszkodzona i zabrudzona."
+  }
+ ],
+ "inne": ""
+}

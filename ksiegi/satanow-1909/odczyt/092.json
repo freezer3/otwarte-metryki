@@ -1,0 +1,106 @@
+{
+ "strony": [92, 93],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "221",
+   "str": [92, 93],
+   "margines": "Лихвовъ",
+   "kolumny": ["", "113", "28", "1"],
+   "tekst": ["… девятаго …|Ноября перваго …|…|…|Анеля … Іоан-|номъ Лабыго …|…", "… Кузьминской волости Сте|пана и Маріи изъ Вальчишиныхъ[?]|Лихвовъ|… дочь|… аяся …|Октября двадцать восьмого …|… д. Борщовкѣ …|…", "…|… Михаилъ Па|венскій[?] съ Феликсою|Ивана Кухара суп|ругою", ""],
+   "data": "1909-10-28",
+   "data_aktu": "1909-11-01",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Lichwa", "", "", "", ""],
+    ["ojciec", "Szczepan", "Lichwa", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Lichwa", "Walczyszyna", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Pawenski", "", "", "włościanin", ""],
+    ["chrzestna", "Feliksa", "Kuchar", "", "", "żona Iwana (Jana) Kuchara", ""]
+   ],
+   "uwagi": "Nazwisko dziecka w dopełniaczu „Лихвовъ”, forma podstawowa (Lichwa / Lichw) niepewna. Nazwisko panieńskie matki (Вальчишиныхъ) i nazwisko chrzestnego (Павенскій) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "222",
+   "str": [92, 93],
+   "margines": "Колосовъ",
+   "kolumny": ["", "114", "1", "1"],
+   "tekst": ["… девятаго …|Ноября перваго …|…|…|Марія … Іоан-|номъ Лабыго …|…", "… Кузьминской волости|Степана и Маріи изъ Савицкихъ|Колосовъ|… дочь|… аяся …|Ноября перваго …|… Турчинцахъ …|…", "…|… Станиславъ|Витвицкій съ Анною|Антона Винярска|го супругою", ""],
+   "data": "1909-11-01",
+   "data_aktu": "1909-11-01",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Maria", "Kołos", "", "", "", ""],
+    ["ojciec", "Szczepan", "Kołos", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Kołos", "Sawicka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Stanisław", "Witwicki", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Winiarska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko zapisane w dopełniaczu „Колосовъ”; możliwa forma Kołos lub Kołosów."
+  },
+  {
+   "typ": "U",
+   "nr": "223",
+   "str": [92, 93],
+   "margines": "Вейновъ[?]",
+   "kolumny": ["109", "", "14", "2"],
+   "tekst": ["… девятаго …|Ноября второго …|…|…|Юліанъ … Іоан-|номъ Лабыго …|…", "… Прусско-Подданныхъ|Августа и Маріи изъ Попѣль Вейн[?]|новъ|… сынъ|… ійся …|Октября четырнадцатого …|… Иванковцахъ …|…", "…|… Іосифъ Ви|нярскій съ Апполо|ніею Попѣль дѣ-|вицею", ""],
+   "data": "1909-10-14",
+   "data_aktu": "1909-11-02",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Julian", "Wejn", "", "", "", ""],
+    ["ojciec", "August", "Wejn", "", "", "poddany pruski", ""],
+    ["matka", "Maria", "Wejn", "Popiel", "", "poddana pruska", ""],
+    ["chrzestny", "Józef", "Winiarski", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Popiel", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: na marginesie „Вейновъ” lub „Вегновъ”, w kolumnie rodziców „Вейн|новъ” (możliwe Wejn, Wejnn, Wegn)."
+  },
+  {
+   "typ": "U",
+   "nr": "224",
+   "str": [92, 93],
+   "margines": "Стадниковъ",
+   "kolumny": ["110", "", "31", "5"],
+   "tekst": ["… девятаго …|Ноября пятаго …|…|…|Іосифъ … Іоан-|номъ Лабыго …|…", "… Юринецкой волости Пав|ла и Розаліи изъ Мервовъ[?] Стадни|ковъ|… сынъ|… ійся …|Октября тридцать перваго …|… Спасовкѣ …|…", "…|… Адамъ Яблон-|скій съ Анною Ива|на Бартощака[?]|супругою", ""],
+   "data": "1909-10-31",
+   "data_aktu": "1909-11-05",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["dziecko", "Józef", "Stadnik", "", "", "", ""],
+    ["ojciec", "Paweł", "Stadnik", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Stadnik", "Merwa", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Adam", "Jabłoński", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Bartoszczak", "", "", "żona Iwana (Jana)", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (изъ Мервовъ) i nazwisko chrzestnej (Бартощака) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "225",
+   "str": [92, 93],
+   "margines": "Винярскихъ",
+   "kolumny": ["111", "", "28", "4"],
+   "tekst": ["… девятаго …|Ноября четвертаго …|…|…|Брониславъ … Іоан|номъ Лабыго …|…", "… Кузьминской волости Пав|ла и Викторіи изъ Кшеминскихъ[?] Виняр|скихъ|… сынъ|… ійся[?] …|Октября двадцать восьмого …|… Турчинцахъ …|…", "…|… Станис-|лавъ Кшеминскій[?]|съ Маріею Виняр|скою дѣвицею", ""],
+   "data": "1909-10-28",
+   "data_aktu": "1909-11-04",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Winiarski", "", "", "", ""],
+    ["ojciec", "Paweł", "Winiarski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Wiktoria", "Winiarska", "Krzemińska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Stanisław", "Krzemiński", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Winiarska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki i nazwisko chrzestnego (Кшеминскій) – odczyt niepewny. Ostatnia cyfra liczby porządkowej chłopców (111) poprawiana; miejscami zamazania i uszkodzenia papieru."
+  }
+ ],
+ "inne": ""
+}

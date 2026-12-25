@@ -1,0 +1,106 @@
+{
+ "strony": [8, 9],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "11",
+   "str": [8, 9],
+   "margines": "Грушецкихъ",
+   "kolumny": ["7", "", "17.", "18."],
+   "tekst": ["… девятаго … | Января восемьнадцатаго … | … | … | Адольфъ … Іоан- | номъ Лабыго … | …", "… Юринецкой волости Ѳомы | и Маріи изъ Жулковскихъ Грушецкихъ | … сынъ | …ійся … | Января семьнадцатаго … | … Зверховцахъ … | …", "… | … Станиславъ | Кржеминскій съ Фран | цискою Апполинарія | Петровскаго супругою"],
+   "data": "1909-01-17",
+   "data_aktu": "1909-01-18",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Adolf", "Gruszecki", "", "", "", ""],
+    ["ojciec", "Tomasz", "Gruszecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Gruszecka", "Żułkowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Stanisław", "Krzemiński", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Piotrowska", "", "", "żona Apolinarego", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "12.",
+   "str": [8, 9],
+   "margines": "Юховъ[?]",
+   "kolumny": ["8.", "", "17.", "18."],
+   "tekst": ["… девятаго … | Января восемьнадцатаго … | … | … | Маріанъ … Іоан- | номъ Лабыго … | …", "… Кузьминской волости | Іосифа и Тересы изъ Гольниковъ[?] Юховъ[?] | … сынъ | …ійся … | Января семьнадцатаго … | … Рабковицѣ[?] … | …", "… | … Петръ Дрогій[?] | съ Юзефою Ивана | Кубины супругою"],
+   "data": "1909-01-17",
+   "data_aktu": "1909-01-18",
+   "miejsce": "Rabkowica",
+   "osoby": [
+    ["dziecko", "Marian", "Juch", "", "", "", ""],
+    ["ojciec", "Józef", "Juch", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Teresa", "Juch", "Golnik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Piotr", "Drogi", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Kubina", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Юховъ lub Юхновъ/Юмовъ (Juch?). Niepewne także nazwisko panieńskie matki (Golnik?), nazwisko chrzestnego (Drogi?) i nazwa wsi (Rabkowica?). Nazwisko chrzestnej podane w dopełniaczu (Кубины): Kubina lub Kubin."
+  },
+  {
+   "typ": "U",
+   "nr": "13",
+   "str": [8, 9],
+   "margines": "Новоселецкихъ",
+   "kolumny": ["", "5.", "13.", "18."],
+   "tekst": ["… девятаго … | Января восемьнадцатаго … | … | … | Эмилія … Іоан- | номъ Лабыго … | …", "… Юринецкой волости Ива | на и Анастасіи Муликовъ[?] Новоселецкихъ | … дочь | …аяся … | Января тринадцатаго … | … Войтовинѣ … | …", "… | … Николай Кото[?] | са съ Бригидою[?] Роха | Новоселецкаго | супругою"],
+   "data": "1909-01-13",
+   "data_aktu": "1909-01-18",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Emilia", "Nowosielecka", "", "", "", ""],
+    ["ojciec", "Jan", "Nowosielecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anastazja", "Nowosielecka", "Mulik", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Kotosa", "", "", "włościanin", ""],
+    ["chrzestna", "Brygida", "Nowosielecka", "", "", "żona Rocha", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Муликовъ: Mulik?), przed nim brak słowa „изъ”. Nazwisko chrzestnego niepewne (Котоса lub Кожоса?)."
+  },
+  {
+   "typ": "U",
+   "nr": "14.",
+   "str": [8, 9],
+   "margines": "Смолинскихъ",
+   "kolumny": ["", "6.", "16", "18"],
+   "tekst": ["… девятаго … | Января восемьнадцатаго … | … | … | Розалія … Іоан- | номъ Лабыго … | …", "… Юринецкой волости Лав | рентія и Антонины изъ Войцѣховскихъ | Смолинскихъ | … дочь | …аяся … | Января шестнадцатаго … | … Сатановкѣ … | …", "… | … Петръ Гутъ | съ Антониною Діо- | нисія Волковскаго[?] | супругою"],
+   "data": "1909-01-16",
+   "data_aktu": "1909-01-18",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Rozalia", "Smolińska", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Smoliński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Smolińska", "Wojciechowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Gut", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Wołkowska", "", "", "żona Dionizego", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem w kolumnach liczbowych: „29/I 31/I | Выдано | спр. о рожд | № 164 | 2/III 66[?]” (daty nowego stylu i wydanie zaświadczenia o urodzeniu; rok niepewny). Imię dziecka podkreślone na czerwono. Nazwisko chrzestnej niepewne (Волковскаго lub Вояковскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "15",
+   "str": [8, 9],
+   "margines": "Блихарскихъ",
+   "kolumny": ["", "7", "17", "19"],
+   "tekst": ["… девятаго … | Января девятнадцатаго … | … | … | Анеля … Іоан- | номъ Лабыго … | …", "… Юринецкой волости Іосифа | и Агнесы изъ Мазуровъ Блихарскихъ | … дочь | …аяся … | Января семьнадцатаго … | … д. Жаглевкѣ[?] … | …", "… | … Иванъ Марцев[?] | скій съ Паулиною Доб[?] | ровскою дѣвицею"],
+   "data": "1909-01-17",
+   "data_aktu": "1909-01-19",
+   "miejsce": "Żaglówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Blicharska", "", "", "", ""],
+    ["ojciec", "Józef", "Blicharski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Blicharska", "Mazur", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Marcewski", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Dobrowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne (Марцевскій lub Маріевскій), podobnie chrzestnej (Добровскою lub Домбровскою) oraz nazwa wsi (Жаглевкѣ?). Strona częściowo uszkodzona i podklejona przy grzbiecie."
+  }
+ ],
+ "inne": ""
+}

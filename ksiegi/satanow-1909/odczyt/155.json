@@ -1,0 +1,198 @@
+{
+ "strony": [155, 156],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "89",
+   "str": [155],
+   "margines": "Бочуля",
+   "kolumny": ["4", "56"],
+   "tekst": ["… девятого …|Сентября … четвер-|того — \" — …|… Бубновкѣ|…ся крест. Аппо-|линарій Бочуля|… зараженія крови.", "Оставшейся вдовы|Еввы изъ Чолевичовъ[?]|мужъ имѣвшій|отъ роду пятьде-|сятъ шесть лѣтъ|Сатановского Ко-|стела прихожан.|оставилъ дѣтей:|Якова, Антона, Мар-|тина[?] Розалію[?] и Анну.", "… его …|Іоаннъ Ладыго|…|Сентября ше|стого …"],
+   "data": "1909-09-04",
+   "data_aktu": "1909-09-06",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["zmarły", "Apolinary", "Boczula", "", "56 lat", "włościanin", "Bubnówka"],
+    ["żona", "Ewa", "Boczula", "Czolewicz[?]", "", "wdowa", ""],
+    ["syn", "Jakub", "Boczula", "", "", "", ""],
+    ["syn", "Antoni", "Boczula", "", "", "", ""],
+    ["syn", "Marcin[?]", "Boczula", "", "", "", ""],
+    ["córka", "Rozalia[?]", "Boczula", "", "", "", ""],
+    ["córka", "Anna", "Boczula", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie żony oraz imiona dzieci Marcin i Rozalia odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "90",
+   "str": [155],
+   "margines": "Копачовъ",
+   "kolumny": ["8", "58"],
+   "tekst": ["… девятого …|Сентября … восьмо-|го — \" — …|… д. Войтовинѣ|…ось крест. Екате-|рина изъ Пѣтаковъ[?] Копачова|… Катара желудка.", "Оставшейся вдовы[?] Севери-|на Копача жена имѣв-|шая отъ роду пятьде-|сятъ восемь лѣтъ Са-|тановского костела|прихожанка Оста-|вила дѣтей: Луку[?], Ива-|на, Франца, Викен-|тія Іосифа Бригиду[?]|Апполонію и Марцелину.", "… его …|Іоаннъ Ладыго|…|Сентября де|сятого …"],
+   "data": "1909-09-08",
+   "data_aktu": "1909-09-10",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["zmarły", "Katarzyna", "Kopacz", "Petak[?]", "58 lat", "włościanka", "Wojtowina"],
+    ["mąż", "Seweryn", "Kopacz", "", "", "wdowiec", ""],
+    ["syn", "Łukasz[?]", "Kopacz", "", "", "", ""],
+    ["syn", "Jan", "Kopacz", "", "", "", ""],
+    ["syn", "Franciszek", "Kopacz", "", "", "", ""],
+    ["syn", "Wincenty", "Kopacz", "", "", "", ""],
+    ["syn", "Józef", "Kopacz", "", "", "", ""],
+    ["córka", "Brygida[?]", "Kopacz", "", "", "", ""],
+    ["córka", "Apolonia", "Kopacz", "", "", "", ""],
+    ["córka", "Marcelina", "Kopacz", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie zmarłej oraz imiona dzieci Łukasz i Brygida odczytane niepewnie. Na marginesie „Копачовъ”, w tekście „Копачова” i „Копача”. W księdze „Тѣло его”, choć zmarła jest kobietą."
+  },
+  {
+   "typ": "Z",
+   "nr": "91",
+   "str": [155],
+   "margines": "Пѣлюховъ[?]",
+   "kolumny": ["14", "2"],
+   "tekst": ["… девятого …|Сентября … четыр-|надцатого …|… Бубновкѣ|…ось дитя по име-|ни Павлина|… болезни Коклюша", "Крестьянъ Казими-|ра и Анели изъ|Шевчуковъ Пѣлю-|ховъ[?], законныхъ суп|руговъ дочь имѣв-|шая отъ роду два|года Сатановского|костела прихо-|жанка", "… ея …|Іоаннъ Ладыго|…|Сентября шест-|надцатого …"],
+   "data": "1909-09-14",
+   "data_aktu": "1909-09-16",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["zmarły", "Paulina", "Pieluch[?]", "", "2 lata", "dziecko", "Bubnówka"],
+    ["ojciec", "Kazimierz", "Pieluch[?]", "", "", "włościanin", ""],
+    ["matka", "Aniela", "Pieluch[?]", "Szewczuk", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: „Пѣлюховъ” lub „Пѣлюковъ”."
+  },
+  {
+   "typ": "Z",
+   "nr": "92",
+   "str": [155],
+   "margines": "Вонсовичъ[?]",
+   "kolumny": ["15", "30"],
+   "tekst": ["… девятого …|Сентября … пятнад-|цатого — \" — …|… д. Изабелинѣ|…ся крест. Карлъ|Вонковичъ[?].|… болезни желудка", "Оставшейся вдовы|Францишки изъ|Биньковскихъ[?] мужъ|имѣвшій отъ роду|тридцать лѣтъ|Сатановского Ко-|стела прихожа|нинъ. оставилъ|дѣтей: Агнесу[?]|и Розалію.", "… его …|Іоаннъ Ладыго|…|Сентября семь|надцатого …"],
+   "data": "1909-09-15",
+   "data_aktu": "1909-09-17",
+   "miejsce": "Izabelin",
+   "osoby": [
+    ["zmarły", "Karol", "Wonsowicz[?]", "", "30 lat", "włościanin", "Izabelin"],
+    ["żona", "Franciszka", "Wonsowicz[?]", "Bińkowska[?]", "", "wdowa", ""],
+    ["córka", "Agnieszka[?]", "Wonsowicz[?]", "", "", "", ""],
+    ["córka", "Rozalia", "Wonsowicz[?]", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie prawdopodobnie „Вонсовичъ”, w tekście wygląda na „Вонковичъ”. Nazwisko panieńskie żony i imię córki Agnieszki odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "93",
+   "str": [155],
+   "margines": "Ницпанъ[?]",
+   "kolumny": ["20", "80"],
+   "tekst": ["… девятого …|Сентября … двадца-|того — \" — …|… Бубновкѣ|…ась крест. Викто-|рія Ницьпопань[?].|… старости лѣтъ.", "Вдова имѣвшая|отъ роду восемь|десятъ лѣтъ Са-|тановского Ко-|стела прихо-|жанка оста-|вила дѣтей:|Маріанну[?], Розалію,|Францишку[?] и Ека-|терину.", "… ея …|Іоаннъ Ладыго|…|Сентября двад|цать второго …"],
+   "data": "1909-09-20",
+   "data_aktu": "1909-09-22",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["zmarły", "Wiktoria", "Nicpan[?]", "", "80 lat", "włościanka, wdowa", "Bubnówka"],
+    ["córka", "Marianna[?]", "Nicpan[?]", "", "", "", ""],
+    ["córka", "Rozalia", "Nicpan[?]", "", "", "", ""],
+    ["córka", "Franciszka[?]", "Nicpan[?]", "", "", "", ""],
+    ["córka", "Katarzyna", "Nicpan[?]", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie „Ницпанъ”[?], w tekście „Ницьпопань”[?]. Imiona córek Marianny i Franciszki odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "94",
+   "str": [156],
+   "margines": "Мерва",
+   "kolumny": ["21", "40"],
+   "tekst": ["… девятого …|Сентября … двадцать|первого — \" — …|… д. Войтовинѣ|…ся крест. Маріанна|изъ Кубчаковъ[?] Мерва.|… воспаленія плеврита[?]", "Оставшегося вдовца|Викентія жена|имѣвшая отъ ро-|ду сорокъ лѣтъ|Сатановского ко-|стела прихожан|ка оставила дѣ-|тей: Франца|и Юзефу[?].", "… ея …|Іоаннъ Ладыго|…|Сентября двад-|цать третьяго …"],
+   "data": "1909-09-21",
+   "data_aktu": "1909-09-23",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["zmarły", "Marianna", "Merwa", "Kubczak[?]", "40 lat", "włościanka", "Wojtowina"],
+    ["mąż", "Wincenty", "Merwa", "", "", "wdowiec", ""],
+    ["syn", "Franciszek", "Merwa", "", "", "", ""],
+    ["córka", "Józefa[?]", "Merwa", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie zmarłej i imię córki odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "95",
+   "str": [156],
+   "margines": "Калитовъ[?]",
+   "kolumny": ["24", "6 м"],
+   "tekst": ["… девятого …|Сентября … двадцать|четвертого …|… Богословкѣ|…ось дитя по име|ни Францискъ|… оспы.", "Крестьянъ Ивана|и Юзефы изъ Оль-|новскихъ[?] Кали-|товъ[?] законныхъ|супруговъ сынъ|имѣвшій отъ|роду шесть|мѣсяцевъ Сата|новскаго косте-|ла прихожанинъ", "… его …|Іоаннъ Ладыго|…|Сентября двад-|цать шестого …"],
+   "data": "1909-09-24",
+   "data_aktu": "1909-09-26",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["zmarły", "Franciszek", "Kalita[?]", "", "6 miesięcy", "dziecko", "Bogosłówka"],
+    ["ojciec", "Jan", "Kalita[?]", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Kalita[?]", "Olnowska[?]", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko zapisane tylko w formie „Калитовъ”[?]; forma podstawowa Kalita lub Kalit niepewna. Nazwisko panieńskie matki odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "96",
+   "str": [156],
+   "margines": "Цвѣцѣра[?]",
+   "kolumny": ["29", "3"],
+   "tekst": ["… девятого …|Сентября … двадцать|девятого …|… Бубновкѣ|…ось дитя по име-|ни Анеля.|… болезни чахотки[?]", "Крестьянъ Франца|и Францишки|изъ Павенскихъ[?] Цвѣ|цѣровъ[?] законныхъ|супруговъ дочь,|имѣвшая отъ|роду три года|Сатановского ко-|стела прихо-|жанка.", "… ея …|Іоаннъ Ладыго|…|Октября перво-|го — \" — …"],
+   "data": "1909-09-29",
+   "data_aktu": "1909-10-01",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["zmarły", "Aniela", "Ćwieciera[?]", "", "3 lata", "dziecko", "Bubnówka"],
+    ["ojciec", "Franciszek", "Ćwieciera[?]", "", "", "włościanin", ""],
+    ["matka", "Franciszka", "Ćwieciera[?]", "Pawęska[?]", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko rodziny i nazwisko panieńskie matki odczytane niepewnie; przyczyna śmierci także niepewna."
+  },
+  {
+   "typ": "Z",
+   "nr": "97",
+   "str": [156],
+   "margines": "Савицкій",
+   "kolumny": ["29", "44"],
+   "tekst": ["… девятого …|Сентября … двадцать|девятого — \" — …|… м. Сатановѣ|…ся крест. Стани-|славъ Савицкій.|… воспаленія почекъ", "Оставшейся вдовы|Маріи изъ Кер-|ницкихъ[?] мужъ,|имѣвшій отъ ро-|ду сорокъ четы-|ре года Сата-|новского костела|прихожанинъ Ост.|дѣтей: Владислава,|Казимира Янину|и Анну.", "… его …|Іоаннъ Ладыго|…|Октября пер-|ваго — \" — …"],
+   "data": "1909-09-29",
+   "data_aktu": "1909-10-01",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["zmarły", "Stanisław", "Sawicki", "", "44 lata", "włościanin", "Satanów"],
+    ["żona", "Maria", "Sawicka", "Kiernicka[?]", "", "wdowa", ""],
+    ["syn", "Władysław", "Sawicki", "", "", "", ""],
+    ["syn", "Kazimierz", "Sawicki", "", "", "", ""],
+    ["córka", "Janina", "Sawicka", "", "", "", ""],
+    ["córka", "Anna", "Sawicka", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie żony odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "98",
+   "str": [156],
+   "margines": "Михалюкъ",
+   "kolumny": ["5", "66"],
+   "tekst": ["… девятого …|Октября … пято-|го — \" — \" — …|… Сатановкѣ|…ся крест. Іосифъ|Михалюкъ|… Горячки.", "Оставшейся вдовы|Анны изъ Гра-|бовскихъ[?] мужъ|имѣвшій отъ|роду шестьде-|сятъ шесть|лѣтъ Сата-|новского косте-|ла прихожанинъ", "… его …|Іоаннъ Ладыго|…|Октября седьмо-|го — \" — …"],
+   "data": "1909-10-05",
+   "data_aktu": "1909-10-07",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Józef", "Michaluk", "", "66 lat", "włościanin", "Satanówka"],
+    ["żona", "Anna", "Michaluk", "Grabowska[?]", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie żony odczytane niepewnie. Dzieci nie wymieniono."
+  }
+ ],
+ "inne": ""
+}

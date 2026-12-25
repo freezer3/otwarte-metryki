@@ -1,0 +1,106 @@
+{
+ "strony": [4, 5],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "1",
+   "str": [4, 5],
+   "margines": "Копаговъ",
+   "kolumny": ["1", "", "31 декабря 1908 г.", "1"],
+   "tekst": ["Тысяча девятьсотъ девятаго года|Января перваго дня въ Сатановскомъ|Римско-Католическомъ приходскомъ кос-|телѣ окрещено дитя по имени Мартинъ|ксендзомъ Іоанномъ Лабыго[?] настоятелемъ|того костела съ совершеніемъ всѣхъ обря-|довъ Таинства", "… Юринецкой волости Яко|ва и Маріанны изъ Зызяковъ[?] Копаговъ|… сынъ|… ійся (… 1908 …)|Декабря Тридцать перваго …|… д. Войтовинѣ[?] …|…", "…|… Петръ Зызякъ|съ Елисаветою Ивана|Копага супругою", ""],
+   "data": "1908-12-31",
+   "data_aktu": "1909-01-01",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Marcin", "Kopag", "", "", "", ""],
+    ["ojciec", "Jakub", "Kopag", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Kopag", "Zyziak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Zyziak", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Kopag", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Urodzony 31 grudnia 1908, ochrzczony 1 stycznia 1909. Niepewne odczytanie: nazwisko Kopag (możliwe też Kopacz), nazwisko panieńskie matki Zyziak oraz nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "2",
+   "str": [4, 5],
+   "margines": "Мымровъ",
+   "kolumny": ["2", "", "1.", "1."],
+   "tekst": ["Тысяча девятьсотъ девятаго года|Января перваго дня въ Сатановскомъ|Римско-католическомъ костелѣ окре-|щено дитя по имени Антонъ|Ксендзомъ Іоанномъ Лабыго[?] насто|ятелемъ того костела съ со-|вершеніемъ всѣхъ обрядовъ|Таинства", "… Юринецкой волости Миха|ила и Агнесы изъ Калитовъ[?] Мымровъ|… сынъ|… ійся …|Января перваго …|… Иванковцахъ …|…", "…|… Петръ Дыш-|кантъ съ Францишкою|Петра Стайника[?]|супругою", ""],
+   "data": "1909-01-01",
+   "data_aktu": "1909-01-01",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Antoni", "Mymra", "", "", "", ""],
+    ["ojciec", "Michał", "Mymra", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Mymra", "Kalita", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Dyszkant", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Stajnik", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko w formie Мымровъ; forma Mymra przyjęta według chrzestnego we wpisie 3 (Михаилъ Мымра). Niepewne odczytanie: nazwisko panieńskie matki Kalita (Калитовъ) i nazwisko chrzestnej Stajnik."
+  },
+  {
+   "typ": "U",
+   "nr": "3",
+   "str": [4, 5],
+   "margines": "Дышкантовъ",
+   "kolumny": ["", "1.", "1.", "6."],
+   "tekst": ["Тысяча девятьсотъ девятаго го|да Января шестого дня въ Сата-|новскомъ Римско-Католическомъ|приходскомъ Костелѣ окрещено|дитя по имени Марцелина[?] Ксен|дзомъ Іоанномъ Лабыго[?] настоятелемъ|того костела съ совершеніемъ всѣхъ об-|рядовъ таинства", "… Юринецкой волости Пав-|ла и Варвары изъ Фурмановъ Дышкантовъ|… дочь|… аяся …|Января перваго …|… Иванковцахъ …|…", "…|… Михаилъ Мым|ра съ Антониною|Павла Явнаго[?]|Супругою", ""],
+   "data": "1909-01-01",
+   "data_aktu": "1909-01-06",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Marcelina", "Dyszkant", "", "", "", ""],
+    ["ojciec", "Paweł", "Dyszkant", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Barbara", "Dyszkant", "Furman", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Mymra", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Jawna", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: końcówka imienia dziecka (Марцелина) i nazwisko chrzestnej (Явнаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "4",
+   "str": [4, 5],
+   "margines": "Войцѣ[...]кихъ[?]",
+   "kolumny": ["", "2", "1", "6"],
+   "tekst": ["Тысяча девятьсотъ девятаго года|Января шестого дня въ Сатанов-|скомъ Римско-Католическомъ при|ходскомъ костелѣ окрещено дитя|по имени Юзефа[?] ксендзомъ Іоан-|номъ Лабыго[?] настоятелемъ то[...]|костела съ совершеніемъ всѣхъ|обрядовъ таинства", "… Юринецкой волости Кос-|тана[?] и Маріанны изъ Колодзѣйскихъ[?] Вой|цѣховскихъ[?]|… дочь|… аяся …|Января перваго …|… д. Ксенджовкѣ[?] …|…", "…|… Фабіянъ Дро|горубъ[?] съ Юзефою|Ивана Рудницкаго|супругою", ""],
+   "data": "1909-01-01",
+   "data_aktu": "1909-01-06",
+   "miejsce": "Księdzówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Wojciechowska", "", "", "", ""],
+    ["ojciec", "Konstanty", "Wojciechowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Wojciechowska", "Kołodziejska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Fabian", "Drohorub", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Rudnicka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Karta 4 uszkodzona, atrament wyblakły; nazwisko na marginesie czytelne tylko częściowo. Niepewne odczytanie: nazwisko rodziny (Wojciechowski, dopisane nad wierszem), imię ojca (zapis „Костана”, możliwe Konstanty), nazwisko panieńskie matki, nazwisko chrzestnego i nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "5",
+   "str": [4, 5],
+   "margines": "[...]трембскихъ",
+   "kolumny": ["3", "", "4", "11"],
+   "tekst": ["Тысяча девятьсотъ девятаго года|Января одиннадцатаго дня въ Сата|новскомъ Римско-Католическомъ|Приходскомъ Костелѣ окрещено ди[...]|по имени Францискъ Ксендзом[...]|номъ Лабыго[?] Настоятелемъ т[...]|костела съ совершеніемъ вс[...]|довъ Таинства", "… Кузьминской волости|Гоіора[?] и Анели изъ Ястрембскихъ Ястремб|скихъ|… сынъ|… ійся …|Января четвертаго …|… Турчинцахъ …|…", "…|… Михаилъ Мед-|вѣдь съ Анною Ива|на Трачевскаго[?]|Супругою", ""],
+   "data": "1909-01-04",
+   "data_aktu": "1909-01-11",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Franciszek", "Jastrzębski", "", "", "", ""],
+    ["ojciec", "[?]", "Jastrzębski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Aniela", "Jastrzębska", "Jastrzębska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Medwedź", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Traczewska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Dół karty 4 oddarty: brak początku nazwiska na marginesie i końców wierszy tekstu. Imię ojca niepewne (zapis podobny do „Гоіора”, możliwe Izydor lub Grzegorz). Nazwisko panieńskie matki zapisane tak samo jak nazwisko męża. Nazwisko chrzestnej niepewne. Późniejszy dopisek niebieskim atramentem: przy datach „17/I” i „24/I” (daty nowego stylu) oraz „Выдано спр. о рожден 393 10/VI-69.” (wydano zaświadczenie o urodzeniu; miesiąc niepewny)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [6, 7],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "6",
+   "str": [6, 7],
+   "margines": "Кубмановскихъ[?]",
+   "kolumny": ["", "3", "9", "11"],
+   "tekst": ["… девятаго … | Января одиннадцатаго … | … | … | Маріанна … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Миха | ила и Розаліи Рыбовъ[?] Кубмановскихъ[?] | … дочь | …аяся … | Января девятаго … | … д Войтовинѣ … | …", "… | … Войтѣхъ | Тройна[?] съ Маріан- | ною Ильи Губовскаго[?] | супругою"],
+   "data": "1909-01-09",
+   "data_aktu": "1909-01-11",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Marianna", "Kubmanowska", "", "", "", ""],
+    ["ojciec", "Michał", "Kubmanowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Kubmanowska", "Ryba", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wojciech", "Trojna", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Gubowska", "", "", "żona Ilji", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Kubmanowski, możliwe też Kudmanowski lub Kuźmanowski. Niepewne także nazwisko panieńskie matki (Ryba) oraz nazwiska chrzestnych (Trojna, Gubowska). Przed nazwiskiem panieńskim matki brak słowa „изъ”."
+  },
+  {
+   "typ": "U",
+   "nr": "7",
+   "str": [6, 7],
+   "margines": "Сабадаловъ[?]",
+   "kolumny": ["4", "", "10", "11"],
+   "tekst": ["… девятаго … | Января, одиннадцатаго … | … | … | Андрей … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Степа | на и Апполоніи изъ Сіомаковъ Сабадаловъ[?] | … сынъ | …ійся … | Января десятаго … | … д Ксенджовкѣ … | …", "… | … Петръ Душын- | скій съ Агнесою Ива | на Душынскаго | супругою"],
+   "data": "1909-01-10",
+   "data_aktu": "1909-01-11",
+   "miejsce": "Ksiendzówka",
+   "osoby": [
+    ["dziecko", "Andrzej", "Sabadal", "", "", "", ""],
+    ["ojciec", "Szczepan", "Sabadal", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Apolonia", "Sabadal", "Siomak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Duszyński", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Duszyńska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Sabadal, możliwe też Sabadała lub Sababal."
+  },
+  {
+   "typ": "U",
+   "nr": "8",
+   "str": [6, 7],
+   "margines": "Чечевиловъ[?]",
+   "kolumny": ["", "4", "11", "13"],
+   "tekst": ["… девятаго … | Января, тринадцатаго … | … | … | Анна … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Мат- | фея и Екатерины изъ Побутовъ Чечевиловъ[?] | … дочь | …аяся … | Января одиннадцатаго … | … Бубновкѣ … | …", "… | … Ѳома Бурый | съ Екатериною Ни | колая Побуты | супругою"],
+   "data": "1909-01-11",
+   "data_aktu": "1909-01-13",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Anna", "Czeczewil", "", "", "", ""],
+    ["ojciec", "Mateusz", "Czeczewil", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Czeczewil", "Pobuta", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Tomasz", "Bury", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Pobuta", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: na marginesie Чечевиловъ lub Чегевиловъ, w kolumnie rodziców możliwe też Челевиковъ."
+  },
+  {
+   "typ": "U",
+   "nr": "9",
+   "str": [6, 7],
+   "margines": "Подгурскихъ",
+   "kolumny": ["5", "", "15", "17"],
+   "tekst": ["… девятаго … | Января, семьнадцатаго … | … | … | Брониславъ … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Петра | и Анны изъ Лисовиковъ Подгурскихъ | … сынъ | …ійся … | Января пятнадцатаго … | … Сатановкѣ … | …", "… | … Николай Ро- | женъ[?] съ Маріею Ста | нислава Подгурска | го супругою"],
+   "data": "1909-01-15",
+   "data_aktu": "1909-01-17",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Podgurski", "", "", "", ""],
+    ["ojciec", "Piotr", "Podgurski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Podgurska", "Lisowik", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Rożen", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Podgurska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Rożen) niepewne, możliwe też Rożek."
+  },
+  {
+   "typ": "U",
+   "nr": "10",
+   "str": [6, 7],
+   "margines": "[...]мовъ",
+   "kolumny": ["6", "", "13", "17"],
+   "tekst": ["… девятаго … | Января семьнадцатаго … | … | … | Илья … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Анто | на и Агнессы изъ Цѣцвѣровъ[?] Чубымовъ[?] | … сынъ | …ійся … | Января тринадцатаго … | … Бубновкѣ … | …", "… | … Петръ Денбо- | ла[?] съ Магдаленною | Матфея Чубымы[?] | супругою"],
+   "data": "1909-01-13",
+   "data_aktu": "1909-01-17",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Eliasz", "Czubyma", "", "", "", ""],
+    ["ojciec", "Antoni", "Czubyma", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Czubyma", "Cecwier", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Denbola", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Czubyma", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Karta oddarta w lewym dolnym rogu, początek nazwiska na marginesie nieczytelny. Nazwisko dziecka i rodziców niepewne: Czubyma, możliwe też Gubyma. Niepewne także nazwisko panieńskie matki (Cecwier) i nazwisko chrzestnego (Denbola)."
+  }
+ ],
+ "inne": ""
+}

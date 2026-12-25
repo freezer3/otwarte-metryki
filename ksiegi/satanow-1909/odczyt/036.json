@@ -1,0 +1,106 @@
+{
+ "strony": [36, 37],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "81",
+   "str": [36, 37],
+   "margines": "Ницпаневъ[?]",
+   "kolumny": ["40", "", "1", "4"],
+   "tekst": ["… девятаго …|Мая четвертаго …|…|…|Илья … Іоан-|номъ Ладыго …|…", "… Юринецкой волости|Ивана и Маріанны изъ Рафаловскихъ|Ницпаневъ[?]|… сынъ|…ійся …|Мая перваго …|… Бубновкѣ …|…", "…|… Іосифъ Чуть[?]|съ Маріанною Ва-|силія Струбки[?]|супругою"],
+   "data": "1909-05-01",
+   "data_aktu": "1909-05-04",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Eliasz", "Nicpan", "", "", "", ""],
+    ["ojciec", "Jan", "Nicpan", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Nicpan", "Rafałowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Czut", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Strubka", "", "", "żona Wasyla", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie Ницпаневъ, w kolumnie rodziców dopisane drobno pod wierszem, początek słabo czytelny. Nazwiska chrzestnych (Чуть, Струбки) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "82",
+   "str": [36, 37],
+   "margines": "Лисневичовъ[?]",
+   "kolumny": ["41", "", "7", "5"],
+   "tekst": ["… девятаго …|Мая пятаго …|…|…|Владиславъ … Іоан|номъ Ладыго …|…", "… Кузьминской волости|Феликса и Маріи изъ Величковъ[?] Лисневи|човъ[?]|… сынъ|…ійся …|Апрѣля седьмого …|… Туринцахъ[?] …|…", "…|… Антонъ Пас-|лавскій съ Викторіею|Михаила Вобзянскаго[?]|супругою"],
+   "data": "1909-04-07",
+   "data_aktu": "1909-05-05",
+   "miejsce": "Juryńce [?]",
+   "osoby": [
+    ["dziecko", "Władysław", "Lisniewicz", "", "", "", ""],
+    ["ojciec", "Feliks", "Lisniewicz", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Lisniewicz", "Wieliczko", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Pasławski", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Wobziańska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwa miejscowości niepewna: zapis wygląda na Туринцахъ lub Турчинцахъ (Turczyńce). Nazwisko panieńskie matki (Величковъ) i nazwisko chrzestnej (Вобзянскаго) niepewne. Końcówka nazwiska rodziców dopisana pod wierszem."
+  },
+  {
+   "typ": "U",
+   "nr": "83",
+   "str": [36, 37],
+   "margines": "Войцѣловскихъ[?]",
+   "kolumny": ["42", "", "7", "8"],
+   "tekst": ["… девятаго …|Мая восьмого …|…|…|Станиславъ … Іоан|номъ Ладыго …|…", "… Юринецкой волости Іосифа|и Анны изъ Дрогорубовъ[?] Войцѣловскихъ|… сынъ|…ійся …|Мая седьмого …|… Покровкѣ …|…", "…|… Матѳей Вой-|цѣловскій съ Анною|Петра Мацькевича|супругою"],
+   "data": "1909-05-07",
+   "data_aktu": "1909-05-08",
+   "miejsce": "Pokrówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Wojciełowski", "", "", "", ""],
+    ["ojciec", "Józef", "Wojciełowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Wojciełowska", "Drohorub", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mateusz", "Wojciełowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Maćkiewicz", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Дрогорубовъ) niepewne. Środek nazwiska dziecka na marginesie słabo czytelny; w kolumnie chrzestnych Войцѣловскій."
+  },
+  {
+   "typ": "U",
+   "nr": "84",
+   "str": [36, 37],
+   "margines": "Мушковъ[?]",
+   "kolumny": ["", "42", "5", "10"],
+   "tekst": ["… девятаго …|Мая десятаго …|…|…|Каролина … Іоан-|номъ Ладыго …|…", "… Юринецкой волости Ива|на и Розаліи изъ Рогальскихъ Мушковъ[?]|… дочь|…аяся …|Мая пятаго …|… Богословкѣ …|…", "…|… Мартинъ Ли|совыкъ[?] съ Магдалиною|Кобылецкою дѣвицею"],
+   "data": "1909-05-05",
+   "data_aktu": "1909-05-10",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Karolina", "Muszka", "", "", "", ""],
+    ["ojciec", "Jan", "Muszka", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Muszka", "Rogalska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marcin", "Lisowyk", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Kobylecka", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: możliwe Мушковъ, Мумиковъ lub Муликовъ; forma mianownika (Muszka) przypuszczalna. Nazwisko chrzestnego (Лисовыкъ) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "85",
+   "str": [36, 37],
+   "margines": "Трачевскихъ[?]",
+   "kolumny": ["", "43", "29", "10"],
+   "tekst": ["… девятаго …|Мая десятаго …|…|…|Брониславa … Іоан|номъ Ладыго …|…", "… Кузьминской волости Ви-|кентія и Юзефы изъ Гольниковъ[?] Трачевскихъ[?]|… дочь|…ійся …|Апрѣля двадцать девятаго …|… д Борщовкѣ …|…", "…|… Викентій|Баранъ съ Гоноратою|Іосифа Садового|супругою"],
+   "data": "1909-04-29",
+   "data_aktu": "1909-05-10",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bronisława", "Traczewska", "", "", "", ""],
+    ["ojciec", "Wincenty", "Traczewski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Józefa", "Traczewska", "Golnik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Wincenty", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Honorata", "Sadowa", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Трачевскихъ lub Траевскихъ (Trajewska). Nazwisko panieńskie matki (Гольниковъ) niepewne. Przy córce zapisano końcówkę męską (родившійся). Druk częściowo zatarty."
+  }
+ ],
+ "inne": ""
+}

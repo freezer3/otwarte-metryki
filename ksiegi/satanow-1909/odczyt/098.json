@@ -1,0 +1,106 @@
+{
+ "strony": [98, 99],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "236",
+   "str": [98, 99],
+   "margines": "Повонскихъ",
+   "kolumny": ["115", "\"", "28", "29"],
+   "tekst": ["… девятаго … | Ноября двадцать девятаго … | … | (Юзефа) Иванъ … Іоан- | номъ Ладыго … | …", "… Кузьминской волости | Павла и Анны изъ Драловъ[?] Повонскихъ | … сынъ | …ійся … | Ноября двадцать восьмого … | … д. Борщовкѣ … | …", "… | … Григорій Ку | харъ[?] съ Маріан- | ною Петра Повон | скаго супругою"],
+   "data": "1909-11-28",
+   "data_aktu": "1909-11-29",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Jan", "Powoński", "", "", "", ""],
+    ["ojciec", "Paweł", "Powoński", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Powońska", "Dral", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Grzegorz", "Kuchar", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Powońska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Imię dziecka: pierwotnie wpisane „Юзефа” ujęto w nawias, obok innym, bledszym pismem dopisano „Иванъ”. Niepewne odczytanie nazwiska panieńskiego matki (Dral) i nazwiska chrzestnego (Kuchar)."
+  },
+  {
+   "typ": "U",
+   "nr": "237",
+   "str": [98, 99],
+   "margines": "Марчевскихъ",
+   "kolumny": ["116", "\"", "29", "6"],
+   "tekst": ["… девятаго … | Декабря шестого … | … | Генрихъ … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Ива | на и Маріи изъ Далковскихъ[?] Мар- | чевскихъ | … сынъ | …ійся … | Ноября двадцать девятаго … | … м. Сатановѣ … | …", "… | … Антонъ Мо | лодовскій съ Юзе | фою Баранов- | скою дѣвицею"],
+   "data": "1909-11-29",
+   "data_aktu": "1909-12-06",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Henryk", "Marczewski", "", "", "", ""],
+    ["ojciec", "Jan", "Marczewski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Marczewska", "Dalkowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Mołodowski", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Baranowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Dalkowska)."
+  },
+  {
+   "typ": "U",
+   "nr": "238",
+   "str": [98, 99],
+   "margines": "Кобылянскихъ",
+   "kolumny": ["117", "\"", "2", "6"],
+   "tekst": ["… девятаго … | Декабря шестого … | … | Николай … Іоан- | номъ Ладыго … | …", "~~…~~ Староконстантиновскаго | уѣзда Кульчинецкой[?] волости крестьянъ | Іосива и Маріи Кобылянскихъ | … сынъ | …ійся … | Декабря второго … | … м. Сатановѣ … | …", "… | … Людвикъ | Винярскій съ | Анелею Карла | Рогальскаго супругою"],
+   "data": "1909-12-02",
+   "data_aktu": "1909-12-06",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Kobylański", "", "", "", ""],
+    ["ojciec", "Józef", "Kobylański", "", "", "włościanin", "gmina Kulczyny, powiat starokonstantynowski"],
+    ["matka", "Maria", "Kobylańska", "", "", "włościanka", "gmina Kulczyny, powiat starokonstantynowski"],
+    ["chrzestny", "Ludwik", "Winiarski", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Rogalska", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Nazwiska panieńskiego matki nie podano. Niepewne odczytanie nazwy gminy (Кульчинецкой)."
+  },
+  {
+   "typ": "U",
+   "nr": "239",
+   "str": [98, 99],
+   "margines": "Билинскихъ",
+   "kolumny": ["\"", "122", "6", "8"],
+   "tekst": ["… девятаго … | Декабря восьмого … | … | (Николай) Розалія[?] … Іоан- | номъ Ладыго … | …", "… Юринецкой волости | Іосифа и Филиппы изъ Билинскихъ | Билинскихъ | … дочь | …аяся … | Декабря шестого … | … м. Сатановѣ, … | …", "… | … Іосифъ Шы | манскій съ Анною | Петра Солацкаго[?] | супругою"],
+   "data": "1909-12-06",
+   "data_aktu": "1909-12-08",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Rozalia", "Bilińska", "", "", "", ""],
+    ["ojciec", "Józef", "Biliński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Filipa", "Bilińska", "Bilińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Szymański", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Sołacka", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Imię dziecka: pierwotnie wpisane „Николай” ujęto w nawias, obok innym, bledszym pismem dopisano imię żeńskie, zapewne „Розалія” (końcówka niewyraźna); płeć żeńska według rubryki i słowa „дочь”. Nazwisko panieńskie matki takie samo jak nazwisko męża. Niepewne odczytanie nazwiska chrzestnej (Солацкаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "240",
+   "str": [98, 99],
+   "margines": "Ястрембскихъ",
+   "kolumny": ["118", "\"", "1", "8"],
+   "tekst": ["… девятаго … | Декабря восьмого … | … | Станиславъ … Іоан- | номъ Ладыго … | …", "… Кузьминской волости | Ивана и Анны изъ Домбровскихъ Яст- | рембскихъ | … сынъ | …ійся … | Декабря перваго … | … с. Турчинцахъ[?] … | …", "… | … Петръ Зы | лякъ[?] съ Анною Іо- | сифа Домбровска | го супругою"],
+   "data": "1909-12-01",
+   "data_aktu": "1909-12-08",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Jastrzembski", "", "", "", ""],
+    ["ojciec", "Jan", "Jastrzembski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Jastrzembska", "Dombrowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Piotr", "Zylak", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Dombrowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie częściowo poprawiane. Niepewne odczytanie nazwiska chrzestnego (Zylak) i nazwy wsi (Turczyńce)."
+  }
+ ],
+ "inne": ""
+}

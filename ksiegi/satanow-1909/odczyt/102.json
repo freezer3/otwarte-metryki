@@ -1,0 +1,106 @@
+{
+ "strony": [102, 103],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "246",
+   "str": [102, 103],
+   "margines": "Дольныхъ",
+   "kolumny": ["\"", "127", "10", "13"],
+   "tekst": ["… девятаго …|Декабря тринадцатаго …|…|…|Марія … Іоан|номъ Лабыго[?] …|…", "… Юринецкой волости Франца|и Екатерины изъ Побутовъ Дольныхъ|… дочь|…аяся …|Декабря десятаго …|… д. Жаглевкѣ …|…", "…|… Павелъ Гру-|децкій съ Анною|Мартина Доль-|наго супругою"],
+   "data": "1909-12-10",
+   "data_aktu": "1909-12-13",
+   "miejsce": "Żaglówka",
+   "osoby": [
+    ["dziecko", "Maria", "Dolna", "", "", "", ""],
+    ["ojciec", "Franciszek", "Dolny", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Dolna", "Pobuta", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Paweł", "Grudecki", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Dolna", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego: Грудецкій, pierwsza litera niezbyt wyraźna."
+  },
+  {
+   "typ": "U",
+   "nr": "247",
+   "str": [102, 103],
+   "margines": "Соховъ",
+   "kolumny": ["\"", "128", "11", "17"],
+   "tekst": ["… девятаго …|Декабря семьнадцатаго …|…|…|Юлія … Іоан|номъ Лабыго[?] …|…", "… Юринецкой волости Сте|пана и Марцелины изъ Новоселецкихъ Со-|ловъ[?]|… дочь|…аяся …|Декабря одиннадцатаго …|… Сатановкѣ …|…", "…|… Семенъ Сабес|тыянскій съ Ма-|ріею Ивана Сабесты|янскаго супругою"],
+   "data": "1909-12-11",
+   "data_aktu": "1909-12-17",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Julia", "Socha", "", "", "", ""],
+    ["ojciec", "Szczepan", "Socha", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marcelina", "Socha", "Nowosielecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szymon", "Sabestiański", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Sabestiańska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie Соховъ, w kolumnie rodziców zakończenie dopisane nad wierszem, wygląda na Со-ловъ (możliwe też Со-ховъ). W osobach przyjęto formę z marginesu."
+  },
+  {
+   "typ": "U",
+   "nr": "248",
+   "str": [102, 103],
+   "margines": "Войцѣховскихъ",
+   "kolumny": ["120", "\"", "13", "17"],
+   "tekst": ["… девятаго …|Декабря семьнадцатаго …|…|…|Станиславъ … Іоан|номъ Лабыго[?] …|…", "… Юринецкой волости Лукии[?] Ане|ли[?] изъ Пенкалевъ[?] Войцѣховскихъ|… сынъ|…ійся …|Декабря тринадцатаго …|… д. Богословкѣ …|…", "…|… Мартинъ|Нагурный съ Ека|териною Лаврентія|Швеца супругою"],
+   "data": "1909-12-13",
+   "data_aktu": "1909-12-17",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Wojciechowski", "", "", "", ""],
+    ["ojciec", "Łukasz", "Wojciechowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Aniela", "Wojciechowska", "Penkal", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marcin", "Nagórny", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Szwec", "", "", "żona Wawrzyńca", ""]
+   ],
+   "uwagi": "Imiona rodziców zapisane ciasno przy brzegu kolumny i w zszyciu: ojciec prawdopodobnie Łukasz (Лука), matka prawdopodobnie Aniela. Nazwisko panieńskie matki (Пенкалевъ) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "249",
+   "str": [102, 103],
+   "margines": "Мазуровъ",
+   "kolumny": ["121", "\"", "16", "17"],
+   "tekst": ["… девятаго …|Декабря семьнадцатаго …|…|…|Антонъ … Іоан|номъ Лабыго[?] …|…", "… Юринецкой волости Кази|міра и Воломеи[?] изъ Полѣцовъ[?] Мазуровъ|… сынъ|…ійся …|Декабря шестнадцатаго …|… д. Жаглевкѣ …|…", "…|… Григорій Чубы[?]|ма[?] съ Тересою Мар-|тина Собестыянскаго|супругою"],
+   "data": "1909-12-16",
+   "data_aktu": "1909-12-17",
+   "miejsce": "Żaglówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Mazur", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Mazur", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Salomea", "Mazur", "Polec", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Grzegorz", "Czubyma", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Sobestiańska", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Imię matki zapisane jakby Воломеи, zapewne Соломеи (Salomea). Nazwisko panieńskie matki (Полѣцовъ) niepewne. Nazwisko chrzestnego niepewne: Чубыма lub Губыма."
+  },
+  {
+   "typ": "U",
+   "nr": "250",
+   "str": [102, 103],
+   "margines": "Гребелюковъ",
+   "kolumny": ["122", "\"", "18", "20"],
+   "tekst": ["… девятаго …|Декабря двадцатаго …|…|…|Брониславъ … Іоан|номъ Лабыго[?] …|…", "… Юринецкой волости|Даніила и Маріи изъ Рожковъ[?] Гребе|люковъ|… сынъ|…[...]я …|Декабря восемьнадцатаго …|… Куровкѣ …|…", "…|… Иванъ Побу|та съ Домицелею|Фомы[?] Рожка супругою"],
+   "data": "1909-12-18",
+   "data_aktu": "1909-12-20",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Hrebeluk", "", "", "", ""],
+    ["ojciec", "Daniel", "Hrebeluk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Hrebeluk", "Rożek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Pobuta", "", "", "włościanin", ""],
+    ["chrzestna", "Domicela", "Rożek", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: Рожковъ lub Рожюковъ. Imię męża chrzestnej (Фомы) niepewne. Karta przy zszyciu uszkodzona i podklejona, część druku i końcówka słowa „родившійся” nieczytelne."
+  }
+ ],
+ "inne": ""
+}

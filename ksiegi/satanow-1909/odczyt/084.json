@@ -1,0 +1,106 @@
+{
+ "strony": [84, 85],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "201",
+   "str": [84, 85],
+   "margines": "Грудецкихъ[?]",
+   "kolumny": ["", "105", "25", "27"],
+   "tekst": ["… девятаго … | Сентября двадцать седьмого … | … | … | Анеля … Іоан- | номъ Лабыго … | …", "… Юринецкой волости Викен- | тія и Розаліи изъ Блихарскихъ[?] Грудецкихъ[?] | … дочь | …аяся … | Сентября двадцать пятаго … | … Жаглевкѣ[?] … | …", "… | … Иванъ Новакъ | съ Магдаленною Мат- | ѳея Губылы[?] супругою", ""],
+   "data": "1909-09-25",
+   "data_aktu": "1909-09-27",
+   "miejsce": "Żaglówka[?]",
+   "osoby": [
+    ["dziecko", "Aniela", "Grudecka", "", "", "", ""],
+    ["ojciec", "Wincenty", "Grudecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Grudecka", "Blicharska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Nowak", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Gubyła", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie Грудецкихъ lub Грудзцкихъ (litera poprawiana), w kolumnie rodziców być może Грубецкихъ. Niepewne także nazwisko panieńskie matki (Блихарскихъ), nazwisko chrzestnej (Губылы) i nazwa wsi (Жаглевкѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "202",
+   "str": [84, 85],
+   "margines": "Павенскихъ",
+   "kolumny": ["97", "", "26", "27"],
+   "tekst": ["… девятаго … | Сентября двадцать седьмого … | … | … | Брониславъ … Іоан- | номъ Лабыго … | …", "… Кузьминской волости | Ивана и Феликсы изъ Юховъ[?] Павенскихъ | … сынъ | …ійся … | Сентября двадцать шестого … | … д Борщовкѣ … | …", "… | … Степанъ Лих- | ва[?] съ Анною Якова | Бельскаго[?] супругою", ""],
+   "data": "1909-09-26",
+   "data_aktu": "1909-09-27",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Pawenski", "", "", "", ""],
+    ["ojciec", "Jan", "Pawenski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Feliksa", "Pawenska", "Juch[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Szczepan", "Lichwa[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Bielska[?]", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Юховъ lub Юховъ/Юзовъ), nazwisko chrzestnego (Лихва) i chrzestnej (Бельскаго, zapis niewyraźny)."
+  },
+  {
+   "typ": "U",
+   "nr": "203",
+   "str": [84, 85],
+   "margines": "Воляниновъ[?]",
+   "kolumny": ["98", "", "26", "27"],
+   "tekst": ["… девятаго … | Сентября двадцать седьмого … | … | … | Карлъ … Іоан- | номъ Лабыго … | …", "… Кузьминской волости Ми- | хаила и Гонораты изъ Павенскихъ Во- | ляниновъ | … сынъ | …ійся … | Сентября двадцать шестого … | … д. Борщовкѣ … | …", "… | … Степанъ Са- | довый съ Александрою | Ивана Гольника | супругою", ""],
+   "data": "1909-09-26",
+   "data_aktu": "1909-09-27",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Karol", "Wolanin", "", "", "", ""],
+    ["ojciec", "Michał", "Wolanin", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Honorata", "Wolanin", "Pawenska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Szczepan", "Sadowy", "", "", "włościanin", ""],
+    ["chrzestna", "Aleksandra", "Golnik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie można czytać Волянимовъ lub Воляниновъ; w kolumnie rodziców Воляниновъ."
+  },
+  {
+   "typ": "U",
+   "nr": "204",
+   "str": [84, 85],
+   "margines": "Вольскихъ",
+   "kolumny": ["99", "", "22", "27"],
+   "tekst": ["… девятаго … | Сентября двадцать седьмого … | … | … | Антонъ … Іоан- | номъ Лабыго … | …", "… Кузьминской волости | Юліана и Юзефы изъ Чернецкихъ Вольскихъ | … сынъ | …ійся … | Сентября двадцать второго … | … Турчинцахъ … | …", "… | … Иванъ Матусъ[?] | съ Анною Іосифа | Зіомбы[?] супругою", ""],
+   "data": "1909-09-22",
+   "data_aktu": "1909-09-27",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Antoni", "Wolski", "", "", "", ""],
+    ["ojciec", "Julian", "Wolski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Józefa", "Wolska", "Czerniecka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Matus[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Ziomba[?]", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej poprawiane, z literami dopisanymi nad wierszem (Зіомбы?); nazwisko chrzestnego niepewne (Матусъ). Końcówka słowa „родившійся” poprawiana."
+  },
+  {
+   "typ": "U",
+   "nr": "205",
+   "str": [84, 85],
+   "margines": "Бариновскихъ[?]",
+   "kolumny": ["", "106", "23", "27"],
+   "tekst": ["… девятаго … | Сентября двадцать седьмо[...] | … | … | Анна … Іоан- | номъ Лабыго … | …", "… Юринецкой волости | Але[...]дра и ~~Елены~~ Екатерины[?] изъ Камлаевъ[?] Ба- | ри[...]нихъ[?] | … дочь | …[...]яся … | Сентября двадцать третьяго … | … м. Сатановѣ … | …", "… | … Степанъ Са- | довскій съ Агнессою | Іосифа Камлая[?] | супругою", ""],
+   "data": "1909-09-23",
+   "data_aktu": "1909-09-27",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Anna", "Barinowska[?]", "", "", "", ""],
+    ["ojciec", "Aleksander", "Barinowski[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna[?]", "Barinowska[?]", "Kamłaj[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szczepan", "Sadowski", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Kamłaj[?]", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Karta uszkodzona i podklejona, część tekstu o rodzicach nieczytelna: imię ojca zachowane jako „Але…дра” (Aleksander), nazwisko w kolumnie rodziców tylko we fragmentach. Nazwisko dziecka podano według marginesu, odczyt niepewny (Бариновскихъ, może Барановскихъ). Imię matki poprawione: nad „Елены” dopisano prawdopodobnie „Екатерины”."
+  }
+ ],
+ "inne": ""
+}

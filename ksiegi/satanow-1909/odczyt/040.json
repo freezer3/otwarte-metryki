@@ -1,0 +1,106 @@
+{
+ "strony": [40, 41],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "91",
+   "str": [40, 41],
+   "margines": "Пенкалевъ",
+   "kolumny": ["", "45", "17", "18"],
+   "tekst": ["… девятаго … | Мая восемьнадцатаго … | … | Эмилія[?] … Іоан- | номъ Лабыго[?] … | …", "… Юринецкой волости Викен- | тія и Маріи Пенкалевъ | … дочь | … аяся … | Мая семьнадцатаго … | … Богословкѣ … | …", "… | … Іосифъ Мао[?] | викъ съ Юзефою Фи | липпа Пономарен- | ки, супругою"],
+   "data": "1909-05-17",
+   "data_aktu": "1909-05-18",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Emilia", "Penkal", "", "", "", ""],
+    ["ojciec", "Wincenty", "Penkal", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Penkal", "", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Maowik[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Ponomarenko", "", "", "żona Filipa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki nie podane. Nazwisko chrzestnego niepewne (Маовикъ lub Лясвикъ/Люсвикъ). Imię dziecka zapisane niewyraźnie, prawdopodobnie Эмилія. Nazwisko księdza (Лабыго) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "92",
+   "str": [40, 41],
+   "margines": "Козловскихъ",
+   "kolumny": ["", "46", "18", "19"],
+   "tekst": ["… девятаго … | Мая девятнадцатаго … | … | Агнесса … Іоан- | номъ Лабыго[?] … | …", "… Юринецкой волости Мар | тина и Марцелины изъ Грубецкихъ[?] | Козловскихъ | … дочь | … аяся … | Мая восемьнадцатаго … | … Жаглевкѣ … | …", "… | … Иванъ Боро | вецъ съ Анастасіею | Іосифа Побуты[?] | супругою"],
+   "data": "1909-05-18",
+   "data_aktu": "1909-05-19",
+   "miejsce": "Żaglówka",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Kozłowska", "", "", "", ""],
+    ["ojciec", "Marcin", "Kozłowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marcelina", "Kozłowska", "Grubecka[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Borowiec", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Pobuta[?]", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko rodziców dopisane nad wierszem druku. Nazwisko panieńskie matki niepewne (Грубецкихъ lub Врубецкихъ). Nazwisko chrzestnej niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "93",
+   "str": [40, 41],
+   "margines": "Климжевскихъ[?]",
+   "kolumny": ["47", "", "1", "19"],
+   "tekst": ["… девятаго … | Мая девятнадцатаго … | … | Ѳеофилъ … Іоан- | номъ Лабыго[?] … | …", "… Каменецкаго уѣзда Бережанской[?] волос | ти Николая и Маріи изъ Иваницкихъ[?] Климжановскихъ[?] | … сынъ | … ійся … | Мая перваго … | … Турчинцахъ … | …", "… | … Петръ Винярскій | съ Анною Антона Виняр | скаго супругою"],
+   "data": "1909-05-01",
+   "data_aktu": "1909-05-19",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Teofil", "Klimżewski[?]", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Klimżewski[?]", "", "", "włościanin", "gmina Bereżanka[?], powiat kamieniecki"],
+    ["matka", "Maria", "Klimżewska[?]", "Iwanicka[?]", "", "włościanka", "gmina Bereżanka[?], powiat kamieniecki"],
+    ["chrzestny", "Piotr", "Winiarski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Winiarska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko różni się: na marginesie Климжевскихъ[?], w kolumnie rodziców raczej Климжановскихъ[?] (Klimżanowski); oba odczyty niepewne, pismo ściśnięte. Nazwisko panieńskie matki niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "94",
+   "str": [40, 41],
+   "margines": "Босацкихъ",
+   "kolumny": ["", "47", "19", "20"],
+   "tekst": ["… девятаго … | Мая двадцатаго … | … | Стефанія … Іоан- | номъ Лабыго[?] … | …", "Мѣщанъ | … Ивана и Маріи изъ Ра- | циборовскихъ Босацкихъ | … дочь | … аяся … | Апрѣля девятнадцатаго … | … Турчинцахъ … | …", "… | … Павелъ Стру | цинскій[?] съ Маріею | Станислава Козел | кевича[?] супругою"],
+   "data": "1909-04-19",
+   "data_aktu": "1909-05-20",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Stefania", "Bosacka", "", "", "", ""],
+    ["ojciec", "Jan", "Bosacki", "", "", "mieszczanin", ""],
+    ["matka", "Maria", "Bosacka", "Raciborowska", "", "mieszczanka", ""],
+    ["chrzestny", "Paweł", "Strucyński[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Kozielkiewicz[?]", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Słowo „Мѣщанъ” dopisane nad drukowanym „Крестьянъ”. Data urodzenia według tekstu: 19 kwietnia; kolumna liczbowa podaje tylko dzień 19, a chrzest był 20 maja, więc możliwa pomyłka pisarza w miesiącu. Nazwiska chrzestnych niepewne (Струцинскій lub Струдинскій; Козелкевича)."
+  },
+  {
+   "typ": "U",
+   "nr": "95",
+   "str": [40, 41],
+   "margines": "Чегевиговъ[?]",
+   "kolumny": ["48", "", "20", "21"],
+   "tekst": ["… девятаго … | Мая двадцать перваго … | … | Іосифъ … Іоан- | номъ Лабыго[?] … | …", "… Юринецкой волости Ива | на и Розаліи изъ Подгускихъ[?] Чегевиговъ[?] | … сынъ | … ійся … | Мая двадцатаго … | … Сатановкѣ … | …", "… | … Петръ Виняр | скій съ Анною Степа | на Летвицкаго[?] | супругою"],
+   "data": "1909-05-20",
+   "data_aktu": "1909-05-21",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józef", "Czegewig[?]", "", "", "", ""],
+    ["ojciec", "Jan", "Czegewig[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Czegewig[?]", "Podguska[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Winiarski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Letwicka[?]", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: na marginesie możliwe także Чегвиговъ lub Чевиловъ, początek słowa przy krawędzi strony. Nazwisko panieńskie matki i nazwisko chrzestnej niepewne."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,105 @@
+{
+ "strony": [30, 31],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "66",
+   "str": [30, 31],
+   "margines": "Новоселецкихъ",
+   "kolumny": ["32", "", "11", "12"],
+   "tekst": ["… девятаго …|Апрѣля двѣнадцатаго …|Іосифъ … Іоан-|номъ Лабыго …", "… Юринецкой волости Сте|пана и Анастасіи изъ Подгурскихъ Ново|селецкихъ|… сынъ|… ійся …|Апрѣля одиннадцатаго …|… Сатановкѣ …", "… Петръ Паясь[?]|съ Елисаветою Симе|она Солацкаго[?] суп-|ругою"],
+   "data": "1909-04-11",
+   "data_aktu": "1909-04-12",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józef", "Nowosielecki", "", "", "", ""],
+    ["ojciec", "Szczepan", "Nowosielecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anastazja", "Nowosielecka", "Podgórska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Pajaś", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Sołacka", "", "", "żona Szymona", ""]
+   ],
+   "uwagi": "Nazwiska chrzestnych (Паясь, Солацкаго) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "67",
+   "str": [30, 31],
+   "margines": "Гольниковъ",
+   "kolumny": ["", "35", "10", "12"],
+   "tekst": ["… девятаго …|Апрѣля двѣнадцатаго …|Анеля … Іоан-|номъ Лабыго …", "… Кузьминской волости Вла|сія и Маріанны изъ Кошалковъ Гольни|ковъ|… дочь|… аяся …|Апрѣля десятаго …|… д Борщовкѣ …", "… Іосифъ Ко-|шалко съ Юзефою|Ивана Кубины су-|пругою"],
+   "data": "1909-04-10",
+   "data_aktu": "1909-04-12",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Golnik", "", "", "", ""],
+    ["ojciec", "Błażej", "Golnik", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Golnik", "Koszałko", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Koszałko", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Kubina", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej w dopełniaczu (Кубины), forma mianownika niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "68",
+   "str": [30, 31],
+   "margines": "Стадниковъ",
+   "kolumny": ["", "36", "6", "6"],
+   "tekst": ["… девятаго …|Апрѣля шестого …|(Агнесса) Анна … Іоан-|номъ Лабыго …", "… Юринецкой волости Ива|на и Анны изъ Зызяковъ[?] Стадниковъ|… дочь|… аяся …|Апрѣля шестого …|… Иванковцахъ …", "… Іосифъ Соляр|скій съ Маріанною|Григорія Солярска|го супругою"],
+   "data": "1909-04-06",
+   "data_aktu": "1909-04-06",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Anna", "Stadnik", "", "", "", ""],
+    ["ojciec", "Jan", "Stadnik", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Stadnik", "Zyziak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Solarski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Solarska", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Imię dziecka zapisane „(Агнесса) Анна”: Agnieszka w nawiasie, obok dopisane Anna. Nazwisko panieńskie matki (Зызяковъ) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "69",
+   "str": [30, 31],
+   "margines": "Рыбовъ",
+   "kolumny": ["", "37", "8", "17"],
+   "tekst": ["… девятаго …|Апрѣля семьнадцатаго …|Агнесса … Іоан-|номъ Лабыго …", "… Юринецкой волости|Николая и Розаліи изъ Рубницкихъ|Рыбовъ|… дочь|… аяся …|Апрѣля восьмого …|… Богословкѣ …", "… Иванъ Зимный|съ Антониною Алек|сандра Лисовыка[?]|супругою"],
+   "data": "1909-04-08",
+   "data_aktu": "1909-04-17",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Ryba", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Ryba", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Ryba", "Rubnicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Zimny", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Lisowyk", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Nazwisko rodziny tylko w formie Рыбовъ; mianownik Ryba (możliwe też Ryb) niepewny. Nazwisko chrzestnej (Лисовыка) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "70",
+   "str": [30, 31],
+   "margines": "Кашубской",
+   "kolumny": ["", "38", "18", "19"],
+   "tekst": ["… девятаго …|Апрѣля девятнадцатаго …|Антонина … Іоан-|номъ Лабыго …", "…ки Юринецкой волости|Розаліи Кашубской|внѣбрачной|~~…~~ дочь|… аяся …|Апрѣля восемьнадцатаго …|… Звѣрховцахъ[?] …", "… Севастіанъ|Войцѣховскій[?]|съ Францишкою|Михаила Тинь-[?]|ковскаго супругою"],
+   "data": "1909-04-18",
+   "data_aktu": "1909-04-19",
+   "miejsce": "Zwierchowce",
+   "osoby": [
+    ["dziecko", "Antonina", "Kaszubska", "", "", "", ""],
+    ["matka", "Rozalia", "Kaszubska", "", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Sebastian", "Wojciechowski", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Tyńkowska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Dziecko nieślubne; drukowane „законныхъ супруговъ” przekreślone, nad nim „внѣбрачной”. Nazwisko chrzestnego dopisane drobno nad wierszem, odczyt niepewny. Nazwisko chrzestnej niepewne (Тиньковскаго lub Пиньковскаго). Nazwa miejscowości odczytana niepewnie. W kolumnie dnia urodzenia cyfra 18 poprawiana."
+  }
+ ],
+ "inne": ""
+}

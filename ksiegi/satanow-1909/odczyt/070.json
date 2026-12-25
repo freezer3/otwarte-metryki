@@ -1,0 +1,106 @@
+{
+ "strony": [70, 71],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "166",
+   "str": [70, 71],
+   "margines": "Зємбовъ[?]",
+   "kolumny": ["80", "", "9", "11"],
+   "tekst": ["… девятаго … | Августа одиннадцатаго … | … | … | Константинъ … Іоан- | номъ Лабыго … | …", "… Кузьминской волости Іоси | фа и Анны изъ Вольскихъ Зіомбаковъ[?] | … сынъ | …ійся … | Августа девятаго … | … Турчинцахъ … | …", "… | … Юліанъ Воль | скій съ Гоноратою | Костана[?] Ястремб- | скаго супругою"],
+   "data": "1909-08-09",
+   "data_aktu": "1909-08-11",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Konstanty", "Ziombak", "", "", "", ""],
+    ["ojciec", "Józef", "Ziombak", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Ziombak", "Wolska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Julian", "Wolski", "", "", "włościanin", ""],
+    ["chrzestna", "Honorata", "Jastrzębska", "", "", "żona Konstantego[?]", ""]
+   ],
+   "uwagi": "Nazwisko dziecka różnie zapisane: na marginesie „Зємбовъ” (Ziemb/Zięba?), w kolumnie rodziców „Зіомбаковъ” (Ziombak); odczyt obu niepewny. Imię męża chrzestnej („Костана”) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "167",
+   "str": [70, 71],
+   "margines": "Мазуркевичовъ",
+   "kolumny": ["81", "", "11", "12"],
+   "tekst": ["… девятаго … | Августа двѣнадцатаго … | … | … | Иванъ … Іоан- | номъ Лабыго … | …", "… Юринецкой волости Ива- | на и Розаліи изъ Соловъ[?] Мазуркеви | човъ | … сынъ | …ійся … | Августа одиннадцатаго … | … Ксендзовкѣ[?] … | …", "… | … Іосифъ Сере | да съ Анелею Ива | на Биняса[?] супру | гою"],
+   "data": "1909-08-11",
+   "data_aktu": "1909-08-12",
+   "miejsce": "Ksendzówka[?]",
+   "osoby": [
+    ["dziecko", "Jan", "Mazurkiewicz", "", "", "", ""],
+    ["ojciec", "Jan", "Mazurkiewicz", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Mazurkiewicz", "Sola[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Sereda", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Binias[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko panieńskie matki („изъ Соловъ”, możliwe Sol, Sola, Soła), nazwisko chrzestnej („Биняса”) oraz nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "168",
+   "str": [70, 71],
+   "margines": "Медвѣдевъ",
+   "kolumny": ["82", "", "12", "15"],
+   "tekst": ["… девятаго … | Августа пятнадцатаго … | … | … | Петръ … Іоан | номъ Лабыго … | …", "… Юринецкой волости | Леона и Гонораты изъ Мазур | кевичовъ Мѣдведзевъ[?] | … сынъ | …ійся … | Августа двѣнадцатаго … | … Иванковцахъ … | …", "… | … Михаилъ | Лисовыкъ[?] съ Кази- | мірою Луки Копа | ча супругою"],
+   "data": "1909-08-12",
+   "data_aktu": "1909-08-15",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Piotr", "Miedwiedź", "", "", "", ""],
+    ["ojciec", "Leon", "Miedwiedź", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Honorata", "Miedwiedź", "Mazurkiewicz", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Lisowyk[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Kazimiera", "Kopacz", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Nazwisko różnie zapisane: na marginesie „Медвѣдевъ”, w kolumnie rodziców „Мѣдведзевъ” (odczyt niepewny, wpisane ciasno nad drukiem); możliwa forma Miedwiedź lub Niedźwiedź. Nazwisko chrzestnego niepewne. Cyfra dnia urodzenia poprawiana; słownie dwunastego."
+  },
+  {
+   "typ": "U",
+   "nr": "169",
+   "str": [70, 71],
+   "margines": "Богачовъ[?]",
+   "kolumny": ["", "87", "15", "16"],
+   "tekst": ["… девятаго … | Августа шестнадцатаго … | … | … | Софія … Іоан- | номъ Лабыго … | …", "… Кузьминской волости | Николая и Викторіи изъ Юловъ[?] | Богачовъ[?] | … дочь | …аяся … | Августа пятнадцатаго … | … Рабковицѣ[?] … | …", "… | … Николай Кобыльчи[?] | нскій[?] съ Розаліею Феликса[?] | Малишевскаго суп- | ругою"],
+   "data": "1909-08-15",
+   "data_aktu": "1909-08-16",
+   "miejsce": "Rabkowica[?]",
+   "osoby": [
+    ["dziecko", "Zofia", "Bogacz[?]", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Bogacz[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Wiktoria", "Bogacz[?]", "Jul[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Kobylczyński[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Maliszewska", "", "", "żona Feliksa[?]", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko dziecka i rodziców (Bogacz lub Bohacz, możliwe też Bogajew/Bokacz), nazwisko panieńskie matki („изъ Юловъ”), nazwisko chrzestnego (możliwe Kobylański, Kobyliński), imię męża chrzestnej oraz nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "170",
+   "str": [70, 71],
+   "margines": "Мазуровъ",
+   "kolumny": ["83", "", "17", "20"],
+   "tekst": ["… девятаго … | Августа двадцатаго … | … | … | Антонъ … Іоан- | номъ Лабыго … | …", "… Кузьминской волости Іосифа | и Доксы[?] изъ Трачевскихъ[?] Мазуровъ | … сынъ, | …ійся … | Августа семьнадцатаго — … | … Турчинцахъ … | …", "… | … Иванъ Кофель[?] | съ Павлиною Каспра | Комосы[?] супругою"],
+   "data": "1909-08-17",
+   "data_aktu": "1909-08-20",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Antoni", "Mazur", "", "", "", ""],
+    ["ojciec", "Józef", "Mazur", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Doksa[?]", "Mazur", "Traczewska[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Kofel[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Komosa[?]", "", "", "żona Kaspra", ""]
+   ],
+   "uwagi": "Niepewne: imię matki („Доксы”, możliwe Eudoksja), jej nazwisko panieńskie (Traczewska lub Troczewska), nazwiska chrzestnych (Kofel; Komosa lub Homosa). Karta uszkodzona i podklejona; ubytki dotyczą głównie druku. Kolumna rodziców pisana częściowo inną ręką."
+  }
+ ],
+ "inne": ""
+}

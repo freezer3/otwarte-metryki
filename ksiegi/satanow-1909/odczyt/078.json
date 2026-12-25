@@ -1,0 +1,106 @@
+{
+ "strony": [78, 79],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "186",
+   "str": [78, 79],
+   "margines": "Дрогиль",
+   "kolumny": ["", "94", "28", "30"],
+   "tekst": ["… девятаго … | Августа тридцатаго … | … | … | Маріанна … Іоан- | номъ Лабыго … | …", "… Кузьминской волости | Петра и Ѳеклы изъ Зелбаковъ[?] Дрогиль | … дочь | … аяся … | Августа двадцать восьмого … | … Турчинцахъ … | …", "… | … Семенъ Зылякъ[?] | съ Тересою Леона | Матуса супругою"],
+   "data": "1909-08-28",
+   "data_aktu": "1909-08-30",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Marianna", "Drogil", "", "", "", ""],
+    ["ojciec", "Piotr", "Drogil", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Tekla", "Drogil", "Zelbak", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Szymon", "Zylak", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Matus", "", "", "żona Leona", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Зелбаковъ, może Зембаковъ) i nazwiska chrzestnego (Зылякъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "187",
+   "str": [78, 79],
+   "margines": "Драловъ",
+   "kolumny": ["93", "", "1", "1"],
+   "tekst": ["… девятаго … | Сентября перваго … | … | … | Іосифъ … Іоан- | номъ Лабыго … | …", "… Кузьминской волости | Іосифа и Ѳеклы изъ Гольниковъ[?] Дра- | ловъ | … сынъ | … ійся … | Сентября перваго … | … д. Турчинцахъ … | …", "… | … Михаилъ Наб[?] | кернишный[?] съ Ане | лею Михаила | Дралы супругою"],
+   "data": "1909-09-01",
+   "data_aktu": "1909-09-01",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Józef", "Drala", "", "", "", ""],
+    ["ojciec", "Józef", "Drala", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Tekla", "Drala", "Golnik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Nabkerniszny", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Drala", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego bardzo niepewne (Наб|кернишный, może Надкернишный lub Накернишный). Niepewne nazwisko panieńskie matki (Гольниковъ). Nazwisko rodziny w formie Drala według zapisu przy chrzestnej (Дралы)."
+  },
+  {
+   "typ": "U",
+   "nr": "188",
+   "str": [78, 79],
+   "margines": "Душынскихъ",
+   "kolumny": ["", "95", "2", "3"],
+   "tekst": ["… девятаго … | Сентября третьяго … | … | … | Марія … Іоан- | номъ Лабыго … | …", "… Крестьянъ Юринецкой во- | лости Мартина и Антонины изъ Козьи[?] | скихъ Душынскихъ | … дочь | … аяся … | Сентября второго … | … д. Ксенджовкѣ … | …", "… | … Іосифъ Сере | да съ Маріею Каспра | Душынскаго суп- | ругою"],
+   "data": "1909-09-02",
+   "data_aktu": "1909-09-03",
+   "miejsce": "Księdzówka",
+   "osoby": [
+    ["dziecko", "Maria", "Duszyńska", "", "", "", ""],
+    ["ojciec", "Marcin", "Duszyński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Duszyńska", "Koźińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Sereda", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Duszyńska", "", "", "żona Kaspra", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: koniec wiersza przy linii nieczytelny (Козьи[?]|скихъ, może Козьминскихъ lub Козицкихъ). Słowo „Крестьянъ” powtórzone odręcznie po druku."
+  },
+  {
+   "typ": "U",
+   "nr": "189",
+   "str": [78, 79],
+   "margines": "Домбровскихъ",
+   "kolumny": ["94", "", "4", "6"],
+   "tekst": ["… девятаго … | Сентября шестого … | … | … | Францискъ … Іоан- | номъ Лабыго … | …", "… Кузьминской волости | Ивана и Маріи изъ Воляниковъ[?] Домбров | скихъ | … сынъ | … ійся … | Сентября четвертаго … | … Турчинцахъ … | …", "… | … Викентій | Баранъ съ Ѳеклою | Михаила Лихвы[?] | супругою"],
+   "data": "1909-09-04",
+   "data_aktu": "1909-09-06",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Franciszek", "Dombrowski", "", "", "", ""],
+    ["ojciec", "Jan", "Dombrowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Dombrowska", "Wolanik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Wincenty", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Lichwa", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Воляниковъ, może Поляниковъ) i nazwiska chrzestnej (Лихвы). Karta podklejona, uszkodzony tylko tekst drukowany."
+  },
+  {
+   "typ": "U",
+   "nr": "190",
+   "str": [78, 79],
+   "margines": "Кудмановскихъ[?]",
+   "kolumny": ["", "96", "6", "7"],
+   "tekst": ["… девятаго … | Сентября седьмого … | … | … | Маріанна … Іоан- | номъ Лабыго … | …", "… Юринецкой волости | Рафаила и Елены изъ Сѣцинскихъ | Кудмановскихъ[?] | … дочь | … [...]ая … | Сентября шостого … | … д. Войтовинѣ[?] … | …", "… | … Францискъ | Крпа[?] съ Анною | Мартина Сѣцин | скаго супругою"],
+   "data": "1909-09-06",
+   "data_aktu": "1909-09-07",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Marianna", "Kudmanowska", "", "", "", ""],
+    ["ojciec", "Rafał", "Kudmanowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Helena", "Kudmanowska", "Siecińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Krpa", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Siecińska", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie Кудмановскихъ[?] (może Кублановскихъ), w kolumnie rodziców zapis ściśnięty, może Кусмановскихъ. Nazwisko chrzestnego niepewne (Крпа, może Крупа). Niepewna nazwa miejscowości (Войтовинѣ). Karta uszkodzona i podklejona przy zszyciu."
+  }
+ ],
+ "inne": ""
+}

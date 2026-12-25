@@ -1,0 +1,106 @@
+{
+ "strony": [94, 95],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "226",
+   "str": [94, 95],
+   "margines": "Ястремbскихъ[?]",
+   "kolumny": ["112", "\"", "2", "8"],
+   "tekst": ["… девятаго …|Ноября восьмого …|… Станиславъ … Іоан|номъ Ладыго …", "… Юринецкой волости Ивана|и Агаты[?] изъ Смолинскихъ Ястремб-|скихъ … сынъ|…ійся …|Ноября восьмого …|… с. Куровкѣ …", "… Маркъ Вола[?]|съ Анною Іосифа Ко-|пача супругою"],
+   "data": "1909-11-02",
+   "data_aktu": "1909-11-08",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Jastrzembski", "", "", "", ""],
+    ["ojciec", "Jan", "Jastrzembski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agata", "Jastrzembska", "Smolińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marek", "Wola", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Kopacz", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Data urodzenia rozbieżna: w kolumnie 2, w tekście słownie 8 listopada (tak jak chrzest); przyjęto datę z kolumny. Imię matki (Agata) i nazwisko chrzestnego (Wola) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "227",
+   "str": [94, 95],
+   "margines": "Гольниковъ",
+   "kolumny": ["\"", "115", "11", "15"],
+   "tekst": ["… девятаго …|Ноября пятнадцатаго …|… Юлія … Іоан|номъ Ладыго …", "… Кузьминской волости|Антона и Анны изъ Надкерничныхъ[?] Гольниковъ|… дочь|…аяся …|Ноября одиннадцатаго …|… д. Борщовкѣ …", "… Іосифъ Вон-|ковичъ[?] съ Анною Ка-|зиміра Кошал-|ки супругою"],
+   "data": "1909-11-11",
+   "data_aktu": "1909-11-15",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Julia", "Golnik", "", "", "", ""],
+    ["ojciec", "Antoni", "Golnik", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Golnik", "Nadkerniczna", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Wonkowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Koszałka", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Надкерничныхъ) i nazwiska chrzestnego (Вонковичъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "228",
+   "str": [94, 95],
+   "margines": "Зызяковъ",
+   "kolumny": ["\"", "116", "12", "15"],
+   "tekst": ["… девятаго …|Ноября пятнадцатаго …|… Юліанія … Іоан|номъ Ладыго …", "… Юринецкой волости Іосифа|и Марцелины изъ Слѣдзіовскихъ Зызя-|ковъ … дочь|…аяся …|Ноября двѣнадцатаго …|… с. Иванковцахъ …", "… Николай|Соларскій[?] съ Ма|рією Михаила Слѣ-|дзіовскаго супругою"],
+   "data": "1909-11-12",
+   "data_aktu": "1909-11-15",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Julianna", "Zyziak", "", "", "", ""],
+    ["ojciec", "Józef", "Zyziak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marcelina", "Zyziak", "Śledziowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Solarski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Śledziowska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Соларскій) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "229",
+   "str": [94, 95],
+   "margines": "Лютыхъ[?]",
+   "kolumny": ["113", "\"", "14", "16"],
+   "tekst": ["… девятаго …|Ноября шестнадцатаго …|… Константинъ … Іоан-|номъ Ладыго …", "… Кузьминской волости Ми|хаила и Людвики изъ Дерешовъ[?] Лютыхъ[?]|… сынъ|…ійся …|Ноября шестнадцатаго …|… д. Борщовкѣ …", "… Иванъ Дерешъ[?]|съ Александрою|Ивана Гольни-|ка супругою"],
+   "data": "1909-11-14",
+   "data_aktu": "1909-11-16",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Konstanty", "Luty", "", "", "", ""],
+    ["ojciec", "Michał", "Luty", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Ludwika", "Luta", "Deresz", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Deresz", "", "", "włościanin", ""],
+    ["chrzestna", "Aleksandra", "Golnik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Data urodzenia rozbieżna: w kolumnie 14, w tekście słownie 16 listopada (tak jak chrzest); przyjęto datę z kolumny. Niepewny odczyt nazwisk Лютыхъ (Luty) i Дерешъ (Deresz)."
+  },
+  {
+   "typ": "U",
+   "nr": "230",
+   "str": [94, 95],
+   "margines": "Кошалковъ",
+   "kolumny": ["\"", "117", "18", "19"],
+   "tekst": ["… девятаго …|Ноября девятнадцатаго …|… Анна … Іоан|номъ Ладыго …", "… Юринецкой волости Стани-|слава и Петрониллы изъ Юховъ[?] Кошалковъ|… дочь|…аяся …|Ноября восемьнадцатаго …|… д. Борщовкѣ …", "… Иванъ Гар-|никъ[?] съ Юзефою|Ивана Кубины[?]|супругою"],
+   "data": "1909-11-18",
+   "data_aktu": "1909-11-19",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Anna", "Koszałka", "", "", "", ""],
+    ["ojciec", "Stanisław", "Koszałka", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Petronela", "Koszałka", "Juch", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Garnik", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Kubina", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Юховъ) oraz nazwisk chrzestnych (Гарникъ, Кубины). Drobne uszkodzenie papieru przy druku na obu stronach."
+  }
+ ],
+ "inne": ""
+}

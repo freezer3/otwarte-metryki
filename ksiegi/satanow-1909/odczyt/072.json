@@ -1,0 +1,106 @@
+{
+ "strony": [72, 73],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "171",
+   "str": [72, 73],
+   "margines": "Стадниковъ",
+   "kolumny": ["", "88", "17", "20"],
+   "tekst": ["… девятаго … | Августа двадцатаго … | … | … | Анелія … Іоан | номъ Ладыго … | …", "… Юринецкой волости Апол- | лона и Маріанны изъ Доминантовъ[?] Стад- | никовъ | … дочь | … аяся … | Августа семьнадцатаго … | … Иванковцахъ … | …", "… | … Петръ Соляр- | скій съ Анною Ивана | Стадника супругою"],
+   "data": "1909-08-17",
+   "data_aktu": "1909-08-20",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Aniela", "Stadnik", "", "", "", ""],
+    ["ojciec", "Apolon", "Stadnik", "", "", "włościanin", "gmina Jurzyńce"],
+    ["matka", "Marianna", "Stadnik", "Dominant", "", "włościanka", "gmina Jurzyńce"],
+    ["chrzestny", "Piotr", "Solarski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Stadnik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Доминантовъ) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "172",
+   "str": [72, 73],
+   "margines": "Тарнавскихъ",
+   "kolumny": ["84", "", "18", "20"],
+   "tekst": ["… девятаго … | Августа двадцатаго … | … | … | Станиславъ … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Да | ніила и Апполоніи изъ Пѣмоховъ[?] Тар- | навскихъ | … сынъ | … ійся … | Августа восемнадцатаго … | … Бубновкѣ … | …", "… | … Казиміръ Пѣ- | мохъ[?] съ Маріанною | Войтѣха Рожека[?] | супругою"],
+   "data": "1909-08-18",
+   "data_aktu": "1909-08-20",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Tarnawski", "", "", "", ""],
+    ["ojciec", "Daniel", "Tarnawski", "", "", "włościanin", "gmina Jurzyńce"],
+    ["matka", "Apolonia", "Tarnawska", "Piemoch", "", "włościanka", "gmina Jurzyńce"],
+    ["chrzestny", "Kazimierz", "Piemoch", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Rożek", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki i chrzestnego (Пѣмохъ) oraz nazwiska chrzestnej (Рожека). Liczba 84 w kolumnie płci męskiej poprawiana."
+  },
+  {
+   "typ": "U",
+   "nr": "173",
+   "str": [72, 73],
+   "margines": "Бурачковъ",
+   "kolumny": ["85", "", "23", "24"],
+   "tekst": ["… девятаго … | Августа двадцать четвертаго … | … | … | Иванъ … Іоан- | номъ Ладыго … | …", "… Юринецкой волости Анто | на и Апполоніи изъ Душинскихъ[?] Бурачковъ | … сынъ | … ійся … | Августа двадцать третьяго … | … Покровкѣ … | …", "… | … Мартинъ Ду- | шынскій[?] съ Агнессою | Ивана Рожка[?] супру- | гою"],
+   "data": "1909-08-23",
+   "data_aktu": "1909-08-24",
+   "miejsce": "Pokrówka",
+   "osoby": [
+    ["dziecko", "Jan", "Buraczek", "", "", "", ""],
+    ["ojciec", "Antoni", "Buraczek", "", "", "włościanin", "gmina Jurzyńce"],
+    ["matka", "Apolonia", "Buraczek", "Duszyńska", "", "włościanka", "gmina Jurzyńce"],
+    ["chrzestny", "Marcin", "Duszyński", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Rożek", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk Duszyński (matka, chrzestny) i Rożek (chrzestna). Forma podstawowa nazwiska dziecka może brzmieć Buraczek lub Buraczok."
+  },
+  {
+   "typ": "U",
+   "nr": "174",
+   "str": [72, 73],
+   "margines": "Генсіоровъ[?]",
+   "kolumny": ["", "89", "23", "24"],
+   "tekst": ["… девятаго … | Августа двадцать четвертаго … | … | … | Юзефа … Іоан- | номъ Ладыго … | …", "… Кузьминской волости Ста | нислава и Розаліи изъ Лиявовъ[?] Генсеровъ[?] | … дочь | … аяся … | Августа двадцать третьяго … | … д. Борщовкѣ … | …", "… | … Иванъ Лиява[?] съ | Маріанною Степана | Повонскаго[?] супругою"],
+   "data": "1909-08-23",
+   "data_aktu": "1909-08-24",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Gąsior", "", "", "", ""],
+    ["ojciec", "Stanisław", "Gąsior", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Gąsior", "Lijawa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Lijawa", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Powońska", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie: Генсіоровъ, w kolumnie rodziców raczej Генсеровъ; odczyt niepewny (Gąsior / Gensior / Genser). Niepewne także nazwiska Lijawa (matka, chrzestny) i Powońska (chrzestna). Papier uszkodzony i podklejony, bez utraty tekstu odręcznego."
+  },
+  {
+   "typ": "U",
+   "nr": "175",
+   "str": [72, 73],
+   "margines": "Гарниковъ[?]",
+   "kolumny": ["86", "", "20", "24"],
+   "tekst": ["… девятаго … | Августа двадцать четвертаго | … | … | Владиславъ … Іоан- | номъ Ладыго … | …", "… Кузьминской волости | Ивана и Ѳеклы изъ Паздзѣрскихъ[?] Гарни | ковъ | … сынъ | … ійся … | Августа двадцатаго … | … д. Борщовкѣ … | …", "… | … Викентій Ба- | нахъ съ Анелею Анто- | на Лубзика[?] супругою"],
+   "data": "1909-08-20",
+   "data_aktu": "1909-08-24",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Władysław", "Garnik", "", "", "", ""],
+    ["ojciec", "Jan", "Garnik", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Tekla", "Garnik", "Paździerska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Wincenty", "Banach", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Łubzik", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: Garnik (dziecko i rodzice), Paździerska (matka z domu), Łubzik (chrzestna). Papier uszkodzony i podklejony, część druku zatarta."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [38, 39],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "86",
+   "str": [38, 39],
+   "margines": "Мервовъ[?]",
+   "kolumny": ["43", "", "4", "5"],
+   "tekst": ["… девятаго …|Мая пятаго …|…|… Адольфъ … Іоанномъ|Лабыго …|…", "… Юринецкой волости Мар-|тина и Розаліи изъ Колодзійскихъ|Мрововъ[?]|… сынъ|…ійся …|Мая четвертаго …|… д. Войтовинѣ …|…", "… Мартинъ Ко|лодзѣйскій съ Агне-|сою Викентія|Зызяка[?] супругою"],
+   "data": "1909-05-04",
+   "data_aktu": "1909-05-05",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Adolf", "Mrów[?]", "", "", "", ""],
+    ["ojciec", "Marcin", "Mrów[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Mrów[?]", "Kołodzijska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marcin", "Kołodziejski", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Zyziak[?]", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie jakby „Мервовъ”, w kolumnie rodziców jakby „Мрововъ” (możliwe Mrów, Mrowa lub Merwa). Nazwisko męża chrzestnej niepewne (Зызяка). Nazwisko Kołodzijska/Kołodziejski zapisane dwojako."
+  },
+  {
+   "typ": "U",
+   "nr": "87",
+   "str": [38, 39],
+   "margines": "Скрыпниковъ",
+   "kolumny": ["", "44", "15", "17"],
+   "tekst": ["… девятаго …|Мая семьнадцатаго …|…|… Елена … Іоанномъ|Лабыго …|…", "… Юринецкой волости Фран-|циска и Екатерины изъ Летвицкихъ[?]|Скрыпниковъ|… дочь|…аяся …|Мая пятнадцатаго …|… д. Войтовинѣ …|…", "… Иванъ Крыжа[?]|новскій съ Анною Ива|на Крымскаго|супругою"],
+   "data": "1909-05-15",
+   "data_aktu": "1909-05-17",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Helena", "Skrypnik", "", "", "", ""],
+    ["ojciec", "Franciszek", "Skrypnik", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Skrypnik", "Letwicka[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Krzyżanowski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Krymska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Летвицкихъ) i nazwiska chrzestnego (Крыжановскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "88",
+   "str": [38, 39],
+   "margines": "Вержбицкихъ",
+   "kolumny": ["44", "", "16", "17"],
+   "tekst": ["… девятаго …|Мая семьнадцатаго …|…|… Казиміръ … Іоан-|номъ Лабыго …|…", "… Кузьминской волости Фран-|циска и Брониславы изъ Синковскихъ[?]|Вербицкихъ|… сынъ|…ійся …|Мая шестнадцатаго …|… Рабковицѣ[?] …|…", "… Антонъ Рос-[?]|чинскій[?] съ Павлиною|Бронислава Лямен-[?]|товскаго супругою"],
+   "data": "1909-05-16",
+   "data_aktu": "1909-05-17",
+   "miejsce": "Rabkowice[?]",
+   "osoby": [
+    ["dziecko", "Kazimierz", "Wierzbicki", "", "", "", ""],
+    ["ojciec", "Franciszek", "Wierzbicki", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Bronisława", "Wierzbicka", "Sinkowska[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Rosczyński[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Lamentowska[?]", "", "", "żona Bronisława", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie „Вержбицкихъ”, w kolumnie rodziców „Вербицкихъ”. Niepewne: nazwisko panieńskie matki, nazwiska chrzestnych oraz nazwa wsi (Рабковицѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "89",
+   "str": [38, 39],
+   "margines": "Гольниковъ",
+   "kolumny": ["45", "", "16", "18"],
+   "tekst": ["… девятаго …|Мая восемьнадцатаго …|…|… Филиппъ … Іоан-|номъ Лабыго …|…", "… Кузьминской волости Ива|на и Александры изъ Воронистыхъ[?] Голь|никовъ|… сынъ|…ійся …|Мая шестнадцатаго …|… д. Борщовкѣ …|…", "… Иванъ Вирыкъ[?]|съ Маріанною Григо|рія Мальца супру-|гою"],
+   "data": "1909-05-16",
+   "data_aktu": "1909-05-18",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Filip", "Golnik[?]", "", "", "", ""],
+    ["ojciec", "Jan", "Golnik[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Aleksandra", "Golnik[?]", "Woronista[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Wiryk[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Malec", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Nazwisko „Гольниковъ”: forma podstawowa Golnik lub Golnikow. Niepewne: nazwisko panieńskie matki (Воронистыхъ) i nazwisko chrzestnego (Вирыкъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "90",
+   "str": [38, 39],
+   "margines": "Котецкихъ",
+   "kolumny": ["46", "", "12", "18"],
+   "tekst": ["… девятаго …|Мая восемьнадцатаго …|…|… Станиславъ … Іоанномъ|Лабыго …|…", "… Юринецкой волости Людвика|и Викторіи изъ Пинковскихъ Котец-|кихъ|… сынъ|…ійся …|Мая двѣнадцатаго …|… Александровкѣ …|…", "… Іосифъ Вой|цѣховскій[?] съ Юліею|Франциска Билин-[?]|скаго супругою"],
+   "data": "1909-05-12",
+   "data_aktu": "1909-05-18",
+   "miejsce": "Aleksandrówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Kotecki", "", "", "", ""],
+    ["ojciec", "Ludwik", "Kotecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Wiktoria", "Kotecka", "Pinkowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Wojciechowski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Bilińska[?]", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk chrzestnych (Войцѣховскій, Билинскаго)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [82, 83],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "196",
+   "str": [82, 83],
+   "margines": "Новосецкихъ[?]",
+   "kolumny": ["95.", "", "17", "18"],
+   "tekst": ["… девятаго …|Сентября восемьнадцатаго …|…|…|Францискъ … Іоан-|номъ Лабыго …|…", "… Юринецкой волости Кази-|міра и Анны [...] изъ Лисовыковъ[?] Новосецкихъ[?]|… сынъ|…ійся …|Сентября семьнадцатаго …|… д. Войтовинѣ …|…", "…|… Іосифъ Середа[?]|съ Еввою Ѳомы Зызы[?]|ка[?] супругою"],
+   "data": "1909-09-17",
+   "data_aktu": "1909-09-18",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Franciszek", "Nowosiecki", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Nowosiecki", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Anna", "Nowosiecka", "Lisowyk", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Józef", "Sereda", "", "", "włościanin", ""],
+    ["chrzestna", "Ewa", "Zyzyk", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Nazwisko dziecka na marginesie i w kolumnie rodziców odczytane niepewnie (Новосецкихъ, może Новоселецкихъ lub Новосельскихъ). Nad imieniem matki dopisek nad wierszem, nieczytelny. Niepewne nazwisko rodowe matki oraz nazwiska chrzestnych (Середа, Зызыка)."
+  },
+  {
+   "typ": "U",
+   "nr": "197",
+   "str": [82, 83],
+   "margines": "Гуцаловъ",
+   "kolumny": ["", "102", "18", "20"],
+   "tekst": ["… девятаго …|Сентября двадцатаго …|…|…|Аделя … Іоан-|номъ Лабыго …|…", "… Юринецкой волости|Марка и Анны изъ Кубмановскихъ[?]|Гуцаловъ|… дочь|…аяся …|Сентября восемьнадцатаго …|… д. Войтовинѣ …|…", "…|… Антонъ Ко-|лодзѣйскій[?] съ Розаліею|Войтѣла[?] Тройты[?]|супругою"],
+   "data": "1909-09-18",
+   "data_aktu": "1909-09-20",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Adela", "Gucał", "", "", "", ""],
+    ["ojciec", "Marek", "Gucał", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Anna", "Gucał", "Kubmanowska", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Antoni", "Kołodziejski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Trojta", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko rodowe matki (Кубмановскихъ, może Кудмановскихъ), nazwisko chrzestnego (Колодзѣйскій lub Лобзѣйскій) oraz imię i nazwisko męża chrzestnej (Войтѣла Тройты)."
+  },
+  {
+   "typ": "U",
+   "nr": "198",
+   "str": [82, 83],
+   "margines": "Скубушевскихъ[?]",
+   "kolumny": ["96", "", "18", "20"],
+   "tekst": ["… девятаго …|Сентября двадцатаго …|…|…|Казиміръ … Іоан-|номъ Лабыго …|…", "… Юринецкой волости Стефа|на и Антонины изъ Стрѣльбицкихъ|Скубушевскихъ|… сынъ|…ійся …|Сентября восемьнадцатаго …|… Иванковцахъ …|…", "…|… Михаилъ Щепан[?]|скій съ Анелею Анто|на Скубушевскаго[?] суп-|ругою"],
+   "data": "1909-09-18",
+   "data_aktu": "1909-09-20",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Kazimierz", "Skubuszewski", "", "", "", ""],
+    ["ojciec", "Stefan", "Skubuszewski", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Antonina", "Skubuszewska", "Strzelbicka", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Michał", "Szczepański", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Skubuszewska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Druga litera nazwiska na marginesie niewyraźna (Скубушевскихъ lub Скабушевскихъ). W nazwisku chrzestnej litery dopisane nad wierszem. Niepewne nazwisko chrzestnego (Щепанскій lub Щенскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "199",
+   "str": [82, 83],
+   "margines": "Мазуркевичовъ",
+   "kolumny": ["", "103", "22", "27"],
+   "tekst": ["… девятаго …|Сентября двадцать седьмого …|…|…|Марія … Іоан-|номъ Лабыго …|…", "… Юринецкой волости Іоси|фа и Розаліи изъ Душынскихъ[?] Ма|зуркевичовъ|… дочь|…аяся …|Сентября двадцать второго …|… д. Ксенджовкѣ …|…", "…|… Антонъ Саба|далъ[?] съ Магдаленою|Іосифа Вареницы|супругою"],
+   "data": "1909-09-22",
+   "data_aktu": "1909-09-27",
+   "miejsce": "Ksiendzówka",
+   "osoby": [
+    ["dziecko", "Maria", "Mazurkiewicz", "", "", "", ""],
+    ["ojciec", "Józef", "Mazurkiewicz", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Rozalia", "Mazurkiewicz", "Duszyńska", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Antoni", "Sabadal", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Warenica", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko rodowe matki (Душынскихъ) i nazwisko chrzestnego (Сабадалъ lub Сабадаль)."
+  },
+  {
+   "typ": "U",
+   "nr": "200",
+   "str": [82, 83],
+   "margines": "Зимныхъ[?]",
+   "kolumny": ["", "104", "26", "27"],
+   "tekst": ["… девятаго …|Сентября двадцать седьмого …|…|…|Агнесса … Іоан-|номъ Лабыго …|…", "… Юринецкой волости Вла|сія и Маріанны изъ Смолинскихъ|Зимныхъ[?]|… дочь|…аяся …|Сентября двадцать шестого …|… Сатановкѣ …|…", "…|… Матѳей Чер|наховскій[?] съ Анною|Ивана Смолинскаго|супругою"],
+   "data": "1909-09-26",
+   "data_aktu": "1909-09-27",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Zimny", "", "", "", ""],
+    ["ojciec", "Błażej", "Zimny", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Marianna", "Zimny", "Smolińska", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Mateusz", "Czerniachowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Smolińska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Зимныхъ, może Зилиныхъ). Niepewne nazwisko chrzestnego (Чернаховскій lub Черналовскій). Karta miejscami uszkodzona, część druku zatarta."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [80, 81],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "191",
+   "str": [80, 81],
+   "margines": "Новоселецкихъ",
+   "kolumny": ["", "97", "10", "13"],
+   "tekst": ["… девятаго … | Сентября тринадцатаго … | … | … | Анеля … Іоан- | номъ Лабыго … | …", "… Юринецкой волости Іоси- | фа и Розаліи изъ Вытковъ Новоселецкихъ | … дочь | … аяся … | Сентября десятаго … | … д. Войтовинѣ … | …", "… | … Іосифъ Выт- | ка съ съ Анною Мар- | тина Сецинскаго | супругою"],
+   "data": "1909-09-10",
+   "data_aktu": "1909-09-13",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Aniela", "Nowosielecka", "", "", "", ""],
+    ["ojciec", "Józef", "Nowosielecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Nowosielecka", "Wytek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Wytka", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Secińska", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki w dopełniaczu l. mn. „Вытковъ”, chrzestny zapisany „Вытка” – zapewne to samo nazwisko, forma podstawowa niepewna (Wytek / Wytka). Słowo „съ” powtórzone w oryginale."
+  },
+  {
+   "typ": "U",
+   "nr": "192",
+   "str": [80, 81],
+   "margines": "Летвицкихъ",
+   "kolumny": ["", "98", "12", "13"],
+   "tekst": ["… девятаго … | Сентября тринадцатаго … | … | … | Маріанна … Іоан- | номъ Лабыго … | …", "… Юринецкой волости Іоа[?] | на и Маріанны изъ Зѣлинскихъ Лет[?] | вицкихъ | … дочь | … аяся … | Сентября двѣнадцатаго … | … д Ксенджовкѣ … | …", "… | … Александръ | Добишъ[?] съ Апполоніею | Діонисія Заришнаго[?] | супругою"],
+   "data": "1909-09-12",
+   "data_aktu": "1909-09-13",
+   "miejsce": "Ksendzówka",
+   "osoby": [
+    ["dziecko", "Marianna", "Letwicka", "", "", "", ""],
+    ["ojciec", "Jan", "Letwicki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Letwicka", "Zielińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Aleksander", "Dobisz", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Zariszna", "", "", "żona Dionizego", ""]
+   ],
+   "uwagi": "Późniejsze dopiski fioletowym atramentem: pod datami „25/IX” i „26/IX” (daty nowego stylu), pod numerem „св о[?] к-ур[?] | № 33388[?] | [...] VII-1963 г.” (wydanie świadectwa). Imię ojca częściowo zatarte. Niepewne odczyty nazwisk chrzestnych: Добишъ, Заришнаго."
+  },
+  {
+   "typ": "U",
+   "nr": "193",
+   "str": [80, 81],
+   "margines": "Реймовъ",
+   "kolumny": ["", "99", "12", "13"],
+   "tekst": ["… девятаго … | Сентября тринадцатаго … | … | … | Марія … Іоан- | номъ Лабыго … | …", "… Юринецкой волости Іоси | фа и Розаліи изъ Медвѣдовъ[?] Реймовъ | … дочь | … аяся … | Сентября двѣнадцатаго … | … Иванковцахъ … | …", "… | … Гавріилъ | Адамишинъ[?] съ Тере- | сою Іосифа Дышкан[?] | та супругою"],
+   "data": "1909-09-12",
+   "data_aktu": "1909-09-13",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Maria", "Rejm", "", "", "", ""],
+    ["ojciec", "Józef", "Rejm", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Rejm", "Medwid", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Gabriel", "Adamiszyn", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Dyszkant", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Медвѣдовъ), nazwiska chrzestnych (Адамишинъ; Дышкан|та). Forma podstawowa nazwiska dziecka możliwa też jako Rejma."
+  },
+  {
+   "typ": "U",
+   "nr": "194",
+   "str": [80, 81],
+   "margines": "Барановъ",
+   "kolumny": ["", "100", "11", "13"],
+   "tekst": ["… девятаго … | Сентября тринадцатаго … | … | … | Эмилія … Іоан- | номъ Лабыго … | …", "… Кузьминской волости | Іосифа и Маріанны изъ Садовыхъ Бара | новъ | … дочь | … аяся … | Сентября одиннадцатаго … | … д Борщовкѣ … | …", "… | … Іосифъ Гржль[?] | съ Анастасіею | Павла Садового | супругою"],
+   "data": "1909-09-11",
+   "data_aktu": "1909-09-13",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Emilia", "Baran", "", "", "", ""],
+    ["ojciec", "Józef", "Baran", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Baran", "Sadowa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "[...]", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Sadowa", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego nieczytelne, w przybliżeniu „Гржль”. Dolna część wpisu na obu stronach lekko uszkodzona."
+  },
+  {
+   "typ": "U",
+   "nr": "195",
+   "str": [80, 81],
+   "margines": "Калитовъ",
+   "kolumny": ["", "101", "16", "17"],
+   "tekst": ["… девята[...] … | Сентября семьнадцата[...]о … | … | … | Анеля … Іоан- | номъ Лабыго … | …", "… Юринецкой волости Іоси | фа и Викторіи изъ Лисовыковъ[?] | Калитовъ | … дочь | … [...]яся … | Сентября шестнадцатаго … | … д Войтовинѣ … | …", "… | … Павелъ Сецин | скій съ Анною | Лаврентія Пѣта-[?] | ка супругою"],
+   "data": "1909-09-16",
+   "data_aktu": "1909-09-17",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Aniela", "Kalita", "", "", "", ""],
+    ["ojciec", "Józef", "Kalita", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Wiktoria", "Kalita", "Lisowyk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Paweł", "Seciński", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Pietak", "", "", "żona Wawrzyńca", ""]
+   ],
+   "uwagi": "Karta uszkodzona i zabrudzona, część liter zatarta. Niepewne odczyty: nazwisko panieńskie matki (Лисовыковъ), nazwisko chrzestnej (Пѣта|ка). Forma podstawowa nazwiska dziecka możliwa też jako Kalit."
+  }
+ ],
+ "inne": ""
+}

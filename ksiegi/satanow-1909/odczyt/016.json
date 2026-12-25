@@ -1,0 +1,106 @@
+{
+ "strony": [16, 17],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "31",
+   "str": [16, 17],
+   "margines": "Дендаловъ",
+   "kolumny": ["", "16", "10", "11"],
+   "tekst": ["… девятаго … | Февраля одиннадцатаго … | … | … | Марцелина … Іоан- | номъ Лабыго … | …", "… Юринецкой волости Михa- | ила и Франциски изъ Цецвѣровъ[?] Ден- | даловъ | … дочь | … аяся … | Февраля десятаго … | … Зубновкѣ … | …", "… | … Іосифъ Цец- | вѣра[?] съ Ѳеклою Хри | стофора Бураго | Супругою", ""],
+   "data": "1909-02-10",
+   "data_aktu": "1909-02-11",
+   "miejsce": "Zubnówka",
+   "osoby": [
+    ["dziecko", "Marcelina", "Dendal", "", "", "", ""],
+    ["ojciec", "Michał", "Dendal", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Dendal", "Cecwira", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Cecwira", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Bury", "", "", "żona Krzysztofa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki i nazwisko chrzestnego (Цецвѣра) odczytane niepewnie. Nazwisko męża chrzestnej w dopełniaczu: Бураго (Bury)."
+  },
+  {
+   "typ": "U",
+   "nr": "32",
+   "str": [16, 17],
+   "margines": "Невядовъ[?]",
+   "kolumny": ["16", "", "10", "11"],
+   "tekst": ["… девятаго … | Февраля одиннадцатаго … | … | … | Петръ … Іоанномъ | Лабыго … | …", "… Юринецкой волости | Мартина и Агнесы изъ Колодзейскихъ[?] | Невядовъ[?] | … сынъ | … ійся … | Февраля десятаго … | … Сатановкѣ … | …", "… | … Антонъ Гутъ[?] | съ Маріею Степана | Рожка[?] супругою", ""],
+   "data": "1909-02-10",
+   "data_aktu": "1909-02-11",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Piotr", "Niewiad", "", "", "", ""],
+    ["ojciec", "Marcin", "Niewiad", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Niewiad", "Kołodziejska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Gut", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Rożek", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Невядовъ lub Невябовъ. Niepewne także: nazwisko panieńskie matki (Колодзейскихъ lub Колобзейскихъ), chrzestnego (Гутъ) i chrzestnej (Рожка: Rożek lub Rożko)."
+  },
+  {
+   "typ": "U",
+   "nr": "33",
+   "str": [16, 17],
+   "margines": "Рогальскихъ",
+   "kolumny": ["17", "", "10", "12"],
+   "tekst": ["… девятаго … | Февраля двѣнадцатаго … | … | … | Станиславъ … Іоан- | номъ Лабыго … | …", "… Юринецкой волости | Войтѣха и Маріи изъ Подгурскихъ Рогальских[?] | … сынъ | … ійся … | Февраля десятаго … | … м. Сатановѣ … | …", "… | … Николай Ро- | гальскій съ Агнесою | Іосифа Новоселец- | каго супругою", ""],
+   "data": "1909-02-10",
+   "data_aktu": "1909-02-12",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Stanisław", "Rogalski", "", "", "", ""],
+    ["ojciec", "Wojciech", "Rogalski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Rogalska", "Podgórska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Rogalski", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Nowosielecka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Koniec nazwiska Рогальских w kolumnie rodziców ściśnięty przy linii."
+  },
+  {
+   "typ": "U",
+   "nr": "34",
+   "str": [16, 17],
+   "margines": "Винярскихъ",
+   "kolumny": ["", "17", "7", "14"],
+   "tekst": ["… девятаго … | Февраля четырнадцатаго … | … | … | Станислава … Іоан- | номъ Лабыго … | …", "… Кузьминской волости Ста | нислава и Анели изъ Ясницкихъ[?] Ви | нярскихъ | … дочь | … аяся … | Января седьмого … | … Мургинцахъ[?] … | …", "… | … Антонъ Моло | довскій съ Павли | ной Домбровскою | дѣвицею", ""],
+   "data": "1909-01-07",
+   "data_aktu": "1909-02-14",
+   "miejsce": "Murgińce",
+   "osoby": [
+    ["dziecko", "Stanisława", "Winiarska", "", "", "", ""],
+    ["ojciec", "Stanisław", "Winiarski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Aniela", "Winiarska", "Jasnicka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Mołodowski", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Dąbrowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Ясницкихъ lub Яницкихъ). Nazwa miejscowości niepewna (Мургинцахъ). Urodzona w styczniu, ochrzczona w lutym."
+  },
+  {
+   "typ": "U",
+   "nr": "35",
+   "str": [16, 17],
+   "margines": "Грабовскихъ",
+   "kolumny": ["18", "", "13", "15"],
+   "tekst": ["… девятаго … | Февраля пятнадцатаго … | … | … | Мартинъ … Іоан- | номъ Лабыго … | …", "… Юринецкой волости Анто[?] | на и Маріанны изъ Паясювъ[?] | Грабовскихъ | … сынъ | [...]ійся … | Февраля тринадцатаго … | … Сатановкѣ … | …", "… | … Діонисій Во | яковскій съ Маріан- | ною Степана Пая- | ся[?] супругою", ""],
+   "data": "1909-02-13",
+   "data_aktu": "1909-02-15",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Marcin", "Grabowski", "", "", "", ""],
+    ["ojciec", "Antoni", "Grabowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Grabowska", "Pajas", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Dionizy", "Wojakowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Pajas", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Imię ojca niepewne, koniec wiersza nieczytelny (Анто|на). Nazwisko panieńskie matki i nazwisko chrzestnej (Паясъ) odczytane niepewnie. Karta uszkodzona i podklejona przy zszyciu; pierwsza litera nazwiska na marginesie częściowo ucięta."
+  }
+ ],
+ "inne": ""
+}

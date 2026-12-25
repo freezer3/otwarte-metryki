@@ -1,0 +1,105 @@
+{
+ "strony": [14, 15],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "26",
+   "str": [14, 15],
+   "margines": "Грудзинскихъ",
+   "kolumny": ["14.", "", "4.", "5."],
+   "tekst": ["… девятаго … | Февраля пятаго … | … | … | Власій … Іанномъ | Лабыго … | …", "… Юринецкой волости Якова | и Павлины изъ Марчевскихъ[?] Грудзин- | скихъ | … сынъ | … ійся … | Февраля четвертаго … | … м. Сатановѣ … | …", "… | … Александръ | Стембліовскій[?] съ Ане | лею Николая Гло | говяка Супругою"],
+   "data": "1909-02-04",
+   "data_aktu": "1909-02-05",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Błażej", "Grudziński", "", "", "", ""],
+    ["ojciec", "Jakub", "Grudziński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Paulina", "Grudzińska", "Marczewska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Aleksander", "Stembliowski", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Głowiak", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Марчевскихъ) i nazwisko chrzestnego (Стембліовскій) – odczyt niepewny. Nazwisko chrzestnej zapisane „Гло|говяка” (Głogowiak), z podziałem na dwa wiersze; w wykazie osób należy czytać Głogowiak."
+  },
+  {
+   "typ": "U",
+   "nr": "27",
+   "str": [14, 15],
+   "margines": "Нагурныхъ",
+   "kolumny": ["", "13", "6", "8"],
+   "tekst": ["… девятаго … | Февраля восьмого … | … | … | Аделя … Іоан- | номъ Лабыго … | …", "… Юринецкой волости Мар | тина и Маріанны изъ Рыбовъ[?] Нагур | ныхъ | … дочь | … аяся … | Февраля шестого … | … д. Богословкѣ … | …", "… | … Николай Ко | моса[?] съ Розаліею | Іосифа Думанска | го Супругою"],
+   "data": "1909-02-06",
+   "data_aktu": "1909-02-08",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Adela", "Nagórna", "", "", "", ""],
+    ["ojciec", "Marcin", "Nagórny", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Nagórna", "Ryb", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Komosa", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Dumańska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „19/II” (data urodzenia nowego stylu) oraz „Выдано спр. о рожд. № 574 2/XI-67г.” (wydano zaświadczenie o urodzeniu). Nazwisko panieńskie matki (Рыбовъ: Ryb lub Ryba) i nazwisko chrzestnego (Комоса) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "28",
+   "str": [14, 15],
+   "margines": "Павенскихъ",
+   "kolumny": ["15", "", "10", "14"],
+   "tekst": ["… девятаго … | Февраля четырнадцатаго … | … | … | Павелъ … Іан- | номъ Лабыго … | …", "… Юринецкой волости Миха | ила и Анны изъ Побутовъ[?] Павенскихъ | … сынъ | … ійся … | Февраля десятаго … | … Бубновкѣ … | …", "… | … Иванъ Пѣ | люхъ[?] съ Маріанною | Николая Ржека[?] | супругою"],
+   "data": "1909-02-10",
+   "data_aktu": "1909-02-14",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Paweł", "Paweński", "", "", "", ""],
+    ["ojciec", "Michał", "Paweński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Paweńska", "Pobut", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Pieluch", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Rzeka", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko panieńskie matki (Побутовъ), nazwisko chrzestnego (Пѣлюхъ lub Пѣлюкъ) i chrzestnej (Ржека)."
+  },
+  {
+   "typ": "U",
+   "nr": "29",
+   "str": [14, 15],
+   "margines": "Чегвиловъ[?]",
+   "kolumny": ["", "14", "8", "10"],
+   "tekst": ["… девятаго … | Февраля десятаго … | … | … | Эмилія … Іан- | номъ Лабыго … | …", "… Юринецкой волости Ива | на и Антонины изъ Сѣровъ[?] Чегвиловъ[?] | … дочь | … аяся … | Февраля восьмого … | … Бубновкѣ … | …", "… | … Казиміръ | Пѣлюхъ[?] съ Юзе- | фою Павла Колан[?] | скаго супругою"],
+   "data": "1909-02-08",
+   "data_aktu": "1909-02-10",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Emilia", "Czegwił", "", "", "", ""],
+    ["ojciec", "Jan", "Czegwił", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Czegwił", "Sier", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kazimierz", "Pieluch", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Kolańska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Чегвиловъ lub Чевиловъ (Czegwił, Czewił). Niepewne także nazwisko panieńskie matki (Сѣровъ), chrzestnego (Пѣлюхъ) i chrzestnej (Коланскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "30",
+   "str": [14, 15],
+   "margines": "Сахарской[?]",
+   "kolumny": ["", "15", "8", "10."],
+   "tekst": ["… девятаго … | Февраля десятаго … | … | … | Анеля … Іоан- | номъ Лабыго … | …", "… Юринецкой волости | Агаты Сахарской[?] | внебрачныхъ[?] | ~~законныхъ супруговъ~~ дочь | … аяся … | Февраля восьмого … | … Иванковцахъ … | …", "… | … Францъ | Крамаръ съ Маг- | далиною Петра | Сахарскаго[?] супругою"],
+   "data": "1909-02-08",
+   "data_aktu": "1909-02-10",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Aniela", "Sacharska", "", "", "", ""],
+    ["matka", "Agata", "Sacharska", "", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Kramar", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Sacharska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Dziecko nieślubne; ojca nie podano, druk „законныхъ супруговъ” przekreślony. Nazwisko Сахарская – odczyt niepewny (możliwe Сохарская, Socharska). Karta uszkodzona i podklejona przy zszyciu, początek nazwiska na marginesie słabo widoczny."
+  }
+ ],
+ "inne": ""
+}

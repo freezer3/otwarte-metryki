@@ -1,0 +1,105 @@
+{
+ "strony": [86, 87],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "206",
+   "str": [86, 87],
+   "margines": "Лисовской",
+   "kolumny": ["100", "", "1", "2"],
+   "tekst": ["… девятаго … | Октября перваго … | … | … | Іосифъ … Іоан- | номъ Лабыго … | …", "… Юринецкой волости Аг- | нешы[?] Лисовской | внебрачной | … сынъ | … ійся … | Октября перваго … | … м. Сатановѣ … | …", "… | … Иванъ Мар- | чевскій[?] съ Розаліею | Оляновскою"],
+   "data": "1909-10-01",
+   "data_aktu": "1909-10-02",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Józef", "Lisowski", "", "", "", ""],
+    ["matka", "Agnieszka", "Lisowska", "", "", "włościanka", "gmina Jurzyńce"],
+    ["chrzestny", "Jan", "Marczewski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Olanowska", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Dziecko nieślubne (dopisek „внебрачной” nad drukiem „законныхъ супруговъ”), ojca nie podano. Niepewny odczyt nazwiska chrzestnego: Marczewski."
+  },
+  {
+   "typ": "U",
+   "nr": "207",
+   "str": [86, 87],
+   "margines": "Воляниновъ",
+   "kolumny": ["", "107", "3", "4"],
+   "tekst": ["… девятаго … | Октября четвертаго … | … | … | Анна … Іоан- | номъ Лабыго … | …", "… Кузьминской волости | Войтѣха и Розаліи изъ Слободзяновъ[?] | Воляниновъ | … дочь | … аяся … | Октября третьяго … | … д Борщовкѣ … | …", "… | … Викентій | Волянинъ съ Маріею | Баса супругою"],
+   "data": "1909-10-03",
+   "data_aktu": "1909-10-04",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Anna", "Wolanin", "", "", "", ""],
+    ["ojciec", "Wojciech", "Wolanin", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Wolanin", "Słobodzian", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Wincenty", "Wolanin", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Basa", "", "", "zamężna", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki: Słobodzian (możliwe też „Слободзяковъ”). Nazwisko chrzestnej może być zapisane w dopełniaczu męża („Баса супругою”), forma podstawowa Bas lub Basa."
+  },
+  {
+   "typ": "U",
+   "nr": "208",
+   "str": [86, 87],
+   "margines": "Цермановъ[?]",
+   "kolumny": ["", "108", "10", "11"],
+   "tekst": ["… девятаго … | Октября одиннадцатаго … | … | … | Франциска … Іоан- | номъ Лабыго … | …", "… Австрійско-подданныхъ | Ивана и Анны изъ Кубѣынскихъ[?] Церма[?] | новъ | … дочь | … айся … | Октября десятаго … | … Сатановкѣ … | …", "… | … Іосифъ Ястремб[?] | скій съ Анною Фуров[?] | ною дѣвицею"],
+   "data": "1909-10-10",
+   "data_aktu": "1909-10-11",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Franciszka", "Cerman", "", "", "", ""],
+    ["ojciec", "Jan", "Cerman", "", "", "poddany austriacki", ""],
+    ["matka", "Anna", "Cerman", "Kubyńska", "", "poddana austriacka", ""],
+    ["chrzestny", "Józef", "Jastrzembski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Furowna", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny: Cerman, pierwsza litera niejasna (możliwe też German lub Herman). Bardzo niepewne nazwisko panieńskie matki (Kubyńska, być może Kudyńska lub podobne) oraz nazwiska chrzestnych: Jastrzembski (możliwe też „Ястремскій”) i Furowna (możliwa forma panieńska od Fur lub Fura)."
+  },
+  {
+   "typ": "U",
+   "nr": "209",
+   "str": [86, 87],
+   "margines": "Повонскихъ",
+   "kolumny": ["101", "", "9", "11"],
+   "tekst": ["… девятаго … | Октября одиннадцатаго … | … | … | Брониславъ … Іоан- | номъ Лабыго … | …", "… Кузьминской волости Ми | хаила и Павлины изъ Гарниковъ[?] | Повонскихъ | … сынъ | … ійся … | Октября девятаго … | … д Борщовкѣ … | …", "… | … Иванъ Ве- | личка съ Павли- | ною Карла Сѣка[?] | супругою"],
+   "data": "1909-10-09",
+   "data_aktu": "1909-10-11",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Powoński", "", "", "", ""],
+    ["ojciec", "Michał", "Powoński", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Paulina", "Powońska", "Garnik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Wieliczka", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Sik", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki: Garnik (możliwe też Carnik lub Czarnik). Nazwisko chrzestnej zapisane przy imieniu męża w dopełniaczu („Карла Сѣка супругою”), odczyt niepewny: Sik, Siek lub Sieka."
+  },
+  {
+   "typ": "U",
+   "nr": "210",
+   "str": [86, 87],
+   "margines": "Слѣдзевскихъ[?]",
+   "kolumny": ["", "109", "10", "11"],
+   "tekst": ["… девятаго … | Октября одиннадцатаго … | … | … | Анна … Іоан- | номъ Лабыго … | …", "… Юринецкой волости Михаи | ла и Маріи[?] изъ Слѣдзіовскихъ[?] | … дочь | … аяся … | Октября десятаго … | … Иванковцахъ … | …", "… | … Іосифъ Зызякъ[?] | съ Варварою Павла | Дышканта супругою"],
+   "data": "1909-10-10",
+   "data_aktu": "1909-10-11",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Anna", "Śledziewska", "", "", "", ""],
+    ["ojciec", "Michał", "Śledziewski", "", "", "włościanin", "gmina Jurzyńce"],
+    ["matka", "Maria", "Śledziewska", "", "", "włościanka", "gmina Jurzyńce"],
+    ["chrzestny", "Józef", "Zyziak", "", "", "włościanin", ""],
+    ["chrzestna", "Barbara", "Dyszkant", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Na marginesie „Слѣдзевскихъ” (początek przy dolnej krawędzi słabo widoczny), w kolumnie rodziców „изъ Слѣдзіовскихъ”. W kolumnie rodziców jest tylko jedno nazwisko, po słowie „изъ”: nie wiadomo, czy to nazwisko rodziny, czy panieńskie matki; nazwisko rodziny przyjęto według marginesu. Karta uszkodzona i poplamiona, imię matki (Maria) niepewne. Niepewny odczyt nazwiska chrzestnego: Zyziak."
+  }
+ ],
+ "inne": ""
+}

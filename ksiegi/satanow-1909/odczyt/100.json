@@ -1,0 +1,106 @@
+{
+ "strony": [100, 101],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "241",
+   "str": [100, 101],
+   "margines": "Вонковичовъ",
+   "kolumny": ["119", "", "19", "22"],
+   "tekst": ["… девятаго … | Ноября двадцать второго … | … | … | Феликсъ … Іоан | номъ Ладыго … | …", "… Кузьминской волости Іоси | фа и Анели изъ Трачевскихъ Вонкови | човъ | … сынъ | … ійся … | Ноября девятнадцатаго … | … д. Борщовкѣ … | …", "… | … Павелъ Вер | гунъ[?] съ Маріею | Степана Зембы | супругою"],
+   "data": "1909-11-19",
+   "data_aktu": "1909-11-22",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Feliks", "Wonkowicz", "", "", "", ""],
+    ["ojciec", "Józef", "Wonkowicz", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Aniela", "Wonkowicz", "Traczewska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Paweł", "Wergun", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Zemba", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Wergun) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "242",
+   "str": [100, 101],
+   "margines": "Яблонскихъ",
+   "kolumny": ["", "123", "4", "13"],
+   "tekst": ["… девятаго … | Декабря тринадцатаго … | … | … | Анна … Іоан | номъ Ладыго … | …", "… Юринецкой волости Іосифа | и Анели изъ Иваницкихъ Яблонскихъ | … дочь | … аяся … | Декабря четвертаго … | … м. Сатановѣ … | …", "… | … Іосифъ Ива | ницкій съ Юзефою | Барановскою | дѣвицею"],
+   "data": "1909-12-04",
+   "data_aktu": "1909-12-13",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Anna", "Jabłońska", "", "", "", ""],
+    ["ojciec", "Józef", "Jabłoński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Aniela", "Jabłońska", "Iwanicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Iwanicki", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Baranowska", "", "", "panna", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "243",
+   "str": [100, 101],
+   "margines": "Грабовскихъ",
+   "kolumny": ["", "124", "10", "13"],
+   "tekst": ["… девятаго … | Декабря тринадцатаго … | … | … | Франциска … Іоан | номъ Ладыго … | …", "… Юринецкой волости Ивана и | Маріи изъ Вишняровскихъ[?] Грабовскихъ | … дочь | … аяся … | Декабря десятаго … | … Сатановкѣ … | …", "… | … Лука Цым | балюкъ съ Марцели | ною Іосифа Смо- | линскаго супругою"],
+   "data": "1909-12-10",
+   "data_aktu": "1909-12-13",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Franciszka", "Grabowska", "", "", "", ""],
+    ["ojciec", "Jan", "Grabowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Grabowska", "Wiszniarowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Łukasz", "Cymbaluk", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Smolińska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Wiszniarowska) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "244",
+   "str": [100, 101],
+   "margines": "Войцѣловскихъ[?]",
+   "kolumny": ["", "125", "8", "13"],
+   "tekst": ["… девятаго … | Декабря тринадцатаго … | … | … | Елена … Іоан | номъ Ладыго … | …", "… Куявской волости Іоси- | фа и Михалины Войцѣховскихъ[?] | … дочь | … аяся … | Декабря восьмого … | … м. Сатановѣ … | …", "… | … Карлъ Роль- | скій съ Викторіею | Котецкою[?]"],
+   "data": "1909-12-08",
+   "data_aktu": "1909-12-13",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Helena", "Wojciechowska", "", "", "", ""],
+    ["ojciec", "Józef", "Wojciechowski", "", "", "włościanin", "gmina Kujawy"],
+    ["matka", "Michalina", "Wojciechowska", "", "", "włościanka", "gmina Kujawy"],
+    ["chrzestny", "Karol", "Rolski", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Kotecka", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie wygląda na Войцѣловскихъ, w kolumnie rodziców na Войцѣховскихъ lub Войцѣловскихъ. Nazwisko panieńskie matki nie podane. Nazwisko chrzestnej (Kotecka) niepewne, możliwe też Potecka."
+  },
+  {
+   "typ": "U",
+   "nr": "245",
+   "str": [100, 101],
+   "margines": "Скабушевскихъ[?]",
+   "kolumny": ["", "126", "12", "13"],
+   "tekst": ["… девятаго … | Декабря тринадцатаго … | … | … | Янина … Іоан | номъ Ладыго … | …", "… Юринецкой волости Нико | лая и Маріи изъ Свидницкихъ Скабу- | шевскихъ[?] | … дочь | … аяся … | Декабря двѣнадцатаго … | … Юринцахъ … | …", "… | … Иванъ Пас | лавскій съ Маріею | Ивана Глуговскаго[?] | супругою"],
+   "data": "1909-12-12",
+   "data_aktu": "1909-12-13",
+   "miejsce": "Juryńce",
+   "osoby": [
+    ["dziecko", "Janina", "Skabuszewska", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Skabuszewski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Skabuszewska", "Świdnicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Pasławski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Gługowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko rodziny (Skabuszewski) odczytane niepewnie, możliwe też Skabulewski. Nazwisko chrzestnej niepewne, możliwe Głuchowska lub Głogowska. Drobne uszkodzenia papieru przy druku."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [10, 11],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "16",
+   "str": [10, 11],
+   "margines": "Кошалковъ",
+   "kolumny": ["9", "", "19", "20"],
+   "tekst": ["… девятаго …|Января Двадцатаго …|…|…|Брониславъ … Іанномъ|Лабыго …|…", "… Кузьминской волости Іосифа|и Маріи изъ Повонскихъ[?] Кошалковъ|… сынъ|…ійся …|Января девятнадцатаго …|… Борщовкѣ …|…", "…|… Власій Голь|никъ съ Агнесою Ми-|хаила Юлы[?] супру|гою."],
+   "data": "1909-01-19",
+   "data_aktu": "1909-01-20",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Koszałków", "", "", "", ""],
+    ["ojciec", "Józef", "Koszałków", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Koszałków", "Powońska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Błażej", "Golnik", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Juła", "", "", "włościanka, żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko zapisane w dopełniaczu lm. „Кошалковъ”, forma podstawowa może brzmieć Koszałka lub Koszałko. Nazwisko panieńskie matki (Повонскихъ) i nazwisko chrzestnej (Юлы) odczytane niepewnie. Wyraz „Двадцатаго” wpisany na wytartym miejscu."
+  },
+  {
+   "typ": "U",
+   "nr": "17",
+   "str": [10, 11],
+   "margines": "Домбровскихъ",
+   "kolumny": ["", "8", "6", "20"],
+   "tekst": ["… девятаго …|Января двадцатаго …|…|…|Анна … Іоан-|номъ Лабыго …|…", "… Кузьминской волости Ива|на и Розаліи изъ Черниловскихъ[?] Домбров-|скихъ|… дочь|…аяся …|Января шестого …|… Турчинцахъ …|…", "…|… Григорій Ко|моса съ Анелею|Доминика Зіомбы|супругою"],
+   "data": "1909-01-06",
+   "data_aktu": "1909-01-20",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Anna", "Dombrowska", "", "", "", ""],
+    ["ojciec", "Jan", "Dombrowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Dombrowska", "Czerniłowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Grzegorz", "Komosa", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Ziomba", "", "", "włościanka, żona Dominika", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Черниловскихъ) odczytane niepewnie. Cyfra 7 w numerze wpisu poprawiana."
+  },
+  {
+   "typ": "U",
+   "nr": "18",
+   "str": [10, 11],
+   "margines": "Вронскихъ",
+   "kolumny": ["", "9", "20", "25"],
+   "tekst": ["… девятаго …|Января двадцать пятаго …|…|…|Маріанна … Іан-|номъ Лабыго …|…", "… Кузьминской волости|Антона и Анны изъ Величковъ[?] Врон-|скихъ|… дочь|…аяся …|Января двадцатаго …|… Радковицѣ[?] …|…", "…|… Иванъ Голь|никъ съ Агнесою|Ивана Грѣла[?]|супругою"],
+   "data": "1909-01-20",
+   "data_aktu": "1909-01-25",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Marianna", "Wrońska", "", "", "", ""],
+    ["ojciec", "Antoni", "Wroński", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Wrońska", "Wieliczko", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Golnik", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Greła", "", "", "włościanka, żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Величковъ, może Wieliczko lub Wieliczka), nazwiska chrzestnej (Грѣла) oraz nazwy miejscowości (Радковицѣ), utożsamionej z Radkowcami domyślnie."
+  },
+  {
+   "typ": "U",
+   "nr": "19",
+   "str": [10, 11],
+   "margines": "Кобылянскихъ",
+   "kolumny": ["10", "", "20", "25"],
+   "tekst": ["… девятаго …|Января двадцать пятаго …|…|…|Маріанъ … Іоан-|номъ Лабыго …|…", "… Кузьминской волости|Павла и Розаліи изъ Воронистыхъ[?] Кобылян|скихъ|… сынъ|…ійся …|Января двадцатаго …|… Борщовкѣ …|…", "…|… Михаилъ Зіом-|ба съ Франциской|Ивана Гольника|супругою"],
+   "data": "1909-01-20",
+   "data_aktu": "1909-01-25",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Marian", "Kobylański", "", "", "", ""],
+    ["ojciec", "Paweł", "Kobylański", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Kobylańska", "Woronista", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Ziomba", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Golnik", "", "", "włościanka, żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Воронистыхъ) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "20",
+   "str": [10, 11],
+   "margines": "Обертынскихъ",
+   "kolumny": ["", "10", "13 декабря 1908 г.", "24"],
+   "tekst": ["… девятаго …|Января двадцать четвертаго …|…|…|Янина … Іоан-|номъ Лабыго …|…", "Дворянъ ~~Крестьянъ~~ Подольской губерніи Алек|сандра и Маріи изъ Кутинскихъ[?] Обертын|скихъ|… дочь|…аяся 1908 года ~~того-жъ упомянутаго выше года~~|Декабря тринадцатаго …|… м Сатановѣ …|…", "…|Дворяне ~~крестьяне~~ Станис-|лавъ Урбанскій|съ Леокадіею Брес-[?]|сель[?]"],
+   "data": "1908-12-13",
+   "data_aktu": "1909-01-24",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Janina", "Obertyńska", "", "", "", ""],
+    ["ojciec", "Aleksander", "Obertyński", "", "", "szlachcic", "gubernia podolska"],
+    ["matka", "Maria", "Obertyńska", "Kutyńska", "", "szlachcianka", "gubernia podolska"],
+    ["chrzestny", "Stanisław", "Urbański", "", "", "szlachcic", ""],
+    ["chrzestna", "Leokadia", "Bressel", "", "", "szlachcianka", ""]
+   ],
+   "uwagi": "Urodzona w grudniu 1908, ochrzczona w styczniu 1909. Nazwisko panieńskie matki (Кутинскихъ) i nazwisko chrzestnej (Брессель) odczytane niepewnie. Drukowane „Крестьянъ” i „крестьяне” zastąpione odręcznie przez „Дворянъ” i „Дворяне”. Strona lekko uszkodzona przy grzbiecie, początek drukowanego słowa „родившаяся” nieczytelny."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,199 @@
+{
+ "strony": [139, 140],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "9",
+   "str": [139],
+   "margines": "Вронскій",
+   "kolumny": ["18", "56"],
+   "tekst": ["… девятого …|Января … восем-|надцатого …|… Борщовкѣ|…ся крест. Михаилъ|Вронскій|… тифа", "Оставшейся вдовы|Маріанны изъ Ко-|цюрубовъ[?] мужъ|имѣвшій отъ ро-|ду пятьдесятъ|шесть лѣтъ.|Сатановскаго Ко-|стела прихожан.|оставилъ дѣтей|Маріанну и Терезу[?]", "… его …|Іоаннъ Ладыго|…|Января двад-|цатого …"],
+   "data": "1909-01-18",
+   "data_aktu": "1909-01-20",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Michał", "Wroński", "", "56 lat", "włościanin", "Borszczówka"],
+    ["żona", "Marianna", "Wrońska", "Kociuruba", "", "wdowa", ""],
+    ["córka", "Marianna", "Wrońska", "", "", "", ""],
+    ["córka", "Teresa", "Wrońska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie żony (Kociuruba) i imię córki Teresy – odczyt niepewny."
+  },
+  {
+   "typ": "Z",
+   "nr": "10",
+   "str": [139],
+   "margines": "Башларскій[?]",
+   "kolumny": ["19", "29"],
+   "tekst": ["… девятого …|Января … девят-|надцатого …|… Маглевкѣ[?]|…ся крест. Михаилъ|Башларскій[?].|… воспаленія легкихъ", "Оставшейся вдовы|Розаліи изъ Себе-|стьянскихъ[?] мужъ|имѣвшій отъ роду|двадцать девять|лѣтъ Сатанов-|скаго костела|прихожанка|оставила дѣтей|Юзефу и Маріан-|ну", "… его …|Іоаннъ Ладыго|…|Января двадц.|перваго …"],
+   "data": "1909-01-19",
+   "data_aktu": "1909-01-21",
+   "miejsce": "Maglówka",
+   "osoby": [
+    ["zmarły", "Michał", "Baszlarski", "", "29 lat", "włościanin", "Maglówka"],
+    ["żona", "Rozalia", "Baszlarska", "Sebestiańska", "", "wdowa", ""],
+    ["córka", "Józefa", "Baszlarska", "", "", "", ""],
+    ["córka", "Marianna", "Baszlarska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zmarłego niepewne (Baszlarski, może Bamlarski lub Bomlarski); niepewne też nazwisko panieńskie żony i nazwa wsi. W tekście formy żeńskie „прихожанка”, „оставила”, choć zmarły jest mężczyzną."
+  },
+  {
+   "typ": "Z",
+   "nr": "11",
+   "str": [139],
+   "margines": "Гольниковъ[?]",
+   "kolumny": ["19", "56"],
+   "tekst": ["… девятого …|Января … девят-|надцатого …|… Борщовкѣ|…ся крест. Францъ[?]|Гольникъ[?].|… старости лѣтъ.", "Оставшейся вдовы|Анны изъ Кошол-|ковъ[?] мужъ имѣв-|шій отъ роду|пятьдесятъ шесть|лѣтъ Сатанов-|скаго Костела|прихожанинъ|Оставилъ дѣтей|Анну.", "… его …|Іоаннъ Ладыго|…|Января двадцат.|девятаго[?] …"],
+   "data": "1909-01-19",
+   "data_aktu": "1909-01-29",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["zmarły", "Franciszek", "Golnik", "", "56 lat", "włościanin", "Borszczówka"],
+    ["żona", "Anna", "Golnik", "Koszołek", "", "wdowa", ""],
+    ["córka", "Anna", "Golnik", "", "", "", ""]
+   ],
+   "uwagi": "Na marginesie „Гольниковъ”, w tekście „Гольникъ”; odczyt nazwiska niepewny. Nazwisko panieńskie żony niepewne. Data pogrzebu odczytana jako 29 stycznia, 10 dni po zgonie – możliwa pomyłka w księdze."
+  },
+  {
+   "typ": "Z",
+   "nr": "12",
+   "str": [139],
+   "margines": "Сабадашъ[?]",
+   "kolumny": ["20", "41"],
+   "tekst": ["… девятого …|Января … двадца-|того …|… Ксенжовкѣ[?]|…ся крест. Сте-|панъ Сабадашъ[?]|… задышки", "Оставшейся вдовы|Антонины изъ Бар-|тощаковъ[?] мужъ|имѣвшій отъ роду|сорокъ одинъ годъ|Сатановскаго Ко-|стела прихожан.|оставилъ дѣтей|Ильяна[?], Антона[?], Іо-|сифа, Андрея, До-|мицелю[?] и Агнесу.", "… его …|Іоаннъ Ладыго|…|Января двад.|второго …"],
+   "data": "1909-01-20",
+   "data_aktu": "1909-01-22",
+   "miejsce": "Ksenżówka",
+   "osoby": [
+    ["zmarły", "Szczepan", "Sabadasz", "", "41 lat", "włościanin", "Ksenżówka"],
+    ["żona", "Antonina", "Sabadasz", "Bartoszczak", "", "wdowa", ""],
+    ["syn", "Julian", "Sabadasz", "", "", "", ""],
+    ["syn", "Antoni", "Sabadasz", "", "", "", ""],
+    ["syn", "Józef", "Sabadasz", "", "", "", ""],
+    ["syn", "Andrzej", "Sabadasz", "", "", "", ""],
+    ["córka", "Domicela", "Sabadasz", "", "", "", ""],
+    ["córka", "Agnieszka", "Sabadasz", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zmarłego niepewne (Sabadasz lub Sabadal). Niepewne także: imię i nazwisko panieńskie żony, nazwa wsi oraz imiona dzieci Juliana, Antoniego i Domiceli."
+  },
+  {
+   "typ": "Z",
+   "nr": "13",
+   "str": [139],
+   "margines": "Явна",
+   "kolumny": ["19", "65"],
+   "tekst": ["… девятого …|Января … девят-|надцатого …|… Иванковцахъ|…ась крест. Екатери-|на изъ Реймовъ[?] Явная|… Кроваваго поноса", "Вдова имѣвшая|отъ роду шесть-|десятъ пять лѣтъ|Сатановскаго Ко-|стела прихожан-|ка. Оставила|дѣтей: Андрея,|Іосифа, Розалію|и Маріанну.", "… ея …|Іоан[...] [...]|…|Января двадцат.|перв[...] …"],
+   "data": "1909-01-19",
+   "data_aktu": "1909-01-21",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["zmarły", "Katarzyna", "Jawna", "Rejm", "65 lat", "włościanka, wdowa", "Iwankowce"],
+    ["syn", "Andrzej", "Jawny", "", "", "", ""],
+    ["syn", "Józef", "Jawny", "", "", "", ""],
+    ["córka", "Rozalia", "Jawna", "", "", "", ""],
+    ["córka", "Marianna", "Jawna", "", "", "", ""]
+   ],
+   "uwagi": "Na marginesie „Явна”, w tekście „Явная”. Nazwisko panieńskie niepewne. Kolumna o pogrzebie uszkodzona i podklejona; nazwisko księdza i dzień pogrzebu częściowo nieczytelne."
+  },
+  {
+   "typ": "Z",
+   "nr": "14",
+   "str": [140],
+   "margines": "Зіомба[?]",
+   "kolumny": ["22", "50"],
+   "tekst": ["… девятого …|Января … двадцать|второго …|… Турчинцахъ|…ся крест. Иванъ|Зіомба[?]|… задышки", "Оставшейся вдовы|Елисаветы изъ Ко-|заковъ мужъ имѣв-|шій отъ роду|пятьдесятъ лѣтъ|Сатановскаго|Костела при-|хожанинъ. Оста-|вилъ дѣтей: Ми-|хаила, Ивана, Ма-|ріанну и Агнесу", "… его …|Іоаннъ Ладыго|…|Января двадцать|четвертого …"],
+   "data": "1909-01-22",
+   "data_aktu": "1909-01-24",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["zmarły", "Jan", "Ziomba", "", "50 lat", "włościanin", "Turczyńce"],
+    ["żona", "Elżbieta", "Ziomba", "Kozak", "", "wdowa", ""],
+    ["syn", "Michał", "Ziomba", "", "", "", ""],
+    ["syn", "Jan", "Ziomba", "", "", "", ""],
+    ["córka", "Marianna", "Ziomba", "", "", "", ""],
+    ["córka", "Agnieszka", "Ziomba", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zmarłego niepewne (Ziomba, może Ziołba)."
+  },
+  {
+   "typ": "Z",
+   "nr": "15",
+   "str": [140],
+   "margines": "Медвѣдь",
+   "kolumny": ["23", "23"],
+   "tekst": ["… девятого …|Января … двадцать|третьяго …|… Турчинцахъ|…ась крест. Анеля изъ|Трачевскихъ[?] Медвѣдь|… головной боли", "Оставшагося вдов-|ца Михаила, же-|на имѣвшая|отъ роду двад-|цать три|года. Сата-|новскаго Ко-|стела при-|хожанка.", "… ея …|Іоаннъ Ладыго|…|Января двад-|цать пятого …"],
+   "data": "1909-01-23",
+   "data_aktu": "1909-01-25",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["zmarły", "Aniela", "Medwedź", "Traczewska", "23 lata", "włościanka", "Turczyńce"],
+    ["mąż", "Michał", "Medwedź", "", "", "wdowiec", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie niepewne (Traczewska, może Trajewska)."
+  },
+  {
+   "typ": "Z",
+   "nr": "16",
+   "str": [140],
+   "margines": "Горошкевичъ[?]",
+   "kolumny": ["27", "52"],
+   "tekst": ["… девятого …|Января … двадцать|седьмого …|… Турчинцахъ|…ась ~~крест.~~ Анна|изъ Талалай[?] Горошкевичъ[?]|… тифа.", "Дворянъ Оставша-|гося вдовца Нико-|лая жена, имѣв-|шая отъ роду|пятьдесятъ два года Сата-|новскаго Костела прихо-|жанка. Оставила дѣ-|тей: Іосифа, Владисла-|ва, Бронислава, Мари-|ю[?], Альфреда, Антони-|ну и Викторію.", "… ея …|Іоаннъ Ладыго|…|Января двадцать|девятого …"],
+   "data": "1909-01-27",
+   "data_aktu": "1909-01-29",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["zmarły", "Anna", "Goroszkiewicz", "Tałałaj", "52 lata", "szlachcianka", "Turczyńce"],
+    ["mąż", "Mikołaj", "Goroszkiewicz", "", "", "szlachcic, wdowiec", ""],
+    ["syn", "Józef", "Goroszkiewicz", "", "", "", ""],
+    ["syn", "Władysław", "Goroszkiewicz", "", "", "", ""],
+    ["syn", "Bronisław", "Goroszkiewicz", "", "", "", ""],
+    ["córka", "Maria", "Goroszkiewicz", "", "", "", ""],
+    ["syn", "Alfred", "Goroszkiewicz", "", "", "", ""],
+    ["córka", "Antonina", "Goroszkiewicz", "", "", "", ""],
+    ["córka", "Wiktoria", "Goroszkiewicz", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: Goroszkiewicz, na marginesie może „Горошцевичъ”. Niepewne nazwisko panieńskie i imię dziecka „Maria”. Słowo „крест.” skreślone, bo zmarła była szlachcianką."
+  },
+  {
+   "typ": "Z",
+   "nr": "17",
+   "str": [140],
+   "margines": "Грабовскихъ[?]",
+   "kolumny": ["29", "2"],
+   "tekst": ["… девятого …|Января … двадцать|девятого …|… Сатановкѣ|…ось дитя по име-|ни Іосифъ|… Конвульсіи", "Крестьянъ Симеона|и Маріанны изъ|Смолинскихъ[?] Гра-|бовскихъ законныхъ|супруговъ сынъ|имѣвшій отъ|роду два года|Сатановскаго|Костела при-|хожанинъ", "… его …|Іоаннъ Ладыго|…|Января трид-|цать перваго …"],
+   "data": "1909-01-29",
+   "data_aktu": "1909-01-31",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["zmarły", "Józef", "Grabowski", "", "2 lata", "włościanin", "Satanówka"],
+    ["ojciec", "Szymon", "Grabowski", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Grabowska", "Smolińska", "", "włościanka", ""]
+   ],
+   "uwagi": "Margines uszkodzony i podklejony, początek nazwiska słabo czytelny. Nazwisko panieńskie matki niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "[...]",
+   "str": [140],
+   "margines": "Явный",
+   "kolumny": ["30", "51"],
+   "tekst": ["… девятого …|Января … трид-|цатого …|… Иванковцахъ|…ся крест. Андрей|Явный.|… Тифа", "Оставшейся вдовы|Анны изъ Рачин-|скихъ[?] мужъ имѣв-|шій отъ роду|пятьдесятъ одинъ|годъ Сатановскаго|Костела прихо-|жанин. Оставилъ|дѣтей: Ивана|Казимира и|[...]", "… его …|Іоаннъ Ладыго|…|Февраля перваго|– „ – …"],
+   "data": "1909-01-30",
+   "data_aktu": "1909-02-01",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["zmarły", "Andrzej", "Jawny", "", "51 lat", "włościanin", "Iwankowce"],
+    ["żona", "Anna", "Jawna", "Raczyńska", "", "wdowa", ""],
+    ["syn", "Jan", "Jawny", "", "", "", ""],
+    ["syn", "Kazimierz", "Jawny", "", "", "", ""]
+   ],
+   "uwagi": "Numer wpisu zniszczony i zaklejony (z kolejności 18). Lista dzieci urywa się po „Казимира и” na dolnym brzegu strony; dalsze imię niewidoczne. Nazwisko panieńskie żony niepewne."
+  }
+ ],
+ "inne": ""
+}

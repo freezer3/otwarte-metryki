@@ -1,0 +1,106 @@
+{
+ "strony": [20, 21],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "41",
+   "str": [20, 21],
+   "margines": "Повонскихъ[?]",
+   "kolumny": ["", "22", "12", "22"],
+   "tekst": ["… девятаго …|Февраля двадцать второго …|…|… Елена … Іоан-|номъ Лабыго …|…", "… Кузьминской волости Сте|панна и Маріанны изъ Лиявовъ[?] Повон-|скихъ|… дочь|… аяся …|Февраля двѣнадцатаго …|… д. Борщовкѣ …|…", "…|… Станиславъ|Генсіоръ[?] съ Ѳеклой|Ивана Лиявы[?]|супругою"],
+   "data": "1909-02-12",
+   "data_aktu": "1909-02-22",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Helena", "Powońska", "", "", "", ""],
+    ["ojciec", "Szczepan", "Powoński", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Powońska", "Lijawa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Stanisław", "Gensior", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Lijawa", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: Powoński (pierwsza litera na marginesie niewyraźna, możliwe Rowoński), nazwisko panieńskie matki i chrzestnej Lijawa, chrzestny Gensior."
+  },
+  {
+   "typ": "U",
+   "nr": "42",
+   "str": [20, 21],
+   "margines": "Грѣховъ[?]",
+   "kolumny": ["20", "", "25", "26"],
+   "tekst": ["… девятаго …|Февраля двадцать шестого …|…|… Михаилъ … Іоан-|номъ Лабыго …|…", "… Кузьминской волости|Ивана и Маргариты изъ Набкереничныхъ[?]|Грѣховъ[?]|… сынъ|… ійся …|Февраля двадцать пятаго …|… д. Борщовкѣ …|…", "…|… Михаилъ Наб|кереничный[?] съ Марі-|анною Антона Ве-|лички супругою"],
+   "data": "1909-02-25",
+   "data_aktu": "1909-02-26",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Michał", "Grech", "", "", "", ""],
+    ["ojciec", "Jan", "Grech", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Małgorzata", "Grech", "Nabkereniczna", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Nabkereniczny", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Weliczka", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka i rodziców (Грѣховъ; na marginesie zapis niewyraźny, możliwe też Цѣховъ) oraz nazwiska Nabkereniczny."
+  },
+  {
+   "typ": "U",
+   "nr": "43",
+   "str": [20, 21],
+   "margines": "Скавронскихъ",
+   "kolumny": ["21", "", "28", "1"],
+   "tekst": ["… девятаго …|Марта перваго …|…|… Леонъ … Іоан-|номъ Лабыго …|…", "… Юринецкой волости Ста|нислава и Екатерины изъ Грушецкихъ|Скавронскихъ|… сынъ|… ійся …|Февраля двадцать восьмого …|… Зверловцахъ[?] …|…", "…|… Ѳома Гру-|шецкій съ Агатою|Франциска Скав-|ронскаго супругою"],
+   "data": "1909-02-28",
+   "data_aktu": "1909-03-01",
+   "miejsce": "Zwerłowce",
+   "osoby": [
+    ["dziecko", "Leon", "Skawroński", "", "", "", ""],
+    ["ojciec", "Stanisław", "Skawroński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Skawrońska", "Gruszecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Tomasz", "Gruszecki", "", "", "włościanin", ""],
+    ["chrzestna", "Agata", "Skawrońska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwy miejscowości (Зверловцахъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "44",
+   "str": [20, 21],
+   "margines": "Паясіовъ[?]",
+   "kolumny": ["", "23", "27", "1"],
+   "tekst": ["… девятаго …|Марта перваго …|…|… Агнесса … Іоан-|номъ Лабыго …|…", "… Юринецкой волости Ива|на и Маріанны изъ Котлецкихъ[?] Па|ясіовъ[?]|… дочь|… аяся …|Февраля двадцать седьмого …|… Сатановкѣ …|…", "…|… Симеонъ Со-|ха[?] съ Розаліею Пет-|ра Винярскаго суп-|ругою"],
+   "data": "1909-02-27",
+   "data_aktu": "1909-03-01",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Pajas", "", "", "", ""],
+    ["ojciec", "Jan", "Pajas", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Pajas", "Kotlecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szymon", "Socha", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Winiarska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: Pajas (Паясіовъ, na marginesie zapis niewyraźny), Kotlecka, Socha (możliwe Soła)."
+  },
+  {
+   "typ": "U",
+   "nr": "45",
+   "str": [20, 21],
+   "margines": "Цисневскихъ[?]",
+   "kolumny": ["", "24", "28", "2"],
+   "tekst": ["… девятаго …|Марта второго …|…|… Елена … Іоан-|номъ Лабыго …|…", "… Юринецкой волости Іосифа|и Юліи изъ Чершавскихъ[?] Цисневскихъ[?]|… дочь|… аяся …|Февраля двадцать восьмого …|… Спасовкѣ …|…", "…|… Фердинандъ|Экснеръ съ Маріею|Луки Цымбалюка|супругою"],
+   "data": "1909-02-28",
+   "data_aktu": "1909-03-02",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["dziecko", "Helena", "Cisniewska", "", "", "", ""],
+    ["ojciec", "Józef", "Cisniewski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Julia", "Cisniewska", "Czerszawska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Ferdynand", "Eksner", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Cymbaluk", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: Cisniewski (Цисневскихъ) i panieńskiego matki Czerszawska (możliwe Czerniawska lub Czerszawska). Drobne uszkodzenie druku na obu stronach."
+  }
+ ],
+ "inne": ""
+}

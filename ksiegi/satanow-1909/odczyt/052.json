@@ -1,0 +1,106 @@
+{
+ "strony": [52, 53],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "121",
+   "str": [52, 53],
+   "margines": "Вирыковъ[?]",
+   "kolumny": ["", "64", "21", "3"],
+   "tekst": ["… девятаго … | Іюня третьяго … | … Юлія … Іоан- | номъ Ладыго …", "… Кузьминской волости Онуф- | рія и Маріанны изъ Ортынскихъ Виры- | ковъ[?] | … дочь | … аяся … | Мая двадцать перваго … | … Рабковицѣ[?] …", "… Николай Ко- | моса съ Анелею Якова | Нейверскаго[?] супру- | гою"],
+   "data": "1909-05-21",
+   "data_aktu": "1909-06-03",
+   "miejsce": "Rabkowice",
+   "osoby": [
+    ["dziecko", "Julia", "Wiryk", "", "", "", ""],
+    ["ojciec", "Onufry", "Wiryk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Wiryk", "Ortyńska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Komosa", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Nejwerska", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Вирыковъ, na marginesie możliwe też Вирськовъ lub Вирыяковъ. Niepewne nazwisko chrzestnej (Нейверскаго) i nazwa wsi (Рабковицѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "122",
+   "str": [52, 53],
+   "margines": "Блимарскихъ[?]",
+   "kolumny": ["58", "", "18", "20"],
+   "tekst": ["… девятаго … | Іюня двадцатаго … | … Иванъ … Іоан- | номъ Ладыго …", "… Юринецкой волости Ивана | и Марцелины изъ Войталюковъ Блимар- | скихъ[?] | … сынъ | … ійся … | Іюня восемьнадцатаго … | … Жаглевкѣ …", "… Іосифъ Павен-[?] | скій съ Розаліею Ни- | колая Богуш[?] супру- | гою"],
+   "data": "1909-06-18",
+   "data_aktu": "1909-06-20",
+   "miejsce": "Żaglówka",
+   "osoby": [
+    ["dziecko", "Jan", "Blimarski", "", "", "", ""],
+    ["ojciec", "Jan", "Blimarski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marcelina", "Blimarska", "Wojtaluk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Paweński", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Bogusz", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: Блимарскихъ (możliwe БлиHарскихъ, tj. Blinarski), Павенскій (możliwe Павейскій), Богуш (możliwe Богуты, Богули). Nazwa wsi w księdze: Жаглевка."
+  },
+  {
+   "typ": "U",
+   "nr": "123",
+   "str": [52, 53],
+   "margines": "Яблонскихъ",
+   "kolumny": ["", "65", "23", "25"],
+   "tekst": ["… девятаго … | Іюня двадцать пятаго … | … Анеля … Іоан- | номъ Ладыго …", "… Юринецкой волости Адама | и Саломеи изъ Фаберовъ Яблонскихъ | … дочь | … аяся … | Іюня двадцать третьяго … | … Спасовкѣ …", "… Иванъ Марцев-[?] | скій съ Агнессою Вой- | цѣха Рыбы супру- | гою"],
+   "data": "1909-06-23",
+   "data_aktu": "1909-06-25",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Jabłońska", "", "", "", ""],
+    ["ojciec", "Adam", "Jabłoński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Salomea", "Jabłońska", "Faber", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Marcewski", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Ryba", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne (Марцевскій, możliwe Маріевскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "124",
+   "str": [52, 53],
+   "margines": "Винярскихъ",
+   "kolumny": ["", "66", "27", "28"],
+   "tekst": ["… девятаго … | Іюня двадцать восьмого … | … Петронилла … Іоан- | номъ Ладыго …", "… Юринецкой волости | Іосифа и Елисаветы изъ Новоселецкихъ | Винярскихъ | … дочь | … аяся … | Іюня двадцать седьмого … | … Сатановкѣ …", "… Степанъ Со- | ла[?] съ Розаліею | Петра Винярскаго | супругою"],
+   "data": "1909-06-27",
+   "data_aktu": "1909-06-28",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Petronela", "Winiarska", "", "", "", ""],
+    ["ojciec", "Józef", "Winiarski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Elżbieta", "Winiarska", "Nowosielecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szczepan", "Soła", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Winiarska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne (Сола)."
+  },
+  {
+   "typ": "U",
+   "nr": "125",
+   "str": [52, 53],
+   "margines": "Фарфуровскихъ",
+   "kolumny": ["", "67", "27", "28"],
+   "tekst": ["… девятаго … | Іюня двадцать восьмого … | … Анастасія … Іоан- | номъ Ладыго …", "… Кузьминской волости Ива- | на и Розаліи изъ Гольниковъ Фарфу- | ровскихъ | … дочь | … аяся … | Іюня двадцать седьмого … | … Турчинцахъ …", "… Матфей | Гольникъ съ Анною | Игнатія Волянина[?] | супругою."],
+   "data": "1909-06-27",
+   "data_aktu": "1909-06-28",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Anastazja", "Farfurowska", "", "", "", ""],
+    ["ojciec", "Jan", "Farfurowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Farfurowska", "Golnik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mateusz", "Golnik", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Wolanin", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne w zakończeniu (Волянина, możliwe Волянюка)."
+  }
+ ],
+ "inne": ""
+}

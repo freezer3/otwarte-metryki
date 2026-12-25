@@ -1,0 +1,106 @@
+{
+ "strony": [32, 33],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "71",
+   "str": [32, 33],
+   "margines": "Калитовъ",
+   "kolumny": ["33", "", "15", "19"],
+   "tekst": ["… девятаго …|Апрѣля девятнадцатаго …|Иванъ … Іоан-|номъ Ладыго …", "… Юринецкой волости|Ивана и Юзефы изъ Оляновскихъ Кали|товъ|… сынъ|…ійся …|Апрѣля пятнадцатаго …|… Богословкѣ …", "… Степанъ Ли|совыкъ съ Розаліею|Маретина[?] Лисовы|ка супругою"],
+   "data": "1909-04-15",
+   "data_aktu": "1909-04-19",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Jan", "Kalita", "", "", "", ""],
+    ["ojciec", "Jan", "Kalita", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Józefa", "Kalita", "Olanowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szczepan", "Lisowyk", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Lisowyk", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Bliźnięta: brat Franciszek, wpis nr 72. Nazwisko w księdze w formie „Калитовъ”; forma podstawowa Kalita lub Kalit niepewna. Imię męża chrzestnej zapisane niewyraźnie, zapewne Marcin."
+  },
+  {
+   "typ": "U",
+   "nr": "72",
+   "str": [32, 33],
+   "margines": "Близнецы",
+   "kolumny": ["34", "", "15", "19"],
+   "tekst": ["… девятаго …|Апрѣля девятнадцатаго …|Францискъ … Іоан-|номъ Ладыго …", "… Юринецкой волости|Ивана и Юзефы изъ Оляновскихъ Кали|товъ|… сынъ|…ійся …|Апрѣля пятнадцатаго …|… Богословкѣ …", "… Лука Войце|ховскій съ Ядвигою|Мартина Лисовыка|супругою"],
+   "data": "1909-04-15",
+   "data_aktu": "1909-04-19",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Kalita", "", "", "", ""],
+    ["ojciec", "Jan", "Kalita", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Józefa", "Kalita", "Olanowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Łukasz", "Wojciechowski", "", "", "włościanin", ""],
+    ["chrzestna", "Jadwiga", "Lisowyk", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Bliźnięta: brat Jan, wpis nr 71. Na marginesie zamiast nazwiska „Близнецы” (bliźnięta). Nazwisko w księdze w formie „Калитовъ”; forma podstawowa Kalita lub Kalit niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "73",
+   "str": [32, 33],
+   "margines": "Терлецкихъ",
+   "kolumny": ["", "39", "26", "19"],
+   "tekst": ["… девятаго …|Апрѣля девятнадцатаго …|Юзефа-Елисавета … Іоан-|номъ Ладыго …", "Мѣщанъ|~~Крестьянъ~~ Радомской губерніи|Андрея и Елисаветы изъ Дзѣрмагов[?]|скихъ Терлецкихъ|… дочь|…аяся …|Марта двадцать шестого …|… м. Сатановѣ …", "… Болеславъ|Китлинскій[?] съ Юзе|фою Станислава|Урбанскаго супругою"],
+   "data": "1909-03-26",
+   "data_aktu": "1909-04-19",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Józefa Elżbieta", "Terlecka", "", "", "", ""],
+    ["ojciec", "Andrzej", "Terlecki", "", "", "mieszczanin", "gubernia radomska"],
+    ["matka", "Elżbieta", "Terlecka", "Dziermagowska", "", "mieszczanka", "gubernia radomska"],
+    ["chrzestny", "Bolesław", "Kitliński", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Urbańska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne („Дзѣрмаговскихъ”). Nazwisko chrzestnego niepewne („Китлинскій”). Drukowane „Крестьянъ” przekreślone, nadpisano „Мѣщанъ”."
+  },
+  {
+   "typ": "U",
+   "nr": "74",
+   "str": [32, 33],
+   "margines": "Рыбовъ",
+   "kolumny": ["35", "", "25", "26"],
+   "tekst": ["… девятаго …|Апрѣля двадцать шестого …|Станиславъ … Іоан-|номъ Ладыго …", "… Юринецкой волости Вой|тѣха и Агнесы изъ Фаберовъ Рыбовъ|… сынъ|…ійся …|Апрѣля двадцать пятаго …|… Богословкѣ …", "… Адамъ Яб|лонскій съ Анною|Викентія Рыбы|супругою"],
+   "data": "1909-04-25",
+   "data_aktu": "1909-04-26",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Ryba", "", "", "", ""],
+    ["ojciec", "Wojciech", "Ryba", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Ryba", "Faber", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Adam", "Jabłoński", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Ryba", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "75",
+   "str": [32, 33],
+   "margines": "Вѣжбицкихъ[?]",
+   "kolumny": ["36", "", "21", "26"],
+   "tekst": ["… девятаго …|Апрѣля девятнадцатаго …|Юліанъ … Іоан-|номъ Ладыго …", "… Кузьминской волости|Михаила и Агнесы изъ Зіомбовъ|Вѣжбицкихъ|… сынъ|…ійся …|Апрѣля двадцать перваго …|… Борщовкѣ …", "… Іосифъ Наднер[?]|ничный[?] съ Елисаве|тою Ивана Зембы|супругою"],
+   "data": "1909-04-21",
+   "data_aktu": "1909-04-26",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Julian", "Wierzbicki", "", "", "", ""],
+    ["ojciec", "Michał", "Wierzbicki", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Agnieszka", "Wierzbicka", "Ziomb", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Nadnerniczny", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Zemba", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Data chrztu sprzeczna: w kolumnie 26, w tekście „девятнадцатаго” (19), co wypada przed urodzeniem (21 kwietnia); przyjęto 26. Późniejszy dopisek niebieskim atramentem: „Выдано спр. о рожд. № 239 25/III[?]-69 г.” (wydano zaświadczenie o urodzeniu), a pod datami przeliczenie na nowy styl: „4/V”, „9/V”. Imię dziecka podkreślone na czerwono. Początek nazwiska na marginesie słabo widoczny u dołu strony. Nazwisko chrzestnego niepewne (może „Надкерничный”). Nazwisko panieńskie matki „Зіомбовъ”, chrzestnej „Зембы”, zapisane różnie."
+  }
+ ],
+ "inne": ""
+}
