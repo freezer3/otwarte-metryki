@@ -41,7 +41,7 @@ button:hover { filter: brightness(1.1); }
 #stan { margin: 1.25rem 0 .75rem; font-weight: 600; }
 #wyniki { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
 #wyniki > li { min-width: 0; }
-.podobne { color: var(--cichy); font-weight: 600; margin-top: 1rem; }
+.grupa { color: var(--cichy); font-weight: 600; margin-top: 1rem; }
 details { background: var(--karta); border: 1px solid var(--linia); border-radius: 8px; }
 summary { cursor: pointer; padding: .7rem .9rem; list-style: none; display: grid; }
 summary::-webkit-details-marker { display: none; }

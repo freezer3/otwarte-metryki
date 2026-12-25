@@ -2,7 +2,15 @@
 
 import { formy, slowa } from "./pisownia.js";
 
-export const POLA = { nazwisko: 0, panienskie: 1, imie: 2, rola: 3, rok: 4, miejsce: 5, ksiega: 6, klucz: 7, margines: 8 };
+// One entry in dane/wpisy.json: [book number, key, date, date of the record, place, surname in the margin, people]
+export const WPIS = { ksiega: 0, klucz: 1, data: 2, dataAktu: 3, miejsce: 4, margines: 5, osoby: 6 };
+export const OSOBA = { rola: 0, imie: 1, nazwisko: 2, panienskie: 3, miejsce: 4 };
+export const GLOWNI = ["dziecko", "pan młody", "panna młoda", "zmarły", "zmarła"];
+const RODZINA = [...GLOWNI, "ojciec", "matka"];
+export const TA_SAMA = 0;
+export const POCZATEK = 1;
+export const RAZEM = 2; // the words fit several people of one entry, for example both parents
+export const PODOBNA = 3;
 
 /** Number of single-letter changes between two words, or limit + 1 when there are more. */
 export function roznica(a, b, limit) {
@@ -20,71 +28,124 @@ export function roznica(a, b, limit) {
   return previous[b.length];
 }
 
-/** 0 the same word, 1 its beginning, 2 a similar spelling, null no match. Both sides come from formy(). */
+/** How well a known word fits an asked one, null when it does not. Both sides come from formy(). */
 export function ocena(asked, word) {
-  if (asked.dzwieki.some((sound) => word.dzwieki.includes(sound))) return 0;
-  if (asked.litery.length >= 2 && word.litery.startsWith(asked.litery)) return 1;
+  if (asked.dzwieki.some((sound) => word.dzwieki.includes(sound))) return TA_SAMA;
+  if (word.litery.startsWith(asked.litery)) return POCZATEK;
   const sound = asked.dzwieki[0];
-  if (sound.length >= 3 && word.dzwieki.some((other) => other.startsWith(sound))) return 1;
+  if (sound.length >= 3 && word.dzwieki.some((other) => other.startsWith(sound))) return POCZATEK;
   const limit = sound.length >= 8 ? 2 : sound.length >= 5 ? 1 : 0;
-  return limit && word.dzwieki.some((other) => roznica(sound, other, limit) <= limit) ? 2 : null;
+  return limit && word.dzwieki.some((other) => roznica(sound, other, limit) <= limit) ? PODOBNA : null;
 }
 
-/** Prepares rows once: words of every person and the simplified forms of every different word. */
-export function przygotuj(rows) {
+/** Prepares entries once: words of every person and the simplified forms of every different word. */
+export function przygotuj(entries, books) {
   const vocabulary = new Map();
   const words = (text) => {
-    const found = slowa(text);
+    const found = slowa(text ?? "");
     for (const word of found) if (!vocabulary.has(word)) vocabulary.set(word, formy(word));
     return found;
   };
-  const people = rows.map((row) => ({
-    row,
-    names: [POLA.nazwisko, POLA.panienskie, POLA.imie].flatMap((field) => words(row[field])),
-    rest: [POLA.miejsce, POLA.margines].flatMap((field) => words(row[field])),
-  }));
-  return { people, vocabulary };
+  const parishes = books.map((book) => words(book.parafia.split(",")[0]));
+  const prepared = entries.map((wpis) => {
+    const places = [...words(wpis[WPIS.miejsce]), ...parishes[wpis[WPIS.ksiega]]];
+    const margin = words(wpis[WPIS.margines]);
+    const people = wpis[WPIS.osoby].map((osoba) => {
+      const first = words(osoba[OSOBA.imie]);
+      const names = [...first, ...words(osoba[OSOBA.nazwisko]), ...words(osoba[OSOBA.panienskie])];
+      const family = RODZINA.includes(osoba[OSOBA.rola]) ? margin : [];
+      return { osoba, first, names, rest: [...words(osoba[OSOBA.miejsce]), ...places, ...family] };
+    });
+    return { wpis, typ: wpis[WPIS.klucz][0], people };
+  });
+  return { entries: prepared, vocabulary };
 }
 
-const LINKING = new Set(["z", "d", "zd", "de", "née", "nee"]);
+const LINKING = new Set(["z", "d", "zd", "de", "née", "nee", "i", "ur"]);
+const two = (number) => number.padStart(2, "0");
 
-/** Best score of one asked word among the words of one person, null when none fits. */
+/** Takes dates and years out of a question: 25.03.1887, 1887-03-25, 1887, 1880-1890. */
+export function daty(query) {
+  const spans = [];
+  const day = (year, month, date) => {
+    const iso = `${year}-${two(month)}-${two(date)}`;
+    spans.push([iso, iso]);
+    return " ";
+  };
+  const text = query
+    .replace(/\b(\d{4})-(\d{1,2})-(\d{1,2})\b/g, (_, year, month, date) => day(year, month, date))
+    .replace(/\b(\d{1,2})[./](\d{1,2})[./](\d{4})\b/g, (_, date, month, year) => day(year, month, date))
+    .replace(/\b(\d{4})(?:\s*-\s*(\d{4}))?\b/g, (_, from, to) => {
+      spans.push([from, `${to ?? from}-99`]);
+      return " ";
+    });
+  return { text, spans };
+}
+
+/** Best score of one asked word among some words, null when none fits. */
 function najlepsza(fitting, words) {
-  const scores = words.filter((word) => fitting.has(word)).map((word) => fitting.get(word));
-  return scores.length ? Math.min(...scores) : null;
+  let best = null;
+  for (const word of words) {
+    const score = fitting.get(word);
+    if (score !== undefined && (best === null || score < best)) best = score;
+  }
+  return best;
+}
+
+/** Asked word -> scores of all known words. A single letter is an initial, so it fits first names only. */
+function pasujace(asked, vocabulary) {
+  return asked.map((word) => {
+    const token = formy(word);
+    const fitting = new Map();
+    for (const [known, forms] of vocabulary) {
+      const score = ocena(token, forms);
+      if (score !== null) fitting.set(known, score);
+    }
+    return { fitting, initial: word.length === 1 };
+  });
+}
+
+const zOsoby = ({ fitting, initial }, { first, names, rest }) =>
+  initial ? najlepsza(fitting, first) : (najlepsza(fitting, names) ?? najlepsza(fitting, rest));
+
+/** The people of one entry who answer the question, with the rank of the answer. */
+function wEntry(tokens, people) {
+  let best = null;
+  let who = [];
+  for (const person of people) {
+    const each = tokens.map((token) => zOsoby(token, person));
+    if (each.includes(null)) continue;
+    const total = Math.max(TA_SAMA, ...each);
+    if (best === null || total < best) [best, who] = [total, []];
+    if (total === best) who.push(person.osoba);
+  }
+  if (best !== null) return { ocena: best, osoby: who };
+  const spread = tokens.map((token) => {
+    const scores = people.map((person) => zOsoby(token, person)).filter((score) => score !== null);
+    return scores.length ? Math.min(...scores) : null;
+  });
+  if (spread.includes(null)) return null;
+  const named = people.filter((person) =>
+    tokens.some(({ fitting, initial }) => najlepsza(fitting, initial ? person.first : person.names) !== null));
+  return { ocena: Math.max(RAZEM, ...spread), osoby: named.map(({ osoba }) => osoba) };
 }
 
 /**
- * Every asked word must fit the same person: a name, a maiden name, the place or the family surname in the margin.
- * A year in the question works like the year filter. Without words it lists everything the filters let through.
- * Returns one result per entry, best match first, then by year.
+ * Finds entries. All words should fit one person: names, maiden name, home, the place or parish of the entry.
+ * When no single person fits, words spread over people of one entry count too.
+ * Without words it lists everything the filters let through. Best match first, then by date.
  */
-export function szukaj({ people, vocabulary }, query, { typ = "", od = 0, doRoku = 9999 } = {}) {
-  const asked = slowa(query).filter((word) => !LINKING.has(word));
-  const years = asked.filter((word) => /^\d{4}$/.test(word)).map(Number);
-  const scores = asked
-    .filter((word) => !/^\d{4}$/.test(word))
-    .map((word) => {
-      const token = formy(word);
-      const fitting = new Map();
-      for (const [known, forms] of vocabulary) {
-        const score = ocena(token, forms);
-        if (score !== null) fitting.set(known, score);
-      }
-      return fitting;
-    });
-  const found = new Map();
-  for (const { row, names, rest } of people) {
-    if (typ && !row[POLA.klucz].startsWith(typ)) continue;
-    if (row[POLA.rok] < od || row[POLA.rok] > doRoku) continue;
-    if (years.length && !years.includes(row[POLA.rok])) continue;
-    const each = scores.map((fitting) => najlepsza(fitting, names) ?? najlepsza(fitting, rest));
-    if (each.includes(null)) continue;
-    const total = Math.max(0, ...each);
-    const key = `${row[POLA.ksiega]}/${row[POLA.klucz]}`;
-    const known = found.get(key);
-    if (!known || total < known.ocena) found.set(key, { ocena: total, osoby: [row] });
-    else if (total === known.ocena) known.osoby.push(row);
+export function szukaj({ entries, vocabulary }, query, { typ = "", od = 0, doRoku = 9999 } = {}) {
+  const { text, spans } = daty(query);
+  const tokens = pasujace(slowa(text).filter((word) => !LINKING.has(word)), vocabulary);
+  const found = [];
+  for (const { wpis, typ: kind, people } of entries) {
+    const year = Number(wpis[WPIS.data].slice(0, 4));
+    if ((typ && kind !== typ) || year < od || year > doRoku) continue;
+    const dates = [wpis[WPIS.data], wpis[WPIS.dataAktu]].filter(Boolean);
+    if (spans.length && !spans.some(([from, to]) => dates.some((date) => date >= from && date <= to))) continue;
+    const answer = tokens.length ? wEntry(tokens, people) : { ocena: TA_SAMA, osoby: [] };
+    if (answer) found.push({ wpis, ...answer });
   }
-  return [...found.values()].sort((a, b) => a.ocena - b.ocena || a.osoby[0][POLA.rok] - b.osoby[0][POLA.rok]);
+  return found.sort((a, b) => a.ocena - b.ocena || (a.wpis[WPIS.data] < b.wpis[WPIS.data] ? -1 : 1));
 }

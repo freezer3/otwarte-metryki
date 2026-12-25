@@ -1,11 +1,11 @@
-import { POLA, przygotuj, szukaj } from "./szukaj.js";
+import { GLOWNI, OSOBA, PODOBNA, przygotuj, RAZEM, szukaj, WPIS } from "./szukaj.js";
 
 const REPO = "https://github.com/freezer3/otwarte-metryki";
 const PAGE = 50;
 const KINDS = { U: "chrzest", M: "ślub", Z: "zgon" };
 const EVENTS = { U: ["ur.", "chrzest"], M: ["ślub", ""], Z: ["zm.", "pogrzeb"] };
 const element = (id) => document.getElementById(id);
-const state = { ksiegi: [], zbior: null, wyniki: [], pokazane: 0, dane: new Map() };
+const state = { ksiegi: [], zbior: null, wyniki: [], pokazane: 0, wzmianki: 0, dane: new Map() };
 
 /** Builds a node from text only: readings come from strangers, so nothing in them becomes markup. */
 function node(tag, attributes = {}, ...children) {
@@ -25,6 +25,9 @@ const loadBook = (id) => {
   if (!state.dane.has(id)) state.dane.set(id, load(id));
   return state.dane.get(id);
 };
+
+/** Words crossed out in the book are stored between ~~ and shown crossed out. */
+const crossed = (text) => text.split("~~").map((part, index) => (index % 2 ? node("s", {}, part) : part));
 
 const date = (iso) => (iso ? `${Number(iso.slice(8))}.${iso.slice(5, 7)}.${iso.slice(0, 4)}` : "?");
 const fullName = ([, first, last, maiden]) =>
@@ -60,7 +63,7 @@ function wholeEntry(book, entry) {
     node("p", {}, [entry.miejsce, dates, `wpis ${entry.nr || "bez numeru"}`].filter(Boolean).join(" · ")),
     node("ul", { class: "osoby" }, ...people),
     entry.uwagi ? node("p", { class: "uwaga" }, `Uwaga czytającego: ${entry.uwagi}`) : null,
-    node("blockquote", { lang: "ru" }, ...entry.tekst.map((text) => node("p", {}, text))),
+    node("blockquote", { lang: "ru" }, ...entry.tekst.map((text) => node("p", {}, ...crossed(text)))),
     ...entry.str.map((page) => scan(book, page)),
     node("p", { class: "cicho" }, `Księga ${book.sygnatura}, ${book.archiwum}`),
     node("p", { class: "linki" },
@@ -83,25 +86,35 @@ async function open(details, book, key) {
   }
 }
 
-function result({ osoby }) {
-  const row = osoby[0];
-  const book = state.ksiegi[row[POLA.ksiega]];
-  const kind = row[POLA.klucz][0].toUpperCase();
-  const names = osoby.map((person) => {
-    const maiden = person[POLA.panienskie] ? `z d. ${person[POLA.panienskie]}` : "";
-    return [person[POLA.imie], person[POLA.nazwisko], maiden].filter(Boolean).join(" ") + ` (${person[POLA.rola]})`;
-  });
-  const about = [`${KINDS[kind]} ${row[POLA.rok]}`, row[POLA.miejsce], book.parafia].filter(Boolean).join(" · ");
-  const details = node("details", {}, node("summary", {}, node("span", { class: "kto" }, names.join(", ")), node("span", { class: "gdzie" }, about)));
-  details.addEventListener("toggle", () => details.open && open(details, book, row[POLA.klucz]));
+const personName = (person) => fullName([null, person[OSOBA.imie], person[OSOBA.nazwisko], person[OSOBA.panienskie]]);
+
+/** One found entry: whose it is, then the people who answer the question when they are somebody else. */
+function result({ wpis, osoby }) {
+  const book = state.ksiegi[wpis[WPIS.ksiega]];
+  const key = wpis[WPIS.klucz];
+  const people = wpis[WPIS.osoby];
+  const main = people.filter((person) => GLOWNI.includes(person[OSOBA.rola]));
+  const others = osoby.filter((person) => !main.includes(person));
+  const when = wpis[WPIS.data].length > 4 ? date(wpis[WPIS.data]) : wpis[WPIS.data];
+  const homes = new Set([wpis[WPIS.miejsce], ...osoby.map((person) => person[OSOBA.miejsce])].filter(Boolean));
+  const about = [`${KINDS[key[0].toUpperCase()]} ${when}`, [...homes].join(", "), book.parafia].filter(Boolean).join(" · ");
+  const details = node("details", {},
+    node("summary", {},
+      node("span", { class: "kto" }, (main.length ? main : people.slice(0, 1)).map(personName).join(" i ") || "bez nazwiska"),
+      others.length ? node("span", {}, others.map((person) => `${person[OSOBA.rola]}: ${personName(person)}`).join(", ")) : null,
+      node("span", { class: "gdzie" }, about)));
+  details.addEventListener("toggle", () => details.open && open(details, book, key));
   return node("li", {}, details);
 }
+
+const HEADINGS = { [RAZEM]: "Słowa pasują do różnych osób z jednego wpisu", [PODOBNA]: "Podobna pisownia" };
 
 function more() {
   const next = state.wyniki.slice(state.pokazane, state.pokazane + PAGE);
   for (const item of next) {
-    if (item.ocena === 2 && !element("wyniki").querySelector(".podobne")) {
-      element("wyniki").append(node("li", { class: "podobne" }, "Podobna pisownia"));
+    const heading = HEADINGS[item.ocena];
+    if (heading && !element("wyniki").querySelector(`[data-grupa="${item.ocena}"]`)) {
+      element("wyniki").append(node("li", { class: "grupa", "data-grupa": item.ocena }, heading));
     }
     element("wyniki").append(result(item));
   }
@@ -131,11 +144,11 @@ function search() {
     return summary();
   }
   state.wyniki = szukaj(state.zbior, query, { typ, od, doRoku });
-  const similar = state.wyniki.filter((item) => item.ocena === 2).length;
+  const similar = state.wyniki.filter((item) => item.ocena === PODOBNA).length;
   const exact = state.wyniki.length - similar;
   element("stan").textContent = state.wyniki.length
     ? `Znaleziono ${plural(exact, "wpis", "wpisy", "wpisów")}` + (similar ? ` i ${similar} o podobnej pisowni` : "")
-    : `${query ? `Nie ma „${query}”` : "Nie ma takich wpisów"} w przeczytanych księgach. Spróbuj krótszego początku nazwiska albo usuń lata. Zbiór obejmuje na razie tylko księgi z listy niżej.`;
+    : `${query ? `Nie ma „${query}”` : "Nie ma takich wpisów"} w tym, co już przeczytane. Spróbuj krótszego początku nazwiska albo usuń lata. Lista niżej pokazuje, które księgi są gotowe.`;
   if (!state.wyniki.length) element("zbior").hidden = false;
   more();
 }
@@ -144,34 +157,46 @@ function summary() {
   const read = state.ksiegi.filter((book) => book.wpisow);
   const entries = read.reduce((sum, book) => sum + book.wpisow, 0);
   element("stan").textContent =
-    `W zbiorze: ${plural(entries, "wpis", "wpisy", "wpisów")} i ${plural(state.zbior.people.length, "wzmianka", "wzmianki", "wzmianek")} o osobach, ${plural(read.length, "księga", "księgi", "ksiąg")}.`;
+    `W zbiorze: ${plural(entries, "wpis", "wpisy", "wpisów")} i ${plural(state.wzmianki, "wzmianka", "wzmianki", "wzmianek")} o osobach, ${plural(read.length, "księga", "księgi", "ksiąg")}.`;
 }
+
+const bookState = (book) =>
+  !book.gotowe ? "czeka"
+  : book.gotowe < book.grup ? `${plural(book.wpisow, "wpis", "wpisy", "wpisów")}, przeczytane ${Math.floor((100 * book.gotowe) / book.grup)}%`
+  : plural(book.wpisow, "wpis", "wpisy", "wpisów"); // prettier-ignore
 
 function listBooks() {
   const parishes = new Map();
   for (const book of state.ksiegi) parishes.set(book.parafia, [...(parishes.get(book.parafia) ?? []), book]);
   for (const [parish, books] of parishes) {
     const links = books.map((book) =>
-      node("li", { class: book.wpisow ? "" : "czeka" },
-        node("a", { href: `${REPO}/tree/main/ksiegi/${book.id}` }, String(book.rok)),
-        node("span", {}, book.wpisow ? plural(book.wpisow, "wpis", "wpisy", "wpisów") : "czeka")));
-    element("ksiegi").append(node("h3", {}, parish), node("ul", { class: "lata" }, ...links));
+      node("li", {}, node("a", { href: `${REPO}/tree/main/ksiegi/${book.id}` }, String(book.rok)), node("span", {}, bookState(book))));
+    const without = books.some((book) => book.pomijamy.includes("M"))
+      ? node("p", { class: "cicho" }, "Bez ślubów, bo są już w ", node("a", { href: "https://geneteka.genealodzy.pl/" }, "Genetece"), ".")
+      : null;
+    element("ksiegi").append(...[node("h3", {}, parish), without, node("ul", { class: "lata" }, ...links)].filter(Boolean));
   }
 }
 
 /** Shows what the address names: one entry, or the search when there is no entry in it. */
 function fromAddress() {
-  const [id, key] = location.hash.slice(1).split("/");
+  let address = "";
+  try {
+    address = decodeURIComponent(location.hash.slice(1));
+  } catch {
+    // a broken address is the same as none
+  }
+  const [id, key] = address.split("/");
   if (!id || !key) return search();
-  const row = state.zbior.people.find(({ row }) => row[POLA.klucz] === key && state.ksiegi[row[POLA.ksiega]].id === id);
+  const found = state.zbior.entries.find(({ wpis }) => wpis[WPIS.klucz] === key && state.ksiegi[wpis[WPIS.ksiega]].id === id);
   element("wiecej").hidden = true;
-  element("zbior").hidden = Boolean(row);
+  element("zbior").hidden = Boolean(found);
   element("wyniki").replaceChildren();
-  if (!row) {
+  if (!found) {
     element("stan").textContent = "Nie ma takiego wpisu. Mógł dostać nowy numer po poprawce, poszukaj go po nazwisku.";
     return;
   }
-  element("wyniki").append(result({ osoby: [row.row] }));
+  element("wyniki").append(result({ wpis: found.wpis, osoby: [] }));
   element("wyniki").querySelector("details").open = true;
   element("stan").textContent = "Jeden wpis z linku";
 }
@@ -194,9 +219,10 @@ async function start() {
     timer = setTimeout(ask, 250);
   });
   try {
-    const [books, people] = await Promise.all([load("ksiegi"), load("osoby")]);
+    const [books, entries] = await Promise.all([load("ksiegi"), load("wpisy")]);
     state.ksiegi = books;
-    state.zbior = przygotuj(people);
+    state.wzmianki = entries.reduce((sum, entry) => sum + entry[WPIS.osoby].length, 0);
+    state.zbior = przygotuj(entries, books);
   } catch {
     element("stan").textContent = "Nie udało się wczytać zbioru. Odśwież stronę.";
     return;
