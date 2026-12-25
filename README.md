@@ -28,7 +28,7 @@ Czytasz stare pismo? Otwórz wpis na [stronie](https://freezer3.github.io/otwart
 
 Zaczynamy od ksiąg dwóch sąsiednich parafii rzymskokatolickich na Podolu, dziś w obwodzie chmielnickim w Ukrainie: Gródka Podolskiego (Городок) i Satanowa (Сатанів), z lat 1881-1916. Skany z Archiwum Państwowego Obwodu Chmielnickiego leżą w Wikimedia Commons w domenie publicznej.
 
-Nie powtarzamy cudzej pracy. Geneteka ma już indeks Gródka z lat 1895-1905, więc tych ksiąg tu nie ma. Z Satanowa ma śluby, ale nie ma chrztów i zgonów po 1867 roku. Stan z 25 grudnia 2026 według [jej wykazu](https://geneteka.genealodzy.pl/rejestry.php?lang=pol&w=21uk).
+Nie powtarzamy cudzej pracy. Geneteka ma już indeks Gródka z lat 1895-1905, więc tych ksiąg tu nie ma. Z Satanowa ma śluby z tych lat, więc czytamy stamtąd tylko chrzty i zgony, których tam nie ma. Stan z 25 grudnia 2026 według [jej wykazu](https://geneteka.genealodzy.pl/rejestry.php?lang=pol&w=21uk).
 
 W kolejce czeka [prawie 2000 ksiąg](katalog.tsv) z Podola, Wołynia, Kijowszczyzny i Galicji, też z otwartych skanów.
 

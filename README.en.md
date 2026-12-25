@@ -28,7 +28,7 @@ Can you read old handwriting? Open an entry on the [site](https://freezer3.githu
 
 We start with the registers of two neighbouring Roman Catholic parishes in Podolia, today in the Khmelnytskyi region of Ukraine: Gródek Podolski (Городок) and Satanów (Сатанів), 1881-1916. The scans of the State Archive of Khmelnytskyi Region are on Wikimedia Commons in the public domain.
 
-We do not repeat other people's work. Geneteka already has an index of Gródek for 1895-1905, so those books are not here. For Satanów it has marriages, but no baptisms or deaths after 1867. Checked on 25 December 2026 in [its register](https://geneteka.genealodzy.pl/rejestry.php?lang=pol&w=21uk).
+We do not repeat other people's work. Geneteka already has an index of Gródek for 1895-1905, so those books are not here. For Satanów it has the marriages of these years, so we read only the baptisms and deaths, which it does not have. Checked on 25 December 2026 in [its register](https://geneteka.genealodzy.pl/rejestry.php?lang=pol&w=21uk).
 
 [Almost 2000 more registers](katalog.tsv) from Podolia, Volhynia, the Kyiv region and Galicia wait in the queue, also from open scans.
 

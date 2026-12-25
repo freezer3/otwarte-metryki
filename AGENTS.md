@@ -21,6 +21,8 @@ cd otwarte-metryki
 python3 -m metryki pomoz
 ```
 
+Already cloned earlier? First run `git switch main && git pull`.
+
 (No git? Download https://github.com/freezer3/otwarte-metryki/archive/refs/heads/main.zip and unpack it. On Windows `python` or `py` instead of `python3`. For more groups: `python3 -m metryki pomoz --ile 3`.)
 
 The command picks pages that nobody has read and nobody has in an open pull request, saves their photographs in
@@ -72,8 +74,8 @@ The commit shows the person's name and e-mail from their git settings. If they d
 
 Without `gh` the person does it in the browser, logged in to a free GitHub account:
 
-1. Open `https://github.com/freezer3/otwarte-metryki/new/main/ksiegi/BOOK-ID/odczyt?filename=041.json` (put in the real
-   book id and number).
+1. Open `https://github.com/freezer3/otwarte-metryki/new/main?filename=ksiegi/BOOK-ID/odczyt/041.json` (put in the
+   real book id and number).
 2. Paste the whole content of the stored file. Copy it to their clipboard if you can, otherwise tell them where it is.
 3. Press "Commit changes", then "Propose changes" and "Create pull request", with the title given above.
 
@@ -94,14 +96,17 @@ Then tell the person what they gave: how many entries, whose surnames, which vil
 ## Reading a whole book
 
 With Claude Code installed and logged in, `uv run metryki czytaj BOOK-ID --naraz 4` reads every free page of a book with
-Opus and stores the result. One book is about 100 page groups and costs a real part of a weekly plan. Agree on it with
-the person first.
+Opus and stores the result. One book is about 100 page groups, 10 to 20 dollars at API prices, so agree on it with the
+person first. It leaves out books listed in `zajete.txt` (we are reading them now) and groups named in open pull requests.
+Claim the book before you go on: read the first few groups, open a draft pull request titled `odczyt BOOK-ID: całość`,
+then push the rest to the same branch.
 
 ## Adding a book
 
 [katalog.tsv](katalog.tsv) lists almost 2000 open registers on Wikimedia Commons that wait for a reader. First look in the
 [list of Geneteka](https://geneteka.genealodzy.pl/rejestry.php?lang=pol&w=21uk) if the parish and years are already
-indexed there, and take books that are not. To prepare one:
+indexed there, and take books that are not. For Volhynia look at https://wolyn-metryki.pl/ too. If another index has
+only some of the records, say which kinds of pages to leave out, e.g. `--pomijamy M` for marriages. To prepare a book:
 
 ```
 uv run metryki dodaj --id PARISH-YEAR --plik "FILE NAME FROM THE CATALOGUE" --rok 1890 \
