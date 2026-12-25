@@ -24,7 +24,7 @@ ojciec: Jan Biłous (włościanin); matka: Małgorzata Biłous z d. Marczuk (wł
 
 ### 302. Leonard Pasłowski
 
-miejscowość nieczytelna · ur. 19.11.1887, chrzest 22.11.1887 · [skan, str. 106](https://commons.wikimedia.org/w/index.php?curid=96149574&page=106) [skan, str. 107](https://commons.wikimedia.org/w/index.php?curid=96149574&page=107) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u106-302)
+bez miejscowości · ur. 19.11.1887, chrzest 22.11.1887 · [skan, str. 106](https://commons.wikimedia.org/w/index.php?curid=96149574&page=106) [skan, str. 107](https://commons.wikimedia.org/w/index.php?curid=96149574&page=107) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u106-302)
 
 ojciec: Tomasz Pasłowski (jednodworzec, gmina Kuźmin); matka: Marianna Pasłowska z d. Wojtowska (jednodworka, gmina Kuźmin); chrzestny: Dembicki (jednodworzec); chrzestna: Klara Wojtowska (żona Wojciecha)
 

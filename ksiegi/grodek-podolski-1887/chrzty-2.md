@@ -960,7 +960,7 @@ ojciec: Marcin Żyłowski (włościanin); matka: Katarzyna Żyłowska z d. Piło
 
 ### bez numeru. Józef Szkarupa
 
-miejscowość nieczytelna · ur. 8.09.1887, chrzest 10.09.1887 · [skan, str. 86](https://commons.wikimedia.org/w/index.php?curid=96149574&page=86) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u86-x)
+bez miejscowości · ur. 8.09.1887, chrzest 10.09.1887 · [skan, str. 86](https://commons.wikimedia.org/w/index.php?curid=96149574&page=86) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1887/u86-x)
 
 ojciec: Piotr Szkarupa (włościanin); matka: Teresa Szkarupa (włościanka); chrzestny: Żech (organista); chrzestna: Anna
 

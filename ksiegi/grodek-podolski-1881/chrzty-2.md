@@ -488,7 +488,7 @@ ojciec: Wawrzyniec Zagórski (włościanin); matka: Rozalia Zagórska z d. Kozac
 
 ### 197. osoby nieczytelne
 
-miejscowość nieczytelna · ur. 13.08.1881, chrzest 16.08.1881 · [skan, str. 69](https://commons.wikimedia.org/w/index.php?curid=102646153&page=69) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1881/u69-197)
+bez miejscowości · ur. 13.08.1881, chrzest 16.08.1881 · [skan, str. 69](https://commons.wikimedia.org/w/index.php?curid=102646153&page=69) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1881/u69-197)
 
 *Uwaga: Wpis ucięty na krawędzi zdjęcia, widoczne tylko pierwsze wiersze; imion i nazwisk nie da się odczytać. Rodzice: byli jednodworcy. Nazwisko na marginesie zaczyna się prawdopodobnie na В.*
 
@@ -616,23 +616,23 @@ ojciec: Antoni Pituch\[?\] (włościanin, Gródek); matka: Anna\[?\] Pituch\[?\]
 
 ### 45. Jan Kogut
 
-miejscowość nieczytelna · ur. 22.06.1874, chrzest 29.06.1874 · [skan, str. 74](https://commons.wikimedia.org/w/index.php?curid=102646153&page=74) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1881/u74-45)
+bez miejscowości · ur. 22.06.1874, chrzest 29.06.1874 · [skan, str. 74](https://commons.wikimedia.org/w/index.php?curid=102646153&page=74) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1881/u74-45)
 
 *Uwaga: Brak prawej strony wpisu (rodzice, chrzestni, miejsce urodzenia). Nazwisko tylko z marginesu, odczyt niepewny; zapisane w formie żeńskiej (-овой) przy chłopcu, być może nazwisko matki – do sprawdzenia na prawej stronie. W tekście rok 1874 i kościół parafialny w Kutkowcach, a nie Gródek 1881.*
 
 > Когутовой\[?\] ¶ Тысяча Восемсотъ Семдисятъ четвертого года Мца Іюня Двадцать девятого дня въ Кутковецкомъ Приходскомъ Костелѣ окрещено дитя по имени Иванъ кс. Павломъ Вышынскимъ съ совершені емъ всѣхъ обрядовъ Таинства.–
 
-### 46.. Józef Kusznir
+### 46. Józef Kusznir
 
-miejscowość nieczytelna · ur. 4.07.1874, chrzest 7.07.1874 · [skan, str. 74](https://commons.wikimedia.org/w/index.php?curid=102646153&page=74) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1881/u74-46)
+bez miejscowości · ur. 4.07.1874, chrzest 7.07.1874 · [skan, str. 74](https://commons.wikimedia.org/w/index.php?curid=102646153&page=74) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1881/u74-46)
 
 *Uwaga: Brak prawej strony wpisu (rodzice, chrzestni, miejsce urodzenia). Nazwisko tylko z marginesu. W tekście rok 1874 i kościół parafialny w Kutkowcach.*
 
 > Кушнировъ ¶ Тысяча Восемсотъ Семдисятъ четвертого года Мца Іюля седмого дня въ Кутковец комъ Приходскомъ Костеле окрещено дитя по имени Іосифъ кс. Павломъ Вышынскимъ съ совершеніемъ всѣхъ обрядовъ Таинства.–
 
-### 47.. Maria Magdiuk
+### 47. Maria Magdiuk
 
-miejscowość nieczytelna · ur. 27.06.1874, chrzest 7.07.1874 · [skan, str. 74](https://commons.wikimedia.org/w/index.php?curid=102646153&page=74) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1881/u74-47)
+bez miejscowości · ur. 27.06.1874, chrzest 7.07.1874 · [skan, str. 74](https://commons.wikimedia.org/w/index.php?curid=102646153&page=74) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1881/u74-47)
 
 *Uwaga: Brak prawej strony wpisu (rodzice, chrzestni, miejsce urodzenia). Nazwisko tylko z marginesu, odczyt niepewny (Magdiuk lub podobnie). W tekście rok 1874 i kościół parafialny w Kutkowcach.*
 
@@ -640,15 +640,15 @@ miejscowość nieczytelna · ur. 27.06.1874, chrzest 7.07.1874 · [skan, str. 74
 
 ### 48. Anna Skulska
 
-miejscowość nieczytelna · ur. 1.07.1874, chrzest 7.07.1874 · [skan, str. 74](https://commons.wikimedia.org/w/index.php?curid=102646153&page=74) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1881/u74-48)
+bez miejscowości · ur. 1.07.1874, chrzest 7.07.1874 · [skan, str. 74](https://commons.wikimedia.org/w/index.php?curid=102646153&page=74) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1881/u74-48)
 
 *Uwaga: Brak prawej strony wpisu (rodzice, chrzestni, miejsce urodzenia). Nazwisko tylko z marginesu. Dziura w karcie uszkodziła jedno słowo w piątym wierszu (zapewne „всѣхъ”). W tekście rok 1874 i kościół parafialny w Kutkowcach.*
 
 > Скульскихъ ¶ Тысяча Восемсотъ Семдисятъ четвер того года Мца Іюля седмого дня въ Кут ковецкомъ Приходскомъ костелѣ окреще но дитя по имени Анна кс: Павломъ Вышынскимъ съ совершеніемъ в\[...\]хъ об рядовъ Таинства.–
 
-### 49.. Jan Tokarczuk
+### 49. Jan Tokarczuk
 
-miejscowość nieczytelna · ur. 1.07.1874, chrzest 8.07.1874 · [skan, str. 74](https://commons.wikimedia.org/w/index.php?curid=102646153&page=74) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1881/u74-49)
+bez miejscowości · ur. 1.07.1874, chrzest 8.07.1874 · [skan, str. 74](https://commons.wikimedia.org/w/index.php?curid=102646153&page=74) · [na stronie](https://freezer3.github.io/otwarte-metryki/#grodek-podolski-1881/u74-49)
 
 *Uwaga: Brak prawej strony wpisu (rodzice, chrzestni, miejsce urodzenia). Nazwisko tylko z marginesu. Dziura w karcie uszkodziła nazwę parafii w drugim wierszu (zapewne „Кутковецкомъ”). W tekście rok 1874.*
 
