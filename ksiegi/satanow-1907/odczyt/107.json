@@ -1,0 +1,105 @@
+{
+ "strony": [107, 108],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "256",
+   "str": [107, 108],
+   "margines": "Пѣмохова[?]",
+   "kolumny": ["", "131", "6", "7"],
+   "tekst": ["… седьмого …|Октября седьмого …|Анеля … Іоан|номъ Ладыго …", "… Юрин. вол. Ивана и|Марьянны изъ Цецвѣровъ[?] Пѣмо|ховъ[?]|… дочь|… аяся …|Октября шестого …|… Бубновкѣ …", "… Казиміръ|Коханскій съ Анною|Михаила Цецвѣра[?]|супругою", ""],
+   "data": "1907-10-06",
+   "data_aktu": "1907-10-07",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Piemoch", "", "", "", ""],
+    ["ojciec", "Jan", "Piemoch", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Piemoch", "Cecwier", "", "włościanka", ""],
+    ["chrzestny", "Kazimierz", "Kochański", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Cecwier", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Odczyt nazwisk Piemoch (Пѣмохъ) i Cecwier (Цецвѣръ) niepewny. Rodzice z gminy juryńskiej (Юрин. вол.)."
+  },
+  {
+   "typ": "U",
+   "nr": "257",
+   "str": [107, 108],
+   "margines": "Токарчукова",
+   "kolumny": ["", "132", "28", "7"],
+   "tekst": ["… седьмого …|Октября седьмого …|Михалина … Іоан|номъ Ладыго …", "… Городок. вол. Ивана и|Анны изъ Мазуровъ Токарчуковъ|… дочь|… аяся …|Октября двадцать восьмого …|… Скотыняны[?] …", "… Людвикъ|Ужакъ[?] съ Анною|Антона Кушнира|супругою", ""],
+   "data": "1907-09-28",
+   "data_aktu": "1907-10-07",
+   "miejsce": "Skotyniany",
+   "osoby": [
+    ["dziecko", "Michalina", "Tokarczuk", "", "", "", ""],
+    ["ojciec", "Jan", "Tokarczuk", "", "", "włościanin", ""],
+    ["matka", "Anna", "Tokarczuk", "Mazur", "", "włościanka", ""],
+    ["chrzestny", "Ludwik", "Użak", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Kusznir", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "W tekście data urodzenia 28 października, późniejsza niż chrzest 7 października; zapewne pomyłka zamiast 28 września i taką datę przyjęto. Nazwisko chrzestnego (Ужакъ) niepewne. Rodzice z gminy gródeckiej (Городок. вол.)."
+  },
+  {
+   "typ": "U",
+   "nr": "258",
+   "str": [107, 108],
+   "margines": "Муликова[?]",
+   "kolumny": ["", "133", "5", "8"],
+   "tekst": ["… седьмого …|Октября восьмого …|Елена … Іоан|номъ Ладыго …", "… Юрин. вол. Ивана и Роза|ліи изъ Рогальскихъ Муликовъ[?]|… дочь|… аяся …|Октября пятого …|… м. Сатановѣ …", "… Михаилъ|Грудзинскій съ|Маргаритою Рогаль|скою дѣвицею", ""],
+   "data": "1907-10-05",
+   "data_aktu": "1907-10-08",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Helena", "Mulik", "", "", "", ""],
+    ["ojciec", "Jan", "Mulik", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Mulik", "Rogalska", "", "włościanka", ""],
+    ["chrzestny", "Michał", "Grudziński", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Rogalska", "", "", "panna", ""]
+   ],
+   "uwagi": "Odczyt nazwiska Mulik niepewny, zwłaszcza na marginesie. Rodzice z gminy juryńskiej (Юрин. вол.)."
+  },
+  {
+   "typ": "U",
+   "nr": "259",
+   "str": [107, 108],
+   "margines": "Бартщакова[?]",
+   "kolumny": ["", "134", "8", "9"],
+   "tekst": ["… седьмого …|Октября девятого …|Розалія … Іоан|номъ Ладыго …", "… Юрин. вол. Ивана и Анто|нины изъ Бобеловъ[?] Бартощаковъ|… дочь|… аяся …|Октября восьмого …|… Ксенжовкѣ …", "… Фабіанъ|Голихарскій[?] съ Аполо|ніею Степана|Сабадаха[?] супругою", ""],
+   "data": "1907-10-08",
+   "data_aktu": "1907-10-09",
+   "miejsce": "Ksenżowka",
+   "osoby": [
+    ["dziecko", "Rozalia", "Bartoszczak", "", "", "", ""],
+    ["ojciec", "Jan", "Bartoszczak", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Bartoszczak", "Bobel", "", "włościanka", ""],
+    ["chrzestny", "Fabian", "Голихарскій → Golicharski", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Sabadach", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie wygląda na Бартщакова, w rubryce rodziców Бартощаковъ. Nazwiska Bobel, Golicharski i Sabadach niepewne. Rodzice z gminy juryńskiej (Юрин. вол.)."
+  },
+  {
+   "typ": "U",
+   "nr": "260",
+   "str": [107, 108],
+   "margines": "Кошалко[?]",
+   "kolumny": ["126", "", "6", "9"],
+   "tekst": ["… седьмого …|Октября девятого …|Бернардъ … Іоан|номъ Ладыго …", "… Кузьм. вол. Гонората[?]|Кошалковой безъ мужа прижитый|… сынъ|… ійся …|Октября шестого …|… Борщовкѣ …", "… Федоръ|Голоникъ[?] съ Анто|ниною Ивана|Кошалки супругою", ""],
+   "data": "1907-10-06",
+   "data_aktu": "1907-10-09",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bernard", "Koszałko", "", "", "", ""],
+    ["matka", "Honorata", "Koszałko", "", "", "włościanka", ""],
+    ["chrzestny", "Teodor", "Hołonik", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Koszałko", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Dziecko nieślubne (безъ мужа прижитый), ojca nie podano. Nazwisko chrzestnego (Голоникъ) niepewne; na marginesie nazwisko dziecka może brzmieć Кошелко, w rubryce matki Кошалковой. Plama na nazwie miesiąca urodzenia. Matka z gminy kuźmińskiej (Кузьм. вол.)."
+  }
+ ],
+ "inne": ""
+}

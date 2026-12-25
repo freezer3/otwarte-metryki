@@ -1,0 +1,106 @@
+{
+ "strony": [123, 124],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "296",
+   "str": [123, 124],
+   "margines": "Сохарскихъ.",
+   "kolumny": ["145", "", "19", "22"],
+   "tekst": ["… седьмого … | Ноября двадцать второго … | … | … | Николай … Іоан | номъ Ладыго … | …", "… Юрин. вол. Ивана и | Викторіи изъ Лисовико въ[?] Сохар | скихъ … сынъ | … ійся … | Ноября девятьнадцатого … | … Иванковцахъ … | …", "… | … Карлъ Сохар | скій съ Агнесою | Іосифа Сохар | скаго супругою"],
+   "data": "1907-11-19",
+   "data_aktu": "1907-11-22",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Socharski", "", "", "", ""],
+    ["ojciec", "Jan", "Socharski", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Wiktoria", "Socharska", "Lisowik [?]", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Karol", "Socharski", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Socharska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: zapis „Лисовико въ”, może Lisowik lub Lisowyk."
+  },
+  {
+   "typ": "U",
+   "nr": "297",
+   "str": [123, 124],
+   "margines": "Вуйтовъ.",
+   "kolumny": ["146", "", "18", "24"],
+   "tekst": ["… седьмого … | Ноября двадцать четвертого … | … | … | Иванъ … Іоан | номъ Ладыго … | …", "… Кузьм. вол. Іосифа и | Антонины изъ Кидовъ[?] Вуйтовъ | … сынъ | … ійся … | Ноября восемьнадцатого … | … Борщовкѣ. … | …", "… | … Власій | Зіомба съ Екате | риною Игнатія | Велички супругою."],
+   "data": "1907-11-18",
+   "data_aktu": "1907-11-24",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Jan", "Wujt", "", "", "", ""],
+    ["ojciec", "Józef", "Wujt", "", "", "włościanin", "gmina kuźmińska"],
+    ["matka", "Antonina", "Wujt", "Kid [?]", "", "włościanka", "gmina kuźmińska"],
+    ["chrzestny", "Błażej", "Ziomba", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Wieliczka", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: „Кидовъ” lub „Кадовъ”. Późniejszy dopisek niebieskim atramentem: „Видана спр. о рож. №748[?] 20 XII-67” (wydano zaświadczenie o urodzeniu). Pod datami urodzenia i chrztu dopiski ołówkiem, niepewne: „13/XII” i „13/XII”, z poprawioną cyfrą 7."
+  },
+  {
+   "typ": "U",
+   "nr": "298",
+   "str": [123, 124],
+   "margines": "Янцовскихъ.",
+   "kolumny": ["147", "", "18", "25"],
+   "tekst": ["… седьмого … | Ноября двадцать пятого … | … | … | Болеславъ … Іоан | номъ Ладыго … | …", "… Юрин. вол. Антона и | Анели изъ Кобылецкихъ[?] Янцовскихъ | … сынъ | … ійся … | Ноября восемьнадцатого … | … м. Сатановѣ. … | …", "… | … Мартинъ | Иваницкій съ Каро | линою Николая | Глоговяка супру | гою."],
+   "data": "1907-11-18",
+   "data_aktu": "1907-11-25",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Bolesław", "Jancowski", "", "", "", ""],
+    ["ojciec", "Antoni", "Jancowski", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Aniela", "Jancowska", "Kobylecka [?]", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Marcin", "Iwanicki", "", "", "włościanin", ""],
+    ["chrzestna", "Karolina", "Głogowiak", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: „Кобылецкихъ” lub „Кобалецкихъ”."
+  },
+  {
+   "typ": "U",
+   "nr": "299",
+   "str": [123, 124],
+   "margines": "Домбровскихъ.",
+   "kolumny": ["148", "", "19", "25"],
+   "tekst": ["… седьмого … | Ноября двадцать пятого … | … | … | Алоизій … Іоан | номъ Ладыго … | …", "… Кузьм. вол. Каетана | и Марьянны изъ Ястрембскихъ | Домбровскихъ … сынъ | … ійся … | Ноября девятьнадцатого … | … Турчинцахъ. … | …", "… | … Юліанъ | Вольскій съ Анною | Іосифа Вольскаго | супругою."],
+   "data": "1907-11-19",
+   "data_aktu": "1907-11-25",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Alojzy", "Dombrowski", "", "", "", ""],
+    ["ojciec", "Kajetan", "Dombrowski", "", "", "włościanin", "gmina kuźmińska"],
+    ["matka", "Marianna", "Dombrowska", "Jastrembska", "", "włościanka", "gmina kuźmińska"],
+    ["chrzestny", "Julian", "Wolski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Wolska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "300",
+   "str": [123, 124],
+   "margines": "Зимнихъ.",
+   "kolumny": ["", "152", "24", "25"],
+   "tekst": ["… седьмого … | Ноября двадцать пятого … | … | … | Маріанна … Іоан | номъ Ладыго … | …", "… Юрин. вол. Ивана и | Агнесы изъ Смолинскихъ Зимнихъ | … дочь | … аяся … | Ноября двадцать четвертого … | … Сатановкѣ … | …", "… | … Сименъ | Грабовскій | съ Анною Ивана | Зимнаго супругою."],
+   "data": "1907-11-24",
+   "data_aktu": "1907-11-25",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Marianna", "Zimna", "", "", "", ""],
+    ["ojciec", "Jan", "Zimny", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Agnieszka", "Zimna", "Smolińska", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Szymon", "Grabowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Zimna", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „выд. спр. о рожд. № 307[?] 15/IV[?] 66[?] г.” z nieczytelnym podpisem (wydano zaświadczenie o urodzeniu). Pod datami urodzenia i chrztu dopisano daty nowego stylu: „7/XII” i „8/XII”."
+  }
+ ],
+ "inne": ""
+}

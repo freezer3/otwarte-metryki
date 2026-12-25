@@ -1,0 +1,106 @@
+{
+ "strony": [89, 90],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "211",
+   "str": [89, 90],
+   "margines": "Крымскій",
+   "kolumny": ["104", "", "17", "19"],
+   "tekst": ["… седьмого … | Августа девят-надцатого … | … | … | Станиславъ … Іоан | номъ Ладыго … | …", "… Купин. вол. Ивана и | Анны изъ Козловскихъ Крымскихъ | … сынъ | … ійся … | Августа семьнадцатого … | … Войтовцахъ[?] … | …", "… | … Иванъ Кры | жановскій съ | Кадолиною[?] Станис | лава Найверта | супругою."],
+   "data": "1907-08-17",
+   "data_aktu": "1907-08-19",
+   "miejsce": "Wójtowce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Krymski", "", "", "", ""],
+    ["ojciec", "Jan", "Krymski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Anna", "Krymska", "Kozłowska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Jan", "Krzyżanowski", "", "", "włościanin", ""],
+    ["chrzestna", "Karolina", "Najwert", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Imię chrzestnej zapisane niewyraźnie, jakby „Кадолиною”; odczytane jako Karolina (niepewne). Nazwa wsi w końcówce niepewna. Nazwisko chrzestnego może brzmieć także Kryżanowski."
+  },
+  {
+   "typ": "U",
+   "nr": "212",
+   "str": [89, 90],
+   "margines": "Цецвѣра[?]",
+   "kolumny": ["105", "", "16", "19"],
+   "tekst": ["… седьмого … | Августа девят-надцатого … | … | … | Казиміръ … Іоан | номъ Ладыго … | …", "… Кр. Юрин. вол. Ивана | и Екатерины изъ Билецкихъ | Цецвѣровъ[?] … сынъ | … ійся … | Августа шестнадцатого … | … Бубновкѣ … | …", "… | … Андрей | Цецвѣра[?] съ Миха | линою Николая | Войталюка[?] супругою"],
+   "data": "1907-08-16",
+   "data_aktu": "1907-08-19",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Kazimierz", "Cecwira", "", "", "", ""],
+    ["ojciec", "Jan", "Cecwira", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Cecwira", "Bilecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Andrzej", "Cecwira", "", "", "włościanin", ""],
+    ["chrzestna", "Michalina", "Wojtaluk", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „29/VIII” (data urodzenia nowego stylu) oraz „Выдано спр. о рожд. №287 27/IV-67.” (wydano zaświadczenie o urodzeniu; miesiąc niepewny, IV lub V). Wpis i imię zaznaczone czerwoną kredką. Odczyt nazwiska Cecwira niepewny (może Cecwiera), podobnie Wojtaluk."
+  },
+  {
+   "typ": "U",
+   "nr": "213",
+   "str": [89, 90],
+   "margines": "Дрогорубова",
+   "kolumny": ["", "108", "19", "20"],
+   "tekst": ["… седьмого … | Августа двадцатого … | … | … | Анна … Іоан | номъ Ладыго … | …", "… Юрин. вол. Бенидикта и | Францишки изъ Козловскихъ Дрогору | бовъ … дочь | … аяся … | Августа девятьнадцатого … | … Ксенжовкѣ[?] … | …", "… | … Петръ Саба | дахъ[?] съ Александра[?] | Іосифа Лисовика[?] | супругою"],
+   "data": "1907-08-19",
+   "data_aktu": "1907-08-20",
+   "miejsce": "Ksenżówka",
+   "osoby": [
+    ["dziecko", "Anna", "Drogorub", "", "", "", ""],
+    ["ojciec", "Benedykt", "Drogorub", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Drogorub", "Kozłowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Sabadach", "", "", "włościanin", ""],
+    ["chrzestna", "Aleksandra", "Lisowik", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka może mieć też formę Drogorubow (margines: „Дрогорубова”). Niepewny odczyt nazwisk chrzestnych (Sabadach, Lisowik) i nazwy wsi (Ksenżówka)."
+  },
+  {
+   "typ": "U",
+   "nr": "214",
+   "str": [89, 90],
+   "margines": "Кубиновъ",
+   "kolumny": ["106", "", "22", "26"],
+   "tekst": ["… седьмого … | Августа двадцать шестого … | … | … | Бернардъ … Іоан | номъ Ладыго … | …", "… Кузьм. вол. Ивана и | Анели изъ Зеляковъ Кубиновъ | … сынъ | … ійся … | Августа двадцать второго … | … Борщовкѣ[?] … | …", "… | … Варфоломей | Зелякъ съ Антони | ною Антона | Греха[?] супругою"],
+   "data": "1907-08-22",
+   "data_aktu": "1907-08-26",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bernard", "Kubin", "", "", "", ""],
+    ["ojciec", "Jan", "Kubin", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Aniela", "Kubin", "Zelak", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Bartłomiej", "Zelak", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Grech", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko „Кубиновъ” może oznaczać Kubin albo Kubinow. Nazwisko chrzestnej (Grech lub Grecha, może Grela) i nazwa wsi niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "215",
+   "str": [89, 90],
+   "margines": "Новоселецкій",
+   "kolumny": ["107", "", "18", "26"],
+   "tekst": ["… седьмого … | Августа двадцать шестого … | … | … | Францъ … Іоан[?] | номъ Ладыго … | …", "… Юрин. вол. Іосифа и | Агнисы изъ Яблонскихъ Новоселец | кихъ … сынъ | … ійся … | Августа восемьнадцатого … | … Покровкѣ … | …", "… | … Иванъ | Паясь[?] съ Агне | сою Войтѣха | Душинскаго[?] суп | ругою"],
+   "data": "1907-08-18",
+   "data_aktu": "1907-08-26",
+   "miejsce": "Pokrówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Nowosielecki", "", "", "", ""],
+    ["ojciec", "Józef", "Nowosielecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Nowosielecka", "Jabłońska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Pajaś", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Duszyńska", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Imię księdza na stronie 89 zamazane. Nazwiska chrzestnych (Pajaś, Duszyńska) odczytane niepewnie."
+  }
+ ],
+ "inne": ""
+}

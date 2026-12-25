@@ -1,0 +1,106 @@
+{
+ "strony": [44, 45],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "101",
+   "str": [44, 45],
+   "margines": "Колодзѣйскій",
+   "kolumny": ["49", "-", "13", "15"],
+   "tekst": ["… седьмого …|апрѣля, пятнадцатаго …|…|…|Іосифъ … Іоан-|номъ Ладыго …|…", "… Юрин. вол. Игнатія и Роза-|ліи изъ Цвяковъ[?] Колодзейскихъ|… сынъ|…ійся …|апрѣля тринадцатого …|… Войтовинѣ[?] …|…", "…|… Мартинъ|Касита[?] съ Маріан-|ною Николая Адамъ-|чика[?] супругою"],
+   "data": "1907-04-13",
+   "data_aktu": "1907-04-15",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Józef", "Kołodziejski", "", "", "", ""],
+    ["ojciec", "Ignacy", "Kołodziejski", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Kołodziejska", "Cwiak", "", "włościanka", ""],
+    ["chrzestny", "Marcin", "Kasita", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Adamczyk", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Na marginesie Колодзѣйскій, w tekście Колодзейскихъ. Niepewny odczyt: nazwisko panieńskie matki (Цвяковъ), nazwiska chrzestnych (Касита, Адамъчика) i nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "102",
+   "str": [44, 45],
+   "margines": "Домбровская",
+   "kolumny": ["", "53", "12", "15"],
+   "tekst": ["… седьмого …|апрѣля, пятнадцатого …|…|…|Елена … Іоан-|номъ Ладыго …|…", "… Кузь. вол. Іосифа и Анны|изъ Косирацкихъ[?] Домбровскихъ|… дочь|…аяся …|апрѣля двѣнадцатого …|… Радковцѣ[?] …|…", "…|… Иванъ|Дрочій[?] съ Анною|Антона Небель-|скаго[?] супругою"],
+   "data": "1907-04-12",
+   "data_aktu": "1907-04-15",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Helena", "Dombrowska", "", "", "", ""],
+    ["ojciec", "Józef", "Dombrowski", "", "", "włościanin", ""],
+    ["matka", "Anna", "Dombrowska", "Kosiracka", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Droczij", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Niebielska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko panieńskie matki (Косирацкихъ), nazwiska chrzestnych (Дрочій, Небельскаго) i nazwa wsi (Радковцѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "103",
+   "str": [44, 45],
+   "margines": "Волянинъ",
+   "kolumny": ["", "54", "13", "15"],
+   "tekst": ["… седьмого …|апрѣля, пятнадцатого …|…|…|Юлія … Іоан-|номъ Ладыго …|…", "… Кузь. вол. Игнатія и Екате-|рины изъ Драловъ[?] Воляниновъ|… дочь|…аяся …|апрѣля тринадцатого …|… Бормовкѣ[?] …|…", "…|… Петръ|Волянинъ, съ|Маріанною Григорія|Кушара[?] супругою"],
+   "data": "1907-04-13",
+   "data_aktu": "1907-04-15",
+   "miejsce": "Bormówka",
+   "osoby": [
+    ["dziecko", "Julia", "Wolanin", "", "", "", ""],
+    ["ojciec", "Ignacy", "Wolanin", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Wolanin", "Dral", "", "włościanka", ""],
+    ["chrzestny", "Piotr", "Wolanin", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kuszar", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko panieńskie matki (Драловъ), nazwisko chrzestnej (Кушара) i nazwa wsi (Бормовкѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "104",
+   "str": [44, 45],
+   "margines": "Заводскій",
+   "kolumny": ["50", "-", "1", "17"],
+   "tekst": ["… седьмого …|апрѣля, семнадцатого …|…|…|Сигизмундъ … Іоан-|номъ Ладыго …|…", "(…) Австрійскихъ подданныхъ|Бронислава и Анны[?] изъ Каминскихъ[?] Заводскихъ|… сынъ|…ійся …|апрѣля перваго …|… Александровкѣ …|…", "…|… Людвикъ|Котецкій[?] съ Клементи-|ною Франциска Щеголь-|скаго[?] супругою"],
+   "data": "1907-04-01",
+   "data_aktu": "1907-04-17",
+   "miejsce": "Aleksandrówka",
+   "osoby": [
+    ["dziecko", "Zygmunt", "Zawodski", "", "", "", ""],
+    ["ojciec", "Bronisław", "Zawodski", "", "", "poddany austriacki", ""],
+    ["matka", "Anna", "Zawodska", "Kamińska", "", "poddana austriacka", ""],
+    ["chrzestny", "Ludwik", "Kotecki", "", "", "włościanin", ""],
+    ["chrzestna", "Klementyna", "Szczegolska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Drukowane słowo „Крестьянъ” ujęte ręcznie w nawias; rodzice są poddanymi austriackimi. Imię matki poprawiane lub przekreślone, odczyt niepewny. Niepewne także: nazwisko panieńskie matki (Каминскихъ) i nazwiska chrzestnych (Котецкій, Щегольскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "105",
+   "str": [44, 45],
+   "margines": "Домбровскій",
+   "kolumny": ["51", "-", "21", "18"],
+   "tekst": ["… седьмого …|апрѣля, восемнадцатого …|…|…|Антонъ … Іоан-|номъ Ладыго …|…", "… Кузь. вол. Ивана и Розаліи[?]|изъ Черниховскихъ[?] Домбровскихъ|… сынъ|…ійся …|[...]рѣля[?] двадцать перваго …|… Турчинцахъ …|…", "…|… Доминикъ|Зомба[?] съ Маріан-|ною Григорія Носио-|сы[?] супругою"],
+   "data": "",
+   "data_aktu": "1907-04-18",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Antoni", "Dombrowski", "", "", "", ""],
+    ["ojciec", "Jan", "Dombrowski", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Dombrowska", "Czernichowska", "", "włościanka", ""],
+    ["chrzestny", "Dominik", "Zomba", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Nosiosa", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Sprzeczność dat w księdze: urodzenie 21, chrzest 18 kwietnia; nazwa miesiąca urodzenia zamazana (być może kwiecień, być może błąd zamiast marca), dlatego datę urodzenia pozostawiono pustą. Niepewny odczyt: imię matki (Розаліи), jej nazwisko panieńskie (Черниховскихъ) i nazwiska chrzestnych (Зомба, Носиосы)."
+  }
+ ],
+ "inne": ""
+}

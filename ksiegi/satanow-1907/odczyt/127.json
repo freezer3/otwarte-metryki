@@ -1,0 +1,106 @@
+{
+ "strony": [127, 128],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "306",
+   "str": [127, 128],
+   "margines": "Старуховъ.",
+   "kolumny": ["", "156", "26", "2"],
+   "tekst": ["… седьмого … | Декабря второго … | … | … | Анеля … Іоан | номъ Ладыго … | …", "… Кузьм. вол. Франца и | Анны изъ Греховъ Старуховъ. | … дочь | …аяся … | Ноября двадцать шестого … | … Радковицы[?] … | …", "… | … Власій | Дрогій[?] съ Анною | Іосифа Домбров | скаго супругою"],
+   "data": "1907-11-26",
+   "data_aktu": "1907-12-02",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Aniela", "Staruch", "", "", "", ""],
+    ["ojciec", "Franciszek", "Staruch", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Staruch", "Grech", "", "włościanka", ""],
+    ["chrzestny", "Błażej", "Drogi", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Dąbrowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska chrzestnego (Дрогій) oraz końcówki nazwy wsi (Радковицы?)."
+  },
+  {
+   "typ": "U",
+   "nr": "307",
+   "str": [127, 128],
+   "margines": "Ястрембскихъ.",
+   "kolumny": ["", "157", "1", "5"],
+   "tekst": ["… седьмого … | Декабря пятого … | … | … | Вероника … Іоан | номъ Ладыго … | …", "… Кузьм. вол. Михаила и | Регины изъ Комосовъ[?] Ястрембскихъ | … дочь | …аяся … | Декабря первого … | … Турчинцахъ … | …", "… | … Павелъ | Скрыпникъ съ | Тересою Ивана | Скрыпника суп | ругою."],
+   "data": "1907-12-01",
+   "data_aktu": "1907-12-05",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Weronika", "Jastrzębska", "", "", "", ""],
+    ["ojciec", "Michał", "Jastrzębski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Regina", "Jastrzębska", "Komos", "", "włościanka", ""],
+    ["chrzestny", "Paweł", "Skrypnik", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Skrypnik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Комосовъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "308",
+   "str": [127, 128],
+   "margines": "Высочинскихъ.",
+   "kolumny": ["151", "", "7", "9"],
+   "tekst": ["… седьмого … | Декабря девятого … | … | … | Иванъ … Іоан | номъ Ладыго … | …", "… Юрин. вол. Феликса и | Анны изъ Дахновскихъ[?] Высочин | скихъ | … сынъ | …ійся … | Декабря седьмого … | … м. Сатановѣ … | …", "… | … Петръ | Сохацкій съ Анелею | Іосифа Сохацкаго | супругою."],
+   "data": "1907-12-07",
+   "data_aktu": "1907-12-09",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Jan", "Wysoczyński", "", "", "", ""],
+    ["ojciec", "Feliks", "Wysoczyński", "", "", "włościanin", "gmina Jurynce"],
+    ["matka", "Anna", "Wysoczyńska", "Dachnowska", "", "włościanka", ""],
+    ["chrzestny", "Piotr", "Sochacki", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Sochacka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Дахновскихъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "309",
+   "str": [127, 128],
+   "margines": "Слѣдзіовскихъ",
+   "kolumny": ["152", "", "8", "9"],
+   "tekst": ["… седьмого … | Декабря девятого … | … | … | Петръ … Іоан | номъ Ладыго … | …", "… Юрин. вол. Михаила и | Марьянны Слѣдзіовскихъ. | … сынъ. | …ійся … | Декабря восьмого … | … Иванковцахъ … | …", "… | … Павелъ | Дышкантъ[?] съ | Антониною Павла | Сохарскаго[?] супругою"],
+   "data": "1907-12-08",
+   "data_aktu": "1907-12-09",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Piotr", "Śledziowski", "", "", "", ""],
+    ["ojciec", "Michał", "Śledziowski", "", "", "włościanin", "gmina Jurynce"],
+    ["matka", "Marianna", "Śledziowska", "", "", "włościanka", ""],
+    ["chrzestny", "Paweł", "Dyszkant", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Socharska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwiska panieńskiego matki nie podano. Niepewne odczytanie nazwisk chrzestnych (Дышкантъ, Сохарскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "310",
+   "str": [127, 128],
+   "margines": "Повонскихъ",
+   "kolumny": ["153", "", "5", "7"],
+   "tekst": ["… седьмого … | Декабря седьмого … | … | … | Станиславъ … Іоан | номъ Ладыго … | …", "… Кузьм. вол. Матеуша и | Варвары изъ Трачевскихъ[?] | Повонскихъ. | … сынъ | …ійся … | Декабря пятого … | … Борщовкѣ[?]. … | …", "… | … Иванъ | Величко съ Марь | янною Власія | Басса[?] супругою"],
+   "data": "1907-12-05",
+   "data_aktu": "1907-12-07",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Powoński", "", "", "", ""],
+    ["ojciec", "Mateusz", "Powoński", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Barbara", "Powońska", "Traczewska", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Wieliczko", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Bass", "", "", "żona Błażeja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Трачевскихъ), nazwiska chrzestnej (Басса) i nazwy miejscowości (Борщовкѣ). Plamy na karcie, częściowo zakryte imię księdza."
+  }
+ ],
+ "inne": ""
+}

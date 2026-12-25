@@ -1,0 +1,106 @@
+{
+ "strony": [85, 86],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "201",
+   "str": [85, 86],
+   "margines": "Зызякъ",
+   "kolumny": ["98", "", "7", "12"],
+   "tekst": ["… седьмого …|Августа двѣнадцатого …|…|…|Брониславъ … Іоан|номъ Ладыго …|…", "… Юрин. вол. Ивана и|Агнеси изъ Слободзяновъ Зызяковъ|… сынъ|… ійся …|Августа седьмого …|… Войтовинѣ …|…", "…|… Марцинъ|Калита съ Анною|Николая Середы|супругою"],
+   "data": "1907-08-07",
+   "data_aktu": "1907-08-12",
+   "miejsce": "Wójtowina",
+   "osoby": [
+    ["dziecko", "Bronisław", "Zyziak", "", "", "", ""],
+    ["ojciec", "Jan", "Zyziak", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Agnieszka", "Zyziak", "Słobodzian", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Marcin", "Kalita", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Sereda", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwa gminy w skrócie „Юрин. вол.”, rozwinięcie domyślne."
+  },
+  {
+   "typ": "U",
+   "nr": "202",
+   "str": [85, 86],
+   "margines": "Войцѣховскій[?]",
+   "kolumny": ["99", "", "11", "12"],
+   "tekst": ["… седьмого …|Августа двѣнадцатого …|…|…|Петръ … Іоан|номъ Ладыго …|…", "… Юрин. вол. Казиміра|и Анны изъ Дахновскихъ[?] Войцѣхов[?]|скихъ … сынъ|… ійся …|Августа одинадцатого …|… Войтовинѣ …|…", "…|… Иванъ Ново|селецкій съ Агнесою|Николая Пѣтака[?]|супругою"],
+   "data": "1907-08-11",
+   "data_aktu": "1907-08-12",
+   "miejsce": "Wójtowina",
+   "osoby": [
+    ["dziecko", "Piotr", "Wojciechowski", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Wojciechowski", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Anna", "Wojciechowska", "Dachnowska", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Jan", "Nowosielecki", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Pietak", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: litera po „Войц” w nazwisku dziecka (na marginesie i u rodziców), nazwisko panieńskie matki (Дахновскихъ) oraz nazwisko chrzestnej (Пѣтака, może Пятака lub Птака)."
+  },
+  {
+   "typ": "U",
+   "nr": "203",
+   "str": [85, 86],
+   "margines": "Грехъ",
+   "kolumny": ["100", "", "7", "12"],
+   "tekst": ["… седьмого …|Августа двѣнадцатого …|…|…|Брониславъ … Іоан|номъ Ладыго …|…", "… Кузьм. вол. Михаила и|Маріи изъ Рудницкихъ Греховъ|… сынъ|… ійся …|Августа седьмого …|… Радковцы[?] …|…", "…|… Антонъ|Кошалко съ Анелею|Ивана Греха|супругою."],
+   "data": "1907-08-07",
+   "data_aktu": "1907-08-12",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Grech", "", "", "", ""],
+    ["ojciec", "Michał", "Grech", "", "", "włościanin", "gmina kuźmińska"],
+    ["matka", "Maria", "Grech", "Rudnicka", "", "włościanka", "gmina kuźmińska"],
+    ["chrzestny", "Antoni", "Koszałko", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Grech", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwa gminy w skrócie „Кузьм. вол.”, rozwinięcie domyślne. Końcówka nazwy wsi niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "204",
+   "str": [85, 86],
+   "margines": "Гольникъ",
+   "kolumny": ["101", "", "11", "12"],
+   "tekst": ["… седьмого …|Августа двѣнадцатого …|…|…|Адольфъ … Іоан|номъ Ладыго …|…", "… Кузьм. вол. Антона и|Анны изъ Надкерничныхъ Голь|никовъ … сынъ|… ійся …|Августа одинадцатого …|… Борщовкѣ …|…", "…|… Карлъ Сикъ[?]|съ Анною Кази|міра Кошалки|супругою"],
+   "data": "1907-08-11",
+   "data_aktu": "1907-08-12",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Adolf", "Golnik", "", "", "", ""],
+    ["ojciec", "Antoni", "Golnik", "", "", "włościanin", "gmina kuźmińska"],
+    ["matka", "Anna", "Golnik", "Nadkierniczna", "", "włościanka", "gmina kuźmińska"],
+    ["chrzestny", "Karol", "Sik", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Koszałko", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem w poprzek kolumn: „Выдано: Спр. о рожд. N 134[?] 23/I-1968г.” (wydano zaświadczenie o urodzeniu); numer częściowo nakłada się na cyfry kolumny. Nazwisko na marginesie podkreślone tym samym atramentem. Nazwisko chrzestnego niepewne (Сикъ, może Синкъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "205",
+   "str": [85, 86],
+   "margines": "Лисовикъ",
+   "kolumny": ["", "104", "13", "14"],
+   "tekst": ["… седьмого …|Августа четырнадцатого …|…|…|Маріанна … Іоан|номъ Ладыго …|…", "… Юрин. вол. Ивана|и Марьяны изъ Лисовиковъ|Карасевъ[?] … дочь|… аяся …|Августа тринадцатого …|… Ксендзовкѣ[?] …|…", "…|… Госпаръ|Радзивидло съ Ан|ною Госпара Лисо|вика супругою."],
+   "data": "1907-08-13",
+   "data_aktu": "1907-08-14",
+   "miejsce": "Ksiendzówka",
+   "osoby": [
+    ["dziecko", "Marianna", "Karaś", "", "", "", ""],
+    ["ojciec", "Jan", "Karaś", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Marianna", "Karaś", "Lisowik", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Kasper", "Radziwidło", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Lisowik", "", "", "żona Kaspra", ""]
+   ],
+   "uwagi": "Rozbieżność nazwisk: na marginesie Лисовикъ, a w kolumnie rodziców „изъ Лисовиковъ Карасевъ”, czyli Lisowik to nazwisko panieńskie matki, a nazwisko rodziny brzmi Karaś (dopisane nad wierszem, odczyt niepewny). Na marginesie wpisano zapewne omyłkowo nazwisko matki. Nazwa wsi niepewna."
+  }
+ ],
+ "inne": ""
+}

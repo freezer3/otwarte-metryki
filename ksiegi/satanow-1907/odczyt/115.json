@@ -1,0 +1,105 @@
+{
+ "strony": [115, 116],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "276",
+   "str": [115, 116],
+   "margines": "Францовская[?]",
+   "kolumny": ["", "143", "31", "1"],
+   "tekst": ["… седьмого … | Ноября первого … | Анна … Іоан | номъ Ладыго …", "… Юрин. вол. Франциска | изъ Олещуковъ Франзовскихъ[?] | … /безъ мужа прижита | дочь … аяся … | Октября тридцать первого … | … Бубновкѣ …", "… Карлъ Пѣ[?] | люхъ[?] съ Анною | Михаила Павен | скаго супругою"],
+   "data": "1907-10-31",
+   "data_aktu": "1907-11-01",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Anna", "Franzowska", "", "", "", ""],
+    ["matka", "Franciszka", "Franzowska", "Oleszczuk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Karol", "Pieluch", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Paweńska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Dziecko nieślubne: dopisek „безъ мужа прижита дочь”, ojca nie podano. Nazwisko na marginesie wygląda na „Францовская”, w kolumnie rodziców na „Франзовскихъ”; odczyt litery ц/з niepewny. Nazwisko chrzestnego (Пѣлюхъ) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "277",
+   "str": [115, 116],
+   "margines": "Мирчевская[?]",
+   "kolumny": ["", "144", "31", "5"],
+   "tekst": ["… седьмого … | Ноября пятого … | Каролина … Іоан | номъ Ладыго …", "… Юрин. вол. Лаврентія | и Анели изъ Цклицинскихъ[?] Марчев | скихъ … дочь | … аяся … | Октября тридцать первого … | … м. Сатановѣ …", "… Иванъ Мар | чевскій съ Розаліей | Мартина Груд- | зинскаго супругою"],
+   "data": "1907-10-31",
+   "data_aktu": "1907-11-05",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Karolina", "Marczewska", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Marczewski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Aniela", "Marczewska", "Cklicińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Marczewski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Grudzińska", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie wygląda na „Мирчевская”, w kolumnie rodziców i u chrzestnego „Марчевскій”. Nazwisko panieńskie matki (Цклицинскихъ) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "278",
+   "str": [115, 116],
+   "margines": "Копачъ",
+   "kolumny": ["134", "", "6", "7"],
+   "tekst": ["… седьмого … | Ноября седьмого … | Петръ … Іоан | номъ Ладыго …", "… Юрин. вол. Викентія | и Антонины изъ Додачовъ[?] Копа | човъ … сынъ | … ійся … | Ноября шестого … | … Войтовцѣ[?] …", "… Мартинъ | Сицинскій[?] съ Роза | лією Ивана Яблон | скаго супругою"],
+   "data": "1907-11-06",
+   "data_aktu": "1907-11-07",
+   "miejsce": "Wójtowce",
+   "osoby": [
+    ["dziecko", "Piotr", "Kopacz", "", "", "", ""],
+    ["ojciec", "Wincenty", "Kopacz", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Kopacz", "Dodacz", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marcin", "Siciński", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Jabłońska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Додачовъ), nazwiska chrzestnego (Сицинскій) i końcówki nazwy miejscowości (Войтовцѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "279",
+   "str": [115, 116],
+   "margines": "Новакъ",
+   "kolumny": ["", "145", "6", "8"],
+   "tekst": ["… седьмого … | Ноября восьмого … | Анеля … Іоан | номъ Ладыго …", "… Юрин. вол. Ивана и | Марьянны изъ Себестіанскихъ | Новаковъ … дочь | … аяся … | Ноября шестого … | … Сатановкѣ …", "… Варфоломей | Себестіанскій съ | Анною Іосифа | Копача супругою"],
+   "data": "1907-11-06",
+   "data_aktu": "1907-11-08",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Nowak", "", "", "", ""],
+    ["ojciec", "Jan", "Nowak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Nowak", "Sebestiańska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Bartłomiej", "Sebestiański", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Kopacz", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "280",
+   "str": [115, 116],
+   "margines": "Летвицкій",
+   "kolumny": ["135", "", "6", "10"],
+   "tekst": ["… седьмого … | Ноября десятого … | Іосифъ … Іоан | номъ Ладыго …", "… Юрин. вол. Мартина и | Анели изъ Нагабовъ[?] Летвицкихъ | … сынъ | … ійся … | Ноября шестого … | … Княжовкѣ[?] …", "… Петръ | Душинскій съ Агнѣ | сою Себастіяна[?] | Мазуркевича суп | ругою"],
+   "data": "1907-11-06",
+   "data_aktu": "1907-11-10",
+   "miejsce": "Kniażówka",
+   "osoby": [
+    ["dziecko", "Józef", "Letwicki", "", "", "", ""],
+    ["ojciec", "Marcin", "Letwicki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Aniela", "Letwicka", "Nagaba", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Duszyński", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Mazurkiewicz", "", "", "żona Sebastiana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Нагабовъ) i nazwy miejscowości (Княжовкѣ). Atrament miejscami rozmazany (imię księdza, miesiąc urodzenia)."
+  }
+ ],
+ "inne": ""
+}

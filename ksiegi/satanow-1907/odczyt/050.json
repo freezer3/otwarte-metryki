@@ -1,0 +1,106 @@
+{
+ "strony": [50, 51],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "116",
+   "str": [50, 51],
+   "margines": "Юлова",
+   "kolumny": ["", "60", "1", "24"],
+   "tekst": ["… седьмого …|апрѣля, двадцать четвертаго …|…|…|Юлія … Іоан-|номъ Ладыго …|…", "… Кузь. вол. Викентія и Маріи|изъ Комосовъ[?] Юловъ|… дочь|родившаяся …|апрѣля перваго …|въ с. Пудчинцахъ[?] …|…", "…|… Павелъ|Землякъ[?] съ Ан-|ною Феликса Ко-[?]|мосы[?] супругою", ""],
+   "data": "1907-04-01",
+   "data_aktu": "1907-04-24",
+   "miejsce": "Pudczyńce [?]",
+   "osoby": [
+    ["dziecko", "Julia", "Jul", "", "", "", ""],
+    ["ojciec", "Wincenty", "Jul", "", "", "włościanin", ""],
+    ["matka", "Maria", "Jul", "Komos [?]", "", "włościanka", ""],
+    ["chrzestny", "Paweł", "Ziemlak [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Komosa [?]", "", "", "żona Feliksa", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „Выд. спр. о рожд. № 597 [?] 24/XI 66 г. [?]”; pod datami przeliczenie na nowy styl: 14/IV i 8/V [tak w księdze]. Imię dziecka podkreślone na czerwono. Niepewny odczyt nazwiska panieńskiego matki, nazwisk chrzestnych i nazwy wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "117",
+   "str": [50, 51],
+   "margines": "Бортощакъ[?]",
+   "kolumny": ["57", "", "25", "26"],
+   "tekst": ["… седьмого …|апрѣля, двадцать, шестого …|…|…|Мартинъ … Іоан-|номъ Ладыго …|…", "… Юрин. вол. Ивана и Юзефы|изъ Сабадашовъ[?] Бартощаковъ|… сынъ|родившійся …|апрѣля двадцать пятого …|въ с. Ксенясовкѣ[?] …|…", "…|… Викентія[?]|Дрогрубъ[?] съ Маріею|Петра Мазур-|кевича[?] супругою", ""],
+   "data": "1907-04-25",
+   "data_aktu": "1907-04-26",
+   "miejsce": "Kseniasówka [?]",
+   "osoby": [
+    ["dziecko", "Marcin", "Bartoszczak", "", "", "", ""],
+    ["ojciec", "Jan", "Bartoszczak", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Bartoszczak", "Sabadasz [?]", "", "włościanka", ""],
+    ["chrzestny", "Wincenty", "Drogrub [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Mazurkiewicz [?]", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie: „Бортощакъ” [?], w kolumnie rodziców: „Бартощаковъ”. Niepewny odczyt nazwiska panieńskiego matki, nazwisk chrzestnych i nazwy wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "118",
+   "str": [50, 51],
+   "margines": "Войцѣховскій",
+   "kolumny": ["58", "", "25", "26"],
+   "tekst": ["… седьмого …|апрѣля, двадцать шестого …|…|…|Іосифъ … Іоан-|номъ Ладыго …|…", "… Юрин. вол. Іосифа и Анеліи[?]|изъ Мазуркевичовъ[?] Войцѣховскихъ|… сынъ|родившійся …|апрѣля двадцать пятого …|въ с. Покровкѣ[?] …|…", "…|… Каетанъ|Войцѣховскій съ Ан-|ною Петра Мац-|кевича[?] супругою", ""],
+   "data": "1907-04-25",
+   "data_aktu": "1907-04-26",
+   "miejsce": "Pokrówka [?]",
+   "osoby": [
+    ["dziecko", "Józef", "Wojciechowski", "", "", "", ""],
+    ["ojciec", "Józef", "Wojciechowski", "", "", "włościanin", ""],
+    ["matka", "Aniela [?]", "Wojciechowska", "Mazurkiewicz [?]", "", "włościanka", ""],
+    ["chrzestny", "Kajetan", "Wojciechowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Mackiewicz [?]", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewny odczyt imienia i nazwiska panieńskiego matki, nazwiska chrzestnej i nazwy wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "119",
+   "str": [50, 51],
+   "margines": "Басъ",
+   "kolumny": ["59", "", "25", "29"],
+   "tekst": ["… седьмого …|апрѣля, двадцать девятого …|…|…|Маркъ[?] … Іоан-|номъ Ладыго …|…", "… Кузь.[?] вол. Степана и Агнесы|изъ Старуховъ[?] Басовъ|… сынъ|родившійся …|апрѣля двадцать пятого …|въ с. Борщовкѣ[?] …|…", "…|… Петръ|Старухъ[?] съ Ро-|заліею Войтѣха|Волянина[?] супругою", ""],
+   "data": "1907-04-25",
+   "data_aktu": "1907-04-29",
+   "miejsce": "Borszczówka [?]",
+   "osoby": [
+    ["dziecko", "Marek [?]", "Bas", "", "", "", ""],
+    ["ojciec", "Szczepan", "Bas", "", "", "włościanin", ""],
+    ["matka", "Agnieszka", "Bas", "Staruch [?]", "", "włościanka", ""],
+    ["chrzestny", "Piotr", "Staruch [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Wolanin [?]", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Niepewny odczyt imienia dziecka, nazwiska panieńskiego matki, nazwisk chrzestnych i nazwy wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "120",
+   "str": [50, 51],
+   "margines": "Рояскъ[?]",
+   "kolumny": ["60", "", "28", "29"],
+   "tekst": ["… седьмого …|апрѣля, двадцать девятого …|…|…|Францискъ … Іоан-|номъ Ладыго …|…", "… Юрин. вол. Михаила и Магда-|лины изъ Жуковскихъ[?] Роясковъ[?]|… сынъ|родившійся …|апрѣля двадцать восьмого …|въ с. Сатановкѣ[?] …|…", "…|… Петръ|Костюкъ[?] съ Еленою|Антона Жуков-|скаго[?] супругою", ""],
+   "data": "1907-04-28",
+   "data_aktu": "1907-04-29",
+   "miejsce": "Satanówka [?]",
+   "osoby": [
+    ["dziecko", "Franciszek", "Rojask [?]", "", "", "", ""],
+    ["ojciec", "Michał", "Rojask [?]", "", "", "włościanin", ""],
+    ["matka", "Magdalena", "Rojask [?]", "Żukowska [?]", "", "włościanka", ""],
+    ["chrzestny", "Piotr", "Kostiuk [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Żukowska [?]", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (możliwe też „Рожскъ” lub podobne), nazwiska panieńskiego matki, nazwisk chrzestnych i nazwy wsi. Plama przy imieniu księdza."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [61, 62],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "141",
+   "str": [61, 62],
+   "margines": "Мазурова",
+   "kolumny": ["", "68", "29", "30"],
+   "tekst": ["… седьмого … | мая, тридцатого … | … | … | Елена … Іоан- | номъ Ладыго … | …", "… Курм. вол.[?] Войтѣха и Доминики[?] | изъ Венгровъ Мазуровъ | … дочь | …аяся … | мая двадцать девятого … | … Турчинцахъ … | …", "… | … Іосифъ | Мазуръ съ Гонора- | тою Каетана Ястре- | мбскаго супругою"],
+   "data": "1907-05-29",
+   "data_aktu": "1907-05-30",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Helena", "Mazur", "", "", "", ""],
+    ["ojciec", "Wojciech", "Mazur", "", "", "włościanin", ""],
+    ["matka", "Dominika", "Mazur", "Wengr", "", "włościanka", ""],
+    ["chrzestny", "Józef", "Mazur", "", "", "włościanin", ""],
+    ["chrzestna", "Honorata", "Jastrzembska", "", "", "żona Kajetana", ""]
+   ],
+   "uwagi": "Nazwa gminy (wołosti) przy rodzicach skrócona, odczyt niepewny. Imię matki (Dominika) odczytane z pewną wątpliwością. Nazwisko panieńskie matki w zapisie: „изъ Венгровъ”."
+  },
+  {
+   "typ": "U",
+   "nr": "142",
+   "str": [61, 62],
+   "margines": "Новакова",
+   "kolumny": ["", "69", "27", "30"],
+   "tekst": ["… седьмого … | мая, тридцатого … | … | … | Ана … Іоан- | номъ Ладыго … | …", "… Юрин. вол. Ивана и Франциски | изъ Гемхарскихъ[?] Новаковъ | … дочь | …аяся … | мая двадцать седьмого … | … Сатановкѣ … | …", "… | … Іосифъ | Смоленскій[?] съ Маріан- | ною Николая Но- | вака супругою"],
+   "data": "1907-05-27",
+   "data_aktu": "1907-05-30",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Anna", "Nowak", "", "", "", ""],
+    ["ojciec", "Jan", "Nowak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Nowak", "Gemcharska[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Smoleński[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Nowak", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: „Гемхарскихъ” (możliwe też „Гешхарскихъ” lub podobne). Nazwisko chrzestnego niepewne: „Смоленскій” lub „Смолинскій”. Imię dziecka zapisane „Ана”."
+  },
+  {
+   "typ": "U",
+   "nr": "143",
+   "str": [61, 62],
+   "margines": "Пѣмюхъ[?]",
+   "kolumny": ["", "70", "1", "3"],
+   "tekst": ["… седьмого … | іюня, третьяго … | … | … | Анеля … Іоан- | номъ Ладыго … | …", "… Юрин. вол. Викентія и Роза- | ліи изъ Пѣмюховъ[?] Пѣмюховъ[?] | … дочь | …аяся … | іюня перваго … | … Бубновкѣ … | …", "… | … Войтѣхъ | Войталюкъ[?] съ Ан- | ною Петра Пе- | люха[?] супругою"],
+   "data": "1907-06-01",
+   "data_aktu": "1907-06-03",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Piemiuch[?]", "", "", "", ""],
+    ["ojciec", "Wincenty", "Piemiuch[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Piemiuch[?]", "Piemiuch[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wojciech", "Wojtaluk[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Pieluch[?]", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: „Пѣмюхъ” lub „Пѣлюхъ” (Pieluch), na marginesie końcówka niewyraźna; u chrzestnej zapis przez „е”: „Пелюха” lub „Пемюха”. Nazwisko panieńskie matki wygląda tak samo jak nazwisko ojca. Imię chrzestnej (Anna) odczytane z wątpliwością. Późniejsze dopiski niebieskim atramentem z pieczęcią, przekreślone: „Выдано свид. о рожд. № 237 22/III 66 г.” oraz „Выписано ошибочно. Зав. […]” z podpisem (odczyt częściowo niepewny). Imię dziecka podkreślone na czerwono."
+  },
+  {
+   "typ": "U",
+   "nr": "144",
+   "str": [61, 62],
+   "margines": "Мусѣкова[?]",
+   "kolumny": ["", "71", "6", "7"],
+   "tekst": ["… седьмого … | іюня, седьмого … | … | … | Антонина … Іоан- | номъ Ладыго … | …", "… Юрин. вол. Тимоѳея[?] и Маріан- | ны изъ Каспитовъ[?] Мусѣковъ[?] | … дочь | …аяся … | іюня шестого … | … Войтовцахъ[?] … | …", "… | … Власій | Каспита[?] съ Ядви- | гою Іосифа Дунай- | скаго[?] супругою"],
+   "data": "1907-06-06",
+   "data_aktu": "1907-06-07",
+   "miejsce": "Wójtowce[?]",
+   "osoby": [
+    ["dziecko", "Antonina", "Musiek[?]", "", "", "", ""],
+    ["ojciec", "Tymoteusz[?]", "Musiek[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Musiek[?]", "Kaspit[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Błażej", "Kaspit[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Jadwiga", "Dunajska[?]", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: „Мусѣкова”, „Мусикова” lub „Мумикова”. Niepewne także: imię ojca, nazwisko panieńskie matki (to samo co chrzestnego; możliwe „Касиптъ”, „Каспитъ”), nazwisko chrzestnej oraz nazwa wsi. Późniejsze dopiski niebieskim atramentem: „Выдано свид. о рожд. № 276 27/IV-87[?]” oraz daty według nowego stylu pod datami urodzenia i chrztu: 19/VI, 20/VI."
+  },
+  {
+   "typ": "U",
+   "nr": "145",
+   "str": [61, 62],
+   "margines": "Новоселецкій",
+   "kolumny": ["74", "", "9", "10"],
+   "tekst": ["… седьмого … | іюня, десятого … | … | … | Антонъ … Іоан- | номъ Ладыго … | …", "… Юрин. вол. Франца и Франциски | изъ Дызяковъ[?] Новоселецкихъ | … сынъ | …ійся … | іюня девятого … | … Войтовцахъ[?] … | …", "… | … Петръ | Новоселецкій съ Маріан- | ною Якова Копа- | ча[?] супругою"],
+   "data": "1907-06-09",
+   "data_aktu": "1907-06-10",
+   "miejsce": "Wójtowce[?]",
+   "osoby": [
+    ["dziecko", "Antoni", "Nowosielecki", "", "", "", ""],
+    ["ojciec", "Franciszek", "Nowosielecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Nowosielecka", "Dyziak[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Nowosielecki", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kopacz[?]", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: „Дызяковъ” lub „Рызяковъ”. Nazwisko chrzestnej niepewne: „Копача” lub „Конача”. Nazwa wsi odczytana z wątpliwością."
+  }
+ ],
+ "inne": ""
+}

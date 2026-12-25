@@ -1,0 +1,106 @@
+{
+ "strony": [52, 53],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "121",
+   "str": [52, 53],
+   "margines": "Ястрембская",
+   "kolumny": ["", "61", "3", "6"],
+   "tekst": ["… седьмого … | мая, шестого … | … | … | Маріанна … Іоан- | номъ Ладыго … | …", "… Юрин. вол. Іосифа и Миласи-[?] | ны[?] изъ Лещуковъ[?] Ястрембскихъ | … дочь | … аяся … | мая третьяго … | … Куровцѣ[?] … | …", "… | … Веласій[?] | Пенцакъ[?] съ Анною | Ивана Маргу-[?] | та[?] супругою"],
+   "data": "1907-05-03",
+   "data_aktu": "1907-05-06",
+   "miejsce": "Kurówka[?]",
+   "osoby": [
+    ["dziecko", "Marianna", "Jastrzembska", "", "", "", ""],
+    ["ojciec", "Józef", "Jastrzembski", "", "", "włościanin", ""],
+    ["matka", "Melania[?]", "Jastrzembska", "Leszczuk[?]", "", "włościanka", ""],
+    ["chrzestny", "Błażej[?]", "Pencak[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Marguta[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imię matki (Миласина?), jej nazwisko panieńskie, imię i nazwisko chrzestnego, nazwisko chrzestnej oraz nazwa wsi (Куровцѣ/Куровкѣ?)."
+  },
+  {
+   "typ": "U",
+   "nr": "122",
+   "str": [52, 53],
+   "margines": "Винярскій",
+   "kolumny": ["61", "", "1", "6"],
+   "tekst": ["… седьмого … | мая, шестого … | … | … | Іосифъ … Іоан | номъ Ладыго … | …", "… Кузь. вол. Антона и Анны | изъ Вишневицкихъ[?] Винярскихъ | … сынъ | … ійся … | мая перваго … | … Мурчинцахъ[?] … | …", "… | … Іосифъ | Сѣницкій[?] съ Пела-[?] | гіею[?] Іосифа Ля-[?] | ментовскаго[?] супругою"],
+   "data": "1907-05-01",
+   "data_aktu": "1907-05-06",
+   "miejsce": "Murczyńce[?]",
+   "osoby": [
+    ["dziecko", "Józef", "Winiarski", "", "", "", ""],
+    ["ojciec", "Antoni", "Winiarski", "", "", "włościanin", ""],
+    ["matka", "Anna", "Winiarska", "Wiśniewicka[?]", "", "włościanka", ""],
+    ["chrzestny", "Józef", "Sienicki[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Pelagia[?]", "Lamentowska[?]", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki, nazwiska chrzestnych, imię chrzestnej i nazwa wsi (Мурчинцахъ/Турчинцахъ?)."
+  },
+  {
+   "typ": "U",
+   "nr": "123",
+   "str": [52, 53],
+   "margines": "Шевцова",
+   "kolumny": ["", "62", "1", "6"],
+   "tekst": ["… седьмого … | мая, шестого … | … | … | Юзефы … Іоан- | номъ Ладыго … | …", "… Юрин. вол. Лаврентія и Екате- | рины изъ Войцѣховскихъ[?] Шевцовъ | … дочь | … аяся … | мая перваго … | … Войтовинѣ[?] … | …", "… | … Тимофей[?] | Мазицъ[?] съ Розаліею | Іосифа Новоселец- | каго супругою"],
+   "data": "1907-05-01",
+   "data_aktu": "1907-05-06",
+   "miejsce": "Wójtowina[?]",
+   "osoby": [
+    ["dziecko", "Józefa", "Szewców", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Szewców", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Szewców", "Wojciechowska[?]", "", "włościanka", ""],
+    ["chrzestny", "Tymoteusz[?]", "Mazic[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Nowosielecka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „Выдано спр. о рожд. № 65 9/II 67” (rok niepewny); pod datami dopisano daty nowego stylu: 14/V i 19/V. Imię dziecka podkreślone na czerwono. Nazwisko Шевцовъ/Шевцова może być zruszczoną formą nazwiska Szewc. Niepewne odczytanie: imię ojca (Лаврентія/Валентія?), nazwisko panieńskie matki, imię i nazwisko chrzestnego, nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "124",
+   "str": [52, 53],
+   "margines": "Грудецкій[?]",
+   "kolumny": ["62", "", "2", "6"],
+   "tekst": ["… седьмого … | мая, шестого … | … | … | Станиславъ … Іоан | номъ Ладыго … | …", "… Юрин. вол. Антона и | Маріанны Грудецкихъ[?] | … сынъ | … ійся … | мая второго … | … Сатановкѣ[?] … | …", "… | … Илія | Подлускій[?] съ Юзе- | фою Флоріана[?] Рога-[?] | чинскаго[?] супругою"],
+   "data": "1907-05-02",
+   "data_aktu": "1907-05-06",
+   "miejsce": "Satanówka[?]",
+   "osoby": [
+    ["dziecko", "Stanisław", "Grudecki[?]", "", "", "", ""],
+    ["ojciec", "Antoni", "Grudecki[?]", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Grudecka[?]", "", "", "włościanka", ""],
+    ["chrzestny", "Eliasz", "Podłuski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Rogaczyńska[?]", "", "", "żona Floriana[?]", ""]
+   ],
+   "uwagi": "Nazwiska panieńskiego matki nie podano. Znak zapytania dopisany pod numerem wpisu. Niepewne odczytanie: nazwisko rodziny (Грудецкій/Грудецкій/Груднцкій?), nazwiska chrzestnych, imię męża chrzestnej, nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "125",
+   "str": [52, 53],
+   "margines": "Вронская",
+   "kolumny": ["", "63", "3", "6"],
+   "tekst": ["… седьмого … | мая, шестого … | … | … | Эмилія[?] … Іоан- | номъ Ладыго … | …", "… Юрин. вол. Въ[?]вица[?] и Екате- | рины изъ Осяновскихъ[?] Вронскихъ | … дочь | … аяся … | мая третьяго … | … Спасовкѣ[?] … | …", "… | … Варѳоломей | Донецъ[?] съ Анною[?] Ви-[?] | кентія[?] Гуцалы[?] | супругою"],
+   "data": "1907-05-03",
+   "data_aktu": "1907-05-06",
+   "miejsce": "Spasówka[?]",
+   "osoby": [
+    ["dziecko", "Emilia[?]", "Wrońska", "", "", "", ""],
+    ["ojciec", "Ludwik[?]", "Wroński", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Wrońska", "Osianowska[?]", "", "włościanka", ""],
+    ["chrzestny", "Bartłomiej", "Doniec[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna[?]", "Gucała[?]", "", "", "żona Wincentego[?]", ""]
+   ],
+   "uwagi": "Karta lekko uszkodzona i zabrudzona. Niepewne odczytanie: imię dziecka, imię ojca (zapis nieczytelny, może Людвика), nazwisko panieńskie matki, nazwisko chrzestnego, imię i nazwisko chrzestnej, imię jej męża, nazwa wsi."
+  }
+ ],
+ "inne": ""
+}

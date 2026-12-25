@@ -1,0 +1,106 @@
+{
+ "strony": [28, 29],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "61",
+   "str": [28, 29],
+   "margines": "Федоровичъ",
+   "kolumny": ["25", "", "7", "8"],
+   "tekst": ["… седьмого …|марта, седьмого …|…|…|Іосифъ … Іоан-|номъ Ладыго …|…", "… Австрійскоподданныхъ Юзи-|на[?] и Анны изъ Сверликовъ[?] Федоровичовъ|… сынъ|…ійся …|марта седьмого …|въ с. Войтовинѣ[?] …|…", "…|… Иванъ|Войтовичъ съ Ан-|ною Вегасія[?]|Осицкаго[?] супругою", ""],
+   "data": "1907-03-07",
+   "data_aktu": "1907-03-07",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Józef", "Fedorowicz", "", "", "", ""],
+    ["ojciec", "Józef", "Fedorowicz", "", "", "włościanin, poddany austriacki", ""],
+    ["matka", "Anna", "Fedorowicz", "Swerlik", "", "włościanka, poddana austriacka", ""],
+    ["chrzestny", "Jan", "Wojtowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Osicka", "", "", "włościanka, zamężna", ""]
+   ],
+   "uwagi": "Data chrztu: w kolumnie 8, w tekście „седьмого” (7 marca). Niepewne odczyty: imię ojca (Юзина?), nazwisko panieńskie matki (Сверликовъ?), imię i nazwisko męża chrzestnej (Вегасія Осицкаго?), nazwa miejscowości (Войтовина?)."
+  },
+  {
+   "typ": "U",
+   "nr": "62",
+   "str": [28, 29],
+   "margines": "Шкуловъ",
+   "kolumny": ["26", "", "9", "10"],
+   "tekst": ["… седьмого …|марта, десятого …|…|…|Адольфъ … Іоан-|номъ Ладыго …|…", "… Юрин. вол. Михаила и Ан-|тонины изъ Побутовъ[?] Шкуловъ|… сынъ|…ійся …|марта девятого …|въ с. Бубновкѣ[?] …|…", "…|… Францъ|Дендала[?] съ Михали-|ною Павла По-|буты[?] супругою", ""],
+   "data": "1907-03-09",
+   "data_aktu": "1907-03-10",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Adolf", "Szkuł", "", "", "", ""],
+    ["ojciec", "Michał", "Szkuł", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Szkuł", "Pobuta", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Dendala", "", "", "włościanin", ""],
+    ["chrzestna", "Michalina", "Pobuta", "", "", "włościanka, żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko dziecka zapisane tylko w formie „Шкуловъ”; forma podstawowa (Szkuł / Szkuła) niepewna. Niepewne odczyty: nazwisko panieńskie matki i nazwisko chrzestnej (Побута?), nazwisko chrzestnego (Дендала?), nazwa miejscowości (Бубновка?)."
+  },
+  {
+   "typ": "U",
+   "nr": "63",
+   "str": [28, 29],
+   "margines": "Лихвовъ",
+   "kolumny": ["27", "", "10", "11"],
+   "tekst": ["… седьмого …|марта, одиннадцатого …|…|…|Константинъ … Іоан-|номъ Ладыго …|…", "… Куз. вол. Антона и Доро-|ты изъ Свиныхъ[?] Лихвовъ|… сынъ|…ійся …|марта десятого …|въ с. Борщовкѣ[?] …|…", "…|… Иванъ|Сѣкъ[?] съ Анаста-|сіею Карла[?]|Юла[?] супругою", ""],
+   "data": "1907-03-10",
+   "data_aktu": "1907-03-11",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Konstantyn", "Lichwa", "", "", "", ""],
+    ["ojciec", "Antoni", "Lichwa", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Dorota", "Lichwa", "Swina", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Sik", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Jul", "", "", "włościanka, żona Karola", ""]
+   ],
+   "uwagi": "Nazwisko dziecka zapisane tylko w formie „Лихвовъ”; forma podstawowa (Lichwa) niepewna. Niepewne odczyty: nazwisko panieńskie matki (Свиныхъ?), nazwisko chrzestnego (Сѣкъ?), imię i nazwisko męża chrzestnej (Карла Юла?), nazwa miejscowości (Борщовка?)."
+  },
+  {
+   "typ": "U",
+   "nr": "64",
+   "str": [28, 29],
+   "margines": "Доманскій",
+   "kolumny": ["", "37", "9", "11"],
+   "tekst": ["… седьмого …|марта, одиннадцатого …|…|…|Анна … Іоан-|номъ Ладыго …|…", "… Юрин. вол. Іосифа[?] и Розаліи|изъ Рожковъ[?] Доманскихъ|… дочь|…аяся …|марта девятого …|въ с. Бѣо[...]овкѣ[?] …|…", "…|… Войцехъ[?]|Рожикъ[?] съ Ма-|ріанною Петра|Донеца[?] супругою", ""],
+   "data": "1907-03-09",
+   "data_aktu": "1907-03-11",
+   "miejsce": "",
+   "osoby": [
+    ["dziecko", "Anna", "Domańska", "", "", "", ""],
+    ["ojciec", "Józef", "Domański", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Domańska", "Rożek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wojciech", "Rożyk", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Doniec", "", "", "włościanka, żona Piotra", ""]
+   ],
+   "uwagi": "Nazwa miejscowości nieczytelna. Niepewne odczyty: imię ojca (Іосифа?), nazwisko panieńskie matki (Рожковъ?), imię i nazwisko chrzestnego (Войцехъ Рожикъ?), nazwisko chrzestnej (Донеца?)."
+  },
+  {
+   "typ": "U",
+   "nr": "65",
+   "str": [28, 29],
+   "margines": "Вирыкъ[?]",
+   "kolumny": ["28", "", "11", "13"],
+   "tekst": ["… седьмого …|марта, тринадцатого …|…|…|Іосифъ … Іоан-[?]|номъ Ладыго …|…", "… Куз. вол. Іосифа и Анны|изъ Атамановъ[?] Вирыковъ[?]|… сынъ|…ійся …|марта одиннадцатого …|въ с. Борщовкѣ[?] …|…", "…|… Людвикъ|Гольникъ[?] съ Ро-|заліею Якова Голь-|ника[?] супругою", ""],
+   "data": "1907-03-11",
+   "data_aktu": "1907-03-13",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Józef", "Wiryk", "", "", "", ""],
+    ["ojciec", "Józef", "Wiryk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Wiryk", "Ataman", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Ludwik", "Golnik", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Golnik", "", "", "włościanka, żona Jakuba", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Вирыкъ / Вирчикъ / Кирыкъ?), pismo wyblakłe. Niepewne odczyty: nazwisko panieńskie matki (Атамановъ?), nazwisko chrzestnych (Гольникъ?), nazwa miejscowości (Борщовка?)."
+  }
+ ],
+ "inne": ""
+}

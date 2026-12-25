@@ -1,0 +1,105 @@
+{
+ "strony": [18, 19],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "36",
+   "str": [18, 19],
+   "margines": "Дрогій",
+   "kolumny": ["13", "", "7", "11"],
+   "tekst": ["… седьмого … | февраля, одиннадцатаго … | … | … | Владиславъ … Іоан- | номъ Ладыго … | …", "… Кузь. вол. Каетана и Ан- | ны изъ Комосовъ[?] Дрогихъ | … сынъ | …ійся … | февраля седьмого … | … Турчинцахъ … | …", "… | … Маріанъ | Дрогій съ Розаліею | Исидора Трачевс- | каго супругою."],
+   "data": "1907-02-07",
+   "data_aktu": "1907-02-11",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Władysław", "Drogi", "", "", "", ""],
+    ["ojciec", "Kajetan", "Drogi", "", "", "włościanin", "Turczyńce"],
+    ["matka", "Anna", "Drogi", "Komos", "", "włościanka", "Turczyńce"],
+    ["chrzestny", "Marian", "Drogi", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Traczewska", "", "", "żona Izydora", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: Комосовъ lub Колюсовъ/Космосовъ (por. chrzestny w nr 38)."
+  },
+  {
+   "typ": "U",
+   "nr": "37",
+   "str": [18, 19],
+   "margines": "Зызякъ",
+   "kolumny": ["14", "", "8", "11"],
+   "tekst": ["… седьмого … | февраля одиннадцатаго … | … | … | Станиславъ … Іоан- | номъ Ладыго … | …", "… Юрин. вол. Ивана и | Антонины изъ Солацкихъ[?] Зызяковъ | … сынъ | …ійся … | февраля, восьмого … | … Войтовинѣ[?] … | …", "… | … Варѳоломей | Зызякъ съ Юзефою | Казиміра Солац- | каго[?] супругою"],
+   "data": "1907-02-08",
+   "data_aktu": "1907-02-11",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Stanisław", "Zyziak", "", "", "", ""],
+    ["ojciec", "Jan", "Zyziak", "", "", "włościanin", "Wojtowina"],
+    ["matka", "Antonina", "Zyziak", "Sołacka", "", "włościanka", "Wojtowina"],
+    ["chrzestny", "Bartłomiej", "Zyziak", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Sołacka", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki i nazwisko chrzestnej niepewne: Солацкій lub Сылацкій. Odczyt nazwy miejscowości niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "38",
+   "str": [18, 19],
+   "margines": "Мазурова",
+   "kolumny": ["", "24", "9", "11"],
+   "tekst": ["… седьмого … | февраля, одиннадцатаго … | … | … | Ѳекла … Іоан- | номъ Ладыго … | …", "… Кузь. вол. Іосифа и Ѳек- | лы изъ Трачевскихъ Мазуровъ | … дочь | …аяся … | февраля, девятаго … | … Турчинцахъ … | …", "… | … Касперъ | Космоса[?] съ Марга- | ритою Ивана Ку- | феля[?] супругою"],
+   "data": "1907-02-09",
+   "data_aktu": "1907-02-11",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Tekla", "Mazur", "", "", "", ""],
+    ["ojciec", "Józef", "Mazur", "", "", "włościanin", "Turczyńce"],
+    ["matka", "Tekla", "Mazur", "Traczewska", "", "włościanka", "Turczyńce"],
+    ["chrzestny", "Kasper", "Kosmosa", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Kufel", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne: Космоса lub Комоса/Колюса (por. nazwisko panieńskie matki w nr 36). Nazwisko chrzestnej (Куфель) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "39",
+   "str": [18, 19],
+   "margines": "Лисовикова",
+   "kolumny": ["", "25", "11", "12"],
+   "tekst": ["… седьмого … | февраля, двѣнадцатаго … | … | … | Франциска … Іан- | номъ Ладыго … | …", "… Юринецкой волости | Агнесы Лисовиковой безъ мужа | (…) прижита дочь | …аяся … | февраля одиннадцатаго … | … м. Сатановѣ … | …", "… | … Петръ | Винярскій съ Маріею | Лаврентія Ка- | лилая[?] супругою"],
+   "data": "1907-02-11",
+   "data_aktu": "1907-02-12",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Franciszka", "Lisowik", "", "", "", ""],
+    ["matka", "Agnieszka", "Lisowik", "", "", "włościanka", "Satanów"],
+    ["chrzestny", "Piotr", "Winiarski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Kaliłaj", "", "", "żona Wawrzyńca", ""]
+   ],
+   "uwagi": "Dziecko nieślubne (безъ мужа прижита); drukowane słowa „законныхъ супруговъ” oraz „с.” ujęto w nawias. Nazwisko chrzestnej niepewne: Калилая lub Камлая."
+  },
+  {
+   "typ": "U",
+   "nr": "40",
+   "str": [18, 19],
+   "margines": "Сщинскій[?]",
+   "kolumny": ["15", "", "14", "15"],
+   "tekst": ["… седьмого … | февраля, пятнадцатаго … | … | … | Францъ … Іоан- | номъ Ладыго … | …", "… Юрин. вол. Матѳѣя | и Екатерины изъ Заричныхъ Сщинскихъ[?] | … сынъ | …ійся … | февраля четырнадцатаго … | … Войтовинѣ[?] … | …", "… | … Иванъ | Заричный съ Гоно- | ратою Матвѣя Куд- | мановскаго[?] супругою"],
+   "data": "1907-02-14",
+   "data_aktu": "1907-02-15",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Franciszek", "Szczyński", "", "", "", ""],
+    ["ojciec", "Mateusz", "Szczyński", "", "", "włościanin", "Wojtowina"],
+    ["matka", "Katarzyna", "Szczyńska", "Zaryczna", "", "włościanka", "Wojtowina"],
+    ["chrzestny", "Jan", "Zaryczny", "", "", "włościanin", ""],
+    ["chrzestna", "Honorata", "Kudmanowska", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Сщинскій lub Сицинскій/Слущинскій (Szczyński, Siciński). Nazwisko chrzestnej niepewne: Кудмановскій lub Кудлановскій. Odczyt nazwy miejscowości niepewny. Lekkie uszkodzenie karty przy tekście chrztu."
+  }
+ ],
+ "inne": ""
+}

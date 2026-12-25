@@ -1,0 +1,106 @@
+{
+ "strony": [103, 104],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "246",
+   "str": [103, 104],
+   "margines": "Себестіанскій",
+   "kolumny": ["120", "", "25", "26"],
+   "tekst": ["… седьмого …|Сентября двадцать шестого …|…|…|Станиславъ … Іоан|номъ Ладыго …|…", "… Юрин. вол Матвѣя|и Еввы изъ Яблонскихъ Себестіан|скихъ|… сынъ|… ійся …|Сентября двадцать пятого …|… Жаглѣвкѣ[?] …|…", "…|… Михаилъ|Голота съ Анною|Николая Себести|анскаго супругою"],
+   "data": "1907-09-25",
+   "data_aktu": "1907-09-26",
+   "miejsce": "Żaglówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Sebestiański", "", "", "", ""],
+    ["ojciec", "Mateusz", "Sebestiański", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Ewa", "Sebestiańska", "Jabłońska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Hołota", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Sebestiańska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwa miejscowości niepewna (Жаглѣвка?). Imię ojca Матвѣй oddano jako Mateusz (możliwe też Maciej). Nazwisko chrzestnego zapisane Голота."
+  },
+  {
+   "typ": "U",
+   "nr": "247",
+   "str": [103, 104],
+   "margines": "Дембицкій",
+   "kolumny": ["121", "", "20", "28"],
+   "tekst": ["… седьмого …|Сентября двадцать восьмого …|…|…|Іосифъ … Іоан|номъ Ладыго …|…", "… Юрин. вол. Ивана и|Феклы изъ Скульскихъ Дембицкихъ|… сынъ|… ійся …|Сентября двадцатого …|… Спасовкѣ …|…", "…|… Александръ|Иваницкій съ Юзефою|Франца Иваниц|каго супругою"],
+   "data": "1907-09-20",
+   "data_aktu": "1907-09-28",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["dziecko", "Józef", "Dembicki", "", "", "", ""],
+    ["ojciec", "Jan", "Dembicki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Tekla", "Dembicka", "Skulska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Aleksander", "Iwanicki", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Iwanicka", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "248",
+   "str": [103, 104],
+   "margines": "Пѣтакъ",
+   "kolumny": ["122", "", "28", "30"],
+   "tekst": ["… седьмого …|Сентября тридцатого …|…|…|Петръ … Іоан|номъ Ладыго …|…", "… Юрин. вол. Антона и|Марьяны изъ Войцѣховскихъ|Пѣтаковъ|… сынъ|… ійся …|Сентября двадцать восьмого …|… Спасовкѣ …|…", "…|… Петръ Крыш|таловичъ[?] съ Марь|янною Себестыяна|Мазуркевича супру|гою."],
+   "data": "1907-09-28",
+   "data_aktu": "1907-09-30",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["dziecko", "Piotr", "Piętak", "", "", "", ""],
+    ["ojciec", "Antoni", "Piętak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Piętak", "Wojciechowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Krysztalowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Mazurkiewicz", "", "", "żona Sebastiana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka zapisane Пѣтакъ (możliwe też Pietak). Odczyt nazwiska chrzestnego niepewny (Крышталовичъ?)."
+  },
+  {
+   "typ": "U",
+   "nr": "249",
+   "str": [103, 104],
+   "margines": "Стефинская[?]",
+   "kolumny": ["", "127", "9", "30"],
+   "tekst": ["… седьмого …|Сентября тридцатого …|…|…|Марія … Іоан|номъ Ладыго …|…", "… Сарнов. вол Петра и Ан|тонины изъ Лозинскихъ Стефанскихъ[?]|… дочь|… ійся …|Сентября девятого …|… Александровкѣ …|…", "…|… Людвикъ|Котецкій[?] съ Анною|Бронислава Завад|скаго супругою"],
+   "data": "1907-09-09",
+   "data_aktu": "1907-09-30",
+   "miejsce": "Aleksandrówka",
+   "osoby": [
+    ["dziecko", "Maria", "Stefińska", "", "", "", ""],
+    ["ojciec", "Piotr", "Stefański", "", "", "włościanin", "gmina Sarnów"],
+    ["matka", "Antonina", "Stefańska", "Łozińska", "", "włościanka", "gmina Sarnów"],
+    ["chrzestny", "Ludwik", "Kotecki", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Zawadzka", "", "", "żona Bronisława", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie Стефинская, w rubryce rodziców raczej Стефанскихъ. Nazwisko chrzestnego niepewne (Котецкій?). Przy córce wpisano końcówkę męską „ійся”."
+  },
+  {
+   "typ": "U",
+   "nr": "250",
+   "str": [103, 104],
+   "margines": "Комоса",
+   "kolumny": ["123", "", "15", "30"],
+   "tekst": ["… седьмого …|Сентября тридцатого …|…|…|Діонисій … Іоан[?]|номъ Ладыго …|…", "… Кузьм вол. Каспра и|Агаты изъ Трачевскихъ[?] Комосовъ|… сынъ|… ійся …|Сентября пятнадцатого …|…|…", "…|… Степанъ|Комоса съ Анелею|Тарчевскаго[?] суп|ругою"],
+   "data": "1907-09-15",
+   "data_aktu": "1907-09-30",
+   "miejsce": "",
+   "osoby": [
+    ["dziecko", "Dionizy", "Komosa", "", "", "", ""],
+    ["ojciec", "Kasper", "Komosa", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Agata", "Komosa", "Traczewska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Szczepan", "Komosa", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Tarczewska", "", "", "mężatka", ""]
+   ],
+   "uwagi": "Miejsce urodzenia niewpisane (rubryka pusta). Nazwisko panieńskie matki (Трачевскихъ?) i nazwisko chrzestnej (Тарчевскаго?) niepewne, być może to samo nazwisko; imienia męża chrzestnej nie podano. Papier uszkodzony przy imieniu księdza i przy nazwie miesiąca urodzenia."
+  }
+ ],
+ "inne": ""
+}

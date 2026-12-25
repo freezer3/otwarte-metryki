@@ -1,0 +1,106 @@
+{
+ "strony": [22, 23],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "46",
+   "str": [22, 23],
+   "margines": "Скобушевскій",
+   "kolumny": ["17", "", "22", "25"],
+   "tekst": ["… седьмого … | февраля, двадцать пятого … | … | … | Лонгинъ … Іоан- | номъ Ладыго … | …", "… Юрин. вол. Антона и Анели | изъ Тустановскихъ Скобушевскихъ | … сынъ | …ійся … | февраля, двадцать второго … | … Иванковцахъ … | …", "… | … Фаддей | Скобушевскій съ Апол- | лоніею Антона | Тустановскаго супругою"],
+   "data": "1907-02-22",
+   "data_aktu": "1907-02-25",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Longin", "Skobuszewski", "", "", "", ""],
+    ["ojciec", "Antoni", "Skobuszewski", "", "", "włościanin", "gmina Jurin."],
+    ["matka", "Aniela", "Skobuszewska", "Tustanowska", "", "włościanka", "gmina Jurin."],
+    ["chrzestny", "Tadeusz", "Skobuszewski", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Tustanowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "47",
+   "str": [22, 23],
+   "margines": "Чечевичь",
+   "kolumny": ["", "30", "23", "25"],
+   "tekst": ["… седьмого … | февраля, двадцать пятого … | … | … | Юлія … Іоан- | номъ Ладыго … | …", "… Юри. вол. Ивана и Розаліи | изъ Подгурскихъ[?] Чечевичовъ | … дочь | …аяся … | февраля, двадцать третьяго … | … Сатановкѣ … | …", "… | … Петръ | Гутъ[?] съ Фран- | цискою Ивана Бартo- | щака[?] супругою"],
+   "data": "1907-02-23",
+   "data_aktu": "1907-02-25",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Julia", "Czeczewicz", "", "", "", ""],
+    ["ojciec", "Jan", "Czeczewicz", "", "", "włościanin", "gmina Jurin."],
+    ["matka", "Rozalia", "Czeczewicz", "Podgurska", "", "włościanka", "gmina Jurin."],
+    ["chrzestny", "Piotr", "Gut", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Bartoszczak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Подгурскихъ) oraz nazwisk chrzestnych (Гутъ, Бартощака)."
+  },
+  {
+   "typ": "U",
+   "nr": "48",
+   "str": [22, 23],
+   "margines": "Рожовъ",
+   "kolumny": ["18", "", "20", "25"],
+   "tekst": ["… седьмого … | февраля, двадцать, пятого … | … | … | Антонъ … Іоан- | номъ Ладыго … | …", "… Кузь. вол. Іосифа и Вар- | вары изъ Красуцкихъ Рожовъ | … сынъ | …ійся … | февраля двадцатого … | … Турчинцахъ … | …", "… | … Адамъ | Ястрембскій, съ Кази- | мірою Степана Гонгров-[?] | скаго супругою"],
+   "data": "1907-02-20",
+   "data_aktu": "1907-02-25",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Antoni", "Roż", "", "", "", ""],
+    ["ojciec", "Józef", "Roż", "", "", "włościanin", "gmina Kuź."],
+    ["matka", "Barbara", "Roż", "Krasucka", "", "włościanka", "gmina Kuź."],
+    ["chrzestny", "Adam", "Jastrzembski", "", "", "włościanin", ""],
+    ["chrzestna", "Kazimiera", "Gongrowska", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Nazwisko zapisane na marginesie i u rodziców jako Рожовъ; forma podstawowa Roż niepewna (możliwe też Rożow). Niepewne odczytanie nazwiska chrzestnej (Гонгровскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "49",
+   "str": [22, 23],
+   "margines": "Пинкалъ[?]",
+   "kolumny": ["19", "", "22", "25"],
+   "tekst": ["… седьмого … | февраля, двадцать пятого … | … | … | Іосифъ … Іоан- | номъ Ладыго … | …", "… Юрин вол Ивана и Еввы | изъ Побутовъ Пинкалевъ | … сынъ | …ійся … | февраля, двадцать второго … | … Куровкѣ … | …", "… | … Иванъ | Побута съ Розаліею | Григорія Гребе- | люка[?] супругою"],
+   "data": "1907-02-22",
+   "data_aktu": "1907-02-25",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Józef", "Pinkal", "", "", "", ""],
+    ["ojciec", "Jan", "Pinkal", "", "", "włościanin", "gmina Jurin."],
+    ["matka", "Ewa", "Pinkal", "Pobuta", "", "włościanka", "gmina Jurin."],
+    ["chrzestny", "Jan", "Pobuta", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Grebeluk", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Niepewna końcówka nazwiska na marginesie (Пинкалъ lub Пинкалевъ). Niepewne odczytanie nazwiska chrzestnej (Гребелюка)."
+  },
+  {
+   "typ": "U",
+   "nr": "50",
+   "str": [22, 23],
+   "margines": "Рудковская",
+   "kolumny": ["", "31", "22", "25"],
+   "tekst": ["… седьмого … | февраля, двадцать пятого … | … | … (…) | двухъ именъ Ванда-Янина … Іоан- | номъ Ладыго … | …", "… Викентія и Ядвиги изъ | Кжыжановскихъ Рудковскихъ | … дочь | …аяся … | февраля, двадцать второго … | … Александровкѣ … | …", "… | … Казиміръ | Кжыжановскій съ | Софіею Малогон-[?] | скаго супругою"],
+   "data": "1907-02-22",
+   "data_aktu": "1907-02-25",
+   "miejsce": "Aleksandrówka",
+   "osoby": [
+    ["dziecko", "Wanda Janina", "Rudkowska", "", "", "", ""],
+    ["ojciec", "Wincenty", "Rudkowski", "", "", "włościanin", ""],
+    ["matka", "Jadwiga", "Rudkowska", "Krzyżanowska", "", "włościanka", ""],
+    ["chrzestny", "Kazimierz", "Krzyżanowski", "", "", "włościanin", ""],
+    ["chrzestna", "Zofia", "Małogońska", "", "", "mężatka", ""]
+   ],
+   "uwagi": "Drukowane słowa „по имени” ujęte odręcznie w nawias, dziecku nadano dwa imiona. Niepewne odczytanie nazwiska chrzestnej (Малогонскаго); imienia jej męża nie podano."
+  }
+ ],
+ "inne": ""
+}

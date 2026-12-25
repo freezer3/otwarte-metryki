@@ -1,0 +1,106 @@
+{
+ "strony": [79, 80],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "186",
+   "str": [79, 80],
+   "margines": "Середа",
+   "kolumny": ["", "95", "29", "29"],
+   "tekst": ["… седьмого …|Іюля двадцать девятого …|… Анна … Іоан|номъ Ладыго …", "… Юрин. вол. Мартина и|Анели изъ Бидаковъ[?] Середовъ|… дочь|… аяся …|Іюля двадцать девятого …|… Ксенжовкѣ[?] …", "… Станиславъ|Пакула съ Марья|нною Александра|Додича[?] супругою", ""],
+   "data": "1907-07-29",
+   "data_aktu": "1907-07-29",
+   "miejsce": "Ksenżówka",
+   "osoby": [
+    ["dziecko", "Anna", "Sereda", "", "", "", ""],
+    ["ojciec", "Marcin", "Sereda", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Aniela", "Sereda", "Bidak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Stanisław", "Pakuła", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Dodicz", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Бидаковъ), nazwiska chrzestnej (Додича) i nazwy miejscowości (Ксенжовкѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "187",
+   "str": [79, 80],
+   "margines": "Таргевская[?]",
+   "kolumny": ["", "96", "26", "29"],
+   "tekst": ["… седьмого …|Іюля двадцать девятого …|… Анна … Іоан|номъ Ладыго …", "… Кузьм. вол. Петра и|Марьянны изъ Садовыхъ Таргев[?]|скихъ|… дочь|… аяся …|Іюля двадцать шестого …|… Турчинцах …", "… Антонъ|Свизскій[?] съ Магдален|ною Андрея Чубана[?]|супругою", ""],
+   "data": "1907-07-26",
+   "data_aktu": "1907-07-29",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Anna", "Targiewska", "", "", "", ""],
+    ["ojciec", "Piotr", "Targiewski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Targiewska", "Sadowa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Swizski", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Czuban", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „9/VIII”, „12/VIII” (daty nowego stylu) oraz „Выд. спр. о рожд. № 261[?] 21/IV-67 г.” (wydano zaświadczenie o urodzeniu). Imię dziecka podkreślone na czerwono. Niepewny odczyt nazwiska rodziny: Таргевская lub Тарчевская (Targiewska / Tarczewska). Niepewne nazwiska chrzestnych (Свизскій, Чубана)."
+  },
+  {
+   "typ": "U",
+   "nr": "188",
+   "str": [79, 80],
+   "margines": "Юзьва",
+   "kolumny": ["", "97", "27", "29"],
+   "tekst": ["… седьмого …|Іюля двадцать девятого …|… Марія … Іоан|номъ Ладыго …", "… Юрин. вол. Іосифа и|Анны изъ Крыськовъ[?] Юзвовъ|… дочь|… аяся …|Іюля двадцать седьмого …|… Иванковцахъ …", "… Іосифъ|Сохарскій съ Агне|сою Павла Юзвы|супругою.", ""],
+   "data": "1907-07-27",
+   "data_aktu": "1907-07-29",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Maria", "Juźwa", "", "", "", ""],
+    ["ojciec", "Józef", "Juźwa", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Juźwa", "Kryśków", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Socharski", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Juźwa", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie: Юзьва, w tekście: Юзвовъ, Юзвы. Niepewny odczyt nazwiska panieńskiego matki (Крыськовъ: Kryśko, Kryśk lub Kryśków)."
+  },
+  {
+   "typ": "U",
+   "nr": "189",
+   "str": [79, 80],
+   "margines": "Сохарскій",
+   "kolumny": ["92", "-", "28", "29"],
+   "tekst": ["… седьмого …|Іюля двадцать седьмого …|… Михаилъ … Іоан|номъ Ладыго …", "… Юрин. вол. Григорія и Марь|янны изъ Стадниковъ Сохарскихъ|… сынъ|… ійся …|Іюля двадцать восьмого …|… Иванковцахъ …", "… Карлъ Сохар|скій съ Марьянною|Николая Сохарскаго|супругою", ""],
+   "data": "1907-07-28",
+   "data_aktu": "1907-07-29",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Michał", "Socharski", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Socharski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Socharska", "Stadnik", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Karol", "Socharski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Socharska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Sprzeczna data chrztu: w kolumnie 29, w tekście „двадцать седьмого” (27), czyli przed urodzeniem (28); przyjęto 29 lipca według kolumny."
+  },
+  {
+   "typ": "U",
+   "nr": "190",
+   "str": [79, 80],
+   "margines": "Середа",
+   "kolumny": ["93", "-", "28", "29"],
+   "tekst": ["… седьмого …|Іюля двадцать девятого …|… Антонъ … Іоан|номъ Ладыго …", "… Юрин. вол. Іосифа и|Марьянны изъ Баюровъ[?] Середовъ|… сынъ|… ійся …|Іюля двадцать восьмого …|… Звѣрховцахъ …", "… Лаврентій|Банась съ Агне|сою Прокофія|Цалупа[?] супругою.", ""],
+   "data": "1907-07-28",
+   "data_aktu": "1907-07-29",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Antoni", "Sereda", "", "", "", ""],
+    ["ojciec", "Józef", "Sereda", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Sereda", "Bajur", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wawrzyniec", "Banaś", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Całup", "", "", "żona Prokofa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Баюровъ) i nazwiska chrzestnej (Цалупа: Całup lub Całupa)."
+  }
+ ],
+ "inne": ""
+}

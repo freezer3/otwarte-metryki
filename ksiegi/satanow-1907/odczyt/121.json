@@ -1,0 +1,105 @@
+{
+ "strony": [121, 122],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "291",
+   "str": [121, 122],
+   "margines": "Пѣтакова",
+   "kolumny": ["", "148", "13", "14"],
+   "tekst": ["… седьмого …|Ноября четырнадцатого …|… Ядвига … Іоан|номъ Ладыго …", "… Юрин. вол. Ивана и|Екатерины изъ Себестіанскихъ|Пѣтаковъ … дочь|… аяся …|Октября тринадцатого …|… Жаглевкѣ …", "… Матвѣй|Себестіанскій съ|Розаліею Франца|Пѣтака супру|гою."],
+   "data": "1907-11-13",
+   "data_aktu": "1907-11-14",
+   "miejsce": "Żaglówka",
+   "osoby": [
+    ["dziecko", "Jadwiga", "Pietak", "", "", "", ""],
+    ["ojciec", "Jan", "Pietak", "", "", "włościanin", "Żaglówka"],
+    ["matka", "Katarzyna", "Pietak", "Sebestiańska", "", "włościanka", "Żaglówka"],
+    ["chrzestny", "Mateusz", "Sebestiański", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Pietak", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "W tekście o rodzicach miesiąc urodzenia zapisany jako październik (Октября тринадцатого), chrzest 14 listopada; przyjęto 13 listopada jako prawdopodobną datę urodzenia, zapewne pomyłka pisarza. Nazwisko pisane przez ѣ (Пѣтакъ), możliwa forma Piętak."
+  },
+  {
+   "typ": "U",
+   "nr": "292",
+   "str": [121, 122],
+   "margines": "Смолинская",
+   "kolumny": ["", "149", "17", "18"],
+   "tekst": ["… седьмого …|Ноября восемьнадцатого …|… Маріанна … Іоан|номъ Ладыго …", "… Юрин. вол. Михаила и|Анны изъ Костюковъ[?] Смолинскихъ|… дочь|… аяся …|Ноября семьнадцатого …|… Сатановкѣ …", "… Михаилъ|Костюкъ[?] съ Марь|янною Ивана|Дрогоруба[?] супругою"],
+   "data": "1907-11-17",
+   "data_aktu": "1907-11-18",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Marianna", "Smolińska", "", "", "", ""],
+    ["ojciec", "Michał", "Smoliński", "", "", "włościanin", "Satanówka"],
+    ["matka", "Anna", "Smolińska", "Kostiuk", "", "włościanka", "Satanówka"],
+    ["chrzestny", "Michał", "Kostiuk", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Drogorub", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska rodowego matki i chrzestnego: Костюкъ lub Костякъ (Kostiuk / Kostiak). Niepewne nazwisko chrzestnej (Дрогоруба)."
+  },
+  {
+   "typ": "U",
+   "nr": "293",
+   "str": [121, 122],
+   "margines": "Новоселецкихъ.",
+   "kolumny": ["", "150", "15", "18"],
+   "tekst": ["… седьмого …|Ноября восемьнадцатого …|… Апполонія … Іоан|номъ Ладыго …", "… Юрин. вол. Роха и Бригиды|изъ Копачовъ Новоселецкихъ|… дочь|… аяся …|Ноября пятьнадцатого …|… Войтовинѣ[?] …", "… Николай|Комоса[?] съ Марь|янною Якова|Копача супругою"],
+   "data": "1907-11-15",
+   "data_aktu": "1907-11-18",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Apolonia", "Nowosielecka", "", "", "", ""],
+    ["ojciec", "Roch", "Nowosielecki", "", "", "włościanin", "Wojtowina"],
+    ["matka", "Brygida", "Nowosielecka", "Kopacz", "", "włościanka", "Wojtowina"],
+    ["chrzestny", "Mikołaj", "Komosa", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kopacz", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem: \"Выдано | свид[?] рожд. № 620[?] | 14/XII 66 г.\" (wydano świadectwo urodzenia, 14 XII 1966). Imię dziecka podkreślone na czerwono. Niepewne odczytanie nazwiska chrzestnego (Комоса lub Колоса) i nazwy miejscowości."
+  },
+  {
+   "typ": "U",
+   "nr": "294",
+   "str": [121, 122],
+   "margines": "Богачовъ",
+   "kolumny": ["", "151", "17", "19"],
+   "tekst": ["… седьмого …|Ноября девятьнадцатого …|… Ѳеофила … Іоан|номъ Ладыго …", "… Кузьм. вол. Николая и|Викторіи изъ Юховъ[?] Богачовъ|… дочь|… аяся …|Ноября семьнадцатого …|… Радковцѣ[?] …", "… Варфоломей|Цапъ съ Юліей|Николая Кобылян|скаго супругою"],
+   "data": "1907-11-17",
+   "data_aktu": "1907-11-19",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Teofila", "Bogacz", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Bogacz", "", "", "włościanin", "Radkowce"],
+    ["matka", "Wiktoria", "Bogacz", "Juch", "", "włościanka", "Radkowce"],
+    ["chrzestny", "Bartłomiej", "Cap", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Kobylańska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska rodowego matki (Юховъ) i końcówki nazwy miejscowości."
+  },
+  {
+   "typ": "U",
+   "nr": "295",
+   "str": [121, 122],
+   "margines": "Бидаковой",
+   "kolumny": ["144", "", "19", "22"],
+   "tekst": ["… седьмого …|Ноября двадцать второго …|… Іосифъ … Іоан|номъ Ладыго …", "… Юрин. вол. Анны Бида|ковой безъ мужа прижитый|… сынъ|… ійся …|Ноября девятьнадцатого …|… Звѣрховцахъ[?] …", "… Лаврентій|Банасъ[?] съ Гоно|ратою Антона|Ясинскаго суп|ругою"],
+   "data": "1907-11-19",
+   "data_aktu": "1907-11-22",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Józef", "Bidak", "", "", "", ""],
+    ["matka", "Anna", "Bidak", "", "", "włościanka", "Zwierzchowce"],
+    ["chrzestny", "Wawrzyniec", "Banas", "", "", "włościanin", ""],
+    ["chrzestna", "Honorata", "Jasińska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Dziecko nieślubne (безъ мужа прижитый), ojciec niepodany. Niepewne odczytanie nazwiska chrzestnego (Банасъ lub Бонасъ) i nazwy miejscowości. Drobne uszkodzenia papieru."
+  }
+ ],
+ "inne": ""
+}

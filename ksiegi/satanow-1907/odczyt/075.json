@@ -1,0 +1,106 @@
+{
+ "strony": [75, 76],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "176",
+   "str": [75, 76],
+   "margines": "Блихарская",
+   "kolumny": ["", "89", "17", "18"],
+   "tekst": ["… седьмого …|Іюля восемьнадцатого …|…|…|Юзефа … Іоан|номъ Ладыго …|…", "… Михаила и Розаліи изъ|Себестіянскихъ Блихарскихъ|… дочь|… аяся …|Іюля семьнадцатого …|… Жаглевкѣ[?] …|…", "…|… Іосифъ|Блихарскій съ Ан|ною Ивана|Мазура супругою", ""],
+   "data": "1907-07-17",
+   "data_aktu": "1907-07-18",
+   "miejsce": "Żaglówka[?]",
+   "osoby": [
+    ["dziecko", "Józefa", "Blicharska", "", "", "", ""],
+    ["ojciec", "Michał", "Blicharski", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Blicharska", "Sebestiańska", "", "włościanka", ""],
+    ["chrzestny", "Józef", "Blicharski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Mazur", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwa miejscowości zapisana jako Жаглевкѣ, odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "177",
+   "str": [75, 76],
+   "margines": "Павенская",
+   "kolumny": ["", "90", "17", "18"],
+   "tekst": ["… седьмого …|Іюля восемьнадцатого …|…|…|Юзефа … Іоан|номъ Ладыго …|…", "… Юрин. вол. Петра и|Розаліи изъ Франзовскихъ[?] Павен|скихъ … дочь|… аяся …|Іюля семьнадцатого …|… Бубновкѣ …|…", "…|… Михаилъ|Блажковъ съ Пав|линою Діонисія Цеп[?]|вѣря[?] супругою.", ""],
+   "data": "1907-07-17",
+   "data_aktu": "1907-07-18",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Paweńska", "", "", "", ""],
+    ["ojciec", "Piotr", "Paweński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Paweńska", "Franzowska[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Błażków", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Cepwer[?]", "", "", "żona Dionizego", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie podkreślone na czerwono. W kolumnach dat późniejszy dopisek niebieskim atramentem: „30/VII 31/ | Справка[?] | [...] | 27/VII[?] 65.” (daty nowego stylu; zapewne wydano odpis). Nazwisko panieńskie matki i nazwisko chrzestnej niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "178",
+   "str": [75, 76],
+   "margines": "Середа",
+   "kolumny": ["88", "-", "18", "19"],
+   "tekst": ["… седьмого …|Іюля девятьнадцатого …|…|…|Иванъ … Іоан|номъ Ладыго …|…", "… Юрин. вол. Фабіана|и Еввы изъ Тушинскихъ[?] Середовъ|… дочь|… аяся …|Іюля восемьнадцатого …|… Войтовина[?] …|…", "…|… Матвѣй|Сицинскій съ Еввою|Якова Сицинскаго|супругою.", ""],
+   "data": "1907-07-18",
+   "data_aktu": "1907-07-19",
+   "miejsce": "Wojtowina[?]",
+   "osoby": [
+    ["dziecko", "Jan", "Sereda", "", "", "", ""],
+    ["ojciec", "Fabian", "Sereda", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Ewa", "Sereda", "Tuszyńska[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mateusz", "Siciński", "", "", "włościanin", ""],
+    ["chrzestna", "Ewa", "Sicińska", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Sprzeczność w księdze: imię Иванъ i numer w rubryce płci męskiej, lecz w kolumnie rodziców „дочь” i „родившаяся”. Nazwisko panieńskie matki i nazwa miejscowości niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "179",
+   "str": [75, 76],
+   "margines": "Домбровскій",
+   "kolumny": ["89", "", "15", "19"],
+   "tekst": ["… седьмого …|Іюля девятьнадцатого …|…|…|Иванъ … Іоан|номъ Ладыго …|…", "… Кузьм. вол. Войтѣха и|Франциски изъ Надкерничныхъ[?]|Домбровскихъ … сынъ|… ійся …|Іюля пятьнадцатого …|… Турчинцахъ[?]. …|…", "…|… Іосифъ|Рожа съ Екатери|ною Степана|Гепсіора[?] супругою.", ""],
+   "data": "1907-07-15",
+   "data_aktu": "1907-07-19",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Jan", "Dombrowski", "", "", "", ""],
+    ["ojciec", "Wojciech", "Dombrowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Dombrowska", "Nadkierniczna[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Roża", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Gepsior[?]", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki oraz nazwisko chrzestnej (Гепсіора lub Генсіора) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "180",
+   "str": [75, 76],
+   "margines": "Цымбалюкова",
+   "kolumny": ["-", "91", "16", "19"],
+   "tekst": ["… седьмого …|Іюля девятьнадцатого …|…|…|Антонина … Іоан|номъ Ладыго …|…", "… Юрин. вол. Луки и|Марьянны изъ Грабовскихъ Цым|балюковъ … дочь|… аяся …|Іюля шеснадцатого …|… Горбановкѣ …|…", "…|… Степанъ|Лисовикъ съ Марь|янною Николая|Шкляра супругою.", ""],
+   "data": "1907-07-16",
+   "data_aktu": "1907-07-19",
+   "miejsce": "Horbanówka",
+   "osoby": [
+    ["dziecko", "Antonina", "Cymbaluk", "", "", "", ""],
+    ["ojciec", "Łukasz", "Cymbaluk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Cymbaluk", "Grabowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szczepan", "Lisowik", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Szklar", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Zatarcia na imieniu księdza i na początku nazwy miesiąca w kolumnie rodziców. Końcówka nazwiska rodziców wpisana nad drukiem, słabo czytelna; odczyt według marginesu."
+  }
+ ],
+ "inne": ""
+}

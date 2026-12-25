@@ -1,0 +1,106 @@
+{
+ "strony": [93, 94],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "221",
+   "str": [93, 94],
+   "margines": "Баранова",
+   "kolumny": ["", "112", "19", "31"],
+   "tekst": ["… седьмого … | Августа тридцать перваго … | … | Екатерина … Іоан | номъ Ладыго …", "… Юрин. вол. Александра | и Екатерины изъ Камлаевъ Баранов | скихъ … дочь | … аяся … | Августа девятьнадцатого … | … м. Сатановѣ …", "… Иванъ Мар[?] | чевскій съ Маріею | Мартина Камлая | супругою"],
+   "data": "1907-08-19",
+   "data_aktu": "1907-08-31",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Baranow", "", "", "", ""],
+    ["ojciec", "Aleksander", "Baranowski", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Katarzyna", "Baranowska", "Kamłaj", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Jan", "Marczewski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Kamłaj", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie: Баранова, w kolumnie rodziców: Барановскихъ (końcówka „скихъ” dopisana pod wierszem). Nazwisko chrzestnego Марчевскій – odczyt niepewny (może Мерчевскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "222",
+   "str": [93, 94],
+   "margines": "Рожковъ",
+   "kolumny": ["110", "", "30 Августа", "2"],
+   "tekst": ["… седьмого … | Сентября второго … | … | Станиславъ … Іоан | номъ Ладыго …", "… Юрин. вол. Григорія и | Юзефы изъ Заричныхъ Рожковъ | … сынъ | … ійся … | Августа тридцатого … | … Сатановкѣ …", "… Ѳома Грабов | скій съ Варварою | Ивана Заричнаго | супругою"],
+   "data": "1907-08-30",
+   "data_aktu": "1907-09-02",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Rożkow", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Rożkow", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Józefa", "Rożkow", "Zariczna", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Tomasz", "Grabowski", "", "", "włościanin", ""],
+    ["chrzestna", "Barbara", "Zariczna", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko Рожковъ może być dopełniaczem l.mn. lub formą zruszczoną od Рожокъ/Рожко (Rożek, Rożko)."
+  },
+  {
+   "typ": "U",
+   "nr": "223",
+   "str": [93, 94],
+   "margines": "Зелякова",
+   "kolumny": ["", "113", "29 Августа.", "2"],
+   "tekst": ["… седьмого … | Сентября второго … | … | Эмилія … Іоан | номъ Ладыго …", "… Кузьм. вол. Симона и | Франциски изъ Баюровыхъ | Зеляковъ … дочь | … аяся … | Августа двадцать девятого … | … Турчинцахъ …", "… Варфоломей | Зелякъ съ Софіею | Ивана Ястрембска | го супругою"],
+   "data": "1907-08-29",
+   "data_aktu": "1907-09-02",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Emilia", "Zelak", "", "", "", ""],
+    ["ojciec", "Szymon", "Zelak", "", "", "włościanin", "gmina kuźmińska"],
+    ["matka", "Franciszka", "Zelak", "Bajur", "", "włościanka", "gmina kuźmińska"],
+    ["chrzestny", "Bartłomiej", "Zelak", "", "", "włościanin", ""],
+    ["chrzestna", "Zofia", "Jastrzębska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki zapisane jako „изъ Баюровыхъ” (Bajur lub Bajurow)."
+  },
+  {
+   "typ": "U",
+   "nr": "224",
+   "str": [93, 94],
+   "margines": "Дзиковская",
+   "kolumny": ["", "114", "26", "2"],
+   "tekst": ["… седьмого … | Сентября второго … | … | Юзефа … Іоан | номъ Ладыго …", "… Кузьм. вол. Казиміра | и Маргариты изъ Дзиковскихъ | Франзовскихъ[?] … дочь | … аяся … | Августа двадцать шестого … | … Борщовкѣ …", "… Иванъ Оля[?] | нинъ съ Анною | Антона Гольника | супругою"],
+   "data": "1907-08-26",
+   "data_aktu": "1907-09-02",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Dzikowska", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Franzowski", "", "", "włościanin", "gmina kuźmińska"],
+    ["matka", "Małgorzata", "Franzowska", "Dzikowska", "", "włościanka", "gmina kuźmińska"],
+    ["chrzestny", "Jan", "Olanin", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Golnik", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Rozbieżność nazwisk: na marginesie dziecko zapisane jako Дзиковская, a w kolumnie rodziców Дзиковскихъ to nazwisko panieńskie matki, nazwisko rodziców dopisane pod wierszem: Франзовскихъ (odczyt niepewny). Nazwisko chrzestnego Олянинъ niepewne; we wpisie 225 z tą samą chrzestną występuje Иванъ Волянинъ, być może ta sama osoba. W kolumnie urodzenia brak nazwy miesiąca (sierpień według tekstu)."
+  },
+  {
+   "typ": "U",
+   "nr": "225",
+   "str": [93, 94],
+   "margines": "Сѣкова",
+   "kolumny": ["", "115", "2", "26"],
+   "tekst": ["… седьмого … | Сентября двадцать шестого … | … | Юзефа … Іоан[?] | номъ Ладыго …", "… Кузьм. вол. Карла и | Елены изъ Ястрембскихъ Сѣковъ | … дочь | … аяся … | Сентября второго … | … Борщовкѣ …", "… Иванъ | Волянинъ съ Анною | Антона Гольни | ка супругою"],
+   "data": "1907-09-02",
+   "data_aktu": "1907-09-26",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Siek", "", "", "", ""],
+    ["ojciec", "Karol", "Siek", "", "", "włościanin", "gmina kuźmińska"],
+    ["matka", "Helena", "Siek", "Jastrzębska", "", "włościanka", "gmina kuźmińska"],
+    ["chrzestny", "Jan", "Wolanin", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Golnik", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko Сѣкова / Сѣковъ – forma podstawowa niepewna (Siek, Sieka lub Siekow). Imię księdza rozmazane."
+  }
+ ],
+ "inne": ""
+}

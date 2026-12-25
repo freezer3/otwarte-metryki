@@ -1,0 +1,106 @@
+{
+ "strony": [65, 66],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "151",
+   "str": [65, 66],
+   "margines": "Паславская",
+   "kolumny": ["", "73", "15", "16"],
+   "tekst": ["… седьмого …|іюня, шестнадцатого …|…|…|Марія … Іоан-|номъ Ладыго …|…", "… Юрин. вол. Антона и|Марцелины изъ Лынковскихъ Пас|лавскихъ|… дочь|… аяся …|Іюня пятнадцатого …|… Иванковцахъ …|…", "…|… Иванъ Мар|чевскій[?] съ Анелею|Антона Скобушев[?]|скаго супругою.", ""],
+   "data": "1907-06-15",
+   "data_aktu": "1907-06-16",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Maria", "Pasławska", "", "", "", ""],
+    ["ojciec", "Antoni", "Pasławski", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Marcelina", "Pasławska", "Łynkowska", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Jan", "Marczewski", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Skobuszewska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk chrzestnych: Марчевскій, Скобушевскаго; nazwisko panieńskie matki: Лынковскихъ (Łynkowska lub Lynkowska)."
+  },
+  {
+   "typ": "U",
+   "nr": "152",
+   "str": [65, 66],
+   "margines": "Сабадахъ",
+   "kolumny": ["", "74", "18", "18"],
+   "tekst": ["… седьмого …|іюня, восемнадцатого …|…|…|Павлина … Іоан-|номъ Ладыго …|…", "… Юрин. вол. Петра и|Аполлоніи изъ Спцинскихъ[?] Сабадаховъ|… дочь|… аяся …|Іюня восемьнадцатого …|… д. Ксенжовкѣ[?] …|…", "…|… Павелъ|Заричный съ Екате|риною Ивана Душин[?]|скаго супругою", ""],
+   "data": "1907-06-18",
+   "data_aktu": "1907-06-18",
+   "miejsce": "Ksenżowka",
+   "osoby": [
+    ["dziecko", "Paulina", "Sabadach", "", "", "", ""],
+    ["ojciec", "Piotr", "Sabadach", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Apolonia", "Sabadach", "Spcińska", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Paweł", "Zaryczny", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Duszyńska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Спцинскихъ, może Сицинскихъ), nazwiska chrzestnej (Душинскаго) oraz nazwy wsi (Ксенжовкѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "153",
+   "str": [65, 66],
+   "margines": "Вытко[?]",
+   "kolumny": ["79", "", "24", "24"],
+   "tekst": ["… седьмого …|іюня, двадцать четвертаго …|…|…|Иванъ … Іоан-|номъ Ладыго …|…", "… Юрин. вол. Іосифа и Юзефы|изъ Новоселецкихъ Вытковъ[?]|… сынъ|… ійся …|Іюня двадцать четвертого …|… Иванковцахъ …|…", "…|… Іосифъ Мед|вѣдь съ Розаліей Іоси|фа Новоселецкаго|супругою.", ""],
+   "data": "1907-06-24",
+   "data_aktu": "1907-06-24",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Jan", "Wytko", "", "", "", ""],
+    ["ojciec", "Józef", "Wytko", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Józefa", "Wytko", "Nowosielecka", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Józef", "Miedwiedź", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Nowosielecka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka: na marginesie Вытко (może Войтко), w kolumnie rodziców Вытковъ."
+  },
+  {
+   "typ": "U",
+   "nr": "154",
+   "str": [65, 66],
+   "margines": "Винярская",
+   "kolumny": ["", "75", "19", "27"],
+   "tekst": ["… седьмого …|іюня, девятнадцатого …|…|…|Янина … Іоан|номъ Ладыго …|…", "… Кузьм. вол. Цезарія и|Антонины изъ Водзянскихъ[?] Виняр|скихъ|… дочь|… аяся …|Іюня девятнадцатого …|… Турчинцахъ[?] …|…", "…|… Антонъ|Вольскій съ Екате|риною Ивана Тебен[?]|скаго супругою", ""],
+   "data": "1907-06-19",
+   "data_aktu": "1907-06-27",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Janina", "Winiarska", "", "", "", ""],
+    ["ojciec", "Cezary", "Winiarski", "", "", "włościanin", "gmina kuźmińska"],
+    ["matka", "Antonina", "Winiarska", "Wodzianska", "", "włościanka", "gmina kuźmińska"],
+    ["chrzestny", "Antoni", "Wolski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Tebeńska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "W tekście chrztu wpisano dzień 19 czerwca (девятнадцатого), a w kolumnie chrztu 27; 19 to dzień urodzenia, za datę chrztu przyjęto 27. Niepewny odczyt nazwiska panieńskiego matki (Водзянскихъ), nazwiska chrzestnej (Тебенскаго) i nazwy wsi (Турчинцахъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "155",
+   "str": [65, 66],
+   "margines": "Чечевичъ[?]",
+   "kolumny": ["", "76", "26", "27"],
+   "tekst": ["… седьмого …|іюня, двадцать седьмого …|…|…|Марія … Іоан|номъ Ладыго …|…", "… Юрин. вол. Степана и|Францишки изъ Пилюхъ[?] Чечевичовъ[?]|… дочь|… аяся …|іюня двадцать шестого …|… Бубновкѣ …|…", "…|… Иванъ Пи|люхъ[?] съ Эмиліею|Станислава Вой|талюка[?] супругою", ""],
+   "data": "1907-06-26",
+   "data_aktu": "1907-06-27",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Maria", "Czeczewicz", "", "", "", ""],
+    ["ojciec", "Szczepan", "Czeczewicz", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Franciszka", "Czeczewicz", "Piluch", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Jan", "Piluch", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia", "Wojtaluk", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: dziecka (Чечевичъ), panieńskiego matki i chrzestnego (Пилюхъ, może Пѣлюхъ), chrzestnej (Войталюка). Plamy na obu stronach, częściowo zatarte imię księdza i początek słowa „іюня”."
+  }
+ ],
+ "inne": ""
+}

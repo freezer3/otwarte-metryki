@@ -1,0 +1,106 @@
+{
+ "strony": [125, 126],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "301",
+   "str": [125, 126],
+   "margines": "Лисовиковъ.",
+   "kolumny": ["149", "", "14", "25"],
+   "tekst": ["… седьмого … | Ноября двадцать пятого … | … | … | Станиславъ … Іоан | номъ Ладыго … | …", "… Юрин. вол. Степана | и Ядвиги изъ Грабовскихъ Лисови | ковъ … сынъ | … ійся … | Ноября четырнадцатого … | … Богословкѣ … | …", "… | … Петръ | Подгурскій съ | Марьянною Луки | Лисовика супругою", ""],
+   "data": "1907-11-14",
+   "data_aktu": "1907-11-25",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Lisowik", "", "", "", ""],
+    ["ojciec", "Szczepan", "Lisowik", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Jadwiga", "Lisowik", "Grabowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Podgórski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Lisowik", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Skrót gminy „Юрин. вол.” rozwinięty jako Juryńce."
+  },
+  {
+   "typ": "U",
+   "nr": "302",
+   "str": [125, 126],
+   "margines": "Кобылецкихъ.",
+   "kolumny": ["", "153", "27", "29"],
+   "tekst": ["… седьмого … | Ноября двадцать девятого … | … | … | Елена … Іоан | номъ Ладыго … | …", "… Юрин. вол. Мартина | и Екатерины изъ Грудзинскихъ | Кобылецкихъ … дочь | … аяся … | Ноября двадцать седьмого … | … м. Сатановѣ[?] … | …", "… | … Иванъ | Сохацкій съ Роза | ліей Каспра | Грудзинскаго | супругою.", ""],
+   "data": "1907-11-27",
+   "data_aktu": "1907-11-29",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Helena", "Kobylecka", "", "", "", ""],
+    ["ojciec", "Marcin", "Kobylecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Kobylecka", "Grudzińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Sochacki", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Grudzińska", "", "", "żona Kacpra", ""]
+   ],
+   "uwagi": "Końcówka nazwy miejsca urodzenia zachodzi na druk."
+  },
+  {
+   "typ": "U",
+   "nr": "303",
+   "str": [125, 126],
+   "margines": "Пѣтаковъ",
+   "kolumny": ["", "154", "30", "2"],
+   "tekst": ["… седьмого … | Декабря второго … | … | … | Анна … Іоан | номъ Ладыго … | …", "… Юрин. вол. Войтѣха и | Марьянны изъ Совѣцкихъ Пѣтаковъ | … дочь | … аяся … | Ноября тридцатого … | … с Куровкѣ … | …", "… | … Иванъ | Побута съ Агнесою | Ивана Совѣцкаго | супругою.", ""],
+   "data": "1907-11-30",
+   "data_aktu": "1907-12-02",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Anna", "Pietak", "", "", "", ""],
+    ["ojciec", "Wojciech", "Pietak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Pietak", "Sowiecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Pobuta", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Sowiecka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko „Пѣтаковъ” może odpowiadać polskiemu Piętak; „Совѣцкихъ” – zapis przez ѣ, możliwa forma Sowiecki lub Sowicki. Nad wpisem nagłówek miesiąca: Декабрь."
+  },
+  {
+   "typ": "U",
+   "nr": "304",
+   "str": [125, 126],
+   "margines": "Вильчинскихъ",
+   "kolumny": ["", "155", "26", "2"],
+   "tekst": ["… седьмого … | Декабря второго … | … | … | Феликса … Іоан | номъ Ладыго … | …", "… Кузьм. вол. Константина | и Елены изъ Бичевскихъ[?] Вильчин | скихъ. … дочь | … аяся … | Ноября двадцать шестого … | … Радковицѣ[?] … | …", "… | … Антонъ | Вольскій съ Анто | ниною Цезарія | Винярскаго | супругою", ""],
+   "data": "1907-11-26",
+   "data_aktu": "1907-12-02",
+   "miejsce": "Radkowice",
+   "osoby": [
+    ["dziecko", "Feliksa", "Wilczyńska", "", "", "", ""],
+    ["ojciec", "Konstanty", "Wilczyński", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Helena", "Wilczyńska", "Biczewska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Wolski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Winiarska", "", "", "żona Cezarego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: Biczewska lub Bicowska. Końcówka nazwy miejsca urodzenia niepewna. Skrót gminy „Кузьм. вол.” rozwinięty jako Kuźmin."
+  },
+  {
+   "typ": "U",
+   "nr": "305",
+   "str": [125, 126],
+   "margines": "Лисовиковъ.",
+   "kolumny": ["150", "", "28", "2"],
+   "tekst": ["… седьмого … | Декабря второго … | … | … | Иванъ … Іоан | номъ Ладыго … | …", "… Юрин. вол. Мартина и | Ядвиги изъ Рыбовъ[?] Лисовиковъ. | … сынъ | … ійся … | Ноября двадцать восьмого … | … Богословкѣ … | …", "… | … Францъ | Рудницкій съ Роза | ліей Петра Руд | ницкаго супругою.", ""],
+   "data": "1907-11-28",
+   "data_aktu": "1907-12-02",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Jan", "Lisowik", "", "", "", ""],
+    ["ojciec", "Marcin", "Lisowik", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Jadwiga", "Lisowik", "Ryba", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Rudnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Rudnicka", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne („Рыбовъ”): Ryba lub Ryb. Plamy na dole strony, tekst czytelny."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,105 @@
+{
+ "strony": [129, 130],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "311",
+   "str": [129, 130],
+   "margines": "Свижихъ[?]",
+   "kolumny": ["", "158", "6", "11"],
+   "tekst": ["… седьмого … |Декабря одинадцатого … |… |… |Анна … Іоан|номъ Ладыго …", "… Кузьм. вол. Антона и|Анны изъ Садовыхъ Свижихъ[?]|… дочь|… аяся …|Декабря шестого …|… Борщовкѣ …", "… Павелъ|Садовой съ Марь|янною Петра Трачев|скаго супругою", ""],
+   "data": "1907-12-06",
+   "data_aktu": "1907-12-11",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Anna", "Świży", "", "", "", ""],
+    ["ojciec", "Antoni", "Świży", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Świży", "Sadowa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Paweł", "Sadowy", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Traczewska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Odczyt nazwiska dziecka niepewny (Свижихъ, może Свіжихъ lub Свижныхъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "312",
+   "str": [129, 130],
+   "margines": "Гудымовъ",
+   "kolumny": ["", "159", "5", "11"],
+   "tekst": ["… седьмого … |Декабря одинадцатого … |… |… |Анна … Іоан|номъ Ладыго …", "… Юрин. вол. Михаила и|Франциски изъ Войтамоковъ[?]|Гудымовъ|… дочь|… аяся …|Декабря пятого …|… Бубновкѣ …", "… Степанъ|Гремосъ[?] съ Розаліей|Пѣтра Примоха[?]|супругою.", ""],
+   "data": "1907-12-05",
+   "data_aktu": "1907-12-11",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Anna", "Gudym", "", "", "", ""],
+    ["ojciec", "Michał", "Gudym", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Gudym", "Wojtamok", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szczepan", "Gremos", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Prymoch", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „Выдано спр. о рожд. № 238 22/III 66 г.” i podpis (wydano zaświadczenie o urodzeniu; miesiąc odczytany niepewnie). Imię dziecka podkreślone na czerwono. Niepewny odczyt nazwiska panieńskiego matki (Войтамоковъ) oraz nazwisk chrzestnych (Гремосъ, Примоха)."
+  },
+  {
+   "typ": "U",
+   "nr": "313",
+   "str": [129, 130],
+   "margines": "Дзиковской",
+   "kolumny": ["154", "", "12", "16"],
+   "tekst": ["… седьмого … |Декабря шеснадцатого … |… |… |Станиславъ … Іоан|номъ Ладыго …", "… Юрин. вол. Розаліи Дзиков|ской безъ мужа прижитый|… сынъ|… ійся …|Декабря двѣнадцатого …|… Жаглевкѣ[?]. …", "… Степанъ|Дзиковскій съ Роза|ліей Михаила|Блихарскаго[?] супру|гою.", ""],
+   "data": "1907-12-12",
+   "data_aktu": "1907-12-16",
+   "miejsce": "Żaglówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Dzikowski", "", "", "", ""],
+    ["matka", "Rozalia", "Dzikowska", "", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szczepan", "Dzikowski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Blicharska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Dziecko nieślubne („безъ мужа прижитый”), ojciec niepodany. Niepewny odczyt nazwy miejscowości (Жаглевкѣ) i nazwiska chrzestnej (Блихарскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "314",
+   "str": [129, 130],
+   "margines": "Душинскихъ.",
+   "kolumny": ["155", "", "17", "18"],
+   "tekst": ["… седьмого … |Декабря восемнадцатого … |… |… |Альбинъ … Іоан|номъ Ладыго …", "… Юрин. вол. Каспра и|Маріи изъ Додичовъ[?] Душинскихъ|… сынъ|… ійся …|Декабря семнадцатого …|… Куровкѣ. …", "… Иванъ|Марчевскій[?] съ|Анелею Іосифа|Новака супругою.", ""],
+   "data": "1907-12-17",
+   "data_aktu": "1907-12-18",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Albin", "Duszyński", "", "", "", ""],
+    ["ojciec", "Kasper", "Duszyński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Duszyńska", "Dodicz", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Marczewski", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Nowak", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Додичовъ) i nazwiska chrzestnego (Марчевскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "315",
+   "str": [129, 130],
+   "margines": "Игнатовичовъ.",
+   "kolumny": ["156", "-", "6", "27"],
+   "tekst": ["… седьмого … |Декабря двадцать седьмого … |… |… |Владиславъ … Іоан|номъ Ладыго …", "/Дворянъ/ Волын. губ. Валента и|Юліи Маріи изъ Закшевскихъ Игнатовичовъ|… сынъ|… ійся …|Іюля[?] шестого …|… м. Сатановѣ. …", "… Дворяне Кас|танъ[?] Ѳома Закшев|скій съ Вандою|Романа Закшев|скаго супругою.", ""],
+   "data": "",
+   "data_aktu": "1907-12-27",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Władysław", "Ignatowicz", "", "", "", ""],
+    ["ojciec", "Walenty", "Ignatowicz", "", "", "szlachcic", "gubernia wołyńska"],
+    ["matka", "Julia Maria", "Ignatowicz", "Zakrzewska", "", "szlachcianka", "gubernia wołyńska"],
+    ["chrzestny", "Kajetan Tomasz", "Zakrzewski", "", "", "szlachcic", ""],
+    ["chrzestna", "Wanda", "Zakrzewska", "", "", "szlachcianka, żona Romana", ""]
+   ],
+   "uwagi": "Miesiąc urodzenia zatarty i zaplamiony: może Іюля (lipiec) lub Іюня (czerwiec); dzień 6, dlatego pełnej daty urodzenia nie podano. Pierwsze imię chrzestnego niepewne (Кастанъ, zapewne Каетанъ). Nad drukowanym „Крестьянъ” dopisano „Дворянъ”. Plamy i uszkodzenia papieru."
+  }
+ ],
+ "inne": ""
+}

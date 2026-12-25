@@ -1,0 +1,106 @@
+{
+ "strony": [67, 68],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "156",
+   "str": [67, 68],
+   "margines": "Ясинскій",
+   "kolumny": ["80", "", "11", "13"],
+   "tekst": ["… седьмого …|Марта тринадцатого …|…|…|Августинъ … Іоан|номъ Ладыго …|…", "… Юринвол. Станислава и Ан-|тонины[?] изъ Малиновскихъ Ясинскихъ|… сынъ|… ійся …|марта одиннадцатаго …|… м. Сатановъ …|…", "…|… Петръ|Вилявскій[?]|съ Розаліею|Оляновскою[?]"],
+   "data": "1907-03-11",
+   "data_aktu": "1907-03-13",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Augustyn", "Jasiński", "", "", "", ""],
+    ["ojciec", "Stanisław", "Jasiński", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Jasińska", "Malinowska", "", "włościanka", ""],
+    ["chrzestny", "Piotr", "Wilawski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Olanowska", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Wpis z marca umieszczony między wpisami czerwcowymi. Niepewny odczyt imienia matki (Antonina) oraz nazwisk chrzestnych: Вилявскій, Оляновская."
+  },
+  {
+   "typ": "U",
+   "nr": "157",
+   "str": [67, 68],
+   "margines": "Марчевская[?]",
+   "kolumny": ["", "77", "27", "28"],
+   "tekst": ["… седьмого …|Іюня двадцать восьмого …|…|…|Анна … Іоан|номъ Ладыго …|…", "… Юринвол. Мартина и Ма-|ріанны изъ Маслов[?] Моучевскихъ[?]|… дочь|… аяся …|іюня двадцать седьмого …|… Клиновкѣ[?] …|…", "…|… Иванъ|Желогрубъ[?] съ Ма-|ріанною Андрея Лет-|вицкаго[?] супругою"],
+   "data": "1907-06-27",
+   "data_aktu": "1907-06-28",
+   "miejsce": "Klinówka[?]",
+   "osoby": [
+    ["dziecko", "Anna", "Marczewska", "", "", "", ""],
+    ["ojciec", "Marcin", "Marczewski", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Marczewska", "Masłow", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Żełogrub", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Letwicka", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Nazwisko różnie zapisane: na marginesie Марчевская[?], w kolumnie rodziców Моучевскихъ[?]; w osobach przyjęto formę z marginesu. Niepewne: nazwisko panieńskie matki (Маслов), nazwiska chrzestnych (Желогрубъ, Летвицкій) i nazwa miejscowości."
+  },
+  {
+   "typ": "U",
+   "nr": "158",
+   "str": [67, 68],
+   "margines": "Колодзѣйный[?]",
+   "kolumny": ["81", "-", "28", "29"],
+   "tekst": ["… седьмого …|Іюня двадцать девятого …|…|…|Павелъ … Іоан|номъ Ладыго …|…", "… Юринвол. Іосифа и Маріан-|ны изъ Мушковъ[?] Колодзѣйскихъ[?]|… сынъ|… ійся …|іюня двадцать восьмого …|… Войтовинѣ[?] …|…", "…|… Леонъ|Мушка[?] съ Ѳеодо-|рою Павла Ме-|дзи[?] супругою"],
+   "data": "1907-06-28",
+   "data_aktu": "1907-06-29",
+   "miejsce": "Wójtowina[?]",
+   "osoby": [
+    ["dziecko", "Paweł", "Kołodziejny", "", "", "", ""],
+    ["ojciec", "Józef", "Kołodziejny", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Kołodziejny", "Muszka", "", "włościanka", ""],
+    ["chrzestny", "Leon", "Muszka", "", "", "włościanin", ""],
+    ["chrzestna", "Teodora", "Medzia", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko różnie zapisane: na marginesie Колодзѣйный[?], w kolumnie rodziców Колодзѣйскихъ[?]; w osobach przyjęto formę z marginesu. Niepewne: nazwisko panieńskie matki i chrzestnego (Мушка), nazwisko męża chrzestnej (Медзи) oraz nazwa miejscowości."
+  },
+  {
+   "typ": "U",
+   "nr": "159",
+   "str": [67, 68],
+   "margines": "Топольницкая",
+   "kolumny": ["", "78", "17", "1"],
+   "tekst": ["… седьмого …|Іюля первого …|…|…|Адольфина … Іоан|номъ Ладыго …|…", "Мытковецкой[?] волости, Старо-Уши-|… цкого уѣзда Феликса[?] и|Анны изъ Васильковскихъ[?] Топольницкихъ|… дочь|… аяся …|іюня семнадцатаго …|… м. Сатановѣ …|…", "…|… Францъ[?]|Чернявскій[?] съ Францис-|кою Іосифа Ко-|жицкаго[?] супругою"],
+   "data": "1907-06-17",
+   "data_aktu": "1907-07-01",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Adolfina", "Topolnicka", "", "", "", ""],
+    ["ojciec", "Feliks", "Topolnicki", "", "", "włościanin", "gmina Mytkowce[?], powiat uszycki"],
+    ["matka", "Anna", "Topolnicka", "Wasilkowska", "", "włościanka", ""],
+    ["chrzestny", "Franciszek", "Czerniawski", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Kożycka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne: imię ojca (Феликсъ), nazwisko panieńskie matki (poprawiane, kleks), nazwa gminy, imię i nazwisko chrzestnego oraz nazwisko męża chrzestnej (Кожицкій)."
+  },
+  {
+   "typ": "U",
+   "nr": "160",
+   "str": [67, 68],
+   "margines": "Цѣсокъ[?]",
+   "kolumny": ["82", "-", "1", "3"],
+   "tekst": ["… седьмого …|Іюля третьяго …|…|…|Ѳома … Іоан|номъ Ладыго …|…", "… Юринвол. Игнатія и Маріан-|ны изъ Шпулевъ[?] Цѣсаковъ[?]|… сынъ|… ійся …|іюля третьяго[?] …|… Курдовинѣ[?] …|…", "…|… Мартинъ|Цѣсакъ[?] съ Маріан-|ною Мартина Мер-|гули[?] супругою"],
+   "data": "1907-07-01",
+   "data_aktu": "1907-07-03",
+   "miejsce": "Kurdowina[?]",
+   "osoby": [
+    ["dziecko", "Tomasz", "Ciesok", "", "", "", ""],
+    ["ojciec", "Ignacy", "Ciesak", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Ciesak", "Szpul", "", "włościanka", ""],
+    ["chrzestny", "Marcin", "Ciesak", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Mergula", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko różnie zapisane: na marginesie Цѣсокъ[?], w kolumnie rodziców Цѣсаковъ[?]. Data urodzenia niezgodna: w kolumnie liczbowej 1 lipca, w tekście, jak się zdaje, 3 lipca (dzień chrztu); przyjęto datę z kolumny. Niepewne: nazwisko panieńskie matki, nazwiska chrzestnych i nazwa miejscowości."
+  }
+ ],
+ "inne": ""
+}

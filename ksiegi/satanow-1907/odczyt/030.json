@@ -1,0 +1,106 @@
+{
+ "strony": [30, 31],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "66",
+   "str": [30, 31],
+   "margines": "Марчевскій",
+   "kolumny": ["29", "", "12", "18"],
+   "tekst": ["… седьмого … | марта, восемнадцатого … | … | … | Иванъ … Іоан- | номъ Ладыго[?] … | …", "… Юринвен[?] Ивана и Маріи | изъ Бояновскихъ[?] Марчевскихъ | … сынъ | … ійся … | марта двѣнадцатого … | … м. Сатановѣ … | …", "… | … Антонъ | Молодовскій[?] съ Каро- | линою Николая Бо- | говяза[?] супругою", ""],
+   "data": "1907-03-12",
+   "data_aktu": "1907-03-18",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Jan", "Marczewski", "", "", "", ""],
+    ["ojciec", "Jan", "Marczewski", "", "", "włościanin", ""],
+    ["matka", "Maria", "Marczewska", "Bojanowska", "", "włościanka", ""],
+    ["chrzestny", "Antoni", "Mołodowski", "", "", "włościanin", ""],
+    ["chrzestna", "Karolina", "Bogowiaz", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Бояновскихъ?), nazwiska chrzestnych (Молодовскій?, Боговяза?). Słowo po „Крестьянъ” (Юринвен?) nieustalone, może skrót nazwy gminy."
+  },
+  {
+   "typ": "U",
+   "nr": "67",
+   "str": [30, 31],
+   "margines": "Душинскій",
+   "kolumny": ["30", "", "15", "17"],
+   "tekst": ["… седьмого … | марта, семнадцатого … | … | … | Симонъ … Іоан- | номъ Ладыго[?] … | …", "… Юринвен[?] Войтѣха и Ан- | ны изъ Новоселецкихъ[?] Душинскихъ | … сынъ | … ійся … | марта пятнадцатого … | … Ксенжовцѣ[?] … | …", "… | … Иванъ | Линницъ[?] съ Елисаве- | тою Владислава[?] | Бабеля[?] супругою", ""],
+   "data": "1907-03-15",
+   "data_aktu": "1907-03-17",
+   "miejsce": "Ksenżowce",
+   "osoby": [
+    ["dziecko", "Szymon", "Duszyński", "", "", "", ""],
+    ["ojciec", "Wojciech", "Duszyński", "", "", "włościanin", ""],
+    ["matka", "Anna", "Duszyńska", "Nowosielecka", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Linnic", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Babel", "", "", "żona Władysława", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Новоселецкихъ?), nazwiska chrzestnych (Линницъ?, Бабеля? lub Бобеля?), imię męża chrzestnej (Владислава?) oraz nazwa wsi (Ксенжовцѣ?)."
+  },
+  {
+   "typ": "U",
+   "nr": "68",
+   "str": [30, 31],
+   "margines": "Тарнавскій",
+   "kolumny": ["31", "", "14", "17"],
+   "tekst": ["… седьмого … | марта, семнадцатого … | … | … | Францъ … Іоан- | номъ Ладыго[?] … | …", "… Юринвен[?] Даніила и Анас-[?] | таніи[?] изъ Каштеляновъ Тарнавскихъ | … сынъ | … ійся … | марта четырнадцатого … | … Бубновкѣ[?] … | …", "… | … Петръ | Важецъ[?] съ Розаліею | Іосифа Досин-[?] | скаго[?] супругою", ""],
+   "data": "1907-03-14",
+   "data_aktu": "1907-03-17",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Tarnawski", "", "", "", ""],
+    ["ojciec", "Daniel", "Tarnawski", "", "", "włościanin", ""],
+    ["matka", "Anastazja", "Tarnawska", "Kasztelan", "", "włościanka", ""],
+    ["chrzestny", "Piotr", "Ważec", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Dosińska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: imię matki (Анастаніи?, może inne imię na „А”), nazwiska chrzestnych (Важецъ?, Досинскаго?) oraz nazwa wsi (Бубновкѣ?, może Губновкѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "69",
+   "str": [30, 31],
+   "margines": "Юзвовъ",
+   "kolumny": ["32", "", "16", "17"],
+   "tekst": ["… седьмого … | марта, семнадцатого … | … | … | Станиславъ … Іоан- | номъ Ладыго[?] … | …", "… Юринвен[?] Войтѣха и Анны[?] | изъ Явныхъ[?] Юзвовъ | … сынъ | … ійся … | марта шестнадцатого … | … Иванковцахъ … | …", "… | … Николай | Сикорскій[?] съ Павли- | ною Ивана Стад- | ника супругою", ""],
+   "data": "1907-03-16",
+   "data_aktu": "1907-03-17",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Juzwa", "", "", "", ""],
+    ["ojciec", "Wojciech", "Juzwa", "", "", "włościanin", ""],
+    ["matka", "Anna", "Juzwa", "Jawny", "", "włościanka", ""],
+    ["chrzestny", "Mikołaj", "Sikorski", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Stadnik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „29/III | Выдано | спр. о рожд. № 392 | 1/VI 66 г.” z podpisem (wydano zaświadczenie o urodzeniu; miesiąc odczytany niepewnie). Imię dziecka podkreślone na czerwono. Pierwsza litera nazwiska na marginesie i w rubryce rodziców poprawiona ciemniejszym atramentem. Forma podstawowa nazwiska niepewna (Juzwa lub Juzwów). Niepewne odczytanie: imię matki (Анны?), jej nazwisko panieńskie (Явныхъ?) i nazwisko chrzestnego (Сикорскій?)."
+  },
+  {
+   "typ": "U",
+   "nr": "70",
+   "str": [30, 31],
+   "margines": "Генсерова",
+   "kolumny": ["\"", "38", "16", "18"],
+   "tekst": ["… седьмого … | марта, восемнадцатого … | … | … | Анна … Іоан- | номъ Ладыго[?] … | …", "… Кузвен[?] Петра и Анны[?] | изъ Рожовъ[?] Генсеровъ | … дочь | … аяся … | марта шестнадцатого … | … Турчинцахъ … | …", "… | … Войтѣхъ | Домбровскій[?] съ Ма- | ріанною Павла Ко-[?] | рнацкаго[?] супругою", ""],
+   "data": "1907-03-16",
+   "data_aktu": "1907-03-18",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Anna", "Genser", "", "", "", ""],
+    ["ojciec", "Piotr", "Genser", "", "", "włościanin", ""],
+    ["matka", "Anna", "Genser", "Roż", "", "włościanka", ""],
+    ["chrzestny", "Wojciech", "Dombrowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kornacka", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „Выдано | спр. о рожд. № 18 | 20/I 67 г.” (wydano zaświadczenie o urodzeniu). Imię dziecka podkreślone na czerwono. Niepewne odczytanie: imię matki (Анны? lub Анели?), jej nazwisko panieńskie (Рожовъ?), nazwiska chrzestnych (Домбровскій?, Корнацкаго?). Słowo po „Крестьянъ” (Кузвен?) nieustalone, może skrót nazwy gminy."
+  }
+ ],
+ "inne": ""
+}

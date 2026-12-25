@@ -1,0 +1,106 @@
+{
+ "strony": [111, 112],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "266",
+   "str": [111, 112],
+   "margines": "Волянинъ",
+   "kolumny": ["128", "", "20", "21"],
+   "tekst": ["… седьмого …|Октября двадцать первого …|…|…|Брониславъ … Іоан|номъ Ладыго …|…", "… Кузьм. вол. Ивана и Мар|гариты изъ Рафаловскихъ Воляни|новъ|… сынъ|… ійся …|Октября двадцатого …|… Борщовкѣ …|…", "…|… Антонъ|Надкерничный[?] съ|Марьянною Власія|Баса супругою."],
+   "data": "1907-10-20",
+   "data_aktu": "1907-10-21",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Wolanin", "", "", "", ""],
+    ["ojciec", "Jan", "Wolanin", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Małgorzata", "Wolanin", "Rafałowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Nadkerniczny", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Bas", "", "", "żona Błażeja", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Надкерничный) odczytane niepewnie. Nazwisko chrzestnej w dopełniaczu męża (Баса): Bas lub Basa."
+  },
+  {
+   "typ": "U",
+   "nr": "267",
+   "str": [111, 112],
+   "margines": "Коберницкій",
+   "kolumny": ["129", "", "20", "22"],
+   "tekst": ["… седьмого …|Октября двадцать второго …|…|…|Станиславъ … Іоан|номъ Ладыго …|…", "… Юрин. вол. Ивана и|Анны изъ Язвинскихъ Коберниц|кихъ|… сынъ|… ійся …|Октября двадцатого …|… Звѣрховцахъ …|…", "…|… Іосифъ|Коберницкій съ|Юліей Франца|Билинскаго[?] супру|гою"],
+   "data": "1907-10-20",
+   "data_aktu": "1907-10-22",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Kobernicki", "", "", "", ""],
+    ["ojciec", "Jan", "Kobernicki", "", "", "włościanin", "gmina Jurynce"],
+    ["matka", "Anna", "Kobernicka", "Jaźwińska", "", "włościanka", "gmina Jurynce"],
+    ["chrzestny", "Józef", "Kobernicki", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Bilińska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Końcówka nazwiska męża chrzestnej (Билинскаго) niewyraźna."
+  },
+  {
+   "typ": "U",
+   "nr": "268",
+   "str": [111, 112],
+   "margines": "Лисовикъ",
+   "kolumny": ["130", "", "21", "22"],
+   "tekst": ["… седьмого …|Октября двадцать второго …|…|…|Рафаилъ … Іоан|номъ Ладыго …|…", "… Юрин. вол. Себестіана|и Юзефы изъ Худзиковъ|Лисовиковъ.|… сынъ|… ійся …|Октября двадцать первого …|… Звѣрховцахъ …|…", "…|… Петръ Худ|зикъ съ Парасковьей|Захарія Малкота[?]|супругою"],
+   "data": "1907-10-21",
+   "data_aktu": "1907-10-22",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Rafał", "Lisowik", "", "", "", ""],
+    ["ojciec", "Sebastian", "Lisowik", "", "", "włościanin", "gmina Jurynce"],
+    ["matka", "Józefa", "Lisowik", "Chudzik", "", "włościanka", "gmina Jurynce"],
+    ["chrzestny", "Piotr", "Chudzik", "", "", "włościanin", ""],
+    ["chrzestna", "Paraskewa", "Małkot", "", "", "żona Zachariasza", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Малкота) odczytane niepewnie; forma dopełniacza męża: Małkot lub Małkota."
+  },
+  {
+   "typ": "U",
+   "nr": "269",
+   "str": [111, 112],
+   "margines": "Дралова",
+   "kolumny": ["", "139", "2", "4"],
+   "tekst": ["… седьмого …|Сентября четвертого …|…|…|Анеля … Іоан|номъ Ладыго …|…", "… Кузьм. вол. Іосифа и|Анели изъ Гольниковъ Драловъ|… дочь|… аяся …|Сентября второго …|… Борщовкѣ …|…", "…|… Мартинъ|Волянинъ съ Марь|ей Гарника суп|ругою.-"],
+   "data": "1907-09-02",
+   "data_aktu": "1907-09-04",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Dral", "", "", "", ""],
+    ["ojciec", "Józef", "Dral", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Aniela", "Dral", "Golnik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Marcin", "Wolanin", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Garnik", "", "", "mężatka", ""]
+   ],
+   "uwagi": "Wpis wrześniowy umieszczony wśród październikowych. Imienia męża chrzestnej nie podano; nazwisko w dopełniaczu (Гарника): Garnik lub Garnika."
+  },
+  {
+   "typ": "U",
+   "nr": "270",
+   "str": [111, 112],
+   "margines": "Нцупанъ[?]",
+   "kolumny": ["131", "", "26", "27"],
+   "tekst": ["… седьмого …|Октября двадцать седьмого …|…|…|Іосифъ … Іоан|номъ Ладыго …|…", "… Юрин. вол. Михаила|и Маріанны изъ Грудецкихъ|Нцупанъ[?]|… сынъ|… ійся …|Октября двадцать шестого …|… Бубновкѣ …|…", "…|… Павелъ|Грудецкій съ Маріей|Павла Мазура|супругою"],
+   "data": "1907-10-26",
+   "data_aktu": "1907-10-27",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Józef", "Ncupan", "", "", "", ""],
+    ["ojciec", "Michał", "Ncupan", "", "", "włościanin", "gmina Jurynce"],
+    ["matka", "Marianna", "Ncupan", "Grudecka", "", "włościanka", "gmina Jurynce"],
+    ["chrzestny", "Paweł", "Grudecki", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Mazur", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko rodziny odczytane niepewnie: początek na marginesie niewyraźny (Нцупанъ, może Нищпанъ lub Нициканъ), w kolumnie rodziców wpisane nad drukiem i słabo czytelne; sprawdzić z oryginałem."
+  }
+ ],
+ "inne": ""
+}

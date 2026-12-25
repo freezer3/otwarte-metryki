@@ -1,0 +1,106 @@
+{
+ "strony": [77, 78],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "181",
+   "str": [77, 78],
+   "margines": "Побутова",
+   "kolumny": ["", "92", "20", "21"],
+   "tekst": ["… седьмого …|Іюня[?] двадцать первого …|Маргарита … Іоан|номъ Ладыго …", "… Юрин. вол. Ивана и|Марьяны изъ Побутовъ Побутовъ[?]|… дочь|…аяся …|Іюня[?] двадцатого …|… Куровкѣ …", "… Иванъ|Пенкаль[?] съ Марь|янною Григорія|Гайдамаки супругою"],
+   "data": "1907-06-20",
+   "data_aktu": "1907-06-21",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Małgorzata", "Pobuta", "", "", "", ""],
+    ["ojciec", "Jan", "Pobuta", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Pobuta", "Pobuta", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Penkal", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Hajdamaka", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Miesiąc niepewny: czerwiec czy lipiec (Іюня / Іюля); za czerwcem przemawia dopisek pod dniem urodzenia, odczytany jako 3/VI lub 3/VII (20 czerwca st. st. = 3 lipca n. st.). Nazwisko Pobuta odtworzone z form Побутова, Побутовъ; możliwe też Pobut. Nazwisko chrzestnego (Пенкаль) niepewne. Późniejszy dopisek niebieskim atramentem: «Выдано спр. о рожд. № 305 5/VI[?] 67 г.». Imię dziecka podkreślone na czerwono."
+  },
+  {
+   "typ": "U",
+   "nr": "182",
+   "str": [77, 78],
+   "margines": "Сяра",
+   "kolumny": ["90", "", "20", "21"],
+   "tekst": ["… седьмого …|Іюня[?] двадцать первого …|Адольфъ … Іоан|номъ Ладыго …", "… Юрин. вол. Павла и|Марьянны изъ Гудымовъ Сяровъ|… сынъ|…ійся …|Іюня[?] двадцатого …|… Бубновкѣ …", "… Михаилъ|Ницпанъ[?] съ Анною|Франца Гудымы|супругою"],
+   "data": "1907-06-20",
+   "data_aktu": "1907-06-21",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Adolf", "Siara", "", "", "", ""],
+    ["ojciec", "Paweł", "Siara", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Siara", "Gudyma", "", "włościanka", ""],
+    ["chrzestny", "Michał", "Nicpan", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Gudyma", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Miesiąc niepewny: czerwiec czy lipiec (zob. nr 181). Nazwisko chrzestnego (Ницпанъ) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "183",
+   "str": [77, 78],
+   "margines": "Цецвѣра[?]",
+   "kolumny": ["", "93", "20", "21"],
+   "tekst": ["… седьмого …|Іюня[?] двадцать первого …|Анна … Іоан|номъ Ладыго …", "… Юрин. вол. Игнатія|и Екатерины изъ Войталюковъ[?]|Цецвѣровъ[?] … дочь|…аяся …|Іюня[?] двадцатого …|… Бубновкѣ …", "… Степанъ|Войталюкъ[?] съ|Розаліей Петра|Цецвѣры[?] супругою"],
+   "data": "1907-06-20",
+   "data_aktu": "1907-06-21",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Anna", "Cecwiera", "", "", "", ""],
+    ["ojciec", "Ignacy", "Cecwiera", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Cecwiera", "Wojtaluk", "", "włościanka", ""],
+    ["chrzestny", "Szczepan", "Wojtaluk", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Cecwiera", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Miesiąc niepewny: czerwiec czy lipiec (zob. nr 181). Nazwisko Цецвѣра niepewne, możliwe też brzmienie Cecwira. Nazwisko Войталюкъ niepewne, litery «лю» wyglądają jak «м» (Войтамокъ?)."
+  },
+  {
+   "typ": "U",
+   "nr": "184",
+   "str": [77, 78],
+   "margines": "Цецвѣра[?]",
+   "kolumny": ["", "94", "21", "23"],
+   "tekst": ["… седьмого …|Іюня[?] двадцать третьяго …|Марія … Іоан|номъ Ладыго …", "… Юрин. вол. Матвѣя|и Розаліи изъ Ницпановъ[?]|Цецвѣровъ[?] … дочь|…аяся …|Іюня[?] двадцать первого …|… Бубновкѣ …", "… Иванъ|Войталюкъ[?]|съ Агнесою|Ивана Совѣцкаго[?]|супругою."],
+   "data": "1907-06-21",
+   "data_aktu": "1907-06-23",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Maria", "Cecwiera", "", "", "", ""],
+    ["ojciec", "Mateusz", "Cecwiera", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Cecwiera", "Nicpan", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Wojtaluk", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Sowiecka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Miesiąc niepewny: czerwiec czy lipiec (zob. nr 181). Niepewne nazwiska: Цецвѣра (możliwe Cecwira), Ницпанъ, Войталюкъ (Войтамокъ?), Совѣцкій."
+  },
+  {
+   "typ": "U",
+   "nr": "185",
+   "str": [77, 78],
+   "margines": "Вижебицкій[?]",
+   "kolumny": ["91", "", "22", "23"],
+   "tekst": ["… седьмого …|Іюня[?] двадцать третьяго …|Марьянъ … Іоан|номъ Ладыго …", "… Кузьм. вол. Якова и|Маріи изъ Повонскихъ[?] Вижебицкихъ[?]|… сынъ|…ійся …|Іюня[?] двадцать второго …|… Борщовкѣ …", "… Михаилъ|Лютой[?] съ Марьей|Петра Войковича[?]|супругою"],
+   "data": "1907-06-22",
+   "data_aktu": "1907-06-23",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Marian", "Wiżebicki", "", "", "", ""],
+    ["ojciec", "Jakub", "Wiżebicki", "", "", "włościanin", ""],
+    ["matka", "Maria", "Wiżebicka", "Powońska", "", "włościanka", ""],
+    ["chrzestny", "Michał", "Luty", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Wojkowicz", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Miesiąc niepewny: czerwiec czy lipiec (zob. nr 181); nazwa miesiąca przy dacie urodzenia i imię księdza częściowo zatarte. Niepewne nazwiska: Вижебицкій, Повонская, Лютой (Мотой?), Войковичъ (Волковичъ?)."
+  }
+ ],
+ "inne": ""
+}

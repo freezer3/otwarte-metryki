@@ -1,0 +1,106 @@
+{
+ "strony": [101, 102],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "241",
+   "str": [101, 102],
+   "margines": "Мумикова[?]",
+   "kolumny": ["", "124", "19", "21"],
+   "tekst": ["… седьмого …|Сентября двадцать первого …|… Юзефа … Іоан|номъ Ладыго …", "… Юрин. вол. Леона и|Маріанны изъ Яблонскихъ Мумиковъ[?]|… дочь|… аяся …|Сентября девятнадцатого …|… с. Войтовинѣ[?] …", "… Касперъ|Пѣтакъ съ Марь|янною Іосифа Пѣ|така супругою", ""],
+   "data": "1907-09-19",
+   "data_aktu": "1907-09-21",
+   "miejsce": "Wójtowina",
+   "osoby": [
+    ["dziecko", "Józefa", "Mumik", "", "", "", ""],
+    ["ojciec", "Leon", "Mumik", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Mumik", "Jabłońska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kacper", "Piętak", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Piętak", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Mumik lub Mulik (na marginesie „Мумикова”, w tekście „Мумиковъ” lub „Муликовъ”). Nazwa miejscowości odczytana niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "242",
+   "str": [101, 102],
+   "margines": "Слѣдзіовскій[?]",
+   "kolumny": ["118", "", "21", "22"],
+   "tekst": ["… седьмого …|Сентября двадцать второго …|… Станиславъ[?] … Іоан|номъ Ладыго …", "… Юрин. вол. Якова и Вик|торіи изъ Щепанковъ Слѣдзіовскихъ|… сынъ|… ійся …|Сентября двадцать перваго …|… Иванковцахъ …", "… Матвѣй|Сохарскій съ Марь|янною Михаила|Щепанки супругою", ""],
+   "data": "1907-09-21",
+   "data_aktu": "1907-09-22",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Stanisław", "Śledziowski", "", "", "", ""],
+    ["ojciec", "Jakub", "Śledziowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Wiktoria", "Śledziowska", "Szczepanek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mateusz", "Socharski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Szczepanek", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Zapis nazwiska na marginesie niewyraźny; w kolumnie rodziców „Слѣдзіовскихъ”. Końcówka imienia dziecka niewyraźna. Nazwisko Szczepanek może brzmieć Szczepanka."
+  },
+  {
+   "typ": "U",
+   "nr": "243",
+   "str": [101, 102],
+   "margines": "Паславская",
+   "kolumny": ["", "125", "21", "22"],
+   "tekst": ["… седьмого …|Сентября двадцать второго …|… Марцелина … Іоан|номъ Ладыго …", "… Юрин. вол. Станислава|и Француиски[?] изъ Каминскихъ|Паславскихъ … дочь|… аяся …|Сентября двадцать второго …|… Юринцахъ …", "… Петръ|Карнасевичъ[?] съ|Француиского[?] Ан|дрея Тустанов|ского супругою", ""],
+   "data": "1907-09-21",
+   "data_aktu": "1907-09-22",
+   "miejsce": "Juryńce",
+   "osoby": [
+    ["dziecko", "Marcelina", "Pasławska", "", "", "", ""],
+    ["ojciec", "Stanisław", "Pasławski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Pasławska", "Kamińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Karnasewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Tustanowska", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Sprzeczna data urodzenia: w kolumnie liczbowej 21, w tekście 22 września; w polu data podano datę z kolumny. Nazwisko chrzestnego niepewne (Karnasewicz lub podobne)."
+  },
+  {
+   "typ": "U",
+   "nr": "244",
+   "str": [101, 102],
+   "margines": "Продеусъ[?]",
+   "kolumny": ["119", "–", "22", "24"],
+   "tekst": ["… седьмого …|Сентября двадцать четвертого …|… Юліанъ … Іоан|номъ Ладыго …", "… Кузьм. вол. Петра и|Марьянны изъ Надкерничныхъ Про|деусовъ[?] … сынъ|… ійся …|Сентября двадцать второго …|… с. Борщовкѣ[?] …", "… Матвѣй|Гольникъ[?] съ Екате|риною Франца|Корпала[?] супругою", ""],
+   "data": "1907-09-22",
+   "data_aktu": "1907-09-24",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Julian", "Prodeus", "", "", "", ""],
+    ["ojciec", "Piotr", "Prodeus", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Prodeus", "Nadkierniczna", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mateusz", "Golnik", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Korpal", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: Prodeus (dziecko i rodzice), Golnik (chrzestny), Korpal (chrzestna). Nazwa miejscowości odczytana niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "245",
+   "str": [101, 102],
+   "margines": "Сохарская",
+   "kolumny": ["", "126", "19", "24"],
+   "tekst": ["… седьмого …|Сентября двадцать четвертого …|… Марцелина … Іоан[?]|номъ Ладыго …", "… Юрин. вол. Матвѣя и|Анны изъ Панчеховъ[?] Сохарскихъ|… дочь|… аяся …|Сентября девятнадцатого …|… Иванковцахъ …", "… Карлъ|Сохарскій съ Анас|тасіею Іосифа|Явнаго[?] супругою.", ""],
+   "data": "1907-09-19",
+   "data_aktu": "1907-09-24",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Marcelina", "Socharska", "", "", "", ""],
+    ["ojciec", "Mateusz", "Socharski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Socharska", "Panczech", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Karol", "Socharski", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Jawna", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Pod datami późniejsze dopiski ołówkiem: „02.10.”[?] i „07.10” (przeliczenie na nowy styl). Obok wpisu, przy prawym brzegu strony 102, późniejsza niebieska pieczątka urzędowa w języku ukraińskim z dopiskami. Imię księdza zamazane. Nazwisko panieńskie matki (Panczech) i nazwisko chrzestnej (Jawna) niepewne."
+  }
+ ],
+ "inne": "08 07 11 [...] 45078521[?] [...] реєстрації актів цивільного стану [...] Яромвени[?] [...]"
+}

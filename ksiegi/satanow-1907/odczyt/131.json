@@ -1,0 +1,106 @@
+{
+ "strony": [131, 132],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "316",
+   "str": [131, 132],
+   "margines": "Ястрембскихъ",
+   "kolumny": ["", "160", "20", "21"],
+   "tekst": ["… седьмого … | Декабря двадцать первого … | … | … | Анна … Іоан | номъ Ладыго … | …", "… Юрин. вол. Ивана и Агнесы | изъ Смолинскихъ Ястрембскихъ | … дочь | … аяся … | Декабря двадцатого … | … Куровкѣ … | …", "… | … Михаилъ | Блохъ съ Варварою | Михаила Франзов | скаго супругою", ""],
+   "data": "1907-12-20",
+   "data_aktu": "1907-12-21",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Anna", "Jastrzembska", "", "", "", ""],
+    ["ojciec", "Jan", "Jastrzembski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Jastrzembska", "Smolińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Bloch", "", "", "włościanin", ""],
+    ["chrzestna", "Barbara", "Franzowska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej zapisane „Франзовскаго” (może Francowska) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "317",
+   "str": [131, 132],
+   "margines": "Чичевичовъ[?]",
+   "kolumny": ["157", "", "8", "10"],
+   "tekst": ["… седьмого … | Декабря десятого … | … | … | Іосифъ … Іоан | номъ Ладыго … | …", "… Юрин. вол. Павла и Юзефы | изъ Коханскихъ Чечевичовъ | … сынъ | … ійся … | Декабря восьмого … | … Бубновкѣ … | …", "… | … Иванъ | Чечевичъ съ Тере | сою Войтѣха | Стыцяка[?] супругою", ""],
+   "data": "1907-12-08",
+   "data_aktu": "1907-12-10",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Józef", "Czeczewicz", "", "", "", ""],
+    ["ojciec", "Paweł", "Czeczewicz", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Józefa", "Czeczewicz", "Kochańska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Czeczewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Styciak", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Na marginesie nazwisko wygląda na „Чичевичовъ”, w tekście „Чечевичовъ”. Nazwisko chrzestnej (Стыцякъ / Стецякъ) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "318",
+   "str": [131, 132],
+   "margines": "Бартыщаковъ[?]",
+   "kolumny": ["", "161", "9", "11"],
+   "tekst": ["… седьмого … | Декабря одинадцатого … | … | … | Анна … Іоан | номъ Ладыго … | …", "… Юрин. вол. Ивана и Ека | терины изъ Копачовъ Барто | щиковъ[?] | … дочь | … аяся … | Декабря девятого … | … д. Ксенжовкѣ … | …", "… | … Мартинъ | Душинскій съ | Марьей Ивана | Летвицкаго суп | ругою.", ""],
+   "data": "1907-12-09",
+   "data_aktu": "1907-12-11",
+   "miejsce": "Ksenżówka",
+   "osoby": [
+    ["dziecko", "Anna", "Bartyszczak", "", "", "", ""],
+    ["ojciec", "Jan", "Bartyszczak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Bartyszczak", "Kopacz", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marcin", "Duszyński", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Letwicka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka: na marginesie „Бартыщаковъ”, w tekście „Бартощиковъ” (odczyt niepewny); por. chrzestny „Бартыщакъ” we wpisie 319."
+  },
+  {
+   "typ": "U",
+   "nr": "319",
+   "str": [131, 132],
+   "margines": "Душинскихъ",
+   "kolumny": ["", "162", "22", "23"],
+   "tekst": ["… седьмого … | Декабря двадцать третьяго … | … | … | Марія … Іоан | номъ Ладыго … | …", "… Юрин. вол. Іосифа и Роза | ліи изъ Новаковъ Душинскихъ | … дочь | … аяся … | Декабря двадцать второго … | … д. Ксенжовкѣ … | …", "… | … Іосифъ | Бартыщакъ съ | Розаліей Іосифа | Мазуркевича | супругою.", ""],
+   "data": "1907-12-22",
+   "data_aktu": "1907-12-23",
+   "miejsce": "Ksenżówka",
+   "osoby": [
+    ["dziecko", "Maria", "Duszyńska", "", "", "", ""],
+    ["ojciec", "Józef", "Duszyński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Duszyńska", "Nowak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Bartyszczak", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Mazurkiewicz", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Późniejsze dopiski niebieskim atramentem o wydaniu dokumentów: „видано | св. о рожд.[?] | II ЯВ[?] 518872[?] | 21 VII [...]” oraz „Выдано | спр-о рожд.[?] № 619 | 14/XII 66 г.[?]”. Pod datą urodzenia 22 dopisane „13”. Imię dziecka podkreślone na czerwono."
+  },
+  {
+   "typ": "U",
+   "nr": "320",
+   "str": [131, 132],
+   "margines": "Сѣковъ",
+   "kolumny": ["", "163", "23", "24"],
+   "tekst": ["… седьмого … | Декабря двадцать четвертого … | … | … | Анна … Іоан | номъ Ладыго … | …", "… Кузьм. вол. Степана и | Анны изъ Повонскихъ[?] Сѣковъ | … дочь | … аяся … | Декабря двадцать третьяго … | … д. Борщовкѣ[?] … | …", "… | … Станиславъ | Генсіоръ съ Гоно | ратою Михаила | Вотянина[?] суп | ругою.", ""],
+   "data": "1907-12-23",
+   "data_aktu": "1907-12-24",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Anna", "Siek", "", "", "", ""],
+    ["ojciec", "Szczepan", "Siek", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Siek", "Powońska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Stanisław", "Gensior", "", "", "włościanin", ""],
+    ["chrzestna", "Honorata", "Wotianin", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko dziecka i rodziców (Сѣковъ – Siek lub Sik), nazwisko panieńskie matki (Повонскихъ), nazwisko chrzestnej (Вотянина) oraz nazwa miejscowości (Борщовка). Plamy na karcie."
+  }
+ ],
+ "inne": ""
+}

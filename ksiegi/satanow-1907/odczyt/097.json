@@ -1,0 +1,106 @@
+{
+ "strony": [97, 98],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "231",
+   "str": [97, 98],
+   "margines": "Чернявскій",
+   "kolumny": ["112", "", "8", "9"],
+   "tekst": ["… седьмого …|Сентября девятого …|…|… Францискъ … Іоан|номъ Ладыго …|…", "… Юрин. вол. Ивана и Анна|изъ Новаковъ Чернявскихъ|… сынъ|… ійся …|Сентября восьмого …|… Сатановкѣ …|…", "…|… Петръ Смолин|скій съ Аполоніею|Матвѣя Чернявскаго|супругою. —"],
+   "data": "1907-09-08",
+   "data_aktu": "1907-09-09",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Czerniawski", "", "", "", ""],
+    ["ojciec", "Jan", "Czerniawski", "", "", "włościanin", ""],
+    ["matka", "Anna", "Czerniawska", "Nowak", "", "włościanka", ""],
+    ["chrzestny", "Piotr", "Smoliński", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Czerniawska", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Смолинскій) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "232",
+   "str": [97, 98],
+   "margines": "Зелякъ",
+   "kolumny": ["113", "", "6", "9"],
+   "tekst": ["… седьмого …|Сентября девятого …|…|… Марьянъ … Іоан|номъ Ладыго …|…", "… Кузьм. вол. Варфоло|мея и Марьянна изъ Кубиновъ[?]|Зеляковъ … сынъ|… ійся …|Сентября шестого …|… Турчинцахъ …|…", "…|… Сименъ|Зелякъ съ Анною|Антона Греха[?]|супругою"],
+   "data": "1907-09-06",
+   "data_aktu": "1907-09-09",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Marian", "Zelak", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Zelak", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Zelak", "Kubin", "", "włościanka", ""],
+    ["chrzestny", "Szymon", "Zelak", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Grech", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Кубиновъ) oraz nazwiska chrzestnej (Греха)."
+  },
+  {
+   "typ": "U",
+   "nr": "233",
+   "str": [97, 98],
+   "margines": "Колодзѣйская",
+   "kolumny": ["", "120", "15", "16"],
+   "tekst": ["… седьмого …|Сентября шеснадцатого …|…|… Маріанна … Іоан|номъ Ладыго …|…", "… Юрин вол. Станислава и|Розаліи изъ Яблонскихъ Колодзѣй|скихъ … дочь|… аяся …|Сентября пятнадцатого …|… Спасовкѣ …|…", "…|… Антонъ|Колодзѣй съ Марь|янною Франциска|Колодзѣя супругою"],
+   "data": "1907-09-15",
+   "data_aktu": "1907-09-16",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["dziecko", "Marianna", "Kołodziejska", "", "", "", ""],
+    ["ojciec", "Stanisław", "Kołodziejski", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Kołodziejska", "Jabłońska", "", "włościanka", ""],
+    ["chrzestny", "Antoni", "Kołodziej", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kołodziej", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko rodziców zapisane jako Колодзѣйскихъ, chrzestnych jako Колодзѣй."
+  },
+  {
+   "typ": "U",
+   "nr": "234",
+   "str": [97, 98],
+   "margines": "Сѣкъ",
+   "kolumny": ["114", "", "15", "16"],
+   "tekst": ["… седьмого …|Сентября шеснадцатого …|…|… Юліанъ … Іоан|номъ Ладыго …|…", "… Кузьм. вол. Ивана и|Софіи изъ Пастернаковъ[?] Сѣковъ|… сынъ|… ійся …|Сентября пятнадцатого …|… ф. Борщовкѣ. …|…", "…|… Іосифъ|Кобылянскій съ|Доротою Антона|Лихвы[?] супругою."],
+   "data": "1907-09-15",
+   "data_aktu": "1907-09-16",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Julian", "Siek", "", "", "", ""],
+    ["ojciec", "Jan", "Siek", "", "", "włościanin", ""],
+    ["matka", "Zofia", "Siek", "Pasternak", "", "włościanka", ""],
+    ["chrzestny", "Józef", "Kobylański", "", "", "włościanin", ""],
+    ["chrzestna", "Dorota", "Lichwa", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Пастернаковъ, może Пастерпековъ) oraz nazwiska chrzestnej (Лихвы). Przed nazwą miejscowości drukowane „с.” poprawione ręcznie, zapewne na „ф.”."
+  },
+  {
+   "typ": "U",
+   "nr": "235",
+   "str": [97, 98],
+   "margines": "Пахолокъ",
+   "kolumny": ["115", "", "12", "16"],
+   "tekst": ["… седьмого …|Сентября шеснадцатого …|…|… Юліанъ … Іоан[?]|номъ Ладыго …|…", "… Кузьм. вол. Ивана и Юзефы|изъ Пакуловъ[?] Пахолковъ|… сынъ|… ійся …|Сентября двѣнадцатого …|… ф. Борщовкѣ …|…", "…|… Власій|Садовый съ Людви|кою Викентія|Велички супругою"],
+   "data": "1907-09-12",
+   "data_aktu": "1907-09-16",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Julian", "Pachołek", "", "", "", ""],
+    ["ojciec", "Jan", "Pachołek", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Pachołek", "Pakuła", "", "włościanka", ""],
+    ["chrzestny", "Błażej", "Sadowy", "", "", "włościanin", ""],
+    ["chrzestna", "Ludwika", "Wieliczko", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie: Пахолокъ, u rodziców: Пахолковъ (dopełniacz l. mn.). Niepewny odczyt nazwiska panieńskiego matki (Пакуловъ: Pakuła lub Pakuł); nazwisko chrzestnej w dopełniaczu (Велички: Wieliczko lub Wieliczka). Imię księdza i początek nazwy miesiąca urodzenia zamazane. Przed nazwą miejscowości drukowane „с.” poprawione ręcznie, zapewne na „ф.”."
+  }
+ ],
+ "inne": ""
+}

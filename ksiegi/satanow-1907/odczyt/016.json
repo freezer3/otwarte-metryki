@@ -1,0 +1,106 @@
+{
+ "strony": [16, 17],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "31",
+   "str": [16, 17],
+   "margines": "Козовъ",
+   "kolumny": ["8", "\"", "2", "4"],
+   "tekst": ["… седьмого …|февраля, четвертаго …|…|…|Брониславъ … Іоан-|номъ Ладыго …|…", "… Кузь. вол. Ивана и Юліи|изъ Худзиковъ[?] Козовъ|… сынъ|…ійся …|февраля второго …|… Борщовкѣ …|…", "…|… Карлъ Оржеловскій[?]|съ Анною|Антона Одокіи-|ца[?] супругою.", ""],
+   "data": "1907-02-02",
+   "data_aktu": "1907-02-04",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Kozow", "", "", "", ""],
+    ["ojciec", "Jan", "Kozow", "", "", "włościanin", "Borszczówka"],
+    ["matka", "Julia", "Kozow", "Chudzik", "", "włościanka", "Borszczówka"],
+    ["chrzestny", "Karol", "Orzełowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Odokijec", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Худзиковъ), nazwiska chrzestnych (Оржеловскій, Одокіица); nazwisko Козовъ może być formą dopełniacza (Koza)."
+  },
+  {
+   "typ": "U",
+   "nr": "32",
+   "str": [16, 17],
+   "margines": "Летвицкій",
+   "kolumny": ["9", "", "3", "4"],
+   "tekst": ["… седьмого …|февраля, четвертаго …|…|…|Францъ … Іоан-|номъ Ладыго …|…", "… Юрин. вол. Франца и Аг-|несы изъ Войцѣловскихъ[?] Летвицкихъ|… сынъ|…ійся …|февраля второго …|… Касиковкѣ[?] …|…", "…|… Вегасій[?]|Цымбалюкъ съ Мар-|гаритою Максима|Пивоцкаго[?] супругою.", ""],
+   "data": "1907-02-02",
+   "data_aktu": "1907-02-04",
+   "miejsce": "Kasikówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Letwicki", "", "", "", ""],
+    ["ojciec", "Franciszek", "Letwicki", "", "", "włościanin", "Kasikówka"],
+    ["matka", "Agnieszka", "Letwicka", "Wojciełowska", "", "włościanka", "Kasikówka"],
+    ["chrzestny", "Wegasy", "Cymbaluk", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Piwocka", "", "", "żona Maksyma", ""]
+   ],
+   "uwagi": "Rozbieżność daty urodzenia: w kolumnie liczbowej 3, w tekście „второго” (2 lutego); przyjęto datę z tekstu. Niepewne odczytanie: nazwisko panieńskie matki, imię chrzestnego (Вегасій), nazwisko chrzestnej (Пивоцкаго), nazwa wsi (Касиковкѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "33",
+   "str": [16, 17],
+   "margines": "Новоселецкій",
+   "kolumny": ["10", "\"", "5", "6"],
+   "tekst": ["… седьмого …|февраля, шестого …|…|…|Францъ … Іоан-|номъ Ладыго …|…", "… Юрин. вол. Іосифа и Роза-|ліи изъ Вытковъ Новоселецкихъ|… сынъ|…ійся …|февраля пятого …|… Войтовинѣ[?] …|…", "…|… Іосифъ|Вытка съ Анною|Мартина Цецин-|скаго[?] супругою", ""],
+   "data": "1907-02-05",
+   "data_aktu": "1907-02-06",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Franciszek", "Nowosielecki", "", "", "", ""],
+    ["ojciec", "Józef", "Nowosielecki", "", "", "włościanin", "Wojtowina"],
+    ["matka", "Rozalia", "Nowosielecka", "Wytka", "", "włościanka", "Wojtowina"],
+    ["chrzestny", "Józef", "Wytka", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Cecińska", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko chrzestnej (Цецинскаго) i nazwa wsi (Войтовинѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "34",
+   "str": [16, 17],
+   "margines": "Голчниковъ[?]",
+   "kolumny": ["11", "", "5", "8"],
+   "tekst": ["… седьмого …|февраля, восьмого …|…|…|Бернардъ … Іоан-|номъ Ладыго …|…", "… Кузь. вол. Ивана и Маріи|изъ Старуховъ[?] Голчниковъ[?]|… сынъ|…ійся …|февраля пятаго …|… Борщовкѣ …|…", "…|… Войтѣхъ|Волянинъ[?] съ Вар-|варою[?] Игнатія|Голба[?] супругою", ""],
+   "data": "1907-02-05",
+   "data_aktu": "1907-02-08",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bernard", "Gołcznikow", "", "", "", ""],
+    ["ojciec", "Jan", "Gołcznikow", "", "", "włościanin", "Borszczówka"],
+    ["matka", "Maria", "Gołcznikow", "Staruch", "", "włościanka", "Borszczówka"],
+    ["chrzestny", "Wojciech", "Wolanin", "", "", "włościanin", ""],
+    ["chrzestna", "Barbara", "Gołba", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko dziecka (Голчниковъ, możliwe też Голтниковъ lub Гольниковъ; może być formą dopełniacza), nazwisko panieńskie matki (Старуховъ), nazwisko chrzestnego oraz imię i nazwisko chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "35",
+   "str": [16, 17],
+   "margines": "Солацкій[?]",
+   "kolumny": ["12", "\"", "5", "8"],
+   "tekst": ["… седьмого …|февраля, восьмого …|…|…|Людвикъ … Іоан-|номъ Ладыго …|…", "… Юрин. вол. Ивана и Агне-|сы изъ Кобылецкихъ Солацкихъ[?]|… сынъ|…ійся …|февраля, пятаго …|… м. Сатановѣ …|…", "…|… Вегасій[?]|Рудницкій[?] съ Мар-|гаритою Каспра Иваш-|ного[?] супругою", ""],
+   "data": "1907-02-05",
+   "data_aktu": "1907-02-08",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Ludwik", "Sołacki", "", "", "", ""],
+    ["ojciec", "Jan", "Sołacki", "", "", "włościanin", "Satanów"],
+    ["matka", "Agnieszka", "Sołacka", "Kobylecka", "", "włościanka", "Satanów"],
+    ["chrzestny", "Wegasy", "Rudnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Iwaszny", "", "", "żona Kaspra", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko dziecka (Солацкій, na marginesie możliwe też Сохацкій – Sochacki), imię i nazwisko chrzestnego (Вегасій Рудницкій), nazwisko chrzestnej (Ивашного)."
+  }
+ ],
+ "inne": ""
+}

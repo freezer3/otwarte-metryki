@@ -1,0 +1,105 @@
+{
+ "strony": [26, 27],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "56",
+   "str": [26, 27],
+   "margines": "Крыжевская",
+   "kolumny": ["\"", "34", "1", "5"],
+   "tekst": ["… седьмого …|марта, пятаго …|…|…|Екатерина … Іоан-|номъ Ладыго …|…", "… Кузь. вол. Николая и Ма-|ріи изъ Иваницкихъ Крыжевскихъ|… дочь|…аяся …|марта, перваго …|… Турчинцахъ …|…", "…|… Іосифъ|Лементовскій[?]|съ Маріею Павла Ви-|нярскаго[?] супругою."],
+   "data": "1907-03-01",
+   "data_aktu": "1907-03-05",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Kryżewska", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Kryżewski", "", "", "włościanin", ""],
+    ["matka", "Maria", "Kryżewska", "Iwanicka", "", "włościanka", ""],
+    ["chrzestny", "Józef", "Lementowski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Winiarska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk chrzestnych: Lementowski (może Lamentowski), Winiarski."
+  },
+  {
+   "typ": "U",
+   "nr": "57",
+   "str": [26, 27],
+   "margines": "Куфлеръ[?]",
+   "kolumny": ["", "35", "5", "6"],
+   "tekst": ["… седьмого …|марта, шестого …|…|…|Елена … Іоан-|номъ Ладыго …|…", "… Кузь. вол. Іосифа и Ма-|ріи изъ Рыбовъ[?] Куфлеръ[?]|… дочь|…аяся …|марта восьмого …|… Турчинцахъ …|…", "…|… Павелъ|Скрыпникъ съ Те-|резою[?] Ивана Скры-|пника супругою"],
+   "data": "1907-03-05",
+   "data_aktu": "1907-03-06",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Helena", "Kufler", "", "", "", ""],
+    ["ojciec", "Józef", "Kufler", "", "", "włościanin", ""],
+    ["matka", "Maria", "Kufler", "Ryba", "", "włościanka", ""],
+    ["chrzestny", "Paweł", "Skrypnik", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Skrypnik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Sprzeczne daty urodzenia: w kolumnie liczbowej 5, w tekście o rodzicach „восьмого” (8) marca; chrzest 6 marca, przyjęto 5 marca. Niepewny odczyt nazwiska Kufler (może Kufmer) i nazwiska panieńskiego matki (Ryba)."
+  },
+  {
+   "typ": "U",
+   "nr": "58",
+   "str": [26, 27],
+   "margines": "Кашубскій",
+   "kolumny": ["23", "\"", "6", "7"],
+   "tekst": ["… седьмого …|марта седьмого …|…|…|Брониславъ … Іоан-|номъ Ладыго …|…", "… Юрин. вол. Маріан-|ны изъ Кашубскихъ|Комосовой[?] (…) безъ мужа сынъ|…ійся …|марта шестого …|… Звѣреховцахъ[?] …|…", "…|… Тимофей|Грушецкій съ Екате-|риною Станислава Ска-|вроньскаго[?] супругою."],
+   "data": "1907-03-06",
+   "data_aktu": "1907-03-07",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Kaszubski", "", "", "", ""],
+    ["matka", "Marianna", "Komosowa", "Kaszubska", "", "włościanka", ""],
+    ["chrzestny", "Tymoteusz", "Gruszecki", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Skawrońska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Dziecko nieślubne: drukowane „законныхъ супруговъ” ujęto w nawias, dopisano „безъ мужа”; ojca nie podano. Nad wierszem dopisek „Комосовой” (odczyt niepewny), zapewne nazwisko matki po mężu. Niepewny odczyt nazwy miejscowości i nazwiska Skawroński."
+  },
+  {
+   "typ": "U",
+   "nr": "59",
+   "str": [26, 27],
+   "margines": "Пѣлюхъ[?]",
+   "kolumny": ["24", "", "7", "8"],
+   "tekst": ["… седьмого …|марта, восьмого …|…|…|Іосифъ … Іоан-|номъ Ладыго …|…", "… Юрин. вол. Казиміра и|Саломіи изъ Тарнавскихъ Пѣлюховъ[?]|… сынъ|…ійся …|марта седьмого …|… Бубновкѣ …|…", "…|… Павелъ|Шкула[?] съ Маріею|Лаврентія Тарнав-|скаго супругою"],
+   "data": "1907-03-07",
+   "data_aktu": "1907-03-08",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Józef", "Pieluch", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Pieluch", "", "", "włościanin", ""],
+    ["matka", "Salomea", "Pieluch", "Tarnawska", "", "włościanka", ""],
+    ["chrzestny", "Paweł", "Szkuła", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Tarnawska", "", "", "żona Wawrzyńca", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka i rodziców (Пѣлюхъ) oraz nazwiska chrzestnego (Шкула)."
+  },
+  {
+   "typ": "U",
+   "nr": "60",
+   "str": [26, 27],
+   "margines": "Гудымова",
+   "kolumny": ["", "36", "7", "8"],
+   "tekst": ["… седьмого …|марта, восьмого …|…|…|Юзефа … Іоан-|номъ Ладыго …|…", "… Юрин. вол. Антона и|Агнеси изъ Цецюровъ[?] Гудымовъ|… дочь|…аяся …|[...]арта седьмого …|… Бубновкѣ …|…", "…|… Петръ|Данилякъ[?] съ Магда-|линою Матвія[?]|Гудымы супругою"],
+   "data": "1907-03-07",
+   "data_aktu": "1907-03-08",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Gudyma", "", "", "", ""],
+    ["ojciec", "Antoni", "Gudyma", "", "", "włościanin", ""],
+    ["matka", "Agnieszka", "Gudyma", "Ceciura", "", "włościanka", ""],
+    ["chrzestny", "Piotr", "Danilak", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Gudyma", "", "", "żona Macieja", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem w kolumnach liczbowych: „20/III | Выдано | спр. о рожд. № 286 | 27/IV-67.” (wydano zaświadczenie o urodzeniu; odczyt cyfr niepewny). Numer wpisu i imię dziecka zaznaczone czerwoną kredką. Niepewny odczyt nazwiska panieńskiego matki (Цецюровъ), nazwiska chrzestnego i imienia męża chrzestnej. Początek słowa „марта” na prawej stronie uszkodzony."
+  }
+ ],
+ "inne": ""
+}

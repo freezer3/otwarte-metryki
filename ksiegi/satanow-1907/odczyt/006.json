@@ -1,0 +1,106 @@
+{
+ "strony": [6, 7],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "6",
+   "str": [6, 7],
+   "margines": "Цецвѣра[?]",
+   "kolumny": ["2", "", "4", "5"],
+   "tekst": ["… седьмого …|января, пятаго …|…|…|Михаилъ … Іоан-|номъ Ладыго …|…", "… Юрин. вол. Андрея|и Анны[?] изъ Коханскихъ[?] Цецверовъ[?]|… сынъ|… ійся …|января четвертаго …|… Губновкѣ[?] …|…", "…|… Тимофѣй|Пемпъ[?] съ Елисаветою|Ивана Побу-|ты[?] супругою"],
+   "data": "1907-01-04",
+   "data_aktu": "1907-01-05",
+   "miejsce": "Hubnówka",
+   "osoby": [
+    ["dziecko", "Michał", "Cecwera", "", "", "", ""],
+    ["ojciec", "Andrzej", "Cecwera", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Cecwera", "Kochańska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Tymoteusz", "Pemp", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Pobuta", "", "", "żona Iwana (Jana)", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie Цецвѣра, w kolumnie rodziców Цецверовъ (odczyt niepewny). Niepewne: imię matki (Анны), jej nazwisko panieńskie, nazwiska chrzestnych (Пемпъ, Побута) oraz nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "7",
+   "str": [6, 7],
+   "margines": "Гродзинскій",
+   "kolumny": ["3", "", "5", "6"],
+   "tekst": ["… седьмого …|января, шестого …|…|…|Каспаръ … Іоан-|номъ Ладыго …|…", "… Мѣщанъ м. Сатанова|Марцина и Розаліи изъ Садовскихъ Гродзинскихъ|… сынъ|… ійся …|января пятаго …|… м Сатановѣ …|…", "…|… Степанъ|Садовскій съ Кароли-|ною Іосифа Билин-|скаго[?] супругою"],
+   "data": "1907-01-05",
+   "data_aktu": "1907-01-06",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Kasper", "Grodziński", "", "", "", ""],
+    ["ojciec", "Marcin", "Grodziński", "", "", "mieszczanin", "Satanów"],
+    ["matka", "Rozalia", "Grodzińska", "Sadowska", "", "mieszczanka", "Satanów"],
+    ["chrzestny", "Szczepan", "Sadowski", "", "", "włościanin", ""],
+    ["chrzestna", "Karolina", "Bilińska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Drukowane słowo „Крестьянъ” oraz „с.” ujęte w nawias i zastąpione przez „Мѣщанъ м. Сатанова” i „м”. Nazwisko chrzestnej (Билинскаго) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "8",
+   "str": [6, 7],
+   "margines": "Голотова",
+   "kolumny": ["", "5", "1", "3"],
+   "tekst": ["… седьмого …|января третьго …|…|…|Магдалина … Іоан-|номъ Ладыго …|…", "… Юрин вол Ивана и|Агаты изъ Дзиковскихъ[?] Голотовъ|… дочь|… аяся …|января перваго …|… Жилевкѣ[?] …|…", "…|… Степанъ|Дзиковскій[?] съ Екате-|риною Михаила|Голота супругою"],
+   "data": "1907-01-01",
+   "data_aktu": "1907-01-03",
+   "miejsce": "Żylówka",
+   "osoby": [
+    ["dziecko", "Magdalena", "Hołota", "", "", "", ""],
+    ["ojciec", "Jan", "Hołota", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agata", "Hołota", "Dzikowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szczepan", "Dzikowski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Hołota", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko Дзиковскій możliwe też jako Дзиковскій/Дзюковскій; odczyt niepewny. Nazwa wsi niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "9",
+   "str": [6, 7],
+   "margines": "Мушкова[?]",
+   "kolumny": ["", "6", "6", "7"],
+   "tekst": ["… седьмого …|января, седьмого …|…|…|Аннастасія … Іоан-|номъ Ладыго …|…", "… Юрин вол. Антона и|Розаліи изъ Дышкантовъ[?] Мушковъ[?]|… дочь|… аяся …|января шестого …|… Зойтовинѣ[?] …|…", "…|… Францъ|Нагурскій[?] съ Алек-|сандрою Марцина Дало-|новскаго[?] супругою"],
+   "data": "1907-01-06",
+   "data_aktu": "1907-01-07",
+   "miejsce": "Zojtowin",
+   "osoby": [
+    ["dziecko", "Anastazja", "Muszka", "", "", "", ""],
+    ["ojciec", "Antoni", "Muszka", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Muszka", "Dyszkant", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Nagórski", "", "", "włościanin", ""],
+    ["chrzestna", "Aleksandra", "Dalonowska", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Мушкова, możliwe też Мушикова lub Муликова (Muszyk, Mulik). Niepewne także: nazwisko panieńskie matki, nazwiska chrzestnych i nazwa wsi (Зойтовинѣ lub Войтовинѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "10",
+   "str": [6, 7],
+   "margines": "[...]ылянская[?]",
+   "kolumny": ["", "7", "8 21/I справка на пенсію[?] 27/III[?]", "9 22/I"],
+   "tekst": ["… седьмого …|января, девятаго …|…|…|Марцелина … Іоа[...]|номъ Ладыго …|…", "… Кузм.[?] вол. Павла и Ро-|заліи изъ Воронскихъ[?] Кобылянскихъ|… дочь|… аяся …|[...]варя третьяго[?] …|… Борщовкѣ[?] …|…", "…|… Петръ Ве-|личко[?] съ Францишкою|Ивана Осташев-|скаго[?] супругою"],
+   "data": "1907-01-08",
+   "data_aktu": "1907-01-09",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Marcelina", "Kobylańska", "", "", "", ""],
+    ["ojciec", "Paweł", "Kobylański", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Kobylańska", "Worońska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Piotr", "Weliczko", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Ostaszewska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Sprzeczna data urodzenia: w kolumnie liczb 8, w tekście prawdopodobnie „третьяго” (3 stycznia); przyjęto 8. Późniejszy dopisek niebieskim atramentem: daty 21/I i 22/I (nowy styl) oraz notatka o zaświadczeniu, odczyt niepewny. Początek nazwiska na marginesie ucięty, nazwisko podkreślone czerwoną kredką. Karta uszkodzona i podklejona. Niepewne: nazwisko panieńskie matki, nazwiska chrzestnych i nazwa wsi."
+  }
+ ],
+ "inne": ""
+}

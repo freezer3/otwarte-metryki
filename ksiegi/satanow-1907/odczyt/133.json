@@ -1,0 +1,106 @@
+{
+ "strony": [133, 134],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "321",
+   "str": [133, 134],
+   "margines": "Бартощаковъ",
+   "kolumny": ["158", "", "26", "27"],
+   "tekst": ["… седьмого …|Декабря двадцать седьмого …|…|…|Іосифъ … Іоан|номъ Ладыго …|…", "… Юрин. вол. Іосифа и Маг|далены изъ Мервовъ[?] Бартощаковъ|… сынъ|… ійся …|Декабря двадцать шестого …|… с. Ксенжовкѣ[?]. …|…", "…|… Иванъ|Заричный съ|Розаліей Іосифа|Мазуркевича|супругою", ""],
+   "data": "1907-12-26",
+   "data_aktu": "1907-12-27",
+   "miejsce": "Ksenżówka",
+   "osoby": [
+    ["dziecko", "Józef", "Bartoszczak", "", "", "", ""],
+    ["ojciec", "Józef", "Bartoszczak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Magdalena", "Bartoszczak", "Merw", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Zaryczny", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Mazurkiewicz", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Мервовъ) i nazwa wsi (Ксенжовка) – odczyt niepewny. Gmina zapisana skrótem „Юрин. вол.”."
+  },
+  {
+   "typ": "U",
+   "nr": "322",
+   "str": [133, 134],
+   "margines": "Михалюковъ.",
+   "kolumny": ["", "164", "26", "27"],
+   "tekst": ["… седьмого …|Декабря двадцать седьмого …|…|…|Антонина … Іоан|номъ Ладыго …|…", "… Юрин. вол. Александра|и Франциски изъ Винярскихъ|Михалюковъ … дочь|… аяся …|Декабря двадцать шестого …|… Сатановкѣ. …|…", "…|… Павелъ|Паясъ съ Марь|янною Ивана|Козловскаго|супругою", ""],
+   "data": "1907-12-26",
+   "data_aktu": "1907-12-27",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Antonina", "Michaluk", "", "", "", ""],
+    ["ojciec", "Aleksander", "Michaluk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Michaluk", "Winiarska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Paweł", "Pajas", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kozłowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Gmina zapisana skrótem „Юрин. вол.”."
+  },
+  {
+   "typ": "U",
+   "nr": "323",
+   "str": [133, 134],
+   "margines": "Вергушовъ[?].",
+   "kolumny": ["159", "", "26", "28"],
+   "tekst": ["… седьмого …|Декабря двадцать восьмого …|…|…|Степанъ … Іоан|номъ Ладыго …|…", "… Кузьм. вол. Михаила и|Ѳеклы[?] изъ Чернявскихъ Вергушовъ[?]|… сынъ|… ійся …|Декабря двадцать шестого …|… Турчинцахъ …|…", "…|… Людвикъ|Рожа съ Агнесою|Фомы Домбров|скаго супругою", ""],
+   "data": "1907-12-26",
+   "data_aktu": "1907-12-28",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Szczepan", "Wergusz", "", "", "", ""],
+    ["ojciec", "Michał", "Wergusz", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Tekla", "Wergusz", "Czerniawska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Ludwik", "Roża", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Dąbrowska", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Вергушовъ lub Вергуновъ (Wergusz / Wergun). Imię matki (Ѳекла) – odczyt niepewny. Gmina zapisana skrótem „Кузьм. вол.”."
+  },
+  {
+   "typ": "U",
+   "nr": "324",
+   "str": [133, 134],
+   "margines": "Соховъ.",
+   "kolumny": ["160", "", "26", "30"],
+   "tekst": ["… седьмого …|Декабря тридцатого …|…|…|Антонъ … Іоан|номъ Ладыго …|…", "… Юрин. вол. Стефана и|Марцелины изъ Новоселецкихъ|Соховъ … сынъ|… ійся …|Декабря двадцать шестого …|… Сатановкѣ …|…", "…|… Иванъ|Паясъ съ Марь|янною Франца|Гута супругою", ""],
+   "data": "1907-12-26",
+   "data_aktu": "1907-12-30",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Soch", "", "", "", ""],
+    ["ojciec", "Stefan", "Soch", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marcelina", "Soch", "Nowosielecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Pajas", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Gut", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko męża chrzestnej zapisane w dopełniaczu (Гута): możliwe Gut lub Guta. Gmina zapisana skrótem „Юрин. вол.”."
+  },
+  {
+   "typ": "U",
+   "nr": "325",
+   "str": [133, 134],
+   "margines": "Франзовскихъ[?]",
+   "kolumny": ["", "165", "27", "30"],
+   "tekst": ["… седьмого …|Декабря тридцатого …|…|…|Софія … Іоан|номъ Ладыго …|…", "… Юрин. вол. Ивана и|Анны изъ Цецвѣровъ[?] Франзов|скихъ … дочь|… аяся …|Декабря двадцать седьмого …|… Бубновкѣ[?]. …|…", "…|… Иванъ|Пѣмохъ[?] съ Марь|янною Ивана|Пѣмоха[?] супругою", ""],
+   "data": "1907-12-27",
+   "data_aktu": "1907-12-30",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Zofia", "Franzowska", "", "", "", ""],
+    ["ojciec", "Jan", "Franzowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Franzowska", "Cecwier", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Piemoch", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Piemoch", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Początek nazwiska na marginesie ucięty u dołu strony, na marginesie pieczęć. Odczyt niepewny: nazwisko panieńskie matki (Цецвѣровъ), nazwisko chrzestnych (Пѣмохъ) i nazwa wsi (Бубновка). Gmina zapisana skrótem „Юрин. вол.”."
+  }
+ ],
+ "inne": "Вѣрно[?]: Настоятель Сатановскаго | Костела и Проскуровскій Деканъ"
+}

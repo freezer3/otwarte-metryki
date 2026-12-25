@@ -1,0 +1,106 @@
+{
+ "strony": [119, 120],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "286",
+   "str": [119, 120],
+   "margines": "Мстрембскій[?]",
+   "kolumny": ["139", "-", "10", "11"],
+   "tekst": ["… седьмого …|Ноября адинадцатого …|…|…|Михаилъ … Іоан|номъ Ладыго …|…", "… Юрин. вол. Іосифа и|Юзефы Ястрембскихъ|… сынъ|… ійся …|Ноября десятого …|… Куровкѣ …|…", "…|… Петръ По|бута съ Розаліей|Ястрембскою"],
+   "data": "1907-11-10",
+   "data_aktu": "1907-11-11",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Michał", "Jastrzembski", "", "", "", ""],
+    ["ojciec", "Józef", "Jastrzembski", "", "", "włościanin", "Kurówka"],
+    ["matka", "Józefa", "Jastrzembska", "", "", "włościanka", "Kurówka"],
+    ["chrzestny", "Piotr", "Pobuta", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Jastrzembska", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie wygląda na „Мстрембскій” (pierwsza litera niepewna), w kolumnie rodziców „Ястрембскихъ”. Nazwiska panieńskiego matki nie podano."
+  },
+  {
+   "typ": "U",
+   "nr": "287",
+   "str": [119, 120],
+   "margines": "Надкерничный[?]",
+   "kolumny": ["140", "", "10", "11"],
+   "tekst": ["… седьмого …|Ноября адинадцатого …|…|…|Іосифъ … Іоан|номъ Ладыго …|…", "… Кузьм. вол. Іосифа и|Александры изъ Вѣжбицких|Надкерничных[?]|… сынъ|… ійся …|Ноября десятого …|… Борщовкѣ[?] …|…", "…|… Войтѣхъ|Вѣжбицкій съ Ане|лею Станислава|Дрогаго[?] супругою"],
+   "data": "1907-11-10",
+   "data_aktu": "1907-11-11",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Józef", "Nadkierniczny", "", "", "", ""],
+    ["ojciec", "Józef", "Nadkierniczny", "", "", "włościanin", "Borszczówka"],
+    ["matka", "Aleksandra", "Nadkierniczna", "Wierzbicka", "", "włościanka", "Borszczówka"],
+    ["chrzestny", "Wojciech", "Wierzbicki", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Drogi", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Надкерничный), nazwiska chrzestnej (Дрогаго) i nazwy wsi (Борщовкѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "288",
+   "str": [119, 120],
+   "margines": "Стецюкъ.",
+   "kolumny": ["141", "", "8", "11"],
+   "tekst": ["… седьмого …|Ноября адинадцатого …|…|…|Адольфъ … Іоан|номъ Ладыго …|…", "… Юрин. вол. Войтѣха|и Тересы изъ Цецѣровъ[?] Сте|цюковъ|… сынъ|… ійся …|Ноября восьмого …|… Бубновкѣ …|…", "…|… Яковъ|Шкула съ Анною|Михаила Павен|скаго[?] супругою"],
+   "data": "1907-11-08",
+   "data_aktu": "1907-11-11",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Adolf", "Steciuk", "", "", "", ""],
+    ["ojciec", "Wojciech", "Steciuk", "", "", "włościanin", "Bubnówka"],
+    ["matka", "Teresa", "Steciuk", "Cecera", "", "włościanka", "Bubnówka"],
+    ["chrzestny", "Jakub", "Szkuła", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Paweńska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Цецѣровъ) i nazwiska chrzestnej (Павенскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "289",
+   "str": [119, 120],
+   "margines": "Гуцалъ",
+   "kolumny": ["142", "-", "9", "12"],
+   "tekst": ["… седьмого …|Ноября двѣнадцатого …|…|…|Михаилъ … Іоан|номъ Ладыго …|…", "… Юрин. вол. Макарія|и Анны изъ Куфмановскихъ[?]|Гуцаловъ|… сынъ|… ійся …|Ноября девятого …|… Війтовинѣ[?] …|…", "…|… Мартинъ|Калита съ Роза|лею Войтѣха|Тройны[?] супругою"],
+   "data": "1907-11-09",
+   "data_aktu": "1907-11-12",
+   "miejsce": "Wójtowina",
+   "osoby": [
+    ["dziecko", "Michał", "Hucał", "", "", "", ""],
+    ["ojciec", "Makary", "Hucał", "", "", "włościanin", "Wójtowina"],
+    ["matka", "Anna", "Hucał", "Kufmanowska", "", "włościanka", "Wójtowina"],
+    ["chrzestny", "Marcin", "Kalita", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Trojna", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Куфмановскихъ), nazwiska chrzestnej (Тройны) i nazwy wsi (Війтовинѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "290",
+   "str": [119, 120],
+   "margines": "Костекъ",
+   "kolumny": ["143", "", "17", "13"],
+   "tekst": ["… седьмого …|Ноября тринадцатого …|…|…|Іосифъ … Іоан|номъ Ладыго …|…", "… Юрин. вол. Антона|и Аполоніи изъ Дутинскихъ[?]|Костековъ|… сынъ|… ійся …|Ноября семьнадцатого …|… Покровкѣ …|…", "…|… Мартинъ|Душинскій[?] съ|Марьяною|Франца Гута|супругою"],
+   "data": "1907-11-17",
+   "data_aktu": "1907-11-13",
+   "miejsce": "Pokrówka",
+   "osoby": [
+    ["dziecko", "Józef", "Kostek", "", "", "", ""],
+    ["ojciec", "Antoni", "Kostek", "", "", "włościanin", "Pokrówka"],
+    ["matka", "Apolonia", "Kostek", "Dutyńska", "", "włościanka", "Pokrówka"],
+    ["chrzestny", "Marcin", "Duszyński", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Guta", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Sprzeczność dat w księdze: urodzenie 17 listopada (cyfrą i słownie), chrzest 13 listopada; jedna z dat jest błędna. Niepewny odczyt nazwiska panieńskiego matki (Дутинскихъ) i nazwiska chrzestnego (Душинскій); możliwe, że to to samo nazwisko. Nazwisko chrzestnej w mianowniku: Guta lub Gut. Uszkodzenie papieru przy imieniu księdza i nazwie miesiąca."
+  }
+ ],
+ "inne": ""
+}

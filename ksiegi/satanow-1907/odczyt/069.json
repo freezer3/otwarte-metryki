@@ -1,0 +1,106 @@
+{
+ "strony": [69, 70],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "161",
+   "str": [69, 70],
+   "margines": "Олещукъ",
+   "kolumny": ["", "79", "1", "4"],
+   "tekst": ["… седьмого …|іюля, четвертаго …|…|…|Антонина … Іоан-|номъ Ладыго …|…", "… Юринецк.[?] Викентія[?] и Екате-|рины изъ Сяровъ[?] Олещуковъ|… дочь|…шаяся …|іюля перваго …|… Бубновкѣ …|…", "…|… Матвѣй|Бурый, съ Анною|Мартина Ци-|цвіра[?] супругою"],
+   "data": "1907-07-01",
+   "data_aktu": "1907-07-04",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Antonina", "Oleszczuk", "", "", "", ""],
+    ["ojciec", "Wincenty", "Oleszczuk", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Oleszczuk", "Siar", "", "włościanka", ""],
+    ["chrzestny", "Mateusz", "Bury", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Cicwir", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Wątpliwe odczyty: imię ojca (Викентій), nazwisko panieńskie matki (Сяровъ), nazwisko chrzestnej (Цицвіра) oraz skrócone słowo po „Крестьянъ”, zapewne nazwa gminy."
+  },
+  {
+   "typ": "U",
+   "nr": "162",
+   "str": [69, 70],
+   "margines": "Гродецкій",
+   "kolumny": ["83", "", "3", "4"],
+   "tekst": ["… седьмого …|іюля, четвертаго …|…|…|Романъ … Іоан-|номъ Ладыго …|…", "… Юринецк.[?] Николая и Анаста-|сіи изъ Потаповъ[?] Гродецкихъ|… сынъ|…шійся …|іюля третьяго …|… Жагаловкѣ[?] …|…", "…|… Михаилъ|Ницпанъ[?] съ Ма-|ріанною Николая Бо-|дака[?] супругою"],
+   "data": "1907-07-03",
+   "data_aktu": "1907-07-04",
+   "miejsce": "Żagałówka",
+   "osoby": [
+    ["dziecko", "Roman", "Grodecki", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Grodecki", "", "", "włościanin", ""],
+    ["matka", "Anastazja", "Grodecka", "Potap", "", "włościanka", ""],
+    ["chrzestny", "Michał", "Nicpan", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Bodak", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Wątpliwe odczyty: nazwisko panieńskie matki (Потаповъ, może Потаковъ), nazwiska chrzestnych (Ницпанъ, Бодака) i nazwa wsi (Жагаловкѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "163",
+   "str": [69, 70],
+   "margines": "Пшевроцкихъ",
+   "kolumny": ["84", "", "1", "5"],
+   "tekst": ["… седьмого …|іюля, пятого …|…|…|Юліанъ … Іоан-|номъ Ладыго …|…", "/…/ Австрійскихъ Подданныхъ|Ивана и Маріанны изъ Лайдовъ[?] Пшевроцкихъ|… Сынъ|…шійся …|Іюля перваго …|… м. Сатановѣ …|…", "…|… Власій|Овсякъ, съ Юзефою|Франца Чернявскаго|супругою."],
+   "data": "1907-07-01",
+   "data_aktu": "1907-07-05",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Julian", "Pszewrocki", "", "", "", ""],
+    ["ojciec", "Jan", "Pszewrocki", "", "", "poddany austriacki", ""],
+    ["matka", "Marianna", "Pszewrocka", "Lajd", "", "poddana austriacka", ""],
+    ["chrzestny", "Błażej", "Owsiak", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Czerniawska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Rodzice są poddanymi austriackimi; drukowane słowo „Крестьянъ” ujęto w kreski jako nieobowiązujące. Nazwisko panieńskie matki wątpliwe (Лайдовъ, może Ландовъ). Na marginesie nazwisko w liczbie mnogiej."
+  },
+  {
+   "typ": "U",
+   "nr": "164",
+   "str": [69, 70],
+   "margines": "Сохорская",
+   "kolumny": ["", "80", "3", "5"],
+   "tekst": ["… седьмого …|іюля, пятого …|…|…|Елисавета … Іоан-|номъ Ладыго …|…", "… Юринецк.[?] Николая и Ѳеклы[?]|изъ Явныхъ[?] Сохарскихъ[?]|… дочь|…шаяся …|іюля третьяго …|… Иванковцахъ …|…", "…|… Андрей|Явный[?] съ Роза-|ліею Онуфрія Ко-|вала[?] супругою"],
+   "data": "1907-07-03",
+   "data_aktu": "1907-07-05",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Elżbieta", "Sochorska", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Sochorski", "", "", "włościanin", ""],
+    ["matka", "Tekla", "Sochorska", "Jawna", "", "włościanka", ""],
+    ["chrzestny", "Andrzej", "Jawny", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Kowal", "", "", "żona Onufrego", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie: Сохорская, w rubryce rodziców raczej Сохарскихъ. Wątpliwe odczyty: imię matki (Ѳеклы), jej nazwisko panieńskie i nazwisko chrzestnego (Явный), nazwisko chrzestnej (Ковала)."
+  },
+  {
+   "typ": "U",
+   "nr": "165",
+   "str": [69, 70],
+   "margines": "Яблонскій",
+   "kolumny": ["85", "-", "4", "6"],
+   "tekst": ["… седьмого …|іюля шестого …|…|…|Симонъ[?] … Іоан-|номъ Ладыго …|…", "… Юринецк.[?] Петра и Луці-|и[?] изъ Кашповъ[?] Яблонскихъ|… сынъ|…шійся …|іюля четвертаго …|… Войтовинѣ[?] …|…", "…|… Николай|Кашпа[?] съ Ѳеодорою[?]|Павла Мер-|ви[?] супругою"],
+   "data": "1907-07-04",
+   "data_aktu": "1907-07-06",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Szymon", "Jabłoński", "", "", "", ""],
+    ["ojciec", "Piotr", "Jabłoński", "", "", "włościanin", ""],
+    ["matka", "Łucja", "Jabłońska", "Kaszpa", "", "włościanka", ""],
+    ["chrzestny", "Mikołaj", "Kaszpa", "", "", "włościanin", ""],
+    ["chrzestna", "Teodora", "Merwa", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Pismo wyblakłe. Wątpliwe odczyty: imię dziecka (Симонъ), imię matki (Луція), jej nazwisko panieńskie i nazwisko chrzestnego (Кашпа), imię i nazwisko chrzestnej (Ѳеодора, Мерва) oraz nazwa wsi (Войтовинѣ)."
+  }
+ ],
+ "inne": ""
+}

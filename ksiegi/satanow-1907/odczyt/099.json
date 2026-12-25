@@ -1,0 +1,106 @@
+{
+ "strony": [99, 100],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "236",
+   "str": [99, 100],
+   "margines": "Новакова",
+   "kolumny": ["", "121", "15", "16"],
+   "tekst": ["… седьмого … | Сентября шеснадцатого … | … | … | Юзефа … Іоан | номъ Ладыго … | …", "… Юрин. вол. Іосифа и Анели | изъ Тушинскихъ[?] Новаковъ | … дочь | … аяся … | Сентября пятнадцатого … | … Сатановкѣ … | …", "… | … Касперъ | Душинскій съ Елиса | ветою Николая Мац | кевича супругою"],
+   "data": "1907-09-15",
+   "data_aktu": "1907-09-16",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Nowak", "", "", "", ""],
+    ["ojciec", "Józef", "Nowak", "", "", "włościanin", ""],
+    ["matka", "Aniela", "Nowak", "Tuszyńska", "", "włościanka", ""],
+    ["chrzestny", "Kasper", "Duszyński", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Mackiewicz", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: Тушинскихъ lub Душинскихъ (Tuszyńska / Duszyńska)."
+  },
+  {
+   "typ": "U",
+   "nr": "237",
+   "str": [99, 100],
+   "margines": "Рожкова",
+   "kolumny": ["", "122", "13", "16"],
+   "tekst": ["… седьмого … | Сентября шеснадцатого … | … | … | Маріанна … Іоан | номъ Ладыго … | …", "… Юрин. вол. Ивана и Агнесы | изъ Душинскихъ Рожковъ | … дочь | … аяся … | Сентября тринадцатого … | … Сатановкѣ … | …", "… | … Іосифъ Телят[?] | никъ съ Аполоніею | Матвѣя Черняв | скаго супругою"],
+   "data": "1907-09-13",
+   "data_aktu": "1907-09-16",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Marianna", "Rożek", "", "", "", ""],
+    ["ojciec", "Jan", "Rożek", "", "", "włościanin", ""],
+    ["matka", "Agnieszka", "Rożek", "Duszyńska", "", "włościanka", ""],
+    ["chrzestny", "Józef", "Telatnik", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Czerniawska", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „выд. спр. о рожд. № 364 12/V[?]-66г.” z parafą (wydano zaświadczenie o urodzeniu, 1966); pod datami dopisano daty nowego stylu: 26/IX i 29/IX. Imię dziecka podkreślone na czerwono. Nazwisko w formach Рожкова / Рожковъ, mianownik może brzmieć Rożek lub Rożko. Nazwisko chrzestnego niepewne (Телятникъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "238",
+   "str": [99, 100],
+   "margines": "Блихарская",
+   "kolumny": ["", "123", "3", "7"],
+   "tekst": ["… седьмого … | Сентября седьмого … | … | … | Елена … Вацла | вомъ Шиманскимъ … | …", "… Юрин. вол. Антонины | Блихарской безъ мужа прижита | … дочь | … аяся … | Сентября третьяго … | … Жагловкѣ[?] … | …", "… | … Иванъ Пас | лавскій съ Фран | цискою Іосифа | Котецкаго[?] супругою"],
+   "data": "1907-09-03",
+   "data_aktu": "1907-09-07",
+   "miejsce": "Żaglówka",
+   "osoby": [
+    ["dziecko", "Helena", "Blicharska", "", "", "", ""],
+    ["matka", "Antonina", "Blicharska", "", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Pasławski", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Kotecka", "", "", "żona Józefa", ""],
+    ["ksiądz", "Wacław", "Szymański", "", "", "ksiądz", ""]
+   ],
+   "uwagi": "Dziecko nieślubne („безъ мужа прижита”). Niepewny odczyt nazwy miejscowości (Жагловкѣ) i nazwiska chrzestnej (Котецкаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "239",
+   "str": [99, 100],
+   "margines": "Тычинскій",
+   "kolumny": ["116", "—", "19", "20"],
+   "tekst": ["… седьмого … | Сентября двадцатого … | … | … | Іосифъ … Іоан | номъ Ладыго … | …", "… Юрин. вол. Никодима | и Розаліи изъ Боблевъ[?] Тычинскихъ | … сынъ | … ійся … | Сентября девятнадцатого … | … Ксенжовкѣ[?] … | …", "… | … Иванъ | Карась съ Агнесою | Саведтьяна[?] Мазур | кевича супругою"],
+   "data": "1907-09-19",
+   "data_aktu": "1907-09-20",
+   "miejsce": "Ksenżówka",
+   "osoby": [
+    ["dziecko", "Józef", "Tyczyński", "", "", "", ""],
+    ["ojciec", "Nikodem", "Tyczyński", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Tyczyńska", "Bobel", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Karaś", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Mazurkiewicz", "", "", "żona Sebastiana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Боблевъ: Bobel lub Bobla). Niepewny odczyt nazwy miejscowości (Ксенжовкѣ) i imienia męża chrzestnej (zapewne Sebastian)."
+  },
+  {
+   "typ": "U",
+   "nr": "240",
+   "str": [99, 100],
+   "margines": "Крыжановскій",
+   "kolumny": ["117", "-", "26", "20"],
+   "tekst": ["… седьмого … | Сентября двадцатого … | … | … | Генрихъ … Іоан | номъ Ладыго … | …", "… Дворянъ Проскуров. уѣзда | Казиміра и Михалины изъ Осташев[?] | скихъ Крыжановскихъ | … сынъ | … ійся … | Іюля[?] двадцать шестого … | … Александровкѣ … | …", "… | … Дворяне | Павелъ Струцин[?] | скій съ Анелею | Уляновскою[?] | супругою"],
+   "data": "",
+   "data_aktu": "1907-09-20",
+   "miejsce": "Aleksandrówka",
+   "osoby": [
+    ["dziecko", "Henryk", "Krzyżanowski", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Krzyżanowski", "", "", "szlachcic", ""],
+    ["matka", "Michalina", "Krzyżanowska", "Ostaszewska", "", "szlachcianka", ""],
+    ["chrzestny", "Paweł", "Struciński", "", "", "szlachcic", ""],
+    ["chrzestna", "Aniela", "Ulanowska", "", "", "szlachcianka, zamężna", ""]
+   ],
+   "uwagi": "Miesiąc urodzenia zatarty (uszkodzenie papieru): Іюля lub Іюня, dzień 26, rok 1907; data urodzenia dlatego pozostawiona pusta. Niepewne odczyty: nazwisko panieńskie matki (Осташевскихъ), nazwisko chrzestnego (Струцинскій) i chrzestnej (Уляновскою). Przy chrzestnej słowo „супругою” bez imienia męża."
+  }
+ ],
+ "inne": ""
+}

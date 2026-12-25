@@ -1,0 +1,106 @@
+{
+ "strony": [63, 64],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "146",
+   "str": [63, 64],
+   "margines": "Побутовъ",
+   "kolumny": ["75", "\"", "8", "11"],
+   "tekst": ["… седьмого …|іюня, одиннадцатого …|… Антонъ … Іоан-|номъ Ладыго …", "… Юрин. вол. Самсы[?] Аполлоніи изъ|Цѣсаковъ Побутовъ|… сынъ|…ійся …|іюня восьмого …|… Куровкѣ …", "… Францъ|Гребелюкъ[?] съ Аполло-|ніею Станислава По-|буты супругою", ""],
+   "data": "1907-06-08",
+   "data_aktu": "1907-06-11",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Pobuta", "", "", "", ""],
+    ["ojciec", "", "Pobuta", "", "", "włościanin", ""],
+    ["matka", "Apolonia", "Pobuta", "Cisak", "", "włościanka", ""],
+    ["chrzestny", "Franciszek", "Grebeluk", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Pobuta", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Imię ojca niepewne (zapis ściśnięty, może „Самсы” lub inne), dlatego pominięte w wykazie osób. Nazwisko chrzestnego niepewne (Гребелюкъ?). Nazwisko panieńskie matki w zapisie „Цѣсаковъ” (Cisak lub Ciesak). Nazwisko na marginesie w formie „Побутовъ”, przy chrzestnej „Побуты”."
+  },
+  {
+   "typ": "U",
+   "nr": "147",
+   "str": [63, 64],
+   "margines": "Савицкій",
+   "kolumny": ["76", "", "5", "11"],
+   "tekst": ["… седьмого …|іюня, одиннадцатого …|… Казимиръ … Іоан|номъ Ладыго …", "… Юрин. вол. Станислава и Маріи изъ|Курницкихъ Савицкихъ|… сынъ|…ійся …|іюня пятого …|… Покровкѣ …", "… Иванъ|Курницкій съ Эмиліею[?]|Григорія Кур-|ницкаго супругою", ""],
+   "data": "1907-06-05",
+   "data_aktu": "1907-06-11",
+   "miejsce": "Pokrówka",
+   "osoby": [
+    ["dziecko", "Kazimierz", "Sawicki", "", "", "", ""],
+    ["ojciec", "Stanisław", "Sawicki", "", "", "włościanin", ""],
+    ["matka", "Maria", "Sawicka", "Kurnicka", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Kurnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia", "Kurnicka", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Imię chrzestnej niepewne (Эмиліею?)."
+  },
+  {
+   "typ": "U",
+   "nr": "148",
+   "str": [63, 64],
+   "margines": "Рудницкій",
+   "kolumny": ["77", "", "10", "11"],
+   "tekst": ["… седьмого …|іюня, одиннадцатого …|… Брониславъ … Іоан-|номъ Ладыго …", "… Юрин. вол. Петра и Розаліи|изъ Подгурскихъ Рудницкихъ|… сынъ|…ійся …|іюня десятого …|… д. Богословкѣ …", "… Мартинъ|Лисовикъ[?] съ Анною|Іосифа Козловс[?]-|каго супругою", ""],
+   "data": "1907-06-10",
+   "data_aktu": "1907-06-11",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Rudnicki", "", "", "", ""],
+    ["ojciec", "Piotr", "Rudnicki", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Rudnicka", "Podgórska", "", "włościanka", ""],
+    ["chrzestny", "Marcin", "Lisowik", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Kozłowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwiska chrzestnych niepewne (Лисовикъ?, Козловскаго?). W druku „с.” poprawione ręcznie na „д.”."
+  },
+  {
+   "typ": "U",
+   "nr": "149",
+   "str": [63, 64],
+   "margines": "Дрогая",
+   "kolumny": ["78", "", "10", "11"],
+   "tekst": ["… седьмого …|іюня, одиннадцатого …|… Франциска … Іоан|номъ Ладыго …", "… Кузь. вол. Андрея и Елены изъ|Ференцовъ Дрогихъ|… дочь|…аяся …|іюня десятого …|… Радковицахъ[?] …", "… Петръ|Ровенскій[?] съ Розаліею|Власія Дро-|гого супругою", ""],
+   "data": "1907-06-10",
+   "data_aktu": "1907-06-11",
+   "miejsce": "Radkowice",
+   "osoby": [
+    ["dziecko", "Franciszka", "Droga", "", "", "", ""],
+    ["ojciec", "Andrzej", "Drogi", "", "", "włościanin", ""],
+    ["matka", "Helena", "Droga", "Ferenc", "", "włościanka", ""],
+    ["chrzestny", "Piotr", "Roweński", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Droga", "", "", "żona Błażeja", ""]
+   ],
+   "uwagi": "Dziewczynka (дочь), lecz numer 78 wpisano w kolumnie płci męskiej. Nazwisko chrzestnego (Ровенскій?) i nazwa wsi (Радковицахъ?) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "150",
+   "str": [63, 64],
+   "margines": "Летвицкая",
+   "kolumny": ["", "72", "15", "15"],
+   "tekst": ["… седьмого …|іюня, пятнадцатого …|… Петронеля … Іоан-|номъ Ладыго …", "… Юрин. вол. Ивана и Маріанны изъ|Зелинскихъ[?] Летвицкихъ|… дочь|…аяся …|іюня пятнадцатого …|… д. Ксенжовкѣ …", "… Павелъ|Козловскій съ Ека-|териною Летвиц-|каго дѣвицею", ""],
+   "data": "1907-06-15",
+   "data_aktu": "1907-06-15",
+   "miejsce": "Ksienżówka",
+   "osoby": [
+    ["dziecko", "Petronela", "Letwicka", "", "", "", ""],
+    ["ojciec", "Jan", "Letwicki", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Letwicka", "Zielińska", "", "włościanka", ""],
+    ["chrzestny", "Paweł", "Kozłowski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Letwicka", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Зелинскихъ?, początek słabo czytelny). Przy imieniu dziecka czerwona kreska. Papier uszkodzony i podklejony przy zszyciu; część liter w „Іоан-” i „іюня” zatarta."
+  }
+ ],
+ "inne": ""
+}

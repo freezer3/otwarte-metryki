@@ -1,0 +1,106 @@
+{
+ "strony": [91, 92],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "216",
+   "str": [91, 92],
+   "margines": "Баранова",
+   "kolumny": ["", "109", "23", "26"],
+   "tekst": ["… седьмого …|Августа двадцать шестого …|…|…|Анастасія … Іоан|номъ Ладыго …|…", "… Кузьм. вол. Іосифа и Маріи|изъ Садовыхъ Барановъ|… дочь|… аяся …|Августа двадцать третьяго …|… Борщовки …|…", "…|… Власій Садовый|съ Анастасіей|Павла Садового|супругою"],
+   "data": "1907-08-23",
+   "data_aktu": "1907-08-26",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Anastazja", "Baran", "", "", "", ""],
+    ["ojciec", "Józef", "Baran", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Baran", "Sadowa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Błażej", "Sadowy", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Sadowa", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko w księdze w formach „Баранова” (margines) i „Барановъ” (dopełniacz l. mn.); możliwa forma Baran lub Baranow."
+  },
+  {
+   "typ": "U",
+   "nr": "217",
+   "str": [91, 92],
+   "margines": "Соха",
+   "kolumny": ["", "110", "23", "26"],
+   "tekst": ["… седьмого …|Августа двадцать шестого …|…|…|Антонина … Іоан|номъ Ладыго …|…", "… Юрин. вол. Войтѣха и|Розаліи изъ Смолинскихъ Соховъ|… дочь|… аяся …|Августа двадцать третьяго …|… Сатановкѣ …|…", "…|… Иванъ Гутъ[?]|съ Марцелиною|Іосифа Смолинскаго|супругою"],
+   "data": "1907-08-23",
+   "data_aktu": "1907-08-26",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Antonina", "Socha", "", "", "", ""],
+    ["ojciec", "Wojciech", "Socha", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Socha", "Smolińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Gut", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Smolińska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Гутъ) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "218",
+   "str": [91, 92],
+   "margines": "Кудмановскій",
+   "kolumny": ["108", "", "26", "27"],
+   "tekst": ["… седьмого …|Августа двадцать седьмого …|…|…|Иванъ … Іоан|номъ Ладыго …|…", "… Юрин. вол. Матвѣя|и Гонораты изъ Середовъ[?] Кудманов|скихъ … сынъ|… ійся …|Августа двадцать шестого …|… Войтовинѣ[?] …|…", "…|… Иванъ Мар|чевскій[?] съ Еленою|Рафаила Кудманов|скаго супругою"],
+   "data": "1907-08-26",
+   "data_aktu": "1907-08-27",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Jan", "Kudmanowski", "", "", "", ""],
+    ["ojciec", "Mateusz", "Kudmanowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Honorata", "Kudmanowska", "Sereda", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Marczewski", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Kudmanowska", "", "", "żona Rafała", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Середовъ), nazwisko chrzestnego (Марчевскій) i nazwa miejscowości (Войтовинѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "219",
+   "str": [91, 92],
+   "margines": "Павенская",
+   "kolumny": ["", "111", "26", "27"],
+   "tekst": ["… седьмого …|Августа двадцать седьмого …|…|…|Эмилія … Іоан|номъ Ладыго …|…", "… Юрин. вол. Іосифа и|Анели изъ Войталюковъ[?] Павен|скихъ … дочь|… аяся …|Августа двадцать шестого …|… Бубновкѣ …|…", "…|… Михаилъ|Гремось[?] съ Марь|янною Николая|Чечевича[?] супругою"],
+   "data": "1907-08-26",
+   "data_aktu": "1907-08-27",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Emilia", "Paweńska", "", "", "", ""],
+    ["ojciec", "Józef", "Paweński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Aniela", "Paweńska", "Wojtaluk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Gremos", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Czeczewicz", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Войталюковъ), nazwiska chrzestnych (Гремось, Чечевича)."
+  },
+  {
+   "typ": "U",
+   "nr": "220",
+   "str": [91, 92],
+   "margines": "Цымбалюкъ",
+   "kolumny": ["109", "", "24", "31"],
+   "tekst": ["… седьмого …|Августа тридцать перваго …|…|…|Іосифъ … Іоан|номъ Ладыго …|…", "… Юрин. вол. Ивана|и Розаліи изъ Новоселецкихъ|Цымбалюковъ … сынъ|… ійся …|Августа двадцать четвертого …|… Богословки …|…", "…|… Францъ|Рудницкій съ|Марцелиною Петра|Мазуркевича суп|ругою"],
+   "data": "1907-08-24",
+   "data_aktu": "1907-08-31",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Józef", "Cymbaluk", "", "", "", ""],
+    ["ojciec", "Jan", "Cymbaluk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Cymbaluk", "Nowosielecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Rudnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Mazurkiewicz", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Początek nazwiska na marginesie częściowo ucięty u dołu strony. Atrament miejscami rozmazany (imię księdza, miesiąc urodzenia)."
+  }
+ ],
+ "inne": ""
+}

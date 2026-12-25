@@ -1,0 +1,106 @@
+{
+ "strony": [12, 13],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "21",
+   "str": [12, 13],
+   "margines": "Блихарская",
+   "kolumny": ["\"", "15", "20", "21"],
+   "tekst": ["… седьмого …|января, двадцать перваго …|…|…|Анна … Іоан-|номъ Ладыго[?] …|…", "… Юрин. вол. Фабіана и Алек-|сандра[?] изъ Ковальскихъ Блихарскихъ|… дочь|…аяся …|января двадцатаго …|… Ксенжовкѣ[?] …|…", "…|… Іосифъ|Середа[?] съ Анною|Михаила Барто-|щака[?] супругою"],
+   "data": "1907-01-20",
+   "data_aktu": "1907-01-21",
+   "miejsce": "Ksenżówka",
+   "osoby": [
+    ["dziecko", "Anna", "Blicharska", "", "", "", ""],
+    ["ojciec", "Fabian", "Blicharski", "", "", "włościanin", ""],
+    ["matka", "Aleksandra", "Blicharska", "Kowalska", "", "włościanka", ""],
+    ["chrzestny", "Józef", "Sereda", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Bartoszczak", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwa wsi (Ксенжовка lub Княжовка), nazwiska chrzestnych Sereda i Bartoszczak (możliwe Bartoszak)."
+  },
+  {
+   "typ": "U",
+   "nr": "22",
+   "str": [12, 13],
+   "margines": "Олѣйникъ",
+   "kolumny": ["\"", "16", "20", "21"],
+   "tekst": ["… седьмого …|января двадцать перваго …|…|…|Софія … Іоан-|номъ Ладыго[?] …|…", "… Юрин. вол. Степана и Роза-|ліи изъ Савстіанскихъ[?] Олейниковъ|… дочь|…аяся …|января двадцатаго …|… Бубновкѣ …|…", "…|… Карлъ Пѣ-|снякъ[?] съ Теклою|Стефана За-|слоги[?] супругою"],
+   "data": "1907-01-20",
+   "data_aktu": "1907-01-21",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Zofia", "Olejnik", "", "", "", ""],
+    ["ojciec", "Szczepan", "Olejnik", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Olejnik", "Sawstiańska", "", "włościanka", ""],
+    ["chrzestny", "Karol", "Pieśniak", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Zasłoga", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Na marginesie Олѣйникъ, w kolumnie rodziców Олейниковъ. Niepewny odczyt: nazwisko panieńskie matki (Савстіанскихъ, może Sewastiańska) oraz nazwiska chrzestnych Pieśniak i Zasłoga."
+  },
+  {
+   "typ": "U",
+   "nr": "23",
+   "str": [12, 13],
+   "margines": "Душинская",
+   "kolumny": ["\"", "17", "20 2/II", "21 3/II"],
+   "tekst": ["… седьмого …|января, двадцать перваго …|…|…|Юзефа … Іоан-|номъ Ладыго[?] …|…", "… Юрин. вол. Матвѣя и Аг-|нѣсы[?] изъ Летвицкихъ[?] Душинскихъ|… дочь|…аяся …|января двадцатаго …|… Ксенжовкѣ[?] …|…", "…|… Адамъ[?] Новакъ|съ Марцелиною|Петра Мазур-|кевича супругою"],
+   "data": "1907-01-20",
+   "data_aktu": "1907-01-21",
+   "miejsce": "Ksenżówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Duszyńska", "", "", "", ""],
+    ["ojciec", "Mateusz", "Duszyński", "", "", "włościanin", ""],
+    ["matka", "Agnieszka", "Duszyńska", "Letwicka", "", "włościanka", ""],
+    ["chrzestny", "Adam", "Nowak", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Mazurkiewicz", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem na marginesie: «св-о[?] [...] н-1103922[?] 15-II-63[?]» (zapewne wydanie świadectwa); tą samą ręką dopisane daty nowego stylu: 2/II i 3/II. Niepewny odczyt: imię matki, jej nazwisko panieńskie (Летвицкихъ lub Летвинскихъ), imię chrzestnego, nazwa wsi (Ксенжовка lub Княжовка)."
+  },
+  {
+   "typ": "U",
+   "nr": "24",
+   "str": [12, 13],
+   "margines": "Дрогорубъ",
+   "kolumny": ["7", "\"", "19", "21"],
+   "tekst": ["… седьмого …|января, двадцать перваго …|…|…|Петръ … Іоан-|номъ Ладыго[?] …|…", "… Юрин. вол. Ивана и Ма-|ріи изъ Костюковъ[?] Дрогорубовъ|… сынъ|…ійся …|января девятнадцатаго …|… Сатановкѣ …|…", "…|… Степанъ Ро-|жекъ[?] съ Анною|Петра Костю-|ка[?] супругою"],
+   "data": "1907-01-19",
+   "data_aktu": "1907-01-21",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Piotr", "Drogorub", "", "", "", ""],
+    ["ojciec", "Jan", "Drogorub", "", "", "włościanin", ""],
+    ["matka", "Maria", "Drogorub", "Kostiuk", "", "włościanka", ""],
+    ["chrzestny", "Szczepan", "Rożek", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Kostiuk", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko chrzestnego (Рожекъ) oraz nazwisko Kostiuk (możliwe Kostyk)."
+  },
+  {
+   "typ": "U",
+   "nr": "25",
+   "str": [12, 13],
+   "margines": "Невмдова[?]",
+   "kolumny": ["\"", "18", "18", "28"],
+   "tekst": ["… седьмого …|января, двадцать восьмого …|…|…|Марія … Іоа[...]|номъ Ладыго[?] …|…", "… Юрин. вол. Мартина и|Анны[?] изъ Козловскихъ Нѣвидовъ[?]|… дочь|…аяся …|января восемнадцатаго …|… Сатановкѣ …|…", "…|… Иванъ|Германъ[?] съ Францис-|кою Франца Ру-|севича[?] супругою."],
+   "data": "1907-01-18",
+   "data_aktu": "1907-01-28",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Maria", "Niewid", "", "", "", ""],
+    ["ojciec", "Marcin", "Niewid", "", "", "włościanin", ""],
+    ["matka", "Anna", "Niewid", "Kozłowska", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Herman", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Rusewicz", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie jakby Невмдова (może Невидова), w kolumnie rodziców Нѣвидовъ[?]. Niepewny odczyt: imię matki oraz nazwiska chrzestnych Herman i Rusewicz. Papier uszkodzony przy prawym brzegu strony 12."
+  }
+ ],
+ "inne": ""
+}

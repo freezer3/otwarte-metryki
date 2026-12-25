@@ -1,0 +1,106 @@
+{
+ "strony": [8, 9],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "11",
+   "str": [8, 9],
+   "margines": "Шолдрова",
+   "kolumny": ["\"", "8", "8", "9"],
+   "tekst": ["… седьмого …|января девятого …|… Бронислава … Іоан-|номъ Ладыго[?] …", "… Юрин. вол. Станислава|и Анны[?] изъ Зембовъ[?] Шолдровъ|… дочь|… аяся …|января восьмого …|… Звѣрховцахъ[?] …", "… Іосифъ Ясин-|скій[?] съ Маріан-|ною Станислава|Пакуш[?] супругою", ""],
+   "data": "1907-01-08",
+   "data_aktu": "1907-01-09",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Bronisława", "Szołdra", "", "", "", ""],
+    ["ojciec", "Stanisław", "Szołdra", "", "", "włościanin", ""],
+    ["matka", "Anna", "Szołdra", "Zemba", "", "włościanka", ""],
+    ["chrzestny", "Józef", "Jasiński", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Pakusz", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewne odczyty: imię matki (Anna?), jej nazwisko panieńskie (Zemba?), nazwiska chrzestnych (Jasiński?, Pakusz?), nazwa wsi (Звѣрховцахъ?)."
+  },
+  {
+   "typ": "U",
+   "nr": "12",
+   "str": [8, 9],
+   "margines": "Лисовикова",
+   "kolumny": ["\"", "9", "9", "10"],
+   "tekst": ["… седьмого …|января десятаго …|… Анеля … Іоан-|номъ Ладыго[?] …", "… Юрин. вол. Мартина и|Розаліи изъ Калитовъ[?] Лисовиковъ|… дочь|… аяся …|января девятого …|… Богословкѣ[?] …", "… Иванъ|Калита[?] съ Анто-|ниною Александра|Лисовика супругою", ""],
+   "data": "1907-01-09",
+   "data_aktu": "1907-01-10",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Lisowik", "", "", "", ""],
+    ["ojciec", "Marcin", "Lisowik", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Lisowik", "Kalita", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Kalita", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Lisowik", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko Kalita (matka i chrzestny), nazwa wsi (Богословкѣ?)."
+  },
+  {
+   "typ": "U",
+   "nr": "13",
+   "str": [8, 9],
+   "margines": "Чечевичъ",
+   "kolumny": ["\"", "10", "12", "13"],
+   "tekst": ["… седьмого …|января тринадцатаго …|… Агнеса … Іоан-|номъ Ладыго[?] …", "… Юрин. вол. Ивана и Анто-|нины изъ Сѣровъ[?] Чечевичовъ|… дочь|… аяся …|января двѣнадцатаго …|… Бубновкѣ[?] …", "… Казиміръ|Тилюхъ[?] съ Юзефою|Павла Колан-|скаго[?] супругою", ""],
+   "data": "1907-01-12",
+   "data_aktu": "1907-01-13",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Czeczewicz", "", "", "", ""],
+    ["ojciec", "Jan", "Czeczewicz", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Czeczewicz", "Séra", "", "włościanka", ""],
+    ["chrzestny", "Kazimierz", "Tyluch", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Kolańska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Сѣровъ?), nazwiska chrzestnych (Тилюхъ?, Коланскаго?), nazwa wsi (Бубновкѣ?)."
+  },
+  {
+   "typ": "U",
+   "nr": "14",
+   "str": [8, 9],
+   "margines": "Козловскій",
+   "kolumny": ["4", "\"", "11", "14"],
+   "tekst": ["… седьмого …|января четырнадцатаго …|… Антонъ … Іоан-|номъ Ладыго[?] …", "… Юрин. вол. Ивана и Маріи|изъ Михалюковъ[?] Козловскихъ|… сынъ|… ійся …|января одинадцатого …|… Сатановкѣ …", "… Александръ|Михалюкъ[?] съ Агне-|сою Викентія Яблон-|скаго[?] супругою", ""],
+   "data": "1907-01-11",
+   "data_aktu": "1907-01-14",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Kozłowski", "", "", "", ""],
+    ["ojciec", "Jan", "Kozłowski", "", "", "włościanin", ""],
+    ["matka", "Maria", "Kozłowska", "Michaluk", "", "włościanka", ""],
+    ["chrzestny", "Aleksander", "Michaluk", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Jabłońska", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko Michaluk (matka i chrzestny), nazwisko chrzestnej (Яблонскаго?)."
+  },
+  {
+   "typ": "U",
+   "nr": "15",
+   "str": [8, 9],
+   "margines": "Муликова",
+   "kolumny": ["\"", "11", "10", "14"],
+   "tekst": ["… седьмого …|января четырнадцатаго …|… Агнеса … Іоан-|номъ Ладыго[?] …", "… Юрин. вол. Мартина и Ан-|ны изъ Яблонскихъ[?] Муликовъ|… дочь|… аяся …|[...]варя десятого …|… Войтовцахъ[?] …", "… Іосифъ|Середа съ Роза-|ліею Ивана Лисовика|супругою", ""],
+   "data": "1907-01-10",
+   "data_aktu": "1907-01-14",
+   "miejsce": "Wójtowce",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Mulik", "", "", "", ""],
+    ["ojciec", "Marcin", "Mulik", "", "", "włościanin", ""],
+    ["matka", "Anna", "Mulik", "Jabłońska", "", "włościanka", ""],
+    ["chrzestny", "Józef", "Sereda", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Lisowik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem: \"Выдано спр. о рожд №22 23/I 47[?]\" (rok niepewny); pod datami urodzenia i chrztu dopisane daty nowego stylu: \"23/I\" i \"27/I\". Niepewne odczyty: nazwisko panieńskie matki (Яблонскихъ?), nazwa wsi (Войтовцахъ?). Karta uszkodzona i podklejona, zakryty początek nazwy miesiąca urodzenia."
+  }
+ ],
+ "inne": ""
+}

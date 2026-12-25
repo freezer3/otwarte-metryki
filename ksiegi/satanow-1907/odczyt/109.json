@@ -1,0 +1,106 @@
+{
+ "strony": [109, 110],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "261",
+   "str": [109, 110],
+   "margines": "Повонская",
+   "kolumny": ["", "135", "14", "15"],
+   "tekst": ["… седьмого … | Октября пятьнадцатого … | … | … Юзефа … Іоан | номъ Ладыго … | …", "… Кузьм. вол. Михаила и | Павлины изъ Гарниковъ Повон | скихъ … дочь | … аяся … | Октября четырнадцатого … | … с. Борщовкѣ … | …", "… | … Иванъ | Садовой съ Анто | ниною Ивана | Гарника супругою", ""],
+   "data": "1907-10-14",
+   "data_aktu": "1907-10-15",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Powońska", "", "", "", ""],
+    ["ojciec", "Michał", "Powoński", "", "", "włościanin", ""],
+    ["matka", "Paulina", "Powońska", "Garnik", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Sadowy", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Garnik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "262",
+   "str": [109, 110],
+   "margines": "Голотикъ[?]",
+   "kolumny": ["", "136", "10", "15"],
+   "tekst": ["… седьмого … | Октября пятьнадцатого … | … | … Павлина … Іоан | номъ Ладыго … | …", "… Кузьм. вол. Франца и | Агнесы изъ Юловъ[?] Голтниковъ[?] | … дочь | … аяся … | Октября десятого … | … Борщовкѣ … | …", "… | … Михаилъ | Повонскій съ Варва | рою Андрея Черняхов[?] | скаго супругою", ""],
+   "data": "1907-10-10",
+   "data_aktu": "1907-10-15",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Paulina", "Gołotik[?]", "", "", "", ""],
+    ["ojciec", "Franciszek", "Gołotik[?]", "", "", "włościanin", ""],
+    ["matka", "Agnieszka", "Gołotik[?]", "Jul[?]", "", "włościanka", ""],
+    ["chrzestny", "Michał", "Powoński", "", "", "włościanin", ""],
+    ["chrzestna", "Barbara", "Czerniachowska[?]", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie Голотикъ[?], w kolumnie rodziców Голтниковъ[?] (możliwe też Gołotnik, Gołonik). Nazwisko panieńskie matki i nazwisko chrzestnej niepewne. Późniejszy dopisek fioletowym atramentem: „Выдано спр. о рожд. № 401 3/VI[?] 66г.” oraz daty nowego stylu 23/X i 28/X."
+  },
+  {
+   "typ": "U",
+   "nr": "263",
+   "str": [109, 110],
+   "margines": "Комоса",
+   "kolumny": ["", "137", "9", "15"],
+   "tekst": ["… седьмого … | Октября пятьнадцатого … | … | … Елена … Іоан | номъ Ладыго … | …", "… Кузьм. вол. Ивана и | Ѳеклы изъ Косаровъ Комосовъ | … дочь | … аяся … | Октября девятого … | … Туринцахъ … | …", "… | … Феликсъ | Комоса съ Фран | циского Симена | Зеляка[?] супругою", ""],
+   "data": "1907-10-09",
+   "data_aktu": "1907-10-15",
+   "miejsce": "Turyńce",
+   "osoby": [
+    ["dziecko", "Helena", "Komosa", "", "", "", ""],
+    ["ojciec", "Jan", "Komosa", "", "", "włościanin", ""],
+    ["matka", "Tekla", "Komosa", "Kosar", "", "włościanka", ""],
+    ["chrzestny", "Feliks", "Komosa", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Zelak[?]", "", "", "żona Szymona", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne. Imię dziecka podkreślone na czerwono. Późniejszy dopisek fioletowym atramentem: „Выдано спр. о рожд. № 263 24/XI[?] 67г.” oraz daty nowego stylu 22/X i 28/X."
+  },
+  {
+   "typ": "U",
+   "nr": "264",
+   "str": [109, 110],
+   "margines": "Боблевъ[?]",
+   "kolumny": ["127", "", "11", "15"],
+   "tekst": ["… седьмого … | Октября пятнадцатого … | … | … Юсифъ[?] … Іоан | номъ Ладыго … | …", "… Юрин. вол. Симена и | Юзефы изъ Бартощаковъ[?] Баблевъ[?] | … сынъ | … ійся … | Октября одинадцатого … | … с. Ксенасовкѣ[?] … | …", "… | … Іосифъ | Середа съ Агнесою | Войтѣха Душин[?] | скаго супругою", ""],
+   "data": "1907-10-11",
+   "data_aktu": "1907-10-15",
+   "miejsce": "Ksenasówka[?]",
+   "osoby": [
+    ["dziecko", "Józef", "Boblew[?]", "", "", "", ""],
+    ["ojciec", "Szymon", "Boblew[?]", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Boblew[?]", "Bartoszczak[?]", "", "włościanka", ""],
+    ["chrzestny", "Józef", "Sereda", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Duszyńska[?]", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie Боблевъ[?], w kolumnie rodziców Баблевъ[?] (możliwa forma podstawowa Bobel lub Babel). Niepewne także nazwisko panieńskie matki, nazwisko chrzestnej i nazwa miejscowości."
+  },
+  {
+   "typ": "U",
+   "nr": "265",
+   "str": [109, 110],
+   "margines": "Цевѣра[?]",
+   "kolumny": ["", "138", "14", "15"],
+   "tekst": ["… седьмого … | Октября одинадцатого … | … | … Маріанна … Іоан[?] | номъ Ладыго … | …", "… Юрин.[?] вол. Станис | лава и Агнесы изъ Коханскихъ | Цевѣровъ[?] … дочь | … аяся … | Октября четырнадцатого … | … Бубновкѣ … | …", "… | … Леонъ | Романчукъ съ Роза | ліей Матвѣя Пѣли[?] | ха супругою", ""],
+   "data": "1907-10-14",
+   "data_aktu": "1907-10-15",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Marianna", "Cewiera[?]", "", "", "", ""],
+    ["ojciec", "Stanisław", "Cewiera[?]", "", "", "włościanin", ""],
+    ["matka", "Agnieszka", "Cewiera[?]", "Kochańska", "", "włościanka", ""],
+    ["chrzestny", "Leon", "Romańczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Pielich[?]", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Sprzeczność dat chrztu: w tekście „одинадцатого” (11), w kolumnie liczbowej 15; przyjęto 15, bo dziecko urodziło się 14 października. Nazwisko dziecka niepewne (możliwe też Cewura); nazwisko chrzestnej niepewne. Imię księdza rozmazane."
+  }
+ ],
+ "inne": ""
+}

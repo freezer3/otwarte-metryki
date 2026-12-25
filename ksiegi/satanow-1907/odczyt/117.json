@@ -1,0 +1,106 @@
+{
+ "strony": [117, 118],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "281",
+   "str": [117, 118],
+   "margines": "Милискевичъ",
+   "kolumny": ["136", "", "6", "10"],
+   "tekst": ["… седьмого …|Ноября десятого …|…|…|Петръ … Іоан|номъ Ладыго …|…", "… Юрин. вол. Николая и|Розаліи изъ Стахурскихъ Милиске|вичовъ|… сынъ|… ійся …|Ноября шестого …|… Юринцахъ …|…", "…|… Петръ Ко-|тецкій[?] съ Анелею|Михаила Лынков[?]|скаго супругою"],
+   "data": "1907-11-06",
+   "data_aktu": "1907-11-10",
+   "miejsce": "Juryńce",
+   "osoby": [
+    ["dziecko", "Piotr", "Miliskiewicz", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Miliskiewicz", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Miliskiewicz", "Stachurska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Kotecki", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Łynkowska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Bliźnięta: ci sami rodzice i ten sam dzień urodzenia co we wpisie 282 (Paweł); w księdze słowa „bliźnięta” nie ma. Niepewny odczyt nazwisk chrzestnych: Kotecki, Łynkowska (może Łankowska)."
+  },
+  {
+   "typ": "U",
+   "nr": "282",
+   "str": [117, 118],
+   "margines": "Милискевичъ",
+   "kolumny": ["137", "", "6", "10"],
+   "tekst": ["… седьмого …|Ноября десятого …|…|…|Павелъ … Іоан|номъ Ладыго …|…", "… Юрин. вол. Николая и|Розаліи изъ Стахурскихъ Милис|кевичовъ|… сынъ|… ійся …|Ноября шестого …|… Юринцахъ …|…", "…|… Валентинъ|Свидницкій съ Маріею|Ивана Паслав[?]|скаго супругою"],
+   "data": "1907-11-06",
+   "data_aktu": "1907-11-10",
+   "miejsce": "Juryńce",
+   "osoby": [
+    ["dziecko", "Paweł", "Miliskiewicz", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Miliskiewicz", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Miliskiewicz", "Stachurska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Walenty", "Świdnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Pasławska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Bliźnięta: ci sami rodzice i ten sam dzień urodzenia co we wpisie 281 (Piotr); w księdze słowa „bliźnięta” nie ma. Niepewny odczyt nazwiska chrzestnej: Pasławska."
+  },
+  {
+   "typ": "U",
+   "nr": "283",
+   "str": [117, 118],
+   "margines": "Дрогорубова",
+   "kolumny": ["", "146", "10", "11"],
+   "tekst": ["… седьмого …|Ноября одинадцатого …|…|…|Анна … Іоан|номъ Ладыго …|…", "… Юрин. вол. Ивана и|Агнесы[?] изъ Семолинскихъ[?] Дрогору|бовъ|… дочь|… аяся …|Ноября десятого …|… Ксенжовкѣ[?] …|…", "…|… Іосифъ|Дрогорубъ съ Анто|ниною Мартина|Душинскаго[?] суп|ругою."],
+   "data": "1907-11-10",
+   "data_aktu": "1907-11-11",
+   "miejsce": "Ksenżowka",
+   "osoby": [
+    ["dziecko", "Anna", "Drogorub", "", "", "", ""],
+    ["ojciec", "Jan", "Drogorub", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Drogorub", "Semolińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Drogorub", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Duszyńska", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Na marginesie forma żeńska „Дрогорубова”, w tekście „Дрогорубовъ”, chrzestny „Дрогорубъ”. Niepewny odczyt: imię matki (Agnieszka), jej nazwisko panieńskie (Semolińska, może Smolińska), nazwisko chrzestnej (Duszyńska) i nazwa miejscowości (Ксенжовка)."
+  },
+  {
+   "typ": "U",
+   "nr": "284",
+   "str": [117, 118],
+   "margines": "Колодзѣй",
+   "kolumny": ["", "147", "9", "11"],
+   "tekst": ["… седьмого …|Ноября одинадцатого …|…|…|Бронислава … Іоан|номъ Ладыго …|…", "… Юрин. вол. Мартина и|Апполоніи изъ Марчевскихъ|Колодзѣевъ|… дочь|… аяся …|Ноября девятого …|… Войтовинѣ[?] …|…", "…|… Иванъ|Копачъ съ Анто|ниною Мартина|Новоселицкаго[?]|супругою."],
+   "data": "1907-11-09",
+   "data_aktu": "1907-11-11",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Bronisława", "Kołodziej", "", "", "", ""],
+    ["ojciec", "Marcin", "Kołodziej", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Apolonia", "Kołodziej", "Marczewska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Kopacz", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Nowosielicka", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska chrzestnej (Nowosielicka, może Nowosielecka lub Nowosiecka) i nazwy miejscowości (Войтовина)."
+  },
+  {
+   "typ": "U",
+   "nr": "285",
+   "str": [117, 118],
+   "margines": "Грехъ",
+   "kolumny": ["138", "", "8", "11"],
+   "tekst": ["… седьмого …|Ноября одинадцатого …|…|…|Бернардинъ[?] … Іоан|номъ Ладыго …|…", "… Кузьм. вол. Ивана и Анны|изъ Садовыхъ Греховъ|… сынъ|… ійся …|Ноября восьмого …|… Борщовкѣ[?] …|…", "…|… Іосифъ|Баранъ съ Анас|тасіей Павла|Садового супругою."],
+   "data": "1907-11-08",
+   "data_aktu": "1907-11-11",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bernardyn", "Grech", "", "", "", ""],
+    ["ojciec", "Jan", "Grech", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Grech", "Sadowa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Sadowa", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Niepewny odczyt imienia dziecka (Bernardyn) i nazwy miejscowości (Борщовка). Drobne uszkodzenia papieru przy imieniu księdza i nazwie miesiąca."
+  }
+ ],
+ "inne": ""
+}
