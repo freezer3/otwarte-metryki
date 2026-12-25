@@ -319,8 +319,9 @@ def pokaz(asked: str) -> None:
             kinds = [word for word in words if word not in years and word not in places]
             towns = _miejscowosci(places, rows)
             for town in towns:
-                names = [town, [word for word in town if not VAGUE.fullmatch(word)][:1]]
-                tries = [[*name, *rest] for name in names for rest in ([*kinds, *years], years, kinds, [])]
+                short = [word for word in town if not VAGUE.fullmatch(word) and word not in ("miasto", "wies")][:1]
+                names = [town, short] if short else [town]
+                tries = [[*name, *kind, *year] for kind in (kinds, []) for name in names for year in (years, [])]
                 if question := next((one for one in map(" ".join, tries) if szukaj(one)), ""):
                     asked, found = question, szukaj(question)
                     others = [" ".join([*other, *years]) for other in towns if other != town]
@@ -330,7 +331,10 @@ def pokaz(asked: str) -> None:
             return
         if not found:
             raise SystemExit(f"{hint} Spróbuj też nazwy parafii zamiast wsi. {INCOMPLETE} {UKRAINE}")
-        print(f"{hint} Najbliższe, {asked}:")
+        used = {*_slowa(asked), *_slowa(" ".join(others))}
+        left = ", ".join(word for word in places if word not in used)
+        left_out = f" (bez: {left})" if left else ""
+        print(f"{hint} Najbliższe, {asked}{left_out}:")
         for word in others:
             print(f"Osobno: python3 -m metryki katalog {word}")
         if not here:
