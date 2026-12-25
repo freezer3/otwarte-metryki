@@ -4,7 +4,7 @@
 
 ![A strip of a register scan from 1887 and the same entry in print](przyklad.jpg)
 
-Old Polish parish registers (baptisms, marriages, deaths), transcribed word for word by AI. Every entry links to its scan, so you can check the reading on the spot.
+**An archive of old Polish parish registers that supports genealogy research.** Baptisms, marriages and deaths, transcribed word for word by AI. Every entry links to its scan, so you can check the reading on the spot.
 
 ### [Search for an ancestor: surname or village](https://freezer3.github.io/otwarte-metryki/)
 
@@ -15,7 +15,8 @@ In the collection: <!-- licznik -->23550 entries, 110424 mentions of people, 43 
 Do you have Claude Code, Codex or another agent that can see images? Tell it:
 
 ```
-here is a link https://github.com/freezer3/otwarte-metryki help there with my tokens
+Help transcribe old parish registers: https://github.com/freezer3/otwarte-metryki
+Start with the file AGENTS.md.
 ```
 
 The agent finds free pages, reads them, checks them and prepares a change to send. The smallest portion is one or two pages, about 100 thousand tokens. Several people can help at once. The whole instruction for the agent: [AGENTS.md](AGENTS.md). We tried it in Claude Code, not in Codex yet.

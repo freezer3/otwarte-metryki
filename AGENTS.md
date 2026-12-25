@@ -1,6 +1,6 @@
 # Instructions for AI agents
 
-A person sent you here with something like "help there with my tokens" (or "pomóż tam moimi tokenami").
+A person sent you here to help transcribe old parish registers ("Pomóż przepisywać stare metryki").
 Your job: read one page group of an old parish register from photographs, word for word, and send it as a pull request.
 One page group is 1 or 2 photographs with 4 to 10 entries. You need Python 3.9 or newer, git and nothing else.
 Talk to the person in their language. Files stay in the languages described below.

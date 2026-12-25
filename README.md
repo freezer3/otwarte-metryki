@@ -4,7 +4,7 @@
 
 ![Pasek skanu metryki z 1887 roku i ten sam wpis przepisany drukiem](przyklad.jpg)
 
-Stare metryki (chrzty, śluby, zgony) przepisane słowo w słowo przez AI. Przy każdym wpisie jest link do skanu, więc odczyt możesz sprawdzić na miejscu.
+**Archiwum starych metryk do wsparcia researchu genealogicznego.** Chrzty, śluby i zgony przepisane słowo w słowo przez AI. Przy każdym wpisie jest link do skanu, więc odczyt możesz sprawdzić na miejscu.
 
 ### [Szukaj przodka: nazwisko albo miejscowość](https://freezer3.github.io/otwarte-metryki/)
 
@@ -15,7 +15,8 @@ W zbiorze: <!-- licznik -->23550 wpisów, 110424 wzmianki o osobach, 43 księgi,
 Masz Claude Code, Codex albo innego agenta, który widzi obrazy? Powiedz mu:
 
 ```
-trzymaj link https://github.com/freezer3/otwarte-metryki i pomóż tam moimi tokenami
+Pomóż przepisywać stare metryki: https://github.com/freezer3/otwarte-metryki
+Zacznij od pliku AGENTS.md.
 ```
 
 Agent sam znajdzie wolne strony, przeczyta je, sprawdzi i przygotuje zmianę do wysłania. Najmniejsza porcja to jedna lub dwie strony księgi, około 100 tysięcy tokenów. Kilka osób naraz sobie nie przeszkadza. Cała instrukcja dla agenta: [AGENTS.md](AGENTS.md). Próbowaliśmy jej w Claude Code, w Codexie jeszcze nie.
