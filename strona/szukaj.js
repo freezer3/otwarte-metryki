@@ -31,7 +31,7 @@ export function roznica(a, b, limit) {
 /** How well a known word fits an asked one, null when it does not. Both sides come from formy(). */
 export function ocena(asked, word) {
   if (asked.dzwieki.some((sound) => word.dzwieki.includes(sound))) return TA_SAMA;
-  if (word.litery.startsWith(asked.litery)) return POCZATEK;
+  if (word.litery.startsWith(asked.litery) || word.dzwieki.includes(asked.rodzina)) return POCZATEK;
   const sound = asked.dzwieki[0];
   if (sound.length >= 3 && word.dzwieki.some((other) => other.startsWith(sound))) return POCZATEK;
   const limit = sound.length >= 8 ? 2 : sound.length >= 5 ? 1 : 0;
@@ -61,7 +61,7 @@ export function przygotuj(entries, books) {
   return { entries: prepared, vocabulary };
 }
 
-const LINKING = new Set(["z", "d", "zd", "de", "née", "nee", "i", "ur"]);
+const LINKING = new Set(["z", "d", "zd", "dom", "domu", "de", "née", "nee", "i", "ur", "ok", "około", "rodzina", "vel", "family"]);
 const two = (number) => number.padStart(2, "0");
 
 /** Takes dates and years out of a question: 25.03.1887, 1887-03-25, 1887, 1880-1890. */
@@ -75,7 +75,7 @@ export function daty(query) {
   const text = query
     .replace(/\b(\d{4})-(\d{1,2})-(\d{1,2})\b/g, (_, year, month, date) => day(year, month, date))
     .replace(/\b(\d{1,2})[./](\d{1,2})[./](\d{4})\b/g, (_, date, month, year) => day(year, month, date))
-    .replace(/\b(\d{4})(?:\s*-\s*(\d{4}))?\b/g, (_, from, to) => {
+    .replace(/\b(\d{4})(?:\s*[-\u2013]\s*(\d{4}))?\b/g, (_, from, to) => {
       spans.push([from, `${to ?? from}-99`]);
       return " ";
     });
@@ -137,12 +137,16 @@ function wEntry(tokens, people) {
  */
 export function szukaj({ entries, vocabulary }, query, { typ = "", od = 0, doRoku = 9999 } = {}) {
   const { text, spans } = daty(query);
-  const tokens = pasujace(slowa(text).filter((word) => !LINKING.has(word)), vocabulary);
+  const initials = [...text.matchAll(/(?<!\p{L})(\p{L})\.(?!\s*d\.)/gu)].map(([, letter]) => letter.toLowerCase());
+  const maiden = /(?<!\p{L})z\s*d\./iu.test(text) ? ["d"] : [];
+  const kept = initials.filter((letter) => !maiden.includes(letter));
+  const words = slowa(text).filter((word) => (word.length === 1 ? kept.includes(word) || !LINKING.has(word) : !LINKING.has(word)));
+  const tokens = pasujace(words, vocabulary);
   const found = [];
   for (const { wpis, typ: kind, people } of entries) {
-    const year = Number(wpis[WPIS.data].slice(0, 4));
-    if ((typ && kind !== typ) || year < od || year > doRoku) continue;
+    if (typ && kind !== typ) continue;
     const dates = [wpis[WPIS.data], wpis[WPIS.dataAktu]].filter(Boolean);
+    if (!dates.some((date) => Number(date.slice(0, 4)) >= od && Number(date.slice(0, 4)) <= doRoku)) continue;
     if (spans.length && !spans.some(([from, to]) => dates.some((date) => date >= from && date <= to))) continue;
     const answer = tokens.length ? wEntry(tokens, people) : { ocena: TA_SAMA, osoby: [] };
     if (answer) found.push({ wpis, ...answer });

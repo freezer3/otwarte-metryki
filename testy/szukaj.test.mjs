@@ -35,6 +35,11 @@ test("one name in Polish, Russian, Ukrainian and English letters", () => {
   same("Gródek", "Городок", "Horodok");
   same("Szczepan", "Степанъ", "Stefan");
   same("Franciszek", "Францъ");
+  same("Mateusz", "Матвѣй", "Matthew");
+  same("Tomasz", "Ѳома", "Thomas");
+  same("Barbara", "Варвара");
+  same("Katarzyna", "Екатерина", "Catherine");
+  same("Anna", "Ганна");
   same("Zając", "Zajonc", "Заіонцовъ");
   same("Dąbrowski", "Dombrowski", "Домбровскихъ");
 });
@@ -57,6 +62,13 @@ test("a Cyrillic question finds names, maiden names and godparents", () => {
   assert.deepEqual(keys("Баран"), ["u39-109"]);
 });
 test("a surname finds both the husband's and the wife's form", () => assert.deepEqual(keys("Piotrowski"), ["u3-2"]));
+test("a form with -ówna, -owa or -owie finds the family, after exact answers", () => {
+  for (const asked of ["Baranówna", "Baranowa", "Baranowie", "Баранова"]) {
+    assert.equal(ocena(formy(asked), formy("Baran")), POCZATEK, asked);
+  }
+  assert.equal(ocena(formy("Baranowa"), formy("Baranowa")), TA_SAMA);
+  assert.equal(ocena(formy("Nowa"), formy("Nowak")), POCZATEK);
+});
 test("exact spelling first, then similar", () => {
   assert.deepEqual(answers("Słobodzian").map((answer) => answer.ocena), [TA_SAMA, TA_SAMA, PODOBNA]);
   const small = przygotuj([
@@ -70,6 +82,8 @@ test("exact spelling first, then similar", () => {
 test("a surname fits together with a first name, an initial, the parish or the person's own village", () => {
   assert.deepEqual(answers("Kasper Słobodzian")[0].osoby.map((person) => person[1]), ["Kasper"]);
   assert.deepEqual(answers("K. Słobodzian")[0].osoby.map((person) => person[1]), ["Kasper"]);
+  assert.deepEqual(keys("Z. Słobodzian"), []);
+  assert.deepEqual(keys("rodzina Gulka"), ["m7-1"]);
   assert.equal(keys("Słobodzian Gródek Podolski")[0], "u39-109");
   assert.equal(keys("Słobodzian Satanów")[0], "z12-4");
   assert.deepEqual(keys("Gulka Kupin"), ["m7-1"]);
@@ -88,6 +102,7 @@ test("years and dates", () => {
   assert.deepEqual(keys("25.03.1887"), ["u39-109"]);
   assert.deepEqual(keys("1887-03-29"), ["u39-109"]);
   assert.deepEqual(keys("Słobodzian 1889-1891"), ["z12-4"]);
+  assert.deepEqual(keys("Słobodzian 1889\u20131891"), ["z12-4"]);
   assert.deepEqual(keys("1880"), ["m7-1"]);
   assert.deepEqual(daty("Baran 5.3.1887").spans, [["1887-03-05", "1887-03-05"]]);
 });

@@ -148,7 +148,7 @@ function search() {
   const exact = state.wyniki.length - similar;
   element("stan").textContent = state.wyniki.length
     ? `Znaleziono ${plural(exact, "wpis", "wpisy", "wpisów")}` + (similar ? ` i ${similar} o podobnej pisowni` : "")
-    : `${query ? `Nie ma „${query}”` : "Nie ma takich wpisów"} w tym, co już przeczytane. Spróbuj krótszego początku nazwiska albo usuń lata. Lista niżej pokazuje, które księgi są gotowe.`;
+    : `${query ? `Nie ma „${query}”` : "Nie ma takich wpisów"} w tym, co już przeczytane. Spróbuj samego nazwiska, krótszego jego początku albo usuń lata. Lista niżej pokazuje, które księgi są gotowe.`;
   if (!state.wyniki.length) element("zbior").hidden = false;
   more();
 }

@@ -10,8 +10,8 @@ two trial runs, about 1 dollar at API prices). Tell the person this number befor
 If they named an amount to spend, do as many groups as fit. If they did not, do one group and stop.
 
 **Which model.** Reading old handwriting is hard and weak models invent names. In our test
-([JAKOSC.md](JAKOSC.md)) Claude Opus 5.6 got 3% of names wrong, Sonnet 5.6 9%, Fable 5.2 24%, Sonnet 5.5 and Haiku 5.5
-40-90%. Go on if you are Opus 5.6, Sonnet 5.6 or a newer or stronger model. If you are Fable, Haiku, Sonnet 5.5 or any
+([JAKOSC.md](JAKOSC.md)) Claude Opus 5.6 got 3% of names wrong, Sonnet 5.6 9%, Sonnet 5.5 and Haiku 5.5 40-90%.
+Fable 5.2 got 24% on smaller photographs, where Opus got 10%. Go on if you are Opus 5.6, Sonnet 5.6 or a newer or stronger model. If you are Fable, Haiku, Sonnet 5.5 or any
 small or fast model, tell the person which model to switch to and stop. Models of other companies have not been tested:
 go on, and say in the pull request that yours is untested.
 

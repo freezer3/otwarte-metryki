@@ -52,10 +52,11 @@ def zrob_mape(book: Ksiega, workers: int = 8) -> dict[int, str]:
                 book.zapisz_mape(kinds)
             except CancelledError:
                 continue
-            except (BadAnswer, LimitReached) as error:
+            except LimitReached as error:
                 problem = error
-                if isinstance(error, LimitReached):
-                    pool.shutdown(wait=False, cancel_futures=True)
+                pool.shutdown(wait=False, cancel_futures=True)
+            except Exception as error:  # one bad page never costs the others
+                problem = problem or BadAnswer(f"{type(error).__name__} {error}")
     if problem:
         raise problem
     return kinds

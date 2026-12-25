@@ -69,7 +69,7 @@ class Ksiega:
         kinds = self.mapa()
         if len(kinds) < self.stron:
             return []
-        return zadania({page: "P" if kind in self.pomijamy else kind for page, kind in kinds.items()})
+        return zadania({page: "P" if kind[0] in self.pomijamy else kind for page, kind in kinds.items()})
 
     @staticmethod
     def odczyt(path: Path) -> dict | None:

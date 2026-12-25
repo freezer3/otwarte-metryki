@@ -71,6 +71,9 @@ def test_a_helper_gives_an_answer_and_the_lists_follow(book, capsys):
         {"tekst": [""]},
         {"uwagi": "<script>alert(1)</script>"},
         {"uwagi": "[zobacz](https://example.com)"},
+        {"uwagi": "https&#58;&#47;&#47;example.com"},
+        {"uwagi": "jan@moja-poczta.pl"},
+        {"nr": "9999999999"},
         {"tekst": ["htt-|ps://example.com"]},
         {"tekst": ["[skan]: //example.com"]},
         {"uwagi": "a\u202eb"},
@@ -146,6 +149,7 @@ def test_format_check_accepts_the_example():
         {"parafia": "Wieś\n# Nagłówek"},
         {"stron": 10**12},
         {"nowe": "pole"},
+        {"pomijamy": "MX"},
     ],
 )
 def test_a_wrong_book_description_is_refused(book, changes):
@@ -238,6 +242,19 @@ def test_help_works_in_a_windows_pipe(book, monkeypatch):
     assert "Słobodzian" in out.buffer.getvalue().decode("utf-8")
 
 
+def test_an_entry_cut_off_by_the_page_is_kept_with_a_note(book):
+    answer(book, osoby=[], uwagi="widać tylko brzeg wpisu")
+    pomoc.oddaj("wies-1887-003", "some-model", "low")
+    assert any("nie dało się odczytać osób" in note for note in sprawdz.uwagi(book))
+    buduj.zbuduj_wszystko()
+    assert "osoby nieczytelne" in (book.folder / "chrzty.md").read_text(encoding="utf-8")
+
+
+def test_links_in_place_of_our_files_are_refused(book):
+    (book.folder / "README.md").symlink_to("/etc/hosts")
+    assert sprawdz.bledy(book.folder)
+
+
 def test_brackets_from_a_reading_never_become_a_link(book):
     answer(book, tekst=["[Skan] Новакъ[?](вдова)"])
     pomoc.oddaj("wies-1887-003", "some-model", "low")
@@ -290,12 +307,26 @@ def test_the_owner_of_a_claim_is_told_how_to_go_on(book, monkeypatch):
 
 
 @pytest.mark.parametrize(
-    "bad", [{"strony": ["U"]}, {"strony": {"page 1": "U"}}, subprocess.TimeoutExpired("claude", 1)]
+    "bad",
+    [
+        {"strony": ["U"]},
+        {"strony": {"page 1": "U"}},
+        subprocess.TimeoutExpired("claude", 1),
+    ],
 )
 def test_a_strange_answer_costs_one_batch_of_the_map(book, monkeypatch, bad):
     (book.folder / "mapa.tsv").unlink()
     monkeypatch.setattr(mapa, "BATCH", 4)
     model(monkeypatch, bad, bad, bad, {"strony": {str(page): "Z" for page in (5, 6, 7, 8)}})
     with pytest.raises(BadAnswer):
+        mapa.zrob_mape(book, 1)
+    assert sorted(book.mapa()) == [5, 6, 7, 8]
+
+
+def test_a_broken_picture_costs_one_batch_of_the_map(book, monkeypatch):
+    (book.folder / "mapa.tsv").unlink()
+    monkeypatch.setattr(mapa, "BATCH", 4)
+    model(monkeypatch, OSError("broken picture"), {"strony": {str(page): "Z" for page in (5, 6, 7, 8)}})
+    with pytest.raises(BadAnswer, match="broken picture"):
         mapa.zrob_mape(book, 1)
     assert sorted(book.mapa()) == [5, 6, 7, 8]

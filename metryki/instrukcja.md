@@ -18,4 +18,4 @@ roles: dziecko, ojciec, matka, chrzestny, chrzestna, asysta (second pair at a ba
 uwagi: in Polish, only what matters: a later note on the margin, illegitimate child, twins, doubtful reading of a key name, damage.
 inne: in the original language, word for word, any text on the pages that belongs to no entry (month headings, page and folio numbers excepted): closing notes, inspections, title page. "" when none.
 
-Rules: never invent. If an entry is cut off, transcribe the visible part and say so in uwagi. Keep the order of the page. Read surnames letter by letter in the parents column and compare with the margin; when they differ, keep both as written and say so in uwagi.
+Rules: never invent. If an entry is cut off, transcribe the visible part and say so in uwagi; when no person can be read, osoby is []. Keep the order of the page. Read surnames letter by letter in the parents column and compare with the margin; when they differ, keep both as written and say so in uwagi.

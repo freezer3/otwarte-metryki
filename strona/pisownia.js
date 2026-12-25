@@ -15,15 +15,25 @@ const LATIN = [
   [/v/g, "w"],
   [/[yj]/g, "i"],
 ];
-// Other forms of the same name, already simplified, and the Polish form used in our lists.
-const SAME_NAME = {
-  iwan: "ian", iogn: "ian", iosif: "iozef", osip: "iozef", iosep: "iozef", iosepg: "iozef", petr: "piotr", peter: "piotr",
-  micail: "mical", micael: "mical", andrei: "andzei", andrew: "andzei", grigori: "gzegoz", gregori: "gzegoz",
-  nikolai: "mikolai", nicolas: "mikolai", iakow: "iakub", iacob: "iakub", stepan: "sepan", stefan: "sepan",
-  ekaterina: "katazina", katerina: "katazina", gelena: "elena", gelen: "elena", elisaweta: "elzbeta", elizabet: "elzbeta",
-  anton: "antoni", wikenti: "wincenti", wincent: "wincenti", gosper: "kasper", kaspar: "kasper", franc: "francisek",
-  mariana: "maria", mari: "maria", wasili: "wasil", gorodok: "grodek", gorodek: "grodek",
-}; // prettier-ignore
+// Forms of one first name. The first one is the Polish form used in our lists.
+const SAME_NAMES = [
+  ["Jan", "Иван", "Іоаннъ", "John", "Johann"], ["Józef", "Осип", "Іосиф", "Joseph"], ["Józefa", "Осипа", "Іосифа"],
+  ["Piotr", "Петр", "Peter"], ["Paweł", "Павел", "Paul"], ["Michał", "Михаил", "Michael"], ["Jakub", "Яков", "Jacob", "James"],
+  ["Andrzej", "Андрей", "Andrew"], ["Grzegorz", "Григорий", "Gregory"], ["Mikołaj", "Николай", "Nicholas", "Nicolas"],
+  ["Szczepan", "Степан", "Stefan", "Stephen", "Steven"], ["Mateusz", "Матвей", "Маттей", "Matthew"], ["Maciej", "Матвій", "Матяш", "Matthias"],
+  ["Bartłomiej", "Варфоломей", "Bartholomew"], ["Tomasz", "Фома", "Thomas"], ["Wawrzyniec", "Лаврентий", "Lawrence"],
+  ["Błażej", "Влас", "Власий", "Blaise"], ["Bazyli", "Василий", "Basil"], ["Wojciech", "Войцѣх", "Адальберт", "Adalbert", "Albert"],
+  ["Kasper", "Каспер", "Госпер", "Гаспар", "Casper"], ["Franciszek", "Франц", "Франциск", "Francis", "Frank"], ["Franciszka", "Франциска", "Frances"],
+  ["Antoni", "Антон", "Антоній", "Anthony"], ["Wincenty", "Викентий", "Vincent"], ["Ignacy", "Игнатій", "Ignatius"], ["Szymon", "Семен", "Симеон", "Simon"],
+  ["Kazimierz", "Казимір", "Casimir"], ["Karol", "Карл", "Charles"], ["Łukasz", "Лука", "Luke"], ["Marek", "Марк", "Mark"], ["Jerzy", "Георгій", "Юрій", "George"],
+  ["Teodor", "Федор", "Theodore"], ["Filip", "Филипп", "Philip"], ["Aleksander", "Александр", "Alexander"], ["Ludwik", "Людовик", "Louis"], ["Stanisław", "Станіслав", "Stanley"],
+  ["Dymitr", "Дмитрій"], ["Eliasz", "Илья"], ["Tymoteusz", "Тимофей"], ["Hieronim", "Іеронимъ", "Jerome"], ["Krzysztof", "Христофор", "Christopher"],
+  ["Anna", "Ганна", "Анна", "Ann", "Hannah"], ["Katarzyna", "Екатерина", "Катерина", "Catherine", "Katherine"], ["Maria", "Марія", "Mary"],
+  ["Marianna", "Маріанна", "Marianne"], ["Elżbieta", "Елисавета", "Elizabeth"], ["Helena", "Елена", "Гелена", "Helen", "Ellen"], ["Barbara", "Варвара"],
+  ["Agnieszka", "Агнія", "Agnes"], ["Małgorzata", "Маргарита", "Margaret"], ["Zofia", "Софія", "Sophie", "Sophia"], ["Ewa", "Eve"], ["Agata", "Агафія"],
+  ["Tekla", "Фекла", "Thecla"], ["Teofila", "Феофила"], ["Dorota", "Дорофея", "Dorothy"], ["Justyna", "Устина", "Justine"], ["Weronika", "Veronica"],
+  ["Gródek", "Городок", "Horodok"],
+]; // prettier-ignore
 
 // The registers name a family in the genitive: "Слободзяновъ", "of the Słobodzians".
 const OLD_GENITIVE = /(?<=.{3})(?:ов|ев|ых|их)ъ$/;
@@ -43,14 +53,18 @@ function dzwieki(word) {
   return text.replace(/(.{2}[scz]k)(?:i|a|aia|oi|ei|ic|ego|ogo)$/, "$1");
 }
 
+const POLISH = new Map(SAME_NAMES.flatMap(([first, ...others]) => others.map((form) => [dzwieki(litery(form)), dzwieki(litery(first))])));
+
 /** All simplified forms of one word: as typed, by sound, with nasal vowels spelled out, and its Polish namesake. */
 export function formy(word) {
   const lower = word.toLowerCase().replace(OLD_GENITIVE, "");
   const nasal = lower.replace(/ą(?=[bp])/g, "om").replace(/ę(?=[bp])/g, "em").replace(/ą/g, "on").replace(/ę/g, "en");
   const spelled = litery(lower);
   const sounds = new Set([dzwieki(spelled), dzwieki(litery(nasal))]);
-  for (const sound of [...sounds]) if (SAME_NAME[sound]) sounds.add(SAME_NAME[sound]);
-  return { litery: spelled, dzwieki: [...sounds] };
+  for (const sound of [...sounds]) if (POLISH.has(sound)) sounds.add(POLISH.get(sound));
+  // Baranówna, Baranowa, Baranowie and Баранова belong to the Baran family, which the lists give as Baran.
+  const family = spelled.match(/^(.{3,}?)(?:owna|ownej|owa|owej|owie|ow)$/);
+  return { litery: spelled, dzwieki: [...sounds], rodzina: family ? dzwieki(family[1]) : null };
 }
 
 export function slowa(text) {

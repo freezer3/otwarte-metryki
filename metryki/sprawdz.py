@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import html
 import re
 import unicodedata
 from collections import Counter
@@ -13,7 +14,7 @@ from metryki.ksiega import PAGE_KINDS, Ksiega, ciagly
 
 LAST_YEAR = 1920  # a child named in the youngest entry would be over 105 today
 READER = {"model", "effort", "dnia"}
-MARKUP = re.compile(r"<\s*[a-z/!]|https?:|www\.|javascript:|//|\w@\w+\.\w", re.I)
+MARKUP = re.compile(r"<\s*[a-z/!]|https?:|www\.|javascript:|//|\w@[\w-]+\.\w", re.I)
 KEYS = {"typ", "nr", "str", "margines", "kolumny", "tekst", "data", "data_aktu", "miejsce", "osoby", "uwagi"}
 TEXTS = KEYS - {"str", "kolumny", "tekst", "osoby"}
 DATE = re.compile(r"(\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01]))?", re.A)
@@ -33,6 +34,8 @@ def _bledy_wpisu(entry: object, pages: list[int]) -> list[str]:
         problems.append("typ ma być U, M albo Z")
     elif not (_data(entry["data"]) and _data(entry["data_aktu"])):
         problems.append("data ma mieć postać RRRR-MM-DD i istnieć w kalendarzu")
+    elif re.search(r"\d{5}", entry["nr"]):
+        problems.append("numer wpisu ma mieć najwyżej 4 cyfry")
     if not all(_lista_tekstow(entry[key]) for key in ("kolumny", "tekst")):
         problems.append("kolumny i tekst mają być listami tekstów")
     if (
@@ -84,7 +87,9 @@ def _teksty(value: object) -> Iterator[str]:
 def _bledy_tekstu(value: object) -> list[str]:
     texts = list(_teksty(value))
     wrong = []
-    if any(MARKUP.search(form) for text in texts for form in (text, ciagly(text))):  # also a link cut in two lines
+    if any(
+        MARKUP.search(form) for text in texts for form in (text, ciagly(text), html.unescape(ciagly(text)))
+    ):  # also a link cut in two lines
         wrong.append("jest link albo znacznik HTML, a księga ich nie zawiera")
     if any(
         unicodedata.category(letter) in ("Cc", "Cf", "Cs") for text in texts for letter in text if letter not in "\n\t"
@@ -107,8 +112,8 @@ def bledy_odczytu(book: Ksiega, pages: list[int], reading: dict) -> list[str]:
     for entry in reading["wpisy"]:
         if not any(map(str.strip, entry["tekst"])):
             wrong.append(f"wpis {entry['nr']}: brak tekstu z księgi")
-        if not entry["osoby"]:
-            wrong.append(f"wpis {entry['nr']}: brak osób")
+        if not entry["osoby"] and not entry["uwagi"].strip():
+            wrong.append(f"wpis {entry['nr']}: brak osób bez wyjaśnienia w polu uwagi")
         years = [int(date[:4]) for date in (entry["data"], entry["data_aktu"]) if date]
         if max(years, default=book.rok) > LAST_YEAR:
             wrong.append(f"wpis {entry['nr']}: bierzemy wpisy najpóźniej z {LAST_YEAR} roku")
@@ -128,6 +133,8 @@ def _bledy_opisu(book: Ksiega) -> list[str]:
         wrong.append(f"bierzemy księgi najpóźniej z {LAST_YEAR} roku")
     if book.licencja not in OPEN_LICENCES:
         wrong.append("skany muszą być w domenie publicznej albo na CC0")
+    if not set(book.pomijamy) <= set("UMZ"):
+        wrong.append("pomijamy może zawierać tylko litery U, M i Z")
     kinds = book.mapa()
     if any(kind not in PAGE_KINDS for kind in kinds.values()) or not set(kinds) <= set(range(1, book.stron + 1)):
         wrong.append("mapa ma nieznany rodzaj strony albo stronę spoza księgi")
@@ -157,7 +164,10 @@ def bledy(folder: Path) -> list[str]:
     problems += [
         f"{folder.name}/{path.name}: nieznany plik"
         for path in folder.iterdir()
-        if path.name not in known and not re.fullmatch(r"(chrzty|sluby|zgony)(-\d+)?\.md", path.name)
+        if path.is_symlink()
+        or path.is_dir() != (path.name == "odczyt")
+        or path.name not in known
+        and not re.fullmatch(r"(chrzty|sluby|zgony)(-\d+)?\.md", path.name)
     ]
     return problems
 
@@ -171,6 +181,8 @@ def uwagi_wpisow(book: Ksiega, entries: list[dict]) -> list[str]:
     """The book gives a date twice, in a narrow column and in words. Places where the two readings differ."""
     notes = []
     for entry in entries:
+        if not entry["osoby"]:
+            notes.append(f"{entry['typ']} {entry['nr']} (str. {entry['str'][0]}): nie dało się odczytać osób")
         name = f"{entry['typ']} {entry['nr']} (str. {entry['str'][0]})"
         cells, pairs = entry["kolumny"], []
         if entry["typ"] == "U" and len(cells) >= 4:

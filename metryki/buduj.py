@@ -58,7 +58,7 @@ def _osoba(person: list[str]) -> str:
 
 
 def _bez_znacznikow(text: str) -> str:
-    return re.sub(r"([\\`*_<>#\[\]|])", r"\\\1", text)
+    return re.sub(r"([\\`*_<>#\[\]|&])", r"\\\1", text)
 
 
 def _wpis_md(book: Ksiega, entry: dict) -> str:
@@ -71,7 +71,7 @@ def _wpis_md(book: Ksiega, entry: dict) -> str:
     scans = " ".join(f"[skan, str. {page}]({book.link_strony(page)})" for page in entry["str"])
     link = f"[na stronie]({WWW}#{book.id}/{entry['klucz']})"
     details = "; ".join(filter(None, (", ".join(filter(None, person[4:])) for person in main)))
-    title = f"{entry['nr'] or 'bez numeru'}. {' i '.join(nazwa(person) for person in main)}"
+    title = f"{entry['nr'] or 'bez numeru'}. {' i '.join(nazwa(person) for person in main) or 'osoby nieczytelne'}"
     others = "; ".join(_osoba(person) for person in entry["osoby"] if person not in main)
     texts = [ciagly(text) for text in [entry["margines"], *entry["tekst"]]]
     parts = [f"### {_bez_znacznikow(title)}"]
