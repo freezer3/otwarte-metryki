@@ -1,4 +1,4 @@
-import { GLOWNI, MIEJSCE, OSOBA, PARAFIA, PODOBNA, PODOBNE_MIEJSCE, przygotuj, RAZEM, szukaj, WPIS } from "./szukaj.js";
+import { GLOWNI, KREWNY, MIEJSCE, OSOBA, PARAFIA, PODOBNA, PODOBNE_MIEJSCE, POCZATEK, przygotuj, RAZEM, szukaj, TA_SAMA, WPIS } from "./szukaj.js";
 
 const REPO = "https://github.com/freezer3/otwarte-metryki";
 const PAGE = 50;
@@ -102,14 +102,14 @@ function result({ wpis, osoby }) {
   const details = node("details", {},
     node("summary", {},
       node("span", { class: "kto" }, (main.length ? main : people.slice(0, 1)).map(personName).join(" i ") || wpis[WPIS.margines] || "bez nazwiska"),
-      others.length ? node("span", {}, others.map((person) => `${person[OSOBA.rola]}: ${personName(person)}`).join(", ")) : null,
+      others.length ? node("span", {}, others.map((person) => [`${person[OSOBA.rola]}: ${personName(person)}`, person[OSOBA.krewny]].filter(Boolean).join(", ")).join("; ")) : null,
       node("span", { class: "gdzie" }, about)));
   details.addEventListener("toggle", () => details.open && open(details, book, key));
   return node("li", {}, details);
 }
 
 const FIELDS = { q: "pytanie", typ: "typ", od: "od", do: "do" }; // name in the address: field on the page
-const HEADINGS = { [MIEJSCE]: "Miejscowość o takiej nazwie", [PODOBNE_MIEJSCE]: "Miejscowość o podobnej nazwie", [PARAFIA]: "Inne miejscowości tej parafii", [RAZEM]: "Słowa pasują do różnych osób z jednego wpisu", [PODOBNA]: "Podobna pisownia" };
+const HEADINGS = { [KREWNY]: "Wymieniony przy żonie albo dziecku", [MIEJSCE]: "Miejscowość o takiej nazwie", [PODOBNE_MIEJSCE]: "Miejscowość o podobnej nazwie", [PARAFIA]: "Inne miejscowości tej parafii", [RAZEM]: "Słowa pasują do różnych osób z jednego wpisu", [PODOBNA]: "Podobna pisownia" };
 
 function more() {
   const next = state.wyniki.slice(state.pokazane, state.pokazane + PAGE);
@@ -149,13 +149,11 @@ function search(ile = PAGE) {
   }
   state.wyniki = szukaj(state.zbior, query, { typ, od, doRoku });
   const count = (...ranks) => state.wyniki.filter((item) => ranks.includes(item.ocena)).length;
-  const [village, around, together, similar] = [count(MIEJSCE), count(PARAFIA), count(RAZEM), count(PODOBNA, PODOBNE_MIEJSCE)];
-  const exact = state.wyniki.length - village - around - together - similar;
-  const parts = [plural(exact, "wpis", "wpisy", "wpisów")];
-  if (village) parts.push(`${village} z\u00a0miejscowości o\u00a0tej nazwie`);
-  if (around) parts.push(`${around} z\u00a0innych miejscowości parafii`);
-  if (together) parts.push(`${together} ze\u00a0słowami u\u00a0różnych osób`);
-  if (similar) parts.push(`${similar}\u00a0o\u00a0podobnej pisowni`);
+  const parts = [
+    [count(TA_SAMA, POCZATEK), ""], [count(MIEJSCE), " z\u00a0miejscowości o\u00a0tej nazwie"], [count(KREWNY), " z\u00a0imieniem przy żonie albo dziecku"],
+    [count(PARAFIA), " z\u00a0innych miejscowości parafii"], [count(RAZEM), " ze\u00a0słowami u\u00a0różnych osób"],
+    [count(PODOBNA, PODOBNE_MIEJSCE), " o\u00a0podobnej pisowni"],
+  ].filter(([many]) => many).map(([many, about], index) => (index ? String(many) : plural(many, "wpis", "wpisy", "wpisów")) + about); // prettier-ignore
   const left = state.wyniki.pominiete.join(", ");
   element("stan").textContent = state.wyniki.length
     ? `Znaleziono ${parts.join(", ")}.` + (left ? ` Bez słów, których nie ma w zbiorze: ${left}.` : "")

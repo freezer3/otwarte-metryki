@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { formy } from "../strona/pisownia.js";
-import { daty, ocena, PODOBNA, MIEJSCE, POCZATEK, PARAFIA, PODOBNE_MIEJSCE, przygotuj, RAZEM, roznica, szukaj, TA_SAMA } from "../strona/szukaj.js";
+import { daty, ocena, PODOBNA, KREWNY, MIEJSCE, POCZATEK, PARAFIA, PODOBNE_MIEJSCE, przygotuj, RAZEM, roznica, szukaj, TA_SAMA } from "../strona/szukaj.js";
 
 const books = [{ parafia: "Gródek Podolski, rzymskokatolicka" }, { parafia: "Satanów, rzymskokatolicka" }];
 const entries = [
@@ -154,13 +154,38 @@ test("people of that name come before people of a village of that name", () => {
   const found = (query) => szukaj(mixed, query).map(({ wpis, ocena: rank }) => [wpis[6][0][2], rank]);
   assert.deepEqual(found("Slobodian"), [["Słobodzian", PODOBNA], ["Mazur", PODOBNE_MIEJSCE], ["Baran", PODOBNE_MIEJSCE]].slice(0, found("Slobodian").length));
   assert.deepEqual(found("Kuźmiński"), [["Kuźmiński", TA_SAMA], ["Baran", MIEJSCE]]);
-  assert.deepEqual(found("Słobódka Kuźmińska"), [["Baran", TA_SAMA]]);
+  assert.deepEqual(found("Słobódka Kuźmińska"), [["Baran", MIEJSCE]]);
 });
 test("a word nobody has here is left out and named", () => {
   const found = answers("Kasper Slobodzian Horodok, Podilia");
   assert.deepEqual(found.map(({ wpis }) => wpis[1]), ["u39-109"]);
   assert.deepEqual(found.pominiete, ["podilia"]);
   for (const query of ["Kremer", "Anna Kremer", "Kremer Gródek"]) assert.deepEqual(keys(query), [], query);
+});
+test("a man named only beside his wife is found", () => {
+  const wife = przygotuj([[0, "u1-1", "1881", "", "Kupin", "", [
+    ["dziecko", "Jan", "Mazur", "", ""], ["chrzestna", "Petronela", "Rudnicka", "", "", "żona Stanisława"]]]], books); // prettier-ignore
+  const [found] = szukaj(wife, "Stanisław Rudnicki");
+  assert.equal(found.ocena, KREWNY);
+  assert.deepEqual(found.osoby.map((person) => person[1]), ["Petronela"]);
+  assert.equal(szukaj(wife, "Rudnicki syn Jana").length, 1);
+});
+test("months in words", () => {
+  for (const query of ["25 marca 1887", "25 Mar 1887", "March 25, 1887", "25 марта 1887", "25 березня 1887"]) {
+    assert.deepEqual(daty(`Baran ${query}`).spans, [["1887-03-25", "1887-03-25"]], query);
+  }
+  assert.deepEqual(daty("Baran marzec 1887").spans, [["1887-03", "1887-03-99"]]);
+  assert.deepEqual(daty("Marzec 1887").spans, [["1887", "1887-99"]]);
+  const names = ["stycznia", "lutego", "marca", "kwietnia", "maja", "czerwca", "lipca", "sierpnia", "września", "października", "listopada", "grudnia"];
+  const russian = ["января", "февраля", "марта", "апрѣля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря"];
+  const english = ["Jan", "Feb", "Mar", "April", "May", "June", "Jul", "August", "Sept", "October", "Nov", "December"];
+  const ukrainian = ["січня", "лютого", "березня", "квітня", "травня", "червня", "липня", "серпня", "вересня", "жовтня", "листопада", "грудня"];
+  for (const list of [names, russian, english, ukrainian]) {
+    list.forEach((name, index) => {
+      const day = `1887-${String(index + 1).padStart(2, "0")}-05`;
+      assert.deepEqual(daty(`Baran 5 ${name} 1887`).spans, [[day, day]], name);
+    });
+  }
 });
 test("years in words", () => {
   const years = (query) => daty(query).spans.flat();

@@ -180,10 +180,17 @@ def _na_strone(book: Ksiega, entries: list[dict]) -> list[dict]:
     ]
 
 
+# "żona Stanisława Rudnickiego": the only place where Stanisław himself is named
+RELATIVE = re.compile(r"\b(?:żona|wdowa po|wdowa|mąż|wdowiec po|syn|córka) [A-ZŁŚŻŹĆ]\w+(?:-?\w+)?(?: [A-ZŁŚŻŹĆ]\w+)?")
+
+
 def _do_wyszukiwarki(number: int, book: Ksiega, entry: dict) -> list:
     """One entry of dane/wpisy.json. The order of fields is described in strona/szukaj.js."""
     first = entry["data"] or entry["data_aktu"] or str(book.rok)
-    people = [[role, name, last, maiden, home] for role, name, last, maiden, _, _, home in entry["osoby"]]
+    people = [
+        [role, name, last, maiden, home] + ([found[0]] if (found := RELATIVE.search(status)) else [])
+        for role, name, last, maiden, _, status, home in entry["osoby"]
+    ]
     return [number, entry["klucz"], first, entry["data_aktu"], entry["miejsce"], ciagly(entry["margines"]), people]
 
 

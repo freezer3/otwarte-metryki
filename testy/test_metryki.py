@@ -355,6 +355,15 @@ def test_guessed_digits_leave_no_gap_in_the_numbers(book):
     assert not any(sprawdz.bledy_formatu({"wpisy": [one], "inne": ""}, [3, 4]) for one in entries)
 
 
+def test_a_husband_named_beside_his_wife_goes_to_the_search(book):
+    wife = ["chrzestna", "Anna", "Lis", "", "", "włościanka, żona Jana Lisa, wdowa", ""]
+    answer(book, osoby=[["dziecko", "Jan", "Nowak", "", "", "", ""], wife])
+    pomoc.oddaj("wies-1887-003", "some-model", "low")
+    buduj.zbuduj_wszystko()
+    [found] = json.loads(Path("strona/dane/wpisy.json").read_text(encoding="utf-8"))
+    assert [person[5:] for person in found[6]] == [[], ["żona Jana Lisa"]]
+
+
 def test_brackets_in_a_text_are_stored_as_written(book):
     texts = ["слово [ ...] и [ ] конецъ"]
     answer(book, tekst=texts)
