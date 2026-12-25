@@ -38,7 +38,7 @@ def _bledy_wpisu(entry: object, pages: list[int]) -> list[str]:
         problems.append("typ ma być U, M albo Z")
     elif not (_data(entry["data"]) and _data(entry["data_aktu"])):
         problems.append("data ma mieć postać RRRR-MM-DD i istnieć w kalendarzu")
-    elif re.search(r"\d{5}", re.sub(r"[\[\]?]", "", entry["nr"])):
+    elif re.search(r"\d{5}", _bez_nawiasow(entry["nr"])):
         problems.append("numer wpisu ma mieć najwyżej 4 cyfry")
     if not all(_lista_tekstow(entry[key]) for key in ("kolumny", "tekst")):
         problems.append("kolumny i tekst mają być listami tekstów")
@@ -77,11 +77,11 @@ def bledy_formatu(content: object, pages: list[int]) -> list[str]:
 
 def _bez_nawiasow(number: str) -> str:
     """[1]90 is a number with a guessed digit, [...]01 has a lost one and says nothing about its place."""
-    return "" if "..." in number else re.sub(r"~~.*?~~|[\[\]?\s]", "", number)
+    return "" if "..." in number else re.sub(r"[\[\]?]", "", re.sub(r"~~.*?~~", " ", number))
 
 
 def _numer(entry: dict) -> int:
-    digits = re.match(r"\d+", _bez_nawiasow(entry["nr"]))
+    digits = re.search(r"\d+", _bez_nawiasow(entry["nr"]))
     return int(digits[0]) if digits else 0
 
 

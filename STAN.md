@@ -35,7 +35,7 @@
 | [Satanów, rzymskokatolicka, 1891](ksiegi/satanow-1891/) | 0 | 0 z 85 |
 | [Satanów, rzymskokatolicka, 1892](ksiegi/satanow-1892/) | 0 | 0 z 93 |
 | [Satanów, rzymskokatolicka, 1893](ksiegi/satanow-1893/) | 0 | 0 z 83 |
-| [Satanów, rzymskokatolicka, 1894](ksiegi/satanow-1894/) | 0 | czeka na mapę stron |
+| [Satanów, rzymskokatolicka, 1894](ksiegi/satanow-1894/) | 0 | 0 z 103 |
 | [Satanów, rzymskokatolicka, 1905](ksiegi/satanow-1905/) | 0 | czeka na mapę stron |
 | [Satanów, rzymskokatolicka, 1906](ksiegi/satanow-1906/) | 0 | czeka na mapę stron |
 | [Satanów, rzymskokatolicka, 1907](ksiegi/satanow-1907/) | 0 | czeka na mapę stron |

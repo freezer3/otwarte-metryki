@@ -101,7 +101,7 @@ function result({ wpis, osoby }) {
   const about = [`${KINDS[key[0].toUpperCase()]}${born ? ", ur." : ""} ${when}`, [...homes].join(", "), book.parafia].filter(Boolean).join(" · ");
   const details = node("details", {},
     node("summary", {},
-      node("span", { class: "kto" }, (main.length ? main : people.slice(0, 1)).map(personName).join(" i ") || "bez nazwiska"),
+      node("span", { class: "kto" }, (main.length ? main : people.slice(0, 1)).map(personName).join(" i ") || wpis[WPIS.margines] || "bez nazwiska"),
       others.length ? node("span", {}, others.map((person) => `${person[OSOBA.rola]}: ${personName(person)}`).join(", ")) : null,
       node("span", { class: "gdzie" }, about)));
   details.addEventListener("toggle", () => details.open && open(details, book, key));
@@ -146,9 +146,10 @@ function search() {
   }
   state.wyniki = szukaj(state.zbior, query, { typ, od, doRoku });
   const similar = state.wyniki.filter((item) => item.ocena === PODOBNA).length;
-  const exact = state.wyniki.length - similar;
+  const around = state.wyniki.filter((item) => item.ocena === PARAFIA).length;
+  const exact = state.wyniki.length - similar - around;
   element("stan").textContent = state.wyniki.length
-    ? `Znaleziono ${plural(exact, "wpis", "wpisy", "wpisów")}` + (similar ? ` i ${similar} o podobnej pisowni` : "")
+    ? `Znaleziono ${plural(exact, "wpis", "wpisy", "wpisów")}` + (around ? `, ${around} z innych miejscowości parafii` : "") + (similar ? ` i ${similar} o podobnej pisowni` : "")
     : `${query ? `Nie ma „${query}”` : "Nie ma takich wpisów"} w tym, co już przeczytane. Spróbuj samego nazwiska, krótszego jego początku albo usuń lata. Lista niżej pokazuje, które księgi są gotowe.`;
   if (!state.wyniki.length) element("zbior").hidden = false;
   more();

@@ -119,9 +119,20 @@ test("the village comes before the rest of its parish", () => {
 });
 test("an entry without people is found by its margin and place", () => {
   const cut = przygotuj([[0, "u9-1", "1881", "", "Kupin", "Новакъ", []]], books);
-  for (const query of ["Nowak", "Kupin", "Gródek"]) assert.equal(szukaj(cut, query).length, 1, query);
+  for (const query of ["Nowak", "Kupin", "Gródek"]) assert.deepEqual(szukaj(cut, query).map(({ osoby }) => osoby), [[]], query);
+});
+test("a surname that looks like the parish name never brings the whole parish", () => {
+  const people = ["Mazur", "Grodzki", "Gudek", "Podolak"].map((name, index) =>
+    [0, `z${index}-1`, `188${index}-01-01`, "", index ? "Kupin" : "Gródek", "", [["zmarły", "Jan", name, "", ""]]]); // prettier-ignore
+  const parish = przygotuj(people, books);
+  const found = (query) => szukaj(parish, query).map(({ wpis }) => wpis[6][0][2]);
+  for (const name of ["Grodzki", "Gudek", "Podolak"]) assert.deepEqual(found(name), [name]);
+  assert.deepEqual(found("Podolski"), ["Podolak"]);
 });
 test("words for the kind of entry work as a filter", () => {
+  for (const word of ["zgon", "ZGONU", "zmarł", "zmarl", "zmarła", "pogrzeb"]) assert.deepEqual(keys(`Słobodzian ${word}`), ["z12-4"], word);
+  for (const word of ["ślub", "slub", "małżeństwo", "malzenstwa"]) assert.deepEqual(keys(`Gulka ${word}`), ["m7-1"], word);
+  for (const words of ["Baran urodzenia", "Baran ur. 1887", "metryka chrztu Baran", "Baran w Gródku"]) assert.deepEqual(keys(words), ["u39-109"], words);
   assert.deepEqual(keys("Słobodzian zgon"), ["z12-4"]);
   assert.deepEqual(keys("Gulka ślub wieś Kupin"), ["m7-1"]);
 });

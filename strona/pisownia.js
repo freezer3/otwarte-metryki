@@ -33,7 +33,7 @@ const SAME_NAMES = [
   ["Agnieszka", "Агнія", "Agnes"], ["Małgorzata", "Маргарита", "Margaret"], ["Zofia", "Софія", "Sophie", "Sophia"], ["Ewa", "Eve"], ["Agata", "Агафія"],
   ["Tekla", "Фекла", "Thecla"], ["Teofila", "Феофила"], ["Dorota", "Дорофея", "Dorothy"], ["Justyna", "Устина", "Justine"], ["Weronika", "Veronica"],
   ["Zając", "Заєць", "Заяц"],
-  ["Gródek", "Городок", "Horodok"], ["Krzemienna", "Кремінна", "Кременная", "Кременной"], ["Porzecze", "Поріччя", "Порѣчье"],
+  ["Gródek", "Gródku", "Gródka", "Городок", "Городку", "Horodok"], ["Księdzowa", "Księża", "Ксендзова"], ["Krzemienna", "Кремінна", "Кременная", "Кременной"], ["Porzecze", "Поріччя", "Порѣчье"],
 ]; // prettier-ignore
 
 // The registers name a family in the genitive: "Слободзяновъ", "of the Słobodzians".
