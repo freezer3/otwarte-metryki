@@ -85,9 +85,9 @@ class Ksiega:
         return [reading for path in paths if (reading := self.odczyt(path))]
 
 
-def bez_ukrytych(text: str) -> str:
-    """Drops soft hyphens and zero-width signs, which models sometimes put inside words."""
-    return re.sub("[\u00ad\u200b\u2060\ufeff]", "", text)
+def odczytaj_json(text: str) -> object:
+    """JSON from a model, without soft hyphens and zero-width signs, which models sometimes put inside words."""
+    return json.loads(re.sub("[\u00ad\u200b\u2060\ufeff]", "", json.dumps(json.loads(text), ensure_ascii=False)))
 
 
 def ciagly(cell: str) -> str:

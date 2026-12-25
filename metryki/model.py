@@ -12,7 +12,7 @@ import time
 from dataclasses import dataclass
 from pathlib import Path
 
-from metryki.ksiega import bez_ukrytych
+from metryki.ksiega import odczytaj_json
 
 
 class LimitReached(RuntimeError):
@@ -47,7 +47,7 @@ def _parse(text: str) -> dict:
     if not match:
         raise BadAnswer(text[:300])
     try:
-        return json.loads(bez_ukrytych(match[0]))
+        return odczytaj_json(match[0])
     except json.JSONDecodeError as error:
         raise BadAnswer(f"{error}: {text[:200]}") from error
 
