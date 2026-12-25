@@ -272,11 +272,11 @@ def _podsumowanie(books: list[dict], people: int) -> dict[str, str]:
 
 
 def _stan(books: list[dict]) -> None:
-    waiting = [book for book in books if not book["gotowe"]]
-    rows = ["# Stan ksiąg", "", f"## Czekają na czytanie: {len(waiting)}", ""]
-    rows += _tabela_stanu(waiting)
-    rows += ["", f"## Czytane i przeczytane: {len(books) - len(waiting)}", ""]
-    rows += _tabela_stanu([book for book in books if book["gotowe"]])
+    free = [book for book in books if not book["grup"] or book["gotowe"] < book["grup"]]
+    rows = ["# Stan ksiąg", "", f"## Czekają na czytanie: {len(free)}", ""]
+    rows += _tabela_stanu(free)
+    rows += ["", f"## Przeczytane: {len(books) - len(free)}", ""]
+    rows += _tabela_stanu([book for book in books if book not in free])
     ksiega.pisz(Path("STAN.md"), "\n".join(rows) + "\n")
 
 

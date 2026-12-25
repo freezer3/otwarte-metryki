@@ -604,6 +604,8 @@ def test_a_full_name_tells_about_the_short_one(asked, short, monkeypatch, capsys
         ("Świętochłowice Lipiny", "Świętochłowicach"),
         ("USC Skalmierzyce miasto", "Skalmierzyce"),
         ("Nowy Dwór Mazowiecki", "Nowym Dworze"),
+        ("Jan Kowalski Turek", "Parafii Rzymskokatolickiej Turek"),
+        ("Kraków Podgórze", "w Podgórzu"),
     ],
 )
 def test_the_nearest_answer_is_about_the_town(asked, town, monkeypatch, capsys):
@@ -623,6 +625,24 @@ def test_years_from_to_find_every_register_that_overlaps():
     assert katalog.pasuje("Turek 1840-1845", "Turek", "1844")
     assert katalog.pasuje("Turek 1840-1845", "Turek", "1830-1841")
     assert not katalog.pasuje("Turek 1840-1845", "Turek", "1846-1850")
+
+
+def test_two_years_mean_all_years_between_them():
+    for asked in ("Turek od 1840 do 1845", "Turek 1845 1840"):
+        assert katalog.pasuje(asked, "Turek", "1844")
+        assert not katalog.pasuje(asked, "Turek", "1846-1850")
+
+
+@pytest.mark.parametrize("asked", ["akty zgonów Turek", "rejestr zgonów Turek", "akty Turek", "miejscowość Turek"])
+def test_words_for_a_register_are_not_a_place(asked):
+    assert katalog.pasuje(asked, "Parafia w Turku", "", "Akta zmarłych")
+
+
+@pytest.mark.parametrize("asked", ["urodzenia", "śluby", "zgony"])
+def test_a_title_that_names_all_kinds_is_found_by_each(asked):
+    for title in ("Duplikat akt narodzonych, zaślubionych i zmarłych", "Tauf- Trau- und Todtenduplikat"):
+        assert katalog.pasuje(asked, "", "", title)
+    assert katalog.pasuje("zgony", "", "", "Księga chrztów, małżeństw i pochówków")
 
 
 def test_a_title_with_dots_keeps_its_kind(polish):

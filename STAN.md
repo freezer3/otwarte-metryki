@@ -1,6 +1,6 @@
 # Stan ksiąg
 
-## Czekają na czytanie: 83
+## Czekają na czytanie: 84
 
 | Księga | Wpisy | Przeczytane grupy stron |
 |---|--:|--:|
@@ -46,6 +46,7 @@
 | [Konin, rzymskokatolicka, 1827](ksiegi/konin-1827/) | 0 | 0 z 67 |
 | [Konin, rzymskokatolicka, 1846](ksiegi/konin-1846/) | 0 | 0 z 72 |
 | [Konin, rzymskokatolicka, 1864](ksiegi/konin-1864/) | 0 | 0 z 81 |
+| [Kraków, szpital św. Łazarza, rzymskokatolicka, 1819](ksiegi/krakow-szpital-sw-lazarza-1819/) | 3 | 3 z 70 |
 | [Kraków, szpital św. Łazarza, rzymskokatolicka, 1852](ksiegi/krakow-szpital-sw-lazarza-1852/) | 0 | 0 z 31 |
 | [Kraków, św. Mikołaja, rzymskokatolicka, 1837](ksiegi/krakow-sw-mikolaja-1837/) | 0 | 0 z 48 |
 | [Kraków, Wszystkich Świętych, rzymskokatolicka, 1817](ksiegi/krakow-wszystkich-swietych-1817/) | 0 | 0 z 70 |
@@ -88,11 +89,10 @@
 | [Satanów, rzymskokatolicka, 1888](ksiegi/satanow-1888/) | 0 | 0 z 72 |
 | [Satanów, rzymskokatolicka, 1889](ksiegi/satanow-1889/) | 0 | 0 z 88 |
 
-## Czytane i przeczytane: 44
+## Przeczytane: 43
 
 | Księga | Wpisy | Przeczytane grupy stron |
 |---|--:|--:|
-| [Kraków, szpital św. Łazarza, rzymskokatolicka, 1819](ksiegi/krakow-szpital-sw-lazarza-1819/) | 3 | 3 z 70 |
 | [Gródek Podolski, rzymskokatolicka, 1881](ksiegi/grodek-podolski-1881/) | 578 | 103 z 103 |
 | [Gródek Podolski, rzymskokatolicka, 1882](ksiegi/grodek-podolski-1882/) | 619 | 131 z 131 |
 | [Gródek Podolski, rzymskokatolicka, 1883](ksiegi/grodek-podolski-1883/) | 677 | 109 z 109 |
