@@ -559,6 +559,31 @@ def test_a_longer_name_of_a_town_leads_to_its_short_one(polish, capsys):
     assert "Najbliższe" in out and "jednostka/78" in out
 
 
+def test_general_words_do_not_change_the_place(polish, monkeypatch, capsys):
+    assert katalog.pasuje("parafia Łęg", polish.nazwa_miejsca, polish.lata, polish.tytul)
+    monkeypatch.setattr(katalog, "FOLDER", Path(__file__).parents[1] / "katalog")
+    for asked, place in (("parafia Kamienna Góra", "Kamienna Góra"), ("metryki Jędrzejów 1850", "Jędrzejowie")):
+        katalog.pokaz(asked)
+        out = capsys.readouterr().out
+        assert place in out and "dokładnie" not in out
+    katalog.pokaz("Biała Podlaska 1837")
+    assert "w Białej" in capsys.readouterr().out
+    with pytest.raises(SystemExit):
+        katalog.pokaz("parafia Skierniewice")
+
+
+def test_years_from_to_find_every_register_that_overlaps():
+    assert katalog.pasuje("Turek 1840-1845", "Turek", "1844")
+    assert katalog.pasuje("Turek 1840-1845", "Turek", "1830-1841")
+    assert not katalog.pasuje("Turek 1840-1845", "Turek", "1846-1850")
+
+
+def test_a_title_with_dots_keeps_its_kind(polish):
+    assert polish.tytul == "Akta urodzeń"
+    polish.plik = "Parafia św. Zygmunta. Kniga ob˝ Umerših˝ Prihoda Sv. Sigizmunda"
+    assert not katalog.pasuje("śluby", "", "", polish.tytul)
+
+
 def test_the_list_of_registers_follows_the_polish_alphabet():
     assert sorted(["Włocławek", "Warszawa", "Kraków", "Kłobuck", "Konin"], key=buduj._alfabet) == [
         *("Kłobuck", "Konin", "Kraków", "Warszawa", "Włocławek")
