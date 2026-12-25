@@ -45,6 +45,20 @@ class Ksiega:
         return KSIEGI / self.id
 
     @property
+    def lata(self) -> str:
+        return f"{self.rok}-{self.do_roku}" if self.do_roku else str(self.rok)
+
+    @property
+    def miejscowosc(self) -> str:
+        """The town in its usual name, then as it is called today."""
+        return f"{self.parafia.split(',')[0]} {self.parafia_dzis.split(',')[0]}"
+
+    @property
+    def nazwa_miejsca(self) -> str:
+        """Everything a helper may ask for: the id, the parish and today's town, without the voivodeship."""
+        return f"{self.id} {self.parafia} {self.parafia_dzis.split(',')[0]}"
+
+    @property
     def link(self) -> str:
         """Address by file number, so it survives a rename of the file."""
         if self.jednostka:

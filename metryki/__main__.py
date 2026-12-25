@@ -13,7 +13,11 @@ from metryki.model import BadAnswer, LimitReached
 
 def dodaj(options: argparse.Namespace) -> None:
     folder = ksiega.KSIEGI / options.id
-    if not sprawdz.BOOK_ID.fullmatch(options.id) or folder.exists():
+    if folder.exists():
+        raise SystemExit(
+            f"{options.id} już jest. Druga księga z tego roku: dopisz rodzaj, na przykład parafia-zgony-rok"
+        )
+    if not sprawdz.BOOK_ID.fullmatch(options.id):
         raise SystemExit(
             f"{options.id}: potrzebna nowa nazwa w postaci parafia-rok, małymi literami, bez polskich znaków"
         )

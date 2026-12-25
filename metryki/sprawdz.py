@@ -240,7 +240,7 @@ def uwagi_wpisow(book: Ksiega, entries: list[dict]) -> list[str]:
         if entry["data"] and entry["data_aktu"] and entry["data"] > entry["data_aktu"]:
             notes.append(f"{name}: data aktu {entry['data_aktu']} przed zdarzeniem {entry['data']}")
         if entry["data"] and not book.rok - 3 <= int(entry["data"][:4]) <= max(book.rok, book.do_roku) + 1:
-            notes.append(f"{name}: data {entry['data']} poza rokiem księgi {book.rok}")
+            notes.append(f"{name}: data {entry['data']} poza rokiem księgi {book.lata}")
     return notes
 
 

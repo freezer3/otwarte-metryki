@@ -122,7 +122,8 @@ python3 -m metryki katalog Jędrzejów 1850
 `zespol` is the parish or office, `lata` the years, `skanow` the number of scans, `link` the register. `zespoly.tsv` lists
 whole parishes, also those whose registers are not in our lists yet: open the link and choose "Lista jednostek".
 The name may be in the nominative and without Polish accents, a year finds registers of several years too. Registers we
-already have are left out.
+already have are named in the first line. For a big town it prints its parishes first: add a word from a name, a
+confession (`Lublin żydowska`) or a year.
 
 ### From Szukaj w Archiwach (Polish state archives)
 
@@ -143,6 +144,9 @@ python3 -m metryki dodaj --id jedrzejow-1850 --rok 1850 --parafia "Jędrzejów, 
   --dzis "Jędrzejów, województwo świętokrzyskie" --jednostka 1234567 --skany names.txt
 python3 -m metryki pomoz --gdzie jedrzejow-1850
 ```
+
+A register of several years gets its first year in `--rok` and in the id. Two registers of one parish and year: put the
+kind in both names, `--id nowy-sacz-zgony-1886 --parafia "Nowy Sącz, żydowska, zgony"`.
 
 `--jednostka` is the number at the end of the link. One scan is one page group, no map is needed. Send `ksiega.json`,
 `skany.tsv` (both from `ksiegi/jedrzejow-1850/`) and your reading in one pull request titled `odczyt jedrzejow-1850: 001`.

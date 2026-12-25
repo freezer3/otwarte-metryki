@@ -35,10 +35,27 @@ ENDINGS = {
     "ec": "cu ca",
     "iec": "cu ca",
     "ies": "si",
-    "ab": "ebie ebu",
+    "ab": "ebie ebu ebiu",
     "asto": "escie",
+    "en": "niu",
+    "ew": "wi",
+    "or": "orze",
+    "ol": "ele",
+    "ost": "oscie",
+    "iele": "ieli",
     "ystok": "ymstoku",
     "ystaw": "ymstawie ymstawu",
+}
+
+
+# How people ask for a confession, and the words the archives use.
+CONFESSIONS = {
+    "katol": ("rzymskokatol", "katol"),
+    "zydow": ("zydow", "izrael", "mojzesz", "bozni"),
+    "zydzi": ("zydow", "izrael", "mojzesz", "bozni"),
+    "ewang": ("ewang", "luter", "protest"),
+    "luter": ("ewang", "luter"),
+    "grecko": ("grecko", "greko", "unic"),
 }
 
 
@@ -71,6 +88,7 @@ def pasuje(asked: str, text: str, years: str = "", podobne: bool = False) -> boo
     return all(
         (YEAR.fullmatch(word) and _rok_pasuje(int(word), years))
         or not words.isdisjoint(odmiany(word))
+        or any(other.startswith(CONFESSIONS.get(word[:5], CONFESSIONS.get(word[:6], ()))) for other in words)
         or (podobne and any(other.startswith(word) for other in words))
         for word in re.findall(r"\w+", bez_ogonkow(asked))
     )
@@ -83,9 +101,15 @@ def wiersze() -> Iterator[dict[str, str]]:
                 yield {name: value or "" for name, value in row.items() if name}
 
 
+def _nasze() -> dict[str, str]:
+    """What the lists call the registers of the collection: link or file name, with the id of the book."""
+    return {book.link if book.jednostka else book.plik: book.id for book in ksiega.wszystkie()}
+
+
 def ile_ksiag() -> int:
-    """Registers of Polish archives in the lists, without the list of whole fonds."""
-    return sum("/jednostka/" in row.get("link", "") for row in wiersze())
+    """Waiting registers of Polish archives in the lists, without the list of whole fonds."""
+    ours = _nasze()
+    return sum("/jednostka/" in row.get("link", "") and row["link"] not in ours for row in wiersze())
 
 
 def jednostka(number: int) -> dict[str, str] | None:
@@ -100,14 +124,32 @@ def _lata(row: dict[str, str]) -> str:
     return " ".join(row.get(name, "") for name in ("lata", "od_roku", "do_roku"))
 
 
+def _zespoly(rows: list[dict[str, str]]) -> list[str]:
+    """One line per parish or office: name, how many registers, years."""
+    lines = []
+    for name in dict.fromkeys(row.get("zespol", "") for row in rows if row.get("zespol")):
+        same = [row for row in rows if row.get("zespol") == name]
+        units = sum("/jednostka/" in row.get("link", "") for row in same)
+        years = [int(year) for row in same for year in YEAR.findall(_lata(row))]
+        span = f", lata {min(years)}-{max(years)}" if years else ""
+        lines.append(f"{name}, ksiąg: {units}{span}" if units else f"{name}, lista w serwisie{span}")
+    return lines
+
+
 def pokaz(asked: str) -> None:
-    """Prints waiting registers of a place. Registers the collection already has are left out."""
-    ours = {key for book in ksiega.wszystkie() for key in (book.link, book.plik if not book.jednostka else "")} - {""}
-    rows = [row for row in wiersze() if not ours & {row.get("link"), row.get("plik")}]
+    """Prints waiting registers of a place, and names the registers the collection already has."""
+    here = [book for book in ksiega.wszystkie() if pasuje(asked, book.nazwa_miejsca, book.lata)]
+    if here:
+        print(f"W zbiorze już są: {', '.join(book.id for book in here)}. Wolne strony: pomoz --gdzie NAZWA")
+    ours = _nasze()
+    rows = [row for row in wiersze() if not ours.keys() & {row.get("link"), row.get("plik")}]
     found = [row for row in rows if pasuje(asked, _nazwy(row), _lata(row))]
     if not found and (found := [row for row in rows if pasuje(asked, _nazwy(row), _lata(row), podobne=True)]):
         print(f"Nie ma tu dokładnie takiej nazwy: {asked}. Podobne:")
     if not found:
+        if here:
+            print("Na listach nie ma więcej.")
+            return
         known = {word for row in rows for word in re.findall(r"[a-z]{4,}", bez_ogonkow(_nazwy(row)))}
         near = [close for word in bez_ogonkow(asked).split() for close in difflib.get_close_matches(word, known, 6)]
         hint = f" Podobne słowa w spisie: {', '.join(near)}." if near else ""
@@ -115,7 +157,8 @@ def pokaz(asked: str) -> None:
             f"Nic nie pasuje do: {asked}.{hint} Spróbuj też nazwy parafii zamiast wsi. "
             "Księgi z dzisiejszej Ukrainy mają tu nazwy ukraińskie, na przykład Сатанів."
         )
+    if len(found) > SHOWN:
+        print("\n".join([f"Pasuje {len(found)} ksiąg i zespołów:", *_zespoly(found), ""]))
+        print(f"Pierwsze {SHOWN}. Dopisz słowo z nazwy powyżej, wyznanie albo rok, a lista będzie krótsza.")
     for row in found[:SHOWN]:
         print("  ".join(value for name, value in row.items() if name != "licencja" and value))
-    if len(found) > SHOWN:
-        print(f"Pokazuję {SHOWN} z {len(found)}. Dopisz drugie słowo, na przykład rok.")
