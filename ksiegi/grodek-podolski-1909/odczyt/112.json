@@ -1,0 +1,106 @@
+{
+ "strony": [112, 113],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "271",
+   "str": [112, 113],
+   "margines": "Бурликовъ",
+   "kolumny": ["", "143", "27 Августа", "30 Августа"],
+   "tekst": ["… Девятого …|Августа тридцатого …|…|…|имени Аделія … Іоси|фомъ Садовскимъ Настоят. …|…", "… Василія и Марты|ны изъ Загурскихъ Бурликовъ,|… дочь,|родившаяся …|… Августа двадцать седьмого|… М. Городкѣ,|…", "…|… Власій Си-|вецъ съ Брониславою|Іосифа Велиошка[?]|супругою."],
+   "data": "1909-08-27",
+   "data_aktu": "1909-08-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Burlików", "", "", "", ""],
+    ["ojciec", "Bazyli", "Burlików", "", "", "włościanin", ""],
+    ["matka", "Martyna", "Burlików", "Zagórska", "", "włościanka", ""],
+    ["chrzestny", "Błażej", "Siwiec", "", "", "włościanin", ""],
+    ["chrzestna", "Bronisława", "Welioszka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko rodziny w dopełniaczu „Бурликовъ”, możliwa forma podstawowa Burlik; w kolumnie rodziców litery „лик” mało wyraźne. Imię matki rozdzielone między wiersze („Марты|ны”), odczyt niepewny. Nazwisko chrzestnej (Велиошка) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "272",
+   "str": [112, 113],
+   "margines": "Гульковъ",
+   "kolumny": ["129", "", "29 Авг.", "1 Сент."],
+   "tekst": ["… Девятого …|Сентября первого …|…|…|имени Геронимъ … Іоси|фомъ Садовскимъ Настоят. …|…", "… Городокской волости Мат-|вѣя и Анны изъ Паіонковъ|Гульковъ, … сынъ,|родившійся …|… Августа двадцать девятого|… М. Городкѣ,|…", "…|… Иванъ Ма-|зярскій[?] съ Маріян-|ною Улашкевичъ[?]|дѣвицей."],
+   "data": "1909-08-29",
+   "data_aktu": "1909-09-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Hieronim", "Gulków", "", "", "", ""],
+    ["ojciec", "Mateusz", "Gulków", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Gulków", "Pająk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Maziarski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Ułaszkiewicz", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko rodziny w dopełniaczu „Гульковъ”, możliwa forma podstawowa Gulka lub Gulko. Nazwisko panieńskie matki zapisane „изъ Паіонковъ” (Pająk lub Pionek). Początek imienia ojca w zgięciu karty. Nazwiska chrzestnych (Мазярскій, Улашкевичъ) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "273",
+   "str": [112, 113],
+   "margines": "Курковъ",
+   "kolumny": ["130", "", "3 Сентября", "6 Сентября"],
+   "tekst": ["… Девятого …|Сентября шестого …|…|…|имени Станиславъ … Іоси|фомъ Садовскимъ Настоят. …|…", "… Городокской волости Ан-|тона и Розаліи изъ Загурскихъ|Курковъ, … сынъ,|родившійся …|… Сентября третьяго|… М. Городкѣ,|…", "…|… Петръ|Пшонка[?] съ Вик-|торіею женой|Франца Ленги[?]."],
+   "data": "1909-09-03",
+   "data_aktu": "1909-09-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Kurków", "", "", "", ""],
+    ["ojciec", "Antoni", "Kurków", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Kurków", "Zagórska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Pszonka", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Lenga", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko rodziny w dopełniaczu „Курковъ”, możliwa forma podstawowa Kurek lub Kurka. Nazwiska chrzestnych (Пшонка, Ленги) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "274",
+   "str": [112, 113],
+   "margines": "Лоспевскихъ[?]",
+   "kolumny": ["131", "", "1 Сентября", "6 Сентября"],
+   "tekst": ["… Девятого …|Сентября шестого …|…|…|имени Брониславъ … Іоси|фомъ Садовскимъ Настоят. …|…", "… Городокской волости Фран-|ца и Юзефы изъ Остаповъ[?] Лоспев|скихъ[?], … сынъ,|родившійся …|… Сентября первого|… М. Городкѣ,|…", "…|… Брониславъ|Лоспевскій[?] съ Фран-|цискою Остаповою[?]|дѣвицею."],
+   "data": "1909-09-01",
+   "data_aktu": "1909-09-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Łospewski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Łospewski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Łospewska", "Ostap", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Bronisław", "Łospewski", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Ostap", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: Лоспевскій, możliwe też Лосневскій (Łosniewski) lub Мосневскій / Моспевскій. Nazwisko panieńskie matki i nazwisko chrzestnej niepewne: Остаповъ lub Остановъ."
+  },
+  {
+   "typ": "U",
+   "nr": "275",
+   "str": [112, 113],
+   "margines": "Рудыхъ.",
+   "kolumny": ["", "144", "1 Сентября", "6 Сентября"],
+   "tekst": ["… Девятого …|Сентября шестого …|…|…|имени Бронислава … Іоси|фомъ Садовскимъ Настоят. …|…", "… Кузьминской волости Фран|ца и Франциски изъ Гранатовъ|Рудыхъ, … дочь,|родившаяся …|… Сентября первого|… Завадинцахъ,|…", "…|… Францъ|Гранатъ съ Фран-|цискою женой Лу-|кіяна Морциня[?]."],
+   "data": "1909-09-01",
+   "data_aktu": "1909-09-06",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Bronisława", "Ruda", "", "", "", ""],
+    ["ojciec", "Franciszek", "Rudy", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Ruda", "Granat", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Franciszek", "Granat", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Morcin", "", "", "żona Łukiana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Морцинъ / Морцинь) niepewne."
+  }
+ ],
+ "inne": ""
+}

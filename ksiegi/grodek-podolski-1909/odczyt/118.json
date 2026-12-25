@@ -1,0 +1,106 @@
+{
+ "strony": [118, 119],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "286",
+   "str": [118, 119],
+   "margines": "Милецкихъ",
+   "kolumny": ["138", "", "10 Сент.", "13 Сент."],
+   "tekst": ["… девятого …|Сентября тринадцатого …|…|…|… Францъ … Іо-|сифомъ Садовскимъ Настоят. …|…", "… Городокской волости Ни-|колая и Маріанны изъ Денеслюковъ[?]|Милецкихъ, … сынъ,|…шійся …|… Сентября десятого|… Людвеполь[?],|…", "…|… Іосифъ Леван-|довскій съ Екатери-|ною Николая Милец-|каго женою."],
+   "data": "1909-09-10",
+   "data_aktu": "1909-09-13",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Franciszek", "Milecki", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Milecki", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Marianna", "Milecka", "Denesluk", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Józef", "Lewandowski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Milecka", "", "", "włościanka, żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Денеслюковъ) i nazwa miejscowości (Людвеполь) – odczyt niepewny. Początki wierszy prawej strony częściowo ukryte w grzbiecie."
+  },
+  {
+   "typ": "U",
+   "nr": "287",
+   "str": [118, 119],
+   "margines": "Оваковъ",
+   "kolumny": ["", "149", "15 Сент.", "17 Сент."],
+   "tekst": ["… девятого …|Сентября семнадцатого …|…|…|… Викторія … Іоса-|фомъ Садовскимъ Настоят. …|…", "… Городокской волости Ива-|на и Розаліи изъ Пацановъ[?] Ова-|ковъ, … дочь,|…шаяся …|… Сентября пятнадцатого|… М. Городкѣ,|…", "…|… Павелъ Баранъ|съ Эмиліею Войтиха[?]|Личнаровскаго[?] суп-|ругою."],
+   "data": "1909-09-15",
+   "data_aktu": "1909-09-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Owak", "", "", "", ""],
+    ["ojciec", "Jan", "Owak", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Rozalia", "Owak", "Pacan", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Paweł", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia", "Licznarowska", "", "", "włościanka, żona Wojciecha", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko panieńskie matki (Пацановъ) oraz imię męża i nazwisko chrzestnej (Войтиха Личнаровскаго). Początki wierszy prawej strony częściowo ukryte w grzbiecie."
+  },
+  {
+   "typ": "U",
+   "nr": "288",
+   "str": [118, 119],
+   "margines": "Сивцовъ[?]",
+   "kolumny": ["139", "", "11 Сент.", "17 Сент."],
+   "tekst": ["… девятого …|Сентября семнадцатого …|…|…|… Августинъ … Іоса-|фомъ Садовскимъ Настоят. …|…", "… Городокской волости Ста-|нислава и Ольги изъ Зачинюковъ[?]|Сивцовъ[?], … сынъ,|…шійся …|… Сентября одинадцатого|… М. Городкѣ,|…", "…|… Мартинъ|Буковскій съ Екате-|риною женой Ни-|колая Кукурудзы."],
+   "data": "1909-09-11",
+   "data_aktu": "1909-09-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Augustyn", "Siwiec", "", "", "", ""],
+    ["ojciec", "Stanisław", "Siwiec", "", "", "włościanin", "gmina gródecka"],
+    ["matka", "Olga", "Siwiec", "Zacziniuk", "", "włościanka", "gmina gródecka"],
+    ["chrzestny", "Marcin", "Bukowski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Kukurudza", "", "", "włościanka, żona Mikołaja", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko rodziny (Сивцовъ, forma podstawowa Siwiec lub Siwc) i nazwisko panieńskie matki (Зачинюковъ). Początki wierszy prawej strony częściowo ukryte w grzbiecie."
+  },
+  {
+   "typ": "U",
+   "nr": "289",
+   "str": [118, 119],
+   "margines": "Станиславскихъ",
+   "kolumny": ["", "150", "13 Сент.", "20 Сент."],
+   "tekst": ["… девятого …|Сентября двадцатого …|…|…|… Маріанна … Іоса-|фомъ Садовскимъ Настоят. …|…", "… Кузминской волости Ива-|на и Юліи изъ Коберницкихъ Станис-|лавскихъ, … дочь,|…шаяся …|… Сентября тринадцатого|… М. Кузьминѣ,|…", "…|… Григорій|Свидерскій съ Пав-|линой женою Люд-|вика Сельского[?]"],
+   "data": "1909-09-13",
+   "data_aktu": "1909-09-20",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Marianna", "Stanisławska", "", "", "", ""],
+    ["ojciec", "Jan", "Stanisławski", "", "", "włościanin", "gmina kuźmińska"],
+    ["matka", "Julia", "Stanisławska", "Kobernicka", "", "włościanka", "gmina kuźmińska"],
+    ["chrzestny", "Grzegorz", "Świderski", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Sielska", "", "", "włościanka, żona Ludwika", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Сельского) – odczyt niepewny. Początki wierszy prawej strony częściowo ukryte w grzbiecie."
+  },
+  {
+   "typ": "U",
+   "nr": "290",
+   "str": [118, 119],
+   "margines": "Мазуровъ.",
+   "kolumny": ["140", "", "30 Авг.", "20 Сент."],
+   "tekst": ["… девятого …|Сентября двадцатого …|…|…|… Иванъ … Іоса-|фомъ Садовскимъ Настоят. …|…", "… Купинской волости Іоси-|фа и Маріанны изъ Антонюковъ[?]|Мазуровъ, … сынъ,|…шійся …|… Августа тридцатого|… Завадинцахъ,|…", "…|… Антонъ Ма-|зуръ съ Маріанною|женой Франца|Оздобы."],
+   "data": "1909-08-30",
+   "data_aktu": "1909-09-20",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Jan", "Mazur", "", "", "", ""],
+    ["ojciec", "Józef", "Mazur", "", "", "włościanin", "gmina kupińska"],
+    ["matka", "Marianna", "Mazur", "Antoniuk", "", "włościanka", "gmina kupińska"],
+    ["chrzestny", "Antoni", "Mazur", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Ozdoba", "", "", "włościanka, żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Антонюковъ) – odczyt niepewny. Początki wierszy prawej strony częściowo ukryte w grzbiecie."
+  }
+ ],
+ "inne": ""
+}

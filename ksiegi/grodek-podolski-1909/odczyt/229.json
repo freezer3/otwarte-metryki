@@ -1,0 +1,185 @@
+{
+ "strony": [229, 230],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "61",
+   "str": [229],
+   "margines": "Пржевикъ",
+   "kolumny": ["15", "63"],
+   "tekst": ["… девятого …|Марта … пят-|надцатого …|въ с. Бодриховцахъ[?]|скончался … онъ[?] Францъ|Пржевикъ|отъ старости, былъ|пріобщенъ Св. Таинъ.", "Крестьянинъ Кузь-|минской волости|вдовъ[?] жившій отъ|роду шестьдесятъ|три года, оставилъ|сыновей Франца,|Казимира, Сапу[?],|Антона и Іоси-|фа.", "… его …|Іосифъ Садовскій|… Настоятель|сего года Марта|шестнадцатого …"],
+   "data": "1909-03-15",
+   "data_aktu": "1909-03-16",
+   "miejsce": "Bodrychowce",
+   "osoby": [
+    ["zmarły", "Franciszek", "Przewik", "", "63 lata", "włościanin, wdowiec", "Bodrychowce"],
+    ["syn", "Franciszek", "Przewik", "", "", "", ""],
+    ["syn", "Kazimierz", "Przewik", "", "", "", ""],
+    ["syn", "Antoni", "Przewik", "", "", "", ""],
+    ["syn", "Józef", "Przewik", "", "", "", ""]
+   ],
+   "uwagi": "Wśród dzieci, między Kazimierzem a Antonim, imię nieczytelne (Сапу? Сану? Анну?), nie ujęte w wykazie osób. Nazwa wsi i słowo „вдовъ” odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "62",
+   "str": [229],
+   "margines": "Киліянчуковъ",
+   "kolumny": ["15", "3"],
+   "tekst": ["… девятого …|Марта … пятнад-|цатого …|въ М. Городкѣ|скончалось дитя по име-|ни Антонъ|отъ конвульсій.", "Крестьянъ Городок-|ской волости Фран-|ца и Магдалины|изъ Малиновскихъ|Киліянчуковъ, за-|конныхъ супруговъ|сынъ, жившій|отъ роду три|года.", "… его …|Іосифъ Садовскій|… Настоятель|сего года Марта|шестнадцатого …"],
+   "data": "1909-03-15",
+   "data_aktu": "1909-03-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Antoni", "Kilianczuk", "", "3 lata", "", "Gródek"],
+    ["ojciec", "Franciszek", "Kilianczuk", "", "", "włościanin", ""],
+    ["matka", "Magdalena", "Kilianczuk", "Malinowska", "", "włościanka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "Z",
+   "nr": "63",
+   "str": [229],
+   "margines": "Ситарчуковъ",
+   "kolumny": ["15", "7 Мц."],
+   "tekst": ["… девятого …|Марта … пятнад-|цатого …|въ Д. Людвиполѣ[?]|скончалось дитя по|имени Брониславъ|отъ конвульсій.", "Крестьянъ Городок-|ской волости Кае-|тана и Анны изъ|Буриковъ[?] Ситар-|чуковъ, законныхъ|супруговъ сынъ,|жившій отъ ро-|ду семь мѣсяцевъ.", "… его …|Іосифъ Садовскій|… Настоятель|сего года Марта|шестнадцатого …"],
+   "data": "1909-03-15",
+   "data_aktu": "1909-03-16",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["zmarły", "Bronisław", "Sitarczuk", "", "7 miesięcy", "", "Ludwipol"],
+    ["ojciec", "Kajetan", "Sitarczuk", "", "", "włościanin", ""],
+    ["matka", "Anna", "Sitarczuk", "Burik", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Буриковъ? Бурликовъ?). Nazwa miejscowości odczytana niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "64",
+   "str": [229],
+   "margines": "Вольскихъ",
+   "kolumny": ["17", "31"],
+   "tekst": ["… девятого …|Марта … трид-|цать первого …|въ с. Вербычной[?]|скончался парень Ми-|хаилъ|отъ неизвѣстной болѣзни|былъ пріобщенъ Св. Таинъ.", "Крестьянъ Купин-|ской волости Ивана|и Еввы изъ изъ Слѣд-[?]|нецкихъ[?] Вольс-|кихъ, законныхъ|супруговъ сынъ,|жившій отъ ро-|ду тридцать|одинъ годъ.", "… его …|Іосифъ Садовскій|… Настоятель|сего года Марта|семнадцатого …"],
+   "data": "1909-03-17",
+   "data_aktu": "1909-03-17",
+   "miejsce": "Werbyczna",
+   "osoby": [
+    ["zmarły", "Michał", "Wolski", "", "31 lat", "kawaler", "Werbyczna"],
+    ["ojciec", "Jan", "Wolski", "", "", "włościanin", ""],
+    ["matka", "Ewa", "Wolska", "Śledniecka", "", "włościanka", ""]
+   ],
+   "uwagi": "Sprzeczność dat: w tekście zgon 31 marca, w kolumnie dnia śmierci 17, pogrzeb 17 marca; w polu data przyjęto 17 marca (31 to zapewne pomyłkowo wpisany wiek). Nazwisko panieńskie matki niepewne (Слѣднецкихъ? Сѣднецкихъ?); słowo „изъ” napisane dwukrotnie. Nazwa wsi niepewna."
+  },
+  {
+   "typ": "Z",
+   "nr": "65",
+   "str": [229],
+   "margines": "Гавриликовъ[?]",
+   "kolumny": ["18", "7 Мц."],
+   "tekst": ["… девятого …|Марта … восем-|надцатого …|въ с. Подлѣсномъ Олексинцѣ|скончалось дитя по|имени Францъ|отъ конвульсій.", "Крестьянъ Ярмо-|линецкой волости|Стефана и Елены|изъ Каспришиныхъ[?]|Гавриликовъ, за-|конныхъ супруговъ|сынъ жившій отъ|роду семь мѣся-|цевъ.", "… его …|Іосифъ Садовскій|… Настоятель|сего года Марта|девятнадцатого …"],
+   "data": "1909-03-18",
+   "data_aktu": "1909-03-19",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["zmarły", "Franciszek", "Gawrylik", "", "7 miesięcy", "", "Oleksiniec Podleśny"],
+    ["ojciec", "Szczepan", "Gawrylik", "", "", "włościanin", ""],
+    ["matka", "Helena", "Gawrylik", "Kaspryszyn", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Каспришиныхъ? Кацпришиныхъ?). Końcówka nazwiska na marginesie słabo czytelna."
+  },
+  {
+   "typ": "Z",
+   "nr": "66",
+   "str": [230],
+   "margines": "Миржевовъ[?]",
+   "kolumny": ["18", "8"],
+   "tekst": ["… девятого …|Марта … восем-|надцатого …|въ М. Городкѣ|скончалось дитя по|имени Розалія|отъ неизвѣстной болѣзни.", "Крестьянъ Городок-|ской волости До-|миника и Анто-|нины изъ Менчин-[?]|скихъ Мирживовъ[?]|законныхъ супру-|говъ дочь, жившая|отъ роду восемь|лѣтъ.", "… ея …|Іосифъ Садовскій|… Настоятель|сего года Марта|девятнадцатого …"],
+   "data": "1909-03-18",
+   "data_aktu": "1909-03-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Rozalia", "Mirżyw", "", "8 lat", "", "Gródek"],
+    ["ojciec", "Dominik", "Mirżyw", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Mirżyw", "Menczyńska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie Миржевовъ, w tekście Мирживовъ (Mirżew / Mirżyw). Nazwisko panieńskie matki niepewne (Менчинскихъ?)."
+  },
+  {
+   "typ": "Z",
+   "nr": "67",
+   "str": [230],
+   "margines": "Личняровскій[?]",
+   "kolumny": ["18", "1½"],
+   "tekst": ["… девятого …|Марта … восемнад-|цатого …|въ М. Городкѣ|скончалось дитя по|имени Станиславъ|отъ тифа", "Крестьянъ Городок-|ской волости Григо-|рія и Маріанны|изъ Овсяковъ[?] Личня-[?]|ровскихъ, законныхъ|супруговъ сынъ, жив-|вшій отъ роду пол-|тора года.", "… его …|Іосифъ Садовскій|… Настоятель|сего года Марта|девятнадцатого …"],
+   "data": "1909-03-18",
+   "data_aktu": "1909-03-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Stanisław", "Liczniarowski", "", "1,5 roku", "", "Gródek"],
+    ["ojciec", "Grzegorz", "Liczniarowski", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Liczniarowska", "Owsiak", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne (Личняровскій? Личнаровскій? Лицняровскій?); podobne nazwisko panieńskie żony we wpisie 68. Nazwisko panieńskie matki niepewne (Овсяковъ?)."
+  },
+  {
+   "typ": "Z",
+   "nr": "68",
+   "str": [230],
+   "margines": "Цисельскій",
+   "kolumny": ["20", "53"],
+   "tekst": ["… девятого …|Марта … двадца-|того …|въ М. Городкѣ|скончался Францъ Ци-|сельскій|отъ тифа, былъ прі-|общенъ Св. Таинъ.", "Крестьянъ Городок-|ской волости, жив-|вшій отъ роду|пятьдесятъ[?] три|года, оставилъ же-|ну Екатерину изъ|Личняровскихъ[?], дѣ-|тей: Станислава,|Юліана, Маріанну,|Адама[?] и Теофилю[?].", "… его …|Іосифъ Садовскій|… Настоятель|сего года Марта|двадцать первого …"],
+   "data": "1909-03-20",
+   "data_aktu": "1909-03-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Franciszek", "Cisielski", "", "53 lata", "włościanin", "Gródek"],
+    ["żona", "Katarzyna", "Cisielska", "Liczniarowska", "", "", ""],
+    ["syn", "Stanisław", "Cisielski", "", "", "", ""],
+    ["syn", "Julian", "Cisielski", "", "", "", ""],
+    ["córka", "Marianna", "Cisielska", "", "", "", ""],
+    ["syn", "Adam", "Cisielski", "", "", "", ""],
+    ["córka", "Teofila", "Cisielska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie żony niepewne (Личняровскихъ?). Imiona dwojga ostatnich dzieci (Adam, Teofila) niepewne. Wiek w kolumnie: 53; liczebnik w tekście słabo czytelny (пятьдесятъ? шестьдесятъ?)."
+  },
+  {
+   "typ": "Z",
+   "nr": "69",
+   "str": [230],
+   "margines": "Квасніовскій",
+   "kolumny": ["20", "67"],
+   "tekst": ["… девятого …|Марта … двадца-|того …|въ М. Городкѣ|скончался Павелъ Квас-|ніовскій|отъ старости, былъ|пріобщенъ Св. Таинъ.", "Крестьянинъ|Городокской|волости, жив-|шій отъ роду|шестьдесятъ|семь лѣтъ.", "… его …|Іосифъ Садовскій|… Настоятель|сего года Марта|двадцать первого …"],
+   "data": "1909-03-20",
+   "data_aktu": "1909-03-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Paweł", "Kwasniowski", "", "67 lat", "włościanin", "Gródek"]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "Z",
+   "nr": "70",
+   "str": [230],
+   "margines": "Бѣлкотовъ[?]",
+   "kolumny": ["20", "23"],
+   "tekst": ["… девятого …|Марта … двадца-|того …|въ М. Городкѣ|скончалась дѣвица|Агнесса|отъ чахотки, была|пріобщена Св. Таинъ.", "Крестьянъ Горо-|докской волости|Карла и Марты-|ны[?] изъ Ковальскихъ|Бѣлкотовъ[?], за-|конныхъ супруговъ|сынъ, дочь, жив-|шая отъ роду|двадцать три|года.", "… ея …|Іосифъ Садовскій|… Настоятель|сего года Марта|двадцать первого …"],
+   "data": "1909-03-20",
+   "data_aktu": "1909-03-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Agnieszka", "Biełkot", "", "23 lata", "panna", "Gródek"],
+    ["ojciec", "Karol", "Biełkot", "", "", "włościanin", ""],
+    ["matka", "Martyna", "Biełkot", "Kowalska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne (Бѣлкотовъ? Былкотовъ?), może też brzmieć Biłkot lub Bełkot. Imię matki niepewne (Мартыны?). W tekście omyłkowo „сынъ” przed „дочь”."
+  }
+ ],
+ "inne": ""
+}

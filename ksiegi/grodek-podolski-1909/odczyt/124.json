@@ -1,0 +1,106 @@
+{
+ "strony": [124, 125],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "301",
+   "str": [124, 125],
+   "margines": "Буряковъ",
+   "kolumny": ["", "153", "23 сент.", "27"],
+   "tekst": ["… девятого … | Сентября двадцать седмого … | … | … | … Вероника … Іос[?] | фомъ Садовскимъ Настоят. … | …", "… Городокской волости Анто | на и Маріанны изъ Крочаковъ[?] Бур- | яковъ, … дочь, | …шаяся … | … Сентября двадцать третьяго | … Людвиполѣ[?], | …", "… | … Іосифъ Бощ[?] | невичъ[?] съ Анною | женою Антона | Веретильникова[?]"],
+   "data": "1909-09-23",
+   "data_aktu": "1909-09-27",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Weronika", "Buriak", "", "", "", ""],
+    ["ojciec", "Antoni", "Buriak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Buriak", "Kroczak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Boszczniewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Weretilnik", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko panieńskie matki (Крочаковъ), nazwisko chrzestnego (Бощневичъ) i chrzestnej (Веретильникова), nazwa wsi. Początki wierszy prawej strony częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "302",
+   "str": [124, 125],
+   "margines": "Радюковъ[?]",
+   "kolumny": ["149", "", "20 сент.", "27"],
+   "tekst": ["… девятого … | Сентября двадцать седмого … | … | … | … Евстафій … Іосе[?] | фомъ Садовскимъ Настоят. … | …", "… Кузьминской волости Ива | на и Анны изъ Гимоновыхъ[?] Радю- | ковъ[?], … сынъ, | …шійся … | … Сентября двадцатого | … Новоселкѣ, | …", "… | … Евстафій | Атаманъ съ Мар- | цѣлиною[?] женой | Каетана Мар- | чука."],
+   "data": "1909-09-20",
+   "data_aktu": "1909-09-27",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Eustachy", "Radiuk", "", "", "", ""],
+    ["ojciec", "Jan", "Radiuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Radiuk", "Gimonow", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Eustachy", "Ataman", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Marczuk", "", "", "żona Kajetana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny (Радюковъ, może Радзюковъ), nazwiska panieńskiego matki (Гимоновыхъ, może Тимоновыхъ) i imienia chrzestnej."
+  },
+  {
+   "typ": "U",
+   "nr": "303",
+   "str": [124, 125],
+   "margines": "Ющинныхъ[?]",
+   "kolumny": ["150", "", "20 сент.", "27"],
+   "tekst": ["… девятого … | Сентября двадцать седмого … | … | … | … Іосифъ … Іос[?] | фомъ Садовскимъ Настоят. … | …", "… Городокской волости Лу | ки и Анны изъ Кисилевскихъ[?] Ющи | нныхъ[?], … сынъ, | …шійся … | … Сентября двадцатого | … М. Городкѣ, | …", "… | … Власій Зам- | бицкій[?] съ Гоноратою | Тимофея Слобо | дзяна супругою"],
+   "data": "1909-09-20",
+   "data_aktu": "1909-09-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Juszczinny", "", "", "", ""],
+    ["ojciec", "Łukasz", "Juszczinny", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Juszczinna", "Kisilewska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Błażej", "Zambicki", "", "", "włościanin", ""],
+    ["chrzestna", "Honorata", "Słobodzian", "", "", "żona Tymoteusza", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny (Ющинныхъ, może Ющишиныхъ lub Ющитныхъ), nazwiska panieńskiego matki i nazwiska chrzestnego (Замбицкій, może Заибицкій)."
+  },
+  {
+   "typ": "U",
+   "nr": "304",
+   "str": [124, 125],
+   "margines": "Войтовичей",
+   "kolumny": ["", "154", "26 сент.", "27"],
+   "tekst": ["… девятого … | Сентября двадцать седмого … | … | … | … Констанція … Іос[?] | фомъ Садовскимъ Настоят. … | …", "… Городокской волости Ан- | [...]ея[?] и Агнессы[?] изъ Ленговъ[?] Вой- | [...]овичей, … дочь, | …шаяся … | … Сентября двадцать шестого | … М. Городкѣ, | …", "… | … Антонъ | Маціяшко[?] съ | Людвикою женою | Станислава Залуц- | кого"],
+   "data": "1909-09-26",
+   "data_aktu": "1909-09-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Konstancja", "Wojtowicz", "", "", "", ""],
+    ["ojciec", "Andrzej", "Wojtowicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Wojtowicz", "Leng", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Maciaszko", "", "", "włościanin", ""],
+    ["chrzestna", "Ludwika", "Załucka", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Imię ojca częściowo ukryte w zszyciu (Ан-…ея, zapewne Андрея). Niepewny odczyt imienia i nazwiska panieńskiego matki (Ленговъ) oraz nazwiska chrzestnego (Маціяшко)."
+  },
+  {
+   "typ": "U",
+   "nr": "305",
+   "str": [124, 125],
+   "margines": "Ситарчуковъ[?]",
+   "kolumny": ["", "155", "24 сент.", "28"],
+   "tekst": ["… девятого … | Сентября двадцать восьмого … | … | … | … Аделія … Іос[?] | фомъ Садовскимъ Настоят. … | …", "… Городокской волости Алек- | сандра и Анны изъ Донсюковъ[?] Си- | [...]рчуковъ[?], … дочь, | …шаяся … | … Сентября двадцать четвертого | … Людвиполѣ[?], | …", "… | … Варфоломей | Котлярчукъ съ Ан- | ною Петра Копы- | цяка[?] супругою"],
+   "data": "1909-09-24",
+   "data_aktu": "1909-09-28",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Adela", "Sitarczuk", "", "", "", ""],
+    ["ojciec", "Aleksander", "Sitarczuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Sitarczuk", "Donsiuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Bartłomiej", "Kotlarczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Kopyciak", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny (na marginesie Ситарчуковъ lub Ситаруковъ; w kolumnie rodziców środek ukryty w zszyciu), nazwiska panieńskiego matki (Донсюковъ, może Денсюковъ), nazwiska chrzestnej (Копыцяка) i nazwy wsi."
+  }
+ ],
+ "inne": ""
+}

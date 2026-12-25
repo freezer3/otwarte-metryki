@@ -1,0 +1,106 @@
+{
+ "strony": [46, 47],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "106",
+   "str": [46, 47],
+   "margines": "Долинскихъ",
+   "kolumny": ["52", "", "22 Мар.", "30 Мар."],
+   "tekst": ["… Девятого … | Марта тридцатого … | … | … | … Марцелій … Іоси[?]|фомъ Садовскимъ Настоят. … | …", "… Городокской волости Кар|ла и Анны изъ Гортынскихъ[?] До-|линскихъ, … сынъ, | …ійся … | … Марта двадцать второго | … М. Городкѣ, | …", "… | … Андрей Же-|ловскій[?] съ Анто-|ниною Гортын|ской[?] дѣвицею.", ""],
+   "data": "1909-03-22",
+   "data_aktu": "1909-03-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marceli", "Doliński", "", "", "", ""],
+    ["ojciec", "Karol", "Doliński", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Dolińska", "Gortyńska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Andrzej", "Żełowski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Gortyńska", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska matki i chrzestnej (Gortyńska) oraz chrzestnego (Żełowski)."
+  },
+  {
+   "typ": "U",
+   "nr": "107",
+   "str": [46, 47],
+   "margines": "Крочаковъ[?]",
+   "kolumny": ["", "55", "22 Мар.", "30 Мар."],
+   "tekst": ["… Девятого … | Марта тридцатого … | … | … | … Елена … Іоси[?]|фомъ Садовскимъ Настоят. … | …", "… Городокской волости Кар|ла и Маріанны изъ Цебеневъ[?] Кро|чаковъ[?], … дочь, | …аяся … | … Марта двадцать второго | … М. Городкѣ, | …", "… | … Іосифъ | Шостакъ съ Ан-|тониной Кас|пра Цебеня[?] суп|ругою.", ""],
+   "data": "1909-03-22",
+   "data_aktu": "1909-03-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Helena", "Kroczak", "", "", "", ""],
+    ["ojciec", "Karol", "Kroczak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Kroczak", "Cebeń", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Szostak", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Cebeń", "", "", "żona Kaspra", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk Kroczak (Крочаковъ) i Cebeń (Цебеневъ, Цебеня)."
+  },
+  {
+   "typ": "U",
+   "nr": "108",
+   "str": [46, 47],
+   "margines": "Чайковскихъ",
+   "kolumny": ["53", "", "24 Мар.", "30 Мар."],
+   "tekst": ["… Девятого … | Марта тридцатого … | … | … | … Іосифъ … Іоси[?]|фомъ Садовскимъ Настоят. … | …", "… Кузьминской волости Ива|на и Вероники изъ Мервовъ[?] Чай-|ковскихъ, … сынъ, | …ійся … | … Марта двадцать четвертого | … М. Городкѣ, | …", "… | … Іосифъ Мар|чукъ[?] съ Аннѣш|кой[?] Матвѣя | Шендеры суп|ругою.", ""],
+   "data": "1909-03-24",
+   "data_aktu": "1909-03-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Czajkowski", "", "", "", ""],
+    ["ojciec", "Jan", "Czajkowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Weronika", "Czajkowska", "Merwa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Marczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Szendera", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska matki (Мервовъ), nazwiska chrzestnego (Marczuk) i imienia chrzestnej (Agnieszka)."
+  },
+  {
+   "typ": "U",
+   "nr": "109",
+   "str": [46, 47],
+   "margines": "Бедратыхъ[?]",
+   "kolumny": ["", "56", "25 Мар.", "30 Мар."],
+   "tekst": ["… Девятого … | Марта тридцатого … | … | … | … Юзефа … Іоси[?]|фомъ Садовскимъ Настоят. … | …", "… Ярмолинецкой волости | Антона[?] и Агнешки[?] изъ Лысыхъ[?] | Бедратыхъ[?], … дочь, | …аяся … | … Марта двадцать пятого | … Жищинцахъ, | …", "… | … Антонъ | Коцюба съ Евой | Михаила Яцы|шина[?] супру|гою.", ""],
+   "data": "1909-03-25",
+   "data_aktu": "1909-03-30",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Józefa", "Bedraty", "", "", "", ""],
+    ["ojciec", "Antoni", "Bedraty", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Agnieszka", "Bedraty", "Łysy", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Antoni", "Kociuba", "", "", "włościanin", ""],
+    ["chrzestna", "Ewa", "Jacyszyn", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców ukryte w zszyciu, częściowo widoczne na zdjęciu str. 46. Niepewny odczyt imienia ojca (Antoni), nazwiska Bedraty, nazwiska matki (Лысыхъ) i nazwiska męża chrzestnej (Jacyszyn)."
+  },
+  {
+   "typ": "U",
+   "nr": "110",
+   "str": [46, 47],
+   "margines": "Залинскихъ[?]",
+   "kolumny": ["54", "", "26 Мар.", "30 Мар."],
+   "tekst": ["… Девятого … | Марта тридцатого … | … | … | … Станиславъ … Іоси[?]|фомъ Садовскимъ Настоят. … | …", "… Ярмолинецкой волости | Ивана и Розаліи изъ Спержаловъ[?] Зе-|линскихъ[?], … сынъ, | …ійся … | … Марта двадцать шестого | … Олексинцы Подлѣсномъ[?], | …", "… | … Иванъ Мед-|вецкій съ Анной | Ивана Тржецин|ского[?] супругою.", ""],
+   "data": "1909-03-26",
+   "data_aktu": "1909-03-30",
+   "miejsce": "Oleksińce Podleśne",
+   "osoby": [
+    ["dziecko", "Stanisław", "Zieliński", "", "", "", ""],
+    ["ojciec", "Jan", "Zieliński", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Rozalia", "Zielińska", "Sperżał", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Miedwiecki", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Trzecińska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie wygląda na Залинскихъ, w kolumnie rodziców Зелинскихъ; odczyt niepewny. Niepewne także nazwisko matki (Спержаловъ), nazwisko męża chrzestnej (Trzeciński) i drugi człon nazwy wsi (Подлѣсномъ)."
+  }
+ ],
+ "inne": ""
+}

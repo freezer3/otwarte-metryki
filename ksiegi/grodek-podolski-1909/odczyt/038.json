@@ -1,0 +1,106 @@
+{
+ "strony": [38, 39],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "86",
+   "str": [38, 39],
+   "margines": "Зембицкихъ.",
+   "kolumny": ["40", "", "1 Мар.", "9 Мар."],
+   "tekst": ["… девятого …|Марта девятого …|…|…|… Болеславъ … Іоси-|фомъ Садовскимъ Настоят. …|…", "… Городокской волости Ви-|кентія[?] и Екатерины изъ Вышинскихъ|Зембицкихъ, … сынъ,|…ійся …|… Марта первого|… М. Городкѣ,|…", "…|… Петръ Вы-|шинскій съ Маріан-|ной Николая Рыща-|ка[?] супругой."],
+   "data": "1909-03-01",
+   "data_aktu": "1909-03-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Zembicki", "", "", "", ""],
+    ["ojciec", "Wincenty", "Zembicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Zembicka", "Wyszyńska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Wyszyński", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Ryszczak", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Imię ojca częściowo ukryte w zszyciu: „Ви-|[..]нтія”, odczyt Wincenty niepewny. Nazwisko chrzestnej (Рыщака) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "87",
+   "str": [38, 39],
+   "margines": "Огродниковъ.",
+   "kolumny": ["41", "", "20 февр.", "10 Мар."],
+   "tekst": ["… девятого …|Марта десятого …|…|…|… Іосифъ … Іоси-|фомъ Садовскимъ Настоят. …|…", "… Городокской волости Ан-|тона и Франциски изъ Орловскихъ|Огродниковъ, … сынъ,|…ійся …|… Февраля двадцатого|… М. Городкѣ,|…", "…|… Марцелъ[?]|Орловскій съ Анной|Николая Плазин-|скаго[?] супругой."],
+   "data": "1909-02-20",
+   "data_aktu": "1909-03-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Ogrodnik", "", "", "", ""],
+    ["ojciec", "Antoni", "Ogrodnik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Ogrodnik", "Orłowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Marceli", "Orłowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Plazińska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Плазинскаго) niepewne, możliwe też Плагинскаго lub Плачинскаго. Końcówka imienia chrzestnego niepewna (Марцелъ / Марцелинъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "88",
+   "str": [38, 39],
+   "margines": "Черныхъ.",
+   "kolumny": ["", "47", "10 Мар.", "11 Мар."],
+   "tekst": ["… девятого …|Марта одиннадцатого …|…|…|… Цецилія … Іоси-|фомъ Садовскимъ Настоят. …|…", "… Купинской волости Яко-|ва и Юліи изъ Козыровъ Черныхъ,|… дочь,|…аяся …|… Марта десятого|… Новоселкѣ,|…", "…|… Лука Козы-|ра съ Гоноратой|Петра Козыры|супругой."],
+   "data": "1909-03-10",
+   "data_aktu": "1909-03-11",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Cecylia", "Czarna", "", "", "", ""],
+    ["ojciec", "Jakub", "Czarny", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Julia", "Czarna", "Kozyra", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Łukasz", "Kozyra", "", "", "włościanin", ""],
+    ["chrzestna", "Honorata", "Kozyra", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko w księdze tylko w dopełniaczu liczby mnogiej (Черныхъ); mianownik może brzmieć Czarny lub Czerny."
+  },
+  {
+   "typ": "U",
+   "nr": "89",
+   "str": [38, 39],
+   "margines": "Ситарчуковъ.",
+   "kolumny": ["42", "", "10 Мар.", "12 Мар."],
+   "tekst": ["… девятого …|Марта двѣнадцатого …|…|…|… Брониславъ … Іоси-|фомъ Садовскимъ Настоят. …|…", "… Городокской волости Кае-|тана и Анны изъ Бурликовъ[?] Ситар-|чуковъ … сынъ,|…ійся …|… Марта десятого|… Людвиполѣ[?],|…", "…|… Францискъ|Галка съ Юзефой|Антона Корчака|женой."],
+   "data": "1909-03-10",
+   "data_aktu": "1909-03-12",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Bronisław", "Sitarczuk", "", "", "", ""],
+    ["ojciec", "Kajetan", "Sitarczuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Sitarczuk", "Burlik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Galka", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Korczak", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Бурликовъ) niepewne. Nazwa miejscowości niepewna: Людвиполѣ lub Людвикомъ/Людвиковъ. Nazwisko chrzestnego Галка: Galka lub Gałka."
+  },
+  {
+   "typ": "U",
+   "nr": "90",
+   "str": [38, 39],
+   "margines": "Гольняковъ.",
+   "kolumny": ["43", "", "11 Мар.", "12 Мар."],
+   "tekst": ["… девятого …|Марта двѣнадцатого …|…|…|… Иванъ … Іоси-|фомъ Садовскимъ Настоят. …|…", "… Кузьминской волости Иг-|натія и Антонины изъ Черныхъ Го-|льняковъ[?], … сынъ,|…ійся …|… Марта одиннадцатого|… Новоселкѣ,|…", "…|… Лука Со-|кальскій съ Фран-|циской съ[?] Ивана|Раднока[?] супругой."],
+   "data": "1909-03-11",
+   "data_aktu": "1909-03-12",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Jan", "Golniak", "", "", "", ""],
+    ["ojciec", "Ignacy", "Golniak", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Antonina", "Golniak", "Czarna", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Łukasz", "Sokalski", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Radnok", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie Гольняковъ, możliwe też Гольмаковъ; w kolumnie rodziców początek wiersza słabo czytelny. Nazwisko chrzestnej (Раднока) niepewne, możliwe też Раднюка (Radniuk). Nazwisko panieńskie matki w dopełniaczu (Черныхъ): Czarna lub Czerna."
+  }
+ ],
+ "inne": ""
+}

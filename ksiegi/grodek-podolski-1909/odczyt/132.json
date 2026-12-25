@@ -1,0 +1,106 @@
+{
+ "strony": [132, 133],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "321",
+   "str": [132, 133],
+   "margines": "Левандовскихъ",
+   "kolumny": ["158", "\"", "9 Окт.", "11"],
+   "tekst": ["… девятого …|Октября одиннадцатого …|… Михаилъ … Іоси|фомъ Садовскимъ Настоят. …", "… Городокской волости|[...]сифа и Домитилы изъ Мазуровъ[?] Ле-|вандовскихъ … сынъ|…ійся …|… Октября девятого|… Людвиполѣ|…", "… Антонъ|Ситарчукъ[?] съ Ма-|ріянною женою|Николая Милецкаго", ""],
+   "data": "1909-10-09",
+   "data_aktu": "1909-10-11",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Michał", "Lewandowski", "", "", "", ""],
+    ["ojciec", "Józef", "Lewandowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Domicela", "Lewandowska", "Mazur", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Sitarczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Milecka", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Początki wierszy na str. 133 częściowo ukryte w zszyciu. Niepewne odczytanie nazwiska panieńskiego matki (Мазуровъ, możliwe też Мачуровъ) i nazwiska chrzestnego (Ситарчукъ). Imię matki zapisane Домитила (Domitylla)."
+  },
+  {
+   "typ": "U",
+   "nr": "322",
+   "str": [132, 133],
+   "margines": "Зайцевъ",
+   "kolumny": ["159", "\"", "8 Окт.", "11"],
+   "tekst": ["… девятого …|Октября одиннадцатого …|… Владиславъ … Іоси|фомъ Садовскимъ Настоят. …", "… Купинской волости Ива-|на и Марцелины изъ Секирковъ[?] Зай-|цевъ … сынъ|…ійся …|… Октября восьмаго|… м. Купинѣ|…", "… Войцѣхъ|Паранюкъ[?] съ Людви-|кой женой Войцѣха|Сикирки", ""],
+   "data": "1909-10-08",
+   "data_aktu": "1909-10-11",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Władysław", "Zajcew", "", "", "", ""],
+    ["ojciec", "Jan", "Zajcew", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Marcelina", "Zajcew", "Sekirka", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Wojciech", "Paraniuk", "", "", "włościanin", ""],
+    ["chrzestna", "Ludwika", "Sikirka", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwisko rodziców w dopełniaczu liczby mnogiej (Зайцевъ), forma podstawowa może brzmieć Zajec lub Zając. Nazwisko panieńskie matki zapisane Секирковъ, nazwisko chrzestnej Сикирки, zapewne to samo nazwisko. Niepewne odczytanie nazwiska chrzestnego (Паранюкъ, możliwe też Поранюкъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "323",
+   "str": [132, 133],
+   "margines": "Галковъ[?]",
+   "kolumny": ["160", "\"", "5 Окт. 18/X", "11 24/X"],
+   "tekst": ["… девятого …|Октября одиннадцатого …|… Брониславъ … Іоси|фомъ Садовскимъ Настоят. …", "… Городокской волости|Іосифа и Юзефы изъ Гарбанюковъ[?] Гал-|ковъ[?] … сынъ|…ійся …|… Октября пятого|… м. Городкѣ|…", "… Станиславъ|Горбанюкъ[?] съ Екате-|риною женою Феликса|Шостака", ""],
+   "data": "1909-10-05",
+   "data_aktu": "1909-10-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Galek", "", "", "", ""],
+    ["ojciec", "Józef", "Galek", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Galek", "Garbaniuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Gorbaniuk", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Szostak", "", "", "żona Feliksa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska rodziny (Галковъ, możliwe też Ганковъ lub Гаиковъ); forma podstawowa może brzmieć Galek, Galka lub Galko. Nazwisko panieńskie matki i nazwisko chrzestnego to zapewne to samo nazwisko (Garbaniuk / Gorbaniuk), litery a i o trudne do rozróżnienia. Późniejszy dopisek fioletowym atramentem z datami nowego stylu: ur. 18/X, chrzest 24/X."
+  },
+  {
+   "typ": "U",
+   "nr": "324",
+   "str": [132, 133],
+   "margines": "Горчицовъ[?]",
+   "kolumny": ["\"", "164", "7 Окт.", "11"],
+   "tekst": ["… девятого …|Октября одиннадцатого …|… Анна … Іоси|фомъ Садовскимъ Настоят. …", "… Городокской волости|Павла и Антонины изъ Бурликовъ[?]|Горчицовъ[?] … дочь|…аяся …|… октября седмого|… Людвиполѣ|…", "… Іосифъ Бо-|гуневичъ[?] съ Франци-|шкою Бурлика[?]|супругою", ""],
+   "data": "1909-10-07",
+   "data_aktu": "1909-10-11",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Anna", "Gorczyca", "", "", "", ""],
+    ["ojciec", "Paweł", "Gorczyca", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Gorczyca", "Burlik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Boguniewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Burlik", "", "", "żona Burlika", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: rodziny (Горчицовъ, możliwe też Горницовъ), panieńskiego matki (Бурликовъ, forma podstawowa Burlik lub Burlika) i chrzestnego (Богуневичъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "325",
+   "str": [132, 133],
+   "margines": "Гонетовъ[?].",
+   "kolumny": ["161", "\"", "6 Окт.", "11"],
+   "tekst": ["… девятого …|Октября одиннадцатого …|… Брониславъ, … Іоси|фомъ Садовскимъ Настоят. …", "… Австрійскихъ подданныхъ Кон-|стантина и Маріянны изъ Гребенюковъ|Гонетовъ[?] … сынъ|…ійся …|… Октября шестого|… м. Городкѣ|…", "… Тимофей|Гулька[?] съ Маріянною|женою Станислава|Пташника", ""],
+   "data": "1909-10-06",
+   "data_aktu": "1909-10-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Gonet", "", "", "", ""],
+    ["ojciec", "Konstanty", "Gonet", "", "", "poddany austriacki", ""],
+    ["matka", "Marianna", "Gonet", "Grebeniuk", "", "poddana austriacka", ""],
+    ["chrzestny", "Tymoteusz", "Gulka", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Ptasznik", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Rodzice są poddanymi austriackimi. Niepewne odczytanie nazwiska rodziny (Гонетовъ, możliwe też Гопетовъ) i nazwiska chrzestnego (Гулька)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [164, 165],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "401",
+   "str": [164, 165],
+   "margines": "Гловацкихъ",
+   "kolumny": ["", "198", "12 Дек.", "12"],
+   "tekst": ["… девятого … | Декабря двѣнадцатого … | … | … | … Юлія … Іоси|фомъ Садовскимъ Настоят. … | …", "… Кузьминской волости Кас-|пра и Маріанны изъ Шленовъ[?] Гло-|вацкихъ, … дочь, | …аяся … | … Декабря двѣнадцатого | … Бедриховцахъ, | …", "… | … Павелъ Ко-|люба[?] съ Агнессою | Франциска Ми-|лецкого супругою", ""],
+   "data": "1909-12-12",
+   "data_aktu": "1909-12-12",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Julia", "Głowacka", "", "", "", ""],
+    ["ojciec", "Kasper", "Głowacki", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Głowacka", "Szlen", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Paweł", "Koluba", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Milecka", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Шленовъ) i nazwiska chrzestnego (Колюба lubКолода). Początki wierszy prawej strony częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "402",
+   "str": [164, 165],
+   "margines": "Пржевроцкихъ",
+   "kolumny": ["204", "", "13 Дек.", "13"],
+   "tekst": ["… девятого … | Декабря тринадцатого … | … | … | … Іосифъ … Іоси|фомъ Садовскимъ Настоят. … | …", "Австрійскихъ подданныхъ Ми-|~~Крестьянъ~~ хаила и Елены изъ | Кубаевъ[?] Пржевроцкихъ, | … сынъ, | …ійся … | … Декабря тринадцатого | … М. Городкѣ, | …", "… | … Петръ Ман-|дзій[?] съ Петроне-|лею Николая | Росѣцкого[?] суп-|ругою", ""],
+   "data": "1909-12-13",
+   "data_aktu": "1909-12-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Przewrocki", "", "", "", ""],
+    ["ojciec", "Michał", "Przewrocki", "", "", "poddany austriacki", ""],
+    ["matka", "Helena", "Przewrocka", "Kubaj", "", "poddana austriacka", ""],
+    ["chrzestny", "Piotr", "Mandzij", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Rosiecka", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Drukowane „Крестьянъ” skreślone, wpisano „Австрійскихъ подданныхъ”. Niepewny odczyt nazwiska panieńskiego matki (pierwsza litera w zszyciu) oraz nazwisk chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "403",
+   "str": [164, 165],
+   "margines": "Заіонцовъ",
+   "kolumny": ["", "199", "7 Дек.", "16"],
+   "tekst": ["… девятого … | Декабря шестнадцатого … | … | … | … Анна … Іоси|фомъ Садовскимъ Настоят. … | …", "… Купинской волости Фе-|ликса и Гонораты изъ Подвысоцкихъ[?] | Заіонцовъ, … дочь, | …аяся … | … Декабря седмого | … М. Купинѣ, | …", "… | … Каетанъ | Секерко[?] съ Ма-|ріанною Юліа-|на Заіонца | супругой.", ""],
+   "data": "1909-12-07",
+   "data_aktu": "1909-12-16",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Anna", "Zając", "", "", "", ""],
+    ["ojciec", "Feliks", "Zając", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Honorata", "Zając", "Podwysocka", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Kajetan", "Sekerko", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Zając", "", "", "żona Juliana", ""]
+   ],
+   "uwagi": "Nazwisko w zapisie rosyjskim: Заіонцъ (Zając, Zajonc). Niepewny odczyt nazwiska panieńskiego matki (Подвысоцкихъ lub Подволоцкихъ) i nazwiska chrzestnego (Секерко lub Секерка)."
+  },
+  {
+   "typ": "U",
+   "nr": "404",
+   "str": [164, 165],
+   "margines": "Войтовичевъ",
+   "kolumny": ["205", "", "13 Дек.", "17"],
+   "tekst": ["… девятого … | Декабря семнадцатого … | … | … | … Владиславъ … Іоси|фомъ Садовскимъ Настоят. … | …", "… Городокской волости | Антона и Агнессы изъ Загурскихъ | Войтовичевъ, … сынъ, | …ійся … | … Декабря тринадцатого | … М. Городкѣ, | …", "… | … Францишекъ | Загурскій съ Роза-|ліею Іосифа Ша-|турского[?] супру-|гой.", ""],
+   "data": "1909-12-13",
+   "data_aktu": "1909-12-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław", "Wojtowicz", "", "", "", ""],
+    ["ojciec", "Antoni", "Wojtowicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Wojtowicz", "Zagurska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Zagurski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Szaturska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska chrzestnej (Шатурского). Początki wierszy prawej strony częściowo ukryte w zszyciu; nazwisko ojca uzupełnione według marginesu."
+  },
+  {
+   "typ": "U",
+   "nr": "405",
+   "str": [164, 165],
+   "margines": "Вжезицкихъ[?]",
+   "kolumny": ["206", "", "16 Дек.", "18"],
+   "tekst": ["… девятого … | Декабря восемнадцатого … | … | … | … Станиславъ … Іоси|фомъ Садовскимъ Настоят. … | …", "… Городокской волости | Іосифа и Франциски изъ Шимо-|нюковъ[?] Вжезицкихъ[?] … сынъ, | …ійся … | … Декабря шестнадцатого | … Чарныводахъ, | …", "… | … Яковъ Ящи-|шенъ[?] съ Францис-|кою Матвѣя | Плюшки[?] | супругою.", ""],
+   "data": "1909-12-16",
+   "data_aktu": "1909-12-18",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Stanisław", "Wrzezicki", "", "", "", ""],
+    ["ojciec", "Józef", "Wrzezicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Wrzezicka", "Szymoniuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jakub", "Jaszczyszen", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Pluszka", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko rodziców dopisane nad wierszem; odczyt niepewny (Вжезицкихъ, Вжезинскихъ lub Ржезицкихъ). Niepewne także nazwisko panieńskie matki (Шимонюковъ lub Шимаковъ, środek w zszyciu) i nazwiska chrzestnych (Ящишенъ; Плюшка lub Пшонка)."
+  }
+ ],
+ "inne": ""
+}

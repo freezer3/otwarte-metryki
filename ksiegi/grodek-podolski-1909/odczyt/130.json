@@ -1,0 +1,106 @@
+{
+ "strony": [130, 131],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "316",
+   "str": [130, 131],
+   "margines": "Сивцовъ",
+   "kolumny": ["155", "\"", "30 Сент.", "4 Окт."],
+   "tekst": ["… девятого … | Октября четвертого … | … | … | … Геронимъ … Іоси[?] | фомъ Садовскимъ Настоят. … | …", "… Городокской волости Ивана | и Марцелины изъ Горецкихъ[?] Сивцовъ, | … сынъ, | …ійся … | … Сентября тридцатого | … М. Городкѣ, | …", "… | … Іосифъ Ку- | за съ Вероникою | женой Іосифа | Шостака."],
+   "data": "1909-09-30",
+   "data_aktu": "1909-10-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Hieronim", "Siwcow", "", "", "", ""],
+    ["ojciec", "Jan", "Siwcow", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marcelina", "Siwcow", "Horecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Kuza", "", "", "włościanin", ""],
+    ["chrzestna", "Weronika", "Szostak", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Горецкихъ lub Горицкихъ). Początek nazwiska rodziców w kolumnie rodziców poprawiany, odczytany zgodnie z marginesem."
+  },
+  {
+   "typ": "U",
+   "nr": "317",
+   "str": [130, 131],
+   "margines": "Трубецкихъ",
+   "kolumny": ["\"", "162", "12 Сент.", "5 Окт."],
+   "tekst": ["… девятого … | Октября пятого … | … | … | … Марія … Іоси[?] | фомъ Садовскимъ Настоят. … | …", "Дворянъ[?] Подольской губерніи Констан- | ~~Крестьянъ~~ тина Константино- | вича и Аneліи[?] Петровной изъ Стан- | кичей[?] Трубецкихъ, … дочь, | …аяся … | … Сентября двѣнадцатого | … Левадѣ, | …", "… | ~~крестьяне~~ Дворянинъ | Иванъ Ѳомичъ[?] Нагор- | ничевскій съ Елиса- | ветой Августов | ной Нагорничев | ской."],
+   "data": "1909-09-12",
+   "data_aktu": "1909-10-05",
+   "miejsce": "Lewada",
+   "osoby": [
+    ["dziecko", "Maria", "Trubecka", "", "", "", ""],
+    ["ojciec", "Konstanty", "Trubecki", "", "", "szlachcic, syn Konstantego", "gubernia podolska"],
+    ["matka", "Aniela", "Trubecka", "Stankicz", "", "szlachcianka, córka Piotra", "gubernia podolska"],
+    ["chrzestny", "Jan", "Nagórniczewski", "", "", "szlachcic, syn Tomasza", ""],
+    ["chrzestna", "Elżbieta", "Nagórniczewska", "", "", "córka Augusta", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (początek drugiej części wyrazu ukryty w zszyciu; możliwe też Станевичей). Imię ojca chrzestnego ojca (Ѳомичъ) niepewne. Pierwsze słowo w kolumnie rodziców częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "318",
+   "str": [130, 131],
+   "margines": "Банасовъ",
+   "kolumny": ["156", "\"", "5 Окт.", "6 Окт."],
+   "tekst": ["… девятого … | Октября шестого … | … | … | … Иванъ … Іо- | сифомъ Садовскимъ Настоят. … | …", "… Кузьминской волости Яко- | ва и Анны изъ Леповъ[?] Банасовъ, | … сынъ, | …ійся … | … Октября пятого | … Кременной, | …", "… | … Іосифъ Ко- | пыцякъ[?] съ Юзефою | женой Тимофея | Шалонского[?]."],
+   "data": "1909-10-05",
+   "data_aktu": "1909-10-06",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Jan", "Banas", "", "", "", ""],
+    ["ojciec", "Jakub", "Banas", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Banas", "Lep", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Kopyciak", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Szalonska", "", "", "żona Tymoteusza", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem na lewej stronie: \"Выдано | VII-УР № 1069822 | 24/XII-66 г.\" (odczyt serii i miesiąca niepewny); imię dziecka podkreślone na czerwono. Niepewne: nazwisko panieńskie matki (Леповъ, możliwe Лешовъ), nazwiska chrzestnych (Копыцякъ, Шалонского)."
+  },
+  {
+   "typ": "U",
+   "nr": "319",
+   "str": [130, 131],
+   "margines": "Личняровскихъ[?]",
+   "kolumny": ["\"", "163", "7 Окт.", "11 Окт."],
+   "tekst": ["… девятого … | Октября одиннадцатого … | … | … | … Викторія, … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Городокской волости Іоси- | фа и Францишки изъ Барановъ Лич- | няровскихъ[?], … дочь, | …аяся … | … Октября седмого | … М. Городкѣ, | …", "… | … Иванъ Ма- | зурскій съ Мар- | целиною Сучковою | дѣвицей."],
+   "data": "1909-10-07",
+   "data_aktu": "1909-10-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Liczniarowska", "", "", "", ""],
+    ["ojciec", "Józef", "Liczniarowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Liczniarowska", "Baran", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Mazurski", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Suczkow", "", "", "panna", ""]
+   ],
+   "uwagi": "Środek nazwiska rodziny niepewny (Личняровскихъ); w kolumnie rodziców początek wiersza częściowo ukryty w zszyciu. Nazwisko chrzestnej zapisane Сучковою, forma podstawowa może brzmieć Suczek lub Suczko."
+  },
+  {
+   "typ": "U",
+   "nr": "320",
+   "str": [130, 131],
+   "margines": "Брусневскихъ[?]",
+   "kolumny": ["157", "\"", "4 Окт.", "11 Окт."],
+   "tekst": ["… девятого … | Октября одиннадцатого … | … | … | … Брониславъ … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Ярмолинецкой волости Ива- | на и Юзефы изъ Трищинскихъ[?] Брус- | невскихъ[?], … сынъ, | …ійся … | … Октября четвертого | … Олексинцѣ Подлѣсномъ, | …", "… | … Иванъ Брус- | невскій[?] съ Маріан- | ною Морозовичъ | вдовой."],
+   "data": "1909-10-04",
+   "data_aktu": "1909-10-11",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Bronisław", "Brusniewski", "", "", "", ""],
+    ["ojciec", "Jan", "Brusniewski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Józefa", "Brusniewska", "Tryszczyńska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Brusniewski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Morozowicz", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne w środku (Брусневскихъ, możliwe Бруслевскихъ). Nazwisko panieńskie matki niepewne (Трищинскихъ)."
+  }
+ ],
+ "inne": ""
+}

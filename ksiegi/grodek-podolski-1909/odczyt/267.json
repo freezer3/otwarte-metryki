@@ -1,0 +1,187 @@
+{
+ "strony": [267, 268],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "251",
+   "str": [267],
+   "margines": "Горецкая",
+   "kolumny": ["14", "23"],
+   "tekst": ["… девятого …|Декабря … четыр-|надцатого …|… М. Городкѣ|скончалась Антонина изъ|Піонковъ[?] Горецкая|… чахотки, была при-|чащена св. таинъ.", "Крестьянка Горо-|докской волости|жила двадцать|три года, оста-|вила мужа Ста-|нислава, сына|Владислава и дочь|Марію.", "… ея …|Іосифъ Садовскій|… Настоятель|сего года Декабря|пятнадцатого …|…"],
+   "data": "1909-12-14",
+   "data_aktu": "1909-12-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Antonina", "Gorecka", "Pionek", "23 lata", "włościanka", "Gródek"],
+    ["mąż", "Stanisław", "Gorecki", "", "", "", ""],
+    ["syn", "Władysław", "Gorecki", "", "", "", ""],
+    ["córka", "Maria", "Gorecka", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie zmarłej (Піонковъ) – odczyt niepewny."
+  },
+  {
+   "typ": "Z",
+   "nr": "252",
+   "str": [267],
+   "margines": "Паславскихъ",
+   "kolumny": ["15", "1 и 2 мц."],
+   "tekst": ["… девятого …|Декабря … пятнад-|цатого …|… М. Городкѣ|скончалось дитя по|имени Павелъ|… тифа.", "Крестьянъ Горо-|докской волости|Франциска и Юліи|изъ Пискоржовъ[?]|Паславскихъ, за-|конныхъ супру-|говъ сынъ, жилъ|одинъ годъ и два|мѣсяца.", "… его …|Іосифъ Садовскій|… Настоятель|сего года Декабря|шестнадцатого …|…"],
+   "data": "1909-12-15",
+   "data_aktu": "1909-12-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Paweł", "Pasławski", "", "1 rok i 2 miesiące", "włościanin", "Gródek"],
+    ["ojciec", "Franciszek", "Pasławski", "", "", "włościanin", ""],
+    ["matka", "Julia", "Pasławska", "Piskorz", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Пискоржовъ) – odczyt niepewny."
+  },
+  {
+   "typ": "Z",
+   "nr": "253",
+   "str": [267],
+   "margines": "Гордынскій",
+   "kolumny": ["15", "30"],
+   "tekst": ["… девятого …|Декабря … пятнад-|цатого …|… М. Кузьминѣ|скончался Симонъ|Гордынскій|… тифа, былъ при-|чащенъ св. таинъ.", "Крестьянъ Кузь-|минской волости|жилъ тридцать|лѣтъ, оставилъ|жену Антонину|изъ Крупельниц-|кихъ.", "… его …|Іосифъ Садовскій|… Настоятель|сего года Декабря|шестнадцатого …|…"],
+   "data": "1909-12-15",
+   "data_aktu": "1909-12-16",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["zmarły", "Szymon", "Gordyński", "", "30 lat", "włościanin", "Kuźmin"],
+    ["żona", "Antonina", "Gordyńska", "Krupelnicka", "", "", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "Z",
+   "nr": "254",
+   "str": [267],
+   "margines": "Пржевроцкихъ",
+   "kolumny": ["15", "3 дн."],
+   "tekst": ["… девятого …|Декабря … пятнад-|цатого …|… М. Городкѣ|скончалось дитя по|имени Іосифъ|… конвульсій.", "Австрійскихъ|подданныхъ Ми-|хаила и Елены|изъ Кубаевъ[?] Пржев-|роцкихъ, закон-|ныхъ супруговъ|сынъ, жилъ три|дня.", "… его …|Іосифъ Садовскій|… Настоятель|сего года Декабря|шестнадцатого …|…"],
+   "data": "1909-12-15",
+   "data_aktu": "1909-12-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Józef", "Przewrocki", "", "3 dni", "", "Gródek"],
+    ["ojciec", "Michał", "Przewrocki", "", "", "poddany austriacki", ""],
+    ["matka", "Helena", "Przewrocka", "Kubaj", "", "poddana austriacka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Кубаевъ) – odczyt niepewny, możliwe też Kubaj lub Kubajew."
+  },
+  {
+   "typ": "Z",
+   "nr": "255",
+   "str": [267],
+   "margines": "Улашкевичевъ",
+   "kolumny": ["18", "3"],
+   "tekst": ["… девятого …|Декабря … восемнад-|цатого …|… М. Городкѣ|скончалось дитя по|имени Викторія|… воспаленія лег-|кихъ.", "Крестьянъ Городок-|ской волости Яко-|ва и Евгеніи изъ|Заобурныхъ[?]|Улашкевичевъ,|законныхъ суп-|руговъ (сынъ) дочь,|жила три года.", "… ея …|Іосифъ Садовскій|… Настоятель|сего года Декабря|девятнадцатого[?] …|…"],
+   "data": "1909-12-18",
+   "data_aktu": "1909-12-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Wiktoria", "Ułaszkiewicz", "", "3 lata", "włościanka", "Gródek"],
+    ["ojciec", "Jakub", "Ułaszkiewicz", "", "", "włościanin", ""],
+    ["matka", "Eugenia", "Ułaszkiewicz", "Zaoburna", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Заобурныхъ) – odczyt niepewny. W tekście słowo „сынъ” ujęte w nawias i poprawione na „дочь”. Koniec daty pogrzebu uszkodzony plamą."
+  },
+  {
+   "typ": "Z",
+   "nr": "256",
+   "str": [268],
+   "margines": "Тржевикъ",
+   "kolumny": ["21", "67"],
+   "tekst": ["… девятого …|Декабря … двадцать|перваго …|… Бедриховцахъ[?]|скончался Петръ|Тржевикъ|… старости, былъ|причащенъ св. таинъ.", "Крестьянинъ Ку-|зьминской[?] волос-|ти, жилъ шесть-|десятъ семь|лѣтъ, вдовъ по|Маріаннѣ изъ|Комодовъ[?], оставилъ|сыновей: Матвѣя,|Илію[?], Ивана и Антона|доч. Варвару, Ѳеклу|и Екатерину.", "… его …|Іосифъ Садовскій|… Настоятель|сего года|…"],
+   "data": "1909-12-21",
+   "data_aktu": "",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["zmarły", "Piotr", "Trzewik", "", "67 lat", "włościanin, wdowiec", "Bedrychowce"],
+    ["żona", "Marianna", "Trzewik", "Komoda", "", "", ""],
+    ["syn", "Mateusz", "Trzewik", "", "", "", ""],
+    ["syn", "Eliasz", "Trzewik", "", "", "", ""],
+    ["syn", "Jan", "Trzewik", "", "", "", ""],
+    ["syn", "Antoni", "Trzewik", "", "", "", ""],
+    ["córka", "Barbara", "Trzewik", "", "", "", ""],
+    ["córka", "Tekla", "Trzewik", "", "", "", ""],
+    ["córka", "Katarzyna", "Trzewik", "", "", "", ""]
+   ],
+   "uwagi": "Dzień i miesiąc pogrzebu nie wpisane. Niepewny odczyt: nazwisko panieńskie żony (Комодовъ), imię syna (Илію), nazwa wsi i gminy. Żona zmarła wcześniej."
+  },
+  {
+   "typ": "Z",
+   "nr": "257",
+   "str": [268],
+   "margines": "Урсольскихъ[?]",
+   "kolumny": ["22", "4"],
+   "tekst": ["… девятого …|Декабря … двадцать|второго …|… М. Городкѣ|скончалось дитя по|имени Павелъ|… скарлатины.", "Крестьянъ Городок-|ской волости Ива-|на и Екатерины|изъ Коковскихъ[?]|Урсольскихъ[?], за-|конныхъ супруговъ|сынъ, жилъ че-|тыре года.", "… его …|Іосифъ Садовскій|… Настоятель|сего года Декабря двад-|цать третьяго …|…"],
+   "data": "1909-12-22",
+   "data_aktu": "1909-12-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Paweł", "Ursolski", "", "4 lata", "włościanin", "Gródek"],
+    ["ojciec", "Jan", "Ursolski", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Ursolska", "Kokowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: Урсольскихъ, możliwe też Урисольскихъ lub Уисольскихъ. Nazwisko panieńskie matki (Коковскихъ) – odczyt niepewny."
+  },
+  {
+   "typ": "Z",
+   "nr": "258",
+   "str": [268],
+   "margines": "Велнянковъ[?]",
+   "kolumny": ["22", "6 мц."],
+   "tekst": ["… девятого …|Декабря … двадцать|второго …|… Жищинцахъ[?]|скончалось дитя по|имени Антонина|… конвульсій.", "Крестьянъ Ярмо-|линецкой волости|Михаила и Ели-|саветы изъ Скочи-|лясовъ[?] Велнянковъ[?]|законныхъ супру-|говъ дочь, жила|шесть мѣсяцевъ.", "… ея …|Іосифъ Садовскій|… Настоятель|сего года Декабря д[...]|цать третьяго …|…"],
+   "data": "1909-12-22",
+   "data_aktu": "1909-12-23",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Antonina", "Welnianek", "", "6 miesięcy", "włościanka", "Żyszczyńce"],
+    ["ojciec", "Michał", "Welnianek", "", "", "włościanin", ""],
+    ["matka", "Elżbieta", "Welnianek", "Skoczylas", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko rodziny (Велнянковъ) – odczyt niepewny, możliwe też Welnianko lub Wełnianko. Niepewne także nazwisko panieńskie matki (Скочилясовъ) i nazwa wsi. Brzeg ostatniej kolumny zasłonięty klipsem."
+  },
+  {
+   "typ": "Z",
+   "nr": "259",
+   "str": [268],
+   "margines": "Дидоровъ",
+   "kolumny": ["24", "3"],
+   "tekst": ["… девятого …|Декабря … двадцать|четвертого …|… Чарныводахъ|скончалось дитя по|имени Брониславъ|… дефтерита.", "Крестьянъ Горо-|докской волости|Людовика и Ан-|тонины изъ Ог-|родниковъ Дидо-|ровъ, законныхъ|супруговъ сынъ,|жилъ три года.", "… его …|Іосифъ Садовскій|… Настоятель|онаго Костела сего года Декаб.|двадцать пятого …|…"],
+   "data": "1909-12-24",
+   "data_aktu": "1909-12-25",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["zmarły", "Bronisław", "Didor", "", "3 lata", "włościanin", "Czarnowody"],
+    ["ojciec", "Ludwik", "Didor", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Didor", "Ogrodnik", "", "włościanka", ""]
+   ],
+   "uwagi": "Tego samego dnia zmarła Marianna, córka tych samych rodziców, także 3 lata (wpis 260). Forma podstawowa nazwiska niepewna (Дидоровъ: Didor lub Didorow)."
+  },
+  {
+   "typ": "Z",
+   "nr": "260",
+   "str": [268],
+   "margines": "Дидоровъ",
+   "kolumny": ["[...]4", "3"],
+   "tekst": ["… девятого …|Декабря … двадцать|четвертого …|… Чарныводахъ|скончалось[?] дитя по|имени Маріанна|… конвульсій", "Крестьянъ Городок-|ской волости Лю-|довика и Анто-|нины изъ Огрод-|никовъ Дидоровъ,|законныхъ супру-|говъ дочь, жила|три года.", "… ея …|Іосифъ Садовскій|… Настоятель|сего года Декабря двад-|цать пятого …|…"],
+   "data": "1909-12-24",
+   "data_aktu": "1909-12-25",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["zmarły", "Marianna", "Didor", "", "3 lata", "włościanka", "Czarnowody"],
+    ["ojciec", "Ludwik", "Didor", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Didor", "Ogrodnik", "", "włościanka", ""]
+   ],
+   "uwagi": "Numer wpisu i dzień śmierci w kolumnie częściowo uszkodzone; dzień według tekstu. Po słowie „скончалось” nieczytelna poprawka. Tego samego dnia zmarł Bronisław, syn tych samych rodziców, także 3 lata (wpis 259). Forma podstawowa nazwiska niepewna (Дидоровъ: Didor lub Didorow)."
+  }
+ ],
+ "inne": ""
+}

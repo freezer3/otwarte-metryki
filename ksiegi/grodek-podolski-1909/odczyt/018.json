@@ -1,0 +1,106 @@
+{
+ "strony": [18, 19],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "36",
+   "str": [18, 19],
+   "margines": "Билецкихъ",
+   "kolumny": ["16", "\"", "29 Янв.", "1 фев."],
+   "tekst": ["… девятого … | февраля первого … | … | … | … Францискъ … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Кузьминской волости Ни- | колая и Маріанны изъ Колодовъ[?] Би- | лецкихъ, … сынъ, | …ійся … | … Января двадцать девятого | … Кременной, | …", "… | … Антоній | Мушинскій[?] съ Ев- | вой Луки Рудниц- | кого супругой."],
+   "data": "1909-01-29",
+   "data_aktu": "1909-02-01",
+   "miejsce": "Kremenna",
+   "osoby": [
+    ["dziecko", "Franciszek", "Bilecki", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Bilecki", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Bilecka", "Kołoda", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Muszyński", "", "", "włościanin", ""],
+    ["chrzestna", "Ewa", "Rudnicka", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Колодовъ) i nazwiska chrzestnego (Мушинскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "37",
+   "str": [18, 19],
+   "margines": "Казимирчуковъ",
+   "kolumny": ["\"", "21", "25 Дек. 1908", "1 фев."],
+   "tekst": ["… девятого … | февраля первого … | … | … | … Станислава … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Городокской волости Ан- | тонія и Маріанны изъ Маевскихъ | Казимирчуковъ, … дочь, | тысяча девятьсотъ восьмого | …аяся ~~…~~ | … Декабря двадцать пятого | … М. Городкѣ, | …", "… | … Мацѣушъ[?] | Галецкій[?] съ Еленой | Василія Оржехов- | ского супругой."],
+   "data": "1908-12-25",
+   "data_aktu": "1909-02-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisława", "Kazimirczuk", "", "", "", ""],
+    ["ojciec", "Antoni", "Kazimirczuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Kazimirczuk", "Majewska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mateusz", "Galecki", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Orzechowska", "", "", "żona Wasyla", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem: „выдано | I-АВ[?] № 407263 | 23/II.-71г.” oraz pod datami „7/I.1909. 14/II-1909г.” (daty urodzenia i chrztu przeliczone na nowy styl). Niepewny odczyt imienia i nazwiska chrzestnego (Мацѣушъ Галецкій)."
+  },
+  {
+   "typ": "U",
+   "nr": "38",
+   "str": [18, 19],
+   "margines": "Гродскихъ",
+   "kolumny": ["17", "\"", "1 Янв.", "2 фев."],
+   "tekst": ["… девятого … | февраля второго … | … | … | … Генрихъ … Іоси- | фомъ Садовскимъ Настоят. … | …", "Дворянъ Каменецкого уѣзда Викто- | ~~…~~ ра и Елисаветы изъ | Гродскихъ Гродскихъ, | … сынъ, | …ійся … | … Января первого | … Тростянцѣ, | …", "… | … Николай Хай- | децкій[?] съ Юліей Кас- | пра Мазуровича | супругой."],
+   "data": "1909-01-01",
+   "data_aktu": "1909-02-02",
+   "miejsce": "Trościaniec",
+   "osoby": [
+    ["dziecko", "Henryk", "Grodzki", "", "", "", ""],
+    ["ojciec", "Wiktor", "Grodzki", "", "", "szlachcic", "powiat kamieniecki"],
+    ["matka", "Elżbieta", "Grodzka", "Grodzka", "", "szlachcianka", "powiat kamieniecki"],
+    ["chrzestny", "Mikołaj", "Chajdecki", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Mazurowicz", "", "", "żona Kaspra", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki takie samo jak nazwisko męża (изъ Гродскихъ Гродскихъ). Drukowane „Крестьянъ” skreślone, nadpisano „Дворянъ”. Niepewny odczyt nazwiska chrzestnego (Хайдецкій)."
+  },
+  {
+   "typ": "U",
+   "nr": "39",
+   "str": [18, 19],
+   "margines": "Весоловскихъ",
+   "kolumny": ["18", "\"", "1 февр.", "5 февр."],
+   "tekst": ["… девятого … | февраля пятого … | … | … | … Іосифъ … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Кузьминской волости Нико- | лая и Маріанны изъ Радневичевъ[?] Ве- | соловскихъ, … сынъ, | …ійся … | … февраля первого | … М. Кузьминѣ, | …", "… | … Петръ Оль- | шевскій[?] съ Фран- | циской Карла Весо- | ловского супругою."],
+   "data": "1909-02-01",
+   "data_aktu": "1909-02-05",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Józef", "Wesołowski", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Wesołowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Wesołowska", "Radniewicz", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Piotr", "Olszewski", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Wesołowska", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Радневичевъ) i nazwiska chrzestnego (Ольшевскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "40",
+   "str": [18, 19],
+   "margines": "Шиманюковъ[?]",
+   "kolumny": ["19", "\"", "6 февр.", "8 февр."],
+   "tekst": ["… девятого … | февраля восьмого … | … | … | … Карлъ … [...] | фомъ Садовскимъ Настоят. … | …", "… Ярмолинецкой волости Вар- | фоломея[?] и Антонины изъ Ржепицкихъ[?] | Шиманюковъ[?], … сынъ, | …ійся … | … февраля шестого | … Жищинцахъ, | …", "… | … Андрей | Ящишенъ[?] съ Еленою | Антона Кацю- | рубы[?] супругою."],
+   "data": "1909-02-06",
+   "data_aktu": "1909-02-08",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Karol", "Szymaniuk", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Szymaniuk", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Antonina", "Szymaniuk", "Rzepicka", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Andrzej", "Jaszczyszen", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Kaciuruba", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Plamy na obu stronach, częściowo zakryte imię księdza. Niepewny odczyt nazwiska dziecka (Шиманюковъ, możliwe też Шиматюковъ), imienia ojca, nazwiska panieńskiego matki (Ржепицкихъ) oraz nazwisk chrzestnych (Ящишенъ, Кацюруба)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [146, 147],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "356",
+   "str": [146, 147],
+   "margines": "Ястржембскихъ",
+   "kolumny": ["", "177", "24 Окт.", "1 Нояб."],
+   "tekst": ["… Девятого … | Ноября первого … | Франциска … Іоси[?] | фомъ Садовскимъ Настоят. …", "… Ярмолинецкой волости | [...]миника[?] и Юзефы изъ Андрушкевичевъ | [...]ржембскихъ, … дочь, | …аяся … | Октября двадцать четвертого | … Олексинцѣ Подлѣсномъ, | …", "… Павелъ Во- | дзянскій[?] съ Екате- | риною Ястржем | бскою."],
+   "data": "1909-10-24",
+   "data_aktu": "1909-11-01",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Franciszka", "Jastrzembska", "", "", "", ""],
+    ["ojciec", "Dominik", "Jastrzembski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Józefa", "Jastrzembska", "Andruszkiewicz", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Paweł", "Wodziański", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Jastrzembska", "", "", "włościanka", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców ukryte w zszyciu; imię ojca (Dominik) odczytane z widocznej końcówki, niepewne. Nazwisko chrzestnego niepewne (Wodziański lub Wodzeński)."
+  },
+  {
+   "typ": "U",
+   "nr": "357",
+   "str": [146, 147],
+   "margines": "Медынскихъ",
+   "kolumny": ["180", "", "15 Окт.", "1 Нояб."],
+   "tekst": ["… Девятого … | Ноября первого … | Брониславъ … Іоси[?] | фомъ Садовскимъ Настоят. …", "… Ярмолинецкой волости Ста- | [...]слава и Емиліи изъ Тхоржевскихъ | [...]дынскихъ, … сынъ, | …ійся … | Октября пятнадцатого | … Олексинцѣ Подлѣсномъ, | …", "… Николай На- | даховскій[?] съ Розаліею | Войтѣха Тржцин- | скаго супругою."],
+   "data": "1909-10-15",
+   "data_aktu": "1909-11-01",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Bronisław", "Medyński", "", "", "", ""],
+    ["ojciec", "Stanisław", "Medyński", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Emilia", "Medyńska", "Tchorzewska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Mikołaj", "Nadachowski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Trzcińska", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców ukryte w zszyciu. Nazwisko chrzestnego niepewne (Nadachowski lub Nadalchowski)."
+  },
+  {
+   "typ": "U",
+   "nr": "358",
+   "str": [146, 147],
+   "margines": "Рокошовъ[?]",
+   "kolumny": ["181", "", "29 Окт.", "1 Нояб."],
+   "tekst": ["… Девятого … | Ноября первого … | Иванъ … Іоси[?] | фомъ Садовскимъ Настоят. …", "… Городокской волости Кар- | [...]а и Елисаветы изъ Врублевъ Ро- | [...]ошовъ[?], … сынъ, | …ійся … | Октября двадцать девятого | …", "… Людвикъ Бод- | наръ съ Маріян- | ною Григорія Здан- | наго[?] супругою."],
+   "data": "1909-10-29",
+   "data_aktu": "1909-11-01",
+   "miejsce": "",
+   "osoby": [
+    ["dziecko", "Jan", "Rokosz", "", "", "", ""],
+    ["ojciec", "Karol", "Rokosz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Elżbieta", "Rokosz", "Wróbel", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Ludwik", "Bodnar", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Zdanna", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Miejsce urodzenia nie wpisane (puste miejsce po „въ с.”); rodzice z gminy Gródek. Nazwisko dziecka (Rokosz) niepewne. Imię ojca częściowo ukryte w zszyciu: Karol, niepewne. Nazwisko chrzestnej (Zdanna) bardzo niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "359",
+   "str": [146, 147],
+   "margines": "Дидоровъ",
+   "kolumny": ["182", "", "3 Окт.", "1 Нояб."],
+   "tekst": ["… Девятого … | Ноября первого … | Андрей … Іоси[?] | фомъ Садовскимъ Настоят. …", "… Купинской волости Пет- | [...] и Юзефы изъ Мазуровъ Дидо- | ровъ, … сынъ, | …ійся … | Октября третьяго | … М. Купинѣ, | …", "… Иванъ Гвоз- | дукевичъ[?] съ Вик- | торіею Войтѣ- | ха Радюка[?] суп- | ругою."],
+   "data": "1909-10-03",
+   "data_aktu": "1909-11-01",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Andrzej", "Didor", "", "", "", ""],
+    ["ojciec", "Piotr", "Didor", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Józefa", "Didor", "Mazur", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Jan", "Gwozdukiewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Radiuk", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Końcówka imienia ojca (Piotr) ukryta w zszyciu. Nazwiska chrzestnych (Gwozdukiewicz, Radiuk) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "360",
+   "str": [146, 147],
+   "margines": "Гульковъ.",
+   "kolumny": ["", "178", "2 Нояб.", "3 Нояб."],
+   "tekst": ["… Девятого … | Ноября третьяго … | Маріанна … Іоси[?] | фомъ Садовскимъ Настоят. …", "… Городокской волости Кас- | [...]ра[?] и Юзефы изъ Шмаговъ[?] Гуль- | ковъ, … дочь, | …аяся … | Ноября второго | … М. Городкѣ, | …", "… Францъ | Киліянчукъ[?] съ Вик- | торіею Іосифа | Сучки супругою."],
+   "data": "1909-11-02",
+   "data_aktu": "1909-11-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Gulko", "", "", "", ""],
+    ["ojciec", "Kasper", "Gulko", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Gulko", "Szmag", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Kilianczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Suczka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko w dopełniaczu „Гульковъ”: możliwa forma Gulko lub Gulka. Imię ojca (Kasper) częściowo ukryte w zszyciu. Nazwisko panieńskie matki (Szmag) bardzo niepewne; nazwisko chrzestnego (Kilianczuk) niepewne. Miesiąc „Нояб.” wpisany raz pod obiema datami."
+  }
+ ],
+ "inne": ""
+}

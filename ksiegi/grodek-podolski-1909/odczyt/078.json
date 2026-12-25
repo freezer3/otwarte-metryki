@@ -1,0 +1,106 @@
+{
+ "strony": [78, 79],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "186",
+   "str": [78, 79],
+   "margines": "Иваницкихъ",
+   "kolumny": ["\"", "98", "12 Іюня", "14"],
+   "tekst": ["… девятаго …|Іюня четырнадцатаго … Маріанна … Іос[...]|фомъ Садовскимъ Настоят. …", "… Кузьминской волости|[...]анца и Адольфины изъ Янковскихъ|[...]ваницкихъ, … дочь,|… аяся …|… Іюня двѣнадцатаго|… М. Кузьминѣ, …", "… Станиславъ|Сольскій[?] съ Фран-|циской супругой|Карла Весолов|скаго", ""],
+   "data": "1909-06-12",
+   "data_aktu": "1909-06-14",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Marianna", "Iwanicka", "", "", "", ""],
+    ["ojciec", "Franciszek", "Iwanicki", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Adolfina", "Iwanicka", "Jankowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Stanisław", "Solski", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Wesołowska", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Początek imienia ojca ukryty w zszyciu, widoczne „...анца”, zapewne Franciszek. Nazwisko chrzestnego niepewne: Solski lub Selski."
+  },
+  {
+   "typ": "U",
+   "nr": "187",
+   "str": [78, 79],
+   "margines": "Личмировскихъ[?]",
+   "kolumny": ["89", "\"", "7 Іюня", "14"],
+   "tekst": ["… девятаго …|Іюня четырнадцатаго … Іосифъ … Іос[...]|фомъ Садовскимъ Настоят. …", "… Городокской волости|[...]нтона и Павлины изъ Шевецкихъ|[...]мровскихъ[?], … сынъ,|… ійся …|… Іюня седмого|… Людвиполѣ[?], …", "… Войтехъ|Ситарчукъ[?] съ Вар|варой супругой|Феликса Шиман|скаго.", ""],
+   "data": "1909-06-07",
+   "data_aktu": "1909-06-14",
+   "miejsce": "Ludwipol [?]",
+   "osoby": [
+    ["dziecko", "Józef", "Liczmirowski [?]", "", "", "", ""],
+    ["ojciec", "Antoni", "Liczmirowski [?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Paulina", "Liczmirowska [?]", "Szewecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wojciech", "Sitarczuk [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Barbara", "Szymańska", "", "", "żona Feliksa", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie Личмировскихъ lub podobnie (Лигмировскихъ, Литмировскихъ), w kolumnie rodziców początek ukryty w zszyciu. Pierwsza litera imienia ojca niewidoczna. Nazwisko chrzestnego: Sitarczuk lub Sitaruk. Nazwa wsi niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "188",
+   "str": [78, 79],
+   "margines": "Гратовскихъ",
+   "kolumny": ["\"", "99", "16 Іюня", "16"],
+   "tekst": ["… девятаго …|Іюня шестнадцатаго … Владислава … Іос[...]|фомъ Садовскимъ Настоят. …", "… Городокской волости Фран-|[...]а и Елены изъ Шейнеровъ[?] Гратов-|скихъ, … дочь,|… аяся …|… Іюня шестнадцатаго|… М. Городкѣ, …", "… Матвѣй|Вицковскій[?] съ Аде-|ліей супругой Ка-|зимира Квят-|ковскаго.", ""],
+   "data": "1909-06-16",
+   "data_aktu": "1909-06-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysława", "Gratowska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Gratowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Helena", "Gratowska", "Szejner [?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mateusz", "Wickowski [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Adela", "Kwiatkowska", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Szejner) i nazwiska chrzestnego (Wickowski)."
+  },
+  {
+   "typ": "U",
+   "nr": "189",
+   "str": [78, 79],
+   "margines": "Загурскихъ[?]",
+   "kolumny": ["\"", "100", "14 Іюня", "20"],
+   "tekst": ["… девятаго …|Іюня двадцатаго … Деониза … Іос[...]|фомъ Садовскимъ Настоят. …", "… Городокской волости Ива-|[...]а и Антонины изъ Савицкихъ|[...]гурскихъ[?], … дочь,|… аяся …|… Іюня четырнадцатаго|… М. Городкѣ, …", "… Павелъ Ба-|ранъ съ Марга|ритою супругой|Матвѣя Лент[?].", ""],
+   "data": "1909-06-14",
+   "data_aktu": "1909-06-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Dioniza", "Zagurska [?]", "", "", "", ""],
+    ["ojciec", "Jan", "Zagurski [?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Zagurska [?]", "Sawicka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Paweł", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Lent [?]", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: Zagurski lub Zazurski; w kolumnie rodziców początek ukryty w zszyciu. Nazwisko chrzestnej niepewne, być może skrócone."
+  },
+  {
+   "typ": "U",
+   "nr": "190",
+   "str": [78, 79],
+   "margines": "Чайковъ.",
+   "kolumny": ["\"", "101", "17 Іюня", "20"],
+   "tekst": ["… девятаго …|Іюня двадцатаго … Анна … Іос[...]|фомъ Садовскимъ Настоят. …", "… Городокской волости Симо-|[...]а и Юліи изъ Антончуковъ[?] Чай-|ковъ, … дочь,|… аяся …|… Іюня семнадцатаго|… Людвиполѣ[?], …", "… Іосифъ|Федоровичъ съ|Агнессой[?] супру|гой Сильвестра|Корчака.", ""],
+   "data": "1909-06-17",
+   "data_aktu": "1909-06-20",
+   "miejsce": "Ludwipol [?]",
+   "osoby": [
+    ["dziecko", "Anna", "Czajka [?]", "", "", "", ""],
+    ["ojciec", "Szymon", "Czajka [?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Czajka [?]", "Antonczuk [?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Fedorowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka [?]", "Korczak", "", "", "żona Sylwestra", ""]
+   ],
+   "uwagi": "Nazwisko rodziny zapisane tylko w dopełniaczu liczby mnogiej (Чайковъ); mianownik może brzmieć Czajka lub Czajko. Nazwisko panieńskie matki niepewne: Antonczuk lub Antoniuk. Imię chrzestnej i nazwa wsi niepewne."
+  }
+ ],
+ "inne": ""
+}

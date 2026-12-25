@@ -1,0 +1,184 @@
+{
+ "strony": [251, 252],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "171",
+   "str": [251],
+   "margines": "Суліовская[?]",
+   "kolumny": ["16", "24"],
+   "tekst": ["… девятого … | Августа … шестнад|цатого … | … М. Городкѣ | … ась Анна изъ Жи-|ловскихъ[?] Суліовская[?] | … чахотки, была | пріобщена Св. Таинъ.", "Крестьянка Горо-|докской волости, | жила двадцать | четыре года, ос-|тавила мужа | Антона, дѣтей | Альфреда, доч.[?] | Леонтину и Яд-|вигу.", "… ея … | Іосифъ Садовскій | … Настоятель | сего года Августа | семнадцатого … | …"],
+   "data": "1909-08-16",
+   "data_aktu": "1909-08-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Anna", "Suliowska", "Żyłowska", "24 lata", "włościanka", "Gródek"],
+    ["mąż", "Antoni", "Suliowski", "", "", "", ""],
+    ["syn", "Alfred", "Suliowski", "", "", "", ""],
+    ["córka", "Leontyna", "Suliowska", "", "", "", ""],
+    ["córka", "Jadwiga", "Suliowska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zmarłej niepewne (Суліовская, może Суліовская/Сцліовская/Зуліовская); nazwisko panieńskie niepewne (Жиловскихъ, może Жиговскихъ). Przyczyna śmierci: suchoty."
+  },
+  {
+   "typ": "Z",
+   "nr": "172",
+   "str": [251],
+   "margines": "Милецкая",
+   "kolumny": ["18", "42"],
+   "tekst": ["… девятого … | Августа … восемнад-|цатого … | … Д. Людвиполѣ[?] | … ась Антонина изъ | Старчуковъ[?] Милецкая | … чахотки, была | причащена Св. Таинъ.", "Крестьянка Горо-|докской волости, | жила сорокъ два | года, вдова, ос-|тавила сына | Николая, дочерей | Марію и Эми-|лію.", "… ея … | Іосифъ Садовскій | … Настоятель | сего года Августа | девятнадцатого … | …"],
+   "data": "1909-08-18",
+   "data_aktu": "1909-08-19",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["zmarły", "Antonina", "Milecka", "Starczuk", "42 lata", "wdowa, włościanka", "Ludwipol"],
+    ["syn", "Mikołaj", "Milecki", "", "", "", ""],
+    ["córka", "Maria", "Milecka", "", "", "", ""],
+    ["córka", "Emilia", "Milecka", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwa wsi (Людвиполѣ) i nazwisko panieńskie (Старчуковъ). Przyczyna śmierci: suchoty."
+  },
+  {
+   "typ": "Z",
+   "nr": "173",
+   "str": [251],
+   "margines": "Дидоровъ",
+   "kolumny": ["19", "9 мц."],
+   "tekst": ["… девятого … | Августа … девят-|надцатого … | … М. Городкѣ | … ось дитя по | имени Цицилія | … тифа.[?]", "Крестьянъ Горо-|докской волости | Викентія и Мар-|целины изъ Козеевъ[?] | Дидоровъ, закон-|ныхъ супруговъ | дочь, жила девять | мѣсяцевъ.", "… ея … | Іосифъ Садовскій | … Настоятель | сего года Августа | двадцатого … | …"],
+   "data": "1909-08-19",
+   "data_aktu": "1909-08-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Cecylia", "Didor", "", "9 miesięcy", "", "Gródek"],
+    ["ojciec", "Wincenty", "Didor", "", "", "włościanin", ""],
+    ["matka", "Marcelina", "Didor", "Koziej", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Козеевъ, może Козѣевъ/Козловъ). Przyczyna śmierci niepewna (tyfus?)."
+  },
+  {
+   "typ": "Z",
+   "nr": "174",
+   "str": [251],
+   "margines": "Долинскихъ",
+   "kolumny": ["21", "1"],
+   "tekst": ["… девятого … | Августа … двадцать | первого … | … М. Городкѣ | … ось дитя по | имени Михалина | … холеры.", "Крестьянъ Горо-|докской волости | Ивана и Анны | изъ Сѣдлецкихъ[?] До-|линскихъ, закон-|ныхъ супруговъ | дочь, жила одинъ | годъ.", "… ея … | Іосифъ Садовскій | … Настоятель | сего года Августа | двадцать втор. … | …"],
+   "data": "1909-08-21",
+   "data_aktu": "1909-08-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Michalina", "Dolińska", "", "1 rok", "", "Gródek"],
+    ["ojciec", "Jan", "Doliński", "", "", "włościanin", ""],
+    ["matka", "Anna", "Dolińska", "Siedlecka", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Сѣдлецкихъ, może Седлицкихъ). Przyczyna śmierci: cholera."
+  },
+  {
+   "typ": "Z",
+   "nr": "175",
+   "str": [251],
+   "margines": "Гольянскихъ[?]",
+   "kolumny": ["23", "10 мц."],
+   "tekst": ["… девятого … | Августа … двадцать | третьяго … | … М. Городкѣ | … ось дитя по | имени Владиславъ | … холерины.", "Крестьянъ Смот-|ричской волости | Станислава и | Саломеи изъ Ко-|бовскихъ[?] Гольян-|скихъ[?], законныхъ | супруговъ сынъ, | жившій отъ | роду десять мѣ-|сяцевъ.", "… его … | Іосифъ Садовскій | … Настоятель | сего года Августа | двадцать четвер. … | …"],
+   "data": "1909-08-23",
+   "data_aktu": "1909-08-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Władysław", "Goljański", "", "10 miesięcy", "", "Gródek"],
+    ["ojciec", "Stanisław", "Goljański", "", "", "włościanin", "gmina Smotrycz"],
+    ["matka", "Salomea", "Goljańska", "Kobowska", "", "włościanka", "gmina Smotrycz"]
+   ],
+   "uwagi": "Nazwisko niepewne (Гольянскихъ, może Гольшанскихъ/Галынскихъ/Гольинскихъ); nazwisko panieńskie matki niepewne (Кобовскихъ). Ostatni wiersz drugiej kolumny częściowo ucięty u dołu strony. Przyczyna śmierci: cholerina."
+  },
+  {
+   "typ": "Z",
+   "nr": "176",
+   "str": [252],
+   "margines": "Пацановъ",
+   "kolumny": ["24", "1"],
+   "tekst": ["… девятого … | Августа … двадцать | четвертого … | … М. Городкѣ | … ось дитя по | имени Петръ | … неизвѣстной болѣзни.", "Крестьянъ Горо-|докской волости | Ивана и Агнессы | изъ Коковскихъ[?] | Пацановъ, закон-|ныхъ супруговъ | сынъ, жилъ одинъ | годъ.", "… его … | Іосифъ Садовскій | … Настоятель | сего года Августа | двадцать четвер. … | …"],
+   "data": "1909-08-24",
+   "data_aktu": "1909-08-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Piotr", "Pacan", "", "1 rok", "", "Gródek"],
+    ["ojciec", "Jan", "Pacan", "", "", "włościanin", ""],
+    ["matka", "Agnieszka", "Pacan", "Kokowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Коковскихъ). Data pogrzebu w księdze ta sama co data śmierci. Przyczyna śmierci: nieznana choroba."
+  },
+  {
+   "typ": "Z",
+   "nr": "177",
+   "str": [252],
+   "margines": "Пстюковъ[?]",
+   "kolumny": ["25", "5 н."],
+   "tekst": ["… девятого … | Августа … двадцать | пятого … | … с. Чарныводахъ | … ось дитя по | имени Аделія | … конвульсій.", "Крестьянъ Горо-|докской волости | Луки и Розаліи изъ | Чирбовъ[?] Пстюковъ[?], | законныхъ супруговъ | дочь, жила пять | недѣль.", "… ея … | Іосифъ Садовскій | … Настоятель | сего года Августа | двадцать шестого … | …"],
+   "data": "1909-08-25",
+   "data_aktu": "1909-08-26",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["zmarły", "Adela", "Pstiuk", "", "5 tygodni", "", "Czarnowody"],
+    ["ojciec", "Łukasz", "Pstiuk", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Pstiuk", "Czyrba", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne (Пстюковъ, może Плюсковъ/Пшонковъ/Писюковъ); nazwisko panieńskie matki niepewne (Чирбовъ). Przyczyna śmierci: konwulsje."
+  },
+  {
+   "typ": "Z",
+   "nr": "178",
+   "str": [252],
+   "margines": "Горбатюковъ[?]",
+   "kolumny": ["28", "1 и 5 мц."],
+   "tekst": ["… девятого … | Августа … двадцать | восьмого … | … М. Городкѣ | … ось дитя по | имени Францискъ[?] | … холеры.", "Крестьянъ Горо-|докской волости | Станислава и | Магдалины изъ | Крогаковъ[?] Горба-|нюковъ[?], закон-|ныхъ супруговъ | сынъ, жилъ одинъ | годъ и пять мѣ-|сяцевъ.", "… его … | Іосифъ Садовскій | … Насто[...] | сего года Авгу[...] | двадцать девят[...] … | …"],
+   "data": "1909-08-28",
+   "data_aktu": "1909-08-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Franciszek", "Horbatiuk", "", "1 rok 5 miesięcy", "", "Gródek"],
+    ["ojciec", "Stanisław", "Horbatiuk", "", "", "włościanin", ""],
+    ["matka", "Magdalena", "Horbatiuk", "Krohak", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie raczej Горбатюковъ, w tekście raczej Горбанюковъ (Horbaniuk). Nazwisko panieńskie matki niepewne (Крогаковъ, może Кросаковъ). Prawa kolumna częściowo zasłonięta klipsem. Przyczyna śmierci: cholera."
+  },
+  {
+   "typ": "Z",
+   "nr": "179",
+   "str": [252],
+   "margines": "Ленгова[?]",
+   "kolumny": ["28", "31"],
+   "tekst": ["… девятого … | Августа … двадцать | восьмого … | … М. Городкѣ | … ась Павлина изъ | Новосельскихъ[?] Ленгова[?] | … родовъ.", "Крестьянъ Горо-|докской волости, | жила тридцать | одинъ годъ, оста-|вила мужа Ти-|мофея и сына | Ивана.", "… ея … | Іосифъ Садовскій | … Настоятель | сего года Августа | двадцать девят. … | …"],
+   "data": "1909-08-28",
+   "data_aktu": "1909-08-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Paulina", "Lengowa", "Nowosielska", "31 lat", "włościanka", "Gródek"],
+    ["mąż", "Tymoteusz", "", "", "", "", ""],
+    ["syn", "Jan", "", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko niepewne (Ленгова, może Лонгова/Лешова); forma żeńska, nazwisko męża zapewne Leng lub Lengow, w tekście niepodane. Nazwisko panieńskie niepewne (Новосельскихъ). Przyczyna śmierci: poród."
+  },
+  {
+   "typ": "Z",
+   "nr": "180",
+   "str": [252],
+   "margines": "Сваликовъ[?]",
+   "kolumny": ["29", "8 мц."],
+   "tekst": ["… девятого … | Августа … двадцать | девятого … | … М. Городкѣ | … ось дитя по | имени Маріанна | … холеры.", "Крестьянъ[?] Горо-|докской волости | Ивана и Агнессы | изъ Мазуровичевъ[?] | Сваликовъ[?], закон-|ныхъ супруговъ | дочь, жившая | отъ роду восемь | мѣсяцевъ.", "… ея … | Іосифъ Садовскій | … Настоятель | сего года Августа | тридцатого … | …"],
+   "data": "1909-08-29",
+   "data_aktu": "1909-08-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Marianna", "Swalik", "", "8 miesięcy", "", "Gródek"],
+    ["ojciec", "Jan", "Swalik", "", "", "włościanin", ""],
+    ["matka", "Agnieszka", "Swalik", "Mazurowicz", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne (Сваликовъ, może Сваковъ/Оваяковъ); nazwisko panieńskie matki niepewne (Мазуровичевъ). W słowie Крестьянъ poprawka w rękopisie. Przyczyna śmierci: cholera."
+  }
+ ],
+ "inne": ""
+}

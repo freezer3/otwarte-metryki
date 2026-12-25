@@ -1,0 +1,106 @@
+{
+ "strony": [4, 5],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "1",
+   "str": [4, 5],
+   "margines": "Сваиковъ[?]",
+   "kolumny": ["„", "1", "22 Дек. 1908.", "1 Янв. 1909."],
+   "tekst": ["Тысяча девятьсотъ девятого го[...]|Января первого дня въ Городокском[...]|ско-Католическомъ приходскомъ Кос[...]|окрещенъ младенецъ по имени Ю[...]|Ксендзомъ Іосифомъ Садовскимъ Наст[...]|телемъ того Костела, съ совершен[...]|всѣхъ обрядовъ Таинства.", "… Городокской волости Ва-|[...]лія[?] и Юліи изъ Ковальскихъ|Сваиковъ[?], … дочь,|… ~~…~~ тысяча девятьсотъ восьмого|… сьшая[?] … Декабря двадцать второго|… М. Сатановѣ,|…", "… Иванъ Мар-|чевскій съ Маріей|Антона Молодов-|ского супругою."],
+   "data": "1908-12-22",
+   "data_aktu": "1909-01-01",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "", "Swaik", "", "", "", ""],
+    ["ojciec", "Bazyli", "Swaik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Swaik", "Kowalska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Marczewski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Mołodowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne (Сваиковъ? Сваковъ? Сеньковъ?). Imię dziecka (córka) ukryte w zgięciu księgi, widoczne tylko początkowe „Ю” (Julia? Józefa?). Imię ojca częściowo ukryte w zgięciu, odczyt Bazyli niepewny. Nazwisko chrzestnej niepewne (Молодовского / Молодавского). W druku skreślono „того-жъ упомянутаго выше” i nadpisano rok 1908."
+  },
+  {
+   "typ": "U",
+   "nr": "2",
+   "str": [4, 5],
+   "margines": "Свитановъ",
+   "kolumny": ["„", "2", "1 Январь", "1 Январь"],
+   "tekst": ["Тысяча девятьсотъ девятого [...]|Января первого дня въ Городокск[...]|Римско-Католическомъ приходскомъ [...]|телѣ окрещено дитя по имени [...]|роника, Ксендзомъ Іосифомъ Садов[...]|Настоятелемъ оного Костела, съ со[...]|шеніемъ всѣхъ обрядовъ Таинства", "… Городокской волости|[...]ранциска и Юзефы изъ Кинчиковъ[?]|[...]итановъ, … дочь,|…сьшая[?] … Января первого|… М. Городкѣ,|…", "… Францискъ|Курекъ съ Франциш-|кою Марцелія[?]|Свитаны супругою."],
+   "data": "1909-01-01",
+   "data_aktu": "1909-01-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Weronika", "Świtan", "", "", "", ""],
+    ["ojciec", "Franciszek", "Świtan", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Świtan", "Kinczyk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Kurek", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Świtana", "", "", "żona Marcelego", ""]
+   ],
+   "uwagi": "Początek imienia dziecka ukryty w zgięciu księgi, widoczne „-роника”; odczytano Weronika. Nazwisko panieńskie matki niepewne (Кинчиковъ / Капчиковъ). Nazwisko rodziny: na marginesie i u rodziców „Свитановъ”, u chrzestnej „Свитаны” (forma podstawowa Świtan lub Świtana). Imię męża chrzestnej niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "3",
+   "str": [4, 5],
+   "margines": "Жлобицкихъ[?]",
+   "kolumny": ["1", "„", "2 Январь", "2 Январь"],
+   "tekst": ["Тысяча девятьсотъ девятого год[...]|Января второго дня въ Городокско[...]|Римско-Католическомъ приходско[...]|Костелѣ окрещенъ младенецъ по [...]|ни Антоній, Ксендзомъ Іосифо[...]|довскимъ Настоятелемъ оного Костел[...]|вершеніемъ всѣхъ обрядовъ Таинств[...]", "… Городокской волости Фран-|[...]иска и Петрониллы изъ Загурскихъ|[...]бицкихъ, … сынъ,|…ійся … Января второго|… М. Городкѣ,|…", "… Антоній|Загурскій съ Ма-|ріянною супругою|Викентія Дудара."],
+   "data": "1909-01-02",
+   "data_aktu": "1909-01-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Żłobicki", "", "", "", ""],
+    ["ojciec", "Franciszek", "Żłobicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Petronela", "Żłobicka", "Zagórska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Zagórski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Dudar", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Bliźnięta: ci sami rodzice i ta sama data urodzenia co we wpisie nr 4 (Anna). Początek nazwiska niepewny (Жлобицкихъ / Млобицкихъ); w kolumnie rodziców początek ukryty w zgięciu księgi."
+  },
+  {
+   "typ": "U",
+   "nr": "4",
+   "str": [4, 5],
+   "margines": "Жлобицкихъ[?]",
+   "kolumny": ["„", "3", "2 Январь", "2 Январь"],
+   "tekst": ["Тысяча девятьсотъ девятого год[...]|варя второго дня въ Городокскомъ [...]|Католическомъ приходскомъ Косте[...]|рещено дитя по имени Анна, [...]|дзомъ Іосифомъ Садовскимъ Настоя[...]|лемъ того Костела съ совершеніе[...]|всѣхъ обрядовъ Таинства", "… Городокской волости Фран-|[...]иска и Петрониллы изъ Загурскихъ|[...]обицкихъ, … дочь,|…сьшая[?] … Января второго|… М. Городкѣ,|…", "… Каспаръ Ко-|зій[?] съ Францишкою|женою Павла Бу-|дуся[?]."],
+   "data": "1909-01-02",
+   "data_aktu": "1909-01-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Anna", "Żłobicka", "", "", "", ""],
+    ["ojciec", "Franciszek", "Żłobicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Petronela", "Żłobicka", "Zagórska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Kasper", "Kozij", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Buduś", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Bliźnięta: ci sami rodzice i ta sama data urodzenia co we wpisie nr 3 (Antoni). Początek nazwiska niepewny (Жлобицкихъ / Млобицкихъ). Nazwiska chrzestnych niepewne (Козій? Корѣй?; Будуся? Будзя?)."
+  },
+  {
+   "typ": "U",
+   "nr": "5",
+   "str": [4, 5],
+   "margines": "Тентерововъ[?]",
+   "kolumny": ["2", "„", "4 Январь", "6 Январь"],
+   "tekst": ["Тысяча девятьсотъ девятого год[...]|варя шестого дня въ Городокско[...]|Римско-Католическомъ приходско[...]|Костелѣ окрещенъ младенецъ [...]|имени Болеславъ, Ксендзомъ Іо[...]|фомъ Садовскимъ Настоятелем[...]|того Костела съ совершеніемъ вс[...]|обрядовъ Таинства", "… Городокской волости Юлія-|[...]а и Розаліи изъ Войтовичей Тенто-|[...]обовъ[?], … сынъ,|…ійся … Января четвертого|… М. Городкѣ,|…", "… Петръ Гор-|чица съ Анаста-|зіей супругой Ан-|тона Ницевича[?]."],
+   "data": "1909-01-04",
+   "data_aktu": "1909-01-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Tentorob", "", "", "", ""],
+    ["ojciec", "Julian", "Tentorob", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Tentorob", "Wojtowicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Gorczyca", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Nicewicz", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: na marginesie „Тентерововъ” lub „Тенторобовъ”, w kolumnie rodziców „Тенто-[...]обовъ”, część ukryta w zgięciu księgi. Nazwisko chrzestnej niepewne (Ницевича / Нецевича)."
+  }
+ ],
+ "inne": ""
+}

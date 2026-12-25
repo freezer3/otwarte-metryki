@@ -1,0 +1,99 @@
+{
+ "strony": [179, 180],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "9",
+   "str": [179],
+   "margines": "Сивцовъ",
+   "kolumny": ["25"],
+   "tekst": ["…ьсотъ|девятого … Ян-|варя двадцать пя-|таго|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|оного Костела|… 1го|… 4го …|11 Января …|… 1909 года …", "Крестьянъ: Ивана|Сивца холостого|двадцати восьми|лѣтъ и Антони-|ны Шишкаровой[?]|дѣвицы двадцати|лѣтъ, обоихъ изъ|М. Городка, Го-|родокского Косте-|ла|…", "Мартина и Ма-|ріянны изъ Шу-|бинскихъ[?] Сив-|цовъ|… Лаврен-|тія и Екатери-|ны изъ Смертейна[?]|Шишкаровъ[?]|… Иванъ|Горчицъ[?], Іоси-|фъ Сивецъ,|…"],
+   "data": "1909-01-25",
+   "data_aktu": "1909-01-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Siwiec", "", "28 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Antonina", "Szyszkar", "", "20 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Marcin", "Siwiec", "", "", "", ""],
+    ["matka pana młodego", "Marianna", "Siwiec", "Szubińska", "", "", ""],
+    ["ojciec panny młodej", "Wawrzyniec", "Szyszkar", "", "", "", ""],
+    ["matka panny młodej", "Katarzyna", "Szyszkar", "Smertejna", "", "", ""],
+    ["świadek", "Jan", "Horczyc", "", "", "", ""],
+    ["świadek", "Józef", "Siwiec", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: panny młodej (Шишкаровой, możliwe też Шинкаровой, tj. Szynkar), matki pana młodego (Шубинскихъ), matki panny młodej (Смертейна, koniec słowa przy zszyciu) i świadka (Горчицъ)."
+  },
+  {
+   "typ": "M",
+   "nr": "10",
+   "str": [179],
+   "margines": "Огородниковъ.",
+   "kolumny": ["25"],
+   "tekst": ["…ьсотъ|девятого … Янва-|ря двадцать пятого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|оного Костела|… 11го|… 18го …|25 Января …|… 1909 года …", "Крестьянъ: Ивана|Огородника, холос-|того двадцати|лѣтъ и Аделіи|Мазуровой дѣ-|вицы семнад-|цати лѣтъ, обо-|ихъ изъ с. Завади-|нецъ Городокского|Костела|…", "Матвѣя и Ека-|терины изъ Си-|тарчуковъ Ого-|родниковъ|… Казими-|ра и Франциски|изъ Оржеховскихъ[?]|Мазуровъ|… Михаи-|лъ Ситарчукъ[?]|Николай[?] Га-|лакъ[?],|…"],
+   "data": "1909-01-25",
+   "data_aktu": "1909-01-25",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["pan młody", "Jan", "Ogrodnik", "", "20 lat", "włościanin, kawaler", "Zawadyńce"],
+    ["panna młoda", "Adela", "Mazur", "", "17 lat", "włościanka, panna", "Zawadyńce"],
+    ["ojciec pana młodego", "Mateusz", "Ogrodnik", "", "", "", ""],
+    ["matka pana młodego", "Katarzyna", "Ogrodnik", "Sitarczuk", "", "", ""],
+    ["ojciec panny młodej", "Kazimierz", "Mazur", "", "", "", ""],
+    ["matka panny młodej", "Franciszka", "Mazur", "Orzechowska", "", "", ""],
+    ["świadek", "Michał", "Sitarczuk", "", "", "", ""],
+    ["świadek", "Mikołaj", "Hałak", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko pana młodego w księdze: Огородникъ (Ogorodnik). Niepewny odczyt: Оржеховскихъ, nazwisko świadka Ситарчукъ (poprawiane w tekście) oraz imię i nazwisko świadka Николай Галакъ."
+  },
+  {
+   "typ": "M",
+   "nr": "11",
+   "str": [180],
+   "margines": "Кошаковъ[?]",
+   "kolumny": ["25"],
+   "tekst": ["…ьсотъ|девятого … Янва-|ря двадцать пятого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|оного Костела|… 4го|… 11го …|18 Января …|… 1909 года …", "Крестьянъ: Ивана|Кошака[?] холосто-|го двадцати пяти|лѣтъ и Францис-|ки Сивцовой дѣви-|цы девятнадца-|ти лѣтъ, обоихъ|изъ М. Городка|Городокскаго|Костела|…", "Блажея и Марі-|янны изъ Копы-|цяковъ[?] Кошач-[?]|ковъ|… Антона|и Маріянны|изъ Ленговъ[?] Сивцовъ[?]|… Рохъ|Овсякъ[?], Ива-|нъ Долин-[?]|скомъ[?]|…"],
+   "data": "1909-01-25",
+   "data_aktu": "1909-01-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Koszak", "", "25 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Franciszka", "Siwiec", "", "19 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Błażej", "Koszak", "", "", "", ""],
+    ["matka pana młodego", "Marianna", "Koszak", "Kopyciak", "", "", ""],
+    ["ojciec panny młodej", "Antoni", "Siwiec", "", "", "", ""],
+    ["matka panny młodej", "Marianna", "Siwiec", "Leng", "", "", ""],
+    ["świadek", "Roch", "Owsiak", "", "", "", ""],
+    ["świadek", "Jan", "Doliński", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko pana młodego bardzo niepewne: Кошакъ, możliwe też Кошачокъ, Комачокъ lub Команько; zapis na marginesie i w kolumnie rodziców nie daje pewności. Niepewne także nazwiska matek (Копыцяковъ, Ленговъ) i świadków (Овсякъ, Долинскомъ). Nazwisko rodziców panny młodej zapisane niewyraźnie, odczytane według nazwiska panny młodej."
+  },
+  {
+   "typ": "M",
+   "nr": "12",
+   "str": [180],
+   "margines": "Колюдовъ[?]",
+   "kolumny": ["25"],
+   "tekst": ["…ьсотъ|девятого … Янва-|ря двадцать пятого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|оного Костела|… 11го|… 18го …|25го Января …|… 1909 года …", "Крестьянъ: Павла|Колюды[?] вдовца|двадцати пяти|лѣтъ и Маріян-|ны Чайковской|дѣвицы двадцати|лѣтъ, обоихъ изъ|Бедриковецъ Го-|родокскаго Костела|…", "Ивана и Анны|изъ Березовъ[?] Ко-|людовъ[?]|… Людвика|и Агнешки[?] изъ Пер-|цовъ[?] Чайковскихъ|… Павлъ|Кульпъ[?],|Матвѣй|Колюда[?]|…"],
+   "data": "1909-01-25",
+   "data_aktu": "1909-01-25",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["pan młody", "Paweł", "Koluda", "", "25 lat", "włościanin, wdowiec", "Bedrykowce"],
+    ["panna młoda", "Marianna", "Czajkowska", "", "20 lat", "włościanka, panna", "Bedrykowce"],
+    ["ojciec pana młodego", "Jan", "Koluda", "", "", "", ""],
+    ["matka pana młodego", "Anna", "Koluda", "Bereza", "", "", ""],
+    ["ojciec panny młodej", "Ludwik", "Czajkowski", "", "", "", ""],
+    ["matka panny młodej", "Agnieszka", "Czajkowska", "Perec", "", "", ""],
+    ["świadek", "Paweł", "Kulp", "", "", "", ""],
+    ["świadek", "Mateusz", "Koluda", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko pana młodego niepewne: Колюда, możliwe też Колода (Kołoda). Niepewne także nazwiska matek (Березовъ, Перцовъ), imię matki panny młodej (Агнешки) i nazwisko świadka Кульпъ."
+  }
+ ],
+ "inne": ""
+}

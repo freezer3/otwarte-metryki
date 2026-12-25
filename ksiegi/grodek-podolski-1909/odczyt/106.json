@@ -1,0 +1,106 @@
+{
+ "strony": [106, 107],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "256",
+   "str": [106, 107],
+   "margines": "Банасовъ",
+   "kolumny": ["122", "", "19 Августа", "20 Августа"],
+   "tekst": ["… девятого …|Августа двадцатого …|…|…|… Мартинъ … Іоси-|фомъ Садовскимъ Настоят. …|…", "… Городокской волости Фран-|[ц]а и Юліи[?] изъ Квасніовскихъ Бана-|[со]въ, … сынъ,|…ійся …|… Августа девятнадцатого|… Кременной,|…", "…|… Викентій|Квасніовскій съ Ан-|ной женою Ѳомы|Шкаврона."],
+   "data": "1909-08-19",
+   "data_aktu": "1909-08-20",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Marcin", "Banas", "", "", "", ""],
+    ["ojciec", "Franciszek", "Banas", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Banas", "Kwaśniowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Kwaśniowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Szkawron", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Początki wierszy na str. 107 ukryte w zszyciu. Imię matki (Юліи) odczytane niepewnie. Nazwisko Квасніовскій – możliwy też odczyt Квастіовскій."
+  },
+  {
+   "typ": "U",
+   "nr": "257",
+   "str": [106, 107],
+   "margines": "Перцовъ",
+   "kolumny": ["", "135", "12 Августа", "20 Августа"],
+   "tekst": ["… девятого …|Августа двадцатого …|…|…|… Бронислава … Іоси-|фомъ Садовскимъ Настоят. …|…", "… Куминской[?] волости Іосифа|[и] Антонины изъ Загурскихъ|Перцовъ, … дочь,|…аяся …|… Августа двѣнадцатого|… Бедриховцахъ,|…", "…|… Иванъ За-|гурскій съ Розаліей|женою Варфоло-|мея Березы."],
+   "data": "1909-08-12",
+   "data_aktu": "1909-08-20",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Bronisława", "Perc", "", "", "", ""],
+    ["ojciec", "Józef", "Perc", "", "", "włościanin", "gmina Kumińska[?]"],
+    ["matka", "Antonina", "Perc", "Zagurska", "", "włościanka", "gmina Kumińska[?]"],
+    ["chrzestny", "Jan", "Zagurski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Bereza", "", "", "żona Bartłomieja", ""]
+   ],
+   "uwagi": "Nazwa gminy rodziców odczytana niepewnie. Nazwisko Перцовъ w dopełniaczu liczby mnogiej; forma podstawowa Perc lub Perec."
+  },
+  {
+   "typ": "U",
+   "nr": "258",
+   "str": [106, 107],
+   "margines": "Котлинскихъ[?]",
+   "kolumny": ["123", "", "19 Августа", "23 Августа"],
+   "tekst": ["… девятого …|Августа двадцать третьяго …|…|…|… Болеславъ … Іоси-|фомъ Садовскимъ Настоят. …|…", "… Куявской[?] волости Іосифа|[и] Маріанны изъ Крочаковъ[?] Кот-|линскихъ[?], … сынъ,|…ійся …|… Августа девятнадцатого,|… М. Городкѣ,|…", "…|… Антонъ|Загурскій съ Ма-|ріею Александра|Цебеля[?] женою."],
+   "data": "1909-08-19",
+   "data_aktu": "1909-08-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Kotliński", "", "", "", ""],
+    ["ojciec", "Józef", "Kotliński", "", "", "włościanin", "gmina Kujawska[?]"],
+    ["matka", "Marianna", "Kotlińska", "Kroczak", "", "włościanka", "gmina Kujawska[?]"],
+    ["chrzestny", "Antoni", "Zagurski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Cebel", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: Котлинскихъ (środek słowa niewyraźny, możliwe też Котминскихъ lub Коттинскихъ), Крочаковъ (nazwisko panieńskie matki) i Цебеля (chrzestna; forma podstawowa Cebel lub Cebela). Nazwa gminy niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "259",
+   "str": [106, 107],
+   "margines": "Доброгорскихъ",
+   "kolumny": ["", "136", "17 Августа", "23 Августа"],
+   "tekst": ["… девятого …|Августа двадцать третьяго …|…|…|… Анна … Іоси-|фомъ Садовскимъ Настоят. …|…", "… Городокской волости|Ивана и Петронеллы[?] изъ Киліанчуковъ[?]|[Добр]огорскихъ, … дочь,|…аяся …|… Августа семнадцатого|… Людвиномъ[?],|…", "…|… Іосифъ Ша-|турскій[?] съ Доми-|целіей Войтѣха|Гаевкаго[?]."],
+   "data": "1909-08-17",
+   "data_aktu": "1909-08-23",
+   "miejsce": "Ludwinów[?]",
+   "osoby": [
+    ["dziecko", "Anna", "Dobrogorska", "", "", "", ""],
+    ["ojciec", "Jan", "Dobrogorski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Petronela", "Dobrogorska", "Kilianczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Szaturski", "", "", "włościanin", ""],
+    ["chrzestna", "Domicela", "Gajewka[?]", "", "", "żona Wojciecha[?]", ""]
+   ],
+   "uwagi": "Początek nazwiska na str. 107 ukryty w zszyciu, uzupełniony według marginesu. Niepewny odczyt nazwisk: Киліанчуковъ (matka), Шатурскій (chrzestny), Гаевкаго (chrzestna; być może Гаевскаго, Gajewska). Przy chrzestnej brak słowa „женою”, pokrewieństwo z Wojciechem domyślne. Nazwa miejscowości niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "260",
+   "str": [106, 107],
+   "margines": "Маціяшковъ.",
+   "kolumny": ["124", "", "22 Августа", "23 Августа"],
+   "tekst": ["… девятого …|Августа двадцать третьяго …|…|…|… Людвикъ … Іоси-|фомъ Садовскимъ Настоят. …|…", "… Городокской волости Ива-|на и Маріанны изъ Леонтіовскихъ[?]|[М]аціяшковъ, … сынъ,|…ійся …|… Августа двадцать второго|… М. Городкѣ,|…", "…|… Антонъ Га-|лецкій[?] съ женою|Марцелія Барана."],
+   "data": "1909-08-22",
+   "data_aktu": "1909-08-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Ludwik", "Maciaszek", "", "", "", ""],
+    ["ojciec", "Jan", "Maciaszek", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Maciaszek", "Leontiowska[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Galecki[?]", "", "", "włościanin", ""],
+    ["chrzestna", "", "Baran", "", "", "żona Marcelego", ""]
+   ],
+   "uwagi": "Imienia chrzestnej nie podano, tylko „żona Marcelego Barana”. Niepewny odczyt nazwisk: Леонтіовскихъ (panieńskie matki) i Галецкій (chrzestny). Nazwisko Маціяшковъ w dopełniaczu liczby mnogiej; forma podstawowa Maciaszek lub Maciaszko."
+  }
+ ],
+ "inne": ""
+}

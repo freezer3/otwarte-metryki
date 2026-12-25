@@ -1,0 +1,181 @@
+{
+ "strony": [245, 246],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "141",
+   "str": [245],
+   "margines": "Зайцевъ",
+   "kolumny": ["20", "9"],
+   "tekst": ["… девятого … | Іюня … двадца | того … | … М. Купинѣ | … ось дитя по | имени Францъ | … воспаленія моз- | га.", "Крестьянъ Купи- | нской волости | Юліяна и Ма- | ріянны изъ Куш- | нировъ[?] Зайцевъ, | законныхъ супру- | говъ сынъ, жив- | шій отъ роду | девять лѣтъ.", "… его … | Іосифъ Садовскій | … Настоят. | сего года Іюня | двадцать перв. …"],
+   "data": "1909-06-20",
+   "data_aktu": "1909-06-21",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Franciszek", "Zajec", "", "9 lat", "włościanin", "Kupin"],
+    ["ojciec", "Julian", "Zajec", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Zajec", "Kusznir", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko tylko w dopełniaczu l. mn. (Зайцевъ), mianownik Zajec odtworzony, możliwe też Zajcew. Nazwisko panieńskie matki (Кушнировъ) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "142",
+   "str": [245],
+   "margines": "Зайцевъ",
+   "kolumny": ["20", "2"],
+   "tekst": ["… девятого … | Іюня … двадца | того … | … Папирни | … ось дитя по | имени Маріянна | … неизвѣстной бо- | лѣзни.", "Крестьянъ Ку- | пинской волости | Феликса и Марга- | риты[?] изъ Под- | высоцкихъ Зайцевъ | законныхъ супру- | говъ дочь, жив- | шая отъ роду | два года.", "… ея … | Іосифъ Садовскій | … Настоят. | сего года Іюня | двадцать перв. …"],
+   "data": "1909-06-20",
+   "data_aktu": "1909-06-21",
+   "miejsce": "Papiernia",
+   "osoby": [
+    ["zmarły", "Marianna", "Zajec", "", "2 lata", "włościanka", "Papiernia"],
+    ["ojciec", "Feliks", "Zajec", "", "", "włościanin", ""],
+    ["matka", "Małgorzata", "Zajec", "Podwysocka", "", "włościanka", ""]
+   ],
+   "uwagi": "Imię matki (Маргариты) odczytane niepewnie. Nazwisko tylko w dopełniaczu l. mn. (Зайцевъ), mianownik Zajec odtworzony, możliwe też Zajcew."
+  },
+  {
+   "typ": "Z",
+   "nr": "143",
+   "str": [245],
+   "margines": "Слободзяновъ",
+   "kolumny": ["24", "8 Мц."],
+   "tekst": ["… девятого … | Іюня … двадцать | четвертого … | … М. Городкѣ | … ось дитя по | имени Владиславъ | … тифа.", "Крестьянъ Горо- | докской волости | Ѳомы и Розаліи | изъ Загурскихъ | Слободзяновъ, за- | конныхъ супруговъ | сынъ, жившій | отъ роду восемь | мѣсяцевъ.", "… его … | Іосифъ Садовскій | … Настоят. | сего года Іюня двад- | цать пятого …"],
+   "data": "1909-06-24",
+   "data_aktu": "1909-06-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Władysław", "Słobodzian", "", "8 miesięcy", "włościanin", "Gródek"],
+    ["ojciec", "Tomasz", "Słobodzian", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Słobodzian", "Zagórska", "", "włościanka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "Z",
+   "nr": "144",
+   "str": [245],
+   "margines": "Гаевскихъ",
+   "kolumny": ["27", "15"],
+   "tekst": ["… девятого … | Іюня … пят- | надцатого … | … Д. Людвиполь | … ось дитя по | имени Домицилла | … чахотки.", "Крестьянъ Горо- | докской волости | Михаила и Су- | занны изъ Смуль- | скихъ[?] Гаевскихъ | законныхъ супру- | говъ дочь, жив- | шая отъ роду | пятнадцать | лѣтъ.", "… ея … | Іосифъ Садовскій | … Настоятель | сего года Іюня | двадцать восьм. …"],
+   "data": "1909-06-27",
+   "data_aktu": "1909-06-28",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["zmarły", "Domicela", "Gajewska", "", "15 lat", "włościanka", "Ludwipol"],
+    ["ojciec", "Michał", "Gajewski", "", "", "włościanin", ""],
+    ["matka", "Zuzanna", "Gajewska", "Smulska", "", "włościanka", ""]
+   ],
+   "uwagi": "Sprzeczna data zgonu: w kolumnie 27, w tekście 15 czerwca (пятнадцатого, zapewne pomyłka z wiekiem); przyjęto 27, zgodnie z pogrzebem 28 czerwca. Nazwisko panieńskie matki odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "145",
+   "str": [245],
+   "margines": "Пачосиковъ[?]",
+   "kolumny": ["6", "6 д."],
+   "tekst": ["… девятого … | Іюля[?] … шесто | го … | … М. Городкѣ | … ось дитя по | имени Петръ | … конвульсій.", "Крестьянъ Горо- | докской волости | Ивана и Розаліи | изъ Малиновскихъ | Пачосиковъ[?], за- | конныхъ супру- | говъ сынъ, жив- | шій отъ роду | шесть дней.", "… его … | Іосифъ Садовскій | … Настоятель | сего года Іюля (двад- | ц) седьмого …"],
+   "data": "1909-07-06",
+   "data_aktu": "1909-07-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Piotr", "Paczosik", "", "6 dni", "włościanin", "Gródek"],
+    ["ojciec", "Jan", "Paczosik", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Paczosik", "Malinowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko odczytane niepewnie (Пачосиковъ, możliwe Паюсиковъ). Miesiąc zgonu niewyraźny (Іюля lub Іюня); przyjęto lipiec według daty pogrzebu i kolejności wpisów. W dacie pogrzebu słowo „двадц” ujęte w nawias, zapewne jako unieważnione."
+  },
+  {
+   "typ": "Z",
+   "nr": "146",
+   "str": [246],
+   "margines": "Сохацкихъ",
+   "kolumny": ["6", "4 д."],
+   "tekst": ["… девятого … | Іюля … шесто- | го … | … Жищинцахъ | … ось дитя по | имени Анна | … конвульсій.", "Крестьянъ Ярмо- | линецкой волости | Ивана и Ядвиги | изъ Козловъ[?] Сохац- | кихъ, законныхъ | супруговъ дочь, | жившая отъ | роду четыре | дня.", "… ея … | Іосифъ Садовскій | … Настоятель | сего года Іюля | седмого …"],
+   "data": "1909-07-06",
+   "data_aktu": "1909-07-07",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Anna", "Sochacka", "", "4 dni", "włościanka", "Żyszczyńce"],
+    ["ojciec", "Jan", "Sochacki", "", "", "włościanin", ""],
+    ["matka", "Jadwiga", "Sochacka", "Kozieł", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki odczytane niepewnie (Козловъ); mianownik Kozieł odtworzony, możliwe też Kozłow."
+  },
+  {
+   "typ": "Z",
+   "nr": "147",
+   "str": [246],
+   "margines": "Рудницкихъ",
+   "kolumny": ["8", "5 мц."],
+   "tekst": ["… девятого … | Іюля … восьмо- | го … | … Бедриховцахъ | … ось дитя по | имени Цицилія | … конвульсій.", "Крестьянъ Кузь- | минской волости | Ивана и Розаліи | изъ Навроцкихъ | Рудницкихъ, за- | конныхъ супру- | говъ дочь, жив- | шая отъ роду | пять мѣсяцевъ.", "… ея … | Іосифъ Садовскій | … Настоятель | сего года Іюля | девятого …"],
+   "data": "1909-07-08",
+   "data_aktu": "1909-07-09",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["zmarły", "Cecylia", "Rudnicka", "", "5 miesięcy", "włościanka", "Bedrychowce"],
+    ["ojciec", "Jan", "Rudnicki", "", "", "włościanin", ""],
+    ["matka", "Rozalia", "Rudnicka", "Nawrocka", "", "włościanka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "Z",
+   "nr": "148",
+   "str": [246],
+   "margines": "Поплавскихъ",
+   "kolumny": ["8", "3 мц."],
+   "tekst": ["… девятого … | Іюля … восьмо | го … | … Кременной | … ось дитя по | имени Іоаннъ | … конвульсій.", "Крестьянъ Куяв- | ской волости | Александра и Ели- | саветы изъ Ра- | чинскихъ Поп- | лавскихъ, закон- | ныхъ супруговъ | сынъ, жившій | отъ роду три | мѣсяца.", "… его … | Іосифъ Садовскій | … Настоят. | сего года Іюля | девятого …"],
+   "data": "1909-07-08",
+   "data_aktu": "1909-07-09",
+   "miejsce": "Kremienna",
+   "osoby": [
+    ["zmarły", "Jan", "Popławski", "", "3 miesiące", "włościanin", "Kremienna"],
+    ["ojciec", "Aleksander", "Popławski", "", "", "włościanin", ""],
+    ["matka", "Elżbieta", "Popławska", "Raczyńska", "", "włościanka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "Z",
+   "nr": "149",
+   "str": [246],
+   "margines": "Зембицкихъ",
+   "kolumny": ["8", "6 н."],
+   "tekst": ["… девятого … | Іюля … вось- | мого … | … М. Городкѣ | … ось дитя по | имени Маріянъ | … падучей болѣзни", "Крестьянъ Горо | докской волости | Петра и Екате- | рины изъ Загур | скихъ Зембиц- | кихъ, законныхъ | супруговъ сынъ, | жившій отъ | роду шесть недѣль", "… его … | Іосифъ Садовскій | … Настоятель | сего года Іюля | девятого …"],
+   "data": "1909-07-08",
+   "data_aktu": "1909-07-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Marian", "Zembicki", "", "6 tygodni", "włościanin", "Gródek"],
+    ["ojciec", "Piotr", "Zembicki", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Zembicka", "Zagórska", "", "włościanka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "Z",
+   "nr": "150",
+   "str": [246],
+   "margines": "Загурскихъ",
+   "kolumny": ["8", "1"],
+   "tekst": ["… девятого … | Іюля … восьмо | го … | … М. Городкѣ | … ось дитя по | имени Іоаннъ | … дефтерита.", "Крестьянъ Горо- | докской волости | Базилія и Ма- | ріянны изъ Но- | восельскихъ За- | гурскихъ, закон | ныхъ супруговъ | сынъ, жившій | отъ роду одинъ | [...]", "… его … | Іосифъ Садовскій | … Настоятель | сего года Іюля | девятого …"],
+   "data": "1909-07-08",
+   "data_aktu": "1909-07-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Jan", "Zagórski", "", "1 rok", "włościanin", "Gródek"],
+    ["ojciec", "Bazyli", "Zagórski", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Zagórska", "Nowosielska", "", "włościanka", ""]
+   ],
+   "uwagi": "Ostatni wiersz drugiej kolumny ucięty przy dolnym brzegu strony; wiek 1 rok według kolumny liczbowej (bez oznaczenia jednostki)."
+  }
+ ],
+ "inne": ""
+}

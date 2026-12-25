@@ -1,0 +1,106 @@
+{
+ "strony": [166, 167],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "406",
+   "str": [166, 167],
+   "margines": "Аттамановъ[?]",
+   "kolumny": ["207", "\"", "18 Декаб.", "19"],
+   "tekst": ["… девятого … | Декабря девятнадцатого … | … | … | … Станиславъ … Іоси|фомъ Садовскимъ Настоят. … | …", "… Кузьминской волости Ста-|нислава и Розаліи изъ Мацюровъ[?] | Аттамановъ[?], … сынъ, | …ійся … | … Декабря восемнадцатого | … Новоселки, | …", "… | … Николай | Чорный съ Анною | Ивана Радзюка[?] | супругой."],
+   "data": "1909-12-18",
+   "data_aktu": "1909-12-19",
+   "miejsce": "Nowosiółki",
+   "osoby": [
+    ["dziecko", "Stanisław", "Attamanów", "", "", "", ""],
+    ["ojciec", "Stanisław", "Attamanów", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Attamanów", "Maciur", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Czorny", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Radziuk", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka na marginesie odczytane jako Аттамановъ, możliwe też Атамановъ; w kolumnie rodziców początek nazwiska ukryty w zgięciu karty. Nazwisko panieńskie matki (Мацюровъ) i nazwisko męża chrzestnej (Радзюка) niepewne. Karta 167 naddarta i sklejona."
+  },
+  {
+   "typ": "U",
+   "nr": "407",
+   "str": [166, 167],
+   "margines": "Радомскихъ",
+   "kolumny": ["208", "\"", "16 Дек.", "20"],
+   "tekst": ["… девятого … | Декабря двадцатого … | … | … | … Станиславъ … Іоси|фомъ Садовскимъ Настоят. … | …", "… Городокской волости Іоси-|фа и Маріанны изъ Копыцяковъ[?] | Радомскихъ, … сынъ, | …ійся … | … Декабря шестнадцатого | … М. Городки, | …", "… | … Иванъ Баранъ | съ Анною Іосифа | Малиновскаго | супругой."],
+   "data": "1909-12-16",
+   "data_aktu": "1909-12-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Radomski", "", "", "", ""],
+    ["ojciec", "Józef", "Radomski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Radomska", "Kopyciak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Malinowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Копыцяковъ lub Копыщаковъ). Karta 167 naddarta i sklejona."
+  },
+  {
+   "typ": "U",
+   "nr": "408",
+   "str": [166, 167],
+   "margines": "Рокошовъ[?]",
+   "kolumny": ["\"", "200", "10 Дек.", "20"],
+   "tekst": ["… девятого … | Декабря двадцатого … | … | … | … Домитилла[?] … Іоси|фомъ Садовскимъ Настоят. … | …", "… Городокской волости Фран-|цишка и Антонины изъ Галковъ | Рокошовъ[?], … дочь, | …аяся … | … Декабря десятого | … Людвиполь[?], | …", "… | … Іосифъ Ша-|турскій[?] съ Елиса-|ветою Николая | Галки супругою."],
+   "data": "1909-12-10",
+   "data_aktu": "1909-12-20",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Domitylla", "Rokosz", "", "", "", ""],
+    ["ojciec", "Franciszek", "Rokosz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Rokosz", "Galka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Szaturski", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Galka", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Рокошовъ lub Рокочовъ; w kolumnie rodziców początek nazwiska uszkodzony w zgięciu karty. Niepewne także imię dziecka (Домитилла), nazwisko chrzestnego (Шатурскій) i nazwa wsi (Людвиполь lub Людвиковъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "409",
+   "str": [166, 167],
+   "margines": "Ольшевскихъ",
+   "kolumny": ["\"", "201", "19 Дек.", "20"],
+   "tekst": ["… девятого … | Декабря двадцатого … | … | … | … Аделія … Іоси|фомъ Садовскимъ Настоят. … | …", "… Кузьминской волости Пет-|ра и Маріанны изъ Медынскихъ | [...]шевскихъ, … дочь, | …аяся … | … Декабря девятнадцатого | … М. Кузьминъ, | …", "… | … Николай Во-|соловскій[?] съ Юзефою | Ивана Ольшев|скаго супругою."],
+   "data": "1909-12-19",
+   "data_aktu": "1909-12-20",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Adela", "Olszewska", "", "", "", ""],
+    ["ojciec", "Piotr", "Olszewski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Olszewska", "Medyńska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Wosołowski", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Olszewska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "W kolumnie rodziców początek nazwiska ukryty w zgięciu karty, uzupełniony według marginesu. Nazwisko chrzestnego niepewne (Восоловскій lub Восаовскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "410",
+   "str": [166, 167],
+   "margines": "Зълибицкихъ[?]",
+   "kolumny": ["\"", "202", "12 Дек.", "21"],
+   "tekst": ["… девятого … | Декабря двадцать первого … | … | … | … Юзефа … Іоси|фомъ Садовскимъ Настоят. … | …", "… Городокской волости Си-|мона и Францишки изъ Мошкіовскихъ[?] | [...]либицкихъ[?], … дочь, | …аяся … | … Декабря двѣнадцатого | … М. Городки, | …", "… | … Викентій | Квасніовскій[?] съ | Антониною | Павла Зборов-|скаго супругою."],
+   "data": "1909-12-12",
+   "data_aktu": "1909-12-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józefa", "Zlibicka", "", "", "", ""],
+    ["ojciec", "Szymon", "Zlibicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Zlibicka", "Moszkiowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Kwaśniowski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Zborowska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko dziecka bardzo niepewne: pierwsze litery na marginesie niejasne, w kolumnie rodziców początek ukryty w zgięciu karty, widoczne tylko zakończenie -либицкихъ lub -мбицкихъ. Niepewne także nazwisko panieńskie matki (Мошкіовскихъ) i nazwisko chrzestnego (Квасніовскій)."
+  }
+ ],
+ "inne": ""
+}

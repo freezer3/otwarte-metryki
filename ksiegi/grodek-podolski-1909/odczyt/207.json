@@ -1,0 +1,99 @@
+{
+ "strony": [207, 208],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "65",
+   "str": [207],
+   "margines": "Ляментовскихъ",
+   "kolumny": ["4"],
+   "tekst": ["…ьсотъ|девятого … Ок-|тября четвертого|… Городокскомъ|… Настоя-|телемъ Ксендзомъ|Іосифомъ Садовскимъ|… 13|… 20 …|27 Сентября …|… 1909 года …", "Крестьянъ Петра|Ляментовскаго хо-|лостого тридцати|лѣтъ отъ роду изъ С.|Вербычной и Анны|Оспинской[?] дѣвицы|шестнадцати лѣтъ|отъ роду изъ С. Вер-|бычной, Городок-|скаго Костела|…", "Казимира и Ека-|терины изъ Бай-|девичевъ[?] Лямен[?]|скихъ …|… Франциш-|ка и Аделіи изъ За-|ржицкихъ[?] Ос-|пинскихъ[?]|…|Иванъ Голын-|скомъ, Іосифъ|Фалотев[?]|скомъ|…"],
+   "data": "1909-10-04",
+   "data_aktu": "1909-10-04",
+   "miejsce": "Werbyczna",
+   "osoby": [
+    ["pan młody", "Piotr", "Lamentowski", "", "30 lat", "włościanin, kawaler", "Werbyczna"],
+    ["panna młoda", "Anna", "Ospińska", "", "16 lat", "włościanka, panna", "Werbyczna"],
+    ["ojciec pana młodego", "Kazimierz", "Lamentowski", "", "", "", ""],
+    ["matka pana młodego", "Katarzyna", "Lamentowska", "Bajdewicz", "", "", ""],
+    ["ojciec panny młodej", "Franciszek", "Ospiński", "", "", "", ""],
+    ["matka panny młodej", "Adela", "Ospińska", "Zarzycka", "", "", ""],
+    ["świadek", "Jan", "Gołyński", "", "", "", ""],
+    ["świadek", "Józef", "Fałotewski", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: Ospińska (może Osińska), Bajdewicz, Zarzycka, Fałotewski. Końce wierszy ostatniej kolumny ukryte w zgięciu, częściowo odczytane z paska widocznego na zdjęciu str. 208."
+  },
+  {
+   "typ": "M",
+   "nr": "66",
+   "str": [207],
+   "margines": "Трыпызуновъ[?]",
+   "kolumny": ["11"],
+   "tekst": ["…ьсотъ|девятого … Октяб-|ря одинадцатого|… Городокскомъ|… Настоя-|телемъ Ксендзомъ|Іосифомъ Садовскимъ|… 27 Сент.|… 4 …|11 Октября …|… 1909 года …", "Кр. Казимира|Трыпызуна[?] холос-|того двадцати пя-|ти лѣтъ отъ роду|изъ С. Скотынянъ Кут-[?]|ковецкаго[?] прихода|и Анны Гранатъ дѣ-|вицы шестнадцати|лѣтъ отъ роду, изъ С. За-|вадинецъ, Городок-|скаго Костела|…", "Якова и Марія-|ны изъ Марія-|новъ Трыпызу-[?]|новъ …|… Фран-|циска и Юзефы изъ|Голдысовъ[?] Гра-|натовъ|…|Францискъ|Марцинковъ[?]|Иванъ То-|карчуки|…"],
+   "data": "1909-10-11",
+   "data_aktu": "1909-10-11",
+   "miejsce": "Skotyniany / Zawadyńce",
+   "osoby": [
+    ["pan młody", "Kazimierz", "Trypyzun", "", "25 lat", "włościanin, kawaler", "Skotyniany"],
+    ["panna młoda", "Anna", "Granat", "", "16 lat", "włościanka, panna", "Zawadyńce"],
+    ["ojciec pana młodego", "Jakub", "Trypyzun", "", "", "", ""],
+    ["matka pana młodego", "Marianna", "Trypyzun", "Marian", "", "", ""],
+    ["ojciec panny młodej", "Franciszek", "Granat", "", "", "", ""],
+    ["matka panny młodej", "Józefa", "Granat", "Gołdys", "", "", ""],
+    ["świadek", "Franciszek", "Marcinków", "", "", "", ""],
+    ["świadek", "Jan", "Tokarczuk", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: Trypyzun (może Trynyzun), Gołdys, Marcinków. Pan młody ze Skotynian, prawdopodobnie parafia Kutkowce (odczyt niepewny); panna młoda z Zawadyniec."
+  },
+  {
+   "typ": "M",
+   "nr": "67",
+   "str": [208],
+   "margines": "Лошніовскихъ[?]",
+   "kolumny": ["18"],
+   "tekst": ["…ьсотъ|девятого … Октяб-|ря восемнадцатого|… Городокскомъ|… Настоя-|телемъ Ксендзомъ|Іосифомъ Садовскимъ|… 4|… 11 …|18 Октября …|… 1909 года …", "Крестьянъ Ивана|Лошніовскаго[?] холос-|того двадцати че-|тырехъ лѣтъ отъ|роду изъ М. Городка|и Маріи Кржечков-|ской дѣвицы двад-|цати лѣтъ отъ|роду изъ С. Левады|Городокского Костела|…", "Ивана и Петро-|нили изъ Вой-|товичевъ Лош-[?]|ніовскихъ …|… Карла|и Анны изъ Мед-|звецкихъ[?] Кржеч-|ковскихъ|…|Іосифъ Лош-[?]|ніовскомъ, Гри-|горіи Лош-[?]|ніовскомъ|…"],
+   "data": "1909-10-18",
+   "data_aktu": "1909-10-18",
+   "miejsce": "Gródek / Lewada",
+   "osoby": [
+    ["pan młody", "Jan", "Łoszniowski", "", "24 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Maria", "Krzeczkowska", "", "20 lat", "włościanka, panna", "Lewada"],
+    ["ojciec pana młodego", "Jan", "Łoszniowski", "", "", "", ""],
+    ["matka pana młodego", "Petronela", "Łoszniowska", "Wojtowicz", "", "", ""],
+    ["ojciec panny młodej", "Karol", "Krzeczkowski", "", "", "", ""],
+    ["matka panny młodej", "Anna", "Krzeczkowska", "Miedzwiecka", "", "", ""],
+    ["świadek", "Józef", "Łoszniowski", "", "", "", ""],
+    ["świadek", "Grzegorz", "Łoszniowski", "", "", "", ""]
+   ],
+   "uwagi": "Numer wpisu i margines częściowo ukryte w zgięciu: widoczna tylko cyfra 7, numer 67 wynika z kolejności. Niepewne odczytanie nazwisk: Łoszniowski (może Luszniowski), Miedzwiecka (może Medzycka)."
+  },
+  {
+   "typ": "M",
+   "nr": "68",
+   "str": [208],
+   "margines": "Цястусіовъ[?]",
+   "kolumny": ["18"],
+   "tekst": ["…ьсотъ|девятого … Октяб-|ря восемнадцатого|… Городокскомъ|… Настоя-|телемъ Ксендзомъ|Іосифомъ Садовскимъ|… 4|… 11 …|18 Октября …|… 1909 года …", "Крестьянъ Адоль-|фа Цястуся[?] холос-|того двадцати|двухъ лѣтъ отъ ро-|ду изъ Кузьминской|Слободки и Юзефы|Быстржицкой дѣ-|вицы восемнадцати|лѣтъ отъ роду изъ М.|Кузьмина, Городок-|ского Костела|…", "Мартина и Ю[...]|изъ Лясковских[...]|Цястусіовъ[?]|…|… Фран-|циска и (Емиліи)|Маріи изъ Врублев-|скихъ Быстржицкихъ|…|Станиславъ|Чайковскомъ,|Витольдъ Сви-|дерскомъ|…"],
+   "data": "1909-10-18",
+   "data_aktu": "1909-10-18",
+   "miejsce": "Słobódka Kuźmińska / Kuźmin",
+   "osoby": [
+    ["pan młody", "Adolf", "Ciastuś", "", "22 lata", "włościanin, kawaler", "Słobódka Kuźmińska"],
+    ["panna młoda", "Józefa", "Bystrzycka", "", "18 lat", "włościanka, panna", "Kuźmin"],
+    ["ojciec pana młodego", "Marcin", "Ciastuś", "", "", "", ""],
+    ["matka pana młodego", "", "Ciastuś", "Laskowska", "", "", ""],
+    ["ojciec panny młodej", "Franciszek", "Bystrzycki", "", "", "", ""],
+    ["matka panny młodej", "Emilia Maria", "Bystrzycka", "Wróblewska", "", "", ""],
+    ["świadek", "Stanisław", "Czajkowski", "", "", "", ""],
+    ["świadek", "Witold", "Świderski", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska Ciastuś (może Cmotuś). Imię matki pana młodego zasłonięte klipsem, widoczny tylko początek „Ю”. Imię matki panny młodej zapisane jako „(Емиліи) Маріи”, pierwsze w nawiasie."
+  }
+ ],
+ "inne": ""
+}

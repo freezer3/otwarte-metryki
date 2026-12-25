@@ -1,0 +1,106 @@
+{
+ "strony": [14, 15],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "26",
+   "str": [14, 15],
+   "margines": "Гранатовъ",
+   "kolumny": ["14", "", "23 Января", "25 Января"],
+   "tekst": ["… девятого … | Января двадцать пятого … | … Иванъ … Іоси|фомъ Садовскимъ Настоят. …", "… Купинской[?] волости Антона | и Анны изъ Рудыхъ Гранатовъ | … сынъ, | … ійся … | … Января двадцать третьяго | … Завадинцахъ, …", "… Петръ Гра-|натъ съ Анеліей суп-|ругой Іосифа Гра-|ната."],
+   "data": "1909-01-23",
+   "data_aktu": "1909-01-25",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Jan", "Granat", "", "", "", ""],
+    ["ojciec", "Antoni", "Granat", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Anna", "Granat", "Ruda", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Piotr", "Granat", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Granat", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwa gminy (Купинской) odczytana niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "27",
+   "str": [14, 15],
+   "margines": "Ленговъ",
+   "kolumny": ["15", "", "8 Января", "25 Января"],
+   "tekst": ["… девятого … | Января двадцать пятого … | … Варфоломей … Іоси|фомъ Садовскимъ Настоят. …", "… Городокской волости Луки | и Юзефы изъ Жиловскихъ[?] Ленговъ, | … сынъ, | … ійся … | … Января восьмого | … М. Городкѣ, …", "… Матвѣй | Ленга съ Маріян-|ною супругой Ан-|дрея Жиловскаго[?]."],
+   "data": "1909-01-08",
+   "data_aktu": "1909-01-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bartłomiej", "Lenga", "", "", "", ""],
+    ["ojciec", "Łukasz", "Lenga", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Lenga", "Żyłowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mateusz", "Lenga", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Żyłowska", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki i nazwisko chrzestnej (Жиловск-) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "28",
+   "str": [14, 15],
+   "margines": "Фалькевичей",
+   "kolumny": ["", "13", "20 Января", "25 Января"],
+   "tekst": ["… девятого … | Января двадцать пятого … | … Регина … Іоси|фомъ Садовскимъ Настоят. …", "Мѣщанъ Г. Каменца Константи-|~~Крестьянъ~~ на и Франциски изъ | Снигурскихъ[?] Фалькевичей, | … дочь, | … аяся … | … Января двадцатого | … М. Городкѣ, …", "… Николай Над-|ворный съ Розаліей | супругой Ивана Го-|льинскаго[?]."],
+   "data": "1909-01-20",
+   "data_aktu": "1909-01-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Regina", "Falkiewicz", "", "", "", ""],
+    ["ojciec", "Konstanty", "Falkiewicz", "", "", "mieszczanin", "Kamieniec"],
+    ["matka", "Franciszka", "Falkiewicz", "Snigurska", "", "mieszczanka", "Kamieniec"],
+    ["chrzestny", "Mikołaj", "Nadworny", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Golińska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Drukowane słowo „Крестьянъ” skreślone, nad nim wpisano „Мѣщанъ Г. Каменца”. Nazwisko panieńskie matki (Снигурскихъ) i nazwisko chrzestnej (Гольинскаго) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "29",
+   "str": [14, 15],
+   "margines": "Слободяновъ",
+   "kolumny": ["", "14", "28 Января", "29 Января"],
+   "tekst": ["… девятого … | Января двадцать девятого … | … Каролина … Іоси|фомъ Садовскимъ Настоят. …", "… Городокской волости Фран-|циска и Маріянны изъ Боритовъ[?] | Слободяновъ, … дочь, | … аяся … | … Января двадцать восьмого | … М. Городкѣ, …", "… Павелъ Цісель-|скій[?] съ супругой Вале-|ріяна Возницкаго[?] | Антониной."],
+   "data": "1909-01-28",
+   "data_aktu": "1909-01-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Karolina", "Słobodzian", "", "", "", ""],
+    ["ojciec", "Franciszek", "Słobodzian", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Słobodzian", "Boryta", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Paweł", "Cisielski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Woźnicka", "", "", "żona Waleriana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Боритовъ) oraz nazwiska chrzestnych (Цісельскій, Возницкаго) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "30",
+   "str": [14, 15],
+   "margines": "Орловскихъ[?]",
+   "kolumny": ["", "15", "28 Янв.", "1 Фев."],
+   "tekst": ["… девятого … | Февраля первого … | … Антонина … [...]|фомъ Садовскимъ Настоят. …", "… Городокской волости Ан-|тона и Юліи изъ Рублевскихъ[?] Ор-|ловскихъ[?], … дочь, | … аяся … | … Января двадцать восьмого | … М. Городкѣ, …", "… Карлъ Бис-|купскій съ Карлині-|ною[?] супругой Пет-|ра Драгковского[?]."],
+   "data": "1909-01-28",
+   "data_aktu": "1909-02-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antonina", "Orłowska", "", "", "", ""],
+    ["ojciec", "Antoni", "Orłowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Orłowska", "Rublewska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Karol", "Biskupski", "", "", "włościanin", ""],
+    ["chrzestna", "Karolina", "Dragkowska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: Орловскихъ lub Орговскихъ (Orłowski / Orgowski). Niepewne także nazwisko panieńskie matki (Рублевскихъ) oraz imię i nazwisko chrzestnej (możliwe Драчковского / Драйковского). Dół lewej strony ucięty na zdjęciu, plama przy imieniu księdza."
+  }
+ ],
+ "inne": ""
+}

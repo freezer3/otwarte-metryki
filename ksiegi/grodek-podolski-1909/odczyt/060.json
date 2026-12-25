@@ -1,0 +1,106 @@
+{
+ "strony": [60, 61],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "141",
+   "str": [60, 61],
+   "margines": "Паславскихъ",
+   "kolumny": ["", "73", "19 Апр.", "3 Мая"],
+   "tekst": ["… девятого … | Мая третьяго … | … Янина … Іоси|фомъ Садовскимъ Настоят. …", "… Ярмолинецкой волости Фе-|ликса и Антонины изъ Трищинскихъ[?] | Паславскихъ, … дочь, | … шаяся … | … Апрѣля девятнадцатого | … Жищинцахъ, …", "… Іосифъ Вро-|на съ Маріанной | Лаврентія Водзян-[?]|ского супругой.", ""],
+   "data": "1909-04-19",
+   "data_aktu": "1909-05-03",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Janina", "Pasławska", "", "", "", ""],
+    ["ojciec", "Feliks", "Pasławski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Antonina", "Pasławska", "Tryszczyńska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Józef", "Wrona", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Wodziańska", "", "", "żona Wawrzyńca", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Трищинскихъ) oraz nazwiska chrzestnej (Водзянского). Początki wierszy w kolumnie rodziców częściowo ukryte w grzbiecie, uzupełnione z paska widocznego na str. 60."
+  },
+  {
+   "typ": "U",
+   "nr": "142",
+   "str": [60, 61],
+   "margines": "Марковскихъ",
+   "kolumny": ["", "74", "30 Апр.", "3 Мая"],
+   "tekst": ["… девятого … | Мая третьяго … | … Михалина … Іоси|фомъ Садовскимъ Настоят. …", "… Городокской волости Ива-|на и Маріанны изъ Желовскихъ Мар-|ковскихъ, … дочь, | … шаяся … | … Апрѣля тридцатого | … М. Городкѣ, …", "… Петръ Сло-|бодзянъ съ Маріан-|ной Андрея Желов|скаго супругой.", ""],
+   "data": "1909-04-30",
+   "data_aktu": "1909-05-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Michalina", "Markowska", "", "", "", ""],
+    ["ojciec", "Jan", "Markowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Markowska", "Żelowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Słobodzian", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Żelowska", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "143",
+   "str": [60, 61],
+   "margines": "Загурскихъ",
+   "kolumny": ["", "75", "1 Мая", "3 Мая"],
+   "tekst": ["… девятого … | Мая третьяго … | … Ядвига … Іоси|фомъ Садовскимъ Настоят. …", "… Городокской волости Ва-|силія[?] и Маріанны изъ Пташниковъ | Загурскихъ, … дочь, | … шаяся … | … Мая первого … | … М. Городкѣ, …", "… Иванъ Баранъ | съ Маріанной До-|миника Пташ-|ника супругой.", ""],
+   "data": "1909-05-01",
+   "data_aktu": "1909-05-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jadwiga", "Zagurska", "", "", "", ""],
+    ["ojciec", "Bazyli", "Zagurski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Zagurska", "Ptasznik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Ptasznik", "", "", "żona Dominika", ""]
+   ],
+   "uwagi": "Imię ojca niepewne: początek drugiego wiersza ukryty w grzbiecie, widoczne „Ва-…лія” (Василія?). Początek nazwiska w kolumnie rodziców także ukryty, uzupełniony z marginesu. W kolumnach dat słowo „Мая” zapisane raz, wspólnie dla obu dat."
+  },
+  {
+   "typ": "U",
+   "nr": "144",
+   "str": [60, 61],
+   "margines": "Пагосиковъ[?]",
+   "kolumny": ["69", "", "1 Апр.", "5 Мая"],
+   "tekst": ["… девятого … | Мая пятого … | … Францишкъ[?] … Іоси|фомъ Садовскимъ Настоят. …", "… Городокской волости Лав-|рентія[?] и Анеліи изъ Якубовскихъ | Пагосиковъ[?], … сынъ, | … шійся … | … Апрѣля первого … | … Старомъ Порѣчьѣ[?], | …", "… Иванъ Мер-|ва съ Анной Ан-|тона Мизевича | супругою.", ""],
+   "data": "1909-04-01",
+   "data_aktu": "1909-05-05",
+   "miejsce": "Stare Porzecze",
+   "osoby": [
+    ["dziecko", "Franciszek", "Pagosik", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Pagosik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Aniela", "Pagosik", "Jakubowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Merwa", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Mizewicz", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne (Пагосиковъ, możliwe też Патосиковъ); w kolumnie rodziców początek nazwiska ukryty w grzbiecie. Imię ojca częściowo ukryte (Лав-…тія). Niepewny odczyt nazwy miejscowości (Старомъ Порѣчьѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "145",
+   "str": [60, 61],
+   "margines": "Слободзяновъ.",
+   "kolumny": ["", "76", "6 Мая", "7 Мая"],
+   "tekst": ["… девятого … | Мая седмого … | … Адела … Іоси|фомъ Садовскимъ Настоят. …", "… Городокской волости Ста-|нислава и Анны изъ Котлярчуковъ | Слободзяновъ, … дочь, | … шаяся … | … Мая шестого … | … М. Городкѣ, …", "… Іосифъ Кот-|линскій[?] съ Викто-|ріей Іосифа Слобо-|дзяна супругой", ""],
+   "data": "1909-05-06",
+   "data_aktu": "1909-05-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Słobodzian", "", "", "", ""],
+    ["ojciec", "Stanisław", "Słobodzian", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Słobodzian", "Kotlarczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Kotliński", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Słobodzian", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska chrzestnego (Котлинскій, możliwe też Комлинскій). W kolumnach dat słowo „Мая” zapisane raz, wspólnie dla obu dat. Drobne uszkodzenia papieru przy grzbiecie."
+  }
+ ],
+ "inne": ""
+}

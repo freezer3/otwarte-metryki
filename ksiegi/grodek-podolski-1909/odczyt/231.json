@@ -1,0 +1,190 @@
+{
+ "strony": [231, 232],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "71",
+   "str": [231],
+   "margines": "Сокальскихъ",
+   "kolumny": ["21", "2"],
+   "tekst": ["… девятого … | Марта … двадцать | перваго … | … Д. Людвиполь | … ось дитя по | имени Вероника | … неизвѣстной бо- | лѣзни.", "Крестьянъ Городок- | ской волости Луки | и Анеліи изъ Донесю- [?] | ковъ Сокольскихъ, за- | конныхъ супруговъ | дочь, имѣвшая | отъ роду два | года.", "… ея … | Іосифъ Садовскій | … Настоятель | сего года Марта | двадцать второго …"],
+   "data": "1909-03-21",
+   "data_aktu": "1909-03-22",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["zmarły", "Weronika", "Sokalska", "", "2 lata", "", ""],
+    ["ojciec", "Łukasz", "Sokalski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Aniela", "Sokalska", "Donesiuk", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Nazwisko na marginesie: Сокальскихъ, w tekście raczej Сокольскихъ (Sokalski / Sokolski). Nazwisko panieńskie matki niepewne (Донесюковъ?). Nazwa miejscowości Людвиполь odczytana z końcówką niewyraźną."
+  },
+  {
+   "typ": "Z",
+   "nr": "72",
+   "str": [231],
+   "margines": "Солодковскій",
+   "kolumny": ["22", "45"],
+   "tekst": ["… девятого … | Марта … двадцать | второго … | … М. Купинъ | … ся Войтѣхъ | Солодковскій | … чахотки, былъ | пріобщенъ Св. Таинъ.", "Крестьянинъ Городок- | ской волости, имѣ- | вшій отъ роду со- | рокъ пять лѣтъ, | оставилъ жену Ка- | ролину изъ Бинь- [?] | ковскихъ, дѣтей: Іо- | сифа, Ивана, Марьи- [?] | нну, Антонину, Юлію, | Каролину, Францишку, [?] | Филипину и Корнелію. [?]", "… его … | Іосифъ Садовскій | … Настоятель | сего года Марта | двадцать третьяго …"],
+   "data": "1909-03-22",
+   "data_aktu": "1909-03-23",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Wojciech", "Sołodkowski", "", "45 lat", "włościanin", "gmina Gródek"],
+    ["żona", "Karolina", "Sołodkowska", "Bińkowska", "", "", ""],
+    ["syn", "Józef", "Sołodkowski", "", "", "", ""],
+    ["syn", "Jan", "Sołodkowski", "", "", "", ""],
+    ["córka", "Marianna", "Sołodkowska", "", "", "", ""],
+    ["córka", "Antonina", "Sołodkowska", "", "", "", ""],
+    ["córka", "Julia", "Sołodkowska", "", "", "", ""],
+    ["córka", "Karolina", "Sołodkowska", "", "", "", ""],
+    ["córka", "Franciszka", "Sołodkowska", "", "", "", ""],
+    ["córka", "Filipina", "Sołodkowska", "", "", "", ""],
+    ["córka", "Kornelia", "Sołodkowska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie żony niepewne (Биньковскихъ?). Ostatnie wiersze z imionami dzieci ściśnięte; imiona Marianna, Franciszka, Filipina i Kornelia niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "73",
+   "str": [231],
+   "margines": "Островскихъ",
+   "kolumny": ["22", "6 Мц."],
+   "tekst": ["… девятого … | Марта … двадцать | второго … | … М. Городкѣ | … ось дитя по име- | ни Станиславъ | … конвульсій.", "Крестьянъ Городок- | ской волости Мат- | вѣя и Марцелины | изъ Внуковскихъ [?] | Островскихъ, закон- | ныхъ супруговъ | сынъ, имѣвшій | отъ роду шесть | мѣсяцевъ.", "… его … | Іосифъ Садовскій | … Настоятель | сего года Марта | двадцать трет. …"],
+   "data": "1909-03-22",
+   "data_aktu": "1909-03-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Stanisław", "Ostrowski", "", "6 miesięcy", "", ""],
+    ["ojciec", "Mateusz", "Ostrowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marcelina", "Ostrowska", "Wnukowska", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Внуковскихъ?)."
+  },
+  {
+   "typ": "Z",
+   "nr": "74",
+   "str": [231],
+   "margines": "Рыбакъ",
+   "kolumny": ["23", "70"],
+   "tekst": ["… девятого … | Марта … двадцать | третьяго … | … Чарныводахъ | … ся Иванъ | Рыбакъ | … старости, былъ | пріобщенъ Св. Таинъ.", "Крестьянинъ Горо- | докской волости, | имѣвшій отъ ро- | ду семьдесятъ | лѣтъ, оставилъ | жену Констанцію | дѣтей: Петра, | Даміана [?] и | Анну.", "… его … | Іосифъ Садовскій | … Настоятель | сего года Марта | двадцать четвер. …"],
+   "data": "1909-03-23",
+   "data_aktu": "1909-03-24",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["zmarły", "Jan", "Rybak", "", "70 lat", "włościanin", "gmina Gródek"],
+    ["żona", "Konstancja", "Rybak", "", "", "", ""],
+    ["syn", "Piotr", "Rybak", "", "", "", ""],
+    ["syn", "Damian", "Rybak", "", "", "", ""],
+    ["córka", "Anna", "Rybak", "", "", "", ""]
+   ],
+   "uwagi": "Imię syna Damian niepewne (Даміана lub Дастіана?)."
+  },
+  {
+   "typ": "Z",
+   "nr": "75",
+   "str": [231],
+   "margines": "Брушновск[...] [?]",
+   "kolumny": ["24", "83"],
+   "tekst": ["… девятого … | Марта … двадцать | четвертаго … | … Олексинцы Подлѣс. [?] | … ся Антонъ | Брушновскій, [?] | … старости, былъ | пріобщенъ Св. Таинъ.", "Крестьянинъ Яр- | молинецкой во- | лости, имѣвшій | отъ роду восемь- | десятъ три го- | да, вдовъ, ос- | тавилъ дочь | Екатерину.", "… его … | Іосифъ Садовскій | … Настоятель | сего года Марта | двадцать шестого [?] …"],
+   "data": "1909-03-24",
+   "data_aktu": "1909-03-26",
+   "miejsce": "Oleksińce Podleśne",
+   "osoby": [
+    ["zmarły", "Antoni", "Brusznowski", "", "83 lata", "włościanin, wdowiec", "gmina Jarmolińce"],
+    ["córka", "Katarzyna", "Brusznowska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: Брушновскій lub Бруштовскій / Брушковскій; koniec nazwiska na marginesie nieczytelny. Dzień pogrzebu częściowo zamazany (26?). Drugi człon nazwy miejscowości niepewny."
+  },
+  {
+   "typ": "Z",
+   "nr": "76",
+   "str": [232],
+   "margines": "Гудымовъ",
+   "kolumny": ["25", "6 н."],
+   "tekst": ["… девятого … | Марта … двадцать | пятого … | … М. Городкѣ | … ось дитя по | имени Юлія | … конвульсій", "Крестьянъ Городок- | ской волости То- | маша и Маріан- | ны изъ Кинчиковъ [?] | Гудымовъ, закон- | ныхъ супруговъ | дочь, имѣвшая | отъ роду шесть | недѣль.", "… ея … | Іосифъ Садовскій | … Настоятель | сего года Марта | двадцать шестого …"],
+   "data": "1909-03-25",
+   "data_aktu": "1909-03-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Julia", "Gudym", "", "6 tygodni", "", ""],
+    ["ojciec", "Tomasz", "Gudym", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Gudym", "Kinczyk", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Кинчиковъ?)."
+  },
+  {
+   "typ": "Z",
+   "nr": "77",
+   "str": [232],
+   "margines": "Барановъ",
+   "kolumny": ["27", "1 д."],
+   "tekst": ["… девятого … | Марта … двадцать | седмого … | … М. Городкѣ | … ось дитя по | имени Іосифъ | … неизвѣстной бо- | лѣзни.", "Крестьянъ Горо- | докской волости | Франца и Доми- | целіи изъ Рудниц- | кихъ Барановъ, | законныхъ супру- | говъ сынъ, имѣв- | шій отъ роду | одинъ день.", "… его … | Іосифъ Садовскій | … Настоятель | сего года Марта | двадцать восьм. …"],
+   "data": "1909-03-27",
+   "data_aktu": "1909-03-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Józef", "Baran", "", "1 dzień", "", ""],
+    ["ojciec", "Franciszek", "Baran", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Domicela", "Baran", "Rudnicka", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "Z",
+   "nr": "78",
+   "str": [232],
+   "margines": "Копыцяковъ [?]",
+   "kolumny": ["28", "6 Мц."],
+   "tekst": ["… девятого … | Марта … двадцать | восьмого … | … М. Городкѣ | … ось дитя по | имени Іосифъ | … коклюша.", "Крестьянъ Городок- | ской волости Викен- | тія и Марцелины | изъ Банасовъ [?] Копы- | цяковъ, [?] закон- | ныхъ супруговъ | сынъ, имѣвшій | отъ роду шесть | мѣсяцевъ.", "… его … | Іосифъ Садовскій | … Настоятель | сего года Марта | двадцать девят. …"],
+   "data": "1909-03-28",
+   "data_aktu": "1909-03-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Józef", "Kopyciak", "", "6 miesięcy", "", ""],
+    ["ojciec", "Wincenty", "Kopyciak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marcelina", "Kopyciak", "Banas", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Nazwisko niepewne: Копыцяковъ lub Коныцяковъ (Kopyciak / Konyciak). Nazwisko panieńskie matki niepewne (Банасовъ?)."
+  },
+  {
+   "typ": "Z",
+   "nr": "79",
+   "str": [232],
+   "margines": "Котлярчуковъ",
+   "kolumny": ["28", "2"],
+   "tekst": ["… девятого … | Марта … двадцать | восьмого … | … Д. Людвиполь | … ось дитя по | имени Домицеля | … коклюша.", "Крестьянъ Горо- | докской волости | Симона и Луціи | изъ Гребелевъ [?] Кот- | лярчуковъ, закон- | ныхъ супруговъ | дочь, имѣвшая | отъ роду два го- | да.", "… ея … | Іосифъ Садовскій | … Настоятель | сего года Марта | двадцать восьмого …"],
+   "data": "1909-03-28",
+   "data_aktu": "1909-03-28",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["zmarły", "Domicela", "Kotlarczuk", "", "2 lata", "", ""],
+    ["ojciec", "Szymon", "Kotlarczuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Łucja", "Kotlarczuk", "Grebel", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Гребелевъ?). Data pogrzebu w księdze taka sama jak data śmierci. Nazwa miejscowości Людвиполь odczytana z końcówką niewyraźną."
+  },
+  {
+   "typ": "Z",
+   "nr": "80",
+   "str": [232],
+   "margines": "Сивцовъ",
+   "kolumny": ["28", "8 Мц."],
+   "tekst": ["… девятого … | Марта … двадцать | восьмого … | … М. Городкѣ | … ось дитя по | имени Брониславъ | … конвульсій.", "Крестьянъ Городок- | ской волости Ста- | нислава и Олѣны [?] | изъ Зачиныловъ [?] | Сивцовъ, закон- | ныхъ супруговъ | сынъ, имѣвшій | отъ роду восемь | мѣсяцевъ.", "… его … | Іосифъ Садовскій | … Настоятель | сего года Марта | двадцать девят. …"],
+   "data": "1909-03-28",
+   "data_aktu": "1909-03-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Bronisław", "Siwiec", "", "8 miesięcy", "", ""],
+    ["ojciec", "Stanisław", "Siwiec", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Helena", "Siwiec", "Zaczynył", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Imię matki (Олѣны?) i jej nazwisko panieńskie (Зачиныловъ?) niepewne. Nazwisko w dopełniaczu Сивцовъ: Siwiec, możliwe też Siwca."
+  }
+ ],
+ "inne": ""
+}

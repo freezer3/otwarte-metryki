@@ -1,0 +1,106 @@
+{
+ "strony": [64, 65],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "151",
+   "str": [64, 65],
+   "margines": "Зембицкихъ",
+   "kolumny": ["74", "\"", "7", "10 Мая"],
+   "tekst": ["… девятого …|Мая десятого …|…|…|… Маріанъ … Іоси-|фомъ Садовскимъ Настоят. …|…", "… Городокской волости Пет-|ра и Екатерины изъ Загурскихъ Зем-|бицкихъ, … сынъ,|…ійся …|… Мая седьмого|… М. Городкѣ,|…", "… Феликсъ Чар-|нецкій съ Маріан-|ной Викентія Вер-|жбицкаго супругою."],
+   "data": "1909-05-07",
+   "data_aktu": "1909-05-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marian", "Zembicki", "", "", "", ""],
+    ["ojciec", "Piotr", "Zembicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Zembicka", "Zagórska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Feliks", "Czarnecki", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Wierzbicka", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców częściowo ukryte w grzbiecie, uzupełnione z widocznego paska na sąsiednim zdjęciu; imię ojca (Петра) czytane z podziału wiersza."
+  },
+  {
+   "typ": "U",
+   "nr": "152",
+   "str": [64, 65],
+   "margines": "Марцоговъ[?]",
+   "kolumny": ["\"", "78", "8", "10 Мая"],
+   "tekst": ["… девятого …|Мая десятого …|…|…|… Домицелія … Іоси-|фомъ Садовскимъ Настоят. …|…", "… Купинской волости Луки|и Франциски изъ Лысыхъ Мар-|цоговъ[?], … дочь,|…аяся …|… Мая восьмого|… Завадинцахъ,|…", "… Лука Лы-|сый съ Антони-|ной Казиміра|Граната суп-|ругой."],
+   "data": "1909-05-08",
+   "data_aktu": "1909-05-10",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Domicela", "Marcog[?]", "", "", "", ""],
+    ["ojciec", "Łukasz", "Marcog[?]", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Franciszka", "Marcog[?]", "Łysa", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Łukasz", "Łysy", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Granat", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: Марцоговъ lub Маруговъ/Марциговъ. Nazwisko męża chrzestnej w dopełniaczu (Граната), możliwa też forma Granata."
+  },
+  {
+   "typ": "U",
+   "nr": "153",
+   "str": [64, 65],
+   "margines": "Овсюковъ[?]",
+   "kolumny": ["\"", "79", "4", "10 Мая"],
+   "tekst": ["… девятого …|Мая десятого …|…|…|… Констанція … Іоси-|фомъ Садовскимъ Настоят. …|…", "… Городокской волости Луки|и Анастазіи изъ Перцовъ Овсю-[?]|ковъ, … дочь,|…аяся …|… Мая четвертого|… М. Городкѣ,|…", "… Іосифъ Лич-[?]|наровскій[?] съ Анной|Якима Плюты|супругой."],
+   "data": "1909-05-04",
+   "data_aktu": "1909-05-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Konstancja", "Owsiuk[?]", "", "", "", ""],
+    ["ojciec", "Łukasz", "Owsiuk[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anastazja", "Owsiuk[?]", "Perec[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Licznarowski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Pluta", "", "", "żona Joachima", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: Овсюковъ lub Овсяковъ/Оваковъ. Nazwisko panieńskie matki w dopełniaczu liczby mnogiej (Перцовъ), możliwe Perec lub Perc. Nazwisko chrzestnego niepewne (Личнаровскій lub Лицнаровскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "154",
+   "str": [64, 65],
+   "margines": "Загурскихъ",
+   "kolumny": ["\"", "80", "5", "10 Мая"],
+   "tekst": ["… девятого …|Мая десятого …|…|…|… Цецилія … Іоси-|фомъ Садовскимъ Настоят. …|…", "… Городокской волости Фран-|цишка и Екатерины изъ Буковскихъ|Загурскихъ, … дочь,|…аяся …|… Мая пятого|… М. Городкѣ,|…", "… Павелъ Бу-[?]|дусь[?] съ Марцелиной[?]|Станислава За-|гурскаго супругой."],
+   "data": "1909-05-05",
+   "data_aktu": "1909-05-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Cecylia", "Zagórska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Zagórski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Zagórska", "Bukowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Paweł", "Buduś[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina[?]", "Zagórska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem na lewej stronie: „Свид. I БВ 389741[?] 17 IX 74 г.” (wydano świadectwo) oraz daty nowego stylu 13/18 i 13/23. W kolumnie chrzestnych późniejsze poprawki tym samym atramentem, m.in. w imieniu chrzestnej i w słowie Станислава; nazwisko chrzestnego i imię chrzestnej niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "155",
+   "str": [64, 65],
+   "margines": "Сагадиновъ.",
+   "kolumny": ["75", "\"", "6", "10 Мая"],
+   "tekst": ["… девятого …|Мая десятого …|…|…|… Владиславъ … Іоси-|фомъ Садовскимъ Настоят. …|…", "… Городокской волости Ива-|на и Юзефы изъ Барановъ Сагади-|новъ, … сынъ,|…ійся …|… Мая шестого|… М. Городкѣ,|…", "… Андрей|Вавржиковскій[?]|съ Аполлоніей|Барановой дѣви-|цей."],
+   "data": "1909-05-06",
+   "data_aktu": "1909-05-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław", "Sagadin", "", "", "", ""],
+    ["ojciec", "Jan", "Sagadin", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Sagadin", "Baran", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Andrzej", "Wawrzykowski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Baran", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko rodziny w dopełniaczu liczby mnogiej (Сагадиновъ), możliwa też forma Sagadyn. Nazwisko chrzestnego niepewne."
+  }
+ ],
+ "inne": ""
+}

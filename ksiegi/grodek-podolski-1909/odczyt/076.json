@@ -1,0 +1,106 @@
+{
+ "strony": [76, 77],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "181",
+   "str": [76, 77],
+   "margines": "Ватемковъ[?]",
+   "kolumny": ["", "95", "7", "9"],
+   "tekst": ["… Девятого … | Іюня Девятого … | … | … | … Антонина … Іоси|фомъ Садовскимъ Настоят. … | …", "… Ярмолинецкой волости | Михаила и Елисаветы изъ Скочылясовъ[?] | Ватемковъ[?], … дочь, | … аяся … | … Іюня седмого | … Жищинцахъ, | …", "… | … Иванъ Ды-|ха съ Анной суп-|ругой Іосифа | Шиманскаго."],
+   "data": "1909-06-07",
+   "data_aktu": "1909-06-09",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Antonina", "Watemko", "", "", "", ""],
+    ["ojciec", "Michał", "Watemko", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Elżbieta", "Watemko", "Skoczylas", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Dycha", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Szymańska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców odczytane niepewnie (Ватемковъ, może Ватенковъ lub podobnie); forma mianownika Watemko przypuszczalna. Nazwisko panieńskie matki niepewne. Początki wierszy w kolumnie rodziców częściowo ukryte w grzbiecie księgi."
+  },
+  {
+   "typ": "U",
+   "nr": "182",
+   "str": [76, 77],
+   "margines": "Радовцовъ",
+   "kolumny": ["", "96", "9", "9"],
+   "tekst": ["… Девятого … | Іюня Девятого … | … | … | … Антонина … Іоси|фомъ Садовскимъ Настоят. … | …", "… Ярмолинецкой волости | [...]дора[?] и Францишки изъ Барбуцкихъ[?] | Радовцовъ, … дочь, | … аяся … | … Іюня Девятого | … Жищинцахъ, | …", "… | … Францъ | Рыбковскій[?] съ Ели-|саветой супругой | Франца Гнапа[?]."],
+   "data": "1909-06-09",
+   "data_aktu": "1909-06-09",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Antonina", "Radowiec", "", "", "", ""],
+    ["ojciec", "Teodor", "Radowiec", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Franciszka", "Radowiec", "Barbucka", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Franciszek", "Rybkowski", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Gnap", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Początek imienia ojca ukryty w grzbiecie księgi, widać tylko końcówkę „-дора” lub „-ора”; Teodor jest odczytem niepewnym (możliwe też np. Izydor). Niepewne nazwiska: Barbucka, Rybkowski, Gnap (może Knap)."
+  },
+  {
+   "typ": "U",
+   "nr": "183",
+   "str": [76, 77],
+   "margines": "Замбицкихъ[?]",
+   "kolumny": ["87", "", "9", "10"],
+   "tekst": ["… Девятого … | Іюня Десятаго[?] … | … | … | … Антонъ … Іоси|фомъ Садовскимъ Настоят. … | …", "… Городокской волости Бла-|жея и Францишки изъ Струсовскихъ | Замбицкихъ[?], … сынъ, | … ійся … | … Іюня Девятого | … М. Городкѣ, | …", "… | … Іосифъ Ра-|домскій съ Вик-|торіей супругой | Іосифа Курека."],
+   "data": "1909-06-09",
+   "data_aktu": "1909-06-10",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Zambicki", "", "", "", ""],
+    ["ojciec", "Błażej", "Zambicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Zambicka", "Strusowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Radomski", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Kurek", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Dzień chrztu w tekście poprawiany, niewyraźny (десятаго lub девятаго); przyjęto 10 według kolumny liczbowej. Nazwisko Zambicki odczytane niepewnie, w kolumnie rodziców jego początek jest częściowo ukryty w grzbiecie."
+  },
+  {
+   "typ": "U",
+   "nr": "184",
+   "str": [76, 77],
+   "margines": "Корчаковъ",
+   "kolumny": ["88", "", "4", "10"],
+   "tekst": ["… Девятого … | Іюня Десятаго … | … | … | … Антонъ … Іоси|фомъ Садовскимъ Настоят. … | …", "… Городокской волости Бла-|жея и Маріанны изъ Ситарчуковъ | Корчаковъ, … сынъ, | … ійся … | … Іюня четвертого | … Людвинахъ[?], | …", "… | … Антонъ | Ситарчукъ съ | Анной супругой | Романа Липки."],
+   "data": "1909-06-04",
+   "data_aktu": "1909-06-10",
+   "miejsce": "Ludwiny",
+   "osoby": [
+    ["dziecko", "Antoni", "Korczak", "", "", "", ""],
+    ["ojciec", "Błażej", "Korczak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Korczak", "Sitarczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Sitarczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Lipka", "", "", "żona Romana", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem: „Выдана спр. о рожд. № 333 6/VI[?]-69 г.” (wydano zaświadczenie o urodzeniu), a pod datami przeliczenie na nowy styl: 17/VI i 23/VI. Imię dziecka podkreślone na czerwono. Nazwa miejscowości odczytana niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "185",
+   "str": [76, 77],
+   "margines": "Ковальчуковъ",
+   "kolumny": ["", "97", "8", "14"],
+   "tekst": ["… Девятого … | Іюня четырнадцатого … | … | … | … Антонина … Іоси|фомъ Садовскимъ Настоят. … | …", "… Купинской[?] волости Нико-|лая и Юліи изъ Квасницовъ[?] Коваль-|чуковъ, … дочь, | … аяся … | … Іюня восьмого | … Яромиркѣ, | …", "… | … Николай | Гаментъ[?] съ Те-|рессой супругой | Александра Лы-|саковскаго"],
+   "data": "1909-06-08",
+   "data_aktu": "1909-06-14",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Antonina", "Kowalczuk", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Kowalczuk", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Julia", "Kowalczuk", "Kwasnic", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Mikołaj", "Gament", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Łysakowska", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Gament) i nazwisko panieńskie matki (Квасницовъ) odczytane niepewnie; niepewna też nazwa gminy (Купинской)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [96, 97],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "231",
+   "str": [96, 97],
+   "margines": "Билецкихъ",
+   "kolumny": ["116", "\"", "19 Іюля", "26"],
+   "tekst": ["… девятого … | Іюля двадцать шестого … | … | … | … Иванъ … Іоси|фомъ Садовскимъ Настоят. …", "… Городокской волости Анто-|на и Павлины изъ Гвоздакевичевъ[?] Би-|лецкихъ, … сынъ, | …ійся … | … Іюля девятнадцатого | … Людвикахъ[?], | …", "… Иванъ Ситар-|чукъ съ Маріянной | женою Антона | Ситарчука."],
+   "data": "1909-07-19",
+   "data_aktu": "1909-07-26",
+   "miejsce": "Ludwikówka[?]",
+   "osoby": [
+    ["dziecko", "Jan", "Bilecki", "", "", "", ""],
+    ["ojciec", "Antoni", "Bilecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Paulina", "Bilecka", "Gwozdakiewicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Sitarczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Sitarczuk", "", "", "żona Antoniego Sitarczuka", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Гвоздакевичевъ) oraz nazwy wsi (Людвикахъ / Людвиковкѣ?)."
+  },
+  {
+   "typ": "U",
+   "nr": "232",
+   "str": [96, 97],
+   "margines": "Милецкихъ",
+   "kolumny": ["117", "\"", "25 Іюля", "26"],
+   "tekst": ["… девятого … | Іюля двадцать шестого … | … | … | … Карлъ … Іоси|фомъ Садовскимъ Настоят. …", "… Кузьминской волости Ан-|тона и Маріянны изъ Собковичевъ | Милецкихъ, … сынъ, | …ійся … | … Іюля двадцать пятого | … Бедриховцахъ, | …", "… Іосифъ | Кульпа съ Ма-|ріянною женой | Григорія Овсяка[?]."],
+   "data": "1909-07-25",
+   "data_aktu": "1909-07-26",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Karol", "Milecki", "", "", "", ""],
+    ["ojciec", "Antoni", "Milecki", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Milecka", "Sobkowicz", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Kulpa", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Owsiak[?]", "", "", "żona Grzegorza Owsiaka[?]", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska chrzestnej (Овсяка)."
+  },
+  {
+   "typ": "U",
+   "nr": "233",
+   "str": [96, 97],
+   "margines": "Пионковъ[?]",
+   "kolumny": ["\"", "116", "22 Іюля", "26"],
+   "tekst": ["… девятого … | Іюля двадцать шестого … | … | … | … Адель … Іоси|фомъ Садовскимъ Настоят. …", "… Городокской волости Лу-|ки и Розаліи изъ Чирковъ[?] Пионковъ[?], | … дочь, | …аяся … | … Іюля двадцать второго | … Чарныводахъ, | …", "… Павелъ Ди-|дора[?] съ Агнесою | женой Людвика | Огородника."],
+   "data": "1909-07-22",
+   "data_aktu": "1909-07-26",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Adela", "Pionek[?]", "", "", "", ""],
+    ["ojciec", "Łukasz", "Pionek[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Pionek[?]", "Czyrek[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Paweł", "Didora[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Ogrodnik", "", "", "żona Ludwika Ogrodnika", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny (Пионковъ, możliwe Pionek / Pionko), nazwiska panieńskiego matki (Чирковъ, możliwe Czyrek / Czyrko) i nazwiska chrzestnego (Дидора)."
+  },
+  {
+   "typ": "U",
+   "nr": "234",
+   "str": [96, 97],
+   "margines": "Тромбовъ[?]",
+   "kolumny": ["\"", "117", "22 Іюля", "26"],
+   "tekst": ["… девятого … | Іюля двадцать шестого … | … | … | … Юлія … Іоси|фомъ Садовскимъ Настоят. …", "… Ярмолинецкой волости | Александра и Юзефы изъ Велшанковъ[?] | Тромбовъ[?], … дочь, | …аяся … | … Іюля двадцать второго | … Жищинцахъ, | …", "… Францъ | Ящишенъ[?] съ Вик-|торіею женою | Ивана Шкляр-|ского"],
+   "data": "1909-07-22",
+   "data_aktu": "1909-07-26",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Julia", "Tromb[?]", "", "", "", ""],
+    ["ojciec", "Aleksander", "Tromb[?]", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Józefa", "Tromb[?]", "Welszanek[?]", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Franciszek", "Jaszczyszen[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Szklarska", "", "", "żona Jana Szklarskiego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny (Тромбовъ, możliwe Tromba / Trąba), nazwiska panieńskiego matki (Велшанковъ) i nazwiska chrzestnego (Ящишенъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "235",
+   "str": [96, 97],
+   "margines": "Гранатовъ.",
+   "kolumny": ["\"", "118", "22 Іюля", "26"],
+   "tekst": ["… девятого … | Іюля двадцать шестого … | … | … | … Маріянна … Іоси|фомъ Садовскимъ Настоят. …", "… Городокской волости Ива-|на и Розаліи изъ Копыцяковъ[?] Грана-|товъ, … дочь, | …аяся … | … Іюля двадцать второго | … М. Городкѣ, | …", "… Павелъ Ба-|ранъ съ Еленою Ба-|лицкою вдовою."],
+   "data": "1909-07-22",
+   "data_aktu": "1909-07-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Granat", "", "", "", ""],
+    ["ojciec", "Jan", "Granat", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Granat", "Kopyciak[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Paweł", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Balicka", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Копыцяковъ)."
+  }
+ ],
+ "inne": ""
+}

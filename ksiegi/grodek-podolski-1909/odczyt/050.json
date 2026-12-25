@@ -1,0 +1,106 @@
+{
+ "strony": [50, 51],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "116",
+   "str": [50, 51],
+   "margines": "Юрковскихъ.",
+   "kolumny": ["60", "", "3 Апр.", "5 Апр."],
+   "tekst": ["… Девятого …|Апрѣля пятого …|… Брониславъ … Іоси-|фомъ Садовскимъ Настоят. …", "… Кузьминской волости Ни-|колая и Маргариты изъ Туржанскихъ[?]|Юрковскихъ, … сынъ,|…шійся …|… Апрѣля третьяго|… Кузьминской Слободкѣ, …", "… Станиславъ|Сельскій[?] съ Михали-|ной Викентія Жу-|ковского супругой."],
+   "data": "1909-04-03",
+   "data_aktu": "1909-04-05",
+   "miejsce": "Słobódka Kuźmińska",
+   "osoby": [
+    ["dziecko", "Bronisław", "Jurkowski", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Jurkowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Małgorzata", "Jurkowska", "Turżańska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Stanisław", "Sielski", "", "", "włościanin", ""],
+    ["chrzestna", "Michalina", "Żukowska", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Туржанскихъ) i nazwiska chrzestnego (Сельскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "117",
+   "str": [50, 51],
+   "margines": "Лабовъ",
+   "kolumny": ["61", "", "1 Апр.", "5 Апр."],
+   "tekst": ["… Девятого …|Апрѣля пятого …|… Брониславъ … Іоси-|фомъ Садовскимъ Настоят. …", "… Ярмолинецкой волости|Іосифа и Марфы изъ Дмуховъ[?]|Лабовъ, … сынъ,|…шійся …|… Апрѣля первого|… Жищинцахъ, …", "… Францъ|Зиньковскій съ|Павлиной Миха-|ила Лабы суп-|ругой."],
+   "data": "1909-04-01",
+   "data_aktu": "1909-04-05",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Łaba", "", "", "", ""],
+    ["ojciec", "Józef", "Łaba", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Marta", "Łaba", "Dmuch", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Franciszek", "Zińkowski", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Łaba", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Дмуховъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "118",
+   "str": [50, 51],
+   "margines": "Мазуровъ",
+   "kolumny": ["62", "", "28 Мар.", "5 Апр."],
+   "tekst": ["… Девятого …|Апрѣля пятого …|… Францискъ … Іоси-|фомъ Садовскимъ Настоят. …", "… Купинской[?] волости Миха-|ила и Аполоніи изъ Дидоровъ[?] Ма-|зуровъ, … сынъ,|…шійся …|… Марта двадцать восьмого|… Завадинцахъ, …", "… Іосифъ Ма-|зуръ съ Екатери-|ной Ивана Хаец-|каго[?] супругою."],
+   "data": "1909-03-28",
+   "data_aktu": "1909-04-05",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Franciszek", "Mazur", "", "", "", ""],
+    ["ojciec", "Michał", "Mazur", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Apolonia", "Mazur", "Didor", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Józef", "Mazur", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Chajecka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Дидоровъ), nazwiska chrzestnej (Хаецкаго) i nazwy gminy (Купинской)."
+  },
+  {
+   "typ": "U",
+   "nr": "119",
+   "str": [50, 51],
+   "margines": "Копощуковъ[?]",
+   "kolumny": ["63", "", "6 Апр.", "9 Апр."],
+   "tekst": ["… Девятого …|Апрѣля Девятого …|… Брониславъ … Іоси-|фомъ Садовскимъ Настоят. …", "… Городокской волости Иг-|натія и Франциски изъ Войтовичевъ|Копощуковъ[?], … сынъ,|…шійся …|… Апрѣля шестого|… М. Городкѣ, …", "… Матвѣй|Слободзянъ съ Аг-|ньшкой[?] Іосифа|Войтовича суп-|ругой."],
+   "data": "1909-04-06",
+   "data_aktu": "1909-04-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Koposzczuk", "", "", "", ""],
+    ["ojciec", "Ignacy", "Koposzczuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Koposzczuk", "Wojtowicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mateusz", "Słobodzian", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Wojtowicz", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny: Копощуковъ, możliwe też Копоцюковъ lub Копощаковъ; końcówka nazwiska w kolumnie rodziców zachodzi na druk."
+  },
+  {
+   "typ": "U",
+   "nr": "120",
+   "str": [50, 51],
+   "margines": "Кинчиковъ.[?]",
+   "kolumny": ["", "57", "7 Апр.", "9 Апр."],
+   "tekst": ["… Девятого …|Апрѣля Девятого …|… Теофиля … Іоси-[?]|фомъ Садовскимъ Настоят. …", "… Городокской волости Ива-|на и Франциски изъ Котлинскихъ[?]|Кинчиковъ[?], … дочь,|…шаяся …|… Апрѣля седмого|… М. Городкѣ, …", "… Викентій|Навальскій[?] съ Роза-|ліей Ивана Гольш-[?]|ского супругой."],
+   "data": "1909-04-07",
+   "data_aktu": "1909-04-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teofila", "Kinczyk", "", "", "", ""],
+    ["ojciec", "Jan", "Kinczyk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Kinczyk", "Kotlińska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Nawalski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Golszska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: rodziny (Кинчиковъ, możliwe Климчиковъ), panieńskiego matki (Котлинскихъ), chrzestnego (Навальскій, możliwe Ковальскій) i chrzestnej (Гольшского, możliwe Гольского lub Галинского). Plama przy imieniu księdza."
+  }
+ ],
+ "inne": ""
+}

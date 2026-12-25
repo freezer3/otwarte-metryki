@@ -1,0 +1,106 @@
+{
+ "strony": [134, 135],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "326",
+   "str": [134, 135],
+   "margines": "Горчицовъ",
+   "kolumny": ["„", "165", "1 Окт.", "11 Окт."],
+   "tekst": ["… девятого …|Октября одиннадцатого …|… Анна — … Іо|зфомъ Садовскимъ Настоят. …", "… Купинской волости Мар-|тина и Екатерины изъ Рогульскихъ [?]|Горчицовъ, … дочь,|…шаяся …|… Октября первого —|… Яромирки, —|…", "… Михаилъ|Гвоздякевичъ [?] съ Юлі-|ею женою Николая|Ковальчука. —"],
+   "data": "1909-10-01",
+   "data_aktu": "1909-10-11",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Anna", "Gorczyca", "", "", "", ""],
+    ["ojciec", "Marcin", "Gorczyca", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Katarzyna", "Gorczyca", "Rogulska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Michał", "Gwoździakiewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Kowalczuk", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Рогульскихъ) i nazwiska chrzestnego (Гвоздякевичъ). Imię ojca częściowo ukryte w zszyciu (Мар-|[ти]на), możliwe też Marian."
+  },
+  {
+   "typ": "U",
+   "nr": "327",
+   "str": [134, 135],
+   "margines": "Ороховскихъ [?]",
+   "kolumny": ["162", "„", "11 Окт.", "15 Окт."],
+   "tekst": ["… девятого …|Октября пятнадцатого …|… Болеславъ — … Іо|зфомъ Садовскимъ Настоят. …", "… Кужевской [?] волости Ѳеодо-|ра и Викторіи изъ Шетеровъ [?] Ор-|[...]ховскихъ, … сынъ,|…шійся …|… Октября одиннадцатого|… М. Купинъ, —|…", "… Антонъ Тус-|тановскій съ Ма-|ріанною женой|Николая Туста-|новскаго. —"],
+   "data": "1909-10-11",
+   "data_aktu": "1909-10-15",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Bolesław", "Orzechowski", "", "", "", ""],
+    ["ojciec", "Teodor", "Orzechowski", "", "", "włościanin", ""],
+    ["matka", "Wiktoria", "Orzechowska", "Szeter", "", "włościanka", ""],
+    ["chrzestny", "Antoni", "Tustanowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Tustanowska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie Ороховскихъ lub Оржаховскихъ [?], w tekście Ор-|[...]ховскихъ z początkiem wiersza ukrytym w zszyciu; forma Orzechowski przypuszczalna. Niepewne także nazwisko panieńskie matki (Шетеровъ) i nazwa gminy."
+  },
+  {
+   "typ": "U",
+   "nr": "328",
+   "str": [134, 135],
+   "margines": "Ковальскихъ",
+   "kolumny": ["163", "„", "15 Окт.", "18 Окт."],
+   "tekst": ["… девятого …|Октября восемнадцатого …|… Францъ — … Іо|зфомъ Садовскимъ Настоят. …", "… Городокской волости Пет-|ра и Марцелины изъ Пержхаловъ [?]|Ковальскихъ, … сынъ,|…шійся …|… Октября пятнадцатого|… М. Городкъ, —|…", "… Францъ|Буковскій съ Маріан-|ною женою Григо-|рія Сикорскаго. —"],
+   "data": "1909-10-15",
+   "data_aktu": "1909-10-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Kowalski", "", "", "", ""],
+    ["ojciec", "Piotr", "Kowalski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marcelina", "Kowalska", "Pierzchała", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Bukowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Sikorska", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Пержхаловъ). Imię dziecka podkreślone niebieskim ołówkiem lub atramentem."
+  },
+  {
+   "typ": "U",
+   "nr": "329",
+   "str": [134, 135],
+   "margines": "Жиловскихъ [?]",
+   "kolumny": ["164", "„", "25 Сент.", "18 Окт."],
+   "tekst": ["… девятого …|Октября восемнадцатого …|… Мечиславъ — … Іо|зфомъ Садовскимъ Настоят. …", "… Городокской волости Ан-|тона и Софіи изъ Пагосиковъ [?] Жи-|ловскихъ, … сынъ,|…шійся …|… Сентября двадцать пятого|… М. Городкъ, —|…", "… Николай Жи-|ловскій съ Юліею|Галецкою [?] дѣвицею. —"],
+   "data": "1909-09-25",
+   "data_aktu": "1909-10-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Mieczysław", "Żyłowski", "", "", "", ""],
+    ["ojciec", "Antoni", "Żyłowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Zofia", "Żyłowska", "Pagosik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Żyłowski", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Galecka", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewne nazwisko rodziny (Жиловскихъ, możliwe Жилковскихъ lub Шиловскихъ), nazwisko panieńskie matki (Пагосиковъ) i nazwisko chrzestnej (Галецкою)."
+  },
+  {
+   "typ": "U",
+   "nr": "330",
+   "str": [134, 135],
+   "margines": "Зайцевъ. —",
+   "kolumny": ["165", "„", "14 Окт.", "18 Окт."],
+   "tekst": ["… девятого …|Октября восемнадцатого …|… Францъ — … Іо|зфомъ Садовскимъ Настоят. …", "… Купинской волости Юлі-|ана и Маріанны изъ Курмировъ [?]|Заяцевъ, … сынъ,|…шійся …|… Октября четырнадцатого|… М. Купинъ, —|…", "… Викентій|Старжинскій съ|Марцелиною же-|ной Ивана Зайца. —"],
+   "data": "1909-10-14",
+   "data_aktu": "1909-10-18",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Franciszek", "Zając", "", "", "", ""],
+    ["ojciec", "Julian", "Zając", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Marianna", "Zając", "Kurmir", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Wincenty", "Starzyński", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Zając", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie Зайцевъ, w tekście Заяцевъ (początek wiersza częściowo w zszyciu), u chrzestnej Зайца. Niepewny odczyt nazwiska panieńskiego matki (Курмировъ)."
+  }
+ ],
+ "inne": ""
+}

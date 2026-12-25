@@ -1,0 +1,99 @@
+{
+ "strony": [209, 210],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "69",
+   "str": [209],
+   "margines": "Внуковскихъ",
+   "kolumny": ["25"],
+   "tekst": ["…ьсотъ|девятого … Октяб-|ря двадцать пятого|… Городокскомъ|… Настоя-|телемъ Ксендзомъ|Іосифомъ Садовскимъ|… 11|… 18 …|25 Октября …|… 1909 года …", "Крестьянъ Юліяна|Внуковскаго холостого|двадцати шести|лѣтъ отъ роду и|Юліи Козачинской|дѣвицы семнадца-|ти лѣтъ отъ роду|обоихъ изъ М. Город-|ка, Городокскаго|Костела|…", "Людвика и Ека-|терины изъ Гапо-|вичевъ Внуков-|скихъ, …|… Матвѣя|и Розаліи изъ Шкав-[?]|роновъ Козачинскихъ|…|Иванъ Гапо-|вичъ, Иванъ|Чарнатомъ[?]|…"],
+   "data": "1909-10-25",
+   "data_aktu": "1909-10-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Julian", "Wnukowski", "", "26 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Julia", "Kozaczyńska", "", "17 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Ludwik", "Wnukowski", "", "", "", ""],
+    ["matka pana młodego", "Katarzyna", "Wnukowska", "Gapowicz", "", "", ""],
+    ["ojciec panny młodej", "Mateusz", "Kozaczyński", "", "", "", ""],
+    ["matka panny młodej", "Rozalia", "Kozaczyńska", "Szkawron", "", "", ""],
+    ["świadek", "Jan", "Gapowicz", "", "", "", ""],
+    ["świadek", "Jan", "Czarnat", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko rodowe matki panny młodej (Szkawron) oraz nazwisko drugiego świadka (Czarnat)."
+  },
+  {
+   "typ": "M",
+   "nr": "70",
+   "str": [209],
+   "margines": "Корженіовскихъ",
+   "kolumny": ["25"],
+   "tekst": ["…ьсотъ|девятого … Октяб-|ря двадцать пятого|… Городокскомъ|… Настоя-|телемъ Ксендзомъ|Іосифомъ Садовскимъ|… 11|… 18 …|25 Октября …|… 1909 года …", "Крестьянъ Юліяна|Корженіовскаго холос-|того двадцати лѣтъ|отъ роду и Екате-|рины Грабовской|дѣвицы имѣвшей|девятнадцать лѣтъ|отъ роду изъ М. Кузь-|мина, Городок-|скаго Костела|…", "Николая и Фран-|циски изъ Моги-[?]|ніовскихъ[?] Корже-|ніовскихъ …|… Ивана|и Францишки изъ|Сальскихъ[?] Грабов-|скихъ|…|Викторъ Гу-|минскомъ[?], Мар-|тинъ Моги-[?]|ніовскомъ[?]|…"],
+   "data": "1909-10-25",
+   "data_aktu": "1909-10-25",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["pan młody", "Julian", "Korzeniowski", "", "20 lat", "włościanin, kawaler", "Kuźmin"],
+    ["panna młoda", "Katarzyna", "Grabowska", "", "19 lat", "włościanka, panna", "Kuźmin"],
+    ["ojciec pana młodego", "Mikołaj", "Korzeniowski", "", "", "", ""],
+    ["matka pana młodego", "Franciszka", "Korzeniowska", "Moginiowska", "", "", ""],
+    ["ojciec panny młodej", "Jan", "Grabowski", "", "", "", ""],
+    ["matka panny młodej", "Franciszka", "Grabowska", "Salska", "", "", ""],
+    ["świadek", "Wiktor", "Gumiński", "", "", "", ""],
+    ["świadek", "Marcin", "Moginiowski", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko rodowe matki pana młodego i nazwisko drugiego świadka (Moginiowska/Moginiowski), nazwisko rodowe matki panny młodej (Salska) oraz nazwisko świadka Gumiński."
+  },
+  {
+   "typ": "M",
+   "nr": "71",
+   "str": [210],
+   "margines": "Томашевскихъ[?]",
+   "kolumny": ["25"],
+   "tekst": ["…ьсотъ|девятого … Октября|двадцать пятого|… Городокскомъ|… Настоя-|телемъ Ксендзомъ|Іосифомъ Садовскимъ|… 11|… 18 …|25 Октября …|… 1909 года …", "Крестьянъ Казими-|ра Томашевскаго|вдовца двадцати|одного года отъ роду|изъ М. Фельштина то-|гоже прихода и Вик-|торіи Марчукъ дѣви-|цы двадцати лѣтъ отъ|роду изъ С. Бедриховецъ,|Городокскаго Костела|…", "Владислава и Анеліи|изъ Чарнятихъ[?]|Томашевскихъ|…|… Іосифа|и Ѳеклы изъ Чар-|нецкихъ Марчуковъ|…|Іосифъ Домбов-|скомъ, Леонтій|Рабчукомъ[?]|…"],
+   "data": "1909-10-25",
+   "data_aktu": "1909-10-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Kazimierz", "Tomaszewski", "", "21 lat", "włościanin, wdowiec", "Felsztyn"],
+    ["panna młoda", "Wiktoria", "Marczuk", "", "20 lat", "włościanka, panna", "Bedrychowce"],
+    ["ojciec pana młodego", "Władysław", "Tomaszewski", "", "", "", ""],
+    ["matka pana młodego", "Aniela", "Tomaszewska", "Czarniata", "", "", ""],
+    ["ojciec panny młodej", "Józef", "Marczuk", "", "", "", ""],
+    ["matka panny młodej", "Tekla", "Marczuk", "Czarnecka", "", "", ""],
+    ["świadek", "Józef", "Dąbowski", "", "", "", ""],
+    ["świadek", "Leoncjusz", "Rabczuk", "", "", "", ""]
+   ],
+   "uwagi": "Numer wpisu i napis na marginesie częściowo zasłonięte w zszyciu; numer 71 ustalony z kolejności. Niepewne odczytanie: nazwisko rodowe matki pana młodego (Czarniata) oraz nazwisko drugiego świadka (Rabczuk). Jako miejsce podano miejsce ślubu, bo narzeczeni pochodzą z różnych miejscowości."
+  },
+  {
+   "typ": "M",
+   "nr": "72",
+   "str": [210],
+   "margines": "Войновскихъ",
+   "kolumny": ["25"],
+   "tekst": ["…ьсотъ|девятого … Октяб-|ря двадцать пятого|… Городокскомъ|… Настоя-|телемъ Ксендзомъ|Іосифомъ Садовскимъ|… 11|… 18 …|25 Октября …|… 1909 года …", "Крестьянъ Антона|Войновскаго вдовца|сорока двухъ лѣтъ|отъ роду и Аполло-|ніи Станислав-|ской дѣвицы двад-|цати шести лѣтъ|отъ роду, обоихъ изъ|М. Кузьмина, Горо-|докскаго Костела|…", "Петра и Юзефы|изъ Скаржинскихъ|Войновскихъ|…|… Фран-|цишка и Антони-|ны изъ Зелинскихъ|Станиславскихъ|…|Николай Скот-[?]|ницкомъ[?], Романъ|Гарбовскомъ|…"],
+   "data": "1909-10-25",
+   "data_aktu": "1909-10-25",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["pan młody", "Antoni", "Wojnowski", "", "42 lata", "włościanin, wdowiec", "Kuźmin"],
+    ["panna młoda", "Apolonia", "Stanisławska", "", "26 lat", "włościanka, panna", "Kuźmin"],
+    ["ojciec pana młodego", "Piotr", "Wojnowski", "", "", "", ""],
+    ["matka pana młodego", "Józefa", "Wojnowska", "Skarżyńska", "", "", ""],
+    ["ojciec panny młodej", "Franciszek", "Stanisławski", "", "", "", ""],
+    ["matka panny młodej", "Antonina", "Stanisławska", "Zielińska", "", "", ""],
+    ["świadek", "Mikołaj", "Skotnicki", "", "", "", ""],
+    ["świadek", "Roman", "Garbowski", "", "", "", ""]
+   ],
+   "uwagi": "Numer wpisu częściowo zasłonięty w zszyciu; numer 72 ustalony z kolejności. Niepewne odczytanie nazwiska pierwszego świadka (Skotnicki)."
+  }
+ ],
+ "inne": ""
+}

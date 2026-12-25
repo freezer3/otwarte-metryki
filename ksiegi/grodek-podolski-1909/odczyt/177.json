@@ -1,0 +1,99 @@
+{
+ "strony": [177, 178],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "5",
+   "str": [177],
+   "margines": "Прозорскихъ",
+   "kolumny": ["11"],
+   "tekst": ["… сотъ|девятого … Ян-|варя одиннадцатого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|оного Костела|… 28 Декабря|… 4го …|11го Января …|… 1909 года …", "Крестьянъ: Іосифа|Прозорского холос-|того двадцати|двухъ лѣтъ и|Маріанны Циса-|ровой дѣвицы|шестнадцати|лѣтъ, обоихъ изъ|С. Завадинецъ, Го-|родокского Костела|…", "Францискъ и|Екатерина изъ|Свитанскихъ[?] Про|зорскихъ|… Ивана|и Юліи изъ Шубо-|вичевъ[?] Цисаровъ|… Ива-|нъ Гранатъ,|Иванъ Маш-|рашевскомъ[?]|…"],
+   "data": "1909-01-11",
+   "data_aktu": "1909-01-11",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["pan młody", "Józef", "Prozorski", "", "22 lata", "włościanin, kawaler", "Zawadyńce"],
+    ["panna młoda", "Marianna", "Cisar", "", "16 lat", "włościanka, panna", "Zawadyńce"],
+    ["ojciec pana młodego", "Franciszek", "Prozorski", "", "", "", ""],
+    ["matka pana młodego", "Katarzyna", "Prozorska", "Świtańska", "", "", ""],
+    ["ojciec panny młodej", "Jan", "Cisar", "", "", "", ""],
+    ["matka panny młodej", "Julia", "Cisar", "Szubowicz", "", "", ""],
+    ["świadek", "Jan", "Granat", "", "", "", ""],
+    ["świadek", "Jan", "Maszraszewski", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki pana młodego (Свитанскихъ), nazwisko panieńskie matki panny młodej (Шубовичевъ) i nazwisko drugiego świadka (Машрашевскомъ, może Матрашевскомъ)."
+  },
+  {
+   "typ": "M",
+   "nr": "6",
+   "str": [177],
+   "margines": "Собковичей.",
+   "kolumny": ["18"],
+   "tekst": ["… сотъ|девятого … Ян-|варя восемнад-|цатого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель она-|го Костела|… 4го|… 6го …|11 Января …|… 1909 года …", "Крестьянъ: Пет-|ра Собковича хо-|лостого восем-|надцати лѣтъ|изъ М. Городка|и Розаліи Бѣлоу-|совой дѣвицы сем-|надцати лѣтъ,|изъ С. Бедриховецъ,|обоихъ Городок-|ского Костела|…", "Иванъ и Клара|изъ Перцовъ[?]|Собковичей|… Андрея|и Анеліи изъ Ко-|людовъ[?] Билоу-|совъ|… Фран-|цискъ Нав-[?]|роцкомъ[?], То-|машъ Бана-|съ[?]|…"],
+   "data": "1909-01-18",
+   "data_aktu": "1909-01-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Piotr", "Sobkowicz", "", "18 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Rozalia", "Biłous", "", "17 lat", "włościanka, panna", "Bedrychowce"],
+    ["ojciec pana młodego", "Jan", "Sobkowicz", "", "", "", ""],
+    ["matka pana młodego", "Klara", "Sobkowicz", "Perc", "", "", ""],
+    ["ojciec panny młodej", "Andrzej", "Biłous", "", "", "", ""],
+    ["matka panny młodej", "Aniela", "Biłous", "Kolud", "", "", ""],
+    ["świadek", "Franciszek", "Nawrocki", "", "", "", ""],
+    ["świadek", "Tomasz", "Banaś", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panny młodej zapisane dwojako: Бѣлоусовой i Билоусовъ. Niepewne odczyty: nazwiska panieńskie matek (Перцовъ, Колюдовъ) oraz nazwiska świadków (Навроцкомъ, Банасъ); koniec wierszy przy zszyciu, w nazwisku pierwszego świadka plama."
+  },
+  {
+   "typ": "M",
+   "nr": "7",
+   "str": [178],
+   "margines": "Курековъ",
+   "kolumny": ["18"],
+   "tekst": ["… сотъ|девятого … Ян-|варя восемнадцатого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|оного Костела|… 1го|… 4го …|11го Января …|… 1909 года …", "Крестьянъ: Юлія-|на Курека хо-|лостого двадца-|ти двухъ лѣтъ|и Фелиціи Ма-|ціоховой девят-|надцати лѣтъ|дѣвицы, обоихъ|изъ М. Городка,|Городокского Кос-|тела|…", "Павелъ и Тере-|сса изъ Оста-|повъ[?] Курековъ|… Антона|и Маріанны|изъ Цесовъ[?] Ма-|ціоховъ|… Бро-|ниславъ Люш-|ніовскомъ[?], Юлі-|янъ Смержаль-[?]|номъ[?]|…"],
+   "data": "1909-01-18",
+   "data_aktu": "1909-01-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Julian", "Kurek", "", "22 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Felicja", "Macioch", "", "19 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Paweł", "Kurek", "", "", "", ""],
+    ["matka pana młodego", "Teresa", "Kurek", "Ostap", "", "", ""],
+    ["ojciec panny młodej", "Antoni", "Macioch", "", "", "", ""],
+    ["matka panny młodej", "Marianna", "Macioch", "Ces", "", "", ""],
+    ["świadek", "Bronisław", "Luszniowski", "", "", "", ""],
+    ["świadek", "Julian", "Smerzalny", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwiska panieńskie matek (Остаповъ, może Остановъ; Цесовъ) oraz nazwiska obu świadków (Люшніовскомъ, Смержальномъ)."
+  },
+  {
+   "typ": "M",
+   "nr": "8",
+   "str": [178],
+   "margines": "Целестинскихъ",
+   "kolumny": ["18"],
+   "tekst": ["… сотъ|девятого … Янва-|ря восемнадцатого|… Городокскомъ|… Ксендзъ|Іосифъ Садовскій|Настоятель|оного Костела|… 4го|… 11го …|18го Января …|… 1909 года …", "Крестьянъ: Фран-|циска Целестин-|ского холостого|двадцати шести|лѣтъ изъ С. Олек-|синца Польного[?]|и Маргариты|Янковской[?] дѣви-|цы восемнадцати|лѣтъ изъ М. Кузьми-|на, обоихъ Городок-|ского Костела|…", "Михаилъ и Юзе-|фа изъ Медын-|скихъ[?] Целес-|тинскихъ|… Ивана|и Екатерины|изъ Корнатовскихъ[?]|Янковскихъ[?],|… Іосифъ|Хоптын-[?]|скомъ[?], Иванъ|Попель[?]|…"],
+   "data": "1909-01-18",
+   "data_aktu": "1909-01-18",
+   "miejsce": "Oleksiniec Polny",
+   "osoby": [
+    ["pan młody", "Franciszek", "Celestyński", "", "26 lat", "włościanin, kawaler", "Oleksiniec Polny"],
+    ["panna młoda", "Małgorzata", "Jankowska", "", "18 lat", "włościanka, panna", "Kuźmin"],
+    ["ojciec pana młodego", "Michał", "Celestyński", "", "", "", ""],
+    ["matka pana młodego", "Józefa", "Celestyńska", "Medyńska", "", "", ""],
+    ["ojciec panny młodej", "Jan", "Jankowski", "", "", "", ""],
+    ["matka panny młodej", "Katarzyna", "Jankowska", "Kornatowska", "", "", ""],
+    ["świadek", "Józef", "Choptyński", "", "", "", ""],
+    ["świadek", "Jan", "Popiel", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panny młodej (Янковской, może Яиковской lub Миковской), nazwiska panieńskie matek (Медынскихъ, Корнатовскихъ), nazwiska świadków (Хоптынскомъ, Попель) oraz przydomek wsi Oleksiniec (Польного)."
+  }
+ ],
+ "inne": ""
+}

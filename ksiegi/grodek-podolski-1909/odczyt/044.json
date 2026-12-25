@@ -1,0 +1,106 @@
+{
+ "strony": [44, 45],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "101",
+   "str": [44, 45],
+   "margines": "Горчицовъ",
+   "kolumny": ["49", "", "25", "26"],
+   "tekst": ["… девятого … | Марта двадцать шестого … | … Павелъ … Іоси|фомъ Садовскимъ Настоят. …", "… Городокской волости Пет|ра и Розаліи изъ Радомскихъ Гор-|чицовъ, … сынъ, | …ійся … | … Марта двадцать пятого | … М. Городкѣ, …", "… Иванъ Вну|ковскій[?] съ Розаліей | Романа Филипо|вича супругою."],
+   "data": "1909-03-25",
+   "data_aktu": "1909-03-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Paweł", "Horczyca", "", "", "", ""],
+    ["ojciec", "Piotr", "Horczyca", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Horczyca", "Radomska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Wnukowski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Filipowicz", "", "", "żona Romana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne (Внуковскій?). Nazwisko dziecka w księdze: Горчицовъ (forma podstawowa Горчица)."
+  },
+  {
+   "typ": "U",
+   "nr": "102",
+   "str": [44, 45],
+   "margines": "Копыцяковъ[?]",
+   "kolumny": ["", "53", "20", "26"],
+   "tekst": ["… девятого … | Марта двадцать шестого … | … Викторія … Іоси|фомъ Садовскимъ Настоят. …", "… Городокской волости Пет|ра и Анны изъ Малецкихъ Ко-|пыцяковъ[?], … дочь, | …аяся … | … Марта двадцатого | … Лысодвинамъ[?], …", "… Александръ | Ситарчукъ съ Ан|тониной Анто|на Дидоры[?] суп|ругой."],
+   "data": "1909-03-20",
+   "data_aktu": "1909-03-26",
+   "miejsce": "",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Kopyciak", "", "", "", ""],
+    ["ojciec", "Piotr", "Kopyciak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Kopyciak", "Malecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Aleksander", "Sitarczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Dydora", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka i rodziców (Копыцяковъ?), nazwiska chrzestnej (Дидоры?) oraz nazwy wsi (Лысодвинамъ? / Людвинамъ?); miejsce urodzenia pozostawiono puste."
+  },
+  {
+   "typ": "U",
+   "nr": "103",
+   "str": [44, 45],
+   "margines": "Ленговъ[?]",
+   "kolumny": ["50", "", "25", "27"],
+   "tekst": ["… девятого … | Марта двадцать седмого … | … Владиславъ … Іоси|фомъ Садовскимъ Настоят. …", "… Городокской волости Юлі-|ана и Агнешки[?] изъ Слободзяновъ | Ленговъ[?], … сынъ, | …ійся … | … Марта двадцать пятого | … М. Городкѣ, …", "… Францъ | Слободзянъ съ Пет-|рониллой Павла | Цисельскаго[?] суп|ругою."],
+   "data": "1909-03-25",
+   "data_aktu": "1909-03-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław", "Leng", "", "", "", ""],
+    ["ojciec", "Julian", "Leng", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Leng", "Słobodzian", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Słobodzian", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Cisielska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka i rodziców (Ленговъ? / Лепговъ?), imienia matki (Агнешки?) i nazwiska chrzestnej (Цисельскаго?)."
+  },
+  {
+   "typ": "U",
+   "nr": "104",
+   "str": [44, 45],
+   "margines": "Барановъ",
+   "kolumny": ["51", "", "27", "27"],
+   "tekst": ["… девятого … | Марта двадцать седмого … | … Іосифъ … Іоси|фомъ Садовскимъ Настоят. …", "… Городокской волости Фран|ца и Домицеліи изъ Рудницкихъ | Барановъ, … сынъ, | …ійся … | … Марта двадцать седмого | … М. Городкѣ, …", "… Марцелъ | Баранъ съ Марі-|анною Ивана Ма|ціяшка[?] супру-|гою."],
+   "data": "1909-03-27",
+   "data_aktu": "1909-03-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Baran", "", "", "", ""],
+    ["ojciec", "Franciszek", "Baran", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Domicela", "Baran", "Rudnicka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Marceli", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Maciaszek", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne (Маціяшка?)."
+  },
+  {
+   "typ": "U",
+   "nr": "105",
+   "str": [44, 45],
+   "margines": "Скибицкихъ[?]",
+   "kolumny": ["", "54", "2", "30"],
+   "tekst": ["… девятого … | Марта тридцатого … | … Гелена … Іоси|фомъ Садовскимъ Настоят. …", "… Ярмолинецкой волости | Флоріяна[?] и Леонтины изъ Яку|бовскихъ Скибицкихъ, … дочь, | …аяся … | … Марта второго | … М. Городкѣ, …", "… Максимъ | Монастырскій | съ Петрониллой | Овсякъ[?] вдовой."],
+   "data": "1909-03-02",
+   "data_aktu": "1909-03-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Helena", "Skibicka", "", "", "", ""],
+    ["ojciec", "Florian", "Skibicki", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Leontyna", "Skibicka", "Jakubowska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Maksym", "Monastyrski", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Owsiak", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Niepewny odczyt imienia ojca (Флоріяна?) i nazwiska chrzestnej (Овсякъ?). Końcówka nazwiska na marginesie niewyraźna; w kolumnie rodziców Скибицкихъ dopisane nad wierszem."
+  }
+ ],
+ "inne": ""
+}

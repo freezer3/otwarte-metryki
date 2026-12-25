@@ -1,0 +1,106 @@
+{
+ "strony": [26, 27],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "56",
+   "str": [26, 27],
+   "margines": "Беднаревичей",
+   "kolumny": ["56", "", "31", "16 февр.", "18 февр."],
+   "tekst": ["… девятаго …|Февраля восемнадцатаго …|… Маріанна … Зоси-|фомъ Садовскимъ Настоят. …", "… Ярмолинецкой волости Ви-|кентія и Анны изъ Мацуровъ[?] Бодна-|ревичей, … дочь,|… аяся …|… Февраля шестнадцатаго|… Жищинцахъ, …", "… Станиславъ|Рипковскій[?] съ Анной|Павла Каштеляна|супругой."],
+   "data": "1909-02-16",
+   "data_aktu": "1909-02-18",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Marianna", "Bednarewicz", "", "", "", ""],
+    ["ojciec", "Wincenty", "Bednarewicz", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Anna", "Bednarewicz", "Macur", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Stanisław", "Rypkowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Kasztelan", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie: Беднаревичей, w tekście: Бодна-ревичей. Niepewny odczyt nazwiska panieńskiego matki (Мацуровъ, może Манчуровъ) oraz nazwiska chrzestnego (Рипковскій, może Зги(н)ковскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "57",
+   "str": [26, 27],
+   "margines": "Хиржинскихъ[?]",
+   "kolumny": ["57", "26", "", "17 февр.", "19 февр."],
+   "tekst": ["… девятаго …|Февраля девятнадцатаго …|… Иванъ, … Зоси-|фомъ Садовскимъ Настоят. …", "… Городокской волости Лав-|рентія и Эмиліи изъ Задорожныхъ|Хиржинскихъ[?], … сынъ,|… ійся …|… Февраля семнадцатаго|… М. Городкѣ, …", "… Иванъ Загур-|скій съ Юліей Іоси-|фа Буковскаго суп-|ругой."],
+   "data": "1909-02-17",
+   "data_aktu": "1909-02-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Chyrzyński", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Chyrzyński", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Emilia", "Chyrzyńska", "Zadorożna", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Zagórski", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Bukowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka i rodziców (Хиржинскихъ); początek nazwiska w kolumnie rodziców ginie w zszyciu księgi."
+  },
+  {
+   "typ": "U",
+   "nr": "58",
+   "str": [26, 27],
+   "margines": "Ницевичей[?]",
+   "kolumny": ["58", "", "32", "25 Янв.", "21 февр."],
+   "tekst": ["… девятаго …|Февраля двадцать перваго …|… Адольфина … Зоси-|фомъ Садовскимъ Настоят. …", "… Городокской волости Ан-|тона и Домициллы[?] изъ Сивцовъ[?] Ни-|цевичей[?], … дочь,|… аяся …|… Января двадцать пятаго|… М. Городкѣ, …", "… Карлъ Ми-|лецкій[?] съ Маріанной|Ивана Мервы[?] суп-|ругой."],
+   "data": "1909-01-25",
+   "data_aktu": "1909-02-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adolfina", "Nicewicz", "", "", "", ""],
+    ["ojciec", "Antoni", "Nicewicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Domicela", "Nicewicz", "Siwiec", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Karol", "Milecki", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Merwa", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: dziecka i rodziców (Ницевичей), panieńskiego matki (Сивцовъ), chrzestnego (Милецкій) i chrzestnej (Мервы)."
+  },
+  {
+   "typ": "U",
+   "nr": "59",
+   "str": [26, 27],
+   "margines": "Надворныхъ",
+   "kolumny": ["59", "27", "", "21 февр.", "22 февр."],
+   "tekst": ["… девятаго …|Февраля двадцать втораго …|… Иванъ, … Зоси-|фомъ Садовскимъ Настоят. …", "… Городокской волости Кар-|па[?] и Юзефы изъ Бѣляковъ[?] Над-|ворныхъ, … сынъ,|… ійся …|… Февраля двадцать перваго|… М. Городкѣ, …", "… Войтѣхъ|Войталюкъ[?] съ Алек-|сандрой Николая|Корпацкаго[?] суп-|ругою."],
+   "data": "1909-02-21",
+   "data_aktu": "1909-02-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Nadworny", "", "", "", ""],
+    ["ojciec", "Karp", "Nadworny", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Nadworna", "Bielak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wojciech", "Wojtaluk", "", "", "włościanin", ""],
+    ["chrzestna", "Aleksandra", "Korpacka", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewny odczyt: imię ojca (Кар-па, może Кар-ла = Karol), nazwisko panieńskie matki (Бѣляковъ), nazwiska chrzestnych (Войталюкъ, Корпацкаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "60",
+   "str": [26, 27],
+   "margines": "Маціяшко[...]",
+   "kolumny": ["60", "28", "", "18 февр.", "22 февр."],
+   "tekst": ["… девятаго …|Февраля двадцать втораго …|… Эдвардъ … Зоси-|фомъ Садовскимъ Настоят. …", "… Городокской волости Ан-|тона и Петрониллы изъ Войтовичей|Маціяшковъ[?], … сынъ,|… ійся …|… Февраля восемнадцатаго|… М. Городкѣ, …", "… Францъ Лен-|га[?] съ Юзефой Фелик-|са Маціяшка[?]|супругой."],
+   "data": "1909-02-18",
+   "data_aktu": "1909-02-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Edward", "Maciaszek", "", "", "", ""],
+    ["ojciec", "Antoni", "Maciaszek", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Petronela", "Maciaszek", "Wojtowicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Lenga", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Maciaszek", "", "", "żona Feliksa", ""]
+   ],
+   "uwagi": "Imię dziecka podkreślone czerwoną kredką. Koniec nazwiska na marginesie ucięty u dołu strony. Niepewny odczyt nazwiska rodziny (Маціяшковъ, może Маціямковъ lub Маціялковъ) i chrzestnego (Ленга)."
+  }
+ ],
+ "inne": ""
+}

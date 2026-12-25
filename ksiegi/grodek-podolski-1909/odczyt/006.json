@@ -1,0 +1,108 @@
+{
+ "strony": [6, 7],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "6",
+   "str": [6, 7],
+   "margines": "Шостаковъ",
+   "kolumny": ["", "4", "2 Январь", "6 Январь"],
+   "tekst": ["… девятого …|Января шестого …|… Цецилія … Іоса|фомъ Садовскимъ Настоят. …", "… Городокской волости Іакова|[и] Розаліи изъ Савицкихъ Шоста-|ковъ … доч.|…аяся …|… Января второго|… М. Городкѣ, …", "… Андрей Ов-|сякъ[?] съ Анною|супругой Антона|Соловскаго[?]."],
+   "data": "1909-01-02",
+   "data_aktu": "1909-01-06",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Cecylia", "Szostak", "", "", "", ""],
+    ["ojciec", "Jakub", "Szostak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Szostak", "Sawicka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Andrzej", "Owsiak", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Sołowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwiska chrzestnych (Овсякъ, Соловскаго) odczytane niepewnie. Początki wierszy na prawej stronie częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "7",
+   "str": [6, 7],
+   "margines": "Бедратыхъ",
+   "kolumny": ["3", "", "3 Январь", "6 Январь"],
+   "tekst": ["… девятого …|Января шестого …|… Іосифъ … Іоса|фомъ Садовскимъ Настоят. …", "… Ярмолинецкой волости|Петра и Анны изъ Сиротовъ[?]|[Бе]дратыхъ, … сынъ,|…ійся …|… Января третьяго|… Жищинцахъ, …", "… Михаилъ|Яцишинъ[?] съ Анною|супругой Матвѣя|Бедратого."],
+   "data": "1909-01-03",
+   "data_aktu": "1909-01-06",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Józef", "Bedraty", "", "", "", ""],
+    ["ojciec", "Piotr", "Bedraty", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Anna", "Bedrata", "Sirota", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Michał", "Jaciszyn", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Bedrata", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Сиротовъ) i nazwisko chrzestnego (Яцишинъ) odczytane niepewnie. Początek nazwiska rodziców w zszyciu, uzupełniony według marginesu."
+  },
+  {
+   "typ": "U",
+   "nr": "8",
+   "str": [6, 7],
+   "margines": "Загурскихъ",
+   "kolumny": ["4", "", "6 Январь", "12 Январь"],
+   "tekst": ["… девятого …|Января двѣнадцатого …|… Мечиславъ … Іоса|фомъ Садовскимъ Настоят. …", "… Городокской волости Ива-|на и Анны изъ Сварчевскихъ За-|[гу]рскихъ, … сынъ,|…ійся …|… Января шестого|… М. Городкѣ, …", "… Эдуардъ|Сагадинъ[?] съ Елена|Скоповская[?] дѣви-|ца."],
+   "data": "1909-01-06",
+   "data_aktu": "1909-01-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Mieczysław", "Zagurski", "", "", "", ""],
+    ["ojciec", "Jan", "Zagurski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Zagurska", "Swarczewska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Edward", "Sagadin", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Skopowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwiska chrzestnych (Сагадинъ, Скоповская) odczytane niepewnie. Część nazwiska rodziców w zszyciu, uzupełniona według marginesu."
+  },
+  {
+   "typ": "U",
+   "nr": "9",
+   "str": [6, 7],
+   "margines": "Дулебскихъ",
+   "kolumny": ["5", "", "12 Январь", "14 Январь"],
+   "tekst": ["… девятого …|Января четырнадцатого …|… Іосифъ … Іоса|фомъ Садовскимъ Настоят. …", "Мѣщанъ м. Скарешева Радомскаго|~~Крестьянъ~~ уѣзда Радомской губерніи|[А]нтона и Юзефы изъ Лабудовъ Дулеб-|скихъ …, … сынъ,|…ійся …|… Января двѣнадцатого|… М. Городкѣ, …", "… Войтѣхъ|Пузяновскій[?] съ Ка-|зимірой супругой|Андрея Фіялковскаго,|свидѣтели: Иванъ Зе-|лицкій[?] съ Елена Ясин-|ская."],
+   "data": "1909-01-12",
+   "data_aktu": "1909-01-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Dulebski", "", "", "", ""],
+    ["ojciec", "Antoni", "Dulebski", "", "", "mieszczanin", "Skaryszew, powiat radomski"],
+    ["matka", "Józefa", "Dulebska", "Łabuda", "", "mieszczanka", "Skaryszew, powiat radomski"],
+    ["chrzestny", "Wojciech", "Puzianowski", "", "", "włościanin", ""],
+    ["chrzestna", "Kazimiera", "Fijałkowska", "", "", "żona Andrzeja", ""],
+    ["asysta", "Jan", "Zielicki", "", "", "", ""],
+    ["asysta", "Helena", "Jasińska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Пузяновскій) i świadka (Зелицкій) odczytane niepewnie. Pierwsza litera imienia ojca w zszyciu. Drukowane „Крестьянъ” skreślone, nad nim wpisano „Мѣщанъ”."
+  },
+  {
+   "typ": "U",
+   "nr": "10",
+   "str": [6, 7],
+   "margines": "Шафранскихъ[?]",
+   "kolumny": ["", "5", "2 Январь", "18 Январь"],
+   "tekst": ["… девятого …|Января восемнадцатого …|… Адаля[?] … Іоса|фомъ Садовскимъ Настоят. …", "… Городокской волости Ива-|на и Юліи изъ Пионковъ[?] Шаф-|[ра]нскихъ, … доч.,|…аяся …|… Января второго|… М. Городкѣ, …", "… Андрей Пион-|ка[?] съ Маріанною|супругой Ивана|Мервы[?]."],
+   "data": "1909-01-02",
+   "data_aktu": "1909-01-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Szafrański", "", "", "", ""],
+    ["ojciec", "Jan", "Szafrański", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Szafrańska", "Pionka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Andrzej", "Pionka", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Merwa", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię dziecka zapisane jako „Адаля”, odczyt niepewny (zapewne Adela). Niepewne nazwiska: panieńskie matki i chrzestnego (Пионка) oraz chrzestnej (Мервы). Koniec nazwiska na marginesie ucięty u dołu strony, część nazwiska rodziców w zszyciu. Karta poplamiona i uszkodzona przy zszyciu."
+  }
+ ],
+ "inne": ""
+}

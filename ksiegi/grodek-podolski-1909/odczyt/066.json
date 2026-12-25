@@ -1,0 +1,106 @@
+{
+ "strony": [66, 67],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "156",
+   "str": [66, 67],
+   "margines": "Фіалковскихъ",
+   "kolumny": ["\"", "81", "11 Мая", "14 Мая"],
+   "tekst": ["… Девятого … | Мая четырнадцатого … | … | … Маріанна … Іоси-|фомъ Садовскимъ Настоят. …", "… Ярмолинецкой волости | Павла и Михалины изъ Рациборжинскихъ[?] | Фіалковскихъ, … дочь, | …аяся … | … Мая одиннадцатого | … Жищинцахъ[?] …", "… Иванъ Ра-|циборжинскій съ | Мартыною[?] Гри-|горія Полевчика[?] | супругою."],
+   "data": "1909-05-11",
+   "data_aktu": "1909-05-14",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Marianna", "Fiałkowska", "", "", "", ""],
+    ["ojciec", "Paweł", "Fiałkowski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Michalina", "Fiałkowska", "Raciborzyńska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Raciborzyński", "", "", "włościanin", ""],
+    ["chrzestna", "Martyna", "Polewczyk", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Początek nazwiska rodziców w kolumnie rodziców częściowo ukryty w zszyciu, uzupełniony według marginesu. Niepewne: imię chrzestnej (Мартыною), nazwisko Polewczyk, nazwa wsi."
+  },
+  {
+   "typ": "U",
+   "nr": "157",
+   "str": [66, 67],
+   "margines": "Овсяковъ.",
+   "kolumny": ["76", "\"", "11 Мая", "14 Мая"],
+   "tekst": ["… Девятого … | Мая четырнадцатого … | … | … Болеславъ, … Іоси-|фомъ Садовскимъ Настоят. …", "… Городокской волости Пав-|ла и Викторіи изъ Мервовъ[?] Ов-|сяковъ, … сынъ, | …ійся … | … Мая одиннадцатого | … М. Городкѣ, …", "… Рохъ Ов-|сякъ съ Юліей Пет-|ра Мандзія[?] су-|пругою."],
+   "data": "1909-05-11",
+   "data_aktu": "1909-05-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Owsiak", "", "", "", ""],
+    ["ojciec", "Paweł", "Owsiak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Wiktoria", "Owsiak", "Merwa", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Roch", "Owsiak", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Mandzij", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko panieńskie matki (Мервовъ; Merwa lub Merw) i nazwisko chrzestnej (Мандзія)."
+  },
+  {
+   "typ": "U",
+   "nr": "158",
+   "str": [66, 67],
+   "margines": "Ялицкихъ[?]",
+   "kolumny": ["77", "\"", "15 Мая", "17 Мая"],
+   "tekst": ["… Девятого … | Мая семнадцатого … | … | … Петръ … Іоси-|фомъ Садовскимъ Настоят. …", "Мѣщанъ г. Летичева Подольской | ~~Крестьянъ~~ губерніи Петра и Ка-|ролины изъ Тустановскихъ Ялиц-|кихъ[?]. … сынъ, | …ійся … | … Мая пятнадцатого | … М. Городкѣ, …", "… Станиславъ | Копыцякъ[?] съ Еленой | Михаила Пржев-|роцкаго[?] супругою."],
+   "data": "1909-05-15",
+   "data_aktu": "1909-05-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Piotr", "Jalicki", "", "", "", ""],
+    ["ojciec", "Piotr", "Jalicki", "", "", "mieszczanin", "Latyczów"],
+    ["matka", "Karolina", "Jalicka", "Tustanowska", "", "mieszczanka", "Latyczów"],
+    ["chrzestny", "Stanisław", "Kopyciak", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Przewrocka", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewne nazwisko rodziny: Ялицкихъ, pierwsza litera w kolumnie rodziców poprawiana, na marginesie zapis niewyraźny. Niepewne także nazwiska chrzestnych (Копыцякъ, Пржевроцкаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "159",
+   "str": [66, 67],
+   "margines": "Гоневичевъ[?]",
+   "kolumny": ["\"", "82", "12 Мая", "17 Мая"],
+   "tekst": ["… Девятого … | Мая семнадцатого … | … | … Винцентина … Іоси-|фомъ Садовскимъ Настоят. …", "Мѣщанъ г. Каменца-Подольскаго | ~~Крестьянъ~~ Александра и Елиса-|веты изъ Мервовъ[?] Гоневичевъ[?], | … дочь, | …аяся … | … Мая двѣнадцатого | … М. Городкѣ, …", "… Иванъ За-|гурскій съ Леон-|тиной Флорія-|на Скибицкаго | супругой."],
+   "data": "1909-05-12",
+   "data_aktu": "1909-05-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Wincentyna", "Goniewicz", "", "", "", ""],
+    ["ojciec", "Aleksander", "Goniewicz", "", "", "mieszczanin", "Kamieniec Podolski"],
+    ["matka", "Elżbieta", "Goniewicz", "Merwa", "", "mieszczanka", "Kamieniec Podolski"],
+    ["chrzestny", "Jan", "Zagórski", "", "", "włościanin", ""],
+    ["chrzestna", "Leontyna", "Skibicka", "", "", "żona Floriana", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko rodziny (Гоневичевъ, trzecia litera może być н lub п) i nazwisko panieńskie matki (Мервовъ; Merwa lub Merw)."
+  },
+  {
+   "typ": "U",
+   "nr": "160",
+   "str": [66, 67],
+   "margines": "Казимирчуков[...]",
+   "kolumny": ["78", "\"", "11 Мая", "17 Мая"],
+   "tekst": ["… Девятого … | Мая семнадцатого … | … | … Геронимъ. … Іоси-|фомъ Садовскимъ Настоят. …", "… Городокской волости Іоси-|фа и Пракседы изъ Сагадиновъ Ка-|зимирчуковъ, … сынъ, | …ійся … | … Мая одиннадцатого | … М. Городкѣ, …", "… Генрикъ | Сагадинъ съ Юліей | Галецкой[?] дѣви-|цей."],
+   "data": "1909-05-11",
+   "data_aktu": "1909-05-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Hieronim", "Kazimierczuk", "", "", "", ""],
+    ["ojciec", "Józef", "Kazimierczuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Prakseda", "Kazimierczuk", "Sagadyn", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Henryk", "Sagadyn", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Galecka", "", "", "panna", ""]
+   ],
+   "uwagi": "Koniec nazwiska na marginesie ucięty przy krawędzi karty. Niepewne nazwisko chrzestnej (Галецкой)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [104, 105],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "251",
+   "str": [104, 105],
+   "margines": "Линмяровскихъ[?]",
+   "kolumny": ["121", "", "8 Августа", "16"],
+   "tekst": ["… девятого … | Августа шестнадцатого … | … | … | … Иванъ … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Городокской волости Вой- | тѣха и Петронеліи изъ Сагадиновъ[?] | [...]мяровскихъ[?], … сынъ, | …ійся … | … Августа восьмого | … М. Городкѣ, | …", "… | … Станиславъ | Смульскій съ Ма- | ріянною Сагадинъ[?] | дѣвицей."],
+   "data": "1909-08-08",
+   "data_aktu": "1909-08-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Linmiarowski", "", "", "", ""],
+    ["ojciec", "Wojciech", "Linmiarowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Petronela", "Linmiarowska", "Sagadin", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Smulski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Sagadin", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie Линмяровскихъ lub Линмеровскихъ, w kolumnie rodziców początek ukryty w zszyciu. Niepewne też nazwisko panieńskie matki (Сагадинъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "252",
+   "str": [104, 105],
+   "margines": "Гаевскихъ",
+   "kolumny": ["", "131", "8 Августа", "16"],
+   "tekst": ["… девятого … | Августа шестнадцатого … | … | … | … Маріянна … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Городокской волости Ан- | тона и Маріянны изъ Кралевъ Га- | евскихъ, … дочь, | …аяся … | … Августа восьмого | … Людвиполѣ[?], | …", "… | … Мартинъ | Краль съ Маріян- | ною женой Анто- | на Шатурскаго[?]."],
+   "data": "1909-08-08",
+   "data_aktu": "1909-08-16",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Marianna", "Gajewska", "", "", "", ""],
+    ["ojciec", "Antoni", "Gajewski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Gajewska", "Kral", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Marcin", "Kral", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Szaturska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwy wsi (Людвиполь lub Людвинъ) i nazwiska chrzestnej (Шатурскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "253",
+   "str": [104, 105],
+   "margines": "Мошинскихъ[?]",
+   "kolumny": ["", "132", "1 Августа", "16"],
+   "tekst": ["… девятого … | Августа шестнадцатого … | … | … | … Ядвига … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Крашовской[?] волости Люд- | вика и Юліи изъ Радзишевскихъ | [...]ошинскихъ[?], … дочь, | …аяся … | … Августа перваго | … Порѣчьѣ[?], | …", "… | … Янъ Мар- | жва[?] съ Михали- | ною женой Миха- | ила Ястржемб- | скаго."],
+   "data": "1909-08-01",
+   "data_aktu": "1909-08-16",
+   "miejsce": "Porzecze",
+   "osoby": [
+    ["dziecko", "Jadwiga", "Moszyńska", "", "", "", ""],
+    ["ojciec", "Ludwik", "Moszyński", "", "", "włościanin", ""],
+    ["matka", "Julia", "Moszyńska", "Radziszewska", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Marzwa", "", "", "włościanin", ""],
+    ["chrzestna", "Michalina", "Jastrzębska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko dziecka (Мошинскихъ; w kolumnie rodziców początek ukryty w zszyciu), nazwisko chrzestnego (Маржва), nazwa gminy (Крашовской) i wsi (Порѣчье)."
+  },
+  {
+   "typ": "U",
+   "nr": "254",
+   "str": [104, 105],
+   "margines": "Жиловскихъ[?]",
+   "kolumny": ["", "133", "13 Августа", "16"],
+   "tekst": ["… девятого … | Августа шестнадцатого … | … | … | … Маріянна … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Городокской волости Юлі- | яна и Розаліи изъ Шостаковъ Жи- | ловскихъ[?], … дочь, | …аяся … | … Августа тринадцатого | … М. Городкѣ, | …", "… | … Іосифъ Гера | съ Васей[?] Констан- | тина Вербовска- | го супругой."],
+   "data": "1909-08-13",
+   "data_aktu": "1909-08-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Żyłowska", "", "", "", ""],
+    ["ojciec", "Julian", "Żyłowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Żyłowska", "Szostak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Hera", "", "", "włościanin", ""],
+    ["chrzestna", "Wasia", "Werbowska", "", "", "żona Konstantego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Жиловскихъ) oraz imienia chrzestnej (Васей). Nazwisko chrzestnego zapisane Гера: Hera lub Gera."
+  },
+  {
+   "typ": "U",
+   "nr": "255",
+   "str": [104, 105],
+   "margines": "Тустановскихъ[?]",
+   "kolumny": ["", "134", "6 Августа", "16"],
+   "tekst": ["… девятого … | Августа шестнадцатого … | … | … | … Елена … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Купинской волости Ан- | тона и Брониславы изъ Хибовскихъ[?] | [...]становскихъ[?], … дочь, | …аяся … | … Августа шестого | … М. Купинѣ, | …", "… | … Станиславъ | Билецкій[?] съ Авгус- | тиной[?] Хибовскою[?] | дѣвицей."],
+   "data": "1909-08-06",
+   "data_aktu": "1909-08-16",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Helena", "Tustanowska", "", "", "", ""],
+    ["ojciec", "Antoni", "Tustanowski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Bronisława", "Tustanowska", "Chybowska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Stanisław", "Bilecki", "", "", "włościanin", ""],
+    ["chrzestna", "Augustyna", "Chybowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko dziecka (na marginesie Тустановскихъ lub Густановскихъ, w kolumnie rodziców początek ukryty w zszyciu), nazwisko panieńskie matki i chrzestnej (Хибовская), nazwisko chrzestnego (Билецкій) oraz imię chrzestnej."
+  }
+ ],
+ "inne": ""
+}

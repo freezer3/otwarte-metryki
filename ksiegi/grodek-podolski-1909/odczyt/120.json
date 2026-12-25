@@ -1,0 +1,106 @@
+{
+ "strony": [120, 121],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "291",
+   "str": [120, 121],
+   "margines": "Целестинскихъ",
+   "kolumny": ["", "151", "15 Сент.", "20 Сент."],
+   "tekst": ["… Девятого … | Сентября двадцатого … | … Эмилія … Іоси|фомъ Садовскимъ Настоят. …", "… Ярмолинецкой волости | Николая и Маріянны изъ Петровскихъ | [...]лестинскихъ[?] … доч., | …шаяся … | … Сентября пятнадцатого | … Олексинцъ Подлѣсномъ[?], | …", "… Иванъ Це-|лестинскій съ Ма-|ріянною женой Ан-|тона Глуховского."],
+   "data": "1909-09-15",
+   "data_aktu": "1909-09-20",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Emilia", "Celestyńska", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Celestyński", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Marianna", "Celestyńska", "Petrowska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Celestyński", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Głuchowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców ukryte w zszyciu; nazwisko rodziców uzupełnione według marginesu. Niepewny odczyt drugiego członu nazwy miejscowości."
+  },
+  {
+   "typ": "U",
+   "nr": "292",
+   "str": [120, 121],
+   "margines": "Бапасова[?]",
+   "kolumny": ["141", "", "14 Сент.", "20 Сент."],
+   "tekst": ["… Девятого … | Сентября двадцатого … | … Францъ … Іоси|фомъ Садовскимъ Настоят. …", "… Кузьминской волости Іосифа | [...] Анны изъ Маждаковъ[?] Бапасово[?], | … сынъ, | …шійся … | … Сентября четырнадцатого | … Крелонной[?], | …", "… Казимиръ | Огродникъ съ Юзе-|фою женой Тимо-|фея Шаварскаго."],
+   "data": "1909-09-14",
+   "data_aktu": "1909-09-20",
+   "miejsce": "Krelonnaja",
+   "osoby": [
+    ["dziecko", "Franciszek", "Bapas", "", "", "", ""],
+    ["ojciec", "Józef", "Bapas", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Bapas", "Mażdak", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kazimierz", "Ogrodnik", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Szawarska", "", "", "żona Tymoteusza", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka i rodziców (Бапасова / Бапасово, możliwe Банасова, tj. Banas), nazwiska panieńskiego matki (Маждаковъ) oraz nazwy miejscowości (Крелонной)."
+  },
+  {
+   "typ": "U",
+   "nr": "293",
+   "str": [120, 121],
+   "margines": "Гурскихъ",
+   "kolumny": ["142", "", "12 Сентября", "20 Сентября"],
+   "tekst": ["… Девятого … | Сентября двадцатого … | … Владиславъ … Іоси|фомъ Садовскимъ Настоят. …", "… Ольховецкой волости Бро-|нислава и Маріанны изъ Внуковскихъ[?] | Гурскихъ, … сынъ, | …шійся … | … Сентября двѣнадцатого | … М. Городкѣ, | …", "… Іосифъ Гур-|скій съ Викторіею | Личкировского[?] дѣ-|вицею."],
+   "data": "1909-09-12",
+   "data_aktu": "1909-09-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław", "Gurski", "", "", "", ""],
+    ["ojciec", "Bronisław", "Gurski", "", "", "włościanin", "gmina Olchowiec"],
+    ["matka", "Marianna", "Gurska", "Wnukowska", "", "włościanka", "gmina Olchowiec"],
+    ["chrzestny", "Józef", "Gurski", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Liczkirowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Внуковскихъ) i nazwiska chrzestnej (Личкировского)."
+  },
+  {
+   "typ": "U",
+   "nr": "294",
+   "str": [120, 121],
+   "margines": "Бальскихъ[?]",
+   "kolumny": ["143", "", "14 Сент.", "20 Сент."],
+   "tekst": ["… Девятого … | Сентября двадцатого … | … Адольфъ … Іоси|фомъ Садовскимъ Настоят. …", "… Кузьминской волости Ни-|колая и Розаліи изъ Милецкихъ Бель-|скихъ, … сынъ, | …шійся … | … Сентября четырнадцатого | … Новоселки, | …", "… Иванъ Ра-|дюкъ[?] съ Анной | женою Якова | Бельскаго."],
+   "data": "1909-09-14",
+   "data_aktu": "1909-09-20",
+   "miejsce": "Nowosiółki",
+   "osoby": [
+    ["dziecko", "Adolf", "Belski", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Belski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Belska", "Milecka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Raduk", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Belska", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Na marginesie nazwisko wygląda na Бальскихъ, w tekście Бельскихъ. Niepewny odczyt nazwiska chrzestnego (Радюкъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "295",
+   "str": [120, 121],
+   "margines": "Федонцуковъ[?]",
+   "kolumny": ["144", "", "20 Сент.", "22 Сент."],
+   "tekst": ["… Девятого … | Сентября двадцать второго … | … Августинъ, … Іоси|фомъ Садовскимъ Настоят. …", "… Городокской волости Кар-|[...] и Франциски изъ Малиновскихъ | Федонцуковъ[?], … сынъ, | …шійся … | … Сентября двадцатого | … М. Городкѣ, | …", "… Францъ | Билончукъ[?] съ | Маріанной же-|ною Ивана Над-|ворнаго."],
+   "data": "1909-09-20",
+   "data_aktu": "1909-09-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Augustyn", "Fedoncuk", "", "", "", ""],
+    ["ojciec", "Karol", "Fedoncuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Fedoncuk", "Malinowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Bilonczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Nadworna", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Федонцуковъ, możliwe Федонщуковъ / Федощуковъ) i nazwiska chrzestnego (Билончукъ). Imię ojca częściowo ukryte w zszyciu (Кар-|[...]), Karol jest odczytem prawdopodobnym."
+  }
+ ],
+ "inne": ""
+}

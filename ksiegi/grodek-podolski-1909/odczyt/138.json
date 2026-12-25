@@ -1,0 +1,106 @@
+{
+ "strony": [138, 139],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "336",
+   "str": [138, 139],
+   "margines": "Антончуковъ",
+   "kolumny": ["", "167", "14 Окт.", "18"],
+   "tekst": ["… девятого … | Октября восемнадцатого … | … | … | … Тересса … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Купинской волости Кас- | [...]ра и Анны изъ Гранатовъ Ан- | тончуковъ, … дочь, | …аяся … | … Октября четырнадцатого | … М. Купинѣ, | …", "… | … Павелъ Вене- | диктовъ съ Маріян- | ною женой Іосифа | Мазура."],
+   "data": "1909-10-14",
+   "data_aktu": "1909-10-18",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Teresa", "Antonczuk", "", "", "", ""],
+    ["ojciec", "Kasper", "Antonczuk", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Anna", "Antonczuk", "Granat", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Paweł", "Wenedyktow", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Mazur", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Początki wierszy na stronie 139 częściowo ukryte w zszyciu; imię ojca (Kas[...]ra) odczytane jako Kasper. Nazwisko chrzestnego może też brzmieć Wenedykt."
+  },
+  {
+   "typ": "U",
+   "nr": "337",
+   "str": [138, 139],
+   "margines": "Гловацкихъ",
+   "kolumny": ["", "168", "16 Окт.", "18"],
+   "tekst": ["… девятого … | Октября восемнадцатого … | … | … | … Розалія … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Ярмолинецкой волости | [...]миника и Павлины изъ Марцинишиныхъ[?] | [...]овацкихъ, … дочь, | …аяся … | … Октября шестнадцатого | … Жищинцахъ, | …", "… | … Михаилъ | Скочилясъ[?] съ Ма- | ріянною женой | Николая Марцю- | шина[?]"],
+   "data": "1909-10-16",
+   "data_aktu": "1909-10-18",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Rozalia", "Głowacka", "", "", "", ""],
+    ["ojciec", "Dominik", "Głowacki", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Paulina", "Głowacka", "Marciniszyn[?]", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Michał", "Skoczylas[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Marciuszyn[?]", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Początki wierszy na stronie 139 ukryte w zszyciu; imię ojca ([...]миника) odczytane jako Dominik. Niepewne nazwisko panieńskie matki oraz nazwiska obojga chrzestnych; nazwisko matki i chrzestnej może być to samo."
+  },
+  {
+   "typ": "U",
+   "nr": "338",
+   "str": [138, 139],
+   "margines": "Залуцкихъ",
+   "kolumny": ["170", "", "17 Окт.", "19"],
+   "tekst": ["… девятого … | Октября девятнадцатого … | … | … | … Іосифъ … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Городокской волости Мат- | [...]ѣя и Антонины изъ Перчихаловъ[?] | [...]луцкихъ, … сынъ, | …ійся … | … Октября семнадцатого | … М. Городкѣ, | …", "… | … Иванъ Зим- | бицкій[?] съ Анною | женой Лаврен- | тія Ляховецкаго."],
+   "data": "1909-10-17",
+   "data_aktu": "1909-10-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Załucki", "", "", "", ""],
+    ["ojciec", "Mateusz", "Załucki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Załucka", "Perczychał[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Zimbicki[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Lachowiecka", "", "", "żona Wawrzyńca", ""]
+   ],
+   "uwagi": "Początki wierszy na stronie 139 ukryte w zszyciu; imię ojca Мат[...]ѣя: Mateusz lub Maciej. Niepewne nazwisko panieńskie matki i nazwisko chrzestnego."
+  },
+  {
+   "typ": "U",
+   "nr": "339",
+   "str": [138, 139],
+   "margines": "Гроцкихъ",
+   "kolumny": ["", "169", "1 Окт.", "19"],
+   "tekst": ["… девятого … | Октября девятнадцатого … | … | … | … Михалина … Іоси- | фомъ Садовскимъ Настоя. … | …", "Дворянъ Подольской губерніи Лав- | ~~Крестьянъ~~ рентія и Юзефы изъ | Вляховъ[?] Гроцкихъ, | … дочь, | …аяся … | … Октября первого | … Кременной, | …", "… | … Доминикъ | Жиловскій[?] съ Те- | рессою женой Ста- | нислава Коваль- | скаго."],
+   "data": "1909-10-01",
+   "data_aktu": "1909-10-19",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Michalina", "Grocka", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Grocki", "", "", "szlachcic", "gubernia podolska"],
+    ["matka", "Józefa", "Grocka", "Wlach[?]", "", "szlachcianka", "gubernia podolska"],
+    ["chrzestny", "Dominik", "Żyłowski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Kowalska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Drukowane słowo „Крестьянъ” skreślone, nad nim wpisano „Дворянъ” (szlachta). Niepewne nazwisko panieńskie matki i nazwisko chrzestnego (może Miłowski)."
+  },
+  {
+   "typ": "U",
+   "nr": "340",
+   "str": [138, 139],
+   "margines": "Петровскихъ.",
+   "kolumny": ["171", "", "14 Окт.", "19"],
+   "tekst": ["… девятого … | Октября девятнадцатого … | … | … | … Францъ … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Ярмолинецкой волости | Іосифа и Елены изъ Яблонскихъ | [...]тровскихъ, … сынъ, | …ійся … | … Октября четырнадцатого | … Олекшинѣ[?] Подлѣсномъ, | …", "… | … Викторъ | Попель[?] съ Аполло- | ніею Сигизмун- | да Долинскаго | супругою."],
+   "data": "1909-10-14",
+   "data_aktu": "1909-10-19",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Franciszek", "Piotrowski", "", "", "", ""],
+    ["ojciec", "Józef", "Piotrowski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Helena", "Piotrowska", "Jabłońska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Wiktor", "Popiel[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Dolińska", "", "", "żona Zygmunta", ""]
+   ],
+   "uwagi": "Początek nazwiska rodziców ukryty w zszyciu, uzupełniony według marginesu (Петровскихъ; możliwa też forma Petrowski). Niepewne nazwisko chrzestnego i końcówka nazwy miejscowości."
+  }
+ ],
+ "inne": ""
+}

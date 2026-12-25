@@ -1,0 +1,106 @@
+{
+ "strony": [122, 123],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "296",
+   "str": [122, 123],
+   "margines": "Колодовъ[?]",
+   "kolumny": ["", "152", "24 сент.", "26"],
+   "tekst": ["… девятого … | Сентября двадцать шестого … | … Маріанна … Іоса-|фомъ Садовскимъ Настоят. …", "… Городокской волости Фран-|[...] и Анны изъ Сагадиновъ Канодовъ[?], | … дочь, | …шаяся … | … Сентября двадцать четвертого | … М. Городкѣ, …", "… Францъ | Сагадинъ съ Фран-|циской женою Ива-|на Оляржа[?]."],
+   "data": "1909-09-24",
+   "data_aktu": "1909-09-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Kołod", "", "", "", ""],
+    ["ojciec", "Franciszek", "Kołod", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Kołod", "Sagadin", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Sagadin", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Olarz", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie „Колодовъ”, w kolumnie rodziców raczej „Канодовъ” lub „Каподовъ”. Nazwisko chrzestnej (Оляржа) niepewne. Końcówka imienia ojca ukryta w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "297",
+   "str": [122, 123],
+   "margines": "Драсковскихъ[?]",
+   "kolumny": ["145", "", "24 сент.", "27"],
+   "tekst": ["… девятого … | Сентября двадцать седмого … | … Юліянъ … Іоса-|фомъ Садовскимъ Настоят. …", "… Городокской волости Фран-|[...] и Марцелины изъ Овсяковъ[?] Драч-|[...]вскихъ, … сынъ, | …шійся … | … Сентября двадцать четвертого | … М. Городкѣ, …", "… Иванъ Соб-|ковичъ[?] съ Францис-|кою женой Фран-|ца Овсяка[?]."],
+   "data": "1909-09-24",
+   "data_aktu": "1909-09-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julian", "Draczkowski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Draczkowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marcelina", "Draczkowska", "Owsiak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Sobkowicz", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Owsiak", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie „Драсковскихъ” lub „Драчковскихъ”, w kolumnie rodziców „Драч-[...]вскихъ” (część w zszyciu). Nazwiska Owsiak i Sobkowicz odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "298",
+   "str": [122, 123],
+   "margines": "Гиговыхъ[?]",
+   "kolumny": ["146", "", "21 сент.", "27"],
+   "tekst": ["… девятого … | Сентября двадцать седмого … | … Брониславъ … Іоса-|фомъ Садовскимъ Настоят. …", "… Сарновской волости Ан-|[...]ея[?] и Марцелины изъ Личнаровскихъ[?] | [...]иговыхъ[?], … сынъ, | …шійся … | … Сентября двадцать первого | … М. Городкѣ, …", "… Войтѣхъ | Личнаровскій[?] съ | Каролиною женою | Сильвестра Каси-|ка[?]."],
+   "data": "1909-09-21",
+   "data_aktu": "1909-09-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Gigowy", "", "", "", ""],
+    ["ojciec", "Andrzej", "Gigowy", "", "", "włościanin", "gmina Sarnów"],
+    ["matka", "Marcelina", "Gigowy", "Licznarowska", "", "włościanka", "gmina Sarnów"],
+    ["chrzestny", "Wojciech", "Licznarowski", "", "", "włościanin", ""],
+    ["chrzestna", "Karolina", "Kasik", "", "", "żona Sylwestra", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: „Гиговыхъ” lub „Пиговыхъ”, początek w kolumnie rodziców ukryty w zszyciu. Imię ojca częściowo w zszyciu: „Ан-[...]ея”, prawdopodobnie Andrzej. Nazwiska Licznarowski i Kasik oraz nazwa gminy (Сарновская) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "299",
+   "str": [122, 123],
+   "margines": "Шиловскихъ[?]",
+   "kolumny": ["147", "", "25 сент.", "27"],
+   "tekst": ["… девятого … | Сентября двадцать седмого … | … Владиславъ … Іоса-|фомъ Садовскимъ Настоят. …", "… Городокской волости Фран-|[...] и Анны изъ Погоржельскихъ | [...]ловскихъ[?], … сынъ, | …шійся … | … Сентября двадцать пятого | … М. Городкѣ, …", "… Юліянъ | Крочакъ[?] съ Розаліею | Перхаловой[?] дѣви-|цею."],
+   "data": "1909-09-25",
+   "data_aktu": "1909-09-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław", "Szyłowski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Szyłowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Szyłowska", "Pogorzelska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Julian", "Kroczak", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Perchał", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie „Шиловскихъ” lub „Шиповскихъ”, początek w kolumnie rodziców ukryty w zszyciu. Nazwiska chrzestnych (Крочакъ, Перхаловой) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "300",
+   "str": [122, 123],
+   "margines": "Лосаковскихъ[?]",
+   "kolumny": ["148", "", "25 сент.", "27"],
+   "tekst": ["… девятого … | Сентября двадцать седмого … | … Францъ … Іоса-|фомъ Садовскимъ Настоят. …", "… Купинской волости Ан-|[...]ея[?] и Екатерины изъ Качмаровъ | [...]саковскихъ, … сынъ, | …шійся … | … Сентября двадцать пятого | … Яромиркѣ, …", "… Францъ | Лосаковскій[?] съ | Маріанною же-|ной Каспра Ко-|вальчука."],
+   "data": "1909-09-25",
+   "data_aktu": "1909-09-27",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Łosakowski", "", "", "", ""],
+    ["ojciec", "Andrzej", "Łosakowski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Katarzyna", "Łosakowska", "Kaczmar", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Franciszek", "Łosakowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kowalczuk", "", "", "żona Kaspra", ""]
+   ],
+   "uwagi": "Nazwisko „Лосаковскихъ” niepewne w drugiej literze (możliwe Лысаковскихъ, Łysakowski); początek w kolumnie rodziców ukryty w zszyciu. Imię ojca częściowo w zszyciu: „Ан-[...]ея”, prawdopodobnie Andrzej."
+  }
+ ],
+ "inne": ""
+}

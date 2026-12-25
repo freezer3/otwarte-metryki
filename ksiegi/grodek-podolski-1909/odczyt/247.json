@@ -1,0 +1,182 @@
+{
+ "strony": [247, 248],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "151",
+   "str": [247],
+   "margines": "Мирзивовъ[?]",
+   "kolumny": ["10", "13"],
+   "tekst": ["… девятого …|Іюля … деся-|того …|… М. Городкѣ|… ась Екатери-|на Мирзива[?]|… чахотки, была|пріобщена Св. таинъ.", "Крестьянъ Горо-|докской волости|Петра и Екате-|рины изъ Ши-|манскихъ Мир-|живовъ[?], законныхъ|супруговъ дочь,|жила тринад-|цать лѣтъ.", "… ея …|Іосифъ Садовскій|… Настояте[...]|сего года Іюля|одиннадцатого …"],
+   "data": "1909-07-10",
+   "data_aktu": "1909-07-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Katarzyna", "Mirzywa[?]", "", "13 lat", "córka Piotra", ""],
+    ["ojciec", "Piotr", "Mirzywa[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Mirzywa[?]", "Szymańska", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie i w tekście zapisane niejednakowo (Мирзивовъ / Мирзива / Мирживовъ), możliwe też Mirzwa lub Mierzwa. Przyczyna śmierci: suchoty."
+  },
+  {
+   "typ": "Z",
+   "nr": "152",
+   "str": [247],
+   "margines": "Бачинская",
+   "kolumny": ["11", "28"],
+   "tekst": ["… девятого …|Іюля … одиннад-|цатого …|… М. Городкѣ|… ась Францис-|ка Бачинская|… чахотки, была|пріобщена Св. таинъ.", "Крестьянка Горо-|докской волости,|Франциска изъ|Барановъ[?] Бачин-|ская, жила|двадцать восемь|лѣтъ, оставила|мужа Александ-|ра, дочь Маріянну.", "… ея …|Іосифъ Садовскій|… Настоят[...]|сего года Іюля|одиннадцатого[?] …"],
+   "data": "1909-07-11",
+   "data_aktu": "",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Franciszka", "Baczyńska", "Baran[?]", "28 lat", "włościanka", "gmina Gródek"],
+    ["mąż", "Aleksander", "Baczyński", "", "", "", ""],
+    ["córka", "Marianna", "Baczyńska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie niepewne (Барановъ lub Тарановъ). Dzień pogrzebu niepewny: odczyt „одиннадцатого” (11 lipca) jest taki sam jak dzień śmierci, możliwe też 12 lipca. Przyczyna śmierci: suchoty."
+  },
+  {
+   "typ": "Z",
+   "nr": "153",
+   "str": [247],
+   "margines": "Жезицкихъ[?]",
+   "kolumny": ["13", "1"],
+   "tekst": ["… девятого …|Іюля … тринад-|цатого …|… Чарныводѣ|… ось (отъ)[?] дитя по|имени Ѳеофилла|… конвульсій.", "Крестьянъ Горо-|докской волости|Войтиха и Эми-|ліи изъ Колодовъ[?]|Жезицкихъ[?], за-|конныхъ супру-|говъ дочь, жила|одинъ годъ.", "… ея …|Іосифъ Садовскій|… Настоятель|сего года Іюля|четырнадц. …"],
+   "data": "1909-07-13",
+   "data_aktu": "1909-07-14",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["zmarły", "Teofila", "Żezicka[?]", "", "1 rok", "córka Wojciecha", ""],
+    ["ojciec", "Wojciech", "Żezicki[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Emilia", "Żezicka[?]", "Kołoda[?]", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Nazwisko niepewne (Жезицкихъ lub Жерицкихъ). Nazwisko panieńskie matki niepewne (Колодовъ lub Комодовъ). Przyczyna śmierci: konwulsje."
+  },
+  {
+   "typ": "Z",
+   "nr": "154",
+   "str": [247],
+   "margines": "Горецкихъ",
+   "kolumny": ["14", "9 н."],
+   "tekst": ["… девятого …|Іюля … четыр-|надцатого …|… Жищинцахъ|… ось дитя по|имени Мечиславъ|… конвульсій.", "Крестьянъ Горо-|докской волости|Мартина и Юзе-|фы изъ Тромбовъ[?]|Горецкихъ, закон-|ныхъ супруговъ|сынъ, жившій|отъ роду девять|недѣль.", "… его …|Іосифъ Садовскій|… Настоятель|сего года Іюля|пятнадцат. …"],
+   "data": "1909-07-14",
+   "data_aktu": "1909-07-15",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Mieczysław", "Górecki", "", "9 tygodni", "syn Marcina", ""],
+    ["ojciec", "Marcin", "Górecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Górecka", "Tromba[?]", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Тромбовъ; możliwe Trąba). Przyczyna śmierci: konwulsje."
+  },
+  {
+   "typ": "Z",
+   "nr": "155",
+   "str": [247],
+   "margines": "Жулкевскій",
+   "kolumny": ["16", "65"],
+   "tekst": ["… девятого …|Іюля … шест-|надцатого …|… М. Городкѣ|… ся Владиславъ|Жулкевскій|… старости, былъ|пріобщенъ Св. таинъ.", "Мѣщанъ Г. Бара|Владиславъ Жул-|кевскій, жив-|шій отъ роду|шестьдесятъ|пять лѣтъ, ос-|тавилъ жену Мар-|целину изъ Дзевуль-|скихъ[?], сына Алек-|сандра, Михалину[?]|[...]", "… его …|Іосифъ Садовскій|… Настоятель|сего года Іюля|семнадцатого …"],
+   "data": "1909-07-16",
+   "data_aktu": "1909-07-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Władysław", "Żułkiewski", "", "65 lat", "mieszczanin", "Bar"],
+    ["żona", "Marcelina", "Żułkiewska", "Dziewulska[?]", "", "", ""],
+    ["syn", "Aleksander", "Żułkiewski", "", "", "", ""],
+    ["córka", "Michalina[?]", "Żułkiewska", "", "", "", ""]
+   ],
+   "uwagi": "Ostatni wiersz środkowej kolumny ucięty u dołu strony, mogą tam być imiona dalszych dzieci. Nazwisko panieńskie żony i imię Michalina niepewne. Przyczyna śmierci: starość."
+  },
+  {
+   "typ": "Z",
+   "nr": "156",
+   "str": [248],
+   "margines": "Килiянчуковъ[?]",
+   "kolumny": ["19", "5"],
+   "tekst": ["… девятого …|Іюля … девят-|надцатого …|… М. Городкѣ|… ось дитя по|имени Антонина|… падучей болѣзни.", "Крестьянъ Горо-|докской волости|Франциска и|Магдалины изъ|Малиновскихъ|Киліянчуковъ,|законныхъ суп-|руговъ дочь, жив-|шая отъ роду|пять лѣтъ.", "… ея …|Іосифъ Садовскій|… Настоятель|сего года Іюля|двадцатого …"],
+   "data": "1909-07-19",
+   "data_aktu": "1909-07-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Antonina", "Kilianczuk", "", "5 lat", "córka Franciszka", ""],
+    ["ojciec", "Franciszek", "Kilianczuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Magdalena", "Kilianczuk", "Malinowska", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Początek nazwiska na marginesie słabo czytelny. Przyczyna śmierci: padaczka."
+  },
+  {
+   "typ": "Z",
+   "nr": "157",
+   "str": [248],
+   "margines": "Оздобовъ",
+   "kolumny": ["23", "28"],
+   "tekst": ["… девятого …|Іюля … двадцать|третьяго …|… М. Купинѣ|… ся Казимиръ|Оздоба|… чахотки, былъ|пріобщенъ Св. таинъ.", "Крестьянъ Купин-|ской волости|Михаила и Ма-|ріянны изъ Зарже-|цкихъ[?] Оздобовъ,|законныхъ суп-|руговъ сынъ,|жившій отъ ро-|ду двадцать во-|семь лѣтъ.", "… его …|Іосифъ Садовскій|… Настоятель|сего года Іюля двад-|цать четвертого …"],
+   "data": "1909-07-23",
+   "data_aktu": "1909-07-24",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Kazimierz", "Ozdoba", "", "28 lat", "syn Michała", ""],
+    ["ojciec", "Michał", "Ozdoba", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Marianna", "Ozdoba", "Zarzecka[?]", "", "włościanka", "gmina Kupin"]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne. Przyczyna śmierci: suchoty."
+  },
+  {
+   "typ": "Z",
+   "nr": "158",
+   "str": [248],
+   "margines": "Гржебетовъ[?]",
+   "kolumny": ["27", "8 мѣ."],
+   "tekst": ["… девятого …|Іюля … двадцать|седмого …|… М. Городкѣ|… ось дитя по|имени Марія|… конвульсій.", "Крестьянъ Горо-|докской волости|Іосифа и Доми-|циллы[?] изъ Боры-|товъ[?] Гржебето-|ковъ[?], законныхъ|супруговъ дочь,|жила восемь|мѣсяцевъ.", "… ея …|Іосифъ Садовскій|… Настоятель|сего года Іюля двад-|цать восьмого …"],
+   "data": "1909-07-27",
+   "data_aktu": "1909-07-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Maria", "Grzebetok[?]", "", "8 miesięcy", "córka Józefa", ""],
+    ["ojciec", "Józef", "Grzebetok[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Domicela[?]", "Grzebetok[?]", "Boryta[?]", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Nazwisko niepewne, końcówka na marginesie i w tekście niejasna (Гржебетовъ / Гржебетоковъ). Imię matki i jej nazwisko panieńskie niepewne. Przyczyna śmierci: konwulsje."
+  },
+  {
+   "typ": "Z",
+   "nr": "159",
+   "str": [248],
+   "margines": "Шлаговъ[?]",
+   "kolumny": ["27", "2"],
+   "tekst": ["… девятого …|Іюля … двадцать|седмого …|… М. Городкѣ|… ось дитя по|имени Францишекъ[?]|… конвульсій.", "Австрійскихъ|подданныхъ Ста-|нислава и Ека-|терины изъ Ма-|зуровъ Шлаговъ[?],|законныхъ суп-|руговъ сынъ|жилъ два года.", "… его …|Іосифъ Садовскій|… Настоятель|сего года Іюля двад-|цать восьмого …"],
+   "data": "1909-07-27",
+   "data_aktu": "1909-07-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Franciszek", "Szlag[?]", "", "2 lata", "syn Stanisława", ""],
+    ["ojciec", "Stanisław", "Szlag[?]", "", "", "poddany austriacki", ""],
+    ["matka", "Katarzyna", "Szlag[?]", "Mazur", "", "poddana austriacka", ""]
+   ],
+   "uwagi": "Nazwisko niepewne (Шлаговъ, możliwe też Шмаговъ lub Шпаковъ). Przyczyna śmierci: konwulsje."
+  },
+  {
+   "typ": "Z",
+   "nr": "160",
+   "str": [248],
+   "margines": "Внуковскихъ[?]",
+   "kolumny": ["31", "1½"],
+   "tekst": ["… девятого …|Іюля … трид-|цать первого …|… М. Городкѣ|… ось дитя по|имени Марцелъ[?]|… поноса.", "Крестьянъ Горо-|докской волости|Станислава и|Маріянны изъ|Загурскихъ Вну-|ковскихъ[?], закон-|ныхъ супруговъ|сынъ, жилъ пол-|тора года.", "… его …|Іосифъ Садовскій|… Настоятель|сего года Августа|первого …"],
+   "data": "1909-07-31",
+   "data_aktu": "1909-08-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Marceli[?]", "Wnukowski[?]", "", "1,5 roku", "syn Stanisława", ""],
+    ["ojciec", "Stanisław", "Wnukowski[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Wnukowska[?]", "Zagórska", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Nazwisko niepewne (Внуковскихъ, możliwe też Вицковскихъ). Imię dziecka niepewne (Марцелъ lub Марцелинъ). Przyczyna śmierci: biegunka."
+  }
+ ],
+ "inne": ""
+}

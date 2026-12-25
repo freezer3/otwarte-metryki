@@ -1,0 +1,106 @@
+{
+ "strony": [42, 43],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "96",
+   "str": [42, 43],
+   "margines": "Кипчиковъ[?]",
+   "kolumny": ["", "49", "14", "22"],
+   "tekst": ["… девятого …|Марта двадцать второго …|… Юзефа — … Іоси-|фомъ Садовскимъ Настоят. …", "… Городокской волости Ива-|на и Францишки изъ Горецкихъ|Кипчиковъ[?], … дочь,|… аяся …|… Марта четырнадцатого|… М. Городкѣ, — …", "… Францъ|Свитана съ Юліей|Карла Сивца суп-|ругою. —"],
+   "data": "1909-03-14",
+   "data_aktu": "1909-03-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józefa", "Kipczyk", "", "", "", ""],
+    ["ojciec", "Jan", "Kipczyk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Kipczyk", "Gorecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Switana", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Siwiec", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Кипчиковъ albo Кинчиковъ (Kipczyk / Kinczyk); początek nazwiska w kolumnie rodziców częściowo ukryty w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "97",
+   "str": [42, 43],
+   "margines": "Мандзіевъ",
+   "kolumny": ["", "50", "15", "22"],
+   "tekst": ["… девятого …|Марта двадцать второго …|… Вероника — … Іоси-|фомъ Садовскимъ Настоят. …", "… Городокской волости Иг-|натія и Юзефы изъ Пачосиковъ[?]|Мандзіевъ, … дочь,|… аяся …|… Марта пятнадцатого|… М. Городкѣ, — …", "… Доминикъ|Пачосикъ[?] съ Еленой|Пачосикъ[?] дѣвицею. —"],
+   "data": "1909-03-15",
+   "data_aktu": "1909-03-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Weronika", "Mandzij", "", "", "", ""],
+    ["ojciec", "Ignacy", "Mandzij", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Józefa", "Mandzij", "Paczosik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Dominik", "Paczosik", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Paczosik", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko Пачосикъ (Paczosik) niepewne, trzecia litera może być inna (np. г). Nazwisko dziecka zapisane tylko w dopełniaczu l. mn. (Мандзіевъ); forma podstawowa Mandzij jest domyślna, możliwe też Mandzia."
+  },
+  {
+   "typ": "U",
+   "nr": "98",
+   "str": [42, 43],
+   "margines": "Цехоньскихъ[?]",
+   "kolumny": ["48", "", "16", "22"],
+   "tekst": ["… девятого …|Марта двадцать второго …|… Цезарій — … Іоси-|фомъ Садовскимъ Настоят. …", "… Городокской волости Ни-|колая и Францишки изъ Личнаровскихъ[?]|Цехоньскихъ[?], … сынъ,|… ійся …|… Марта шестнадцатого|… М. Городкѣ, — …", "… Степанъ|Чарнецкій съ Ека-|териной Викен-|тія Личнаров[?]|скаго супругой. —"],
+   "data": "1909-03-16",
+   "data_aktu": "1909-03-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Cezary", "Cechoński", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Cechoński", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Cechońska", "Licznarowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Szczepan", "Czarnecki", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Licznarowska", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Niepewne nazwiska: Цехоньскихъ (Cechoński, możliwe Ciechoński; początek w kolumnie rodziców ukryty w zszyciu) oraz Личнаровскихъ (Licznarowska, możliwe Lichnarowska)."
+  },
+  {
+   "typ": "U",
+   "nr": "99",
+   "str": [42, 43],
+   "margines": "Снигурскихъ",
+   "kolumny": ["", "51", "23", "24"],
+   "tekst": ["… девятого …|Марта двадцать четвертого …|… Вероника — … Іоси-|фомъ Садовскимъ Настоят. …", "… Городокской волости Люд-|вика и Анны изъ Коковскихъ[?] Сни-|гурскихъ, … дочь,|… аяся …|… Марта двадцать третьяго|… М. Городкѣ, — …", "… Казимиръ|Снигурскій съ Ма-|ріянною Фелик-|са Снигурскаго|супругой. —"],
+   "data": "1909-03-23",
+   "data_aktu": "1909-03-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Weronika", "Snigurska", "", "", "", ""],
+    ["ojciec", "Ludwik", "Snigurski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Snigurska", "Kokowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Kazimierz", "Snigurski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Snigurska", "", "", "żona Feliksa", ""]
+   ],
+   "uwagi": "Późniejszy dopisek pod numerem wpisu, o wydaniu dokumentu: «вид[?] ІІІ-БК[?] № 336039[?] 12.12.1991р». Nazwisko panieńskie matki (Коковскихъ) niezupełnie pewne."
+  },
+  {
+   "typ": "U",
+   "nr": "100",
+   "str": [42, 43],
+   "margines": "Могеровъ. —",
+   "kolumny": ["", "52", "13", "26"],
+   "tekst": ["… девятого …|Марта двадцать шестого …|… Антонина — … Іоси-|фомъ Садовскимъ Настоят. …", "… Городокской волости Ни-|колая и Розаліи изъ Бѣляковъ Мо-|геровъ, — … дочь,|… аяся …|… Марта двадцать шестого|… М. Городкѣ, — …", "… Несторъ|Могера съ Доми-|целіей Бѣляковой|дѣвицею. —"],
+   "data": "1909-03-13",
+   "data_aktu": "1909-03-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antonina", "Mogera", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Mogera", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Mogera", "Bielak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Nestor", "Mogera", "", "", "włościanin", ""],
+    ["chrzestna", "Domicela", "Bielak", "", "", "panna", ""]
+   ],
+   "uwagi": "Rozbieżna data urodzenia: w kolumnie liczbowej 13 marca, w tekście o rodzicach 26 marca (tyle samo co dzień chrztu, zapewne pomyłka pisarza); przyjęto datę z kolumny."
+  }
+ ],
+ "inne": ""
+}

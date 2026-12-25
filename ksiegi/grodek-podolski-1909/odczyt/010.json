@@ -1,0 +1,106 @@
+{
+ "strony": [10, 11],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "16",
+   "str": [10, 11],
+   "margines": "Ситарчуковъ",
+   "kolumny": ["", "8", "10 Январь", "18 Январь"],
+   "tekst": ["… Девятого …|Января восемнадцатого …|…|…|… Домицилла[?] … Іоси|фомъ Садовскимъ Настоят. …|…", "… Городокской волости Войтѣ-|ха и Магдалины изъ Шатурскихъ Си-|тарчуковъ, … дочь,|…шаяся …|… Января десятого|… Людвиполь,|…", "… Антонъ Лит-[?]|няровскій[?] съ Кларой|Шатурской вдовой.", ""],
+   "data": "1909-01-10",
+   "data_aktu": "1909-01-18",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Domicela", "Sitarczuk", "", "", "", ""],
+    ["ojciec", "Wojciech", "Sitarczuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Magdalena", "Sitarczuk", "Szaturska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Litniarowski", "", "", "włościanin", ""],
+    ["chrzestna", "Klara", "Szaturska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Imię dziecka (Домицилла) i nazwisko chrzestnego (Литняровскій) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "17",
+   "str": [10, 11],
+   "margines": "Угнашкевичей[?]",
+   "kolumny": ["9", "", "7 Январь", "18 Январь"],
+   "tekst": ["… Девятого …|Января восемнадцатого …|…|…|… Юліянъ … Іоси|фомъ Садовскимъ Настоят. …|…", "… Городокской волости Пет-|ра и Маріянны изъ Квасніовскихъ[?] Игна-[?]|шкевичей[?], … сынъ,|…шійся …|… Января седмого|… М. Городкѣ,|…", "… Іаковъ Лаш-[?]|кевичъ съ Анной|супругой Николая|Гвоздовскаго.", ""],
+   "data": "1909-01-07",
+   "data_aktu": "1909-01-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julian", "Ihnaszkiewicz", "", "", "", ""],
+    ["ojciec", "Piotr", "Ihnaszkiewicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Ihnaszkiewicz", "Kwaśniowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jakub", "Laszkiewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Gwozdowska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie jakby Угнашкевичей lub Уласкевичей, w kolumnie rodziców Игнашкевичей lub Улашкевичей; możliwe Ihnaszkiewicz albo Ułaszkiewicz. Niepewne też nazwisko panieńskie matki (Квасніовскихъ) i nazwisko chrzestnego (Лашкевичъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "18",
+   "str": [10, 11],
+   "margines": "Шафранскихъ",
+   "kolumny": ["", "9", "11 Января", "18 Января"],
+   "tekst": ["… Девятого …|Января восемнадцатого …|…|…|… Леонардъ … Іоси|фомъ Садовскимъ Настоят. …|…", "… Городокской волости Кас-[?]|ра[?] и Викторіи изъ Внуковскихъ[?] Шафр-|анскихъ, … сынъ,|…шійся …|… Января одинадцатого|… М. Городкѣ,|…", "… Иванъ Горчи-|ца съ Доминикой|супругой Петра|Овсяка[?].", ""],
+   "data": "1909-01-11",
+   "data_aktu": "1909-01-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Leonard", "Szafrański", "", "", "", ""],
+    ["ojciec", "Kasper", "Szafrański", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Wiktoria", "Szafrańska", "Wnukowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Gorczyca", "", "", "włościanin", ""],
+    ["chrzestna", "Dominika", "Owsiak", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Numer 9 wpisany w kolumnie płci żeńskiej, choć dziecko to syn Leonard. Odczyt niepewny: imię ojca (Касра/Каспра), nazwisko panieńskie matki (Внуковскихъ), nazwisko męża chrzestnej (Овсяка)."
+  },
+  {
+   "typ": "U",
+   "nr": "19",
+   "str": [10, 11],
+   "margines": "Беднарскихъ",
+   "kolumny": ["", "10", "15 Января", "18 Января"],
+   "tekst": ["… Девятого …|Января восемнадцатого …|…|…|… Теофилла … Іоси|фомъ Садовскимъ Настоят. …|…", "… Ярмолинецкой волости Вар-|ѳоломея и Антонины изъ Смаговскихъ[?] Бе-[?]|днарскихъ[?], … дочь,|…шаяся …|… Января пятнадцатого|… М. Городкѣ,|…", "… Феликсъ|Шостакъ съ Теофи-|лой супругой Викен-|тія Залуцкаго.", ""],
+   "data": "1909-01-15",
+   "data_aktu": "1909-01-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teofila", "Bednarska", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Bednarski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Antonina", "Bednarska", "Smagowska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Feliks", "Szostak", "", "", "włościanin", ""],
+    ["chrzestna", "Teofila", "Załucka", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem pod numerem: \"Выд. св.[?] І-УР[?] № 046167 / 16-III-1961 г.\" (wydano świadectwo); imię dziecka podkreślone na niebiesko. Nazwisko panieńskie matki (Смаговскихъ) niepewne. Początek wierszy w kolumnie rodziców ukryty w zszyciu; nazwisko uzupełnione z marginesu."
+  },
+  {
+   "typ": "U",
+   "nr": "20",
+   "str": [10, 11],
+   "margines": "Чарнецкихъ[?]",
+   "kolumny": ["10", "", "15 Января", "19 Января"],
+   "tekst": ["… Девятого …|Января девятнадцатого …|…|…|… Іосифъ … Іоси|фомъ Садовскимъ Настоят. …|…", "… Городокской волости Лу-|[...] и Маріянны изъ Михальскихъ|[...]рнецкихъ[?], … сынъ,|…шійся …|… Января пятнадцатого|… М. Городкѣ,|…", "… Иванъ Загур-|скій съ Маріянною|супругой Мартина|Чарнецкаго.", ""],
+   "data": "1909-01-15",
+   "data_aktu": "1909-01-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Czarnecki", "", "", "", ""],
+    ["ojciec", "Łu[...]", "Czarnecki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Czarnecka", "Michalska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Zagórski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Czarnecka", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Imię ojca czytelne tylko częściowo (Лу-..., może Łukasz lub Łucjan), koniec ukryty w zszyciu. Nazwisko na marginesie częściowo nieczytelne, odczytane jako Чарнецкихъ. Dolny brzeg strony ucięty na zdjęciu, karta uszkodzona przy zszyciu."
+  }
+ ],
+ "inne": ""
+}

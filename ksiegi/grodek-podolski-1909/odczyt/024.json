@@ -1,0 +1,106 @@
+{
+ "strony": [24, 25],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "51",
+   "str": [24, 25],
+   "margines": "Пиржхаловъ[?]",
+   "kolumny": ["22", "\"", "13 февр.", "15 февр."],
+   "tekst": ["… девятаго …|февраля пятнадцатого …|… Брониславъ … Іоси|фомъ Садовскимъ Настоят. …", "… Городокской волости Фран|циска и Петронели изъ Островскихъ|Пиржхаловъ[?], … сынъ,|… ійся …|… февраля тринадцатого|… М. Городкѣ,|…", "… Войтѣхъ|Жиловскій[?] съ Те-|рессой Ивана Жи-|ловскаго[?] супругой."],
+   "data": "1909-02-13",
+   "data_aktu": "1909-02-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Pirzchał", "", "", "", ""],
+    ["ojciec", "Franciszek", "Pirzchał", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Petronela", "Pirzchał", "Ostrowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wojciech", "Żyłowski", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Żyłowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska Пиржхаловъ (Pirzchał, może Pierzchała) oraz nazwiska chrzestnych Жиловскій (może Шиловскій / Миловскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "52",
+   "str": [24, 25],
+   "margines": "Чайковскихъ",
+   "kolumny": ["23", "\"", "5 февр.", "15 февр."],
+   "tekst": ["… девятаго …|февраля пятнадцатого …|… Болеславъ … Іоси|фомъ Садовскимъ Настоят. …", "Дворянъ Подольской губерніи Ивана|~~Крестьянъ~~ и Эмиліи изъ Вруб-|левскихъ[?] Чайковскихъ,|… сынъ,|… ійся …|… февраля пятого|… Кузьминской Слободкѣ,|…", "… Станиславъ|Чайковскій съ Каро-|линою Ивана|Сарновскаго[?] супру-|гою."],
+   "data": "1909-02-05",
+   "data_aktu": "1909-02-15",
+   "miejsce": "Słobódka Kuźmińska",
+   "osoby": [
+    ["dziecko", "Bolesław", "Czajkowski", "", "", "", ""],
+    ["ojciec", "Jan", "Czajkowski", "", "", "szlachcic", "gubernia podolska"],
+    ["matka", "Emilia", "Czajkowska", "Wróblewska", "", "szlachcianka", "gubernia podolska"],
+    ["chrzestny", "Stanisław", "Czajkowski", "", "", "włościanin", ""],
+    ["chrzestna", "Karolina", "Sarnowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Drukowane słowo «Крестьянъ» skreślone, nad nim wpisano «Дворянъ Подольской губерніи». Pierwsza litera nazwiska panieńskiego matki poprawiana, odczyt Врублевскихъ niepewny. Niepewny odczyt nazwiska chrzestnej Сарновскаго."
+  },
+  {
+   "typ": "U",
+   "nr": "53",
+   "str": [24, 25],
+   "margines": "Коковскихъ",
+   "kolumny": ["24", "\"", "10 февр.", "15 февр."],
+   "tekst": ["… девятаго …|февраля пятнадцатого …|… Брониславъ … Іоси|фомъ Садовскимъ Настоят. …", "… Городокской волости Фран-|циска и Маріянны изъ Волянковъ[?]|Коковскихъ, … сынъ,|… ійся …|… февраля десятого|… М. Городкѣ,|…", "… Іосифъ Жло-|бицкій[?] съ Юліей|Пацановой[?] дѣви-|цей."],
+   "data": "1909-02-10",
+   "data_aktu": "1909-02-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Kokowski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Kokowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Kokowska", "Wolanek", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Żłobicki", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Pacan", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Волянковъ, może Вольянковъ) oraz nazwisk chrzestnych: Жлобицкій (może Жегобицкій) i Пацановой."
+  },
+  {
+   "typ": "U",
+   "nr": "54",
+   "str": [24, 25],
+   "margines": "Капитанчуковъ[?]",
+   "kolumny": ["25", "\"", "15 февр.", "16 февр."],
+   "tekst": ["… девятаго …|февраля шестнадцатого …|… Болеславъ … Іоси|фомъ Садовскимъ Настоят. …", "… Городокской волости Мат-|вѣя и Маріянны изъ Загурскихъ Ка-|питанчуковъ[?], … сынъ,|… ійся …|… февраля пятнадцатого|… М. Городкѣ,|…", "… Иванъ Ша-|турскій[?] съ Маріян-|ной Ивана Загур|скаго супругою."],
+   "data": "1909-02-15",
+   "data_aktu": "1909-02-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Kapitańczuk", "", "", "", ""],
+    ["ojciec", "Mateusz", "Kapitańczuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Kapitańczuk", "Zagórska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Szaturski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Zagórska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko w kolumnie rodziców zapisane mniej wyraźnie, na zgięciu karty; odczyt Капитанчуковъ według marginesu. Imię ojca «Матвѣй» może odpowiadać także imieniu Maciej. Niepewny odczyt nazwiska chrzestnego Шатурскій."
+  },
+  {
+   "typ": "U",
+   "nr": "55",
+   "str": [24, 25],
+   "margines": "Михальскихъ[?]",
+   "kolumny": ["\"", "30", "16 февр.", "18 февр."],
+   "tekst": ["… девятаго …|февраля восемнадцатого …|… Марія … Іоси|фомъ Садовскимъ Настоят. …", "… Городокской волости Ан-|дрея и Станиславы изъ Бытковскихъ[?]|Михальскихъ[?], … дочь,|… аяся …|… февраля шестнадцатого|… М. Городкѣ,|…", "… Иванъ Маль-|чевскій съ Наталіей|Федоровичъ дѣвицей."],
+   "data": "1909-02-16",
+   "data_aktu": "1909-02-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Maria", "Michalska", "", "", "", ""],
+    ["ojciec", "Andrzej", "Michalski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Stanisława", "Michalska", "Bytkowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Malczewski", "", "", "włościanin", ""],
+    ["chrzestna", "Natalia", "Fedorowicz", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie Михальскихъ, w kolumnie rodziców zapis niewyraźny na zgięciu karty (może Миламскихъ). Niepewny odczyt nazwiska panieńskiego matki Бытковскихъ (może Битковскихъ). Karta lekko uszkodzona przy zszyciu."
+  }
+ ],
+ "inne": ""
+}

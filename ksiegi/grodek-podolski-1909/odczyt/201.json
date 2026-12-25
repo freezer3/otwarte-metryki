@@ -1,0 +1,93 @@
+{
+ "strony": [201, 202],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "53",
+   "str": [201],
+   "margines": "Грабовскихъ",
+   "kolumny": ["18"],
+   "tekst": ["…всотъ|девятаго … Іюля|восемнадцатаго|… Городокскомъ|… Настоя-|телемъ Ксендзомъ|Іосифомъ Садовскимъ|… 28 Іюня|… 5 …|12 Іюля …|… 1909 года …", "Крестьянъ Іосифа|Грабовскаго вдовца|сорока шести|лѣтъ отъ роду и|Маріи Владимир-|ской вдовы тридца-|ти лѣтъ отъ роду|обоихъ изъ с. Жищи-|нецъ Городокскаго|Костела …", "…"],
+   "data": "1909-07-18",
+   "data_aktu": "1909-07-18",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["pan młody", "Józef", "Grabowski", "", "46 lat", "włościanin, wdowiec", "Żyszczyńce"],
+    ["panna młoda", "Maria", "Włodzimirska", "", "30 lat", "włościanka, wdowa", "Żyszczyńce"]
+   ],
+   "uwagi": "Kolumna rodziców i świadków niewypełniona (tylko tekst drukowany). Nazwisko panny młodej zapisane „Владимирской”, zapewne po pierwszym mężu."
+  },
+  {
+   "typ": "M",
+   "nr": "54",
+   "str": [201],
+   "margines": "Гребелевъ",
+   "kolumny": ["19"],
+   "tekst": ["…всотъ|девятаго … Іюля|девятнадцатаго|… Городокскомъ|… Настоя-|телемъ Ксендзомъ|Іосифомъ Садовскимъ|… 28 Іюня|… 5 …|12 Іюля …|… 1909 года …", "(Антона и Марі-|анны изъ Рудниц-|кихъ) Крестьянъ Іоси-|фа Гребеля вдовца пяти-|десяти трехъ лѣтъ|отъ роду и Антонины|Комаришкой[?] вдовы|тридцати девяти|лѣтъ отъ роду, обоихъ|изъ М. Купина, Го-|родокскаго Костела …", "Антона и Марі-|анны изъ Рудниц-|кихъ Гребелевъ|… Войтѣха|и Каролины изъ|Брушніовскихъ[?]|Чирскихъ[?] …|Николаѣ Гра-|натѣ[?], Анто-|нѣ Рудниц-|комъ …"],
+   "data": "1909-07-19",
+   "data_aktu": "1909-07-19",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["pan młody", "Józef", "Grebel", "", "53 lata", "włościanin, wdowiec", "Kupin"],
+    ["panna młoda", "Antonina", "Komaryszka", "Czyrska", "39 lat", "włościanka, wdowa", "Kupin"],
+    ["ojciec pana młodego", "Antoni", "Grebel", "", "", "", ""],
+    ["matka pana młodego", "Marianna", "Grebel", "Rudnicka", "", "", ""],
+    ["ojciec panny młodej", "Wojciech", "Czyrski", "", "", "", ""],
+    ["matka panny młodej", "Karolina", "Czyrska", "Bruszniowska", "", "", ""],
+    ["świadek", "Mikołaj", "Granat", "", "", "", ""],
+    ["świadek", "Antoni", "Rudnicki", "", "", "", ""]
+   ],
+   "uwagi": "Wątpliwe odczyty: nazwisko panny młodej po pierwszym mężu (Комаришкой), nazwisko jej rodziców (Чирскихъ), nazwisko panieńskie jej matki (Брушніовскихъ) i nazwisko świadka Granata. Imiona rodziców pana młodego wpisane też w nawiasie na początku drugiej kolumny."
+  },
+  {
+   "typ": "M",
+   "nr": "55",
+   "str": [202],
+   "margines": "Бедратыхъ[?]",
+   "kolumny": ["9"],
+   "tekst": ["…всотъ|девятаго … Ав-|густа девятаго|… Городокскомъ|… Настоя-|телемъ Ксендзомъ|Іосифомъ Садовскимъ|… 19 …|… 26 Іюля …|2 Августа …|… 1909 года …", "Крестьянъ Григо-|рія Бедратаго вдовца|тридцати трехъ|лѣтъ отъ роду и|Петронели Вельчи-[?]|ковой[?] дѣвицы двад-|цати лѣтъ отъ ро-|ду, обоихъ изъ С. Жи-|щинецъ, Городок-|скаго Костела …", "Ивана и Маріан-|ны изъ Купрашовъ[?]|Бедратыхъ …|… Іосифа|и Терезіи изъ Ба-|рановъ Вельчиковы[?]|…|Михаилѣ|Колацкомъ[?],|Андреѣ Шу-|ліовскомъ[?] …"],
+   "data": "1909-08-09",
+   "data_aktu": "1909-08-09",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["pan młody", "Grzegorz", "Bedraty", "", "33 lata", "włościanin, wdowiec", "Żyszczyńce"],
+    ["panna młoda", "Petronela", "Wielczyk", "", "20 lat", "włościanka, panna", "Żyszczyńce"],
+    ["ojciec pana młodego", "Jan", "Bedraty", "", "", "", ""],
+    ["matka pana młodego", "Marianna", "Bedrata", "Kuprasz", "", "", ""],
+    ["ojciec panny młodej", "Józef", "Wielczyk", "", "", "", ""],
+    ["matka panny młodej", "Teresa", "Wielczyk", "Baran", "", "", ""],
+    ["świadek", "Michał", "Kołacki", "", "", "", ""],
+    ["świadek", "Andrzej", "Szulowski", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panny młodej i jej rodziców niepewne (Вельчик-? Вельшк-? Велъняк-?). Wątpliwe także: nazwisko panieńskie matki pana młodego (Купрашовъ) oraz nazwiska świadków (Колацкомъ, Шуліовскомъ). Margines częściowo zasłonięty przy zszyciu."
+  },
+  {
+   "typ": "M",
+   "nr": "56",
+   "str": [202],
+   "margines": "Сивцовъ",
+   "kolumny": ["23"],
+   "tekst": ["…всотъ|девятаго … Авгус-|та двадцать третьяго|… Городокскомъ|… Настоя-|телемъ Ксендзомъ|Іосифомъ Садовскимъ|… 2 …|… 9 …|16 Августа …|… 1909 года …", "Крестьянъ Феликса|Сивца холостого|двадцати одного|года отъ роду и Ка-|ролины Врублев-|ской дѣвицы имѣв-|шей восемнадцать|лѣтъ отъ роду, обоихъ|изъ М. Городка, Горо-|докскаго Костела …", "Павла и Маріан-|ны изъ Тржцин-[?]|скихъ Сивцовъ …|… Ивана и|Екатерины изъ|Брушніовскихъ[?]|Врублевскихъ, …|Іосифѣ Сивцѣ,|Францискѣ|Врублевскомъ …"],
+   "data": "1909-08-23",
+   "data_aktu": "1909-08-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Feliks", "Siwiec", "", "21 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Karolina", "Wróblewska", "", "18 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Paweł", "Siwiec", "", "", "", ""],
+    ["matka pana młodego", "Marianna", "Siwiec", "Trzcińska", "", "", ""],
+    ["ojciec panny młodej", "Jan", "Wróblewski", "", "", "", ""],
+    ["matka panny młodej", "Katarzyna", "Wróblewska", "Bruszniowska", "", "", ""],
+    ["świadek", "Józef", "Siwiec", "", "", "", ""],
+    ["świadek", "Franciszek", "Wróblewski", "", "", "", ""]
+   ],
+   "uwagi": "Wątpliwe odczyty nazwisk panieńskich matek: Тржцинскихъ (matka pana młodego) i Брушніовскихъ (matka panny młodej)."
+  }
+ ],
+ "inne": ""
+}

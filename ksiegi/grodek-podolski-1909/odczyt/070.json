@@ -1,0 +1,106 @@
+{
+ "strony": [70, 71],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "166",
+   "str": [70, 71],
+   "margines": "Барановъ",
+   "kolumny": ["80", "", "22 Мая", "24"],
+   "tekst": ["… Девятого …|Мая двадцать четвертого …|… Феликсъ — … Іоси|фомъ Садовскимъ Настоят. …", "… Городокской волости Мар-|целія и Юліи изъ Загурскихъ[?] Ба-|рановъ, … сынъ,|…ійся …|… Мая двадцать второго|… М. Городкѣ, —|…", "…|… Іосифъ Люли-[?]|новскій[?] съ Юліей|Лаврентія Загу-|ровскаго супру-|гою —"],
+   "data": "1909-05-22",
+   "data_aktu": "1909-05-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Feliks", "Baranow", "", "", "", ""],
+    ["ojciec", "Marceli", "Baranow", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Baranow", "Zagórska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Lulinowski", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Zagurowska", "", "", "żona Wawrzyńca", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne (Люлиновскій?, może Люпновскій lub podobne). Nazwisko panieńskie matki niepewne (Загурскихъ? lub Заурскихъ). Nazwisko dziecka w dopełniaczu l. mn. (Барановъ): możliwa forma Baran."
+  },
+  {
+   "typ": "U",
+   "nr": "167",
+   "str": [70, 71],
+   "margines": "Ботиковъ[?]",
+   "kolumny": ["81", "", "25 Мая", "27"],
+   "tekst": ["… Девятого …|Мая двадцать седмого …|… Болеславъ — … Іоси|фомъ Садовскимъ Настоят. …", "… Городокской волости Ива-|на и Юліи изъ Буковскихъ[?] Ботиковъ[?],|— … сынъ,|…ійся …|… Мая двадцать пятого —|… М. Городкѣ, —|…", "…|… Иванъ Вну-|ковскій[?] съ Викто-|ріей Петра Буков-|скаго супругой. —"],
+   "data": "1909-05-25",
+   "data_aktu": "1909-05-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Botik", "", "", "", ""],
+    ["ojciec", "Jan", "Botik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Julia", "Botik", "Bukowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Wnukowski", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Bukowska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Ботиковъ, możliwe też Бошиковъ lubБотшковъ (forma dopełniacza l. mn.). Nazwisko panieńskie matki niepewne (Буковскихъ lub Буновскихъ). Nazwisko chrzestnego niepewne (Внуковскій?)."
+  },
+  {
+   "typ": "U",
+   "nr": "168",
+   "str": [70, 71],
+   "margines": "Копелевскихъ[?]",
+   "kolumny": ["", "87", "26 Мая", "27"],
+   "tekst": ["… Девятого …|Мая двадцать седмого — …|… Валерія — … Іоси|фомъ Садовскимъ Настоят. …", "… Кузьминской волости Ми-|хаила и Елены изъ Ясинскихъ Ко-|[...]левскихъ, … дочь,|…аяся …|… Мая двадцать шестого|… Новоселкѣ, —|…", "…|… Тимофей|Терлецкій съ Бри-[?]|гидой Антона|Навроцкаго суп-|ругою. —"],
+   "data": "1909-05-26",
+   "data_aktu": "1909-05-27",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Waleria", "Kopelewska", "", "", "", ""],
+    ["ojciec", "Michał", "Kopelewski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Helena", "Kopelewska", "Jasińska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Tymoteusz", "Terlecki", "", "", "włościanin", ""],
+    ["chrzestna", "Brygida", "Nawrocka", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie Копелевскихъ (może Конелевскихъ), w kolumnie rodziców widoczne tylko „Ко-” i „левскихъ”, początek wiersza ukryty w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "169",
+   "str": [70, 71],
+   "margines": "Вержебицкихъ",
+   "kolumny": ["82", "", "21 Мая", "31"],
+   "tekst": ["… Девятого …|Мая тридцать первого …|… Викторъ, — … Іоси|фомъ Садовскимъ Настоят. …", "… Городокской волости Ан-|тона и Емиліи изъ Медынскихъ[?] Вер-[?]|жебицкихъ, … сынъ,|…ійся …|… Мая двадцать первого —|… М. Городкѣ, —|…", "…|… Войтихъ|Войтовскій съ|Юзефой Михаила|Медынскаго[?] суп-|ругою —"],
+   "data": "1909-05-21",
+   "data_aktu": "1909-05-31",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Wiktor", "Wierzebicki", "", "", "", ""],
+    ["ojciec", "Antoni", "Wierzebicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Emilia", "Wierzebicka", "Medyńska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wojciech", "Wojtowski", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Medyńska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki i nazwisko chrzestnej niepewne (Медынскихъ / Медынскаго, może Медышскихъ). Początek nazwiska w kolumnie rodziców słabo widoczny przy zszyciu; odczyt według marginesu."
+  },
+  {
+   "typ": "U",
+   "nr": "170",
+   "str": [70, 71],
+   "margines": "Козыровъ.",
+   "kolumny": ["", "88", "24 Мая", "31"],
+   "tekst": ["… Девятого …|Мая тридцать первого …|… Бронислава, … Іоси|фомъ Садовскимъ Настоят. …", "… Кузьминской волости Алек-|сандра[?] и Аполоніи изъ Фальштинскихъ[?]|Козыровъ, … дочь,|…аяся …|… Мая двадцать четвертого|… Новоселкѣ, —|…", "…|… Евстафій|Атаманъ съ Го-|норатой супру-|гой Петра Козыры[?]. —"],
+   "data": "1909-05-24",
+   "data_aktu": "1909-05-31",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Bronisława", "Kozyra", "", "", "", ""],
+    ["ojciec", "Aleksander", "Kozyra", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Apolonia", "Kozyra", "Falsztyńska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Eustachy", "Ataman", "", "", "włościanin", ""],
+    ["chrzestna", "Honorata", "Kozyra", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „Выдано | спр. о рож[?] № 724[?] | 15 XII-67 г.” (wydano zaświadczenie o urodzeniu), nad nim pod datami: „13/8 VI[?]” i „13 VI”. Imię dziecka podkreślone na czerwono. Nazwisko panieńskie matki niepewne (Фальштинскихъ?). Imię ojca częściowo ukryte w zszyciu. Nazwisko w mianowniku Kozyra lub Kozyr."
+  }
+ ],
+ "inne": ""
+}

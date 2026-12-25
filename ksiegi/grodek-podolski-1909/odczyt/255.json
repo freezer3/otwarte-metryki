@@ -1,0 +1,183 @@
+{
+ "strony": [255, 256],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "191",
+   "str": [255],
+   "margines": "Гульковъ",
+   "kolumny": ["14", "2 н."],
+   "tekst": ["… девятого … | Сентября … четыр- | надцатого … | … М. Городки | … ось дитя по | имени Гіеронимъ | … конвульсій.", "Крестьянъ Городок- | ской волости Мат- | вѣя и Анны изъ Па- | іонковъ[?] Гульковъ, | законныхъ суп- | руговъ сынъ, жилъ | двѣ недѣли.", "… его … | Іосифъ Садовскій | … Настоят[...] | сего года Сентябр[...] | пятнадцатого … "],
+   "data": "1909-09-14",
+   "data_aktu": "1909-09-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Hieronim", "Gulków", "", "2 tygodnie", "włościanin", "Gródek"],
+    ["ojciec", "Mateusz", "Gulków", "", "", "włościanin", ""],
+    ["matka", "Anna", "Gulków", "Pajonek", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko może brzmieć Gulka lub Gulko (w księdze forma Гульковъ). Nazwisko panieńskie matki niepewne (Паіонковъ). Końce wierszy ostatniej kolumny niewidoczne w zszyciu."
+  },
+  {
+   "typ": "Z",
+   "nr": "192",
+   "str": [255],
+   "margines": "Чирковъ",
+   "kolumny": ["16", "24"],
+   "tekst": ["… девятого … | Сентября … шестнад- | цатого … | … Д. Папирни[?] | … ась дѣвица по | имени Маріанна | … простуды.", "Крестьянъ Купин- | ской волости Ми- | хаила и Антони- | ны изъ Костыш- | ковъ[?] Чирковъ, за- | конныхъ супру- | говъ дочь, жила | двадцать четы- | ре года.", "… ея … | Іосифъ Садовскій | … Настоят[...] | сего года Сентябр[...] | семнадцатого …"],
+   "data": "1909-09-16",
+   "data_aktu": "1909-09-17",
+   "miejsce": "Papiernia",
+   "osoby": [
+    ["zmarły", "Marianna", "Czirków", "", "24 lata", "panna", "Papiernia"],
+    ["ojciec", "Michał", "Czirków", "", "", "włościanin", ""],
+    ["matka", "Antonina", "Czirków", "Kostyszko", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko może brzmieć Czirko lub Czirka (w księdze forma Чирковъ). Nazwisko panieńskie matki niepewne (Костышковъ), nazwa miejscowości niepewna (Папирни). Końce wierszy ostatniej kolumny niewidoczne w zszyciu."
+  },
+  {
+   "typ": "Z",
+   "nr": "193",
+   "str": [255],
+   "margines": "Бенгеревичъ",
+   "kolumny": ["10", "42"],
+   "tekst": ["… девятого … | Сентября … десятого | … | … Жищинцахъ | … ся Иванъ | Бенгеревичъ | … падучей болѣзни, | былъ причащенъ Св. Таинъ.", "Крестьянъ Ярмо- | линецкой волости | Якова и Анны изъ | Тромбовъ[?] Бенгере- | вичевъ, законныхъ | супруговъ сынъ, | жилъ сорокъ два | года.", "… его … | Іосифъ Садовскій | … Настоят[...] | сего года Сентября | одиннадцатого …"],
+   "data": "1909-09-10",
+   "data_aktu": "1909-09-11",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Jan", "Bengerewicz", "", "42 lata", "włościanin", "Żyszczyńce"],
+    ["ojciec", "Jakub", "Bengerewicz", "", "", "włościanin", ""],
+    ["matka", "Anna", "Bengerewicz", "Tromba", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Тромбовъ; może Trąba). Końce niektórych wierszy ostatniej kolumny niewidoczne w zszyciu."
+  },
+  {
+   "typ": "Z",
+   "nr": "194",
+   "str": [255],
+   "margines": "Питуховъ",
+   "kolumny": ["11", "6 Мц."],
+   "tekst": ["… девятого … | Сентября … шесто- | го … | … М. Городки | … ось дитя по | имени Іосифъ | … падучей болѣзни.", "Крестьянъ Горо- | докской волости | Тита и Марце- | лины изъ Малец- | кихъ[?] Питуховъ, | законныхъ супру- | говъ сынъ, жилъ | шесть мѣся- | цевъ.", "… его … | Іосифъ Садовскій | … Настоят[...] | сего года Сентября | двѣнадцатого …"],
+   "data": "1909-09-11",
+   "data_aktu": "1909-09-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Józef", "Pituch", "", "6 miesięcy", "włościanin", "Gródek"],
+    ["ojciec", "Tyt", "Pituch", "", "", "włościanin", ""],
+    ["matka", "Marcelina", "Pituch", "Malecka", "", "włościanka", ""]
+   ],
+   "uwagi": "Sprzeczna data śmierci: w kolumnie liczbowej 11, w tekście „шестого” (6 września); przyjęto 11 ze względu na pogrzeb 12 września. Nazwisko panieńskie matki niepewne (Малецкихъ lub Маленкихъ). Końce niektórych wierszy ostatniej kolumny niewidoczne w zszyciu."
+  },
+  {
+   "typ": "Z",
+   "nr": "195",
+   "str": [255],
+   "margines": "Піонтка[?]",
+   "kolumny": ["16", "48"],
+   "tekst": ["… девятого … | Сентября … шестнад- | цатого … | … М. Городки | … ся Францискъ | Піонтка[?] | … болѣзни желудка, | былъ причащенъ Св. Таинъ.", "Крестьянинъ Го- | родокской волости | жилъ сорокъ во- | семь лѣтъ, ос- | тавилъ жену | Ирину и дочь | Маріанну.", "… его … | Іосифъ Садовскій | … Настоят[...] | сего года Сентября | семнадцатого …"],
+   "data": "1909-09-16",
+   "data_aktu": "1909-09-17",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Franciszek", "Piontka", "", "48 lat", "włościanin", "Gródek"],
+    ["żona", "Irena", "Piontka", "", "", "", ""],
+    ["córka", "Marianna", "Piontka", "", "", "", ""]
+   ],
+   "uwagi": "Odczyt nazwiska niepewny: Піонтка lub Піонка (Piontka / Pionka). Końce niektórych wierszy ostatniej kolumny niewidoczne w zszyciu."
+  },
+  {
+   "typ": "Z",
+   "nr": "196",
+   "str": [256],
+   "margines": "Смикоцкихъ[?]",
+   "kolumny": ["19", "10 Мц."],
+   "tekst": ["… девятого … | Сентября … девят- | надцатого … | … М. Городки | … ось дитя по | имени Антонъ | … конвульсій.", "Крестьянъ Городок- | ской волости Фе- | ликса и Маріан- | ны изъ Пагонковъ[?] | Смикоцкихъ[?], за- | конныхъ супруговъ | сынъ, жилъ де- | сять мѣсяцевъ.", "… его … | Іосифъ Садовскій | … Настоятель | сего года Сентября | двадцатого …"],
+   "data": "1909-09-19",
+   "data_aktu": "1909-09-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Antoni", "Smikocki", "", "10 miesięcy", "włościanin", "Gródek"],
+    ["ojciec", "Feliks", "Smikocki", "", "", "włościanin", ""],
+    ["matka", "Marianna", "Smikocka", "Pagonek", "", "włościanka", ""]
+   ],
+   "uwagi": "Odczyt nazwiska niepewny: Смикоцкихъ, może Смихоцкихъ lub Синкоцкихъ (Smikocki / Smichocki / Sinkocki). Nazwisko panieńskie matki niepewne (Пагонковъ)."
+  },
+  {
+   "typ": "Z",
+   "nr": "197",
+   "str": [256],
+   "margines": "Гавричко",
+   "kolumny": ["21", "65"],
+   "tekst": ["… девятого … | Сентября … двадцать | первого … | … Олексинцѣ Подлѣсн[...][?] | … ся Іосифъ Гав- | ричко | … старости, былъ | пріобщенъ Св. Таинъ.", "Крестьянинъ Яр- | молинецкой волос- | ти, жилъ шесть- | десятъ пять | лѣтъ, оставилъ | жену Анну изъ | Проскуровскихъ, | сына Стефана.", "… его … | Іосифъ Садовскій | … Настоятель | сего года Сентября | двадцать втор. …"],
+   "data": "1909-09-21",
+   "data_aktu": "1909-09-22",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["zmarły", "Józef", "Hawryczko", "", "65 lat", "włościanin", "Oleksiniec Podleśny"],
+    ["żona", "Anna", "Hawryczko", "Proskurowska", "", "", ""],
+    ["syn", "Szczepan", "Hawryczko", "", "", "", ""]
+   ],
+   "uwagi": "Drugi człon nazwy miejscowości niepewny (Подлѣсн...). Imię syna w księdze: Стефанъ (Stefan / Szczepan)."
+  },
+  {
+   "typ": "Z",
+   "nr": "198",
+   "str": [256],
+   "margines": "Мальчиковъ[?]",
+   "kolumny": ["23", "8 Мц."],
+   "tekst": ["… девятого … | Сентября … двадцать | третьяго … | … Жищинцахъ | … ось дитя по | имени Брониславъ | … воспаленія мозговыхъ | оболочекъ.", "Крестьянъ Куяв- | ской[?] волости Фи- | липа и Анны изъ | Майдановъ Мель- | никовъ[?], законныхъ | супруговъ сынъ, | жилъ восемь | мѣсяцевъ.", "… его … | Іосифъ Садовскій | … Настоят[...] | сего года Сентября | двадцать трет. …"],
+   "data": "1909-09-23",
+   "data_aktu": "1909-09-23",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Bronisław", "Melnik", "", "8 miesięcy", "włościanin", "Żyszczyńce"],
+    ["ojciec", "Filip", "Melnik", "", "", "włościanin", ""],
+    ["matka", "Anna", "Melnik", "Majdan", "", "włościanka", ""]
+   ],
+   "uwagi": "Odczyt nazwiska niepewny: na marginesie jakby Мальчиковъ lub Мальниковъ, w tekście Мельниковъ. Nazwa gminy niepewna (Куявской). Pogrzeb wpisany pod tą samą datą co śmierć (23 września)."
+  },
+  {
+   "typ": "Z",
+   "nr": "199",
+   "str": [256],
+   "margines": "Банасовъ",
+   "kolumny": ["24", "11 д."],
+   "tekst": ["… девятого … | Сентября … двадцать | четвертого … | … Кременной | … ось дитя по | имени Францискъ | … конвульсій.", "Крестьянъ Кузь- | минской волости | Іосифа и Анны | изъ Лыхвовъ[?] Ба- | насовъ, законныхъ | супруговъ сынъ, | жилъ одиннад- | цать дней.", "… его … | Іосифъ Садовскій | … Настоятель | сего года Сентября | двадцать пят. …"],
+   "data": "1909-09-24",
+   "data_aktu": "1909-09-25",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["zmarły", "Franciszek", "Banas", "", "11 dni", "włościanin", "Krzemienna"],
+    ["ojciec", "Józef", "Banas", "", "", "włościanin", ""],
+    ["matka", "Anna", "Banas", "Łychwa", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Лыхвовъ)."
+  },
+  {
+   "typ": "Z",
+   "nr": "200",
+   "str": [256],
+   "margines": "Навойскій",
+   "kolumny": ["27", "65"],
+   "tekst": ["… девятого … | Сентября … двадцать | седьмого … | … М. Городки | … ся Францискъ | Навойскій | … тифа, былъ при- | чащенъ Св. Таинъ.", "Крестьянъ Горо- | докской волости | жилъ шестьде- | сятъ пять лѣтъ, | оставилъ жену | Юлію изъ Чудзов- | скихъ[?], сыновей | Ивана, Викен- | тія и Франца.", "… его … | Іосифъ Садовскій | … Настоятель | сего года Сентября | двадцать восьм. …"],
+   "data": "1909-09-27",
+   "data_aktu": "1909-09-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Franciszek", "Nawojski", "", "65 lat", "włościanin", "Gródek"],
+    ["żona", "Julia", "Nawojska", "Czudzowska", "", "", ""],
+    ["syn", "Jan", "Nawojski", "", "", "", ""],
+    ["syn", "Wincenty", "Nawojski", "", "", "", ""],
+    ["syn", "Franciszek", "Nawojski", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie żony niepewne (Чудзовскихъ lub Гудзовскихъ). Pierwsza cyfra dnia śmierci w kolumnie uszkodzona, data potwierdzona tekstem."
+  }
+ ],
+ "inne": ""
+}

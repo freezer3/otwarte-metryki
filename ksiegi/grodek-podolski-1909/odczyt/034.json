@@ -1,0 +1,106 @@
+{
+ "strony": [34, 35],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "76",
+   "str": [34, 35],
+   "margines": "Пипуховъ[?]",
+   "kolumny": ["„", "40", "3 Мар.", "4 Мар."],
+   "tekst": ["… Девятого … | Марта четвертаго … | … | … | … Маріанна … Іоси-|фомъ Садовскимъ Настоят. … | …", "… Городокской волости Юлія-|на и Марцелины[?] изъ Яблонскихъ | Пипуховъ[?], … дочь, | …аяся … | … Марта третьяго | … М. Городкѣ, | …", "… | … Францъ | Драчковскій съ Ка-|ролиной Петра | Драчковскаго супру-|гой."],
+   "data": "1909-03-03",
+   "data_aktu": "1909-03-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Pipuch", "", "", "", ""],
+    ["ojciec", "Julian", "Pipuch", "", "", "włościanin", "Gródek"],
+    ["matka", "Marcelina", "Pipuch", "Jabłońska", "", "włościanka", "Gródek"],
+    ["chrzestny", "Franciszek", "Draczkowski", "", "", "włościanin", ""],
+    ["chrzestna", "Karolina", "Draczkowska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Пипуховъ, możliwe też Питуховъ (Pituch). Imię matki niepewne: Марцелины lub Марціанны."
+  },
+  {
+   "typ": "U",
+   "nr": "77",
+   "str": [34, 35],
+   "margines": "Мандзіевъ",
+   "kolumny": ["37", "„", "2 Мар.", "5 Мар."],
+   "tekst": ["… Девятого … | Марта пятого … | … | … | … Антонъ … Іоси-|фомъ Садовскимъ Настоят. … | …", "… Городокской волости Фран-|циска и Магдалины изъ Малиновскихъ | Мандзіевъ, … сынъ, | …ійся … | … Марта второго | … М. Городкѣ, | …", "… | … Степанъ | Мандзій съ Анной | Якима Тюты[?] | супругой."],
+   "data": "1909-03-02",
+   "data_aktu": "1909-03-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antoni", "Mandzij", "", "", "", ""],
+    ["ojciec", "Franciszek", "Mandzij", "", "", "włościanin", "Gródek"],
+    ["matka", "Magdalena", "Mandzij", "Malinowska", "", "włościanka", "Gródek"],
+    ["chrzestny", "Szczepan", "Mandzij", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Tiuta", "", "", "żona Joachima", ""]
+   ],
+   "uwagi": "Bliźnię z nr 78 (ci sami rodzice i ta sama data urodzenia). Nazwisko chrzestnej niepewne (Тюты). W kolumnie chrzestnych blady fioletowy napis, odbity lub przebijający, nieczytelny."
+  },
+  {
+   "typ": "U",
+   "nr": "78",
+   "str": [34, 35],
+   "margines": "Мандзіевъ",
+   "kolumny": ["„", "41", "2 Мар.", "5 Мар."],
+   "tekst": ["… Девятого … | Марта пятого … | … | … | … Антонина … Іоси-|фомъ Садовскимъ Настоят. … | …", "… Городокской волости Фран-|циска и Магдалины изъ Малиновскихъ | Мандзіевъ, … дочь, | …аяся … | … Марта второго | … М. Городкѣ, | …", "… | … Антонъ | Киліянчукъ[?] съ | Анной Антона | Ющишина[?] суп-|ругой."],
+   "data": "1909-03-02",
+   "data_aktu": "1909-03-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Antonina", "Mandzij", "", "", "", ""],
+    ["ojciec", "Franciszek", "Mandzij", "", "", "włościanin", "Gródek"],
+    ["matka", "Magdalena", "Mandzij", "Malinowska", "", "włościanka", "Gródek"],
+    ["chrzestny", "Antoni", "Kilianczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Juszczyszyn", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Bliźnię z nr 77 (ci sami rodzice i ta sama data urodzenia). Nazwiska chrzestnych niepewne: Киліянчукъ, Ющишина (możliwe też Ющишинъ/Юцишинъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "79",
+   "str": [34, 35],
+   "margines": "Гудымовъ",
+   "kolumny": ["38", "„", "8 Мар.", "8 Мар."],
+   "tekst": ["… Девятого … | Марта восьмого … | … | … | … Иванъ … Іоси-|фомъ Садовскимъ Настоят. … | …", "… Городокской волости Ива-|на Анны изъ Улашкевичовъ Гуды-|мовъ, … сынъ, | …ійся … | … Марта восьмого | … М. Городкѣ, | …", "… | … Иванъ Ни-|зевичъ[?] съ Юліей | Виктора Овсяка[?] | супругой."],
+   "data": "1909-03-08",
+   "data_aktu": "1909-03-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Gudym", "", "", "", ""],
+    ["ojciec", "Jan", "Gudym", "", "", "włościanin", "Gródek"],
+    ["matka", "Anna", "Gudym", "Ułaszkiewicz", "", "włościanka", "Gródek"],
+    ["chrzestny", "Jan", "Niziewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Owsiak", "", "", "żona Wiktora", ""]
+   ],
+   "uwagi": "Bliźnię z nr 80 (ci sami rodzice i ta sama data urodzenia). Nazwiska chrzestnych niepewne: Низевичъ, Овсяка."
+  },
+  {
+   "typ": "U",
+   "nr": "80",
+   "str": [34, 35],
+   "margines": "Гудымовъ.",
+   "kolumny": ["„", "42", "8 Мар.", "8 Мар."],
+   "tekst": ["… Девятого … | Марта восьмого … | … | … | … Анна … Іоси-[?]|фомъ Садовскимъ Настоят. … | …", "… Городокской волости Ива-|на и Анна изъ Улашкевичовъ Гу-|дымовъ, … дочь, | …аяся … | … Марта восьмого | … М. Городкѣ, | …", "… | … Симонъ | Грановскій[?] съ Ан-|ной Петра Андрži-[?]|евскаго супругой."],
+   "data": "1909-03-08",
+   "data_aktu": "1909-03-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Anna", "Gudym", "", "", "", ""],
+    ["ojciec", "Jan", "Gudym", "", "", "włościanin", "Gródek"],
+    ["matka", "Anna", "Gudym", "Ułaszkiewicz", "", "włościanka", "Gródek"],
+    ["chrzestny", "Szymon", "Granowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Andrzejewska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Bliźnię z nr 79 (ci sami rodzice i ta sama data urodzenia). Nazwiska chrzestnych niepewne: Грановскій (możliwe też Граповскій), Андржіевскаго. Plamy przy imieniu księdza i na początku wierszy na stronie 35."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [102, 103],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "246",
+   "str": [102, 103],
+   "margines": "Крыничковскихъ[?]",
+   "kolumny": ["", "127", "26 Іюля", "9 Авг."],
+   "tekst": ["… Девятого … | Августа Девятого … | … | … | … Адолія[?] … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Купинской волости Ста- | нислава и Юзефы изъ Городыскихъ[?] | [...]ничковскихъ, … дочь, | …шаяся … | … Іюля двадцать шестого | … Купинской Левадѣ, | …", "… | … Симонъ Вой- | цѣховскій[?] съ Анной | женою Ивана Стан- | ковскаго."],
+   "data": "1909-07-26",
+   "data_aktu": "1909-08-09",
+   "miejsce": "Kupińska Lewada",
+   "osoby": [
+    ["dziecko", "Adolia[?]", "Kryniczkowska[?]", "", "", "", ""],
+    ["ojciec", "Stanisław", "Kryniczkowski[?]", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Józefa", "Kryniczkowska[?]", "Horodyska[?]", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Szymon", "Wojciechowski[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Stankowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Początek nazwiska na marginesie (Кры-) niepewny; w kolumnie rodziców początek nazwiska ukryty w zszyciu, widoczne „ничковскихъ”. Imię dziecka niepewne: Адолія lub podobne (może Adela). Nazwisko panieńskie matki niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "247",
+   "str": [102, 103],
+   "margines": "Вроновъ",
+   "kolumny": ["120", "", "2 Августа", "9 Августа"],
+   "tekst": ["… Девятого … | Августа Девятого … | … | … | … Маріанъ, … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Ярмолинской[?] волости | [...]ифа[?] и Антонины изъ Весоловскихъ | Вроновъ, … сынъ, | …шійся … | … Августа второго | … Мищинцахъ[?], | …", "… | … Войтов- | скій съ Розаліею | женой Ивана Го- | льскаго[?]"],
+   "data": "1909-08-02",
+   "data_aktu": "1909-08-09",
+   "miejsce": "Miszczyńce[?]",
+   "osoby": [
+    ["dziecko", "Marian", "Wrona", "", "", "", ""],
+    ["ojciec", "Józef[?]", "Wrona", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Antonina", "Wrona", "Wesołowska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "", "Wojtowski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Golska[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Początek imienia ojca ukryty w zszyciu, widoczne „ифа” (Józef – odczyt niepewny). Imienia chrzestnego nie wpisano. Nazwisko w formie „Вроновъ” – mianownik Wrona lub Wron. Nazwisko chrzestnej (Го-льскаго, może Голынскаго) i nazwa miejscowości niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "248",
+   "str": [102, 103],
+   "margines": "Сольскихъ[?]",
+   "kolumny": ["", "128", "26 Іюля", "9 Авг."],
+   "tekst": ["… Девятого … | Августа Девятого … | … | … | … Анна … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Кузьминской волости Ива- | на и Антонины изъ Закржевскихъ | [...]льскихъ, … дочь, | …шаяся … | … Іюля двадцать шестого | … М. Кузьминѣ, | …", "… | … Иванъ Зак- | ржевскій съ Маг- | даленой[?] женою | Іосифа Лободы."],
+   "data": "1909-07-26",
+   "data_aktu": "1909-08-09",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Anna", "Solska[?]", "", "", "", ""],
+    ["ojciec", "Jan", "Solski[?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Antonina", "Solska[?]", "Zakrzewska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Zakrzewski", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Łoboda", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie Сольскихъ lub Сельскихъ (Solski / Sielski); w kolumnie rodziców początek ukryty w zszyciu, widoczne „льскихъ”."
+  },
+  {
+   "typ": "U",
+   "nr": "249",
+   "str": [102, 103],
+   "margines": "Марчуковъ",
+   "kolumny": ["", "129", "9 Августа", "11 Августа"],
+   "tekst": ["… Девятого … | Августа одиннадцатого … | … | … | … Бронислава … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Кузьминской волости Ива- | на и Юзефы изъ Милецкихъ Мар- | чуковъ, … дочь, | …шаяся … | … Августа Девятого | … Бедриковцахъ, | …", "… | … Петръ Мар- | чукъ съ Маргари- | тою женой Ива- | на Бѣлоуса."],
+   "data": "1909-08-09",
+   "data_aktu": "1909-08-11",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Bronisława", "Marczuk", "", "", "", ""],
+    ["ojciec", "Jan", "Marczuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Józefa", "Marczuk", "Milecka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Piotr", "Marczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Biłous", "", "", "żona Jana", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "250",
+   "str": [102, 103],
+   "margines": "Кинчиковъ[?]",
+   "kolumny": ["", "130", "12 Августа", "16 Августа"],
+   "tekst": ["… Девятого … | Августа шестнадцатого … | … | … | … Маріанна … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Городокской волости Ива- | на и Анны изъ Левандовскихъ Кин- | чиковъ, … дочь, | …шаяся … | … Августа Двѣнадцатого | … М. Городкѣ, | …", "… | … Викентій | Радомскій съ Роза- | ліею женой Юлі- | яна Тенторобы[?]."],
+   "data": "1909-08-12",
+   "data_aktu": "1909-08-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Kinczyk[?]", "", "", "", ""],
+    ["ojciec", "Jan", "Kinczyk[?]", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Kinczyk[?]", "Lewandowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Radomski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Tentoroba[?]", "", "", "żona Juliana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka może też brzmieć Кничиковъ (litery н/и niepewne). Nazwisko chrzestnej niepewne."
+  }
+ ],
+ "inne": ""
+}

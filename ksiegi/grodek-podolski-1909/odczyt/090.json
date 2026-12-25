@@ -1,0 +1,106 @@
+{
+ "strony": [90, 91],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "216",
+   "str": [90, 91],
+   "margines": "Бѣлоусовъ",
+   "kolumny": ["109", "", "6 Іюля", "12 Іюля"],
+   "tekst": ["… девятого … | Іюля двѣнадцатого … | … Францъ … Іоси|фомъ Садовскимъ Настоят. …", "… Городокской волости Ива-|на и Маріанны изъ Боростовъ[?] | Бѣлоусовъ, … сынъ, | …ійся … | … Іюля шестого | … М. Городкѣ, …", "… Антонъ | Пиржхала[?] съ Аг-|нешкой Бороста[?] | дѣвицей."],
+   "data": "1909-07-06",
+   "data_aktu": "1909-07-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Białous", "", "", "", ""],
+    ["ojciec", "Jan", "Białous", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Białous", "Borosta", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Pirzchała", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Borosta", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: Borosta (nazwisko panieńskie matki i nazwisko chrzestnej) oraz Pirzchała (chrzestny)."
+  },
+  {
+   "typ": "U",
+   "nr": "217",
+   "str": [90, 91],
+   "margines": "Врублевъ",
+   "kolumny": ["", "108", "11 Іюля", "12 Іюля"],
+   "tekst": ["… девятого … | Іюля двѣнадцатого … | … Маріанна … Іоси|фомъ Садовскимъ Настоят. …", "… Городокской волости Ан-|тона и Анны изъ Галково[?] | Врублевъ, … дочь, | …аяся … | … Іюля одинадцатого | … Папирни, …", "… Францъ | Рокошъ[?] съ Ели-|саветой женою | Михаила Галки"],
+   "data": "1909-07-11",
+   "data_aktu": "1909-07-12",
+   "miejsce": "Papiernia",
+   "osoby": [
+    ["dziecko", "Marianna", "Wróbel", "", "", "", ""],
+    ["ojciec", "Antoni", "Wróbel", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Wróbel", "Galka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Rokosz", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Galka", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko dziecka zapisane tylko w formie „Врублевъ”; możliwe Wróbel lub Wrubel. Nazwisko panieńskie matki (Galka) i nazwisko chrzestnego (Rokosz) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "218",
+   "str": [90, 91],
+   "margines": "Мазурова",
+   "kolumny": ["", "109", "10 Іюля", "12 Іюля"],
+   "tekst": ["… девятого … | Іюля двѣнадцатого … | … Францишка … Іоси|фомъ Садовскимъ Настоят. …", "… Городокской волости Ан-|тона и Маріанны изъ Островскихъ | Мазуровъ, … дочь, | …аяся … | … Іюля десятого | … М. Городкѣ, …", "… Антонъ | Ницевичъ[?] съ Роза-|ліею Юліяна | Тентаробы[?]"],
+   "data": "1909-07-10",
+   "data_aktu": "1909-07-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszka", "Mazur", "", "", "", ""],
+    ["ojciec", "Antoni", "Mazur", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Mazur", "Ostrowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Nicewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Tentaroba", "", "", "", ""]
+   ],
+   "uwagi": "Późniejsza notatka niebieskim atramentem pod numerem: „Вкл.[?] св-о | IV-Яд[?] № 215883 | 4/V[?] 1960 г.” (wydanie świadectwa). Nazwiska chrzestnych niepewne: Nicewicz, Tentaroba. Przy chrzestnej zapisano „Юліяна” bez słowa „żona” lub „córka”."
+  },
+  {
+   "typ": "U",
+   "nr": "219",
+   "str": [90, 91],
+   "margines": "Овсякова",
+   "kolumny": ["", "110", "9 Іюля", "12 Іюля"],
+   "tekst": ["… девятого … | Іюля двѣнадцатого … | … Ѳеофила … Іоси|фомъ Садовскимъ Настоят. …", "… Городокской волости Ан-|дрея и Маріанны изъ Савицкихъ | Овсяковъ, … дочь, | …аяся … | … Іюля девятого | … М. Городкѣ, …", "… Францъ | Овсякъ съ Юліею | женою Виктора | Овсяка."],
+   "data": "1909-07-09",
+   "data_aktu": "1909-07-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teofila", "Owsiak", "", "", "", ""],
+    ["ojciec", "Andrzej", "Owsiak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Owsiak", "Sawicka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Owsiak", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Owsiak", "", "", "żona Wiktora", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "220",
+   "str": [90, 91],
+   "margines": "Тржецинскій[?]",
+   "kolumny": ["110", "", "7 Іюля", "12 Іюля"],
+   "tekst": ["… девятого … | Іюля двѣнадцатого … | … Іосифъ … Іоси|фомъ Садовскимъ Настоят. …", "… Ярмолинецкой волости | Михаила и Агаты изъ Брушновскихъ[?] | [...]ецинскихъ[?], … сынъ, | …ійся … | … Іюля седмого | … Олексинцѣ Подлѣсномъ[?] …", "… Янъ Бруш-|новскій[?] съ Марі-|ей женою Анто-|на Глуховскаго"],
+   "data": "1909-07-07",
+   "data_aktu": "1909-07-12",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Józef", "Trzeciński", "", "", "", ""],
+    ["ojciec", "Michał", "Trzeciński", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Agata", "Trzecińska", "Brusznowska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Brusznowski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Głuchowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie prawdopodobnie „Тржецинскій”, w kolumnie rodziców początek nazwiska ukryty w zgięciu księgi. Nazwisko panieńskie matki i nazwisko chrzestnego (Brusznowski) niepewne, możliwe także Brusniowski. Drugi człon nazwy miejscowości słabo czytelny."
+  }
+ ],
+ "inne": ""
+}

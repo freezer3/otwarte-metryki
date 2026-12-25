@@ -1,0 +1,190 @@
+{
+ "strony": [259, 260],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "211",
+   "str": [259],
+   "margines": "Носковскихъ",
+   "kolumny": ["14", "16"],
+   "tekst": ["… девятого … | Октября … четыр- | надцатого … | … М. Купинѣ | … ась Анастазія | Носковская | … чахотки, была | причащена св. таинъ.", "Крестьянъ Купин- | ской волости | Михаила и Ане- | ліи изъ Бѣлинскихъ[?] | Носковскихъ, за- | конныхъ супру- | говъ дочь жила | шестнадцать | лѣтъ.", "… ея … | Іосифъ Садовскій | … Настоят[...] | сего года Октября | пятнадцатого … | …"],
+   "data": "1909-10-14",
+   "data_aktu": "1909-10-15",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Anastazja", "Noskowska", "", "16 lat", "włościanka", ""],
+    ["ojciec", "Michał", "Noskowski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Aniela", "Noskowska", "Bielińska", "", "włościanka", "gmina Kupin"]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Бѣлинскихъ) odczytane niepewnie; pierwsza litera nazwiska Noskowska może być też odczytana jako M (Moskowska)."
+  },
+  {
+   "typ": "Z",
+   "nr": "212",
+   "str": [259],
+   "margines": "Антончукъ",
+   "kolumny": ["15", "26"],
+   "tekst": ["… девятого … | Октября … пятнад- | цатого … | … М. Купинѣ | … ся Станиславъ | Антончукъ | … тифа, былъ | причащенъ св. таинъ.", "Крестьянинъ Ку- | пинской волости | жилъ двадцать | шесть лѣтъ, | оставилъ жену | Антонину изъ | Каспрышиныхъ[?].", "… его … | Іосифъ Садовскій | … Настоят[...] | сего года Октября | шестнадцатого … | …"],
+   "data": "1909-10-15",
+   "data_aktu": "1909-10-16",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Stanisław", "Antończuk", "", "26 lat", "włościanin", "gmina Kupin"],
+    ["żona", "Antonina", "Antończuk", "Kaspryszyn", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie żony (Каспрышиныхъ) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "213",
+   "str": [259],
+   "margines": "Кантонистый",
+   "kolumny": ["20", "64"],
+   "tekst": ["… девятого … | Октября … двадца- | того … | … Кременной | … ся Іосифъ | Кантонистый | … поноса, былъ | причащенъ св. таинъ.", "Крестьянинъ Кузь- | минской волости, | жилъ шестьде- | сятъ четыре года, | оставилъ жену | Павлину изъ | Скульскихъ[?], дочь | Юстину.", "… его … | Іосифъ Садовскій | … Настоят[...] | сего года Октября | двадцать второго … | …"],
+   "data": "1909-10-20",
+   "data_aktu": "1909-10-22",
+   "miejsce": "Kremienna",
+   "osoby": [
+    ["zmarły", "Józef", "Kantonisty", "", "64 lata", "włościanin", "gmina Kuźmin"],
+    ["żona", "Paulina", "Kantonisty", "Skulska", "", "", ""],
+    ["córka", "Justyna", "Kantonisty", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie żony (Скульскихъ) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "214",
+   "str": [259],
+   "margines": "Холодзинская",
+   "kolumny": ["20", "35"],
+   "tekst": ["… девятого … | Октября … двадца- | того … | … М. Городкѣ | … ась Маріянна изъ | Орловскихъ Холодзинская | … тифа, была при- | чащена св. таинъ.", "Крестьянка Горо- | докской волости | жила тридцать | пять лѣтъ, ос- | тавила мужа | Антона, сына | Ивана, дочерей | Антонину, Юзе- | фу и Аделю", "… ея … | Іосифъ Садовскій | … Настоят[...] | сего года Октября два[...] | цать первого … | …"],
+   "data": "1909-10-20",
+   "data_aktu": "1909-10-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Marianna", "Chołodzińska", "Orłowska", "35 lat", "włościanka", "gmina Gródek"],
+    ["mąż", "Antoni", "Chołodziński", "", "", "", ""],
+    ["syn", "Jan", "Chołodziński", "", "", "", ""],
+    ["córka", "Antonina", "Chołodzińska", "", "", "", ""],
+    ["córka", "Józefa", "Chołodzińska", "", "", "", ""],
+    ["córka", "Adela", "Chołodzińska", "", "", "", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "Z",
+   "nr": "215",
+   "str": [259],
+   "margines": "Зимбицкій",
+   "kolumny": ["21", "19"],
+   "tekst": ["… девятого … | Октября … двадцать | первого … | … М. Городкѣ | … ся Францискъ | Зимбицкій | … чахотки, былъ | причащенъ св. таинъ.", "Крестьянъ Горо- | докской волости | Мартина и | Юстины изъ | Бедратыхъ[?] Зим- | бицкихъ, закон | ныхъ супруговъ | сынъ жилъ де- | вятнадцать | лѣтъ.", "… его … | Іосифъ Садовскій | … Настоят[...] | сего года Октября д[...] | цать второго … | …"],
+   "data": "1909-10-21",
+   "data_aktu": "1909-10-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Franciszek", "Zimbicki", "", "19 lat", "włościanin", ""],
+    ["ojciec", "Marcin", "Zimbicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Justyna", "Zimbicka", "Bedraty", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Бедратыхъ) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "216",
+   "str": [260],
+   "margines": "Францковъ",
+   "kolumny": ["22", "2"],
+   "tekst": ["… девятого … | Октября … двадцать | второго … | … Кременной | … ось дитя по | имени Іосифъ | … кроваваго поноса.", "Крестьянъ Радом | ской губерніи, Опа- | товского уѣзда | Ивана и Михали- | ны изъ Славскихъ[?] | Францковъ, за- | конныхъ супруговъ | сынъ, жилъ два | года, прихода | Войцѣховицы[?].", "… его … | Іосифъ Садовскій | … Настоятель | сего года Октября двад- | цать третьяго … | …"],
+   "data": "1909-10-22",
+   "data_aktu": "1909-10-23",
+   "miejsce": "Kremienna",
+   "osoby": [
+    ["zmarły", "Józef", "Francek", "", "2 lata", "", ""],
+    ["ojciec", "Jan", "Francek", "", "", "włościanin", "parafia Wojciechowice, powiat opatowski, gubernia radomska"],
+    ["matka", "Michalina", "Francek", "Sławska", "", "włościanka", "parafia Wojciechowice, powiat opatowski, gubernia radomska"]
+   ],
+   "uwagi": "Nazwisko zapisane tylko w dopełniaczu liczby mnogiej (Францковъ); mianownik może brzmieć Francek, Francko lub Francków. Nazwisko panieńskie matki (Славскихъ) i nazwa parafii odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "217",
+   "str": [260],
+   "margines": "Антончукъ",
+   "kolumny": ["24", "1 | нед."],
+   "tekst": ["… девятого … | Октября … двадцать | четвертого … | … Новоселкѣ | … ось дитя по | имени Терезія | … неизвѣстной бо- | лѣзни.", "Крестьянъ Кузь- | минской волости | Каспра и Анны | изъ Гранатовъ[?] | Антончуковъ, | законныхъ суп- | руговъ дочь, жила | одну недѣлю.", "… ея … | Іосифъ Садовскій | … Настоятель | сего года Октября двад- | цать пятого[?] … | …"],
+   "data": "1909-10-24",
+   "data_aktu": "1909-10-25",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["zmarły", "Teresa", "Antończuk", "", "1 tydzień", "", ""],
+    ["ojciec", "Kasper", "Antończuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Antończuk", "Granat", "", "włościanka", "gmina Kuźmin"]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Гранатовъ) i dzień pogrzebu (25 albo 26) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "218",
+   "str": [260],
+   "margines": "Дроздовая",
+   "kolumny": ["26", "60"],
+   "tekst": ["… девятого … | Октября … двадцать | шестого … | … Чарныводахъ | … ась Марія | Дроздова | … старости, была | причащена св. таинъ.", "Крестьянка Горо- | докской волости | жила шестьде- | сятъ лѣтъ, оста | вила мужа Пав- | ла, сыновей Да- | ніила, Констан- | тина и дочь | Ѳеодосію.", "… ея … | Іосифъ Садовс[...] | … Настоя[...] | сего года Октябр[...] | цать седмого … | …"],
+   "data": "1909-10-26",
+   "data_aktu": "1909-10-27",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["zmarły", "Maria", "Drozd", "", "60 lat", "włościanka", "gmina Gródek"],
+    ["mąż", "Paweł", "Drozd", "", "", "", ""],
+    ["syn", "Daniel", "Drozd", "", "", "", ""],
+    ["syn", "Konstanty", "Drozd", "", "", "", ""],
+    ["córka", "Teodozja", "Drozd", "", "", "", ""]
+   ],
+   "uwagi": "Na marginesie nazwisko w formie Дроздовая, w tekście Дроздова; mianownik Drozd przyjęty z formy żeńskiej. Część kolumny o pogrzebie zasłonięta klipsem."
+  },
+  {
+   "typ": "Z",
+   "nr": "219",
+   "str": [260],
+   "margines": "Шуліовская[?]",
+   "kolumny": ["26", "40"],
+   "tekst": ["… девятого … | Октября … двадцать | шестого … | … Лишинцахъ[?] | … ась Антонина изъ | Личняровскихъ[?] Шуліовская[?] | … родовъ, была прича | щена св. таинъ.", "Крестьянка Ярмо- | линецкой волости, | жила сорокъ лѣтъ, | оставила мужа | Григорія, дѣтей отъ | 1го мужа Ивана Ды- | ки[?] сыновей: Іосифа | Франца, Николая, | Антона и дочь | Михалину.", "… ея … | Іосифъ Садовскій | … Настоятель | сего года Октября двад- | цать шестого[?] … | …"],
+   "data": "1909-10-26",
+   "data_aktu": "",
+   "miejsce": "Liszyńce",
+   "osoby": [
+    ["zmarły", "Antonina", "Szuliowska", "Liczniarowska", "40 lat", "włościanka", "gmina Jarmolińce"],
+    ["mąż", "Grzegorz", "Szuliowski", "", "", "drugi mąż", ""],
+    ["mąż", "Jan", "Dyka", "", "", "pierwszy mąż", ""],
+    ["syn", "Józef", "Dyka", "", "", "", ""],
+    ["syn", "Franciszek", "Dyka", "", "", "", ""],
+    ["syn", "Mikołaj", "Dyka", "", "", "", ""],
+    ["syn", "Antoni", "Dyka", "", "", "", ""],
+    ["córka", "Michalina", "Dyka", "", "", "", ""]
+   ],
+   "uwagi": "Zmarła przy porodzie. Niepewne odczytanie nazwisk: Шуліовская, Личняровскихъ (panieńskie) i Дыки (pierwszy mąż), a także nazwy wsi. Dzieci pochodzą z pierwszego małżeństwa. Dzień pogrzebu niepewny (wygląda na 26, czyli dzień śmierci)."
+  },
+  {
+   "typ": "Z",
+   "nr": "220",
+   "str": [260],
+   "margines": "Собковичъ",
+   "kolumny": ["26", "1 | н."],
+   "tekst": ["… девятого … | Октября … двадцать | шестого … | … М. Городкѣ | … ось дитя по | имени Юлія | … падучей болѣзни.", "Крестьянъ Горо- | докской волости | Франциска и | Маріянны изъ | Цисельскихъ[?] Соб- | ковичевъ закон- | ныхъ супруговъ | дочь, жила одну | недѣлю.", "… ея … | Іосифъ Садовскій | … Настоятель | сего года Октября двад- | цать седмого … | …"],
+   "data": "1909-10-26",
+   "data_aktu": "1909-10-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Julia", "Sobkowicz", "", "1 tydzień", "", ""],
+    ["ojciec", "Franciszek", "Sobkowicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Sobkowicz", "Cisielska", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Цисельскихъ) odczytane niepewnie."
+  }
+ ],
+ "inne": ""
+}

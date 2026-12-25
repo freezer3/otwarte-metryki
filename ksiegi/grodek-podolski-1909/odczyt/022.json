@@ -1,0 +1,106 @@
+{
+ "strony": [22, 23],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "46",
+   "str": [22, 23],
+   "margines": "Собковъ",
+   "kolumny": ["20", "", "8", "11"],
+   "tekst": ["… девятого … | февраля одиннадцатого … | … Михаилъ — … Іоси-|фомъ Садовскимъ Настоят. …", "… Ярмолинецкой волости Ви-|кентія[?] и Анны изъ Ткачуковъ Соб-|ковъ, — … сынъ, | …ійся … | … февраля восьмого — | … Подлѣсномъ Олексинцѣ, | …", "… Іосифъ Тка-|чукъ съ Розаліей Кас-|пра Собка супру-|гою. —"],
+   "data": "1909-02-08",
+   "data_aktu": "1909-02-11",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Michał", "Sobko", "", "", "", ""],
+    ["ojciec", "Wincenty", "Sobko", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Anna", "Sobko", "Tkaczuk", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Józef", "Tkaczuk", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Sobko", "", "", "żona Kaspra", ""]
+   ],
+   "uwagi": "Imię ojca częściowo ukryte w zszyciu, odczyt Викентія niepewny. Nazwisko w mianowniku (Sobko) wyprowadzone z form Собковъ, Собка; możliwe też Sobek. Późniejszy dopisek na lewej stronie: „Выдано справку про народження №39 17 I. 1969р.”; pod datami dopisane daty nowego stylu: 21 II i 23 II [?]."
+  },
+  {
+   "typ": "U",
+   "nr": "47",
+   "str": [22, 23],
+   "margines": "Горбатюковъ",
+   "kolumny": ["", "27", "11", "11"],
+   "tekst": ["… девятого … | февраля одиннадцатого … | … Ѳеофилія … Іоси-|фомъ Садовскимъ Настоят. …", "… Городокской волости Миха-|ла[?] и Магдалины изъ Собковичей Гор-|батюковъ, … дочь, | …аяся … | … февраля одиннадцатого | … М. Городкѣ, — | …", "… Николай Ма-|лецкій съ Маріан-|ной Доминика | Пташника суп-|ругою. —"],
+   "data": "1909-02-11",
+   "data_aktu": "1909-02-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Teofila", "Horbatiuk", "", "", "", ""],
+    ["ojciec", "Michał", "Horbatiuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Magdalena", "Horbatiuk", "Sobkowicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Malecki", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Ptasznik", "", "", "żona Dominika", ""]
+   ],
+   "uwagi": "Imię ojca przełamane między wierszami i częściowo ukryte w zszyciu, odczyt Michał niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "48",
+   "str": [22, 23],
+   "margines": "Бѣльскихъ",
+   "kolumny": ["", "28", "14", "15"],
+   "tekst": ["… девятого … | февраля пятнадцатого … | … Аделя — … Іоси-|фомъ Садовскимъ Настоят. …", "… Кузьминской волости Иг-|натія и Магдалины изъ Дедовъ | Бѣльскихъ, … дочь, | …аяся … | … февраля четырнадцатого | … Новоселкѣ, — | …", "… Павелъ Де-|да съ Франциской | Леона Бѣльскаго | супругою. —"],
+   "data": "1909-02-14",
+   "data_aktu": "1909-02-15",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Adela", "Bielska", "", "", "", ""],
+    ["ojciec", "Ignacy", "Bielski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Magdalena", "Bielska", "Deda", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Paweł", "Deda", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Bielska", "", "", "żona Leona", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "49",
+   "str": [22, 23],
+   "margines": "Марчуковъ",
+   "kolumny": ["21", "", "6", "15"],
+   "tekst": ["… девятого … | февраля пятнадцатого … | … Николай — … Іоси-|фомъ Садовскимъ Настоят. …", "… Кузьминской волости Іо-|сифа[?] и Петронилы изъ Комодовъ[?] | Марчуковъ, … сынъ, | …ійся … | … февраля шестого — | … Бедриковцахъ, — | …", "… Иванъ Чай-|ковскій съ Анной | Викентія Багор-|скаго[?] супругою. —"],
+   "data": "1909-02-06",
+   "data_aktu": "1909-02-15",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Marczuk", "", "", "", ""],
+    ["ojciec", "Józef", "Marczuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Petronela", "Marczuk", "Komoda", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Czajkowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Bagorska", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Niepewne odczyty: imię ojca (początek wiersza w zszyciu), nazwisko panieńskie matki (Комодовъ) i nazwisko chrzestnej (Багорскаго, możliwe Загорскаго). Późniejszy dopisek na lewej stronie: „Выдано спр. о рожд. №121[?] 13 II 69”; pod datami dopisane daty nowego stylu: 19 II i 28 II; imię dziecka podkreślone niebieską kredką."
+  },
+  {
+   "typ": "U",
+   "nr": "50",
+   "str": [22, 23],
+   "margines": "Гудымовъ",
+   "kolumny": ["", "29", "14", "15"],
+   "tekst": ["… девятого … | февраля пятнадцатого … | … Юлія — … Іоси-|фомъ Садовскимъ Настоят. …", "… Городокской волости Ѳо-|мы и Маріанны изъ Кинчиковъ[?] | Гудымовъ, … дочь, | …аяся … | … февраля четырнадцатого | … М. Городкѣ, — | …", "… Иванъ Ов-|сикъ[?] съ Петронел-|лой Гудыма вдо-|вой. —"],
+   "data": "1909-02-14",
+   "data_aktu": "1909-02-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Gudyma", "", "", "", ""],
+    ["ojciec", "Tomasz", "Gudyma", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Gudyma", "Kinczik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Owsik", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Gudyma", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Кинчиковъ, możliwe Кишиковъ) i nazwisko chrzestnego (Овсикъ). Nazwisko w mianowniku może brzmieć Gudyma lub Gudym."
+  }
+ ],
+ "inne": ""
+}

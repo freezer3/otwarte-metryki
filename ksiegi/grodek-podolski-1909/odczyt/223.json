@@ -1,0 +1,193 @@
+{
+ "strony": [223, 224],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "31",
+   "str": [223],
+   "margines": "Марцоговъ",
+   "kolumny": ["8", "2 н."],
+   "tekst": ["… девятого …|Февраля … восьмого|…|… Завадинцахъ|… ось дитя по|имени Эмилія|… падучей болѣзни.", "Крестьянъ Купин-|ской волости Сте-|фана и Францис-|ки изъ Дудковъ|Марцоговъ, за-|конныхъ супру-|говъ дочь, жив-|шая отъ роду|двѣ недѣли.", "… ея …|Іосифъ Садовскій|… Настоят.|сего года Февраля|девятого …"],
+   "data": "1909-02-08",
+   "data_aktu": "1909-02-09",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["zmarły", "Emilia", "Marcog", "", "2 tygodnie", "córka Stefana", ""],
+    ["ojciec", "Stefan", "Marcog", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Franciszka", "Marcog", "Dudek", "", "włościanka", "gmina Kupin"]
+   ],
+   "uwagi": "Nazwisko Марцоговъ: odczyt niepewny (możliwe Марцюговъ). Nazwisko panieńskie matki w dopełniaczu „Дудковъ”: Dudek lub Dudko."
+  },
+  {
+   "typ": "Z",
+   "nr": "32",
+   "str": [223],
+   "margines": "Чоловскихъ",
+   "kolumny": ["8", "2 г. 7 мц."],
+   "tekst": ["… девятого …|Февраля … восьмо-|го …|… Д. Людвиполь|… ось дитя по|имени Владиславъ|… крупа.", "Крестьянъ Городок-|ской волости Нико-|лая и Брониславы|изъ Винскихъ[?] Чо-|ловскихъ, закон-|ныхъ супруговъ|сынъ, жившій|отъ роду два го-|да и семь мѣся-|цевъ.", "… его …|Іосифъ Садовскій|… Настоят.|сего года Февраля|девятого …"],
+   "data": "1909-02-08",
+   "data_aktu": "1909-02-09",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["zmarły", "Władysław", "Czołowski", "", "2 lata 7 miesięcy", "syn Mikołaja", ""],
+    ["ojciec", "Mikołaj", "Czołowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Bronisława", "Czołowska", "Wińska", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Винскихъ) odczytane niepewnie; niepewna też końcówka nazwy miejscowości (Людвиполь)."
+  },
+  {
+   "typ": "Z",
+   "nr": "33",
+   "str": [223],
+   "margines": "Бѣльскихъ",
+   "kolumny": ["11", "1 г. 3 мц."],
+   "tekst": ["… девятого …|Февраля … одиннад-|цатого …|… Новоселки|… ось дитя по|имени Іосифъ|… тифа.", "Крестьянъ Кузь-|минской волости|Ивана и Розаліи|изъ Галецкихъ[?] Бѣль-|скихъ, законныхъ|супруговъ сынъ,|жившій отъ|роду одинъ годъ и|три мѣсяца.", "… его …|Іосифъ Садовскій|… Настоят.|сего года Февраля|двѣнадцатого …"],
+   "data": "1909-02-11",
+   "data_aktu": "1909-02-12",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["zmarły", "Józef", "Bielski", "", "1 rok 3 miesiące", "syn Jana", ""],
+    ["ojciec", "Jan", "Bielski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Bielska", "Galecka", "", "włościanka", "gmina Kuźmin"]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Галецкихъ) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "34",
+   "str": [223],
+   "margines": "Скульскихъ",
+   "kolumny": ["13", "10"],
+   "tekst": ["… девятого …|Февраля … тринад-|цатого …|… Кременной|… ось дитя по|имени Екатерина|… коклюша.", "Крестьянъ Кузьми-|нской волости|Роха и Анны изъ|Грабовскихъ Скуль-|скихъ, законныхъ|супруговъ дочь,|жившая отъ|роду десять|лѣтъ.", "… ея …|Іосифъ Садовскій|… Настоят.|сего года Февраля|тринадцатого …"],
+   "data": "1909-02-13",
+   "data_aktu": "1909-02-13",
+   "miejsce": "Kremenna",
+   "osoby": [
+    ["zmarły", "Katarzyna", "Skulska", "", "10 lat", "córka Rocha", ""],
+    ["ojciec", "Roch", "Skulski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Skulska", "Grabowska", "", "włościanka", "gmina Kuźmin"]
+   ],
+   "uwagi": "Pogrzeb zapisany pod tą samą datą co zgon. We wpisie 37 z tej samej wsi nazwisko w formie Окульскихъ; pierwsze litery warto sprawdzić w oryginale."
+  },
+  {
+   "typ": "Z",
+   "nr": "35",
+   "str": [223],
+   "margines": "Мервовъ.",
+   "kolumny": ["13", "2"],
+   "tekst": ["… девятого …|Февраля … тринад-|цатого …|… М. Городкѣ|… ось дитя по|имени Брониславъ|… конвульсій.", "Крестьянъ Городок-|ской волости Ма-|твѣя и Розаліи|изъ Велянковъ[?]|Мервовъ, закон-|ныхъ супруговъ|сынъ, жившій|отъ роду два|года.", "… его …|Іосифъ Садовскій|… Настоят.|сего года Февраля|четырнадцат. …"],
+   "data": "1909-02-13",
+   "data_aktu": "1909-02-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Bronisław", "Merwa", "", "2 lata", "syn Mateusza", ""],
+    ["ojciec", "Mateusz", "Merwa", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Merwa", "Welanek", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Nazwisko w dopełniaczu „Мервовъ”: forma podstawowa Merwa lub Merw niepewna. Nazwisko panieńskie matki (Велянковъ) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "36",
+   "str": [224],
+   "margines": "Заобурный",
+   "kolumny": ["14", "82"],
+   "tekst": ["… девятого …|Февраля … четыр-|надцатого …|… М. Городкѣ|… ся Максимъ|Заобурный|… старости, былъ|пріобщенъ Св. Таинъ.", "Крестьянинъ Городок-|ской волости, жив-|шій отъ роду восемь-|десятъ два года, ос-|тавилъ жену Агнес-|су изъ Слободзяновъ,|дѣтей Григорія, Ми-|хаила, Іосифа, Мар-|целія, Елену, Мела-|нію, Евгенію и Ма-|ріанну.", "… его …|Іосифъ Садовскій|… Настоят.|сего года Февраля|пятнадцатого …"],
+   "data": "1909-02-14",
+   "data_aktu": "1909-02-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Maksym", "Zaoburny", "", "82 lata", "włościanin", "gmina Gródek"],
+    ["żona", "Agnieszka", "Zaoburny", "Słobodzian", "", "", ""],
+    ["syn", "Grzegorz", "Zaoburny", "", "", "", ""],
+    ["syn", "Michał", "Zaoburny", "", "", "", ""],
+    ["syn", "Józef", "Zaoburny", "", "", "", ""],
+    ["syn", "Marceli", "Zaoburny", "", "", "", ""],
+    ["córka", "Helena", "Zaoburny", "", "", "", ""],
+    ["córka", "Melania", "Zaoburny", "", "", "", ""],
+    ["córka", "Eugenia", "Zaoburny", "", "", "", ""],
+    ["córka", "Marianna", "Zaoburny", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko Заобурный: trzecia litera niepewna (możliwe Заабурный lub Загбурный). Imię córki Евгенію słabo czytelne."
+  },
+  {
+   "typ": "Z",
+   "nr": "37",
+   "str": [224],
+   "margines": "Окульскихъ",
+   "kolumny": ["16", "1 г. и 9 мц."],
+   "tekst": ["… девятого …|Февраля … шестнад-|цатого …|… Кременной|… ось дитя по име-|ни Елена|… коклюша.", "Крестьянъ Кузь-|минской волости|Марцелія и Ѳеклы|Янковскихъ[?] Окуль-|скихъ, законныхъ|супруговъ дочь,|жившая отъ ро-|ду одинъ годъ и|девять мѣсяцевъ.", "… ея …|Іосифъ Садовскій|… Настоят.|сего года Февраля|семнадцатого …"],
+   "data": "1909-02-16",
+   "data_aktu": "1909-02-17",
+   "miejsce": "Kremenna",
+   "osoby": [
+    ["zmarły", "Helena", "Okulska", "", "1 rok 9 miesięcy", "córka Marcelego", ""],
+    ["ojciec", "Marceli", "Okulski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Tekla", "Okulska", "Jankowska", "", "włościanka", "gmina Kuźmin"]
+   ],
+   "uwagi": "Pierwsza litera nazwiska na marginesie słabo widoczna przy zszyciu; we wpisie 34 z tej samej wsi nazwisko Скульскихъ. Nazwisko panieńskie matki (Янковскихъ) niepewne, zapisane bez „изъ”."
+  },
+  {
+   "typ": "Z",
+   "nr": "38",
+   "str": [224],
+   "margines": "Яровая",
+   "kolumny": ["19", "35"],
+   "tekst": ["… девятого …|Февраля … девят-|надцатого …|… М. Купинѣ|… ась Наталія изъ|Басаковъ Яровая|… чахотки, была|пріобщена Св. Таинъ.", "Крестьянъ[?] Купин-|ской волости, жив-|шая отъ роду трид-|цать пять|лѣтъ, оставила|мужа Филиппа|и дѣтей: Констан-|тина, Дарію и|Ирину.", "… ея …|Іосифъ Садовскій|… Настоят.|сего года Февраля|девятнадцатого …"],
+   "data": "1909-02-19",
+   "data_aktu": "1909-02-19",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Natalia", "Jarowa", "Basak", "35 lat", "włościanka", "gmina Kupin"],
+    ["mąż", "Filip", "Jarowy", "", "", "", ""],
+    ["syn", "Konstanty", "Jarowy", "", "", "", ""],
+    ["córka", "Daria", "Jarowa", "", "", "", ""],
+    ["córka", "Irena", "Jarowa", "", "", "", ""]
+   ],
+   "uwagi": "Pogrzeb zapisany pod tą samą datą co zgon. Nazwisko panieńskie z formy „изъ Басаковъ”: Basak lub Basak(o)."
+  },
+  {
+   "typ": "Z",
+   "nr": "39",
+   "str": [224],
+   "margines": "Колюдовъ",
+   "kolumny": ["20", "21"],
+   "tekst": ["… девятого …|Февраля … двадца-|того …|… Бедриковцахъ|… ся Іосифъ|…|… чахотки, былъ|пріобщенъ Св. Таинъ.", "Крестьянъ Кузь-|минской волости|Ивана и Маріан-|ны изъ Островскихъ|Колюдовъ[?], закон-|ныхъ супруговъ|сынъ, жившій|отъ роду двадцать|одинъ годъ.", "… его …|Іосифъ Садовскій|… Настоят.|сего года Февраля|двадцать первого …"],
+   "data": "1909-02-20",
+   "data_aktu": "1909-02-21",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["zmarły", "Józef", "Koluda", "", "21 lat", "syn Jana", ""],
+    ["ojciec", "Jan", "Koluda", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Koluda", "Ostrowska", "", "włościanka", "gmina Kuźmin"]
+   ],
+   "uwagi": "Nazwisko odczytane niepewnie: Колюдовъ lub Колюбовъ; forma podstawowa (Koluda) przypuszczalna."
+  },
+  {
+   "typ": "Z",
+   "nr": "40",
+   "str": [224],
+   "margines": "Шуліовская[?].",
+   "kolumny": ["21", "58"],
+   "tekst": ["… девятого …|Февраля … двадцать|первого …|… Жищинцахъ|… ась Елена изъ Зинь-|ковскихъ Шуліовская[?]|… старости, была|пріобщена Св. Таинъ.", "Крестьянка Ярмоли-|нецкой волости|жившая отъ ро-|ду пятьдесятъ|восемь лѣтъ, ос-|тавила мужа Пет-|ра, сыновей Ивана,|Іосифа, дочерей|Франциску и Те-|рессу.", "… ея …|Іосифъ Садовскій|… Настоят.|сего года Февраля|двадцать второго …"],
+   "data": "1909-02-21",
+   "data_aktu": "1909-02-22",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["zmarły", "Helena", "Szuliowska", "Zińkowska", "58 lat", "włościanka", "gmina Jarmolińce"],
+    ["mąż", "Piotr", "Szuliowski", "", "", "", ""],
+    ["syn", "Jan", "Szuliowski", "", "", "", ""],
+    ["syn", "Józef", "Szuliowski", "", "", "", ""],
+    ["córka", "Franciszka", "Szuliowska", "", "", "", ""],
+    ["córka", "Teresa", "Szuliowska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko zmarłej odczytane niepewnie (Шуліовская, możliwe Шумовская); margines częściowo zasłonięty przy zszyciu."
+  }
+ ],
+ "inne": ""
+}

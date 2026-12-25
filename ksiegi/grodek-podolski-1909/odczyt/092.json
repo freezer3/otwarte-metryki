@@ -1,0 +1,106 @@
+{
+ "strony": [92, 93],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "221",
+   "str": [92, 93],
+   "margines": "Ференсовъ[?]",
+   "kolumny": ["221", "\"", "111", "3", "12"],
+   "tekst": ["3 12 | Іюля", "… Девятого … | Іюля двѣнадцатого … | … | … | … Юлія … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Городокской волости Кар- | па и Маріанны изъ Полякевичевъ[?] | Ференсовъ[?], … дочь, | …аяся … | … Іюля третьяго | … М. Городкѣ, | …", "… | … Станиславъ | Плазинскій[?] съ Юлі- | анною женою Оек- | лы[?] Кашубскаго[?]."],
+   "data": "1909-07-03",
+   "data_aktu": "1909-07-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Ferens", "", "", "", ""],
+    ["ojciec", "Karp", "Ferens", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Ferens", "Polakiewicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Plaziński", "", "", "włościanin", ""],
+    ["chrzestna", "Julianna", "Kaszubska", "", "", "włościanka, zamężna", ""]
+   ],
+   "uwagi": "Późniejsze dopiski fioletowym atramentem: daty nowego stylu 16/VII i 25/VII oraz „Выдано VIПУР[?] n 1069627 10/XI 66г.”. Imię dziecka podkreślone na czerwono. Niepewne: pierwsza litera nazwiska Ferens (na marginesie wygląda też jak „Л”: Lerens), początek nazwiska w kolumnie rodziców ukryty w zszyciu; imię ojca (Karp lub Karol); nazwisko panieńskie matki; nazwisko chrzestnego. Imię męża chrzestnej (zapis „Оеклы”) niejasne."
+  },
+  {
+   "typ": "U",
+   "nr": "222",
+   "str": [92, 93],
+   "margines": "Орловскихъ",
+   "kolumny": ["222", "111", "\"", "15", "16"],
+   "tekst": ["15 16 | Іюля", "… Девятого … | Іюля шестнадцатого … | … | … | … Феликсъ … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Городокской волости Іоси- | фа и Маріи изъ Крушевскихъ Ор- | ловскихъ, … сынъ, | …ійся … | … Іюля пятнадцатого | … М. Городкѣ, | …", "… | … Антонъ | Огородникъ съ | Розаліею женой | Николая Сикур-[?] | скаго."],
+   "data": "1909-07-15",
+   "data_aktu": "1909-07-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Feliks", "Orłowski", "", "", "", ""],
+    ["ojciec", "Józef", "Orłowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Maria", "Orłowska", "Kruszewska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Ogorodnik", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Sikurska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne (Sikurska lub podobne)."
+  },
+  {
+   "typ": "U",
+   "nr": "223",
+   "str": [92, 93],
+   "margines": "Рогульскихъ",
+   "kolumny": ["223", "\"", "112", "6", "19"],
+   "tekst": ["6 19 | Іюля", "… Девятого … | Іюля девятнадцатого … | … | … | … Анна … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Купинской волости Ива- | на и Юліи изъ Мазуровъ Рогуль- | скихъ, … дочь, | …аяся … | … Іюля шестого | … Завадинцахъ, | …", "… | … Францъ | Гранатъ[?] съ Юзе- | фою женой Ми- | хаила Гвоздяке-[?] | вича."],
+   "data": "1909-07-06",
+   "data_aktu": "1909-07-19",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Anna", "Rogulska", "", "", "", ""],
+    ["ojciec", "Jan", "Rogulski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Julia", "Rogulska", "Mazur", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Franciszek", "Granat", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Gwoździakiewicz", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwiska chrzestnych niepewne (Granat, Gwoździakiewicz). Nazwisko panieńskie matki zapisane w dopełniaczu „Мазуровъ”: Mazur lub Mazurów."
+  },
+  {
+   "typ": "U",
+   "nr": "224",
+   "str": [92, 93],
+   "margines": "Мостовыхъ",
+   "kolumny": ["224", "112", "\"", "13", "19"],
+   "tekst": ["13 19 | Іюля", "… Девятого … | Іюля девятнадцатого … | … | … | … Павелъ … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Городокской волости Пет- | ра и Агнешки[?] изъ Китлинскихъ[?] | Мостовыхъ, … сынъ, | …ійся … | … Іюля тринадцатого | … Папирни, | …", "… | … Матвѣй | Яворскій съ Фран- | цишкою женою Ѳо- | мы Мандзія[?]"],
+   "data": "1909-07-13",
+   "data_aktu": "1909-07-19",
+   "miejsce": "Papiernia",
+   "osoby": [
+    ["dziecko", "Paweł", "Mostowy", "", "", "", ""],
+    ["ojciec", "Piotr", "Mostowy", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Agnieszka", "Mostowa", "Kitlińska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mateusz", "Jaworski", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Mandzij", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Późniejsze dopiski fioletowym atramentem: daty nowego stylu 26/VII i 1/VIII oraz „Выдано спр. о рожд. n 344 20/V[?] 69г.”. Imię dziecka podkreślone na czerwono. Niepewne: nazwisko panieńskie matki (Kitlińska) i nazwisko chrzestnej (Mandzij)."
+  },
+  {
+   "typ": "U",
+   "nr": "225",
+   "str": [92, 93],
+   "margines": "Огродниковъ.",
+   "kolumny": ["225", "\"", "113", "16", "19"],
+   "tekst": ["16 19 | Іюля", "… Девятого … | Іюля девятнадцатого … | … | … | … Маріанна … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Городокской волости Ива- | на и Эмиліи изъ Борбуцкихъ[?] Ог- | родниковъ, … дочь, | …аяся … | … Іюля шестнадцатого | … Жищинцахъ, | …", "… | … Антонъ | Огродникъ Анной | женою Игнатія | Шкаврона."],
+   "data": "1909-07-16",
+   "data_aktu": "1909-07-19",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Marianna", "Ogrodnik", "", "", "", ""],
+    ["ojciec", "Jan", "Ogrodnik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Emilia", "Ogrodnik", "Borbucka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Ogrodnik", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Szkawron", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Borbucka lub podobne)."
+  }
+ ],
+ "inne": ""
+}

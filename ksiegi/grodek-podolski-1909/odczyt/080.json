@@ -1,0 +1,106 @@
+{
+ "strony": [80, 81],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "191",
+   "str": [80, 81],
+   "margines": "Заржицкихъ",
+   "kolumny": ["90", "", "15 Іюня", "20 Іюня"],
+   "tekst": ["… девятого …|Іюня двадцатого …|… Иванъ … Іоси[?]|фомъ Садовскимъ Настоят. …", "… Купинской волости Кас-|пра и Маріанны изъ Беньковскихъ|Заржицкихъ, … сынъ,|…ійся …|… Іюня пятнадцатого|… М. Купинѣ, …", "… Сигизмундъ|Одалецкій[?] съ Ма-|ріанной супру-|гой Станислава|Яроцкаго"],
+   "data": "1909-06-15",
+   "data_aktu": "1909-06-20",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Jan", "Zarzycki", "", "", "", ""],
+    ["ojciec", "Kasper", "Zarzycki", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Marianna", "Zarzycka", "Bieńkowska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Zygmunt", "Odalecki", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Jarocka", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „Выдано спр. о рожд. № 290 15/IV-69 г.” oraz daty nowego stylu 28/VI i 3/VII. Nazwisko chrzestnego niepewne (Odalecki lub Odolecki). Początek nazwiska rodziców ukryty w zszyciu, uzupełniony z marginesu."
+  },
+  {
+   "typ": "U",
+   "nr": "192",
+   "str": [80, 81],
+   "margines": "Копыцяковъ[?]",
+   "kolumny": ["91", "", "19 Іюня", "20 Іюня"],
+   "tekst": ["… девятого …|Іюня двадцатого …|… Болеславъ … Іоси[?]|фомъ Садовскимъ Настоят. …", "… Городокской волости Ста-|нислава и Елены изъ Свитановъ|Копыцяковъ[?], … сынъ,|…ійся …|… Іюня девятнадцатого|… М. Городкѣ, …", "… Иванъ Сви-|тана съ Анто-|ниной Свитано-|вой дѣвицей."],
+   "data": "1909-06-19",
+   "data_aktu": "1909-06-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Kopyciak", "", "", "", ""],
+    ["ojciec", "Stanisław", "Kopyciak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Helena", "Kopyciak", "Switana", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Switana", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Switana", "", "", "panna", ""]
+   ],
+   "uwagi": "Odczyt nazwiska Kopyciak niepewny w środkowych literach; jego początek w kolumnie rodziców ukryty w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "193",
+   "str": [80, 81],
+   "margines": "Сивцовъ",
+   "kolumny": ["92", "", "15 Іюня", "20 Іюня"],
+   "tekst": ["… девятого …|Іюня двадцатого …|… Нарцизъ … Іоси[?]|фомъ Садовскимъ Настоят. …", "… Городокской волости Бла-|жея и Маріанны изъ Личнаровскихъ[?]|Сивцовъ, … сынъ,|…ійся …|… Іюня пятнадцатого|… М. Городкѣ, …", "… Петръ Квас-|невскій съ Екате-|риной супругой|Франца Загур-[?]|скаго"],
+   "data": "1909-06-15",
+   "data_aktu": "1909-06-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Narcyz", "Siwiec", "", "", "", ""],
+    ["ojciec", "Błażej", "Siwiec", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Siwiec", "Licznarowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Piotr", "Kwasniewski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Zagurska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Личнаровскихъ?). Nazwisko chrzestnej niepewne (Загурскаго?). Nazwisko rodziny zapisane tylko w dopełniaczu l. mn. „Сивцовъ”; forma Siwiec jest odtworzona."
+  },
+  {
+   "typ": "U",
+   "nr": "194",
+   "str": [80, 81],
+   "margines": "Шендеровъ",
+   "kolumny": ["", "102", "17 Іюня", "20 Іюня"],
+   "tekst": ["… девятого …|Іюня двадцатого …|… Цецилія … Іоси[?]|фомъ Садовскимъ Настоят. …", "… Кузьминской волости Лав-|рентія и Анны изъ Галецкихъ[?] Шен-|деровъ, … дочь,|…аяся …|… Іюня семнадцатого|… Бедриховцахъ, …", "… Ѳома Шен-|дера съ Юліей|супругой Степа-|на Марчука"],
+   "data": "1909-06-17",
+   "data_aktu": "1909-06-20",
+   "miejsce": "Bedrychowce",
+   "osoby": [
+    ["dziecko", "Cecylia", "Szendera", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Szendera", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Szendera", "Galecka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Tomasz", "Szendera", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Marczuk", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Галецкихъ, Голецкихъ lub Генецкихъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "195",
+   "str": [80, 81],
+   "margines": "Бурликовъ",
+   "kolumny": ["93", "", "18 Іюня", "20 Іюня"],
+   "tekst": ["… девятого …|Іюня двадцатого …|… Брониславъ … Іоси[?]|фомъ Садовскимъ Настоят. …", "… Городокской волости Гри-|горія и Гонораты изъ Ситарчуковъ|Бурликовъ, … сынъ,|…ійся …|… Іюня восемнадцатого|… Людвиполѣ[?], …", "… Юліанъ|Добровольскій съ|Доминикой суп-|ругой Луки Фе-|доровича."],
+   "data": "1909-06-18",
+   "data_aktu": "1909-06-20",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Bronisław", "Burlik", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Burlik", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Honorata", "Burlik", "Sitarczuk", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Julian", "Dobrowolski", "", "", "włościanin", ""],
+    ["chrzestna", "Dominika", "Fedorowicz", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „Выдано спр. о рожд. № 141 19/II-69 г.” oraz daty nowego stylu 31/VII i 2/VIII, które odpowiadają lipcowi, choć w księdze odczytano czerwiec (Іюня), jak w sąsiednich wpisach. Początek nazwiska rodziców ukryty w zszyciu, uzupełniony z marginesu. Nazwa miejscowości niepewna w końcówce."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [52, 53],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "121",
+   "str": [52, 53],
+   "margines": "Березовъ",
+   "kolumny": ["64", "", "8 Апр.", "9 Апр."],
+   "tekst": ["… девятого … | Апрѣля девятого … | … Брониславъ … Іоси- | фомъ Садовскимъ Настоят. …", "… Кузьминской волости Ива- | на и Розаліи изъ Дедовъ Березовъ, | … сынъ, | …ійся … | … Апрѣля восьмого | … Бедриховцахъ, | …", "… Ѳома | Тржевикъ[?] съ Апе- | ліей Андрея Бѣ- | лоуса супругой."],
+   "data": "1909-04-08",
+   "data_aktu": "1909-04-09",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Berezow", "", "", "", ""],
+    ["ojciec", "Jan", "Berezow", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Berezow", "Dedow", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Tomasz", "Trzewik", "", "", "włościanin", ""],
+    ["chrzestna", "Apelia", "Biłous", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Nazwiska rodziców w dopełniaczu l. mn. (Березовъ, Дедовъ): forma podstawowa może brzmieć Bereza i Ded/Dida. Nazwisko chrzestnego (Тржевикъ) niepewne. Imię chrzestnej zapisane Апелія, zapewne Aniela."
+  },
+  {
+   "typ": "U",
+   "nr": "122",
+   "str": [52, 53],
+   "margines": "Смульскихъ",
+   "kolumny": ["65", "", "6 Апр.", "9 Апр."],
+   "tekst": ["… девятого … | Апрѣля девятого … | … Адольфъ … Іоси- | фомъ Садовскимъ Настоят. …", "… Городокской волости Фран- | ца и Екатерины изъ Велняковъ[?] | [С]мульскихъ, … сынъ, | …ійся … | … Апрѣля шестого | … М. Городкѣ, | …", "… Іосифъ Жло- | бицкій[?] съ Юзефой | Велньяковой[?] дѣ- | вицей."],
+   "data": "1909-04-06",
+   "data_aktu": "1909-04-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adolf", "Smulski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Smulski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Katarzyna", "Smulska", "Welniak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Żłobicki", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Welniak", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki i nazwisko chrzestnej (Велняковъ / Велньяковой) niepewne, może Wieliczko lub Wilimek; nazwisko chrzestnego (Жлобицкій) niepewne. Początek nazwiska ojca w kolumnie rodziców ukryty w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "123",
+   "str": [52, 53],
+   "margines": "Ясиньскихъ",
+   "kolumny": ["66", "", "5 Апр.", "12 Апр."],
+   "tekst": ["… девятого … | Апрѣля двѣнадцатого … | … Викентій … Іоси- | фомъ Садовскимъ Настоят. …", "… Ярмолинецкой волости | Бронислава и Маріанны изъ Сцелестинскихъ[?] | Ясиньскихъ, … сынъ, | …ійся … | … Апрѣля пятого | … Олексинцѣ Подлѣсномъ, | …", "… Францъ | Андрушкевичъ съ | Магдалиной Ни- | колая Сцелестин- | ского[?] супругой."],
+   "data": "1909-04-05",
+   "data_aktu": "1909-04-12",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Wincenty", "Jasiński", "", "", "", ""],
+    ["ojciec", "Bronisław", "Jasiński", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Marianna", "Jasińska", "Scelestyńska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Franciszek", "Andruszkiewicz", "", "", "włościanin", ""],
+    ["chrzestna", "Magdalena", "Scelestyńska", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko Сцелестинскій (matka z domu i chrzestna) niepewne w szczegółach. Początki wierszy w kolumnie rodziców częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "124",
+   "str": [52, 53],
+   "margines": "Сиротовъ",
+   "kolumny": ["", "58", "11 Апр.", "12 Апр."],
+   "tekst": ["… девятого … | Апрѣля двѣнадцатого … | … Янина … Іоси- | фомъ Садовскимъ Настоят. …", "… Ярмолинецкой волости Іо- | сифа[?] и Анны изъ Мазіевъ[?] Сиро- | товъ, … дочь, | …аяся … | … Апрѣля одиннадцатого | … Жищинцахъ, | …", "… Іосифъ Вол- | нянка[?] съ Анной | Петра Бедрата | супругою."],
+   "data": "1909-04-11",
+   "data_aktu": "1909-04-12",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Janina", "Sirota", "", "", "", ""],
+    ["ojciec", "Józef", "Sirota", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Anna", "Sirota", "Mazij", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Józef", "Wolnianka", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Bedrat", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Imię ojca częściowo ukryte w zszyciu (Іо-…фа), odczyt Józef niepewny. Nazwisko panieńskie matki (Мазіевъ) i nazwisko chrzestnego (Волнянка) niepewne. Nazwisko chrzestnej może brzmieć Bedrat lub Bedrata."
+  },
+  {
+   "typ": "U",
+   "nr": "125",
+   "str": [52, 53],
+   "margines": "Мазуровъ.",
+   "kolumny": ["67", "", "5 Апр.", "12 Апр."],
+   "tekst": ["… девятого … | Апрѣля двѣнадцатого … | … Францискъ … Іоси- | фомъ Садовскимъ Настоят. …", "… Купинской волости Іоси- | фа и Розаліи изъ Шараварскихъ | Мазуровъ, … сынъ, | …ійся … | … Апрѣля пятого | … Завадинцахъ, | …", "… Иванъ Гра- | натъ[?] съ Апеліей | Ивана Льшаков- | ского[?] супругою."],
+   "data": "1909-04-05",
+   "data_aktu": "1909-04-12",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Franciszek", "Mazur", "", "", "", ""],
+    ["ojciec", "Józef", "Mazur", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Rozalia", "Mazur", "Szarawarska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Jan", "Granat", "", "", "włościanin", ""],
+    ["chrzestna", "Apelia", "Lszakowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Гранатъ) niepewne; nazwisko chrzestnej (Льшаковскій) bardzo niepewne, może Lisakowska. Imię chrzestnej zapisane Апелія, zapewne Aniela."
+  }
+ ],
+ "inne": ""
+}

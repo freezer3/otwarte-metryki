@@ -16,7 +16,7 @@
 | [Gródek Podolski, rzymskokatolicka, 1906](ksiegi/grodek-podolski-1906/) | 800 | 136 z 136 |
 | [Gródek Podolski, rzymskokatolicka, 1907](ksiegi/grodek-podolski-1907/) | 682 | 121 z 121 |
 | [Gródek Podolski, rzymskokatolicka, 1908](ksiegi/grodek-podolski-1908/) | 751 | 134 z 134 |
-| [Gródek Podolski, rzymskokatolicka, 1909](ksiegi/grodek-podolski-1909/) | 0 | 0 z 133 |
+| [Gródek Podolski, rzymskokatolicka, 1909](ksiegi/grodek-podolski-1909/) | 767 | 133 z 133 |
 | [Gródek Podolski, rzymskokatolicka, 1910](ksiegi/grodek-podolski-1910/) | 0 | 0 z 129 |
 | [Gródek Podolski, rzymskokatolicka, 1911](ksiegi/grodek-podolski-1911/) | 0 | 0 z 114 |
 | [Gródek Podolski, rzymskokatolicka, 1912](ksiegi/grodek-podolski-1912/) | 0 | 0 z 128 |

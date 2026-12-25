@@ -1,0 +1,106 @@
+{
+ "strony": [142, 143],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "346",
+   "str": [142, 143],
+   "margines": "Дроздовъ",
+   "kolumny": ["173", "\"", "23 Окт.", "25 Окт."],
+   "tekst": ["… девятого …|Октября двадцать пятого …|…|…|… Иванъ — … Іоси-|фомъ Садовскимъ Настоят. …|…", "… Купинской волости Якова|и Викторіи изъ Денесюковъ Дроз-|довъ, — … сынъ,|…ійся …|… Октября двадцать третьяго|… М. Купинѣ, —|…", "…|… Михаилъ|Кушниръ съ Каро-|линою Станисла-|ва Бляхарского|супругою. —"],
+   "data": "1909-10-23",
+   "data_aktu": "1909-10-25",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Jan", "Drozd", "", "", "", ""],
+    ["ojciec", "Jakub", "Drozd", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Wiktoria", "Drozd", "Denesiuk", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Michał", "Kusznir", "", "", "włościanin", ""],
+    ["chrzestna", "Karolina", "Blacharska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców częściowo ukryte w zszyciu, uzupełnione z widocznego skraju na str. 142. Nazwisko w księdze w formie „Дроздовъ” (możliwe też Drozdow)."
+  },
+  {
+   "typ": "U",
+   "nr": "347",
+   "str": [142, 143],
+   "margines": "Атамановъ",
+   "kolumny": ["\"", "174", "22 Окт.", "25 Окт."],
+   "tekst": ["… девятого …|Октября двадцать пятого …|…|…|… Анна — … Іоси-|фомъ Садовскимъ Настоят. …|…", "… Кузьминской волости Луки|и Розаліи[?] изъ Рудницкихъ Ата-|мановъ, … дочь,|…аяся …|… Октября двадцать второго|… Новоселки, —|…", "…|… Яковъ Чор-|ный съ Екатери-|ною Іосифа Ра-|дюка[?] супругою. —"],
+   "data": "1909-10-22",
+   "data_aktu": "1909-10-25",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Anna", "Ataman", "", "", "", ""],
+    ["ojciec", "Łukasz", "Ataman", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Ataman", "Rudnicka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jakub", "Czorny", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Radiuk", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Imię matki częściowo ukryte w zszyciu, odczyt Rozalia niepewny. Nazwisko chrzestnej (Радюка) niepewne. Nazwisko w księdze w formie „Атамановъ” (możliwe też Atamanow)."
+  },
+  {
+   "typ": "U",
+   "nr": "348",
+   "str": [142, 143],
+   "margines": "Федощуковъ",
+   "kolumny": ["174", "\"", "13 Окт.", "25 Окт."],
+   "tekst": ["… девятого …|Октября двадцать пятого …|…|…|… Болеславъ — … Іоси-|фомъ Садовскимъ Настоят. …|…", "… Городокской волости Ан-|тона[?] и Елены изъ Пташниковъ|Федощуковъ, … сынъ,|…ійся …|… Октября тринадцатого|… М. Городкѣ, —|…", "…|… Іосифъ Лы-|саковскій съ Ма-|ріянною Коков-|скою[?] дѣвицею. —"],
+   "data": "1909-10-13",
+   "data_aktu": "1909-10-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Fedoszczuk", "", "", "", ""],
+    ["ojciec", "Antoni", "Fedoszczuk", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Helena", "Fedoszczuk", "Ptasznik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Łysakowski", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kokowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców częściowo ukryte w zszyciu; imię ojca (Антона) niepewne. Nazwisko chrzestnej (Коковскою) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "349",
+   "str": [142, 143],
+   "margines": "Загурскихъ",
+   "kolumny": ["175", "\"", "22 Окт.", "25 Окт."],
+   "tekst": ["… девятого …|Октября двадцать пятого …|…|…|… Болеславъ — … Іоси-|фомъ Садовскимъ Настоят. …|…", "… Городокской волости Фран-|ца[?] и Анны изъ Шатурскихъ[?] Загур-|скихъ, — … сынъ,|…ійся …|… Октября двадцать второго|… М. Городкѣ, —|…", "…|… Антонъ|Паюсикъ[?] съ Ан-|тониною Фран-|ца съ[?] Загурского|супругою. —"],
+   "data": "1909-10-22",
+   "data_aktu": "1909-10-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Zagurski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Zagurski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Zagurska", "Szaturska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Pajusik", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Zagurska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Шатурскихъ) i nazwisko chrzestnego (Паюсикъ) niepewne. Końcówka imienia ojca ukryta w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "350",
+   "str": [142, 143],
+   "margines": "Барановъ",
+   "kolumny": ["\"", "175", "25 Окт.", "27 Окт."],
+   "tekst": ["… девятого …|Октября двадцать седмого …|…|…|… Юзефа — … Іоси-|фомъ Садовскимъ Настоят. …|…", "… Городокской волости Люд-|вика[?] и Станиславы изъ Рациборжин-|скихъ[?] Барановъ, … дочь,|…аяся …|… Октября двадцать пятого|… М. Городкѣ, —|…", "…|… Иванъ Ба-|ранъ съ Анелею[?]|Каспра Плюшки[?]|супругою. —"],
+   "data": "1909-10-25",
+   "data_aktu": "1909-10-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józefa", "Baran", "", "", "", ""],
+    ["ojciec", "Ludwik", "Baran", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Stanisława", "Baran", "Raciborzyńska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Pluszka", "", "", "żona Kaspra", ""]
+   ],
+   "uwagi": "Początki wierszy w kolumnie rodziców częściowo ukryte w zszyciu; imię ojca (Людвика) i końcówka nazwiska panieńskiego matki niepewne. Imię i nazwisko chrzestnej (Анелею, Плюшки) niepewne."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,178 @@
+{
+ "strony": [239, 240],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "111",
+   "str": [239],
+   "margines": "Оліяровъ",
+   "kolumny": ["6", "4 Мц."],
+   "tekst": ["… девятого …|Мая … шесто-|го …|… М. Городкѣ|… ось дитя по|имени Ѳеофилія[?]|… падучей болѣзни.", "Крестьянъ Горо-|докской волости|Ивана и Фран-|циски изъ Пачо-|сиковъ[?] Оліяровъ,|законныхъ суп-|руговъ дочь, жив-|шая отъ роду|четыре мѣсяца.", "… ея …|Іосифъ Садовскій|… Настоятель|сего года Мая|седмого …"],
+   "data": "1909-05-06",
+   "data_aktu": "1909-05-07",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Teofila", "Olijar", "", "4 miesiące", "włościanka", "Gródek"],
+    ["ojciec", "Jan", "Olijar", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Franciszka", "Olijar", "Paczosik", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Пачосиковъ) oraz końcówki imienia dziecka (Ѳеофилія / Ѳеофилла)."
+  },
+  {
+   "typ": "Z",
+   "nr": "112",
+   "str": [239],
+   "margines": "Внуковскихъ",
+   "kolumny": ["10", "5 Мц."],
+   "tekst": ["… девятого …|Мая … деся-|того …|… М. Городкѣ|… ось дитя по|имени Францискъ|… неизвѣстной бо-|лѣзни.", "Крестьянъ Горо|докской волости|Ѳеодора и Анны|изъ Туржанскихъ[?]|Внуковскихъ, за-|конныхъ супру-|говъ сынъ, жив-|шій отъ роду|пять мѣсяцевъ.", "… его …|Іосифъ Садовскій|… Настоятель|сего года Мая|одиннадцатого …"],
+   "data": "1909-05-10",
+   "data_aktu": "1909-05-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Franciszek", "Wnukowski", "", "5 miesięcy", "włościanin", "Gródek"],
+    ["ojciec", "Teodor", "Wnukowski", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Wnukowska", "Turżańska", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Туржанскихъ)."
+  },
+  {
+   "typ": "Z",
+   "nr": "113",
+   "str": [239],
+   "margines": "Калиновскихъ",
+   "kolumny": ["11", "2 н."],
+   "tekst": ["… девятого …|Мая … одиннад-|цатого …|… М. Купинѣ|… ось дитя по|имени Іосифъ|… падучей болѣзни.", "Крестьянъ Купин-|ской волости Ни-|колая и Агнешки|изъ Павлюковъ|Калиновскихъ,|законныхъ суп-|руговъ сынъ, жив-|шій отъ роду|двѣ недѣли.", "… его …|Іосифъ Садовскій|… Настоятель|сего года Мая|двѣнадцатого …"],
+   "data": "1909-05-11",
+   "data_aktu": "1909-05-12",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Józef", "Kalinowski", "", "2 tygodnie", "włościanin", "Kupin"],
+    ["ojciec", "Mikołaj", "Kalinowski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Agnieszka", "Kalinowska", "Pawluk", "", "włościanka", "gmina Kupin"]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "Z",
+   "nr": "114",
+   "str": [239],
+   "margines": "Питухова[?]",
+   "kolumny": ["11", "22"],
+   "tekst": ["… девятого …|Мая … одиннад-|цатого …|… М. Городкѣ|… ась Марцелина изъ|Яблонскихъ Питухова[?]|… чахотки, была|пріобщена Св. Таинъ.", "Крестьянка Го-|родокской волости,|жившая отъ|роду двадцать|два года, остави-|ла мужа Юліяна,|дѣтей Бронислава|и Маріанну.", "… ея …|Іосифъ Садовскій|… Настоятель|сего года Мая|двѣнадцатого …"],
+   "data": "1909-05-11",
+   "data_aktu": "1909-05-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Marcelina", "Pituch", "Jabłońska", "22 lata", "włościanka", "Gródek"],
+    ["mąż", "Julian", "Pituch", "", "", "", ""],
+    ["syn", "Bronisław", "Pituch", "", "", "", ""],
+    ["córka", "Marianna", "Pituch", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska: Питухова, możliwe też Пѣтухова (Pietuch). Forma męska nazwiska wyprowadzona z żeńskiej (Pituch lub Pituchow)."
+  },
+  {
+   "typ": "Z",
+   "nr": "115",
+   "str": [239],
+   "margines": "Бурликъ",
+   "kolumny": ["11", "75"],
+   "tekst": ["… девятого …|Мая … одиннад-|цатого …|… Д. Людвиполѣ[?]|… ся Симонъ|Бурликъ|… старости, былъ|пріобщенъ Св. Таинъ.", "Крестьянинъ|Городокской|волости, вдовъ,|жившій отъ|роду семьде-|сятъ пять|лѣтъ.", "… его …|Іосифъ Садовскій|… Настоятель|сего года Мая|двѣнадцатого …"],
+   "data": "1909-05-11",
+   "data_aktu": "1909-05-12",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["zmarły", "Szymon", "Burlik", "", "75 lat", "włościanin, wdowiec", "Ludwipol"]
+   ],
+   "uwagi": "Niepewny odczyt nazwy miejscowości (Людвиполѣ)."
+  },
+  {
+   "typ": "Z",
+   "nr": "116",
+   "str": [240],
+   "margines": "Слободяновъ",
+   "kolumny": ["12", "1 н."],
+   "tekst": ["… девятого …|Мая … двѣнад-|цатого …|… М. Городкѣ|… ось дитя по|имени Адель[?]|… падучей болѣзни.", "Крестьянъ Горо-|докской волости|Станислава и|Анны изъ Кош-|марчуковъ[?] Сло-|бодяновъ, закон-|ныхъ супруговъ|дочь, жившая|отъ роду одну не-|дѣлю.", "… ея …|Іосифъ Садовскій|… Настоятель|сего года Мая|тринадцатого …"],
+   "data": "1909-05-12",
+   "data_aktu": "1909-05-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Adela", "Słobodzian", "", "1 tydzień", "włościanka", "Gródek"],
+    ["ojciec", "Stanisław", "Słobodzian", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Słobodzian", "Koszmarczuk", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Кошмарчуковъ) i końcówki imienia dziecka (Адель / Аделя)."
+  },
+  {
+   "typ": "Z",
+   "nr": "117",
+   "str": [240],
+   "margines": "Калистанская[?]",
+   "kolumny": ["13", "23"],
+   "tekst": ["… девятого …|Мая … тринад-|цатого …|… Скипчѣ[?]|… ась Александра-Ста-|нислава изъ Стржем-|бицкихъ[?] Калистанская[?]|… чахотки, была|пріобщена Св. Таинъ.", "Крестьянка Ку-|пинской волости|жившая отъ ро-|ду двадцать три|года, оставила|мужа Марце-|лія и сына|Бронислава", "… ея …|Іосифъ Садовскій|… Настоятель|сего года Мая|четырнадцатого …"],
+   "data": "1909-05-13",
+   "data_aktu": "1909-05-14",
+   "miejsce": "Skipcze",
+   "osoby": [
+    ["zmarły", "Aleksandra Stanisława", "Kalistańska", "Strzembicka", "23 lata", "włościanka", "Skipcze"],
+    ["mąż", "Marceli", "Kalistański", "", "", "", ""],
+    ["syn", "Bronisław", "Kalistański", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska zmarłej (Калистанская, możliwe Калиштанская lub Калистянская), nazwiska panieńskiego (Стржембицкихъ, możliwe Стржельбицкихъ - Strzelbicka) oraz nazwy wsi (Скипчѣ)."
+  },
+  {
+   "typ": "Z",
+   "nr": "118",
+   "str": [240],
+   "margines": "Порицка[?]",
+   "kolumny": ["13", "80"],
+   "tekst": ["… девятого …|Мая … тринад-|цатого …|… Д. Людвиполѣ[?]|… ась Юзефа изъ Га-|евскихъ Порицка[?]|… старости, была|пріобщена Св. Таинъ.", "Крестьянка|Городокской|волости, жив-|шая отъ роду|восемьдесятъ|лѣтъ, вдова.", "… ея …|Іосифъ Садовскій|… Настоятель|сего года Мая|четырнадцат. …"],
+   "data": "1909-05-13",
+   "data_aktu": "1909-05-14",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["zmarły", "Józefa", "Porycka", "Gajewska", "80 lat", "włościanka, wdowa", "Ludwipol"]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska zmarłej (Порицка, możliwe też Горицка) i nazwy miejscowości (Людвиполѣ)."
+  },
+  {
+   "typ": "Z",
+   "nr": "119",
+   "str": [240],
+   "margines": "Бѣльскихъ",
+   "kolumny": ["17", "3"],
+   "tekst": ["… девятого …|Мая … (треть-|яго) семнадцатого …|… Новоселкѣ[?]|… ось дитя по|имени Станиславъ|… тифа[?].", "Крестьянъ Кузь-|минской волости|Ивана и Анны изъ|Радюковъ[?] Бѣль-|скихъ, законныхъ|супруговъ сынъ,|жившій отъ|роду три года.", "… его …|Іосифъ Садовскій|… Настоятель|сего года Мая|восемнадцатого …"],
+   "data": "1909-05-17",
+   "data_aktu": "1909-05-18",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["zmarły", "Stanisław", "Bielski", "", "3 lata", "włościanin", "Nowosiółka"],
+    ["ojciec", "Jan", "Bielski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Bielska", "Radiuk", "", "włościanka", "gmina Kuźmin"]
+   ],
+   "uwagi": "W dacie zgonu słowo „третьяго” ujęte w nawias i poprawione na „семнадцатого”; kolumna liczbowa podaje 17. Niepewny odczyt nazwiska panieńskiego matki (Радюковъ), nazwy wsi i przyczyny zgonu."
+  },
+  {
+   "typ": "Z",
+   "nr": "120",
+   "str": [240],
+   "margines": "Слободяновъ",
+   "kolumny": ["18", "3 н."],
+   "tekst": ["… девятого …|Мая … восемнад-|цатого …|… М. Городкѣ|… ось дитя по|имени Юлія|… конвульсій.", "Крестьянъ Горо-|докской волости|Іосифа и Розаліи|изъ Кошалковъ[?]|Слободяновъ|законныхъ суп-|руговъ дочь, жив-|шая отъ роду|три недѣли.", "… ея …|Іосифъ Садовскій|… Настоятель|сего года Мая|девятнадц. …"],
+   "data": "1909-05-18",
+   "data_aktu": "1909-05-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Julia", "Słobodzian", "", "3 tygodnie", "włościanka", "Gródek"],
+    ["ojciec", "Józef", "Słobodzian", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Rozalia", "Słobodzian", "Koszałka", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Кошалковъ, możliwe też Ковалковъ); forma mianownika Koszałka lub Koszałek."
+  }
+ ],
+ "inne": ""
+}

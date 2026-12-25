@@ -1,0 +1,185 @@
+{
+ "strony": [261, 262],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "221",
+   "str": [261],
+   "margines": "Олеаржъ",
+   "kolumny": ["29", "25"],
+   "tekst": ["… Девятаго … | Октября … двадцать | девятаго … | … М. Городкѣ | … Иванъ | Олеаржъ | … чахотки, былъ | причащенъ св. таинъ.", "Крестьянинъ Го- | родокской волости | жилъ двадцать | пять лѣтъ, ос- | тавилъ жену | Франциску изъ | Пачосиковъ[?].", "… его … | Іосифъ Садовскій | … Настоятель | сего года Октября | тридцатаго … | …"],
+   "data": "1909-10-29",
+   "data_aktu": "1909-10-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Jan", "Olearz", "", "25 lat", "włościanin", "Gródek"],
+    ["żona", "Franciszka", "Olearz", "Paczosik", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie żony (Paczosik) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "222",
+   "str": [261],
+   "margines": "Мазуръ",
+   "kolumny": ["29", "20"],
+   "tekst": ["… Девятаго … | Октября … двадцать | девятаго … | … Завадинцахъ | … Карлъ | Мазуръ | … чахотки, былъ при- | чащенъ св. таинъ.", "Крестьянъ Купин- | ской волости Ан- | тона и Петрони- | лы изъ Носков- | скихъ Мазуровъ, | законныхъ суп- | руговъ сынъ, жилъ | двадцать лѣтъ.", "… его … | Іосифъ Садовскій | … Настоятель | сего года Октября | тридцатаго … | …"],
+   "data": "1909-10-29",
+   "data_aktu": "1909-10-30",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["zmarły", "Karol", "Mazur", "", "20 lat", "włościanin", "Zawadyńce"],
+    ["ojciec", "Antoni", "Mazur", "", "", "włościanin", ""],
+    ["matka", "Petronela", "Mazur", "Noskowska", "", "włościanka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "Z",
+   "nr": "223",
+   "str": [261],
+   "margines": "Мицевичъ[?]",
+   "kolumny": ["31", "65"],
+   "tekst": ["… Девятаго … | Октября … тридцать | перваго … | … Новоселкѣ[?] порѣчьи[?] | … Иванъ Ми- | цевичъ[?] | … старости, былъ | причащенъ св. таинъ.", "Крестьянинъ, | имѣвшій отъ | роду шестьде- | сятъ пять | лѣтъ, вдовъ[?], | Городокскаго | прихода.", "… его … | Іосифъ Садовскій | … Настоятель | сего года Ноября | перваго … | …"],
+   "data": "1909-10-31",
+   "data_aktu": "1909-11-01",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["zmarły", "Jan", "Micewicz", "", "65 lat", "włościanin, wdowiec", "Nowosiółka"]
+   ],
+   "uwagi": "Nazwisko niepewne: Micewicz, możliwe też Mizewicz. Nazwa miejscowości poprawiana, z dopiskiem nad wierszem, odczyt niepewny."
+  },
+  {
+   "typ": "Z",
+   "nr": "224",
+   "str": [261],
+   "margines": "Бурликовъ",
+   "kolumny": ["7", "2"],
+   "tekst": ["… Девятаго … | Ноября … седьмого | … | … М. Городкѣ | …ось дитя по | имени Домитилла | … дефтерита.", "Крестьянъ Горо- | докской волости | Антона и Анны | изъ Денесюковъ[?] | Бурликовъ, закон- | ныхъ супруговъ | дочь, жила два | года.", "… ея … | Іосифъ Садовскій | … Настоятель | сего года Ноября | восьмого … | …"],
+   "data": "1909-11-07",
+   "data_aktu": "1909-11-08",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Domicela", "Burlik", "", "2 lata", "córka włościan", "Gródek"],
+    ["ojciec", "Antoni", "Burlik", "", "", "włościanin", ""],
+    ["matka", "Anna", "Burlik", "Denesiuk", "", "włościanka", ""]
+   ],
+   "uwagi": "Imię w oryginale: Домитилла (Domitylla). Nazwisko panieńskie matki (Denesiuk) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "225",
+   "str": [261],
+   "margines": "Зелинскихъ",
+   "kolumny": ["8", "2 и 3 Мц."],
+   "tekst": ["… Девятаго … | Ноября … восьмого | … | … Олексинцѣ Подлѣс.[?] | …ось дитя по | имени Францискъ | … кори.", "Крестьянъ Ярмо- | линецкой волос- | ти Антона и | Гонораты изъ | Крымскихъ[?] Зе- | линскихъ, за- | конныхъ супру- | говъ сынъ, жилъ | два года и три | мѣсяца.", "… его … | Іосифъ Садовскій | … Настоятель | сего года Ноября | девятаго … | …"],
+   "data": "1909-11-08",
+   "data_aktu": "1909-11-09",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["zmarły", "Franciszek", "Zieliński", "", "2 lata i 3 miesiące", "syn włościan", "Oleksiniec Podleśny"],
+    ["ojciec", "Antoni", "Zieliński", "", "", "włościanin", ""],
+    ["matka", "Honorata", "Zielińska", "Krymska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Krymska) i przydomek miejscowości odczytane niepewnie. Ostatni wiersz drugiej kolumny częściowo ucięty na dole zdjęcia."
+  },
+  {
+   "typ": "Z",
+   "nr": "226",
+   "str": [262],
+   "margines": "Дзюбакъ[?]",
+   "kolumny": ["9", "45"],
+   "tekst": ["… Девятаго … | Ноября … девятаго | … | … Завадинцахъ | …ась Викторія изъ | Хаецкихъ Дробакъ[?] | … падучей болѣзни, | была причащена св. таинъ.", "Крестьянка Купин- | ской волости, жила | сорокъ пять лѣтъ, | оставила мужа | Тимофея, сыновей | Ивана, Андрея, | Мартина, дочь | Юзефу и Анну.", "… ея … | Ксендзъ Іосифъ Садовскій | … Настоятель | сего года Ноября | десятаго … | …"],
+   "data": "1909-11-09",
+   "data_aktu": "1909-11-10",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["zmarły", "Wiktoria", "Dziobak", "Chajecka", "45 lat", "włościanka", "Zawadyńce"],
+    ["mąż", "Tymoteusz", "Dziobak", "", "", "", ""],
+    ["syn", "Jan", "Dziobak", "", "", "", ""],
+    ["syn", "Andrzej", "Dziobak", "", "", "", ""],
+    ["syn", "Marcin", "Dziobak", "", "", "", ""],
+    ["córka", "Józefa", "Dziobak", "", "", "", ""],
+    ["córka", "Anna", "Dziobak", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie jakby Дзюбакъ, w tekście jakby Дробакъ (Dziobak, Dziubak lub Drobak)."
+  },
+  {
+   "typ": "Z",
+   "nr": "227",
+   "str": [262],
+   "margines": "Мандзевъ[?]",
+   "kolumny": ["10", "1"],
+   "tekst": ["… девятаго … | Ноября … десятаго | … | … М. Городкѣ | …ось дитя по | имени Цицилія | … падучей болѣзни.", "Крестьянъ Горо- | докской волости | Франциска и | Викторіи изъ Ко- | ковскихъ[?] Мандзі- | евъ[?], законныхъ | супруговъ дочь, | жила одинъ годъ.", "… ея … | Іосифъ Іосифъ Садовскій | … Настоятель | сего года Ноября | второго … | …"],
+   "data": "1909-11-10",
+   "data_aktu": "1909-11-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Cecylia", "Mandzij", "", "1 rok", "córka włościan", "Gródek"],
+    ["ojciec", "Franciszek", "Mandzij", "", "", "włościanin", ""],
+    ["matka", "Wiktoria", "Mandzij", "Kokowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Data pogrzebu w księdze (второго, 2 listopada) wcześniejsza niż data śmierci (10 listopada), zapewne pomyłka pisarza. Nazwisko niepewne: na marginesie Мандзевъ, w tekście Мандзіевъ (Mandzij lub Mandziej). Nazwisko panieńskie matki (Kokowska) niepewne."
+  },
+  {
+   "typ": "Z",
+   "nr": "228",
+   "str": [262],
+   "margines": "Тустановскихъ",
+   "kolumny": ["14", "3 Мц."],
+   "tekst": ["… Девятаго … | Ноября … четыр- | надцатаго … | … М. Купинѣ | …ось дитя по | имени Елена | … дефтерита.", "Крестьянъ Купин- | ской волости Ан- | тона и Брониславы | изъ Хибовскихъ[?] | Тустановскихъ | законныхъ суп- | руговъ дочь, жила | три мѣсяца.", "… ея … | Іосифъ Садовскій | … Настоятель | сего года Ноября | пятнадцатаго … | …"],
+   "data": "1909-11-14",
+   "data_aktu": "1909-11-15",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Helena", "Tustanowska", "", "3 miesiące", "córka włościan", "Kupin"],
+    ["ojciec", "Antoni", "Tustanowski", "", "", "włościanin", ""],
+    ["matka", "Bronisława", "Tustanowska", "Chibowska", "", "włościanka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Chibowska) odczytane niepewnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "229",
+   "str": [262],
+   "margines": "Рудницкій",
+   "kolumny": ["4", "82[?]"],
+   "tekst": ["… девятаго … | Ноября … четвер- | таго … | … М. Купинѣ | … Юліанъ | Рудницкій | … старости, былъ при- | чащенъ св. таинъ.", "Крестьянинъ Ку- | пинской волости | жилъ восемьде- | сятъ два [надъ строкой: четыре[?]] года, | вдовъ, оставилъ | сыновей Антона, | Феликса, Каспра | и дочь Екатерину.", "… его … | Іосифъ Садовскій | … Настоятель | сего года Ноября | пятаго … | …"],
+   "data": "1909-11-04",
+   "data_aktu": "1909-11-05",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["zmarły", "Julian", "Rudnicki", "", "82 lata", "włościanin, wdowiec", "Kupin"],
+    ["syn", "Antoni", "Rudnicki", "", "", "", ""],
+    ["syn", "Feliks", "Rudnicki", "", "", "", ""],
+    ["syn", "Kasper", "Rudnicki", "", "", "", ""],
+    ["córka", "Katarzyna", "Rudnicka", "", "", "", ""]
+   ],
+   "uwagi": "Wiek poprawiany w kolumnie liczbowej i w tekście (dopisek nad wierszem): 82 lub 84 lata."
+  },
+  {
+   "typ": "Z",
+   "nr": "230",
+   "str": [262],
+   "margines": "Корчаковска[?]",
+   "kolumny": ["21", "62"],
+   "tekst": ["… Девятаго … | Ноября … двадцать | перваго … | … М. Городкѣ | …ась Маріанна изъ | Тхоржевскихъ[?] Корчаковская | … старости, была | причащена св. таинъ", "Крестьянка Сата- | новской волости | жила шестьде- | сятъ два года, | оставила мужа | Франциска, до- | черей: Эмилію | и Франциску.", "… ея … | Іосифъ Садовскій | … Настоятель | сего года Ноября двад- | цать второго … | …"],
+   "data": "1909-11-21",
+   "data_aktu": "1909-11-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Marianna", "Korczakowska", "Tchorzewska", "62 lata", "włościanka", "Gródek"],
+    ["mąż", "Franciszek", "Korczakowski", "", "", "", ""],
+    ["córka", "Emilia", "Korczakowska", "", "", "", ""],
+    ["córka", "Franciszka", "Korczakowska", "", "", "", ""]
+   ],
+   "uwagi": "Początek nazwiska panieńskiego (Tchorzewska) poprawiany, odczyt niepewny. Końcówka nazwiska na marginesie nieczytelna."
+  }
+ ],
+ "inne": ""
+}

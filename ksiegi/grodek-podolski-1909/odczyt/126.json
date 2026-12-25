@@ -1,0 +1,106 @@
+{
+ "strony": [126, 127],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "306",
+   "str": [126, 127],
+   "margines": "Гуменюковъ[?]",
+   "kolumny": ["151", "", "23 Сент.", "28"],
+   "tekst": ["… девятого …|Сентября двадцать восьмого …|…|…|… Брониславъ … Іоси[?]|фомъ Садовскимъ Настоят. …|…", "… Кузьминской волости Алек-|сандра и Викторіи изъ Галецкихъ|[...]менюковъ[?], … сынъ,|…ійся …|… Сентября двадцать третьяго|… М. Кузьминѣ,|…", "…|… Антонъ Га-|лецкій съ Юзефою|Антона Бачинска-|го супругою"],
+   "data": "1909-09-23",
+   "data_aktu": "1909-09-28",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Bronisław", "Humeniuk", "", "", "", ""],
+    ["ojciec", "Aleksander", "Humeniuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Wiktoria", "Humeniuk", "Galecka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Galecki", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Baczyńska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka odczytane niepewnie (Гуменюковъ); w kolumnie rodziców początek nazwiska ukryty w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "307",
+   "str": [126, 127],
+   "margines": "Крочаковъ[?]",
+   "kolumny": ["", "156", "27 Сент.", "29"],
+   "tekst": ["… девятого …|Сентября двадцать девятого …|…|…|… Аделія … Іоси[?]|фомъ Садовскимъ Настоят. …|…", "… Городокской волости Вар-|ѳоломея и Анны изъ Сагадиновъ|[...]рочаковъ[?], … дочь,|…аяся …|… Сентября двадцать седмого|… М. Городкѣ,|…", "…|… Иванъ Сага-|динъ съ Петронел-|лею женой Войтѣ-|ха Лихтаровскаго[?]"],
+   "data": "1909-09-27",
+   "data_aktu": "1909-09-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Kroczak", "", "", "", ""],
+    ["ojciec", "Bartłomiej", "Kroczak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Kroczak", "Sagadyn", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Sagadyn", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Lichtarowska", "", "", "żona Wojciecha", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Крочаковъ lub Крогаковъ (Kroczak / Krogak); w kolumnie rodziców pierwsza litera ukryta w zszyciu. Nazwisko chrzestnej niepewne: Лихтаровскаго lub Личтаровскаго. Сагадинъ możliwe także jako Sahadyn."
+  },
+  {
+   "typ": "U",
+   "nr": "308",
+   "str": [126, 127],
+   "margines": "Дидоровъ",
+   "kolumny": ["", "157", "28 Сент.", "29"],
+   "tekst": ["… девятого …|Сентября двадцать девятого …|…|…|… Маріанна … Іоси[?]|фомъ Садовскимъ Настоят. …|…", "… Городокской волости Люд-|вика и Антонины изъ Огродниковъ|[...]идоровъ, … дочь,|…аяся …|… Сентября двадцать восьмого|… Чарныводахъ,|…", "…|… Францъ|Чирка съ Маріан-|ною женою Викен-|тія Дидоры."],
+   "data": "1909-09-28",
+   "data_aktu": "1909-09-29",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Marianna", "Dydora", "", "", "", ""],
+    ["ojciec", "Ludwik", "Dydora", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Antonina", "Dydora", "Ogrodnik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Czyrka", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Dydora", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "W kolumnie rodziców pierwsza litera nazwiska ukryta w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "309",
+   "str": [126, 127],
+   "margines": "Тустановскихъ",
+   "kolumny": ["", "158", "25 Сент.", "30"],
+   "tekst": ["… девятого …|Сентября тридцатого …|…|…|… Аделія … Іоси[?]|фомъ Садовскимъ Настоят. …|…", "… Купинской волости Нико-|лая и Маріанны изъ Рогульскихъ Тустанов-|скихъ, … дочь,|…аяся …|… Сентября двадцать пятого|… М. Кузьминѣ,|…", "…|… Антонъ|Тустановскій|съ Феофилею же-|ной Іосифа Шу-|ліовскаго[?]"],
+   "data": "1909-09-25",
+   "data_aktu": "1909-09-30",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Adela", "Tustanowska", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Tustanowski", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Marianna", "Tustanowska", "Rogulska", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Antoni", "Tustanowski", "", "", "włościanin", ""],
+    ["chrzestna", "Teofila", "Szuliowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Imię matki (Маріанны) dopisane nad wierszem, częściowo ukryte w zszyciu. Nazwisko chrzestnej niepewne: Шуліовскаго lub Шуніовскаго."
+  },
+  {
+   "typ": "U",
+   "nr": "310",
+   "str": [126, 127],
+   "margines": "Зембицкихъ[?]",
+   "kolumny": ["", "159", "28 Сент.", "1 Окт."],
+   "tekst": ["… девятого …|Октября первого …|…|…|… Констанція … Іоси[?]|фомъ Садовскимъ Настоят. …|…", "… Городокской волости Мат-|вея и Маріанны изъ Ленговъ[?]|[...]мбицкихъ[?], … дочь,|…аяся …|… Сентября двадцать восьмого|… М. Городкѣ,|…", "…|… Францъ Пас-|лавскій[?] съ Петро-|нилею женой|Павла Цисельскаго[?]."],
+   "data": "1909-09-28",
+   "data_aktu": "1909-10-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Konstancja", "Zembicka", "", "", "", ""],
+    ["ojciec", "Mateusz", "Zembicki", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Marianna", "Zembicka", "Leng", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Pasławski", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Cisielska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: dziecka (Зембицкихъ), panieńskiego matki (Ленговъ), chrzestnego (Паславскій) i chrzestnej (Цисельскаго). W kolumnie rodziców początek nazwiska ukryty w zszyciu."
+  }
+ ],
+ "inne": ""
+}

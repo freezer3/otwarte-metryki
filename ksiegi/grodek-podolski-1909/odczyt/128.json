@@ -1,0 +1,106 @@
+{
+ "strony": [128, 129],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "311",
+   "str": [128, 129],
+   "margines": "Сваяковъ [?]",
+   "kolumny": ["152", "", "1 Окт.", "4 Окт."],
+   "tekst": ["… Девятого … | Октября четвертого … | … | … | … Францъ … Іоси|фомъ Садовскимъ Настоят. … | …", "… Городокской волости Ста-|нислава и Анны изъ Думиховъ [?] Сваяковъ [?], | … сынъ, | … ійся … | … Октября первого | … М. Городкѣ, | …", "… | … Стефанъ | Мандзій съ Екате-|риною женой Анто-|на Шоповала. [?]"],
+   "data": "1909-10-01",
+   "data_aktu": "1909-10-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Franciszek", "Swajak", "", "", "", ""],
+    ["ojciec", "Stanisław", "Swajak", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Anna", "Swajak", "Dumich", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stefan", "Mandzij", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Szopował", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Сваяковъ lub Оваяковъ/Сваковъ), nazwiska panieńskiego matki (Думиховъ lub podobne) oraz nazwiska chrzestnej (Шоповала lub Шаповала)."
+  },
+  {
+   "typ": "U",
+   "nr": "312",
+   "str": [128, 129],
+   "margines": "Водронскихъ [?]",
+   "kolumny": ["", "160", "1 Окт.", "4 Окт."],
+   "tekst": ["… Девятого … | Октября четвертого … | … | … | … Вероника … Іоси|фомъ Садовскимъ Настоят. … | …", "… Кузьминской волости Ива-|на и Анны изъ Улановскихъ Водрон-[?]|скихъ, … дочь, | … аяся … | … Октября первого | … Кузьминской Слободкѣ, | …", "… | … Антонъ | Высаговскій [?] съ Ека-|териной женою | Ивана Сарнов|скаго."],
+   "data": "1909-10-01",
+   "data_aktu": "1909-10-04",
+   "miejsce": "Słobódka Kuźmińska",
+   "osoby": [
+    ["dziecko", "Weronika", "Wodrońska", "", "", "", ""],
+    ["ojciec", "Jan", "Wodroński", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Wodrońska", "Ulanowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Wysagowski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Sarnowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka (Водронскихъ lub Водзинскихъ/Водрынскихъ) i chrzestnego (Высаговскій lub Высоговскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "313",
+   "str": [128, 129],
+   "margines": "Машневскихъ",
+   "kolumny": ["153", "", "1 Окт.", "4 Окт."],
+   "tekst": ["… Девятого … | Октября четвертого … | … | … | … Михаилъ … Іоси-|фомъ Садовскимъ Настоят. … | …", "… Кузьминской волости Ива-|на и Анны изъ Янковскихъ Маш-|невскихъ, … сынъ, | … ійся … | … Октября первого | … М. Кузьминѣ, | …", "… | … Стефанъ | Жуковскій съ Вик-|торіею женою | Іосифа Янков|скаго."],
+   "data": "1909-10-01",
+   "data_aktu": "1909-10-04",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Michał", "Maszniewski", "", "", "", ""],
+    ["ojciec", "Jan", "Maszniewski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Maszniewska", "Jankowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Stefan", "Żukowski", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Jankowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "314",
+   "str": [128, 129],
+   "margines": "Высочинскихъ [?]",
+   "kolumny": ["", "161", "27 Сент.", "4 Окт."],
+   "tekst": ["… Девятого … | Октября четвертого … | … | … | … Данилилла [?] … Іоси|фомъ Садовскимъ Настоят. … | …", "… Кузьминской волости Алек-|сандра и Юліи изъ Жиловскихъ [?] Высо-|чинскихъ [?], … дочь, | … аяся … | … Сентября двадцать седмого | … М. Городкѣ, | …", "… | … Юліянъ Гор-|тынскій [?] съ Кларою | Горчицы [?] дѣвицей."],
+   "data": "1909-09-27",
+   "data_aktu": "1909-10-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Domicela", "Wysoczyńska", "", "", "", ""],
+    ["ojciec", "Aleksander", "Wysoczyński", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Julia", "Wysoczyńska", "Żyłowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Julian", "Gortyński", "", "", "włościanin", ""],
+    ["chrzestna", "Klara", "Gorczyca", "", "", "panna", ""]
+   ],
+   "uwagi": "Imię dziecka niepewne: zapis wygląda na Данилилла lub Домитилла (Domicela albo Domitylla). Niepewny odczyt nazwisk: dziecka (Высочинскихъ lub Высокинскихъ), panieńskiego matki (Жиловскихъ lub Жмловскихъ) i chrzestnego (Гортынскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "315",
+   "str": [128, 129],
+   "margines": "Гвозд[?]кевичевъ",
+   "kolumny": ["154", "", "29 Сент.", "4 Окт."],
+   "tekst": ["… Девятого … | Октября четвертого … | … | … | … Станиславъ … Іоси-|фомъ Садовскимъ Настоят. … | …", "… Городокской волости Доми-|ника и Аполлоніи изъ Заенцевъ [?] | [...]дзкевичевъ [?], … сынъ, | … ійся … | … Сентября двадцать девятого | … Модвиномъ [?], | …", "… | … Юліянъ За-|яцъ [?] съ Аполлоніею | женой Ивана | Билецкаго"],
+   "data": "1909-09-29",
+   "data_aktu": "1909-10-04",
+   "miejsce": "Modwinom",
+   "osoby": [
+    ["dziecko", "Stanisław", "Gwozdkiewicz", "", "", "", ""],
+    ["ojciec", "Dominik", "Gwozdkiewicz", "", "", "włościanin", "gmina Gródek"],
+    ["matka", "Apolonia", "Gwozdkiewicz", "Zając", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Julian", "Zając", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Bilecka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie Гвозд[?]кевичевъ (możliwe też Гводзкевичевъ lub Гвоздакевичевъ), w kolumnie rodziców początek nazwiska ukryty w zszyciu księgi. Niepewny odczyt nazwy miejscowości (Модвиномъ lub Людвиномъ, czyli Ludwin) oraz nazwiska chrzestnego (Заяцъ)."
+  }
+ ],
+ "inne": ""
+}

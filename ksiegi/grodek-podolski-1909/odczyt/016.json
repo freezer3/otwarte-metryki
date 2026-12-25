@@ -1,0 +1,106 @@
+{
+ "strony": [16, 17],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "31",
+   "str": [16, 17],
+   "margines": "Гуменюковъ",
+   "kolumny": ["\"", "16", "30 Янв.", "1 фев."],
+   "tekst": ["… Девятаго … | февраля перваго … | … | … | … Софія … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Кузьминской волости Григо- | рія и Маріанны изъ Юрковскихъ Гу- | менюковъ, … дочь, | … шаяся … | … Января тридцатаго | … с М. Кузьминъ, | …", "… | … Михаилъ | Войцѣховскій съ Эми- | ліей супругой Вик- | тора Гуменюка."],
+   "data": "1909-01-30",
+   "data_aktu": "1909-02-01",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Zofia", "Gumeniuk", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Gumeniuk", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Gumeniuk", "Jurkowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Wojciechowski", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia", "Gumeniuk", "", "", "żona Wiktora", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "32",
+   "str": [16, 17],
+   "margines": "Мацюровъ[?]",
+   "kolumny": ["\"", "17", "29 Янв.", "1 фев."],
+   "tekst": ["… Девятаго … | февраля перваго … | … | … | … Эмилія … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Купинской волости Сте- | пана и Франциски изъ Юзьковъ[?] Ма- | цюровъ[?], … дочь, | … шаяся … | … Января двадцать девятаго | … Завадинцахъ, | …", "… | … Карлъ Гра- | натъ[?] съ Маріанною | Павла Байгера[?] | супругою."],
+   "data": "1909-01-29",
+   "data_aktu": "1909-02-01",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Emilia", "Maciura", "", "", "", ""],
+    ["ojciec", "Szczepan", "Maciura", "", "", "włościanin", "gmina Kupin"],
+    ["matka", "Franciszka", "Maciura", "Juźków", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Karol", "Granat", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Bajger", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko dziecka odczytane niepewnie: Мацюровъ lub Мацоровъ (Maciura, Maciur lub Macor). Niepewne także nazwisko panieńskie matki (Юзьковъ: Juźków lub Juźko) oraz nazwiska chrzestnych Granat i Bajger."
+  },
+  {
+   "typ": "U",
+   "nr": "33",
+   "str": [16, 17],
+   "margines": "Янычковъ[?]",
+   "kolumny": ["\"", "18", "1 февр.", "1 февр."],
+   "tekst": ["… Девятаго … | февраля перваго … | … | … | … Антонина … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Кузьминской волости Ми- | хаила и Ѳеклы изъ Мыцковъ[?] Яныч- | ковъ[?], … дочь, | … шаяся … | … февраля перваго | … Кузьминской Слободкѣ, | …", "… | … Станиславъ | Чайковскій съ Ане- | ліей Сигизмунда | Лютиіовскаго[?] суп- | ругою."],
+   "data": "1909-02-01",
+   "data_aktu": "1909-02-01",
+   "miejsce": "Słobódka Kuźmińska",
+   "osoby": [
+    ["dziecko", "Antonina", "Janyczek", "", "", "", ""],
+    ["ojciec", "Michał", "Janyczek", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Tekla", "Janyczek", "Mycków", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Stanisław", "Czajkowski", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Lutijowska", "", "", "żona Zygmunta", ""]
+   ],
+   "uwagi": "Nazwisko dziecka odczytane niepewnie: Янычковъ (Janyczek lub Janyczko), na marginesie zapis niewyraźny. Niepewne nazwisko panieńskie matki (Мыцковъ) oraz nazwisko chrzestnej (Лютиіовскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "34",
+   "str": [16, 17],
+   "margines": "Милецкихъ[?]",
+   "kolumny": ["\"", "19", "23 Янв.", "1 фев."],
+   "tekst": ["… Девятаго … | февраля перваго … | … | … | … Маріанна … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Кузьминской волости Ива- | на и Викторіи изъ Заржицкихъ[?] | Милецкихъ[?], … дочь, | … шаяся … | … Января двадцать третьяго | … Бедриковцахъ, | …", "… | … Иванъ Ля- | ментовскій съ Ан- | ной Ивана Березы | супругой."],
+   "data": "1909-01-23",
+   "data_aktu": "1909-02-01",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Marianna", "Milecka", "", "", "", ""],
+    ["ojciec", "Jan", "Milecki", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Wiktoria", "Milecka", "Zarzycka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Lamentowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Bereza", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko Милецкихъ odczytane niepewnie (możliwe też Пилецкихъ, Pilecki). Niepewne nazwisko panieńskie matki (Заржицкихъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "35",
+   "str": [16, 17],
+   "margines": "Винарскихъ[?].",
+   "kolumny": ["\"", "20", "25 Янв.", "1 фев."],
+   "tekst": ["… Девятаго … | февраля перваго … | … | … | … Аделя … Іоси- | фомъ Садовскимъ Настоят. … | …", "… Бережанской волости Григо- | рія и Маріанны изъ Саноцкихъ[?] Ви- | нарскихъ[?], … дочь, | … шаяся … | … Января двадцать пятаго | … с. М. Городкѣ, | …", "… | … Юліянъ Над- | ворный съ Фран- | циской Антонія | Беднарчука супругой."],
+   "data": "1909-01-25",
+   "data_aktu": "1909-02-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Adela", "Winarska", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Winarski", "", "", "włościanin", "gmina Bereżanka"],
+    ["matka", "Marianna", "Winarska", "Sanocka", "", "włościanka", "gmina Bereżanka"],
+    ["chrzestny", "Julian", "Nadworny", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Bednarczuk", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko dziecka odczytane niepewnie: Винарскихъ (na marginesie możliwe też Витарскихъ). Niepewne nazwisko panieńskie matki (Саноцкихъ). Karta miejscami uszkodzona i zaklejona, tekst drukowany częściowo zasłonięty."
+  }
+ ],
+ "inne": ""
+}
