@@ -10,6 +10,7 @@ from pathlib import Path
 
 KSIEGI = Path(os.environ.get("METRYKI_KSIEGI", "ksiegi"))
 SHORT_LIST = re.compile(r'\[(?:\n\s+(?:"(?:[^"\\]|\\.)*"|-?\d+),?)+\n\s+\]')
+ARCHIVES = "https://www.szukajwarchiwach.gov.pl"
 PAGE_KINDS = {
     "UL": "chrzty, lewa strona",
     "UP": "chrzty, prawa strona",
@@ -36,6 +37,7 @@ class Ksiega:
     stron: int
     licencja: str
     pomijamy: str = ""  # page kinds that another free index already has
+    jednostka: int = 0  # number of the unit in szukajwarchiwach.gov.pl; its photographs are listed in skany.tsv
 
     @property
     def folder(self) -> Path:
@@ -44,10 +46,20 @@ class Ksiega:
     @property
     def link(self) -> str:
         """Address by file number, so it survives a rename of the file."""
+        if self.jednostka:
+            return f"{ARCHIVES}/jednostka/-/jednostka/{self.jednostka}"
         return f"https://commons.wikimedia.org/entity/M{self.commons_id}"
 
     def link_strony(self, strona: int) -> str:
+        if self.jednostka:
+            return f"{ARCHIVES}/skan/-/skan/{self.skany()[strona - 1]}"
         return f"https://commons.wikimedia.org/w/index.php?curid={self.commons_id}&page={strona}"
+
+    def skany(self) -> list[str]:
+        """Names of the photographs of a Polish archive, in the order of the book."""
+        if not self.jednostka:
+            return []
+        return (self.folder / "skany.tsv").read_text(encoding="utf-8").split()
 
     def zapisz(self) -> None:
         self.folder.mkdir(parents=True, exist_ok=True)
@@ -65,8 +77,11 @@ class Ksiega:
         pisz(self.folder / "mapa.tsv", "strona\trodzaj\topis\n" + "\n".join(rows) + "\n")
 
     def grupy(self) -> list[list[int]]:
-        """Pages to read together. Empty until every page has its kind."""
+        """Pages to read together. Empty until every page has its kind. A photograph of a Polish archive shows two
+        pages, so it is read alone and needs no map."""
         kinds = self.mapa()
+        if self.jednostka and not kinds:
+            return [[page] for page in range(1, self.stron + 1)]
         if len(kinds) < self.stron:
             return []
         return zadania({page: "P" if kind[0] in self.pomijamy else kind for page, kind in kinds.items()})

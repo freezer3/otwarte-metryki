@@ -1,4 +1,4 @@
-"""Files and pages from Wikimedia Commons. Pillow and pypdf load only when a whole book is read, not for helpers."""
+"""Pages from Wikimedia Commons and Polish state archives. Pillow and pypdf load only for whole books."""
 
 from __future__ import annotations
 
@@ -19,6 +19,7 @@ CACHE = Path(os.environ.get("METRYKI_PAMIEC", ".pamiec"))
 CLIENT = {"User-Agent": "OtwarteMetryki/0.1 (https://github.com/freezer3/otwarte-metryki)"}
 READING_WIDTH = 1350
 READY_WIDTH = 1280  # Commons keeps ready pictures only in a few widths
+ARCHIVE_PHOTOS = "https://photos.szukajwarchiwach.gov.pl/"
 API = "https://commons.wikimedia.org/w/api.php?"
 
 
@@ -58,9 +59,20 @@ def opis_pliku(title: str) -> dict:
     }
 
 
+def _zdjecie_z_archiwum(book: Ksiega, number: int, target: Path) -> Path:
+    if not target.exists():
+        target.parent.mkdir(parents=True, exist_ok=True)
+        with _open(f"{ARCHIVE_PHOTOS}{book.skany()[number - 1]}_max") as answer:
+            photo = answer.read()
+        if not photo.startswith(b"\xff\xd8"):
+            raise OSError(f"{book.id}, page {number}: the archive sent something that is not a JPEG photograph")
+        target.write_bytes(photo)
+    return target
+
+
 def pobierz(book: Ksiega) -> Path:
     path = CACHE / f"{book.id}.pdf"
-    if not path.exists():
+    if not path.exists() and not book.jednostka:
         CACHE.mkdir(parents=True, exist_ok=True)
         part = path.with_suffix(".part")
         checksum = hashlib.sha1()
@@ -77,6 +89,8 @@ def pobierz(book: Ksiega) -> Path:
 def strona(book: Ksiega, number: int) -> Path:
     """The photograph of one page as JPEG at its own resolution."""
     path = CACHE / book.id / f"{number:03}.jpg"
+    if book.jednostka:
+        return _zdjecie_z_archiwum(book, number, path)
     if not path.exists():
         from pypdf import PdfReader
 
@@ -92,6 +106,8 @@ def strona(book: Ksiega, number: int) -> Path:
 
 def zdjecie_gotowe(book: Ksiega, number: int, target: Path) -> Path:
     """One page enlarged by Commons itself. For a helper who reads a few pages and needs no whole book."""
+    if book.jednostka:
+        return _zdjecie_z_archiwum(book, number, target)
     if not target.exists():
         query = {"action": "query", "pageids": book.commons_id, "prop": "imageinfo", "iiprop": "url"}
         query |= {"iiurlwidth": READY_WIDTH, "iiurlparam": f"page{number}-{READY_WIDTH}px"}
@@ -108,6 +124,8 @@ def zdjecie_gotowe(book: Ksiega, number: int, target: Path) -> Path:
 
 def powiekszona(book: Ksiega, number: int) -> Path:
     """The page at reading width. Enlarging small photographs cut wrong names from 10% to 3% in our test (JAKOSC.md)."""
+    if book.jednostka:  # already 3000 points wide or more
+        return strona(book, number)
     path = CACHE / book.id / f"{number:03}d.jpg"
     if not path.exists():
         from PIL import Image

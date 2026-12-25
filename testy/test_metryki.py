@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pytest
 
-from metryki import __main__, buduj, commons, czytaj, ksiega, mapa, pomoc, sprawdz
+from metryki import __main__, buduj, commons, czytaj, katalog, ksiega, mapa, pomoc, sprawdz
 from metryki import model as caller
 from metryki.model import BadAnswer, LimitReached, Odpowiedz
 
@@ -395,3 +395,83 @@ def test_claude_starts_in_an_empty_folder_that_disappears(monkeypatch):
         caller.zapytaj("", [], "model", "low")
     folder, content = seen[0]
     assert content == [] and not folder.exists()
+
+
+SCANS = [letter * 64 for letter in "abc"]
+CATALOGUE = (
+    "zespol\ttytul\tlata\tskanow\tsygnatura\tarchiwum\tlink\n"
+    "Parafia w Łęgu\tAkta urodzeń\t1850\t3\t1/2/0/-/5\tArchiwum\thttps://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/77\n"
+    "Parafia w Dębie\tAkta zgonów\t1851\t9\t1/3/0/-/6\tArchiwum\thttps://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/78\n"
+)
+
+
+@pytest.fixture
+def polish(book, monkeypatch):
+    """A register of a Polish archive, added the way a helper adds it."""
+    ksiega.pisz(Path("katalog/lodz.tsv"), CATALOGUE)
+    ksiega.pisz(Path("nazwy.txt"), "\n".join(SCANS))
+    words = ["dodaj", "--id", "leg-1850", "--rok", "1850", "--parafia", "Łęg, rzymskokatolicka", "--dzis", "Łęg"]
+    monkeypatch.setattr(sys, "argv", ["metryki", *words, "--jednostka", "77", "--skany", "nazwy.txt"])
+    __main__.main()
+    return ksiega.wczytaj("leg-1850")
+
+
+def test_a_register_of_a_polish_archive_is_ready_without_a_map(polish):
+    assert polish.sygnatura == "1/2/0/-/5" and polish.grupy() == [[1], [2], [3]]
+    assert polish.link_strony(2).endswith("/skan/-/skan/" + "b" * 64)
+    assert not sprawdz.bledy(polish.folder)
+    left = Path("katalog/lodz.tsv").read_text(encoding="utf-8")
+    assert "jednostka/77" not in left and "jednostka/78" in left
+
+
+def test_a_page_of_a_polish_archive_goes_all_the_way_to_the_website(polish):
+    ksiega.pisz(pomoc.BATCH / "leg-1850-002.json", json.dumps({"wpisy": [entry(str=[2])], "inne": ""}))
+    pomoc.oddaj("leg-1850-002", "some-model", "low")
+    ksiega.pisz(pomoc.BATCH / "leg-1850-001.json", json.dumps({"wpisy": [], "inne": "Akta urodzeń 1850"}))
+    pomoc.oddaj("leg-1850-001", "some-model", "low")
+    buduj.zbuduj_wszystko()
+    assert json.loads(Path("strona/dane/leg-1850.json").read_text(encoding="utf-8"))[0]["skany"] == ["b" * 64]
+    assert "b" * 64 in (polish.folder / "osoby.tsv").read_text(encoding="utf-8")
+    assert not any("brak wpisów" in note for note in sprawdz.uwagi(polish))
+
+
+@pytest.mark.parametrize("names", ["", "a" * 64, "\n".join([*SCANS[:2], "../../obcy"])])
+def test_wrong_names_of_photographs_are_refused(polish, names):
+    ksiega.pisz(polish.folder / "skany.tsv", names)
+    assert sprawdz.bledy(polish.folder)
+
+
+def test_a_photograph_comes_from_the_archive_only_as_a_photograph(polish, monkeypatch):
+    asked, sent = [], [b"<html>", b"\xff\xd8photo"]
+    monkeypatch.setattr(commons, "_open", lambda address: asked.append(address) or io.BytesIO(sent.pop(0)))
+    with pytest.raises(OSError):
+        commons.zdjecie_gotowe(polish, 3, Path("paczka/3.jpg"))
+    assert commons.zdjecie_gotowe(polish, 3, Path("paczka/3.jpg")).read_bytes().endswith(b"photo")
+    assert asked == ["https://photos.szukajwarchiwach.gov.pl/" + "c" * 64 + "_max"] * 2
+
+
+def test_the_catalogue_is_searched_without_polish_accents(polish, capsys):
+    katalog.pokaz("debie zgonow")
+    assert "jednostka/78" in capsys.readouterr().out
+    with pytest.raises(SystemExit):
+        katalog.pokaz("Nibylandia")
+
+
+def test_a_helper_can_ask_for_one_place(polish, monkeypatch, capsys):
+    monkeypatch.setattr(pomoc, "otwarte_zmiany", set)
+    monkeypatch.setattr(pomoc, "_juz_przyjety", lambda book, pages: False)
+    monkeypatch.setattr(commons, "zdjecie_gotowe", lambda book, page, target: target)
+    pomoc.pomoz(5, "leg")
+    told = capsys.readouterr().out
+    assert told.count("=== leg-1850-") == 3 and "wies-1887" not in told
+    with pytest.raises(SystemExit) as refused:
+        pomoc.pomoz(1, "Dąb")
+    assert "katalog" in str(refused.value)
+
+
+def test_more_than_a_hundred_open_changes_are_all_seen(monkeypatch):
+    titles = [{"title": f"odczyt wies-1887: {number:03}"} for number in range(1, 151)]
+    monkeypatch.setattr(
+        pomoc, "_pobierz", lambda address: json.dumps(titles[:100] if address.endswith("&page=1") else titles[100:])
+    )
+    assert len(pomoc.otwarte_zmiany()) == 150

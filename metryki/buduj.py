@@ -123,8 +123,10 @@ def _opis_ksiegi(book: Ksiega, entries: list[dict], files: list[tuple[str, str]]
         ]
     if readers:
         lines += [f"- Czytał model: {_bez_znacznikow(readers)}. Człowiek tego nie sprawdził, więc zajrzyj do skanu."]
+    if book.jednostka:
+        lines += ["- Numer strony to numer skanu. Na jednym skanie są zwykle dwie strony księgi."]
     lines += ["- Daty są takie jak w księdze. W zaborze rosyjskim to kalendarz juliański: nasza data jest późniejsza"]
-    lines += ["  o 12 dni, a od marca 1900 roku o 13 dni."]
+    lines += ["  o 12 dni, a od marca 1900 roku o 13 dni. Gdy księga podaje obie daty, wpisana jest nasza."]
     if notes := sprawdz.uwagi(book):
         lines += ["", "## Do sprawdzenia ze skanem", "", *(f"- {_bez_znacznikow(note)}" for note in notes)]
     other = [(reading["strony"][0], ciagly(reading["inne"])) for reading in readings if _slowa(reading["inne"])]
@@ -173,8 +175,10 @@ def zbuduj_ksiege(book: Ksiega) -> list[dict]:
 
 def _na_strone(book: Ksiega, entries: list[dict]) -> list[dict]:
     keys = ("klucz", "typ", "nr", "str", "data", "data_aktu", "miejsce", "osoby", "uwagi")
+    scans = book.skany()
     return [
         {key: entry[key] for key in keys}
+        | ({"skany": [scans[page - 1] for page in entry["str"]]} if scans else {})
         | {"tekst": [ciagly(text) for text in [entry["margines"], *entry["tekst"]] if text]}
         for entry in entries
     ]

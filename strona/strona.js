@@ -32,19 +32,22 @@ const crossed = (text) => text.split("~~").map((part, index) => (index % 2 ? nod
 const date = (iso) => (iso ? `${Number(iso.slice(8))}.${iso.slice(5, 7)}.${iso.slice(0, 4)}` : "?");
 const fullName = ([, first, last, maiden]) =>
   [first, last, maiden && `z d. ${maiden}`].filter(Boolean).join(" ") || "bez nazwiska";
-const scanPage = (book, page) => `https://commons.wikimedia.org/w/index.php?curid=${book.commons}&page=${page}`;
-const picture = (book, page) =>
-  `https://commons.wikimedia.org/w/thumb.php?f=${encodeURIComponent(book.plik)}&page=${page}&w=1280`;
+const ARCHIVES = "Szukaj w Archiwach";
+const scanPage = (book, page, name) => name ? `https://www.szukajwarchiwach.gov.pl/skan/-/skan/${name}`
+  : `https://commons.wikimedia.org/w/index.php?curid=${book.commons}&page=${page}`;
+const picture = (book, page, name) => name ? `https://photos.szukajwarchiwach.gov.pl/${name}_max`
+  : `https://commons.wikimedia.org/w/thumb.php?f=${encodeURIComponent(book.plik)}&page=${page}&w=1280`;
 
 /** The photograph loads only when somebody opens it, next to the text it is compared with. */
-function scan(book, page) {
-  const link = node("a", { href: scanPage(book, page) }, "Ta strona w Wikimedia Commons");
+function scan(book, page, name) {
+  const home = name ? ARCHIVES : "Wikimedia Commons";
+  const link = node("a", { href: scanPage(book, page, name) }, `Ta strona w ${name ? "serwisie " : ""}${home}`);
   const details = node("details", { class: "skan" }, node("summary", {}, `Pokaż skan, str. ${page}`));
   details.addEventListener("toggle", () => {
     if (!details.open || details.querySelector("img")) return;
-    const image = node("img", { src: picture(book, page), alt: `Skan strony ${page} księgi ${book.sygnatura}`, width: "1280" });
-    image.addEventListener("error", () => image.replaceWith(node("p", {}, "Skan się nie wczytał. Otwórz go w Wikimedia Commons.")));
-    details.append(node("a", { href: picture(book, page), class: "powieksz" }, image), node("p", {}, link));
+    const image = node("img", { src: picture(book, page, name), alt: `Skan strony ${page} księgi ${book.sygnatura}`, width: "1280" });
+    image.addEventListener("error", () => image.replaceWith(node("p", {}, `Skan się nie wczytał. Otwórz go w ${name ? "serwisie " : ""}${home}.`)));
+    details.append(node("a", { href: picture(book, page, name), class: "powieksz" }, image), node("p", {}, link));
   });
   return details;
 }
@@ -63,8 +66,8 @@ function wholeEntry(book, entry) {
     node("p", {}, [entry.miejsce, dates, `wpis ${entry.nr || "bez numeru"}`].filter(Boolean).join(" · ")),
     node("ul", { class: "osoby" }, ...people),
     entry.uwagi ? node("p", { class: "uwaga" }, `Uwaga czytającego: ${entry.uwagi}`) : null,
-    node("blockquote", { lang: "ru" }, ...entry.tekst.map((text) => node("p", {}, ...crossed(text)))),
-    ...entry.str.map((page) => scan(book, page)),
+    node("blockquote", entry.skany ? {} : { lang: "ru" }, ...entry.tekst.map((text) => node("p", {}, ...crossed(text)))),
+    ...entry.str.map((page, index) => scan(book, page, entry.skany?.[index])),
     node("p", { class: "cicho" }, `Księga ${book.sygnatura}, ${book.archiwum}`),
     node("p", { class: "linki" },
       node("a", { href: `#${book.id}/${entry.klucz}` }, "Link do wpisu"),

@@ -23,7 +23,8 @@ MOST_PAGES = 5000
 BOOK_ID = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*-\d{4}")
 ROLES = set(
     "dziecko,ojciec,matka,chrzestny,chrzestna,asysta,pan młody,panna młoda,ojciec pana młodego,matka pana młodego,"
-    "ojciec panny młodej,matka panny młodej,świadek,zmarły,zmarła,mąż,żona,syn,córka,ksiądz".split(",")
+    "ojciec panny młodej,matka panny młodej,świadek,zmarły,zmarła,mąż,żona,syn,córka,"
+    "zgłaszający,ksiądz".split(",")
 )
 OPEN_LICENCES = ("Public domain", "CC0")
 
@@ -141,10 +142,16 @@ def bledy_odczytu(book: Ksiega, pages: list[int], reading: dict) -> list[str]:
 
 def _bledy_opisu(book: Ksiega) -> list[str]:
     """Wrong data of the book itself. Later steps build paths and links from it."""
-    numbers = (book.rok, book.commons_id, book.stron)
-    texts = [value for name, value in vars(book).items() if name not in ("rok", "commons_id", "stron")]
-    if any(type(number) is not int for number in numbers) or not 0 < book.stron < MOST_PAGES or book.commons_id < 1:
-        return ["rok, commons_id i stron mają być liczbami"]
+    numbers = (book.rok, book.commons_id, book.stron, book.jednostka)
+    texts = [value for name, value in vars(book).items() if name not in ("rok", "commons_id", "stron", "jednostka")]
+    if any(type(number) is not int for number in numbers) or not 0 < book.stron < MOST_PAGES:
+        return ["rok, commons_id, stron i jednostka mają być liczbami"]
+    if min(book.commons_id, book.jednostka) != 0 or max(book.commons_id, book.jednostka) < 1:
+        return ["księga ma mieć albo commons_id, albo jednostka"]
+    if book.jednostka and (
+        len(scans := book.skany()) != book.stron or not all(re.fullmatch("[0-9a-f]{64}", scan) for scan in scans)
+    ):
+        return ["skany.tsv ma mieć w każdej linii nazwę jednego skanu, razem tyle, ile stron ma księga"]
     if any(not isinstance(text, str) or "\n" in text for text in texts):
         return ["pola opisu mają być tekstem w jednej linii"]
     wrong = _bledy_tekstu(texts)
@@ -179,7 +186,7 @@ def bledy(folder: Path) -> list[str]:
         else:
             wrong = bledy_odczytu(book, groups[path.name], reading)
         problems += [f"{folder.name}/{path.name}: {problem}" for problem in wrong]
-    known = {"ksiega.json", "mapa.tsv", "odczyt", "README.md", "osoby.tsv"}
+    known = {"skany.tsv", "ksiega.json", "mapa.tsv", "odczyt", "README.md", "osoby.tsv"}
     problems += [
         f"{folder.name}/{path.name}: nieznany plik"
         for path in folder.iterdir()
@@ -226,7 +233,7 @@ def uwagi(book: Ksiega) -> list[str]:
     empty = [
         f"str. {reading['strony'][0]}: brak wpisów, choć mapa je zapowiada"
         for reading in readings
-        if not reading["wpisy"]
+        if not reading["wpisy"] and book.mapa()
     ]
     entries = [entry for reading in readings for entry in reading["wpisy"]]
     notes = empty + uwagi_wpisow(book, entries)
