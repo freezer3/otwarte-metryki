@@ -1,0 +1,87 @@
+{
+ "strony": [108, 109],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "205",
+   "str": [108, 109],
+   "margines": "Волянинювъ[?]",
+   "kolumny": ["96", "", "17", "18"],
+   "tekst": ["Тысяча восемьсотъ девяноста треть|яго года, Ноября восемьнадцатого|дня, въ Сатановскомъ-Римско Като|лическомъ-приходскомъ Костелѣ,|окрещено дитя по имени Нико-|лай Ксендзомъ Станиславомъ|Цихоцкимъ Настоятелемъ|того Костела, съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Кузьминской воло|сти: Ивана и Мамониаты[?]|съ Рафаловскихъ Волянюковъ[?]|закон. Супру. сынъ, родившій|ся, тогожъ упомянутаго|ввыше года, Ноября семнад-|цатого дня, въ д. Бубновкѣ. Са|тановскаго прихода.–", "Воспріемниками|были крестьяне:|Антонъ Войтюкъ[?]|съ Маріей Рафа|ловской дѣвицей", ""],
+   "data": "1893-11-17",
+   "data_aktu": "1893-11-18",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Wolaniuk[?]", "", "", "", ""],
+    ["ojciec", "Jan", "Wolaniuk[?]", "", "", "włościanin", "gmina kuźmińska"],
+    ["matka", "[?]", "Wolaniuk[?]", "Rafałowska", "", "włościanka", "gmina kuźmińska"],
+    ["chrzestny", "Antoni", "Wojtiuk[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Rafałowska", "", "", "panna, włościanka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie jakby „Волянинювъ”, w kolumnie rodziców „Волянюковъ” lub „Волянинковъ”; możliwe też Wolanin (por. wpis 208). Imię matki nieczytelne, zapisane jakby „Мамониаты”. Nazwisko chrzestnego niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "206",
+   "str": [108, 109],
+   "margines": "Сѣковъ",
+   "kolumny": ["", "110", "21", "21"],
+   "tekst": ["Тысяча восемьсотъ девяносто треть|яго года, Ноября двадцать перваго|дня, въ Сатановскомъ Римско-Като-|лическомъ приходскомъ Костелѣ|Окрещено дитя по имени Юлія,|Ксендзомъ Станиславомъ Цихоцкимъ|Настоятелемъ того Костела съ со|вершеніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Кузьминской волости:|Якова и Оскив.[?] съ Ястрембскихъ|Сѣковъ, Закон. Супру. дочь, родив-|шаясь тогожъ упомянутаго ввы-|шего года, мѣсяца и числа, въ д.|Борщевкѣ[?], Сатановскаго прихода.", "Воспріемниками|были крестьяне:|Николай Кошавка[?]|съ Софіей Ивана|Гольника[?] Супру|гою.–", ""],
+   "data": "1893-11-21",
+   "data_aktu": "1893-11-21",
+   "miejsce": "Borszczówka[?]",
+   "osoby": [
+    ["dziecko", "Julia", "Sik[?]", "", "", "", ""],
+    ["ojciec", "Jakub", "Sik[?]", "", "", "włościanin", "gmina kuźmińska"],
+    ["matka", "[?]", "Sik[?]", "Jastrzębska", "", "włościanka", "gmina kuźmińska"],
+    ["chrzestny", "Mikołaj", "Koszawka[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Zofia", "Golnik[?]", "", "", "żona Jana, włościanka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka zapisane „Сѣковъ” (dopełniacz l. mn.); forma podstawowa niepewna: Sik, Siek lub Sieka. Imię matki niejasne, zapisane jakby „Оскив.”. Nazwiska chrzestnych niepewne (Кошавка / Кошалка; Гольника / Гольбника). Nazwa wsi niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "207",
+   "str": [108, 109],
+   "margines": "Невядовъ",
+   "kolumny": ["97", "", "20", "21"],
+   "tekst": ["Тысяча восемьсотъ девяносто|третьяго года, Ноября двадцать|перваго дня, въ Сатановскомъ|Римско-Католическомъ приход-|скомъ Костелѣ, окрещено дитя|по имени Антонъ, Ксендзомъ|Станиславомъ Цихоцкимъ, На-|стоятелемъ того Костела, съ|вершеніемъ всѣхъ обрядовъ|таинства.–", "Крестьянъ Юринецкой волости:|Іосифа и Агнѣшки съ Матуш-|ковъ[?] Невядовъ, закон. Супру.|сынъ, родившійся тогожъ у-|помянутаго ввыше года, Ноя-|бря двадцатого дня, въ с. Сата|новкѣ, Сатановскаго прихода.", "Воспріемниками|были крестьяне:|Антонъ Смолин|скій[?], съ Розаліей|Ивана Гуцула|Супругою.–", ""],
+   "data": "1893-11-20",
+   "data_aktu": "1893-11-21",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Niewiad[?]", "", "", "", ""],
+    ["ojciec", "Józef", "Niewiad[?]", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Agnieszka", "Niewiad[?]", "Matuszek[?]", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Antoni", "Smoliński[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Hucuł", "", "", "żona Jana, włościanka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka zapisane „Невядовъ” (dopełniacz l. mn.); forma podstawowa niepewna: Niewiad lub Niewiada. Nazwisko panieńskie matki niepewne (Matuszek lub Matuszko). Nazwisko chrzestnego może też brzmieć Stoliński. Dziury w papierze uszkadzają pojedyncze litery."
+  },
+  {
+   "typ": "U",
+   "nr": "208",
+   "str": [108, 109],
+   "margines": "Мазуровъ",
+   "kolumny": ["", "111", "18", "21"],
+   "tekst": ["Тысяча восемьсотъ девяносто|перваго года, Ноября двадцать|перваго дня, въ Сатановскомъ|Римско-Католическомъ при|ходскомъ Костелѣ, окрещено|дитя по имени Анна, Ксен-|дзомъ Станиславомъ Цихоцкимъ,|Настоятелемъ того Костела|съ совершеніемъ всѣхъ обрядовъ|таинства.–", "Крестьянъ Кузьминской воло-|сти: Ивана и Агнѣшки Ма-|зуровъ, закон. Супру. дочь, ро-|дившаясь тогожъ упомяну|таго ввыше года, Ноября во|семьнадцатого дня, въ с. Тур-|чинцахъ, Сатановскаго|прихода.–", "Воспріемника|ми были кресть|яне: Антонъ|Лисовикъ[?], съ Те|резой[?] Ивана|Волянина[?]|Супругою.–", ""],
+   "data": "1893-11-18",
+   "data_aktu": "1893-11-21",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Anna", "Mazur", "", "", "", ""],
+    ["ojciec", "Jan", "Mazur", "", "", "włościanin", "gmina kuźmińska"],
+    ["matka", "Agnieszka", "Mazur", "", "", "włościanka", "gmina kuźmińska"],
+    ["chrzestny", "Antoni", "Lisowik[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa[?]", "Wolanin[?]", "", "", "żona Jana, włościanka", ""]
+   ],
+   "uwagi": "W tekście chrztu wpisano rok „девяносто перваго” (1891), zapewne pomyłka pisarza; przyjęto rok 1893 według księgi i sąsiednich wpisów. Nazwiska panieńskiego matki nie podano. Nazwiska chrzestnych niepewne. Dziury w papierze uszkadzają pojedyncze litery."
+  }
+ ],
+ "inne": ""
+}

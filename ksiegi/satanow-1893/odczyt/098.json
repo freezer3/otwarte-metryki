@@ -1,0 +1,87 @@
+{
+ "strony": [98, 99],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "185",
+   "str": [98, 99],
+   "margines": "Козловскихъ",
+   "kolumny": ["84", "", "20", "21"],
+   "tekst": ["Тысяча восемьсотъ девяносто третьяго|года, Октября двадцать перваго дня|въ Сатановскомъ Римско католи|ческомъ приходскомъ костелѣ,|окрещено дитя по имени Иванъ|Ксендзомъ Станиславомъ Цихоцкимъ|Настоятелемъ того костела, съ|совершеніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Юринецкой волости:|Павла и Моцыны[?] съ Козлов-|скихъ Козловскихъ, закон. Супру|сынъ, родившійся тогожъ упо|мянутаго выше года, Октября|двадцатого дня, въ д. Ксендзевкѣ[?],|Сатановскаго прихода. —", "Воспріемниками|были крестьяне:|Иванъ Бартощакъ|съ Аполоніею Діо|нисія Заричнаго|супругою. —"],
+   "data": "1893-10-20",
+   "data_aktu": "1893-10-21",
+   "miejsce": "Ksendzewka",
+   "osoby": [
+    ["dziecko", "Jan", "Kozłowski", "", "", "", ""],
+    ["ojciec", "Paweł", "Kozłowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Mocyna[?]", "Kozłowska", "Kozłowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Bartoszczak", "", "", "włościanin", ""],
+    ["chrzestna", "Apolonia", "Zaryczny", "", "", "żona Dionizego", ""]
+   ],
+   "uwagi": "Imię matki odczytane niepewnie (Моцыны, może forma imienia Matrona lub Marcyna). Nazwisko panieńskie matki takie samo jak nazwisko męża. Nazwa wsi odczytana niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "186",
+   "str": [98, 99],
+   "margines": "Голотовъ",
+   "kolumny": ["", "102", "21", "22"],
+   "tekst": ["Тысяча восемьсотъ девяносто|третьяго года, Октября двадцать|втораго дня, въ Сатановскомъ Рим-|ско-Католическомъ приходскомъ|Костелѣ, окрещено дитя по имени|Магдалина, Ксендзомъ Стани-|славомъ Цихоцкимъ, Настояте-|лемъ того костела, съ соверше-|ніемъ всѣхъ обрядовъ таинства. —", "Крестьянъ Юринецкой волости,|Михаила и Францишки Голо-|товъ, закон. Супру. дочь, родив|шаясь, тогожъ упомянутаго|выше года, Октября двад-|цать перваго дня, въ д. Длаж[?]|невкѣ[?]. Сатановскаго прихода", "Воспріемниками|были крестьяне:|Иванъ Шкула, съ|Евою Матвѣя|Себестянскаго|Супругою. —"],
+   "data": "1893-10-21",
+   "data_aktu": "1893-10-22",
+   "miejsce": "Dłażniewka[?]",
+   "osoby": [
+    ["dziecko", "Magdalena", "Hołota", "", "", "", ""],
+    ["ojciec", "Michał", "Hołota", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Hołota", "", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Szkuła", "", "", "włościanin", ""],
+    ["chrzestna", "Ewa", "Sebastiańska", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki nie podane. Nazwisko w mianowniku może brzmieć Hołota lub Hołot (w księdze tylko dopełniacz Голотовъ). Nazwa wsi odczytana niepewnie, ta sama co w nr 188."
+  },
+  {
+   "typ": "U",
+   "nr": "187",
+   "str": [98, 99],
+   "margines": "Копецкихъ",
+   "kolumny": ["", "103", "11 Сентября", "23"],
+   "tekst": ["Тысяча восемьсотъ девяносто|третьяго года, Октября двад-|цать третьяго дня, въ Сатанов|скомъ Римско-Католи[...]комъ|приходскомъ Костелѣ, окрещено|дитя по имени Марія, Ксен-|дзомъ Станиславомъ Цихоц-|кимъ, Настоятелемъ того|костела, съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Кутковецкой во|лости: Іосифа и Францишки|съ Свидницкихъ Копецкихъ, закон.|Супру[...] дочь, родившаясь тогожъ|упомянутаго выше года, Сен-|тября одинадцатого дня, въ с.|Юринцахъ, Сатановскаго|прихода. —", "Воспріемниками|были однодворцы|Иванъ Иваницкій|съ Софіей Кель-|дерсъ[?] вдовой. —"],
+   "data": "1893-09-11",
+   "data_aktu": "1893-10-23",
+   "miejsce": "Juryńce",
+   "osoby": [
+    ["dziecko", "Maria", "Kopecka", "", "", "", ""],
+    ["ojciec", "Józef", "Kopecki", "", "", "włościanin", "gmina Kutkowce"],
+    ["matka", "Franciszka", "Kopecka", "Świdnicka", "", "włościanka", "gmina Kutkowce"],
+    ["chrzestny", "Jan", "Iwanicki", "", "", "jednodworzec", ""],
+    ["chrzestna", "Zofia", "Kelders[?]", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Urodzona we wrześniu, ochrzczona w październiku (dopisek „Сентября” pod datą urodzenia). Nazwisko chrzestnej odczytane niepewnie. Karta dziurawa, ubytki pojedynczych liter."
+  },
+  {
+   "typ": "U",
+   "nr": "188",
+   "str": [98, 99],
+   "margines": "Блихарскихъ",
+   "kolumny": ["85", "", "16", "24"],
+   "tekst": ["Тысяча восемьсотъ девяносто|третьяго года, Октября двад|цать четвертаго дня, въ Сата-|новскомъ Римско Кат[...]че|скомъ приходскомъ Костелѣ,|окрещено дитя по имени|Іосифъ, Ксендзомъ Станисла|вомъ Цихоцкимъ, Наст[...]те-|лемъ того костела, съ совер-|шеніемъ всѣхъ обрядовъ|таинства. —", "Крестьянъ Юринецкой во|лости: Ѳомы и Гоноратты[?]|съ Себестіанскихъ Блихар-|скихъ, закон. Супру. сынъ,|родившійся тогожъ упомя|нутаго выше года. Октября|шес[...]адцатого дня, въ д. Длаж[?]-|невкѣ[?], Сатановскаго прихода.", "Воспріемниками|были крестьяне:|Николай Себести-|анскій, съ Маріей|Викентія Яблон|скаго супругою"],
+   "data": "1893-10-16",
+   "data_aktu": "1893-10-24",
+   "miejsce": "Dłażniewka[?]",
+   "osoby": [
+    ["dziecko", "Józef", "Blicharski", "", "", "", ""],
+    ["ojciec", "Tomasz", "Blicharski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Honorata", "Blicharska", "Sebastiańska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Sebastiański", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Jabłońska", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwa wsi odczytana niepewnie, ta sama co w nr 186. Karta dziurawa, ubytki pojedynczych liter."
+  }
+ ],
+ "inne": ""
+}

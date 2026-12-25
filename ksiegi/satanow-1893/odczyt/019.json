@@ -1,0 +1,87 @@
+{
+ "strony": [19, 20],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "33",
+   "str": [19, 20],
+   "margines": "Пѣлюховъ",
+   "kolumny": ["", "21", "13", "14"],
+   "tekst": ["Тысяча восемьсотъ девяносто|третьяго года, Февраля четырнад-|цатого дня, въ Сатановскомъ|Римско-Католическомъ приход-|скомъ Костелѣ, окрещено дитя|по имени Аполонія, Ксендзомъ|Станиславомъ Цихоцкимъ, Настоя|телемъ того Костела, съ совер|шеніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Юринецкой волости:|Леона и Викторіи съ Бурыхъ[?]|Пѣлюховъ, закон. Супру. дочь,|родившаяся тогожъ упомяну-|таго выше года, Февраля|тринадцатого дня, въ д. Буд-|новкѣ, Сатановскаго прихода.", "Воспріемниками|были крестьяне:|Аполинарій Бочу|ля, съ Анною Ива|на Олещука Су|пругою. —"],
+   "data": "1893-02-13",
+   "data_aktu": "1893-02-14",
+   "miejsce": "Budnówka",
+   "osoby": [
+    ["dziecko", "Apolonia", "Pieluch", "", "", "", ""],
+    ["ojciec", "Leon", "Pieluch", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Wiktoria", "Pieluch", "Bura", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Apolinary", "Boczula", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Oleszczuk", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Бурыхъ) – odczyt niepewny. Nazwisko dziecka i ojca zapisane Пѣлюховъ (Pieluch), druga litera słabo czytelna."
+  },
+  {
+   "typ": "U",
+   "nr": "34",
+   "str": [19, 20],
+   "margines": "Гремосовъ[?]",
+   "kolumny": ["", "22", "13", "14"],
+   "tekst": ["Тысяча восемьсотъ девяносто|третьяго года, Февраля четыр-|надцатого дня, въ Сатановскомъ|Римско-Католическомъ приход|скомъ Костелѣ, окрещено дитя|по имени Юзефа, Ксендзомъ Ста-|ниславомъ Цихоцкимъ, Настояте-|лемъ того Костела, съ совершеніемъ|всѣхъ обрядовъ таинства. —", "Крестьянъ Юринецкой волости:|Щепана и Емиліи съ Войташо-|ковъ[?] Гремосовъ[?], закон. Супру.|дочь, родившаяся тогожъ упо-|мянутаго выше года, Февра|ля тринадцатого дня, въ д.|Будновкѣ, Сатановскаго при-|хода. —", "Воспріемниками|были крестьяне:|Войцѣхъ Войта|шокъ[?], съ Маріею|Петра Цицвѣры[?]|Супругою. —"],
+   "data": "1893-02-13",
+   "data_aktu": "1893-02-14",
+   "miejsce": "Budnówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Gremos", "", "", "", ""],
+    ["ojciec", "Szczepan", "Gremos", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Emilia", "Gremos", "Wojtaszok", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wojciech", "Wojtaszok", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Cicwira", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Odczyt nazwisk niepewny: Гремосовъ (Gremos), panieńskie matki i chrzestnego Войташокъ (Wojtaszok, może Wojtamok), chrzestnej Цицвѣра (Cicwira)."
+  },
+  {
+   "typ": "U",
+   "nr": "35",
+   "str": [19, 20],
+   "margines": "Родаковъ[?]",
+   "kolumny": ["", "23", "14", "15"],
+   "tekst": ["Тысяча восемьсотъ девяносто|третьяго года, Февраля пят-|надцатого дня, въ Сатановскомъ|Римско-Католическомъ при|ходскомъ Костелѣ, окрещено|дитя по имени Францишка|Ксендзомъ Станиславомъ Цихоц-|кимъ, Настоятелемъ того Ко[?]|стела, съ совершеніемъ всѣхъ|обрядовъ таинства. —", "Крестьянъ Юринецкой волости:|Николая[?] и Варвары съ Мыр-|чутовъ[?] Родаковъ[?], закон. Супру.|дочь, родившаяся тогожъ упо-|мянутаго выше года, Фев-|раля четырнадцатого дня, въ|с. М[...]твиковцахъ[?], Сатанов-|скаго прихода.", "Воспріемниками|были крестьяне:|Иванъ Роднекъ[?], съ|Анною Антона|Родика[?] Супругою"],
+   "data": "1893-02-14",
+   "data_aktu": "1893-02-15",
+   "miejsce": "Martkowce",
+   "osoby": [
+    ["dziecko", "Franciszka", "Rodak", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Rodak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Barbara", "Rodak", "Myrczut", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Rodnek", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Rodik", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Dziury i uszkodzenia papieru: imię ojca i nazwa wsi częściowo zniszczone, nazwa wsi (Martkowce) niepewna. Nazwisko rodziny niepewne: Родаковъ albo Родиковъ (Rodak / Rodik); chrzestni zapisani jako Роднекъ[?] i Родика[?], być może to samo nazwisko. Nazwisko panieńskie matki (Myrczut) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "36",
+   "str": [19, 20],
+   "margines": "Блихарскихъ",
+   "kolumny": ["13", "", "16", "16"],
+   "tekst": ["Тысяча восемьсотъ девяносто треть[?]|яго года, Февраля шеснадцатого|дня, въ Сатановскомъ Римско-Като-|лическомъ приходскомъ Костелѣ,|окрещено дитя по имени Мар-|тинъ[?], Ксендзомъ Станиславомъ|Цихоцкимъ, Настоятелемъ того|Костела, съ совершеніемъ всѣхъ|обрядовъ таинства. —", "Крестьянъ Юринецкой Воло|сти: Ивана и Аполоніи съ Яблон-|скихъ Блихарскихъ, закон. Супру.|сынъ, родившійся тогожъ упо-|мянутаго выше года, Февраля|шеснадцатого дня въ д. Жаг-|левкѣ[?], Сатановскаго прихода.", "Воспріемниками|были крестьяне:|Николай Себестьи|анскій, съ Маріею|Михаила Карчма|рова[?] Супругою. —"],
+   "data": "1893-02-16",
+   "data_aktu": "1893-02-16",
+   "miejsce": "Żaglewka",
+   "osoby": [
+    ["dziecko", "Marcin", "Blicharski", "", "", "", ""],
+    ["ojciec", "Jan", "Blicharski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Apolonia", "Blicharska", "Jabłońska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Sebestiański", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Karczmar", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Dziury w papierze: imię dziecka (Мартинъ) częściowo uszkodzone, odczyt niepewny. Nazwa wsi (Жаглевка) niepewna. Nazwisko chrzestnej zapisane Карчмарова[?] – Karczmar albo Karczmarow."
+  }
+ ],
+ "inne": ""
+}

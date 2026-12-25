@@ -1,0 +1,87 @@
+{
+ "strony": [90, 91],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "169",
+   "str": [90, 91],
+   "margines": "Колодзѣіовъ[?]",
+   "kolumny": ["", "95", "20", "23"],
+   "tekst": ["Тысяча восемьсотъ девяносто треть|яго года, Сентября двадцать треть|яго дня, въ Сатановскомъ Римско|Католическомъ приходскомъ|костелѣ, окрещено дитя по имени|Ѳекла, Ксендзомъ Станиславомъ|Цихоцкимъ, Настоятелемъ того|костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Юринецкой Волости:|Франца и Маріи съ Рыбовъ Ко-|лодзіовъ, закон. Супру. дочь, родив|шаясь тогожъ упомянутаго|ввыше года, Сентября двадцатаго|дня, въ д. Спасовкѣ, Сатанов|скаго прихода.", "Воспріемниками|были крестьяне:|Михаилъ Рыба съ|Елисаветою Ивана|Заричнаго[?] супру|гою."],
+   "data": "1893-09-20",
+   "data_aktu": "1893-09-23",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["dziecko", "Tekla", "Kołodziów", "", "", "", ""],
+    ["ojciec", "Franciszek", "Kołodziów", "", "", "włościanin", "gmina Jurińce"],
+    ["matka", "Maria", "Kołodziów", "Ryba", "", "włościanka", "gmina Jurińce"],
+    ["chrzestny", "Michał", "Ryba", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Zariczny", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka: na marginesie „Колодзѣіовъ” (odczyt niepewny), w kolumnie rodziców „Колодзіовъ”; możliwa forma podstawowa Kołodziej. Nazwisko chrzestnej (Заричнаго) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "170",
+   "str": [90, 91],
+   "margines": "Мацкевичовъ",
+   "kolumny": ["75", "", "29", "29"],
+   "tekst": ["Тысяча восемьсотъ девяносто треть|яго года, Сентября двадцать девя|того дня, въ Сатановскомъ Римско-|Католическомъ приходскомъ костелѣ|окрещено дитя по имени Алексан-|деръ, Ксендзомъ Станиславомъ|Цихоцкимъ, Настоятелемъ того|костела, съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Юринецкой волости:|Ивана и Маріи съ Карисіовъ[?]|Мацкевичовъ, закон. Супру., сынъ,|родившійся тогожъ упомянутаго|ввыше года, Сентября двадцать|девятаго дня, въ д. Гербановкѣ[?]|Сатановскаго прихода.", "Воспріемниками|были крестьяне:|Лаврентій Середа,|съ Евою Іосифа|Лисовика[?] супру|гою."],
+   "data": "1893-09-29",
+   "data_aktu": "1893-09-29",
+   "miejsce": "Herbanówka",
+   "osoby": [
+    ["dziecko", "Aleksander", "Mackiewicz", "", "", "", ""],
+    ["ojciec", "Jan", "Mackiewicz", "", "", "włościanin", "gmina Jurińce"],
+    ["matka", "Maria", "Mackiewicz", "Karyś", "", "włościanka", "gmina Jurińce"],
+    ["chrzestny", "Wawrzyniec", "Sereda", "", "", "włościanin", ""],
+    ["chrzestna", "Ewa", "Lisowik", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko panieńskie matki (Карисіовъ), nazwisko chrzestnej (Лисовика) oraz nazwa wsi (Гербановкѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "171",
+   "str": [90, 91],
+   "margines": "Сохарскихъ",
+   "kolumny": ["", "96", "28", "30"],
+   "tekst": ["Тысяча восемьсотъ девяносто треть|яго года, Сентября тридцатаго [...],|въ Сатановскомъ Римско-Католи|ческомъ приходскомъ Костелѣ,|окрещено дитя по имени Анна,|Ксендзомъ Станиславомъ Цихоцкимъ|Настоятелемъ того костела съ совер-|шеніемъ всѣхъ обрядовъ таинства.", "Крестьянъ Юринецкой волости:|Андрея[?] и Маргариты съ Щепан|ковъ Сахарскихъ, закон. Супру.|дочь, родившаясь тогожъ упо|мянутаго ввыше года, Сентяб|ря двадцать восьмаго дня въ с.|Иванковцахъ[?] Сатановскаго прихода.", "Воспріемниками|были крестьяне:|ЯковъСледзіовскій[?],|съ Петрунелію|Ѳомы Крамаря[?]|Супругою."],
+   "data": "1893-09-28",
+   "data_aktu": "1893-09-30",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Anna", "Sacharska", "", "", "", ""],
+    ["ojciec", "Andrzej", "Sacharski", "", "", "włościanin", "gmina Jurińce"],
+    ["matka", "Małgorzata", "Sacharska", "Szczepanek", "", "włościanka", "gmina Jurińce"],
+    ["chrzestny", "Jakub", "Śledziowski", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Kramar", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Nazwisko różnie zapisane: na marginesie „Сохарскихъ”, w kolumnie rodziców „Сахарскихъ”. Dziury w papierze uszkadzają imię ojca (odczyt Андрея niepewny) i nazwę wsi (Иванковцахъ niepewne). Nazwiska chrzestnych odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "172",
+   "str": [90, 91],
+   "margines": "Доманскихъ",
+   "kolumny": ["76", "", "2", "3"],
+   "tekst": ["Тысяча восемьсотъ девяносто|третьяго года, Октября третьяго|дня, въ Сатановскомъ Римско-|Католическомъ приходскомъ|Костелѣ, окрещено дитя по имени|Антонъ, Ксендзомъ Станисла-|вомъ Цихоцкимъ, Настоятелемъ|того Костела, съ совершеніемъ|всѣхъ обрядовъ таинства.", "Однодворцевъ Сарновской[?] волости:|Эдварда и Павлины съ Думан-|скихъ[?], закон. Супру. Сынъ, ро-|дившійся тогожъ упомяну|таго ввыше года, Октября|втораго дня, въ д. Щебе-|линѣ[?], Сатановскаго при|хода.", "Воспріемника|ми были: крестъ|янинъ Григорій|Мартыновъ Вап|няръ съ Аполо|ніею Думанскою"],
+   "data": "1893-10-02",
+   "data_aktu": "1893-10-03",
+   "miejsce": "Szczebelina",
+   "osoby": [
+    ["dziecko", "Antoni", "Domański", "", "", "", ""],
+    ["ojciec", "Edward", "Domański", "", "", "jednodworzec", ""],
+    ["matka", "Paulina", "Domańska", "Dumańska", "", "jednodworka", ""],
+    ["chrzestny", "Grzegorz", "Wapniar", "", "", "włościanin, syn Marcina", ""],
+    ["chrzestna", "Apolonia", "Dumańska", "", "", "", ""]
+   ],
+   "uwagi": "Na marginesie „Доманскихъ”, w kolumnie rodziców „съ Думанскихъ”; nazwisko zapisane tylko raz, po „съ”, więc nie jest pewne, czy to nazwisko rodziców, czy panieńskie matki. Nazwisko ojca przyjęto z marginesu. Dziury w papierze uszkadzają końcówkę nazwiska i nazwę wsi (Щебелинѣ niepewne). Nazwa gminy (Сарновской) niepewna."
+  }
+ ],
+ "inne": ""
+}

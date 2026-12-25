@@ -1,0 +1,87 @@
+{
+ "strony": [70, 71],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "129",
+   "str": [70, 71],
+   "margines": "Побутовъ",
+   "kolumny": ["53", "", "19", "20"],
+   "tekst": ["Тысяча восемьсотъ девяносто треть-|яго года, Іюля девятнадцатого|дня, въ Сатановскомъ Римско-|Католическомъ приходскомъ Ко-|стелѣ, окрещено дитя по имени|Александеръ, Ксендзомъ Стани-|славомъ Цихоцкимъ, Настояте-|лемъ того костела, съ совершені-|емъ всѣхъ обрядовъ таинства.-", "Крестьянъ Юринецкой волости:|Николая и Ѳеклы Побутовъ,|закон. Супру. сынъ, родившійся|тогожъ упомянутаго ввыше|года, Іюля девятнадцатого|дня, въ с. Куровкѣ, Сатанов-|скаго прихода", "Воспріемниками|были крестьяне:|Игнатій побута|съ Елисаветою, Ма|цея Туркота[?] су|пругою.-"],
+   "data": "1893-07-19",
+   "data_aktu": "1893-07-20",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Aleksander", "Pobuta", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Pobuta", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Tekla", "Pobuta", "", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Ignacy", "Pobuta", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Turkot", "", "", "żona Macieja", ""]
+   ],
+   "uwagi": "Data chrztu niezgodna: w kolumnie 20, w tekście słownie 19 lipca; podano według kolumny. Nazwisko panieńskie matki nie zostało podane. Nazwisko chrzestnej (po mężu) zapisane w dopełniaczu: Туркота, możliwe Turkot lub Turkota."
+  },
+  {
+   "typ": "U",
+   "nr": "130",
+   "str": [70, 71],
+   "margines": "Томашевскихъ",
+   "kolumny": ["", "77", "18", "20"],
+   "tekst": ["Тысяча восемьсотъ девяносто треть-|яго года, Іюля двадцатого дня,|въ Сатановскомъ Римско-Католи|ческомъ приходскомъ костелѣ,|окрещено дитя по имени Павлина,|Ксендзомъ Станиславомъ Цихоцкимъ,|Настоятелемъ того костела съ со-|вершеніемъ всѣхъ обрядовъ таинства.", "крестьянъ Кузьминской волости:|Петра и Агаты съ Гольниковъ[?]|Томашевскихъ, закон. Супру дочь,|родившаяся тогожъ упомяну|таго ввыше года, Іюля восем-|надцатого дня, въ д. Борщевкѣ|Сатановскаго прихода.-", "Воспріемниками|были крестьяне:|Блажей Гольникъ[?]|съ Маріею Михаила|Пахолка супру-|гою.-"],
+   "data": "1893-07-18",
+   "data_aktu": "1893-07-20",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Paulina", "Tomaszewska", "", "", "", ""],
+    ["ojciec", "Piotr", "Tomaszewski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Agata", "Tomaszewska", "Golnik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Błażej", "Golnik", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Pachołek", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki i nazwiska chrzestnego (Гольникъ). Nazwisko chrzestnej (po mężu) zapisane w dopełniaczu: Пахолка, możliwe Pachołek lub Pachołka."
+  },
+  {
+   "typ": "U",
+   "nr": "131",
+   "str": [70, 71],
+   "margines": "Цымбалюковъ",
+   "kolumny": ["54", "", "19", "20"],
+   "tekst": ["Тысяча восемьсотъ девяносто|третьяго года, Іюля двадцатого|дня, въ Сатановскомъ Римско-|Католическомъ приходскомъ|Костелѣ, окрещено дитя по имени|Францъ, Ксендзомъ Станиславомъ|Цихоцкимъ, Настоятелемъ то|го костела, съ совершеніемъ|всѣхъ обрядовъ таинства.-", "Крестьянъ Юринецкой волости:|Ивана и Розаліи съ Новоселец|кихъ Цымбалюковъ, закон. Су-|пру сынъ, родившійся тогожъ|упомянутаго выше года, Іюля|девятнадцатого дня, въ д. Бо|гословкѣ, Сатановскаго при-|ход[...]-", "Воспріемниками|были крестьяне:|Францъ Руднец[?]|кій съ Маріею|Ивана Новосе-|лецкаго Супругою"],
+   "data": "1893-07-19",
+   "data_aktu": "1893-07-20",
+   "miejsce": "Bohosłówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Cymbaluk", "", "", "", ""],
+    ["ojciec", "Jan", "Cymbaluk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Cymbaluk", "Nowosielecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Rudnecki", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Nowosielecka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska chrzestnego: Руднецкій lub Рудницкій (Rudnicki). Dziurki po zszyciu uszkodziły pojedyncze litery."
+  },
+  {
+   "typ": "U",
+   "nr": "132",
+   "str": [70, 71],
+   "margines": "Дахновскихъ",
+   "kolumny": ["55", "", "18", "22"],
+   "tekst": ["Тысяча восемьсотъ девяносто|третьяго года, Іюля двадцать|втораго дня, въ Сатановскомъ|Римско-Католическомъ приход|скомъ костелѣ окрещено дитя|по имени Іосифъ, Ксендзомъ|Станиславомъ Цихоцкимъ,|Настоятелемъ того костела,|съ совершеніемъ всѣхъ обрядовъ|таинства.-", "Крестьянъ Юринецкой волости:|Ивана и Маріи съ Лозинскихъ|Дахновскихъ, закон. Супру.|сынъ, родившійся тогожъ|выше упомянутаго ввыше|год[...] Іюля восемнадцатого|дня въ м. Сатановѣ.-", "Воспріемника|ми были кресть-|яне: Антонъ|Сковронскій съ|Маргаритою|Варфоломея|Глоговяка[?] Супру|гою.-"],
+   "data": "1893-07-18",
+   "data_aktu": "1893-07-22",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Józef", "Dachnowski", "", "", "", ""],
+    ["ojciec", "Jan", "Dachnowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Dachnowska", "Łozińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Skowroński", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Głogowiak", "", "", "żona Bartłomieja", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska chrzestnej (po mężu): Глоговяка. Dziurki po zszyciu uszkodziły pojedyncze litery."
+  }
+ ],
+ "inne": ""
+}

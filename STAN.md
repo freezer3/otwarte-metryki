@@ -32,9 +32,9 @@
 | [Satanów, rzymskokatolicka, 1890](ksiegi/satanow-1890/) | 412 | 83 z 83 |
 | [Satanów, rzymskokatolicka, 1891](ksiegi/satanow-1891/) | 426 | 85 z 85 |
 | [Satanów, rzymskokatolicka, 1892](ksiegi/satanow-1892/) | 458 | 93 z 93 |
+| [Satanów, rzymskokatolicka, 1893](ksiegi/satanow-1893/) | 418 | 83 z 83 |
 | [Satanów, rzymskokatolicka, 1888](ksiegi/satanow-1888/) | 0 | 0 z 72 |
 | [Satanów, rzymskokatolicka, 1889](ksiegi/satanow-1889/) | 0 | 0 z 88 |
-| [Satanów, rzymskokatolicka, 1893](ksiegi/satanow-1893/) | 0 | 0 z 83 |
 | [Satanów, rzymskokatolicka, 1894](ksiegi/satanow-1894/) | 0 | 0 z 103 |
 | [Satanów, rzymskokatolicka, 1905](ksiegi/satanow-1905/) | 0 | 0 z 88 |
 | [Satanów, rzymskokatolicka, 1906](ksiegi/satanow-1906/) | 0 | 0 z 112 |

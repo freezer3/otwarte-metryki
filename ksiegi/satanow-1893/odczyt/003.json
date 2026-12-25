@@ -1,0 +1,87 @@
+{
+ "strony": [3, 4],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "1",
+   "str": [3, 4],
+   "margines": "Коціолковъ",
+   "kolumny": ["\"", "1.", "27. Декабря 1892", "1."],
+   "tekst": ["Тысяча восемьсотъ девяносто треть-|яго года, Января перваго дня въ Сата|новскомъ Римско-Католическомъ|приходскомъ Костелѣ окрещено|дитя по имени Антонина-Ма-|рія Ксендзомъ Станиславомъ Ци-|хоцкимъ, Настоятелемъ того|Костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ с. Августовъ[?] Козениц-|кой волости, Радомской губерніи,|Козеницкаго уѣзда; Людвика и|Елены съ Бушовъ[?] Коціолковъ закон.|Супру. двухъименна дочь, родив-|шаяся тысяча восемьсотъ девяно|сто втораго года, Декабря двад-|цать седьмаго дня, въ д. Алексан|дровки, Сатановскаго прихода.", "Воспріемниками|были мѣщане:|Адольфъ Бушъ[?]|съ Каролиною Виль|гельма Рачка[?] су-|пругою."],
+   "data": "1892-12-27",
+   "data_aktu": "1893-01-01",
+   "miejsce": "Aleksandrówka",
+   "osoby": [
+    ["dziecko", "Antonina Maria", "Kociołek", "", "", "", ""],
+    ["ojciec", "Ludwik", "Kociołek", "", "", "włościanin", "Augustów, gmina Kozienice, gubernia radomska"],
+    ["matka", "Helena", "Kociołek", "Busz", "", "włościanka", ""],
+    ["chrzestny", "Adolf", "Busz", "", "", "mieszczanin", ""],
+    ["chrzestna", "Karolina", "Raczek", "", "", "mieszczanka, żona Wilhelma", ""]
+   ],
+   "uwagi": "Urodzona w grudniu 1892. Nazwisko w dopełniaczu l. mn. (Коціолковъ), możliwa też forma Kociołek lub Kociołko. Niepewny odczyt nazwisk: Busz (Бушъ) i Raczek (Рачка; możliwe też Raczka)."
+  },
+  {
+   "typ": "U",
+   "nr": "2",
+   "str": [3, 4],
+   "margines": "Фарфурковъ",
+   "kolumny": ["\"", "2.", "31. Декабря 1892", "3."],
+   "tekst": ["Тысяча восемьсотъ девяносто треть|яго года, Января третьяго дня;|въ Сатановскомъ Римско-Католичес|комъ приходскомъ костелѣ окреще|но дитя по имени Юлія Ксендзомъ|Станиславомъ Цихоцкимъ, Настояте-|лемъ того костела, съ совершеніемъ|всѣхъ обрядовъ таинства.", "Побилетнаго солдата Кузьминской|волости; Іосифа и Елены съ Черни-|ховскихъ Фарфурковъ, закон. Су-|пру. дочь, родившаяся тысяча во-|семьсотъ девяносто второго года|Декабря тридцать перваго дня|въ с. Турчинцахъ[?], Сатановскаго|прихода.", "Воспріемниками|были крестьяне:|Іосифъ Родна[?] съ|Антониною Шы-|мона Зеляка[?] Су-|пругою."],
+   "data": "1892-12-31",
+   "data_aktu": "1893-01-03",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Julia", "Farfurka", "", "", "", ""],
+    ["ojciec", "Józef", "Farfurka", "", "", "żołnierz urlopowany", "gmina Kuźmin"],
+    ["matka", "Helena", "Farfurka", "Czernichowska", "", "", ""],
+    ["chrzestny", "Józef", "Rodna", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Zelak", "", "", "włościanka, żona Szymona", ""]
+   ],
+   "uwagi": "Urodzona w grudniu 1892. Nazwisko w dopełniaczu l. mn. (Фарфурковъ), możliwa forma Farfurka lub Farfurek. Niepewny odczyt nazwisk chrzestnych: Rodna (Родна) i Zelak (Зеляка) oraz nazwy wsi Turczyńce."
+  },
+  {
+   "typ": "U",
+   "nr": "3",
+   "str": [3, 4],
+   "margines": "Новаковъ",
+   "kolumny": ["1.", "\"", "3.", "6."],
+   "tekst": ["Тысяча восемьсотъ девяносто|третьяго года, Января шестаго|дня, въ Сатановскомъ Римско-|Католическомъ приходскомъ косте-|лѣ окрещено дитя по име[...]|Іосифъ Ксендзомъ Станиславомъ|Цихоцкимъ, Настоятелемъ того|Костела, съ совершеніемъ всѣхъ об-|рядовъ таинства.", "Крестьянъ Юринецкой Волости|Михаила и Феклы[?] Новаковъ|закон. Супру. сынъ, родившійся|тогожъ упомянутаго выше|[...]да Января третьяго дня|въ с. Сатановкѣ, Сатановскаго|прихода.", "Воспріемниками|были крестьяне:|Иванъ Поясъ[?] съ|Викторіею Вой|цѣха Новака су-|пругою."],
+   "data": "1893-01-03",
+   "data_aktu": "1893-01-06",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józef", "Nowak", "", "", "", ""],
+    ["ojciec", "Michał", "Nowak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Tekla", "Nowak", "", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Pojas", "", "", "włościanin", ""],
+    ["chrzestna", "Wiktoria", "Nowak", "", "", "włościanka, żona Wojciecha", ""]
+   ],
+   "uwagi": "Karta podarta, ubytki tekstu przy grzbiecie. Nazwisko panieńskie matki nie podane. Niepewny odczyt nazwiska chrzestnego Pojas (Поясъ) i imienia matki (Феклы)."
+  },
+  {
+   "typ": "U",
+   "nr": "4",
+   "str": [3, 4],
+   "margines": "Кряминскихъ[?]",
+   "kolumny": ["2.", "\"", "7.", "9."],
+   "tekst": ["Тысяча восемьсотъ девяносто треть|яго года, Января девятаго дня, въ|Сатановскомъ Римско-Католичес-|комъ приходскомъ Костелѣ окре|щено дитя по имени Брониславъ|Ксендзомъ Станиславомъ Цихоцкимъ|Настоятелемъ того Костела, съ со-|вершеніемъ всѣхъ обрядовъ таинства.", "Однодворцевъ Юринецкой волости,|[...]устина[?] и Маріи съ Рыбицкихъ Кряме[?]|минскихъ закон. Супру сынъ, ро-|дившійся тогожъ упомянутаго|выше года, Января седьмаго дня,|въ с. Зверховцахъ, Сатановскаго|прихода.", "Воспріемниками|были крестьяне:|Іосифъ Карчин-|скій съ Францишк-[?]|кою Андрея Кряме[?]|минскаго супру|гою."],
+   "data": "1893-01-07",
+   "data_aktu": "1893-01-09",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Kremiński", "", "", "", ""],
+    ["ojciec", "Justyn", "Kremiński", "", "", "jednodworzec", "gmina Juryńce"],
+    ["matka", "Maria", "Kremińska", "Rybicka", "", "", ""],
+    ["chrzestny", "Józef", "Karczyński", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Kremińska", "", "", "włościanka, żona Andrzeja", ""]
+   ],
+   "uwagi": "Karta uszkodzona: początek imienia ojca zniszczony, możliwe Justyn lub Augustyn. Niepewny odczyt nazwiska dziecka i rodziców: Kremiński, możliwe też Kramiński lub Krzemiński (na marginesie Кряминскихъ[?])."
+  }
+ ],
+ "inne": ""
+}
