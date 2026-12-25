@@ -609,6 +609,11 @@ def test_a_full_name_tells_about_the_short_one(asked, short, monkeypatch, capsys
         ("Kraków św. Piotra i Pawła", "Krak"),
         ("Warszawa katedra św. Jana", "Warsz"),
         ("Szczecin Dąbie", "Szczecin"),
+        ("Nekla powiat Września", "Nekla"),
+        ("Swarzędz koło Poznania", "Swarzędz"),
+        ("Kłecko powiat Gniezno 1880", "Kłecko"),
+        ("akt zgonu Jan Nowak Szamocin 1880", "Szamocin"),
+        ("Koło Nowak", "Koło"),
     ],
 )
 def test_the_nearest_answer_is_about_the_town(asked, town, monkeypatch, capsys):
@@ -636,9 +641,29 @@ def test_a_district_with_its_own_registers_is_named_too(monkeypatch, capsys):
     assert "Osobno: python3 -m metryki katalog podgorze\n" in capsys.readouterr().out
 
 
-@pytest.mark.parametrize("asked", ["Turek 1850 r.", "akta stanu cywilnego Turek", "parafia rzymsko-katolicka Turek"])
+@pytest.mark.parametrize(
+    "asked",
+    [
+        "Turek 1850 r.",
+        "Turek po 1840",
+        "Turek urodzenie 1850",
+        "akta stanu cywilnego Turek",
+        "parafia rzymsko-katolicka Turek",
+    ],
+)
 def test_the_usual_way_to_write_a_question_changes_nothing(asked):
     assert katalog.pasuje(asked, "Parafia Rzymskokatolicka Turek", "1850")
+
+
+def test_before_and_after_a_year():
+    for asked, inside, outside in (("Turek po 1840", "1850", "1839"), ("Turek przed 1840", "1808-1812", "1841")):
+        assert katalog.pasuje(asked, "Turek", inside) and not katalog.pasuje(asked, "Turek", outside)
+
+
+def test_abbreviations_do_not_cut_the_name_of_a_parish(polish):
+    for fond in ("Parafia Lwówek (pow. nowotomyski)", "Parafia p.w. św. Jakuba w Piotrkowie"):
+        polish.plik = f"{fond}. Akta urodzeń"
+        assert (polish.zespol, polish.tytul) == (fond, "Akta urodzeń")
 
 
 def test_two_years_mean_all_years_between_them():
