@@ -123,7 +123,7 @@ python3 -m metryki katalog Jędrzejów 1850
 whole parishes, also those whose registers are not in our lists yet: open the link and choose "Lista jednostek".
 The name may be in the nominative and without Polish accents, a year finds registers of several years too. Registers we
 already have are named in the first line. For a big town it prints its parishes first: add a word from a name, a
-confession (`Lublin żydowska`) or a year.
+confession (`Lublin żydowska`), a kind (`Turek urodzenia`) or a year.
 
 ### From Szukaj w Archiwach (Polish state archives)
 
@@ -137,7 +137,7 @@ It gives the names of the scans, in order. If the register has more than 200 sca
 ```
 
 Save the names in a file and add the register. Archive and reference code come from our list; if it is not there, add
-`--archiwum` and `--sygnatura`:
+`--archiwum`, `--sygnatura`, `--skanow` (number of scans on the page of the register) and, for several years, `--do-roku`:
 
 ```
 python3 -m metryki dodaj --id jedrzejow-1850 --rok 1850 --parafia "Jędrzejów, rzymskokatolicka" \

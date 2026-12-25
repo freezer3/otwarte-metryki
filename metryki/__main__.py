@@ -52,12 +52,16 @@ def _z_archiwum(options: argparse.Namespace) -> dict:
     if not options.skany:
         raise SystemExit("podaj --skany PLIK: nazwy skanów, jedna w linii (jak je zapisać: AGENTS.md)")
     row = katalog.jednostka(options.jednostka) or {}
-    scans = Path(options.skany).read_text(encoding="utf-8-sig").split()
-    if row and len(scans) != int(row["skanow"]):
-        raise SystemExit(
-            f"nazw skanów jest {len(scans)}, a księga ma {row['skanow']}. Ponad 200 skanów: kilka stron listy"
-        )
-    first, _, last = row.get("lata", "").partition("-")
+    try:
+        scans = Path(options.skany).read_text(encoding="utf-8-sig").split()
+    except (OSError, ValueError) as error:
+        raise SystemExit(f"nie da się wczytać {options.skany}: {error}") from None
+    count = int(row.get("skanow") or options.skanow)
+    if not count:
+        raise SystemExit("tej księgi nie ma w naszym spisie: podaj --skanow, liczbę skanów ze strony księgi")
+    if len(scans) != count:
+        raise SystemExit(f"nazw skanów jest {len(scans)}, a księga ma {count}. Ponad 200 skanów: kilka stron listy")
+    first, _, last = row.get("lata", f"{options.rok}-{options.do_roku}").partition("-")
     if row and options.rok != int(first):
         raise SystemExit(f"podaj --rok {first}, bo to księga z lat {row['lata']}")
     return {
@@ -140,6 +144,8 @@ def main() -> None:
         add.add_argument(f"--{name}", default="")
     add.add_argument("--jednostka", type=int, default=0, help="numer z linku w Szukaj w Archiwach")
     add.add_argument("--rok", type=int, required=True)
+    add.add_argument("--do-roku", type=int, default=0, help="ostatni rok księgi z kilku lat, gdy nie ma jej w spisie")
+    add.add_argument("--skanow", type=int, default=0, help="liczba skanów księgi, gdy nie ma jej w spisie")
     add.add_argument("--pomijamy", default="", help="rodzaje stron, które ma już inny indeks, np. M")
     add.set_defaults(run=dodaj)
     sort = commands.add_parser("mapa", help="co jest na której stronie")
