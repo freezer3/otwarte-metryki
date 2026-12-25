@@ -34,6 +34,8 @@ def _bledy_wpisu(entry: object, pages: list[int]) -> list[str]:
     problems = []
     if not all(isinstance(entry[key], str) for key in TEXTS):
         problems.append("pole nie jest tekstem")
+    elif any(re.search(r"[\n\t]", entry[key]) for key in ("nr", "data", "data_aktu", "miejsce")):
+        problems.append("numer, daty i miejsce mają stać w jednej linii")
     elif entry["typ"] not in ("U", "M", "Z"):
         problems.append("typ ma być U, M albo Z")
     elif not (_data(entry["data"]) and _data(entry["data_aktu"])):
@@ -51,6 +53,8 @@ def _bledy_wpisu(entry: object, pages: list[int]) -> list[str]:
     people = entry["osoby"]
     if not isinstance(people, list) or not all(_lista_tekstow(person) and len(person) == 7 for person in people):
         problems.append("osoby mają być listą list po 7 tekstów")
+    elif any(re.search(r"[\n\t]", field) for person in people for field in person):
+        problems.append("dane osoby mają stać w jednej linii")
     return problems
 
 

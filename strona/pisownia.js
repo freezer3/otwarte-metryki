@@ -33,7 +33,7 @@ const SAME_NAMES = [
   ["Agnieszka", "Агнія", "Agnes"], ["Małgorzata", "Маргарита", "Margaret"], ["Zofia", "Софія", "Sophie", "Sophia"], ["Ewa", "Eve"], ["Agata", "Агафія"],
   ["Tekla", "Фекла", "Thecla"], ["Teofila", "Феофила"], ["Dorota", "Дорофея", "Dorothy"], ["Justyna", "Устина", "Justine"], ["Weronika", "Veronica"],
   ["Zając", "Заєць", "Заяц"],
-  ["Gródek", "Gródku", "Gródka", "Городок", "Городку", "Horodok"], ["Księdzowa", "Księża", "Ксендзова"], ["Krzemienna", "Кремінна", "Кременная", "Кременной"], ["Porzecze", "Поріччя", "Порѣчье"],
+  ["Satanów", "Сатанів"], ["Gródek", "Gródku", "Gródka", "Городок", "Городку", "Horodok"], ["Księdzowa", "Księża", "Ксендзова"], ["Krzemienna", "Кремінна", "Кременная", "Кременной"], ["Porzecze", "Поріччя", "Порѣчье"],
   ["Żyszczyńce", "Жищинці"], ["Zawadyńce", "Завадинці"], ["Bedrychowce", "Bedrykowce", "Бедриківці"], ["Ludwipol", "Людвипіль"],
   ["Nowosiółka", "Nowosiółki", "Новосілка"], ["Papiernia", "Папірня"], ["Czarnowody", "Чорноводи"], ["Łysowody", "Лисоводи"],
 ]; // prettier-ignore

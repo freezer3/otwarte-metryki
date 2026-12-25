@@ -76,6 +76,8 @@ def test_a_helper_gives_an_answer_and_the_lists_follow(book, capsys):
         {"nr": "9999999999"},
         {"osoby": [["dziecko", "", "", "", "", "", ""]]},
         {"nr": "99[9]999"},
+        {"miejsce": "a\n\n    b"},
+        {"osoby": [["dziecko", "Jan", "a\n\n- b", "", "", "", ""]]},
         {"uwagi": "[x](https\\:\\/\\/example.com)"},
         {"tekst": ["htt-|ps://example.com"]},
         {"tekst": ["[skan]: //example.com"]},

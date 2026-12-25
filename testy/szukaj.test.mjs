@@ -170,6 +170,12 @@ test("a man named only beside his wife is found", () => {
   assert.deepEqual(found.osoby.map((person) => person[1]), ["Petronela"]);
   assert.equal(szukaj(wife, "Rudnicki syn Jana").length, 1);
 });
+test("small words count without Polish signs too, and a village beats a likeness of a name", () => {
+  assert.deepEqual(keys("Gulka wies Kupin"), ["m7-1"]);
+  assert.deepEqual(keys("corka Gulka"), ["m7-1"]);
+  const town = przygotuj([[0, "z1-1", "1881", "", "Gródek", "", [["zmarły", "Jan", "Godek", "", ""]]]], books);
+  assert.equal(szukaj(town, "Godek Gródek")[0].ocena, TA_SAMA);
+});
 test("months in words", () => {
   for (const query of ["25 marca 1887", "25 Mar 1887", "March 25, 1887", "25 марта 1887", "25 березня 1887"]) {
     assert.deepEqual(daty(`Baran ${query}`).spans, [["1887-03-25", "1887-03-25"]], query);
@@ -193,7 +199,11 @@ test("years in words", () => {
     assert.deepEqual(years(query), ["1882", "1886-99"], query);
   }
   for (const query of ["ok. 1885", "około roku 1885", "circa 1885", "c. 1885", "około 1885r."]) assert.deepEqual(years(query), ["1882", "1888-99"], query);
-  assert.deepEqual(years("przed 1885"), ["0000", "1885-99"]);
+  for (const query of ["przed 1885", "przed rokiem 1885", "do 1885", "do roku 1885", "until 1885"]) {
+    assert.deepEqual(years(query), ["0000", "1885-99"], query);
+  }
+  for (const query of ["od 1885", "od 1885 roku", "since 1885", "po 1885"]) assert.deepEqual(years(query), ["1885", "9999-99"], query);
+  assert.deepEqual(years("1882\u20141886"), ["1882", "1886-99"]);
   assert.deepEqual(years("after 1885"), ["1885", "9999-99"]);
   assert.deepEqual(years("1880s"), ["1880", "1889-99"]);
   assert.deepEqual(years("1885/86"), ["1885", "1886-99"]);

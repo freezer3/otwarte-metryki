@@ -77,7 +77,7 @@ const LINKING = new Set(["z", "d", "zd", "dom", "domu", "de", "née", "nee", "i"
   "od", "do", "from", "and", "the", "village", "record", "records", "żona", "mąż", "świadek", "chrzestny", "chrzestna", "ojciec", "matka",
   "ukraina", "pan", "młody", "panna", "młoda", "ksiądz", "dziecko", "ukraine", "wife", "husband", "father", "mother", "witness", "godfather", "godmother",
   "wieś", "parafia", "par", "w", "we", "rok", "roku", "akt", "metryka", "metryki", "świadectwo",
-  "lata", "latach", "syn", "córka", "son", "daughter", "of", "in"]); // prettier-ignore
+  "lata", "latach", "syn", "córka", "son", "daughter", "of", "in"].map(litery)); // prettier-ignore
 const KIND_WORDS = {
   u: /^(chrz(est|ty|tu|tow|ciny)|urodz(ony|ona|eni|enie|enia|en|iny)|baptisms?|christening|births?|born)$/,
   m: /^(slub(y|u|ow)?|malzenstw(o|a|)|wesele|marriages?|married|weddings?)$/,
@@ -92,7 +92,7 @@ function rodzaj(word, dated) {
 const ABOUT = 3; // years on each side of "about 1885"
 // ok. 1885, 1880-1890, od 1880 do 1890, 1880-90, 1885/86, 1880s, przed 1885, 1887 r., 1887 г. The letter after a year must stand alone: "1887 Różycki" is a surname.
 const YEARS =
-  /(?:(?<!\p{L})(ok\.?|około|okolo|circa|ca?\.?|abt\.?|about)\s*(?:roku\s*)?|(?<!\p{L})(przed|before)\s+|(?<!\p{L})(po|after)\s+|(?<!\p{L})(?:między|miedzy|between)\s+)?(?<!\d)(\d{4})(s)?(?:\s*(?:[-\u2013/]|(?<!\p{L})(?:do|to|a|and|i)(?!\p{L}))\s*(?:(\d{4})|(\d{2}))(?!\d))?(?!\d)(?:\s*(?:r|г|р|год|года|году|року)(?![\p{L}\p{M}])\.?)?/giu;
+  /(?:(?<!\p{L})(ok\.?|około|okolo|circa|ca?\.?|abt\.?|about)\s*(?:roku\s*)?|(?<!\p{L})(przed(?:\s+rokiem)?|before|do|until|till?|to)\s+(?:roku\s+)?|(?<!\p{L})(po|after|od|from|since)\s+(?:roku\s+)?|(?<!\p{L})(?:między|miedzy|between)\s+)?(?<!\d)(\d{4})(s)?(?:\s*(?:[-\u2013\u2014/]|(?<!\p{L})(?:do|to|a|and|i)(?!\p{L}))\s*(?:(\d{4})|(\d{2}))(?!\d))?(?!\d)(?:\s*(?:r|г|р|год|года|году|року)(?![\p{L}\p{M}])\.?)?/giu;
 const two = (number) => number.padStart(2, "0");
 
 // Month names in Polish, English, Russian and Ukrainian, as they stand after litery().
@@ -135,8 +135,9 @@ export function daty(query) {
       const from = Number(start);
       const second = decade ? from + 9 : Number(end ?? (short > start.slice(2) ? start.slice(0, 2) + short : start));
       const margin = about ? ABOUT : 0;
-      const first = before ? "0000" : String(Math.min(from, second) - margin);
-      spans.push([first, `${after ? 9999 : Math.max(from, second) + margin}-99`]);
+      const oneSided = !end && !short; // "od 1882 do 1886" is a range
+      const first = before && oneSided ? "0000" : String(Math.min(from, second) - margin);
+      spans.push([first, `${after && oneSided ? 9999 : Math.max(from, second) + margin}-99`]);
       return " ";
     });
   return { text, spans };
@@ -173,12 +174,12 @@ function pasujace(asked, vocabulary, named, towns) {
 function zOsoby({ fitting, initial, isName, parish: asked }, { first, names, family, places, parish, relative }) {
   if (initial) return najlepsza(fitting, first);
   const name = najlepsza(fitting, names) ?? najlepsza(fitting, family);
-  if (name !== null) return name;
+  if (name !== null && name <= POCZATEK) return name;
   const place = najlepsza(fitting, isName ? places.filter((word) => !parish.includes(word) || fitting.get(word) <= POCZATEK) : places);
   if (place !== null && place <= POCZATEK) return place;
   if ((najlepsza(fitting, relative) ?? PODOBNA) <= POCZATEK) return KREWNY;
   if ((najlepsza(fitting, asked ? parish : []) ?? PODOBNA) <= POCZATEK) return PARAFIA;
-  return place;
+  return name ?? place;
 }
 
 /** The people of one entry who answer the question, with the rank of the answer. */
@@ -222,7 +223,7 @@ export function szukaj({ entries, vocabulary, named, firstNames, towns }, query,
   // "syn Jana" asks about Jan
   const asked = slowa(text.replace(/(?<!\p{L})(syn|córka|corka)\s+(\p{L}{3,})a(?!\p{L})/giu, "$1 $2"));
   const kinds = new Set(asked.map((word) => rodzaj(word, spans.length > 0)).filter(Boolean));
-  const words = asked.filter((word) => !rodzaj(word, false)).filter((word) => (word.length === 1 ? kept.includes(word) || !LINKING.has(word) : !LINKING.has(word)));
+  const words = asked.filter((word) => !rodzaj(word, false)).filter((word) => (word.length === 1 ? kept.includes(word) || !LINKING.has(litery(word)) : !LINKING.has(litery(word))));
   // Son or Dom alone is a surname, not a word to skip. Born too, but only when somebody here has that name.
   const isName = (word) => [...named].some((name) => ocena(formy(word), vocabulary.get(name)) === TA_SAMA);
   const nothing = asked.length > 0 && !words.length && !spans.length && (!kinds.size || asked.every(isName));
