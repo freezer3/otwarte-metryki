@@ -120,6 +120,8 @@ def bledy_odczytu(book: Ksiega, pages: list[int], reading: dict) -> list[str]:
     """What keeps one reading out of the collection."""
     if set(reading) != {"strony", "czytal", "wpisy", "inne"} or reading["strony"] != pages:
         return ["pola główne albo numery stron inne niż w mapie księgi"]
+    if any(type(page) is not int for page in reading["strony"]):  # 1.0 equals 1, and breaks the pages we build
+        return ["numery stron to liczby całkowite"]
     reader = reading["czytal"]
     if set(reader) != READER or not all(
         isinstance(value, str) and re.fullmatch(r"[\w.:/ -]{1,60}", value) for value in reader.values()

@@ -82,7 +82,7 @@ CONFESSIONS = {
 # Words that say nothing about the place: "parafia Turek" is Turek.
 GENERIC = re.compile(
     r"parafi\w*|gmin(a|y|ie)|ksieg(a|i|e|ach)?|ksiag|metryk\w*|akt\w*|rejestr\w*|spis(y|ow)?|duplikat\w*|miejscowosc\w*|stanu?|cywiln\w*|rzymsko|kosciol(a|y)?|powiat(u)?|usc"
-    r"|rok(u)?|lat(a|ach)?|we|ze|od|do|po|przed|okolo|ok|nad|pod|par|pow|gm|woj|dla|skan(y|ow)?"
+    r"|rok(u|iem)?|lat(a|ach)?|we|ze|od|do|po|przed|sprzed|okolo|ok|nad|pod|par|pow|gm|woj|dla|skan(y|ow)?"
     r"|[^\W\d]"  # "r." after a year
 )
 # Said of many places: alone they do not say which one is meant.
@@ -120,10 +120,17 @@ def _slowa(text: str) -> list[str]:
 
 def _pytanie(asked: str) -> list[str]:
     """Words of a question that say what is looked for; years come as one range."""
+    asked = re.sub(
+        r"\b(1[5-9])(\d\d) ?[-\u2013\u2014/] ?(\d\d)\b",  # 1840-45
+        lambda span: f"{span[1]}{span[2]}-{span[1]}{span[3]}" if span[3] > span[2] else span[0],
+        asked,
+    )
     words = re.findall(r"\b1[5-9]\d\d ?[-\u2013\u2014] ?1[5-9]\d\d\b|\w+", bez_ogonkow(asked))
     words = [word for word in words if not GENERIC.fullmatch(word)] or words
     years = sorted(year for word in words if YEAR.match(word) for year in YEAR.findall(word))
-    if len(years) == 1 and (side := re.search(rf"\b(po|od|przed|do) (roku )?{years[0]}\b", bez_ogonkow(asked))):
+    if len(years) == 1 and (
+        side := re.search(rf"\b(po|od|przed|sprzed|do) (rok(u|iem) )?{years[0]}\b", bez_ogonkow(asked))
+    ):
         years = [years[0], "1999"] if side[1] in ("po", "od") else ["1500", years[0]]
     if len(years) < 2:
         return words
@@ -138,7 +145,8 @@ def _miejsca(words: list[str]) -> list[str]:
 
 def _krocej(words: list[str]) -> list[str]:
     """The question without what archives often leave out: "Piotrków Trybunalski" is "Piotrków" there."""
-    kept = [word for word in words if not re.fullmatch(".*([sc]|dz)k(i|a|ie)", word) or word not in _miejsca([word])]
+    places = _miejsca(words)[1:]  # the first one is the town itself, also when it is "Końskie"
+    kept = [word for word in words if not re.fullmatch(".*([sc]|dz)k(i|a|ie)", word) or word not in places]
     if kept and kept[0] in ("miasto", "wies"):
         kept = kept[1:]
     return kept if _miejsca(kept) else words
@@ -277,13 +285,14 @@ def pokaz(asked: str) -> None:
             }
             town = _krocej([word for index, word in enumerate(words) if index not in saints])
             single = [word for word in _miejsca(town) if len(word) > 2]
-            town = [word for index, word in enumerate(town) if word != "kolo" or not index]  # "near"
+            town = [word for index, word in enumerate(town) if word != "kolo" or not _miejsca(town[:index])]  # "near"
             single = [word for word in single if word in town]
             named = _nazwy_miejsc(rows)
             single = [word for word in single if not VAGUE.fullmatch(word)] or single
             towns = [word for word in single if not named.isdisjoint(odmiany(word))]
-            places = [" ".join(word for word in town if word not in years), *(towns or single)]
-            tries = [" ".join([place, *rest]) for rest in (years, []) for place in places]
+            whole = [word for word in town if word not in years]
+            tries = [" ".join([*whole, *years]), " ".join(whole)] if whole else []
+            tries += [" ".join([place, *rest]) for rest in (years, []) for place in towns or single]
             if question := next((one for one in tries if one != asked and szukaj(one)), ""):
                 asked, found = question, szukaj(question)
                 others = [word for word in towns if word not in _slowa(asked)]

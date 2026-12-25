@@ -66,7 +66,8 @@ class Ksiega:
     @property
     def tytul(self) -> str:
         """The title of the register in 'plik', without the name of the fond before it."""
-        return re.split(r"(?<!\b[śŚ]w)(?<!\bpow)(?<!\bp\.w)\. ", self.plik, maxsplit=1)[-1]
+        short = "".join(rf"(?<!\b{'[a-zśł]' * letters})" for letters in (1, 2, 3))  # "św.", "pow.", "k."
+        return re.split(rf"{short}(?<!\bŚw)\. ", self.plik, maxsplit=1)[-1]
 
     @property
     def link(self) -> str:
