@@ -13,7 +13,7 @@ Przed masowym czytaniem sprawdziliśmy, który model daje najlepszy odczyt za sw
 
 ## Wynik
 
-„Powiększone” znaczy: zdjęcie szerokości około 840 pikseli powiększone do 1350 przed wysłaniem. To zwykłe powiększenie, bez poprawiania obrazu.
+„Powiększone” znaczy: zdjęcie szerokości od 840 do 1230 pikseli powiększone do 1350 przed wysłaniem. To zwykłe powiększenie, bez poprawiania obrazu.
 
 | Model | Wysiłek | Zdjęcie | Błędne imiona i nazwiska | Tokeny na grupę (wejście / wyjście) | Koszt grupy |
 |---|---|---|--:|--:|--:|

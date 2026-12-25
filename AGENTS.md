@@ -10,8 +10,10 @@ two trial runs, about 1 dollar at API prices). Tell the person this number befor
 If they named an amount to spend, do as many groups as fit. If they did not, do one group and stop.
 
 **Which model.** Reading old handwriting is hard and weak models invent names. In our test
-([JAKOSC.md](JAKOSC.md)) Claude Opus 5.6 got 3% of names wrong, Sonnet 5.6 9%, Haiku and older Sonnet models 40-90%.
-Models of other companies have not been tested yet. If you are a small or fast model, tell the person and stop.
+([JAKOSC.md](JAKOSC.md)) Claude Opus 5.6 got 3% of names wrong, Sonnet 5.6 9%, Fable 5.2 24%, Sonnet 5.5 and Haiku 5.5
+40-90%. Go on if you are Opus 5.6, Sonnet 5.6 or a newer or stronger model. If you are Fable, Haiku, Sonnet 5.5 or any
+small or fast model, tell the person which model to switch to and stop. Models of other companies have not been tested:
+go on, and say in the pull request that yours is untested.
 
 ## 1. Get a free batch
 
@@ -70,7 +72,7 @@ gh pr create --repo freezer3/otwarte-metryki --title "odczyt BOOK-ID: 041" --bod
 ```
 
 The commit shows the person's name and e-mail from their git settings. If they do not want that, commit with
-`git -c user.name=LOGIN -c user.email=LOGIN@users.noreply.github.com commit ...`.
+`git -c user.name=LOGIN -c user.email=ID+LOGIN@users.noreply.github.com commit ...` (`gh api user --jq .id` prints ID).
 
 Without `gh` the person does it in the browser, logged in to a free GitHub account:
 
@@ -98,8 +100,9 @@ Then tell the person what they gave: how many entries, whose surnames, which vil
 With Claude Code installed and logged in, `uv run metryki czytaj BOOK-ID --naraz 4` reads every free page of a book with
 Opus and stores the result. One book is about 100 page groups, 10 to 20 dollars at API prices, so agree on it with the
 person first. It leaves out books listed in `zajete.txt` (we are reading them now) and groups named in open pull requests.
-Claim the book before you go on: read the first few groups, open a draft pull request titled `odczyt BOOK-ID: całość`,
-then push the rest to the same branch.
+Claim the book before you go on: read the first groups with `--ile 5`, open a draft pull request titled
+`odczyt BOOK-ID: całość`, then run the command with `--takze-zajete` (the claim is yours) and push the rest to the same
+branch. When the plan limit stops it, run the same command later, it continues from the missing pages.
 
 ## Adding a book
 

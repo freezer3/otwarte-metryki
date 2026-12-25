@@ -46,7 +46,7 @@ Teksty są w oryginalnym języku i pisowni, tu po rosyjsku. Imiona i nazwiska w 
 ## Zanim zaufasz
 
 - Czyta model AI, a człowiek jeszcze tych tekstów nie sprawdził. W naszej próbie mylił około 3 na 100 imion i nazwisk. Jak to zmierzyliśmy: [JAKOSC.md](JAKOSC.md).
-- `[?]` stoi przy słowie, którego model nie był pewny, a `[...]` w miejscu, którego nie da się odczytać.
+- `[?]` stoi przy słowie, którego model nie był pewny, `[...]` w miejscu, którego nie da się odczytać, `…` zastępuje drukowany tekst formularza, a `~~słowo~~` to słowo skreślone w księdze.
 - Do drzewa przepisuj dane ze skanu, nie z naszego tekstu.
 - Daty są takie jak w księdze. W zaborze rosyjskim to kalendarz juliański.
 - Najmłodsze wpisy mogą pochodzić z 1920 roku. Nowszych nie przyjmujemy ze względu na osoby żyjące.

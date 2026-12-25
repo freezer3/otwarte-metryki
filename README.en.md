@@ -39,7 +39,7 @@ The texts keep the language and spelling of the book, here Russian. Names in the
 ## Before you trust it
 
 - An AI model reads, and no person has checked these texts yet. In our test it got about 3 in 100 names wrong. How we measured it: [JAKOSC.md](JAKOSC.md) (in Polish).
-- `[?]` follows a word the model was not sure of, `[...]` stands for what cannot be read.
+- `[?]` follows a word the model was not sure of, `[...]` stands for what cannot be read, `…` for the printed text of the form, `~~word~~` is a word crossed out in the book.
 - Copy facts to your family tree from the scan, not from our text.
 - Dates are as in the book. In the Russian Empire that is the Julian calendar.
 - The youngest entries may come from 1920. We take nothing newer, because of living people.
