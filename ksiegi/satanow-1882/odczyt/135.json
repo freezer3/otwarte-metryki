@@ -1,0 +1,87 @@
+{
+ "strony": [135, 136],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "265",
+   "str": [135, 136],
+   "margines": "Комосовъ",
+   "kolumny": ["119", "", "6", "6"],
+   "tekst": ["Тысяча Восемъсотъ Восемъдесятъ|втораго Года Декабря шестаго|дня въ Сатановскомъ римско|Католическомъ приходскомъ Ко|стелѣ окрещенно дитя именемъ|Николай, Ксендзомъ Станисла|вомъ Цихоцкимъ Настоятелемъ|того Костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестъ: Кузьминской Волости|Ивана и Францишки Комосовъ|законныхъ супруговъ сынъ ро|дившійся тогожъ упомяну|таго выше Года Декабря ше|стаго дня въ С: Турчинцахъ Са|тановскаго прихода.", "Воспріемника|ми были Крестъ:|Михаилъ Яст|рембскій съ Фран|цишкою Ксаве|раго Винярска|го супругою."],
+   "data": "1882-12-06",
+   "data_aktu": "1882-12-06",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Komos", "", "", "", ""],
+    ["ojciec", "Jan", "Komos", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Komos", "", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Jastrzębski", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Winiarska", "", "", "żona Ksawerego", ""]
+   ],
+   "uwagi": "Nazwisko Комосовъ: trzecia litera niepewna, możliwe też Колосовъ (Kołos). Nazwiska panieńskiego matki nie podano. Numer w rubryce płci męskiej zapisany jako 119, choć w nr 267 jest 220 (zapewne powinno być 219)."
+  },
+  {
+   "typ": "U",
+   "nr": "266",
+   "str": [135, 136],
+   "margines": "Вербицкихъ",
+   "kolumny": ["", "147", "6", "6"],
+   "tekst": ["Тысяча Восемъсотъ Восемъдесятъ|втораго Года Декабря шестаго|дня въ Сатановскомъ римско Ка|толическомъ приходскомъ Косте|лѣ окрещенно дитя именемъ|Маріянна Ксендзомъ Станисла|вомъ Цихоцкимъ Настоятелемъ|того Костела съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестъ: Кузьминской Волости Іоси|фа и Анны съ Худзиковъ Вербиц|кихъ законныхъ супруговъ дочь|родившаясь тогожъ упомяну|таго выше Года Декабря шеста|го дня въ Д: Борщовкѣ Сата|новскаго Костела.", "Воспріемника|ми были Крестъ:|Антонъ Велич[?]|ка съ Маріянно|ю Михаила Ки|ды[?] супругою."],
+   "data": "1882-12-06",
+   "data_aktu": "1882-12-06",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Marianna", "Wierzbicka", "", "", "", ""],
+    ["ojciec", "Józef", "Wierzbicki", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Wierzbicka", "Chudzik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Wieliczka", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kida", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewne odczyty nazwisk chrzestnych: Велич|ка (Wieliczka) i Ки|ды (Kida)."
+  },
+  {
+   "typ": "U",
+   "nr": "267",
+   "str": [135, 136],
+   "margines": "Мервовъ",
+   "kolumny": ["220", "", "6", "6"],
+   "tekst": ["Тысяча Восемъсотъ Восемъдесятъ|втораго Года Декабря шестаго|дня въ Сатановскомъ Римско Ка|толическомъ приходскомъ Косте|лѣ окрещенно дитя именемъ|Николай, Ксендзомъ Станисла|вомъ Цихоцкимъ Настоятелемъ|того Костела съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестъ: Юринецкой Волости Иг|натія и Люцыны съ Нагурныхъ|Мервовъ законныхъ супруговъ сынъ|родившійся тогожъ упомяну|таго выше Года Декабря шеста|го дня въ Д: Войтовинѣ[?] Сатанов|скаго прихода", "Воспріемника|ми были Крестъ|Войцѣхъ Вой|цѣховскій съ|Зузанною Фран|ца Новосѣлец|каго супругою"],
+   "data": "1882-12-06",
+   "data_aktu": "1882-12-06",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Merwa", "", "", "", ""],
+    ["ojciec", "Ignacy", "Merwa", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Lucyna", "Merwa", "Nagórna", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wojciech", "Wojciechowski", "", "", "włościanin", ""],
+    ["chrzestna", "Zuzanna", "Nowosielecka", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko w księdze tylko w formie Мервовъ; forma podstawowa niepewna (Merwa lub Merw). Nazwa wsi Войтовинѣ odczytana niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "268",
+   "str": [135, 136],
+   "margines": "Оржеловскихъ[?].",
+   "kolumny": ["", "148", "14", "15"],
+   "tekst": ["Тысяча Восемъсотъ Восемъдесятъ|втораго Года Декабря пятнад|цатаго дня въ Сатановскомъ|Римско Католическомъ приход|скомъ Костелѣ окрещенно ди|тя именемъ Еленна, К[...]н|дзомъ Станиславомъ Цихоц|кимъ Настоятелемъ того|Костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Дворянъ Подольской Губерніи|Проскуровскаго Уѣзда Якова и|Емиліи съ Скорупскихъ Оржехов=|скихъ законныхъ супруговъ дочь|родившаясь тогожъ упомяну|таго выше Года Декабря четыр|надцатаго дня въ Д: Борщов|кѣ Сатановскаго прихода", "Воспріемника|ми были Крестъ.|Францъ Гольник[?]|съ съ Розаліею|Людвика Голь|ника супругою."],
+   "data": "1882-12-14",
+   "data_aktu": "1882-12-15",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Helena", "Orzechowska", "", "", "", ""],
+    ["ojciec", "Jakub", "Orzechowski", "", "", "szlachcic", "powiat płoskirowski, gubernia podolska"],
+    ["matka", "Emilia", "Orzechowska", "Skorupska", "", "szlachcianka", "powiat płoskirowski, gubernia podolska"],
+    ["chrzestny", "Franciszek", "Golnik", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Golnik", "", "", "żona Ludwika", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie wygląda na Оржеловскихъ, w rubryce rodziców Оржеховскихъ; przyjęto Orzechowski. Nazwisko chrzestnego poprawiane w rękopisie, odczyt niepewny. Dziurka w karcie uszkadza słowo «Ксендзомъ» i częściowo «таго»."
+  }
+ ],
+ "inne": ""
+}

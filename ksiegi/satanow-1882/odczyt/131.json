@@ -1,0 +1,87 @@
+{
+ "strony": [131, 132],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "257",
+   "str": [131, 132],
+   "margines": "Крамаровъ",
+   "kolumny": ["116", "", "19", "27"],
+   "tekst": ["Тысяча Восемьсотъ Восемьдесятъ|втораго дня въ Сатановскомъ Римско|Католическомъ приходскомъ Костелѣ|окрещенно дитя именемъ Францъ|Ксендзомъ Станиславомъ Цихоц|кимъ Настоятелемъ того Косте|ла съ совершеніемъ всѣхъ обря|довъ таинства.", "Крестъ: Юринецкой Волости Ан=|тона и Маріи съ Щепанковъ Кра|маровъ законныхъ супруговъ сынъ родив|шійся тогожъ упомянутаго выше Го|да Ноября девятнадцатаго дня въ|С: Иванковцахъ Сатановскаго при|хода.", "Воспріемника|ми были Крестъ:|Войцѣхъ Стань|ковъ съ Маріею|Петра Кармелю|ка супругою."],
+   "data": "1882-11-19",
+   "data_aktu": "1882-11-27",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Franciszek", "Kramar", "", "", "", ""],
+    ["ojciec", "Antoni", "Kramar", "", "", "włościanin", "Iwankowce"],
+    ["matka", "Maria", "Kramar", "Szczepanek", "", "włościanka", "Iwankowce"],
+    ["chrzestny", "Wojciech", "Stańków", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Karmeluk", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "W tekście chrztu pominięto miesiąc i dzień („втораго дня”); data chrztu z kolumny liczbowej (27) i miesiąca urodzenia (listopad). Imię dziecka zapisane „Францъ”. Forma podstawowa nazwiska ojca chrzestnego („Станьковъ”) niepewna: Stańków lub Stańko."
+  },
+  {
+   "typ": "U",
+   "nr": "258",
+   "str": [131, 132],
+   "margines": "Сѣковъ",
+   "kolumny": ["", "142", "28", "28"],
+   "tekst": ["Тысяча Восемьсотъ Восемьдесятъ|втораго Года Ноября двадцать вось|маго дня въ Сатановскомъ Римско|Католическомъ приходскомъ Косте|лѣ окрещенно дитя именемъ Ека|терина, Ксендзомъ Станиславомъ|Цихоцкимъ Настоятелемъ того|Костела съ совершеніемъ всѣхъ|обрядовъ таинства", "Крестъ: Кузьминской Волости Ива|на и Розаліи съ Лютыхъ Сѣковъ за|конныхъ супруговъ дочь, родивша|ясь тогожъ упомянутаго выше Го|да Ноября двадцать восьмаго дня|въ Д: Борщовкѣ[?] Сатановскаго при|хода.", "Воспріемниками|были Крестьяне|Антонъ Войта|люкъ[?] съ Анною Се|вестыяна Сѣ|ка супругою."],
+   "data": "1882-11-28",
+   "data_aktu": "1882-11-28",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Sik", "", "", "", ""],
+    ["ojciec", "Jan", "Sik", "", "", "włościanin", "Borszczówka"],
+    ["matka", "Rozalia", "Sik", "Luty", "", "włościanka", "Borszczówka"],
+    ["chrzestny", "Antoni", "Wojtaluk", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Sik", "", "", "żona Sebastiana", ""]
+   ],
+   "uwagi": "Nazwisko „Сѣковъ / Сѣка”: forma podstawowa niepewna (Sik, Siek lub Sieka). Nazwisko ojca chrzestnego „Войталюкъ” odczytane niepewnie. Nazwa wsi odczytana niepewnie: „Борщовкѣ” lub „Борицовкѣ”."
+  },
+  {
+   "typ": "U",
+   "nr": "259",
+   "str": [131, 132],
+   "margines": "Лисовыковъ",
+   "kolumny": ["117", "", "28", "28"],
+   "tekst": ["Тысяча Восемьсотъ Восемьдесятъ|втораго Года Ноября двадцать|восьмаго дня въ Сатановскомъ Рим|ско Католическомъ приходскомъ|Костелѣ окрещенно дитя именемъ|Іосифъ, Ксендзомъ Станиславомъ|Цихоцкимъ Настоятелемъ того|Костела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестъ: Юринецкой Волости Тома|ша и Гонораты съ Войцѣховскихъ|Лисовыковъ законныхъ супруговъ сынъ|родившійся тогожъ упомянутаго|выше Года Ноября двадцать вось|маго дня въ Д: Богословкѣ Сата|новскаго Прихода.", "Воспріемника|ми были Крестъ:|Іосифъ Войцѣхов|скій съ Розаліею|Казимира Вой|цѣховскаго супру|гою."],
+   "data": "1882-11-28",
+   "data_aktu": "1882-11-28",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Józef", "Lisowyk", "", "", "", ""],
+    ["ojciec", "Tomasz", "Lisowyk", "", "", "włościanin", "Bogosłówka"],
+    ["matka", "Honorata", "Lisowyk", "Wojciechowska", "", "włościanka", "Bogosłówka"],
+    ["chrzestny", "Józef", "Wojciechowski", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Wojciechowska", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "260",
+   "str": [131, 132],
+   "margines": "Филіовъ",
+   "kolumny": ["", "143", "28", "28"],
+   "tekst": ["Тысяча Восемьсотъ Восемьдесятъ|втораго Года Ноября двадцать|восьмаго дня въ Сатановскомъ Рим=|ско Католическомъ приходскомъ|Костелѣ окрещенно дитя именемъ|Іосифъ, Ксендзомъ Станиславомъ|Цихоцкимъ Настоятелемъ того Ко|стела съ совершеніемъ всѣхъ об|рядовъ таинства.", "Крестъ: Кузьминской Волости Га|стра[?] и Агнѣшки съ Фарфурковъ|Филіовъ законныхъ супруговъ дочь|родившаясь тогожъ упомянутаго|выше Года Ноября двадцать вось|маго дня въ С: Турчинцахъ Сата|новскаго прихода.", "Воспріемника|ми были Крестъ:|Еразмъ Вергушъ[?]|съ Еленною Іоси|фа Фарфурки|супругою."],
+   "data": "1882-11-28",
+   "data_aktu": "1882-11-28",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Józef", "Filio", "", "", "", ""],
+    ["ojciec", "Kacper", "Filio", "", "", "włościanin", "Turczyńce"],
+    ["matka", "Agnieszka", "Filio", "Farfurka", "", "włościanka", "Turczyńce"],
+    ["chrzestny", "Erazm", "Wergusz", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Farfurka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Sprzeczność w księdze: dziecko wpisane w rubryce żeńskiej (nr 143) i nazwane córką („дочь родившаясь”), lecz imię zapisano „Іосифъ” (Józef); możliwe, że chodzi o Józefę. Imię ojca zapisane „Гастра”, zapewne Gasper (Kacper), odczyt niepewny. Nazwisko ojca chrzestnego „Вергушъ” odczytane niepewnie. Forma podstawowa nazwiska „Филіовъ” niepewna (Filio lub Fil). Dziury w papierze uszkadzają pojedyncze litery."
+  }
+ ],
+ "inne": ""
+}
