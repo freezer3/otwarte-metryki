@@ -11,7 +11,7 @@ from pathlib import Path
 
 from metryki import commons, ksiega, sprawdz
 from metryki.czytaj import INSTRUCTION, sciezka
-from metryki.katalog import bez_ogonkow
+from metryki.katalog import pasuje
 from metryki.ksiega import Ksiega
 
 REPO = "freezer3/otwarte-metryki"
@@ -78,8 +78,10 @@ def pomoz(count: int, where: str = "") -> None:
     free = [
         (book, pages)
         for book, pages in wolne(otwarte_zmiany())
-        if bez_ogonkow(where) in bez_ogonkow(f"{book.id} {book.parafia} {book.parafia_dzis}")
+        if where in book.id or pasuje(where, f"{book.parafia} {book.parafia_dzis}", str(book.rok))
     ]
+    if not where:  # the registers from Polish archives come first
+        free = [(book, pages) for book, pages in free if book.jednostka] or free
     random.shuffle(free)
     chosen: list[tuple[Ksiega, list[int]]] = []
     while free and len(chosen) < count:

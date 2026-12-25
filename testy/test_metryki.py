@@ -401,7 +401,7 @@ SCANS = [letter * 64 for letter in "abc"]
 CATALOGUE = (
     "zespol\ttytul\tlata\tskanow\tsygnatura\tarchiwum\tlink\n"
     "Parafia w Łęgu\tAkta urodzeń\t1850\t3\t1/2/0/-/5\tArchiwum\thttps://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/77\n"
-    "Parafia w Dębie\tAkta zgonów\t1851\t9\t1/3/0/-/6\tArchiwum\thttps://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/78\n"
+    "Parafia w Dębie\tAkta zgonów\t1851-1854\t9\t1/3/0/-/6\tArchiwum\thttps://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/78\n"
 )
 
 
@@ -420,8 +420,8 @@ def test_a_register_of_a_polish_archive_is_ready_without_a_map(polish):
     assert polish.sygnatura == "1/2/0/-/5" and polish.grupy() == [[1], [2], [3]]
     assert polish.link_strony(2).endswith("/skan/-/skan/" + "b" * 64)
     assert not sprawdz.bledy(polish.folder)
-    left = Path("katalog/lodz.tsv").read_text(encoding="utf-8")
-    assert "jednostka/77" not in left and "jednostka/78" in left
+    with pytest.raises(SystemExit):  # the only register of this parish is ours now
+        katalog.pokaz("Łęg")
 
 
 def test_a_page_of_a_polish_archive_goes_all_the_way_to_the_website(polish):
@@ -451,10 +451,34 @@ def test_a_photograph_comes_from_the_archive_only_as_a_photograph(polish, monkey
 
 
 def test_the_catalogue_is_searched_without_polish_accents(polish, capsys):
-    katalog.pokaz("debie zgonow")
+    katalog.pokaz("debie zgonow 1853")
     assert "jednostka/78" in capsys.readouterr().out
-    with pytest.raises(SystemExit):
-        katalog.pokaz("Nibylandia")
+    for asked in ("Nibylandia", "Dębie 1860"):
+        with pytest.raises(SystemExit):
+            katalog.pokaz(asked)
+
+
+@pytest.mark.parametrize(
+    "name, written",
+    [
+        ("Babice", "Babicach"), ("Warszawa", "Warszawie"), ("Kielce", "Kielcach"), ("Jędrzejów", "Jędrzejowie"),
+        ("Rawa", "Rawie"), ("Lublin", "Lublinie"), ("Częstochowa", "Częstochowie"), ("Żabno", "Żabnie"),
+        ("Zakopane", "Zakopanem"), ("Biała", "Białej"), ("Czarnca", "Czarncy"), ("Sieradz", "Sieradzu"),
+    ],
+)  # fmt: skip
+def test_a_place_is_found_under_its_usual_name(name, written):
+    assert katalog.pasuje(name, f"Akta stanu cywilnego Parafii Rzymskokatolickiej w {written}")
+    assert not katalog.pasuje(name, "Akta stanu cywilnego Parafii Rzymskokatolickiej w Rawiczu i Warcie")
+
+
+def test_a_register_with_missing_scans_or_a_wrong_year_is_not_added(polish, monkeypatch):
+    for scans, year in ((SCANS[:2], "1851"), (["d" * 64] * 9, "1851"), ([f"{n:064}" for n in range(9)], "1870")):
+        ksiega.pisz(Path("nazwy.txt"), "\n".join(scans))
+        words = ["dodaj", "--id", "deb-1851", "--rok", year, "--parafia", "Dąb", "--dzis", "Dąb"]
+        monkeypatch.setattr(sys, "argv", ["metryki", *words, "--jednostka", "78", "--skany", "nazwy.txt"])
+        with pytest.raises(SystemExit):
+            __main__.main()
+        assert not Path("ksiegi/deb-1851").exists()
 
 
 def test_a_helper_can_ask_for_one_place(polish, monkeypatch, capsys):

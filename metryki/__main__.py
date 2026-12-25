@@ -30,6 +30,8 @@ def dodaj(options: argparse.Namespace) -> None:
         raise SystemExit(f"ta księga już jest: {known[0]}")
     for name in ("archiwum", "sygnatura"):
         found[name] = getattr(options, name) or found.get(name, "")
+        if not found[name]:
+            raise SystemExit(f"podaj --{name}, bo nie ma jej w naszym spisie")
     names = {name: getattr(options, name) for name in ("id", "parafia", "rok")}
     scans = found.pop("skany", [])
     book = ksiega.Ksiega(**names, parafia_dzis=options.dzis, pomijamy=options.pomijamy, **found)
@@ -39,7 +41,6 @@ def dodaj(options: argparse.Namespace) -> None:
     if problems := sprawdz.bledy(folder):
         shutil.rmtree(folder)
         raise SystemExit("\n".join(problems))
-    katalog.skresl(file=options.plik, link=book.link)
 
 
 def _z_archiwum(options: argparse.Namespace) -> dict:
@@ -48,6 +49,12 @@ def _z_archiwum(options: argparse.Namespace) -> dict:
         raise SystemExit("podaj --skany PLIK: nazwy skanów, jedna w linii (jak je zapisać: AGENTS.md)")
     row = katalog.jednostka(options.jednostka) or {}
     scans = Path(options.skany).read_text(encoding="utf-8-sig").split()
+    if row and len(scans) != int(row["skanow"]):
+        raise SystemExit(
+            f"nazw skanów jest {len(scans)}, a księga ma {row['skanow']}. Ponad 200 skanów: kilka stron listy"
+        )
+    if row and not katalog.pasuje(str(options.rok), "", row["lata"]):
+        raise SystemExit(f"rok {options.rok} nie pasuje do księgi z lat {row['lata']}")
     return {
         "plik": row.get("tytul") or options.parafia,
         "archiwum": row.get("archiwum", ""),

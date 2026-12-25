@@ -149,9 +149,11 @@ def _bledy_opisu(book: Ksiega) -> list[str]:
     if min(book.commons_id, book.jednostka) != 0 or max(book.commons_id, book.jednostka) < 1:
         return ["księga ma mieć albo commons_id, albo jednostka"]
     if book.jednostka and (
-        len(scans := book.skany()) != book.stron or not all(re.fullmatch("[0-9a-f]{64}", scan) for scan in scans)
+        len(scans := book.skany()) != book.stron
+        or len(set(scans)) != len(scans)
+        or not all(re.fullmatch("[0-9a-f]{64}", scan) for scan in scans)
     ):
-        return ["skany.tsv ma mieć w każdej linii nazwę jednego skanu, razem tyle, ile stron ma księga"]
+        return ["skany.tsv ma mieć w każdej linii nazwę innego skanu, razem tyle, ile stron ma księga"]
     if any(not isinstance(text, str) or "\n" in text for text in texts):
         return ["pola opisu mają być tekstem w jednej linii"]
     wrong = _bledy_tekstu(texts)

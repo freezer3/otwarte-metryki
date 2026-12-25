@@ -53,7 +53,8 @@ function scan(book, page, name) {
 }
 
 function wholeEntry(book, entry) {
-  const [first, second] = EVENTS[entry.typ];
+  const [first, church] = EVENTS[entry.typ];
+  const second = church && entry.skany ? "akt" : church;
   const dates = `${first} ${date(entry.data)}${second && entry.data_aktu ? `, ${second} ${date(entry.data_aktu)}` : ""}`;
   const people = entry.osoby.map((person) => {
     const details = person.slice(4).filter(Boolean).join(", ");
@@ -200,7 +201,7 @@ function listBooks() {
     const without = books.some((book) => book.pomijamy.includes("M"))
       ? node("p", { class: "cicho" }, "Bez ślubów, bo są już w ", node("a", { href: "https://geneteka.genealodzy.pl/" }, "Genetece"), ".")
       : null;
-    const gaps = luki(books.map((book) => book.rok));
+    const gaps = books.some((book) => book.gotowe) ? luki(books.map((book) => book.rok)) : "";
     const missing = gaps
       ? node("p", { class: "cicho" }, `Nie ma tu lat ${gaps}. Część z\u00a0nich może mieć `, node("a", { href: "https://geneteka.genealodzy.pl/" }, "Geneteka"), ".")
       : null;

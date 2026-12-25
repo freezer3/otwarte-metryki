@@ -77,8 +77,8 @@ class Ksiega:
         pisz(self.folder / "mapa.tsv", "strona\trodzaj\topis\n" + "\n".join(rows) + "\n")
 
     def grupy(self) -> list[list[int]]:
-        """Pages to read together. Empty until every page has its kind. A photograph of a Polish archive shows two
-        pages, so it is read alone and needs no map."""
+        """Pages to read together. Empty until every page has its kind. A photograph of a Polish archive usually
+        shows two pages, so it is read alone and needs no map."""
         kinds = self.mapa()
         if self.jednostka and not kinds:
             return [[page] for page in range(1, self.stron + 1)]

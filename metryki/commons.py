@@ -124,13 +124,13 @@ def zdjecie_gotowe(book: Ksiega, number: int, target: Path) -> Path:
 
 def powiekszona(book: Ksiega, number: int) -> Path:
     """The page at reading width. Enlarging small photographs cut wrong names from 10% to 3% in our test (JAKOSC.md)."""
-    if book.jednostka:  # already 3000 points wide or more
-        return strona(book, number)
     path = CACHE / book.id / f"{number:03}d.jpg"
     if not path.exists():
         from PIL import Image
 
         with Image.open(strona(book, number)) as image:
+            if image.width >= READING_WIDTH and book.jednostka:
+                return strona(book, number)
             height = round(image.height * READING_WIDTH / image.width)
             image.resize((READING_WIDTH, height), Image.Resampling.LANCZOS).save(path, quality=90)
     return path

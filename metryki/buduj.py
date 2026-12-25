@@ -8,7 +8,7 @@ import json
 import re
 from pathlib import Path
 
-from metryki import ksiega, sprawdz
+from metryki import katalog, ksiega, sprawdz
 from metryki.ksiega import Ksiega, ciagly
 
 SECTIONS = {"U": ("chrzty", "Chrzty"), "M": ("sluby", "Śluby"), "Z": ("zgony", "Zgony")}
@@ -20,6 +20,7 @@ SITE = Path("strona")
 WWW = "https://freezer3.github.io/otwarte-metryki/"
 PART = 150  # entries in one file: GitHub does not show texts over 512 KB
 COUNTER = re.compile(r"(<!-- licznik -->).*?(<!-- /licznik -->)", re.S)
+LINKS = re.compile(r"(<!-- linki -->).*?(<!-- /linki -->)", re.S)
 
 
 def data_pl(date: str) -> str:
@@ -65,6 +66,8 @@ def _bez_znacznikow(text: str) -> str:
 def _wpis_md(book: Ksiega, entry: dict) -> str:
     main = glowni(entry)
     first, second = EVENTS[entry["typ"]]
+    if book.jednostka and second:
+        second = "akt"
     dates = f"{first} {data_pl(entry['data'])}"
     if second and entry["data_aktu"]:
         dates += f", {second} {data_pl(entry['data_aktu'])}"
@@ -125,8 +128,10 @@ def _opis_ksiegi(book: Ksiega, entries: list[dict], files: list[tuple[str, str]]
         lines += [f"- Czytał model: {_bez_znacznikow(readers)}. Człowiek tego nie sprawdził, więc zajrzyj do skanu."]
     if book.jednostka:
         lines += ["- Numer strony to numer skanu. Na jednym skanie są zwykle dwie strony księgi."]
-    lines += ["- Daty są takie jak w księdze. W zaborze rosyjskim to kalendarz juliański: nasza data jest późniejsza"]
-    lines += ["  o 12 dni, a od marca 1900 roku o 13 dni. Gdy księga podaje obie daty, wpisana jest nasza."]
+        lines += ["- Daty są takie jak w księdze. Gdy podaje dwie, według obu kalendarzy, wpisana jest nasza."]
+    else:
+        lines += ["- Daty są takie jak w księdze, według kalendarza juliańskiego: nasza data jest późniejsza"]
+        lines += ["  o 12 dni, a od marca 1900 roku o 13 dni."]
     if notes := sprawdz.uwagi(book):
         lines += ["", "## Do sprawdzenia ze skanem", "", *(f"- {_bez_znacznikow(note)}" for note in notes)]
     other = [(reading["strony"][0], ciagly(reading["inne"])) for reading in readings if _slowa(reading["inne"])]
@@ -210,7 +215,13 @@ def zbuduj_wszystko() -> str:
         entries = zbuduj_ksiege(book)
         groups, done = len(book.grupy()), len(book.odczyty())
         books.append({"id": book.id, "parafia": book.parafia, "rok": book.rok, "wpisow": len(entries)})
-        books[-1] |= {"grup": groups, "gotowe": done, "commons": book.commons_id, "plik": book.plik}
+        books[-1] |= {
+            "grup": groups,
+            "gotowe": done,
+            "commons": book.commons_id,
+            "plik": book.plik,
+            "jednostka": book.jednostka,
+        }
         books[-1] |= {"archiwum": book.archiwum, "sygnatura": book.sygnatura, "pomijamy": book.pomijamy}
         index += [_do_wyszukiwarki(number, book, entry) for entry in entries]
         people += sum(len(entry["osoby"]) for entry in entries)
@@ -220,10 +231,12 @@ def zbuduj_wszystko() -> str:
     ksiega.pisz(data / "wpisy.json", json.dumps(index, ensure_ascii=False, separators=(",", ":")))
     _stan(books)
     totals = _podsumowanie(books, people)
+    waiting = katalog.ile_ksiag()
     for name, words in totals.items():
         if Path(name).exists():
             text = Path(name).read_text(encoding="utf-8")
-            ksiega.pisz(Path(name), COUNTER.sub(rf"\g<1>{words}\g<2>", text))
+            text = COUNTER.sub(rf"\g<1>{words}\g<2>", text)
+            ksiega.pisz(Path(name), LINKS.sub(rf"\g<1>{waiting}\g<2>", text))
     return totals["README.md"]
 
 
@@ -255,9 +268,18 @@ def _podsumowanie(books: list[dict], people: int) -> dict[str, str]:
 
 
 def _stan(books: list[dict]) -> None:
-    rows = ["# Co jest przeczytane", "", "| Księga | Wpisy | Przeczytane grupy stron |", "|---|--:|--:|"]
-    for book in sorted(books, key=lambda book: (not book["gotowe"], book["parafia"], book["rok"])):
+    waiting = [book for book in books if not book["gotowe"]]
+    rows = ["# Stan ksiąg", "", f"## Czekają na czytanie: {len(waiting)}", ""]
+    rows += _tabela_stanu(waiting)
+    rows += ["", f"## Czytane i przeczytane: {len(books) - len(waiting)}", ""]
+    rows += _tabela_stanu([book for book in books if book["gotowe"]])
+    ksiega.pisz(Path("STAN.md"), "\n".join(rows) + "\n")
+
+
+def _tabela_stanu(books: list[dict]) -> list[str]:
+    rows = ["| Księga | Wpisy | Przeczytane grupy stron |", "|---|--:|--:|"]
+    for book in sorted(books, key=lambda book: (not book["jednostka"], book["parafia"], book["rok"])):
         name = f"[{_bez_znacznikow(book['parafia'])}, {book['rok']}](ksiegi/{book['id']}/)"
         done = f"{book['gotowe']} z {book['grup']}" if book["grup"] else "czeka na mapę stron"
         rows.append(f"| {name} | {book['wpisow']} | {done} |")
-    ksiega.pisz(Path("STAN.md"), "\n".join(rows) + "\n")
+    return rows
