@@ -1,0 +1,87 @@
+{
+ "strony": [67, 68],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "129",
+   "str": [67, 68],
+   "margines": "Щеснѣвичовъ.",
+   "kolumny": ["72", "", "11", "29"],
+   "tekst": ["Тысяча восемьсотъ девяносто|четвертого года Іюня двадцать|девятого дня въ Сатанов-|скомъ Римско-Католичес-|комъ приходскомъ костелѣ|окрещено дитя по имени Ан-|тонъ ксендзомъ Акаціемъ Та|рановскимъ Настоятелемъ|того костела съ соверше-|ніемъ всѣхъ обрядовъ таин-|ства.", "Дворянъ Подольской Губер|ніи Проскуровскаго уѣз-|да Фавстины[?] и Евы съ Жу|ковскихъ Щеснѣвичовъ закон.|супр. сынъ родившійся то|гожъ упомянутого выше|года Іюня одинадцатого|дня въ с. Зверховцахъ Сата|новскаго прихода.", "Воспріемника|ми были кре-|стьяне Алек-|сандръ Крже-|минскій[?] съ Ро-|заліею Ивана|~~Тю~~шинскаго[?]|супругою.", ""],
+   "data": "1894-06-11",
+   "data_aktu": "1894-06-29",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Antoni", "Szczesniewicz", "", "", "szlachcic", ""],
+    ["ojciec", "Faustyn", "Szczesniewicz", "", "", "szlachcic", "gubernia podolska, powiat płoskirowski"],
+    ["matka", "Ewa", "Szczesniewicz", "Żukowska", "", "szlachcianka", "gubernia podolska, powiat płoskirowski"],
+    ["chrzestny", "Aleksander", "Krzemiński", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Tyszyńska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię ojca zapisane niewyraźnie, jakby „Фавстины”; odczytane jako Faustyn. Nazwisko chrzestnego (Krzemiński) niepewne. Nazwisko chrzestnej bardzo wątpliwe: początek przekreślony lub poprawiony, pewne tylko zakończenie „-инскаго”."
+  },
+  {
+   "typ": "U",
+   "nr": "130",
+   "str": [67, 68],
+   "margines": "Вронскихъ",
+   "kolumny": ["73", "", "1", "3"],
+   "tekst": ["Тысяча восемьсотъ девяносто|четвертого года Іюля третьяго|дня въ Сатановскомъ Римско-|Католическомъ приходскомъ|костелѣ окрещено дитя по име|ни Петръ ксендзомъ Акаціемъ|Тарановскимъ Настоятелемъ|того костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Кузьминской|волости Ивана и Маріи съ Юховъ|Вронскихъ закон. супр. сынъ|родившійся тогожъ упомя|нутого выше года Іюля пер|ваго дня въ д. Борщовкѣ[?] Сата|новскаго прихода.", "Воспріемника|ми были кре-|стьяне Іосифъ|Кошалка[?] съ|Анною Ивана|Вирыка[?] супру-|гою.", ""],
+   "data": "1894-07-01",
+   "data_aktu": "1894-07-03",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Piotr", "Wroński", "", "", "włościanin", ""],
+    ["ojciec", "Jan", "Wroński", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Wrońska", "Juch", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Koszałka", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Wiryka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwiska chrzestnych niepewne: „Кошалка” (możliwe też „Комалка”) i „Вирыка”. Nazwa wsi niepewna: Borszczówka lub Borcówka."
+  },
+  {
+   "typ": "U",
+   "nr": "131",
+   "str": [67, 68],
+   "margines": "Юховъ.",
+   "kolumny": ["74", "", "1", "3"],
+   "tekst": ["Тысяча восемьсотъ девяносто чет|вертого года Іюля третья|го дня въ Сатановскомъ Рим-|ско-Католическомъ приход-|скомъ костелѣ окрещено дитя|по имени Кастанъ[?] ксендзомъ|Акаціемъ Тарановскимъ|Настоятелемъ того костела|съ совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Кузьминской|волости Михаила и Анѣли[?]-|ки съ Величковъ Юховъ закон.|супр. сынъ родившійся тогожъ|упомянутого выше года|Іюля перваго дня въ д. Бор-|щовкѣ[?] Сатановскаго при|хода.", "Воспріемни-|ками были|крестьяне|Матушъ[?]|Величка съ Ма|ріею Михаила|Пахолки[?] су-|пругою.", ""],
+   "data": "1894-07-01",
+   "data_aktu": "1894-07-03",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Kajetan", "Juch", "", "", "włościanin", ""],
+    ["ojciec", "Michał", "Juch", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Aniela", "Juch", "Wieliczko", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mateusz", "Wieliczko", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Pachołek", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Imię dziecka niepewne: zapis wygląda na „Кастанъ”, przyjęto Kajetan. Imię matki niepewne: Aniela lub Angelika. Nazwisko chrzestnej w dopełniaczu „Пахолки”, forma mianownika niepewna (Pachołek lub Pachołka). Nazwisko matki i chrzestnego: Wieliczko lub Wieliczka. Nazwa wsi niepewna: Borszczówka lub Borcówka. Otwór w papierze przy słowie „сынъ”."
+  },
+  {
+   "typ": "U",
+   "nr": "132",
+   "str": [67, 68],
+   "margines": "Фурманчуковъ",
+   "kolumny": ["", "58", "4", "5"],
+   "tekst": ["Тысяча восемьсотъ девяносто|четвертого года Іюля пятого|дня въ Сатановскомъ Римско-|Католическомъ приходскомъ|костелѣ окрещено дитя по|имени Марія ксендзомъ Ака|ціемъ Тарановскимъ Насто-|ятелемъ того костела съ со-|вершеніемъ всѣхъ обрядовъ та|инства", "Крестьянъ Юринецкой во|лости Ивана и Анастасіи съ Ма|зуровъ Фурманчуковъ закон.|супр. дочь родившаяся то|гожъ упомянутого выше го|да Іюля четвертого дня въ д.|Войтовинѣ[?] Сатановска|го прихода.", "Воспріемни|ками были кре-|стьяне Иванъ|Козловскій|съ Саломеею|Щепана Нагур-|наго[?] супругою", ""],
+   "data": "1894-07-04",
+   "data_aktu": "1894-07-05",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Maria", "Furmańczuk", "", "", "włościanka", ""],
+    ["ojciec", "Jan", "Furmańczuk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anastazja", "Furmańczuk", "Mazur", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Kozłowski", "", "", "włościanin", ""],
+    ["chrzestna", "Salomea", "Nagórna", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne: „Нагурнаго” (Nagórny). Nazwa wsi niepewna („Войтовинѣ”). Ostatni wiersz tekstu na stronie 67 częściowo ucięty na zdjęciu."
+  }
+ ],
+ "inne": ""
+}

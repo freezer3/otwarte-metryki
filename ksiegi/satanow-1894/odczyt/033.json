@@ -1,0 +1,87 @@
+{
+ "strony": [33, 34],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "61",
+   "str": [33, 34],
+   "margines": "Ренкаліовъ[?]",
+   "kolumny": ["34", "", "22", "24"],
+   "tekst": ["Тысяча восемьсотъ девяно-|сто четвертого года Мар-|та двадцать четвертого|дня въ Сатановскомъ Рим-|ско-Католическомъ при|ходскомъ костелѣ окре-|щено дитя по имени|Іосифъ ксендзомъ Ака|ціемъ Тарановскимъ|управляющимъ того|прихода съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой|волости Антона и Ан-|ны съ Дрогорубовъ|Генькаліовъ[?] закон. супр.|сынъ родившійся тогожъ|упомянутаго выше го|да Марта двадцать вто|рого дня въ д. Войтовцахъ[?]|Сатановскаго прихода.", "Воспріемника|были крестьяне|Іосифъ Дрогорубъ|съ Петрунелією|Фабіана Дрого-|руба супругою."],
+   "data": "1894-03-22",
+   "data_aktu": "1894-03-24",
+   "miejsce": "Wójtowce",
+   "osoby": [
+    ["dziecko", "Józef", "Renkaliow", "", "", "", ""],
+    ["ojciec", "Antoni", "Renkaliow", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Anna", "Renkaliow", "Drohorub", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Józef", "Drohorub", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Drohorub", "", "", "żona Fabiana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: pierwsza litera może być Р lub Г (Renkaliow / Reńkaliow / Genkaliow), końcówka -iow może być dopełniaczem liczby mnogiej (Renkal). Nazwa wsi (Войтовцахъ) odczytana niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "62",
+   "str": [33, 34],
+   "margines": "Лисовыковъ[?]",
+   "kolumny": ["35", "", "22", "25"],
+   "tekst": ["Тысяча восемьсотъ девяносто|четвертаго года Марта|двадцать пятого дня въ|Сатановскомъ Римско-|Католическомъ приход-|скомъ костелѣ окрещено|дитя по имени Іосифъ|ксендзомъ Акаціемъ|Тарановскимъ упра|вляющимъ того при|хода съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Юринецкой|волости Антона и Ма|ріи съ Гутовъ[?] Лисови|ковъ закон. супр. сынъ ро|дившійся тогожъ упомя|нутаго выше года Мар-|та двадцать второго|дня въ д. Княжовкѣ[?] Сата|новскаго прихода.", "Воспріемниками|были крестьяне|Антонъ Дрогорубъ|съ Каролиною Ди|онизія Куницкаго[?]|супругою."],
+   "data": "1894-03-22",
+   "data_aktu": "1894-03-25",
+   "miejsce": "Kniażówka",
+   "osoby": [
+    ["dziecko", "Józef", "Lisowik", "", "", "", ""],
+    ["ojciec", "Antoni", "Lisowik", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Maria", "Lisowik", "Gut", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Antoni", "Drohorub", "", "", "włościanin", ""],
+    ["chrzestna", "Karolina", "Kunicka", "", "", "żona Dionizego", ""]
+   ],
+   "uwagi": "Margines: Лисовыковъ, w kolumnie rodziców: Лисовиковъ. Nazwisko panieńskie matki (Гутовъ, może Путовъ), nazwisko chrzestnej (Куницкаго, może Курицкаго) i nazwa wsi (Княжовкѣ) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "63",
+   "str": [33, 34],
+   "margines": "Сахарскихъ[?]",
+   "kolumny": ["36", "", "25", "27"],
+   "tekst": ["Тысяча восемьсотъ девяносто|четвертаго года Марта|двадцать седмого дня въ|Сатановскомъ Римско-Ка|толическомъ приходскомъ|костелѣ окрещено дитя|по имени Іосифъ ксендзомъ|Акаціемъ Тарановскимъ|управляющимъ того при-|хода съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Юринецкой во-|лости Антона и Екате-|рины съ Крыськовъ[?] Са|харскихъ[?] закон. супр.|сынъ родившійся тогожъ|упомянутаго выше го|да Марта двадцать пя|того дня въ с. Иванков-|цахъ Сатановскаго прихо|да.", "Воспріемниками|были крестьяне Иванъ|Стадникъ съ Ма|рією Юліана Сле-|дзіовскаго[?] супругою."],
+   "data": "1894-03-25",
+   "data_aktu": "1894-03-27",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Józef", "Sacharski", "", "", "", ""],
+    ["ojciec", "Antoni", "Sacharski", "", "", "włościanin", "gmina juryniecka"],
+    ["matka", "Katarzyna", "Sacharska", "Kryśków", "", "włościanka", "gmina juryniecka"],
+    ["chrzestny", "Jan", "Stadnik", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Śledziowska", "", "", "żona Juliana", ""]
+   ],
+   "uwagi": "Nazwisko Sacharski niepewne w drugiej literze (może Socharski). Nazwisko panieńskie matki (Крыськовъ, może forma od Kryśko lub Krysiek) i nazwisko chrzestnej (Следзіовскаго) odczytane niepewnie. Dziury w karcie uszkadzają pojedyncze litery."
+  },
+  {
+   "typ": "U",
+   "nr": "64",
+   "str": [33, 34],
+   "margines": "Курпицкихъ[?]",
+   "kolumny": ["", "23", "27", "27"],
+   "tekst": ["Тысяча восемьсотъ девяносто|четвертаго года Марта двад-|цать седьмаго дня въ Сатанов-|скомъ Римско-Католичес-|комъ приходскомъ костелѣ|окрещено дитя по имени|Елена ксендзомъ Акаціемъ|Тарановскимъ управляю-|щимъ того прихода съ совер-|шеніемъ всѣхъ обрядовъ таинст[...]", "Мѣщанъ Аполинарія и|Октавіи съ Михаловскихъ|Курпицкихъ[?] закон. супр.|дочь родившаяся тогожъ|упомянутого выше года|Марта двадцать седьмо|го дня въ с. Покровкѣ|Сатановскаго прихода.", "Воспріемниками|были однодворцы|Станиславъ Мали|новскій съ Марією|Новицкою дѣвицею."],
+   "data": "1894-03-27",
+   "data_aktu": "1894-03-27",
+   "miejsce": "Pokrówka",
+   "osoby": [
+    ["dziecko", "Helena", "Kurpicka", "", "", "", ""],
+    ["ojciec", "Apolinary", "Kurpicki", "", "", "mieszczanin", ""],
+    ["matka", "Oktawia", "Kurpicka", "Michałowska", "", "mieszczanka", ""],
+    ["chrzestny", "Stanisław", "Malinowski", "", "", "jednodworzec", ""],
+    ["chrzestna", "Maria", "Nowicka", "", "", "panna, jednodworka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne w środku (Курпицкихъ, może Куриицкихъ / Kurnicki). Koniec tekstu chrztu ucięty w zszyciu; dziury w karcie uszkadzają pojedyncze litery."
+  }
+ ],
+ "inne": ""
+}

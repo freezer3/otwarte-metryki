@@ -1,0 +1,87 @@
+{
+ "strony": [121, 122],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "237",
+   "str": [121, 122],
+   "margines": "Рожовъ",
+   "kolumny": ["", "111", "25", "29"],
+   "tekst": ["Тысяча восемьсотъ девяносто|четвертаго года Ноября двад|цать девятаго дня въ Сатанов-|скомъ Римско Католическомъ|приходскомъ костелѣ окреще|но дитя по имени Юлія ксендзомъ|Іосифомъ Шадбеемъ[?] настоя-|телемъ того костела съ со|вершеніемъ всѣхъ обрядовъ|таинства", "Крестьянъ Кузьминской|волости Іосифа и Людвики|съ Зеляковъ Рожовъ закон.|супр. дочь родившаяся то|гожъ упомянутого выше|года Ноября двадцать пя|того дня въ с. Турчинцахъ|Сатановскаго прихода", "Воспріемни|ками были|крестьяне Іосифъ|Зелякъ съ Ан-|ною Іосифа|Фарфурки су|пругою"],
+   "data": "1894-11-25",
+   "data_aktu": "1894-11-29",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Julia", "Roż", "", "", "", ""],
+    ["ojciec", "Józef", "Roż", "", "", "włościanin", ""],
+    ["matka", "Ludwika", "Roż", "Zelak", "", "włościanka", ""],
+    ["chrzestny", "Józef", "Zelak", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Farfurka", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka zapisane tylko w dopełniaczu liczby mnogiej (Рожовъ); forma podstawowa Roż niepewna (możliwe też Roża). Forma podstawowa nazwiska chrzestnej (Фарфурки) niepewna. Miesiąc według tekstu wpisu."
+  },
+  {
+   "typ": "U",
+   "nr": "238",
+   "str": [121, 122],
+   "margines": "Французовскихъ[?]",
+   "kolumny": ["127", "", "4", "4"],
+   "tekst": ["Тысяча восемьсотъ девяно|сто четвертаго года Дека|бря четвертого дня въ Сата|новскомъ Римско Католи|ческомъ приходскомъ косте|лѣ окрещено дитя по имени|Николай ксендзомъ Іосифомъ|Шадбеемъ[?] Настоятелемъ|того костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Юринецкой|волости Франца и Ма|ріи съ Цвѣцвѣровъ[?] Фран|зовскихъ закон. супр. сынъ|родившійся тогожъ упомя|нутого выше года Декабря|четвертаго дня въ д Буб|новкѣ Сатановскаго|прихода.", "Воспріемни|ками были|крестьяне|Яковъ Цвѣц-[?]|вѣра[?] съ Ека|териною|Михаила Ден-|далы[?] супругою"],
+   "data": "1894-12-04",
+   "data_aktu": "1894-12-04",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Franzowski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Franzowski", "", "", "włościanin", ""],
+    ["matka", "Maria", "Franzowska", "Cwecwera[?]", "", "włościanka", ""],
+    ["chrzestny", "Jakub", "Cwecwera[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Dendała[?]", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie odczytane niepewnie (Французовскихъ lub Франзовскихъ); w kolumnie rodziców Франзовскихъ. Nazwisko rodowe matki i chrzestnego (Цвѣцвѣра lub Цѣцвѣра) oraz nazwisko chrzestnej (Дендалы) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "239",
+   "str": [121, 122],
+   "margines": "Пѣлюховъ",
+   "kolumny": ["128", "", "6", "6"],
+   "tekst": ["Тысяча восемьсотъ девяносто|четвертого года Декабря|шестого дня въ Сатановскомъ|Римско Католическомъ при|ходскомъ костелѣ окреще|но дитя по имени Николай|ксендзомъ Іосифомъ Шад|беемъ[?] настоятелемъ то|го костела съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой|волости Карла и Ядви|ги съ Франзовскихъ Пѣ|люховъ закон. супр. сынъ|родившійся тогожъ упо|мянутого выше года|Декабря шестого дня въ|д Бубновкѣ Сатановска|го прихода.", "Воспріемни|ками были кре-|стьяне Иванъ|Пѣлюхъ съ|Анною Фомы|Побута[?] супру|гою"],
+   "data": "1894-12-06",
+   "data_aktu": "1894-12-06",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Pieluch", "", "", "", ""],
+    ["ojciec", "Karol", "Pieluch", "", "", "włościanin", ""],
+    ["matka", "Jadwiga", "Pieluch", "Franzowska", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Pieluch", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Pobuta[?]", "", "", "żona Tomasza", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Побута) niepewne: możliwe też Набута; forma podstawowa Pobut lub Pobuta. Otwory w karcie uszkadzają pojedyncze litery."
+  },
+  {
+   "typ": "U",
+   "nr": "240",
+   "str": [121, 122],
+   "margines": "Чевичовъ[?]",
+   "kolumny": ["129", "", "9", "10"],
+   "tekst": ["Тысяча восемьсотъ девяно-|сто четвертаго года Декабря|десятаго дня въ Сатановскомъ|Римско Католическомъ при|ходскомъ костелѣ окреще-|но дитя по имени Фома|ксендзомъ Іосифомъ Шадбеемъ[?]|настоятелемъ того костела|съ совершеніемъ всѣхъ|обрядовъ таинства", "Крестьянъ Юринецкой|волости Щепана и Ека|терины съ Крыськовъ Чече|вичовъ[?] закон. супр сынъ, ро|дившійся тогожъ упомяну|того выше года Декабря|девятаго девятаго дня въ д|Бубновкѣ Сатановскаго|прихода.", "Воспріемника|ми были крестья|не Войцѣхъ|Войталюкъ[?]|съ Елисаветою|Ивана Побута[?]|супругою"],
+   "data": "1894-12-09",
+   "data_aktu": "1894-12-10",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Tomasz", "Czeczewicz[?]", "", "", "", ""],
+    ["ojciec", "Szczepan", "Czeczewicz[?]", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Czeczewicz[?]", "Kryśków[?]", "", "włościanka", ""],
+    ["chrzestny", "Wojciech", "Wojtaluk[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Pobuta[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie odczytane Чевичовъ, w kolumnie rodziców Чече|вичовъ. Nazwisko rodowe matki zapisane jako Крыськовъ; forma podstawowa niepewna (Kryśko, Kryśek lub Kryśków). Nazwisko chrzestnego możliwe też Войтамокъ. Nazwisko chrzestnej (Побута) niepewne: możliwe też Набута. Słowo девятаго napisane dwukrotnie. Otwory w karcie uszkadzają pojedyncze litery."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,86 @@
+{
+ "strony": [37, 38],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "69",
+   "str": [37, 38],
+   "margines": "Космосовъ",
+   "kolumny": ["40", "", "3", "4"],
+   "tekst": ["Тысяча восемьсотъ девяносто|четвертаго года Апрѣля|четвертаго дня въ Сатанов-|скомъ Римско-Католи-|ческомъ приходскомъ|костелѣ окрещено дитя|по имени Изыдоръ ксен-|дзомъ Акаціемъ Тара-|новскимъ управляющимъ|того прихода съ совер-|шеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Кузьминской|волости Мацѣя и Домице-|ли съ Ястрембскихъ|Космосовъ закон. супруг.|сынъ, родившійся тогожъ|упомянутого выше года|Апрѣля третьяго дня|въ с. Турчинцахъ Сата|новскаго прихода.", "Воспріемниками|были крестьяне|Филипъ Космоса|съ Францишкою|Ивана Дрогаго[?]|супругою."],
+   "data": "1894-04-03",
+   "data_aktu": "1894-04-04",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Izydor", "Kosmos", "", "", "", ""],
+    ["ojciec", "Maciej", "Kosmos", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Domicela", "Kosmos", "Jastrzembska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Filip", "Kosmosa", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Drogi", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko rodziców i dziecka zapisane w formie „Космосовъ”, chrzestnego „Космоса” – możliwa forma podstawowa Kosmos lub Kosmosa. Nazwisko chrzestnej (Drogi / Drogan?) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "70",
+   "str": [37, 38],
+   "margines": "Новосѣлецкихъ[?]",
+   "kolumny": ["", "30", "4", "4"],
+   "tekst": ["Тысяча восемьсотъ девяносто|четвертаго года Апрѣля|четвертаго дня въ Сата|новскомъ Римско-Като-|лическомъ приходскомъ|костелѣ окрещено дитя|по имени Францишка|ксендзомъ Акаціемъ Та|рановскимъ съ соверше|ніемъ всѣхъ обрядовъ та|инства.", "Крестьянъ Юринецкой|волости Ивана и Викторіи|съ Рачинскихъ[?] Новосѣ-|лецкихъ закон. супр. дочь|родившаяся тогожъ упо|мянутаго выше года|Апрѣля четвертаго дня|въ д. Войтовинѣ[?] Сата|новскаго прихода.", "Воспріемниками|были крестьяне|Александръ Новосе-|лецкій съ Анастазіею|Петра Новоселѣцкаго|Супругою."],
+   "data": "1894-04-04",
+   "data_aktu": "1894-04-04",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Franciszka", "Nowosielecka", "", "", "", ""],
+    ["ojciec", "Jan", "Nowosielecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Wiktoria", "Nowosielecka", "Raczyńska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Aleksander", "Nowosielecki", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Nowosielecka", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Raczyńska) i nazwa wsi (Wojtowina) odczytane niepewnie. Pisownia nazwiska Nowosielecki w akcie niejednolita."
+  },
+  {
+   "typ": "U",
+   "nr": "71",
+   "str": [37, 38],
+   "margines": "Рудницкихъ",
+   "kolumny": ["41", "", "5", "5"],
+   "tekst": ["Тысяча восемьсотъ девяносто|четвертаго года Апрѣля|пятаго дня въ Сатанов-|скомъ Римско-Католичес-|комъ приходскомъ костелѣ|окрещено дитя по имени|Станиславъ ксендзомъ|Акаціемъ Тарановскимъ|съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Юринецкой|волости Игнатія и Анны|съ Подорскихъ[?] Рудниц-|кихъ закон. супр. сынъ|родившійся тогожъ упо|мянутаго выше года|Апрѣля пятаго дня|въ д. Богословкѣ Сатанов-|скаго прихода.", "Воспріемниками|были крестьяне|Францъ Рудницкій|съ Анною Николая|Лисовика[?] супругою."],
+   "data": "1894-04-05",
+   "data_aktu": "1894-04-05",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Rudnicki", "", "", "", ""],
+    ["ojciec", "Ignacy", "Rudnicki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Rudnicka", "Podorska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Rudnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Lisowik", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Podorska / Podarska / Padarska?); nazwisko chrzestnej (Lisowik) niepewne. Dziurki w papierze uszkadzają pojedyncze litery."
+  },
+  {
+   "typ": "U",
+   "nr": "72",
+   "str": [37, 38],
+   "margines": "Незаконнорожд.",
+   "kolumny": ["42", "", "8", "8"],
+   "tekst": ["Тысяча восемьсотъ девяносто|четвертаго года Апрѣля вось|мого дня въ Сатановскомъ|Римско-Католическомъ|приходскомъ костелѣ|окрещено дитя по имени|Іосифъ ксендзомъ Акаціемъ|Тарановскимъ управля-|ющимъ того прихода съ|совершеніемъ всѣхъ обря|довъ таинства.", "Кузьминской волости кре|стьянки Маріи Космосо-|вой незаконнорожденный|сынъ, родившійся тогожъ|упомянутого выше года|Апрѣля восьмого дня|въ с. Турчинцахъ Сата|новскаго прихода.", "Воспріемниками|были крестьяне|Дмитрій Басъ[?]|съ Антониною|Михаила Ястремб-|скаго супругою."],
+   "data": "1894-04-08",
+   "data_aktu": "1894-04-08",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Józef", "Kosmos", "", "", "", ""],
+    ["matka", "Maria", "Kosmos", "", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Dymitr", "Bas", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Jastrzembska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Dziecko nieślubne; na marginesie zamiast nazwiska „Незаконнорожд.”, nazwisko dziecka podano za matką. Nazwisko matki „Космосовой” – możliwa forma Kosmos lub Kosmosa. Nazwisko chrzestnego (Bas) niepewne. Dziurki w papierze uszkadzają pojedyncze litery."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,87 @@
+{
+ "strony": [5, 6],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "5",
+   "str": [5, 6],
+   "margines": "Юховъ",
+   "kolumny": ["", "2", "3", "3"],
+   "tekst": ["Тысяча восемьсотъ девяносто|четвертаго года Января тре|тьяго дня, въ Сатановскомъ|Римско-Католическомъ приход-|скомъ Костелѣ окрещено ди|тя по имени Марія ксендзомъ|Іорданомъ Домбровскимъ|временно завѣдующимъ|Сатановскимъ приходомъ.|съ совершеніемъ всѣхъ обря-|довъ таинства.", "Крестьянъ Кузьминской волости|Андрея и Агнешки[?] съ Зіомбовъ[?]|Юховъ закон. супруговъ дочь, ро|дившаяся тогожъ упомяну-|таго выше года Января тре|тьяго дня въ д. Борщовкѣ[?] Са|тановскаго прихода.", "Воспріемниками|были крестьяне Иванъ|Юха съ Маріею Іоси|фа Барана супру-|гою."],
+   "data": "1894-01-03",
+   "data_aktu": "1894-01-03",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Maria", "Jucha", "", "", "", ""],
+    ["ojciec", "Andrzej", "Jucha", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Agnieszka", "Jucha", "Ziomb", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Jucha", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Baran", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt imienia matki (Agnieszka), jej nazwiska panieńskiego (Ziomb) i nazwy wsi (Borszczówka)."
+  },
+  {
+   "typ": "U",
+   "nr": "6",
+   "str": [5, 6],
+   "margines": "Грибелюковъ[?]",
+   "kolumny": ["", "3", "2", "3"],
+   "tekst": ["Тысяча восемьсотъ девяносто чет-|вертаго года Января третьяго|дня въ сатановскомъ Римско-|Католическомъ приходскомъ|Костелѣ окрещено дитя по имени|Марія ксендзомъ Іорданомъ Домб-|ровскимъ временно завѣдующимъ|Сатановскимъ приходомъ съ со-|вершеніемъ всѣхъ таинства[?] обря|довъ.", "Крестьянъ Юринецкой волости|Николая и Марцелины съ Олещу-|ковъ[?] Гребелюковъ закон. супруговъ|дочь, родившаяся тогожъ упо-|мянутаго выше года Января|втораго дня въ с. Куровкѣ Са-|тановскаго прихода.", "Воспріемниками|были крестьяне Ста|ниславъ Шершунъ[?]|съ Розаліею Петра|Пѣлюха[?] супругою."],
+   "data": "1894-01-02",
+   "data_aktu": "1894-01-03",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Maria", "Grebeluk", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Grebeluk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marcelina", "Grebeluk", "Oleszczuk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Stanisław", "Szerszun", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Pieluch", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie odczytane jako Грибелюковъ[?], w kolumnie rodziców Гребелюковъ. Niepewny odczyt nazwiska panieńskiego matki (Oleszczuk) oraz nazwisk chrzestnych (Szerszun, Pieluch). Otwór w karcie przy słowie таинства."
+  },
+  {
+   "typ": "U",
+   "nr": "7",
+   "str": [5, 6],
+   "margines": "Колодзѣйскихъ[?]",
+   "kolumny": ["4", "", "4", "5"],
+   "tekst": ["Тысяча восемьсотъ девяносто четвер-|таго года Января пятаго дня въ|Сатановскомъ Римско-Католи|ческомъ приходскомъ костелѣ окре-|щено дитя по имени Иван[...] [...]сендзомъ|Іорданомъ Домбровскимъ времен-|но завѣдующимъ Сатановскимъ|приходомъ съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Юринецкой волости Гри-|горія и Анны съ Лисовиковъ Ко|лодзѣйскихъ[?] закон. супруг. сынъ|родившійся тогожъ упомяну-|таго выше года января четвер|таго дня въ д. Войтовинѣ[?] Сата|новскаго прихода.", "Воспріемниками|были крестьяне Вой|цѣхъ Мерва[?] съ Анто-|ниною Лаврентія|Сицинскаго[?] супругою."],
+   "data": "1894-01-04",
+   "data_aktu": "1894-01-05",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Jan", "Kołodziejski", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Kołodziejski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Kołodziejska", "Lisowik", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wojciech", "Merwa", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Sicińska", "", "", "żona Wawrzyńca", ""]
+   ],
+   "uwagi": "Otwór w karcie po imieniu dziecka (Иван[...]). Niepewny odczyt nazwiska Kołodziejski (trzecia i czwarta litera), nazwisk chrzestnych (Merwa, Sicińska) i nazwy wsi (Wojtowina)."
+  },
+  {
+   "typ": "U",
+   "nr": "8",
+   "str": [5, 6],
+   "margines": "Лисовиковъ",
+   "kolumny": ["5", "", "6", "6"],
+   "tekst": ["Тысяча восемьсотъ девяносто четвер-|таго года Января шестого дня|въ Сатановскомъ Римско-Като-|лическомъ приходскомъ Костелѣ|окрещено дитя по имени Францъ[?]|ксендзомъ Іорданомъ Домбров-|скимъ временно завѣдующимъ|Сатановскимъ приходомъ съ со-|вершеніемъ всѣхъ обрядовъ та|инства.", "Крестьянъ Юринецкой волости|Ивана и Варвары съ Середовъ[?]|Лисовиковъ закон. супруговъ|сынъ, родившійся тогожъ|упомянутаго выше года|Января шестого дня въ д.|Богословкѣ[?] Сатановскаго|прихода.", "Воспріемниками|были крестьяне|Иванъ Цымбалюкъ|съ Розаліею Луки|Рачинскаго[?] супру|гою."],
+   "data": "1894-01-06",
+   "data_aktu": "1894-01-06",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Lisowik", "", "", "", ""],
+    ["ojciec", "Jan", "Lisowik", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Barbara", "Lisowik", "Sereda", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Cymbaluk", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Raczyńska", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Niepewny odczyt końcówki imienia dziecka (Францъ), nazwiska panieńskiego matki (Sereda), nazwiska chrzestnej (Raczyńska) i nazwy wsi (Bogosłówka). Otwory w karcie."
+  }
+ ],
+ "inne": ""
+}

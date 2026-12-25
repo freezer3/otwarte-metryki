@@ -1,0 +1,87 @@
+{
+ "strony": [81, 82],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "157",
+   "str": [81, 82],
+   "margines": "Космосовъ.",
+   "kolumny": ["\"", "70", "11.", "14."],
+   "tekst": ["Тысяча восемьсотъ девяно-|сто четвертаго года Ав-|густа четырнадцатого|дня въ Сатановскомъ Рим|ско Католическомъ приход|скомъ костелѣ окрещено|дитя по имени Анеля ксен-|дзомъ Ахаціемъ Таранов-|скимъ Настоятелемъ то|го костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Кузьминской|волости Николая и Анны|Космосовъ закон. супр. дочь|родившаяся тогожъ упо|мянутого выше года|Августа одинадцатого|дня въ с. Турчинцахъ|Сатановскаго прихода.", "Воспріемника|ми были крестья|не Иванъ Зелякъ[?]|съ Іоанною Ивана|Зіомбака[?] супру|гою."],
+   "data": "1894-08-11",
+   "data_aktu": "1894-08-14",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Aniela", "Kosmos", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Kosmos", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Kosmos", "", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Zelak", "", "", "włościanin", ""],
+    ["chrzestna", "Joanna", "Ziombak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki nie podane. Niepewny odczyt nazwisk chrzestnych: Зелякъ (Zelak), Зіомбака (Ziombak)."
+  },
+  {
+   "typ": "U",
+   "nr": "158",
+   "str": [81, 82],
+   "margines": "Озимковъ[?].",
+   "kolumny": ["\"", "71.", "13.", "14."],
+   "tekst": ["Тысяча восемьсотъ девяно-|сто четвертаго года Ав-|густа четырнадцатого|дня въ Сатановскомъ|Римско Католическомъ|приходскомъ костелѣ|окрещено дитя по имени|Екатерина ксендзомъ Аха|ціемъ Тарановскимъ На-|стоятелемъ того косте-|ла съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Мартина и Фек-|лы съ Бавровскихъ[?] Озим-|ковъ[?] закон. супруг. дочь ро|дившаяся тогожъ упомя|нутого выше года Авгу|ста тринадцатого дня|въ м. Сатановѣ.", "Воспріемниками|были крестьяне|Павелъ Садовскій|съ Евою Павла|Грудзинскаго су|пругою."],
+   "data": "1894-08-13",
+   "data_aktu": "1894-08-14",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Katarzyna", "Ozimek", "", "", "", ""],
+    ["ojciec", "Marcin", "Ozimek", "", "", "włościanin", ""],
+    ["matka", "Tekla", "Ozimek", "Bawrowska", "", "włościanka", ""],
+    ["chrzestny", "Paweł", "Sadowski", "", "", "włościanin", ""],
+    ["chrzestna", "Ewa", "Grudzińska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka: Озимковъ (Ozimek lub Ozimków), środkowe litery niewyraźne na marginesie i w tekście. Niepewne nazwisko panieńskie matki: Бавровскихъ (Bawrowska). Imię matki odczytane jako Фекла (Tekla)."
+  },
+  {
+   "typ": "U",
+   "nr": "159",
+   "str": [81, 82],
+   "margines": "Зюбрыковскихъ[?]",
+   "kolumny": ["88.", "\"", "10", "14."],
+   "tekst": ["Тысяча восемьсотъ девяно-|сто четвертаго года Авгу|ста четырнадцатого дня|въ Сатановскомъ Римско|Католическомъ приход-|скомъ костелѣ окреще-|но дитя по имен[...] Іосифъ|ксендзомъ Ахаціемъ Тара|новскимъ съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Сарновской|волости Павла и Агаты|съ Биньковскихъ Зюбры|ковскихъ[?] закон. супр.|сынъ родившійся тогожъ|упомянутого выше|года Августа десятого|дня въ м. Сатановѣ.", "Воспріемни|ками были кре-|стьяне Миха-|илъ Михайловъ[?]|съ Юзефою Ан-|тона Паслав-|скаго[?] супругою."],
+   "data": "1894-08-10",
+   "data_aktu": "1894-08-14",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Józef", "Ziubrykowski", "", "", "", ""],
+    ["ojciec", "Paweł", "Ziubrykowski", "", "", "włościanin", "gmina Sarnów"],
+    ["matka", "Agata", "Ziubrykowska", "Bińkowska", "", "włościanka", "gmina Sarnów"],
+    ["chrzestny", "Michał", "Michajłow", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Pasławska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska dziecka: Зюбрыковскихъ (Ziubrykowski), możliwe też Zyobrykowski lub Zobrykowski. Niepewne nazwiska chrzestnych: Михайловъ (Michajłow), Паславскаго (Pasławska). Dziury w papierze, m.in. przed imieniem dziecka; imię czytelne."
+  },
+  {
+   "typ": "U",
+   "nr": "160",
+   "str": [81, 82],
+   "margines": "Ястрембскихъ.",
+   "kolumny": ["\"", "72.", "14.", "15."],
+   "tekst": ["Тысяча восемьсотъ девяно-|сто четвертаго года Авгу-|ста пятнадцатого дня въ|Сатановскомъ Римско Ка|толическомъ приходскомъ|костелѣ окрещено дитя|по имени Марія ксендзомъ|Ахаціемъ Тарановскимъ|Настоятелемъ того кос-|тела съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Юринецкой|волости Мартина и|Анели съ Гутовъ[?] Яс-|трембскихъ закон. супр.|дочь родившаяся тогожъ|упомянутого выше года|Августа четырнадца|того дня въ д[?] Жанов-|кѣ[?] Сатановскаго при|хода.", "Воспріемника|ми были крестья|не Андрей Яс-|трембскій съ|Маріею Ивана|Грудецкаго су|пругою."],
+   "data": "1894-08-14",
+   "data_aktu": "1894-08-15",
+   "miejsce": "Żanówka",
+   "osoby": [
+    ["dziecko", "Maria", "Jastrzębska", "", "", "", ""],
+    ["ojciec", "Marcin", "Jastrzębski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Aniela", "Jastrzębska", "Gut", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Andrzej", "Jastrzębski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Grudecka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne nazwisko panieńskie matki: Гутовъ (Gut), pierwsza litera niewyraźna. Niepewny odczyt miejsca urodzenia: Жановкѣ (Żanówka). Dziury w papierze, m.in. w imieniu matki."
+  }
+ ],
+ "inne": ""
+}

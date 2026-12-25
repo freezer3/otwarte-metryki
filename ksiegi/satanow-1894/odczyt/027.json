@@ -1,0 +1,87 @@
+{
+ "strony": [27, 28],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "49",
+   "str": [27, 28],
+   "margines": "Юзвовъ",
+   "kolumny": ["28", "", "2", "6"],
+   "tekst": ["Тысяча восемьсотъ девяносто|четвертаго года Марта шесто-|го дня въ Сатановскомъ Рим-|ско-Католическомъ приход-|скомъ костелѣ окрещено дитя|по имени Ѳома ксендзомъ|Ахаціемъ Тарановскимъ|управляющимъ того прихода|съ совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Юринецкой волости|Антона и Анны съ Войташ-|ковъ[?] Юзвовъ закон. супр. сынъ|родившійся тогожъ упомяну-|таго выше года Марта вто-|раго дня въ с. Иванковцахъ|Сатановскаго прихода.", "Воспріемниками|были крестьяне|Войцѣхъ Явный[?]|съ Елисаветою|Луки Непочетаго[?]|супруго."],
+   "data": "1894-03-02",
+   "data_aktu": "1894-03-06",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Tomasz", "Józwow", "", "", "", ""],
+    ["ojciec", "Antoni", "Józwow", "", "", "włościanin", ""],
+    ["matka", "Anna", "Józwow", "Wojtaszek", "", "włościanka", ""],
+    ["chrzestny", "Wojciech", "Jawny", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Niepoczęty", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Nazwisko dziecka w księdze „Юзвовъ”, może to być forma dopełniacza od Józwa (Juzwa). Niepewne odczytanie nazwiska panieńskiego matki (Войташ-ковъ, możliwe też Войтанюковъ) oraz nazwisk chrzestnych (Явный, Непочетаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "50",
+   "str": [27, 28],
+   "margines": "Мервовъ",
+   "kolumny": ["29", "", "7", "7"],
+   "tekst": ["Тысяча восемьсотъ девяносто чет-|вертаго года Марта седьмого|дня въ Сатановскомъ Римско-|Католическомъ приходскомъ|костелѣ окрещено дитя по|имени Іосифъ ксендзомъ Аха|ціемъ Тарановскимъ упра|вляющимъ того прихода|съ совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Юринецкой волости|Войцѣха и Анны съ Садовскихъ[?]|Мервовъ закон. супр. сынъ ро-|дившійся тогожъ упомянута|го выше года Марта седьмого|дня въ д. Войтовинѣ[?] Сата|новскаго прихода.", "Воспріем-|никами бы|ли крестьяне|Николай Му-|ликъ[?] съ Ѳеклою|Якова Зызяка[?]|супругою."],
+   "data": "1894-03-07",
+   "data_aktu": "1894-03-07",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Józef", "Merwa", "", "", "", ""],
+    ["ojciec", "Wojciech", "Merwa", "", "", "włościanin", ""],
+    ["matka", "Anna", "Merwa", "Sadowska", "", "włościanka", ""],
+    ["chrzestny", "Mikołaj", "Mulik", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Zyziak", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Nazwisko w księdze „Мервовъ”, odczytane jako dopełniacz od Merwa. Niepewne odczytanie nazwiska panieńskiego matki (Садовскихъ), nazwisk chrzestnych (Му-ликъ, Зызяка) i nazwy miejscowości (Войтовинѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "51",
+   "str": [27, 28],
+   "margines": "Блихарскихъ",
+   "kolumny": ["30", "", "7", "8"],
+   "tekst": ["Тысяча восемьсотъ девяносто|четвертаго года Марта вось-|мого дня въ Сатановскомъ|Римско-Католическомъ|приходскомъ костелѣ окре-|щено дитя по имени Иванъ|ксендзомъ Ахаціемъ Таранов|скимъ управляющимъ того|прихода съ совершеніемъ всѣхъ|обрядовъ таинства.", "Крестьянъ Юринецкой волости|Фабіана и Францишки съ Мацу-[?]|кіевичовъ[?] Блихарскихъ закон.|супр. сынъ родившійся тогожъ|упомянутаго выше года Мар|та седьмого дня въ д. Жилиов-[?]|кѣ Сатановскаго прихода.", "Воспріемни|ками были|крестьяне|Андрей Саба|дахъ[?] съ Ѳе-|клою Анто|на Дрогоруба[?]|супругою."],
+   "data": "1894-03-07",
+   "data_aktu": "1894-03-08",
+   "miejsce": "",
+   "osoby": [
+    ["dziecko", "Jan", "Blicharski", "", "", "", ""],
+    ["ojciec", "Fabian", "Blicharski", "", "", "włościanin", ""],
+    ["matka", "Franciszka", "Blicharska", "Macukiewicz", "", "włościanka", ""],
+    ["chrzestny", "Andrzej", "Sabadach", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Drogorub", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwa miejscowości urodzenia niepewna (w tekście „д. Жилиов-кѣ”). Niepewne odczytanie nazwiska panieńskiego matki (Мацу-кіевичовъ, możliwe też Мазу-кіевичовъ) oraz nazwisk chrzestnych (Саба-дахъ, Дрогоруба). Karta przedziurawiona, uszkodzone pojedyncze litery."
+  },
+  {
+   "typ": "U",
+   "nr": "52",
+   "str": [27, 28],
+   "margines": "Дудзяновъ",
+   "kolumny": ["", "22", "8", "9"],
+   "tekst": ["Тысяча восемьсотъ девяносто четвер|таго года Марта девятаго дня|въ Сатановскомъ приходскомъ|Римско-Католическомъ костелѣ|окрещено дитя по имени Юзе-|фа ксендзомъ Ахаціемъ Та|рановскимъ управляющимъ|того прихода съ совершеніемъ|всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости|Мартина и Маріи съ Цѣсаковъ[?]|Дудзяновъ закон. супр. дочь родив-|шаяся тогожъ упомянутаго|выше года Марта восьмого|дня въ с. Сатановкѣ Сатанов|скаго прихода.", "Воспріемника|ми были кре-|стьяне Антонъ|Грабовскій съ Ан-|ною Іосифа|Мыгрина[?] су-|пругою."],
+   "data": "1894-03-08",
+   "data_aktu": "1894-03-09",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Dudzian", "", "", "", ""],
+    ["ojciec", "Marcin", "Dudzian", "", "", "włościanin", ""],
+    ["matka", "Maria", "Dudzian", "Ciesak", "", "włościanka", ""],
+    ["chrzestny", "Antoni", "Grabowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Mygrin", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko w księdze „Дудзяновъ”, forma podstawowa Dudzian lub Dudzian(y) niepewna. Niepewne odczytanie nazwiska panieńskiego matki (Цѣсаковъ) i nazwiska chrzestnej (Мыгрина). Karta przedziurawiona, uszkodzone pojedyncze litery."
+  }
+ ],
+ "inne": ""
+}

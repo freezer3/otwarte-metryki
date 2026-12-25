@@ -1,0 +1,91 @@
+{
+ "strony": [11, 12],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "17",
+   "str": [11, 12],
+   "margines": "Копачовъ.",
+   "kolumny": ["", "7", "18", "19"],
+   "tekst": ["Тысяча восемьсотъ девяносто|четвертаго года Января девят|надцатаго дня въ Сатановскомъ|Римско-Католическомъ при|ходскомъ костелѣ окрещено|дитя по имени Павлина ксен-|дзомъ Эразмомъ Чачковскимъ|Настоятелемъ Тарнорудска|го костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Юринецкой воло-|сти: Христофора и Роза|ліи съ Михалюковъ Копа|чевъ закон. супр. дочь родив-|шаяся тогожъ упомянута|го выше года января восемь-|надцатаго дня въ с. Сата|новкѣ Сатановскаго при|хода.", "Воспріемниками|были крестьяне Се-|вестьянъ Гутъ съ|Петрунелію Ми|хаила Гута су|пругою."],
+   "data": "1894-01-18",
+   "data_aktu": "1894-01-19",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Paulina", "Kopacz", "", "", "", ""],
+    ["ojciec", "Krzysztof", "Kopacz", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Kopacz", "Michaluk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Sebastian", "Gut", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Gut", "", "", "żona Michała", ""],
+    ["ksiądz", "Erazm", "Czaczkowski[?]", "", "", "proboszcz", "Tarnoruda"]
+   ],
+   "uwagi": "Na marginesie „Копачовъ”, w kolumnie rodziców „Копачевъ”. Nazwisko chrzestnych (Гутъ, Гута) oraz księdza (Чачковскій) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "18",
+   "str": [11, 12],
+   "margines": "Дерпитскихъ[?]",
+   "kolumny": ["11", "", "19", "20"],
+   "tekst": ["Тысяча восемьсотъ девяно-|сто четвертаго года января|двадцатаго дня въ Сатанов-|скомъ Римско-Католичес-|комъ приходскомъ костелѣ|окрещено дитя по имени|Иванъ ксендзомъ Эразмомъ|Чачковскимъ Настоятелемъ|Тарнорудскаго костела съ совер-|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой воло-|сти Ивана и Екатерины|съ Бартошаковъ[?] Дерпитскихъ[?]|закон. супр. сынъ родившійся|тогожъ упомянутаго выше|года января девятнадцата|го дня въ д. Ксенжовкѣ[?] Сата|новскаго прихода.", "Воспріемниками|были крестьяне Іо-|сифъ Войцѣхов-|скій съ Анною Пав-|ла Заричнаго су-|пругою."],
+   "data": "1894-01-19",
+   "data_aktu": "1894-01-20",
+   "miejsce": "Ksenżowka[?]",
+   "osoby": [
+    ["dziecko", "Jan", "Derpitski[?]", "", "", "", ""],
+    ["ojciec", "Jan", "Derpitski[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Derpitska[?]", "Bartoszak[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Wojciechowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Zariczna", "", "", "żona Pawła", ""],
+    ["ksiądz", "Erazm", "Czaczkowski[?]", "", "", "proboszcz", "Tarnoruda"]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne w obu miejscach (margines i kolumna rodziców). Niepewne także nazwisko panieńskie matki (Бартошакъ lub Бартоцакъ) i nazwa wsi (Ксенжовка)."
+  },
+  {
+   "typ": "U",
+   "nr": "19",
+   "str": [11, 12],
+   "margines": "Филатовъ.",
+   "kolumny": ["12", "", "21", "23"],
+   "tekst": ["Тысяча восемьсотъ девяносто четверта|го года Января двадцать третьяго|дня въ Сатановскомъ Римско-|Католическомъ приходскомъ ко-|стелѣ окрещено дитя по имени|Іосифъ, ксендзомъ Эразмомъ Чач-|ковскимъ Настоятелемъ Тарно|рудскаго костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Юринецкой волости|Ивана и Маріи съ Ильюковъ[?]|Филатовъ закон. супр. сынъ|родившійся тогожъ упомя|нутаго выше года Января|двадцать перваго дня въ с. Са|тановкѣ Сатановскаго|прихода.", "Воспріемниками|были крестьяне Ма|цей Осмолинскій[?] съ|Ѳеклою Новаковою|вдовою."],
+   "data": "1894-01-21",
+   "data_aktu": "1894-01-23",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józef", "Fiłat", "", "", "", ""],
+    ["ojciec", "Jan", "Fiłat", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Fiłat", "Iluk[?]", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Maciej", "Osmoliński[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Nowak", "", "", "wdowa", ""],
+    ["ksiądz", "Erazm", "Czaczkowski[?]", "", "", "proboszcz", "Tarnoruda"]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Ильюковъ, możliwe też Нѣлюховъ) i nazwiska chrzestnego (Осмолинскій lub Смолинскій). Dziurka w karcie w słowie „упомянутаго”."
+  },
+  {
+   "typ": "U",
+   "nr": "20",
+   "str": [11, 12],
+   "margines": "Сахарскихъ.",
+   "kolumny": ["13", "", "21", "23"],
+   "tekst": ["Тысяча восемьсотъ девяносто|четвертаго года Января двадцать|третьяго дня въ Сатановскомъ|Римско-Католическомъ при-|ходскомъ костелѣ окрещено|дитя по имени Иванъ ксен-|дзомъ Эразмомъ Чачковскимъ|Настоятелемъ Тарнорудска|го костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ Юринецкой волости|Карпа[?] и Аннѣшки[?] съ Сахар-|скихъ Сахарскихъ закон. супр.|сынъ родившійся тогожъ|упомянутаго выше года Ян-|варя двадцать перваго дня въ|с. Иванковцахъ Сатанов-|скаго прихода.", "Воспріемниками|были крестьяне Іо-|сифъ Сахарскій|съ Маргаритою Ан-|дрея Сахарскаго|супругою."],
+   "data": "1894-01-21",
+   "data_aktu": "1894-01-23",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Jan", "Sacharski", "", "", "", ""],
+    ["ojciec", "Karp[?]", "Sacharski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka[?]", "Sacharska", "Sacharska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Sacharski", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Sacharska", "", "", "żona Andrzeja", ""],
+    ["ksiądz", "Erazm", "Czaczkowski[?]", "", "", "proboszcz", "Tarnoruda"]
+   ],
+   "uwagi": "Imię ojca uszkodzone dziurką w karcie: „Кар[.]а”, może Карпа (Karp) lub Карла (Karol). Imię matki niepewne (Аннѣшки). Nazwisko panieńskie matki takie samo jak nazwisko męża; druga litera nazwiska czytana jako „а”, możliwe też „о” (Сохарскихъ)."
+  }
+ ],
+ "inne": ""
+}

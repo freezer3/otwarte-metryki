@@ -1,0 +1,91 @@
+{
+ "strony": [9, 10],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "13",
+   "str": [9, 10],
+   "margines": "Войталюковъ",
+   "kolumny": ["", "5", "9", "10"],
+   "tekst": ["Тысяча восемьсотъ девяносто чет-|вертаго года января десятаго|дня въ Сатановскомъ Римско|Католическомъ приходскомъ|Костелѣ окрещено дитя по име-|ни Анѣшка ксендзомъ Эраз-|момъ Чачковскимъ Настояте-|лемъ Тарнорудскаго костела|съ совершеніемъ всѣхъ обря-|довъ таинства.", "Крестьянъ Юринецкой волости,|Войцѣха и Евгеніи съ Сяровъ|Войталюковъ закон. супр. дочь|родившаяся тогожъ упомяну-|таго выше года января девя-|таго дня въ д. Бубновкѣ Са|тановскаго прихода.", "Воспріемниками бы-|ли крестьяне Илія[?] Пѣ-|люхъ[?] съ Елисаветою|Франца Сяры супру-|гою."],
+   "data": "1894-01-09",
+   "data_aktu": "1894-01-10",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Wojtaluk", "", "", "", ""],
+    ["ojciec", "Wojciech", "Wojtaluk", "", "", "włościanin", "Bubnówka"],
+    ["matka", "Eugenia", "Wojtaluk", "Siara", "", "włościanka", "Bubnówka"],
+    ["chrzestny", "Eliasz", "Pieluch", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Siara", "", "", "żona Franciszka", ""],
+    ["ksiądz", "Erazm", "Czaczkowski", "", "", "proboszcz", "Tarnoruda"]
+   ],
+   "uwagi": "Imię i nazwisko chrzestnego (Илія Пѣлюхъ) odczytane niepewnie. Nazwisko Войталюковъ: litera л niepewna, możliwe też Войтатюковъ."
+  },
+  {
+   "typ": "U",
+   "nr": "14",
+   "str": [9, 10],
+   "margines": "Коталковъ",
+   "kolumny": ["", "6", "12", "16"],
+   "tekst": ["Тысяча восемьсотъ девяносто-|четвертаго года Января десятого|дня, въ Сатановскомъ Римско|Католическомъ приходскомъ|костелѣ окрещено дитя по имени|Павлина ксендзомъ Лаврентіемъ|Дерешовскимъ[?] Администра|торомъ Кумановскаго костела|съ совершеніемъ всѣхъ обрядовъ|таинства.", "Крестьянъ Кузьминской воло-|сти Ивана и Анны съ Зеляковъ|Коталковъ закон. супр. дочь ро|дившаяся тогожъ упомяну-|таго выше года Января двѣ-|надцатаго дня въ д. Борщовкѣ[?]|Сатановскаго Прихода.", "Воспріемниками|были крестьяне: Ан-|тонъ Зелякъ съ|Маріею Гольнико-|вою."],
+   "data": "1894-01-12",
+   "data_aktu": "1894-01-16",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Paulina", "Kotalko", "", "", "", ""],
+    ["ojciec", "Jan", "Kotalko", "", "", "włościanin", "Borszczówka"],
+    ["matka", "Anna", "Kotalko", "Zelak", "", "włościanka", "Borszczówka"],
+    ["chrzestny", "Antoni", "Zelak", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Golnik", "", "", "włościanka", ""],
+    ["ksiądz", "Wawrzyniec", "Dereszowski", "", "", "administrator", "Kumanów"]
+   ],
+   "uwagi": "Data chrztu w kolumnie: 16, w tekście „десятого” (10), czyli przed urodzeniem 12 stycznia; przyjęto 16. Nazwisko rodziny odczytane jako Коталковъ, forma mianownika niepewna (Kotalko lub Kotałek). Niepewny odczyt nazwiska księdza i nazwy wsi (Борщовка)."
+  },
+  {
+   "typ": "U",
+   "nr": "15",
+   "str": [9, 10],
+   "margines": "Цѣцвѣровъ",
+   "kolumny": ["9", "", "17", "18"],
+   "tekst": ["Тысяча восемьсотъ девяносто|четвертаго года Января во-|семнадцатаго дня въ Сата|новскомъ Римско-Католи|ческомъ приходскомъ косте|лѣ окрещено дитя по имени|Ѳома, ксендзомъ Эразмомъ|Чачковскимъ Настоятелемъ|того костела съ совершенiемъ|всѣхъ обрядовъ таинства", "Крестьянъ Юринецкой волости|Андрея и Анѣшки съ Дудзѣй[?]|ковъ Цѣцвѣровъ закон. супр.|сынъ родившійся тогожъ|упомянутаго выше года|Января семнадцатаго дня|въ д. Бубновкѣ Сатановска|го прихода.", "Воспріемниками|были крестьяне|Ѳома Пѣлюхъ[?] съ|Елисаветою Ивана|Побута[?] супругою."],
+   "data": "1894-01-17",
+   "data_aktu": "1894-01-18",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Tomasz", "Cećwier", "", "", "", ""],
+    ["ojciec", "Andrzej", "Cećwier", "", "", "włościanin", "Bubnówka"],
+    ["matka", "Agnieszka", "Cećwier", "Dudziejko", "", "włościanka", "Bubnówka"],
+    ["chrzestny", "Tomasz", "Pieluch", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Pobuta", "", "", "żona Jana", ""],
+    ["ksiądz", "Erazm", "Czaczkowski", "", "", "proboszcz", "Tarnoruda"]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Дудзѣйковъ, możliwe Дудзѣковъ, Dudziek) oraz nazwisk chrzestnych (Пѣлюхъ, Побута). Ksiądz Czaczkowski nazwany tu proboszczem „того костела”, we wpisach 13 i 16 proboszczem tarnorudzkim."
+  },
+  {
+   "typ": "U",
+   "nr": "16",
+   "str": [9, 10],
+   "margines": "Середовъ",
+   "kolumny": ["10", "", "15", "18"],
+   "tekst": ["Тысяча восемьсотъ девяносто|четвертаго года Января восем-|надцатаго дня въ Сатанов-|скомъ Римско-Католическомъ|приходскомъ костелѣ окрещено|дитя по имени Казиміръ ксендзом|Эразмомъ Чачковскимъ Настоя-|телемъ Тарнорудскаго Косте-|ла, съ совершеніемъ всѣхъ обря|довъ таинства.", "Крестьянъ Юринецкой волости|Фабіяна и Евы съ Душинскихъ[?]|Середовъ закон. Супр. сынъ ро-|дившійся тогожъ упомяну-|таго выше года января пят-|надцатаго дня въ д. Войтови[?]|нѣ[?] Сатановскаго прихода.", "Воспріемниками|были крестьяне|Войцѣхъ Душин-|скій[?] съ Терессою|Матеуша Середы|супругою."],
+   "data": "1894-01-15",
+   "data_aktu": "1894-01-18",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Kazimierz", "Sereda", "", "", "", ""],
+    ["ojciec", "Fabian", "Sereda", "", "", "włościanin", "Wojtowina"],
+    ["matka", "Ewa", "Sereda", "Duszyńska", "", "włościanka", "Wojtowina"],
+    ["chrzestny", "Wojciech", "Duszyński", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Sereda", "", "", "żona Mateusza", ""],
+    ["ksiądz", "Erazm", "Czaczkowski", "", "", "proboszcz", "Tarnoruda"]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska Душинскій (matka i chrzestny; możliwe Думинскій) oraz nazwy wsi (Войтовинѣ lub Войтовцѣ). Dziura w karcie przy imieniu dziecka i słowie „родившійся”."
+  }
+ ],
+ "inne": ""
+}
