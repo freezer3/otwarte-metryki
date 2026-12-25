@@ -1,4 +1,4 @@
-# Kraków, św. Mikołaja, rzymskokatolicka, 1852
+# Kraków, szpital św. Łazarza, rzymskokatolicka, 1852
 
 - Parafia dziś: Kraków, województwo małopolskie
 - Archiwum: Archiwum Narodowe w Krakowie, sygnatura 29/329/0/4/246

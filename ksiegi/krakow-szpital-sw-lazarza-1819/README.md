@@ -1,4 +1,4 @@
-# Kraków, św. Mikołaja, rzymskokatolicka, 1819
+# Kraków, szpital św. Łazarza, rzymskokatolicka, 1819
 
 - [Zgony 1-3](zgony.md)
 - [Wszystkie osoby w tabeli](osoby.tsv?raw=1), do otwarcia w arkuszu

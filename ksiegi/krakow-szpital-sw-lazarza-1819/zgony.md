@@ -1,10 +1,10 @@
-# Zgony 1-3: Kraków, św. Mikołaja, rzymskokatolicka, 1819
+# Zgony 1-3: Kraków, szpital św. Łazarza, rzymskokatolicka, 1819
 
 [Opis księgi](README.md)
 
 ### 1. Zofia Zutkowska
 
-Kraków · zm. 1.01.1819, akt 1.01.1819 · 50 lat, wdowa, wyrobnica, Krowodrza · [skan, str. 3](https://www.szukajwarchiwach.gov.pl/skan/-/skan/48371cf14bec4e4e38ef59fbc63f95bbd5bbfd01e529934ae19f312dcb4cad7d) · [na stronie](https://freezer3.github.io/otwarte-metryki/#krakow-sw-mikolaja-1819/z3-1)
+Kraków · zm. 1.01.1819, akt 1.01.1819 · 50 lat, wdowa, wyrobnica, Krowodrza · [skan, str. 3](https://www.szukajwarchiwach.gov.pl/skan/-/skan/48371cf14bec4e4e38ef59fbc63f95bbd5bbfd01e529934ae19f312dcb4cad7d) · [na stronie](https://freezer3.github.io/otwarte-metryki/#krakow-szpital-sw-lazarza-1819/z3-1)
 
 zgłaszający: Adam Dyna (sługa szpitalny, Kraków, Szpital św. Łazarza); zgłaszający: Wojciech Osoba\[?\] (sługa szpitalny, Kraków, Szpital św. Łazarza); ksiądz: Kazimierz Mąka\[?\] (kapelan szpitala, Kraków, Szpital św. Łazarza)
 
@@ -14,7 +14,7 @@ zgłaszający: Adam Dyna (sługa szpitalny, Kraków, Szpital św. Łazarza); zg�
 
 ### 2. Franciszka Rusecka
 
-Kraków · zm. 1.01.1819, akt 1.01.1819 · drugi miesiąc, dziecko szpitalne · [skan, str. 3](https://www.szukajwarchiwach.gov.pl/skan/-/skan/48371cf14bec4e4e38ef59fbc63f95bbd5bbfd01e529934ae19f312dcb4cad7d) · [na stronie](https://freezer3.github.io/otwarte-metryki/#krakow-sw-mikolaja-1819/z3-2)
+Kraków · zm. 1.01.1819, akt 1.01.1819 · drugi miesiąc, dziecko szpitalne · [skan, str. 3](https://www.szukajwarchiwach.gov.pl/skan/-/skan/48371cf14bec4e4e38ef59fbc63f95bbd5bbfd01e529934ae19f312dcb4cad7d) · [na stronie](https://freezer3.github.io/otwarte-metryki/#krakow-szpital-sw-lazarza-1819/z3-2)
 
 zgłaszający: Adam Dyna (sługa szpitalny, Kraków, Szpital św. Łazarza); zgłaszający: Wojciech Osoba\[?\] (sługa szpitalny, Kraków, Szpital św. Łazarza); ksiądz: Kazimierz Mąka\[?\] (kapelan szpitala, Kraków, Szpital św. Łazarza)
 
@@ -24,7 +24,7 @@ zgłaszający: Adam Dyna (sługa szpitalny, Kraków, Szpital św. Łazarza); zg�
 
 ### 3. Agata Sikorska
 
-Kraków · zm. 1.01.1819, akt 2.01.1819 · 6 lat, córka Piotra, Piasek · [skan, str. 3](https://www.szukajwarchiwach.gov.pl/skan/-/skan/48371cf14bec4e4e38ef59fbc63f95bbd5bbfd01e529934ae19f312dcb4cad7d) · [na stronie](https://freezer3.github.io/otwarte-metryki/#krakow-sw-mikolaja-1819/z3-3)
+Kraków · zm. 1.01.1819, akt 2.01.1819 · 6 lat, córka Piotra, Piasek · [skan, str. 3](https://www.szukajwarchiwach.gov.pl/skan/-/skan/48371cf14bec4e4e38ef59fbc63f95bbd5bbfd01e529934ae19f312dcb4cad7d) · [na stronie](https://freezer3.github.io/otwarte-metryki/#krakow-szpital-sw-lazarza-1819/z3-3)
 
 ojciec: Piotr Sikorski; zgłaszający: Jakub Momot (sługa szpitalny, Kraków, Szpital św. Łazarza); zgłaszający: Adam Dyna (sługa szpitalny, Kraków, Szpital św. Łazarza); ksiądz: Kazimierz Mąka\[?\] (kapelan szpitala, Kraków, Szpital św. Łazarza)
 

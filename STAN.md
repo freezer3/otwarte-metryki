@@ -46,8 +46,8 @@
 | [Kraków, Wszystkich Świętych, rzymskokatolicka, 1817](ksiegi/krakow-wszystkich-swietych-1817/) | 0 | 0 z 70 |
 | [Kraków, Wszystkich Świętych, rzymskokatolicka, 1833](ksiegi/krakow-wszystkich-swietych-1833/) | 0 | 0 z 55 |
 | [Kraków, Wszystkich Świętych, rzymskokatolicka, 1849](ksiegi/krakow-wszystkich-swietych-1849/) | 0 | 0 z 32 |
+| [Kraków, szpital św. Łazarza, rzymskokatolicka, 1852](ksiegi/krakow-szpital-sw-lazarza-1852/) | 0 | 0 z 31 |
 | [Kraków, św. Mikołaja, rzymskokatolicka, 1837](ksiegi/krakow-sw-mikolaja-1837/) | 0 | 0 z 48 |
-| [Kraków, św. Mikołaja, rzymskokatolicka, 1852](ksiegi/krakow-sw-mikolaja-1852/) | 0 | 0 z 31 |
 | [Kłobuck, rzymskokatolicka, 1835](ksiegi/klobuck-1835/) | 0 | 0 z 125 |
 | [Kłobuck, rzymskokatolicka, 1850](ksiegi/klobuck-1850/) | 0 | 0 z 102 |
 | [Kłobuck, rzymskokatolicka, 1871](ksiegi/klobuck-1871/) | 0 | 0 z 110 |
@@ -92,7 +92,7 @@
 
 | Księga | Wpisy | Przeczytane grupy stron |
 |---|--:|--:|
-| [Kraków, św. Mikołaja, rzymskokatolicka, 1819](ksiegi/krakow-sw-mikolaja-1819/) | 3 | 3 z 70 |
+| [Kraków, szpital św. Łazarza, rzymskokatolicka, 1819](ksiegi/krakow-szpital-sw-lazarza-1819/) | 3 | 3 z 70 |
 | [Gródek Podolski, rzymskokatolicka, 1881](ksiegi/grodek-podolski-1881/) | 578 | 103 z 103 |
 | [Gródek Podolski, rzymskokatolicka, 1882](ksiegi/grodek-podolski-1882/) | 619 | 131 z 131 |
 | [Gródek Podolski, rzymskokatolicka, 1883](ksiegi/grodek-podolski-1883/) | 677 | 109 z 109 |
