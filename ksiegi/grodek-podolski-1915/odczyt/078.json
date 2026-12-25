@@ -1,0 +1,105 @@
+{
+ "strony": [78, 79],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "186",
+   "str": [78, 79],
+   "margines": "Драчковскихъ.",
+   "kolumny": ["98.", "", "3", "3"],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Іюля третьяго дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Владиславъ ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ.", "Крестьянъ Городокской волости|Петра Войцехова и Каролины|изъ Тржцинскихъ[?] Драчковскихъ|законныхъ супруговъ сынъ родив-|шійся сего года и м-ца третьяго|дня въ М. Городкѣ сего|прихода.", "Воспріемниками были|Михаилъ Свитана[?] съ|Юліей Антона Ор-|ловскаго супругою."],
+   "data": "1915-07-03",
+   "data_aktu": "1915-07-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław", "Draczkowski", "", "", "", ""],
+    ["ojciec", "Piotr", "Draczkowski", "", "", "włościanin, syn Wojciecha", "gmina Gródek"],
+    ["matka", "Karolina", "Draczkowska", "Trzcińska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Michał", "Switana", "", "", "", ""],
+    ["chrzestna", "Julia", "Orłowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Тржцинскихъ) i nazwiska chrzestnego (Свитана)."
+  },
+  {
+   "typ": "U",
+   "nr": "187",
+   "str": [78, 79],
+   "margines": "Старжинской|незаконно прожитый.",
+   "kolumny": ["99.", "", "4.", "5."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Іюля пятого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Адамъ ксендзомъ|Іосифомъ Садовскимъ Настоя-|телемъ онаго костела съ соверше|ніемъ всѣхъ обрядовъ Таинствъ", "Крестьянъ Купинской волости|Антонины Викентьевной|Старжинской незаконно|прожитый сынъ родившійся|сего года и м-ца четвертаго|дня въ М. Купинѣ сего при-|хода.", "Воспріемниками были|Іосифъ Старжинскій съ|Анною Андрея Бевза|супругою."],
+   "data": "1915-07-04",
+   "data_aktu": "1915-07-05",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Adam", "Starżyński", "", "", "", ""],
+    ["matka", "Antonina", "Starżyńska", "", "", "włościanka, córka Wincentego", "gmina Kupin"],
+    ["chrzestny", "Józef", "Starżyński", "", "", "", ""],
+    ["chrzestna", "Anna", "Bewz", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Dziecko nieślubne; dopisek na marginesie: «незаконно прожитый». Ojca nie podano. Nazwisko chrzestnej zapisane w dopełniaczu męża (Бевза), mianownik może brzmieć Bewz lub Bewza."
+  },
+  {
+   "typ": "U",
+   "nr": "188",
+   "str": [78, 79],
+   "margines": "Гульковъ",
+   "kolumny": ["", "89", "3.", "5."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Іюля пятого дня въ Городокскомъ Р.Кат.|приходскомъ костелѣ окрещено дитя|по имени Цецылія ксендзомъ Іосифомъ|Садовскимъ Настоятелемъ онаго|костела съ совершеніемъ всѣхъ|обрядовъ Таинствъ.", "Крестьянъ Городокской волости|Николая Якубова и Розаліи изъ|Пржевиковъ[?] Гульковъ законныхъ|супруговъ дочь родившаяся сего|года и м-ца третьяго дня|въ с Бедриковцахъ сего при-|хода.", "Воспріемниками были|Матеушъ Перецъ[?] съ|Розаліею Ивана Прже-|вика[?]."],
+   "data": "1915-07-03",
+   "data_aktu": "1915-07-05",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Cecylia", "Gulk", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Gulk", "", "", "włościanin, syn Jakuba", "gmina Gródek"],
+    ["matka", "Rozalia", "Gulk", "Przewik", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mateusz", "Perec", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Przewik", "", "", "przy Janie", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk: Пржевикъ (pierwsza litera П lub Т, możliwe Trzewik) i Перецъ (możliwe Терецъ). Nazwisko dziecka zapisane tylko w dopełniaczu l.mn. (Гульковъ), mianownik może brzmieć Gulk lub Gulka. Przy chrzestnej nie podano, czy jest żoną, czy córką Jana."
+  },
+  {
+   "typ": "U",
+   "nr": "189",
+   "str": [78, 79],
+   "margines": "Биляковъ.",
+   "kolumny": ["100", "", "4.", "5."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Іюля пятого дня въ Городокскомъ Р.Кат.|приходскомъ костелѣ окрещено дитя|по имени Болеславъ ксендзомъ Іоси-|фомъ Садовскимъ Настоятелемъ онаго|костела съ совершеніемъ всѣхъ|обрядовъ Таинствъ.", "Крестьянъ Городокской волости|Іосифа Андреева и Аг[?]ѣшки[?]|изъ Слободзяновъ Биляковъ за-|конныхъ супруговъ сынъ родив-|шійся сего года и м-ца четвер-|таго дня въ М. Городкѣ сего|прихода.", "Воспріемниками были|Станиславъ Снигурскій[?]|съ Станиславою Слобо-|дзяновой дѣвицей."],
+   "data": "1915-07-04",
+   "data_aktu": "1915-07-05",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bolesław", "Bilak", "", "", "", ""],
+    ["ojciec", "Józef", "Bilak", "", "", "włościanin, syn Andrzeja", "gmina Gródek"],
+    ["matka", "Agnieszka", "Bilak", "Słobodzian", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Snigurski", "", "", "", ""],
+    ["chrzestna", "Stanisława", "Słobodzian", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt imienia matki (prawdopodobnie Агнѣшки, zapis poprawiany lub niewyraźny) i nazwiska chrzestnego (Снигурскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "190",
+   "str": [78, 79],
+   "margines": "Огродниковъ.",
+   "kolumny": ["101.", "", "4.", "5."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Іюля пятого дня въ Городокскомъ Р.Кат.|приходскомъ костелѣ окрещено дитя|по имени Францъ[?] ксендзомъ Іосифомъ|Садовскимъ Настоятелемъ онаго|костела съ совершеніемъ всѣхъ|обрядовъ Таинствъ.", "Крестьянъ Городокской волости|Іосифа Николаева и Маріанны|изъ Гонголовъ[?] Огродниковъ за-|конныхъ супруговъ сынъ родив|шійся сего года и м-ца четвер-|таго дня въ с. Чарныводахъ|сего прихода.", "Воспріемниками были|Казимиръ Огродникъ|съ Агнѣшкою Игнатія|Карвацкаго супругою."],
+   "data": "1915-07-04",
+   "data_aktu": "1915-07-05",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Franciszek", "Ogrodnik", "", "", "", ""],
+    ["ojciec", "Józef", "Ogrodnik", "", "", "włościanin, syn Mikołaja", "gmina Gródek"],
+    ["matka", "Marianna", "Ogrodnik", "Gongol", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Kazimierz", "Ogrodnik", "", "", "", ""],
+    ["chrzestna", "Agnieszka", "Karwacka", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Гонголовъ) oraz końcówki imienia dziecka (Францъ)."
+  }
+ ],
+ "inne": ""
+}

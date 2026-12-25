@@ -1,0 +1,106 @@
+{
+ "strony": [4, 5],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "1",
+   "str": [4, 5],
+   "margines": "Тромбовъ",
+   "kolumny": ["1.", "\"", "28.", "1."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Января первого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Викторія ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ.", "Крестьянъ Ярмолинецкой волости|Александра Матвѣева и Юзефы|изъ Велиянковъ[?] Тромбовъ закон-|ныхъ супруговъ дочь родившаяся|сего года 1914 м-ца Декабря двадцать|восьмого дня въ с. Жищинцахъ|сего прихода.", "Воспріемниками были|Францъ Ющишинъ[?] съ|Викторіей Франца|Зиньковскаго супругою."],
+   "data": "1914-12-28",
+   "data_aktu": "1915-01-01",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Tromb", "", "", "", ""],
+    ["ojciec", "Aleksander", "Tromb", "", "", "włościanin, syn Mateusza", "gmina Jarmolińce"],
+    ["matka", "Józefa", "Tromb", "Welijanko", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Franciszek", "Juszczyszyn", "", "", "", ""],
+    ["chrzestna", "Wiktoria", "Zinkowska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Dziecko policzone w kolumnie płci męskiej, choć w tekście córka Wiktoria. W tekście „сего года”, a obok dopisany rok 1914. Niepewny odczyt nazwiska panieńskiego matki (Велиянковъ) i nazwiska chrzestnego (Ющишинъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "2",
+   "str": [4, 5],
+   "margines": "Ярмоловичовъ.",
+   "kolumny": ["\"", "1.", "2.", "4."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Января четвертаго дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Марцелина ксен-|дзомъ Іосифомъ Садовскимъ Настоя-|телемъ онаго костела съ соверше-|ніемъ всѣхъ обрядовъ Таинствъ.", "Крестьянъ Городокской волости|Николая Николаева и Кароли-|ны изъ Быстрыевскихъ[?] Ярмо-|ловичовъ законныхъ супруговъ|дочь родившаяся сего года и м-ца|второго дня въ М. Городкѣ|сего прихода.", "Воспріемниками были|Александеръ Высочынь-|скій съ Анной Ивана|Внуковскаго[?]. супругою."],
+   "data": "1915-01-02",
+   "data_aktu": "1915-01-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marcelina", "Jarmołowicz", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Jarmołowicz", "", "", "włościanin, syn Mikołaja", "gmina Gródek"],
+    ["matka", "Karolina", "Jarmołowicz", "Bystryjewska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Aleksander", "Wysoczyński", "", "", "", ""],
+    ["chrzestna", "Anna", "Wnukowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Быстрыевскихъ) i nazwiska chrzestnej (Внуковскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "3",
+   "str": [4, 5],
+   "margines": "Рыбаковъ.",
+   "kolumny": ["\"", "2.", "3.", "4."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Января четвертаго дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Анна ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго Костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ", "Крестьянъ Городокской волости|Дыміана[?] Иванова и Маріанны|изъ Жезицкихъ[?] Рыбаковъ закон-|ныхъ супруговъ дочь родившаяся|сего года и м-ца третьяго|дня въ с. Чарныводахъ сего при-|хода.", "Воспріемниками были|Николай Значный[?] съ|Маріанною Людвика|Пшонки. супругою."],
+   "data": "1915-01-03",
+   "data_aktu": "1915-01-04",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Anna", "Rybak", "", "", "", ""],
+    ["ojciec", "Damian", "Rybak", "", "", "włościanin, syn Jana", "gmina Gródek"],
+    ["matka", "Marianna", "Rybak", "Żezicka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Znaczny", "", "", "", ""],
+    ["chrzestna", "Marianna", "Pszonka", "", "", "żona Ludwika", ""]
+   ],
+   "uwagi": "Późniejszy dopisek atramentem w kolumnach dat: „16/I 17/I” (daty nowego stylu) oraz „справка[?] 14/VII 68 г.[?]”; nazwisko na marginesie i imię dziecka podkreślone na czerwono. Niepewny odczyt imienia ojca (Дыміана), nazwiska panieńskiego matki (Жезицкихъ) i nazwiska chrzestnego (Значный)."
+  },
+  {
+   "typ": "U",
+   "nr": "4",
+   "str": [4, 5],
+   "margines": "Свиожаковъ[?]",
+   "kolumny": ["\"", "3.", "1.", "4."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Января четвертаго дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Маріанна ксендзомъ|Іосифомъ Садовскимъ Настояте-|лемъ онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ.", "Крестьянъ Кузьминской волости|Андрея Станиславова и Емиліи|изъ Шыпчышыныхъ[?] Свиожаковъ[?]|законныхъ супруговъ дочь родив-|шаяся сего года и м-ца первого|дня въ с. Кременной сего|прихода.", "Воспріемниками были|Николай Бершацкій[?] съ|Анною Бельской|дѣвицей."],
+   "data": "1915-01-01",
+   "data_aktu": "1915-01-04",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["dziecko", "Marianna", "Swiożak", "", "", "", ""],
+    ["ojciec", "Andrzej", "Swiożak", "", "", "włościanin, syn Stanisława", "gmina Kuźmin"],
+    ["matka", "Emilia", "Swiożak", "Szypczyszyn", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Berszacki", "", "", "", ""],
+    ["chrzestna", "Anna", "Bielska", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny (Свиожаковъ), nazwiska panieńskiego matki (Шыпчышыныхъ) i nazwiska chrzestnego (Бершацкій). Karta naddarta przy końcu tekstu chrztu."
+  },
+  {
+   "typ": "U",
+   "nr": "5",
+   "str": [4, 5],
+   "margines": "Гымоновъ[?]",
+   "kolumny": ["2.", "\"", "1", "4."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Января четвертаго дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Феликсъ ксендзомъ|Іосифомъ Садовскимъ Настояте-|лемъ онаго костела съ соверше[...]|всѣхъ обрядовъ Таинствъ.", "Крестьянъ Кузьминской волости|Петра Шимонова и Екатери-|ны изъ Якубовскихъ Гумоновъ[?]|законныхъ супруговъ сынъ ро-|дившійся сего года и м-ца пер-|[...]го дня въ д. Новоселкѣ|сего прихода.", "Воспріемниками были|Иванъ Раддюкъ[?] съ|Зофіею Корнія Селидоновова[?]|супругою."],
+   "data": "1915-01-01",
+   "data_aktu": "1915-01-04",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Feliks", "Gumon", "", "", "", ""],
+    ["ojciec", "Piotr", "Gumon", "", "", "włościanin, syn Szymona", "gmina Kuźmin"],
+    ["matka", "Katarzyna", "Gumon", "Jakubowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Raddiuk", "", "", "", ""],
+    ["chrzestna", "Zofia", "Selidonow", "", "", "żona Korneliusza", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie chyba „Гымоновъ”, w kolumnie rodziców „Гумоновъ” (druga litera poprawiana). Niepewny odczyt nazwisk chrzestnych (Раддюкъ, Селидоновова). Karta uszkodzona, ubytki tekstu przy prawym brzegu strony 4."
+  }
+ ],
+ "inne": ""
+}

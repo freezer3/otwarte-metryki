@@ -1,0 +1,33 @@
+{
+ "strony": [149],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "29",
+   "str": [149],
+   "margines": "Городыскiй[?]",
+   "kolumny": ["15"],
+   "tekst": ["… сотъ пят-|надцатого … ноября|пятнадцатого|… Городокскомъ|… ксендзомъ|Іосифомъ Садовскимъ|настоятелемъ|онаго костела|… 1 ноября|… 8 ~ …|15 ноября …|… 1915. …", "Крестьянъ Іосифа|Городыскаго вдовца|пятидесяти лѣтъ изъ|Немиринецъ[?] Куманов-|скаго прихода съ Ми-|халиной Струтын-|ской дѣвицей двадца-|ти двухъ лѣтъ изъ|Кузьмина сего прихода|…", "Михаила и Марце-|лины изъ Долиц-[?]|кихъ[?] Городыс-|кихъ …|… Іосифа и|Францишки изъ Драго-|мирскихъ Струтынскихъ|…|В. Паславскаго.|Альбина Шиманскаго[?]|…"],
+   "data": "1915-11-15",
+   "data_aktu": "1915-11-15",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["pan młody", "Józef", "Gorodyski", "", "50 lat", "włościanin, wdowiec", "Niemierzyńce"],
+    ["panna młoda", "Michalina", "Strutyńska", "", "22 lata", "włościanka, panna", "Kuźmin"],
+    ["ojciec pana młodego", "Michał", "Gorodyski", "", "", "", ""],
+    ["matka pana młodego", "Marcelina", "Gorodyska", "Dolicka", "", "", ""],
+    ["ojciec panny młodej", "Józef", "Strutyński", "", "", "", ""],
+    ["matka panny młodej", "Franciszka", "Strutyńska", "Dragomirska", "", "", ""],
+    ["świadek", "W.", "Pasławski", "", "", "", ""],
+    ["świadek", "Albin", "Szymański", "", "", "", ""]
+   ],
+   "uwagi": "Pan młody z Niemierzyniec (odczyt niepewny), parafia Kumanów; panna młoda z Kuźmina, parafia tutejsza; ślub w kościele w Gródku. Nazwisko panieńskie matki pana młodego niepewne (Долицкихъ?). Imię pierwszego świadka podane tylko inicjałem „В.”. Nazwisko drugiego świadka zapisane niewyraźnie (Шиманскаго?). Końcówka nazwiska na marginesie niepewna."
+  }
+ ],
+ "inne": "Вѣрно Настоятель|Городокскаго Р К Костела|Ксендзъ Садовс[...]\n[печать:] [...] ПЕЧАТЬ [...]"
+}

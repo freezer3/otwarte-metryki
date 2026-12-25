@@ -1,0 +1,106 @@
+{
+ "strony": [90, 91],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "216",
+   "str": [90, 91],
+   "margines": "Рудыхъ.",
+   "kolumny": ["117", "", "8.", "26"],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Іюля двадцать шестого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Николай ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ.", "Крестьянъ Купинской волости|Антона Войцехова и Маріанны|изъ Гаецкихъ[?] Рудыхъ законныхъ|супруговъ сынъ родившійся сего|года и м-ца восьмого дня|въ с. Завадынцахъ сего|прихода.", "Воспріемниками были|Адамъ Гржековскій[?] съ|Юзефою Хаецкой[?]|дѣвицей."],
+   "data": "1915-07-08",
+   "data_aktu": "1915-07-26",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Mikołaj", "Rudy", "", "", "", ""],
+    ["ojciec", "Antoni", "Rudy", "", "", "włościanin, syn Wojciecha", "gmina Kupin"],
+    ["matka", "Marianna", "Rudy", "Gajecka", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Adam", "Grzekowski", "", "", "", ""],
+    ["chrzestna", "Józefa", "Chajecka", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Гаецкихъ) oraz nazwisk chrzestnych (Гржековскій – litera w środku poprawiana, może Гржеховскій; Хаецкой, może to samo nazwisko co Гаецкихъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "217",
+   "str": [90, 91],
+   "margines": "Мыдынскихъ.",
+   "kolumny": ["118.", "", "21.", "26."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Іюля двадцать шестого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Станиславъ ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ", "Крестьянъ Ярмолинецкой волости|Станислава Францишкова и|Емиліи изъ Тхоржевскихъ|Мыдынскихъ закон супруговъ|сынъ родившійся сего года и|м-ца двадцать перваго дня въ с.|Подл. Олексинцѣ сего прихода.", "Воспріемниками были|Иванъ Мыдынскій съ|Михалиною Витольда|Мыдынскаго супругой."],
+   "data": "1915-07-21",
+   "data_aktu": "1915-07-26",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Stanisław", "Mydyński", "", "", "", ""],
+    ["ojciec", "Stanisław", "Mydyński", "", "", "włościanin, syn Franciszka", "gmina Jarmolińce"],
+    ["matka", "Emilia", "Mydyńska", "Tchorzewska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Jan", "Mydyński", "", "", "", ""],
+    ["chrzestna", "Michalina", "Mydyńska", "", "", "żona Witolda", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: «Выдано спр.[?] о рожд N 253 6/XI 71 г.[?]» (wydano zaświadczenie o urodzeniu); pod datami dopisano daty nowego stylu: 3/VIII (urodzenie) i 8/VIII (chrzest). Skrót «Подл.» w nazwie wsi rozwinięty jako Podleśny – niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "218",
+   "str": [90, 91],
+   "margines": "Гуменюковъ.",
+   "kolumny": ["119.", "", "21.", "26."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Іюля двадцать шестого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Петръ ксендзомъ|Іосифомъ Садовскимъ Настояте-|лемъ онаго костела съ совершеніемъ|всѣхъ обрядовъ таинствъ.", "Крестьянъ Кузьминской волости|Александра Николаева и Викто-|ріи изъ Галецкихъ Гуменюковъ|законныхъ супруговъ сынъ родив-|шійся сего года и м-ца двад-|цать перваго дня въ М. Кузьми-|нѣ се прихода.", "Воспріемниками были|Доминикъ Рудницкій|съ Маріанною Игнатія|Шишки[?] супругою."],
+   "data": "1915-07-21",
+   "data_aktu": "1915-07-26",
+   "miejsce": "Kuźmin",
+   "osoby": [
+    ["dziecko", "Piotr", "Humeniuk", "", "", "", ""],
+    ["ojciec", "Aleksander", "Humeniuk", "", "", "włościanin, syn Mikołaja", "gmina Kuźmin"],
+    ["matka", "Wiktoria", "Humeniuk", "Halecka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Dominik", "Rudnicki", "", "", "", ""],
+    ["chrzestna", "Marianna", "Szyszka", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki Галецкихъ: Halecka lub Galecka. Niepewny odczyt nazwiska chrzestnej (Шишки)."
+  },
+  {
+   "typ": "U",
+   "nr": "219",
+   "str": [90, 91],
+   "margines": "Миржвовъ.[?]",
+   "kolumny": ["120.", "", "20", "26"],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Іюля двадцать шестого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Брониславъ ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ таинствъ", "Крестьянъ Городокской волости|Ивана Варѳоломеева и Анны|изъ Гульковъ Миржвовъ[?] закон-|ныхъ супруговъ сынъ родившійся|сего года и м-ца двадцатого|дня въ М. Городкѣ сего|прихода.", "Воспріемниками были|Феликсъ Шостакъ съ|Агнѣшкою Франца|Малецкаго супругою"],
+   "data": "1915-07-20",
+   "data_aktu": "1915-07-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Bronisław", "Mirżwa", "", "", "", ""],
+    ["ojciec", "Jan", "Mirżwa", "", "", "włościanin, syn Bartłomieja", "gmina Gródek"],
+    ["matka", "Anna", "Mirżwa", "Hulka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Feliks", "Szostak", "", "", "", ""],
+    ["chrzestna", "Agnieszka", "Malecka", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska rodziny: Миржвовъ (Mirżwa, może Mierzwa). Nazwisko panieńskie matki zapisane tylko w dopełniaczu (Гульковъ): Hulka lub Hulko."
+  },
+  {
+   "typ": "U",
+   "nr": "220",
+   "str": [90, 91],
+   "margines": "Горчицовъ",
+   "kolumny": ["121.", "", "31.", "31."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Іюля тридцать перваго дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Іосифъ ксендзомъ|Іосифомъ Садовскимъ Настояте-|лемъ онаго костела съ соверше-|ніемъ всѣхъ обрядовъ таинствъ", "Крестьянъ Городокской волости|Антона Матвѣева и Аполоніи|изъ Сагадиновъ Горчицовъ закон-|ныхъ супруговъ сынъ родившійся|сего года и м-ца тридцать|перваго дня въ М. Городкѣ|сего прихода.", "Воспріемниками были|Францъ Сагадинъ съ Фран|цишкою Франца Би-|лозоры[?] супругою."],
+   "data": "1915-07-31",
+   "data_aktu": "1915-07-31",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Horczyca", "", "", "", ""],
+    ["ojciec", "Antoni", "Horczyca", "", "", "włościanin, syn Mateusza", "gmina Gródek"],
+    ["matka", "Apolonia", "Horczyca", "Sahadyn", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Sahadyn", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Biłozora", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko w dopełniaczu (Горчицовъ): Horczyca lub Gorczyca. Niepewny odczyt nazwiska chrzestnej (Билозоры). Pod numerem wpisu pionowy dopisek «Земид-»[?], zapewne część słowa ciągnącego się przez kolejne strony, nie dotyczy wpisu."
+  }
+ ],
+ "inne": "Земид-[?]"
+}

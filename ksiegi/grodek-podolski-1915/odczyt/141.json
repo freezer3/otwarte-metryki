@@ -1,0 +1,99 @@
+{
+ "strony": [141, 142],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "13",
+   "str": [141],
+   "margines": "Косовскихъ.",
+   "kolumny": ["26."],
+   "tekst": ["…сотъ пятнад|цатого … Апрѣля|двадцать шестого|… Городокскомъ|… ксендзомъ|Іосифомъ Садовскимъ|настоятелемъ|оного костела|… 12 ~|… 19. ~ …|26 Апрѣля …|… 1915 …", "Крестьянъ Николай|Косовскій вдовецъ шес-|тидесяти двухъ лѣтъ|изъ Левады съ Теофи-|лію Калиштынского[?]|дѣвицей пятьдесяти|шести лѣтъ изъ|Скипча[?]. Городокского|Р.Кат. костела|…", "Шимона и Анны|изъ Пискоржовъ|Косовскихъ|… Францишка|и Людвики изъ То-|машевскихъ Ка-|листынскихъ[?].|…|Рохъ Ильницкій|Михаилъ Косовскій[?]|…"],
+   "data": "1915-04-26",
+   "data_aktu": "1915-04-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Mikołaj", "Kosowski", "", "62 lata", "włościanin, wdowiec", "Lewada"],
+    ["panna młoda", "Teofila", "Kalisztyńska", "", "56 lat", "panna", "Skipcze"],
+    ["ojciec pana młodego", "Szymon", "Kosowski", "", "", "", ""],
+    ["matka pana młodego", "Anna", "Kosowska", "Piskorz", "", "", ""],
+    ["ojciec panny młodej", "Franciszek", "Kalistyński", "", "", "", ""],
+    ["matka panny młodej", "Ludwika", "Kalistyńska", "Tomaszewska", "", "", ""],
+    ["świadek", "Roch", "Ilnicki", "", "", "", ""],
+    ["świadek", "Michał", "Kosowski", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panny młodej zapisane niejednakowo: w kolumnie nowożeńców „Калиштынского” (Kalisztyńska), w kolumnie rodziców „Калистынскихъ” (Kalistyńska); odczyt obu niepewny. Nazwisko świadka Michała: pierwsza litera niewyraźna, Kosowski lub Nosowski. Miejscowość panny młodej (Skipcze) odczytana niepewnie."
+  },
+  {
+   "typ": "M",
+   "nr": "14",
+   "str": [141],
+   "margines": "Бурликовъ.",
+   "kolumny": ["26."],
+   "tekst": ["…сотъ пятнад|цатого … Апрѣля|двадцать шестого|… Городокскомъ|… Ксендзомъ|Іосифомъ Садовскимъ|настоятелемъ|оного костела|… 12 ~|… 19 ~ …|26 Апрѣля …|… 1915г. …", "Крестьянъ Ивана|Бурлика холоста|тридцати двухъ|лѣтъ съ Маріанной|Слободзяновой вдовой|двадцати семи лѣтъ|обоихъ изъ д. Людви-|поля[?]. Городокского|Р.Кат. костела.|…", "Станислава и Ма-|ріанны изъ Савичев-|скихъ Бурликовъ.|… Ивана и|Анны изъ Корчаковъ[?]|Буневичовъ[?] Слободзяновъ|…|Стефанъ Богатыръ|Петро Бурликъ.|…"],
+   "data": "1915-04-26",
+   "data_aktu": "1915-04-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Burlik", "", "32 lata", "włościanin, kawaler", "Ludwipol"],
+    ["panna młoda", "Marianna", "Słobodzian", "", "27 lat", "wdowa", "Ludwipol"],
+    ["ojciec pana młodego", "Stanisław", "Burlik", "", "", "", ""],
+    ["matka pana młodego", "Marianna", "Burlik", "Sawiczewska", "", "", ""],
+    ["ojciec panny młodej", "Jan", "Buniewicz", "", "", "", ""],
+    ["matka panny młodej", "Anna", "Buniewicz", "Korczak", "", "", ""],
+    ["świadek", "Stefan", "Bohatyr", "", "", "", ""],
+    ["świadek", "Piotr", "Burlik", "", "", "", ""]
+   ],
+   "uwagi": "Przy rodzicach panny młodej stoją dwa nazwiska: „Буневичовъ Слободзяновъ”. Panna młoda jest wdową, więc Buniewicz to zapewne nazwisko rodowe, a Słobodzian po pierwszym mężu, ale księga tego nie wyjaśnia. Odczyt nazwisk Buniewicz i Korczak (możliwe też Karczak) oraz nazwy wsi Ludwipol niepewny."
+  },
+  {
+   "typ": "M",
+   "nr": "15",
+   "str": [142],
+   "margines": "Ярышевскихъ.",
+   "kolumny": ["3."],
+   "tekst": ["…сотъ пятнад|цатого … Мая|третьяго|… Городокскомъ|… Ксендзомъ|Іосифомъ Садовскимъ|настоятелемъ|оного костела|… 12 ~|… 19 ~ …|26 Апрѣля …|… 1915г. …", "Крестьянъ Антона|Ярышевского холоста|двадцати трехъ лѣтъ|съ Маріанной Ленговой|дѣвицей двадцати|четырехъ лѣтъ обоихъ|изъ М. Городка, Горо|докского Р.К. Костела|…", "Петра и Анны|изъ Драчковскихъ[?]|Ярышевскихъ.|… Григорія и|Евы изъ Копыця-|ковъ[?] Ленговъ.|…|Юліанъ Фаецкій[?]|Іосифъ Бочныкъ[?].|…"],
+   "data": "1915-05-03",
+   "data_aktu": "1915-05-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Antoni", "Jaryszewski", "", "23 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Marianna", "Leng", "", "24 lata", "panna", "Gródek"],
+    ["ojciec pana młodego", "Piotr", "Jaryszewski", "", "", "", ""],
+    ["matka pana młodego", "Anna", "Jaryszewska", "Draczkowska", "", "", ""],
+    ["ojciec panny młodej", "Grzegorz", "Leng", "", "", "", ""],
+    ["matka panny młodej", "Ewa", "Leng", "Kopyciak", "", "", ""],
+    ["świadek", "Julian", "Fajecki", "", "", "", ""],
+    ["świadek", "Józef", "Bocznyk", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk rodowych matek: Draczkowska i Kopyciak (możliwe też Kopyszczak) oraz nazwisk świadków Fajecki i Bocznyk. Nazwisko panny młodej w formie „Ленговой / Ленговъ”: Leng lub Lengowa."
+  },
+  {
+   "typ": "M",
+   "nr": "16",
+   "str": [142],
+   "margines": "Горецкихъ",
+   "kolumny": ["3."],
+   "tekst": ["…сотъ пятнад|цатого … Мая|третьго|… Городокскомъ|… ксендзомъ|Іосифомъ Садовскимъ|настоятелемъ|оного костела|… 19 Апр.|… 26 Апр. …|3 Мая …|… 1915. …", "Крестьянъ Станиславъ|Горецкій вдовецъ сорока|двухъ лѣтъ съ Роза-|лією Собковичовой|дѣвицей двадцати|одного года обоихъ|изъ М. Городка Горо-|докского Р.К. приход-|ского костела|…", "Щепана и Юліи|изъ Слободзяновъ|Горецкихъ.|… Антона|и Киліры[?] изъ Перцовъ[?]|Собковичовъ.|…|Иванъ Сивецъ[?]|П. Баранъ[?].|…"],
+   "data": "1915-05-03",
+   "data_aktu": "1915-05-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Stanisław", "Gorecki", "", "42 lata", "włościanin, wdowiec", "Gródek"],
+    ["panna młoda", "Rozalia", "Sobkowicz", "", "21 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Szczepan", "Gorecki", "", "", "", ""],
+    ["matka pana młodego", "Julia", "Gorecka", "Słobodzian", "", "", ""],
+    ["ojciec panny młodej", "Antoni", "Sobkowicz", "", "", "", ""],
+    ["matka panny młodej", "[?]", "Sobkowicz", "Perec", "", "", ""],
+    ["świadek", "Jan", "Siwiec", "", "", "", ""],
+    ["świadek", "P.", "Baran", "", "", "", ""]
+   ],
+   "uwagi": "Imię matki panny młodej nieczytelne (coś jak „Киліры” lub „Клары”, może Klara). Jej nazwisko rodowe „Перцовъ” niepewne: Perec lub Perc. Nazwiska świadków, Siwiec i Baran, odczytane niepewnie z podpisów; imię drugiego świadka podane tylko inicjałem."
+  }
+ ],
+ "inne": "Житоміръ, Типографія М. Розенблата"
+}

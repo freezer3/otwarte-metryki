@@ -1,0 +1,150 @@
+{
+ "strony": [191, 192],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "161",
+   "str": [191],
+   "margines": "Колюдовъ",
+   "kolumny": ["29.", "9 м."],
+   "tekst": ["Тысяча девятьсотъ пят-|надцатого года Іюня двад-|цать девятого дня въ с. Бедри-|ковцахъ скончалось отъ|скарлятины дитя по|имени. Юлія.", "Крестьянъ Кузьмин-|ской волости Іосифа|Николаева и Фран-|цишки изъ Гульковъ|Колюдовъ законныхъ|супруговъ дочь жила|девять мѣсяцевъ|Городокскаго Р.Кат.|Костела.", "Тѣло ея Ксендзъ|Іосифъ Садовскій|Настоятель онаго|костела сего года|и м-ца тридцатого|дня похоронилъ на|Городокскомъ Р.К.|приходскомъ|кладбищѣ."],
+   "data": "1915-06-29",
+   "data_aktu": "1915-06-30",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["zmarły", "Julia", "Koluda", "", "9 miesięcy", "włościanka", "Bedrykowce"],
+    ["ojciec", "Józef", "Koluda", "", "", "włościanin, syn Mikołaja", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Koluda", "Gulka", "", "włościanka", "gmina Kuźmin"]
+   ],
+   "uwagi": "Nazwisko zapisane tylko w dopełniaczu: Колюдовъ (możliwe Koluda lub Kolud); nazwisko panieńskie matki: изъ Гульковъ (możliwe Gulka lub Gulko). Przyczyna śmierci: szkarlatyna. Brat Ludwik zmarł następnego dnia (nr 162)."
+  },
+  {
+   "typ": "Z",
+   "nr": "162",
+   "str": [191],
+   "margines": "Колюдовъ.",
+   "kolumny": ["30", "4."],
+   "tekst": ["Тысяча девятьсотъ пятнад-|цатого года Іюня тридцатого|дня въ с. Бедриковцахъ|скончался отъ скарлятины|дитя по имени. Людвикъ.", "Крестьянъ Кузьминской|волости Іосифа Ни-|колаева и Францишь-|ки изъ Гульковъ|Колюдовъ законныхъ|супруговъ сынъ жилъ|четыре года Горо-|докскаго Р.Кат.|Костела.", "Тѣло его Ксендзъ|Іосифъ Садовскій|Настоятель онаго|костела сего года и|м-ца тридцать пер-|вого дня похоронилъ|на Городокскомъ|Р.К. приходскомъ|Кладбищѣ."],
+   "data": "1915-06-30",
+   "data_aktu": "",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["zmarły", "Ludwik", "Koluda", "", "4 lata", "włościanin", "Bedrykowce"],
+    ["ojciec", "Józef", "Koluda", "", "", "włościanin, syn Mikołaja", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Koluda", "Gulka", "", "włościanka", "gmina Kuźmin"]
+   ],
+   "uwagi": "Data pogrzebu w księdze błędna: „tego miesiąca trzydziestego pierwszego dnia”, a czerwiec ma 30 dni (zapewne 1 lipca). Nazwisko zapisane tylko w dopełniaczu: Колюдовъ (możliwe Koluda lub Kolud); nazwisko panieńskie matki: изъ Гульковъ (możliwe Gulka lub Gulko). Przyczyna śmierci: szkarlatyna. Brat Julii (nr 161)."
+  },
+  {
+   "typ": "Z",
+   "nr": "163",
+   "str": [191],
+   "margines": "Войтовичовъ.",
+   "kolumny": ["1.", "77."],
+   "tekst": ["Тысяча девятьсотъ пят-|надцатого года Іюля первого|дня въ М. Городкѣ скон-|чался отъ старости|Иванъ Шимоновъ Вой-|товичъ. причащенъ|св. Таинъ.", "Крестьянъ Городокской|волости прихожанъ|Вдовецъ жилъ сем-|десять семь лѣтъ|Городокскаго|Р.Кат. приход-|скаго Костела.", "Тѣло его Ксендзъ|Іосифъ Садовскій|Настоятель онаго|костела сего года|и м-ца второго|дня похоронилъ на|Городокскомъ|Р.К. приходскомъ|Кладбищѣ."],
+   "data": "1915-07-01",
+   "data_aktu": "1915-07-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Jan", "Wojtowicz", "", "77 lat", "włościanin, wdowiec, syn Szymona", "Gródek"]
+   ],
+   "uwagi": "Przyczyna śmierci: starość."
+  },
+  {
+   "typ": "Z",
+   "nr": "164",
+   "str": [191],
+   "margines": "Медынскихъ.",
+   "kolumny": ["2.", "20."],
+   "tekst": ["Тысяча девятьсотъ пят-|надцатого года Іюля второго|дня въ Подлесномъ Олек-|синцѣ утонулъ мальчикъ|по имени. Николай.", "Крестьянъ Ярмолинец-|кой волости Михаила|Матвѣева и Юзефы|изъ Бестражыцкихъ[?]|Медынскихъ за-|конныхъ супруговъ|сынъ жилъ двад-|цать лѣтъ Горо-|докскаго Р.Кат.|Костела.", "Тѣло его Ксендзъ|Іосифъ Садовскій|Настоятель онаго|костела сего года и|м-ца третьяго дня|по разрѣшенію Г-на[?]|пристава 1го стана|за № 3825[?] похоро-|нилъ на Городок-|скомъ кладбищѣ."],
+   "data": "1915-07-02",
+   "data_aktu": "1915-07-03",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["zmarły", "Mikołaj", "Medyński", "", "20 lat", "włościanin", "Oleksiniec Podleśny"],
+    ["ojciec", "Michał", "Medyński", "", "", "włościanin, syn Mateusza", "gmina Jarmolińce"],
+    ["matka", "Józefa", "Medyńska", "Bestrażycka", "", "włościanka", "gmina Jarmolińce"]
+   ],
+   "uwagi": "Utonął; pochowany za zezwoleniem prystawa 1. stanu. Niepewny odczyt nazwiska panieńskiego matki (Бестражыцкихъ) oraz numeru zezwolenia."
+  },
+  {
+   "typ": "Z",
+   "nr": "165",
+   "str": [192],
+   "margines": "Рокошовъ.",
+   "kolumny": ["4.", "44."],
+   "tekst": ["Тысяча девятьсотъ пят-|надцатого года Іюля чет-|вертаго дня въ д. Папирнѣ[?]|скончался отъ неизвѣ-|стной болѣзни Блажей|Ивановъ Рокошъ при-|чащенъ св. Таинъ.", "Крестьянъ Городок-|ской волости остав-|шейся вдовой Екате-|рины изъ Валентюковъ|законный супругъ|жилъ сорокъ четыре|года, оставилъ дѣтей|Михаила, Францишка,|Агнѣшу[?]. сего прихода.", "Тѣло его Ксендзъ|Іосифъ Садовскій|Настоятель онаго|костела сего года и|м-ца пятого дня похо-|ронилъ на Городок-|скомъ Р.Кат. при-|ходскомъ Клад-|бищѣ."],
+   "data": "1915-07-04",
+   "data_aktu": "1915-07-05",
+   "miejsce": "Papiernia",
+   "osoby": [
+    ["zmarły", "Błażej", "Rokosz", "", "44 lata", "włościanin, syn Jana", "Papiernia"],
+    ["żona", "Katarzyna", "Rokosz", "Walentiuk", "", "wdowa", "gmina Gródek"],
+    ["syn", "Michał", "Rokosz", "", "", "", ""],
+    ["syn", "Franciszek", "Rokosz", "", "", "", ""],
+    ["córka", "Agnieszka", "Rokosz", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwy miejscowości (Папирнѣ) i imienia córki (Агнѣшу). Przyczyna śmierci: choroba nieznana."
+  },
+  {
+   "typ": "Z",
+   "nr": "166",
+   "str": [192],
+   "margines": "Тхоржевскихъ.",
+   "kolumny": ["12", "4 м"],
+   "tekst": ["Тысяча девятьсотъ пятнад-|цатого года Іюля двѣнадца-|того дня въ с. Подлесномъ|Олексинцѣ скончалось|отъ внутренной болѣзни|дитя по имени. Діонизій.", "Крестьянъ Ярмолинец-|кой волости Бронис-|лава Михаилова и|Петронели изъ Куль-|чицкихъ Тхоржев-|скихъ законныхъ|супруговъ сынъ жилъ|четыре мѣсяца|сего прихода.", "Тѣло его Ксендзъ|Іосифъ Садовскій|Настоятель онаго|костела сего года и|м-ца тринадцатого|дня похоронилъ на|Городокскомъ Р.К.|приходскомъ|Кладбищѣ."],
+   "data": "1915-07-12",
+   "data_aktu": "1915-07-13",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["zmarły", "Dionizy", "Tchorzewski", "", "4 miesiące", "włościanin", "Oleksiniec Podleśny"],
+    ["ojciec", "Bronisław", "Tchorzewski", "", "", "włościanin, syn Michała", "gmina Jarmolińce"],
+    ["matka", "Petronela", "Tchorzewska", "Kulczycka", "", "włościanka", "gmina Jarmolińce"]
+   ],
+   "uwagi": "Przyczyna śmierci: choroba wewnętrzna."
+  },
+  {
+   "typ": "Z",
+   "nr": "167",
+   "str": [192],
+   "margines": "Курковъ.",
+   "kolumny": ["15.", "4 м."],
+   "tekst": ["Тысяча девятьсотъ пят-|надцатого года Іюля пят-|надцатого дня въ М. Городкѣ|скончалось отъ внутрен-|ной болѣзни дитя по|имени. Анна.", "Крестьянъ Городок-|ской волости Фран-|цишка Іосифова и|Маріанны изъ Сви-|тановъ[?] Курковъ|Законныхъ супру-|говъ дочь жила|четыре мѣсяца|сего прихода.", "Тѣло ея Ксендзъ|Іосифовъ Садовскій|Настоятель онаго|костела сего года|и м-ца шестнад-|цатого дня похоро-|нилъ на Городок-|скомъ Р.К. приход-|скомъ Кладбищѣ."],
+   "data": "1915-07-15",
+   "data_aktu": "1915-07-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Anna", "Kurek", "", "4 miesiące", "włościanka", "Gródek"],
+    ["ojciec", "Franciszek", "Kurek", "", "", "włościanin, syn Józefa", "gmina Gródek"],
+    ["matka", "Marianna", "Kurek", "Switan", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Nazwisko zapisane tylko w dopełniaczu: Курковъ (możliwe Kurek, Kurka lub Kurko). Niepewny odczyt nazwiska panieńskiego matki: Свитановъ (możliwe też Światan / Свѣтановъ). Przyczyna śmierci: choroba wewnętrzna."
+  },
+  {
+   "typ": "Z",
+   "nr": "168",
+   "str": [192],
+   "margines": "Пушковъ[?]",
+   "kolumny": ["15", "54."],
+   "tekst": ["Тысяча девятьсотъ пятнад-|цатого года Іюля пятнад-|цатого дня въ М. Городкѣ|скончался отъ неизвѣст-|ной болѣзни Николай|Антоновъ Пушка[?]|причащенъ св. Таинъ.", "Крестьянъ Городокской|волости оставшейся|вдовой Тересы изъ|Пташниковъ закон-|ный супругъ жилъ|пятьдесятъ четыре|года. оставилъ дѣтей.|Юлію, Людвику, Фран-|цишку и Анну.|сего прихода.", "Тѣло его Ксендзъ|Іосифъ Садовскій|Настоятель онаго|костела сего года|и м-ца шестнадца-|того дня похоро-|нилъ на Городок-|скомъ Р.Кат.|приходскомъ|Кладбищѣ."],
+   "data": "1915-07-15",
+   "data_aktu": "1915-07-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Mikołaj", "Puszka", "", "54 lata", "włościanin, syn Antoniego", "Gródek"],
+    ["żona", "Teresa", "Puszka", "Ptasznik", "", "wdowa", "gmina Gródek"],
+    ["córka", "Julia", "Puszka", "", "", "", ""],
+    ["córka", "Ludwika", "Puszka", "", "", "", ""],
+    ["córka", "Franciszka", "Puszka", "", "", "", ""],
+    ["córka", "Anna", "Puszka", "", "", "", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska zmarłego: w tekście Пушка (początek niewyraźny, możliwe też Опушка lub Стушка), na marginesie nazwisko słabo czytelne przy zszyciu. Numer wpisu częściowo zasłonięty, ustalony z kolejności. Przyczyna śmierci: choroba nieznana."
+  }
+ ],
+ "inne": ""
+}

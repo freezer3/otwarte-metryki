@@ -1,0 +1,98 @@
+{
+ "strony": [137, 138],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "5",
+   "str": [137],
+   "margines": "Свитановъ.",
+   "kolumny": ["25."],
+   "tekst": ["… сотъ пятнад-|цатого … Января|двадцать пятого|… Городокскомъ|… ксендзомъ|Іосифомъ Садовскимъ|настоятелемъ|онаго костела.|… 18 Мая|… 25 Мая …|1. Іюня – …|… 1915 г. …", "Крестьянъ Ивана|Свитаны холоста|двадцати четырехъ|лѣтъ съ Юліей Лен-|говой дѣвицей восем-|надцати лѣтъ обо-|ихъ изъ М. Городка|Городокского Р. Кат.|приход. костела.|…", "Станислава и Юзефы|изъ Мирзввовъ[?]|Свитановъ.|… Мацѣя и|Малгоржаты изъ|Величковъ Лен-|говъ.|…|Юліана Рудницкаго|Антона Кинчика.|…"],
+   "data": "1915-01-25",
+   "data_aktu": "1915-01-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Świtana", "", "24 lata", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Julia", "Lengowa", "", "18 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Stanisław", "Świtana", "", "", "", ""],
+    ["matka pana młodego", "Józefa", "Świtana", "Mirzwa", "", "", ""],
+    ["ojciec panny młodej", "Maciej", "Lengowy", "", "", "", ""],
+    ["matka panny młodej", "Małgorzata", "Lengowa", "Wieliczko", "", "", ""],
+    ["świadek", "Julian", "Rudnicki", "", "", "", ""],
+    ["świadek", "Antoni", "Kinczyk", "", "", "", ""]
+   ],
+   "uwagi": "Zapowiedzi wpisane jako 18 maja, 25 maja i 1 czerwca 1915, choć ślub 25 stycznia 1915 – tak w księdze, zapewne pomyłka pisarza. Nazwisko panny młodej w formie Ленговой / Ленговъ, możliwa też forma podstawowa Leng lub Lęga. Nazwisko panieńskie matki pana młodego odczytane niepewnie (Мирзввовъ[?], może Mirzwa). Nazwisko panieńskie matki panny młodej możliwe też jako Wieliczek. Nazwisko świadka Кинчика niepewne."
+  },
+  {
+   "typ": "M",
+   "nr": "6",
+   "str": [137],
+   "margines": "Зембицкихъ.",
+   "kolumny": ["25."],
+   "tekst": ["… сотъ пятнад|цатого … Января|двадцать пятого|… Городокскомъ|… ксендзомъ|Іосифомъ Садовскимъ|настоятелемъ|онаго костела|… 4. —|… 6 — …|11. Января. …|… 1915 г. …", "Крестьянъ Юліана|Зембицкаго холоста|двадцати одного года|съ Михалиной Богнико-[?]|вой дѣвицей двадцати|лѣтъ обоихъ изъ М.|Городка. Городокского|Р. Кат. Приходского|костела. –|…", "Шима и Францишки|изъ Снигурскихъ|Зембицкихъ.|… Станислава|и Викторіи изъ Кап-|цевичовъ[?] Богныковъ[?].|…|Петра Улашкевича.|…"],
+   "data": "1915-01-25",
+   "data_aktu": "1915-01-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Julian", "Zembicki", "", "21 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Michalina", "Bognik", "", "20 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Szymon", "Zembicki", "", "", "", ""],
+    ["matka pana młodego", "Franciszka", "Zembicka", "Śnigurska", "", "", ""],
+    ["ojciec panny młodej", "Stanisław", "Bognik", "", "", "", ""],
+    ["matka panny młodej", "Wiktoria", "Bognik", "Kapcewicz", "", "", ""],
+    ["świadek", "Piotr", "Ułaszkiewicz", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panny młodej niepewne: Богниковой w kolumnie nowożeńców, Богныковъ w kolumnie rodziców (Bognik / Bognyk). Nazwisko panieńskie matki panny młodej niepewne (Kapcewicz lub Kancewicz). Wpisany tylko jeden świadek."
+  },
+  {
+   "typ": "M",
+   "nr": "7",
+   "str": [138],
+   "margines": "Загурскихъ.",
+   "kolumny": ["25."],
+   "tekst": ["… сотъ пятнад|цатого … Января|двадцать пятого|… Городокскомъ|… ксендзомъ|Іосифомъ Садовскимъ|настоятелемъ|онаго костела|… 11 —|… 18 — …|25 Января …|… 1915 г. …", "Крестьянъ Іосифа|Загурскаго вдовца|сорока трехъ лѣтъ|съ Ельжбетою Пачоси-[?]|ковой дѣвицей двадца-|ти одного года обоихъ|изъ М. Городка. Горо-|докского Р. Кат. приход|скаго костела.|…", "Лаврентія и Разаліи|изъ Кодачинскихъ[?]|Загурскихъ.|… Ивана и|Анастазіи изъ Ко-|шалковъ[?] Пачосиковъ[?].|…|Петра Мандзія[?]|Антона Киманчука[?]|…"],
+   "data": "1915-01-25",
+   "data_aktu": "1915-01-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Józef", "Zagórski", "", "43 lata", "włościanin, wdowiec", "Gródek"],
+    ["panna młoda", "Elżbieta", "Paczosik", "", "21 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Wawrzyniec", "Zagórski", "", "", "", ""],
+    ["matka pana młodego", "Rozalia", "Zagórska", "Kodaczyńska", "", "", ""],
+    ["ojciec panny młodej", "Jan", "Paczosik", "", "", "", ""],
+    ["matka panny młodej", "Anastazja", "Paczosik", "Koszałka", "", "", ""],
+    ["świadek", "Piotr", "Mandzij", "", "", "", ""],
+    ["świadek", "Antoni", "Kimańczuk", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: Paczosik (możliwe Pacosik), Kodaczyńska (możliwe Kozaczyńska), Koszałka (możliwe Koszałek), świadkowie Mandzij (możliwe Majdzij) i Kimańczuk (możliwe Kiliańczuk)."
+  },
+  {
+   "typ": "M",
+   "nr": "8",
+   "str": [138],
+   "margines": "Чайковскихъ.",
+   "kolumny": ["25."],
+   "tekst": ["… сотъ пятнад-|цатого … Января|двадцать пятого|… Городокскомъ|… ксендзомъ|Іосифомъ Садовскимъ|настоятелемъ|онаго костела|… 11 —|… 18 — …|25. Января …|… 1915 г. …", "Крестьянъ Казмира|Чайковскаго холоста|двадцати шести лѣтъ|изъ Томны[?] съ Емиліей|Лысаковской дѣвицей|девятнадцати лѣтъ|изъ Яромирки. Горо-|докского Р. К. приход-|скаго костела.|…", "Виталиса и Регины|изъ Оржеховскихъ|Чайковскихъ.|… Антона|и Анеліи изъ Каспры-[?]|шыныхъ[?] Лысаковскихъ.|…|Волиника[?] Лирного[?]|Николая Гарнецкаго[?].|…"],
+   "data": "1915-01-25",
+   "data_aktu": "1915-01-25",
+   "miejsce": "",
+   "osoby": [
+    ["pan młody", "Kazimierz", "Czajkowski", "", "26 lat", "włościanin, kawaler", "Tomna[?]"],
+    ["panna młoda", "Emilia", "Łysakowska", "", "19 lat", "włościanka, panna", "Jaromirka"],
+    ["ojciec pana młodego", "Witalis", "Czajkowski", "", "", "", ""],
+    ["matka pana młodego", "Regina", "Czajkowska", "Orzechowska", "", "", ""],
+    ["ojciec panny młodej", "Antoni", "Łysakowski", "", "", "", ""],
+    ["matka panny młodej", "Aniela", "Łysakowska", "Kaspryszyna", "", "", ""],
+    ["świadek", "Wolinik[?]", "Lirny", "", "", "", ""],
+    ["świadek", "Mikołaj", "Garnecki", "", "", "", ""]
+   ],
+   "uwagi": "Nowożeńcy z różnych miejscowości: pan młody z Томны[?] (nazwa niepewna), panna młoda z Jaromirki. Nazwisko panieńskie matki panny młodej niepewne (Kaspryszyna, może Kaspryszyn). Imię i nazwisko pierwszego świadka niepewne (Волиника[?] Лирного[?]); nazwisko drugiego świadka niepewne (Garnecki, może Czarnecki)."
+  }
+ ],
+ "inne": "Житоміръ, Типографія М. Розенблата"
+}

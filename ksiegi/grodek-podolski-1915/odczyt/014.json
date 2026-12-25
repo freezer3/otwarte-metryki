@@ -1,0 +1,106 @@
+{
+ "strony": [14, 15],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "26",
+   "str": [14, 15],
+   "margines": "Милецкихъ.",
+   "kolumny": ["", "17", "16", "18"],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Января восемнадцатого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Антонина ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости|Павла Мартинова и Павлины|изъ Шиндеровъ Милецкихъ за-|конныхъ супруговъ дочь родив-|шаяся сего года и м-ца шест-|надцатого дня въ с. Бедриков-|цахъ, сего прихода.", "Воспріемниками были|Томашъ Шиндера съ|Маріанной Андрея|Перца. супругою."],
+   "data": "1915-01-16",
+   "data_aktu": "1915-01-18",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Antonina", "Milecka", "", "", "", ""],
+    ["ojciec", "Paweł", "Milecki", "", "", "włościanin, syn Marcina", "gmina Kuźmin"],
+    ["matka", "Paulina", "Milecka", "Szyndera", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Tomasz", "Szyndera", "", "", "", ""],
+    ["chrzestna", "Marianna", "Perc", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "W kolumnie rodziców druga litera nazwiska Милецкихъ poprawiana; na marginesie czytelne Милецкихъ. Nazwisko chrzestnej w dopełniaczu męża (Перца): możliwe Perc lub Perec."
+  },
+  {
+   "typ": "U",
+   "nr": "27",
+   "str": [14, 15],
+   "margines": "Пасловскихъ.",
+   "kolumny": ["", "18", "17", "18"],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Января восемнадцатого дня въ Городок-|скомъ Р.К. приходскомъ костелѣ окре-|щено дитя по имени Корнеля ксен-|дзомъ Іосифомъ Садовскимъ Настояте-|лемъ онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинства.", "Крестьянъ Кузьминской волости|Ксаверія Тимофеева и Екатерины|изъ Тшевиковъ[?] Паславскихъ|законныхъ супруговъ дочь родив-|шаяся сего года и м-ца семнад-|цатого дня въ с. Бедриковцахъ|сего прихода", "Воспріемниками были|Павелъ Комода[?] съ|Теклею Николая|Шиндеры супругою."],
+   "data": "1915-01-17",
+   "data_aktu": "1915-01-18",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Kornela", "Pasławska", "", "", "", ""],
+    ["ojciec", "Ksawery", "Pasławski", "", "", "włościanin, syn Tymoteusza", "gmina Kuźmin"],
+    ["matka", "Katarzyna", "Pasławska", "Trzewik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Paweł", "Komoda", "", "", "", ""],
+    ["chrzestna", "Tekla", "Szyndera", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko różnie zapisane: na marginesie Пасловскихъ, w kolumnie rodziców Паславскихъ. Nazwisko panieńskie matki (Тшевиковъ) i nazwisko chrzestnego (Комода) odczytane niepewnie. Późniejszy dopisek fioletowym atramentem: „Выдано спр. о рожд. № 152 4/III-70.” (wydano zaświadczenie o urodzeniu; odczyt częściowo niepewny); pod datami dopisane daty nowego stylu: 30/I i 31/I. Imię dziecka podkreślone."
+  },
+  {
+   "typ": "U",
+   "nr": "28",
+   "str": [14, 15],
+   "margines": "Копыцяковъ.",
+   "kolumny": ["10", "", "16", "18"],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Января восемнадцатого дня въ Городок-|скомъ Р.К. приходскомъ костелѣ окре-|щено дитя по имени Марцель ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Городокской волости|Ивана Михаилова и Юліи изъ|Сучковъ Копыцяковъ законныхъ|супруговъ сынъ родившійся|сего года и м-ца шестнад-|цатого дня въ М. Городкѣ|сего прихода.", "Воспріемниками были|Феликсъ Загурскій съ|Маріанною Сучковой|дѣвицей."],
+   "data": "1915-01-16",
+   "data_aktu": "1915-01-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marceli", "Kopyciak", "", "", "", ""],
+    ["ojciec", "Jan", "Kopyciak", "", "", "włościanin, syn Michała", "gmina Gródek"],
+    ["matka", "Julia", "Kopyciak", "Suczek", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Feliks", "Zagórski", "", "", "", ""],
+    ["chrzestna", "Marianna", "Suczek", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko Копыцяковъ: litera ц może być też czytana jako щ (Kopyszczak). Nazwisko panieńskie matki i chrzestnej (Сучковъ, Сучковой): możliwe Suczek lub Suczko."
+  },
+  {
+   "typ": "U",
+   "nr": "29",
+   "str": [14, 15],
+   "margines": "Буковскихъ.",
+   "kolumny": ["", "19", "11", "18"],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Января восемнадцатого дня въ Городок-|скомъ Р.К. приходскомъ костелѣ окрещено|дитя по имени Регина ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинства.", "Крестьянъ Городокской волости|Петра Иванова и Викторіи|изъ Милецкихъ Буковскихъ|законныхъ супруговъ дочь ро-|дившаяся сего года и м-ца|одинадцатого дня въ М. Город-|кѣ сего прихода.", "Воспріемниками были|Людвикъ Загурскій съ|Юліей Ивана Бачин-[?]|ка супругою."],
+   "data": "1915-01-11",
+   "data_aktu": "1915-01-18",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Regina", "Bukowska", "", "", "", ""],
+    ["ojciec", "Piotr", "Bukowski", "", "", "włościanin, syn Jana", "gmina Gródek"],
+    ["matka", "Wiktoria", "Bukowska", "Milecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Ludwik", "Zagórski", "", "", "", ""],
+    ["chrzestna", "Julia", "Baczynek", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej odczytane niepewnie: Бачинка lub Богинка/Бочинка (dopełniacz)."
+  },
+  {
+   "typ": "U",
+   "nr": "30",
+   "str": [14, 15],
+   "margines": "Малецкихъ.",
+   "kolumny": ["", "20", "15", "19"],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Января девятнадцатого дня въ Городок-|скомъ Р.К. приходскомъ костелѣ окре-|щено дитя по имени Анелія ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинства.", "Крестьянъ Городокской волости|Лаврентія Тимофеева и Марце-|лины изъ Федоровичовъ Малец-|кихъ законныхъ супруговъ|дочь родившаяся сего года и|м-ца пятнадцатого дня въ|д. Людвиполѣ сего прихода.", "Воспріемниками были|Иванъ Федоровичъ съ|Юліей Юліана Гор-|чицы. супругою."],
+   "data": "1915-01-15",
+   "data_aktu": "1915-01-19",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Aniela", "Malecka", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Malecki", "", "", "włościanin, syn Tymoteusza", "gmina Gródek"],
+    ["matka", "Marcelina", "Malecka", "Fedorowicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Jan", "Fedorowicz", "", "", "", ""],
+    ["chrzestna", "Julia", "Gorczyca", "", "", "żona Juliana", ""]
+   ],
+   "uwagi": ""
+  }
+ ],
+ "inne": ""
+}

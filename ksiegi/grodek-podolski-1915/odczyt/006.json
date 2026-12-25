@@ -1,0 +1,106 @@
+{
+ "strony": [6, 7],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "6",
+   "str": [6, 7],
+   "margines": "Мазуровичовъ.",
+   "kolumny": ["", "4.", "2.", "4."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Января четвертаго дня вгородокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Вероника ксендзомъ|Іосифомъ Садовскимъ Настояте-|лемъ онаго костела съ соверше-|ніемъ всѣхъ обрядовъ таинствъ", "Крестьянъ Городокской волости|Іосифа Николаева и Розаліи изъ|Яворскихъ Мазуровичовъ закон-|ныхъ супруговъ дочь родившаяся|сего года и м-ца второго дня|въ М. Городкѣ. сего прихода", "Воспріемниками были|Марцелій Левандовскій|съ Агнѣшкою Ивана|Овсяка. супругою."],
+   "data": "1915-01-02",
+   "data_aktu": "1915-01-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Weronika", "Mazurowicz", "", "", "", ""],
+    ["ojciec", "Józef", "Mazurowicz", "", "", "włościanin, syn Mikołaja", "gmina Gródek"],
+    ["matka", "Rozalia", "Mazurowicz", "Jaworska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Marceli", "Lewandowski", "", "", "", ""],
+    ["chrzestna", "Agnieszka", "Owsiak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko męża chrzestnej zapisane w dopełniaczu (Овсяка): Owsiak lub Owsiaka."
+  },
+  {
+   "typ": "U",
+   "nr": "7",
+   "str": [6, 7],
+   "margines": "Ющишиныхъ",
+   "kolumny": ["", "5", "1", "4."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Января четвертаго дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено дитя|по имени Вероника ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ таинствъ.", "Крестьянъ Городокской волости|Андрея Матвѣева и Магдален-|ны изъ Колацкихъ[?] Ющишиныхъ|законныхъ супруговъ дочь родив-|шаяся сего года и м-ца первого|дня въ с. Жищинцахъ сего|прихода.", "Воспріемниками были|Константинъ Бедратый[?]|съ Людвикой Казмира|Шулевского[?] супругою."],
+   "data": "1915-01-01",
+   "data_aktu": "1915-01-04",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Weronika", "Juszczyszyn", "", "", "", ""],
+    ["ojciec", "Andrzej", "Juszczyszyn", "", "", "włościanin, syn Mateusza", "gmina Gródek"],
+    ["matka", "Magdalena", "Juszczyszyn", "Kołacka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Konstanty", "Bedraty", "", "", "", ""],
+    ["chrzestna", "Ludwika", "Szulewska", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "Nazwisko rodziny zapisane „Ющишиныхъ”, w formie polskiej przyjęto Juszczyszyn (możliwe Juszczyszyn/Juszczyn). Niepewny odczyt nazwisk: Колацкихъ (matka), Бедратый (chrzestny), Шулевского (chrzestna)."
+  },
+  {
+   "typ": "U",
+   "nr": "8",
+   "str": [6, 7],
+   "margines": "Бурликовъ.[?]",
+   "kolumny": ["", "6.", "1", "4."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Января четвертаго дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Каролина ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ.", "Крестьянъ Городокской волости|Антона Игнатьева и Маріанны|изъ Корчаковъ Бурликовъ закон-|ныхъ супруговъ дочь родившаяся|сего года и м-ца первого дня|въ д. Людвиполѣ сего прихода.", "Воспріемниками были|Францъ Денсюкъ[?] съ|Марцелиною Федоро-|вичевой дѣвицей."],
+   "data": "1915-01-01",
+   "data_aktu": "1915-01-04",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Karolina", "Burlik", "", "", "", ""],
+    ["ojciec", "Antoni", "Burlik", "", "", "włościanin, syn Ignacego", "gmina Gródek"],
+    ["matka", "Marianna", "Burlik", "Korczak", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Franciszek", "Densiuk", "", "", "", ""],
+    ["chrzestna", "Marcelina", "Fedorowicz", "", "", "panna", ""]
+   ],
+   "uwagi": "Pierwsza litera nazwiska na marginesie niewyraźna (Б lub Г), w kolumnie rodziców Бурликовъ. Nazwisko chrzestnego niepewne: Денсюкъ lub Денесюкъ."
+  },
+  {
+   "typ": "U",
+   "nr": "9",
+   "str": [6, 7],
+   "margines": "Задорожныхъ.",
+   "kolumny": ["", "7", "1", "4."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Января четвертаго дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Антонина ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ таинствъ.", "Крестьянъ Городокской волости|Іосифа Михаилова и Юзефы|изъ Гвоздякевичовъ Задорож-|ныхъ законныхъ супруговъ|дочь родившаяся сего года и м-ца|первого дня въ д. Людвиполѣ|сего прихода.", "Воспріемниками были|Михаилъ Задорожный|съ Анной Щепана Бога-|тыра. супругою."],
+   "data": "1915-01-01",
+   "data_aktu": "1915-01-04",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Antonina", "Zadorożna", "", "", "", ""],
+    ["ojciec", "Józef", "Zadorożny", "", "", "włościanin, syn Michała", "gmina Gródek"],
+    ["matka", "Józefa", "Zadorożna", "Gwoździakiewicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Michał", "Zadorożny", "", "", "", ""],
+    ["chrzestna", "Anna", "Bogatyr", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem: „Выдано спр-о рожд. № 544[?] 2/XII[?] 69 г.” (wydano świadectwo urodzenia w 1969 r.); pod datami dopisano daty nowego stylu: 14/I i 17/I. Imię dziecka podkreślone na czerwono."
+  },
+  {
+   "typ": "U",
+   "nr": "10",
+   "str": [6, 7],
+   "margines": "Марчуковъ.",
+   "kolumny": ["", "8.", "4.", "5."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Января пятого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Емилія ксендзомъ|Іосифомъ Садовскимъ Настояте-|лемъ онаго костела съ совершеніе|всѣхъ обрядовъ Таинствъ", "Крестьянъ Кузьминской волости|Григорія Антонова и Екатери-|ны изъ Солодковскихъ[?] Марчу-|ковъ законныхъ супруговъ дочь|родившаяся сего года и м-ца|четвертаго дня въ с. Бедриков-|цахъ сего прихода.", "Воспріемниками были|Щепанъ Марчукъ съ|Ельжбетою Лаврен-|тія Кушнира супругою"],
+   "data": "1915-01-04",
+   "data_aktu": "1915-01-05",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Emilia", "Marczuk", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Marczuk", "", "", "włościanin, syn Antoniego", "gmina Kuźmin"],
+    ["matka", "Katarzyna", "Marczuk", "Sołodkowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Szczepan", "Marczuk", "", "", "", ""],
+    ["chrzestna", "Elżbieta", "Kusznir", "", "", "żona Wawrzyńca", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: Солодковскихъ lub Сладковскихъ."
+  }
+ ],
+ "inne": ""
+}

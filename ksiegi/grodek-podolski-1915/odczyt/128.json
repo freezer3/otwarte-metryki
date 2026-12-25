@@ -1,0 +1,106 @@
+{
+ "strony": [128, 129],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "311",
+   "str": [128, 129],
+   "margines": "Марчуковъ.",
+   "kolumny": ["171.", "", "13.", "14"],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Декабря четырнадцатого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Іосифъ ксендзомъ Ста-|ниславомъ Голятовскимъ[?] викарнымъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ.", "Крестьянъ Кузьминской волости|Іосифа Станиславова и Розаліи|изъ Перцовъ Марчуковъ законныхъ|супруговъ сынъ родившійся|сего года и м-ца тринад-|цатого дня въ с. Бедриковцахъ|сего прихода.", "Воспріемниками были|Варѳоломей Береза[?]|съ Анеліей супругой|Игнатія Цыченьки[?]."],
+   "data": "1915-12-13",
+   "data_aktu": "1915-12-14",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Józef", "Marczuk", "", "", "", ""],
+    ["ojciec", "Józef", "Marczuk", "", "", "włościanin, syn Stanisława", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Marczuk", "Perec", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Bartłomiej", "Bereza", "", "", "", ""],
+    ["chrzestna", "Aniela", "Cyczeńka", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk chrzestnych: Береза, Цыченьки. Nazwisko panieńskie matki zapisane w dopełniaczu l. mn. (Перцовъ); forma Perec według wpisu 314 (możliwe też Perc)."
+  },
+  {
+   "typ": "U",
+   "nr": "312",
+   "str": [128, 129],
+   "margines": "Шостаковъ",
+   "kolumny": ["", "141.", "14.", "15."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Декабря пятнадцатого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Янина ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ.", "Крестьянъ Городокской волости|Якова Кащрова[?] и Розаліи изъ|Шостаковъ закон-|ныхъ супруговъ дочь родившая-|ся сего года и м-ца четыр-|надцатого дня въ М. Городкѣ|сего прихода.", "Воспріемниками были|Станиславъ Залуцкій[?]|съ Доминикой супру-|гой Іосифа Овсяка."],
+   "data": "1915-12-14",
+   "data_aktu": "1915-12-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Janina", "Szostak", "", "", "", ""],
+    ["ojciec", "Jakub", "Szostak", "", "", "włościanin, syn Kacpra [?]", "gmina Gródek"],
+    ["matka", "Rozalia", "Szostak", "", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Stanisław", "Załucki", "", "", "", ""],
+    ["chrzestna", "Dominika", "Owsiak", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Po słowie „изъ” zostawiono puste miejsce: nazwiska panieńskiego matki nie wpisano. Imię dziadka (patronimik ojca) niepewne, może Каспрова lub Казимірова. Nazwisko chrzestnego Залуцкій niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "313",
+   "str": [128, 129],
+   "margines": "Марчуковъ.",
+   "kolumny": ["", "142.", "15.", "17."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Декабря семнадцатого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Геноэфа ксендзомъ Ста-|ниславомъ Голятовскимъ[?] викарнымъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ.", "Крестьянъ Кузьминской волости|Теодора Мартинова и Анны|изъ Кульповъ[?] Марчуковъ за-|конныхъ супруговъ дочь родив-|шаяся сего года и м-ца пят-|надцатого дня въ с. Бедри-|ковцахъ сего прихода.", "Воспріемниками были|Павелъ Баранъ съ Ан-|тониной Виктора|Кульпы[?] супругою"],
+   "data": "1915-12-15",
+   "data_aktu": "1915-12-17",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Genowefa", "Marczuk", "", "", "", ""],
+    ["ojciec", "Teodor", "Marczuk", "", "", "włościanin, syn Marcina", "gmina Kuźmin"],
+    ["matka", "Anna", "Marczuk", "Kulpa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Paweł", "Baran", "", "", "", ""],
+    ["chrzestna", "Antonina", "Kulpa", "", "", "żona Wiktora", ""]
+   ],
+   "uwagi": "Nazwisko Kulpa (matka z domu, chrzestna) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "314",
+   "str": [128, 129],
+   "margines": "Перцовъ.",
+   "kolumny": ["", "143.", "17", "18."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Декабря восемнадцатого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Анна ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ.", "Крестьянъ Кузьминской волости|Ивана Войцехова и Маріанны|изъ Мисовъ[?] Перцовъ закон-|ныхъ супруговъ дочь родившая-|ся сего года и м-ца семнад-|цатого дня въ с. Бедриковцахъ|сего прихода.", "Воспріемниками были|Мартинъ Герецъ[?] съ|Юліей супругой|Антона Миси[?]."],
+   "data": "1915-12-17",
+   "data_aktu": "1915-12-18",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Anna", "Perec", "", "", "", ""],
+    ["ojciec", "Jan", "Perec", "", "", "włościanin, syn Wojciecha", "gmina Kuźmin"],
+    ["matka", "Marianna", "Perec", "Miś", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Marcin", "Gerec", "", "", "", ""],
+    ["chrzestna", "Julia", "Miś", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego niepewne: Герецъ lub Перецъ (Perec). Nazwisko panieńskie matki i nazwisko chrzestnej niepewne (Мисовъ / Миси; możliwe Miś, Misa lub Miga). Nazwisko rodziny zapisane w dopełniaczu l. mn. (Перцовъ), możliwe też Perc."
+  },
+  {
+   "typ": "U",
+   "nr": "315",
+   "str": [128, 129],
+   "margines": "Загурскихъ",
+   "kolumny": ["172.", "", "18.", "20."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Декабря двадцатого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Іосифъ ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ.", "Крестьянъ Городокской волости|Франца Матвѣева и Екатерины|изъ Буковскихъ Загурскихъ|законныхъ супруговъ сынъ ро-|дившійся сего года и м-ца|восемнадцатого дня въ М.|Городкѣ сего прихода.", "Воспріемниками были|Іосифъ Буковскій|съ[?] Франчишкой супругой|Марцелія Свитаны[?]"],
+   "data": "1915-12-18",
+   "data_aktu": "1915-12-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Józef", "Zagórski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Zagórski", "", "", "włościanin, syn Mateusza", "gmina Gródek"],
+    ["matka", "Katarzyna", "Zagórska", "Bukowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Bukowski", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Switana", "", "", "żona Marcelego", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Свитаны) niepewne. Patronimik ojca Матвѣевъ: syn Mateusza lub Macieja."
+  }
+ ],
+ "inne": ""
+}

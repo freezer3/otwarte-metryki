@@ -1,0 +1,106 @@
+{
+ "strony": [64, 65],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "151",
+   "str": [64, 65],
+   "margines": "Бельскихъ",
+   "kolumny": ["„", "74.", "2. 15.V.", "20. 2.VI"],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Мая двадцатого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Юлія ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ всѣхъ|обрядовъ Таинствъ.", "Крестьянъ Кузьминской волости|Леона Томашева и Францишки|изъ Билоусовъ Бельскихъ закон-|ныхъ супруговъ дочь родившаяся|сего года и м-ца второго дня|въ с. Бедриковцахъ сего при-|хода", "Воспріемниками были|Антоній Бельскій съ|Маріанною Кастана[?]|Бельскаго супругою."],
+   "data": "1915-05-02",
+   "data_aktu": "1915-05-20",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Julia", "Bielska", "", "", "", ""],
+    ["ojciec", "Leon", "Bielski", "", "", "włościanin, syn Tomasza", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Bielska", "Biłous", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Bielski", "", "", "", ""],
+    ["chrzestna", "Marianna", "Bielska", "", "", "żona Kastana[?]", ""]
+   ],
+   "uwagi": "Późniejszy dopisek ukośnie w kolumnach liczbowych: „Выдано спр. о рожд. № 81. 10.II.70 г.” (wydano zaświadczenie o urodzeniu). Pod datami dopisano daty nowego stylu: 15.V. i 2.VI. Imię Юлія podkreślone. Imię męża chrzestnej zapisane jak „Кастана”, odczyt niepewny (może Kajetan)."
+  },
+  {
+   "typ": "U",
+   "nr": "152",
+   "str": [64, 65],
+   "margines": "Овсяковъ.",
+   "kolumny": ["78", "„", "19", "20"],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Мая двадцатого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Станиславъ ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ.", "Крестьянъ Городокской волости|Ивана Мартинова и Юліи изъ|Кохманевичовъ[?] Овсяковъ закон-|ныхъ супруговъ сынъ родившійся|сего года и м-ца девятнадцато-|го дня въ М. Городкѣ сего прихода", "Воспріемниками были|Павелъ Смульскій[?] съ|Маріанной Белкотовой[?]|дѣвицей."],
+   "data": "1915-05-19",
+   "data_aktu": "1915-05-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Owsiak", "", "", "", ""],
+    ["ojciec", "Jan", "Owsiak", "", "", "włościanin, syn Marcina", "gmina Gródek"],
+    ["matka", "Julia", "Owsiak", "Kochmaniewicz[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Paweł", "Smulski[?]", "", "", "", ""],
+    ["chrzestna", "Marianna", "Białkot[?]", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Кохманевичовъ) oraz nazwisk chrzestnych: Смульскій i Белкотовой (w zapisie „Белкот-”)."
+  },
+  {
+   "typ": "U",
+   "nr": "153",
+   "str": [64, 65],
+   "margines": "Червёвскихъ",
+   "kolumny": ["79.", "„", "20.", "23."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Мая двадцать третьяго дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено дитя|по имени Эдуардъ ксендзомъ Іосифомъ|Садовскимъ Настоятелемъ онаго|костела съ совершеніемъ всѣхъ|обрядовъ Таинствъ.", "Мѣщанъ М. Проскурова|Іосифа Иванова и Маріи изъ Ново-|тарскихъ Червёвскихъ законныхъ|супруговъ сынъ родившійся|сего года и м-ца двадцатого|дня въ с. Лисоводахъ сего|прихода.", "Воспріемниками были|Антоній Новотарскій|съ Терессой Станислава|Ковальского супругою."],
+   "data": "1915-05-20",
+   "data_aktu": "1915-05-23",
+   "miejsce": "Lisowody",
+   "osoby": [
+    ["dziecko", "Edward", "Czerwiowski[?]", "", "", "", ""],
+    ["ojciec", "Józef", "Czerwiowski[?]", "", "", "mieszczanin, syn Jana", "Płoskirów"],
+    ["matka", "Maria", "Czerwiowska[?]", "Nowotarska", "", "mieszczanka", "Płoskirów"],
+    ["chrzestny", "Antoni", "Nowotarski", "", "", "", ""],
+    ["chrzestna", "Teresa", "Kowalska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie i w tekście zapisane „Червёвскихъ”; polska forma niepewna (Czerwiowski lub Czerwiewski)."
+  },
+  {
+   "typ": "U",
+   "nr": "154",
+   "str": [64, 65],
+   "margines": "Пташниковъ.",
+   "kolumny": ["„", "75", "23.", "24."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Мая двадцать четвертаго дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Анна ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всехъ обрядовъ Таинствъ.", "Крестьянъ Городокской волости|Матося[?] Павлова и Ксеніи изъ Ко-|валювъ[?] Пташниковъ законныхъ|супруговъ дочь родившаяся сего|года и м-ца двадцать третьяго|дня въ М. Городкѣ сего прихода.", "Воспріемниками были|Николай Малецкій[?] съ|Марцелиною Францишка|Навольскаго супругою."],
+   "data": "1915-05-23",
+   "data_aktu": "1915-05-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Anna", "Ptasznik", "", "", "", ""],
+    ["ojciec", "Mateusz[?]", "Ptasznik", "", "", "włościanin, syn Pawła", "gmina Gródek"],
+    ["matka", "Ksenia", "Ptasznik", "Kowal[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Mikołaj", "Malecki[?]", "", "", "", ""],
+    ["chrzestna", "Marcelina", "Nawolska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Imię ojca zapisane w formie „Матося” (Mateusz lub Maciej). Nazwisko panieńskie matki podzielone między wiersze, „Ко-валювъ”, odczyt niepewny (Kowal lub Kowalów). Nazwisko chrzestnego Малецкій niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "155",
+   "str": [64, 65],
+   "margines": "Квятковскихъ.",
+   "kolumny": ["80.", "„", "13", "24."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года Мая|двадцать четвертаго дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Иванъ ксендзомъ|Іосифомъ Садовскимъ Настояте-|лемъ онаго костела съ соверше|ніемъ всѣхъ обрядовъ Таинствъ.", "Крестьянъ Городокской волости|Викентія Мартинова и Вероники|изъ Галецкихъ[?] Квятковскихъ|законныхъ супруговъ сынъ родив.|шійся сего года и м-ца тринад-|цатого дня въ М. Городкѣ сего|прихода.", "Воспріемниками были|Михаилъ Свитана[?]|съ Викторіей Бара-|новой дѣвицей."],
+   "data": "1915-05-13",
+   "data_aktu": "1915-05-24",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Kwiatkowski", "", "", "", ""],
+    ["ojciec", "Wincenty", "Kwiatkowski", "", "", "włościanin, syn Marcina", "gmina Gródek"],
+    ["matka", "Weronika", "Kwiatkowska", "Galecka[?]", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Michał", "Switana[?]", "", "", "", ""],
+    ["chrzestna", "Wiktoria", "Baran", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Галецкихъ) i nazwiska chrzestnego (Свитана)."
+  }
+ ],
+ "inne": ""
+}

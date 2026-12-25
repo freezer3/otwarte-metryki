@@ -1,0 +1,106 @@
+{
+ "strony": [62, 63],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "146",
+   "str": [62, 63],
+   "margines": "Гаврышковъ.",
+   "kolumny": ["73.", "", "4.", "10."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года Мая|десятого дня въ Городокскомъ Р.К. приход-|скомъ костелѣ окрещено дитя по имени|Доминикъ ксендзомъ Іосифомъ Садов-|скимъ Настоятелемъ онаго костела съ|совершеніемъ всѣхъ обрядовъ Таинствъ", "Крестьянъ Ярмолинецкой волости|Стефана Іосифова и Елены изъ|Каштышиныхъ[?] Гаврышковъ за-|конныхъ супруговъ сынъ родив-|шійся сего года и м-ца четвер-|таго дня въ с. Олексинцѣ Под.|сего прихода", "Воспріемниками были|Касперъ Собковъ съ|Розаліею Ивана Козиц-|каго супругою."],
+   "data": "1915-05-04",
+   "data_aktu": "1915-05-10",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Dominik", "Gawryszków", "", "", "", ""],
+    ["ojciec", "Szczepan", "Gawryszków", "", "", "włościanin, syn Józefa", "gmina Jarmolińce"],
+    ["matka", "Helena", "Gawryszków", "Kasztyszyn", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Kasper", "Sobków", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Kozicka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Каштышиныхъ, możliwe też Качтышиныхъ lub Каччышиныхъ). Nazwisko chrzestnego: Собковъ, możliwe Сабковъ. Miejsce zapisane skrótem „Олексинцѣ Под.”, rozwinięcie nazwy niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "147",
+   "str": [62, 63],
+   "margines": "Маціошковъ.",
+   "kolumny": ["74.", "", "8.", "11."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Мая одинадцатого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено дитя|по имени Станиславъ ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ всѣхъ|обрядовъ Таинствъ.", "Крестьянъ Городокской волости|Антона Блажеева и Петроне-|ліи изъ Войтовичовъ Маціош-|ковъ законныхъ супруговъ сынъ|родившійся сего года и м-ца|восьмого дня въ М. Городкѣ|сего прихода.", "Воспріемниками были|Викентій Сагадинъ[?] съ|Викторіею Франца|Питуха супругою."],
+   "data": "1915-05-08",
+   "data_aktu": "1915-05-11",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Stanisław", "Macioszków", "", "", "", ""],
+    ["ojciec", "Antoni", "Macioszków", "", "", "włościanin, syn Błażeja", "gmina Gródek"],
+    ["matka", "Petronela", "Macioszków", "Wojtowicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Wincenty", "Sagadin", "", "", "", ""],
+    ["chrzestna", "Wiktoria", "Pituch", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka: Маціошковъ, możliwe też Маціашковъ (litery o/a podobne). Nazwisko chrzestnego niepewne (Сагадинъ lub Сачадинъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "148",
+   "str": [62, 63],
+   "margines": "Попадюковъ.[?]",
+   "kolumny": ["75.", "", "10.", "16."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Мая шестнадцатого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Иванъ ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ.", "Крестьянъ Городокской волости|Димитрія Николаева и Юліи изъ|Орловскихъ Попадыновъ[?] законныхъ|супруговъ сынъ родившійся сего|года и м-ца десятого дня въ|д. Людвиполю сего прихода.", "Воспріемниками были|Алекса Попадынъ[?] съ|Францишкою Николая|Антончука супругою."],
+   "data": "1915-05-10",
+   "data_aktu": "1915-05-16",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["dziecko", "Jan", "Popadyn", "", "", "", ""],
+    ["ojciec", "Dymitr", "Popadyn", "", "", "włościanin, syn Mikołaja", "gmina Gródek"],
+    ["matka", "Julia", "Popadyn", "Orłowska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Aleksy", "Popadyn", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Antończuk", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: w kolumnie rodziców Попадыновъ, u chrzestnego Попадынъ, na marginesie zapis mniej czytelny (Попадюковъ lub Попадыновъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "149",
+   "str": [62, 63],
+   "margines": "Дембиновъ",
+   "kolumny": ["76.", "", "14.", "16."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Мая шестнадцатого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено дитя|по имени Викентій ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ всѣхъ|обрядовъ Таинствъ.", "Крестьянъ Солодковецкой волости|Ушицкаго уѣзда Виньковскаго при-|хода Ивана Николаева и Маріан-|ны изъ Баранецкихъ Дембиновъ за-|конныхъ супруговъ сынъ родившійся|сего года и м-ца четырнадца-|того дня въ М. Городкѣ сего прихода.", "Воспріемниками были|Иванъ Гранатъ[?] съ|Анеліею Петра Ланово-|го супругою."],
+   "data": "1915-05-14",
+   "data_aktu": "1915-05-16",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Wincenty", "Dembin", "", "", "", ""],
+    ["ojciec", "Jan", "Dembin", "", "", "włościanin, syn Mikołaja", "gmina Sołodkowce, powiat uszycki, parafia Wińkowce"],
+    ["matka", "Marianna", "Dembin", "Baranecka", "", "włościanka", "gmina Sołodkowce, powiat uszycki, parafia Wińkowce"],
+    ["chrzestny", "Jan", "Granat", "", "", "", ""],
+    ["chrzestna", "Aniela", "Łanowa", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Rodzice z parafii Wińkowce. Nazwisko chrzestnego niepewne (Гранатъ lub Ґранаст-). Nazwisko chrzestnej: Лановой, możliwe Лаповой."
+  },
+  {
+   "typ": "U",
+   "nr": "150",
+   "str": [62, 63],
+   "margines": "Квасницовъ.",
+   "kolumny": ["77.", "", "10.", "20."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Мая двадцатого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Іосифъ ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ.", "Крестьянъ Купинской волости|Феликса Григорьеваго и Іоанны изъ|Таранюковъ[?] Квасницовъ закон-|ныхъ супруговъ сынъ родившійся|сего года и м-ца десятого дня|въ с. Яромиркѣ сего прихода.", "Воспріемниками были|Николай Галянтъ[?] съ|Аделіею Ивана Дидоры[?]|супругою."],
+   "data": "1915-05-10",
+   "data_aktu": "1915-05-20",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Józef", "Kwasnica", "", "", "", ""],
+    ["ojciec", "Feliks", "Kwasnica", "", "", "włościanin, syn Grzegorza", "gmina Kupin"],
+    ["matka", "Joanna", "Kwasnica", "Taraniuk", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Mikołaj", "Galant", "", "", "", ""],
+    ["chrzestna", "Adela", "Dydora", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka zapisane tylko w dopełniaczu liczby mnogiej (Квасницовъ), forma podstawowa niepewna: Kwasnica lub Kwasnic. Niepewne odczyty: nazwisko panieńskie matki (Таранюковъ lub Паранюковъ), chrzestnego (Галянтъ) i chrzestnej (Дидоры)."
+  }
+ ],
+ "inne": ""
+}

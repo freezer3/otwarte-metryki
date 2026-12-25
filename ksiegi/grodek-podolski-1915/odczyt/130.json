@@ -1,0 +1,107 @@
+{
+ "strony": [130, 131],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "316",
+   "str": [130, 131],
+   "margines": "Мондзѣвъ.",
+   "kolumny": ["173", "\"", "15", "20"],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Декабря двадцатого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Іосифъ ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ.", "Крестьянъ Городокской волости|Альбина Войцехова и Юзефы|изъ Шклярскихъ Мондзіевъ|законныхъ супруговъ сынъ ро-|дившійся сего года и м-ца|пятнадцатого дня въ с. Жи-|щинцахъ сего прихода.", "Воспріемниками были|Тимофей Бурликъ съ|Агнѣшкою[?] супругою|Михаила Шклярского."],
+   "data": "1915-12-15",
+   "data_aktu": "1915-12-20",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Józef", "Mondziew", "", "", "", ""],
+    ["ojciec", "Albin", "Mondziew", "", "", "włościanin, syn Wojciecha", "gmina Gródek"],
+    ["matka", "Józefa", "Mondziew", "Szklarska", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Tymoteusz", "Burlik", "", "", "", ""],
+    ["chrzestna", "Agnieszka", "Szklarska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie „Мондзѣвъ”, w kolumnie rodziców „Мондзіевъ”; możliwa forma podstawowa Mondziej. Imię chrzestnej odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "317",
+   "str": [130, 131],
+   "margines": "Кинчиковъ",
+   "kolumny": ["174", "\"", "25", "26"],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Декабря двадцать шестого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Владиславъ ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ", "Крестьянъ Городокской волости|Антона Стефанова и Викторіи|изъ Горецкихъ Кинчиковъ за-|конныхъ супруговъ сынъ ро-|дившійся сего года и м-ца двад-|цать пятого дня въ М. Городкѣ|сего прихода.", "Воспріемниками были|Іосифъ Сивецъ[?] съ Тео-|филію супругой|Франца Михальского."],
+   "data": "1915-12-25",
+   "data_aktu": "1915-12-26",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Władysław", "Kinczik", "", "", "", ""],
+    ["ojciec", "Antoni", "Kinczik", "", "", "włościanin, syn Szczepana", "gmina Gródek"],
+    ["matka", "Wiktoria", "Kinczik", "Gorecka", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Józef", "Siwiec", "", "", "", ""],
+    ["chrzestna", "Teofila", "Michalska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Сивецъ) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "318",
+   "str": [130, 131],
+   "margines": "Огродниковъ",
+   "kolumny": ["175", "\"", "20", "27"],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Декабря двадцать седмого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Иванъ ксендзомъ Ста-|ниславомъ Голянтовскимъ[?] викарнымъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ таинствъ.", "Крестьянъ Городокской волости|Каетана Николаева и Аделіи|изъ Сингелѣвичовъ[?] Огродниковъ|законныхъ супруговъ сынъ|родившійся сего года и м-ца|двадцатого дня въ с. Чарныво-|дахъ сего прихода.", "Воспріемниками были|Антонъ Пшонка съ|Маріанной супругой|Людвика Пшонки."],
+   "data": "1915-12-20",
+   "data_aktu": "1915-12-27",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["dziecko", "Jan", "Ogrodnik", "", "", "", ""],
+    ["ojciec", "Kajetan", "Ogrodnik", "", "", "włościanin, syn Mikołaja", "gmina Gródek"],
+    ["matka", "Adela", "Ogrodnik", "Singielewicz", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Antoni", "Pszonka", "", "", "", ""],
+    ["chrzestna", "Marianna", "Pszonka", "", "", "żona Ludwika", ""],
+    ["ksiądz", "Stanisław", "Golantowski", "", "", "wikariusz", "Gródek"]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Сингелѣвичовъ) i nazwisko wikariusza (Голянтовскимъ) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "319",
+   "str": [130, 131],
+   "margines": "Орловскихъ.",
+   "kolumny": ["\"", "144", "20 | 2/I-1916 г.", "27"],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Декабря двадцать седмого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Маріанна ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ.", "Крестьянъ Ярмолинецкой волости|Карла Шимонова и Михалины|изъ Карпинскихъ Орловскихъ|законныхъ супруговъ дочь родив-|шаяся сего года и м-ца двад-|цатого дня въ с. Жищинцахъ|сего прихода.", "Воспріемниками были|Іосифъ Ястржембскій[?]|съ Наталіей супругой|Михаила Рацибожин-|скаго."],
+   "data": "1915-12-20",
+   "data_aktu": "1915-12-27",
+   "miejsce": "Żyszczyńce",
+   "osoby": [
+    ["dziecko", "Marianna", "Orłowska", "", "", "", ""],
+    ["ojciec", "Karol", "Orłowski", "", "", "włościanin, syn Szymona", "gmina Jarmolińce"],
+    ["matka", "Michalina", "Orłowska", "Karpińska", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Józef", "Jastrzębski", "", "", "", ""],
+    ["chrzestna", "Natalia", "Raciborzyńska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Pod datą urodzenia późniejszy dopisek niebieskim atramentem: „2/I-1916 г.” (prawdopodobnie data urodzenia według nowego stylu). Końcówka nazwiska chrzestnego poprawiana, odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "320",
+   "str": [130, 131],
+   "margines": "Рудковскихъ.",
+   "kolumny": ["176", "\"", "12", "27"],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого [го]да[?]|Декабря двадцать седмого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Игнатій ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ.", "Крестьянъ Должецкой[?] волости|Владислава Іосифова и Констан-|ціи изъ Гржегоржевскихъ Руд-|ковскихъ законныхъ супруговъ|сынъ родившійся сего года и|м-ца двѣнадцатого дня въ С|Олексинцѣ[?] подлесномъ сего|прихода.", "Воспріемниками были|Антонъ Зелинскій съ|Анной супругой|Карла Надаховского."],
+   "data": "1915-12-12",
+   "data_aktu": "1915-12-27",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Ignacy", "Rudkowski", "", "", "", ""],
+    ["ojciec", "Władysław", "Rudkowski", "", "", "włościanin, syn Józefa", "gmina Dołżek [?]"],
+    ["matka", "Konstancja", "Rudkowska", "Grzegorzewska", "", "włościanka", "gmina Dołżek [?]"],
+    ["chrzestny", "Antoni", "Zieliński", "", "", "", ""],
+    ["chrzestna", "Anna", "Nadachowska", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Plama na słowie „года” w pierwszym wierszu. Nazwa gminy (Должецкой) odczytana niepewnie."
+  }
+ ],
+ "inne": ""
+}

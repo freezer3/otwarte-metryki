@@ -1,0 +1,106 @@
+{
+ "strony": [52, 53],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "121",
+   "str": [52, 53],
+   "margines": "Марчуковъ.",
+   "kolumny": ["\"", "60.", "5.", "7."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Апрѣля седмого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Юлія ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ.", "Крестьянъ Кузьминской волости|Каетана Войцехова[?] и Марцели-|ны изъ Гымоновъ[?] Марчуковъ закон-|ныхъ супруговъ дочь родившаяся|сего года и м-ца пятого дня въ|с. Новоселкѣ сего прихода.", "Воспріемниками были|Иванъ Радзюкъ[?] съ Анас-|тазіей Николая Гымона[?]|супругою."],
+   "data": "1915-04-05",
+   "data_aktu": "1915-04-07",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["dziecko", "Julia", "Marczuk", "", "", "", ""],
+    ["ojciec", "Kajetan", "Marczuk", "", "", "włościanin, syn Wojciecha", "gmina Kuźmin"],
+    ["matka", "Marcelina", "Marczuk", "Gymon", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Radziuk", "", "", "", ""],
+    ["chrzestna", "Anastazja", "Gymon", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki i nazwiska chrzestnej (Гымонъ, pierwsza litera może być też Б: Bymon), nazwiska chrzestnego (Радзюкъ) oraz imienia dziadka (Войцеховъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "122",
+   "str": [52, 53],
+   "margines": "Марчуковъ.",
+   "kolumny": ["\"", "61.", "11.", "11."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Апрѣля одинадцатого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Аделія ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ.", "Крестьянъ Кузьминской волости|Стефана Антонова и Юліи изъ|Перцовъ[?] Марчуковъ законныхъ|супруговъ дочь родившаяся сего|года и м-ца одинадцатого дня|въ с. Бедриковцахъ сего|прихода.", "Воспріемниками были|Томашъ Шиндера[?] съ|Анною Лаврентія Шин-|деры[?] супругою."],
+   "data": "1915-04-11",
+   "data_aktu": "1915-04-11",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Adela", "Marczuk", "", "", "", ""],
+    ["ojciec", "Szczepan", "Marczuk", "", "", "włościanin, syn Antoniego", "gmina Kuźmin"],
+    ["matka", "Julia", "Marczuk", "Perc", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Tomasz", "Szyndera", "", "", "", ""],
+    ["chrzestna", "Anna", "Szyndera", "", "", "żona Wawrzyńca", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Перцовъ) i nazwiska chrzestnych (Шиндера); w nazwisku chrzestnej atrament wyblakły. Imię dziecka zapisane jako Аделія, imię ojca jako Стефанъ."
+  },
+  {
+   "typ": "U",
+   "nr": "123",
+   "str": [52, 53],
+   "margines": "Бурликовъ[?].",
+   "kolumny": ["62", "\"", "6.", "11."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Апрѣля одинадцатого дня въ Городок-|скомъ Р.К. приходскомъ костелѣ окрещено|дитя по имени Михаилъ ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ.", "Крестьянъ Городокской волости|Рафала Лаврентьева и Анеліи|изъ Перцовъ[?] Бурликовъ[?] закон-|ныхъ супруговъ сынъ родившійся|сего года и м-ца шестого|дня въ д. Модвиполѣ[?] сего|прихода.", "Воспріемниками были|Юліанъ Шатурскій[?] съ|Анною Ивана Галки[?]|супругою."],
+   "data": "1915-04-06",
+   "data_aktu": "1915-04-11",
+   "miejsce": "Modwipol",
+   "osoby": [
+    ["dziecko", "Michał", "Burlik", "", "", "", ""],
+    ["ojciec", "Rafał", "Burlik", "", "", "włościanin, syn Wawrzyńca", "gmina Gródek"],
+    ["matka", "Aniela", "Burlik", "Perc", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Julian", "Szaturski", "", "", "", ""],
+    ["chrzestna", "Anna", "Gałka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka (Бурликовъ, możliwe też Бурмиковъ: Burmik), nazwiska panieńskiego matki (Перцовъ), nazwisk chrzestnych (Шатурскій, Галка) oraz nazwy wsi (Модвиполь)."
+  },
+  {
+   "typ": "U",
+   "nr": "124",
+   "str": [52, 53],
+   "margines": "Питуховъ.",
+   "kolumny": ["\"", "62.", "7", "12."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Апрѣля двѣнадцатого дня въ Городок-|скомъ Р.К. приходскомъ костелѣ окрещено|дитя по имени Гертруда ксендзомъ|Іосифомъ Садовскимъ настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ.", "Крестьянъ Городокской волости|Франца Антонова и Викторіи|изъ Стефанковъ Питуховъ|законныхъ супруговъ дочь родив-|шаяся сего года и м-ца седмого|дня въ М. Городкѣ сего|прихода.", "Воспріемниками были|Блажей Сивецъ[?] съ Ан-|тониною Адольфа Ра-|ковскаго супругою."],
+   "data": "1915-04-07",
+   "data_aktu": "1915-04-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Gertruda", "Pituch", "", "", "", ""],
+    ["ojciec", "Franciszek", "Pituch", "", "", "włościanin, syn Antoniego", "gmina Gródek"],
+    ["matka", "Wiktoria", "Pituch", "Stefanek", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Błażej", "Siwiec", "", "", "", ""],
+    ["chrzestna", "Antonina", "Rakowska", "", "", "żona Adolfa", ""]
+   ],
+   "uwagi": "Niepewne zakończenie nazwiska chrzestnego (Сивецъ). Nazwisko panieńskie matki zapisane tylko w dopełniaczu liczby mnogiej (Стефанковъ), możliwa forma Stefanek lub Stefanko."
+  },
+  {
+   "typ": "U",
+   "nr": "125",
+   "str": [52, 53],
+   "margines": "Гульковъ.",
+   "kolumny": ["63.", "\"", "8.", "12."],
+   "tekst": ["Тысяча девятьсотъ (двѣ) пятнадцатого года|Апрѣля двѣнадцатого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Эдуардъ ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ.", "Крестьянъ Городокской волости|Каспара Станиславова и Юзефы|изъ Шляговъ Гульковъ законныхъ|(з) супруговъ сынъ родившійся|сего года и м-ца восьмого|дня въ М. Городкѣ сего при-|хода.", "Воспріемниками были|Ѳома Шляга съ Ма-|ріанной Сучковой[?]|дѣвицей."],
+   "data": "1915-04-08",
+   "data_aktu": "1915-04-12",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Edward", "Gulka", "", "", "", ""],
+    ["ojciec", "Kasper", "Gulka", "", "", "włościanin, syn Stanisława", "gmina Gródek"],
+    ["matka", "Józefa", "Gulka", "Szlaga", "", "włościanka", "gmina Gródek"],
+    ["chrzestny", "Tomasz", "Szlaga", "", "", "", ""],
+    ["chrzestna", "Marianna", "Suczek", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców zapisane tylko w dopełniaczu liczby mnogiej (Гульковъ), możliwa forma Gulka, Gulek lub Gulko. Niepewne odczytanie nazwiska chrzestnej (Сучковой). Słowa w nawiasach (двѣ) i (з) to pomyłki pisarza."
+  }
+ ],
+ "inne": ""
+}

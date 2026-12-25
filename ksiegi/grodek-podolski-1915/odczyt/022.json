@@ -1,0 +1,105 @@
+{
+ "strony": [22, 23],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "46",
+   "str": [22, 23],
+   "margines": "Перцевъ",
+   "kolumny": ["17", "", "30", "1"],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Февраля первого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Иванъ ксендзомъ|Іосифомъ Садовскимъ Настояте-|лемъ онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ.", "Крестьянъ Кузьминской волости|Николая Иванова и Марцелины|изъ Билоусовъ Перцевъ закон-|ныхъ супруговъ сынъ родившійся|сего года Января тридцатого|дня въ с. Бедриковцахъ сего|прихода.", "Воспріемниками были|Леонъ Бѣльскій съ суп-|ругою Францишкой|Матвѣя[?] Коснодзя[?]"],
+   "data": "1915-01-30",
+   "data_aktu": "1915-02-01",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Jan", "Percew", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Percew", "", "", "włościanin, syn Jana", "gmina Kuźmin"],
+    ["matka", "Marcelina", "Percew", "Biłous", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Leon", "Bielski", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Kosnodź[?]", "", "", "żona Mateusza[?]", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska chrzestnej i imienia jej męża (Матвѣя[?] Коснодзя[?]). Nazwisko rodziny w formie Перцевъ, być może dopełniacz od Перецъ/Перцъ."
+  },
+  {
+   "typ": "U",
+   "nr": "47",
+   "str": [22, 23],
+   "margines": "Касиршиныхъ[?]",
+   "kolumny": ["", "30", "26", "1"],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Февраля первого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Юзефа ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ", "Крестьянъ Купинской волости|Іосифа Антоноваго и Францишки|изъ Крыцышиныхъ[?] Касиршин-[?]|ныхъ законныхъ супруговъ дочь|родившаяся сего года и м-ца|Января двадцать шестого дня|въ с. Яромиркѣ сего прихода.", "Воспріемниками были|Андрей Крыцышинъ[?] съ|Анеліею супругою|Каспра[?] Мацишиноваго[?]"],
+   "data": "1915-01-26",
+   "data_aktu": "1915-02-01",
+   "miejsce": "Jaromirka",
+   "osoby": [
+    ["dziecko", "Józefa", "Kasirszyn[?]", "", "", "", ""],
+    ["ojciec", "Józef", "Kasirszyn[?]", "", "", "włościanin, syn Antoniego", "gmina Kupin"],
+    ["matka", "Franciszka", "Kasirszyn[?]", "Krycyszyn[?]", "", "włościanka", "gmina Kupin"],
+    ["chrzestny", "Andrzej", "Krycyszyn[?]", "", "", "", ""],
+    ["chrzestna", "Aniela", "Maciszyn[?]", "", "", "żona Kacpra[?]", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska rodziny (Касиршиныхъ[?]), nazwiska panieńskiego matki i chrzestnego (Крыцышинъ[?]) oraz nazwiska chrzestnej i imienia jej męża."
+  },
+  {
+   "typ": "U",
+   "nr": "48",
+   "str": [22, 23],
+   "margines": "Ясинскихъ.",
+   "kolumny": ["", "31", "29", "1"],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Февраля первого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Бронислава ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ.", "Крестьянъ Ярмолинецкой волости|Бронислава Викентьева и Ма-|ріанны изъ Сцелесцинскихъ[?] Ясин-|скихъ законныхъ супруговъ сынъ|родившійся сего года и м-ца|Января двадцать девятого дня|въ Подлесномъ Олексинцѣ сего|прихода.", "Воспріемниками были|Францъ Андрушкевичъ|съ Магдаленной суп-|ругою Станислава|Сцелесцинского[?]."],
+   "data": "1915-01-29",
+   "data_aktu": "1915-02-01",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["dziecko", "Bronisława", "Jasińska", "", "", "", ""],
+    ["ojciec", "Bronisław", "Jasiński", "", "", "włościanin, syn Wincentego", "gmina Jarmolińce"],
+    ["matka", "Marianna", "Jasińska", "Scelescińska[?]", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Franciszek", "Andruszkiewicz", "", "", "", ""],
+    ["chrzestna", "Magdalena", "Scelescińska[?]", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Sprzeczność co do płci dziecka: na lewej stronie imię Бронислава i numer w rubryce żeńskiej (31), na prawej stronie zapisano „сынъ родившійся”. Niepewne odczytanie nazwiska panieńskiego matki i nazwiska chrzestnej (Сцелесцинск-[?])."
+  },
+  {
+   "typ": "U",
+   "nr": "49",
+   "str": [22, 23],
+   "margines": "Рыпницкихъ.",
+   "kolumny": ["18", "", "17", "1"],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Февраля первого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Людвикъ ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ", "Крестьянъ Кузьминской волости|Францишка Щепанова и Анто-|нины изъ Вьонбовскихъ[?] Рыпниц-|кихъ законныхъ супруговъ сынъ|родившійся сего года и м-ца|Января семнадцатого дня въ|Порѣчью[?]. сего прихода.", "Воспріемниками были|Станиславъ Ольшевскій|съ Софіею супругою|Николая Кутасевича."],
+   "data": "1915-01-17",
+   "data_aktu": "1915-02-01",
+   "miejsce": "Porzecze[?]",
+   "osoby": [
+    ["dziecko", "Ludwik", "Rypnicki", "", "", "", ""],
+    ["ojciec", "Franciszek", "Rypnicki", "", "", "włościanin, syn Szczepana", "gmina Kuźmin"],
+    ["matka", "Antonina", "Rypnicka", "Wionbowska[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Stanisław", "Olszewski", "", "", "", ""],
+    ["chrzestna", "Zofia", "Kutasewicz", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Вьонбовскихъ[?]) i miejsca urodzenia (Порѣчью[?])."
+  },
+  {
+   "typ": "U",
+   "nr": "50",
+   "str": [22, 23],
+   "margines": "Чайковскихъ.",
+   "kolumny": ["19", "", "30", "1"],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Февраля первого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Брониславъ ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ", "Крестьянъ Кузьминской волости|Емиліи Ивановной Чайковской|сынъ родился сего года и м-ца|Января тридцатого дня въ М.|Кузьминѣ сего прихода. Кузь-|минской слободкѣ.", "Воспріемниками были|Николай Струтын-|скій съ Екатериной|супругою Базилія|Чайковскаго."],
+   "data": "1915-01-30",
+   "data_aktu": "1915-02-01",
+   "miejsce": "Kuźmin (Słobódka Kuźmińska)",
+   "osoby": [
+    ["dziecko", "Bronisław", "Czajkowski", "", "", "", ""],
+    ["matka", "Emilia", "Czajkowska", "", "", "włościanka, córka Jana", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Strutyński", "", "", "", ""],
+    ["chrzestna", "Katarzyna", "Czajkowska", "", "", "żona Bazylego", ""]
+   ],
+   "uwagi": "Ojca nie podano, prawdopodobnie dziecko nieślubne. Na marginesie obok nazwiska drobny pionowy dopisek: „незаконно прожитый[?]”."
+  }
+ ],
+ "inne": ""
+}

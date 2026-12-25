@@ -1,0 +1,99 @@
+{
+ "strony": [147, 148],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "25",
+   "str": [147],
+   "margines": "Малыхъ",
+   "kolumny": ["9"],
+   "tekst": ["…сотъ пятнад-|цатого … Августа|девятого|… Городокскомъ|… Ксендзомъ|Іосифомъ Садовскимъ|Настоятелемъ|онаго костела|… 26 Іюля|… 2 〜 …|9 Августа …|… 1915 …", "Крестьянъ Феликса|Малого вдовца|сорока шести лѣтъ|изъ Мондриголовъ[?] Ска-|зинецкаго прихода съ|Юліей Велиднковой[?]|вдовой двадцати че-|тырехъ лѣтъ изъ|Жищинецъ Городок-|ского костела|…", "Антона и Анны|изъ Волошиныхъ[?]|Малыхъ|… Лукаша и|Францишки изъ Ко-|людовъ[?] Велиднковъ[?].|…|Феликса Чопыка|А[?] Л. Кастанюка|…"],
+   "data": "1915-08-09",
+   "data_aktu": "1915-08-09",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Feliks", "Mały", "", "46 lat", "włościanin, wdowiec", "Mondrygołowy [?], parafia Skazińce"],
+    ["panna młoda", "Julia", "Welidnik [?]", "", "24 lata", "włościanka, wdowa", "Żyszczyńce"],
+    ["ojciec pana młodego", "Antoni", "Mały", "", "", "", ""],
+    ["matka pana młodego", "Anna", "Mała", "Wołoszyn [?]", "", "", ""],
+    ["ojciec panny młodej", "Łukasz", "Welidnik [?]", "", "", "", ""],
+    ["matka panny młodej", "Franciszka", "Welidnik [?]", "Koluda [?]", "", "", ""],
+    ["świadek", "Feliks", "Czopyk", "", "", "", ""],
+    ["świadek", "A. [?] L.", "Kastaniuk", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panny młodej niepewne (Велиднковой / Велиднковъ, możliwe też Велинковъ lub Велищковъ); niepewne nazwiska panieńskie obu matek (Волошиныхъ; Колюдовъ) oraz nazwa wsi pana młodego. Inicjały drugiego świadka niepewne, pierwsza litera obwiedziona lub poprawiona. Miejsce: miejsce ślubu."
+  },
+  {
+   "typ": "M",
+   "nr": "26",
+   "str": [147],
+   "margines": "Быстрожицкихъ.",
+   "kolumny": ["25"],
+   "tekst": ["…сотъ пят-|надцатого … Октября|двадцать пятого|… Городокскомъ|… Ксендзомъ|Іосифомъ Садовскимъ|Настоятелемъ|онаго костела|… 1 октября|… 8 〜 …|15 Октября …|… 1915 г. …", "Крестьянъ Адольфа|Бистрожицкого холоста|двадцати двухъ лѣтъ|съ Михалиной Сель-|ской дѣвицей двадца-|ти лѣтъ изъ Кузь-|мина[?] она Городок-|ского Р. Кат.|Костела.|…", "Фоліана[?] и Маріан-|ны изъ Мацуровъ[?]|Быстрожиц-|кихъ …|… Людвика|и Павлины изъ Ста-|ниславскихъ Сельскихъ|…|Ивана Зелинского|Ивана Лозинского|…"],
+   "data": "1915-10-25",
+   "data_aktu": "1915-10-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Adolf", "Bystrożycki", "", "22 lata", "włościanin, kawaler", ""],
+    ["panna młoda", "Michalina", "Sielska", "", "20 lat", "włościanka, panna", "Kuźmin [?]"],
+    ["ojciec pana młodego", "Florian [?]", "Bystrożycki", "", "", "", ""],
+    ["matka pana młodego", "Marianna", "Bystrożycka", "Macur [?]", "", "", ""],
+    ["ojciec panny młodej", "Ludwik", "Sielski", "", "", "", ""],
+    ["matka panny młodej", "Paulina", "Sielska", "Stanisławska", "", "", ""],
+    ["świadek", "Jan", "Zieliński", "", "", "", ""],
+    ["świadek", "Jan", "Łoziński", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko pana młodego: w tekście Бистрожицкого, na marginesie i w kolumnie rodziców Быстрожицкихъ. Imię ojca pana młodego niepewne (Фоліана, może Florian lub Fabian); niepewne nazwisko panieńskie matki pana młodego (Мацуровъ) i nazwa wsi (Кузьмина). Miejsce: miejsce ślubu."
+  },
+  {
+   "typ": "M",
+   "nr": "27",
+   "str": [148],
+   "margines": "Залуцкихъ.",
+   "kolumny": ["27"],
+   "tekst": ["…сотъ пятнад-|цатого … Октября|двадцать седмого|… Городокскомъ|… ксендзомъ|Іосифомъ Садовскимъ|Настоятелемъ|онаго костела|… 11 октября|… 18 〜 …|25 Октября. …|… 1915. …", "Крестьянъ Ивана|Залуцкого холоста|двадцати девяти лѣтъ|съ Эмиліей Галецкой|дѣвицей двадцати|двухъ лѣтъ обоихъ|изъ М. Городка|Городокского|Р. Кат. Костела.|…", "Францишка и Маріан-|ны изъ Струсовскихъ[?]|Залуцкихъ|〜 …|… Францишка|и Вероники изъ Шос-|таковъ Галецкихъ.|…|М. Галецкого.|В. Залуцкого.|…"],
+   "data": "1915-10-27",
+   "data_aktu": "1915-10-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Załucki", "", "29 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Emilia", "Galecka", "", "22 lata", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Franciszek", "Załucki", "", "", "", ""],
+    ["matka pana młodego", "Marianna", "Załucka", "Strusowska [?]", "", "", ""],
+    ["ojciec panny młodej", "Franciszek", "Galecki", "", "", "", ""],
+    ["matka panny młodej", "Weronika", "Galecka", "Szostak", "", "", ""],
+    ["świadek", "M.", "Galecki", "", "", "", ""],
+    ["świadek", "W.", "Załucki", "", "", "", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki pana młodego niepewne (Струсовскихъ)."
+  },
+  {
+   "typ": "M",
+   "nr": "28",
+   "str": [148],
+   "margines": "Навроцкихъ.",
+   "kolumny": ["15."],
+   "tekst": ["…сотъ пятнад-|цатого … Ноября|пятнадцатого|… Городокскомъ|… ксендзомъ|Іосифомъ Садовскимъ|Настоятелемъ|онаго костела|… 1 Ноября|… 8 〜 …|15 Ноября …|… 1915 г. …", "Крестьянъ Петра|Навроцкого вдовца|тридцати четырехъ|лѣтъ изъ Бедриковецъ|съ Юзефой Радюковой|дѣвицей восемнадцати|лѣтъ изъ Новоселки|сего прихода. Городок-|ского Р. К. Костела.|…", "Станислава и Клары[?]|изъ Шиндеровъ|Навроцкихъ.|〜 …|… Ивана и|Анны изъ Гымоновъ[?]|Радюковъ.|…|Николая Кульпы|Михаила Мацюры.|…"],
+   "data": "1915-11-15",
+   "data_aktu": "1915-11-15",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Piotr", "Nawrocki", "", "34 lata", "włościanin, wdowiec", "Bedrykowce"],
+    ["panna młoda", "Józefa", "Radiuk", "", "18 lat", "włościanka, panna", "Nowosiółka"],
+    ["ojciec pana młodego", "Stanisław", "Nawrocki", "", "", "", ""],
+    ["matka pana młodego", "Klara [?]", "Nawrocka", "Szynder", "", "", ""],
+    ["ojciec panny młodej", "Jan", "Radiuk", "", "", "", ""],
+    ["matka panny młodej", "Anna", "Radiuk", "Hymon [?]", "", "", ""],
+    ["świadek", "Mikołaj", "Kulpa", "", "", "", ""],
+    ["świadek", "Michał", "Maciura", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne: imię matki pana młodego (Клары) i nazwisko panieńskie matki panny młodej (Гымоновъ, może Сымоновъ). Miejsce: miejsce ślubu."
+  }
+ ],
+ "inne": ""
+}

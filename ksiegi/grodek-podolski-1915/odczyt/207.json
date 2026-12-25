@@ -1,0 +1,147 @@
+{
+ "strony": [207, 208],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "225",
+   "str": [207],
+   "margines": "Атамановъ.",
+   "kolumny": ["24", "6"],
+   "tekst": ["Тысяча девятьсотъ пят-|надцатого года Августа|двадцать четвертаго дня|въ с. Новоселкѣ скончался|отъ скарлятины маль-|чикъ по имени. Ста-|ниславъ.", "Крестьянъ Кузьмин-|ской волости Еу-|стахіуша[?] Иванова|и Розаліи изъ Мацю-|ровъ Атамановъ|законныхъ супруговъ|сынъ жилъ шесть|лѣтъ. Городокскаго|Р.Кат. Костела.", "Тѣло его Ксендзъ|Іосифъ Садовскій|Настоятель онаго|Костела сего года и|м-ца двадцать|пятого дня, похоронилъ[?]|на Городокскомъ|Р.К. приходскомъ|Кладбищѣ."],
+   "data": "1915-08-24",
+   "data_aktu": "1915-08-25",
+   "miejsce": "Nowosiółka",
+   "osoby": [
+    ["zmarły", "Stanisław", "Atamanow", "", "6 lat", "włościanin", "Nowosiółka"],
+    ["ojciec", "Eustachy", "Atamanow", "", "", "włościanin, syn Jana", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Atamanow", "Maciur", "", "włościanka", "gmina Kuźmin"]
+   ],
+   "uwagi": "Forma nazwiska: w księdze „Атамановъ” (dopełniacz l. mn.), możliwe też Ataman. Imię ojca o niepewnej pisowni. Końce wierszy ostatniej kolumny w zgięciu księgi."
+  },
+  {
+   "typ": "Z",
+   "nr": "226",
+   "str": [207],
+   "margines": "Сивцовъ.",
+   "kolumny": ["22", "2"],
+   "tekst": ["Тысяча девятьсотъ пят-|надцатого года Августа|двадцать второго дня въ М.|Городкѣ скончалось отъ|скарлятыны дитя по|имени. Эдуардъ.", "Крестьянъ Городокской|волости Карла Ан-|тонова и Юліи изъ|Долинскихъ[?] Сивцовъ|законныхъ супру-|говъ сынъ жилъ|два года. Городок-|скаго Р.К. Костела", "Тѣло его Ксендзъ|Іосифъ Садовскій|Настоятель онаго|Костела сего года и|м-ца двадцать|третьяго дня похо-|ронилъ на Городок-|скомъ Р.К. приход-|скомъ Кладбищѣ."],
+   "data": "1915-08-22",
+   "data_aktu": "1915-08-23",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Edward", "Siwiec", "", "2 lata", "włościanin", "Gródek"],
+    ["ojciec", "Karol", "Siwiec", "", "", "włościanin, syn Antoniego", "gmina Gródek"],
+    ["matka", "Julia", "Siwiec", "Dolińska", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Nazwisko w księdze „Сивцовъ” (dopełniacz l. mn.), odczytane jako Siwiec. Nazwisko panieńskie matki niepewne: Dolińska lub Domińska."
+  },
+  {
+   "typ": "Z",
+   "nr": "227",
+   "str": [207],
+   "margines": "Пачосиковъ.",
+   "kolumny": ["24", "11"],
+   "tekst": ["Тысяча девятьсотъ пят-|надцатого года Августа|двадцать четвертаго дня|въ с. Порѣчью скончалась|отъ неизвѣстной болѣзни|дитя по имени Теофилія|причащена св. Таинъ.", "Крестьянъ Городокской|волости Лаврентія|Лукашова и Анели|изъ Якубовскихъ|Пачосиковъ законныхъ|супруговъ дочь жила|одинадцать лѣтъ|Городокскаго Костела.", "Тѣло ея Ксендзъ|Іосифъ Садовскій|Настоятель онаго|Костела сего года и|м-ца двадцать пя-|того дня похоронилъ|на Городокскомъ|Р.К. приходскомъ|кладбищѣ."],
+   "data": "1915-08-24",
+   "data_aktu": "1915-08-25",
+   "miejsce": "Porzecze",
+   "osoby": [
+    ["zmarły", "Teofila", "Paczosik", "", "11 lat", "włościanka", "Porzecze"],
+    ["ojciec", "Wawrzyniec", "Paczosik", "", "", "włościanin, syn Łukasza", "gmina Gródek"],
+    ["matka", "Aniela", "Paczosik", "Jakubowska", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "Z",
+   "nr": "228",
+   "str": [207],
+   "margines": "Мельничукова.",
+   "kolumny": ["26", "76"],
+   "tekst": ["Тысяча девятьсотъ пят-|надцатого года Августа|двадцать шестого дня въ с.|Чарныводахъ скончалась|отъ старости Юзефа|изъ Ляховичовъ Мельни-|чукова причащена св.|Таинъ.", "Крестьянка Городокской|волости вдова жила|семдесять шесть|лѣтъ. оставила|сына Еліаша Савы,[?]|и Татіану прихо-|жанка Городок-|скаго Р.Кат.|Костела.", "Тѣло ея Ксендзъ|Іосифъ Садовскій|Настоятель онаго|костела сего года|и м-ца двадцать|седмого дня, похоро-[?]|нилъ на Городок-|скомъ Р.К. приход-|скомъ Кладбищѣ."],
+   "data": "1915-08-26",
+   "data_aktu": "1915-08-27",
+   "miejsce": "Czarnowody",
+   "osoby": [
+    ["zmarły", "Józefa", "Mielniczuk", "Lachowicz", "76 lat", "włościanka, wdowa", "Czarnowody"],
+    ["syn", "Eliasz", "Mielniczuk", "", "", "", ""],
+    ["córka", "Tatiana", "Mielniczuk", "", "", "", ""]
+   ],
+   "uwagi": "Po imieniu syna Eliasza stoi słowo „Савы” (odczyt niepewny): może to być patronimik (syn Sawy) albo imię kolejnego dziecka. Nazwisko dzieci przyjęte po matce, w akcie nie podane."
+  },
+  {
+   "typ": "Z",
+   "nr": "229",
+   "str": [208],
+   "margines": "Крамаржовъ[?].",
+   "kolumny": ["26", "1г. 2м."],
+   "tekst": ["Тысяча девятьсотъ пят-|надцато года Августа|двадцать шестого дня въ|М. Городкѣ скончалось|отъ поноса дитя по|имени. Цецылія.", "Крестьянъ Городокской|волости Францишка|Матвѣева и Тере-|сы изъ Калиновскихъ|Крамаржовъ[?] закон-|ныхъ супруговъ дочь|жила одинъ годъ|и два мѣсяца, сего|прихода.", "Тѣло ея ксендзъ|Іосифъ Садовскій|Настоятель онаго|костела сего года|и м-ца двадцать|седмого дня похоро-|нилъ на Городок-|скомъ Р.К. приход-|скомъ Кладбищѣ."],
+   "data": "1915-08-26",
+   "data_aktu": "1915-08-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Cecylia", "Kramarz", "", "1 rok 2 miesiące", "włościanka", "Gródek"],
+    ["ojciec", "Franciszek", "Kramarz", "", "", "włościanin, syn Mateusza", "gmina Gródek"],
+    ["matka", "Teresa", "Kramarz", "Kalinowska", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Odczyt nazwiska niepewny: Крамаржовъ lub Крамарчовъ/Крамарчуковъ; na marginesie słabo czytelne przy zgięciu księgi. Patronimik „Матвѣева” może odpowiadać imieniu Mateusz lub Maciej."
+  },
+  {
+   "typ": "Z",
+   "nr": "230",
+   "str": [208],
+   "margines": "Сивцовъ",
+   "kolumny": ["26", "8"],
+   "tekst": ["Тысяча девятьсотъ пят-|надцатого года Августа|двадцать шестого дня въ М.|Городкѣ скончался отъ|дифтериту[?] дитя по|имени. Болеславъ.", "Крестьянъ Городокской|волости Ивана|Францева и Агнешки|изъ Терлецкихъ|Сивцовъ законныхъ|супруговъ сынъ жилъ|восемъ лѣтъ сего|прихода.", "Тѣло его Ксендзъ|Іосифъ Садовскій|Настоятель онаго|костела сего года и|и м-ца двадцать|седмого дня. похоро-|нилъ на Городокскомъ|Р.Кат. приходскомъ|Кладбищѣ."],
+   "data": "1915-08-26",
+   "data_aktu": "1915-08-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Bolesław", "Siwiec", "", "8 lat", "włościanin", "Gródek"],
+    ["ojciec", "Jan", "Siwiec", "", "", "włościanin, syn Franciszka", "gmina Gródek"],
+    ["matka", "Agnieszka", "Siwiec", "Terlecka", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Nazwisko w księdze „Сивцовъ” (dopełniacz l. mn.), odczytane jako Siwiec. Początek nazwy choroby poprawiany w rękopisie."
+  },
+  {
+   "typ": "Z",
+   "nr": "231",
+   "str": [208],
+   "margines": "Банасовъ",
+   "kolumny": ["27", "2"],
+   "tekst": ["Тысяча девятьсотъ пят-|надцатого года Августа|двадцать седмого дня въ с.|Кременной скончалось|отъ неизвѣстной бо-|лѣзни дитя по имени.|Цецылія.", "Крестьянъ Кузьмин-|ской волости Іосифа|Николаева и Анны|изъ Мацишиновъ[?] Ба-|насовъ законныхъ|супруговъ дочь жила|два года. Городокскаго|Р.Кат. Костела.", "Тѣло ея Ксендзъ|Іосифъ Садовскій|Настоятель онаго|Костела сего года|и м-ца двадцать|восьмого дня, похоро-|нилъ на Городок-|скомъ Р.К. приход-|скомъ Кладбищѣ."],
+   "data": "1915-08-27",
+   "data_aktu": "1915-08-28",
+   "miejsce": "Krzemienna",
+   "osoby": [
+    ["zmarły", "Cecylia", "Banas", "", "2 lata", "włościanka", "Krzemienna"],
+    ["ojciec", "Józef", "Banas", "", "", "włościanin, syn Mikołaja", "gmina Kuźmin"],
+    ["matka", "Anna", "Banas", "Maciszyn", "", "włościanka", "gmina Kuźmin"]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Мацишиновъ lub podobnie). Numer wpisu częściowo ukryty w zgięciu księgi, ustalony z kolejności. Nazwisko Banas możliwe też jako Banaś."
+  },
+  {
+   "typ": "Z",
+   "nr": "232",
+   "str": [208],
+   "margines": "Нидзѣвичовъ[?]",
+   "kolumny": ["27", "2г 6м."],
+   "tekst": ["Тысяча девятьсотъ пят-|надцатого года Августа|двадцать седмого дня въ|М. Городкѣ скончалось отъ|скарлятыны дитя по|имени. Петръ.", "Крестьянъ Городок-|ской волости Феликс-|са Михаилова и|Юзефы изъ Войтови-|човъ Нидзѣвичовъ[?] за-|конныхъ супруговъ|сынъ (родившійся[?]|~~сего года~~[?]) жилъ|два года и шесть|мѣсяцевъ. Сего прихода.", "Тѣло его Ксендзъ|Іосифъ Садовскій|Настоятель онаго|Костела сего года|и м-ца двадцать|восьмого дня похоро-|нилъ на Городокскомъ|Р.Кат. приходскомъ|Кладбищѣ."],
+   "data": "1915-08-27",
+   "data_aktu": "1915-08-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Piotr", "Nidziewicz", "", "2 lata 6 miesięcy", "włościanin", "Gródek"],
+    ["ojciec", "Feliks", "Nidziewicz", "", "", "włościanin, syn Michała", "gmina Gródek"],
+    ["matka", "Józefa", "Nidziewicz", "Wojtowicz", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Odczyt nazwiska niepewny: Нидзѣвичовъ lub Нидзвѣвичовъ/Княжевичовъ; margines słabo czytelny przy zgięciu księgi. Dopisek w nawiasie o urodzeniu poprawiany i niepewny. Numer wpisu częściowo ukryty w zgięciu, ustalony z kolejności."
+  }
+ ],
+ "inne": ""
+}

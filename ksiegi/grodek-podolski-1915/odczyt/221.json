@@ -1,0 +1,154 @@
+{
+ "strony": [221, 222],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "281",
+   "str": [221],
+   "margines": "Козѣевъ.",
+   "kolumny": ["27", "7."],
+   "tekst": ["Тысяча девятьсотъ пятнад-|цатого года Сентября|двадцать седмого дня въ М.|Городкѣ скончалось отъ|скарлятины дитя по|имени. Бронислава.", "Крестьянъ Городок-|ской волости Якова|Іосифова и Маріан-|ны изъ Ортынскихъ[?]|Козѣевъ законныхъ|супруговъ дочь жила|семь лѣтъ городок-|скаго прихода", "Тѣло ея Ксендзъ|Станиславъ Голя-[?]|товскій викарный|онаго костела сего года|и м-ца двадцать|восьмого дня, похоро-|нилъ на городокскомъ|Р.К. приходскомъ|Кладбищѣ."],
+   "data": "1915-09-27",
+   "data_aktu": "1915-09-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Bronisława", "Koziej", "", "7 lat", "", ""],
+    ["ojciec", "Jakub", "Koziej", "", "", "włościanin, syn Józefa", "gmina Gródek"],
+    ["matka", "Marianna", "Koziej", "Ortyńska", "", "włościanka", "gmina Gródek"],
+    ["ksiądz", "Stanisław", "Golatowski", "", "", "wikary", ""]
+   ],
+   "uwagi": "Niepewne nazwisko rodowe matki (Ortyńska) oraz nazwisko wikarego (Golatowski). Nazwisko zmarłej zapisane jako Козѣевъ; forma polska Koziej niepewna."
+  },
+  {
+   "typ": "Z",
+   "nr": "282",
+   "str": [221],
+   "margines": "Ситарчукова",
+   "kolumny": ["29.", "6."],
+   "tekst": ["Тысяча девятьсотъ пят-|надцатого года Сентября|двадцать девятого дня въ д.|Людвиполѣ[?] скончалась|отъ скарлятины дитя|по имени. Вероника.", "Крестьянъ Городок-|ской волости Ан-|тона Иванова и|Маріанны изъ Слуц-[?]|скихъ Ситарчуковъ|законныхъ супру-|говъ дочь жила|шесть лѣтъ сего|прихода.", "Тѣло ея Ксендзъ|Іосифъ Садовскій|Настоятель онаго|Костела сего года|и м-ца тридцатого|дня похоронилъ|на Городокскомъ|Р.К. приходскомъ|Кладбищѣ"],
+   "data": "1915-09-29",
+   "data_aktu": "1915-09-30",
+   "miejsce": "Ludwipol",
+   "osoby": [
+    ["zmarły", "Weronika", "Sitarczuk", "", "6 lat", "", ""],
+    ["ojciec", "Antoni", "Sitarczuk", "", "", "włościanin, syn Jana", "gmina Gródek"],
+    ["matka", "Marianna", "Sitarczuk", "Słucka", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Niepewne nazwisko rodowe matki (Słucka) oraz nazwa wsi (Ludwipol)."
+  },
+  {
+   "typ": "Z",
+   "nr": "283",
+   "str": [221],
+   "margines": "Зембицкихъ.",
+   "kolumny": ["29", "2 н."],
+   "tekst": ["Тысяча девятьсотъ пят-|надцатого года Сентября|двадцать девятого дня въ|М. Городкѣ скончалось|отъ внутренной болѣз-|ни дитя по имени.|Людвика.", "Крестьянъ Городок-|ской волости Петра|Варѳоломеева и|Екатерины изъ|Загуровскихъ[?] Зем-|бицкихъ закон-|ныхъ супруговъ|дочь жила двѣ|недѣли сего прихода.", "Тѣло ея Ксендзъ|Іосифъ Садовскій|Настоятель онаго|Костела сего года|и м-ца тридца-|того дня похоро-|нилъ на Городок-|скомъ Р.К. приход-|скомъ Кладбищѣ."],
+   "data": "1915-09-29",
+   "data_aktu": "1915-09-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Ludwika", "Zembicka", "", "2 tygodnie", "", ""],
+    ["ojciec", "Piotr", "Zembicki", "", "", "włościanin, syn Bartłomieja", "gmina Gródek"],
+    ["matka", "Katarzyna", "Zembicka", "Zagurowska", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Niepewne nazwisko rodowe matki (Zagurowska, może Zazurowska)."
+  },
+  {
+   "typ": "Z",
+   "nr": "284",
+   "str": [221],
+   "margines": "Квятковскихъ.",
+   "kolumny": ["1", "1 г. 7 м."],
+   "tekst": ["Тысяча девятьсотъ пят-|надцатого года Октября|первого дня въ М. Городкѣ|скончалось отъ неиз-|вѣстной болѣзни|дитя по имени.|Виталисъ.", "Крестьянъ Сул-|жинской волости|Заславскаго Уѣзда|Лонгина[?] Августино-|ва и Елеоноры изъ|Скоповскихъ[?] Квят-|ковскихъ закон-|ныхъ супруговъ|сынъ жилъ одинъ|годъ и семь мѣсяцевъ.", "Тѣло его Ксендзъ|Іосифъ Садовскій|Настоятель онаго|Костела сего года|и м-ца второго|дня, похоронилъ|на Городокскомъ|Р.К. приходскомъ|Кладбищѣ."],
+   "data": "1915-10-01",
+   "data_aktu": "1915-10-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Witalis", "Kwiatkowski", "", "1 rok 7 miesięcy", "", ""],
+    ["ojciec", "Longin", "Kwiatkowski", "", "", "włościanin, syn Augustyna", "gmina Sulżyn, powiat zasławski"],
+    ["matka", "Eleonora", "Kwiatkowska", "Skopowska", "", "włościanka", "gmina Sulżyn, powiat zasławski"]
+   ],
+   "uwagi": "Niepewne imię ojca (Longin) oraz nazwisko rodowe matki (Skopowska)."
+  },
+  {
+   "typ": "Z",
+   "nr": "285",
+   "str": [222],
+   "margines": "Загурскихъ.",
+   "kolumny": ["1.", ""],
+   "tekst": ["Тысяча девятьсотъ пят-|надцатого года Октября|первого дня въ М. Городкѣ|скончался отъ скарля-|тыны дитя по|имени. Сигизмундъ.", "Крестьянъ Городок-|ской волости|Антона Касперова[?]|и Маріанны изъ|Барановъ Загурскихъ|Законныхъ супруговъ|сынъ жилъ|два года сего|прихода.", "Тѣло его Ксендзъ|Станиславъ Голятов-[?]|скій викарный онаго|Костела сего года и|м-ца второго дня,|похоронилъ на|Городокскомъ|Р.К. приходскомъ|Кладбищѣ."],
+   "data": "1915-10-01",
+   "data_aktu": "1915-10-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["zmarły", "Zygmunt", "Zagurski", "", "2 lata", "", ""],
+    ["ojciec", "Antoni", "Zagurski", "", "", "włościanin, syn Kaspra", "gmina Gródek"],
+    ["matka", "Marianna", "Zagurska", "Baran", "", "włościanka", "gmina Gródek"],
+    ["ksiądz", "Stanisław", "Golatowski", "", "", "wikary", ""]
+   ],
+   "uwagi": "Kolumna wieku pusta; wiek z tekstu, słowa «два года» dopisane jaśniejszym atramentem. Niepewne imię dziadka (Kasper) oraz nazwisko wikarego (Golatowski)."
+  },
+  {
+   "typ": "Z",
+   "nr": "286",
+   "str": [222],
+   "margines": "Горецкихъ.",
+   "kolumny": ["1.", "10 м."],
+   "tekst": ["Тысяча девятьсотъ пят-|надцатого года Октября|первого дня въ с. Подлесномъ|Олексинцѣ скончалось|отъ неизвѣстной болѣз-|ни дитя по имени.|Карлъ.", "Крестьянъ Ярмоли-|нецкой волости|Бронислава Карло-|ва и Анны изъ Сце-[?]|лесцинскихъ[?] Горец-|кихъ, законныхъ|супруговъ сынъ|жилъ десять|мѣсяцевъ.", "Тѣло его Ксендзъ|Іосифъ Садовскій|Настоятель онаго|Костела сего года|и м-ца второго|дня, похоронилъ|на Городокскомъ|Р.К. приходскомъ|Кладбищѣ."],
+   "data": "1915-10-01",
+   "data_aktu": "1915-10-02",
+   "miejsce": "Oleksiniec Podleśny",
+   "osoby": [
+    ["zmarły", "Karol", "Gorecki", "", "10 miesięcy", "", ""],
+    ["ojciec", "Bronisław", "Gorecki", "", "", "włościanin, syn Karola", "gmina Jarmolińce"],
+    ["matka", "Anna", "Gorecka", "Scelescińska", "", "włościanka", "gmina Jarmolińce"]
+   ],
+   "uwagi": "Niepewne nazwisko rodowe matki: odczytane literalnie «Сцелесцинскихъ»."
+  },
+  {
+   "typ": "Z",
+   "nr": "287",
+   "str": [222],
+   "margines": "Мостовыхъ.",
+   "kolumny": ["2.", "3."],
+   "tekst": ["Тысяча девятьсотъ пят-|надцатого года Октября|второго дня въ д. Папир-[?]|нѣ[?] скончалась отъ|дифтерика дитя по|имени Анна.", "Крестьянъ Городок-|ской волости|Юліана Петрова|и Ѳеклы изъ Янце-[?]|чиныхъ[?] Мосто-|выхъ, законныхъ|супруговъ дочь жила|три года сего|прихода.", "Тѣло его Ксендзъ|Іосифъ Садовскій|Настоятель онаго|Костела сего года|и м-ца третьяго|дня, похоронилъ|на Городокскомъ|Р.К. приходскомъ|Кладбищѣ."],
+   "data": "1915-10-02",
+   "data_aktu": "1915-10-03",
+   "miejsce": "Papiernia",
+   "osoby": [
+    ["zmarły", "Anna", "Mostowa", "", "3 lata", "", ""],
+    ["ojciec", "Julian", "Mostowy", "", "", "włościanin, syn Piotra", "gmina Gródek"],
+    ["matka", "Tekla", "Mostowa", "Janceczyn", "", "włościanka", "gmina Gródek"]
+   ],
+   "uwagi": "Bardzo niepewne nazwisko rodowe matki (Янцечиныхъ?). Niepewna nazwa wsi (Папирнѣ?, tu Papiernia). W akcie pogrzebu «Тѣло его», choć zmarła była dziewczynką."
+  },
+  {
+   "typ": "Z",
+   "nr": "288",
+   "str": [222],
+   "margines": "Оспинскихъ",
+   "kolumny": ["4.", "46."],
+   "tekst": ["Тысяча девятьсотъ пят-|надцатого года Октября|четвертого дня въ д.|Вербичкѣ[?] скончался отъ|неизвѣстной болѣзни|Станиславъ Петровъ|Оспинскій. причащенъ|св. Таинъ.", "Крестьянъ Купин-|ской волости остав-|шейся вдовой Анѣли[?]|изъ Корчинскихъ[?]|законный супругъ|жилъ сорокъ шесть|лѣтъ, оставилъ|дѣтей. Ивана Петра,|Владислава, Доми-|никѣ[?], Юзефу, Елену.|[...]", "Тѣло его Ксендзъ|Іосифъ Садовскій|Настоятель онаго|костела сего года|и м-ца пятого дня|похоронилъ на|Городокскомъ|Р.К. приходскомъ|Кладбищѣ."],
+   "data": "1915-10-04",
+   "data_aktu": "1915-10-05",
+   "miejsce": "Werbiczka",
+   "osoby": [
+    ["zmarły", "Stanisław", "Ospiński", "", "46 lat", "włościanin, syn Piotra", "gmina Kupin"],
+    ["żona", "Aniela", "Ospińska", "Korczyńska", "", "wdowa", ""],
+    ["syn", "Jan", "Ospiński", "", "", "", ""],
+    ["syn", "Piotr", "Ospiński", "", "", "", ""],
+    ["syn", "Władysław", "Ospiński", "", "", "", ""],
+    ["córka", "Dominika", "Ospińska", "", "", "", ""],
+    ["córka", "Józefa", "Ospińska", "", "", "", ""],
+    ["córka", "Helena", "Ospińska", "", "", "", ""]
+   ],
+   "uwagi": "Ostatni wiersz drugiej kolumny ucięty u dołu strony, nieczytelny; mogą brakować dalsze słowa. Niepewne: imię żony (Aniela), jej nazwisko rodowe (Korczyńska), imię Dominika (może Dominik) i nazwa wsi (Вербичкѣ?)."
+  }
+ ],
+ "inne": ""
+}

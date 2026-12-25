@@ -1,0 +1,99 @@
+{
+ "strony": [139, 140],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "9",
+   "str": [139],
+   "margines": "Бернацкихъ.",
+   "kolumny": ["25."],
+   "tekst": ["…сотъ пятнад-|цатого … Января|двадцать пятого|… Городокскомъ|… Ксендзомъ|Іосифомъ Садовскимъ|Настоятелемъ|онаго костела.|… 11. ~|… 18 ~ …|25 Января …|… 1915 г. …", "Крестьянъ Ивана|Бернацкаго вдовца|пятидесяти трехъ|лѣтъ съ Польного Олексин-[?]|ца съ Екатериной Хоп-|тыцовой[?] вдовой соро-|ка трехъ лѣтъ изъ|Жищинецъ Городок-|скаго Р.Кат. костела|…", "Степана и Маріанны|изъ Боднарчуковъ|Бернацкихъ.|… Іосифа и|Маріанны изъ Пун-|дыковъ[?] Хоптыцовъ[?].|…|Шимона Бидрата[?].|Петра Горба[?].|…"],
+   "data": "1915-01-25",
+   "data_aktu": "1915-01-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Bernacki", "", "53 lata", "włościanin, wdowiec", "Oleksiniec Polny"],
+    ["panna młoda", "Katarzyna", "Choptyc", "", "43 lata", "włościanka, wdowa", "Żyszczyńce"],
+    ["ojciec pana młodego", "Szczepan", "Bernacki", "", "", "", ""],
+    ["matka pana młodego", "Marianna", "Bernacka", "Bodnarczuk", "", "", ""],
+    ["ojciec panny młodej", "Józef", "Choptyc", "", "", "", ""],
+    ["matka panny młodej", "Marianna", "Choptyc", "Pundyk", "", "", ""],
+    ["świadek", "Szymon", "Bidrat", "", "", "", ""],
+    ["świadek", "Piotr", "Horb", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: Choptyc (Хоптыцовъ), Pundyk (Пундыковъ), świadkowie Bidrat (Бидрата) i Horb (Горба, może Гарба). Nazwisko panny młodej, wdowy, jest takie samo jak nazwisko jej rodziców. Jako miejsce podano miejsce ślubu; miejscowości pochodzenia młodych przy osobach."
+  },
+  {
+   "typ": "M",
+   "nr": "10",
+   "str": [139],
+   "margines": "Новосельскихъ.",
+   "kolumny": ["2."],
+   "tekst": ["…сотъ пятнад-|цатого … Января|второго|… Городокскомъ|… ксендзомъ|Іосифомъ Садовскимъ|Настоятелемъ|онаго костела|… 25 Января|… 1. Февраля …|2 Февраля …|… 1915 г. …", "Крестьянъ Юліана|Новосельскаго холоста|двадцати одного года|съ Вероникой Сулевской|дѣвицей девятнадца-|ти лѣтъ обоихъ изъ|М. Городка Городок-|скаго Р.Кат. приход-|ского костела.|…", "Мартина и Маріан-|ны изъ Герасимовъ|Навольскихъ[?].|… Іосифа и|Маріанны изъ Мир-|ховъ[?] Сулёвскихъ.|…|Лонгинъ[?] Квятковскій|Іосифъ Крушевскаго.|…"],
+   "data": "1915-02-02",
+   "data_aktu": "1915-02-02",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Julian", "Nowosielski", "", "21 lat", "włościanin, kawaler", "Gródek"],
+    ["panna młoda", "Weronika", "Sulewska", "", "19 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Marcin", "Nowosielski", "", "", "", ""],
+    ["matka pana młodego", "Marianna", "Nowosielska", "Gerasim", "", "", ""],
+    ["ojciec panny młodej", "Józef", "Sulewski", "", "", "", ""],
+    ["matka panny młodej", "Marianna", "Sulewska", "Mirch", "", "", ""],
+    ["świadek", "Longin", "Kwiatkowski", "", "", "", ""],
+    ["świadek", "Józef", "Kruszewski", "", "", "", ""]
+   ],
+   "uwagi": "W tekście jako data ślubu wpisano 2 stycznia (Января), lecz zapowiedzi były 25 stycznia, 1 i 2 lutego; przyjęto 2 lutego 1915 jako datę ślubu (zapewne pomyłka pisarza). Nazwisko rodziców pana młodego zapisane jakby „Навольскихъ”, na marginesie i przy panu młodym „Новосельск-”. Niepewne nazwisko panieńskie matki panny młodej (Мирховъ) i imię świadka Longin."
+  },
+  {
+   "typ": "M",
+   "nr": "11",
+   "str": [140],
+   "margines": "Гульковъ.",
+   "kolumny": ["19."],
+   "tekst": ["…сотъ пятнад-|цатого … Апрѣля|девятнадцатого|… Городокскомъ|… ксендзомъ|Іосифомъ Садовскимъ|Настоятелемъ|онаго костела|… 5 ~|… 12 ~ …|19. Апрѣля …|… 1915 г. …", "Крестьянъ Ивана|Гульки холоста|девятнадцати лѣтъ|изъ с. Бедриковецъ съ|Анною Мазуровичевой[?]|дѣвицей восемнадца-|ти лѣтъ изъ М. Го-|родка. Городокского|Р.К. приход. Костела.|…", "Блажея и Юзефы|изъ Колодовъ[?]|Гульковъ.|… Францишка|и Петронеліи изъ|Слободзяновъ|Мазуровичовъ|…|Касперъ Мазуровичъ|К. Деда[?].|…"],
+   "data": "1915-04-19",
+   "data_aktu": "1915-04-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Hulka", "", "19 lat", "włościanin, kawaler", "Bedrykowce"],
+    ["panna młoda", "Anna", "Mazurowicz", "", "18 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Błażej", "Hulka", "", "", "", ""],
+    ["matka pana młodego", "Józefa", "Hulka", "Kołoda", "", "", ""],
+    ["ojciec panny młodej", "Franciszek", "Mazurowicz", "", "", "", ""],
+    ["matka panny młodej", "Petronela", "Mazurowicz", "Słobodzian", "", "", ""],
+    ["świadek", "Kasper", "Mazurowicz", "", "", "", ""],
+    ["świadek", "K.", "Deda", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki pana młodego (Колодовъ, może Комодовъ) oraz świadka K. Deda (może Дзеда); imię tego świadka podano tylko inicjałem. Nazwisko Гулька może brzmieć po polsku Hulka lub Gulka."
+  },
+  {
+   "typ": "M",
+   "nr": "12",
+   "str": [140],
+   "margines": "Левандовскій.",
+   "kolumny": ["19."],
+   "tekst": ["…сотъ пятнад-|цатого … Апрѣля|девятнадцатого|… Городокскомъ|… ксендзомъ|Іосифомъ Садовскимъ|Настоятелемъ|онаго костела|… 5 ~|… 12 ~ …|19. Апрѣля …|… 1915 г. …", "Крестьянъ Марцелія|Левандовскаго вдовца|тридцати семи лѣтъ|съ Юзефою Врублевского|дѣвицей девятнадцати|лѣтъ обоихъ изъ М.|Городка. Городокского|Р.Кат. приход. Костела|…", "Францишка и Юзефы|изъ Сцинскихъ[?]|Левандовскихъ|… Войцеха|и Екатерины изъ|Брушневскихъ[?]|Врублевскихъ.|…|Станис. Тржцинскій[?]|Людвикъ Солодковскій|…"],
+   "data": "1915-04-19",
+   "data_aktu": "1915-04-19",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Marceli", "Lewandowski", "", "37 lat", "włościanin, wdowiec", "Gródek"],
+    ["panna młoda", "Józefa", "Wróblewska", "", "19 lat", "włościanka, panna", "Gródek"],
+    ["ojciec pana młodego", "Franciszek", "Lewandowski", "", "", "", ""],
+    ["matka pana młodego", "Józefa", "Lewandowska", "Ścińska", "", "", ""],
+    ["ojciec panny młodej", "Wojciech", "Wróblewski", "", "", "", ""],
+    ["matka panny młodej", "Katarzyna", "Wróblewska", "Bruszniewska", "", "", ""],
+    ["świadek", "Stanisław", "Trzciński", "", "", "", ""],
+    ["świadek", "Ludwik", "Sołodkowski", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk panieńskich matek: Ścińska (Сцинскихъ) i Bruszniewska (Брушневскихъ), oraz świadka Trzciński (Тржцинскій). Imię świadka Stanisław zapisane skrótem „Станис.”."
+  }
+ ],
+ "inne": ""
+}

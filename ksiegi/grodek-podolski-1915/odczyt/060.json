@@ -1,0 +1,106 @@
+{
+ "strony": [60, 61],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "141",
+   "str": [60, 61],
+   "margines": "Тырыховичовъ.",
+   "kolumny": ["70.", "\"", "1.", "30."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|апрѣля тридцатого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено дитя|по имени Казимиръ ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ", "Крестьянъ Пышневецкой[?] волости|Староконстантинопольского Уѣзда|Виктора Иванова и Екатерины изъ|Литынскихъ Тырыховичовъ законныхъ|супруговъ сынъ родившійся сего года и м-ца|Мая первого дня въ с. Новомъ Порѣчью|сего прихода.", "Воспріемниками были|Иванъ Мурва[?] съ Маріан-|ной Игнатія Литынскаго|супругою."],
+   "data": "1915-05-01",
+   "data_aktu": "1915-04-30",
+   "miejsce": "Nowe Porzecze",
+   "osoby": [
+    ["dziecko", "Kazimierz", "Tyrychowicz", "", "", "", ""],
+    ["ojciec", "Wiktor", "Tyrychowicz", "", "", "włościanin, syn Jana", "gmina Pyszniewiecka[?], powiat starokonstantynowski"],
+    ["matka", "Katarzyna", "Tyrychowicz", "Lityńska", "", "włościanka", ""],
+    ["chrzestny", "Jan", "Murwa[?]", "", "", "", ""],
+    ["chrzestna", "Marianna", "Lityńska", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Data chrztu (30 kwietnia) wcześniejsza niż data urodzenia (1 maja) – tak w księdze, zapewne pomyłka w miesiącu. Niepewne odczytanie nazwiska chrzestnego (Мурва / Мерва) i nazwy gminy."
+  },
+  {
+   "typ": "U",
+   "nr": "142",
+   "str": [60, 61],
+   "margines": "Тржцинскихъ.",
+   "kolumny": ["\"", "72.", "3.", "25."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|апрѣля двадцать пятого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено дитя|по имени Маріанна ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ.", "Крестьянъ Городокской волости|Юліана Петрова и Юліи изъ Лен-|говъ Тржцинскихъ законныхъ|супруговъ дочь родившаяся сего|года Мая третьяго дня въ|М. Городкѣ сего прихода.", "Воспріемниками были|Александеръ Высочин-|скій съ Маріанной Викен-|тія Вержбицкого суп-|ругою."],
+   "data": "1915-05-03",
+   "data_aktu": "1915-04-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Trzcińska", "", "", "", ""],
+    ["ojciec", "Julian", "Trzciński", "", "", "włościanin, syn Piotra", "gmina Gródek"],
+    ["matka", "Julia", "Trzcińska", "Leng[?]", "", "włościanka", ""],
+    ["chrzestny", "Aleksander", "Wysoczyński", "", "", "", ""],
+    ["chrzestna", "Marianna", "Wierzbicka", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "Data chrztu (25 kwietnia) wcześniejsza niż data urodzenia (3 maja) – tak w księdze, zapewne pomyłka w miesiącu. Nazwisko panieńskie matki zapisane „изъ Ленговъ”: Leng albo Lenga."
+  },
+  {
+   "typ": "U",
+   "nr": "143",
+   "str": [60, 61],
+   "margines": "Овсяковъ.",
+   "kolumny": ["71.", "\"", "8.", "3."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|Мая третьяго дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено|дитя по имени Мечиславъ ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ.", "Крестьянъ Городокской волости|Роха Іосифова и Терессы изъ Каз-|мирчуковъ Овсяковъ законныхъ|супруговъ сынъ родившійся сего|года Мая восьмого дня въ М.|Городкѣ сего прихода.", "Воспріемниками были|Антоній Казмирчукъ съ|съ Маріанной Бронисла|ва Горецкого супругою."],
+   "data": "1915-05-08",
+   "data_aktu": "1915-05-03",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Mieczysław", "Owsiak", "", "", "", ""],
+    ["ojciec", "Roch", "Owsiak", "", "", "włościanin, syn Józefa", "gmina Gródek"],
+    ["matka", "Teresa", "Owsiak", "Kazmirczuk", "", "włościanka", ""],
+    ["chrzestny", "Antoni", "Kazmirczuk", "", "", "", ""],
+    ["chrzestna", "Marianna", "Gorecka", "", "", "żona Bronisława", ""]
+   ],
+   "uwagi": "Data chrztu (3 maja) wcześniejsza niż data urodzenia (8 maja) – tak w księdze, zapewne pomyłka pisarza."
+  },
+  {
+   "typ": "U",
+   "nr": "144",
+   "str": [60, 61],
+   "margines": "Ющишиныхъ.",
+   "kolumny": ["\"", "73.", "8.", "30."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|апрѣля тридцатого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено дитя|по имени Анастазія ксендзомъ|Іосифомъ Садовскимъ Настоятелемъ|онаго костела съ совершеніемъ|всѣхъ обрядовъ Таинствъ.", "Крестьянъ Городокской волости|Викентія Иванова и Марцелины|изъ Цисельскихъ Ющишиныхъ за-|конныхъ супруговъ дочь родившаяся|сего года и Мая восьмого дня|въ М. Городкѣ сего прихада", "Воспріемниками были|Іосифъ Радомскій съ|Францишкою Якова|Цисельского супругою."],
+   "data": "1915-05-08",
+   "data_aktu": "1915-04-30",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Anastazja", "Juszczyszyn[?]", "", "", "", ""],
+    ["ojciec", "Wincenty", "Juszczyszyn[?]", "", "", "włościanin, syn Jana", "gmina Gródek"],
+    ["matka", "Marcelina", "Juszczyszyn[?]", "Cisielska", "", "włościanka", ""],
+    ["chrzestny", "Józef", "Radomski", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Cisielska", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Data chrztu (30 kwietnia) wcześniejsza niż data urodzenia (8 maja) – tak w księdze, zapewne pomyłka w miesiącu. Nazwisko zapisane „Ющишиныхъ”; forma polska Juszczyszyn niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "145",
+   "str": [60, 61],
+   "margines": "Врублевскихъ.",
+   "kolumny": ["72.", "\"", "10.", "29."],
+   "tekst": ["Тысяча девятьсотъ пятнадцатого года|апрѣля двадцать девятого дня въ Городокскомъ|Р.К. приходскомъ костелѣ окрещено дитя|по имени Юліанъ ксендзомъ Іосифомъ|Садовскимъ Настоятелемъ онаго|костела съ совершеніемъ всѣхъ|обрядовъ Таинствъ.", "Крестьянъ Городокской волости|Якова Иванова и Маріанны изъ|Сокальскихъ Врублевскихъ закон-|ныхъ супруговъ сынъ родившійся|сего года и м-ца Мая десятого|дня въ М. Городкѣ сего при-|хода", "Воспріемниками были|Антонъ Боднаръ съ|Маріанною Карла Бис-|купского супругою."],
+   "data": "1915-05-10",
+   "data_aktu": "1915-04-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julian", "Wróblewski", "", "", "", ""],
+    ["ojciec", "Jakub", "Wróblewski", "", "", "włościanin, syn Jana", "gmina Gródek"],
+    ["matka", "Marianna", "Wróblewska", "Sokalska", "", "włościanka", ""],
+    ["chrzestny", "Antoni", "Bodnar", "", "", "", ""],
+    ["chrzestna", "Marianna", "Biskupska", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Data chrztu (29 kwietnia) wcześniejsza niż data urodzenia (10 maja) – tak w księdze, zapewne pomyłka w miesiącu."
+  }
+ ],
+ "inne": ""
+}
