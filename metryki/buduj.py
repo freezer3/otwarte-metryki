@@ -57,8 +57,8 @@ def _osoba(person: list[str]) -> str:
 
 
 def _bez_znacznikow(text: str) -> str:
-    """~~crossed out~~ stays, three tildes would open a block of code."""
-    return re.sub(r"([\\`*_<>#\[\]|&]|(?<=~~)~|~(?=~~))", r"\\\1", text)
+    """One line of text. ~~Crossed out~~ stays, three tildes would open a block of code."""
+    return re.sub(r"([\\`*_<>#\[\]|&]|(?<=~~)~|~(?=~~))", r"\\\1", re.sub(r"\s+", " ", text))
 
 
 def _wpis_md(book: Ksiega, entry: dict) -> str:
