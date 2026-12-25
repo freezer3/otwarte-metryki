@@ -617,6 +617,9 @@ def test_a_full_name_tells_about_the_short_one(asked, short, monkeypatch, capsys
         ("Końskie koło Radomia 1850", "Końskich"),
         ("Końskie Kielce 1850", "Końskich"),
         ("żydowska Koło", "Koło"),
+        ("Radom miasto 1880", "1880"),
+        ("księgi kościelne Turek", "Parafii Rzymskokatolickiej Turek"),
+        ("cerkiew Bielsk Podlaski", "Biels"),
         ("Kamienna Góra 1850", "Kamienna Góra"),
     ],
 )
@@ -672,7 +675,14 @@ def test_page_numbers_that_only_equal_whole_numbers_are_refused(book):
 
 def test_before_and_after_a_year():
     for asked, inside, outside in (
-        ("Turek po 1840", "1850", "1839"),
+        (
+            "Turek po 1840",
+            "wyznanie katolickie Turek",
+            "diecezja, okolice Turek",
+            "odpis aktu urodzenia Turek",
+            "1850",
+            "1839",
+        ),
         ("Turek przed 1840", "1808-1812", "1841"),
         ("Turek sprzed roku 1840", "1808", "1841"),
         ("Turek 1840-45", "1844", "1846"),
@@ -703,6 +713,9 @@ def test_words_for_a_register_are_not_a_place(asked):
 
 
 def test_spellings_of_kinds_and_confessions():
+    for asked, title in (("mojżeszowego", "Gmina Żydowska"), ("prawosławna", "Parafia Prawosławna")):
+        assert katalog.pasuje(f"Radom wyznania {asked}", f"{title} w Radomiu")
+    assert not katalog.pasuje("Radom prawosławna", "Parafia Rzymskokatolicka w Radomiu")
     assert katalog.pasuje("Sanok grekokatolicka", "Parafia Greckokatolicka w Sanoku")
     assert katalog.pasuje("Turek narodziny", "Turek", "", "Akta urodzeń")
     assert katalog.pasuje("Turek pochówki", "Turek", "", "Akta zgonów")

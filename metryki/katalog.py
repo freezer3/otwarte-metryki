@@ -77,16 +77,20 @@ CONFESSIONS = {
     r"zydowsk\w+|zydzi|zydow|izraelick\w+|mojzeszow\w+": ("zydow", "izrael", "mojzesz", "bozni"),
     r"(rzymsko)?katolick\w+|katolicy": ("rzymskokatol", "katol"),
     r"grec?ko\w*|unic(k\w+|i)": ("grecko", "greko", "unic"),
+    r"prawoslawn\w+|prawoslawie": ("prawosl",),
+    r"mariawi\w+": ("mariawi",),
+    r"reformowan\w+|kalwin\w*": ("reform", "helwec", "kalwin"),
     r"ewangelic\w+|lutera\w+|protestan\w+": ("ewang", "luter", "protest"),
 }
 # Words that say nothing about the place: "parafia Turek" is Turek.
 GENERIC = re.compile(
-    r"parafi\w*|gmin(a|y|ie)|ksieg(a|i|e|ach)?|ksiag|metryk\w*|akt\w*|rejestr\w*|spis(y|ow)?|duplikat\w*|miejscowosc\w*|stanu?|cywiln\w*|rzymsko|kosciol(a|y)?|powiat(u)?|usc"
+    r"parafi\w*|gmin(a|y|ie)|ksieg(a|i|e|ach)?|ksiag|metryk\w*|akt\w*|rejestr\w*|spis(y|ow)?|duplikat\w*|miejscowosc\w*|stanu?|cywiln\w*|rzymsko"
+    r"|wyznani\w*|(archi)?diecezj\w*|obwod\w*|cerk(iew|wi)|odpis(y|u)?|archiwum|okolic(a|e|y|ach)|kosciol(a|y)?|powiat(u)?|usc"
     r"|rok(u|iem)?|lat(a|ach)?|we|ze|od|do|po|przed|sprzed|okolo|ok|nad|pod|par|pow|gm|woj|dla|skan(y|ow)?"
     r"|[^\W\d]"  # "r." after a year
 )
 # Said of many places: alone they do not say which one is meant.
-VAGUE = re.compile(r"(now|star|wielk|mal|gorn|doln)(y|a|e|i|ie)|katedr\w*|kolegiat\w*")
+VAGUE = re.compile(r"(now|star|wielk|mal|gorn|doln)(y|a|e|i|ie)|katedr\w*|kolegiat\w*|koscieln\w*")
 # Words of the names of parishes and offices that are not the name of a town.
 _OFFICES = r"urzad|okreg\w*|bozni\w*|augsbur\w*|zbior\w*|zbor(u)?|swiet(y|a|ego|ej|ych)|nmp"
 OFFICE = re.compile("|".join([GENERIC.pattern, *CONFESSIONS, _OFFICES]))
@@ -291,8 +295,10 @@ def pokaz(asked: str) -> None:
             single = [word for word in single if not VAGUE.fullmatch(word)] or single
             towns = [word for word in single if not named.isdisjoint(odmiany(word))]
             whole = [word for word in town if word not in years]
-            tries = [" ".join([*whole, *years]), " ".join(whole)] if whole else []
-            tries += [" ".join([place, *rest]) for rest in (years, []) for place in towns or single]
+            single = towns or single
+            dated = [" ".join([place, *years]) for place in single]
+            tries = [*dated[:1], " ".join(whole), *dated[1:], *single]
+            tries = [" ".join([*whole, *years]), *tries] if whole else []
             if question := next((one for one in tries if one != asked and szukaj(one)), ""):
                 asked, found = question, szukaj(question)
                 others = [word for word in towns if word not in _slowa(asked)]
