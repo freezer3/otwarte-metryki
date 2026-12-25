@@ -1,0 +1,106 @@
+{
+ "strony": [72, 73],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "137",
+   "str": [72, 73],
+   "margines": "Фурмановъ",
+   "kolumny": ["", "70", "19", "20"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго го|да Іюня двадцатаго дня въ Сатановскомъ|Римско Католическомъ Приходскомъ|Костелѣ окрещено дитя по имени|Анеля[?] Ксендзомъ Іоанномъ Ладыго|мѣстнымъ Настоятелемъ съ совер|шеніемъ всѣхъ обрядовъ Таинства.", "Крестьянъ Юринецкой волости Іаки[?]|фа[?] и Агнесы изъ Новожицкихъ[?] Фур|мановъ законныхъ супруговъ дочь|родившаяся девятнадцатаго Іюня|тогоже 1911 года въ Войтовинѣ[?]|Сатановскаго прихода.", "Воспріемниками были|Игнатій Колодзѣйскій|съ Луціею Петра|Яблонскаго супругою"],
+   "data": "1911-06-19",
+   "data_aktu": "1911-06-20",
+   "miejsce": "Wójtowina",
+   "osoby": [
+    ["dziecko", "Aniela", "Furman", "", "", "", ""],
+    ["ojciec", "", "Furman", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Furman", "Nowożycka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Ignacy", "Kołodziejski", "", "", "", ""],
+    ["chrzestna", "Łucja", "Jabłońska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Imię ojca niepewne (zapis na końcu wiersza nieczytelny, może Іакифа lub Іосифа). Niepewne także: imię dziecka (Анеля), nazwisko panieńskie matki (Новожицкихъ) i nazwa miejscowości (Войтовинѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "138",
+   "str": [72, 73],
+   "margines": "Заричныхъ",
+   "kolumny": ["", "71", "22", "24"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года Ію|ня двадцать четвертаго дня въ Сатанов|скомъ Римско Католическомъ приходскомъ|Костелѣ окрыщено дитя по имени Ма|рія Ксендзомъ Іоанномъ Ладыго мѣст|нымъ Настоятелемъ съ совершеніемъ|всѣхъ обрядовъ Таинства.", "Крестьянъ Юринецкой волости|Павла и Анны изъ Карасевъ[?] Зарич|ныхъ законныхъ супруговъ дочь|родившаяся двадцать второго|Іюня тогоже 1911 года въ Ксенжов|кѣ[?] Сатановскаго прихода.", "Воспріемниками были|Петръ Сабадухъ[?] съ|Агнесою Станислава|Янчешена[?] супругою."],
+   "data": "1911-06-22",
+   "data_aktu": "1911-06-24",
+   "miejsce": "Ksienżówka",
+   "osoby": [
+    ["dziecko", "Maria", "Zaryczna", "", "", "", ""],
+    ["ojciec", "Paweł", "Zaryczny", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Zaryczna", "Karaś", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Sabaduch", "", "", "", ""],
+    ["chrzestna", "Agnieszka", "Janczeszen", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem pod datami: \"5/VII 7/VII\" (daty według nowego stylu), dalej słabo czytelnie: \"справку[?] [...] 17/II 6[...]\". Nazwisko na marginesie podkreślone na czerwono. Niepewne: nazwisko panieńskie matki (Карасевъ), nazwiska chrzestnych (Сабадухъ, Янчешена) i nazwa miejscowości (Ксенжовкѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "139",
+   "str": [72, 73],
+   "margines": "Гнидецкихъ",
+   "kolumny": ["68", "", "23", "24"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года|Іюня двадцать четвертаго дня въ Сата|новскомъ Римско Католическомъ приход|скомъ Костелѣ окрещено дитя по имени|Петръ Ксендзомъ Іоанномъ Ладыго мѣс|тнымъ Настоятелемъ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости|Степана и Антонины изъ Блихар|скихъ[?] Гнидецкихъ законныхъ суп|руговъ сынъ родившийся двадцать|третьяго Іюня тогоже 1911 го-|да въ Жаглевкѣ[?] Сатановскаго|прихода.", "Воспріемниками были|Михаилъ Голота съ|Розаліею Матфея|Грудецкаго[?] супругою"],
+   "data": "1911-06-23",
+   "data_aktu": "1911-06-24",
+   "miejsce": "Żaglówka",
+   "osoby": [
+    ["dziecko", "Piotr", "Gnidecki", "", "", "", ""],
+    ["ojciec", "Szczepan", "Gnidecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Gnidecka", "Blicharska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Hołota", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Grudecka", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko panieńskie matki (Блихарскихъ), nazwisko chrzestnej (Грудецкаго, może Гнидецкаго) i nazwa miejscowości (Жаглевкѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "140",
+   "str": [72, 73],
+   "margines": "Новаковъ",
+   "kolumny": ["69", "", "23", "25"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года|Іюня двадцать пятаго дня въ Сатановскомъ|Римско Католическомъ Приходскомъ|Костелѣ окрыщено дитя по имени И-|ванъ Ксендзомъ Іоанномъ Ладыго мѣст|нымъ Настоятелемъ со всѣми обря[...]|Таинства", "Крестьянъ Юринецкой волости|Ивана и Франциски изъ Пѣта|ковъ[?] Новаковъ законныхъ супру|говъ сынъ родившийся двадцать|третьяго Іюня тогоже 1911 года|въ[?] [...] Сатановскаго прих.", "Воспріемниками были|Матвѣй Гудыма[?] съ|Розаліею супругою|Викентія"],
+   "data": "1911-06-23",
+   "data_aktu": "1911-06-25",
+   "miejsce": "",
+   "osoby": [
+    ["dziecko", "Jan", "Nowak", "", "", "", ""],
+    ["ojciec", "Jan", "Nowak", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Franciszka", "Nowak", "Pietak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mateusz", "Hudyma", "", "", "", ""],
+    ["chrzestna", "Rozalia", "", "", "", "żona Wincentego", ""]
+   ],
+   "uwagi": "W miejscu nazwy miejscowości urodzenia puste miejsce. Nazwiska chrzestnej nie wpisano, podano tylko imię męża (Викентія). Niepewne: nazwisko panieńskie matki (Пѣтаковъ) i nazwisko chrzestnego (Гудыма). Brzeg karty uszkodzony i podklejony."
+  },
+  {
+   "typ": "U",
+   "nr": "141",
+   "str": [72, 73],
+   "margines": "Кошалковъ[?]",
+   "kolumny": ["70", "", "21", "25"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года Ію|ня двадцать пятаго дня въ Сатановскомъ|Римско Католическомъ Приходскомъ|Костелѣ окрещено дитя по имени Бро|ниславъ Ксендзомъ Іоанномъ Ладыго|мѣстнымъ Настоятелемъ съ совер|шеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости|Антона и Анны изъ Янцовскихъ[?]|Кошалковъ[?] законныхъ супруговъ|сынъ родившийся двадцать перва|го Іюня тогоже 1911 года въ д. Рад-|ковицѣ[?] Сатановскаго прихода.", "Воспріемниками были|Антонъ Бѣльскій|съ Анеліею Ивана|Грѣха[?] супругою"],
+   "data": "1911-06-21",
+   "data_aktu": "1911-06-25",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Koszałka", "", "", "", ""],
+    ["ojciec", "Antoni", "Koszałka", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Koszałka", "Jancowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Bielski", "", "", "", ""],
+    ["chrzestna", "Aniela", "Grech", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne: nazwisko rodziny (Кошалковъ, może Комалковъ lub Кошалковъ od Koszałek), nazwisko panieńskie matki (Янцовскихъ), nazwisko chrzestnej (Грѣха) i nazwa miejscowości (Радковицѣ). Brzeg karty uszkodzony i podklejony."
+  }
+ ],
+ "inne": ""
+}

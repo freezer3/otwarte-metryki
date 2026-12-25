@@ -1,0 +1,87 @@
+{
+ "strony": [60, 61],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "113",
+   "str": [60, 61],
+   "margines": "Гуцаловъ.",
+   "kolumny": ["", "56.", "15.", "17."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года мая семнадцатаго дня въ Са-|тановскомъ Римско Католическомъ|Приходскомъ Костелѣ окрещено ди-|тя поимени Вероника Ксендзомъ|Іоанномъ Ладыго Настоятелемъ|того костела съ совершеніемъ всѣхъ|обрядовъ Таинства", "Кр. Юринецкой вол. Казимира и|Петронеліи изъ Рожковъ Гуцалъ[?]|законныхъ супруговъ дочь родив-|шаяся тогожъ выше упомянута-|го года мая пятнадцатаго дня|въ с. Сатановкѣ Сатановскаго|прихода", "Воспріемниками|были крестьяне|Иванъ Гуцалъ съ Ѳек|лой Михаила Гу-|цала супругою."],
+   "data": "1911-05-15",
+   "data_aktu": "1911-05-17",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Weronika", "Gucał", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Gucał", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Petronela", "Gucał", "Rożko", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Gucał", "", "", "włościanin", ""],
+    ["chrzestna", "Tekla", "Gucał", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Końcówka nazwiska rodziców przy brzegu kolumny niewyraźna (Гуцалъ), na marginesie Гуцаловъ. Nazwisko panieńskie matki zapisane tylko w dopełniaczu l. mn. (Рожковъ), forma podstawowa niepewna: Rożko, Rożek lub Rożok."
+  },
+  {
+   "typ": "U",
+   "nr": "114",
+   "str": [60, 61],
+   "margines": "Рожковъ.",
+   "kolumny": ["58.", "", "19", "20."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года мая двадцатаго дня въ Сата-|новскомъ Римско Католическомъ При|ходскомъ Костелѣ окрещено дитя по|имени Іосифъ Ксендзомъ Іоанномъ|Ладыго Настоятелемъ того Костела|съ совершеніемъ всѣхъ обрядовъ|Таинства.", "Кр. Юринецкой вол. Григорія|и Юзефы изъ Заричныхъ Рож|ковъ законныхъ супруговъ сынъ|родившійся тогожъ выше упо|мянутаго года мая девятнад|цатаго дня въ с. Сатановкѣ|Сатановскаго прихода.", "Воспріемниками|были крестьяне|Иванъ Марчевскій|съ Агнѣсой[?] Іосифа|Грабовскаго супру|гою."],
+   "data": "1911-05-19",
+   "data_aktu": "1911-05-20",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józef", "Rożko", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Rożko", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Józefa", "Rożko", "Zaryczna", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Marczewski", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Grabowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko rodziny zapisane tylko w dopełniaczu l. mn. (Рожковъ), forma podstawowa niepewna: Rożko, Rożek lub Rożok. Imię chrzestnej (Агнѣсой) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "115",
+   "str": [60, 61],
+   "margines": "Зызяковъ",
+   "kolumny": ["59.", "", "15.", "20."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года мая двадцатаго дня въ Сата-|новскомъ Римско Католическомъ|приходскомъ Костелѣ окрещено|дитя по имени Мартинъ Ксендзомъ|Іоанномъ Ладыго Настоятелемъ то|го костела съ совершеніемъ всѣхъ|обрядовъ Таинства.", "Кр. Кузьминской вол. Иліи|Маріанны изъ Цѣцинскихъ[?] Зы|зяковъ законныхъ супруговъ сынъ|родившійся тогожъ выше упомя-|нутаго года мая пятнадцатаго дня|въ д. Войтовинѣ[?] Сатановс-|каго прихода.", "Воспріемниками|были крестьяне|Лаврентій Цѣцин-|скій[?] съ Агнѣсой[?]|Ивана Зызяка|супругою"],
+   "data": "1911-05-15",
+   "data_aktu": "1911-05-20",
+   "miejsce": "Wójtowina",
+   "osoby": [
+    ["dziecko", "Marcin", "Zyziak", "", "", "", ""],
+    ["ojciec", "Eliasz", "Zyziak", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Zyziak", "Ciecińska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Wawrzyniec", "Cieciński", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Zyziak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem w kolumnach liczbowych, po ukraińsku: „Видано свід. про народж. № 264[?] 23.VI.70р.” (wydano świadectwo urodzenia); pod datami dopisane daty nowego stylu: 28.V. i 3.VI. Imiona dziecka i ojca podkreślone na niebiesko. Słowo „мая” w tekście o rodzicach dopisane nad wierszem. Niepewne odczyty: nazwisko Цѣцинскій, imię chrzestnej (Агнѣсой) i nazwa wsi (Войтовинѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "116",
+   "str": [60, 61],
+   "margines": "Бельскихъ[?].",
+   "kolumny": ["", "57.", "20", "21."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года мая двадцать перваго дня в[...]|Сатановскомъ Римско Католичес-|комъ Приходскомъ Костелѣ окре|щено дитя по имени Юлія|Ксендзомъ Іоанномъ Ладыго Нас|тоятелемъ того костела съ совер[?]|шеніемъ всѣхъ обрядовъ Таинст|ва.", "Кр. Кузьминской вол. Антона|и Анны изъ Гольниковъ[?] Бель-|скихъ законныхъ супруговъ дочь|родившаяся тогожъ выше|упомянутаго года мая двад-|цатаго дня въ с. Радковицы|Сатановскаго прихода", "Воспріемниками|были крестьяне|Антонъ Вронскій|съ Маріей Михаи-|ла Ерѣха[?] супру|гою."],
+   "data": "1911-05-20",
+   "data_aktu": "1911-05-21",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Julia", "Bielska", "", "", "", ""],
+    ["ojciec", "Antoni", "Bielski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Bielska", "Golnik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Wroński", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Jerech", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko chrzestnej (Ерѣха) i nazwisko panieńskie matki (Гольниковъ, możliwe też Holnik). Karta przy brzegu uszkodzona i podklejona, kilka liter nieczytelnych."
+  }
+ ],
+ "inne": ""
+}

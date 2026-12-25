@@ -1,0 +1,106 @@
+{
+ "strony": [110, 111],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "229",
+   "str": [110, 111],
+   "margines": "Гольніковъ",
+   "kolumny": ["", "124", "10", "11"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года сентя|бря одинадцатого дня въ Сатановскомъ Рим|ско Католическомъ Приходскомъ Костелѣ окре|щено дитя именемъ Бронислава ксендзом|Іоанномъ Ладыго мѣстнымъ Настоятелемъ|съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости Фран|циска и Маріи изъ Корпаловъ Гольни|ковъ законныхъ супруговъ дочь родившая|ся десятого сентября тогоже 1911 года|въ Борщовкѣ Сатановскаго прихода", "Воспріемниками были|Павелъ Повонскій[?] съ|Агнесою супругою|Михаила."],
+   "data": "1911-09-10",
+   "data_aktu": "1911-09-11",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bronisława", "Golnik", "", "", "", ""],
+    ["ojciec", "Franciszek", "Golnik", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Golnik", "Korpal", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Paweł", "Powoński", "", "", "", ""],
+    ["chrzestna", "Agnieszka", "", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Повонскій) odczytane niepewnie. Przy chrzestnej podano tylko imię męża (Michał), bez nazwiska."
+  },
+  {
+   "typ": "U",
+   "nr": "230",
+   "str": [110, 111],
+   "margines": "Побутовъ",
+   "kolumny": ["106", "", "8", "11"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года сентября|одинадцатаго дня въ Сатановскомъ Римско|Католическомъ Приходскомъ Костелѣ окреще|но дитя именемъ Маріянъ ксендзомъ Іоан|номъ Ладыго мѣстнымъ Настоятелемъ съ|совершеніемъ всѣхъ обрядовъ Таинства.", "Крестьянъ Юринецкой волости Стани|слава и Аполоніи изъ Гоцаловъ[?] Побу|товъ законныхъ супруговъ сынъ родив-|шійся восьмого сентября тогоже 1911|года въ Куровкѣ Сатановскаго при|хода", "Воспріемниками были|Иванъ Мырготъ[?] съ|Анною Степана Лит|вицкаго[?] супругою."],
+   "data": "1911-09-08",
+   "data_aktu": "1911-09-11",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Marian", "Pobuta", "", "", "", ""],
+    ["ojciec", "Stanisław", "Pobuta", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Apolonia", "Pobuta", "Gocal", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Myrgot", "", "", "", ""],
+    ["chrzestna", "Anna", "Litwicka", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: panieńskiego matki (Гоцаловъ), chrzestnego (Мырготъ) i chrzestnej (Литвицкаго). Nazwisko rodziny tylko w formie Побутовъ; mianownik może brzmieć Pobuta lub Pobut."
+  },
+  {
+   "typ": "U",
+   "nr": "231",
+   "str": [110, 111],
+   "margines": "Величковъ",
+   "kolumny": ["", "125", "8", "11"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года сентября|одинадцатого дня въ Сатановскомъ Римско|Католическомъ Приходскомъ Костелѣ окреще|но дитя именемъ Елена ксендзомъ Іоанномъ|Ладыго мѣстнымъ Настоятелемъ съ совер|шеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости Мат|вѣя и Анны изъ Лисковъ Величковъ|законныхъ супруговъ дочь родившаяся|восьмаго сентября тогоже 1911 года|въ Борщовкѣ Сатановскаго прихода", "Воспріемниками были:|Николай Горникъ съ|Павлиною Карла Сѣка[?]|супругою."],
+   "data": "1911-09-08",
+   "data_aktu": "1911-09-11",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Helena", "Wieliczko", "", "", "", ""],
+    ["ojciec", "Mateusz", "Wieliczko", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Wieliczko", "Lisek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Gornik", "", "", "", ""],
+    ["chrzestna", "Paulina", "Sieka", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Сѣка) odczytane niepewnie. Nazwisko rodziny tylko w formie Величковъ (mianownik Wieliczko lub Wieliczka), panieńskie matki w formie Лисковъ (Lisek lub Lisko)."
+  },
+  {
+   "typ": "U",
+   "nr": "232",
+   "str": [110, 111],
+   "margines": "Садовыхъ[?]",
+   "kolumny": ["", "126", "14", "14"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года сентября|четырнадцатаго дня въ Сатановскомъ Римско|Католическомъ Приходскомъ костелѣ окреще|но дитя именемъ Бронислава ксендзомъ|Іоанномъ Ладыго мѣстнымъ Настоятелемъ|съ совершеніемъ всѣхъ обрядовъ Таин[...]а", "Крестьянъ Кузьминской волости|Станислава и Анны изъ Басовъ|Садовыхъ законныхъ супруговъ дочь|родившаяся четырнадцатого сентября|тогоже 1911 года въ Борщовкѣ Сата|нов[?]скаго прихода.", "Воспріемниками были|Антонъ Гольникъ съ|Анною Ивана Корпа|лы супругою."],
+   "data": "1911-09-14",
+   "data_aktu": "1911-09-14",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bronisława", "Sadowa", "", "", "", ""],
+    ["ojciec", "Stanisław", "Sadowy", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Sadowa", "Bas", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Antoni", "Golnik", "", "", "", ""],
+    ["chrzestna", "Anna", "Korpala", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Końcówka nazwiska na marginesie niewyraźna; w kolumnie rodziców Садовыхъ. Nazwisko panieńskie matki tylko w formie Басовъ (Bas lub Basa). Koniec tekstu chrztu uszkodzony (plama)."
+  },
+  {
+   "typ": "U",
+   "nr": "233",
+   "str": [110, 111],
+   "margines": "Кржижевскихъ[?]",
+   "kolumny": ["107", "", "20 август.", "14 сентяб."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года сен|тября четырнадцатаго дня въ Сатановскомъ|Римско Католическомъ Приходскомъ Косте|лѣ окрещено дитя именемъ Іоакимъ ксен|дзомъ Іоаномъ Ладыго мѣстнымъ Настоятелемъ|съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости|Николая и Маріи изъ Иваниц-|кихъ Кржижевскихъ[?] законныхъ|супруговъ сынъ родившійся двадца|таго Августа тогоже 1911 года въ|Борщовкѣ Сатановскаго прихода", "Воспріемниками были|Маркъ Себестіянскій|съ Маріею Лисневичъ[?]|вдовою"],
+   "data": "1911-08-20",
+   "data_aktu": "1911-09-14",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Joachim", "Krzyżewski", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Krzyżewski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Krzyżewska", "Iwanicka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Marek", "Sebestiański", "", "", "", ""],
+    ["chrzestna", "Maria", "Lisniewicz", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwisko rodziny odczytane niepewnie, zarówno na marginesie, jak i w kolumnie rodziców (Кржижевскихъ, możliwe Кржижовскихъ lub Крыжановскихъ). Niepewne też nazwisko chrzestnej (Лисневичъ)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,87 @@
+{
+ "strony": [44, 45],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "81",
+   "str": [44, 45],
+   "margines": "Юховъ",
+   "kolumny": ["37.", "", "1.", "2."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года апрѣля второго дня въ Сата|новскомъ Римско Католическомъ При|ходскомъ Костелѣ окрещено дитя|по имени по Имени Иванъ Ксендзом|Іоанномъ Ладыго Настоятелемъ|того Костела съ совершеномъ|всѣхъ обрядовъ Таинства.", "Кр. Кузьминской вол. Михаила|и Адели изъ Величковъ Юховъ|законныхъ супруговъ сынъ роди|вшійся тогожъ вышеупомяну-|таго года Апрѣля перваго|дня въ д. Борщовкѣ[?] Сата-|новскаго прихода.", "Воспріемниками|были Крестьяне|Ѳома Восянинъ[?] съ|Маріей Іосифа Ку|бины[?] супругою"],
+   "data": "1911-04-01",
+   "data_aktu": "1911-04-02",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Jan", "Juch", "", "", "", ""],
+    ["ojciec", "Michał", "Juch", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Adela", "Juch", "Wieliczko", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Tomasz", "Wosianin", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Kubina", "", "", "włościanka, żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko w dopełniaczu l. mn. (Юховъ), forma podstawowa Juch lub Jucha niepewna. Niepewne odczytanie nazwisk chrzestnych: Восянинъ, Кубины; niepewna nazwa wsi (Борщовка). W tekście powtórzone „по имени”."
+  },
+  {
+   "typ": "U",
+   "nr": "82",
+   "str": [44, 45],
+   "margines": "Обыртынскихъ Двойни",
+   "kolumny": ["38.", "", "15. Марта", "11."],
+   "tekst": ["Тысяча девятьсотъ одинадцата|го года апрѣля одинадцатаго дня|въ Сатановскомъ Римско Като|лическомъ Приходскомъ Косте|лѣ окрещено дитя по имени|Казимиръ Ксендзомъ Іоанномъ|Ладыго Настоятелемъ того Кос|тела съ соверш. всѣхъ обрядовъ|Таинства", "Однодворцевъ Юринецкой|вол. Александра и Маріи изъ|Кулиньскихъ[?] Обертыньскихъ|законныхъ супруговъ сынъ|родившійся тогожъ выше|упомянутаго года Марта|пятнадцатаго дня въ м.|Сатановѣ Сатановскаго|прихода.", "Воспріемниками|были Дворяне Иг-|натій Бресель[?] съ|Юзефой Станисла|ва Урбанскаго суп|ругою"],
+   "data": "1911-03-15",
+   "data_aktu": "1911-04-11",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Kazimierz", "Obyrtyński", "", "", "", ""],
+    ["ojciec", "Aleksander", "Obyrtyński", "", "", "jednodworzec", "gmina Juryńce"],
+    ["matka", "Maria", "Obyrtyńska", "Kulińska", "", "jednodworzec", "gmina Juryńce"],
+    ["chrzestny", "Ignacy", "Bresel", "", "", "szlachcic", ""],
+    ["chrzestna", "Józefa", "Urbańska", "", "", "szlachcianka, żona Stanisława", ""]
+   ],
+   "uwagi": "Bliźnięta (wpisy 82 i 83), wspólny zapis na marginesie. Nazwisko na marginesie: Обыртынскихъ, w kolumnie rodziców: Обертыньскихъ. Nazwisko panieńskie matki (Kulińska) i nazwisko chrzestnego (Bresel) odczytane niepewnie. Pierwsza litera słowa „Однодворцевъ” poprawiana."
+  },
+  {
+   "typ": "U",
+   "nr": "83",
+   "str": [44, 45],
+   "margines": "Обыртынскихъ Двойни",
+   "kolumny": ["39.", "", "15. Марта", "11."],
+   "tekst": ["Тысяча девятьсотъ одинадцата|го года апрѣля одинадцатаго дня|въ Сатановскомъ Римско Католи|ческомъ Приходскомъ Костелѣ|окрещено дитя по имени Вла|диславъ Ксендзомъ Іоанномъ Ла|дыго Настоятелем того Костела съ|соверш. всѣхъ обрядовъ Таинства", "Однодворцевъ Юринецкой вол.|Александра и Маріи изъ|Кулиньскихъ[?] Обыртыньскихъ|законныхъ супруговъ сынъ|родившійся тогожъ выше|упомянутаго года Марта|пятнадцатаго въ м. Сатано|вѣ Сатановскаго прихода", "Воспріемниками|были Дворяне|Станиславъ Урбан-|скій съ Леокадіей|Игнатія Бреселя[?]|супругою."],
+   "data": "1911-03-15",
+   "data_aktu": "1911-04-11",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Władysław", "Obyrtyński", "", "", "", ""],
+    ["ojciec", "Aleksander", "Obyrtyński", "", "", "jednodworzec", "gmina Juryńce"],
+    ["matka", "Maria", "Obyrtyńska", "Kulińska", "", "jednodworzec", "gmina Juryńce"],
+    ["chrzestny", "Stanisław", "Urbański", "", "", "szlachcic", ""],
+    ["chrzestna", "Leokadia", "Bresel", "", "", "szlachcianka, żona Ignacego", ""]
+   ],
+   "uwagi": "Bliźnięta (wpisy 82 i 83), wspólny zapis na marginesie. Nazwisko panieńskie matki (Kulińska) i nazwisko chrzestnej (Bresel) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "84",
+   "str": [44, 45],
+   "margines": "Себестьянскихъ",
+   "kolumny": ["40.", "", "1.", "2."],
+   "tekst": ["Тысяча девятьсотъ одинадцата|го года Апрѣля перваго дня въ Са[?]|тановскомъ Римско Католичес|комъ Приходскомъ Костелѣ ок|рещено дитя по имени Бер-|нардъ Ксендзомъ Іоанномъ|Ладыго Настоятелемъ того|Костела съ совершеніемъ|всѣхъ обрядовъ Таинства.", "Кр. Юринецкой вол. Матеуша|и Эмиліи[?] изъ Яблонскихъ|Себестьянскихъ законныхъ|супруговъ сынъ родившійся|тогожъ выше упомянутаго|года Апрѣля перваго дня въ|д. Жаглевкѣ[?] Сатановскаго|Прихода.", "Воспріемниками|были Крестьяне|Николай Себестьян|скій съ Екатери-|ной Ивана Юхи[?]|супругою."],
+   "data": "1911-04-01",
+   "data_aktu": "1911-04-02",
+   "miejsce": "Żaglewka",
+   "osoby": [
+    ["dziecko", "Bernard", "Sebestiański", "", "", "", ""],
+    ["ojciec", "Mateusz", "Sebestiański", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Emilia", "Sebestiańska", "Jabłońska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Sebestiański", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Jucha", "", "", "włościanka, żona Jana", ""]
+   ],
+   "uwagi": "Data chrztu niezgodna: w kolumnie 2, w tekście „Апрѣля перваго дня” (1 kwietnia); przyjęto datę z kolumny. Niepewne odczytanie: imię matki (Emilia), nazwa wsi (Жаглевка), nazwisko chrzestnej (Юхи). Końce niektórych wierszy na str. 44 zatarte."
+  }
+ ],
+ "inne": ""
+}

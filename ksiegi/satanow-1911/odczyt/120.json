@@ -1,0 +1,107 @@
+{
+ "strony": [120, 121],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "254",
+   "str": [120, 121],
+   "margines": "Твардовскихъ.",
+   "kolumny": ["", "138.", "20 сент.", "7 окт."],
+   "tekst": ["Тысяча девятьсотъ одинадцатого года октя[?]|ря седьмого дня въ Каменецкомъ Каѳедраль[?]|номъ Римско Католическомъ Костелѣ ок|рещено дитя именемъ Софія ксендзомъ|Орловскимъ[?], мѣстнымъ Настоятелемъ|съ совершеніемъ всѣхъ обрядовъ таинства.", "Австрійскихъ Подданныхъ Михаи|ла и Юліи[?] изъ Бинковскихъ[?] Твар|довскихъ законныхъ супруговъ дочь|родившаяся двадцатого сентября то|гоже 1911 года въ Каменецкой Губер[?]|нской[?] больницѣ Сатановскихъ прихо-|жанъ.", "Воспріемниками бы|ли: Профирій[?] Шебель|скій съ Анною Свидерс|кою."],
+   "data": "1911-09-20",
+   "data_aktu": "1911-10-07",
+   "miejsce": "Kamieniec Podolski",
+   "osoby": [
+    ["dziecko", "Zofia", "Twardowska", "", "", "", ""],
+    ["ojciec", "Michał", "Twardowski", "", "", "poddany austriacki", ""],
+    ["matka", "Julia", "Twardowska", "Binkowska", "", "poddana austriacka", ""],
+    ["chrzestny", "Porfiry", "Szebelski", "", "", "", ""],
+    ["chrzestna", "Anna", "Świderska", "", "", "", ""],
+    ["ksiądz", "", "Orłowski", "", "", "proboszcz", "Kamieniec Podolski"]
+   ],
+   "uwagi": "Urodzona w szpitalu gubernialnym w Kamieńcu, ochrzczona w katedrze kamienieckiej; rodzice są parafianami satanowskimi. Niepewne odczyty: imię matki (Julia), jej nazwisko panieńskie (Binkowska), imię chrzestnego (Профирій) i nazwisko księdza (Orłowski)."
+  },
+  {
+   "typ": "U",
+   "nr": "255",
+   "str": [120, 121],
+   "margines": "Явныхъ.",
+   "kolumny": ["117.", "", "20", "23."],
+   "tekst": ["Тысяча девятьсотъ одинадцатого года октяб[?]|ря двадцать третьяго дня въ Сатановскомъ|Римско Католическомъ приходскомъ|Костелѣ окрещено дитя именемъ Ан[...]|ксендзомъ Іоанномъ Ладыго мѣстнымъ|Настоятелемъ съ совершеніемъ всѣхъ обря|довъ Таинства.", "Крестьянъ Юринецкой волости|Іосифа и Анны изъ Чернявскихъ|Явныхъ законныхъ супруговъ сынъ|родившійся двадцатого октября то|гоже 1911 года въ Иванковцахъ|Сатановскаго прихода.", "Воспріемниками бы|ли: Степанъ Павель-|чукъ съ Екатериною|Ивана Новака суп|ругою."],
+   "data": "1911-10-20",
+   "data_aktu": "1911-10-23",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "An[...]", "Jawny", "", "", "", ""],
+    ["ojciec", "Józef", "Jawny", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Jawna", "Czerniawska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szczepan", "Pawelczuk", "", "", "", ""],
+    ["chrzestna", "Katarzyna", "Nowak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Koniec imienia dziecka (chłopiec) niewidoczny w zgięciu księgi: czytelne tylko „Ан...”, może Antoni lub Andrzej; do sprawdzenia w oryginale."
+  },
+  {
+   "typ": "U",
+   "nr": "256",
+   "str": [120, 121],
+   "margines": "Коберницкихъ",
+   "kolumny": ["", "139.", "7.", "23."],
+   "tekst": ["Тысяча девятьсотъ одинадцатого года октяб[?]|ря двадцать третьяго дня въ Сатановскомъ|Римско Католическомъ Приходскомъ Косте|лѣ окрещено дитя именемъ Ванда ксендзомъ[?]|Іоанномъ Ладыго мѣстнымъ Настоятелемъ|съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости|Іосифа и Адольфины изъ Бычев[?]|скихъ Коберницкихъ законныхъ|супруговъ дочь родившаяся седь|мого октября тогоже 1911 года|въ Зверховцахъ Сатановскаго прих[?]", "Воспріемниками|были: Михаилъ|Гурскій съ Петро-|нилею Гурскою|дѣвицею."],
+   "data": "1911-10-07",
+   "data_aktu": "1911-10-23",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Wanda", "Kobernicka", "", "", "", ""],
+    ["ojciec", "Józef", "Kobernicki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Adolfina", "Kobernicka", "Byczewska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Górski", "", "", "", ""],
+    ["chrzestna", "Petronela", "Górska", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Бычевскихъ, możliwe też Бичевскихъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "257",
+   "str": [120, 121],
+   "margines": "Роисковъ[?].",
+   "kolumny": ["118.", "", "24. 7 XI", "26. 9 XI"],
+   "tekst": ["Тысяча девятьсотъ одинадцатого года октяб[?]|ря двадцать шестого дня въ Сатановскомъ Рим|ско Католическомъ Приходскомъ Костелѣ|окрещено дитя именемъ Людвикъ ксен|дзомъ Іоанномъ Ладыго мѣстнымъ|Настоятелемъ съ совершеніемъ всѣхъ|обрядовъ Таинства.", "Крестьянъ Юринецкой волости|Ѳомы и Домитиллы изъ Тур-|котовъ Роисковъ[?] законныхъ супруговъ|сынъ родившійся двадцать четвер|таго октября тогоже 1911 года въ|Мартынковцахъ Сатановскаго|прихода.", "Воспріемниками бы|ли: Даніилъ Гребе|нюкъ[?] съ Францишкою|Станислава Турко|ты супругою."],
+   "data": "1911-10-24",
+   "data_aktu": "1911-10-26",
+   "miejsce": "Martynkowce",
+   "osoby": [
+    ["dziecko", "Ludwik", "Roisk[?]", "", "", "", ""],
+    ["ojciec", "Tomasz", "Roisk[?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Domicela", "Roisk[?]", "Turkot", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Daniel", "Grebeniuk", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Turkot", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: „Роисковъ”, możliwe też „Рожковъ” (Rożek/Rożko) lub „Фоисковъ”; do sprawdzenia w oryginale. Nazwisko panieńskie matki i nazwisko chrzestnej może brzmieć Turkot lub Turkota. Nazwisko chrzestnego (Grebeniuk) niepewne. Niebieskim atramentem dopisano daty nowego stylu (7 XI, 9 XI) i podkreślono imię. Późniejsza notatka ze strzałką do tego wpisu, zapisana w polu wpisu 258: „Выдано | пр.[?] о рожд | N 108[?] | 24[?]/IX.71г.” (wydano dokument o urodzeniu)."
+  },
+  {
+   "typ": "U",
+   "nr": "258",
+   "str": [120, 121],
+   "margines": "Чернявскихъ.",
+   "kolumny": ["119.", "", "8 21.X", "27 10.XI"],
+   "tekst": ["Тысяча девятьсотъ одинадцатого года ок|тября двадцать седьмого дня въ Сатановскомъ|Римско Католическомъ Приходскомъ Кос|телѣ окрещено дитя именемъ Григорій|ксендзомъ Іоанномъ Ладыго мѣстнымъ|Настоятелемъ съ совершеніемъ всѣхъ|обрядовъ Таинства.", "Крестьянъ Юринецкой волости|Франциска и Юзефы изъ Фель-|штынскихъ Чернявскихъ закон|ныхъ супруговъ сынъ родившійся|восьмого октября тогоже 1911|года въ м. Сатановѣ Сатанов|скаго прихода.", "Воспріемниками|были: Власій Овсякъ[?]|съ Маріею Луки|Цымбалюка суп|ругою."],
+   "data": "1911-10-08",
+   "data_aktu": "1911-10-27",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Grzegorz", "Czerniawski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Czerniawski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Józefa", "Czerniawska", "Felsztyńska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Błażej", "Owsiak", "", "", "", ""],
+    ["chrzestna", "Maria", "Cymbaluk", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Owsiak) niepewne. Niebieskim atramentem dopisano daty nowego stylu (21.X, 10.XI). Notatka o wydaniu dokumentu w polu tego wpisu odnosi się według strzałki do wpisu 257."
+  }
+ ],
+ "inne": ""
+}

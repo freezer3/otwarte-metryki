@@ -1,0 +1,87 @@
+{
+ "strony": [42, 43],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "77",
+   "str": [42, 43],
+   "margines": "Грѣховъ",
+   "kolumny": ["36", "", "25", "26"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года Марта двадцать шестого дня|въ Сатановскомъ Римско Католическом|Приходскомъ Костелѣ окрещено ди|тя по имени Григорій Ксендзомъ|Іоанномъ Ладыго Настоятелемъ|того костела съ совершеніемъ|всѣхъ обрядовъ Таинства.", "Кр. Кузьминской вол. Степана|и Маріи изъ Повольскихъ[?]|Грѣховъ законныхъ супруговъ|сынъ родившійся тогоже выше|упомянутаго года Марта двад|цать пятаго дня въ д. Бор|щовкѣ Сатановскаго при-|хода.", "Воспріемниками|были Крестьяне|Степанъ Ратушный|съ Маріей Якова|Вержбицкаго суп|ругою."],
+   "data": "1911-03-25",
+   "data_aktu": "1911-03-26",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Grzegorz", "Grzech", "", "", "", ""],
+    ["ojciec", "Szczepan", "Grzech", "", "", "włościanin", "gmina Kuźmińska"],
+    ["matka", "Maria", "Grzech", "Powolska", "", "włościanka", "gmina Kuźmińska"],
+    ["chrzestny", "Szczepan", "Ratuszny", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Wierzbicka", "", "", "żona Jakuba", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: Повольскихъ lub Новольскихъ (Powolska / Nowolska). Nazwisko rodziny zapisane tylko w formie Грѣховъ; możliwa też postać Hrech."
+  },
+  {
+   "typ": "U",
+   "nr": "78",
+   "str": [42, 43],
+   "margines": "Стецюковъ",
+   "kolumny": ["", "42", "30", "31"],
+   "tekst": ["Тысяча девятьсотъ одинадцата|го года марта тридцать перваго|дня въ Сатановскомъ Римско Ка|толическомъ Приходскомъ Косте|лѣ окрещено дитя по имени Ан|на Ксендзомъ Іоанномъ Ладыго|Настоятелемъ того костела съ|соверш. всѣхъ обрядовъ Таинства", "Кр. Юринецкой вол. Войтѣ|ха и Терысы изъ Цѣцывировъ[?]|Стецюковъ законныхъ супру-|говъ дочь родившаяся тогоже|выше упомянутаго года|Марта тридцатаго дня въ|д. Бубновкѣ Сатановскаго|прихода.", "Воспріемниками|были крестьяне|Яковъ Шкула съ|Маріей Ивана|Пѣлюха[?] супру-|гою."],
+   "data": "1911-03-30",
+   "data_aktu": "1911-03-31",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Anna", "Steciuk", "", "", "", ""],
+    ["ojciec", "Wojciech", "Steciuk", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Teresa", "Steciuk", "Ciecywir", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Jakub", "Szkuła", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Pieluch", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Цѣцывировъ; we wpisie 79 podobne nazwisko w formie Цѣцывиры). Nazwisko chrzestnej niepewne (Пѣлюха). Nazwa wsi poprawiana w tekście, odczytana według wpisu 79."
+  },
+  {
+   "typ": "U",
+   "nr": "79",
+   "str": [42, 43],
+   "margines": "Побутовъ",
+   "kolumny": ["", "43", "30", "31"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года марта тридцать перваго|дня въ Сатановскомъ Римско Като|лическомъ Приходскомъ Костелѣ|окрещено дитя по имени Анна|Ксендзомъ Іоаномъ Ладыго Насто-|ятелемъ того Костела съ совер|шеніемъ всѣхъ обрядовъ Таинс|тва.", "Кр. Юринецкой волости Кас|пра и Ѳеклы изъ Муликовъ[?]|Побутовъ законныхъ супруговъ|дочь родившаяся тогоже вы|ше упомянутаго года Марта|тридцатаго дня въ д. Буб-|новкѣ Сатановскаго при-|хода.", "Воспріемниками|были Крестьяне|Каспръ Муликъ[?] съ|Анной Мартина|Цѣцывиры[?] супру-|гою."],
+   "data": "1911-03-30",
+   "data_aktu": "1911-03-31",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Anna", "Pobuta", "", "", "", ""],
+    ["ojciec", "Kasper", "Pobuta", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Tekla", "Pobuta", "Mulik", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Kasper", "Mulik", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Ciecywira", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko rodziny zapisane tylko w formie Побутовъ; mianownik Pobuta lub Pobut. Nazwisko Муликъ (matka i chrzestny) niepewne, możliwe Мусикъ (Musik). Nazwisko chrzestnej niepewne (Цѣцывиры)."
+  },
+  {
+   "typ": "U",
+   "nr": "80",
+   "str": [42, 43],
+   "margines": "Летвицкихъ",
+   "kolumny": ["", "44", "1", "2"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года Апрѣля второго дня въ Сата|новскомъ Римско-Католическомъ|Приходскомъ Костелѣ окреще-|но дитя по имени Анна Ксендзомъ|Іоанномъ Ладыго Настоятелемъ|того костела с совершеніемъ|всѣхъ обрядовъ Таинства.", "Кр. Юринецкой вол. Леона|и Анастасіи изъ Цѣцельс-|кихъ[?] Летвицкихъ законныхъ|супруговъ дочь родившаяся|тогоже выше упомянутаго|года Апрѣля перваго дня въ|д. Подманастр. слободки|Сатановскаго прихода.", "Воспріемниками|были Крестьяне|Антонъ Цѣцин-|скій[?] съ Маріанной|Ивана Рожка|супругою."],
+   "data": "1911-04-01",
+   "data_aktu": "1911-04-02",
+   "miejsce": "Słobódka Podmonasterska",
+   "osoby": [
+    ["dziecko", "Anna", "Letwicka", "", "", "", ""],
+    ["ojciec", "Leon", "Letwicki", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Anastazja", "Letwicka", "Ciecielska", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Antoni", "Cieciński", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Rożek", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Цѣцельскихъ) i nazwisko chrzestnego (Цѣцинскій) niepewne; być może to samo nazwisko. Nazwisko chrzestnej w dopełniaczu Рожка: Rożek lub Rożko. Papier uszkodzony i podklejony przy krawędzi, część liter słabo czytelna."
+  }
+ ],
+ "inne": ""
+}

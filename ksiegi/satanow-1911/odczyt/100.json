@@ -1,0 +1,106 @@
+{
+ "strony": [100, 101],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "204",
+   "str": [100, 101],
+   "margines": "Стадниковъ",
+   "kolumny": ["92.", "", "16.", "21."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года|августа двадцать перваго дня въ Сатанов|скомъ РимскоКатолическомъ Приход|скомъ Костелѣ окрещено дитя именемъ|Иванъ Ксендзомъ Іоанномъ Ладыго[?]|нымъ[?] Настоятелемъ съ совершеніемъ|всѣхъ обрядовъ Таинства.", "Крестьянъ Юринецкой волости Пав|ла и Розаліи изъ Мервовъ[?] Стадни-|ковъ законныхъ супруговъ сынъ родив|шійся тогоже 1911 года шестнадца|того августа въ Спасовкѣ Сатанов|скаго прихода", "Воспріемниками бы|ли: Николай Бинков|скій[?] съ Анною Ива|на Бартощака суп|ругою."],
+   "data": "1911-08-16",
+   "data_aktu": "1911-08-21",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["dziecko", "Jan", "Stadnik", "", "", "", ""],
+    ["ojciec", "Paweł", "Stadnik", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Stadnik", "Merwa", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Binkowski", "", "", "", ""],
+    ["chrzestna", "Anna", "Bartoszczak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Мервовъ) i nazwisko chrzestnego (Бинковскій) – odczyt niepewny. Nazwisko dziecka w dopełniaczu „Стадниковъ”, możliwa też forma Stadnikow. Końcówki wierszy lewej strony ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "205",
+   "str": [100, 101],
+   "margines": "Лихвовъ[?].",
+   "kolumny": ["", "113.", "14.", "21."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года|августа двадцать перваго дня въ Сатанов|скомъ РимскоКатолическомъ Приход|скомъ Костелѣ окрещено дитя именемъ|Анна Ксендзомъ Іоанномъ Ладыго[?]|нымъ[?] Настоятелемъ съ совершеніемъ|всѣхъ обрядовъ Таинства.", "Крестьянъ Кузьминской волости|Степана и Маріи изъ Зіомба|ковъ[?] Лихвовъ[?] законныхъ супру|говъ дочь родившаяся четырнад|цатаго августа тогоже 1911|года въ Борщовкѣ[?] Сатановска|го прихода.", "Воспріемниками бы|ли Иванъ Кухартъ[?] съ|Павлиною Станис|лава Черниховскаго[?]|супругою."],
+   "data": "1911-08-14",
+   "data_aktu": "1911-08-21",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Anna", "Lichwa", "", "", "", ""],
+    ["ojciec", "Szczepan", "Lichwa", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Lichwa", "Ziombak", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Kuchart", "", "", "", ""],
+    ["chrzestna", "Paulina", "Czernichowska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko rodziny (Лихвовъ), nazwisko panieńskie matki (Зіомбаковъ), nazwiska chrzestnych (Кухартъ, Черниховскаго) oraz miejscowość (Борщовка)."
+  },
+  {
+   "typ": "U",
+   "nr": "206",
+   "str": [100, 101],
+   "margines": "Вержбицкихъ",
+   "kolumny": ["", "114.", "25 Іюня", "21. авг."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года|августа двадцать перваго дня въ Сатанов|скомъ РимскоКатолическомъ Приход|скомъ Костелѣ окрещено дитя именемъ|Тереса Ксендзомъ Іоанномъ Ладыго[?]|нымъ[?] Настоятелемъ съ совершеніемъ|всѣхъ обрядовъ Таинства.", "Крестьянъ Кузьминской волости|Франциска и Брониславы изъ|Синковскихъ[?] Вержбицкихъ|законныхъ супруговъ дочь родив|шаяся двадцать пятаго Іюня|тогоже 1911 года въ Радковцахъ|Сатановскаго прихода.", "Воспріемниками|были Станиславъ|Малишевскій съ|Еленою Іосифа|Малишевскаго|супругою."],
+   "data": "1911-06-25",
+   "data_aktu": "1911-08-21",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Teresa", "Wierzbicka", "", "", "", ""],
+    ["ojciec", "Franciszek", "Wierzbicki", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Bronisława", "Wierzbicka", "Sinkowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Stanisław", "Maliszewski", "", "", "", ""],
+    ["chrzestna", "Helena", "Maliszewska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Синковскихъ) – odczyt niepewny, możliwe też Сликовскихъ."
+  },
+  {
+   "typ": "U",
+   "nr": "207",
+   "str": [100, 101],
+   "margines": "Заричныхъ",
+   "kolumny": ["", "115", "18.", "21."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года ав|густа двадцать перваго дня въ Сатанов|скомъ РимскоКатолическомъ Приход|скомъ Костелѣ окрещено дитя именемъ|Янина[?] Ксендзомъ Іоанномъ Ладыго[?]|нымъ[?] Настоятелемъ съ совершеніемъ|всѣхъ обрядовъ Таинства.", "Крестьянъ Юринецкой волости Анто|на и Маргариты изъ Сохарскихъ[?]|Заричныхъ законныхъ супруговъ|дочь родившаяся восемнадцатаго|августа тогоже 1911 года въ Ксен|[...]овкѣ[?] Сатановскаго прихода.", "Воспріемниками бы|ли: Иванъ Карась съ|Еввою Ивана Іозви|ка[?] супругою."],
+   "data": "1911-08-18",
+   "data_aktu": "1911-08-21",
+   "miejsce": "",
+   "osoby": [
+    ["dziecko", "Janina", "Zaryczna", "", "", "", ""],
+    ["ojciec", "Antoni", "Zaryczny", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Małgorzata", "Zaryczna", "Socharska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Karaś", "", "", "", ""],
+    ["chrzestna", "Ewa", "Jóźwik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię dziecka niepewne: Янина lub Анна (podkreślone na czerwono). Niepewne nazwisko panieńskie matki (Сохарскихъ) i nazwisko chrzestnej (Іозвика). Nazwa miejscowości uszkodzona, zaczyna się od „Ксен”, kończy na „-овкѣ”. Późniejszy dopisek niebieskim atramentem w kolumnach dat: „30[?]/IX 1/IX справки[?] 6/IX 65 г.” (daty nowego stylu; zaświadczenie z 1965 r.; 18 i 21 sierpnia starego stylu to 31 sierpnia i 3 września)."
+  },
+  {
+   "typ": "U",
+   "nr": "208",
+   "str": [100, 101],
+   "margines": "Грелюсовъ[?]",
+   "kolumny": ["93.", "", "20", "21."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года|августа двадцать перваго дня въ Сатанов|скомъ РимскоКатолическомъ При[...]|комъ Костелѣ окрещено дитя именемъ|Антонъ Ксендзомъ Іоанномъ Ладыго[?]|нымъ[?] Настоятелемъ съ совершеніемъ|всѣхъ обрядовъ Таинства.", "Крестьянъ Юринецкой волости Михаи|ла и Анны изъ Дындасовъ[?] Грелю-|с[...] законныхъ супруговъ сынъ|родившійся двадцатаго августа|тогоже 1911 года въ Бубновкѣ|Сатановскаго прихода", "Воспріемниками бы|ли: Иванъ Бурый съ|Ядвигою Карла[?]|Пелюха[?] супругою"],
+   "data": "1911-08-20",
+   "data_aktu": "1911-08-21",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Grelus", "", "", "", ""],
+    ["ojciec", "Michał", "Grelus", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Grelus", "Dyndas", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Bury", "", "", "", ""],
+    ["chrzestna", "Jadwiga", "Peluch", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko rodziny (Грелюсовъ; w kolumnie rodziców końcówka uszkodzona), nazwisko panieńskie matki (Дындасовъ), nazwisko chrzestnej (Пелюха) i imię jej męża (Карла). Późniejszy dopisek niebieskim atramentem w kolumnach dat: „2/IX 3/IX справки[?] 6/IX 65 г.” (daty nowego stylu; zaświadczenie z 1965 r.)."
+  }
+ ],
+ "inne": ""
+}

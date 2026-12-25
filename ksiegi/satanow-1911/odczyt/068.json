@@ -1,0 +1,87 @@
+{
+ "strony": [68, 69],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "129",
+   "str": [68, 69],
+   "margines": "Сѣровъ[?]",
+   "kolumny": ["", "67", "8", "12"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года|Іюня двѣнадцатаго дня въ Сатановскомъ|Римско Католическомъ Приходскомъ|костелѣ окрещено дитя по имени Ан|на Ксендзомъ Іоанномъ Ладыго мѣстнымъ|Настоятелемъ съ совершеніемъ всѣхъ|обрядовъ Таинства.", "Крестьянъ Юринецкой волости|Якова и Гонораты изъ Богуславъ[?]|Сяровъ[?] законныхъ супруговъ дочь|родившаяся восьмого Іюня сего|1911 года въ Бубновкѣ Сатанов-|скаго прихода.", "Воспріемниками были|Лаврентій Олещукъ|Сигизмунда Богуля[?]|Ѳеклою, супругою"],
+   "data": "1911-06-08",
+   "data_aktu": "1911-06-12",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Anna", "Siarow", "", "", "", ""],
+    ["ojciec", "Jakub", "Siarow", "", "", "włościanin", "gmina Jurynce"],
+    ["matka", "Honorata", "Siarow", "Bogul", "", "włościanka", "gmina Jurynce"],
+    ["chrzestny", "Wawrzyniec", "Oleszczuk", "", "", "", ""],
+    ["chrzestna", "Tekla", "Bogul", "", "", "żona Zygmunta", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie jakby Сѣровъ, w kolumnie rodziców Сяровъ (możliwe Siara, Siary, Sier). Nazwisko panieńskie matki niepewne (Богу...); przyjęto Bogul według nazwiska męża chrzestnej, odczytanego jako Богуля."
+  },
+  {
+   "typ": "U",
+   "nr": "130",
+   "str": [68, 69],
+   "margines": "Головякъ[?]",
+   "kolumny": ["63", "", "7", "13"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года Іюня тринадцатаго дня въ Сата|новскомъ Римско Католическомъ При|ходскомъ Костелѣ окрыщено дитя по|имени Антонъ Ксендзомъ Іоан|номъ Ладыго мѣстнымъ Настояте|лемъ съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Юринецкой волости|Блажея и Анели изъ Марчев-|скихъ Головяковъ законныхъ суп|руговъ сынъ родившійся седьмого|Іюня сего 1911 года въ м. Сатано-|вѣ Сатановскаго прихода", "Воспріемниками были|Яковъ Грудзинскій съ|Ѳеклою Францис|ка Рудницкаго суп|ругою."],
+   "data": "1911-06-07",
+   "data_aktu": "1911-06-13",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Antoni", "Głowiak", "", "", "", ""],
+    ["ojciec", "Błażej", "Głowiak", "", "", "włościanin", "gmina Jurynce"],
+    ["matka", "Aniela", "Głowiak", "Marczewska", "", "włościanka", "gmina Jurynce"],
+    ["chrzestny", "Jakub", "Grudziński", "", "", "", ""],
+    ["chrzestna", "Tekla", "Rudnicka", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Odczyt nazwiska dziecka niepewny: Головякъ / Гловякъ (Głowiak lub Hołowiak); zapis na marginesie słabo czytelny."
+  },
+  {
+   "typ": "U",
+   "nr": "131",
+   "str": [68, 69],
+   "margines": "Шондровъ[?]",
+   "kolumny": ["", "68", "9", "13"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго го-|да Іюня тринадцатаго дня въ Сата|новскомъ Римско Католическомъ|Приходскомъ Костелѣ окрыщено ди|тя по имени Анеля Ксендзомъ|Іоанномъ Ладыго мѣстнымъ Нас|тоятелемъ съ совершеніемъ всѣхъ|обрядовъ Таинства.", "Крестьянъ Юринецкой волости|Станислава и Ѳеклы изъ|Зломбаковъ[?] Шондровъ[?] закон|ныхъ супруговъ дочь родившая-|ся тогоже 1911 года девятаго|Іюня въ Зверховцахъ Сатанов-|скаго прихода.", "Воспріемниками бы-|ли: Станиславъ Паку|ла Антониной Іоси-|фа Марцинышена[?]|го супругою."],
+   "data": "1911-06-09",
+   "data_aktu": "1911-06-13",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Aniela", "Szonder", "", "", "", ""],
+    ["ojciec", "Stanisław", "Szonder", "", "", "włościanin", "gmina Jurynce"],
+    ["matka", "Tekla", "Szonder", "Złombak", "", "włościanka", "gmina Jurynce"],
+    ["chrzestny", "Stanisław", "Pakuła", "", "", "", ""],
+    ["chrzestna", "Antonina", "Marcinyszen", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: «Выдано спр[?] о рож[?] №442[?] 20 XII 67» (wydano zaświadczenie o urodzeniu); ołówkiem pod datami: 22 i 26 (daty nowego stylu). Odczyt nazwisk niepewny: Шондровъ (Szonder lub Szondra), Зломбаковъ (Złombak) i Марцинышена (Marcinyszen, może Marcinyszyn)."
+  },
+  {
+   "typ": "U",
+   "nr": "132",
+   "str": [68, 69],
+   "margines": "Рожковъ",
+   "kolumny": ["64", "", "13", "14"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года Іюня четырнадцатаго дня въ|Сатановскомъ Римско Католичес|комъ Приходскомъ Костелѣ окре|щено дитя по имени Антонъ|Ксендзомъ Іоанномъ Ладыго мѣст|нымъ Настоятелемъ съ соверше|ніемъ всѣхъ обрядовъ Таинст[...]", "Крестьянъ Юринецкой волости|Матвѣя и Маріи изъ Подгур|скихъ Рожковъ законныхъ суп-|руговъ сынъ родившійся тринад|цатаго Іюня тогоже 1911 года|въ Сатановѣ[?] Сатановска|го Прихода.", "Воспріемниками|были Иванъ Гутъ[?] съ|Анной Петра Под|гурскаго супругою"],
+   "data": "1911-06-13",
+   "data_aktu": "1911-06-14",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Antoni", "Rożek", "", "", "", ""],
+    ["ojciec", "Mateusz", "Rożek", "", "", "włościanin", "gmina Jurynce"],
+    ["matka", "Maria", "Rożek", "Podgórska", "", "włościanka", "gmina Jurynce"],
+    ["chrzestny", "Jan", "Gut", "", "", "", ""],
+    ["chrzestna", "Anna", "Podgórska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko w formie Рожковъ: Rożek lub Rożko. Nazwisko chrzestnego (Гутъ) niepewne. Nazwa miejsca urodzenia poprawiana w rękopisie, może Сатановкѣ (Satanówka). Prawy brzeg strony 68 uszkodzony i podklejony, koniec ostatniego słowa nieczytelny."
+  }
+ ],
+ "inne": ""
+}

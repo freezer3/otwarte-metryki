@@ -1,0 +1,87 @@
+{
+ "strony": [40, 41],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "73",
+   "str": [40, 41],
+   "margines": "Астремскій[?].",
+   "kolumny": ["34", "", "26.", "27."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года Марта двадцать седмого дня|въ Сатановскомъ Римско Католичес|комъ Приходскомъ Костелѣ окреще|но дитя по имени Марекъ Ксендзомъ|Іоанномъ Ладыго Настоятелемъ|того Костела съ совершеніемъ всѣхъ|обрядовъ Таинства", "Кр. Юринецкой вол. Франца и|Павлины изъ Гудымовъ[?] Ястрем|бскихъ законныхъ супруговъ сынъ|родившійся тогожъ выше упомя|нутаго года Марта двадцать|шестого дня въ д. Куровкѣ|Сатановскаго прихода.", "Воспріемниками|были Крестьяне|Сигизмундъ Богуля[?]|съ Каролиной Мак-|сима Барана|супругою."],
+   "data": "1911-03-26",
+   "data_aktu": "1911-03-27",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Marek", "Jastrzębski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Jastrzębski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Paulina", "Jastrzębska", "Gudym", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Zygmunt", "Bogula", "", "", "włościanin", ""],
+    ["chrzestna", "Karolina", "Baran", "", "", "żona Maksyma", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie odczytane niepewnie (Астремскій), w kolumnie rodziców Ястрембскихъ. Niepewne odczytanie nazwiska panieńskiego matki (Gudym) i nazwiska chrzestnego (Bogula)."
+  },
+  {
+   "typ": "U",
+   "nr": "74",
+   "str": [40, 41],
+   "margines": "Выпковъ[?].",
+   "kolumny": ["", "40", "27", "28."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года Марта двадцать восьмого дня|въ Сатановскомъ Римско Католичес|комъ Костелѣ окрещено дитя по|имени Людвика Ксендзомъ Іоан|номъ Ладыго Настоятелемъ того|Костела съ совершеніемъ всѣхъ|обрядовъ Таинства.", "Кр. Юринецкой вол. Іосифа и|Розаліи изъ Новоселецкихъ Вып[?]|ковъ законныхъ супруговъ дочь|родившаяся тогожъ выше упо|мянутаго года Марта двадцать|седмого дня въ д. Войтовинѣ[?]|Сатановскаго прихода", "Воспріемниками|были Крестьяне|Мартинъ Новоселец|кій съ Маріанной Пет|ра Зыдяка[?] супру|гою"],
+   "data": "1911-03-27",
+   "data_aktu": "1911-03-28",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Ludwika", "Wypek", "", "", "", ""],
+    ["ojciec", "Józef", "Wypek", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Wypek", "Nowosielecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marcin", "Nowosielecki", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Zydiak", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Выпковъ, możliwe też Вытковъ, Вонковъ lub Внуковъ; forma mianownika (Wypek) również niepewna. Niepewne odczytanie nazwiska chrzestnej (Zydiak) i nazwy miejscowości (Войтовинѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "75",
+   "str": [40, 41],
+   "margines": "Дышкантовъ.",
+   "kolumny": ["", "41", "23.", "24."],
+   "tekst": ["Тысяча девятьсотъ одинадцата|го года Марта двадцать четвер|таго дня въ Сатановскомъ Рим|ско Католическомъ Приходскомъ|Костелѣ окрещено дитя по имени|Анна Ксендзомъ Іоанномъ Ла|дыго Настоятелемъ того Косте|ла съ совершеніемъ всѣхъ|обрядовъ Таинства", "Кр. Юринецкой вол. Павла и|Варвары изъ Фурмановъ|Дышкантовъ законныхъ суп-|руговъ дочь родившаяся то-|гожъ выше упомянутаго года|Марта двадцать третьяго|дня въ С. Иванковцахъ Сата|новскаго прихода.", "Воспріемниками|были Крестьяне|Михаилъ Мытра[?]|съ Антониной Пав-|ла Явнаго[?] супру-|гою"],
+   "data": "1911-03-23",
+   "data_aktu": "1911-03-24",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Anna", "Dyszkant", "", "", "", ""],
+    ["ojciec", "Paweł", "Dyszkant", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Barbara", "Dyszkant", "Furman", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Mytra", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Jawna", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk chrzestnych: Мытра (Mytra) i Явнаго (Jawny/Jawna)."
+  },
+  {
+   "typ": "U",
+   "nr": "76",
+   "str": [40, 41],
+   "margines": "Подгурскихъ[?]",
+   "kolumny": ["35", "", "23.", "24."],
+   "tekst": ["Тысяча девятьсотъ одинадца[...]|го года Марта двадцать четверта|го дня въ Сатановскомъ Римско|Католическомъ Приходскомъ|Костелѣ окрещено дитя по имени|Антонъ Ксендзомъ Іоанномъ|Ладыго Настоятелемъ того|Костела съ совершеніемъ всѣхъ|обрядовъ Таинства.", "Кр Юринецкой вол. Петра|и Анны изъ Лисовиковъ[?] Под|гурскихъ законныхъ супруговъ|сынъ родившійся тогожъ выше|упомянутаго года Марта|двадцать третьяго дня въ|с Сатановкѣ Сатановскаго|прихода.", "Воспріемниками|были Крестьяне|Николай Рожекъ[?]|съ Маріей Стани-|слава Подгурска|го супругою."],
+   "data": "1911-03-23",
+   "data_aktu": "1911-03-24",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Antoni", "Podgórski", "", "", "", ""],
+    ["ojciec", "Piotr", "Podgórski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Podgórska", "Lisowik", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Rożek", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Podgórska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Lisowik) i nazwiska chrzestnego (Rożek). Pierwsza litera słowa Стани-слава poprawiana w rękopisie. Koniec pierwszego wiersza tekstu chrztu zatarty."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,86 @@
+{
+ "strony": [34, 35],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "61",
+   "str": [34, 35],
+   "margines": "Коиндюковъ[?]",
+   "kolumny": ["", "33", "5", "6"],
+   "tekst": ["Тысяча девятьсотъ одинадца|таго года марта шестого дня|въ Сатановскомъ Римско Ка|толическомъ Приходскомъ Кос-|телѣ окрещено дитя по имени|Юзефа Ксендзомъ Іоанномъ Лады|го Настоятелемъ того костела съ|совершеніемъ всѣхъ обрядовъ Таинства", "Кр. Юринецкой волости Іосифа|и Маріанны изъ Смолинскихъ[?]|Коиндюковъ[?] законныхъ супруговъ|дочь родившаяся тогожъ выше|упомянутаго года Марта|пятаго дня въ с. Сатанов-|кѣ Сатановскаго прихода", "Воспріемниками|были крестьяне|Шымонъ Юха[?] съ|Маріей Юха[?] суп|ругою."],
+   "data": "1911-03-05",
+   "data_aktu": "1911-03-06",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Koindiuk", "", "", "", ""],
+    ["ojciec", "Józef", "Koindiuk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Koindiuk", "Smolińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szymon", "Jucha", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Jucha", "", "", "włościanka, żona Szymona", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: Коиндюковъ, możliwe też Колиндюковъ (Kolindiuk). Nazwisko panieńskie matki niepewne: Smolińska lub Semolińska. Nazwisko chrzestnych niepewne: Jucha lub Jocha."
+  },
+  {
+   "typ": "U",
+   "nr": "62",
+   "str": [34, 35],
+   "margines": "Муликовъ",
+   "kolumny": ["", "34", "12", "13"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года марта тринадцатаго дня въ|Сатановскомъ Римско Католичес-|комъ Приходскомъ Костелѣ ок|рыщено дитя по имени Софія|Ксендзомъ Іоанномъ Ладыго Нас|тоят. того костела съ соверше|ніемъ всѣхъ обрядовъ Таиства.", "Кр. Юринецкой волости Ива|на и Розаліи изъ Рогальскихъ|Муликовъ законныхъ супруговъ|дочь родившаяся тогожъ вы|ше упомянутаго года Марта|двѣнадцатаго дня въ д. Богос|ловкѣ[?] Сатановскаго прихода", "Воспріемниками|были крестьяне Ни-|колай Рогальскій|съ Юліей Степана|Лисовика[?] супру|гою."],
+   "data": "1911-03-12",
+   "data_aktu": "1911-03-13",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Zofia", "Mulik", "", "", "", ""],
+    ["ojciec", "Jan", "Mulik", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Mulik", "Rogalska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Rogalski", "", "", "włościanin", ""],
+    ["chrzestna", "Julia", "Lisowik", "", "", "włościanka, żona Szczepana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Лисовика) i nazwa wsi (Богословкѣ) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "63",
+   "str": [34, 35],
+   "margines": "Незаконнорожд.",
+   "kolumny": ["29", "", "13", "14"],
+   "tekst": ["Тысяча девятьсотъ одинадцата|го года Марта четырнадцатаго|дня въ Сатановскомъ Р. Като|лическомъ Приходскомъ Костелѣ|окрещено дитя по имени Іосифъ|Ксендзомъ Іоанномъ Ладыго На|стоят. того костела съ соверше|ніемъ всѣхъ обрядовъ Таинства", "Кр. Юринецкой вол. Агнѣсы|Ивановны Михалюкъ-Лю-|тый[?] сынъ родившійся внѣ-|бракѣ тогожъ вышеупомяну|таго года Марта тринадца|таго дня въ с. Сатановкѣ|Сатановскаго прихода.", "Воспріемниками|были крестьяне Ми-|хаилъ Смолинскій[?]|съ Антониной Діо|нисія Воляновскаго|супругою."],
+   "data": "1911-03-13",
+   "data_aktu": "1911-03-14",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józef", "Michaluk-Luty", "", "", "", ""],
+    ["matka", "Agnieszka", "Michaluk-Luty", "", "", "włościanka, córka Jana", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Smoliński", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Wolanowska", "", "", "włościanka, żona Dionizego", ""]
+   ],
+   "uwagi": "Dziecko nieślubne; na marginesie zamiast nazwiska „Незаконнорожд.”, nazwisko dziecka podano za matką. Drugi człon nazwiska matki (Лютый) niepewny. Nazwisko chrzestnego niepewne: Smoliński lub Semoliński."
+  },
+  {
+   "typ": "U",
+   "nr": "64",
+   "str": [34, 35],
+   "margines": "Ястрембскихъ.",
+   "kolumny": ["30", "", "14", "15"],
+   "tekst": ["Тысяча девятьсотъ одинадца|таго года марта пятнадцата|го дня въ Сатановскомъ Римско|Католическомъ Приходскомъ Кос|телѣ окрещено дитя по имени|Іосифъ Ксендзомъ Іоанномъ|Ладыго Настоятелемъ того Кос|тела съ совершеніемъ всѣхъ|обрядовъ Таинства", "Кр. Кузьминской вол. Франца|и Анны изъ Макухъ[?] Ястремб|скихъ[?] законныхъ супруговъ сынъ|родившійся тогожъ вышеупо-|мянутаго года марта четыр|надцатаго дня въ с. Тур.|чинцахъ[?] Сатановскаго|прихода.", "Воспріемниками|были крестьяне|Каспръ Колиоса[?] съ|Антониной Миха|ила Ястрембска|го супругою."],
+   "data": "1911-03-14",
+   "data_aktu": "1911-03-15",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Józef", "Jastrzembski", "", "", "", ""],
+    ["ojciec", "Franciszek", "Jastrzembski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Jastrzembska", "Makuch", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kasper", "Koliosa", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Jastrzembska", "", "", "włościanka, żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne: Makuch lub Makul. Nazwisko chrzestnego niepewne: Колиоса, możliwe też Колоса lub Космоса. Zatarcia w kolumnie rodziców (końcówka nazwiska i nazwa wsi)."
+  }
+ ],
+ "inne": ""
+}

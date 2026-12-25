@@ -1,0 +1,87 @@
+{
+ "strony": [48, 49],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "89",
+   "str": [48, 49],
+   "margines": "Ратушный",
+   "kolumny": ["43", "", "8.", "9."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года апрѣля девятаго дня въ|Сатановскомъ Римско Католи|ческомъ Приходскомъ Костелѣ|окрещено дитя по имени Алой[?]|зій Ксендзомъ Іоанномъ Ладыго|Настоятелемъ того костела съ|соверш. всѣхъ обрядовъ Таинства", "Кр. Кузьминской вол. Степана|и Елены изъ Величковъ Ра-|тушныхъ законныхъ супруговъ|сынъ родившійся тогожъ выше|упомянутаго года апрѣля|восьмого дня въ д. Борщовкѣ|Сатановскаго прихода", "Воспріемниками|были Крестьяне|Блажей Садовый[?]|съ Еленой Карла|Сѣчко[?] супругою."],
+   "data": "1911-04-08",
+   "data_aktu": "1911-04-09",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Alojzy", "Ratuszny", "", "", "", ""],
+    ["ojciec", "Szczepan", "Ratuszny", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Helena", "Ratuszna", "Wieliczko", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Błażej", "Sadowy", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Sieczko", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Imię dziecka na końcu wiersza częściowo w zgięciu karty, odczyt Алойзій (Alojzy) prawdopodobny. Nazwiska chrzestnych niepewne: Садовый (pierwsza litera poprawiana), Сѣчко. Nazwisko panieńskie matki podane tylko w dopełniaczu l. mn. (Величковъ): Wieliczko lub Wieliczek."
+  },
+  {
+   "typ": "U",
+   "nr": "90",
+   "str": [48, 49],
+   "margines": "Скубушевская",
+   "kolumny": ["", "47.", "30|марта", "9."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года апрѣля девятаго дня въ Са|тановскомъ Приходскомъ Рим-|ско Католическомъ Костелѣ|окрещено дитя по имени Юзефа|Ксендзомъ Іоанномъ Ладыго Нас-|тоятелемъ того костела съ совер|шеніемъ всѣхъ обрядовъ Таинства", "Кр. Юринецкой вол. Антона|и Анели изъ Тустановскихъ|Скубушевскихъ законныхъ суп|руговъ дочь родившаяся тогожъ|выше упомянутаго года мар-|та тридцатаго дня въ с. Иван|ковцахъ Сатановскаго прихода", "Воспріемниками|были Крестьяне|Николай Скубушев-|скій съ Анелей|Антона|супругою"],
+   "data": "1911-03-30",
+   "data_aktu": "1911-04-09",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Józefa", "Skubuszewska", "", "", "", ""],
+    ["ojciec", "Antoni", "Skubuszewski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Aniela", "Skubuszewska", "Tustanowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Skubuszewski", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Imię dziecka w księdze podkreślone. Nazwiska chrzestnej nie zapisano: „съ Анелей Антона супругою” (z Anielą, żoną Antoniego)."
+  },
+  {
+   "typ": "U",
+   "nr": "91",
+   "str": [48, 49],
+   "margines": "Дерешъ[?]",
+   "kolumny": ["44", "", "11.", "12."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года апрѣля двѣнадцатаго дня въ|Сатановскомъ Римско Католи|ческомъ Приходскомъ Костелѣ|окрещено дитя по имени Леонъ|Ксендзомъ Іоанномъ Ладыго Нас-|тоятелемъ того костела съ со|вершеніемъ всѣхъ обрядовъ Таинства", "Кр. Кузьминской волости Іосифа|и Викторіи изъ Худзяковъ[?] Де|решовъ[?] законныхъ супруговъ|сынъ родившійся тогожъ вы|ше упомянутаго года апрѣ-|ля одинадцатаго дня въ д. Бор|щовкѣ Сатановскаго прих.", "Воспріемниками|были Крестьяне|Иванъ Коза съ Ма|ріей Іосифа Рафа|ловскаго супругою"],
+   "data": "1911-04-11",
+   "data_aktu": "1911-04-12",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Leon", "Deresz", "", "", "", ""],
+    ["ojciec", "Józef", "Deresz", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Wiktoria", "Deresz", "Chudziak", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Koza", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Rafałowska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Дерешъ / Дерешовъ (Deresz), możliwy też odczyt Дерем- lub Дерел-. Nazwisko panieńskie matki Худзяковъ (Chudziak) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "92",
+   "str": [48, 49],
+   "margines": "Коссарская[?]",
+   "kolumny": ["", "48.", "9.", "12."],
+   "tekst": ["Тысяча девятьсотъ одинадцата|го года апрѣля двѣнадцатаго дня|въ Сатановскомъ Римско Ка|толическомъ Приходскомъ Кос|телѣ окрещено дитя по имени|Марія Ксендзомъ Іоанномъ|Ладыго Настоятелемъ того|костела съ совершеніе[...]|всѣхъ обрядовъ Таинства.", "Кр. Юринецкой волости Фран|ца и Терезы изъ Ольшецкихъ[?]|Соварскихъ[?] законныхъ супру-|говъ дочь родившаяся тогожъ|выше упомянутаго года|апрѣля девятаго дня въ|с. Иванковцахъ Сатанов-|скаго прихода.", "Воспріемниками|были Крестьяне|Николай Медвѣдь|съ Марцелиной|Іосифа Зызяка[?]|супругою."],
+   "data": "1911-04-09",
+   "data_aktu": "1911-04-12",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Maria", "Kossarska", "", "", "", ""],
+    ["ojciec", "Franciszek", "Kossarski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Teresa", "Kossarska", "Olszecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Niedźwiedź", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Zyziak", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie Коссарская, w kolumnie rodziców początek wyrazu zamazany, wygląda na Соварскихъ lub Сокарскихъ; w osobach przyjęto formę z marginesu. Nazwisko panieńskie matki (Ольшецкихъ, może Ольшецкая/Олынецкая) i nazwisko męża chrzestnej (Зызяка) niepewne. Nazwisko chrzestnego zapisano Медвѣдь (możliwa też forma Medwid). Uszkodzenie papieru przy słowach „Римско Ка” i „совершеніе[мъ]”."
+  }
+ ],
+ "inne": ""
+}

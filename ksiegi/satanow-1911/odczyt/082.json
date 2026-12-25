@@ -1,0 +1,106 @@
+{
+ "strony": [82, 83],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "158",
+   "str": [82, 83],
+   "margines": "Ландовъ. Пржевлоцкихъ",
+   "kolumny": ["77", "", "30. Мая", "30 Мая"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года|мая тридцатаго дня въ Сатановском[?]|Римско Католическомъ Приходскомъ Ко|стелѣ окрещено дитя именемъ Болес|лавъ ксендзомъ Іоанномъ Ладыго[?] мѣст|нымъ Настоятелемъ съ совершеніемъ|всѣхъ обрядовъ Таинства.", "Крестьянъ Юринецкой волости Ива|на и Маріи изъ Ландовъ Прже|влоцкихъ законныхъ супруговъ сынъ|родившійся тридцатаго мая тогоже|1911 года въ м. Сатановѣ Сатанов-|скаго прихода", "Воспріемниками были|Антонъ Верещинскій[?]|съ Людвикою Григорія|супругою Ородзинща[?].", ""],
+   "data": "1911-05-30",
+   "data_aktu": "1911-05-30",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Bolesław", "Przewłocki", "", "", "", ""],
+    ["ojciec", "Jan", "Przewłocki", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Maria", "Przewłocka", "Landa", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Antoni", "Wereszczyński", "", "", "", ""],
+    ["chrzestna", "Ludwika", "Orodzińszcza", "", "", "żona Grzegorza", ""]
+   ],
+   "uwagi": "Na marginesie dwa nazwiska: Ландовъ (nazwisko panieńskie matki) i dopisane obok Пржевлоцкихъ (nazwisko ojca). Nazwisko chrzestnej (Ородзинща) odczytane bardzo niepewnie; nazwisko chrzestnego (Верещинскій) niepewne. Forma nazwiska panieńskiego matki: Landa lub Land (w zapisie „изъ Ландовъ”)."
+  },
+  {
+   "typ": "U",
+   "nr": "159",
+   "str": [82, 83],
+   "margines": "Піотровскихъ.",
+   "kolumny": ["78", "", "30 Мая", "30 Мая"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года мая|тридцатаго дня въ Сатановскомъ Рим|ско Католическомъ Приходскомъ Костелѣ|окрещено дитя именемъ Антонъ|ксендзомъ Іоанномъ Ладыго[?] мѣстнымъ|Настоятелемъ съ совершеніемъ всѣхъ|обрядовъ Таинства.", "Кр. Юринецкой волости Леона и|Франциски изъ Жолкевскихъ Піот|ровскихъ законныхъ супруговъ сынъ|родившійся тридцатаго мая тогоже|1911 года въ Вверховцахъ[?] Сатанов|скаго прихода.", "Воспріемниками были|Мартинъ Марчев-|скій съ Анелею Ива|на Дубилинскаго[?] суп|ругою", ""],
+   "data": "1911-05-30",
+   "data_aktu": "1911-05-30",
+   "miejsce": "Wierzchowce",
+   "osoby": [
+    ["dziecko", "Antoni", "Piotrowski", "", "", "", ""],
+    ["ojciec", "Leon", "Piotrowski", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Franciszka", "Piotrowska", "Żółkiewska", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Marcin", "Marczewski", "", "", "", ""],
+    ["chrzestna", "Aniela", "Dubilińska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Дубилинскаго) odczytane niepewnie. Nazwa miejscowości zapisana „Вверховцахъ”, odczyt i identyfikacja niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "160",
+   "str": [82, 83],
+   "margines": "Литвицкихъ",
+   "kolumny": ["", "82", "29. Мая", "30 Мая"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года мая|тридцатаго дня въ Сатановскомъ Римско-|Католическомъ Приходскомъ Костелѣ окре|щено дитя именемъ Анеля ксендзомъ|Іоанномъ Ладыго[?] мѣстнымъ Настоя-|телемъ съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Юринецкой волости|Франциска и Агнесы изъ Войцѣ[?]|ховскихъ Литвицкихъ законныхъ|супруговъ дочь родившаяся двад|цать девятаго мая тогоже 1911|года въ Ксенжовкѣ[?] Сатановска|го прихода", "Воспріемниками были|Андрей Сабадахъ[?] съ|Маріею Андрея Лит|вицкаго супругою", ""],
+   "data": "1911-05-29",
+   "data_aktu": "1911-05-30",
+   "miejsce": "Ksenżówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Litwicka", "", "", "", ""],
+    ["ojciec", "Franciszek", "Litwicki", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Agnieszka", "Litwicka", "Wojciechowska", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Andrzej", "Sabadach", "", "", "", ""],
+    ["chrzestna", "Maria", "Litwicka", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Сабадахъ) i nazwa miejscowości (Ксенжовкѣ) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "161",
+   "str": [82, 83],
+   "margines": "Крамаровъ.",
+   "kolumny": ["", "83", "14. Іюля.", "17 Іюля."],
+   "tekst": ["Тысяча девятьсотъ адинадцатаго года|Іюля семьнадцатаго дня въ Сатановскомъ|Римско Католическомъ Приходскомъ Кос|телѣ окрыщено дитя именемъ Анна|ксендзомъ Іоанномъ Ладыго[?] мѣстнымъ[?]|Настоятелемъ со всѣми обрядами Таинства", "Крестьянъ Юринецкой волости|Романа и Еввы изъ Сохарскихъ[?]|Крамаровъ законныхъ супруговъ|дочь родившаяся четырнадца|таго Іюля тогоже 1911 года въ|Иванковцахъ Сатановс. прихода", "Воспріемниками бы-|ли: Антонъ Топоров|скій Маргаритой|Павла Щепанскаго|супругою.", ""],
+   "data": "1911-07-14",
+   "data_aktu": "1911-07-17",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Anna", "Kramar", "", "", "", ""],
+    ["ojciec", "Roman", "Kramar", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Ewa", "Kramar", "Socharska", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Antoni", "Toporowski", "", "", "", ""],
+    ["chrzestna", "Małgorzata", "Szczepańska", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Сохарскихъ) odczytane niepewnie. Karta uszkodzona i podklejona przy brzegu, słowo „мѣстнымъ” częściowo zatarte."
+  },
+  {
+   "typ": "U",
+   "nr": "162",
+   "str": [82, 83],
+   "margines": "Гудымовъ.",
+   "kolumny": ["", "84.", "14.", "17."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года Іюля|семьнадцатаго дня въ Сатановскомъ Римско|Католическомъ Приходскомъ Костелѣ окре[?]|щено дитя именемъ Анна ксендзомъ|Іоанномъ Ладыго[?] мѣстнымъ Настояте|лемъ съ совершеніемъ всѣхъ обрядовъ|Таинства", "Крестьянъ Юринецкой волости Ан|тона и Агнесы Цицировъ[?] Гуды|мовъ законныхъ супруговъ дочь|родившаяся четырнадцатаго Ію|ля тогоже 1911 года въ Бубновкѣ[?]|Сатановскаго прихода", "Воспріемниками бы|ли Матвѣй Гудыма|съ Анелею Петра|Дындасы[?] супругою", ""],
+   "data": "1911-07-14",
+   "data_aktu": "1911-07-17",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Anna", "Gudyma", "", "", "", ""],
+    ["ojciec", "Antoni", "Gudyma", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Agnieszka", "Gudyma", "Cycir", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Mateusz", "Gudyma", "", "", "", ""],
+    ["chrzestna", "Aniela", "Dyndasa", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki (Цицировъ) odczytane bardzo niepewnie, zapisane bez „изъ”. Nazwisko chrzestnej (Дындасы) i nazwa miejscowości (Бубновкѣ) niepewne. Karta uszkodzona i podklejona przy brzegu, koniec wyrazu „окре” częściowo zatarty."
+  }
+ ],
+ "inne": ""
+}

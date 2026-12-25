@@ -1,0 +1,106 @@
+{
+ "strony": [94, 95],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "188",
+   "str": [94, 95],
+   "margines": "Юсковъ[?]",
+   "kolumny": ["", "102", "4", "7"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года, авгус|седьмого дня въ Сатановскомъ Римско Като|лическомъ приходскомъ Костелѣ окрещено|дитя именемъ Марія ксендзомъ Іоанномъ|Ладыго мѣстнымъ Настоятелемъ съ соверше|ніемъ всѣхъ обрядовъ Таинства.", "Крестьянъ Кузьминской волости Ивана|и Розаліи изъ Вострыховъ[?] Юсковъ[?] законных|супруговъ дочь родившаяся четвертаго авгус|та тогоже 1911 года въ Борщовкѣ Сатанов|скаго прихода.", "Воспріемниками были:|Иванъ Ратошный[?] съ|Маріею Іосифа Сѣкъ[?]|супругою"],
+   "data": "1911-08-04",
+   "data_aktu": "1911-08-07",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Maria", "Jusków", "", "", "", ""],
+    ["ojciec", "Jan", "Jusków", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Jusków", "Wostrych", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Ratoszny", "", "", "", ""],
+    ["chrzestna", "Maria", "Sęk", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: dziecka i rodziców (Юсковъ; możliwa forma podstawowa Jusko lub Jusek), panieńskiego matki (Вострыховъ) oraz chrzestnych (Ратошный, Сѣкъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "189",
+   "str": [94, 95],
+   "margines": "Ровинскихъ.",
+   "kolumny": ["", "103", "6", "7"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года августа|седьмого дня въ Сатановскомъ Римско Като|лическомъ Приходскомъ Костелѣ окрещено дитя|именемъ Анеля ксендзомъ Іоанномъ Лады|го мѣстнымъ Настоятелемъ съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости Лав|рентія и Елизаветы изъ Смолин|скихъ[?] Ровинскихъ законныхъ суп|руговъ дочь родившаяся шестого|августа тогоже 1911 года въ Сата|новкѣ Сатановскаго прихода.", "Воспріемниками были|Войтѣхъ Соха съ Марце|линою Іосифа Смолинс|каго[?] супругою."],
+   "data": "1911-08-06",
+   "data_aktu": "1911-08-07",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Rowińska", "", "", "", ""],
+    ["ojciec", "Wawrzyniec", "Rowiński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Elżbieta", "Rowińska", "Smolińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wojciech", "Socha", "", "", "", ""],
+    ["chrzestna", "Marcelina", "Smolińska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki i nazwiska chrzestnej (Смолинскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "190",
+   "str": [94, 95],
+   "margines": "Грабовскихъ.",
+   "kolumny": ["87", "", "6", "7"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года августа|седьмого дня въ Сатановскомъ Римско Католи|ческомъ Приходскомъ Костелѣ окрещено дитя|именемъ Францискъ ксендзомъ Іоанномъ|Ладыго мѣстнымъ Настоятелемъ съ соверше|ніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости Степа|на и Юліи изъ Грабовскихъ Лисови-|ковъ[?] законныхъ супруговъ сынъ родив-|шійся шестого августа тогоже 1911|года въ Богословкѣ Сатановскаго|прихода.", "Воспріемниками были|Иванъ Копачъ съ Маріею|Луки Цымбалюка|супругою."],
+   "data": "1911-08-06",
+   "data_aktu": "1911-08-07",
+   "miejsce": "Bogosłówka",
+   "osoby": [
+    ["dziecko", "Franciszek", "Lisowik", "", "", "", ""],
+    ["ojciec", "Szczepan", "Lisowik", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Julia", "Lisowik", "Grabowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Kopacz", "", "", "", ""],
+    ["chrzestna", "Maria", "Cymbaluk", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Rozbieżność nazwiska: na marginesie Грабовскихъ, w tekście rodzice „изъ Грабовскихъ Лисовиковъ”, czyli Grabowska to według tekstu nazwisko panieńskie matki, a nazwisko rodziny Lisowik (odczyt niepewny). Możliwa pomyłka pisarza w kolejności nazwisk lub na marginesie."
+  },
+  {
+   "typ": "U",
+   "nr": "191",
+   "str": [94, 95],
+   "margines": "Зіомбаковъ[?]",
+   "kolumny": ["", "104", "6", "7"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года августа|седьмого дня въ Сатановскомъ Римско Католи|ческомъ Приходскомъ Костелѣ окрещено дитя|именемъ Анна ксендзомъ Іоанномъ Лады|го мѣстнымъ Настоятелемъ съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости|Ивана и Маріи изъ Гольниковъ[?]|Зіомбаковъ[?] законныхъ супруговъ|дочь родившаяся шестого августа то|гоже 1911 года въ Борщовкѣ Сата-|новскаго прихода", "Воспріемниками были|Иванъ Свитый[?] съ Маріею|Ивана Кобылянскаго суп|ругою."],
+   "data": "1911-08-06",
+   "data_aktu": "1911-08-07",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Anna", "Ziombak", "", "", "", ""],
+    ["ojciec", "Jan", "Ziombak", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Ziombak", "Golnik", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Swity", "", "", "", ""],
+    ["chrzestna", "Maria", "Kobylańska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: dziecka i rodziców (Зіомбаковъ), panieńskiego matki (Гольниковъ) oraz chrzestnego (Свитый)."
+  },
+  {
+   "typ": "U",
+   "nr": "192",
+   "str": [94, 95],
+   "margines": "Копачовъ.",
+   "kolumny": ["", "105", "5", "7"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года августа|седьмого дня въ Сатановскомъ Римско Католи|ческомъ Приходскомъ Костелѣ окрещено дитя|именемъ Вероника ксендзомъ Іоанномъ|Ладыго мѣстнымъ Настоятелемъ съ со[...]|шеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости Ивана|и Елизаветы изъ Яблонскихъ[?] Ко-|пачовъ законныхъ супруговъ дочь|родившаяся пятаго августа тогоже|1911 года въ д. Войтовинѣ[?] Сатанов|скаго прихода.", "Воспріемниками были|Казимиръ Вощилов|скій[?] съ Аполоніею суп|ругою Іосифа."],
+   "data": "1911-08-05",
+   "data_aktu": "1911-08-07",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Weronika", "Kopacz", "", "", "", ""],
+    ["ojciec", "Jan", "Kopacz", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Elżbieta", "Kopacz", "Jabłońska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kazimierz", "Woszczyłowski", "", "", "", ""],
+    ["chrzestna", "Apolonia", "", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki (Яблонскихъ), nazwisko chrzestnego (Вощиловскій) i nazwa miejscowości (Войтовинѣ). Nazwiska chrzestnej nie podano, zapisano tylko „żona Józefa”. Koniec piątego wiersza tekstu chrztu zatarty."
+  }
+ ],
+ "inne": ""
+}

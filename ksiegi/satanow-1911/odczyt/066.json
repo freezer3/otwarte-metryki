@@ -1,0 +1,87 @@
+{
+ "strony": [66, 67],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "125",
+   "str": [66, 67],
+   "margines": "Баровъ.",
+   "kolumny": ["", "64.", "10. Января", "13. Іюня"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года Іюня тринадцатаго дня въ Са-|тановскомъ РимскоКатолическомъ|Приходскомъ Костелѣ окрещено ди|тя по имени Луціна[?] Ксендзомъ|Іоанномъ Ладыго Настоятелемъ|мѣстнымъ съ совершеніемъ|всѣхъ обрядовъ Таинства", "Іоанна и Викентія и Елены-Юлі|янны урожд. Неймаркъ Баровъ|законныхъ супруговъ дочь родив-|шаяся десятаго января то-|гоже 1911 года въ м. Сатановѣ|Сатановскаго прихода", "Воспріемниками|были Викентій Ми-|хаиловъ Брокль[?] съ|Яниной Ламбертов|ной-Залнской[?]", ""],
+   "data": "1911-01-10",
+   "data_aktu": "1911-06-13",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Łucyna", "Bar", "", "", "", ""],
+    ["ojciec", "Jan Wincenty", "Bar", "", "", "", ""],
+    ["matka", "Helena Julianna", "Bar", "Neymark", "", "", ""],
+    ["chrzestny", "Wincenty", "Brokl", "", "", "syn Michała", ""],
+    ["chrzestna", "Janina", "Zalińska", "", "", "córka Lamberta", ""]
+   ],
+   "uwagi": "Imię dziecka odczytane jako Луціна, niepewne. Nazwisko rodziców zapisane „Баровъ”; forma Bar przyjęta z końcówki -овъ, możliwe też Barow. Imię ojca zapisane „Іоанна и Викентія” (zapewne dwa imiona jednej osoby). Nazwiska chrzestnych (Брокль, Залнской) niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "126",
+   "str": [66, 67],
+   "margines": "Воицѣховская[?]",
+   "kolumny": ["", "65", "6.", "8."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года Іюня восьмого дня въ Сата-|новскомъ РимскоКатолическомъ|Приходскомъ Костелѣ окрещено|дитя по имени Марія Ксендзомъ|Іоанномъ Ладыго мѣстнымъ|Настоятелемъ съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости|Игнатія и Анели изъ Рудниц-|кихъ Воицѣховскихъ законныхъ|супруговъ дочь родившаяся шес|того Іюня сего 1911 года въ|Ксенжовкѣ[?] Сатановскаго|прихода", "Воспріемниками|были Иванъ Рудниц|кій съ Маріею Ан-|тона Бартощака|супругою", ""],
+   "data": "1911-06-06",
+   "data_aktu": "1911-06-08",
+   "miejsce": "Ksenżowka",
+   "osoby": [
+    ["dziecko", "Maria", "Wojciechowska", "", "", "", ""],
+    ["ojciec", "Ignacy", "Wojciechowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Aniela", "Wojciechowska", "Rudnicka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Rudnicki", "", "", "", ""],
+    ["chrzestna", "Maria", "Bartoszczak", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Końcówka nazwiska na marginesie nieczytelna. Nazwa miejscowości (Ксенжовка) niepewna. Nazwisko chrzestnej zapisane „Бартощака”, możliwe też Bartoszak."
+  },
+  {
+   "typ": "U",
+   "nr": "127",
+   "str": [66, 67],
+   "margines": "Дзиковскій[?]",
+   "kolumny": ["62", "", "7. 20/VI", "9. 22/VI"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года Іюня девятаго дня въ Сата-|новскомъ РимскоКатолическомъ|Приходскомъ Костелѣ окрещено|дитя по имени Станиславъ|Ксендзомъ Іоанномъ Ладыго мѣс-|тнымъ Настоятелемъ съ совер|шеніемъ всѣхъ обрядовъ Таинства", "Крестьяне Юринецкой волости|Антона и Магдалены изъ Се|бестіянскихъ Дзиковскихъ|законныхъ супруговъ сынъ|родившійся седмого[?] Іюня|тогоже 1911 года въ Жагиев[?]|кѣ Сатановскаго прихода", "Воспріемниками|были крестьяне|Іосифъ Себестіянс|кій съ Екатериною|Степана Дзиковс|каго супругою", ""],
+   "data": "1911-06-07",
+   "data_aktu": "1911-06-09",
+   "miejsce": "Żagiewka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Dzikowski", "", "", "", ""],
+    ["ojciec", "Antoni", "Dzikowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Magdalena", "Dzikowska", "Sebestiańska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Sebestiański", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Dzikowska", "", "", "żona Szczepana", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „Выдано | спр. о рожд.[?] № 127 | 31/III-71г.” (wydano zaświadczenie). Tym samym atramentem dopisane daty nowego stylu: 20/VI i 22/VI. Imię dziecka podkreślone na czerwono. Pisownia nazwiska na marginesie niepewna (możliwe Дзинковскій), w kolumnie rodziców Дзиковскихъ. Nazwa miejscowości niepewna."
+  },
+  {
+   "typ": "U",
+   "nr": "128",
+   "str": [66, 67],
+   "margines": "Лисовиковъ.",
+   "kolumny": ["", "66.", "9.", "12."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года Іюня двѣнадцатаго дня въ|Сатановскомъ РимскоКатоли[...]|комъ Приходскомъ костелѣ окреще|но дитя по имени Вероника|Ксендзомъ Іоанномъ Ладыго мѣс|тнымъ Настоятелемъ съ совер[?]|шеніемъ всѣхъ обрядовъ Таи|нства", "Крестьянъ Юринецкой волости|Павла и Розаліи изъ Бауров|скихъ Лисовиковъ законныхъ|супруговъ дочь родившаяся|девятаго Іюня тогоже|1911 года въ Зверховцахъ|Сатановскаго прихода", "Воспріемниками|были Войтѣхъ Мар|цинышинъ[?] съ Анной|Бартощака суп|ругою", ""],
+   "data": "1911-06-09",
+   "data_aktu": "1911-06-12",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Weronika", "Lisowik", "", "", "", ""],
+    ["ojciec", "Paweł", "Lisowik", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Lisowik", "Baurowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wojciech", "Marcinyszyn", "", "", "", ""],
+    ["chrzestna", "Anna", "Bartoszczak", "", "", "mężatka", ""]
+   ],
+   "uwagi": "Brzeg lewej strony uszkodzony i podklejony, końce kilku wierszy słabo czytelne. Nazwisko panieńskie matki (Бауровскихъ) i nazwisko chrzestnego (Марцинышинъ) niepewne. Imienia męża chrzestnej nie zapisano; nazwisko „Бартощака”, możliwe też Bartoszak."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,85 @@
+{
+ "strony": [58, 59],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "109",
+   "str": [58, 59],
+   "margines": "Незаконнорожденн[?]",
+   "kolumny": ["~~157.~~[?]", "54", "11.", "12"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго го|да мая двѣнадцатаго дня въ Сата-|новскомъ РимскоКатолическомъ При|ходскомъ Костелѣ окрещено дитя|по имени Юлія[?] Ксендзомъ Іоанном|Ладыго Настоятелемъ того костела|съ совершеніемъ всѣхъ обрядовъ —|Таинства.", "Кр. Юринецкой вол. Ядвиги|Копачъ сынъ родившійся внѣбра|кѣ тогожъ выше упомянутаго|года мая адинадцатаго дня въ|с. Сатановкѣ Сатановскаго|прихода", "Воспріемниками|были крестьяне|Григорій Рожекъ с|Анастасіей Николая|Рожека супругою."],
+   "data": "1911-05-11",
+   "data_aktu": "1911-05-12",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Julia", "Kopacz", "", "", "", ""],
+    ["matka", "Jadwiga", "Kopacz", "", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Grzegorz", "Rożek", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Rożek", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Dziecko nieślubne; na marginesie zamiast nazwiska zapis o nieślubnym urodzeniu, nazwisko podano po matce. Sprzeczność co do płci: w tekście o rodzicach „сынъ”, ale numer 54 wpisano w kolumnie żeńskiej (liczba w kolumnie męskiej zatarta), a imię odczytano jako Юлія; odczyt imienia niepewny (możliwe Юлій – Juliusz)."
+  },
+  {
+   "typ": "U",
+   "nr": "110",
+   "str": [58, 59],
+   "margines": "Себестьянскихъ[?]",
+   "kolumny": ["56.", "", "11.", "12."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго го|да мая двѣнадцатаго дня въ Сатанов|скомъ РимскоКатолическомъ При-|ходскомъ Костелѣ окрещено дитя|по имени Ѳома Ксендзомъ Іоанном|Ладыго Настоятелемъ того косте-|ла съ совершеніемъ всѣхъ обрядовъ|Таинства.", "Кр. Юринецкой вол. Григорія и|Маріанны изъ Новаковъ Себестьянс|кихъ законныхъ супруговъ сынъ роди[в]|шійся тогожъ выше упомянутаго|года мая одинадцатаго дня въ|д. Исаковкѣ[?] Сатановскаго|прихода", "Воспріемниками|были крестьяне|Мартинъ Доль-[?]|ный[?] съ Розаліей|Михаила Белиняр[?]|скаго супругою"],
+   "data": "1911-05-11",
+   "data_aktu": "1911-05-12",
+   "miejsce": "Isakówka",
+   "osoby": [
+    ["dziecko", "Tomasz", "Sebestiański", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Sebestiański", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Sebestiańska", "Nowak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marcin", "Dolny", "", "", "włościanin", ""],
+    ["chrzestna", "Rozalia", "Bieliniarska", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Wpis chrzestnych rozmazany i poprawiany: nazwiska Dolny i Bieliniarska niepewne. Niepewny także odczyt nazwy wsi (Исаковка). Koniec trzeciego wiersza tekstu o rodzicach ucięty przy linii kolumny."
+  },
+  {
+   "typ": "U",
+   "nr": "111",
+   "str": [58, 59],
+   "margines": "Гутъ.",
+   "kolumny": ["", "55.", "12.", "13."],
+   "tekst": ["Тысяча девятьсотъ одинадцата|го года мая тринадцатаго дня въ Сата|новскомъ РимскоКатолическомъ При|ходскомъ Костелѣ окрещено дитя|поимени Юлія Ксендзомъ Іоан|номъ Ладыго Настоятелемъ того|Костела съ совершеніемъ всѣхъ|обрядовъ Таинства.", "Кр. Юринецкой вол Антона и|Аполоніи изъ Ладемскихъ[?]|Гутъ законныхъ супруговъ дочь|родившаяся тогожъ выше упо|мянутаго года мая двѣнад|цатаго дня въ с. Сатановкѣ|Сатановскаго прихода", "Воспріемниками|были крестьяне|Иванъ Калита[?]|съ Маріей Петра|Осмолинскаго[?] суп|ругою."],
+   "data": "1911-05-12",
+   "data_aktu": "1911-05-13",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Julia", "Gut", "", "", "", ""],
+    ["ojciec", "Antoni", "Gut", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Apolonia", "Gut", "Lademska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Kalita", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Osmolińska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Ладемскихъ) oraz nazwisk chrzestnych (Калита, Осмолинскаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "112",
+   "str": [58, 59],
+   "margines": "Лисовиковъ.",
+   "kolumny": ["57.", "", "9.", "13."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года мая тринадцатаго дня въ С[а]|тановскомъ РимскоКатолическомъ|Приходскомъ Костелѣ окрещено ди|тя по имени Иванъ Ксендзомъ|Іоанномъ Ладыго Настоятелемъ|того костела съ совершеніемъ|всѣхъ обрядовъ Таинства.", "Кр. Юринецкой вол. Антона и|[Е]вы изъ Мазуркевичовъ Лисо-|виковъ законныхъ супруговъ|сынъ родившійся тогожъ выше|упомянутаго года мая девя-|таго дня въ д. Ксенжовкѣ[?].|Сатановскаго прихода", "Воспріемниками|были крестьяне|[...]|съ Анной Іосифа|Середы супругою"],
+   "data": "1911-05-09",
+   "data_aktu": "1911-05-13",
+   "miejsce": "Ksenżówka",
+   "osoby": [
+    ["dziecko", "Jan", "Lisowik", "", "", "", ""],
+    ["ojciec", "Antoni", "Lisowik", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Ewa", "Lisowik", "Mazurkiewicz", "", "włościanka", "gmina Juryńce"],
+    ["chrzestna", "Anna", "Sereda", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "W miejscu imienia i nazwiska chrzestnego pusty wiersz – nie wpisano go lub zapis jest niewidoczny. Początek imienia matki uszkodzony (widoczne „вы”, odczytano Евы). Karta podklejona, część liter zakryta. Słowo „вол.” dopisane nad wierszem. Nazwa wsi (Ксенжовка) niepewna."
+  }
+ ],
+ "inne": ""
+}

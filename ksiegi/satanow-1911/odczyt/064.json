@@ -1,0 +1,87 @@
+{
+ "strony": [64, 65],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "121",
+   "str": [64, 65],
+   "margines": "Карасевъ",
+   "kolumny": ["1", "62.", "1.", "3."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года Іюня третьяго дня въ Саганов[?]|скомъ Римско Католическомъ Приход|скомъ Костелѣ окрещено дитя по|имени Анна Ксендзомъ Іоанномъ|Ладыго Настоятелемъ мѣстнымъ|съ совершеніемъ всѣхъ обрядовъ|Таинства", "Кр. Юринецкой волости Ивана|и Маріи изъ Лисовиковъ Кара|севъ законныхъ супруговъ дочь|родившаяся тогоже 1911 года|Іюня перваго дня въ Клиновк[?]|кѣ Сатановскаго прихода", "Воспріемниками бы|ли: Антонъ Зарич-|ный съ Розаліей Ива|на Лисовика суп-|ругою."],
+   "data": "1911-06-01",
+   "data_aktu": "1911-06-03",
+   "miejsce": "Klinówka [?]",
+   "osoby": [
+    ["dziecko", "Anna", "Karasew", "", "", "", ""],
+    ["ojciec", "Jan", "Karasew", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Karasew", "Lisowik", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Zariczny", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Lisowik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem w kolumnach liczbowych: «Видано справ. арх.[?] №706 12 XII-67». Pod datami dopisek ołówkiem: 14[?] i 16. Nazwa miejsca urodzenia niepewna (na końcu wiersza niewyraźna). Forma nazwiska może też brzmieć Karaś (w rejestrze: Карасевъ). W kolumnie płci męskiej kreska lub «1»."
+  },
+  {
+   "typ": "U",
+   "nr": "122",
+   "str": [64, 65],
+   "margines": "Кастковъ[?]",
+   "kolumny": ["60", "", "1.", "2."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года Іюня второго дня въ Сатанов|скомъ Римско Католическомъ При|ходскомъ Костелѣ окрещено дитя|по имени Юліянъ Ксендзомъ|Іоанномъ Ладыго мѣстнымъ|Настоятелемъ съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости|Антона и Анастасіи изъ Шко|льниковъ Костковъ законныхъ|супруговъ сынъ родившійся то|гоже 1911 года Іюня перваго|дня въ Борщовкѣ Сата-|новскаго прихода", "Воспріемниками|были: Михаилъ|Копчинскій съ Маріею|Щепона[?] Паяся[?] суп|ругою"],
+   "data": "1911-06-01",
+   "data_aktu": "1911-06-02",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Julian", "Kostków [?]", "", "", "", ""],
+    ["ojciec", "Antoni", "Kostków [?]", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anastazja", "Kostków [?]", "Szkolnik", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Michał", "Kopczyński", "", "", "", ""],
+    ["chrzestna", "Maria", "Pajas [?]", "", "", "żona Szczepana [?]", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie wygląda na «Кастковъ», w kolumnie rodziców «Костковъ»; forma podstawowa może brzmieć Kostek lub Kostko. Nazwisko i imię męża chrzestnej niepewne."
+  },
+  {
+   "typ": "U",
+   "nr": "123",
+   "str": [64, 65],
+   "margines": "Гунковичевъ[?]",
+   "kolumny": ["61.", "", "1.", "2."],
+   "tekst": ["Тысяча девятьсотъ одинадца-|таго года Іюня второго дня въ Сата|новскомъ Римско Католическомъ|Приходскомъ Костелѣ окрещено|дитя по имени Феликсъ Ксен|дзомъ Іоанномъ Ладыго съ совер|шеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости|Петра и Маріанны Выржбиц|кихъ Гунковичевъ[?] законныхъ|супруговъ сынъ родившійся то-|гоже 1911 года Іюня перваго|дня въ Борщовкѣ Сатановс|каго прихода", "Воспріемниками были|Яковъ Гункевичъ[?] съ|Анною супругою|Войтѣла[?]"],
+   "data": "1911-06-01",
+   "data_aktu": "1911-06-02",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Feliks", "Gunkowicz [?]", "", "", "", ""],
+    ["ojciec", "Piotr", "Gunkowicz [?]", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Gunkowicz [?]", "Wyrzbicka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jakub", "Gunkiewicz [?]", "", "", "", ""],
+    ["chrzestna", "Anna", "Wojtiła [?]", "", "", "mężatka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców niepewne: Gunkowicz, możliwe też Guńkowicz lub Gutkowicz; u chrzestnego zapisane z «е» (Гункевичъ). Ostatnie słowo przy chrzestnej, «Войтѣла», niepewne: może być nazwiskiem albo imieniem męża."
+  },
+  {
+   "typ": "U",
+   "nr": "124",
+   "str": [64, 65],
+   "margines": "Медвѣдевъ",
+   "kolumny": ["", "63", "1.", "4."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года Іюня четвертаго дня въ Сата|новскомъ Римско Католическомъ|Приходскомъ Костелѣ окрещено|дитя по имени Анна Ксендзомъ|Іоанномъ Ладыго мѣстнымъ|Настоятелемъ съ совершеніемъ|всѣхъ обрядовъ Таинства.", "Крестьянъ Юринецкой волости|Леона и Гонораты изъ Мазур|кевичевъ Медвѣдевъ законныхъ|супруговъ дочь родившаяся то-|гоже 1911 года Іюня перваго|дня въ Иванковцахъ Сата|новскаго прихода.", "Воспріемниками|были: Францискъ|Крамаръ съ Екате|риной Іосифа Ме-|двѣдя супругою."],
+   "data": "1911-06-01",
+   "data_aktu": "1911-06-04",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Anna", "Medwid", "", "", "", ""],
+    ["ojciec", "Leon", "Medwid", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Honorata", "Medwid", "Mazurkiewicz", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Kramar", "", "", "", ""],
+    ["chrzestna", "Katarzyna", "Medwid", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko w rejestrze w dopełniaczu liczby mnogiej «Медвѣдевъ»; formę podstawową ustalono według zapisu przy chrzestnej («Медвѣдя»), możliwa też postać Medwiedź."
+  }
+ ],
+ "inne": ""
+}

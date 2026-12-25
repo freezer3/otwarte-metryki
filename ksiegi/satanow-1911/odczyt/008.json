@@ -1,0 +1,87 @@
+{
+ "strony": [8, 9],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "9",
+   "str": [8, 9],
+   "margines": "Колосовъ",
+   "kolumny": ["5", "", "5", "6"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года января шестого дня въ Са|тановскомъ Римско Католиче[?]|комъ Приходскомъ Костелѣ|окрещено дитя по имени Іосифъ|Ксендзомъ Іоанномъ Ладыго|съ совершеніемъ всѣхъ обрядовъ|Таинства.", "Кр. Кузьминской вол. Каспра и|Маріанны съ Вергутовъ[?] Ко-|лосовъ законныхъ супруговъ сынъ|родившійся тогожъ выше|упомянутаго года января|пятаго дня въ с. Турчинцахъ[?]|Сатановскаго Прихода.", "Воспріемниками|были крестьяне|Иванъ Ястрембскій|съ Екатериной|Іосифа Понѣдзял[?]|ка супругою"],
+   "data": "1911-01-05",
+   "data_aktu": "1911-01-06",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Józef", "Kołos", "", "", "", ""],
+    ["ojciec", "Kasper", "Kołos", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Kołos", "Wergut", "", "", ""],
+    ["chrzestny", "Jan", "Jastrzębski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Poniedziałek", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Вергутовъ) i nazwiska chrzestnej (Понѣдзялка). Końce wierszy na lewej stronie częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "10",
+   "str": [8, 9],
+   "margines": "Пѣлюховъ",
+   "kolumny": ["", "5", "9", "10"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года января десятаго дня въ Са|тановскомъ Римско-Католич[?]|комъ Приходскомъ Костелѣ|окрещено дитя по имени|Антонина Ксендзомъ Іоанномъ|Ладыго Настоятелемъ того кос|тела.", "Кр. Юринецкой вол. Карла и|Ядвиги изъ Францовскихъ[?]|Пѣлюховъ законныхъ супру-|говъ дочь родившаяся тогожъ|вышеупомянутаго года янва|ря девятаго дня въ д. Бубнов|кѣ Сатановскаго Прихода.", "Воспріемниками|были крестьяне|Михаилъ Грелюсъ[?]|съ Варварой|Михаила Грелю|са супругою."],
+   "data": "1911-01-09",
+   "data_aktu": "1911-01-10",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Antonina", "Pieluch", "", "", "", ""],
+    ["ojciec", "Karol", "Pieluch", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Jadwiga", "Pieluch", "Francowska", "", "", ""],
+    ["chrzestny", "Michał", "Grelus", "", "", "włościanin", ""],
+    ["chrzestna", "Barbara", "Grelus", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Францовскихъ) i nazwiska chrzestnych (Грелюсъ). Końce wierszy na lewej stronie częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "11",
+   "str": [8, 9],
+   "margines": "Михаслюковъ",
+   "kolumny": ["", "6", "12", "15"],
+   "tekst": ["Тысяча девятьсотъ одинадцата[...]|года января пятнадцатаго дня въ|Сатановскомъ Римско Като|лическомъ Приходскомъ Кос-|телѣ окрещено дитя по имени|Анеля Ксендзомъ Іоанномъ|Ладыго Настоятелемъ того|костела съ совершеніемъ всѣхъ|обрядовъ Таинства", "Кр. Юринецкой волости Павла и|Юзефы изъ Войталюковъ[?] Миха|слюковъ законныхъ супруговъ|дочь родившаяся тогожъ|вышеупомянутаго года ян-|варя двѣнадцатаго дня въ д-|Бубновкѣ Сатановскаго При|хода.", "Воспріемниками|были Іосифъ|Дендалъ[?] съ Луци|ной[?] Николая Гу|дымы[?] супругою."],
+   "data": "1911-01-12",
+   "data_aktu": "1911-01-15",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Michasluk", "", "", "", ""],
+    ["ojciec", "Paweł", "Michasluk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Józefa", "Michasluk", "Wojtaluk", "", "", ""],
+    ["chrzestny", "Józef", "Dendal", "", "", "", ""],
+    ["chrzestna", "Łucyna", "Gudyma", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Войталюковъ), nazwiska chrzestnego (Дендалъ) oraz imienia i nazwiska chrzestnej (Луциной, Гудымы). Końce wierszy na lewej stronie częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "12",
+   "str": [8, 9],
+   "margines": "Колосовъ",
+   "kolumny": ["6", "", "15", "16"],
+   "tekst": ["Тысяча девятьсотъ одинадца[...]|го года января шестнадцат[...]|дня въ Сатановскомъ Римско|Католическомъ Приходскомъ|Костелѣ окрещено дитя по|имени Мартинъ Ксендз[...]|Іоанномъ Ладыго Настояте|лемъ того костела съ совер[...]|всѣхъ обрядовъ Таинства.", "Кр. Юринецкой вол. Николая|и Валеріи изъ Новоселецкихъ[?]|Колосовъ законныхъ супругов|сынъ родившійся тогожъ вы-|ше упомянутаго года января|[...]тнадцатаго дня въ де|Войтовинѣ[?] Сатановскаго|Прихода.", "Воспріемниками|были крестьяне|Антонъ Молодов[?]|скій съ Павлиной|Домбровской-|дѣвицею."],
+   "data": "1911-01-15",
+   "data_aktu": "1911-01-16",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Marcin", "Kołos", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Kołos", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Waleria", "Kołos", "Nowosielecka", "", "", ""],
+    ["chrzestny", "Antoni", "Mołodowski", "", "", "włościanin", ""],
+    ["chrzestna", "Paulina", "Dąbrowska", "", "", "panna", ""]
+   ],
+   "uwagi": "Karta uszkodzona (dziury i zaklejenia), część liter nieczytelna; dzień urodzenia według kolumny liczbowej. Niepewne odczytanie nazwiska panieńskiego matki (Новоселецкихъ), nazwiska chrzestnego (Молодовскій) i nazwy miejscowości (Войтовинѣ)."
+  }
+ ],
+ "inne": ""
+}

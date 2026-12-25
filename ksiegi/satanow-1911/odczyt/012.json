@@ -1,0 +1,87 @@
+{
+ "strony": [12, 13],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "17",
+   "str": [12, 13],
+   "margines": "Новоселецкій",
+   "kolumny": ["", "10", "22", "23"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года Января двадцать третьяго|дня въ Сатановскомъ Римско|Католическомъ Приходскомъ|костелѣ окрещено дитя по имени|Елена Ксендзомъ Іоанномъ|Ладыго Настоятелемъ того|костела съ совершеніемъ всѣхъ|обрядовъ Таинства.", "Кр. Юринецкой вол. Ивана и|Анастасіи Мулюковъ[?] Ново|селецкихъ законныхъ супруговъ|дочь родившаяся тогожъ вы-|ше упомянутаго года Января|двадцать второго дня въ д.|Войтовитѣ[?] Сатановскаго|прихода.", "Воспріемниками|были крестьяне|Францъ Зызякъ[?] съ|Маріанной Іосифа|Колодзѣйскаго су-|пругою.", ""],
+   "data": "1911-01-22",
+   "data_aktu": "1911-01-23",
+   "miejsce": "Wojtowicie",
+   "osoby": [
+    ["dziecko", "Helena", "Nowosielecka", "", "", "", ""],
+    ["ojciec", "Jan", "Nowosielecki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anastazja", "Nowosielecka", "Muluk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Zyziak", "", "", "włościanin", ""],
+    ["chrzestna", "Marianna", "Kołodziejska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko rodowe matki (Мулюковъ), nazwisko chrzestnego (Зызякъ, pierwsza litera poprawiana) oraz nazwa wsi (Войтовитѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "18",
+   "str": [12, 13],
+   "margines": "Колодзѣевъ",
+   "kolumny": ["8", "", "25", "26"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года Января двадцать шестого|дня въ Сатановскомъ Римско|Католическомъ Приходскомъ|Костелѣ окрещено дитя по и|мени Іосифъ Ксендзомъ Іоан|номъ Ладыго Настоятелемъ|того Костела съ совершеніемъ|всѣхъ обрядовъ Таинства", "Кр. Юринецкой вол. Франца|и Маріанны изъ Рыбовъ|Колодзѣевъ законныхъ супру-|говъ сынъ родившійся тогожъ|выше упомянутаго года|Января двадцать пятаго дня|въ с. Спасовкѣ Сатановс-|каго прихода", "Воспріемниками|были крестьяне|Николай Рачинскій[?]|съ Анной Іосифа|Цымбалюка супру|гою", ""],
+   "data": "1911-01-25",
+   "data_aktu": "1911-01-26",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["dziecko", "Józef", "Kołodziej", "", "", "", ""],
+    ["ojciec", "Franciszek", "Kołodziej", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Kołodziej", "Ryba", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Raczyński", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Cymbaluk", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska chrzestnego (Рачинскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "19",
+   "str": [12, 13],
+   "margines": "Грудзинскихъ",
+   "kolumny": ["", "11", "26", "27"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года Января двадцать седьмого|дня въ Сатановскомъ Римско|Католическомъ Приходскомъ|Костелѣ окрещено дитя по име|ни Агнѣшка Ксендзомъ Іоанномъ|Ладыго Настоятелемъ того|Костела съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Юринецк. вол. Мар|тина и Екатерины изъ Стани[?]|левскихъ Грудзинскихъ закон-|ныхъ супруговъ дочь родившая|ся тогожъ выше упомянута|го года Января двадцать шес|того дня Сатановскаго при|хода.", "Воспріемниками|были крестьяне|Францъ Чернявскій[?]|съ Екатериной Мар|тина Кобылецка|го супругою", ""],
+   "data": "1911-01-26",
+   "data_aktu": "1911-01-27",
+   "miejsce": "",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Grudzińska", "", "", "", ""],
+    ["ojciec", "Marcin", "Grudziński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Grudzińska", "Stanilewska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Czerniawski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Kobylecka", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Miejscowość urodzenia nie podana, tylko parafia Satanów. Niepewne odczytanie: nazwisko rodowe matki (Стани|левскихъ, koniec wiersza przy linii kolumny) i nazwisko chrzestnego (Чернявскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "20",
+   "str": [12, 13],
+   "margines": "Паславскихъ.",
+   "kolumny": ["", "12", "26", "27"],
+   "tekst": ["Тысяча девятьсотъ один[...]|таго года Января двадцать|седьмого дня въ Сатановскомъ|Римско Католическомъ Приход|скомъ костелѣ окрещено|дитя по имени Марія К[...]|дзомъ Іоанномъ Ладыго Насто|ятелемъ того костела съ совер|шеніемъ всѣхъ обрядовъ Таинс|тва.", "Кр. Юринецкой вол. Ивана и|Маріи изъ Куровскихъ Пас|лавскихъ законныхъ супруговъ|дочь родившаяся тогожъ вы|[...]е упомянутаго года Января|двадцать шестого дня Сата|новскаго прихода.", "Воспріемниками|были крестьяне|Станиславъ Паславс|кій съ Екатериной|Тадеуша Скубишевс[?]|каго супругою", ""],
+   "data": "1911-01-26",
+   "data_aktu": "1911-01-27",
+   "miejsce": "",
+   "osoby": [
+    ["dziecko", "Maria", "Pasławska", "", "", "", ""],
+    ["ojciec", "Jan", "Pasławski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Pasławska", "Kurowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Stanisław", "Pasławski", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Skubiszewska", "", "", "żona Tadeusza", ""]
+   ],
+   "uwagi": "Miejscowość urodzenia nie podana, tylko parafia Satanów. Niepewne odczytanie nazwiska chrzestnej (Скубишевскаго, możliwe Скубушевскаго). Karta uszkodzona i podklejona przy grzbiecie, ubytki pojedynczych liter."
+  }
+ ],
+ "inne": ""
+}

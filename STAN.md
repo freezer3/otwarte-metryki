@@ -39,9 +39,9 @@
 | [Satanów, rzymskokatolicka, 1907](ksiegi/satanow-1907/) | 325 | 65 z 65 |
 | [Satanów, rzymskokatolicka, 1909](ksiegi/satanow-1909/) | 380 | 65 z 65 |
 | [Satanów, rzymskokatolicka, 1910](ksiegi/satanow-1910/) | 408 | 68 z 68 |
+| [Satanów, rzymskokatolicka, 1911](ksiegi/satanow-1911/) | 459 | 89 z 89 |
 | [Satanów, rzymskokatolicka, 1888](ksiegi/satanow-1888/) | 0 | 0 z 72 |
 | [Satanów, rzymskokatolicka, 1889](ksiegi/satanow-1889/) | 0 | 0 z 88 |
-| [Satanów, rzymskokatolicka, 1911](ksiegi/satanow-1911/) | 0 | 0 z 89 |
 | [Satanów, rzymskokatolicka, 1912](ksiegi/satanow-1912/) | 0 | 0 z 73 |
 | [Satanów, rzymskokatolicka, 1913](ksiegi/satanow-1913/) | 0 | 0 z 69 |
 | [Satanów, rzymskokatolicka, 1914](ksiegi/satanow-1914/) | 0 | 0 z 81 |

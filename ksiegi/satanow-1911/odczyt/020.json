@@ -1,0 +1,87 @@
+{
+ "strony": [20, 21],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "33",
+   "str": [20, 21],
+   "margines": "Марцинышиныхъ",
+   "kolumny": ["", "", "30.", "2."],
+   "tekst": ["Тысяча девятьсотъ одинадцата|го года февраля второго дня|въ Сатановскомъ Римско-Ка|толическомъ Приходскомъ|Костелѣ окрещено дитя по|имени Брониславъ Ксендзомъ|Іоанномъ Ладыго Настоятелемъ|того Костела съ совершеніемъ|всѣхъ обрядовъ Таинства.", "Кр. Юринецкой вол. Іосифа и|Маріи изъ Летвицкихъ[?] Мар-|цинышеныхъ законныхъ супру|говъ сынъ родившійся тогожъ|вышеупомянутаго года янва|ря тридцатаго дня въ с. Звер|ховцахъ[?] Сатановскаго прихо|да.", "Воспріемниками|были крестьяне|Станиславъ Паку-|ла съ Маріей|Филимона Колод[?]|ки супругою"],
+   "data": "1911-01-30",
+   "data_aktu": "1911-02-02",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Bronisław", "Marcyniszyn", "", "", "", ""],
+    ["ojciec", "Józef", "Marcyniszyn", "", "", "włościanin", "gmina Jurynce"],
+    ["matka", "Maria", "Marcyniszyn", "Letwicka", "", "włościanka", "gmina Jurynce"],
+    ["chrzestny", "Stanisław", "Pakuła", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Kołodka", "", "", "żona Filimona", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie: Марцинышиныхъ, w kolumnie rodziców: Марцинышеныхъ. Niepewne odczytanie nazwiska panieńskiego matki (Летвицкихъ), nazwiska chrzestnej (Колодки) i nazwy wsi (Зверховцахъ)."
+  },
+  {
+   "typ": "U",
+   "nr": "34",
+   "str": [20, 21],
+   "margines": "Ястрембскихъ",
+   "kolumny": ["", "", "5.", "6."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года февраля шестого дня въ|Сатановскомъ Римско Като-|лическомъ Приходскомъ Косте|лѣ окрещено дитя по имени|Эмилія Ксендзомъ Іоанномъ|Ладыго Настоятелемъ того|Костела съ совершеніемъ всѣхъ|обрядовъ Таинства.", "Кр. Кузьминской вол. Іосифа|и Анели изъ Ястрембскихъ|Ястрембскихъ законныхъ|супруговъ дочь родившаяся|тогожъ вышеупомянута|го года февраля пятаго|дня въ с. Турчинцахъ|Сатановского Прихода.", "Воспріемниками|были крестьяне|Иванъ Ястрембс|кій съ Емиліей Фран|ца Ястрембскаго|супругою"],
+   "data": "1911-02-05",
+   "data_aktu": "1911-02-06",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Emilia", "Jastrzembska", "", "", "", ""],
+    ["ojciec", "Józef", "Jastrzembski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Aniela", "Jastrzembska", "Jastrzembska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Jastrzembski", "", "", "włościanin", ""],
+    ["chrzestna", "Emilia", "Jastrzembska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki takie samo jak nazwisko ojca."
+  },
+  {
+   "typ": "U",
+   "nr": "35",
+   "str": [20, 21],
+   "margines": "Зембаковъ",
+   "kolumny": ["", "", "5.", "6."],
+   "tekst": ["Тысяча девятьсотъ одинадца-|таго года февраля шестого|дня въ Сатановскомъ Рим-|ско Католическомъ Приходскомъ|Костелѣ окрещено дитя по име|ни Юліянъ[?] Ксендзомъ Іоанномъ|Ладыго Настоятелемъ того|Костела съ совершеніемъ всѣхъ|обрядовъ Таинства", "Кр. Кузьминской вол. Ан-|тона и Анны изъ Садовыхъ|Зембаковъ законныхъ супру|говъ сынъ родившійся тогожъ|выше упомянутаго года|февраля пятаго дня въ|с. Турчинцахъ Сатанов|скаго прихода.", "Воспріемниками|были крестьяне|Иванъ Понедзялыкъ[?]|съ Анной Ивана|Велички сопру|гою"],
+   "data": "1911-02-05",
+   "data_aktu": "1911-02-06",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Julian", "Zembak", "", "", "", ""],
+    ["ojciec", "Antoni", "Zembak", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Zembak", "Sadowa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Poniedziałyk", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Wieliczka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie imienia dziecka (Юліянъ) i końcówki nazwiska chrzestnego (Понедзялыкъ) przy krawędzi kolumny."
+  },
+  {
+   "typ": "U",
+   "nr": "36",
+   "str": [20, 21],
+   "margines": "Зызяковъ[?]",
+   "kolumny": ["", "", "5.", "1."],
+   "tekst": ["Тысяча девятьсотъ один[...]|таго года февраля шесто[...]|дня въ Сатановскомъ Рим|ско-Католическомъ Приходс|комъ Костелѣ окрещено|дитя по имени Іосифъ[?]|Ксендзомъ Іоанномъ Лады|го Настоятелемъ того Кос|тела съ совершеніемъ всѣхъ|обрядовъ Таинства", "[...]. Юринецкой вол. Ѳомы|[...] Еввы изъ Лисовыковъ|Зызяковъ[?] законныхъ супру|говъ сынъ родившійся то-|гожъ вышеупомянутаго|года февраля пятаго дня|въ д. Воитовинѣ[?] Сатанов|скаго прихода", "Воспріемниками|были крестьяне|Антонъ Лисовыкъ|съ Юзефой Кази-|мира Навоселец-|каго супругою."],
+   "data": "1911-02-05",
+   "data_aktu": "1911-02-06",
+   "miejsce": "Wójtowina",
+   "osoby": [
+    ["dziecko", "Józef", "Zyziak", "", "", "", ""],
+    ["ojciec", "Tomasz", "Zyziak", "", "", "włościanin", "gmina Jurynce"],
+    ["matka", "Ewa", "Zyziak", "Lisowyk", "", "włościanka", "gmina Jurynce"],
+    ["chrzestny", "Antoni", "Lisowyk", "", "", "włościanin", ""],
+    ["chrzestna", "Józefa", "Nawosielecka", "", "", "żona Kazimierza", ""]
+   ],
+   "uwagi": "W kolumnie liczbowej dzień chrztu zapisany jako „1.”, w tekście szósty lutego; przyjęto datę z tekstu. Niepewne odczytanie nazwiska dziecka (Зызяковъ, możliwe też Зызуковъ) i nazwy wsi (Воитовинѣ). Imię dziecka niewyraźne, pod nim ślad wymazania. Karta uszkodzona i podklejona, brak kilku liter na końcach i początkach wierszy."
+  }
+ ],
+ "inne": ""
+}

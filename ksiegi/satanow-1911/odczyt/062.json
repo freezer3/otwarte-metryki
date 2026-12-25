@@ -1,0 +1,87 @@
+{
+ "strony": [62, 63],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "117",
+   "str": [62, 63],
+   "margines": "Космосовъ[?].",
+   "kolumny": ["", "58.", "20.", "22."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года мая двадцать второго дня въ|Сатановскомъ Римско Католическому|Приходскомъ Костелѣ окрещено ди|тя по имени Францишка Ксен|дзомъ Іоанномъ Ладыго Настояте|лемъ того костела съ совершеніемъ|всѣхъ обрядовъ Таинства.", "Кр. Кузьминской вол. Петра и|Маріанны изъ Земяковъ[?] Космо-|совъ[?] законныхъ супруговъ дочь|родившаяся тогожъ выше упомя|нутаго года мая двадцатаго|дня въ Турчинцахъ Сата|новскаго прихода.", "Воспріемниками|были крестьяне|Иванъ Ликва[?] съ|Францишкой Шы-|мона Земяка[?] суп|ругою."],
+   "data": "1911-05-20",
+   "data_aktu": "1911-05-22",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Franciszka", "Kosmos", "", "", "", ""],
+    ["ojciec", "Piotr", "Kosmos", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Kosmos", "Ziemiak", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Likwa", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Ziemiak", "", "", "żona Szymona", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: Kosmos (Космосовъ), Ziemiak (Земяковъ, Земяка) i Likwa (Ликва)."
+  },
+  {
+   "typ": "U",
+   "nr": "118",
+   "str": [62, 63],
+   "margines": "Курпасъ[?]",
+   "kolumny": ["", "59", "16.", "22."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года мая двадцать второго дня въ|Сатановскомъ Римско Католичес|комъ Приходскомъ Костелѣ окре|щено дитя по имени Бронислава|Ксендзомъ Іоанномъ Ладыго Насто|ятелемъ того костела съ соверше|ніемъ всѣхъ обрядовъ Таинства", "Кр Кузьминской вол. Ивана и|Анны изъ Повоньскихъ[?] Курпа|совъ[?] законныхъ супруговъ дочь|родившаяся тогожъ выше упомя|нутаго года мая шестнадцата|го дня въ д. Борщовкѣ Сата|новскаго прихода", "Воспріемниками|были крестьяне|Иванъ Вирыкъ[?] съ|Анной Ивана Сви-|жаго[?] супругою"],
+   "data": "1911-05-16",
+   "data_aktu": "1911-05-22",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bronisława", "Kurpas", "", "", "", ""],
+    ["ojciec", "Jan", "Kurpas", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Kurpas", "Powońska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Wiryk", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Świży", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska dziecka: w kolumnie rodziców Курпасовъ lub Курпаловъ, zakończenie na marginesie niewyraźne. Niepewne także nazwiska Powońska (Повоньскихъ), Wiryk (Вирыкъ) i Świży (Свижаго)."
+  },
+  {
+   "typ": "U",
+   "nr": "119",
+   "str": [62, 63],
+   "margines": "Гребелюковъ[?]",
+   "kolumny": ["", "60", "21.", "23."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года мая двадцать третьяго дня въ|Сатановскомъ Римско Католичес|комъ Приходскомъ Костелѣ окре-|щено дитя по имени Францыш|ка Ксендзомъ Іоанномъ Ладыго Нас|тоятелемъ того Костела съ совер|шеніемъ всѣхъ обрядовъ Таинства", "Кр. Юринецкой вол. Григорія и|Розаліи изъ Павеньскихъ[?] Гре-|белюковъ законныхъ супруговъ|дочь родившаяся тогожъ выше|упомянутаго года мая двадцать|перваго дня въ д. Куровкѣ|Сатановскаго прихода", "Воспріемниками|были Крестьяне|Августинъ Пеле-|хатый[?] съ Констан|тиной Петра|Побуты[?]. —"],
+   "data": "1911-05-21",
+   "data_aktu": "1911-05-23",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Franciszka", "Grebeluk", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Grebeluk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Grebeluk", "Paweńska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Augustyn", "Pelechaty", "", "", "włościanin", ""],
+    ["chrzestna", "Konstantyna", "Pobuta", "", "", "przy imieniu Piotra", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie niewyraźne w środkowej części, w kolumnie rodziców Гребелюковъ. Niepewne odczytanie nazwisk Paweńska (Павеньскихъ), Pelechaty (Пелехатый) i Pobuta (Побуты). Przy chrzestnej brak słowa „супругою”, pokrewieństwo z Piotrem niepodane."
+  },
+  {
+   "typ": "U",
+   "nr": "120",
+   "str": [62, 63],
+   "margines": "Рудницкихъ[?]",
+   "kolumny": ["", "61", "24.", "27."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года мая двадцать седмого дн[...]|Сатановскомъ Римско Католи|ческомъ Приходскомъ Костелѣ|окрещено дитя по имени Анеля[?]|Ксендзомъ Іоанномъ Ладыго Нас|тоятелемъ того костела съ|совершеніемъ всѣхъ обрядовъ|Таинства", "Кр. Юринецкой вол. Григорія|и Анны изъ Бурыхъ[?] Рудниц-|кихъ законныхъ супруговъ дочь|родившаяся тогожъ выше|упомянутаго года мая двад|цать четвертаго дня въ с|Спасовкѣ[?] Сатановскаго|прихода", "Воспріемниками|были Крестьяне|Ѳома Рудницкій|съ Маріей Ивана|Середы супругою"],
+   "data": "1911-05-24",
+   "data_aktu": "1911-05-27",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Rudnicka", "", "", "", ""],
+    ["ojciec", "Grzegorz", "Rudnicki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Rudnicka", "Bury", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Tomasz", "Rudnicki", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Sereda", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Koniec drugiego wiersza tekstu chrztu zasłonięty uszkodzeniem lub naklejką. Niepewne odczytanie imienia dziecka Aniela (Анеля, koniec wiersza przy krawędzi), nazwiska panieńskiego matki Bury (Бурыхъ) oraz nazwy miejscowości Spasówka (początek słowa uszkodzony)."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,106 @@
+{
+ "strony": [84, 85],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "163",
+   "str": [84, 85],
+   "margines": "Повонскихъ[?]",
+   "kolumny": ["", "85.", "10", "17."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года Іюля|семьнадцатаго дня въ Сатановскомъ Рим|скоКатолическомъ Приходскомъ Костелѣ|окрещено дитя именемъ Софія ксендзомъ|Іоанномъ Ладыго мѣстнымъ Настоятелемъ|съ совершеніемъ всѣхъ обрядовъ Таинства.", "Крестьянъ Юринецкой волости Іосифа и|Дороты изъ Олейниковъ[?] Повоньскихъ|законныхъ супруговъ дочь родившаяся|десятаго Іюля тогоже 1911 года въ|Бубновкѣ Сатановскаго прихода.", "Воспріемниками были|Францишекъ Дындала[?]|съ Маріею Михаила|Веліоса[?] супругою"],
+   "data": "1911-07-10",
+   "data_aktu": "1911-07-17",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Zofia", "Powońska", "", "", "", ""],
+    ["ojciec", "Józef", "Powoński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Dorota", "Powońska", "Olejnik", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Dyndała", "", "", "", ""],
+    ["chrzestna", "Maria", "Welios", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panieńskiego matki (Олейниковъ lub Олениковъ) oraz nazwisk chrzestnych (Дындала, Веліоса)."
+  },
+  {
+   "typ": "U",
+   "nr": "164",
+   "str": [84, 85],
+   "margines": "Юзьвиковъ.",
+   "kolumny": ["79", "", "15.", "17."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года Іюля|семьнадцатаго дня въ Сатановскомъ Римско|Католическомъ Приходскомъ Костелѣ окре|щено дитя именемъ Владиславъ Ксендзомъ|Іоанномъ Ладыго мѣстнымъ Настоятелемъ|съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости Войтѣ|ха и Ѳеклы изъ Явныхъ[?] Юзвиковъ за-|конныхъ супруговъ сынъ родившійся|пятнадцатаго Іюля тогоже 1911 го|да въ Иванковцахъ Сатанов. прихода", "Воспріемниками были|Николай Сохарскій[?] съ|Павлиной Ивана Сток[?]|ника[?] супругою."],
+   "data": "1911-07-15",
+   "data_aktu": "1911-07-17",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Władysław", "Juźwik", "", "", "", ""],
+    ["ojciec", "Wojciech", "Juźwik", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Tekla", "Juźwik", "Jawna", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Socharski", "", "", "", ""],
+    ["chrzestna", "Paulina", "Stoknik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie: Юзьвиковъ, w rubryce rodziców: Юзвиковъ. Niepewny odczyt nazwiska panieńskiego matki (Явныхъ) i nazwisk chrzestnych (Сохарскій; Стокника, może Сподника)."
+  },
+  {
+   "typ": "U",
+   "nr": "165",
+   "str": [84, 85],
+   "margines": "Войтасюковъ.",
+   "kolumny": ["80.", "", "11. 24.7", "13. 26.7"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года Іюля|тринадцатаго дня въ Сатановскомъ Римско|Католическомъ Приходскомъ Костелѣ окреще|но дитя именемъ Брониславъ Ксендзомъ|Іоанномъ Ладыго мѣстнымъ Настоятелемъ|съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости Ста|нислава и Эмиліи изъ Бѣлявскихъ[?]|Войтасюковъ[?] законныхъ супруговъ|сынъ родившійся одинадцатаго Іюля|тогоже 1911 года въ Бубновкѣ|Сатановскаго прихода.", "Воспріемниками бы|ли Мартинъ Фран|цовскій[?] съ Екатери|ною Игнатія Войта|сюка супругою."],
+   "data": "1911-07-11",
+   "data_aktu": "1911-07-13",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Bronisław", "Wojtasiuk", "", "", "", ""],
+    ["ojciec", "Stanisław", "Wojtasiuk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Emilia", "Wojtasiuk", "Bielawska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marcin", "Francowski", "", "", "", ""],
+    ["chrzestna", "Katarzyna", "Wojtasiuk", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: „Выдано спр-о рожд. № 996 4/XI-68.” (wydano zaświadczenie o urodzeniu; odczyt numeru i daty niepewny). W rubrykach dat dopisano ołówkiem daty nowego stylu: 24.7 i 26.7. Nazwisko w rubryce rodziców poprawiane, odczyt według marginesu i nazwiska chrzestnej. Niepewny odczyt nazwiska panieńskiego matki (Бѣлявскихъ) i nazwiska chrzestnego (Францовскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "166",
+   "str": [84, 85],
+   "margines": "Повонскихъ[?]",
+   "kolumny": ["", "86.", "9.", "11."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года Іюля|одинадцатаго дня въ Сатановскомъ Рим|ско Католическомъ Приходскомъ Косте|лѣ окрещено дитя именемъ Юліанна[?]|Ксендзомъ Іоанномъ Ладыго мѣстнымъ На|стоятелемъ съ совершеніемъ всѣхъ обрядовъ[?]|Таинства.", "Крестьянъ Кузьминской волости Ми|хаила и Эмиліи изъ Величковъ[?]|Повонскихъ законныхъ супруговъ|дочь родившаяся девятаго Іюля то|гоже 1911 года въ Борщовкѣ Сата|новскаго прихода", "Воспріемниками бы|ли: Степанъ Лихва съ|Маріею Михаила|Кошалки[?] супругою"],
+   "data": "1911-07-09",
+   "data_aktu": "1911-07-11",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Julianna", "Powońska", "", "", "", ""],
+    ["ojciec", "Michał", "Powoński", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Emilia", "Powońska", "Wieliczko", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Szczepan", "Lichwa", "", "", "", ""],
+    ["chrzestna", "Maria", "Koszałka", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Niepewny odczyt imienia dziecka (Юліанна), nazwiska panieńskiego matki (Величковъ, może Wieliczko lub Wieliczek) i nazwiska chrzestnej (Кошалки). Karta uszkodzona przy brzegu, część liter zatarta."
+  },
+  {
+   "typ": "U",
+   "nr": "167",
+   "str": [84, 85],
+   "margines": "Свижихъ.",
+   "kolumny": ["", "87.", "17.", "18."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года Іюля|восемьнадцатаго дня въ Сатановскомъ|РимскоКатолическомъ Приходскомъ Косте|лѣ окрещено дитя по имени Марія[?]|Ксендзомъ Іоанномъ Ладыго мѣстнымъ|Настоятелемъ съ совершеніемъ всѣхъ|обрядовъ Таинства", "Крестьянъ Кузьминской волости Ми|хаила и Агнесы[?] изъ Лихвовъ Сви-|жихъ законныхъ супруговъ дочь|родившаяся семьнадцатаго Іюля|тогоже 1911 года въ Борщовкѣ|Сатановскаго прихода.", "Воспріемниками бы|ли: Іосифъ Кобылянс-|кій съ Еввой Власія|Сѣка[?] супругою."],
+   "data": "1911-07-17",
+   "data_aktu": "1911-07-18",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Maria", "Świży", "", "", "", ""],
+    ["ojciec", "Michał", "Świży", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Agnieszka", "Świży", "Lichwa", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Kobylański", "", "", "", ""],
+    ["chrzestna", "Ewa", "Sieka", "", "", "żona Błażeja", ""]
+   ],
+   "uwagi": "Koniec imienia dziecka zatarty przez uszkodzenie karty (Мар..., prawdopodobnie Марія). Niepewny odczyt imienia matki (Агнесы) i nazwiska chrzestnej (Сѣка, poprawiane w rękopisie)."
+  }
+ ],
+ "inne": ""
+}

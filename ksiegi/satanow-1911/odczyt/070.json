@@ -1,0 +1,87 @@
+{
+ "strony": [70, 71],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "133",
+   "str": [70, 71],
+   "margines": "Медвѣдевъ.",
+   "kolumny": ["", "69.", "13.", "15."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года Іюня пятнадцатаго дня въ Сата-|новскомъ Римско Католическомъ При-|ходскомъ Костелѣ окрещено дитя по|имени Вероника Ксендзомъ Іоан|номъ Ладыго мѣстнымъ Настояте|лемъ съ совершеніемъ всѣхъ обрядовъ|Таинства.", "Крестьянъ Юринецкой волости Ми|хаила и Анны Ткачуковъ Мед-|вѣдевъ законныхъ супруговъ дочь|родившаяся тринадцатаго Іюня|тогоже 1911 года въ Турчинцахъ|Сатановскаго прихода.", "Воспріемниками бы-|ли Лаврентій Мыцъ[?]|съ Каролиною Ивана|Вита супругою"],
+   "data": "1911-06-13",
+   "data_aktu": "1911-06-15",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Weronika", "Miedwiediew", "", "", "", ""],
+    ["ojciec", "Michał", "Miedwiediew", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Miedwiediew", "Tkaczuk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wawrzyniec", "Myc", "", "", "", ""],
+    ["chrzestna", "Karolina", "Wit", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Мыцъ) – odczyt niepewny. Nazwisko rodziny w formie rosyjskiej Медвѣдевъ; możliwa forma podstawowa Niedźwiedź/Medwid."
+  },
+  {
+   "typ": "U",
+   "nr": "134",
+   "str": [70, 71],
+   "margines": "Космосъ.",
+   "kolumny": ["65", "", "14.", "15."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго го-|да Іюня пятнадцатаго дня въ Сатанов|скомъ Римско Католическомъ Приходс-|комъ Костелѣ окрещено дитя по име|ни Иванъ Ксендзомъ Іоанномъ Ладыго|мѣстнымъ Настоятелемъ съ соверше|ніемъ всѣхъ обрядовъ Таинства.", "Крестьянъ Кузминской волости|Іосифа и Феклы изъ Домбровскихъ|Космосовъ законныхъ супруговъ сынъ|родившійся четырнадцатаго Іюня|тогоже 1911 года въ с. Турчин-|цахъ Сатановскаго прихода", "Воспріемниками были|Іосифъ Космосъ[?] съ|Анной Ивана Кобы-|лянскаго супругою"],
+   "data": "1911-06-14",
+   "data_aktu": "1911-06-15",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Jan", "Kosmos", "", "", "", ""],
+    ["ojciec", "Józef", "Kosmos", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Tekla", "Kosmos", "Dąbrowska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Kosmos", "", "", "", ""],
+    ["chrzestna", "Anna", "Kobylańska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Końcówka nazwiska chrzestnego niewyraźna (Космосъ lub Космоса)."
+  },
+  {
+   "typ": "U",
+   "nr": "135",
+   "str": [70, 71],
+   "margines": "Цецвѣровъ[?]",
+   "kolumny": ["66.", "", "18.", "18."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года|Іюня восемьнадцатаго дня въ Сатанов|скомъ Римско Католическомъ Приход|скомъ Костелѣ окрещено дитя по|имени Иванъ Ксендзомъ Іоанномъ Ла|дыго мѣстнымъ викаріемъ съ совер|шеніемъ всѣхъ обрядовъ Таинства.", "Крестьянъ Юринецкой волости|Игнатія и Екатерины изъ Миха|люковъ Цецвѣровъ законныхъ|супруговъ сынъ родившійся восем|надцатаго Іюня тогоже 1911 го|да въ Бубновкѣ Сатановскаго прихода", "Воспріемниками были|Степанъ Войталюкъ|съ Юзефой Мартина|Войталюка супру-|гою."],
+   "data": "1911-06-18",
+   "data_aktu": "1911-06-18",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Jan", "Cecwir", "", "", "", ""],
+    ["ojciec", "Ignacy", "Cecwir", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Cecwir", "Michaluk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Szczepan", "Wojtaluk", "", "", "", ""],
+    ["chrzestna", "Józefa", "Wojtaluk", "", "", "żona Marcina", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie niewyraźne (druga litera może być „у”: Цуцвѣровъ?); w kolumnie rodziców Цецвѣровъ. Forma polska nazwiska (Cecwir) niepewna. Ks. Jan Ładygo nazwany tu wikariuszem, w nr 133 i 134 proboszczem."
+  },
+  {
+   "typ": "U",
+   "nr": "136",
+   "str": [70, 71],
+   "margines": "Ксендзовъ",
+   "kolumny": ["67", "", "17.", "18"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго го|да Іюня восемьнадцатаго въ Сатановс|комъ Римско Католическомъ При-|ходскомъ Костелѣ окрещено дит[...]|по имени Петръ Ксендзомъ Іоанномъ|Ладыго мѣстнымъ викаріемъ|съ совершеніемъ всѣхъ обрядовъ|Таинства.", "Крестьянъ Юринецкой волости|Антона и Екатерины изъ|Воицѣховскихъ Ксендзовъ закон|ныхъ супруговъ сынъ родив-|шійся семнадцатаго Іюня то|гоже 1911 года въ Спасовкѣ|Сатановскаго прихода.", "Воспріемниками бы|ли: Николай Космо-|са съ Анною Петра|Яблонскаго[?] супругою."],
+   "data": "1911-06-17",
+   "data_aktu": "1911-06-18",
+   "miejsce": "Spasówka",
+   "osoby": [
+    ["dziecko", "Piotr", "Ksiondz", "", "", "", ""],
+    ["ojciec", "Antoni", "Ksiondz", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Katarzyna", "Ksiondz", "Wojciechowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Mikołaj", "Kosmosa", "", "", "", ""],
+    ["chrzestna", "Anna", "Jabłońska", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko w księdze w formie Ксендзовъ; forma podstawowa (Ksiondz/Ksiądz) niepewna. Nazwisko chrzestnej (Яблонскаго) – odczyt niepewny. Nazwisko chrzestnego zapisane Космоса (por. Космосъ w nr 134). Koniec wyrazu „дитя” zasłonięty uszkodzeniem karty."
+  }
+ ],
+ "inne": ""
+}

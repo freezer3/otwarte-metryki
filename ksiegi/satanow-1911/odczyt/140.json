@@ -1,0 +1,68 @@
+{
+ "strony": [140, 141],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "304",
+   "str": [140, 141],
+   "margines": "Домбровскихъ.",
+   "kolumny": ["", "162.", "24.", "27."],
+   "tekst": ["Тысяча девятьсотъ одинадцатого года|декабря двадцать седьмого дня въ Сата|новскомъ Римско Католическомъ|Приходскомъ Костелѣ окрещено ди|тя именемъ Эмилія[?] Ксендзомъ Іо|номъ Ладыго мѣстнымъ Настояте|лемъ съ совершеніемъ всѣхъ обрядовъ|Таинства.", "Крестьянъ Кузьминской волости|Каетана и Маріянны изъ Ястр|жембскихъ Домбровскихъ закон|ныхъ супруговъ дочь родившаяся|двадцать четвертаго декабря того|же года въ Турчинцахъ Сатанов-|скаго прихода.", "Воспріемниками были:|Францъ Ястржемб|скій съ Аделією Да|ніила Зіомбака|супругою"],
+   "data": "1911-12-24",
+   "data_aktu": "1911-12-27",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Emilia", "Dombrowska", "", "", "", ""],
+    ["ojciec", "Kajetan", "Dombrowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Dombrowska", "Jastrzembska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Franciszek", "Jastrzembski", "", "", "", ""],
+    ["chrzestna", "Adela", "Ziombak", "", "", "żona Daniela", ""]
+   ],
+   "uwagi": "Imię dziecka (Эмилія) odczytane niepewnie. Końce wierszy lewej strony częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "305",
+   "str": [140, 141],
+   "margines": "Лихвовъ",
+   "kolumny": ["143.", "", "26.", "27."],
+   "tekst": ["Тысяча девятьсотъ одинадцатого года|декабря двадцать седьмого дня въ Сата|новскомъ Римско Католическомъ При|ходскомъ Костелѣ окрещено дитя име|немъ Людовикъ Ксендзомъ Іоанномъ|Ладыго мѣстнымъ Настоятелемъ съ совер[?]|шеніемъ всѣхъ обрядовъ Таинства.", "Крестьянъ Кузьминской волости|Ивана и Анны изъ Матусовъ|Лихвовъ, законныхъ супруговъ|сынъ родившійся двадцать шес|того декабря того же года въ Бор|щовкѣ Сатановскаго прихода.", "Воспріемниками бы-|ли: Иванъ Гославскі[?]|съ Марією Повонскою[?]."],
+   "data": "1911-12-26",
+   "data_aktu": "1911-12-27",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Ludwik", "Lichwa", "", "", "", ""],
+    ["ojciec", "Jan", "Lichwa", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Anna", "Lichwa", "Matus", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Gosławski", "", "", "", ""],
+    ["chrzestna", "Maria", "Powońska", "", "", "", ""]
+   ],
+   "uwagi": "Nazwiska chrzestnych (Гославскі, Повонскою) odczytane niepewnie. Nazwiska Лихвовъ i Матусовъ zapisane tylko w dopełniaczu liczby mnogiej, forma podstawowa (Lichwa, Matus) niepewna. Końce wierszy lewej strony częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "306",
+   "str": [140, 141],
+   "margines": "Дрогорубовъ.",
+   "kolumny": ["", "163.", "28.", "28."],
+   "tekst": ["Тысяча девятьсотъ одинадцатого года|декабря двадцать восьмого дня въ Сата|новскомъ Римско Католическомъ|Приходскомъ Костелѣ окрещено ди|тя именемъ Маріянна ксендзомъ|Іоанномъ Ладыго мѣстнымъ Настоя|телемъ съ совершеніемъ всѣхъ обрядовъ|Таинства.", "Крестьянъ Юринецкой волости|Антона и Анны изъ Барто|щаковъ[?] Дрогорубовъ законныхъ|супруговъ дочь родившаяся двад|цать восьмого декабря того|же года въ Ксенжовкѣ[?] Сата|новскаго прихода.", "Воспріемниками|были: Францъ Кру|па съ Маріянною|Александра|Шевца супругою"],
+   "data": "1911-12-28",
+   "data_aktu": "1911-12-28",
+   "miejsce": "Ksenżówka",
+   "osoby": [
+    ["dziecko", "Marianna", "Drogorub", "", "", "", ""],
+    ["ojciec", "Antoni", "Drogorub", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Drogorub", "Bartoszczak", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Franciszek", "Krupa", "", "", "", ""],
+    ["chrzestna", "Marianna", "Szewc", "", "", "żona Aleksandra", ""]
+   ],
+   "uwagi": "Późniejszy dopisek fioletowym atramentem w kolumnach dat: \"10/I 10/I 1912 г\" (data urodzenia i chrztu według nowego stylu), \"Выдано спр. о рожд. № 257 31/III-66 г.\" (wydano zaświadczenie o urodzeniu; numer i rok odczytane niepewnie). Nazwisko panieńskie matki (Бартощаковъ) i nazwa miejscowości (Ксенжовкѣ) odczytane niepewnie."
+  }
+ ],
+ "inne": "Что настоящая экстрактовая книга вѣрна съ подлинною книгою, надлежащею[?]|подписью и приложеніемъ костельной печати удостовѣряю. М. Сатановъ, 1912 года|Февраля 6 дня. —|Сатановскій Р.-К. Настоятель и Проскуровскій|Деканъ Ксендзъ Ладыго|[печать:] ПЕЧАТЬ ПРОСКУРОВСКАГО ДЕКАНА"
+}

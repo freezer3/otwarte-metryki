@@ -1,0 +1,106 @@
+{
+ "strony": [124, 125],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "264",
+   "str": [124, 125],
+   "margines": "Доугольскихъ.",
+   "kolumny": ["", "143", "13.", "30."],
+   "tekst": ["Тысяча девятьсотъ одинадцатого года октяб|ря тридцатого дня въ Сатановскомъ Рим|ско Католическомъ Приходскомъ Костел|окрещено дитя именемъ Станислава|Ксендзомъ Іоанномъ Ладыго мѣстнымъ|Настоятелемъ съ совершеніемъ всѣхъ|обрядовъ Таинства.", "Крестьянъ Сарновской волости|Карла и Елизаветы изъ Коберниц|кихъ Доугальскихъ законныхъ суп|ровъ [?] дочь родившаяся тринадцато|го октября тогоже 1911 года въ Звер|ховцахъ Сатановскаго прихода", "Воспріемниками были|Іосифъ Коберницкій съ|Викторіею Коберниц|кою дѣвицею."],
+   "data": "1911-10-13",
+   "data_aktu": "1911-10-30",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Stanisława", "Dougolska", "", "", "", ""],
+    ["ojciec", "Karol", "Dougolski", "", "", "włościanin", "gmina Sarnowska"],
+    ["matka", "Elżbieta", "Dougolska", "Kobernicka", "", "włościanka", "gmina Sarnowska"],
+    ["chrzestny", "Józef", "Kobernicki", "", "", "", ""],
+    ["chrzestna", "Wiktoria", "Kobernicka", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko na marginesie: Доугольскихъ, w kolumnie rodziców: Доугальскихъ (Dougalski)."
+  },
+  {
+   "typ": "U",
+   "nr": "265",
+   "str": [124, 125],
+   "margines": "Щегельскихъ.",
+   "kolumny": ["", "144.", "28. окт.", "1. нояб."],
+   "tekst": ["Тысяча девятьсотъ одинадцатого год|Ноября перваго дня въ Сатановскомъ Рим|ско Католическомъ Приходскомъ Костелѣ|окрещено дитя именемъ Юзефа Ксен|дзомъ Іоанномъ Ладыго мѣстнымъ Нас|тоятелемъ съ совершеніемъ всѣхъ об|рядовъ Таинства", "Крестьянъ Юринецкой волости|Іосифа и Юліи изъ Щесневичовъ [?]|Щегельскихъ законныхъ супру-|говъ дочь родившаяся двадцать|восьмого октября тогоже 1911|года въ Зверховцахъ Сатанов|скаго прихода.", "Воспріемниками были:|Иванъ Крыжминскій [?]|съ Аполоніею Станис|лава Крыжминскаго [?]|супругою"],
+   "data": "1911-10-28",
+   "data_aktu": "1911-11-01",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Józefa", "Szczegielska", "", "", "", ""],
+    ["ojciec", "Józef", "Szczegielski", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Julia", "Szczegielska", "Szczesniewicz", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Jan", "Kryżmiński", "", "", "", ""],
+    ["chrzestna", "Apolonia", "Kryżmińska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Щесневичовъ) i nazwiska chrzestnych (Крыжминскій, może Кржеминскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "266",
+   "str": [124, 125],
+   "margines": "Сѣковъ.",
+   "kolumny": ["", "145.", "31. окт.", "1 нояб."],
+   "tekst": ["Тысяча девятьсотъ одинадцатого года|ноября перваго дня въ Сатановскомъ Рим|ско Католическомъ Приходскомъ Костелѣ|окрещено дитя именемъ Анна Ксендзом|Іоанномъ Ладыго мѣстнымъ Настоятелемъ|съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости|Антона и Тересы изъ Воронистыхъ [?]|Сѣковъ законныхъ супруговъ дочь|родившаяся тридцать перваго ок|тября въ Борщовкѣ Сатановс|каго прихода", "Воспріемниками были:|Францискъ Воронистый [?]|съ Анною супругою|Антона Горшка [?]"],
+   "data": "1911-10-31",
+   "data_aktu": "1911-11-01",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Anna", "Sęk", "", "", "", ""],
+    ["ojciec", "Antoni", "Sęk", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Teresa", "Sęk", "Woronisty", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Franciszek", "Woronisty", "", "", "", ""],
+    ["chrzestna", "Anna", "Gorszek", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko Сѣковъ: forma polska niepewna (Sęk, Siek lub Siek). Niepewne odczytanie nazwisk Воронистый i Горшка."
+  },
+  {
+   "typ": "U",
+   "nr": "267",
+   "str": [124, 125],
+   "margines": "Нагурныхъ",
+   "kolumny": ["", "146.", "2.", "3."],
+   "tekst": ["Тысяча девятьсотъ одинадцатого года нояб|ря третьяго дня въ Сатановскомъ Римс|ко Католическомъ Приходскомъ Костелѣ|окрещено дитя именемъ Анна Ксендзомъ|Іоанномъ Ладыго мѣстнымъ Настоятелемъ|съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости|Франциска и Агнесы [?] изъ Лисови|ковъ Нагурныхъ законныхъ суп|руговъ дочь родившаяся второго|ноября въ Войтовинѣ [?] Сатанов|скаго прихода", "Воспріемниками бы|ли: Мартинъ Нагур|ный съ Юзефою Лисо|викъ."],
+   "data": "1911-11-02",
+   "data_aktu": "1911-11-03",
+   "miejsce": "Wojtowina",
+   "osoby": [
+    ["dziecko", "Anna", "Nagórna", "", "", "", ""],
+    ["ojciec", "Franciszek", "Nagórny", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Agnieszka", "Nagórna", "Lisowik", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Marcin", "Nagórny", "", "", "", ""],
+    ["chrzestna", "Józefa", "Lisowik", "", "", "", ""]
+   ],
+   "uwagi": "Późniejszy dopisek niebieskim atramentem: «Выдано спр. о рожд. № 652 1/XII 67» (wydano zaświadczenie o urodzeniu; rok zapewne 1967), a pod datą urodzenia «15/XI» (data urodzenia według nowego stylu). Słowa «именемъ Анна» podkreślone na czerwono. Niepewne odczytanie imienia matki i nazwy miejscowości."
+  },
+  {
+   "typ": "U",
+   "nr": "268",
+   "str": [124, 125],
+   "margines": "Марчевскихъ.",
+   "kolumny": ["122.", "", "1.", "2."],
+   "tekst": ["Тысяча девятьсотъ одинадцатого года|ноября второго дня въ Сатановскомъ|Римско Католическомъ Приходскомъ|Костелѣ окрещено дитя именемъ|Станиславъ Ксендзомъ Іоанномъ Ла|дыго мѣстнымъ Настоятелемъ|съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости|Мартина и Маріянны изъ Мас|ловъ [?] Марчевскихъ законныхъ суп|руговъ сынъ родившійся перваго|ноября тогоже 1911 года въ Клеи|новкѣ [?] Сатановскаго прихода", "Воспріемниками|были: Іосифъ Радзи|видло [?] съ Еввою|Лисовикъ."],
+   "data": "1911-11-01",
+   "data_aktu": "1911-11-02",
+   "miejsce": "Klejnówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Marczewski", "", "", "", ""],
+    ["ojciec", "Marcin", "Marczewski", "", "", "włościanin", "gmina Juryniecka"],
+    ["matka", "Marianna", "Marczewska", "Masło", "", "włościanka", "gmina Juryniecka"],
+    ["chrzestny", "Józef", "Radziwidło", "", "", "", ""],
+    ["chrzestna", "Ewa", "Lisowik", "", "", "", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki (Масловъ: Masło lub Masł), nazwiska chrzestnego (Радзивидло, może Радзивило) i nazwy miejscowości (Клеиновкѣ)."
+  }
+ ],
+ "inne": ""
+}

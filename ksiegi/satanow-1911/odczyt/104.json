@@ -1,0 +1,106 @@
+{
+ "strony": [104, 105],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "214",
+   "str": [104, 105],
+   "margines": "Вириковъ.",
+   "kolumny": ["97", "", "25", "28"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года авгус[?]|двадцать восьмого дня въ Сатановскомъ Рим[?]|ко Католическомъ приходскомъ Костелѣ окре[?]|но дитя именемъ Іосифъ ксендзомъ Іоан[?]|номъ Ладыго мѣстнымъ Настоятелемъ съ со[?]|шеніемъ всѣхъ обрядовъ Таинства.", "Крестьянъ Кузьминской волости Онуфрія|и Маріи изъ Ортынскихъ[?] Вириковъ закон|ныхъ супруговъ сынъ родившійся двадцать|пятаго августа тогоже 1911 года въ Рад-|ковицѣ[?] Сатановскаго прихода.", "Воспріемниками были|Иванъ Дрогій[?] съ Маріею|Ивана Драгы[?] супру-|гою.", ""],
+   "data": "1911-08-25",
+   "data_aktu": "1911-08-28",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Józef", "Wirik", "", "", "", ""],
+    ["ojciec", "Onufry", "Wirik", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Wirik", "Ortyńska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Drogi", "", "", "", ""],
+    ["chrzestna", "Maria", "Draga", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Numer wpisu zapisany nieczytelnie (wygląda jak „24”), 214 wynika z kolejności. Końce wierszy lewej strony ukryte w zszyciu. Niepewne odczyty: nazwisko panieńskie matki (Ortyńska), nazwiska chrzestnych (Drogi, Draga) oraz nazwa miejscowości (Radkowce)."
+  },
+  {
+   "typ": "U",
+   "nr": "215",
+   "str": [104, 105],
+   "margines": "Гремисовъ.",
+   "kolumny": ["", "118", "20", "28"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года ав[?]|густа двадцать восьмого дня въ Сатановско[?]|Римско Католическомъ Приходскомъ К[?]|телѣ окрещено дитя именемъ Анна|Ксендзомъ Іоанномъ Ладыго мѣстнымъ На[?]|тоятелемъ съ совершеніемъ всѣхъ обрядовъ [...]|ства.", "Крестьянъ Юринецкой волости Степа|на и Александры изъ Войтасюковъ|Гремисовъ законныхъ супруговъ дочь|родившаяся двадцатаго августа|тогоже 1911 года въ Бубновкѣ Сата|новскаго прихода.", "Воспріемниками были|Войтѣхъ Войтасюкъ|съ Францискою Михаи|ла Гудымы[?] супру-|гою.", ""],
+   "data": "1911-08-20",
+   "data_aktu": "1911-08-28",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Anna", "Gremis", "", "", "", ""],
+    ["ojciec", "Szczepan", "Gremis", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Aleksandra", "Gremis", "Wojtasiuk", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wojciech", "Wojtasiuk", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Gudyma", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Końce wierszy lewej strony ukryte w zszyciu. Niepewny odczyt nazwiska chrzestnej (Gudyma); nazwisko dziecka: możliwe też Gremisow."
+  },
+  {
+   "typ": "U",
+   "nr": "216",
+   "str": [104, 105],
+   "margines": "Мазуркевичевъ.",
+   "kolumny": ["98", "", "28", "31"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года авгус[?]|тридцать перваго дня въ Сатановском[?]|Римско Католическомъ Приходскомъ|Костелѣ окрещено дитя именемъ Иван[?]|ксендзомъ Іоанномъ Ладыго мѣстнымъ|настоятелемъ съ совершеніемъ всѣхъ об-|рядовъ Таинства.", "Крестьянъ Юринецкой волости Анто|на и Розаліи изъ Колодѣевъ[?] Мазур|кевичевъ законныхъ супруговъ сынъ|родившійся двадцать восьмого|августа тогоже 1911 года въ Клы[?]|жовкѣ[?] Сатановскаго прихода", "Воспріемниками были|Антонъ Заричный съ|Розаліею Ивана Сла[?]|вика[?] супругою.", ""],
+   "data": "1911-08-28",
+   "data_aktu": "1911-08-31",
+   "miejsce": "Kłyżówka",
+   "osoby": [
+    ["dziecko", "Jan", "Mazurkiewicz", "", "", "", ""],
+    ["ojciec", "Antoni", "Mazurkiewicz", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Mazurkiewicz", "Kołodziej", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Zariczny", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Sławik", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Końce wierszy lewej strony ukryte w zszyciu. Niepewne odczyty: nazwisko panieńskie matki (Kołodziej), nazwisko chrzestnej (Sławik) i nazwa miejscowości (Kłyżówka)."
+  },
+  {
+   "typ": "U",
+   "nr": "217",
+   "str": [104, 105],
+   "margines": "Побутовъ.",
+   "kolumny": ["99", "", "16", "16"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года августа|шестнадцатаго дня въ Сатановскомъ Римс[?]|ко Католическомъ Приходскомъ Костелѣ|окрещено дитя именемъ Павелъ Ксендзом[?]|Іоанномъ Ладыго мѣстнымъ Настоятелем[?]|съ совершеніемъ всѣхъ обрядовъ Та[...]", "Крестьянъ Юринецкой волости Іо|сифа и Анастасіи изъ Грудецкихъ|Побутовъ законныхъ супруговъ|сынъ родившійся шестнадцатаго ав-|густа тогоже 1911 года въ Куровкѣ|Сатановскаго прихода.", "Воспріемниками|были: Мартинъ Коз|ловскій съ Розаліею|Павла Грудецкаго|супругою.", ""],
+   "data": "1911-08-16",
+   "data_aktu": "1911-08-16",
+   "miejsce": "Kurówka",
+   "osoby": [
+    ["dziecko", "Paweł", "Pobuta", "", "", "", ""],
+    ["ojciec", "Józef", "Pobuta", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anastazja", "Pobuta", "Grudecka", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Marcin", "Kozłowski", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Grudecka", "", "", "żona Pawła", ""]
+   ],
+   "uwagi": "Nazwisko zapisane tylko w dopełniaczu (Побутовъ); forma podstawowa Pobuta lub Pobut niepewna. Ostatni wiersz lewej strony i początek ostatniego wiersza prawej strony uszkodzone (zatarcie)."
+  },
+  {
+   "typ": "U",
+   "nr": "218",
+   "str": [104, 105],
+   "margines": "Францовскихъ.",
+   "kolumny": ["100", "", "14", "20"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года|августа двадцатаго дня въ Сатановскомъ|Римско Католическомъ Приходскомъ Кос[?]|елѣ окрещено дитя именемъ Иванъ Ксендзом[?]|Іоанномъ Ладыго мѣстнымъ настоятелем[?]|съ совершеніемъ всѣхъ обрядовъ Таинства.", "Крестьянъ Юринецкой волости|Николая и Эмиліи изъ Юзвиковъ[?]|Францовскихъ законныхъ супругов[?]|сынъ родившійся четырнадцатаго|августа въ Бубновкѣ Сатанов-|скаго прихода", "Воспріемниками бы|ли: Яковъ Бочуля[?]|съ Юзефой Іосифа|Дындалы[?] супругою.", ""],
+   "data": "1911-08-14",
+   "data_aktu": "1911-08-20",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Jan", "Francowski", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Francowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Emilia", "Francowska", "Juzwik", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jakub", "Boczula", "", "", "", ""],
+    ["chrzestna", "Józefa", "Dyndała", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (Juzwik) oraz nazwiska chrzestnych (Boczula, Dyndała). Końce niektórych wierszy lewej strony ukryte w zszyciu, miejscowe zatarcie."
+  }
+ ],
+ "inne": ""
+}

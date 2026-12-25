@@ -1,0 +1,89 @@
+{
+ "strony": [28, 29],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "49",
+   "str": [28, 29],
+   "margines": "Вытковъ",
+   "kolumny": ["22", "", "16", "17"],
+   "tekst": ["Тысяча девятьсотъ одинадца|таго года февраля семьнадца|таго дня въ Сатановскомъ|Римско-Католическомъ При|ходскомъ костелѣ окреще|но дитя по имени Франц[?]|Ксендзомъ Іоанномъ Ладыго|Настоятелемъ того косте|ла съ совершеніемъ всѣхъ|обрядовъ Таинства", "Кр. Юринецкой волости Фе|ликса и Маріанны Заричныхъ[?]|Вытковъ, законныхъ супруговъ|сынъ родившійся тогожъ выше|упомянутаго года февраля|шестнадцатаго дня въ Ив[?]|ковцахъ Сатановскаго прихода.", "Воспріемниками|были крестьяне|Иванъ Вытка съ|Екатериной Іоси|фа Медвѣдя су|пругою."],
+   "data": "1911-02-16",
+   "data_aktu": "1911-02-17",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Franciszek", "Wytek", "", "", "", ""],
+    ["ojciec", "Feliks", "Wytek", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Wytek", "Zaryczna", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Wytka", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Medwid", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Koniec imienia dziecka ukryty w zszyciu (Франц...), odczytane jako Franciszek. Nazwisko ojca w dopełniaczu l. mn. „Вытковъ”, chrzestny zapisany „Вытка”: forma podstawowa Wytek lub Wytka niepewna. Nazwisko panieńskie matki (Заричныхъ) niepewne, zapisane bez „изъ”. Nazwa miejscowości częściowo nieczytelna w zszyciu („Ив..ковцахъ”), Iwankowce to odczyt domyślny."
+  },
+  {
+   "typ": "U",
+   "nr": "50",
+   "str": [28, 29],
+   "margines": "Доманскихъ[?]",
+   "kolumny": ["23.", "", "19.", "20"],
+   "tekst": ["Тысяча девятьсотъ одинад|цатаго года февраля двад|цатаго дня въ Сатановском|Римско Католическомъ При|ходскомъ костелѣ окрещено|дитя по имени Иванъ Ксен-|дзомъ Іоанномъ Ладыго Нас|тоятелемъ того костела|съ совершеніемъ всѣхъ|обрядовъ Таинства", "Кр. Юринецкой вол. Іосифа|и Розаліи изъ Рожковъ До|майскихъ[?], законныхъ супруговъ|сынъ родившійся тогожъ вы|ше упомянутаго года февраля|девятнадцатаго дня въ д. Бог[?]|новкѣ Сатановскаго прихода", "Воспріемниками|были крестьяне Вой|цѣхъ Рожекъ съ|Анелей Лукаша|Войцѣховскаго|супругою."],
+   "data": "1911-02-19",
+   "data_aktu": "1911-02-20",
+   "miejsce": "Bog[?]nowka",
+   "osoby": [
+    ["dziecko", "Jan", "Domański", "", "", "", ""],
+    ["ojciec", "Józef", "Domański", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Domańska", "Rożek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Wojciech", "Rożek", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Wojciechowska", "", "", "żona Łukasza", ""]
+   ],
+   "uwagi": "Nazwisko niepewne: na marginesie prawdopodobnie „Доманскихъ”, w kolumnie rodziców wygląda na „Домайскихъ” (Domański lub Domajski). Nazwa wsi niepewna, środek słowa nieczytelny przy linii kolumny („Бог..новкѣ”)."
+  },
+  {
+   "typ": "U",
+   "nr": "51",
+   "str": [28, 29],
+   "margines": "Гольниковъ",
+   "kolumny": ["", "28.", "19.", "20"],
+   "tekst": ["Тысяча девятьсотъ одинадца-|таго года февраля двадца-|таго дня Сатановскомъ Рим|ско Католическомъ Приход|скомъ Костелѣ окрещено|дитя по имени Анеля|Ксендзомъ Брониславомъ|Шыманскимъ съ соверше-|ніемъ всѣхъ обрядовъ Таин|ства.", "Кр. Кузьминской вол. Петра|и Анели съ Дрогихъ[?] Гольни|ковъ Законныхъ супруговъ доч|родившаяся тогожъ выше упо|мянутаго года февраля девят|надцатаго дня въ д. Бор-|щовкѣ Сатановскаго прихода", "Воспріемниками|были крестьяне|Иванъ Кухаръ съ|Маріей Романа|Пастернака|супругою."],
+   "data": "1911-02-19",
+   "data_aktu": "1911-02-20",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Golnik", "", "", "", ""],
+    ["ojciec", "Piotr", "Golnik", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Aniela", "Golnik", "Drogich[?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Kuchar", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Pasternak", "", "", "żona Romana", ""],
+    ["ksiądz", "Bronisław", "Szymański", "", "", "ksiądz", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Дрогихъ?), podane w formie z zapisu. Nazwisko Гольниковъ odczytane jako dopełniacz l. mn. od Golnik."
+  },
+  {
+   "typ": "U",
+   "nr": "52",
+   "str": [28, 29],
+   "margines": "Грабовскихъ",
+   "kolumny": ["", "29.", "17", "18"],
+   "tekst": ["Тысяча девятьсотъ одинадца|таго года февраля вос[ем]|надцатаго дня въ Сатановс[?]|комъ Римско Католическом|Приходскомъ Костелѣ окре|щено дитя по имени Роза|лія Ксендзомъ Брониславом|Шыманскимъ съ соверше[?]|ніемъ всѣхъ обрядовъ Таин|ства.", "Кр. Юринецкой вол. Шымо|на и Маріи изъ Смолинскихъ[?]|Грабовскихъ законныхъ суп|руговъ доч родившаяся то|гожъ выше упомянутаго|года февраля семьнадца|таго дня въ с. Саранов[?]|кѣ[?] Сатановскаго при|хода.", "Воспріемниками|были крестьяне|Петръ Подгурс-|кій съ Агнѣшкой|Ивана Зиминаго[?]|супругою."],
+   "data": "1911-02-17",
+   "data_aktu": "1911-02-18",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Rozalia", "Grabowska", "", "", "", ""],
+    ["ojciec", "Szymon", "Grabowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Grabowska", "Smolińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Podgórski", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Zimna[?]", "", "", "żona Jana", ""],
+    ["ksiądz", "Bronisław", "Szymański", "", "", "ksiądz", ""]
+   ],
+   "uwagi": "Karta uszkodzona i podklejona, część liter zatarta. Nazwisko panieńskie matki (Смолинскихъ) niepewne w końcówce. Nazwisko męża chrzestnej niepewne (Зиминаго lub Зимнаго). Nazwa wsi częściowo zatarta: Satanówka to odczyt prawdopodobny, w zapisie możliwe także „Сатановкѣ”."
+  }
+ ],
+ "inne": ""
+}

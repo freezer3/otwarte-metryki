@@ -1,0 +1,87 @@
+{
+ "strony": [54, 55],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "101",
+   "str": [54, 55],
+   "margines": "Черниховскій.",
+   "kolumny": ["50", "", "28", "29"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года|апрѣля двадцать девятаго дня въ|Сатановскомъ Римско Католическомъ|Приходскомъ Костелѣ окрещено дитя|по имени Маріанъ Ксендзомъ Іоан|номъ Ладыго Настоятелемъ то-|го костела съ совершеніемъ всѣхъ|обрядовъ Таинства.", "Кр. Кузьминской вол. Доминика и|Маріи изъ Надкерничныхъ Черни|ховскихъ законныхъ супруговъ сынъ|родившійся тогожъ выше упомяну|таго года апрѣля двадцать|восьмого дня въ д. Борщовкѣ|Сатановскаго прихода.", "Воспріемниками|были крестьяне|Кастръ[?] Сикъ[?]|Людвика Сика[?] суп|ругою"],
+   "data": "1911-04-28",
+   "data_aktu": "1911-04-29",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Marian", "Czernichowski", "", "", "", ""],
+    ["ojciec", "Dominik", "Czernichowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Czernichowska", "Nadkierniczna", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Kacper", "Sik", "", "", "włościanin", ""],
+    ["chrzestna", "Ludwika", "Sik", "", "", "włościanka, żona Kacpra", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnych niepewne (Сикъ / Сѣкъ?); imię chrzestnego zapisane skrótowo lub błędnie, odczyt „Kacper” niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "102",
+   "str": [54, 55],
+   "margines": "Овсяковъ.",
+   "kolumny": ["51", "", "28", "29"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года апрѣля двадцать девятаго дня|въ Сатановскомъ Римско Католичес|комъ Приходскомъ Костелѣ окреще|но дитя по имени Антонъ Ксендзомъ|Іоаномъ Ладыго Настоятелемъ того|костела съ совершеніемъ всѣхъ|обрядовъ Таинства", "Кр. Городокской вол. Каменецкаго|у. Блажея и Юліи изъ Ковальс-|кихъ Овсяковъ законныхъ супруговъ|сынъ родившійся тогожъ выше|упомянутаго года апрѣля два|дцать восьмого дня въ м. Сата|новѣ Сатановскаго прихода.", "Воспріемниками|были были кр. Францъ|Чернявскій съ Маріей|Антона Молодовскаго[?]|супругою."],
+   "data": "1911-04-28",
+   "data_aktu": "1911-04-29",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Antoni", "Owsiak", "", "", "", ""],
+    ["ojciec", "Błażej", "Owsiak", "", "", "włościanin", "gmina Gródek, powiat kamieniecki"],
+    ["matka", "Julia", "Owsiak", "Kowalska", "", "włościanka", "gmina Gródek, powiat kamieniecki"],
+    ["chrzestny", "Franciszek", "Czerniawski", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Mołodowska", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej niepewne (Молодовскаго / Мондовскаго?). Nazwisko dziecka na marginesie i w tekście w formie „Овсяковъ”, możliwe też Owsiaków."
+  },
+  {
+   "typ": "U",
+   "nr": "103",
+   "str": [54, 55],
+   "margines": "Паясевъ",
+   "kolumny": ["", "52", "30", "31"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года апрѣля тридцать перваго дня|въ Сатановскомъ Римско Католичес|комъ Приходскомъ Костелѣ окреще|но дитя поимени Юзефа Ксендзомъ|Іоанномъ Ладыго Настоятелемъ|того костела съ совершеніемъ|всѣхъ обрядовъ Таинства", "Крест. Юринецкой волос. Ивана|и Маріи изъ Грабовскихъ Пая-|севъ законныхъ супруговъ дочь|родившаяся тогожъ выше упо|мянутаго года апрѣля трид-|цатаго дня въ с. Сатановкѣ|Сатановскаго прихода.", "Воспріемниками|были крестьяне|Ѳома Грабовскій|съ Инесой[?] Ивана|Зимняго[?] супругою"],
+   "data": "1911-04-30",
+   "data_aktu": "",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Pajas", "", "", "", ""],
+    ["ojciec", "Jan", "Pajas", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Maria", "Pajas", "Grabowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Tomasz", "Grabowski", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Zimny", "", "", "włościanka, żona Jana", ""]
+   ],
+   "uwagi": "Data chrztu zapisana jako 31 kwietnia (dzień nieistniejący), dlatego data_aktu pusta. Późniejsze dopiski w kolumnach dat: pod datą urodzenia „13/V”, pod datą chrztu „14/V” (daty nowego stylu); niżej „Выдано|спр. о рожд.|№ 196|11/III-66г.” (wydano zaświadczenie o urodzeniu). Imię dziecka podkreślone. Imię i nazwisko chrzestnej niepewne (Инесой / Агнесой?; Зимняго?)."
+  },
+  {
+   "typ": "U",
+   "nr": "104",
+   "str": [54, 55],
+   "margines": "Осмолинскихъ[?].",
+   "kolumny": ["52", "", "14", "30"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года апрѣля тридцатаго дня въ Са|тановскомъ Римско Католическомъ|Приходскомъ Костелѣ окрещено ди|тя поимени Петръ Ксендзомъ|Іоанномъ Ладыго Настоятелемъ|того костела съ совершеніемъ всѣхъ|обрядовъ Таинства.", "Кр. Юринецкой вол. Іосифа и|Маріанны изъ Рожковъ[?] Осмо-|линьскихъ[?] законныхъ супруговъ|сынъ родившійся тогожъ вы|ше упомянутаго года апрѣ|ля чытырнадцатаго дня въ|с. Сатановкѣ. Сатановска|го прихода.", "Воспріемниками|были крестьяне|Иванъ Грабовскій съ|Анисой[?] Викентія|Яблонскаго супру-|гою."],
+   "data": "1911-04-14",
+   "data_aktu": "1911-04-30",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Piotr", "Osmoliński", "", "", "", ""],
+    ["ojciec", "Józef", "Osmoliński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Osmolińska", "Rożek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Grabowski", "", "", "włościanin", ""],
+    ["chrzestna", "Anisa", "Jabłońska", "", "", "włościanka, żona Wincentego", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: na marginesie możliwe też „Осмилинскихъ”, w tekście „Осмо-линьскихъ” lub „Семо-линьскихъ”. Nazwisko panieńskie matki niepewne (Рожковъ / Божковъ / Фожковъ?). Imię chrzestnej niepewne (Анисой / Анной / Агнесой?). Plamy i uszkodzenia papieru przy brzegu strony."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,87 @@
+{
+ "strony": [6, 7],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "5",
+   "str": [6, 7],
+   "margines": "Рафаловскихъ [?]",
+   "kolumny": ["4", "", "8", "9"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года Января девятаго дня въ|Сатановскомъ Римско Католи|ческомъ Приходскомъ Костелѣ|окрещено дитя по имени|Богданъ Ксендзомъ Іоанном[ъ]|Ладыго Настоятелемъ того|съ совершеніемъ всѣхъ обрядов[ъ]|Таинства", "Кр. Кузьминской волости Іосифа|и Маріи изъ Вальцувъ [?] Рафа|ловскихъ законныхъ супруговъ|сынъ родившійся тогожъ выше|упомянутаго года Января|восьмого дня въ д. Борщовкѣ|Сатановскаго прихода.", "Воспріемниками|были крестьяне|Іосифъ Дерешъ [?] съ|Анастасіей Карла|Оржеховскаго су-|пругою."],
+   "data": "1911-01-08",
+   "data_aktu": "1911-01-09",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bogdan", "Rafałowski", "", "", "", ""],
+    ["ojciec", "Józef", "Rafałowski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Rafałowska", "Walc", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Deresz", "", "", "włościanin", ""],
+    ["chrzestna", "Anastazja", "Orzechowska", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Końcówka nazwiska na marginesie niepewna. Nazwisko panieńskie matki (Вальцувъ) i nazwisko chrzestnego (Дерешъ, może Деремъ) – odczyt niepewny. Końce wierszy na lewej stronie częściowo ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "6",
+   "str": [6, 7],
+   "margines": "Кубиновъ.",
+   "kolumny": ["", "2", "8", "9"],
+   "tekst": ["Тысяча девятьсотъ динадца|таго года Января девятаго|дня въ Сатановскомъ Римско|Католическомъ Приходскомъ|Костелѣ окрещено дитя по|имени Брониславa Ксендзомъ|Іоанномъ Ладыго Настояте|лемъ того костела съ совер|шеніемъ всѣхъ обрядовъ|Таинства.", "Кр. Кузьминской волости Ивана|и Юзефы изъ Кошалковъ [?] Куби-|новъ законныхъ супруговъ дочь|родившаяся тогожъ выше|упомянутаго года Января|восьмого дня въ д. Борщов-|кѣ Сатановскаго При-|хода.", "Воспріемниками|были крестьяне|Николай Горшхъ [?]|съ Петронелей –|Станислава Кошал|ки [?] супругою."],
+   "data": "1911-01-08",
+   "data_aktu": "1911-01-09",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bronisława", "Kubin", "", "", "", ""],
+    ["ojciec", "Jan", "Kubin", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Józefa", "Kubin", "Koszałka", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Mikołaj", "Gorszch [?]", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Koszałka", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnego (Горшхъ, może Горшихъ lub Горнихъ) – odczyt niepewny. Nazwisko Koszałka (panieńskie matki i chrzestnej) – odczyt niepewny, możliwe też Komałka. Nazwisko Кубиновъ może w mianowniku brzmieć Kubin lub Kubina."
+  },
+  {
+   "typ": "U",
+   "nr": "7",
+   "str": [6, 7],
+   "margines": "Витовъ",
+   "kolumny": ["", "3", "12", "13"],
+   "tekst": ["Тысяча девятьсотъ одинадца|таго года Января тринадца|таго дня въ Сатановскомъ|Римско Католическомъ|Приходскомъ Костелѣ окре|щено дитя по имени Бро-|нислава Ксендзомъ Іоанномъ|Ладыго Настоят. того костела|съ соверш. всѣхъ обрядовъ Та|инства", "Кр. Кузьминской вол. Іосифа и|Антонины изъ Кидовъ [?] Витовъ|законныхъ супруговъ дочь родив|шаяся тогожъ выше упомя-|нутаго года Января двѣнадца|таго дня въ д. Борщовкѣ|Сатановскаго прихода.", "Воспріемниками –|были крестьяне|Игнатій Волянинъ [?]|съ Марцелиной –|Блажея Дереша [?]|супругою."],
+   "data": "1911-01-12",
+   "data_aktu": "1911-01-13",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Bronisława", "Wit", "", "", "", ""],
+    ["ojciec", "Józef", "Wit", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Antonina", "Wit", "Kid", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Ignacy", "Wolanin", "", "", "włościanin", ""],
+    ["chrzestna", "Marcelina", "Deresz", "", "", "żona Błażeja", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko panieńskie matki (Кидовъ), nazwisko chrzestnego (Волянинъ) i chrzestnej (Дереша, może Дерема). Nazwisko Витовъ może w mianowniku brzmieć Wit lub Wita."
+  },
+  {
+   "typ": "U",
+   "nr": "8",
+   "str": [6, 7],
+   "margines": "Юховъ",
+   "kolumny": ["", "4", "12", "13"],
+   "tekst": ["Тысяча девятьсотъ одинадца|таго года Января тринадца-|таго дня въ Сатановскомъ|Римско Католическомъ Кос|телѣ окрещено дитя по имени|Бронислава Ксендзомъ Іоанномъ|Ладыго Настоятелемъ того|костела съ совершеніемъ всѣхъ|обрядовъ Таинства.", "Кр. Кузьминской вол. Антона и|Маріи съ Гольшковъ [?] Юховъ|законныхъ супруговъ дочь|родившаяся тогожъ выше|у[п]омянутаго года Января|двѣнадцатаго дня въ с. Рад|ковцахъ Сатановскаго Прихо|да", "Воспріемниками|были крестьяне|Иванъ Юха съ|Анной Антона|Грыла [?] супругою."],
+   "data": "1911-01-12",
+   "data_aktu": "1911-01-13",
+   "miejsce": "Radkowce",
+   "osoby": [
+    ["dziecko", "Bronisława", "Jucha", "", "", "", ""],
+    ["ojciec", "Antoni", "Jucha", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Jucha", "Golszek [?]", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Jucha", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Gryl [?]", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko panieńskie matki (Гольшковъ, może Польшковъ lub Гольчиковъ) i nazwisko chrzestnej (Грыла, w mianowniku Gryl lub Gryła). Drobne uszkodzenia papieru przy zszyciu."
+  }
+ ],
+ "inne": ""
+}

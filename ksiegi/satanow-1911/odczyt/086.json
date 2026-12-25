@@ -1,0 +1,106 @@
+{
+ "strony": [86, 87],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "168",
+   "str": [86, 87],
+   "margines": "Воронистыхъ",
+   "kolumny": ["", "88.", "16.", "21."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года Іюля|двадцать перваго дня въ Сатановскомъ Римс-|ко Католическомъ Приходскомъ Костелѣ|окрещено дитя именемъ Анеля ксендзомъ|Іоанномъ Ладыго мѣстнымъ Настоятелемъ|съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости Павла|и Розаліи изъ Воронистыхъ Кобылян|скихъ законныхъ супруговъ дочь родив|шаяся шестнадцатаго Іюля тогоже|1911 года въ Борщовкѣ Сатанов-|скаго прихода", "Воспріемниками были|Маріянъ Винярскій[?]|съ Аполоніею[?] Лягов[?]|скаго."],
+   "data": "1911-07-16",
+   "data_aktu": "1911-07-21",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Kobylański", "", "", "", ""],
+    ["ojciec", "Paweł", "Kobylański", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Kobylańska", "Woronisty", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Marian", "Winiarski", "", "", "", ""],
+    ["chrzestna", "Apolonia", "Lagowska", "", "", "", ""]
+   ],
+   "uwagi": "Na marginesie nazwisko Воронистыхъ, a w rubryce rodziców jest to nazwisko panieńskie matki, nazwisko ojca zaś Кобылянскихъ. Ci sami rodzice (Paweł i Rozalia z Woronistych Kobylańscy) figurują też w nr 172 przy dziecku urodzonym 27 lipca, 11 dni później; w jednym z wpisów możliwa pomyłka pisarza, nazwisko dziecka niepewne (Kobylański czy Woronisty). Niepewny odczyt nazwisk chrzestnych: Winiarski, Lagowska (Лягов|скаго, może Łagowska)."
+  },
+  {
+   "typ": "U",
+   "nr": "169",
+   "str": [86, 87],
+   "margines": "Воляниновъ",
+   "kolumny": ["", "89.", "22.", "24."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года Іюля|двадцать четвертаго дня въ Сатановскомъ|Римско Католическомъ Приходскомъ Косте-|лѣ окрещено дитя именемъ Анеля ксен|дзомъ Іоанномъ Ладыго мѣстнымъ Нас-|тоятелемъ съ соверш всѣхъ обрядовъ Таинст[?]", "Крестьянъ Кузьминской волости|Ивана и Анели изъ Греховъ Воля|ниновъ законныхъ супруговъ дочь|родившаяся двадцать второго Ію|ля тогоже 1911 года въ Борщов-|кѣ Сатановскаго прихода.", "Воспріемниками были|Иванъ Кухаръ съ Алек|сандрою Ивана Ма-|линовскаго супругою"],
+   "data": "1911-07-22",
+   "data_aktu": "1911-07-24",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Wolanin", "", "", "", ""],
+    ["ojciec", "Jan", "Wolanin", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Aniela", "Wolanin", "Grech", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Kucharz", "", "", "", ""],
+    ["chrzestna", "Aleksandra", "Malinowska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki zapisane Греховъ (Grech, może Hrech). Nazwisko chrzestnego zapisane Кухаръ (Kucharz lub Kuchar)."
+  },
+  {
+   "typ": "U",
+   "nr": "170",
+   "str": [86, 87],
+   "margines": "Соховъ.",
+   "kolumny": ["", "90", "21.", "24"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года Іюля|двадцать четвертаго дня въ Сатановскомъ|Римско Католическомъ Приходскомъ Костелѣ|окрещено дитя именемъ Вероника ксендзомъ|Іоанномъ Ладыго мѣстнымъ Настоятелемъ|съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости|Іосифа и Анастасіи изъ Колодзѣй|скихъ Соховъ законныхъ супруговъ|дочь родившаяся двадцать перваго|Іюля тогоже 1911 года въ Сатанов|кѣ Сатановскаго прихода.", "Воспріемниками бы|ли Каспръ Колодзѣй|скій съ Розаліею Ива|на Бартощака[?] суп|ругою."],
+   "data": "1911-07-21",
+   "data_aktu": "1911-07-24",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Weronika", "Soch", "", "", "", ""],
+    ["ojciec", "Józef", "Soch", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anastazja", "Soch", "Kołodziejska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Kasper", "Kołodziejski", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Bartoszczak", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej zapisane Бартощака, odczyt niepewny (Bartoszczak, może Bartoszak)."
+  },
+  {
+   "typ": "U",
+   "nr": "171",
+   "str": [86, 87],
+   "margines": "Билинскихъ",
+   "kolumny": ["81.", "", "22.", "27."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года Іюля|двадцать седьмого дня въ Сатановскомъ Римс-|ко Католическомъ Приходскомъ Костелѣ|окрещено дитя именемъ Маріянъ ксен-|дзомъ Іоанномъ Ладыго мѣстнымъ Настоя|телемъ съ соверш всѣхъ обрядовъ Та[...]ства", "Крестьянъ Юринецкой волости Іо-|сифа и Каролины изъ Мазуровъ|Билінскихъ законныхъ супруговъ|сынъ родившаяся двадцать второ|го Іюля тогоже 1911 года въ м. Са-|т[...]овѣ Сатановскаго прихода.", "Воспріемниками были|Александръ Яблонскій|съ Софіею[?] Ивана Иваниц|каго супругою"],
+   "data": "1911-07-22",
+   "data_aktu": "1911-07-27",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Marian", "Biliński", "", "", "", ""],
+    ["ojciec", "Józef", "Biliński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Karolina", "Bilińska", "Mazur", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Aleksander", "Jabłoński", "", "", "", ""],
+    ["chrzestna", "Zofia", "Iwanicka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Zatarcia w tekście chrztu i w nazwie miejsca urodzenia (Са-|т[...]овѣ)."
+  },
+  {
+   "typ": "U",
+   "nr": "172",
+   "str": [86, 87],
+   "margines": "Кобылянски[...]",
+   "kolumny": ["82.", "", "27", "27."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года Іюля|двадцать седьмого дня въ Сатановскомъ Рим|ско Католическомъ Приходскомъ Костелѣ|окрещено дитя именемъ Владиславъ ксендзомъ|Іоанномъ Ладыго мѣстнымъ Настоятелемъ съ|совершеніемъ всѣхъ обрядовъ Таинства[?]", "Крестьянъ Кузьминской волости Пав|ла и Розаліи изъ Воронистыхъ Ко-|былянскихъ законныхъ супруговъ сынъ|[...]дившійся двадцать седьмого Іюля|тогоже 1911 года въ Борщовкѣ|Сатановскаго прихода.", "Воспріемниками|были Михаилъ|Зіомбакъ съ Анною|Ивана Свижаго[?]|супругою."],
+   "data": "1911-07-27",
+   "data_aktu": "1911-07-27",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Władysław", "Kobylański", "", "", "", ""],
+    ["ojciec", "Paweł", "Kobylański", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Rozalia", "Kobylańska", "Woronisty", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Michał", "Ziombak", "", "", "", ""],
+    ["chrzestna", "Anna", "Świży", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Koniec nazwiska na marginesie ucięty u dołu strony. Ci sami rodzice zapisani w nr 168 przy dziecku urodzonym 16 lipca; w jednym z wpisów możliwa pomyłka pisarza. Nazwisko chrzestnej zapisane Свижаго, odczyt niepewny. Początek słowa [...]дившійся uszkodzony."
+  }
+ ],
+ "inne": ""
+}

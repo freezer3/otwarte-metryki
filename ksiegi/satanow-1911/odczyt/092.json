@@ -1,0 +1,106 @@
+{
+ "strony": [92, 93],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "183",
+   "str": [92, 93],
+   "margines": "Иваницкихъ",
+   "kolumny": ["", "98.", "1.", "4."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года Августа|четвертаго дня въ Сатановскомъ Римско|Католическомъ Приходскомъ Костелѣ|окрещено дитя именемъ Людвика ксен|дзомъ Іоанномъ Ладыго мѣстнымъ настоя|телемъ съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости Марти|на и Розаліи изъ Билинскихъ[?] Иваниц|кихъ законныхъ супруговъ дочь родив|шаяся перваго Августа тогоже 1911|года въ м. Сатановѣ Сатановскаго|прихода.", "Воспріемниками были|Іосифъ Палинскій[?] съ Ан|ною[?] Іосифа Яблонскаго|супругою"],
+   "data": "1911-08-01",
+   "data_aktu": "1911-08-04",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Ludwika", "Iwanicka", "", "", "", ""],
+    ["ojciec", "Marcin", "Iwanicki", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Iwanicka", "Bilińska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Paliński", "", "", "", ""],
+    ["chrzestna", "Anna", "Jabłońska", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko panieńskie matki (Билинскихъ), nazwisko chrzestnego (Палинскій) i imię chrzestnej (Анною). Atrament w numerach wyblakły."
+  },
+  {
+   "typ": "U",
+   "nr": "184",
+   "str": [92, 93],
+   "margines": "Винярскихъ",
+   "kolumny": ["", "99.", "4", "7."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года Августа|седьмого дня въ Сатановскомъ Римско Като|лическомъ Приходскомъ Костелѣ окрещено|дитя именемъ Владислава ксендзомъ|Іоанномъ Ладыго мѣстнымъ настоятелемъ|съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Кузьминской волости Павла|и Маріи изъ Ясинскихъ[?] Винярскихъ|законныхъ супруговъ дочь родившая-|ся четвертаго Августа тогоже 1911|года въ Турчинцахъ Сатановскаго|прихода", "Воспріемниками были|Андрей Головинскій[?] съ|Викторіею Карла Виняр|скаго супругою"],
+   "data": "1911-08-04",
+   "data_aktu": "1911-08-07",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Władysława", "Winiarska", "", "", "", ""],
+    ["ojciec", "Paweł", "Winiarski", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Maria", "Winiarska", "Jasińska", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Andrzej", "Hołowiński", "", "", "", ""],
+    ["chrzestna", "Wiktoria", "Winiarska", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko panieńskie matki (Ясинскихъ, możliwe też Лоинскихъ lub Ленскихъ) i nazwisko chrzestnego (Головинскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "185",
+   "str": [92, 93],
+   "margines": "Подгурскихъ",
+   "kolumny": ["", "100", "6", "7."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года Августа|седьмого дня въ Сатановскомъ Римско Като|лическомъ Приходскомъ Костелѣ окрещено|дитя именемъ Марія ксендзомъ Іоан|номъ Ладыго мѣстнымъ настоятелемъ|съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ Юринецкой волости Вла|дислава и Агнесы изъ Войтырскихъ[?]|Подгурскихъ законныхъ супруговъ дочь|родившаяся шестого Августа того|же 1911 года въ м. Сатановѣ Сата|новскаго прихода.", "Воспріемниками были|Иванъ Марчевскій[?] съ|Юзефою Калинскою[?]|дѣвицею."],
+   "data": "1911-08-06",
+   "data_aktu": "1911-08-07",
+   "miejsce": "Satanów",
+   "osoby": [
+    ["dziecko", "Maria", "Podgórska", "", "", "", ""],
+    ["ojciec", "Władysław", "Podgórski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Agnieszka", "Podgórska", "Wojtyrska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Marczewski", "", "", "", ""],
+    ["chrzestna", "Józefa", "Kalińska", "", "", "panna", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko panieńskie matki (Войтырскихъ) oraz nazwiska chrzestnych (Марчевскій; Калинскою, możliwe też Каминскою)."
+  },
+  {
+   "typ": "U",
+   "nr": "186",
+   "str": [92, 93],
+   "margines": "Цыцыровъ[?]",
+   "kolumny": ["", "101.", "6.", "7."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года Августа|седьмого дня въ Сатановскомъ Римско Като|лическомъ Приходскомъ Костелѣ окрещено|дитя именемъ Юзефа Ксендзомъ Іоанномъ|Ладыго мѣстнымъ настоятелемъ съ совер|шеніемъ всѣхъ обрядовъ Таинств[...]", "Крестьянъ Юринецкой волости Анто|на и Анны изъ Чечевичевъ[?] Цыцыровъ[?]|законныхъ супруговъ дочь родившая|ся шестого Августа тогоже 1911 года|въ Бубновкѣ Сатановскаго прихода", "Воспріемниками были|Іосифъ Цыцыра[?] съ|Францискою Фран|циска Дындасы[?] суп|ругою"],
+   "data": "1911-08-06",
+   "data_aktu": "1911-08-07",
+   "miejsce": "Bubnówka",
+   "osoby": [
+    ["dziecko", "Józefa", "Cycyra", "", "", "", ""],
+    ["ojciec", "Antoni", "Cycyra", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Cycyra", "Czeczewicz", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Józef", "Cycyra", "", "", "", ""],
+    ["chrzestna", "Franciszka", "Dyndasa", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko rodziny niepewne: środkowe litery nieczytelne jednoznacznie, możliwe też Цицѣровъ / Цыцвѣровъ (Cycera, Cycwiera); forma Cycyra według zapisu chrzestnego. Niepewne także nazwisko panieńskie matki (Чечевичевъ) i nazwisko chrzestnej (Дындасы, możliwe Дындалы). Imię dziecka w księdze podkreślone. Koniec tekstu chrztu zatarty."
+  },
+  {
+   "typ": "U",
+   "nr": "187",
+   "str": [92, 93],
+   "margines": "Козовъ",
+   "kolumny": ["86.", "", "6.", "7."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года Августа|седьмого дня въ Сатановскомъ Римско Като|лическомъ Приходскомъ костелѣ окрещено|дитя именемъ Францискъ ксендзомъ Іоанномъ|Ладыго мѣстнымъ настоятелемъ съ совер|шеніемъ всѣхъ обрядовъ Таинства.", "Крестьянъ Кузьминской волости|Ивана и Франциски изъ Зымяковъ[?]|Козовъ законныхъ супруговъ сынъ|[...]дившійся шестого Августа|тогоже 1911 года въ Турчинцахъ|Сатановскаго прихода.", "Воспріемниками были|Варѳоломей Землкъ[?]|съ Діонисіею Михаила|Колосы[?] супругою."],
+   "data": "1911-08-06",
+   "data_aktu": "1911-08-07",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Franciszek", "Koza", "", "", "", ""],
+    ["ojciec", "Jan", "Koza", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Franciszka", "Koza", "Zymiak", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Bartłomiej", "Ziemiak", "", "", "", ""],
+    ["chrzestna", "Dionizja", "Kołosa", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwisko Козовъ podane tylko w dopełniaczu liczby mnogiej: mianownik Koza lub Koz niepewny. Nazwisko panieńskie matki (Зымяковъ) i nazwisko chrzestnego (Землкъ / Земякъ) niepewne, być może to samo nazwisko. Niepewne nazwisko chrzestnej (Колосы, możliwe Комосы). Początek słowa „родившійся” uszkodzony."
+  }
+ ],
+ "inne": ""
+}

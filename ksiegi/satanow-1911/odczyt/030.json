@@ -1,0 +1,87 @@
+{
+ "strony": [30, 31],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "53",
+   "str": [30, 31],
+   "margines": "Красноровъ[?]",
+   "kolumny": ["24.", "", "15.", "15."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года февраля пятнадцатаго дня|въ Сатановскомъ Римско Католи|ческомъ Приходскомъ Костелѣ окре|щено дитя по имени Иванъ ксендзо|Брониславомъ Шыманскимъ съ|совершеніемъ всѣхъ обрядовъ|Таинства.", "Кр. Юринецкой вол. Казимира|и Анны изъ Ваврыковъ Кра|снаровъ[?] законныхъ супруговъ|сынъ родившійся тогожъ вы|ше упомянутаго года|февраля пятнадцатаго|дня въ с. Иванковцахъ|Сатановскаго Прихода.", "Воспріемниками|были Крестьяне|Иванъ Явный[?] съ|Софіей Ивана|Вытки[?] супру|гою"],
+   "data": "1911-02-15",
+   "data_aktu": "1911-02-15",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Jan", "Krasnor[?]", "", "", "", ""],
+    ["ojciec", "Kazimierz", "Krasnor[?]", "", "", "włościanin", "Iwankowce"],
+    ["matka", "Anna", "Krasnor[?]", "Wawryk", "", "włościanka", "Iwankowce"],
+    ["chrzestny", "Jan", "Jawny[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Zofia", "Wytka[?]", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie „Красноровъ”, w kolumnie rodziców raczej „Краснаровъ” (możliwe też Krasnar / Krasnożon itp. – sprawdzić z innymi wpisami). Nazwiska chrzestnych niepewne. Gmina juryniecka."
+  },
+  {
+   "typ": "U",
+   "nr": "54",
+   "str": [30, 31],
+   "margines": "Ясинскихъ",
+   "kolumny": ["", "", "19", "20"],
+   "tekst": ["Тысяча девятьсотъ одинадцата|го года февраля двадцатаго дня|въ Сатановскомъ Римско Ка-|толическомъ Приходскомъ Кос|телѣ окрещено дитя по имени|Елена ксендзомъ Брониславомъ|Шыманскимъ съ совершеніемъ|всѣхъ обрядовъ таинства", "Кр. Юринецкой вол. Вой|тѣха и Евгеніи[?] изъ Яс|трембскихъ Ясинскихъ|законныхъ супруговъ дочь|родившаяся тогожъ вы|ше упомянутаго года|февраля девятнадцатаго|дня въ с. Зверховцахъ|Сатановскаго прихода", "Воспріемниками|были Крестьяне|Войтыхъ Мар.|цинышинъ[?] съ Ан|ной Антона Мар|цинышыхъ[?] суп|ругою"],
+   "data": "1911-02-19",
+   "data_aktu": "1911-02-20",
+   "miejsce": "Zwierzchowce",
+   "osoby": [
+    ["dziecko", "Helena", "Jasińska", "", "", "", ""],
+    ["ojciec", "Wojciech", "Jasiński", "", "", "włościanin", "Zwierzchowce"],
+    ["matka", "Eugenia[?]", "Jasińska", "Jastrzębska", "", "włościanka", "Zwierzchowce"],
+    ["chrzestny", "Wojciech", "Marcinyszyn[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Marcinyszyn[?]", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": "Imię matki niepewne (Евгеніи?). Zakończenie nazwiska chrzestnych niepewne. Kolumna liczby urodzonych pusta."
+  },
+  {
+   "typ": "U",
+   "nr": "55",
+   "str": [30, 31],
+   "margines": "Зелибовъ[?]",
+   "kolumny": ["", "", "19", "20"],
+   "tekst": ["Тысяча девятьсотъ одинадца|таго дня февраля двадцатаго|дня въ Сатановскомъ Рим-|ско Католическомъ Приходс|комъ Костелѣ окрещено дитя|по имени Эмилія ксендзомъ|Брониславомъ Шыманскимъ|съ совершеніем всѣхъ обрядовъ|Таинствъ", "Кр Кузьминской вол. Ста|нислава и Анны изъ Сѣковъ[?]|Зелибовъ[?] законныхъ суп|руговъ дочь родившаяся|тогожъ вышеупомяну-|таго года февраля девя|тнадцатаго дня въ с|Турчинцахъ Сатанов|скаго прихода", "Воспріемниками|были Крестьяни|Каитанъ Ястрем|бскій съ Анной|Каетана Ястрем|бскаго супругою"],
+   "data": "1911-02-19",
+   "data_aktu": "1911-02-20",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Emilia", "Zelib[?]", "", "", "", ""],
+    ["ojciec", "Stanisław", "Zelib[?]", "", "", "włościanin", "Turczyńce"],
+    ["matka", "Anna", "Zelib[?]", "Sik[?]", "", "włościanka", "Turczyńce"],
+    ["chrzestny", "Kajetan", "Jastrzębski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Jastrzębska", "", "", "żona Kajetana", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne (Зелибовъ / Зелиховъ?). Nazwisko panieńskie matki niepewne (Сѣковъ?). Cyfra dnia urodzenia w kolumnie niewyraźna (19 lub 14), w tekście „девятнадцатаго”. W tekście chrztu „дня” zamiast „года”. Gmina kuźmińska."
+  },
+  {
+   "typ": "U",
+   "nr": "56",
+   "str": [30, 31],
+   "margines": "Паусевъ[?]",
+   "kolumny": ["", "", "19.", "20."],
+   "tekst": ["Тысяча девятьсотъ одинадца|таго года февраля двадцата|го дня въ Сатановскомъ Рим|ско Католическомъ При[...]дс|комъ Костелѣ окрещено дитя|по имени Станиславъ ксенд|зомъ Брониславомъ Шыман|скимъ съ совершеніемъ|всѣхъ обрядовъ Таинства", "Кр. Юринецкой вол. Ивана|и Розаліи изъ Побутовъ[?]|[...]усевъ[?] законныхъ суп|руговъ сынъ родившійся|тогожъ выше упомяну-|таго года февраля де-|вятнадцатаго дня въ с|Сатановкѣ.", "Воспріемниками|были Крестьяне|Иванъ Юхъ[?] съ|Екатериной Іо-|сифа Гуцала|супругою."],
+   "data": "1911-02-19",
+   "data_aktu": "1911-02-20",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Stanisław", "Paus[?]", "", "", "", ""],
+    ["ojciec", "Jan", "Paus[?]", "", "", "włościanin", "Satanówka"],
+    ["matka", "Rozalia", "Paus[?]", "Pobuta[?]", "", "włościanka", "Satanówka"],
+    ["chrzestny", "Jan", "Juch[?]", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Hucał", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Nazwisko dziecka niepewne: na marginesie „Паусевъ” (możliwe też „Пацеевъ”, „Гаусевъ”), w kolumnie rodziców początek nazwiska zatarty. Nazwisko panieńskie matki i nazwisko chrzestnego niepewne. Miejscami uszkodzony papier. Gmina juryniecka."
+  }
+ ],
+ "inne": ""
+}

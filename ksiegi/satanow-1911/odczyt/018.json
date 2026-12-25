@@ -1,0 +1,87 @@
+{
+ "strony": [18, 19],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "29",
+   "str": [18, 19],
+   "margines": "Понподзелковъ[?]",
+   "kolumny": ["", "19", "26", "30"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года января тридцатаго дня въ|Сатановскомъ Римско Католичес|комъ приходскомъ Костелѣ окр|ещено дитя по имени Елена|Ксендзомъ Іоанномъ Ладыго|настоятелемъ того костела съ|совершеніемъ всѣхъ обрядовъ Та|инствъ.", "Кр. Кузьминской вол. Ивана и|Маріанны изъ Величковъ По|нодзялковъ[?] законныхъ супруговъ|дочь родившаяся тогожъ вы|ше упомянутаго года января|двадцать шестого дня въ|с. Турчинцахъ Сатанов|скаго Прихода", "Воспріемниками|были крестьяне|Іосифъ Зіомбакъ[?]|съ Анеліей Куш-|нира супругою", ""],
+   "data": "1911-01-26",
+   "data_aktu": "1911-01-30",
+   "miejsce": "Turczyńce",
+   "osoby": [
+    ["dziecko", "Helena", "Ponodziałek", "", "", "", ""],
+    ["ojciec", "Jan", "Ponodziałek", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Marianna", "Ponodziałek", "Wieliczko", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Józef", "Ziombak", "", "", "włościanin", ""],
+    ["chrzestna", "Aniela", "Kusznir", "", "", "włościanka, żona Kusznira", ""]
+   ],
+   "uwagi": "Nazwisko dziecka na marginesie (Понподзелковъ?) różni się od zapisu w kolumnie rodziców (Понодзялковъ?); odczyt niepewny, być może Poniedziałek. Nazwisko chrzestnego Ziombak niepewne. Nazwisko panieńskie matki w dopełniaczu l. mn. (Величковъ): Wieliczko lub Wieliczek."
+  },
+  {
+   "typ": "U",
+   "nr": "30",
+   "str": [18, 19],
+   "margines": "Селѣдзевская[?]",
+   "kolumny": ["", "20", "24", "30"],
+   "tekst": ["Тысяча девятьсотъ одинадца|таго года января тридцатаго|дня въ Сатановскомъ Римс|комъ Католическомъ приход|скомъ Костелѣ окрещено|дитя по имени Юлія Ксен|дзомъ Іоанномъ Ладыго Нас|тоятелемъ того Костела|съ совершениемъ всѣхъ обрядо[?]|Таинствъ.", "Кр. Юринецкой вол. Якова и|Викторіи изъ Щепанковъ|Селѣдзевскихъ[?] законныхъ|супруговъ дочь родившаяся|тогожъ вышеупомянута|го года января двадцать|четвертаго дня въ с.|Иванковцахъ Сатановс-|каго прихода.", "Воспріемниками|были крестьяне|Андрей Явный[?] съ|Ельжбетой Карла|Сохацкаго супру-|гою.", ""],
+   "data": "1911-01-24",
+   "data_aktu": "1911-01-30",
+   "miejsce": "Iwankowce",
+   "osoby": [
+    ["dziecko", "Julia", "Śledziewska", "", "", "", ""],
+    ["ojciec", "Jakub", "Śledziewski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Wiktoria", "Śledziewska", "Szczepanek", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Andrzej", "Jawny", "", "", "włościanin", ""],
+    ["chrzestna", "Elżbieta", "Sochacka", "", "", "żona Karola", ""]
+   ],
+   "uwagi": "Odczyt nazwiska dziecka i rodziców niepewny (Селѣдзевская / Слѣдзевская). Nazwisko chrzestnego Jawny niepewne. Nazwisko panieńskie matki w dopełniaczu l. mn. (Щепанковъ): Szczepanek lub Szczepanko."
+  },
+  {
+   "typ": "U",
+   "nr": "31",
+   "str": [18, 19],
+   "margines": "Думанская",
+   "kolumny": ["", "21", "22", "30"],
+   "tekst": ["Тысяча девятьсотъ одинадца|таго года января тридцатаго|дня въ Сатановскомъ Римско|Католическомъ приходском|Костелѣ окрещено дитя по|имени Аделя Ксендзомъ|Іоанномъ Ладыго Насто[...]|того Костела съ соверше[...]|всѣхъ обрядовъ Таинствъ", "Кр. Юринецкой вол. Петра и|Маріанны изъ Зимныхъ|Думанскихъ законныхъ суп|руговъ дочь родившаяся то|гожъ вышеупомянутаго|года января двадцать вто|рого дня въ д. Горбановкѣ|[...]атановскаго прихода", "Воспріемниками|были крестьяне|Павелъ Слободзянъ|съ Маріей Нико-|лая Зимнаго|супругою", ""],
+   "data": "1911-01-22",
+   "data_aktu": "1911-01-30",
+   "miejsce": "Horbanówka",
+   "osoby": [
+    ["dziecko", "Adela", "Dumańska", "", "", "", ""],
+    ["ojciec", "Piotr", "Dumański", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Marianna", "Dumańska", "Zimna", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Paweł", "Słobodzian", "", "", "włościanin", ""],
+    ["chrzestna", "Maria", "Zimna", "", "", "żona Mikołaja", ""]
+   ],
+   "uwagi": "Późniejsze dopiski w kolumnach liczbowych: „Выдано спр. о рожд. № 217[?] 16/III-66г.” z podpisem oraz „вид. І-БВ[?] № 307038 25.08.99р.[?]”. Karta podklejona, część liter zakryta."
+  },
+  {
+   "typ": "U",
+   "nr": "32",
+   "str": [18, 19],
+   "margines": "Надкерничная",
+   "kolumny": ["", "22", "29", "30"],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго|года января тридцатаго дня|въ Сатановскомъ Римско-|Католическомъ приход[...]|Костеле окрещено дитя по имени|Елена Ксендзомъ Іоанномъ|Ладыго наст. того Костела|съ совер. всѣхъ обрядовъ Таинств[?]", "Кр. Кузьминской вол. Миха|ила и Антонины изъ Цис[?]|невичевъ[?] Надкерничныхъ|законныхъ супруговъ дочь|родившаяся тогожъ выше|упомянутаго года янва|ря двадцать девятаго дня въ|д. Борщовкѣ", "Воспріемниками|были Крестьяне|Иванъ Грѣхъ[?] съ|Софіей Ивана|Сѣка[?] супругою.", ""],
+   "data": "1911-01-29",
+   "data_aktu": "1911-01-30",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Helena", "Nadkierniczna", "", "", "", ""],
+    ["ojciec", "Michał", "Nadkierniczny", "", "", "włościanin", "gmina Kuźmin"],
+    ["matka", "Antonina", "Nadkierniczna", "Cisniewicz", "", "włościanka", "gmina Kuźmin"],
+    ["chrzestny", "Jan", "Grzech", "", "", "włościanin", ""],
+    ["chrzestna", "Zofia", "Sieka", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki niepewne (Циcневичъ / Цисневичъ, może Циеневичъ). Nazwiska chrzestnych Grzech (Грѣхъ) i Sieka (Сѣка) niepewne. Pod datami dopisane późniejszą ręką daty nowego stylu: 11/II (urodzenie) i 12/II (chrzest). Późniejsze dopiski: „Выдано спр. о рожд. № 711[?] 13/XII 67г.[?]” oraz „Видано [...] № 362016 3/IV[?] 95[?]”, częściowo nieczytelne, ucięte u dołu."
+  }
+ ],
+ "inne": ""
+}

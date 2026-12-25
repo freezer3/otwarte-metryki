@@ -1,0 +1,106 @@
+{
+ "strony": [98, 99],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "198",
+   "str": [98, 99],
+   "margines": "Повонскихъ",
+   "kolumny": ["90.", "", "13.", "14."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года августа|четырнадцатаго дня въ Сатановскомъ Римс[?]|ко Католическомъ Приходскомъ Костелѣ окре[?]|щено дитя именемъ Петръ ксендзомъ Іоан|номъ Ладыго мѣстнымъ Настоятелемъ съ сов[?]|шеніемъ всѣхъ обрядовъ Таинства.", "Крестьянъ Юринецкой волости Пав|ла и Анны изъ Драловъ[?] Повонскихъ|законныхъ супруговъ сынъ родившійся|тринадцатаго августа тогоже 1911|года въ Борщовкѣ Сатановскаго|Прихода", "Воспріемниками были|Григорій Кухаръ[?] съ|Терезою Матвѣя Гось[?]|ника[?] супругою."],
+   "data": "1911-08-13",
+   "data_aktu": "1911-08-14",
+   "miejsce": "Borszczówka",
+   "osoby": [
+    ["dziecko", "Piotr", "Powoński", "", "", "", ""],
+    ["ojciec", "Paweł", "Powoński", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Anna", "Powońska", "Dral", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Grzegorz", "Kuchar", "", "", "", ""],
+    ["chrzestna", "Teresa", "Gośnik", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Numer 198, następny wpis ma numer 200 (brak 199 na tych stronach). Niepewne odczytanie nazwiska rodowego matki (Драловъ) oraz nazwisk chrzestnych (Кухаръ, Госьника). Końce wierszy tekstu chrztu ukryte w zszyciu."
+  },
+  {
+   "typ": "U",
+   "nr": "200",
+   "str": [98, 99],
+   "margines": "Бидаковъ",
+   "kolumny": ["91", "", "9", "15."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года авгус[?]|пятнадцатаго дня въ Сатановскомъ Римско[?]|Католическомъ Приходскомъ Костелѣ окре[?]|щено дитя именемъ Маріянъ ксендзомъ Іоан[?]|номъ Ладыго мѣстнымъ Настоятелемъ съ совер|шеніемъ всѣхъ обрядовъ Таинства.", "Феликса и Анастасіи изъ Домбров|скихъ Бидаковъ законныхъ супруговъ|сынъ родившійся девятаго августа въ|1911 году. Сатановскаго при|хода", "Воспріемниками были|Францискъ Скавронскій|съ Аполоніею Стани|слава Каминскаго суп|ругою."],
+   "data": "1911-08-09",
+   "data_aktu": "1911-08-15",
+   "miejsce": "",
+   "osoby": [
+    ["dziecko", "Marian", "Bidak", "", "", "", ""],
+    ["ojciec", "Feliks", "Bidak", "", "", "", ""],
+    ["matka", "Anastazja", "Bidak", "Dąbrowska", "", "", ""],
+    ["chrzestny", "Franciszek", "Skawroński", "", "", "", ""],
+    ["chrzestna", "Apolonia", "Kamińska", "", "", "żona Stanisława", ""]
+   ],
+   "uwagi": "Miejsce urodzenia nie wpisane (w tekście zostawiona luka przed „Сатановскаго прихода”), stan rodziców też niepodany. Późniejsze dopiski niebieskim atramentem: „Выдано спр. о рожд. №79[?] 25.VI.71 г.[?]” (wydano zaświadczenie o urodzeniu); pod datą urodzenia „13[?] / 21.VIII”, pod datą chrztu „28.VIII” (przeliczenie na nowy styl; 9 sierpnia st. st. to 22 sierpnia n. st.). Imię dziecka podkreślone."
+  },
+  {
+   "typ": "U",
+   "nr": "201",
+   "str": [98, 99],
+   "margines": "Сабадаховъ",
+   "kolumny": ["", "109.", "16.", "18."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года авгус[?]|восемнадцатаго дня въ Сатановскомъ Римс[?]|ко Католическомъ Приходскомъ Костелѣ окре[?]|щено дитя именемъ Анеля ксендзомъ Іоан[?]|номъ Ладыго мѣстнымъ Настоятелемъ съ сов[?]|шеніемъ всѣхъ обрядовъ Таинства.", "Крестьянъ Юринецкой волости Антона|и Розаліи изъ Мазуркевичевъ Саба|даховъ законныхъ супруговъ дочь|родившаяся шестнадцатаго августа|тогоже 1911 года въ Клениовкѣ[?] Сата|новскаго Прихода.", "Воспріемниками были|Петръ Душинскій[?] съ|Анною Іосифа Середы[?]|супругою."],
+   "data": "1911-08-16",
+   "data_aktu": "1911-08-18",
+   "miejsce": "Klenówka",
+   "osoby": [
+    ["dziecko", "Aniela", "Sabadach", "", "", "", ""],
+    ["ojciec", "Antoni", "Sabadach", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Rozalia", "Sabadach", "Mazurkiewicz", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Piotr", "Duszyński", "", "", "", ""],
+    ["chrzestna", "Anna", "Sereda", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: miejsce urodzenia (Клениовкѣ), nazwiska chrzestnych (Душинскій, Середы). Litera „х” w nazwisku Сабадаховъ możliwa także jako „к” (Sabadak)."
+  },
+  {
+   "typ": "U",
+   "nr": "202",
+   "str": [98, 99],
+   "margines": "Грабовскихъ",
+   "kolumny": ["", "110.", "13.", "18."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года августа|восемьнадцатаго дня въ Сатановскомъ Римско|Католическомъ Приходскомъ Костелѣ окре[?]|щено дитя именемъ Агнеса ксендзомъ Іоан|номъ Ладыго мѣстнымъ Настоятелемъ съ совер[?]|шеніемъ всѣхъ обрядовъ Таинства.", "Крестьянъ Юринецкой волости Ива|на и Елизаветы супруговъ Грабов|скихъ, дочь родившаяся тринадца|таго августа тогоже 1911 года въ|Сатановкѣ Сатановскаго при|хода.", "Воспріемниками бы|ли: Иванъ Зіомбакъ[?]|съ Розаліею Андрея|Лисовика[?] супругою."],
+   "data": "1911-08-13",
+   "data_aktu": "1911-08-18",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Grabowska", "", "", "", ""],
+    ["ojciec", "Jan", "Grabowski", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Elżbieta", "Grabowska", "", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Jan", "Ziombak", "", "", "", ""],
+    ["chrzestna", "Rozalia", "Lisowik", "", "", "żona Andrzeja", ""]
+   ],
+   "uwagi": "Nazwisko rodowe matki niepodane. Niepewne odczytanie nazwisk chrzestnych (Зіомбакъ, Лисовика)."
+  },
+  {
+   "typ": "U",
+   "nr": "203",
+   "str": [98, 99],
+   "margines": "Костыковъ",
+   "kolumny": ["", "111.", "14.", "19."],
+   "tekst": ["Тысяча девятьсотъ одинадцатаго года августа|девятнадцатаго дня въ Сатановскомъ Римско[?]|Католическомъ Приходскомъ Костелѣ окр[?]|но дитя именемъ Марія ксендзомъ Іоанн[?]|Ладыго мѣстнымъ Настоятелемъ съ совер[?]|ніемъ всѣхъ обрядовъ Таинства.", "Крестьянъ Юринецкой волости Ми|хаила и Антонины изъ Вахновс[?]|кихъ Костыковъ законныхъ супру|говъ дочь родившаяся четырнадца|таго августа тогоже 1911 года въ|Сатановкѣ Сатановскаго прихода", "Воспріемниками бы|ли Антонъ Грабовс|кій съ Маріею Ивана|Дрогоруба[?] супругою"],
+   "data": "1911-08-14",
+   "data_aktu": "1911-08-19",
+   "miejsce": "Satanówka",
+   "osoby": [
+    ["dziecko", "Maria", "Kostyk", "", "", "", ""],
+    ["ojciec", "Michał", "Kostyk", "", "", "włościanin", "gmina Juryńce"],
+    ["matka", "Antonina", "Kostyk", "Wachnowska", "", "włościanka", "gmina Juryńce"],
+    ["chrzestny", "Antoni", "Grabowski", "", "", "", ""],
+    ["chrzestna", "Maria", "Drogorub", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska rodowego matki (Вахновскихъ, pierwsza litera niejasna) i nazwiska chrzestnej (Дрогоруба). Końce wierszy tekstu chrztu słabo czytelne."
+  }
+ ],
+ "inne": ""
+}
