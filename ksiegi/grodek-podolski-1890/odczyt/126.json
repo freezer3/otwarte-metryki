@@ -1,0 +1,101 @@
+{
+ "strony": [126, 127],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "13",
+   "str": [126],
+   "margines": "Войцѣховскихъ",
+   "kolumny": ["28"],
+   "tekst": ["… Девя-|ностого …|Января двадцать|восьмого|… Грудецкомъ|… Ксендзъ Ста-|ниславъ Бржостовскій|Викарный оного Костела|… 6. Января|… 14. Января …|21. Января …|… 1890 Года …", "Поб. Солд. Іордана[?] хо-|лостого двадцати четы-|рехъ лѣтъ, жителя С.|Карабчіовецкой Левады|Тынянского[?] Костела|прихожанина, съ Каро-|линою дѣвицею двад-|цати одного Года жи-|телькою Д. Кузминской Ле-|вады Прихожанкою|Грудецкого Костела, обоихъ|~~прихожанъ~~ …", "б. Однодворцевъ Іосифа|и Аполоніи изъ Ма-|ковскихъ Войцѣ-|ховскихъ …|… б. однодворцевъ|Николая и Аполоніи|изъ Плазинскихъ[?]|Косовскихъ|… Крестьянъ|Карла Новосѣльско-[?]|го Адама Кушни-|ра|…"],
+   "data": "1890-01-28",
+   "data_aktu": "1890-01-28",
+   "miejsce": "Lewada Karabczowiecka (pan młody), Lewada Kuźmińska (panna młoda)",
+   "osoby": [
+    ["pan młody", "Jordan", "Wojciechowski", "", "24 lata", "żołnierz, kawaler", "Lewada Karabczowiecka"],
+    ["panna młoda", "Karolina", "Kosowska", "", "21 lat", "panna", "Lewada Kuźmińska"],
+    ["ojciec pana młodego", "Józef", "Wojciechowski", "", "", "jednodworzec", ""],
+    ["matka pana młodego", "Apolonia", "Wojciechowska", "Makowska", "", "", ""],
+    ["ojciec panny młodej", "Mikołaj", "Kosowski", "", "", "jednodworzec", ""],
+    ["matka panny młodej", "Apolonia", "Kosowska", "Plazińska", "", "", ""],
+    ["świadek", "Karol", "Nowosielski", "", "", "włościanin", ""],
+    ["świadek", "Adam", "Kusznir", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt: imię pana młodego (Jordan), nazwisko panieńskie matki panny młodej (Plazińska), nazwisko świadka (Nowosielski) oraz nazwa parafii pana młodego (Тынянского). Rodzice obojga opisani jako „б.” (byli) jednodworcy."
+  },
+  {
+   "typ": "M",
+   "nr": "14",
+   "str": [126],
+   "margines": "Здановичовъ",
+   "kolumny": ["2"],
+   "tekst": ["… Девя-|ностого …|Февраля второго|… Грудецкомъ|… Ксендзъ Ало-|изій Матковскій На-|стоятель оного Костела|… 6. Января|… 14. Января …|21. Января …|… 1890 Года …", "Генриха холостого|тридцати пяти лѣтъ|жителя С. Нового По-|рѣчья, съ Марцелиною|Юзефою дѣвицею двад-|цати трехъ лѣтъ|жителькою М. Грудка|обоихъ Грудецкого Костела|…", "Дворянъ Максимиліяна|и Камиліи[?] изъ Исако-|вичовъ Здановичовъ|…|… Дворянъ|Эразма и Теофилы|изъ Грозовъ[?] Стржель-[?]|бицкихъ|… Дворянъ|Доктора Евстафія|Тарговского Ада-|ма Шаляя[?]|…"],
+   "data": "1890-02-02",
+   "data_aktu": "1890-02-02",
+   "miejsce": "Nowe Porzecze (pan młody), Gródek (panna młoda)",
+   "osoby": [
+    ["pan młody", "Henryk", "Zdanowicz", "", "35 lat", "szlachcic, kawaler", "Nowe Porzecze"],
+    ["panna młoda", "Marcelina Józefa", "Strzelbicka", "", "23 lata", "szlachcianka, panna", "Gródek"],
+    ["ojciec pana młodego", "Maksymilian", "Zdanowicz", "", "", "szlachcic", ""],
+    ["matka pana młodego", "Kamila", "Zdanowicz", "Isakowicz", "", "szlachcianka", ""],
+    ["ojciec panny młodej", "Erazm", "Strzelbicki", "", "", "szlachcic", ""],
+    ["matka panny młodej", "Teofila", "Strzelbicka", "Groza", "", "szlachcianka", ""],
+    ["świadek", "Eustachy", "Targowski", "", "", "szlachcic, doktor", ""],
+    ["świadek", "Adam", "Szalaj", "", "", "szlachcic", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko rodziny panny młodej (Strzelbicka; środek wyrazu nieczytelny, możliwe też np. Strzembicka), nazwisko panieńskie jej matki (Groza), imię matki pana młodego (Kamila) i nazwisko świadka (Szalaj)."
+  },
+  {
+   "typ": "M",
+   "nr": "15",
+   "str": [127],
+   "margines": "Осяковъ",
+   "kolumny": ["4"],
+   "tekst": ["… Девя-|ностого …|Февраля Четвертого|… Грудецкомъ|… Ксендзъ Ста-|ниславъ Бржостовскій|Викарный оного Костела|… 28. Января|… 2. Февраля …|4. Февраля …|… 1890 Года …", "Шымона холостого|двадцати лѣтъ съ|Маріянною дѣви-|цею двадцати одно-|го Года обоихъ жи-|телей С. Польного|Олексинца Грудец-|кого Костела|…", "Крестьянъ Михаила|и Варвары изъ Шыман-|скихъ Осяковъ|…|… Крестьянъ|Ивана и Анны изъ|Шевчуковъ Дрочин-[?]|скихъ|… Крестьянъ|Павла Шыманского|Николая Цыпала[?]|Даніила Ковизюка[?]|…"],
+   "data": "1890-02-04",
+   "data_aktu": "1890-02-04",
+   "miejsce": "Oleksiniec Polny",
+   "osoby": [
+    ["pan młody", "Szymon", "Osiak", "", "20 lat", "włościanin, kawaler", "Oleksiniec Polny"],
+    ["panna młoda", "Marianna", "Droczyńska", "", "21 lat", "włościanka, panna", "Oleksiniec Polny"],
+    ["ojciec pana młodego", "Michał", "Osiak", "", "", "włościanin", ""],
+    ["matka pana młodego", "Barbara", "Osiak", "Szymańska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Jan", "Droczyński", "", "", "włościanin", ""],
+    ["matka panny młodej", "Anna", "Droczyńska", "Szewczuk", "", "włościanka", ""],
+    ["świadek", "Paweł", "Szymański", "", "", "włościanin", ""],
+    ["świadek", "Mikołaj", "Cypal", "", "", "włościanin", ""],
+    ["świadek", "Daniel", "Kowiziuk", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko panny młodej (Droczyńska, możliwe też Draczyńska) oraz nazwiska świadków Cypal i Kowiziuk."
+  },
+  {
+   "typ": "M",
+   "nr": "16",
+   "str": [127],
+   "margines": "Винарскихъ",
+   "kolumny": ["4"],
+   "tekst": ["… Девя-|ностого …|Февраля Четвертого|… Грудецкомъ|… Ксендзъ Ста-|ниславъ Бржостовскій|Викарный оного Костела|… 21. Января|… 28. Января …|2. Февраля …|… 1890 Года …", "Петра холостого|двадцати пяти лѣтъ|жителя С. Турчинецъ|Сатановского Костела|прихожанина, съ Роза-|ліею дѣвицею двад-|цати пяти лѣтъ, жи-|телькою С. Нового Порѣчья|Грудецкого Костела При-|хожанкою обоихъ|~~прихожанъ~~ …", "б. Однодворцевъ Матвѣя|и Теклы изъ Пло-[?]|шицкихъ[?] Винар-|скихъ …|… Крестьянъ|Андрея и Анны изъ|Загурскихъ Тома-|шевскихъ|… Крестьянъ|Ивана Вишняровско-[?]|го, Августина Ма-|линовского Іосифа|Томашевского|…"],
+   "data": "1890-02-04",
+   "data_aktu": "1890-02-04",
+   "miejsce": "Turczyńce (pan młody), Nowe Porzecze (panna młoda)",
+   "osoby": [
+    ["pan młody", "Piotr", "Winarski", "", "25 lat", "jednodworzec, kawaler", "Turczyńce"],
+    ["panna młoda", "Rozalia", "Tomaszewska", "", "25 lat", "włościanka, panna", "Nowe Porzecze"],
+    ["ojciec pana młodego", "Mateusz", "Winarski", "", "", "jednodworzec", ""],
+    ["matka pana młodego", "Tekla", "Winarska", "Płoszycka", "", "", ""],
+    ["ojciec panny młodej", "Andrzej", "Tomaszewski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Anna", "Tomaszewska", "Zagórska", "", "włościanka", ""],
+    ["świadek", "Jan", "Wiszniarowski", "", "", "włościanin", ""],
+    ["świadek", "Augustyn", "Malinowski", "", "", "włościanin", ""],
+    ["świadek", "Józef", "Tomaszewski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt: nazwisko panieńskie matki pana młodego (Płoszycka, możliwe też Płonicka) oraz nazwisko świadka (Wiszniarowski). Rodzice pana młodego opisani jako „б.” (byli) jednodworcy."
+  }
+ ],
+ "inne": ""
+}

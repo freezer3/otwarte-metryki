@@ -1,0 +1,103 @@
+{
+ "strony": [122, 123],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "5",
+   "str": [122],
+   "margines": "Гуньковъ",
+   "kolumny": ["21."],
+   "tekst": ["… девя-|ностого …|Января двадцать|перваго|… Грудецкомъ|… Ксендзъ Ста-|ниславъ Бржостовскій|Викарный оного Костела|… 6, Января|… 14, Января …|21го Января …|… 1890 года …", "Франца холостого|двадцати Четырехъ|лѣтъ, съ Розаліею|дѣвицею двадцати|шести лѣтъ, обоихъ|жителей М. Грудка|и Грудецкого Костела …", "Крестьянъ, Якова и Ма-|ріянны изъ Пѣровъ[?]|Гуньковъ|… Крестьянъ|Блажея и Маріянны|изъ Мазярскихъ[?] Ов-|сяковъ|… Крестьянъ|Франца Загурского|Іосифа Овсяка,|Ивана Гудыма …"],
+   "data": "1890-01-21",
+   "data_aktu": "1890-01-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Franciszek", "Guńka", "", "24 lata", "kawaler", "Gródek"],
+    ["panna młoda", "Rozalia", "Owsiak", "", "26 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Jakub", "Guńka", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Guńka", "Pier", "", "włościanka", ""],
+    ["ojciec panny młodej", "Błażej", "Owsiak", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marianna", "Owsiak", "Maziarska", "", "włościanka", ""],
+    ["świadek", "Franciszek", "Zagórski", "", "", "włościanin", ""],
+    ["świadek", "Józef", "Owsiak", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Gudyma", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Nazwisko pana młodego zapisane tylko w dopełniaczu l. mn. (Гуньковъ): możliwe Guńka lub Guńko. Niepewne nazwiska panieńskie matek: Пѣровъ (Pier?, może Bier) i Мазярскихъ (Maziarska?)."
+  },
+  {
+   "typ": "M",
+   "nr": "6",
+   "str": [122],
+   "margines": "Паіонковъ",
+   "kolumny": ["28"],
+   "tekst": ["… девя-|ностого …|Января двадцать|восьмого|… Грудецкомъ|… Ксендзъ Ста-|ниславъ Бржостовскій|Викарный оного Костела|… 14, Января|… 21, Января …|28го Января …|… 1890 года …", "Ивана Вдовца|Сорока восьми лѣтъ|съ Магдаленною|вдовою тридцати|шести лѣтъ обоихъ|жителей М. Грудка|и Грудецкого Костела …", "Крестьянъ, Михаила|и Маріянны изъ Мат-|лашевскихъ[?] Паіон-|ковъ …|… Крестьянъ|Ивана и Агнѣшки изъ|Кинчиковъ[?] Пацановъ[?]|… Крестьянъ|Ивана Люшнёвска-[?]|го, Антона Свитанька[?]|Антона Барана …"],
+   "data": "1890-01-28",
+   "data_aktu": "1890-01-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Pajonk", "", "48 lat", "wdowiec", "Gródek"],
+    ["panna młoda", "Magdalena", "", "Pacan", "36 lat", "wdowa", "Gródek"],
+    ["ojciec pana młodego", "Michał", "Pajonk", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Pajonk", "Matlaszewska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Jan", "Pacan", "", "", "włościanin", ""],
+    ["matka panny młodej", "Agnieszka", "Pacan", "Kinczyk", "", "włościanka", ""],
+    ["świadek", "Jan", "Luszniowski", "", "", "włościanin", ""],
+    ["świadek", "Antoni", "Świtaniek", "", "", "włościanin", ""],
+    ["świadek", "Antoni", "Baran", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Nazwiska po pierwszym mężu panny młodej nie podano. Паіонковъ: możliwe Pajonk (Pająk) lub Pajonko. Niepewne odczyty: Матлашевскихъ, Кинчиковъ, Пацановъ oraz świadkowie Люшнёвскаго i Свитанька (koniec nazwiska przy zszyciu). Dziurka w papierze przy słowie „Крестьянъ” przed świadkami."
+  },
+  {
+   "typ": "M",
+   "nr": "7",
+   "str": [123],
+   "margines": "Собковичовъ",
+   "kolumny": ["28."],
+   "tekst": ["… девя-|ностого …|Января двадцать|восьмого|… Грудецкомъ|… Ксендзъ Ста-|ниславъ Бржостовскій|Викарный оного Костела|… 14, Января|… 21, Января …|28, Января …|… 1890 года …", "Станислава холостого|двадцати трехъ|лѣтъ, съ Екатериною|Сковроновою вдовою|двадцати Семи лѣтъ|обоихъ жителей М.|Грудка и Грудецкого|Костела …", "Крестьянъ, Ивана и|Екатерины изъ Загур-|скихъ Собковичовъ|… Крестьянъ|Варфоломея и Ма-|ріянны изъ Оржехов-|скихъ Ленговъ|… Крестьянъ|Щепана Загурско-|го, Франца Жилобиц-[?]|кого, Ивана Ленги …"],
+   "data": "1890-01-28",
+   "data_aktu": "1890-01-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Stanisław", "Sobkowicz", "", "23 lata", "kawaler", "Gródek"],
+    ["panna młoda", "Katarzyna", "Skowron", "Lenga", "27 lat", "wdowa", "Gródek"],
+    ["ojciec pana młodego", "Jan", "Sobkowicz", "", "", "włościanin", ""],
+    ["matka pana młodego", "Katarzyna", "Sobkowicz", "Zagórska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Bartłomiej", "Lenga", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marianna", "Lenga", "Orzechowska", "", "włościanka", ""],
+    ["świadek", "Szczepan", "Zagórski", "", "", "włościanin", ""],
+    ["świadek", "Franciszek", "Żyłobicki", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Lenga", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Panna młoda zapisana pod nazwiskiem po pierwszym mężu (Сковроновою), z domu Lenga. Nazwisko świadka Жилобицкого niepewne."
+  },
+  {
+   "typ": "M",
+   "nr": "8",
+   "str": [123],
+   "margines": "Борытовъ",
+   "kolumny": ["28."],
+   "tekst": ["… девя-|ностого …|Января двадцать|восьмого|… Грудецкомъ|… Ксендзъ Ста-|ниславъ Бржостовскій|Викарный оного Костела|… 14, Января|… 21, Января …|28, Января …|… 1890 года …", "Николая холостого|двадцати Шести|лѣтъ, съ Маріянною|дѣвицею двадцати|двухъ лѣтъ обоихъ|жителей М. Грудка|и Грудецкого Костела …", "Крестьянъ Франца|и Аполоніи изъ Ко-|пыцяковъ[?] Боры-|товъ …|… Крестьянъ|Мартина и Фран-|цишки изъ Велиовн-[?]|ковъ[?] Борытовъ|… Крестьянъ|Іосифа Капыцяка,[?]|Ивана Барана,|Антона Смяловского[?] …"],
+   "data": "1890-01-28",
+   "data_aktu": "1890-01-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Mikołaj", "Boryta", "", "26 lat", "kawaler", "Gródek"],
+    ["panna młoda", "Marianna", "Boryta", "", "22 lata", "panna", "Gródek"],
+    ["ojciec pana młodego", "Franciszek", "Boryta", "", "", "włościanin", ""],
+    ["matka pana młodego", "Apolonia", "Boryta", "Kopyciak", "", "włościanka", ""],
+    ["ojciec panny młodej", "Marcin", "Boryta", "", "", "włościanin", ""],
+    ["matka panny młodej", "Franciszka", "Boryta", "", "", "włościanka", ""],
+    ["świadek", "Józef", "Kapyciak", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Baran", "", "", "włościanin", ""],
+    ["świadek", "Antoni", "Śmiałowski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Oboje młodzi noszą to samo nazwisko Борытовъ (możliwe Boryta lub Boryt). Nazwisko panieńskie matki panny młodej nieczytelne na pewno (Велиовнковъ?), dlatego pominięte w wykazie osób. Niepewne: Копыцяковъ (u świadka zapis Капыцяка, zapewne to samo nazwisko) i Смяловского."
+  }
+ ],
+ "inne": ""
+}

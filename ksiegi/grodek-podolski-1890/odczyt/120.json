@@ -1,0 +1,103 @@
+{
+ "strony": [120, 121],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "1",
+   "str": [120],
+   "margines": "Корчаковъ",
+   "kolumny": ["14"],
+   "tekst": ["… ~~восемьде-|сятъ~~ девяностого … Янва-|ря Четырнадцатого | … Грудецкомъ | … Ксендзъ Ста-|ниславъ Бролятовскій[?] | Викарный оного Костела | … 1го Января | … 6, Января … | 14го Января … | … 1890 года …", "Ивана Холостого двад-|цати трехъ лѣтъ | жителя Д. Людвиполя[?] | съ Екатериною дѣвицею | двадцати Четырехъ | лѣтъ жителькою М. | Грудка обоихъ Грудец-|кого Костела | …", "Крестьянъ, Варфоломея | и Дороты изъ Дуда-|ровъ Корчаковъ | … Крестьянъ | Блажея и Людвики | изъ Квасніовскихъ[?] | Овсяковъ | … Крестьянъ | Викентія Горчицы[?] | Николая Гаевского | Ивана Горчицы[?] | …"],
+   "data": "1890-01-14",
+   "data_aktu": "1890-01-14",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Korczak", "", "23 lata", "kawaler", "Ludwipol"],
+    ["panna młoda", "Katarzyna", "Owsiak", "", "24 lata", "panna", "Gródek"],
+    ["ojciec pana młodego", "Bartłomiej", "Korczak", "", "", "włościanin", ""],
+    ["matka pana młodego", "Dorota", "Korczak", "Dudar", "", "włościanka", ""],
+    ["ojciec panny młodej", "Błażej", "Owsiak", "", "", "włościanin", ""],
+    ["matka panny młodej", "Ludwika", "Owsiak", "Kwaśniowska", "", "włościanka", ""],
+    ["świadek", "Wincenty", "Gorczyca", "", "", "włościanin", ""],
+    ["świadek", "Mikołaj", "Gajewski", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Gorczyca", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko panieńskie matki panny młodej (Квасніовскихъ), nazwisko świadków Wincentego i Jana (Горчицы), miejscowość pana młodego (Людвиполя) oraz nazwisko wikarego."
+  },
+  {
+   "typ": "M",
+   "nr": "2",
+   "str": [120],
+   "margines": "Шафранскихъ",
+   "kolumny": ["21"],
+   "tekst": ["… ~~восемьде-|сятъ~~ девяностого … Янва-|ря двадцать Первого | … Грудецкомъ | … Ксендзъ Ста-|ниславъ Бролятовскій[?] | Викарный оного Костела | … 6го Января | … 14го Января, … | 21го Января … | … 1890 Года …", "Ивана Холостого | двадцати Четырехъ | лѣтъ, съ Каролиною | Кохманевичовою[?] вдовою | двадцати Четырехъ лѣтъ | обоихъ жителей М. | Городка и Грудецкого | Костела | …", "Крестьянъ Михаила | и Терессы изъ Велнян-|ковъ[?] Шафранскихъ | … Крестьянъ | Фомы и Францишки | изъ Горецкихъ Кро-|чаковъ | … Крестьянъ | Николая Ольшов-|ского[?] Франца Ци-|лопкого[?], Варфоло-|мея Пѣлюхи[?] | …"],
+   "data": "1890-01-21",
+   "data_aktu": "1890-01-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Szafrański", "", "24 lata", "kawaler", "Gródek"],
+    ["panna młoda", "Karolina", "Kochmanewicz", "Kroczak", "24 lata", "wdowa", "Gródek"],
+    ["ojciec pana młodego", "Michał", "Szafrański", "", "", "włościanin", ""],
+    ["matka pana młodego", "Teresa", "Szafrańska", "Welnianko", "", "włościanka", ""],
+    ["ojciec panny młodej", "Tomasz", "Kroczak", "", "", "włościanin", ""],
+    ["matka panny młodej", "Franciszka", "Kroczak", "Gorecka", "", "włościanka", ""],
+    ["świadek", "Mikołaj", "Olszowski", "", "", "włościanin", ""],
+    ["świadek", "Franciszek", "Cilopki", "", "", "włościanin", ""],
+    ["świadek", "Bartłomiej", "Pielucha", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Panna młoda jest wdową, Kochmanewicz to nazwisko po poprzednim mężu, z domu Kroczak. Niepewne odczytanie: nazwisko wdowie panny młodej (Кохманевичовою), nazwisko panieńskie matki pana młodego (Велнянковъ) oraz nazwiska wszystkich trzech świadków (Ольшовского, Цилопкого, Пѣлюхи)."
+  },
+  {
+   "typ": "M",
+   "nr": "3",
+   "str": [121],
+   "margines": "Миговъ",
+   "kolumny": ["21"],
+   "tekst": ["… девя-|ностого … | Января двадцать | Первого | … Грудецкомъ | … Ксендзъ Ста-|ниславъ Бролостовскій[?] | Викарный оного Костела | … 6, Января | … 14, Января … | 21го Января … | … 1890 Года …", "Франца Холостого | девятнадцати лѣтъ | жителя С. Бедриковецъ | съ Розаліею дѣвицею | девятнадцати лѣтъ | жителькою М. Груд-|ка обоихъ Грудец-|кого Костела | …", "Крестьянъ, Петра и | Дороты изъ Навроц-|кихъ Миговъ | … Крестьянъ | Іосифа и Люціи[?] изъ | Дедовъ[?] Слицьскихъ[?] | … Крестьянъ | Павла Культы[?], | Луки Грановского, | Войцѣха Перца | …"],
+   "data": "1890-01-21",
+   "data_aktu": "1890-01-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Franciszek", "Mig", "", "19 lat", "kawaler", "Bedrykowce"],
+    ["panna młoda", "Rozalia", "Slicka", "", "19 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Piotr", "Mig", "", "", "włościanin", ""],
+    ["matka pana młodego", "Dorota", "Mig", "Nawrocka", "", "włościanka", ""],
+    ["ojciec panny młodej", "Józef", "Slicki", "", "", "włościanin", ""],
+    ["matka panny młodej", "Łucja", "Slicka", "Ded", "", "włościanka", ""],
+    ["świadek", "Paweł", "Kulta", "", "", "włościanin", ""],
+    ["świadek", "Łukasz", "Granowski", "", "", "włościanin", ""],
+    ["świadek", "Wojciech", "Perc", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczytanie: nazwisko rodziny panny młodej (Слицьскихъ, być może Сицинскихъ), imię i nazwisko panieńskie jej matki (Люціи, Дедовъ), nazwisko świadka Pawła (Культы). Nazwisko pana młodego zapisane tylko w dopełniaczu liczby mnogiej (Миговъ), mianownik może brzmieć Mig lub Miga."
+  },
+  {
+   "typ": "M",
+   "nr": "4",
+   "str": [121],
+   "margines": "Пацановъ",
+   "kolumny": ["21"],
+   "tekst": ["… девя-|ностого … | Января двадцать | Первого | … Грудецкомъ | … Ксендзъ Ста-|ниславъ Бролостовскій[?] | Викарный оного Костела | … 6, Января | … 14, Января … | 21го Января … | … 1890 Года …", "Ивана Холостого | двадцати Шести лѣтъ | съ Агнешкою дѣвицею | двадцати лѣтъ о-|боихъ жителей М. | Грудка и Грудецко-|го Костела | …", "Крестьянъ, Ивана и | Малгоржаты изъ | Крочаковъ Паца-|новъ … Крестьянъ | Петра и Петронеліи | изъ Загурскихъ Коков-|скихъ[?] | … Крестьянъ | Гавріила Слобо-|дзяна, Якова Бара-|на, Войцѣха Коков-|ского[?] | …"],
+   "data": "1890-01-21",
+   "data_aktu": "1890-01-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Pacan", "", "26 lat", "kawaler", "Gródek"],
+    ["panna młoda", "Agnieszka", "Kokowska", "", "20 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Jan", "Pacan", "", "", "włościanin", ""],
+    ["matka pana młodego", "Małgorzata", "Pacan", "Kroczak", "", "włościanka", ""],
+    ["ojciec panny młodej", "Piotr", "Kokowski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Petronela", "Kokowska", "Zagórska", "", "włościanka", ""],
+    ["świadek", "Gabriel", "Słobodzian", "", "", "włościanin", ""],
+    ["świadek", "Jakub", "Baran", "", "", "włościanin", ""],
+    ["świadek", "Wojciech", "Kokowski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska rodziny panny młodej i świadka Wojciecha (Коковскихъ, Коковского)."
+  }
+ ],
+ "inne": ""
+}

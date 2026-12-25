@@ -1,0 +1,128 @@
+{
+ "strony": [59, 60],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "169",
+   "str": [59, 60],
+   "margines": "Колюдовъ",
+   "kolumny": ["", "80", "26", "27"],
+   "tekst": ["Тысяча восемсотъ девяностого Года Іюня|двадцать Седмого дня, въ Грудецкомъ Рим-|ско-Католическомъ Приходскомъ Костелѣ|окрещено дитя по имени Анна, Ксен-|дзомъ Алоизіемъ Матковскимъ Настоя|телемъ оного Костела съ совершеніемъ|всѣхъ обрядовъ таинства.", "Крестьянъ, Блажея и Петронеліи изъ|Внуковскихъ Колюдовъ, законныхъ|Супруговъ дочь, родившаяся текущаго|Года и Мца двадцать шестого дня, сего|прихода въ М. Грудкѣ.", "Воспріемниками были|Кр. Михаилъ Слободзянъ|съ Малгоржатою Супру-|гою Игнатія Кашанки[?]."],
+   "data": "1890-06-26",
+   "data_aktu": "1890-06-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Anna", "Koluda", "", "", "", ""],
+    ["ojciec", "Błażej", "Koluda", "", "", "włościanin", "Gródek"],
+    ["matka", "Petronela", "Koluda", "Wnukowska", "", "włościanka", "Gródek"],
+    ["chrzestny", "Michał", "Słobodzian", "", "", "włościanin", ""],
+    ["chrzestna", "Małgorzata", "Kaszanka", "", "", "żona Ignacego", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Кашанки) odczytane niepewnie. Forma mianownika nazwiska dziecka (Колюдовъ) niepewna: Koluda lub Kolud."
+  },
+  {
+   "typ": "U",
+   "nr": "170",
+   "str": [59, 60],
+   "margines": "Тромбовъ",
+   "kolumny": ["", "81", "25", "28"],
+   "tekst": ["Тысяча восемсотъ девяностого Года Іюня|двадцать восьмого дня, въ Грудецкомъ Рим|ско-Католическомъ Приходскомъ Костелѣ|окрещено дитя по имени Петронелія|Ксендзомъ Алоизіемъ Матковскимъ|Настоятелемъ оного Костела съ совер-|шеніемъ всѣхъ обрядовъ таинства.", "Крестьянъ, Матвѣя и Францишки|изъ Зинковскихъ Тромбовъ, законныхъ|Супруговъ дочь, родившаяся текущаго Го-|да и Мца двадцать Пятого дня, сего|Грудецкого Прихода въ С. Клинищахъ[?]", "Воспріемниками были|Кр. Михаилъ Шкляр-|скій съ Анною Супругою|Михаила Яцишина[?]."],
+   "data": "1890-06-25",
+   "data_aktu": "1890-06-28",
+   "miejsce": "",
+   "osoby": [
+    ["dziecko", "Petronela", "Tromba", "", "", "", ""],
+    ["ojciec", "Mateusz", "Tromba", "", "", "włościanin", ""],
+    ["matka", "Franciszka", "Tromba", "Zinkowska", "", "włościanka", ""],
+    ["chrzestny", "Michał", "Szklarski", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Jacyszyn", "", "", "żona Michała", ""]
+   ],
+   "uwagi": "Nazwa wsi urodzenia odczytana bardzo niepewnie (Клинищахъ?), dlatego miejsce pozostawiono puste. Nazwisko chrzestnej (Яцишина) niepewne. Forma mianownika nazwiska dziecka (Тромбовъ) niepewna: Tromba lub Tromb."
+  },
+  {
+   "typ": "U",
+   "nr": "171",
+   "str": [59, 60],
+   "margines": "Бляхарскихъ",
+   "kolumny": ["", "82", "26", "29"],
+   "tekst": ["Тысяча восемсотъ девяностого Года Іюня|двадцать девятого дня, въ Грудецкомъ|Римско-Католическомъ Приходскомъ Косте|лѣ окрещено дитя по имени Маріянна|Ксендзомъ Алоизіемъ Матковскимъ|Настоятелемъ оного Костела съ совер-|шеніемъ всѣхъ обрядовъ таинства", "Крестьянъ, Антона и Терессы изъ Вну-|ковскихъ Бляхарскихъ, законныхъ|Супруговъ дочь, родившаяся текущаго|Года и Мца двадцать шестого дня, сего|Грудецкого Прихода въ М. Купинѣ.", "Воспріемниками были|Кр. Іосифъ Бляхарскій|съ Агнѣшкою Супругою|Антона Рудницкого."],
+   "data": "1890-06-26",
+   "data_aktu": "1890-06-29",
+   "miejsce": "Kupin",
+   "osoby": [
+    ["dziecko", "Marianna", "Blacharska", "", "", "", ""],
+    ["ojciec", "Antoni", "Blacharski", "", "", "włościanin", "Kupin"],
+    ["matka", "Teresa", "Blacharska", "Wnukowska", "", "włościanka", "Kupin"],
+    ["chrzestny", "Józef", "Blacharski", "", "", "włościanin", ""],
+    ["chrzestna", "Agnieszka", "Rudnicka", "", "", "żona Antoniego", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "172",
+   "str": [59, 60],
+   "margines": "Смяловскихъ",
+   "kolumny": ["", "83", "27", "29"],
+   "tekst": ["Тысяча восемсотъ девяностого Года Іюня|двадцать девятого дня, въ Грудецкомъ|Римско-Католическомъ Приходскомъ Ко-|стелѣ окрещено дитя по имени Петро-|нелія, Ксендзомъ Алоизіемъ Матков-|скимъ Настоятелемъ оного Костела съ|совершеніемъ всѣхъ обрядовъ таинства", "Крестьянъ, Якова и Екатерины изъ|Снигурскихъ Смяловскихъ, закон-|ныхъ Супруговъ дочь, родившаяся теку-|щаго Года и Мца двадцать Седмого|дня, сего Прихода въ М. Грудкѣ.", "Воспріемниками были|Кр. Войцѣхъ Смялов-|скій съ Іоганною Супру-|гою Ивана Хиронинского[?]."],
+   "data": "1890-06-27",
+   "data_aktu": "1890-06-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Petronela", "Śmiałowska", "", "", "", ""],
+    ["ojciec", "Jakub", "Śmiałowski", "", "", "włościanin", "Gródek"],
+    ["matka", "Katarzyna", "Śmiałowska", "Snigurska", "", "włościanka", "Gródek"],
+    ["chrzestny", "Wojciech", "Śmiałowski", "", "", "włościanin", ""],
+    ["chrzestna", "Joanna", "Chironińska", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej (Хиронинского) odczytane niepewnie."
+  },
+  {
+   "typ": "U",
+   "nr": "173",
+   "str": [59, 60],
+   "margines": "Гучанскихъ",
+   "kolumny": ["90", "", "20", "24"],
+   "tekst": ["Тысяча восемсотъ девяностого Года Іюня|двадцать Четвертого дня, въ Грудецкомъ|Римско-Католическомъ Приходскомъ Ко|стелѣ окрещено дитя двухъ именъ Ви-|тольдъ-Иванъ, Ксендзомъ Раймундомъ|Бабецкимъ[?] Настоятелемъ Сказинецкого|Р. К. Приходского Костела, съ совершеніемъ всѣхъ|обрядовъ таинства.", "Дворянъ Подольской Губерніи Проскуровского|уѣзда Станислава-Іосифа-Лонгина-|Болеслава четырехъ именъ и Ядвиги|Маріи двухъ именъ, изъ Домянковскихъ[?]|Гучанскихъ, законныхъ Супруговъ|Сынъ, родившійся текущаго Года и Мѣсяца|двадцатого дня, сего Грудецкого Прихода въ|С. Польномъ Олексинцѣ.", "Воспріемниками были|Дворяне: Теофилъ Деш-|ковскій[?] съ Ядвигою Рома-|новичовою Присутствовали|Люціянъ Романовичъ съ|Аделіею Дешковскою[?]."],
+   "data": "1890-06-20",
+   "data_aktu": "1890-06-24",
+   "miejsce": "Oleksiniec Polny",
+   "osoby": [
+    ["dziecko", "Witold Jan", "Huczański", "", "", "", ""],
+    ["ojciec", "Stanisław Józef Longin Bolesław", "Huczański", "", "", "szlachcic", "Oleksiniec Polny"],
+    ["matka", "Jadwiga Maria", "Huczańska", "Domiankowska", "", "szlachcianka", "Oleksiniec Polny"],
+    ["chrzestny", "Teofil", "Deszkowski", "", "", "szlachcic", ""],
+    ["chrzestna", "Jadwiga", "Romanowicz", "", "", "szlachcianka", ""],
+    ["asysta", "Lucjan", "Romanowicz", "", "", "szlachcic", ""],
+    ["asysta", "Adela", "Deszkowska", "", "", "szlachcianka", ""],
+    ["ksiądz", "Rajmund", "Babecki", "", "", "proboszcz", "Skazińce"]
+   ],
+   "uwagi": "Nazwisko rodziny (Гучанскихъ) może brzmieć Huczański lub Guczański. Niepewne odczytanie nazwiska panieńskiego matki (Домянковскихъ), nazwiska chrzestnego i asystującej (Дешковскій, możliwe też Демковскій) oraz nazwiska księdza (Бабецкимъ). Chrztu udzielił proboszcz parafii Skazińce. Ojciec pochodzi z powiatu płoskirowskiego."
+  },
+  {
+   "typ": "U",
+   "nr": "174",
+   "str": [59, 60],
+   "margines": "Олеяроловъ[?]",
+   "kolumny": ["91", "", "1", "1"],
+   "tekst": ["Тысяча восемсотъ девяностого Года Іюля|Первого дня, въ Грудецкомъ Римско-Като-|лическомъ Приходскомъ Костелѣ окрещено|дитя по имени Юльянъ, Ксендзомъ|Алоизіемъ Матковскимъ Настоятелемъ|оного Костела съ совершеніемъ всѣхъ обря-|довъ таинства.", "Крестьянъ, Грудецкой Волости Шымона|и Францишки изъ Козаковъ Олеяроловъ[?]|законныхъ Супруговъ Сынъ, родившійся те-|кущаго Года и Мѣсяца Первого дня, сего|Прихода въ М. Грудкѣ.", "Воспріемниками были|Кр. Иванъ Баранъ съ|Екатериною Супругою|Франца Цисѣльского[?]."],
+   "data": "1890-07-01",
+   "data_aktu": "1890-07-01",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julian", "Olejarol", "", "", "", ""],
+    ["ojciec", "Szymon", "Olejarol", "", "", "włościanin", "Gródek"],
+    ["matka", "Franciszka", "Olejarol", "Kozak", "", "włościanka", "Gródek"],
+    ["chrzestny", "Jan", "Baran", "", "", "włościanin", ""],
+    ["chrzestna", "Katarzyna", "Cisielska", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko dziecka i rodziców (Олеяроловъ) odczytane niepewnie, na marginesie i w kolumnie rodziców; możliwe też Olejarnik lub Olejaruk, sprawdzić na zdjęciu. Nazwisko chrzestnej (Цисѣльского) niepewne."
+  }
+ ],
+ "inne": ""
+}

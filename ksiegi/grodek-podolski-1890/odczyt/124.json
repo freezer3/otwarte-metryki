@@ -1,0 +1,103 @@
+{
+ "strony": [124, 125],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "9",
+   "str": [124],
+   "margines": "Шатурскихъ",
+   "kolumny": ["28"],
+   "tekst": ["… девя-|ностого …|Января двадцать|восьмого|… Грудецкомъ|… Ксендзъ Ста-|ниславъ Бржостовскій|Викарный оного Костела|… 14, Января|… 21, Января …|28го Января …|… 1890 Года …", "Антона холостого|двадцати Четырехъ|лѣтъ жителя Д.|Людвиполи[?], съ Вик-|торіею дѣвицею двад-|цати лѣтъ житель-|кою М. Грудка обоихъ|Грудецкого Костела|…", "Крестьянъ, Шимона|и Францишки изъ|Котлярчуковъ Ша-|турскихъ …|… Однодворцевъ|Карла и Францишки|изъ Богатыровъ Би-|лѣцкихъ[?] —|… Крестьянъ|Ивана Мостового|Игнатія Линка,|Лаврентія Ситар-|чука —|…"],
+   "data": "1890-01-28",
+   "data_aktu": "1890-01-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Antoni", "Szaturski", "", "24 lata", "kawaler", "Ludwipol"],
+    ["panna młoda", "Wiktoria", "Bilecka", "", "20 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Szymon", "Szaturski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Franciszka", "Szaturska", "Kotlarczuk", "", "włościanka", ""],
+    ["ojciec panny młodej", "Karol", "Bilecki", "", "", "jednodworzec", ""],
+    ["matka panny młodej", "Franciszka", "Bilecka", "Bohatyr", "", "jednodworka", ""],
+    ["świadek", "Jan", "Mostowy", "", "", "włościanin", ""],
+    ["świadek", "Ignacy", "Link", "", "", "włościanin", ""],
+    ["świadek", "Wawrzyniec", "Sitarczuk", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska rodziców panny młodej (Билѣцкихъ, możliwe też Бинѣцкихъ) oraz nazwy wsi pana młodego (Людвиполи). Nazwisko świadka Линка może w mianowniku brzmieć Link lub Linka."
+  },
+  {
+   "typ": "M",
+   "nr": "10",
+   "str": [124],
+   "margines": "Шубинскихъ",
+   "kolumny": ["28."],
+   "tekst": ["… девя-|ностого …|Января двадцать|восьмого|… Грудецкомъ|… Ксендзъ Ста-|ниславъ Бржостовскій|Викарный оного Костела|… 14, Января|… 21 Января …|28, Января …|… 1890 Года …", "Николая холостого|двадцати Шести лѣтъ|съ Викторіею дѣви-|цею восемнадцати|лѣтъ, обоихъ жи-|телей М. Грудка|и Грудецкого Костела|…", "Отстав: Солд: Ивана|и Екатерины изъ Крам-[?]|шовскихъ[?] Шубин-|скихъ …|… Крестьянъ|Іосифа и Маріянны|изъ Самборскихъ —|Пташниковъ|… Крестьянъ|Іосифа Малецкого[?],|Ивана Харжевского,|Франца Пташника|…"],
+   "data": "1890-01-28",
+   "data_aktu": "1890-01-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Mikołaj", "Szubiński", "", "26 lat", "kawaler", "Gródek"],
+    ["panna młoda", "Wiktoria", "Ptasznik", "", "18 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Jan", "Szubiński", "", "", "żołnierz dymisjonowany", ""],
+    ["matka pana młodego", "Katarzyna", "Szubińska", "Kramszowska", "", "", ""],
+    ["ojciec panny młodej", "Józef", "Ptasznik", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marianna", "Ptasznik", "Samborska", "", "włościanka", ""],
+    ["świadek", "Józef", "Malecki", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Charzewski", "", "", "włościanin", ""],
+    ["świadek", "Franciszek", "Ptasznik", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska panieńskiego matki pana młodego (Крам-шовскихъ, koniec wiersza przy zszyciu księgi) oraz nazwiska świadka Малецкого (możliwe też Манецкого)."
+  },
+  {
+   "typ": "M",
+   "nr": "11",
+   "str": [125],
+   "margines": "Цисѣльскихъ",
+   "kolumny": ["28."],
+   "tekst": ["… девя-|ностого …|Января двадцать|восьмого|… Грудецкомъ|… Ксендзъ Ста-|ниславъ Бржостовскій|Викарный оного Костела|… 14, Января|… 21, Января …|28 Января …|… 1890 Года …", "Антона холостого|двадцати Семи лѣтъ|съ Анною дѣвицею|двадцати двухъ лѣтъ|обоихъ жителей М.|Грудка и Грудецко-|го Костела|…", "Крестьянъ Антона и|Маріянны изъ Кот-|лярчуковъ Цисѣль-|скихъ …|… Крестьянъ|Ѳомы и Францишки|изъ Пържихаловъ[?] —|Зѣмбицкихъ[?]|… Крестьянъ|Антона Сивца,|Ивана Плюты|Франца Калинов-|ского —|…"],
+   "data": "1890-01-28",
+   "data_aktu": "1890-01-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Antoni", "Cisielski", "", "27 lat", "kawaler", "Gródek"],
+    ["panna młoda", "Anna", "Ziembicka", "", "22 lata", "panna", "Gródek"],
+    ["ojciec pana młodego", "Antoni", "Cisielski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Cisielska", "Kotlarczuk", "", "włościanka", ""],
+    ["ojciec panny młodej", "Tomasz", "Ziembicki", "", "", "włościanin", ""],
+    ["matka panny młodej", "Franciszka", "Ziembicka", "Pyrzychał", "", "włościanka", ""],
+    ["świadek", "Antoni", "Siwiec", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Pluta", "", "", "włościanin", ""],
+    ["świadek", "Franciszek", "Kalinowski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwiska rodziców panny młodej (Зѣмбицкихъ) i nazwiska panieńskiego jej matki (Пържихаловъ, możliwe też Пържихановъ)."
+  },
+  {
+   "typ": "M",
+   "nr": "12",
+   "str": [125],
+   "margines": "Безрукихъ",
+   "kolumny": ["28."],
+   "tekst": ["… девя|ностого …|Января двадцать|восьмого|… Грудецкомъ|… Ксендзъ Ста|ниславъ Бржостовскій|Викарный оного Костела|… 14, Января|… 21, Января …|28, Января …|… 1890 Года …", "Антона холостого|двадцати Семи лѣтъ|жителя С. Подлесного|Олексинца съ Маріян-|ною дѣвицею двадца|ти одного Года жи|телькою С. Чарны-|водъ[?], обоихъ Грудец-|кого Костела|…", "Крестьянъ, Матеуша|и Маріянны изъ Гзу-[?]|левъ[?] Безрукихъ|… Крестьянъ|Луки и Юстины|изъ Жьшовскихъ[?]|Стезицкихъ[?]|… Крестьянъ|Прокопа Кушнира|Феодора Миренчу-[?]|ка, Николая Кол-|буся[?]. —|…"],
+   "data": "1890-01-28",
+   "data_aktu": "1890-01-28",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Antoni", "Bezruki", "", "27 lat", "kawaler", "Oleksiniec Podleśny"],
+    ["panna młoda", "Marianna", "Stezycka", "", "21 lat", "panna", "Czarnowody"],
+    ["ojciec pana młodego", "Mateusz", "Bezruki", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Bezruki", "Gzul", "", "włościanka", ""],
+    ["ojciec panny młodej", "Łukasz", "Stezycki", "", "", "włościanin", ""],
+    ["matka panny młodej", "Justyna", "Stezycka", "Żyszowska", "", "włościanka", ""],
+    ["świadek", "Prokop", "Kusznir", "", "", "włościanin", ""],
+    ["świadek", "Teodor", "Mirenczuk", "", "", "włościanin", ""],
+    ["świadek", "Mikołaj", "Kolbus", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewne odczytanie nazwisk: rodziców panny młodej (Стезицкихъ), panieńskiego jej matki (Жьшовскихъ), panieńskiego matki pana młodego (Гзу-левъ) oraz świadków Миренчука i Колбуся. Niepewna nazwa wsi panny młodej (Чарны-водъ). W polu miejsce podano Gródek jako miejsce ślubu, bo młodzi pochodzili z różnych wsi."
+  }
+ ],
+ "inne": ""
+}

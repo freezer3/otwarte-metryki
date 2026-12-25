@@ -1,0 +1,102 @@
+{
+ "strony": [128, 129],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "17",
+   "str": [128],
+   "margines": "Шкавроновъ",
+   "kolumny": ["4."],
+   "tekst": ["… девя-|ностого …|Февраля Четвертого|… Грудецкомъ|… Ксендзъ Ста-|ниславъ Брмостовскій[?]|Викарный оного Костела|… 21, Января|… 28, Января …|2, Февраля …|… 1890 Года …", "Поб.[?] Солд: Ѳомы холо-|стого двадцати шести|лѣтъ, съ Екатериною|дѣвицею Семнадцати|лѣтъ обоихъ жите-|лей М. Грудка и|Грудецкого Костела|…", "Крестьянъ Блажея и|Аполоніи изъ Прося-|тковскихъ[?] Шкавро-|новъ …|… Крестьянъ|Іосифа и Евы изъ Кази-|мѣрчиковъ[?] Курекъ|… Крестьянъ|Ѳомы Пискорща[?]|Станислава Витков-|ского, Войцѣха Ко-|корудзы|…"],
+   "data": "1890-02-04",
+   "data_aktu": "1890-02-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Tomasz", "Szkawron", "", "26 lat", "żołnierz, kawaler", "Gródek"],
+    ["panna młoda", "Katarzyna", "Kurek", "", "17 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Błażej", "Szkawron", "", "", "włościanin", ""],
+    ["matka pana młodego", "Apolonia", "Szkawron", "Prosiatkowska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Józef", "Kurek", "", "", "włościanin", ""],
+    ["matka panny młodej", "Ewa", "Kurek", "Kazimierczyk", "", "włościanka", ""],
+    ["świadek", "Tomasz", "Piskorszcz", "", "", "włościanin", ""],
+    ["świadek", "Stanisław", "Witkowski", "", "", "włościanin", ""],
+    ["świadek", "Wojciech", "Kokorudza", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwisk panieńskich matek (Просятковскихъ, Казимѣрчиковъ) oraz nazwiska świadka Пискорща. Niepewny skrót przed słowem \"Солд:\" przy panu młodym."
+  },
+  {
+   "typ": "M",
+   "nr": "18",
+   "str": [128],
+   "margines": "Тенторобовъ[?]",
+   "kolumny": ["4."],
+   "tekst": ["… девя-|ностого …|Февраля Четвертого|… Грудецкомъ|… Ксендзъ Ста-|ниславъ Брмостовскій[?]|Викарный оного Костела|… 14, Января|… 21, Января …|28, Января …|… 1890 Года …", "Ивана холостого|двадцати лѣтъ|съ Софіею дѣвицею|девятнадцати лѣтъ|обоихъ жителей|М. Грудка и Грудец-|кого Костела|…", "Крестьянъ Михаила|и Маріянны изъ Сив-|цовъ[?] Тенторобовъ[?]|…|… Австрійскихъ|Подданныхъ Варѳоло-|мея и Маріянны изъ|Пахолковъ Кенцъ[?]|… Крестьянъ|Павла Сивца[?]|Якова Миралѣя[?]|…"],
+   "data": "1890-02-04",
+   "data_aktu": "1890-02-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Jan", "Tentorob", "", "20 lat", "kawaler", "Gródek"],
+    ["panna młoda", "Zofia", "Kenc", "", "19 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Michał", "Tentorob", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Tentorob", "Siwiec", "", "włościanka", ""],
+    ["ojciec panny młodej", "Bartłomiej", "Kenc", "", "", "poddany austriacki", ""],
+    ["matka panny młodej", "Marianna", "Kenc", "Pachołek", "", "poddana austriacka", ""],
+    ["świadek", "Paweł", "Siwiec", "", "", "włościanin", ""],
+    ["świadek", "Jakub", "Miralej", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska pana młodego (Тенторобовъ), nazwiska panny młodej (Кенцъ), nazwiska Сивецъ (matka pana młodego i świadek) oraz świadka Миралѣя."
+  },
+  {
+   "typ": "M",
+   "nr": "19",
+   "str": [129],
+   "margines": "Гонетъ",
+   "kolumny": ["4."],
+   "tekst": ["… девя-|ностого …|Февраля Четвертого|… Грудецкомъ|… Ксендзъ Ста-|ниславъ Брмостовскій[?]|Викарный оного Костела|… 14, Января|… 21, Января …|28, Января …|… 1890 Года …", "Константина холо-|стого двадцати трехъ[?]|лѣтъ, съ Антониною|дѣвицею двадцати|пяти лѣтъ обоихъ|жителей М. Грудка|и Грудецкого Костела|…", "Австрійскихъ Поддан-|ныхъ Ѳомы и Филипи-|ны изъ Германовъ|Гонетъ …|… Крестьянъ|Матеуша и Маріян-|ны изъ Свизяковъ[?]|Сничурскихъ[?]|… Крестьянъ|Станислава Бара-|на, Франца Загур-|ского, Андрея Би-|ляка|…"],
+   "data": "1890-02-04",
+   "data_aktu": "1890-02-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Konstanty", "Gonet", "", "23 lata", "kawaler", "Gródek"],
+    ["panna młoda", "Antonina", "Sniczurska", "", "25 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Tomasz", "Gonet", "", "", "poddany austriacki", ""],
+    ["matka pana młodego", "Filipina", "Gonet", "German", "", "poddana austriacka", ""],
+    ["ojciec panny młodej", "Mateusz", "Sniczurski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marianna", "Sniczurska", "Swiziak", "", "włościanka", ""],
+    ["świadek", "Stanisław", "Baran", "", "", "włościanin", ""],
+    ["świadek", "Franciszek", "Zagórski", "", "", "włościanin", ""],
+    ["świadek", "Andrzej", "Bilak", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panny młodej (Сничурскихъ) i nazwiska panieńskiego jej matki (Свизяковъ). Niepewny wiek pana młodego."
+  },
+  {
+   "typ": "M",
+   "nr": "20",
+   "str": [129],
+   "margines": "Ющишиныхъ[?]",
+   "kolumny": ["4."],
+   "tekst": ["… девя-|ностого …|Февраля Четвертого|… Грудецкомъ|… Ксендзъ Ста-|ниславъ Брмостовскій[?]|Викарный оного Костела|… 28, Января|… 2, Февраля …|4, Февраля …|… 1890 Года …", "Викентія вдовца|пятьдесяти лѣтъ|съ Аполоніею дѣви-|цею двадцати Семи|лѣтъ, обоихъ жи-|телей М. Грудка и|Грудецкого Костела|…", "Крестьянъ Франца и|Маріянны изъ Н.:|Ющишиныхъ[?]|…|… Крестьянъ|Антона и Маріян-|ны изъ Гульковъ[?] Но-|восѣльскихъ|… Крестьянъ|Ивана Личняровско-|го[?], Іосифа Личня-|ровского[?], Ивана Но-|восѣльского|…"],
+   "data": "1890-02-04",
+   "data_aktu": "1890-02-04",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Wincenty", "Juszczyszyn", "", "50 lat", "wdowiec", "Gródek"],
+    ["panna młoda", "Apolonia", "Nowosielska", "", "27 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Franciszek", "Juszczyszyn", "", "", "włościanin", ""],
+    ["matka pana młodego", "Marianna", "Juszczyszyn", "", "", "włościanka", ""],
+    ["ojciec panny młodej", "Antoni", "Nowosielski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Marianna", "Nowosielska", "Gulko", "", "włościanka", ""],
+    ["świadek", "Jan", "Liczniarowski", "", "", "włościanin", ""],
+    ["świadek", "Józef", "Liczniarowski", "", "", "włościanin", ""],
+    ["świadek", "Jan", "Nowosielski", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Nazwisko panieńskie matki pana młodego nieznane (w księdze \"изъ Н.\"). Niepewny odczyt nazwiska pana młodego (Ющишиныхъ), nazwiska panieńskiego matki panny młodej (Гульковъ) i świadków Личняровскихъ."
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,103 @@
+{
+ "strony": [132, 133],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "M",
+   "nr": "25",
+   "str": [132],
+   "margines": "Колесниковъ.",
+   "kolumny": ["13"],
+   "tekst": ["… девя-|ностого …|Мая тринадцатого|… Грудецкомъ|… Ксендзъ Ста-|ниславъ Бржостовскій[?]|Викарный оного Костела|… 29, Апрѣля|… 6, Мая …|8го Мая …|… 1890 Года …", "Михаила вдовца пять-|десяти шести лѣтъ|жителя С. Тарновки|тыннянского[?] Костела при-|хожанина, съ Анною|Задебского[?] вдовою, сорока|шести лѣтъ жителькою|М. Купина Грудецкого Ко|стела прихожанкою обоихъ|…", "Крестьянъ, Франца и|Анны изъ Бадзаевъ|Колесниковъ|… Крестьянъ|Карла и Екатерины|изъ Куловскихъ[?] Поп-|лавскихъ|… Крестьянъ|Антона Колесника,|Ѳомы Бадзая,|Григорія Хитрука|…"],
+   "data": "1890-05-13",
+   "data_aktu": "1890-05-13",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Michał", "Kolesnik", "", "56 lat", "wdowiec", "Tarnówka"],
+    ["panna młoda", "Anna", "Zadebska", "Popławska", "46 lat", "wdowa", "Kupin"],
+    ["ojciec pana młodego", "Franciszek", "Kolesnik", "", "", "włościanin", ""],
+    ["matka pana młodego", "Anna", "Kolesnik", "Badzaj", "", "włościanka", ""],
+    ["ojciec panny młodej", "Karol", "Popławski", "", "", "włościanin", ""],
+    ["matka panny młodej", "Katarzyna", "Popławska", "Kulowska", "", "włościanka", ""],
+    ["świadek", "Antoni", "Kolesnik", "", "", "włościanin", ""],
+    ["świadek", "Tomasz", "Badzaj", "", "", "włościanin", ""],
+    ["świadek", "Grzegorz", "Chitruk", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska panny młodej po pierwszym mężu (Задебского) oraz nazwiska panieńskiego jej matki (Куловскихъ). Niepewna też nazwa parafii pana młodego (тыннянского, może Tynna)."
+  },
+  {
+   "typ": "M",
+   "nr": "26",
+   "str": [132],
+   "margines": "Огродниковъ.",
+   "kolumny": ["20."],
+   "tekst": ["… девя-|ностого …|Мая двадцатого|… Грудецкомъ|… Ксендзъ Ста-|ниславъ Бржостовскій[?]|Викарный оного Костела|… 6го Мая|… 8, Мая …|13го Мая …|… 1890 Года …", "Казимира холостого|двадцати трехъ лѣтъ|жителя С. Завадинецъ,|съ Юстиною дѣвицею|шестнадцати лѣтъ|жителькою С. Кременной|обоихъ Грудецкого Костела|…", "Крестьянъ, Николая|и Гелены изъ Мазуровъ|Огродниковъ|… Крестьянъ|Іосифа и Екатерины|изъ Навойскихъ[?] Кап-|тогистыхъ[?]|… Крестьянъ|Ивана Ситарчука,|Юльяна Рудницкого|Мартина Банаса|…"],
+   "data": "1890-05-20",
+   "data_aktu": "1890-05-20",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Kazimierz", "Ogrodnik", "", "23 lata", "kawaler", "Zawadyńce"],
+    ["panna młoda", "Justyna", "Kaptogista", "", "16 lat", "panna", "Kremenna"],
+    ["ojciec pana młodego", "Mikołaj", "Ogrodnik", "", "", "włościanin", ""],
+    ["matka pana młodego", "Helena", "Ogrodnik", "Mazur", "", "włościanka", ""],
+    ["ojciec panny młodej", "Józef", "Kaptogisty", "", "", "włościanin", ""],
+    ["matka panny młodej", "Katarzyna", "Kaptogista", "Nawojska", "", "włościanka", ""],
+    ["świadek", "Jan", "Sitarczuk", "", "", "włościanin", ""],
+    ["świadek", "Julian", "Rudnicki", "", "", "włościanin", ""],
+    ["świadek", "Marcin", "Banas", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Nazwisko rodziców panny młodej bardzo niepewne (Кап-|тогистыхъ, możliwe też Каптонистыхъ lub podobne); niepewne także nazwisko panieńskie jej matki (Навойскихъ)."
+  },
+  {
+   "typ": "M",
+   "nr": "27",
+   "str": [133],
+   "margines": "Шымонюковъ.",
+   "kolumny": ["27"],
+   "tekst": ["… девя-|ностого …|Мая двадцать|Седмого|… Грудецкомъ|… Ксендзъ Ста|ниславъ Бржостовскій[?]|Викарный оного Костела|… 6 Мая|… 8, Мая …|13го Мая …|… 1890 Года …", "Людвика холостого|двадцати лѣтъ съ|Евою дѣвицею де-|вятнадцати лѣтъ|обоихъ жителей|С. Олѣшинецъ[?] Гру-|децкого Костела|…", "Крестьянъ Іосифа и Аг-|нѣшки изъ Зинковскихъ[?]|Шымонюковъ|… Крестьянъ|Викентія и Екатерины|изъ Веснянковъ[?]|Бедратыхъ|… Крестьянъ|Павла Зинковского[?],|Карла Слободзяна,|Якова Мостового|…"],
+   "data": "1890-05-27",
+   "data_aktu": "1890-05-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Ludwik", "Szymoniuk", "", "20 lat", "kawaler", "Oleszyńce"],
+    ["panna młoda", "Ewa", "Bedrata", "", "19 lat", "panna", "Oleszyńce"],
+    ["ojciec pana młodego", "Józef", "Szymoniuk", "", "", "włościanin", ""],
+    ["matka pana młodego", "Agnieszka", "Szymoniuk", "Zinkowska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Wincenty", "Bedraty", "", "", "włościanin", ""],
+    ["matka panny młodej", "Katarzyna", "Bedrata", "Wesnianka", "", "włościanka", ""],
+    ["świadek", "Paweł", "Zinkowski", "", "", "włościanin", ""],
+    ["świadek", "Karol", "Słobodzian", "", "", "włościanin", ""],
+    ["świadek", "Jakub", "Mostowy", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwy wsi (Олѣшинецъ), nazwiska Зинковскихъ / Зинковского oraz nazwiska panieńskiego matki panny młodej (Веснянковъ)."
+  },
+  {
+   "typ": "M",
+   "nr": "28",
+   "str": [133],
+   "margines": "Шатурскихъ.",
+   "kolumny": ["27."],
+   "tekst": ["… девя-|ностого …|Мая двадцать|Седмого|… Грудецкомъ|… Ксендзъ Ста|ниславъ Бржостовскій[?]|Викарный оного Костела|~~…~~ съ разрѣшенія|~~…~~ Луцко-Жи-|томирского Епи-|скопа 30 Апрѣ-|ля 1890 Года|за № 528", "Іосифа холостого|двадцати пяти лѣтъ|съ Розаліею дѣвицею|восемнадцати лѣтъ|обоихъ жителей М.|Грудка и Грудец-|кого Костела|…", "Крестьянъ Андрея и|Юзефы изъ Загурскихъ|Шатурскихъ|… Крестьянъ|Николая и Гелены|изъ Карпецкихъ[?] Вой-|товичевъ|… Крестьянъ|Игнатія Капыцяка[?]|Николая Грабовского,|Матвѣя Зембицкого[?]|…"],
+   "data": "1890-05-27",
+   "data_aktu": "1890-05-27",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["pan młody", "Józef", "Szaturski", "", "25 lat", "kawaler", "Gródek"],
+    ["panna młoda", "Rozalia", "Wojtowicz", "", "18 lat", "panna", "Gródek"],
+    ["ojciec pana młodego", "Andrzej", "Szaturski", "", "", "włościanin", ""],
+    ["matka pana młodego", "Józefa", "Szaturska", "Zagurska", "", "włościanka", ""],
+    ["ojciec panny młodej", "Mikołaj", "Wojtowicz", "", "", "włościanin", ""],
+    ["matka panny młodej", "Helena", "Wojtowicz", "Karpecka", "", "włościanka", ""],
+    ["świadek", "Ignacy", "Kapyciak", "", "", "włościanin", ""],
+    ["świadek", "Mikołaj", "Grabowski", "", "", "włościanin", ""],
+    ["świadek", "Mateusz", "Zembicki", "", "", "włościanin", ""]
+   ],
+   "uwagi": "Drukowany tekst o trzykrotnych zapowiedziach skreślony; ślub za zezwoleniem biskupa łucko-żytomierskiego z 30 kwietnia 1890, nr 528. Niepewny odczyt nazwiska panieńskiego matki panny młodej (Карпецкихъ, może Харпецкихъ) oraz nazwisk świadków Капыцяка i Зембицкого."
+  }
+ ],
+ "inne": ""
+}

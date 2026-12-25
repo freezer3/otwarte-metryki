@@ -1,0 +1,125 @@
+{
+ "strony": [9, 10],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "19",
+   "str": [9, 10],
+   "margines": "Жыловскихъ.",
+   "kolumny": ["", "13", "20", "21"],
+   "tekst": ["Тысяча восемсотъ девяностого Года|Января двадцать Первого дня, въ Грудец|комъ Римско-Католическомъ Приходскомъ|Костелѣ окрещено дитя по имени Аг|нѣшка, Ксендзомъ Станиславомъ|Брꙁостовскимъ[?] Викарнымъ оного Ко-|стела съ совершеніемъ всѣхъ обрядовъ|Таинства. —", "Крестьянъ, Каспра и Юзефы изъ Рудниц|кихъ Жыловскихъ, законныхъ Супру|говъ дочь родившаяся текущаго Года и|Мѣсяца двадцатого дня, сего Прихода|въ М. Грудкѣ. —", "Воспріемниками были|Крест: Францъ Жылов-|скій, съ Доміцеліею[?] Супру-|гою Франца Барана. —"],
+   "data": "1890-01-20",
+   "data_aktu": "1890-01-21",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Żyłowska", "", "", "", ""],
+    ["ojciec", "Kasper", "Żyłowski", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Żyłowska", "Rudnicka", "", "włościanka", ""],
+    ["chrzestny", "Franciszek", "Żyłowski", "", "", "włościanin", ""],
+    ["chrzestna", "Domicela", "Baran", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Imię chrzestnej (Domicela) oraz nazwisko chrzestnego (Żyłowski) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "20",
+   "str": [9, 10],
+   "margines": "Огродниковъ",
+   "kolumny": ["", "14", "21", "23"],
+   "tekst": ["Тысяча восемсотъ девяностого Года Ян-|варя двадцать третьяго дня, въ Грудец-|комъ Римско-Католическомъ Приходскомъ|Костелѣ окрещено дитя по имени Фран|цишка, Ксендзомъ Станиславомъ Брꙁо|стовскимъ[?] Викарнымъ оного Костела|съ совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ, Михаила и Екатерины изъ|Гранатовъ Огродниковъ, законныхъ|Супруговъ дочь, родившаяся текущаго|Года и Мѣсяца двадцать Первого дня се|го Грудецкого Прихода въ С. Завадинцахъ.", "Воспріемниками были|Крестъ: Матвей Огродникъ|съ Терессою Супругою|Ивана Граната. —"],
+   "data": "1890-01-21",
+   "data_aktu": "1890-01-23",
+   "miejsce": "Zawadyńce",
+   "osoby": [
+    ["dziecko", "Franciszka", "Ogrodnik", "", "", "", ""],
+    ["ojciec", "Michał", "Ogrodnik", "", "", "włościanin", ""],
+    ["matka", "Katarzyna", "Ogrodnik", "Granat", "", "włościanka", ""],
+    ["chrzestny", "Mateusz", "Ogrodnik", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Granat", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Imię chrzestnego zapisane „Матвей” (Mateusz lub Maciej)."
+  },
+  {
+   "typ": "U",
+   "nr": "21",
+   "str": [9, 10],
+   "margines": "Вильчевскихъ",
+   "kolumny": ["", "15", "7", "23"],
+   "tekst": ["Тысяча восемсотъ девяностого Года Ян-|варя двадцать третьяго дня, въ Грудец-|комъ Римско-Католическомъ Приходскомъ|Костелѣ, окрещено дитя по имени Гелена|Ксендзомъ Станиславомъ Брꙁостовскимъ[?]|Викарнымъ оного Костела съ соверше-|ніемъ всѣхъ обрядовъ Таинства. —", "Дворянъ, Карла и Анны изъ Абгаро|вичовъ Вильчевскихъ, законныхъ|Супруговъ дочь, родившаяся текущаго|Года и Мѣсяца Седмого дня, сего Грудец|кого Прихода въ С. Польномъ Олексинцѣ.", "Воспріемниками были|Дворя: Болеславъ Виль-|чевскій, съ Софіею Грыне-|вицкою[?] дѣвицею. —"],
+   "data": "1890-01-07",
+   "data_aktu": "1890-01-23",
+   "miejsce": "Oleksiniec Polny",
+   "osoby": [
+    ["dziecko", "Helena", "Wilczewska", "", "", "", ""],
+    ["ojciec", "Karol", "Wilczewski", "", "", "szlachcic", ""],
+    ["matka", "Anna", "Wilczewska", "Abgarowicz", "", "szlachcianka", ""],
+    ["chrzestny", "Bolesław", "Wilczewski", "", "", "szlachcic", ""],
+    ["chrzestna", "Zofia", "Hryniewicka", "", "", "panna", ""]
+   ],
+   "uwagi": "Nazwisko chrzestnej zapisane „Грыневицкою” – odczyt niepewny (Hryniewicka lub Gryniewicka). Na lewym marginesie znak ołówkiem (ptaszek)."
+  },
+  {
+   "typ": "U",
+   "nr": "22",
+   "str": [9, 10],
+   "margines": "Шуміовскихъ[?]",
+   "kolumny": ["7", "", "24", "25"],
+   "tekst": ["Тысяча восемсотъ девяностого Года Января|двадцать Пятого дня, въ Грудецкомъ Рим-|ско-Католическомъ Приходскомъ Костелѣ|окрещено дитя по имени Блаоней[?].|Ксендзомъ Станиславомъ Брꙁостовскимъ[?]|Викарнымъ оного Костела съ совершеніемъ|всѣхъ обрядовъ Таинства. —", "Крестьянъ, Ярмолинецкой Волости Ста|нислава и Анны изъ Велнянковъ[?]|Шуміовскихъ[?], законныхъ Супру-|говъ Сынъ, родившійся текущаго Года|и Мѣсяца двадцать Четвертого дня, сего|Грудецкого Прихода въ С. Ольщинцахъ[?]", "Воспріемниками были|Крестъ: Михаилъ Ящишинъ[?]|съ Анною Супругою Мат-|вея Велнянки[?]. —"],
+   "data": "1890-01-24",
+   "data_aktu": "1890-01-25",
+   "miejsce": "Olszczyńce",
+   "osoby": [
+    ["dziecko", "Błażej", "Szumiowski", "", "", "", ""],
+    ["ojciec", "Stanisław", "Szumiowski", "", "", "włościanin", "gmina Jarmolińce"],
+    ["matka", "Anna", "Szumiowska", "Wełnianka", "", "włościanka", "gmina Jarmolińce"],
+    ["chrzestny", "Michał", "Jaszczyszyn", "", "", "włościanin", ""],
+    ["chrzestna", "Anna", "Wełnianka", "", "", "żona Mateusza", ""]
+   ],
+   "uwagi": "Odczyt niepewny: nazwisko rodziny (Szumiowski, możliwe też Szujowski), nazwisko panieńskie matki (Wełnianka), nazwisko chrzestnego (Jaszczyszyn) i nazwa wsi (Olszczyńce). Imię dziecka zapisane niewyraźnie, przypuszczalnie Błażej."
+  },
+  {
+   "typ": "U",
+   "nr": "23",
+   "str": [9, 10],
+   "margines": "Березовъ. —",
+   "kolumny": ["", "16", "24", "25"],
+   "tekst": ["Тысяча восемсотъ девяностого Года Янва-|ря двадцать Пятого дня въ Грудецкомъ|Римско-Католическомъ Приходскомъ Косте-|лѣ окрещено дитя по имени Юзефа, Ксен-|дзомъ Станиславомъ Брꙁостовскимъ[?]|Викарнымъ оного Костела съ соверше-|ніемъ всѣхъ обрядовъ Таинства. —", "Крестьянъ, Николая и Агнѣшки изъ|Перцовъ[?] Березовъ, законныхъ Супру|говъ дочь, родившаяся текущаго Года и|Мѣсяца двадцать Четвертого дня, сего|Грудецкого Прихода въ С. Бедриковцахъ.", "Воспріемниками были|Крестъ: Карлъ Милецкій[?]|съ Францишкою Супру-|гою Франца Гловацкого."],
+   "data": "1890-01-24",
+   "data_aktu": "1890-01-25",
+   "miejsce": "Bedrykowce",
+   "osoby": [
+    ["dziecko", "Józefa", "Bereza", "", "", "", ""],
+    ["ojciec", "Mikołaj", "Bereza", "", "", "włościanin", ""],
+    ["matka", "Agnieszka", "Bereza", "Perc", "", "włościanka", ""],
+    ["chrzestny", "Karol", "Milecki", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Głowacka", "", "", "żona Franciszka", ""]
+   ],
+   "uwagi": "Nazwisko rodziny zapisane tylko w dopełniaczu l. mn. „Березовъ” (Bereza lub Berezow). Nazwisko panieńskie matki „Перцовъ” (Perc lub Perec) i nazwisko chrzestnego (Milecki) – odczyt niepewny."
+  },
+  {
+   "typ": "U",
+   "nr": "24",
+   "str": [9, 10],
+   "margines": "Сагадиновъ. —",
+   "kolumny": ["", "17", "23", "25"],
+   "tekst": ["Тысяча восемсотъ девяностого Года Ян-|варя двадцать Пятого дня, въ Грудецкомъ|Римско-Католическомъ Приходскомъ Косте-|лѣ окрещено дитя по имени Агнѣшка|Ксендзомъ Станиславомъ Брꙁостовскимъ[?]|Викарнымъ оного Костела съ соверше-|ніемъ всѣхъ обрядовъ Таинства. —", "Крестьянъ, Ивана и Францишки изъ|Горбанюковъ[?] Сагадиновъ, законныхъ|Супруговъ дочь, родившаяся текущаго Года|и Мѣсяца двадцать третьяго дня, сего|Прихода въ М. Грудкѣ. —", "Воспріемниками были|Крестъ: Григорій Ленга[?] съ|Францишкою Супругою|Петра Пташника. —"],
+   "data": "1890-01-23",
+   "data_aktu": "1890-01-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Agnieszka", "Sagadin", "", "", "", ""],
+    ["ojciec", "Jan", "Sagadin", "", "", "włościanin", ""],
+    ["matka", "Franciszka", "Sagadin", "Horbaniuk", "", "włościanka", ""],
+    ["chrzestny", "Grzegorz", "Lenga", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Ptasznik", "", "", "żona Piotra", ""]
+   ],
+   "uwagi": "Nazwisko rodziny zapisane tylko w dopełniaczu l. mn. „Сагадиновъ” (Sagadin lub Sagadyn). Nazwisko panieńskie matki uszkodzone dziurą po zszyciu – odczyt niepewny (Horbaniuk lub Garbaniuk). Nazwisko chrzestnego (Lenga) niepewne."
+  }
+ ],
+ "inne": ""
+}

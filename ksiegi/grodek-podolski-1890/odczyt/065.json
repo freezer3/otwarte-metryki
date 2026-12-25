@@ -1,0 +1,125 @@
+{
+ "strony": [65, 66],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "low",
+  "dnia": "2026-12-25"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "187",
+   "str": [65, 66],
+   "margines": "Гульковъ.",
+   "kolumny": ["", "92", "17", "22"],
+   "tekst": ["Тысяча восемьсотъ девяностого Года Іюля|двадцать второго дня, въ Грудецкомъ Рим-|ско-Католическомъ Приходскомъ Костелѣ|окрещено дитя по имени Юлія, Ксендзомъ|Алоизіемъ[?] Матковскимъ Настоятелемъ|оного Костела съ совершеніемъ всѣхъ обря-|довъ Таинства.", "Крестьянъ, Іосифа и Юзефы изъ Пило-[?]|товъ[?] Гульковъ, законныхъ Супруговъ|дочь, родившаяся текущаго Года и М-ца|Семнадцатого дня, сего Прихода въ М.|Грудкѣ.", "Воспріемниками были|Кр: Викентій Ющишинъ[?]|съ Петронелію Супругою|Блажея Колюды[?]."],
+   "data": "1890-07-17",
+   "data_aktu": "1890-07-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Julia", "Gulków", "", "", "", ""],
+    ["ojciec", "Józef", "Gulków", "", "", "włościanin", ""],
+    ["matka", "Józefa", "Gulków", "Pilot", "", "włościanka", ""],
+    ["chrzestny", "Wincenty", "Juszczyszyn", "", "", "włościanin", ""],
+    ["chrzestna", "Petronela", "Koluda", "", "", "żona Błażeja", ""]
+   ],
+   "uwagi": "Nazwisko dziecka może brzmieć Gulka lub Gulko (w akcie tylko forma dopełniacza „Гульковъ”). Niepewne odczyty: nazwisko panieńskie matki (Пилотовъ lub Плютовъ), nazwiska chrzestnych."
+  },
+  {
+   "typ": "U",
+   "nr": "188",
+   "str": [65, 66],
+   "margines": "Горецкихъ.",
+   "kolumny": ["", "93", "8", "22"],
+   "tekst": ["Тысяча восемьсотъ девяностого Года Іюля|двадцать второго дня, въ Грудецкомъ Рим-|ско-Католическомъ Приходскомъ Костелѣ|окрещено дитя по имени Викторія|Ксендзомъ Алоизіемъ[?] Матковскимъ На-|стоятелемъ оного Костела съ соверше-|ніемъ всѣхъ обрядовъ Таинства.", "Крестьянъ, Матеуша и Анѣли изъ|Пшонковъ[?] Горецкихъ, законныхъ Су-|пруговъ дочь, родившаяся текущаго Года|и Мѣсяца восьмого дня, сего Прихода|въ М. Грудкѣ.", "Воспріемниками были|Кр. Варфоломей Пшон-[?]|ка[?] съ Терессою Супругою|Ивана Сагадина."],
+   "data": "1890-07-08",
+   "data_aktu": "1890-07-22",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Wiktoria", "Gorecka", "", "", "", ""],
+    ["ojciec", "Mateusz", "Gorecki", "", "", "włościanin", ""],
+    ["matka", "Aniela", "Gorecka", "Pszonka", "", "włościanka", ""],
+    ["chrzestny", "Bartłomiej", "Pszonka", "", "", "włościanin", ""],
+    ["chrzestna", "Teresa", "Sagadin", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Niepewny odczyt nazwiska Pszonka (nazwisko panieńskie matki i nazwisko chrzestnego)."
+  },
+  {
+   "typ": "U",
+   "nr": "189",
+   "str": [65, 66],
+   "margines": "Сагадиновъ.",
+   "kolumny": ["", "94", "25", "25"],
+   "tekst": ["Тысяча восемьсотъ девяностого Года Ію-|ля, двадцать Пятого дня, въ Грудецкомъ|Римско-Католическомъ Приходскомъ|Костелѣ окрещено дитя по имени Ма-|ріянна Ксендзомъ Алоизіемъ[?] Матков-|скимъ Настоятелемъ оного Костела съ|совершеніемъ всѣхъ обрядовъ Таинства.", "Крестьянъ, Якова и Анастазіи изъ Яны-[?]|ловскихъ[?] Сагадиновъ, законныхъ Су-|пруговъ дочь, родившаяся текущаго Го-|да и М-ца двадцать Пятого дня, сего|Прихода въ М. Грудкѣ.", "Воспріемниками были|Кр. Варфоломей Крочакъ[?]|съ Геленною Супругою|Каспра Загурского."],
+   "data": "1890-07-25",
+   "data_aktu": "1890-07-25",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Marianna", "Sagadin", "", "", "", ""],
+    ["ojciec", "Jakub", "Sagadin", "", "", "włościanin", ""],
+    ["matka", "Anastazja", "Sagadin", "Janyłowska", "", "włościanka", ""],
+    ["chrzestny", "Bartłomiej", "Kroczak", "", "", "włościanin", ""],
+    ["chrzestna", "Helena", "Zagórska", "", "", "żona Kaspra", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko panieńskie matki (początek nieczytelny jednoznacznie: Яныловскихъ, może Змысловскихъ), nazwisko chrzestnego (Kroczak lub Kraczak)."
+  },
+  {
+   "typ": "U",
+   "nr": "190",
+   "str": [65, 66],
+   "margines": "Мацевичовъ[?]",
+   "kolumny": ["96", "", "24", "29"],
+   "tekst": ["Тысяча восемьсотъ девяностого Года Іюля|двадцать девятого дня, въ Грудецкомъ Рим-|ско-Католическомъ Приходскомъ Костелѣ|окрещено дитя по имени Иванъ, Ксен-|дзомъ Алоизіемъ[?] Матковскимъ Настояте-|лемъ оного Костела съ совершеніемъ всѣхъ|обрядовъ Таинства.", "Мѣщанъ Подольской Губерніи Каменецкого|уѣзда и общества, Владислава и Юліи[?]|изъ Загурскихъ Махцевичовъ[?], закон-|ныхъ Супруговъ Сынъ, родившійся теку-|щаго Года и М-ца двадцать Четвертого|дня, сего Прихода въ М. Грудкѣ.", "Воспріемниками были|Кр: Мартинъ Яныов-[?]|скій[?] съ Антониною|Скоповскою[?] вдовою."],
+   "data": "1890-07-24",
+   "data_aktu": "1890-07-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Jan", "Machcewicz", "", "", "", ""],
+    ["ojciec", "Władysław", "Machcewicz", "", "", "mieszczanin", "powiat kamieniecki"],
+    ["matka", "Julia", "Machcewicz", "Zagórska", "", "mieszczanka", "powiat kamieniecki"],
+    ["chrzestny", "Marcin", "Janyłowski", "", "", "włościanin", ""],
+    ["chrzestna", "Antonina", "Skopowska", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Nazwisko różni się: na marginesie „Мацевичовъ” (odczyt niepewny), w kolumnie rodziców „Махцевичовъ”. Późniejszy dopisek ukośnie w kolumnach numerów: „Св. [...] | n 1941156[?] | 28/VII 1964 г.” (odczyt niepewny, zapewne wydanie świadectwa). Niepewne odczyty: imię matki (Юліи), nazwiska chrzestnych; nazwisko chrzestnego może być takie samo jak panieńskie matki we wpisie 189."
+  },
+  {
+   "typ": "U",
+   "nr": "191",
+   "str": [65, 66],
+   "margines": "Галецкихъ.[?]",
+   "kolumny": ["", "95", "28", "29"],
+   "tekst": ["Тысяча восемьсотъ девяностого Года Ію-|ля двадцать девятого дня, въ Грудецкомъ|Римско-Католическомъ Приходскомъ|Костелѣ окрещено дитя по имени|Анна, Ксендзомъ Алоизіемъ[?] Матков-|скимъ Настоятелемъ оного Костела съ|совершеніемъ всѣхъ обрядовъ Таинства", "Крестьянъ, Ивана и Викторіи изъ Гор-|банюковъ[?] Галецкихъ[?], законныхъ|Супруговъ дочь, родившаяся текущаго|Года и М-ца двадцать восьмого дня|сего Прихода въ М. Грудкѣ.", "Воспріемниками были|Кр Лука Снигурскій[?]|съ Францишкою Супру-|гою Іосифа Овсяка."],
+   "data": "1890-07-28",
+   "data_aktu": "1890-07-29",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Anna", "Galecka", "", "", "", ""],
+    ["ojciec", "Jan", "Galecki", "", "", "włościanin", ""],
+    ["matka", "Wiktoria", "Galecka", "Gorbaniuk", "", "włościanka", ""],
+    ["chrzestny", "Łukasz", "Śnigurski", "", "", "włościanin", ""],
+    ["chrzestna", "Franciszka", "Owsiak", "", "", "żona Józefa", ""]
+   ],
+   "uwagi": "Niepewne odczyty: nazwisko dziecka (Галецкихъ, może Гапецкихъ), nazwisko panieńskie matki (Горбанюковъ), nazwisko chrzestnego (Снигурскій)."
+  },
+  {
+   "typ": "U",
+   "nr": "192",
+   "str": [65, 66],
+   "margines": "Лисикевичовъ.",
+   "kolumny": ["", "96", "26", "31"],
+   "tekst": ["Тысяча восемьсотъ девяностого Года Іюля|тридцать Первого дня, въ Грудецкомъ Римско[?]|Католическомъ Приходскомъ Костелѣ окреще-|но дитя по имени Анна-Каролина|Ксендзомъ Алоизіемъ[?] Матковскимъ На-|стоятелемъ оного Костела съ совер-|шеніемъ всѣхъ обрядовъ Таинства.", "Австрійскихъ Под: Михаила и Олим-[?]|піи[?] изъ Левчинскихъ[?] Лисикевичовъ|законныхъ Супруговъ дочь, родившаяся|текущаго Года и М-ца двадцать ше-|стого дня, сего Прихода въ М. Грудкѣ.", "Воспріемниками были|б. однод: Карлъ Дубецкій[?]|съ Магдаленною Супру-|гою Ивана Ярмоловича[?]"],
+   "data": "1890-07-26",
+   "data_aktu": "1890-07-31",
+   "miejsce": "Gródek",
+   "osoby": [
+    ["dziecko", "Anna Karolina", "Lisikiewicz", "", "", "", ""],
+    ["ojciec", "Michał", "Lisikiewicz", "", "", "poddany austriacki", ""],
+    ["matka", "Olimpia", "Lisikiewicz", "Lewczyńska", "", "poddana austriacka", ""],
+    ["chrzestny", "Karol", "Dubecki", "", "", "były jednodworzec", ""],
+    ["chrzestna", "Magdalena", "Jarmołowicz", "", "", "żona Jana", ""]
+   ],
+   "uwagi": "Papier uszkodzony (dziury i plamy) przy słowie „Римско” oraz przy imieniu matki. Niepewne odczyty: imię matki (Олимпіи), jej nazwisko panieńskie (Левчинскихъ), nazwiska chrzestnych (Дубецкій lub Дубицкій; Ярмоловича)."
+  }
+ ],
+ "inne": ""
+}
