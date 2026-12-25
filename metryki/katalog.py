@@ -131,6 +131,8 @@ def _pytanie(asked: str) -> list[str]:
     )
     words = re.findall(r"\b1[5-9]\d\d ?[-\u2013\u2014] ?1[5-9]\d\d\b|\w+", bez_ogonkow(asked))
     words = [word for word in words if not GENERIC.fullmatch(word)] or words
+    if len(words) > 1 and words[0] in ("miasto", "wies"):  # "wieś Piaski"
+        words = words[1:]
     years = sorted(year for word in words if YEAR.match(word) for year in YEAR.findall(word))
     if len(years) == 1 and (
         side := re.search(rf"\b(po|od|przed|sprzed|do) (rok(u|iem) )?{years[0]}\b", bez_ogonkow(asked))
@@ -151,8 +153,6 @@ def _krocej(words: list[str]) -> list[str]:
     """The question without what archives often leave out: "Piotrków Trybunalski" is "Piotrków" there."""
     places = _miejsca(words)[1:]  # the first one is the town itself, also when it is "Końskie"
     kept = [word for word in words if not re.fullmatch(".*([sc]|dz)k(i|a|ie)", word) or word not in places]
-    if kept and kept[0] in ("miasto", "wies"):
-        kept = kept[1:]
     return kept if _miejsca(kept) else words
 
 
@@ -287,13 +287,22 @@ def pokaz(asked: str) -> None:
                 if re.fullmatch("sw|swiet(y|a|ego|ej|ych)", word)
                 for step in (0, 1)
             }
-            town = _krocej([word for index, word in enumerate(words) if index not in saints])
-            single = [word for word in _miejsca(town) if len(word) > 2]
-            town = [word for index, word in enumerate(town) if word != "kolo" or not _miejsca(town[:index])]  # "near"
-            single = [word for word in single if word in town]
             named = _nazwy_miejsc(rows)
+
+            def miejscowosci(of: list[str]) -> list[str]:
+                found = [word for word in _miejsca(of) if not VAGUE.fullmatch(word) and named & odmiany(word)]
+                return [word for word in found if word not in ("miasto", "wies")] or found
+
+            town = [word for index, word in enumerate(words) if index not in saints]
+            town = [word for index, word in enumerate(town) if word != "kolo" or not _miejsca(town[:index])]  # "near"
+            if set(miejscowosci(_krocej(town))) - {
+                "miasto",
+                "wies",
+            }:  # else the word that looks like an adjective is the town: "Nowak Piaski"
+                town = _krocej(town)
+            towns = miejscowosci(town)
+            single = [word for word in _miejsca(town) if len(word) > 2]
             single = [word for word in single if not VAGUE.fullmatch(word)] or single
-            towns = [word for word in single if not named.isdisjoint(odmiany(word))]
             whole = [word for word in town if word not in years]
             single = towns or single
             dated = [" ".join([place, *years]) for place in single]

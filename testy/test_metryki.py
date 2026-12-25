@@ -618,6 +618,9 @@ def test_a_full_name_tells_about_the_short_one(asked, short, monkeypatch, capsys
         ("Końskie Kielce 1850", "Końskich"),
         ("żydowska Koło", "Koło"),
         ("Radom miasto 1880", "1880"),
+        ("Kowalski Końskie 1850", "Końskich"),
+        ("akt zgonu Jan Nowak Piaski 1880", "Piask"),
+        ("akta zgonów Jan Nowak wieś Piaski 1880", "Piask"),
         ("księgi kościelne Turek", "Parafii Rzymskokatolickiej Turek"),
         ("cerkiew Bielsk Podlaski", "Biels"),
         ("Kamienna Góra 1850", "Kamienna Góra"),
@@ -653,6 +656,10 @@ def test_a_district_with_its_own_registers_is_named_too(monkeypatch, capsys):
     [
         "Turek 1850 r.",
         "Turek po 1840",
+        "wyznanie katolickie Turek",
+        "diecezja, okolice Turek",
+        "odpis aktu urodzenia Turek",
+        "wieś Turek",
         "Turek urodzenie 1850",
         "akta stanu cywilnego Turek",
         "parafia rzymsko-katolicka Turek",
@@ -677,9 +684,6 @@ def test_before_and_after_a_year():
     for asked, inside, outside in (
         (
             "Turek po 1840",
-            "wyznanie katolickie Turek",
-            "diecezja, okolice Turek",
-            "odpis aktu urodzenia Turek",
             "1850",
             "1839",
         ),
