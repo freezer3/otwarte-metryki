@@ -8,6 +8,7 @@ from pathlib import Path
 import pytest
 
 from metryki import __main__, buduj, commons, czytaj, ksiega, mapa, pomoc, sprawdz
+from metryki import model as caller
 from metryki.model import BadAnswer, LimitReached, Odpowiedz
 
 BOOK = {
@@ -379,3 +380,18 @@ def test_a_line_of_tildes_opens_no_code_block(book):
     pomoc.oddaj("wies-1887-003", "some-model", "low")
     buduj.zbuduj_wszystko()
     assert "\n~~~" not in (book.folder / "chrzty.md").read_text(encoding="utf-8")
+
+
+def test_claude_starts_in_an_empty_folder_that_disappears(monkeypatch):
+    seen = []
+
+    def run(command, cwd, **options):
+        seen.append((Path(cwd), list(Path(cwd).iterdir())))
+        (Path(cwd) / "left-behind").write_text("x")
+        raise subprocess.TimeoutExpired("claude", 1)
+
+    monkeypatch.setattr(subprocess, "run", run)
+    with pytest.raises(subprocess.TimeoutExpired):
+        caller.zapytaj("", [], "model", "low")
+    folder, content = seen[0]
+    assert content == [] and not folder.exists()
