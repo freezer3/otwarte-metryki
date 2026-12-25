@@ -59,6 +59,11 @@ class Ksiega:
         return f"{self.id} {self.parafia} {self.parafia_dzis.split(',')[0]}"
 
     @property
+    def tytul(self) -> str:
+        """The title of the register in 'plik', without the name of the fond before it."""
+        return re.split(r"(?<!\b[śŚ]w)\. ", self.plik, maxsplit=1)[-1]
+
+    @property
     def link(self) -> str:
         """Address by file number, so it survives a rename of the file."""
         if self.jednostka:

@@ -452,9 +452,10 @@ def test_a_photograph_comes_from_the_archive_only_as_a_photograph(polish, monkey
 def test_the_catalogue_is_searched_without_polish_accents(polish, capsys):
     katalog.pokaz("debie zgonow 1853")
     assert "jednostka/78" in capsys.readouterr().out
-    for asked in ("Nibylandia", "Dębie 1860"):
-        with pytest.raises(SystemExit):
-            katalog.pokaz(asked)
+    katalog.pokaz("Dębie 1860")
+    assert "Nic nie pasuje dokładnie" in capsys.readouterr().out
+    with pytest.raises(SystemExit):
+        katalog.pokaz("Nibylandia")
 
 
 @pytest.mark.parametrize(
@@ -526,24 +527,42 @@ def test_a_town_goes_before_a_street_of_the_same_name(polish, monkeypatch, capsy
 
 
 @pytest.mark.parametrize(
-    "asked, title",
+    "asked, title, other",
     [
-        ("urodzenia", "Akta urodzeń"),
-        ("małżeństwa", "Księga małżeństw"),
-        ("śluby", "Akta zaślubionych"),
-        ("zgony", "zmarłych"),
+        ("urodzenia", "Akta urodzeń", "Akta zgonów"),
+        ("małżeństwa", "Księga małżeństw", "Akta zejść"),
+        ("śluby", "Akta zaślubionych", "Kniga ob˝ Umerših˝"),
+        ("zgony", "Akt zeyścia", "Taufbuch"),
+        ("zgony", "Kniga ob˝ Umerših˝", "Akta małżeństw"),
     ],
 )
-def test_a_kind_of_record_is_found_in_the_words_of_the_archive(asked, title):
-    assert katalog.pasuje(f"Turek {asked}", f"Parafia w Turku {title}")
-    assert not katalog.pasuje("Turek chrzty", "Parafia w Turku Akta zgonów")
+def test_a_kind_of_record_is_found_in_the_words_of_the_archive(asked, title, other):
+    fond = "Parafia św. Jana Chrzciciela w Turku"
+    assert katalog.pasuje(f"Turek {asked}", fond, "", title)
+    assert not katalog.pasuje(f"Turek {asked}", fond, "", other)
+    assert katalog.pasuje(f"Turek {asked}", fond), "a row without a title may hold every kind"
 
 
-def test_a_row_without_a_kind_is_shown_for_every_kind():
-    assert katalog.pasuje("Kutno zgony", "Akta stanu cywilnego Parafii Rzymskokatolickiej w Kutnie")
-    assert katalog.pasuje("Częstochowa zgony", "Parafia w Częstochowie. Kniga ob˝ Umerših˝")
-    assert not katalog.pasuje("Częstochowa śluby", "Parafia w Częstochowie. Kniga ob˝ Umerših˝")
+def test_a_town_that_sounds_like_a_kind_or_a_confession_stays_a_town(polish, monkeypatch):
+    for town in ("Słubice", "Żydowo", "Zgoń", "Pogrzebień"):
+        assert not katalog.pasuje(town, "Okręg Bożniczy w Tarnowie", "", "Akta małżeństw i zgonów")
+        assert katalog.pasuje(town, f"Parafia {town}", "", "Akta urodzeń")
     assert katalog.pasuje("Łomża izraelicka", "Akta Okręgu Bożniczego w Łomży")
+    monkeypatch.setattr(pomoc, "otwarte_zmiany", set)
+    with pytest.raises(SystemExit):
+        pomoc.pomoz(1, "Słubice")
+
+
+def test_a_longer_name_of_a_town_leads_to_its_short_one(polish, capsys):
+    katalog.pokaz("Dąb Podlaski")
+    out = capsys.readouterr().out
+    assert "Najbliższe" in out and "jednostka/78" in out
+
+
+def test_the_list_of_registers_follows_the_polish_alphabet():
+    assert sorted(["Włocławek", "Warszawa", "Kraków", "Kłobuck", "Konin"], key=buduj._alfabet) == [
+        *("Kłobuck", "Konin", "Kraków", "Warszawa", "Włocławek")
+    ]
 
 
 def test_registers_we_have_are_found_by_kind_too(polish, capsys):

@@ -78,8 +78,12 @@ def pomoz(count: int, where: str = "") -> None:
     free = wolne(otwarte_zmiany())
     if where:  # "Leszno" is the town first, and only then the parish "na Lesznie" in Warsaw
         exact = [pair for pair in free if pair[0].id == where]
-        town = [pair for pair in free if pasuje(where, pair[0].miejscowosc, pair[0].lata)]
-        free = exact or town or [pair for pair in free if pasuje(where, pair[0].nazwa_miejsca, pair[0].lata)]
+        town = [pair for pair in free if pasuje(where, pair[0].miejscowosc, pair[0].lata, pair[0].tytul)]
+        free = (
+            exact
+            or town
+            or [pair for pair in free if pasuje(where, pair[0].nazwa_miejsca, pair[0].lata, pair[0].tytul)]
+        )
     if not where:  # the registers from Polish archives come first
         free = [(book, pages) for book, pages in free if book.jednostka] or free
     random.shuffle(free)
