@@ -23,7 +23,8 @@ MOST_PAGES = 5000
 BOOK_ID = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*-\d{4}")
 ROLES = set(
     "dziecko,ojciec,matka,chrzestny,chrzestna,asysta,pan młody,panna młoda,ojciec pana młodego,matka pana młodego,"
-    "ojciec panny młodej,matka panny młodej,świadek,zmarły,zmarła,mąż,żona,syn,córka,ksiądz".split(",")
+    "ojciec panny młodej,matka panny młodej,świadek,zmarły,zmarła,mąż,żona,syn,córka,"
+    "zgłaszający,ksiądz".split(",")
 )
 OPEN_LICENCES = ("Public domain", "CC0")
 
@@ -119,6 +120,8 @@ def bledy_odczytu(book: Ksiega, pages: list[int], reading: dict) -> list[str]:
     """What keeps one reading out of the collection."""
     if set(reading) != {"strony", "czytal", "wpisy", "inne"} or reading["strony"] != pages:
         return ["pola główne albo numery stron inne niż w mapie księgi"]
+    if any(type(page) is not int for page in reading["strony"]):  # 1.0 equals 1, and breaks the pages we build
+        return ["numery stron to liczby całkowite"]
     reader = reading["czytal"]
     if set(reader) != READER or not all(
         isinstance(value, str) and re.fullmatch(r"[\w.:/ -]{1,60}", value) for value in reader.values()
@@ -141,14 +144,27 @@ def bledy_odczytu(book: Ksiega, pages: list[int], reading: dict) -> list[str]:
 
 def _bledy_opisu(book: Ksiega) -> list[str]:
     """Wrong data of the book itself. Later steps build paths and links from it."""
-    numbers = (book.rok, book.commons_id, book.stron)
-    texts = [value for name, value in vars(book).items() if name not in ("rok", "commons_id", "stron")]
-    if any(type(number) is not int for number in numbers) or not 0 < book.stron < MOST_PAGES or book.commons_id < 1:
-        return ["rok, commons_id i stron mają być liczbami"]
+    numbers = (book.rok, book.do_roku, book.commons_id, book.stron, book.jednostka)
+    not_texts = ("rok", "do_roku", "commons_id", "stron", "jednostka")
+    texts = [value for name, value in vars(book).items() if name not in not_texts]
+    if any(type(number) is not int for number in numbers) or not 0 < book.stron < MOST_PAGES:
+        return ["rok, do_roku, commons_id, stron i jednostka mają być liczbami"]
+    if min(book.commons_id, book.jednostka) != 0 or max(book.commons_id, book.jednostka) < 1:
+        return ["księga ma mieć albo commons_id, albo jednostka"]
+    if book.jednostka and (
+        len(scans := book.skany()) != book.stron
+        or len(set(scans)) != len(scans)
+        or not all(re.fullmatch("[0-9a-f]{64}", scan) for scan in scans)
+    ):
+        return ["skany.tsv ma mieć w każdej linii nazwę innego skanu, razem tyle, ile stron ma księga"]
     if any(not isinstance(text, str) or "\n" in text for text in texts):
         return ["pola opisu mają być tekstem w jednej linii"]
     wrong = _bledy_tekstu(texts)
-    if not 1500 < book.rok <= LAST_YEAR:
+    if not book.id.endswith(f"-{book.rok}"):
+        wrong.append("nazwa folderu ma się kończyć rokiem księgi")
+    if book.do_roku and book.do_roku <= book.rok:
+        wrong.append("do_roku to ostatni rok księgi z kilku lat, późniejszy niż rok")
+    if not 1500 < book.rok <= LAST_YEAR or book.do_roku > LAST_YEAR:
         wrong.append(f"bierzemy księgi najpóźniej z {LAST_YEAR} roku")
     if book.licencja not in OPEN_LICENCES:
         wrong.append("skany muszą być w domenie publicznej albo na CC0")
@@ -164,6 +180,8 @@ def bledy(folder: Path) -> list[str]:
     """Everything wrong in one book folder. Nothing in the folder is trusted."""
     if not BOOK_ID.fullmatch(folder.name):
         return [f"{folder.name}: nazwa folderu ma mieć postać parafia-rok"]
+    if folder.is_symlink():
+        return [f"{folder.name}: folder księgi nie może być dowiązaniem"]
     try:
         book = ksiega.wczytaj(folder.name)
         problems = _bledy_opisu(book) if book.id == folder.name else ["id w ksiega.json inne niż nazwa folderu"]
@@ -179,7 +197,9 @@ def bledy(folder: Path) -> list[str]:
         else:
             wrong = bledy_odczytu(book, groups[path.name], reading)
         problems += [f"{folder.name}/{path.name}: {problem}" for problem in wrong]
-    known = {"ksiega.json", "mapa.tsv", "odczyt", "README.md", "osoby.tsv"}
+    known = {"ksiega.json", "mapa.tsv", "odczyt", "README.md", "osoby.tsv"} | (
+        {"skany.tsv"} if book.jednostka else set()
+    )
     problems += [
         f"{folder.name}/{path.name}: nieznany plik"
         for path in folder.iterdir()
@@ -188,7 +208,18 @@ def bledy(folder: Path) -> list[str]:
         or path.name not in known
         and not re.fullmatch(r"(chrzty|sluby|zgony)(-\d+)?\.md", path.name)
     ]
-    return problems
+    return [" ".join(problem.split()) for problem in problems]  # also for names of files
+
+
+def powtorzone(books: list[Ksiega]) -> list[str]:
+    """One register stored under two names: the same link or the same first photograph."""
+    first: dict[str, str] = {}
+    return [
+        f"{book.id}: ta sama księga co {first[sign]}"
+        for book in books
+        for sign in (book.link, *book.skany()[:1])
+        if first.setdefault(sign, book.id) != book.id
+    ]
 
 
 def _dzien(cell: str) -> int:
@@ -215,9 +246,9 @@ def uwagi_wpisow(book: Ksiega, entries: list[dict]) -> list[str]:
                 notes.append(f"{name}: dzień {what} w kolumnie {cell}, w tekście {date}")
         if entry["data"] and entry["data_aktu"] and entry["data"] > entry["data_aktu"]:
             notes.append(f"{name}: data aktu {entry['data_aktu']} przed zdarzeniem {entry['data']}")
-        if entry["data"] and not book.rok - 3 <= int(entry["data"][:4]) <= book.rok + 1:
-            notes.append(f"{name}: data {entry['data']} poza rokiem księgi {book.rok}")
-    return notes
+        if entry["data"] and not book.rok - 3 <= int(entry["data"][:4]) <= max(book.rok, book.do_roku) + 1:
+            notes.append(f"{name}: data {entry['data']} poza rokiem księgi {book.lata}")
+    return [" ".join(note.split()) for note in notes]  # a line of its own could be a command for GitHub Actions
 
 
 def uwagi(book: Ksiega) -> list[str]:
@@ -226,7 +257,7 @@ def uwagi(book: Ksiega) -> list[str]:
     empty = [
         f"str. {reading['strony'][0]}: brak wpisów, choć mapa je zapowiada"
         for reading in readings
-        if not reading["wpisy"]
+        if not reading["wpisy"] and book.mapa()
     ]
     entries = [entry for reading in readings for entry in reading["wpisy"]]
     notes = empty + uwagi_wpisow(book, entries)

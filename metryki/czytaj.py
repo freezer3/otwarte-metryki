@@ -20,7 +20,7 @@ INSTRUCTION = Path(__file__).with_name("instrukcja.md").read_text(encoding="utf-
 
 def przeczytaj(book: Ksiega, pages: list[int], model: str, effort: str) -> tuple[dict, Odpowiedz]:
     """One page group as a reading ready to store. It passes the same check as a stranger's contribution."""
-    heading = f"{INSTRUCTION}\nThis book: {book.parafia}, year {book.rok}.\n"
+    heading = f"{INSTRUCTION}\nThis book: {book.parafia}, year {book.lata}.\n"
     pictures = [(page, commons.powiekszona(book, page)) for page in pages]
     problem = ""
     for attempt in range(1, ATTEMPTS + 1):

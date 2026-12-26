@@ -32,25 +32,29 @@ const crossed = (text) => text.split("~~").map((part, index) => (index % 2 ? nod
 const date = (iso) => (iso ? `${Number(iso.slice(8))}.${iso.slice(5, 7)}.${iso.slice(0, 4)}` : "?");
 const fullName = ([, first, last, maiden]) =>
   [first, last, maiden && `z d. ${maiden}`].filter(Boolean).join(" ") || "bez nazwiska";
-const scanPage = (book, page) => `https://commons.wikimedia.org/w/index.php?curid=${book.commons}&page=${page}`;
-const picture = (book, page) =>
-  `https://commons.wikimedia.org/w/thumb.php?f=${encodeURIComponent(book.plik)}&page=${page}&w=1280`;
+const ARCHIVES = "Szukaj w Archiwach";
+const scanPage = (book, page, name) => name ? `https://www.szukajwarchiwach.gov.pl/skan/-/skan/${name}`
+  : `https://commons.wikimedia.org/w/index.php?curid=${book.commons}&page=${page}`;
+const picture = (book, page, name) => name ? `https://photos.szukajwarchiwach.gov.pl/${name}_max`
+  : `https://commons.wikimedia.org/w/thumb.php?f=${encodeURIComponent(book.plik)}&page=${page}&w=1280`;
 
 /** The photograph loads only when somebody opens it, next to the text it is compared with. */
-function scan(book, page) {
-  const link = node("a", { href: scanPage(book, page) }, "Ta strona w Wikimedia Commons");
+function scan(book, page, name) {
+  const home = name ? ARCHIVES : "Wikimedia Commons";
+  const link = node("a", { href: scanPage(book, page, name) }, `Ta strona w ${name ? "serwisie " : ""}${home}`);
   const details = node("details", { class: "skan" }, node("summary", {}, `Pokaż skan, str. ${page}`));
   details.addEventListener("toggle", () => {
     if (!details.open || details.querySelector("img")) return;
-    const image = node("img", { src: picture(book, page), alt: `Skan strony ${page} księgi ${book.sygnatura}`, width: "1280" });
-    image.addEventListener("error", () => image.replaceWith(node("p", {}, "Skan się nie wczytał. Otwórz go w Wikimedia Commons.")));
-    details.append(node("a", { href: picture(book, page), class: "powieksz" }, image), node("p", {}, link));
+    const image = node("img", { src: picture(book, page, name), alt: `Skan strony ${page} księgi ${book.sygnatura}`, width: "1280" });
+    image.addEventListener("error", () => image.replaceWith(node("p", {}, `Skan się nie wczytał. Otwórz go w ${name ? "serwisie " : ""}${home}.`)));
+    details.append(node("a", { href: picture(book, page, name), class: "powieksz" }, image), node("p", {}, link));
   });
   return details;
 }
 
 function wholeEntry(book, entry) {
-  const [first, second] = EVENTS[entry.typ];
+  const [first, church] = EVENTS[entry.typ];
+  const second = church && entry.skany ? "akt" : church;
   const dates = `${first} ${date(entry.data)}${second && entry.data_aktu ? `, ${second} ${date(entry.data_aktu)}` : ""}`;
   const people = entry.osoby.map((person) => {
     const details = person.slice(4).filter(Boolean).join(", ");
@@ -63,8 +67,8 @@ function wholeEntry(book, entry) {
     node("p", {}, [entry.miejsce, dates, `wpis ${entry.nr || "bez numeru"}`].filter(Boolean).join(" · ")),
     node("ul", { class: "osoby" }, ...people),
     entry.uwagi ? node("p", { class: "uwaga" }, `Uwaga czytającego: ${entry.uwagi}`) : null,
-    node("blockquote", { lang: "ru" }, ...entry.tekst.map((text) => node("p", {}, ...crossed(text)))),
-    ...entry.str.map((page) => scan(book, page)),
+    node("blockquote", entry.skany ? {} : { lang: "ru" }, ...entry.tekst.map((text) => node("p", {}, ...crossed(text)))),
+    ...entry.str.map((page, index) => scan(book, page, entry.skany?.[index])),
     node("p", { class: "cicho" }, `Księga ${book.sygnatura}, ${book.archiwum}`),
     node("p", { class: "linki" },
       node("a", { href: `#${book.id}/${entry.klucz}` }, "Link do wpisu"),
@@ -98,8 +102,9 @@ function result({ wpis, osoby }) {
   const others = osoby.filter((person) => !main.includes(person));
   const when = wpis[WPIS.data].length > 4 ? date(wpis[WPIS.data]) : wpis[WPIS.data];
   const born = key[0] === "u" && when !== wpis[WPIS.data] && wpis[WPIS.data] !== wpis[WPIS.dataAktu]; // else the day of baptism
+  const civil = key[0] === "u" && book.jednostka; // a civil act of birth, of any confession
   const homes = new Set([wpis[WPIS.miejsce], ...osoby.map((person) => person[OSOBA.miejsce])].filter(Boolean));
-  const about = [`${KINDS[key[0].toUpperCase()]}${born ? ", ur." : ""} ${when}`, [...homes].join(", "), book.parafia].filter(Boolean).join(" · ");
+  const about = [`${civil ? "urodzenie" : KINDS[key[0].toUpperCase()]}${born && !civil ? ", ur." : ""} ${when}`, [...homes].join(", "), book.parafia].filter(Boolean).join(" · ");
   const details = node("details", {},
     node("summary", {},
       node("span", { class: "kto" }, (main.length ? main : people.slice(0, 1)).map(personName).join(" i ") || wpis[WPIS.margines] || "bez nazwiska"),
@@ -176,6 +181,12 @@ const bookState = (book) =>
   : book.gotowe < book.grup ? `${plural(book.wpisow, "wpis", "wpisy", "wpisów")}, przeczytane ${Math.floor((100 * book.gotowe) / book.grup)}%`
   : plural(book.wpisow, "wpis", "wpisy", "wpisów"); // prettier-ignore
 
+/** Every year of a register: "1853-1855" is 1853, 1854 and 1855. */
+function latami(book) {
+  const [first, last = first] = book.lata.split("-").map(Number);
+  return Array.from({ length: last - first + 1 }, (_, index) => first + index);
+}
+
 /** Years without a book between the first and the last one: "1885, 1889, 1895-1905". */
 function luki(years) {
   const spans = [];
@@ -193,11 +204,11 @@ function listBooks() {
   for (const book of state.ksiegi) parishes.set(book.parafia, [...(parishes.get(book.parafia) ?? []), book]);
   for (const [parish, books] of parishes) {
     const links = books.map((book) =>
-      node("li", {}, node("a", { href: `${REPO}/tree/main/ksiegi/${book.id}` }, String(book.rok)), node("span", {}, bookState(book))));
+      node("li", {}, node("a", { href: `${REPO}/tree/main/ksiegi/${book.id}` }, book.lata), node("span", {}, bookState(book))));
     const without = books.some((book) => book.pomijamy.includes("M"))
       ? node("p", { class: "cicho" }, "Bez ślubów, bo są już w ", node("a", { href: "https://geneteka.genealodzy.pl/" }, "Genetece"), ".")
       : null;
-    const gaps = luki(books.map((book) => book.rok));
+    const gaps = books.some((book) => book.gotowe) ? luki(books.flatMap(latami)) : "";
     const missing = gaps
       ? node("p", { class: "cicho" }, `Nie ma tu lat ${gaps}. Część z\u00a0nich może mieć `, node("a", { href: "https://geneteka.genealodzy.pl/" }, "Geneteka"), ".")
       : null;

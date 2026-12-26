@@ -10,6 +10,7 @@ from pathlib import Path
 
 KSIEGI = Path(os.environ.get("METRYKI_KSIEGI", "ksiegi"))
 SHORT_LIST = re.compile(r'\[(?:\n\s+(?:"(?:[^"\\]|\\.)*"|-?\d+),?)+\n\s+\]')
+ARCHIVES = "https://www.szukajwarchiwach.gov.pl"
 PAGE_KINDS = {
     "UL": "chrzty, lewa strona",
     "UP": "chrzty, prawa strona",
@@ -36,18 +37,55 @@ class Ksiega:
     stron: int
     licencja: str
     pomijamy: str = ""  # page kinds that another free index already has
+    do_roku: int = 0  # last year of a register of several years
+    jednostka: int = 0  # number of the unit in szukajwarchiwach.gov.pl; its photographs are listed in skany.tsv
 
     @property
     def folder(self) -> Path:
         return KSIEGI / self.id
 
     @property
+    def lata(self) -> str:
+        return f"{self.rok}-{self.do_roku}" if self.do_roku else str(self.rok)
+
+    @property
+    def miejscowosc(self) -> str:
+        """The town in its usual name, then as it is called today."""
+        return f"{self.parafia.split(',')[0]} {self.parafia_dzis.split(',')[0]}"
+
+    @property
+    def nazwa_miejsca(self) -> str:
+        """Everything a helper may ask for: the id, the parish and today's town, without the voivodeship."""
+        return f"{self.id} {self.parafia} {self.parafia_dzis.split(',')[0]}"
+
+    @property
+    def zespol(self) -> str:
+        """The name of the fond in 'plik', the same as in the lists; empty for Wikimedia Commons."""
+        return self.plik[: -len(self.tytul) - 2] if self.jednostka else ""
+
+    @property
+    def tytul(self) -> str:
+        """The title of the register in 'plik', without the name of the fond before it."""
+        short = "".join(rf"(?<!\b{'[a-zśł]' * letters})" for letters in (1, 2, 3))  # "św.", "pow.", "k."
+        return re.split(rf"{short}(?<!\bŚw)\. ", self.plik, maxsplit=1)[-1]
+
+    @property
     def link(self) -> str:
         """Address by file number, so it survives a rename of the file."""
+        if self.jednostka:
+            return f"{ARCHIVES}/jednostka/-/jednostka/{self.jednostka}"
         return f"https://commons.wikimedia.org/entity/M{self.commons_id}"
 
     def link_strony(self, strona: int) -> str:
+        if self.jednostka:
+            return f"{ARCHIVES}/skan/-/skan/{self.skany()[strona - 1]}"
         return f"https://commons.wikimedia.org/w/index.php?curid={self.commons_id}&page={strona}"
+
+    def skany(self) -> list[str]:
+        """Names of the photographs of a Polish archive, in the order of the book."""
+        if not self.jednostka:
+            return []
+        return (self.folder / "skany.tsv").read_text(encoding="utf-8").split()
 
     def zapisz(self) -> None:
         self.folder.mkdir(parents=True, exist_ok=True)
@@ -65,8 +103,11 @@ class Ksiega:
         pisz(self.folder / "mapa.tsv", "strona\trodzaj\topis\n" + "\n".join(rows) + "\n")
 
     def grupy(self) -> list[list[int]]:
-        """Pages to read together. Empty until every page has its kind."""
+        """Pages to read together. Empty until every page has its kind. A photograph of a Polish archive usually
+        shows two pages, so it is read alone and needs no map."""
         kinds = self.mapa()
+        if self.jednostka and not kinds:
+            return [[page] for page in range(1, self.stron + 1)]
         if len(kinds) < self.stron:
             return []
         return zadania({page: "P" if kind[0] in self.pomijamy else kind for page, kind in kinds.items()})

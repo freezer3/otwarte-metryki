@@ -1,13 +1,14 @@
 import csv
 import io
 import json
+import shutil
 import subprocess
 import sys
 from pathlib import Path
 
 import pytest
 
-from metryki import __main__, buduj, commons, czytaj, ksiega, mapa, pomoc, sprawdz
+from metryki import __main__, buduj, commons, czytaj, katalog, ksiega, mapa, pomoc, sprawdz
 from metryki import model as caller
 from metryki.model import BadAnswer, LimitReached, Odpowiedz
 
@@ -395,3 +396,519 @@ def test_claude_starts_in_an_empty_folder_that_disappears(monkeypatch):
         caller.zapytaj("", [], "model", "low")
     folder, content = seen[0]
     assert content == [] and not folder.exists()
+
+
+SCANS = [letter * 64 for letter in "abc"]
+CATALOGUE = (
+    "zespol\ttytul\tlata\tskanow\tsygnatura\tarchiwum\tlink\n"
+    "Parafia w Łęgu\tAkta urodzeń\t1850\t3\t1/2/0/-/5\tArchiwum\thttps://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/77\n"
+    "Parafia w Dębie\tAkta zgonów\t1851-1854\t9\t1/3/0/-/6\tArchiwum\thttps://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/78\n"
+)
+
+
+@pytest.fixture
+def polish(book, monkeypatch):
+    """A register of a Polish archive, added the way a helper adds it."""
+    ksiega.pisz(Path("katalog/lodz.tsv"), CATALOGUE)
+    ksiega.pisz(Path("nazwy.txt"), "\n".join(SCANS))
+    words = ["dodaj", "--id", "leg-1850", "--rok", "1850", "--parafia", "Łęg, rzymskokatolicka", "--dzis", "Łęg"]
+    monkeypatch.setattr(sys, "argv", ["metryki", *words, "--jednostka", "77", "--skany", "nazwy.txt"])
+    __main__.main()
+    return ksiega.wczytaj("leg-1850")
+
+
+def test_a_register_of_a_polish_archive_is_ready_without_a_map(polish):
+    assert polish.sygnatura == "1/2/0/-/5" and polish.grupy() == [[1], [2], [3]]
+    assert polish.link_strony(2).endswith("/skan/-/skan/" + "b" * 64)
+    assert not sprawdz.bledy(polish.folder)
+
+
+def test_a_page_of_a_polish_archive_goes_all_the_way_to_the_website(polish):
+    ksiega.pisz(pomoc.BATCH / "leg-1850-002.json", json.dumps({"wpisy": [entry(str=[2])], "inne": ""}))
+    pomoc.oddaj("leg-1850-002", "some-model", "low")
+    ksiega.pisz(pomoc.BATCH / "leg-1850-001.json", json.dumps({"wpisy": [], "inne": "Akta urodzeń 1850"}))
+    pomoc.oddaj("leg-1850-001", "some-model", "low")
+    buduj.zbuduj_wszystko()
+    assert json.loads(Path("strona/dane/leg-1850.json").read_text(encoding="utf-8"))[0]["skany"] == ["b" * 64]
+    assert "b" * 64 in (polish.folder / "osoby.tsv").read_text(encoding="utf-8")
+    assert not any("brak wpisów" in note for note in sprawdz.uwagi(polish))
+
+
+@pytest.mark.parametrize("names", ["", "a" * 64, "\n".join([*SCANS[:2], "../../obcy"])])
+def test_wrong_names_of_photographs_are_refused(polish, names):
+    ksiega.pisz(polish.folder / "skany.tsv", names)
+    assert sprawdz.bledy(polish.folder)
+
+
+def test_a_photograph_comes_from_the_archive_only_as_a_photograph(polish, monkeypatch):
+    asked, sent = [], [b"<html>", b"\xff\xd8photo"]
+    monkeypatch.setattr(commons, "_open", lambda address: asked.append(address) or io.BytesIO(sent.pop(0)))
+    with pytest.raises(OSError):
+        commons.zdjecie_gotowe(polish, 3, Path("paczka/3.jpg"))
+    assert commons.zdjecie_gotowe(polish, 3, Path("paczka/3.jpg")).read_bytes().endswith(b"photo")
+    assert asked == ["https://photos.szukajwarchiwach.gov.pl/" + "c" * 64 + "_max"] * 2
+
+
+def test_the_catalogue_is_searched_without_polish_accents(polish, capsys):
+    katalog.pokaz("debie zgonow 1853")
+    assert "jednostka/78" in capsys.readouterr().out
+    katalog.pokaz("Dębie 1860")
+    assert "Nic nie pasuje dokładnie" in capsys.readouterr().out
+    with pytest.raises(SystemExit):
+        katalog.pokaz("Nibylandia")
+
+
+@pytest.mark.parametrize(
+    "name, written",
+    [
+        ("Babice", "Babicach"), ("Warszawa", "Warszawie"), ("Kielce", "Kielcach"), ("Jędrzejów", "Jędrzejowie"),
+        ("Rawa", "Rawie"), ("Lublin", "Lublinie"), ("Częstochowa", "Częstochowie"), ("Żabno", "Żabnie"),
+        ("Zakopane", "Zakopanem"), ("Biała", "Białej"), ("Czarnca", "Czarncy"), ("Sieradz", "Sieradzu"),
+        ("Białystok", "Białymstoku"), ("Krasnystaw", "Krasnymstawie"), ("Wieliczka", "Wieliczce"), ("Rabka", "Rabce"),
+        ("Rawa Mazowiecka", "Rawie Mazowieckiej"), ("Mińsk Mazowiecki", "Mińsku Mazowieckim"), ("Turek", "Turku"),
+        ("Jelenia Góra", "Jeleniej Górze"), ("Nowe Miasto", "Nowym Mieście"), ("Nowa Wieś", "Nowej Wsi"),
+        ("Mielec", "Mielcu"), ("Suwałki", "Suwałkach"), ("Tarnowskie Góry", "Tarnowskich Górach"), ("Dąb", "Dębie"),
+        ("Zamość", "Zamościu"), ("Końskie", "Końskich"), ("Gniezno", "Gnieźnie"), ("Ełk", "Ełku"), ("Łódź", "Łodzi"),
+        ("Gołąb", "Gołębiu"), ("Narew", "Narwi"), ("Kodeń", "Kodniu"), ("Kamienny Most", "Kamiennym Moście"),
+        ("Biały Kościół", "Białym Kościele"), ("Kobiele", "Kobieli"), ("Opole Lubelskie", "Opolu Lubelskim"),
+        ("Zator", "Zatorze"), ("Skórzec", "Skórcu"), ("Nur", "Nurze"), ("Chodel", "Chodlu"),
+        ("Łobez", "Łobzie"), ("Bydgoszcz", "Bydgoszczy"),
+    ],
+)  # fmt: skip
+def test_a_place_is_found_under_its_usual_name(name, written):
+    assert katalog.pasuje(name, f"Akta stanu cywilnego Parafii Rzymskokatolickiej w {written}")
+    assert not katalog.pasuje(name, "Akta stanu cywilnego Parafii Rzymskokatolickiej w Rawiczu i Warcie")
+
+
+@pytest.mark.parametrize(
+    "name, other", [("Rzeszów", "Ostrzeszowie"), ("Chełm", "Chełmnie"), ("Ełk", "Wielkich"), ("Łódź", "Łódzkim")]
+)
+def test_a_longer_name_is_only_a_similar_one(name, other):
+    assert not katalog.pasuje(name, f"Parafia w {other}")
+
+
+@pytest.mark.parametrize("name", ["Białystok", "Rzeszów", "Chełm", "Rawa Mazowiecka", "Łódź", "Krasnystaw"])
+def test_the_lists_in_the_repo_have_this_place(name, monkeypatch):
+    monkeypatch.setattr(katalog, "FOLDER", Path(__file__).parents[1] / "katalog")
+    assert any(katalog.pasuje(name, row.get("zespol", "")) for row in katalog.wiersze())
+
+
+def test_a_big_town_shows_its_parishes_first(book, monkeypatch, capsys):
+    monkeypatch.setattr(katalog, "FOLDER", Path(__file__).parents[1] / "katalog")
+    katalog.pokaz("Nowy Sącz")
+    assert "Małgorzaty" in capsys.readouterr().out
+    for asked in ("Nowy Sącz katolicka", "Lublin żydowska"):
+        katalog.pokaz(asked)
+        assert "szukajwarchiwach" in capsys.readouterr().out
+
+
+def test_a_register_of_several_years_is_offered_and_shown_with_all_of_them(polish, monkeypatch, capsys):
+    polish.do_roku = 1854
+    polish.zapisz()
+    monkeypatch.setattr(pomoc, "otwarte_zmiany", set)
+    monkeypatch.setattr(pomoc, "_juz_przyjety", lambda book, pages: False)
+    monkeypatch.setattr(commons, "zdjecie_gotowe", lambda book, page, target: target)
+    pomoc.pomoz(1, "Łęg 1853")
+    assert "year 1850-1854" in capsys.readouterr().out
+    buduj.zbuduj_wszystko()
+    assert "Łęg, rzymskokatolicka, 1850-1854" in Path("STAN.md").read_text(encoding="utf-8")
+
+
+def test_a_town_goes_before_a_street_of_the_same_name(polish, monkeypatch, capsys):
+    street = ksiega.wczytaj("wies-1887")
+    street.parafia = "Warszawa, NMP na Łęgu"
+    street.zapisz()
+    monkeypatch.setattr(pomoc, "otwarte_zmiany", set)
+    monkeypatch.setattr(pomoc, "_juz_przyjety", lambda book, pages: False)
+    monkeypatch.setattr(commons, "zdjecie_gotowe", lambda book, page, target: target)
+    pomoc.pomoz(9, "Łęg")
+    assert "wies-1887" not in capsys.readouterr().out
+
+
+@pytest.mark.parametrize(
+    "asked, title, other",
+    [
+        ("urodzenia", "Akta urodzeń", "Akta zgonów"),
+        ("małżeństwa", "Księga małżeństw", "Akta zejść"),
+        ("śluby", "Akta zaślubionych", "Kniga ob˝ Umerših˝"),
+        ("zgony", "Akt zeyścia", "Taufbuch"),
+        ("zgony", "Kniga ob˝ Umerših˝", "Akta małżeństw"),
+    ],
+)
+def test_a_kind_of_record_is_found_in_the_words_of_the_archive(asked, title, other):
+    fond = "Parafia św. Jana Chrzciciela w Turku"
+    assert katalog.pasuje(f"Turek {asked}", fond, "", title)
+    assert not katalog.pasuje(f"Turek {asked}", fond, "", other)
+    assert katalog.pasuje(f"Turek {asked}", fond), "a row without a title may hold every kind"
+
+
+def test_a_town_that_sounds_like_a_kind_or_a_confession_stays_a_town(polish, monkeypatch):
+    for town in ("Słubice", "Żydowo", "Zgoń", "Pogrzebień"):
+        assert not katalog.pasuje(town, "Okręg Bożniczy w Tarnowie", "", "Akta małżeństw i zgonów")
+        assert katalog.pasuje(town, f"Parafia {town}", "", "Akta urodzeń")
+    assert katalog.pasuje("Łomża izraelicka", "Akta Okręgu Bożniczego w Łomży")
+    monkeypatch.setattr(pomoc, "otwarte_zmiany", set)
+    with pytest.raises(SystemExit):
+        pomoc.pomoz(1, "Słubice")
+
+
+def test_a_longer_name_of_a_town_leads_to_its_short_one(polish, capsys):
+    katalog.pokaz("Dąb Podlaski")
+    out = capsys.readouterr().out
+    assert "Najbliższe" in out and "jednostka/78" in out
+
+
+def test_general_words_do_not_change_the_place(polish, monkeypatch, capsys):
+    assert katalog.pasuje("parafia Łęg", polish.nazwa_miejsca, polish.lata, polish.tytul)
+    monkeypatch.setattr(katalog, "FOLDER", Path(__file__).parents[1] / "katalog")
+    for asked, place in (("parafia Kamienna Góra", "Kamienna Góra"), ("metryki Jędrzejów 1850", "Jędrzejowie")):
+        katalog.pokaz(asked)
+        out = capsys.readouterr().out
+        assert place in out and "dokładnie" not in out
+    katalog.pokaz("Biała Podlaska 1837")
+    assert "w Białej" in capsys.readouterr().out
+    with pytest.raises(SystemExit):
+        katalog.pokaz("parafia Nibylandia")
+
+
+@pytest.mark.parametrize("asked", ["Aleksandrów Łódzki", "Lublin, katedra św. Jana", "Aleksandrów Łódzki urodzenia"])
+def test_other_registers_of_our_parish_are_shown(asked, monkeypatch, capsys):
+    root = Path(__file__).parents[1]
+    monkeypatch.setattr(katalog, "FOLDER", root / "katalog")
+    monkeypatch.setattr(ksiega, "KSIEGI", root / "ksiegi")
+    if not any(book.jednostka for book in ksiega.wszystkie()):
+        pytest.skip("no registers of Polish archives here")
+    katalog.pokaz(asked)
+    out = capsys.readouterr().out
+    assert "W zbiorze już są" in out and "/jednostka/" in out
+
+
+@pytest.mark.parametrize("asked", ["Turek z lat 1840-1845", "kościół Turek 1840 \u2013 1845"])
+def test_a_question_in_plain_words_finds_the_town(asked):
+    assert katalog.pasuje(asked, "Parafia Turek", "1844")
+    assert not katalog.pasuje("Księginice 1880", "Parafia Turek", "1880")
+
+
+@pytest.mark.parametrize("asked, short", [("Piotrków Trybunalski", "piotrkow"), ("Biała Rawska", "biala")])
+def test_a_full_name_tells_about_the_short_one(asked, short, monkeypatch, capsys):
+    monkeypatch.setattr(katalog, "FOLDER", Path(__file__).parents[1] / "katalog")
+    katalog.pokaz(asked)
+    assert f"katalog {short}\n" in capsys.readouterr().out
+
+
+@pytest.mark.parametrize(
+    "asked, town",
+    [
+        ("parafia św. Mikołaja w Tarnowie", "w Tarnowie"),
+        ("Nowe Skalmierzyce", "Skalmierzyce"),
+        ("Świętochłowice Lipiny", "Świętochłowicach"),
+        ("USC Skalmierzyce miasto", "Skalmierzyce"),
+        ("Nowy Dwór Mazowiecki", "Nowym Dworze"),
+        ("Jan Kowalski Turek", "Parafii Rzymskokatolickiej Turek"),
+        ("Tarnów katedra", "Tarn"),
+        ("Kraków św. Piotra i Pawła", "Krak"),
+        ("Warszawa katedra św. Jana", "Warsz"),
+        ("Szczecin Dąbie", "Szczecin"),
+        ("Nekla powiat Września", "Nekla"),
+        ("Swarzędz koło Poznania", "Swarzędz"),
+        ("Kłecko powiat Gniezno 1880", "Kłecko"),
+        ("akt zgonu Jan Nowak Szamocin 1880", "Szamocin"),
+        ("Koło Nowak", "Koło"),
+        ("Końskie koło Radomia 1850", "Końskich"),
+        ("Końskie Kielce 1850", "Końskich"),
+        ("żydowska Koło", "Koło"),
+        ("Radom miasto 1880", "1880"),
+        ("Kowalski Końskie 1850", "Końskich"),
+        ("Wniebowzięcia NMP Pułtusk", "Pułtusk"),
+        ("Najświętszego Serca Kielce", "Kielc"),
+        ("Małgorzata Nowak Radom 1880", "Radom"),
+        ("parafia Wszystkich Świętych Kielce 1880", "Kielc"),
+        ("Ducha Świętego Toruń 1880", "Toru"),
+        ("Trójcy Świętej Lublin 1880", "Lublin"),
+        ("Święta Anna Kraków 1880", "Krak"),
+        ("Święta Barbara Częstochowa 1880", "Częstoch"),
+        ("akt urodzenia w powiecie Kielce 1880", "Kielc"),
+        ("Opole Lubelskie żydowska 1850", "Bożniczego w Opolu"),
+        ("Tomaszów Lubelski greckokatolicka 1850", "Greckokatolickiej"),
+        ("Paweł Nowak Radom 1880", "Radom"),
+        ("Magdalena Kowalska Końskie 1880", "Końskich"),
+        ("akt zgonu Jan Nowak Piaski 1880", "Piask"),
+        ("akta zgonów Jan Nowak wieś Piaski 1880", "Piask"),
+        ("księgi kościelne Turek", "Parafii Rzymskokatolickiej Turek"),
+        ("cerkiew Bielsk Podlaski", "Biels"),
+        ("Kamienna Góra 1850", "Kamienna Góra"),
+    ],
+)
+def test_the_nearest_answer_is_about_the_town(asked, town, monkeypatch, capsys):
+    monkeypatch.setattr(katalog, "FOLDER", Path(__file__).parents[1] / "katalog")
+    katalog.pokaz(asked)
+    rows = [line for line in capsys.readouterr().out.splitlines() if "https://" in line]
+    assert any(town in row for row in rows) and len(rows) <= katalog.SHOWN
+
+
+def test_a_place_with_few_rows_tells_about_ukrainian_names(monkeypatch, capsys):
+    monkeypatch.setattr(katalog, "FOLDER", Path(__file__).parents[1] / "katalog")
+    katalog.pokaz("Kamieniec Podolski")
+    assert katalog.UKRAINE in capsys.readouterr().out
+
+
+def test_years_from_to_find_every_register_that_overlaps():
+    assert katalog.pasuje("Turek 1840-1845", "Turek", "1844")
+    assert katalog.pasuje("Turek 1840-1845", "Turek", "1830-1841")
+    assert not katalog.pasuje("Turek 1840-1845", "Turek", "1846-1850")
+
+
+@pytest.mark.parametrize(
+    "asked",
+    [
+        "Maków Mazowiecki",
+        "parafia Wniebowzięcia Olkusz 1880",
+        "Święta Nibylandia 1880",
+        "Mała Wieś 1880",
+        "Jan Nowak Nibylandia",
+        "Pruszcz Gdański",
+    ],
+)
+def test_a_place_the_lists_lack_is_not_replaced_by_another(asked, monkeypatch, capsys):
+    monkeypatch.setattr(katalog, "FOLDER", Path(__file__).parents[1] / "katalog")
+    with pytest.raises(SystemExit):
+        katalog.pokaz(asked)
+
+
+def test_the_answer_names_the_words_it_left_out(monkeypatch, capsys):
+    monkeypatch.setattr(katalog, "FOLDER", Path(__file__).parents[1] / "katalog")
+    katalog.pokaz("Zduńska Wola 1880")
+    assert "wola 1880 (bez: zdunska):" in capsys.readouterr().out
+    katalog.pokaz("Kraków żydowska")
+    assert "krakow (bez: zydowska):" in capsys.readouterr().out
+
+
+def test_the_name_of_a_person_does_not_hide_registers_of_the_town(monkeypatch, capsys):
+    monkeypatch.setattr(katalog, "FOLDER", Path(__file__).parents[1] / "katalog")
+    katalog.pokaz("Lublin 1880")
+    town = [line for line in capsys.readouterr().out.splitlines() if "https://" in line]
+    katalog.pokaz("Jan Kowalski Lublin 1880")
+    assert [line for line in capsys.readouterr().out.splitlines() if "https://" in line] == town
+
+
+def test_a_district_with_its_own_registers_is_named_too(monkeypatch, capsys):
+    monkeypatch.setattr(katalog, "FOLDER", Path(__file__).parents[1] / "katalog")
+    katalog.pokaz("Kraków Podgórze")
+    assert "Osobno: python3 -m metryki katalog podgorze\n" in capsys.readouterr().out
+
+
+@pytest.mark.parametrize(
+    "asked",
+    [
+        "Turek 1850 r.",
+        "Turek po 1840",
+        "wyznanie katolickie Turek",
+        "diecezja, okolice Turek",
+        "odpis aktu urodzenia Turek",
+        "wieś Turek",
+        "Turek urodzenie 1850",
+        "akta stanu cywilnego Turek",
+        "parafia rzymsko-katolicka Turek",
+    ],
+)
+def test_the_usual_way_to_write_a_question_changes_nothing(asked):
+    assert katalog.pasuje(asked, "Parafia Rzymskokatolicka Turek", "1850")
+
+
+def test_a_saint_alone_is_not_every_register_of_that_year(monkeypatch):
+    monkeypatch.setattr(katalog, "FOLDER", Path(__file__).parents[1] / "katalog")
+    with pytest.raises(SystemExit):
+        katalog.pokaz("parafia św. Barbary 1850")
+
+
+def test_a_reading_stays_in_its_own_line(book):
+    assert buduj._bez_znacznikow("a\n\nTytuł\n===") == "a Tytuł ==="
+
+
+def test_a_file_name_stays_in_its_own_line(book):
+    (book.folder / "x\n::error::y").write_text("", encoding="utf-8")
+    assert "\n" not in "".join(sprawdz.bledy(book.folder))
+
+
+def test_a_book_folder_that_is_a_link_is_refused(book, tmp_path):
+    link = ksiega.KSIEGI / "inna-1890"
+    link.symlink_to(book.folder.resolve(), target_is_directory=True)
+    assert "dowiązaniem" in sprawdz.bledy(link)[0]
+
+
+def test_page_numbers_that_only_equal_whole_numbers_are_refused(book):
+    good = {"strony": [1.0], "czytal": {"model": "m", "effort": "e", "dnia": "2026-12-25"}, "wpisy": [], "inne": "x"}
+    assert sprawdz.bledy_odczytu(book, [1], good) == ["numery stron to liczby całkowite"]
+
+
+def test_before_and_after_a_year():
+    for asked, inside, outside in (
+        (
+            "Turek po 1840",
+            "1850",
+            "1839",
+        ),
+        ("Turek przed 1840", "1808-1812", "1841"),
+        ("Turek sprzed roku 1840", "1808", "1841"),
+        ("Turek 1840-45", "1844", "1846"),
+    ):
+        assert katalog.pasuje(asked, "Turek", inside) and not katalog.pasuje(asked, "Turek", outside)
+
+
+def test_abbreviations_do_not_cut_the_name_of_a_parish(polish):
+    for fond in (
+        "Parafia w Bóbrce k. Krosna",
+        "Parafia pw. św. Jakuba w Tuchowie",
+        "Parafia Lwówek (pow. nowotomyski)",
+        "Parafia p.w. św. Jakuba w Piotrkowie",
+    ):
+        polish.plik = f"{fond}. Akta urodzeń"
+        assert (polish.zespol, polish.tytul) == (fond, "Akta urodzeń")
+
+
+def test_two_years_mean_all_years_between_them():
+    for asked in ("Turek od 1840 do 1845", "Turek 1845 1840"):
+        assert katalog.pasuje(asked, "Turek", "1844")
+        assert not katalog.pasuje(asked, "Turek", "1846-1850")
+
+
+@pytest.mark.parametrize("asked", ["akty zgonów Turek", "rejestr zgonów Turek", "akty Turek", "miejscowość Turek"])
+def test_words_for_a_register_are_not_a_place(asked):
+    assert katalog.pasuje(asked, "Parafia w Turku", "", "Akta zmarłych")
+
+
+def test_spellings_of_kinds_and_confessions():
+    for asked, title in (("mojżeszowego", "Gmina Żydowska"), ("prawosławna", "Parafia Prawosławna")):
+        assert katalog.pasuje(f"Radom wyznania {asked}", f"{title} w Radomiu")
+    assert not katalog.pasuje("Radom prawosławna", "Parafia Rzymskokatolicka w Radomiu")
+    assert katalog.pasuje("Święta Anna", "Parafia św. Anny w Krakowie")
+    assert katalog.pasuje("Sanok grekokatolicka", "Parafia Greckokatolicka w Sanoku")
+    assert katalog.pasuje("Turek narodziny", "Turek", "", "Akta urodzeń")
+    assert katalog.pasuje("Turek pochówki", "Turek", "", "Akta zgonów")
+
+
+@pytest.mark.parametrize("asked", ["urodzenia", "śluby", "zgony"])
+def test_a_title_that_names_all_kinds_is_found_by_each(asked):
+    for title in ("Duplikat akt narodzonych, zaślubionych i zmarłych", "Tauf- Trau- und Todtenduplikat"):
+        assert katalog.pasuje(asked, "", "", title)
+    assert katalog.pasuje("zgony", "", "", "Księga chrztów, małżeństw i pochówków")
+
+
+def test_a_title_with_dots_keeps_its_kind(polish):
+    assert polish.tytul == "Akta urodzeń"
+    polish.plik = "Parafia św. Zygmunta. Kniga ob˝ Umerših˝ Prihoda Sv. Sigizmunda"
+    assert not katalog.pasuje("śluby", "", "", polish.tytul)
+
+
+def test_the_list_of_registers_follows_the_polish_alphabet():
+    assert sorted(["Włocławek", "Warszawa", "Kraków", "Kłobuck", "Konin"], key=buduj._alfabet) == [
+        *("Kłobuck", "Konin", "Kraków", "Warszawa", "Włocławek")
+    ]
+
+
+def test_registers_we_have_are_found_by_kind_too(polish, capsys):
+    katalog.pokaz("Łęg urodzenia 1850")
+    assert "leg-1850" in capsys.readouterr().out
+
+
+def test_a_commons_register_of_several_years_keeps_the_last_one(book, monkeypatch):
+    found = {"adres": "x", "commons_id": 9, "sha1": "1", "stron": 5, "licencja": "CC0"}
+    monkeypatch.setattr(commons, "opis_pliku", lambda name: dict(found))
+    words = ["dodaj", "--id", "wies-1894", "--rok", "1894", "--do-roku", "1897", "--parafia", "Wieś", "--dzis", "Wieś"]
+    words += ["--plik", "x.pdf", "--archiwum", "Archiwum", "--sygnatura", "2"]
+    monkeypatch.setattr(sys, "argv", ["metryki", *words])
+    __main__.main()
+    assert ksiega.wczytaj("wies-1894").lata == "1894-1897"
+
+
+def test_a_book_id_means_only_this_book(polish, monkeypatch, capsys):
+    shutil.copytree(polish.folder, "ksiegi/leg-zydowska-1850")
+    text = (polish.folder / "ksiega.json").read_text(encoding="utf-8")
+    ksiega.pisz(Path("ksiegi/leg-zydowska-1850/ksiega.json"), text.replace("leg-1850", "leg-zydowska-1850"))
+    monkeypatch.setattr(pomoc, "otwarte_zmiany", set)
+    monkeypatch.setattr(pomoc, "_juz_przyjety", lambda book, pages: False)
+    monkeypatch.setattr(commons, "zdjecie_gotowe", lambda book, page, target: target)
+    pomoc.pomoz(9, "leg-1850")
+    assert "leg-zydowska" not in capsys.readouterr().out
+
+
+def test_a_register_outside_the_lists_needs_its_number_of_scans(polish, monkeypatch):
+    ksiega.pisz(Path("nazwy.txt"), "\n".join(letter * 64 for letter in "def"))
+    words = ["dodaj", "--id", "deb-1826", "--rok", "1826", "--parafia", "Dąb", "--dzis", "Dąb", "--jednostka", "99"]
+    words += ["--archiwum", "Archiwum", "--sygnatura", "1/9", "--do-roku", "1830"]
+    for more in (["--skany", "brak.txt"], ["--skany", "nazwy.txt"], ["--skany", "nazwy.txt", "--skanow", "4"]):
+        monkeypatch.setattr(sys, "argv", ["metryki", *words, *more])
+        with pytest.raises(SystemExit):
+            __main__.main()
+    monkeypatch.setattr(sys, "argv", ["metryki", *words, "--skany", "nazwy.txt", "--skanow", "3"])
+    __main__.main()
+    assert ksiega.wczytaj("deb-1826").lata == "1826-1830"
+
+
+def test_registers_we_have_are_named_and_not_counted_as_waiting(polish, capsys):
+    assert katalog.ile_ksiag() == 1
+    katalog.pokaz("Łęg")
+    assert "leg-1850" in capsys.readouterr().out
+
+
+def test_one_register_cannot_be_stored_twice(polish, monkeypatch):
+    shutil.copytree(polish.folder, "ksiegi/leg-inaczej-1850")
+    ksiega.pisz(
+        Path("ksiegi/leg-inaczej-1850/ksiega.json"),
+        (polish.folder / "ksiega.json").read_text(encoding="utf-8").replace("leg-1850", "leg-inaczej-1850"),
+    )
+    monkeypatch.setattr(sys, "argv", ["metryki", "sprawdz"])
+    with pytest.raises(SystemExit) as refused:
+        __main__.main()
+    assert "ta sama księga" in str(refused.value)
+
+
+def test_a_list_of_photographs_belongs_only_to_a_polish_archive(book):
+    ksiega.pisz(book.folder / "skany.tsv", "<script>")
+    assert any("nieznany plik" in problem for problem in sprawdz.bledy(book.folder))
+
+
+def test_a_register_of_several_years_takes_dates_of_all_of_them(polish):
+    polish.do_roku = 1854
+    assert not sprawdz.uwagi_wpisow(polish, [entry(data="1854-02-01", data_aktu="1854-02-03", kolumny=[])])
+    polish.do_roku = 0
+    assert sprawdz.uwagi_wpisow(polish, [entry(data="1854-02-01", data_aktu="1854-02-03", kolumny=[])])
+
+
+def test_a_place_is_not_mixed_up_with_its_voivodeship(polish, monkeypatch):
+    polish.parafia_dzis = "Łęg, województwo opolskie"
+    polish.zapisz()
+    monkeypatch.setattr(pomoc, "otwarte_zmiany", set)
+    for where in ("Opole", "opolskie"):
+        with pytest.raises(SystemExit):
+            pomoc.pomoz(1, where)
+
+
+def test_a_register_with_missing_scans_or_a_wrong_year_is_not_added(polish, monkeypatch):
+    for scans, year in ((SCANS[:2], "1851"), (["d" * 64] * 9, "1851"), ([f"{n:064}" for n in range(9)], "1870")):
+        ksiega.pisz(Path("nazwy.txt"), "\n".join(scans))
+        words = ["dodaj", "--id", "deb-1851", "--rok", year, "--parafia", "Dąb", "--dzis", "Dąb"]
+        monkeypatch.setattr(sys, "argv", ["metryki", *words, "--jednostka", "78", "--skany", "nazwy.txt"])
+        with pytest.raises(SystemExit):
+            __main__.main()
+        assert not Path("ksiegi/deb-1851").exists()
+
+
+def test_a_helper_can_ask_for_one_place(polish, monkeypatch, capsys):
+    monkeypatch.setattr(pomoc, "otwarte_zmiany", set)
+    monkeypatch.setattr(pomoc, "_juz_przyjety", lambda book, pages: False)
+    monkeypatch.setattr(commons, "zdjecie_gotowe", lambda book, page, target: target)
+    pomoc.pomoz(5, "leg")
+    told = capsys.readouterr().out
+    assert told.count("=== leg-1850-") == 3 and "wies-1887" not in told
+    with pytest.raises(SystemExit) as refused:
+        pomoc.pomoz(1, "Dąb")
+    assert "katalog" in str(refused.value)
+
+
+def test_more_than_a_hundred_open_changes_are_all_seen(monkeypatch):
+    titles = [{"title": f"odczyt wies-1887: {number:03}"} for number in range(1, 151)]
+    monkeypatch.setattr(
+        pomoc, "_pobierz", lambda address: json.dumps(titles[:100] if address.endswith("&page=1") else titles[100:])
+    )
+    assert len(pomoc.otwarte_zmiany()) == 150

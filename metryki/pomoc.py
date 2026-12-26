@@ -11,12 +11,13 @@ from pathlib import Path
 
 from metryki import commons, ksiega, sprawdz
 from metryki.czytaj import INSTRUCTION, sciezka
+from metryki.katalog import pasuje
 from metryki.ksiega import Ksiega
 
 REPO = "freezer3/otwarte-metryki"
 BATCH = Path("paczka")
 RESERVED = Path("zajete.txt")
-NEAREST = 60
+CHANGE_PAGES = 10  # a hundred open pull requests each
 CLAIM = re.compile(r"([a-z0-9-]+-\d{4}):\s*(całość|\d{3,}(?:\s*,\s*\d{3,})*)")
 WHOLE = 0  # stands for every page group of a book
 
@@ -36,11 +37,15 @@ def _pobierz(address: str) -> bytes:
 
 
 def otwarte_zmiany() -> set[tuple[str, int]]:
+    changes: list[dict] = []
     try:
-        changes = json.loads(_pobierz(f"https://api.github.com/repos/{REPO}/pulls?state=open&per_page=100"))
+        for page in range(1, CHANGE_PAGES + 1):
+            address = f"https://api.github.com/repos/{REPO}/pulls?state=open&per_page=100&page={page}"
+            changes += (found := json.loads(_pobierz(address)))
+            if len(found) < 100:
+                break
     except (OSError, ValueError) as error:
         print(f"Note: could not read open pull requests ({error}). Someone may already be reading the same pages.")
-        return set()
     return zajete_w_tytulach([change["title"] for change in changes])
 
 
@@ -68,9 +73,19 @@ def wolne(claimed: set[tuple[str, int]]) -> list[tuple[Ksiega, list[int]]]:
     return [(book, pages) for book in books for pages in nieprzeczytane(book, claimed)]
 
 
-def pomoz(count: int) -> None:
+def pomoz(count: int, where: str = "") -> None:
     """Prints everything an agent needs. The random choice keeps two helpers apart without any reservation."""
-    free = wolne(otwarte_zmiany())[:NEAREST]
+    free = wolne(otwarte_zmiany())
+    if where:  # "Leszno" is the town first, and only then the parish "na Lesznie" in Warsaw
+        exact = [pair for pair in free if pair[0].id == where]
+        town = [pair for pair in free if pasuje(where, pair[0].miejscowosc, pair[0].lata, pair[0].tytul)]
+        free = (
+            exact
+            or town
+            or [pair for pair in free if pasuje(where, pair[0].nazwa_miejsca, pair[0].lata, pair[0].tytul)]
+        )
+    if not where:  # the registers from Polish archives come first
+        free = [(book, pages) for book, pages in free if book.jednostka] or free
     random.shuffle(free)
     chosen: list[tuple[Ksiega, list[int]]] = []
     while free and len(chosen) < count:
@@ -78,11 +93,13 @@ def pomoz(count: int) -> None:
         if not _juz_przyjety(*candidate):
             chosen.append(candidate)
     if not chosen:
+        if where:
+            raise SystemExit(f"No free pages of '{where}'. Look in the catalogue: python3 -m metryki katalog {where}")
         raise SystemExit("No free pages here. Run 'git pull' and try again, or see 'Adding a book' in AGENTS.md.")
     print("Read this instruction first, it holds for every page group below.\n\n" + INSTRUCTION)
     for book, pages in chosen:
         name = f"{book.id}-{pages[0]:03}"
-        print(f"\n=== {name}: {book.parafia}, year {book.rok} ===")
+        print(f"\n=== {name}: {book.parafia}, year {book.lata} ===")
         for page in pages:
             picture = commons.zdjecie_gotowe(book, page, BATCH / f"{name}-page{page}.jpg")
             print(f"Page {page}: {picture.resolve()}")
