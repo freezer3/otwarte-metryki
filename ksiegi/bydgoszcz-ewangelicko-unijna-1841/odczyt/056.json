@@ -1,0 +1,68 @@
+{
+ "strony": [56],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "nieznany",
+  "dnia": "2026-12-26"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "629",
+   "str": [56],
+   "margines": "",
+   "kolumny": ["319.", "", "", "", "den 19.ten", "den 30.ten December"],
+   "tekst": ["1841.|December", "Vor-|mit-|tags|11.|Uhr", "Cielle", "Carl", "Serno", "Andreas|Wall", "Eva Rosine gebr:|Heinrich", "Evangelisch", "Einlieger", "Christoph Reetz Einlieger|Ferdinand Wegner Junggesell|Caroline Schreiber, Frau"],
+   "data": "1841-12-19",
+   "data_aktu": "1841-12-30",
+   "miejsce": "Ciele",
+   "osoby": [
+    ["dziecko", "Karol", "Wall", "", "", "", ""],
+    ["ojciec", "Andrzej", "Wall", "", "", "komornik", "Ciele"],
+    ["matka", "Ewa Rozyna", "Wall", "Heinrich", "", "", "Ciele"],
+    ["chrzestny", "Krzysztof", "Reetz", "", "", "komornik", ""],
+    ["chrzestny", "Ferdynand", "Wegner", "", "", "kawaler", ""],
+    ["chrzestna", "Karolina", "Schreiber", "", "", "mężatka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "630",
+   "str": [56],
+   "margines": "",
+   "kolumny": ["", "", "271.", "", "den 27.ten", "den 30.ten December"],
+   "tekst": ["1841.|December", "Mor-|gens|7.|Uhr", "Przÿlenke-|Ostrow", "Wilhelmine|Zwillinge", "Serno", "Friedrich|Blank", "Eva Rosina gebr:|Rotschalk", "Evangelisch", "Eigenthü-|mer", "Gottfried Kujath Eigenthümer|Eleonore Brutzke Frau|Caroline Firchau Jungfrau", "Zwillinge"],
+   "data": "1841-12-27",
+   "data_aktu": "1841-12-30",
+   "miejsce": "Przyłęki",
+   "osoby": [
+    ["dziecko", "Wilhelmina", "Blank", "", "", "", ""],
+    ["ojciec", "Fryderyk", "Blank", "", "", "właściciel", "Przyłęki"],
+    ["matka", "Ewa Rozyna", "Blank", "Rotschalk", "", "", "Przyłęki"],
+    ["chrzestny", "Gotfryd", "Kujath", "", "", "właściciel", ""],
+    ["chrzestna", "Eleonora", "Brutzke", "", "", "mężatka", ""],
+    ["chrzestna", "Karolina", "Firchau", "", "", "panna", ""]
+   ],
+   "uwagi": "Bliźniaczka dziecka z wpisu 631 (martwo urodzonego)."
+  },
+  {
+   "typ": "U",
+   "nr": "631",
+   "str": [56],
+   "margines": "",
+   "kolumny": ["", "", "272.", "", "den 27.ten", "—"],
+   "tekst": ["1841.|December", "Mor-|gens|7.|Uhr", "Przÿlenke-|Ostrow", "todt geborne Tochter", "—", "Friedrich|Blank", "Eva Rosina gebr:|Rotschalk", "Evangelisch", "Eigenthü-|mer", "—", "Zwillinge"],
+   "data": "1841-12-27",
+   "data_aktu": "",
+   "miejsce": "Przyłęki",
+   "osoby": [
+    ["dziecko", "", "Blank", "", "", "martwo urodzona", ""],
+    ["ojciec", "Fryderyk", "Blank", "", "", "właściciel", "Przyłęki"],
+    ["matka", "Ewa Rozyna", "Blank", "Rotschalk", "", "", "Przyłęki"]
+   ],
+   "uwagi": "Bliźniaczka dziecka z wpisu 630."
+  }
+ ],
+ "inne": "Geschlossen den 31ten December 1841.|Der Consistorial Rath|Romberg|Die Uebereinstimmung dieses Duplicats mit dem Unicat des Taufregis-|ters pro 1841 wird hierdurch bescheinigt.|Bromberg den 31ten December 1841.|Der Consistorial Rath|Romberg|[Siegel: SIEGEL DER EVANGELISCHEN KIRCHE ZU BROMBERG]"
+}
