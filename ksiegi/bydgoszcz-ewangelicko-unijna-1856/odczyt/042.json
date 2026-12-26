@@ -1,0 +1,239 @@
+{
+ "strony": [42],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "nieznany",
+  "dnia": "2026-12-26"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "429",
+   "str": [42],
+   "margines": "",
+   "kolumny": ["208.", "", "", "", "den 14.ten", "den 1.ten Juni"],
+   "tekst": ["Mai", "Vor-|mittags|11 Uhr", "Bromberg", "Otto|Carl|Rudolph.", "Romberg", "Ferdinand|Franz Ludwig|Hoppe", "Elise Louise|Auguste geb.|Witting", "Evangelisch", "Kauf-|mann", "Madame Reutel Urgroßmutter|Frau Kreis Steuer Einnehmer Witting|Regierungs Secretair Bleich|Rendant Erle|Rendant Feyerabendt"],
+   "data": "1856-05-14",
+   "data_aktu": "1856-06-01",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "Otton Karol Rudolf", "Hoppe", "", "", "", ""],
+    ["ojciec", "Ferdynand Franciszek Ludwik", "Hoppe", "", "", "kupiec", "Bydgoszcz"],
+    ["matka", "Eliza Ludwika Augusta", "Hoppe", "Witting", "", "", "Bydgoszcz"],
+    ["chrzestny", "", "Reutel", "", "", "prababka", ""],
+    ["chrzestna", "", "Witting", "", "", "żona poborcy podatkowego powiatu", ""],
+    ["chrzestny", "", "Bleich", "", "", "sekretarz rejencji", ""],
+    ["chrzestny", "", "Erle", "", "", "rendant", ""],
+    ["chrzestny", "", "Feyerabendt", "", "", "rendant", ""]
+   ],
+   "uwagi": "Trzecie imię matki poprawiane w księdze. Chrzestna Reutel była prababką dziecka."
+  },
+  {
+   "typ": "U",
+   "nr": "430",
+   "str": [42],
+   "margines": "",
+   "kolumny": ["", "", "189.", "", "den 16.ten", "den 1.ten Juni"],
+   "tekst": ["Mai", "Nach-|mittags|2 Uhr.", "Fletenau", "Mathilde|Emilie", "Serno", "Heinrich|Becker.", "Pauline geb.|Hoffmann.", "Evangelisch", "Käthner", "Friedrich Bohlmann Käthner|Maria Vogelsang Frau"],
+   "data": "1856-05-16",
+   "data_aktu": "1856-06-01",
+   "miejsce": "Flötenau",
+   "osoby": [
+    ["dziecko", "Matylda Emilia", "Becker", "", "", "", ""],
+    ["ojciec", "Henryk", "Becker", "", "", "chałupnik", "Flötenau"],
+    ["matka", "Paulina", "Becker", "Hoffmann", "", "", "Flötenau"],
+    ["chrzestny", "Fryderyk", "Bohlmann", "", "", "chałupnik", ""],
+    ["chrzestna", "Maria", "Vogelsang", "", "", "mężatka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "431",
+   "str": [42],
+   "margines": "",
+   "kolumny": ["", "", "190.", "", "den 18.ten", "den 1.ten Juni"],
+   "tekst": ["Mai", "", "Ossowerberg", "Augustine|Pauline", "Serno", "Michael|Teske.", "Caroline geb.|Lehmann.", "Evangelisch", "Käthner", "Michael Kopnick Einwohner|Carl Tetzlaff Schmied|Auguste Tetzlaff Jungfrau|Louise Hollweg Frau"],
+   "data": "1856-05-18",
+   "data_aktu": "1856-06-01",
+   "miejsce": "Osowa Góra",
+   "osoby": [
+    ["dziecko", "Augustyna Paulina", "Teske", "", "", "", ""],
+    ["ojciec", "Michał", "Teske", "", "", "chałupnik", "Osowa Góra"],
+    ["matka", "Karolina", "Teske", "Lehmann", "", "", "Osowa Góra"],
+    ["chrzestny", "Michał", "Kopnick", "", "", "mieszkaniec", ""],
+    ["chrzestny", "Karol", "Tetzlaff", "", "", "kowal", ""],
+    ["chrzestna", "Augusta", "Tetzlaff", "", "", "panna", ""],
+    ["chrzestna", "Ludwika", "Hollweg", "", "", "mężatka", ""]
+   ],
+   "uwagi": "Godziny urodzenia nie wpisano."
+  },
+  {
+   "typ": "U",
+   "nr": "432",
+   "str": [42],
+   "margines": "",
+   "kolumny": ["", "", "191.", "", "den 21.ten", "den 1.ten Juni"],
+   "tekst": ["Mai", "Vor-|mittags|11 Uhr", "Cielle", "Pauline|Ernestine", "Serno", "Samuel|Hirte", "Juliane geb.|Sternke.", "Evangelisch", "Käthner", "Wilhelmine Fredrich Jungfrau|Carl Schmidt Junggesell|Henriette Sternke Frau"],
+   "data": "1856-05-21",
+   "data_aktu": "1856-06-01",
+   "miejsce": "Ciele",
+   "osoby": [
+    ["dziecko", "Paulina Ernestyna", "Hirte", "", "", "", ""],
+    ["ojciec", "Samuel", "Hirte", "", "", "chałupnik", "Ciele"],
+    ["matka", "Julianna", "Hirte", "Sternke", "", "", "Ciele"],
+    ["chrzestna", "Wilhelmina", "Fredrich", "", "", "panna", ""],
+    ["chrzestny", "Karol", "Schmidt", "", "", "kawaler", ""],
+    ["chrzestna", "Henrietta", "Sternke", "", "", "mężatka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "433",
+   "str": [42],
+   "margines": "",
+   "kolumny": ["", "", "192.", "", "den 22.ten", "den 1.ten Juni"],
+   "tekst": ["Mai", "Nach-|mittags|5 Uhr", "Neuhoff", "Amanda|Albertine", "Romberg", "Rudolph|Pomerenke", "Anna geb.|Thiel.", "Evangelisch", "Müller", "Emilie Burette Frau|Albert Pomerenke Kaufmann"],
+   "data": "1856-05-22",
+   "data_aktu": "1856-06-01",
+   "miejsce": "Neuhoff",
+   "osoby": [
+    ["dziecko", "Amanda Albertyna", "Pomerenke", "", "", "", ""],
+    ["ojciec", "Rudolf", "Pomerenke", "", "", "młynarz", "Neuhoff"],
+    ["matka", "Anna", "Pomerenke", "Thiel", "", "", "Neuhoff"],
+    ["chrzestna", "Emilia", "Burette", "", "", "mężatka", ""],
+    ["chrzestny", "Albert", "Pomerenke", "", "", "kupiec", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "434",
+   "str": [42],
+   "margines": "",
+   "kolumny": ["", "", "193.", "", "den 22.ten", "den 1.ten Juni"],
+   "tekst": ["Mai", "Nachts|12 Uhr.", "Groß|Wilczak", "Maria|Auguste.", "Serno", "August|Rohde", "Auguste geb.|Gomol.", "Evangelisch", "Arbeits-|mann", "George Affeld Eigenthümer|Carl Strese Arbeitsmann|Johann Schütz Arbeitsmann|Johann Marquardt Kutscher|Maria Eisbrenner Frau"],
+   "data": "1856-05-22",
+   "data_aktu": "1856-06-01",
+   "miejsce": "Wilczak",
+   "osoby": [
+    ["dziecko", "Maria Augusta", "Rohde", "", "", "", ""],
+    ["ojciec", "August", "Rohde", "", "", "robotnik", "Wilczak"],
+    ["matka", "Augusta", "Rohde", "Gomol", "", "", "Wilczak"],
+    ["chrzestny", "Jerzy", "Affeld", "", "", "właściciel", ""],
+    ["chrzestny", "Karol", "Strese", "", "", "robotnik", ""],
+    ["chrzestny", "Jan", "Schütz", "", "", "robotnik", ""],
+    ["chrzestny", "Jan", "Marquardt", "", "", "stangret", ""],
+    ["chrzestna", "Maria", "Eisbrenner", "", "", "mężatka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "435",
+   "str": [42],
+   "margines": "",
+   "kolumny": ["", "", "194.", "", "den 27.ten", "den 1.ten Juni"],
+   "tekst": ["Mai", "Früh|2 Uhr.", "Kanal Colonie|B.", "Wilhelmine|Albertine", "Serno", "Johann|Ziemke", "Anna geb.|Teske.", "Evangelisch", "Arbeits-|mann", "Carl Bechler Nagelschmied|Wilhelm Ziemke Arbeitsmann|Ernestine Stubbe Jungfrau|Elisabeth Ruß Wittwe|Elisabeth Fude Frau", "gestorben den|6/7 56."],
+   "data": "1856-05-27",
+   "data_aktu": "1856-06-01",
+   "miejsce": "Kanal Colonie B",
+   "osoby": [
+    ["dziecko", "Wilhelmina Albertyna", "Ziemke", "", "", "", ""],
+    ["ojciec", "Jan", "Ziemke", "", "", "robotnik", "Kanal Colonie B"],
+    ["matka", "Anna", "Ziemke", "Teske", "", "", "Kanal Colonie B"],
+    ["chrzestny", "Karol", "Bechler", "", "", "gwoździarz", ""],
+    ["chrzestny", "Wilhelm", "Ziemke", "", "", "robotnik", ""],
+    ["chrzestna", "Ernestyna", "Stubbe", "", "", "panna", ""],
+    ["chrzestna", "Elżbieta", "Ruß", "", "", "wdowa", ""],
+    ["chrzestna", "Elżbieta", "Fude", "", "", "mężatka", ""]
+   ],
+   "uwagi": "Zmarła 6 VII 1856."
+  },
+  {
+   "typ": "U",
+   "nr": "436",
+   "str": [42],
+   "margines": "",
+   "kolumny": ["", "", "", "18.", "den 29.ten", "den 1.ten Juni"],
+   "tekst": ["Mai", "Früh|3 Uhr", "Bromberg", "Ida Emilie|Laura|(Außerehelich)", "Serno", "—", "Laura geb.|Pannicke|Tochter des verstorbenen|Lehrers Eduard Pannicke.", "—|Evan-|gelisch", "—", "Auguste Ristau Jungfrau|Eduard Ristau Schlosser|Auguste Pannicke Jungfrau|Caroline Hering Frau"],
+   "data": "1856-05-29",
+   "data_aktu": "1856-06-01",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "Ida Emilia Laura", "Pannicke", "", "", "nieślubna", ""],
+    ["matka", "Laura", "Pannicke", "Pannicke", "", "", "Bydgoszcz"],
+    ["chrzestna", "Augusta", "Ristau", "", "", "panna", ""],
+    ["chrzestny", "Edward", "Ristau", "", "", "ślusarz", ""],
+    ["chrzestna", "Augusta", "Pannicke", "", "", "panna", ""],
+    ["chrzestna", "Karolina", "Hering", "", "", "mężatka", ""]
+   ],
+   "uwagi": "Dziecko nieślubne. Nieślubna. Matka była córką zmarłego nauczyciela Edwarda Pannickego."
+  },
+  {
+   "typ": "U",
+   "nr": "437",
+   "str": [42],
+   "margines": "",
+   "kolumny": ["", "", "195.", "", "den 30.ten", "den 2.ten Juni"],
+   "tekst": ["April", "Morgens|4 Uhr.", "Bromberg", "Maria|Wanda.", "Romberg", "Wilhelm|Schmidt", "Pauline geb.|Kalmann", "Evangelisch", "Büchsen-|macher", "Caroline Grimm Frau|Maria Minarska Fräulein|Hugo Flathe Handlungs Commis|Louis Lange Schönfärber"],
+   "data": "1856-04-30",
+   "data_aktu": "1856-06-02",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "Maria Wanda", "Schmidt", "", "", "", ""],
+    ["ojciec", "Wilhelm", "Schmidt", "", "", "rusznikarz", "Bydgoszcz"],
+    ["matka", "Paulina", "Schmidt", "Kalmann", "", "", "Bydgoszcz"],
+    ["chrzestna", "Karolina", "Grimm", "", "", "mężatka", ""],
+    ["chrzestna", "Maria", "Minarska", "", "", "panna", ""],
+    ["chrzestny", "Hugon", "Flathe", "", "", "subiekt handlowy", ""],
+    ["chrzestny", "Ludwik", "Lange", "", "", "farbiarz", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "438",
+   "str": [42],
+   "margines": "",
+   "kolumny": ["209.", "", "", "", "den 19.ten", "den 3.ten Juni"],
+   "tekst": ["April", "Früh|1 Uhr.", "Bromberg", "Louis|Hermann|Franz.", "Romberg", "Franz|Heine", "Hermine geb.|Wendland.", "Evangelisch", "Schlosser.", "Friedrich Vogell Post Waagemeister|Louise Peters Madame|Wilhelm Radatz Diätar|Gustav Neumann Tischlermeister|Therese Hoffmann Jungfrau"],
+   "data": "1856-04-19",
+   "data_aktu": "1856-06-03",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "Ludwik Herman Franciszek", "Heine", "", "", "", ""],
+    ["ojciec", "Franciszek", "Heine", "", "", "ślusarz", "Bydgoszcz"],
+    ["matka", "Hermina", "Heine", "Wendland", "", "", "Bydgoszcz"],
+    ["chrzestny", "Fryderyk", "Vogell", "", "", "wagowy pocztowy", ""],
+    ["chrzestna", "Ludwika", "Peters", "", "", "pani", ""],
+    ["chrzestny", "Wilhelm", "Radatz", "", "", "dietariusz (urzędnik dniówkowy)", ""],
+    ["chrzestny", "Gustaw", "Neumann", "", "", "mistrz stolarski", ""],
+    ["chrzestna", "Teresa", "Hoffmann", "", "", "panna", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "439",
+   "str": [42],
+   "margines": "",
+   "kolumny": ["", "17.", "", "", "den 8.ten", "den 3.ten Juni"],
+   "tekst": ["Mai", "Abends|11 Uhr.", "Bromberg.", "Friedrich|Wilhelm|(Außerehelich)", "Romberg", "—", "Henriette geb.|Dreher|Tochter des Ackerbürgers|Friedrich Dreher.", "—|Evan-|gelisch", "—", "Ernst Bittin Hautboist|Gottfried Hering Hautboist|Minna Holstinska Frau|Caroline Palikoska Frau"],
+   "data": "1856-05-08",
+   "data_aktu": "1856-06-03",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "Fryderyk Wilhelm", "Dreher", "", "", "nieślubny", ""],
+    ["matka", "Henrietta", "Dreher", "Dreher", "", "", "Bydgoszcz"],
+    ["chrzestny", "Ernest", "Bittin", "", "", "oboista", ""],
+    ["chrzestny", "Gotfryd", "Hering", "", "", "oboista", ""],
+    ["chrzestna", "Minna", "Holstinska", "", "", "mężatka", ""],
+    ["chrzestna", "Karolina", "Palikoska", "", "", "mężatka", ""]
+   ],
+   "uwagi": "Dziecko nieślubne. Nieślubny. Matka była córką mieszczanina-rolnika Fryderyka Drehera."
+  }
+ ],
+ "inne": ""
+}

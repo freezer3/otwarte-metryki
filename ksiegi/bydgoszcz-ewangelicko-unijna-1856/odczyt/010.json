@@ -1,0 +1,250 @@
+{
+ "strony": [10],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "nieznany",
+  "dnia": "2026-12-26"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "",
+   "str": [10],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["Friedrich|Riedel", "Amalie Henriette|geb. Haff", "Evangelisch", "Mühlen-|meister", "Samuel Riedel Mühlenmeister|Carl Kort Zieglermeister|Maria Riedel Madame|Julie Haff Jungfrau"],
+   "data": "",
+   "data_aktu": "",
+   "miejsce": "",
+   "osoby": [
+    ["ojciec", "Fryderyk", "Riedel", "", "", "mistrz młynarski", ""],
+    ["matka", "Amalia Henrietta", "Riedel", "Haff", "", "", ""],
+    ["chrzestny", "Samuel", "Riedel", "", "", "mistrz młynarski", ""],
+    ["chrzestny", "Karol", "Kort", "", "", "mistrz ceglarski", ""],
+    ["chrzestna", "Maria", "Riedel", "", "", "pani", ""],
+    ["chrzestna", "Julia", "Haff", "", "", "panna", ""]
+   ],
+   "uwagi": "Na skanie tylko prawa strona, wiersz 1 od góry: bez numeru, dat, miejsca i imienia dziecka (są na lewej stronie)."
+  },
+  {
+   "typ": "U",
+   "nr": "",
+   "str": [10],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["Hans Nicolaus|Schmidt|[..] sich persönlich als|[..]r des Kindes|[..]meldet.", "Pauline geb.|Hoffmann|Tochter des verstorbenen|Polizei-Sergeanten Hoffmann", "Evan-|gelisch|Katho-|lisch", "Zimmer-|gesell", "Franz Schulz Zimmergesell|Emilie Use Jungfrau|Minna Nowacka Jungfrau|Schlossermeister John"],
+   "data": "",
+   "data_aktu": "",
+   "miejsce": "",
+   "osoby": [
+    ["ojciec", "Jan Mikołaj", "Schmidt", "", "", "czeladnik ciesielski", ""],
+    ["matka", "Paulina", "Hoffmann", "Hoffmann", "", "", ""],
+    ["chrzestny", "Franciszek", "Schulz", "", "", "czeladnik ciesielski", ""],
+    ["chrzestna", "Emilia", "Use", "", "", "panna", ""],
+    ["chrzestna", "Minna", "Nowacka", "", "", "panna", ""],
+    ["chrzestny", "", "John", "", "", "mistrz ślusarski", ""]
+   ],
+   "uwagi": "Na skanie tylko prawa strona, wiersz 2 od góry: bez numeru, dat, miejsca i imienia dziecka (są na lewej stronie). Dziecko zapewne nieślubne; ojciec sam się zgłosił (początki wierszy są w zszyciu). Matka była córką zmarłego sierżanta policji Hoffmanna."
+  },
+  {
+   "typ": "U",
+   "nr": "",
+   "str": [10],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["Louis|Hübner", "Marie geb.|von Szczepanski", "Evangelisch", "Gepäck Expedient|bei der Ostbahn", "Baron v. Buddenbrock|Locomotivführer Holzt|Fräulein Adelheid Keber|Madame Collin"],
+   "data": "",
+   "data_aktu": "",
+   "miejsce": "",
+   "osoby": [
+    ["ojciec", "Ludwik", "Hübner", "", "", "ekspedytor bagażowy Kolei Wschodniej", ""],
+    ["matka", "Maria", "Hübner", "von Szczepanska", "", "", ""],
+    ["chrzestny", "", "v. Buddenbrock", "", "", "baron", ""],
+    ["chrzestny", "", "Holzt", "", "", "maszynista kolejowy", ""],
+    ["chrzestna", "Adelajda", "Keber", "", "", "panna", ""],
+    ["chrzestna", "", "Collin", "", "", "pani", ""]
+   ],
+   "uwagi": "Na skanie tylko prawa strona, wiersz 3 od góry: bez numeru, dat, miejsca i imienia dziecka (są na lewej stronie)."
+  },
+  {
+   "typ": "U",
+   "nr": "",
+   "str": [10],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["Adam|Nicolai", "Henriette geb.|Musolff", "Evangelisch", "Arbeits-|mann", "Friedrich Radtke Arbeitsmann|Mathias Hackbart Arbeitsmann|Anna Taube Jungfrau|Wilhelmine Paul Frau", "gestorben den|29/1 56."],
+   "data": "",
+   "data_aktu": "",
+   "miejsce": "",
+   "osoby": [
+    ["ojciec", "Adam", "Nicolai", "", "", "robotnik", ""],
+    ["matka", "Henrietta", "Nicolai", "Musolff", "", "", ""],
+    ["chrzestny", "Fryderyk", "Radtke", "", "", "robotnik", ""],
+    ["chrzestny", "Maciej", "Hackbart", "", "", "robotnik", ""],
+    ["chrzestna", "Anna", "Taube", "", "", "panna", ""],
+    ["chrzestna", "Wilhelmina", "Paul", "", "", "mężatka", ""]
+   ],
+   "uwagi": "Na skanie tylko prawa strona, wiersz 4 od góry: bez numeru, dat, miejsca i imienia dziecka (są na lewej stronie). Dziecko zmarło 29 I 1856."
+  },
+  {
+   "typ": "U",
+   "nr": "",
+   "str": [10],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["Friedrich|Jänke", "Emilie geb.|Dinse", "Evangelisch", "Telegraphen-|beamter", "Telegraphenbeamter Tomas|desgl. August Horn|desgl. Dreier"],
+   "data": "",
+   "data_aktu": "",
+   "miejsce": "",
+   "osoby": [
+    ["ojciec", "Fryderyk", "Jänke", "", "", "urzędnik telegrafu", ""],
+    ["matka", "Emilia", "Jänke", "Dinse", "", "", ""],
+    ["chrzestny", "", "Tomas", "", "", "urzędnik telegrafu", ""],
+    ["chrzestny", "August", "Horn", "", "", "urzędnik telegrafu", ""],
+    ["chrzestny", "", "Dreier", "", "", "urzędnik telegrafu", ""]
+   ],
+   "uwagi": "Na skanie tylko prawa strona, wiersz 5 od góry: bez numeru, dat, miejsca i imienia dziecka (są na lewej stronie)."
+  },
+  {
+   "typ": "U",
+   "nr": "",
+   "str": [10],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["August|Marohn", "Anna geb.|Breitenfeld", "Evangelisch", "Eigenthümer", "Ferdinand Gallitschke Lehrer|Carl Kubusch Gastwirth|Wilhelmine Breitenfeld Frau"],
+   "data": "",
+   "data_aktu": "",
+   "miejsce": "",
+   "osoby": [
+    ["ojciec", "August", "Marohn", "", "", "właściciel", ""],
+    ["matka", "Anna", "Marohn", "Breitenfeld", "", "", ""],
+    ["chrzestny", "Ferdynand", "Gallitschke", "", "", "nauczyciel", ""],
+    ["chrzestny", "Karol", "Kubusch", "", "", "oberżysta", ""],
+    ["chrzestna", "Wilhelmina", "Breitenfeld", "", "", "mężatka", ""]
+   ],
+   "uwagi": "Na skanie tylko prawa strona, wiersz 6 od góry: bez numeru, dat, miejsca i imienia dziecka (są na lewej stronie)."
+  },
+  {
+   "typ": "U",
+   "nr": "",
+   "str": [10],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["Martin|Plantikow", "Henriette geb.|Jahnke", "Evangelisch", "Schäfer", "Emil Max Kuschke Inspector|Justine Mewes Jungfrau|Louise Krienke Frau|Friedrich Dittbrenner Altsitzer"],
+   "data": "",
+   "data_aktu": "",
+   "miejsce": "",
+   "osoby": [
+    ["ojciec", "Marcin", "Plantikow", "", "", "owczarz", ""],
+    ["matka", "Henrietta", "Plantikow", "Jahnke", "", "", ""],
+    ["chrzestny", "Emil Maksymilian", "Kuschke", "", "", "inspektor", ""],
+    ["chrzestna", "Justyna", "Mewes", "", "", "panna", ""],
+    ["chrzestna", "Ludwika", "Krienke", "", "", "mężatka", ""],
+    ["chrzestny", "Fryderyk", "Dittbrenner", "", "", "dożywotnik", ""]
+   ],
+   "uwagi": "Na skanie tylko prawa strona, wiersz 7 od góry: bez numeru, dat, miejsca i imienia dziecka (są na lewej stronie)."
+  },
+  {
+   "typ": "U",
+   "nr": "",
+   "str": [10],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["Gottlieb|Strehlau", "Anna geb.|Adam", "Evangelisch", "Einlieger", "Jacob Knebel Käthner|Carl Firch Einlieger|Wilhelm Firch Einlieger|Wilhelmine Guhlke Frau|Rose Rohde Frau"],
+   "data": "",
+   "data_aktu": "",
+   "miejsce": "",
+   "osoby": [
+    ["ojciec", "Bogumił", "Strehlau", "", "", "komornik", ""],
+    ["matka", "Anna", "Strehlau", "Adam", "", "", ""],
+    ["chrzestny", "Jakub", "Knebel", "", "", "chałupnik", ""],
+    ["chrzestny", "Karol", "Firch", "", "", "komornik", ""],
+    ["chrzestny", "Wilhelm", "Firch", "", "", "komornik", ""],
+    ["chrzestna", "Wilhelmina", "Guhlke", "", "", "mężatka", ""],
+    ["chrzestna", "Róża", "Rohde", "", "", "mężatka", ""]
+   ],
+   "uwagi": "Na skanie tylko prawa strona, wiersz 8 od góry: bez numeru, dat, miejsca i imienia dziecka (są na lewej stronie)."
+  },
+  {
+   "typ": "U",
+   "nr": "",
+   "str": [10],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["Johann|Marquardt", "Caroline geb.|Hinz", "Evangelisch", "Wirth", "Ludwig Hinz Junggesell|Louise Hinz Jungfrau|Caroline Domdei Frau|Stephan Guse Junggesell"],
+   "data": "",
+   "data_aktu": "",
+   "miejsce": "",
+   "osoby": [
+    ["ojciec", "Jan", "Marquardt", "", "", "gospodarz", ""],
+    ["matka", "Karolina", "Marquardt", "Hinz", "", "", ""],
+    ["chrzestny", "Ludwik", "Hinz", "", "", "kawaler", ""],
+    ["chrzestna", "Ludwika", "Hinz", "", "", "panna", ""],
+    ["chrzestna", "Karolina", "Domdei", "", "", "mężatka", ""],
+    ["chrzestny", "Szczepan", "Guse", "", "", "kawaler", ""]
+   ],
+   "uwagi": "Na skanie tylko prawa strona, wiersz 9 od góry: bez numeru, dat, miejsca i imienia dziecka (są na lewej stronie)."
+  },
+  {
+   "typ": "U",
+   "nr": "",
+   "str": [10],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["Johann|Krause", "Eva Rosine geb.|Muszynski", "Evangelisch", "Einlieger", "Michael Gerstel Wirth|Anna Thiel Wittwe|Sophie Stolz Wittwe"],
+   "data": "",
+   "data_aktu": "",
+   "miejsce": "",
+   "osoby": [
+    ["ojciec", "Jan", "Krause", "", "", "komornik", ""],
+    ["matka", "Ewa Rozyna", "Krause", "Muszynska", "", "", ""],
+    ["chrzestny", "Michał", "Gerstel", "", "", "gospodarz", ""],
+    ["chrzestna", "Anna", "Thiel", "", "", "wdowa", ""],
+    ["chrzestna", "Zofia", "Stolz", "", "", "wdowa", ""]
+   ],
+   "uwagi": "Na skanie tylko prawa strona, wiersz 10 od góry: bez numeru, dat, miejsca i imienia dziecka (są na lewej stronie)."
+  },
+  {
+   "typ": "U",
+   "nr": "",
+   "str": [10],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["Carl|Köhler", "Caroline geb.|Düsterbeck", "Evangelisch", "Schiffseigen-|thümer", "Emilie Brünert Jungfrau|Charlotte Andersohn Madame|Christiane Böger Jungfrau|Ferdinand Hempel Zimmergesell|Johann Müller Schmiedemeister"],
+   "data": "",
+   "data_aktu": "",
+   "miejsce": "",
+   "osoby": [
+    ["ojciec", "Karol", "Köhler", "", "", "właściciel statku", ""],
+    ["matka", "Karolina", "Köhler", "Düsterbeck", "", "", ""],
+    ["chrzestna", "Emilia", "Brünert", "", "", "panna", ""],
+    ["chrzestna", "Szarlotta", "Andersohn", "", "", "pani", ""],
+    ["chrzestna", "Krystyna", "Böger", "", "", "panna", ""],
+    ["chrzestny", "Ferdynand", "Hempel", "", "", "czeladnik ciesielski", ""],
+    ["chrzestny", "Jan", "Müller", "", "", "mistrz kowalski", ""]
+   ],
+   "uwagi": "Na skanie tylko prawa strona, wiersz 11 od góry: bez numeru, dat, miejsca i imienia dziecka (są na lewej stronie)."
+  },
+  {
+   "typ": "U",
+   "nr": "",
+   "str": [10],
+   "margines": "",
+   "kolumny": [],
+   "tekst": ["Johann|Schulz", "Eva Rosine geb.|Eggert", "Evangelisch", "Zimmer-|gesell", "August Schulz Bedienter|Charlotte Kappe Frau|Auguste Splitt Frau|Michael Schulz Junggesell"],
+   "data": "",
+   "data_aktu": "",
+   "miejsce": "",
+   "osoby": [
+    ["ojciec", "Jan", "Schulz", "", "", "czeladnik ciesielski", ""],
+    ["matka", "Ewa Rozyna", "Schulz", "Eggert", "", "", ""],
+    ["chrzestny", "August", "Schulz", "", "", "służący", ""],
+    ["chrzestna", "Szarlotta", "Kappe", "", "", "mężatka", ""],
+    ["chrzestna", "Augusta", "Splitt", "", "", "mężatka", ""],
+    ["chrzestny", "Michał", "Schulz", "", "", "kawaler", ""]
+   ],
+   "uwagi": "Na skanie tylko prawa strona, wiersz 12 od góry: bez numeru, dat, miejsca i imienia dziecka (są na lewej stronie)."
+  }
+ ],
+ "inne": ""
+}
