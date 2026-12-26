@@ -1,0 +1,225 @@
+{
+ "strony": [23],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "nieznany",
+  "dnia": "2026-12-26"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "203",
+   "str": [23],
+   "margines": "",
+   "kolumny": ["99.", "", "", "", "den 10.ten", "—"],
+   "tekst": ["April", "Mor-|gens|6.|Uhr", "Bromberg", "todt geborner|Sohn", "—", "Franz|Opolski", "Adolphine gebr.|Wichtendahl", "Katho-|lisch|Evan-|gelisch", "Post|Secretair", "—", "todt geboren"],
+   "data": "1849-04-10",
+   "data_aktu": "",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "", "Opolski", "", "", "martwo urodzony", ""],
+    ["ojciec", "Franciszek", "Opolski", "", "", "sekretarz pocztowy", "Bydgoszcz"],
+    ["matka", "Adolfina", "Opolska", "Wichtendahl", "", "", "Bydgoszcz"]
+   ],
+   "uwagi": "Ojciec był katolikiem, matka ewangeliczką."
+  },
+  {
+   "typ": "U",
+   "nr": "204",
+   "str": [23],
+   "margines": "",
+   "kolumny": ["", "", "88.", "", "den 10.ten", "—"],
+   "tekst": ["April", "Abends|9.|Uhr", "Rupienice", "todt geborne|Tochter", "—", "Carl|Höppner", "Caroline gebr.|Adam", "Evangelisch", "Arbeitsmann", "—", "todt geboren"],
+   "data": "1849-04-10",
+   "data_aktu": "",
+   "miejsce": "Rupienica",
+   "osoby": [
+    ["dziecko", "", "Höppner", "", "", "martwo urodzona", ""],
+    ["ojciec", "Karol", "Höppner", "", "", "robotnik", "Rupienica"],
+    ["matka", "Karolina", "Höppner", "Adam", "", "", "Rupienica"]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "205",
+   "str": [23],
+   "margines": "",
+   "kolumny": ["100.", "", "", "", "den 14.ten", "—"],
+   "tekst": ["April", "Nach-|mittag|4.|Uhr", "Cziskowke", "todt geborner|Sohn", "—", "Gottfried|Witzke", "Caroline gebr.|Reinke", "Evangelisch", "Einwoh-|ner", "—", "todt geboren"],
+   "data": "1849-04-14",
+   "data_aktu": "",
+   "miejsce": "Czyżkówko",
+   "osoby": [
+    ["dziecko", "", "Witzke", "", "", "martwo urodzony", ""],
+    ["ojciec", "Gotfryd", "Witzke", "", "", "mieszkaniec", "Czyżkówko"],
+    ["matka", "Karolina", "Witzke", "Reinke", "", "", "Czyżkówko"]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "206",
+   "str": [23],
+   "margines": "",
+   "kolumny": ["101.", "", "", "", "den 7.ten", "den 15.ten April"],
+   "tekst": ["Februar", "Nach-|mittag|5.|Uhr", "Rupienice", "Ferdinand|August", "Serno", "Gottlieb|Schlott", "Amalie gebr.|Hoffmann", "Evangelisch", "Arbeits-|mann", "Julie Bückling Wittwe|Marie Spirulke Frau|Carl Pink Arbeitsmann"],
+   "data": "1849-02-07",
+   "data_aktu": "1849-04-15",
+   "miejsce": "Rupienica",
+   "osoby": [
+    ["dziecko", "Ferdynand August", "Schlott", "", "", "", ""],
+    ["ojciec", "Bogumił", "Schlott", "", "", "robotnik", "Rupienica"],
+    ["matka", "Amalia", "Schlott", "Hoffmann", "", "", "Rupienica"],
+    ["chrzestna", "Julia", "Bückling", "", "", "wdowa", ""],
+    ["chrzestna", "Maria", "Spirulke", "", "", "mężatka", ""],
+    ["chrzestny", "Karol", "Pink", "", "", "robotnik", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "207",
+   "str": [23],
+   "margines": "",
+   "kolumny": ["", "", "89.", "", "den 22.ten", "den 15.ten April"],
+   "tekst": ["Maerz", "Mor-|gens|5.|Uhr", "Dorf|Czarnowke", "Emilie", "Serno", "Michael|Jeschke", "Susanna gebr.|Bloch", "Evangelisch", "Acker-|wirth", "Wilhelm Kunzendorf Mühlenmeister|Paul Schmoll Ackerwirth|Christian Behnke Ackerwirth|Wilhelmine Knitter Jungfrau"],
+   "data": "1849-03-22",
+   "data_aktu": "1849-04-15",
+   "miejsce": "Czarnówko",
+   "osoby": [
+    ["dziecko", "Emilia", "Jeschke", "", "", "", ""],
+    ["ojciec", "Michał", "Jeschke", "", "", "gospodarz", "Czarnówko"],
+    ["matka", "Zuzanna", "Jeschke", "Bloch", "", "", "Czarnówko"],
+    ["chrzestny", "Wilhelm", "Kunzendorf", "", "", "mistrz młynarski", ""],
+    ["chrzestny", "Paweł", "Schmoll", "", "", "gospodarz", ""],
+    ["chrzestny", "Chrystian", "Behnke", "", "", "gospodarz", ""],
+    ["chrzestna", "Wilhelmina", "Knitter", "", "", "panna", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "208",
+   "str": [23],
+   "margines": "",
+   "kolumny": ["102.", "", "", "", "den 22.ten", "den 15.ten April"],
+   "tekst": ["Maerz", "Abends|10.|Uhr", "Langenau", "Gustav|Adolph", "Romberg", "Carl|Dreher", "Anna gebr.|Lange", "Evangelisch", "Gastwirth", "Heinrich Strehlau|Heinrich Egert|Eva Schallhorn|Maria Mennig"],
+   "data": "1849-03-22",
+   "data_aktu": "1849-04-15",
+   "miejsce": "Łęgnowo",
+   "osoby": [
+    ["dziecko", "Gustaw Adolf", "Dreher", "", "", "", ""],
+    ["ojciec", "Karol", "Dreher", "", "", "oberżysta", "Łęgnowo"],
+    ["matka", "Anna", "Dreher", "Lange", "", "", "Łęgnowo"],
+    ["chrzestny", "Henryk", "Strehlau", "", "", "", ""],
+    ["chrzestny", "Henryk", "Egert", "", "", "", ""],
+    ["chrzestna", "Ewa", "Schallhorn", "", "", "", ""],
+    ["chrzestna", "Maria", "Mennig", "", "", "", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "209",
+   "str": [23],
+   "margines": "",
+   "kolumny": ["103.", "", "", "", "den 1.ten", "den 15.ten April"],
+   "tekst": ["April", "Nach-|mittag|3.|Uhr", "Strzelewo", "Carl|Gottlieb", "Serno", "Martin|Lüneberg", "Dorothea gebr.|Rathke", "Evangelisch", "Eigen-|thümer", "Gottlieb Lüneberg Kutscher|Ernst Lüneberg Backermeister|Eva Köbnick Frau"],
+   "data": "1849-04-01",
+   "data_aktu": "1849-04-15",
+   "miejsce": "Strzelewo",
+   "osoby": [
+    ["dziecko", "Karol Bogumił", "Lüneberg", "", "", "", ""],
+    ["ojciec", "Marcin", "Lüneberg", "", "", "właściciel", "Strzelewo"],
+    ["matka", "Dorota", "Lüneberg", "Rathke", "", "", "Strzelewo"],
+    ["chrzestny", "Bogumił", "Lüneberg", "", "", "stangret", ""],
+    ["chrzestny", "Ernest", "Lüneberg", "", "", "mistrz piekarski", ""],
+    ["chrzestna", "Ewa", "Köbnick", "", "", "mężatka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "210",
+   "str": [23],
+   "margines": "",
+   "kolumny": ["", "", "90.", "", "den 8.ten", "den 15.ten April"],
+   "tekst": ["April", "Nach-|mittag|2.|Uhr", "Przylenke", "Wilhelmine", "Serno", "Christian|Adam", "Florentine gebr.|Knebel", "Evangelisch", "Einlieger", "August Knebel Junggesell|Eva Adam Frau"],
+   "data": "1849-04-08",
+   "data_aktu": "1849-04-15",
+   "miejsce": "Przyłęki",
+   "osoby": [
+    ["dziecko", "Wilhelmina", "Adam", "", "", "", ""],
+    ["ojciec", "Chrystian", "Adam", "", "", "komornik", "Przyłęki"],
+    ["matka", "Florentyna", "Adam", "Knebel", "", "", "Przyłęki"],
+    ["chrzestny", "August", "Knebel", "", "", "kawaler", ""],
+    ["chrzestna", "Ewa", "Adam", "", "", "mężatka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "211",
+   "str": [23],
+   "margines": "",
+   "kolumny": ["", "", "91.", "", "den 9.ten", "den 15.ten April"],
+   "tekst": ["April", "Mittag|12.|Uhr", "Nivie", "Justine", "Serno", "Wilhelm|Bruder", "Eva gebr.|Knebel", "Evangelisch", "Käthner", "Johann Schulz Ackerwirth|Carl Kranz Käthner|Anna Knebel Jungfrau|Anna Wiese Jungfrau"],
+   "data": "1849-04-09",
+   "data_aktu": "1849-04-15",
+   "miejsce": "Niwy",
+   "osoby": [
+    ["dziecko", "Justyna", "Bruder", "", "", "", ""],
+    ["ojciec", "Wilhelm", "Bruder", "", "", "chałupnik", "Niwy"],
+    ["matka", "Ewa", "Bruder", "Knebel", "", "", "Niwy"],
+    ["chrzestny", "Jan", "Schulz", "", "", "gospodarz", ""],
+    ["chrzestny", "Karol", "Kranz", "", "", "chałupnik", ""],
+    ["chrzestna", "Anna", "Knebel", "", "", "panna", ""],
+    ["chrzestna", "Anna", "Wiese", "", "", "panna", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "212",
+   "str": [23],
+   "margines": "",
+   "kolumny": ["", "9.", "", "", "den 14.ten", "den 15.ten April"],
+   "tekst": ["April", "Mor-|gens|8.|Uhr", "Ottorowo", "August|Hermann|/: Außerehelich :/", "Romberg", "—", "Ottilie gebr.|Lüdke", "—|Evan-|gelisch", "—", "August Lüdke Ackerwirthssohn|Maria Neuleuf Hebamme"],
+   "data": "1849-04-14",
+   "data_aktu": "1849-04-15",
+   "miejsce": "Otorowo",
+   "osoby": [
+    ["dziecko", "August Herman", "Lüdke", "", "", "nieślubny", ""],
+    ["matka", "Otylia", "Lüdke", "Lüdke", "", "", "Otorowo"],
+    ["chrzestny", "August", "Lüdke", "", "", "syn gospodarza", ""],
+    ["chrzestna", "Maria", "Neuleuf", "", "", "akuszerka", ""]
+   ],
+   "uwagi": "Dziecko nieślubne."
+  },
+  {
+   "typ": "U",
+   "nr": "213",
+   "str": [23],
+   "margines": "",
+   "kolumny": ["104.", "", "", "", "den 16.ten", "den 16.ten April"],
+   "tekst": ["Februar", "Nach-|mittag|3.|Uhr", "Bromberg", "Johann|Carl", "Romberg", "August Friedrich|Weisz", "Amalie gebr.|Scheffler", "Evangelisch", "Apotheker|und|Stadtrath", "Frau Lehrer Scheffler|Frau Landgerichtsräthin Roquette|Fräulein Adele Schreiner|Stadt Kämmerer Nöthling|Pharmaceut Bernhard|Apotheker Wedel in Schneidemühl"],
+   "data": "1849-02-16",
+   "data_aktu": "1849-04-16",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "Jan Karol", "Weisz", "", "", "", ""],
+    ["ojciec", "August Fryderyk", "Weisz", "", "", "aptekarz i radca miejski", "Bydgoszcz"],
+    ["matka", "Amalia", "Weisz", "Scheffler", "", "", "Bydgoszcz"],
+    ["chrzestna", "", "Scheffler", "", "", "żona nauczyciela", ""],
+    ["chrzestna", "", "Roquette", "", "", "żona radcy sądu ziemskiego", ""],
+    ["chrzestna", "Adela", "Schreiner", "", "", "panna", ""],
+    ["chrzestny", "", "Nöthling", "", "", "skarbnik miejski", ""],
+    ["chrzestny", "", "Bernhard", "", "", "farmaceuta", ""],
+    ["chrzestny", "", "Wedel", "", "", "aptekarz w Pile", ""]
+   ],
+   "uwagi": ""
+  }
+ ],
+ "inne": ""
+}

@@ -1,0 +1,213 @@
+{
+ "strony": [4],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "nieznany",
+  "dnia": "2026-12-26"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "1",
+   "str": [4],
+   "margines": "",
+   "kolumny": ["1.", "", "", "", "den 16.ten", "den 1.ten Januar"],
+   "tekst": ["1848.|December", "Abends|7.|Uhr", "Murowaniec", "Friedrich|Wilhelm", "Spangenberg", "Michael|Höft", "Caroline gebr.|Karlowska", "Evangelisch", "Käthner", "Friedrich Höft Schmidtgeselle|Carl Karlowski Junggesell|Caroline Krause Wittwe"],
+   "data": "1848-12-16",
+   "data_aktu": "1849-01-01",
+   "miejsce": "Murowaniec",
+   "osoby": [
+    ["dziecko", "Fryderyk Wilhelm", "Höft", "", "", "", ""],
+    ["ojciec", "Michał", "Höft", "", "", "chałupnik", "Murowaniec"],
+    ["matka", "Karolina", "Höft", "Karlowska", "", "", "Murowaniec"],
+    ["chrzestny", "Fryderyk", "Höft", "", "", "czeladnik kowalski", ""],
+    ["chrzestny", "Karol", "Karlowski", "", "", "kawaler", ""],
+    ["chrzestna", "Karolina", "Krause", "", "", "wdowa", ""],
+    ["ksiądz", "", "Spangenberg", "", "", "", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "2",
+   "str": [4],
+   "margines": "",
+   "kolumny": ["", "", "1.", "", "den 2.ten", "den 7.ten Januar"],
+   "tekst": ["1848.|December", "Nach-|mittag|3.|Uhr", "Neu|Fletenau", "Bertha|Amanda", "Romberg", "Johann|Kollmann", "Amalie gebr.|Neuleuf", "Evangelisch", "Käthner", "Friedrich Schmidt Eigenthümer|Michael Vogelsang Käthner|Eva Schallhorn Frau|Elisabeth Eggert Jungfrau", "gestorben den 11.|August 1849"],
+   "data": "1848-12-02",
+   "data_aktu": "1849-01-07",
+   "miejsce": "Neu Flötenau",
+   "osoby": [
+    ["dziecko", "Berta Amanda", "Kollmann", "", "", "", ""],
+    ["ojciec", "Jan", "Kollmann", "", "", "chałupnik", "Neu Flötenau"],
+    ["matka", "Amalia", "Kollmann", "Neuleuf", "", "", "Neu Flötenau"],
+    ["chrzestny", "Fryderyk", "Schmidt", "", "", "właściciel", ""],
+    ["chrzestny", "Michał", "Vogelsang", "", "", "chałupnik", ""],
+    ["chrzestna", "Ewa", "Schallhorn", "", "", "mężatka", ""],
+    ["chrzestna", "Elżbieta", "Eggert", "", "", "panna", ""]
+   ],
+   "uwagi": "Dopisek na marginesie: dziecko zmarło 11 sierpnia 1849."
+  },
+  {
+   "typ": "U",
+   "nr": "3",
+   "str": [4],
+   "margines": "",
+   "kolumny": ["", "", "2.", "", "den 8.ten", "den 7.ten Januar"],
+   "tekst": ["1848.|December", "Mor-|gens|7.|Uhr", "Miedzÿn", "Amalie", "Romberg", "Wilhelm|Bigalke", "Caroline gebr.|Huth", "Evangelisch", "Arbeits-|mann", "Carl Finke Junggesell|Louise Lehmann Jungfrau|Albertine Schmidt Jungfrau|Johann Huth Junggesell"],
+   "data": "1848-12-08",
+   "data_aktu": "1849-01-07",
+   "miejsce": "Miedzyń",
+   "osoby": [
+    ["dziecko", "Amalia", "Bigalke", "", "", "", ""],
+    ["ojciec", "Wilhelm", "Bigalke", "", "", "robotnik", "Miedzyń"],
+    ["matka", "Karolina", "Bigalke", "Huth", "", "", "Miedzyń"],
+    ["chrzestny", "Karol", "Finke", "", "", "kawaler", ""],
+    ["chrzestna", "Ludwika", "Lehmann", "", "", "panna", ""],
+    ["chrzestna", "Albertyna", "Schmidt", "", "", "panna", ""],
+    ["chrzestny", "Jan", "Huth", "", "", "kawaler", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "4",
+   "str": [4],
+   "margines": "",
+   "kolumny": ["2.", "", "", "", "den 14.ten", "den 7.ten Januar"],
+   "tekst": ["1848.|December", "Abends|8.|Uhr", "Osielsk", "Carl|Wilhelm", "Romberg", "Christian|Konarski", "Henriette gebr.|Wiese", "Evangelisch", "Käthner", "Maria Kühn Frau|Wilhelmine Konarska Jungfrau|Eva Potratz Frau|Carl Karow Käthner", "gestorben den 10ten|Januar 1849."],
+   "data": "1848-12-14",
+   "data_aktu": "1849-01-07",
+   "miejsce": "Osielsko",
+   "osoby": [
+    ["dziecko", "Karol Wilhelm", "Konarski", "", "", "", ""],
+    ["ojciec", "Chrystian", "Konarski", "", "", "chałupnik", "Osielsko"],
+    ["matka", "Henrietta", "Konarska", "Wiese", "", "", "Osielsko"],
+    ["chrzestna", "Maria", "Kühn", "", "", "mężatka", ""],
+    ["chrzestna", "Wilhelmina", "Konarska", "", "", "panna", ""],
+    ["chrzestna", "Ewa", "Potratz", "", "", "mężatka", ""],
+    ["chrzestny", "Karol", "Karow", "", "", "chałupnik", ""]
+   ],
+   "uwagi": "Dopisek na marginesie: dziecko zmarło 10 stycznia 1849."
+  },
+  {
+   "typ": "U",
+   "nr": "5",
+   "str": [4],
+   "margines": "",
+   "kolumny": ["", "1.", "", "", "den 25.ten", "den 7.ten Januar"],
+   "tekst": ["1848.|December", "Früh|3.|Uhr", "Bromberg", "Albert|Joseph|/: Außerehelich :/", "Romberg", "—", "Louise gebr.|Witt|Dienstmädchen; deren|Vater Zimmergesell|Joseph Witt, ist todt", "—|Evan-|gelisch", "—", "Julie Mahn Jungfrau|Juliane König Jungfrau|Julie Helmbold Jungfrau", "gestorben den 19.|Septbr. 1849"],
+   "data": "1848-12-25",
+   "data_aktu": "1849-01-07",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "Albert Józef", "Witt", "", "", "nieślubny", ""],
+    ["matka", "Ludwika", "Witt", "Witt", "", "służąca", "Bydgoszcz"],
+    ["chrzestna", "Julia", "Mahn", "", "", "panna", ""],
+    ["chrzestna", "Julianna", "König", "", "", "panna", ""],
+    ["chrzestna", "Julia", "Helmbold", "", "", "panna", ""]
+   ],
+   "uwagi": "Dziecko nieślubne. Dopisek na marginesie: dziecko zmarło 19 września 1849. Matka była służącą, córką nieżyjącego czeladnika ciesielskiego Józefa Witta."
+  },
+  {
+   "typ": "U",
+   "nr": "6",
+   "str": [4],
+   "margines": "",
+   "kolumny": ["", "", "3.", "", "den 29.ten", "den 7.ten Januar"],
+   "tekst": ["1848.|December", "Abends|8½.|Uhr", "Lochowo", "Henriette", "Romberg", "Gottlieb|Lüdtke", "Caroline gebr.|Mellin", "Evangelisch", "Käthner", "Gottlieb Mellin Junggesell|Wilhelmine Lüdtke Jungfrau|Caroline Lüdtke Frau"],
+   "data": "1848-12-29",
+   "data_aktu": "1849-01-07",
+   "miejsce": "Łochowo",
+   "osoby": [
+    ["dziecko", "Henrietta", "Lüdtke", "", "", "", ""],
+    ["ojciec", "Bogumił", "Lüdtke", "", "", "chałupnik", "Łochowo"],
+    ["matka", "Karolina", "Lüdtke", "Mellin", "", "", "Łochowo"],
+    ["chrzestny", "Bogumił", "Mellin", "", "", "kawaler", ""],
+    ["chrzestna", "Wilhelmina", "Lüdtke", "", "", "panna", ""],
+    ["chrzestna", "Karolina", "Lüdtke", "", "", "mężatka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "7",
+   "str": [4],
+   "margines": "",
+   "kolumny": ["", "", "4.", "", "den 30.ten", "den 7.ten Januar"],
+   "tekst": ["1848.|December", "Abends|5.|Uhr", "Glinke", "Anna|Wilhelmine|Bertha", "Romberg", "Peter|Reimer", "Wilhelmine gebr.|Zabel", "Evangelisch", "Acker-|wirth", "Johann Zabel Junggesell|Emilie Hege Madame"],
+   "data": "1848-12-30",
+   "data_aktu": "1849-01-07",
+   "miejsce": "Glinki",
+   "osoby": [
+    ["dziecko", "Anna Wilhelmina Berta", "Reimer", "", "", "", ""],
+    ["ojciec", "Piotr", "Reimer", "", "", "gospodarz", "Glinki"],
+    ["matka", "Wilhelmina", "Reimer", "Zabel", "", "", "Glinki"],
+    ["chrzestny", "Jan", "Zabel", "", "", "kawaler", ""],
+    ["chrzestna", "Emilia", "Hege", "", "", "pani", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "8",
+   "str": [4],
+   "margines": "",
+   "kolumny": ["", "", "", "1.", "den 4.ten", "den 7.ten Januar"],
+   "tekst": ["1849.|Januar", "Mor-|gens|5.|Uhr", "Bromberg", "Louise|Wilhelmine|Bertha|/: Außerehelich :/", "Romberg", "—", "Lisette gebr.|Kniebe|Dienstmädchen,|Tochter des verstor-|benen Gutspächters|Friedrich Kniebe", "—|Evan-|gelisch", "—", "Actuarius August Krentz|Maria Krentz Fräulein|Dorothea Hoffmann Frau|Hebamme Kronberg"],
+   "data": "1849-01-04",
+   "data_aktu": "1849-01-07",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "Ludwika Wilhelmina Berta", "Kniebe", "", "", "nieślubna", ""],
+    ["matka", "Lisette", "Kniebe", "Kniebe", "", "służąca", "Bydgoszcz"],
+    ["chrzestny", "August", "Krentz", "", "", "aktuariusz", ""],
+    ["chrzestna", "Maria", "Krentz", "", "", "panna", ""],
+    ["chrzestna", "Dorota", "Hoffmann", "", "", "mężatka", ""],
+    ["chrzestna", "", "Kronberg", "", "", "akuszerka", ""]
+   ],
+   "uwagi": "Dziecko nieślubne. Matka była służącą, córką nieżyjącego dzierżawcy majątku Fryderyka Kniebego."
+  },
+  {
+   "typ": "U",
+   "nr": "9",
+   "str": [4],
+   "margines": "",
+   "kolumny": ["", "", "5.", "", "den 12.ten", "den 12.ten Januar"],
+   "tekst": ["1848.|December", "Abends|10.|Uhr", "Bromberg", "Maria|Mathilde", "Rehsener|aus Barcin", "August|Michaelis", "Charlotte gebr.|Albrecht", "Evangelisch", "Drechsler-|meister", "Mathilde Elsner Fräulein|Friedrich Preiß Kürschner|Carl Drewitz Sergeant|Julius Michaelis Kammmacher"],
+   "data": "1848-12-12",
+   "data_aktu": "1849-01-12",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "Maria Matylda", "Michaelis", "", "", "", ""],
+    ["ojciec", "August", "Michaelis", "", "", "mistrz tokarski", "Bydgoszcz"],
+    ["matka", "Szarlotta", "Michaelis", "Albrecht", "", "", "Bydgoszcz"],
+    ["chrzestna", "Matylda", "Elsner", "", "", "panna", ""],
+    ["chrzestny", "Fryderyk", "Preiß", "", "", "kuśnierz", ""],
+    ["chrzestny", "Karol", "Drewitz", "", "", "sierżant", ""],
+    ["chrzestny", "Juliusz", "Michaelis", "", "", "grzebieniarz", ""],
+    ["ksiądz", "", "Rehsener aus Barcin", "", "", "", ""]
+   ],
+   "uwagi": "Ochrzcił Rehsener z Barcina."
+  },
+  {
+   "typ": "U",
+   "nr": "10",
+   "str": [4],
+   "margines": "",
+   "kolumny": ["", "2.", "", "", "den 1.ten", "den 13.ten Januar"],
+   "tekst": ["1849.|Januar", "Abends|6.|Uhr", "Fletenau", "Friedrich|/: Außerehelich :/", "Romberg", "—", "Wilhelmine gebr.|Balzer", "—|Evan-|gelisch", "—", "Martin Zittlau Ackerwirth|Justine Zittlau Frau"],
+   "data": "1849-01-01",
+   "data_aktu": "1849-01-13",
+   "miejsce": "Flötenau",
+   "osoby": [
+    ["dziecko", "Fryderyk", "Balzer", "", "", "nieślubny", ""],
+    ["matka", "Wilhelmina", "Balzer", "Balzer", "", "", "Flötenau"],
+    ["chrzestny", "Marcin", "Zittlau", "", "", "gospodarz", ""],
+    ["chrzestna", "Justyna", "Zittlau", "", "", "mężatka", ""]
+   ],
+   "uwagi": "Dziecko nieślubne."
+  }
+ ],
+ "inne": ""
+}

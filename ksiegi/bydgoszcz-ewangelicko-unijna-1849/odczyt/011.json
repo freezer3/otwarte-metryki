@@ -1,0 +1,212 @@
+{
+ "strony": [11],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "nieznany",
+  "dnia": "2026-12-26"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "75",
+   "str": [11],
+   "margines": "",
+   "kolumny": ["", "", "30.", "", "den 11.ten", "den 18.ten Februar"],
+   "tekst": ["1849.|Februar", "Vor-|mittag|10.|Uhr", "Pawlowke", "Hulda", "Romberg", "Friedrich August|Riemer", "Auguste gebr.|Janke", "Evangelisch", "Ackerwirth", "Gustav Hildebrandt Müller|Julius Brunk Junggesell|Wilhelm Thomas Wittwe"],
+   "data": "1849-02-11",
+   "data_aktu": "1849-02-18",
+   "miejsce": "Pawłówek",
+   "osoby": [
+    ["dziecko", "Hulda", "Riemer", "", "", "", ""],
+    ["ojciec", "Fryderyk August", "Riemer", "", "", "gospodarz", "Pawłówek"],
+    ["matka", "Augusta", "Riemer", "Janke", "", "", "Pawłówek"],
+    ["chrzestny", "Gustaw", "Hildebrandt", "", "", "młynarz", ""],
+    ["chrzestny", "Juliusz", "Brunk", "", "", "kawaler", ""],
+    ["chrzestny", "Wilhelm", "Thomas", "", "", "", ""]
+   ],
+   "uwagi": "Przy trzecim świadku stoi \"Wilhelm Thomas Wittwe\" (wdowa), choć imię jest męskie."
+  },
+  {
+   "typ": "U",
+   "nr": "76",
+   "str": [11],
+   "margines": "",
+   "kolumny": ["", "", "31.", "", "den 15.ten", "den 18.ten Februar"],
+   "tekst": ["Februar", "Nach-|mittag|1.|Uhr", "Przylenke", "Emilie", "Romberg", "Carl Wilhelm|Redmann", "Apolonia gebr.|Buschkewitz", "Evange-|lisch|Katholisch", "Käthner", "Friedrich Redmann Junggesell|Elisabeth Redmann Frau|Michael Buskewitz Käthner|George Alexander Junggesell"],
+   "data": "1849-02-15",
+   "data_aktu": "1849-02-18",
+   "miejsce": "Przyłęki",
+   "osoby": [
+    ["dziecko", "Emilia", "Redmann", "", "", "", ""],
+    ["ojciec", "Karol Wilhelm", "Redmann", "", "", "chałupnik", "Przyłęki"],
+    ["matka", "Apolonia", "Redmann", "Buschkewitz", "", "", "Przyłęki"],
+    ["chrzestny", "Fryderyk", "Redmann", "", "", "kawaler", ""],
+    ["chrzestna", "Elżbieta", "Redmann", "", "", "mężatka", ""],
+    ["chrzestny", "Michał", "Buskewitz", "", "", "chałupnik", ""],
+    ["chrzestny", "Jerzy", "Alexander", "", "", "kawaler", ""]
+   ],
+   "uwagi": "Ojciec ewangelik, matka katoliczka."
+  },
+  {
+   "typ": "U",
+   "nr": "77",
+   "str": [11],
+   "margines": "",
+   "kolumny": ["39.", "", "", "", "den 16.ten", "den 18.ten Februar"],
+   "tekst": ["Februar", "Abends|5.|Uhr", "Zawada", "Michael|Wilhelm", "Romberg", "Michael|Nickel", "Eva Rosine gebr.|Heese", "Evangelisch", "Ackerwirth", "Michael Kreklau Einwohner|Anna Behnke Frau|Caroline Nickel Jungfrau|Ludwig Bethke Junggesell", "gestorben den 21.|Februar 1849."],
+   "data": "1849-02-16",
+   "data_aktu": "1849-02-18",
+   "miejsce": "Zawada",
+   "osoby": [
+    ["dziecko", "Michał Wilhelm", "Nickel", "", "", "", ""],
+    ["ojciec", "Michał", "Nickel", "", "", "gospodarz", "Zawada"],
+    ["matka", "Ewa Rozyna", "Nickel", "Heese", "", "", "Zawada"],
+    ["chrzestny", "Michał", "Kreklau", "", "", "mieszkaniec", ""],
+    ["chrzestna", "Anna", "Behnke", "", "", "mężatka", ""],
+    ["chrzestna", "Karolina", "Nickel", "", "", "panna", ""],
+    ["chrzestny", "Ludwik", "Bethke", "", "", "kawaler", ""]
+   ],
+   "uwagi": "Dopisek na marginesie: dziecko zmarło 21 lutego 1849."
+  },
+  {
+   "typ": "U",
+   "nr": "78",
+   "str": [11],
+   "margines": "",
+   "kolumny": ["", "", "", "3.", "den 20.ten", "den 21.ten Februar"],
+   "tekst": ["Februar", "Vor-|mittag|9.|Uhr", "Pawlowke", "Louise|/: Außerehelich :/", "Romberg", "—", "Catharina gebr.|David|Dienstmädchen, Tochter|des verstorbenen Ar-|beitsmanns Peter David", "—|Evan-|gelisch", "—", "Friedrich Karow Knecht|Louise Holz"],
+   "data": "1849-02-20",
+   "data_aktu": "1849-02-21",
+   "miejsce": "Pawłówek",
+   "osoby": [
+    ["dziecko", "Ludwika", "David", "", "", "nieślubna", ""],
+    ["matka", "Katarzyna", "David", "David", "", "służąca", "Pawłówek"],
+    ["chrzestny", "Fryderyk", "Karow", "", "", "parobek", ""],
+    ["chrzestna", "Ludwika", "Holz", "", "", "", ""]
+   ],
+   "uwagi": "Dziecko nieślubne. Matka była służącą, córką nieżyjącego robotnika Piotra Davida."
+  },
+  {
+   "typ": "U",
+   "nr": "79",
+   "str": [11],
+   "margines": "",
+   "kolumny": ["", "6.", "", "", "den 24.ten", "—"],
+   "tekst": ["Februar", "Vor-|mittag|10.|Uhr", "Neuhoff", "todt geborner|Sohn|/: Außerehelich :/", "—", "—", "Ernestine gebr.|Lawrenz", "—|Evan-|gelisch", "—", "—", "todt geboren"],
+   "data": "1849-02-24",
+   "data_aktu": "",
+   "miejsce": "Neuhoff",
+   "osoby": [
+    ["dziecko", "", "Lawrenz", "", "", "martwo urodzony, nieślubny", ""],
+    ["matka", "Ernestyna", "Lawrenz", "Lawrenz", "", "", "Neuhoff"]
+   ],
+   "uwagi": "Dziecko nieślubne."
+  },
+  {
+   "typ": "U",
+   "nr": "80",
+   "str": [11],
+   "margines": "",
+   "kolumny": ["", "", "", "4.", "den 29.ten", "den 23.ten Februar"],
+   "tekst": ["Januar", "Vor-|mittag|10.|Uhr", "Klein|Bartelsee", "Amalie|Bertha|/: Außerehelich :/", "Romberg", "—", "Josephine gebr.|Ridsol|Dienstmädchen,|deren Vater war|Schiffer, ist todt", "—|Evan-|gelisch", "—", "Kanzlei Director Killisch|Wilhelm Posener Schuhmachergesell|Emilie Killisch Fräulein|Berta Gruschke Jungfrau", "gestorben den 27.|October 1849."],
+   "data": "1849-01-29",
+   "data_aktu": "1849-02-23",
+   "miejsce": "Bartodzieje Małe",
+   "osoby": [
+    ["dziecko", "Amalia Berta", "Ridsol", "", "", "nieślubna", ""],
+    ["matka", "Józefina", "Ridsol", "Ridsol", "", "służąca", "Bartodzieje Małe"],
+    ["chrzestny", "", "Killisch", "", "", "dyrektor kancelarii", ""],
+    ["chrzestny", "Wilhelm", "Posener", "", "", "czeladnik szewski", ""],
+    ["chrzestna", "Emilia", "Killisch", "", "", "panna", ""],
+    ["chrzestna", "Berta", "Gruschke", "", "", "panna", ""]
+   ],
+   "uwagi": "Dziecko nieślubne. Dopisek na marginesie: dziecko zmarło 27 października 1849. Matka była służącą; jej nieżyjący ojciec był szyprem."
+  },
+  {
+   "typ": "U",
+   "nr": "81",
+   "str": [11],
+   "margines": "",
+   "kolumny": ["40.", "", "", "", "den 11.ten", "den 25.ten Februar"],
+   "tekst": ["Januar", "Mor-|gens|5.|Uhr", "Bromberg", "Wilhelm|Gustav", "Serno", "Johann|Ziehbart", "Louise gebr.|Konrad", "Evangelisch", "Steinsetzer", "Caroline Herold Frau|Carl Ziebart Arbeitsmann|Anna Müller Jungfrau"],
+   "data": "1849-01-11",
+   "data_aktu": "1849-02-25",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "Wilhelm Gustaw", "Ziehbart", "", "", "", ""],
+    ["ojciec", "Jan", "Ziehbart", "", "", "brukarz", "Bydgoszcz"],
+    ["matka", "Ludwika", "Ziehbart", "Konrad", "", "", "Bydgoszcz"],
+    ["chrzestna", "Karolina", "Herold", "", "", "mężatka", ""],
+    ["chrzestny", "Karol", "Ziebart", "", "", "robotnik", ""],
+    ["chrzestna", "Anna", "Müller", "", "", "panna", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "82",
+   "str": [11],
+   "margines": "",
+   "kolumny": ["41.", "", "", "", "den 22.ten", "den 25.ten Februar"],
+   "tekst": ["Januar", "Vor-|mittag|10.|Uhr", "Langenau", "Friedrich|Wilhelm|Zwillinge", "Romberg", "Jacob|Felauer", "Eva gebr.|Tomke", "Evangelisch", "Einlieger", "Wilhelm Nell[?]|Carl Otto|Wilhelmine Tomke|Pauline Hoffmann", "Zwillinge"],
+   "data": "1849-01-22",
+   "data_aktu": "1849-02-25",
+   "miejsce": "Łęgnowo",
+   "osoby": [
+    ["dziecko", "Fryderyk Wilhelm", "Felauer", "", "", "", ""],
+    ["ojciec", "Jakub", "Felauer", "", "", "komornik", "Łęgnowo"],
+    ["matka", "Ewa", "Felauer", "Tomke", "", "", "Łęgnowo"],
+    ["chrzestny", "Wilhelm", "Nell[?]", "", "", "", ""],
+    ["chrzestny", "Karol", "Otto", "", "", "", ""],
+    ["chrzestna", "Wilhelmina", "Tomke", "", "", "", ""],
+    ["chrzestna", "Paulina", "Hoffmann", "", "", "", ""]
+   ],
+   "uwagi": "Bliźnięta: Fryderyk Wilhelm i Karol Ludwik (nr 83)."
+  },
+  {
+   "typ": "U",
+   "nr": "83",
+   "str": [11],
+   "margines": "",
+   "kolumny": ["42.", "", "", "", "den 22.ten", "den 25.ten Februar"],
+   "tekst": ["Januar", "Vor-|mittag|10.|Uhr", "Langenau", "Carl|Ludwig", "Romberg", "Jacob|Felauer", "Eva gebr.|Tomke", "Evangelisch", "Einlieger", "Johann Fandrei|Friedrich Bohlmann|Dorothea Senf Frau|Anna Bethke Jungfrau", "Zwillinge"],
+   "data": "1849-01-22",
+   "data_aktu": "1849-02-25",
+   "miejsce": "Łęgnowo",
+   "osoby": [
+    ["dziecko", "Karol Ludwik", "Felauer", "", "", "", ""],
+    ["ojciec", "Jakub", "Felauer", "", "", "komornik", "Łęgnowo"],
+    ["matka", "Ewa", "Felauer", "Tomke", "", "", "Łęgnowo"],
+    ["chrzestny", "Jan", "Fandrei", "", "", "", ""],
+    ["chrzestny", "Fryderyk", "Bohlmann", "", "", "", ""],
+    ["chrzestna", "Dorota", "Senf", "", "", "mężatka", ""],
+    ["chrzestna", "Anna", "Bethke", "", "", "panna", ""]
+   ],
+   "uwagi": "Bliźnięta: Karol Ludwik i Fryderyk Wilhelm (nr 82)."
+  },
+  {
+   "typ": "U",
+   "nr": "84",
+   "str": [11],
+   "margines": "",
+   "kolumny": ["", "", "32.", "", "den 8.ten", "den 25.ten Februar"],
+   "tekst": ["Februar", "Mor-|gens|4.|Uhr", "Cziskowke|Mühlen Colo-|nie", "Emilie|Louise", "Romberg", "Johann Ferdinand|Ewald", "Wilhelmine gebr.|Rosenau", "Evangelisch", "Arbeitsmann", "Emilie Steinke Jungfrau|Henriette Ewald Jungfrau|Hermann Ewald Arbeitsmann|Ferdinand Neumann Junggesell|Julius Steinke Junggesell|Wilhelmine Pretzke Frau"],
+   "data": "1849-02-08",
+   "data_aktu": "1849-02-25",
+   "miejsce": "Czyżkówko",
+   "osoby": [
+    ["dziecko", "Emilia Ludwika", "Ewald", "", "", "", ""],
+    ["ojciec", "Jan Ferdynand", "Ewald", "", "", "robotnik", "Czyżkówko"],
+    ["matka", "Wilhelmina", "Ewald", "Rosenau", "", "", "Czyżkówko"],
+    ["chrzestna", "Emilia", "Steinke", "", "", "panna", ""],
+    ["chrzestna", "Henrietta", "Ewald", "", "", "panna", ""],
+    ["chrzestny", "Herman", "Ewald", "", "", "robotnik", ""],
+    ["chrzestny", "Ferdynand", "Neumann", "", "", "kawaler", ""],
+    ["chrzestny", "Juliusz", "Steinke", "", "", "kawaler", ""],
+    ["chrzestna", "Wilhelmina", "Pretzke", "", "", "mężatka", ""]
+   ],
+   "uwagi": ""
+  }
+ ],
+ "inne": ""
+}
