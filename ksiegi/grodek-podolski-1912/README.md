@@ -13,7 +13,7 @@
 - Skany: [ДАХмО 17-2-111. 1912. Метрична книга костелу м. Городок.pdf](https://commons.wikimedia.org/entity/M197562106), 259 stron, Public domain
 - Przeczytane: 128 z 128 grup stron
 - Czytał model: claude-opus-5-6. Człowiek tego nie sprawdził, więc zajrzyj do skanu.
-- Daty są takie jak w księdze. W zaborze rosyjskim to kalendarz juliański: nasza data jest późniejsza
+- Daty są takie jak w księdze, według kalendarza juliańskiego: nasza data jest późniejsza
   o 12 dni, a od marca 1900 roku o 13 dni.
 
 ## Do sprawdzenia ze skanem
@@ -30,5 +30,4 @@
 - [str. 156](https://commons.wikimedia.org/w/index.php?curid=197562106&page=156): № 73 Настоя тель Городокскаго Рим. Кат. Костела Ксендзъ Іосифъ Садовскій ГОРОДОКСКАГО Р.-К. ПР. КОСТЕЛА ПЕЧАТЬ
 - [str. 179](https://commons.wikimedia.org/w/index.php?curid=197562106&page=179): Житомiръ, Типографія М. Розенблата.
 - [str. 205](https://commons.wikimedia.org/w/index.php?curid=197562106&page=205): Настоятель Городокскаго Римско Католическаго Костела Ксендзъ Іосифъ\[?\] Садовск\[?\] \[pieczęć:\] ГОРОДОКСКАГО Р.-К. ПР\[...\] ПЕЧАТЬ
-- [str. 259](https://commons.wikimedia.org/w/index.php?curid=197562106&page=259): Настоятель Городокскаго Римско Католическаго приходскаго Костела Ксендзъ Іосифъ Садовск\[...\]\[?\]
-Печать: ГОРОДОКСКАГО Р.-К. ПР. КОСТЕЛА \* ПЕЧАТЬ
+- [str. 259](https://commons.wikimedia.org/w/index.php?curid=197562106&page=259): Настоятель Городокскаго Римско Католическаго приходскаго Костела Ксендзъ Іосифъ Садовск\[...\]\[?\] Печать: ГОРОДОКСКАГО Р.-К. ПР. КОСТЕЛА \* ПЕЧАТЬ

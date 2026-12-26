@@ -13,7 +13,7 @@
 - Skany: [ДАХмО 17-2-108. 1909. Метрична книга костелу м. Городок. Народження.pdf](https://commons.wikimedia.org/entity/M197546406), 269 stron, Public domain
 - Przeczytane: 133 z 133 grup stron
 - Czytał model: claude-opus-5-6. Człowiek tego nie sprawdził, więc zajrzyj do skanu.
-- Daty są takie jak w księdze. W zaborze rosyjskim to kalendarz juliański: nasza data jest późniejsza
+- Daty są takie jak w księdze, według kalendarza juliańskiego: nasza data jest późniejsza
   o 12 dni, a od marca 1900 roku o 13 dni.
 
 ## Do sprawdzenia ze skanem
@@ -28,5 +28,4 @@
 
 - [str. 171](https://commons.wikimedia.org/w/index.php?curid=197546406&page=171): Вѣрно съ подлинной книгой Настоятель Городокскаго Костела Ксендзъ Іосифъ Садовскій Метрическія\[?\] \[pieczęć:\] SIGILLUM ECCLESIAE PAROCHIALIS GRODICENSI\[?\]
 - [str. 215](https://commons.wikimedia.org/w/index.php?curid=197546406&page=215): Вѣрно съ подлинной Книгой Настоятель Городокского Костела Ксендзъ Іосифъ Садовскій Метрическія записи о бракосочетавших-\[?\] ся завѣряю\[?\]. Г. Каменецъ. Сентября 9 дня 1910 г. Деканъ Кс. В\[...\]\[?\] № 327 \[pieczęć:\] SIGILLUM ECCLESIAE PAROCHIALIS GRODENSIS\[?\]
-- [str. 269](https://commons.wikimedia.org/w/index.php?curid=197546406&page=269): Вѣрно съ подлинной книгой Настоятель Городокскаго Костела Ксендзъ Іосифъ Садовскій
-№ 328 Перешнуровавъ\[?\] метрическія Экстракты Городокскаго Костела\[?\] и найдя оныя въ порядкѣ завѣряю. Г. Каменецъ. Сентября 9 дня 1910 г. Деканъ Кс. Вышинскій\[?\]
+- [str. 269](https://commons.wikimedia.org/w/index.php?curid=197546406&page=269): Вѣрно съ подлинной книгой Настоятель Городокскаго Костела Ксендзъ Іосифъ Садовскій № 328 Перешнуровавъ\[?\] метрическія Экстракты Городокскаго Костела\[?\] и найдя оныя въ порядкѣ завѣряю. Г. Каменецъ. Сентября 9 дня 1910 г. Деканъ Кс. Вышинскій\[?\]

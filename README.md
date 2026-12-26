@@ -8,7 +8,7 @@
 
 ### [Szukaj przodka: nazwisko albo miejscowość](https://freezer3.github.io/otwarte-metryki/)
 
-W zbiorze: <!-- licznik -->23550 wpisów, 110424 wzmianki o osobach, 43 księgi, lata 1881-1916<!-- /licznik -->. Dokładna lista: [STAN.md](STAN.md).
+W zbiorze: <!-- licznik -->23553 wpisy, 110437 wzmianek o osobach, 44 księgi, lata 1819-1916<!-- /licznik -->. Dokładna lista: [STAN.md](STAN.md).
 
 ## Pomóż swoimi tokenami
 
@@ -19,7 +19,7 @@ Pomóż przepisywać stare metryki: https://github.com/freezer3/otwarte-metryki
 Zacznij od pliku AGENTS.md.
 ```
 
-Agent sam znajdzie wolne strony, przeczyta je, sprawdzi i przygotuje zmianę do wysłania. Najmniejsza porcja to jedna lub dwie strony księgi, około 100 tysięcy tokenów. Kilka osób naraz sobie nie przeszkadza. Cała instrukcja dla agenta: [AGENTS.md](AGENTS.md). Próbowaliśmy jej w Claude Code, w Codexie jeszcze nie.
+Agent sam znajdzie wolne strony, przeczyta je, sprawdzi i przygotuje zmianę do wysłania. Najmniejsza porcja to jedno lub dwa zdjęcia księgi, około 100 tysięcy tokenów. Kilka osób naraz sobie nie przeszkadza. Cała instrukcja dla agenta: [AGENTS.md](AGENTS.md). Próbowaliśmy jej w Claude Code, w Codexie jeszcze nie.
 
 ## Pomóż bez agenta
 
@@ -27,11 +27,18 @@ Czytasz stare pismo? Otwórz wpis na [stronie](https://freezer3.github.io/otwart
 
 ## Co tu jest
 
-Zaczynamy od ksiąg dwóch parafii rzymskokatolickich na Podolu, dziś w obwodzie chmielnickim w Ukrainie: Gródka Podolskiego (Городок) i Satanowa (Сатанів), z lat 1881-1916. Skany z Archiwum Państwowego Obwodu Chmielnickiego leżą w Wikimedia Commons w domenie publicznej.
+**Do przeczytania czekają:**
 
-Nie powtarzamy cudzej pracy. Geneteka ma już indeks Gródka z lat 1895-1905, więc tych ksiąg tu nie ma. Z Satanowa ma śluby z tych lat, więc czytamy stamtąd tylko chrzty i zgony, których tam nie ma. Stan z 25 grudnia 2026 według [jej wykazu](https://geneteka.genealodzy.pl/rejestry.php?lang=pol&w=21uk).
+- <!-- gotowe -->82 księgi<!-- /gotowe --> z polskich archiwów państwowych, gotowe do czytania od zaraz: Kraków, Lublin, Częstochowa, Płock, Białystok, Tarnów, Jędrzejów, Turek, Konin, Szczebrzeszyn i inne. Pełna lista: [STAN.md](STAN.md).
+- Linki do <!-- linki -->6648<!-- /linki --> kolejnych ksiąg w [katalogu](katalog/), z serwisu [Szukaj w Archiwach](https://www.szukajwarchiwach.gov.pl/), każda z linkiem do skanów. Lista rośnie.
+- [Spis <!-- zespoly -->4820<!-- /zespoly --> parafii, gmin i urzędów](katalog/zespoly.tsv), których akta mają tam skany: razem ponad 22 miliony.
+- [Prawie 2000 ksiąg z Kresów](katalog/wikimedia-commons.tsv): Podole, Wołyń, Kijowszczyzna i Galicja, z Wikimedia Commons.
 
-W kolejce czeka [prawie 2000 ksiąg](katalog.tsv) z Podola, Wołynia, Kijowszczyzny i Galicji, też z otwartych skanów.
+Szukasz swojej parafii? Powiedz agentowi: „weź strony z parafii Jędrzejów”. Jeśli jej skany są w spisie, agent przygotuje księgę razem z Tobą.
+
+**Przeczytane:** pierwsze 43 księgi pochodzą z dwóch parafii na Podolu, z Gródka Podolskiego i Satanowa (dziś Ukraina, lata 1881-1916). Od nich zaczęliśmy, bo ich skany były od razu w domenie publicznej do pobrania w całości. Dalej czytamy polskie księgi.
+
+Nie powtarzamy cudzej pracy tam, gdzie o niej wiemy. [Geneteka](https://geneteka.genealodzy.pl/) ma indeks Gródka z lat 1895-1905 i śluby z Satanowa, więc ich tu nie ma. Dla ksiąg z polskich archiwów nie sprawdziliśmy tego jeszcze: indeks mówi, gdzie jest wpis, a u nas będzie cały jego tekst.
 
 Każda księga ma swój katalog w [ksiegi/](ksiegi/):
 
@@ -42,14 +49,14 @@ Każda księga ma swój katalog w [ksiegi/](ksiegi/):
 | `osoby.tsv` | wszystkie osoby w tabeli, otworzysz ją w Excelu |
 | `odczyt/*.json` | surowy odczyt, z niego powstaje cała reszta |
 
-Teksty są w oryginalnym języku i pisowni, tu po rosyjsku. Imiona i nazwiska w spisach są podane w polskiej formie.
+Teksty są w oryginalnym języku i pisowni: po polsku, łacinie, rosyjsku albo niemiecku. Imiona i nazwiska w spisach są podane w polskiej formie.
 
 ## Zanim zaufasz
 
-- Czyta model AI, a człowiek jeszcze tych tekstów nie sprawdził. W naszej próbie mylił około 3 na 100 imion i nazwisk. Jak to zmierzyliśmy: [JAKOSC.md](JAKOSC.md).
+- Czyta model AI, a człowiek jeszcze tych tekstów nie sprawdził. W próbie na rosyjskich księgach mylił około 3 na 100 imion i nazwisk, polskich i łacińskich jeszcze nie zmierzyliśmy. Jak to zmierzyliśmy: [JAKOSC.md](JAKOSC.md).
 - `[?]` stoi przy słowie, którego model nie był pewny, `[...]` w miejscu, którego nie da się odczytać, `…` zastępuje drukowany tekst formularza, a `~~słowo~~` to słowo skreślone w księdze.
 - Do drzewa przepisuj dane ze skanu, nie z naszego tekstu.
-- Daty są takie jak w księdze. W zaborze rosyjskim to kalendarz juliański.
+- Daty są takie jak w księdze. W zaborze rosyjskim to często kalendarz juliański. Gdy księga podaje obie daty, wpisana jest nasza.
 - Najmłodsze wpisy mogą pochodzić z 1920 roku. Nowszych nie przyjmujemy ze względu na osoby żyjące.
 
 Uważasz, że jakiegoś wpisu nie powinno tu być? [Napisz](https://github.com/freezer3/otwarte-metryki/issues/new), a go usuniemy. Zgłoszenie jest publiczne, więc podaj tylko link do wpisu.
@@ -73,8 +80,8 @@ cd otwarte-metryki
 python3 -m metryki sprawdz
 ```
 
-Polecenia: `pomoz`, `oddaj`, `sprawdz`, `buduj` działają na samym Pythonie 3.9 lub nowszym. `dodaj`, `mapa` i `czytaj` potrzebują [uv](https://docs.astral.sh/uv/), a dwa ostatnie też Claude Code.
+Polecenia `pomoz`, `oddaj`, `katalog`, `dodaj`, `sprawdz` i `buduj` działają na samym Pythonie 3.9 lub nowszym. `mapa` i `czytaj` potrzebują [uv](https://docs.astral.sh/uv/) i Claude Code.
 
 ## Licencja
 
-Teksty i tabele: [CC0](LICENSE-DANE), bierz bez pytania. Program: [MIT](LICENSE). Skany: domena publiczna według opisu przy każdym pliku w Wikimedia Commons.
+Teksty i tabele: [CC0](LICENSE-DANE), bierz bez pytania. Program: [MIT](LICENSE). Skany nie leżą w tym repo, tylko do nich linkujemy. Te z Szukaj w Archiwach są w domenie publicznej według [regulaminu serwisu](https://www.szukajwarchiwach.gov.pl/warunki-i-regulamin-serwisu) (gdy przy księdze nie ma innego oznaczenia), te z Wikimedia Commons według opisu przy pliku.

@@ -13,7 +13,7 @@
 - Skany: [ДАХмО 17-2-109. 1910. Метрична книга костелу м. Городок.pdf](https://commons.wikimedia.org/entity/M197546409), 259 stron, Public domain
 - Przeczytane: 129 z 129 grup stron
 - Czytał model: claude-opus-5-6. Człowiek tego nie sprawdził, więc zajrzyj do skanu.
-- Daty są takie jak w księdze. W zaborze rosyjskim to kalendarz juliański: nasza data jest późniejsza
+- Daty są takie jak w księdze, według kalendarza juliańskiego: nasza data jest późniejsza
   o 12 dni, a od marca 1900 roku o 13 dni.
 
 ## Do sprawdzenia ze skanem

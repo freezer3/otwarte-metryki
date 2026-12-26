@@ -12,7 +12,7 @@
 - Przeczytane: 65 z 65 grup stron
 - Śluby z tej księgi są już w indeksie [Geneteki](https://geneteka.genealodzy.pl/), więc ich nie czytamy
 - Czytał model: claude-opus-5-6. Człowiek tego nie sprawdził, więc zajrzyj do skanu.
-- Daty są takie jak w księdze. W zaborze rosyjskim to kalendarz juliański: nasza data jest późniejsza
+- Daty są takie jak w księdze, według kalendarza juliańskiego: nasza data jest późniejsza
   o 12 dni, a od marca 1900 roku o 13 dni.
 
 ## Do sprawdzenia ze skanem
@@ -37,7 +37,5 @@
 ## Inne zapiski w księdze
 
 - [str. 24](https://commons.wikimedia.org/w/index.php?curid=197588600&page=24): Житомиръ. Тип. Герценгорна\[?\]
-- [str. 94](https://commons.wikimedia.org/w/index.php?curid=197588600&page=94): Вѣрно. Настоятель Сатановскаго р. К. Костела и Проскуровскій Деканъ Кс. Ладыго
-Печать Сатановскаго Р. К. Приходского К\[...\]ла Св. Троицы.
-- [str. 145](https://commons.wikimedia.org/w/index.php?curid=197588600&page=145): Вѣрно: Настоятель Сатановскаго Римско-Католическаго Приходскаго Костела Св.-Троицы, ~~Ксендзъ~~\[?\] и Проскуровскій Декан\[?\] Кс. Лядыго\[?\]
-Печать: Печать Сатановскаго Р.-К. Приходскаго Костела Св. Тройцы.
+- [str. 94](https://commons.wikimedia.org/w/index.php?curid=197588600&page=94): Вѣрно. Настоятель Сатановскаго р. К. Костела и Проскуровскій Деканъ Кс. Ладыго Печать Сатановскаго Р. К. Приходского К\[...\]ла Св. Троицы.
+- [str. 145](https://commons.wikimedia.org/w/index.php?curid=197588600&page=145): Вѣрно: Настоятель Сатановскаго Римско-Католическаго Приходскаго Костела Св.-Троицы, ~~Ксендзъ~~\[?\] и Проскуровскій Декан\[?\] Кс. Лядыго\[?\] Печать: Печать Сатановскаго Р.-К. Приходскаго Костела Св. Тройцы.

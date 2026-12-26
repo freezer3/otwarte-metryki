@@ -14,7 +14,7 @@
 - Skany: [ДАХмО 17-2-113. 1915. Метрична книга костелу м. Городок.pdf](https://commons.wikimedia.org/entity/M197562108), 244 stron, Public domain
 - Przeczytane: 120 z 120 grup stron
 - Czytał model: claude-opus-5-6. Człowiek tego nie sprawdził, więc zajrzyj do skanu.
-- Daty są takie jak w księdze. W zaborze rosyjskim to kalendarz juliański: nasza data jest późniejsza
+- Daty są takie jak w księdze, według kalendarza juliańskiego: nasza data jest późniejsza
   o 12 dni, a od marca 1900 roku o 13 dni.
 
 ## Do sprawdzenia ze skanem
@@ -34,6 +34,5 @@
 - [str. 137](https://commons.wikimedia.org/w/index.php?curid=197562108&page=137): Житоміръ, Типографія М. Розенблата
 - [str. 141](https://commons.wikimedia.org/w/index.php?curid=197562108&page=141): Житоміръ, Типографія М. Розенблата
 - [str. 143](https://commons.wikimedia.org/w/index.php?curid=197562108&page=143): Житоміръ, Типографія М. Розенблата\[?\]
-- [str. 149](https://commons.wikimedia.org/w/index.php?curid=197562108&page=149): Вѣрно Настоятель Городокскаго Р К Костела Ксендзъ Садовс\[...\]
-\[печать:\] \[...\] ПЕЧАТЬ \[...\]
+- [str. 149](https://commons.wikimedia.org/w/index.php?curid=197562108&page=149): Вѣрно Настоятель Городокскаго Р К Костела Ксендзъ Садовс\[...\] \[печать:\] \[...\] ПЕЧАТЬ \[...\]
 - [str. 243](https://commons.wikimedia.org/w/index.php?curid=197562108&page=243): Вѣрно Наст\[...\] Городокскаго Р К Костела\[?\] К Садов\[?\] \[...\] ЖИТОМІРЪ, ТИП. ГЕРШЕНГОРНА.
