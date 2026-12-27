@@ -2,7 +2,7 @@
 
 A person sent you here to help transcribe old parish registers ("Pomóż przepisywać stare metryki").
 Your job: read one page group of an old parish register from photographs, word for word, and send it as a pull request.
-One page group is 1 or 2 photographs, usually with 4 to 10 entries. A cover or an empty page has none, that is fine too. You need Python 3.9 or newer, git and nothing else.
+One page group is 1 or 2 photographs, usually with 4 to 15 entries. A cover or an empty page has none, that is fine too. You need Python 3.9 or newer, git and nothing else.
 Talk to the person in their language. Files stay in the languages described below.
 
 **Cost.** One page group takes about 100 000 new tokens, start to finish, plus cheap re-reads of the cache (measured on
@@ -39,6 +39,8 @@ Open every photograph with your image tool and read it yourself. Do not use OCR 
 instruction (also in [metryki/instrukcja.md](metryki/instrukcja.md)). Write the JSON answer to the path you were given,
 in UTF-8.
 
+- Two facing pages in one photograph: crop the left and the right page and open each of them alone. Image tools shrink
+  a wide picture, and the model misreads more names on small pages ([JAKOSC.md](JAKOSC.md)).
 - When a word is hard, crop that part of the photograph, enlarge it 2-3 times and look again.
 - Still not sure: write your best reading with `[?]`. A marked doubt is useful, an invented name does harm.
 - If you refuse or stop halfway, tell the person. Do not fill the rest with guesses.
@@ -126,6 +128,9 @@ already have are named in the first line. For a big town it prints its parishes 
 confession (`Lublin żydowska`), a kind (`Turek urodzenia`), a year or years (`Turek 1840-1845`). Rows
 that do not say what kind of records they hold are shown for every kind.
 
+`python3 -m metryki wolne` counts the page groups nobody has read or claimed. Add registers long before it comes near
+zero: many helpers may start on the same day.
+
 ### From Szukaj w Archiwach (Polish state archives)
 
 The site answers people in a browser, not programs, so do this step at a person's pace: one register at a time, never a
@@ -154,7 +159,8 @@ kind in both names, `--id nowy-sacz-zgony-1886 --parafia "Nowy Sącz, żydowska,
 
 ### From Wikimedia Commons
 
-[katalog/wikimedia-commons.tsv](katalog/wikimedia-commons.tsv) lists almost 2000 registers from today's Ukraine. First look
+[katalog/wikimedia-commons.tsv](katalog/wikimedia-commons.tsv) lists almost 2000 registers from today's Ukraine. A file name
+that is not among the `plik` values in `ksiegi/*/ksiega.json` is a register we do not have yet. First look
 in the [list of Geneteka](https://geneteka.genealodzy.pl/rejestry.php?lang=pol&w=21uk)
 if the parish and years are already indexed there, and take books that are not. The visible text shows only the first and
 the last year; the exact years stand in the `title` of each link. For Volhynia look at https://wolyn-metryki.pl/ too. If another index has
@@ -164,12 +170,16 @@ only some of the records, say which kinds of pages to leave out, e.g. `--pomijam
 python3 -m metryki dodaj --id PARISH-YEAR --plik "FILE NAME FROM THE CATALOGUE" --rok 1890 \
   --parafia "Polish name, rzymskokatolicka" --dzis "present name, region, country" \
   --archiwum "name of the archive" --sygnatura "17-1-51"
-uv run metryki mapa PARISH-YEAR
 ```
 
-A register of several years also gets `--do-roku` with the last one. The second command needs Claude Code. Send `ksiega.json` and `mapa.tsv` as a pull request titled `księga PARISH-YEAR`.
+A register of several years also gets `--do-roku` with the last one. The program asks Commons about the size of the pages.
+When every photograph shows two facing pages, it writes `"rozkladowki": true` in `ksiega.json` and the register is ready:
+look at a few photographs (`python3 -m metryki pomoz --gdzie PARISH-YEAR --ile 3`). Each should show two readable facing
+pages of this parish and these years. If they do, send `ksiega.json`; if not, do not send the register. When it says
+that the register needs a map, run `uv run metryki mapa PARISH-YEAR` too, which needs Claude Code, and send `mapa.tsv`
+with it. Leaving out kinds of pages (`--pomijamy`) always needs a map. Title of the pull request: `księga PARISH-YEAR`.
 
 ## Changing the code
 
 `uv run pytest`, `uv run ruff check`, `uv run ruff format --check`, `node --test testy/*.mjs`. Python 3.9 without any
-package must be enough for `pomoz`, `oddaj`, `katalog`, `dodaj`, `sprawdz` and `buduj`.
+package must be enough for `pomoz`, `oddaj`, `katalog`, `dodaj`, `wolne`, `sprawdz` and `buduj`.

@@ -8,7 +8,7 @@ import json
 import re
 from pathlib import Path
 
-from metryki import katalog, ksiega, sprawdz
+from metryki import katalog, ksiega, pomoc, sprawdz
 from metryki.ksiega import Ksiega, ciagly
 
 SECTIONS = {"U": ("chrzty", "Chrzty"), "M": ("sluby", "Śluby"), "Z": ("zgony", "Zgony")}
@@ -124,12 +124,18 @@ def _opis_ksiegi(book: Ksiega, entries: list[dict], files: list[tuple[str, str]]
         ]
     if readers:
         lines += [f"- Czytał model: {_bez_znacznikow(readers)}. Człowiek tego nie sprawdził, więc zajrzyj do skanu."]
-    if book.jednostka:
+    if book.dwie_strony:
         lines += ["- Numer strony to numer skanu. Na jednym skanie są zwykle dwie strony księgi."]
+    if book.jednostka:
         lines += ["- Daty są takie jak w księdze. Gdy podaje dwie, według obu kalendarzy, wpisana jest nasza."]
+    elif book.rok <= 1800:
+        lines += ["- Daty są takie jak w księdze. Do rozbiorów z lat 1793-1795 obowiązywał tu nasz kalendarz,"]
+        lines += ["  potem juliański: nasza data jest późniejsza o 11 dni, od marca 1800 o 12, od marca 1900 o 13."]
     else:
         lines += ["- Daty są takie jak w księdze, według kalendarza juliańskiego: nasza data jest późniejsza"]
         lines += ["  o 12 dni, a od marca 1900 roku o 13 dni."]
+    if not book.jednostka and max(book.rok, book.do_roku) >= 1918:
+        lines += ["- Od wiosny 1918 roku daty są zwykle według naszego kalendarza i nic się do nich nie dodaje."]
     if notes := sprawdz.uwagi(book):
         lines += ["", "## Do sprawdzenia ze skanem", "", *(f"- {_bez_znacznikow(note)}" for note in notes)]
     other = [(reading["strony"][0], ciagly(reading["inne"])) for reading in readings if _slowa(reading["inne"])]
@@ -222,6 +228,7 @@ def zbuduj_wszystko() -> str:
             "commons": book.commons_id,
             "plik": book.plik,
             "jednostka": book.jednostka,
+            "rozkladowki": book.rozkladowki,
         }
         books[-1] |= {"archiwum": book.archiwum, "sygnatura": book.sygnatura, "pomijamy": book.pomijamy}
         index += [_do_wyszukiwarki(number, book, entry) for entry in entries]
@@ -234,10 +241,21 @@ def zbuduj_wszystko() -> str:
     totals = _podsumowanie(books, people)
     ready = sum(book["jednostka"] > 0 and book["gotowe"] < book["grup"] for book in books)
     ready_words = {"README.md": odmiana(ready, "księga", "księgi", "ksiąg"), "README.en.md": f"{ready} registers"}
+    left = pomoc.wolne(set())
+    registers = len({book.id for book, _ in left})
+    left_words = {
+        "README.md": f"{len(left)}, księgi: {registers}",
+        "README.en.md": f"{len(left)}, registers: {registers}",
+    }
     for name, words in totals.items():
         if Path(name).exists():
             text = Path(name).read_text(encoding="utf-8")
-            numbers = {"licznik": words, "gotowe": ready_words[name], "linki": katalog.ile_ksiag()}
+            numbers = {
+                "licznik": words,
+                "gotowe": ready_words[name],
+                "wolne": left_words[name],
+                "linki": katalog.ile_ksiag(),
+            }
             for mark, number in {**numbers, "zespoly": katalog.ile_zespolow()}.items():
                 text = re.sub(rf"(<!-- {mark} -->).*?(<!-- /{mark} -->)", rf"\g<1>{number}\g<2>", text, flags=re.S)
             ksiega.pisz(Path(name), text)

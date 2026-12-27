@@ -35,8 +35,8 @@ const fullName = ([, first, last, maiden]) =>
 const ARCHIVES = "Szukaj w Archiwach";
 const scanPage = (book, page, name) => name ? `https://www.szukajwarchiwach.gov.pl/skan/-/skan/${name}`
   : `https://commons.wikimedia.org/w/index.php?curid=${book.commons}&page=${page}`;
-const picture = (book, page, name) => name ? `https://photos.szukajwarchiwach.gov.pl/${name}_max`
-  : `https://commons.wikimedia.org/w/thumb.php?f=${encodeURIComponent(book.plik)}&page=${page}&w=1280`;
+const picture = (book, page, name, width = 1280) => name ? `https://photos.szukajwarchiwach.gov.pl/${name}_max`
+  : `https://commons.wikimedia.org/w/thumb.php?f=${encodeURIComponent(book.plik)}&page=${page}&w=${width}`;
 
 /** The photograph loads only when somebody opens it, next to the text it is compared with. */
 function scan(book, page, name) {
@@ -47,7 +47,7 @@ function scan(book, page, name) {
     if (!details.open || details.querySelector("img")) return;
     const image = node("img", { src: picture(book, page, name), alt: `Skan strony ${page} księgi ${book.sygnatura}`, width: "1280" });
     image.addEventListener("error", () => image.replaceWith(node("p", {}, `Skan się nie wczytał. Otwórz go w ${name ? "serwisie " : ""}${home}.`)));
-    details.append(node("a", { href: picture(book, page, name), class: "powieksz" }, image), node("p", {}, link));
+    details.append(node("a", { href: picture(book, page, name, book.rozkladowki ? 3840 : 1280), class: "powieksz" }, image), node("p", {}, link));
   });
   return details;
 }
@@ -67,7 +67,7 @@ function wholeEntry(book, entry) {
     node("p", {}, [entry.miejsce, dates, `wpis ${entry.nr || "bez numeru"}`].filter(Boolean).join(" · ")),
     node("ul", { class: "osoby" }, ...people),
     entry.uwagi ? node("p", { class: "uwaga" }, `Uwaga czytającego: ${entry.uwagi}`) : null,
-    node("blockquote", entry.skany ? {} : { lang: "ru" }, ...entry.tekst.map((text) => node("p", {}, ...crossed(text)))),
+    node("blockquote", /[а-я]/i.test(entry.tekst.join(" ")) ? { lang: "ru" } : {}, ...entry.tekst.map((text) => node("p", {}, ...crossed(text)))),
     ...entry.str.map((page, index) => scan(book, page, entry.skany?.[index])),
     node("p", { class: "cicho" }, `Księga ${book.sygnatura}, ${book.archiwum}`),
     node("p", { class: "linki" },
@@ -203,7 +203,7 @@ function listBooks() {
   const parishes = new Map();
   for (const book of state.ksiegi) parishes.set(book.parafia, [...(parishes.get(book.parafia) ?? []), book]);
   for (const [parish, books] of parishes) {
-    const links = books.map((book) =>
+    const links = books.sort((one, other) => one.rok - other.rok).map((book) =>
       node("li", {}, node("a", { href: `${REPO}/tree/main/ksiegi/${book.id}` }, book.lata), node("span", {}, bookState(book))));
     const without = books.some((book) => book.pomijamy.includes("M"))
       ? node("p", { class: "cicho" }, "Bez ślubów, bo są już w ", node("a", { href: "https://geneteka.genealodzy.pl/" }, "Genetece"), ".")

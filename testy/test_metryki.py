@@ -913,3 +913,85 @@ def test_more_than_a_hundred_open_changes_are_all_seen(monkeypatch):
         pomoc, "_pobierz", lambda address: json.dumps(titles[:100] if address.endswith("&page=1") else titles[100:])
     )
     assert len(pomoc.otwarte_zmiany()) == 150
+
+
+def test_two_pages_in_one_photograph_need_no_map(book):
+    wide = ksiega.Ksiega(**{**BOOK, "id": "szeroka-1887", "commons_id": 8, "rozkladowki": True})
+    wide.zapisz()
+    assert ksiega.wczytaj("szeroka-1887").grupy() == [[page] for page in range(1, 9)]
+    assert sprawdz.bledy(wide.folder) == []
+    wide.pomijamy = "M"  # only a map can tell which pages hold marriages
+    assert wide.grupy() == []
+    wide.zapisz_mape({page: "M" if page == 3 else "T" if page == 1 else "U" for page in range(1, 9)})
+    assert wide.grupy() == [[2], [4], [5], [6], [7], [8]]
+
+
+@pytest.mark.parametrize("year, days", [(1800, "o 11 dni"), (1897, "o 12 dni"), (1918, "Od wiosny 1918")])
+def test_a_register_from_commons_warns_of_the_old_calendar(book, year, days):
+    wide = ksiega.Ksiega(**{**BOOK, "id": f"szeroka-{year}", "rok": year, "rozkladowki": True})
+    told = buduj._opis_ksiegi(wide, [], [])
+    assert ("1918" in told) == (year == 1918)
+    assert days in told and "juliański" in told and "numer skanu" in told
+
+
+def test_the_last_polish_groups_do_not_go_to_everybody(book, monkeypatch, capsys):
+    monkeypatch.setattr(commons, "zdjecie_gotowe", lambda book, page, target: target)
+    monkeypatch.setattr(pomoc, "otwarte_zmiany", set)
+    monkeypatch.setattr(pomoc, "_juz_przyjety", lambda book, pages: False)
+    polish = ksiega.Ksiega(**{**BOOK, "id": "polska-1850", "jednostka": 5, "commons_id": 0})
+    pairs = [(polish, [1]), (polish, [2])] + [(book, [page]) for page in range(1, 9)]
+    monkeypatch.setattr(pomoc, "wolne", lambda claimed: list(pairs))
+    for enough, each, given in [(2, 0, 2), (3, 0, 5), (2, 1, 5)]:
+        monkeypatch.setattr(pomoc, "MANY", enough)
+        monkeypatch.setattr(pomoc, "EACH", each)
+        pomoc.pomoz(5)
+        assert capsys.readouterr().out.count("\n=== ") == given
+
+
+@pytest.mark.parametrize("changes", [{"rozkladowki": 1}, {"rozkladowki": True, "jednostka": 5, "commons_id": 0}])
+def test_a_wrong_layout_of_photographs_is_refused(book, changes):
+    ksiega.write_json(book.folder / "ksiega.json", BOOK | changes)
+    assert "rozkladowki" in sprawdz.bledy(book.folder)[0]
+
+
+@pytest.mark.parametrize(
+    "sizes, wide",
+    [
+        ([("800 x 600 pts", "0")] * 19 + [("400 x 600 pts", "0")], True),
+        ([("800 x 600 pts", "0")] * 8 + [("400 x 600 pts", "0")] * 2, False),
+        ([("600 x 800 pts", "90")] * 3, True),
+        ([("600 x 610.5 pts (A4)", "0")] * 3, False),
+        ([], False),
+    ],
+)
+def test_commons_tells_how_the_book_was_photographed(monkeypatch, sizes, wide):
+    pages = [
+        {"name": number, "value": [{"name": "Page size", "value": size}, {"name": "Page rot", "value": turn}]}
+        for number, (size, turn) in enumerate(sizes, 1)
+    ]
+    info = {"url": "x", "sha1": "1", "pagecount": len(sizes), "metadata": [{"name": "pages", "value": pages}]}
+    info["extmetadata"] = {"LicenseShortName": {"value": "CC0"}}
+    answer = json.dumps({"query": {"pages": [{"pageid": 9, "imageinfo": [info]}]}}).encode()
+    monkeypatch.setattr(commons, "_open", lambda address: io.BytesIO(answer))
+    assert commons.opis_pliku("x.pdf")["rozkladowki"] is wide
+
+
+def test_a_photograph_of_two_pages_is_bigger(book, monkeypatch):
+    asked = []
+    thumb = json.dumps({"query": {"pages": [{"imageinfo": [{"thumburl": "https://x/page3-1280px-a.jpg"}]}]}}).encode()
+    monkeypatch.setattr(commons, "_open", lambda address: asked.append(address) or io.BytesIO(thumb))
+    commons.zdjecie_gotowe(book, 3, Path("paczka/one.jpg"))
+    book.rozkladowki = True
+    commons.zdjecie_gotowe(book, 3, Path("paczka/two.jpg"))
+    assert asked[1] == "https://x/page3-1280px-a.jpg" and asked[3] == "https://x/page3-3840px-a.jpg"
+
+
+def test_free_work_is_counted_here_and_in_the_readme(book, monkeypatch):
+    monkeypatch.setattr(pomoc, "_pobierz", lambda address: b'[{"title": "odczyt wies-1887: 007"}]')
+    assert pomoc.stan_roboty().splitlines()[0] == "Wolne grupy stron: 2, księgi: 1"
+    assert pomoc.stan_roboty().endswith("Zajęte w otwartych zmianach: 1")
+    monkeypatch.setattr(pomoc, "_pobierz", lambda address: b"<html>")
+    assert "zmianach: nie wiadomo" in pomoc.stan_roboty()
+    ksiega.pisz(Path("README.md"), "Czeka <!-- wolne -->0<!-- /wolne -->.")
+    buduj.zbuduj_wszystko()
+    assert Path("README.md").read_text(encoding="utf-8") == "Czeka <!-- wolne -->3, księgi: 1<!-- /wolne -->."

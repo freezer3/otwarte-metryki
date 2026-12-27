@@ -152,10 +152,12 @@ def bledy_odczytu(book: Ksiega, pages: list[int], reading: dict) -> list[str]:
 def _bledy_opisu(book: Ksiega) -> list[str]:
     """Wrong data of the book itself. Later steps build paths and links from it."""
     numbers = (book.rok, book.do_roku, book.commons_id, book.stron, book.jednostka)
-    not_texts = ("rok", "do_roku", "commons_id", "stron", "jednostka")
+    not_texts = ("rok", "do_roku", "commons_id", "stron", "jednostka", "rozkladowki")
     texts = [value for name, value in vars(book).items() if name not in not_texts]
     if any(type(number) is not int for number in numbers) or not 0 < book.stron < MOST_PAGES:
         return ["rok, do_roku, commons_id, stron i jednostka mają być liczbami"]
+    if type(book.rozkladowki) is not bool or (book.rozkladowki and book.jednostka):
+        return ["rozkladowki to true albo false, a true tylko przy pliku z Wikimedia Commons"]
     if min(book.commons_id, book.jednostka) != 0 or max(book.commons_id, book.jednostka) < 1:
         return ["księga ma mieć albo commons_id, albo jednostka"]
     if book.jednostka and (

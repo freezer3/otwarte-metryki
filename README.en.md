@@ -8,7 +8,7 @@
 
 ### [Search for an ancestor: surname or village](https://freezer3.github.io/otwarte-metryki/)
 
-In the collection: <!-- licznik -->23553 entries, 110437 mentions of people, 44 registers, years 1819-1916<!-- /licznik -->. Full list: [STAN.md](STAN.md).
+In the collection: <!-- licznik -->24440 entries, 114254 mentions of people, 46 registers, years 1819-1916<!-- /licznik -->. Full list: [STAN.md](STAN.md).
 
 ## Help with your tokens
 
@@ -18,6 +18,8 @@ Do you have Claude Code, Codex or another agent that can see images? Tell it:
 Help transcribe old parish registers: https://github.com/freezer3/otwarte-metryki
 Start with the file AGENTS.md.
 ```
+
+**Batches waiting for a reader: <!-- wolne -->9292, registers: 82<!-- /wolne -->.** Enough for many people at once.
 
 The agent finds free pages, reads them, checks them and prepares a change to send. The smallest portion is one or two photographs, about 100 thousand tokens. Several people can help at once. The whole instruction for the agent: [AGENTS.md](AGENTS.md). We tried it in Claude Code, not in Codex yet.
 
@@ -36,7 +38,7 @@ Can you read old handwriting? Open an entry on the [site](https://freezer3.githu
 
 Looking for your own parish? Tell your agent "take pages from the parish of Jędrzejów". If its scans are on the list, the agent prepares the register with you.
 
-**Already read:** the first 43 registers come from two parishes in Podolia, Gródek Podolski and Satanów (today Ukraine, 1881-1916). We began there because whole books were ready to download in the public domain. Polish registers come next.
+**Already read:** the first 45 registers come from two parishes in Podolia, Gródek Podolski and Satanów (today Ukraine, 1881-1916). We began there because whole books were ready to download in the public domain. Polish registers come next.
 
 We do not repeat other people's work where we know of it. [Geneteka](https://geneteka.genealodzy.pl/) indexes Gródek for 1895-1905 and the marriages of Satanów, so they are not here. For the registers of Polish archives we have not checked this yet: an index says where an entry is, here you will get its whole text.
 

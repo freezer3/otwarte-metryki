@@ -8,7 +8,7 @@
 
 ### [Szukaj przodka: nazwisko albo miejscowość](https://freezer3.github.io/otwarte-metryki/)
 
-W zbiorze: <!-- licznik -->23553 wpisy, 110437 wzmianek o osobach, 44 księgi, lata 1819-1916<!-- /licznik -->. Dokładna lista: [STAN.md](STAN.md).
+W zbiorze: <!-- licznik -->24440 wpisów, 114254 wzmianki o osobach, 46 ksiąg, lata 1819-1916<!-- /licznik -->. Dokładna lista: [STAN.md](STAN.md).
 
 ## Pomóż swoimi tokenami
 
@@ -18,6 +18,8 @@ Masz Claude Code, Codex albo innego agenta, który widzi obrazy? Powiedz mu:
 Pomóż przepisywać stare metryki: https://github.com/freezer3/otwarte-metryki
 Zacznij od pliku AGENTS.md.
 ```
+
+**Porcje, które czekają na czytanie: <!-- wolne -->9292, księgi: 82<!-- /wolne -->.** Roboty starczy dla wielu osób naraz.
 
 Agent sam znajdzie wolne strony, przeczyta je, sprawdzi i przygotuje zmianę do wysłania. Najmniejsza porcja to jedno lub dwa zdjęcia księgi, około 100 tysięcy tokenów. Kilka osób naraz sobie nie przeszkadza. Cała instrukcja dla agenta: [AGENTS.md](AGENTS.md). Próbowaliśmy jej w Claude Code, w Codexie jeszcze nie.
 
@@ -36,7 +38,7 @@ Czytasz stare pismo? Otwórz wpis na [stronie](https://freezer3.github.io/otwart
 
 Szukasz swojej parafii? Powiedz agentowi: „weź strony z parafii Jędrzejów”. Jeśli jej skany są w spisie, agent przygotuje księgę razem z Tobą.
 
-**Przeczytane:** pierwsze 43 księgi pochodzą z dwóch parafii na Podolu, z Gródka Podolskiego i Satanowa (dziś Ukraina, lata 1881-1916). Od nich zaczęliśmy, bo ich skany były od razu w domenie publicznej do pobrania w całości. Dalej czytamy polskie księgi.
+**Przeczytane:** pierwsze 45 ksiąg pochodzi z dwóch parafii na Podolu, z Gródka Podolskiego i Satanowa (dziś Ukraina, lata 1881-1916). Od nich zaczęliśmy, bo ich skany były od razu w domenie publicznej do pobrania w całości. Dalej czytamy polskie księgi.
 
 Nie powtarzamy cudzej pracy tam, gdzie o niej wiemy. [Geneteka](https://geneteka.genealodzy.pl/) ma indeks Gródka z lat 1895-1905 i śluby z Satanowa, więc ich tu nie ma. Dla ksiąg z polskich archiwów nie sprawdziliśmy tego jeszcze: indeks mówi, gdzie jest wpis, a u nas będzie cały jego tekst.
 
@@ -80,7 +82,7 @@ cd otwarte-metryki
 python3 -m metryki sprawdz
 ```
 
-Polecenia `pomoz`, `oddaj`, `katalog`, `dodaj`, `sprawdz` i `buduj` działają na samym Pythonie 3.9 lub nowszym. `mapa` i `czytaj` potrzebują [uv](https://docs.astral.sh/uv/) i Claude Code.
+Polecenia `pomoz`, `oddaj`, `katalog`, `dodaj`, `wolne`, `sprawdz` i `buduj` działają na samym Pythonie 3.9 lub nowszym. `mapa` i `czytaj` potrzebują [uv](https://docs.astral.sh/uv/) i Claude Code.
 
 ## Licencja
 
