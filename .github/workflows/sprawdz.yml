@@ -45,9 +45,9 @@ jobs:
           python-version: "3.9"
       - run: python3 -m metryki sprawdz
         if: steps.zmiany.outputs.same_odczyty != 'tak'
-      - run: pip install pytest ruff pillow pypdf
+      - run: pip install pytest pytest-xdist ruff pillow pypdf
         if: steps.zmiany.outputs.same_odczyty != 'tak'
-      - run: python3 -m pytest -q
+      - run: python3 -m pytest -q -n auto
         if: steps.zmiany.outputs.same_odczyty != 'tak'
       - run: node --test testy/*.mjs
         if: steps.zmiany.outputs.same_odczyty != 'tak'
