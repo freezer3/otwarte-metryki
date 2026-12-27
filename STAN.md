@@ -141,7 +141,7 @@
 | [Jałtuszków, rzymskokatolicka, 1800-1847](ksiegi/jaltuszkow-1800/) | 0 | 0 z 561 |
 | [Jelizawetgrad, rzymskokatolicka, urodzenia, 1877-1893](ksiegi/jelizawetgrad-urodzenia-1877/) | 0 | 0 z 207 |
 | [Jelizawetgrad, rzymskokatolicka, zgony, 1877-1908](ksiegi/jelizawetgrad-zgony-1877/) | 0 | 0 z 186 |
-| [Jelizawetgrad, rzymskokatolicka, zgony, 1909-1918](ksiegi/jelizawetgrad-zgony-1909/) | 0 | 0 z 153 |
+| [Jelizawetgrad, rzymskokatolicka, zgony, 1909-1919](ksiegi/jelizawetgrad-zgony-1909/) | 0 | 0 z 153 |
 | [Kamienskoje, rzymskokatolicka, 1906-1916](ksiegi/kamienskoje-1906/) | 0 | 0 z 146 |
 | [Kijów, św. Aleksandra i św. Mikołaja, rzymskokatolicka, 1912](ksiegi/kijow-sw-aleksandra-i-sw-mikolaja-1912/) | 0 | 0 z 257 |
 | [Kijów, św. Aleksandra i św. Mikołaja, rzymskokatolicka, 1917](ksiegi/kijow-sw-aleksandra-i-sw-mikolaja-1917/) | 0 | 0 z 510 |
