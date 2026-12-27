@@ -73,6 +73,17 @@ def wolne(claimed: set[tuple[str, int]]) -> list[tuple[Ksiega, list[int]]]:
     return [(book, pages) for book in books for pages in nieprzeczytane(book, claimed)]
 
 
+def stan_roboty() -> str:
+    """How much is left to read, so that new registers are added before it runs out."""
+    free, unread = wolne(otwarte_zmiany()), wolne(set())
+    polish = sum(book.jednostka > 0 for book, _ in free)
+    return (
+        f"Wolne grupy stron: {len(free)}, w {len({book.id for book, _ in free})} księgach\n"
+        f"Z polskich archiwów: {polish}, z Wikimedia Commons: {len(free) - polish}\n"
+        f"Zajęte w otwartych zmianach: {len(unread) - len(free)}"
+    )
+
+
 def pomoz(count: int, where: str = "") -> None:
     """Prints everything an agent needs. The random choice keeps two helpers apart without any reservation."""
     free = wolne(otwarte_zmiany())

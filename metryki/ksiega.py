@@ -39,6 +39,7 @@ class Ksiega:
     pomijamy: str = ""  # page kinds that another free index already has
     do_roku: int = 0  # last year of a register of several years
     jednostka: int = 0  # number of the unit in szukajwarchiwach.gov.pl; its photographs are listed in skany.tsv
+    rozkladowki: bool = False  # a file from Wikimedia Commons with two facing pages in every photograph
 
     @property
     def folder(self) -> Path:
@@ -47,6 +48,11 @@ class Ksiega:
     @property
     def lata(self) -> str:
         return f"{self.rok}-{self.do_roku}" if self.do_roku else str(self.rok)
+
+    @property
+    def dwie_strony(self) -> bool:
+        """One photograph shows two facing pages: it is read alone, at a bigger size, and needs no map."""
+        return self.jednostka > 0 or self.rozkladowki
 
     @property
     def miejscowosc(self) -> str:
@@ -103,10 +109,9 @@ class Ksiega:
         pisz(self.folder / "mapa.tsv", "strona\trodzaj\topis\n" + "\n".join(rows) + "\n")
 
     def grupy(self) -> list[list[int]]:
-        """Pages to read together. Empty until every page has its kind. A photograph of a Polish archive usually
-        shows two pages, so it is read alone and needs no map."""
+        """Pages to read together. Empty until every page has its kind, unless one photograph shows two."""
         kinds = self.mapa()
-        if self.jednostka and not kinds:
+        if self.dwie_strony and not kinds and not self.pomijamy:
             return [[page] for page in range(1, self.stron + 1)]
         if len(kinds) < self.stron:
             return []

@@ -8,7 +8,7 @@ import json
 import re
 from pathlib import Path
 
-from metryki import katalog, ksiega, sprawdz
+from metryki import katalog, ksiega, pomoc, sprawdz
 from metryki.ksiega import Ksiega, ciagly
 
 SECTIONS = {"U": ("chrzty", "Chrzty"), "M": ("sluby", "Śluby"), "Z": ("zgony", "Zgony")}
@@ -124,7 +124,7 @@ def _opis_ksiegi(book: Ksiega, entries: list[dict], files: list[tuple[str, str]]
         ]
     if readers:
         lines += [f"- Czytał model: {_bez_znacznikow(readers)}. Człowiek tego nie sprawdził, więc zajrzyj do skanu."]
-    if book.jednostka:
+    if book.dwie_strony:
         lines += ["- Numer strony to numer skanu. Na jednym skanie są zwykle dwie strony księgi."]
         lines += ["- Daty są takie jak w księdze. Gdy podaje dwie, według obu kalendarzy, wpisana jest nasza."]
     else:
@@ -234,10 +234,21 @@ def zbuduj_wszystko() -> str:
     totals = _podsumowanie(books, people)
     ready = sum(book["jednostka"] > 0 and book["gotowe"] < book["grup"] for book in books)
     ready_words = {"README.md": odmiana(ready, "księga", "księgi", "ksiąg"), "README.en.md": f"{ready} registers"}
+    left = pomoc.wolne(set())
+    registers = len({book.id for book, _ in left})
+    left_words = {
+        "README.md": f"{odmiana(len(left), 'porcja', 'porcje', 'porcji')} z {registers} ksiąg",
+        "README.en.md": f"{len(left)} batches from {registers} registers",
+    }
     for name, words in totals.items():
         if Path(name).exists():
             text = Path(name).read_text(encoding="utf-8")
-            numbers = {"licznik": words, "gotowe": ready_words[name], "linki": katalog.ile_ksiag()}
+            numbers = {
+                "licznik": words,
+                "gotowe": ready_words[name],
+                "wolne": left_words[name],
+                "linki": katalog.ile_ksiag(),
+            }
             for mark, number in {**numbers, "zespoly": katalog.ile_zespolow()}.items():
                 text = re.sub(rf"(<!-- {mark} -->).*?(<!-- /{mark} -->)", rf"\g<1>{number}\g<2>", text, flags=re.S)
             ksiega.pisz(Path(name), text)

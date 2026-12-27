@@ -19,6 +19,7 @@ CACHE = Path(os.environ.get("METRYKI_PAMIEC", ".pamiec"))
 CLIENT = {"User-Agent": "OtwarteMetryki/0.1 (https://github.com/freezer3/otwarte-metryki)"}
 READING_WIDTH = 1350
 READY_WIDTH = 1280  # Commons keeps ready pictures only in a few widths
+READY_WIDTH_TWO = 3840  # two pages in one photograph: at 1920 each would be smaller than READING_WIDTH
 ARCHIVE_PHOTOS = "https://photos.szukajwarchiwach.gov.pl/"
 API = "https://commons.wikimedia.org/w/api.php?"
 
@@ -28,19 +29,32 @@ def _open(url: str):
         try:
             return urllib.request.urlopen(urllib.request.Request(url, headers=CLIENT), timeout=120)
         except urllib.error.HTTPError as error:
-            if error.code not in (429, 503):
+            if error.code not in (429, 502, 503, 504):
                 raise
             time.sleep(int(error.headers.get("Retry-After") or 30) + 1)
     raise TimeoutError(url)
 
 
+def _dwie_strony(metadata: list[dict]) -> bool:
+    """True when nearly every photograph is wider than high: two facing pages of the book in one picture."""
+    pages = next((item["value"] for item in metadata if item["name"] == "pages"), [])
+    wide = 0
+    for page in pages:
+        details = {item["name"]: item["value"] for item in page["value"]}
+        width, height = map(float, re.findall(r"[\d.]+", details["Page size"])[:2])
+        if int(float(details.get("Page rot", 0))) % 180:
+            width, height = height, width
+        wide += width > height * 1.1
+    return wide > 0.9 * len(pages)
+
+
 def opis_pliku(title: str) -> dict:
-    """Number, address, checksum, page count and licence of one file."""
+    """Number, address, checksum, page count, licence and layout of one file."""
     query = {
         "action": "query",
         "titles": f"File:{title}",
         "prop": "imageinfo",
-        "iiprop": "size|url|sha1|extmetadata",
+        "iiprop": "size|url|sha1|extmetadata|metadata",
         "iiextmetadatafilter": "LicenseShortName",
         "format": "json",
         "formatversion": "2",
@@ -56,6 +70,7 @@ def opis_pliku(title: str) -> dict:
         "sha1": info["sha1"],
         "stron": info.get("pagecount", 1),
         "licencja": info["extmetadata"]["LicenseShortName"]["value"],
+        "rozkladowki": _dwie_strony(info.get("metadata") or []),
     }
 
 
@@ -109,13 +124,14 @@ def zdjecie_gotowe(book: Ksiega, number: int, target: Path) -> Path:
     if book.jednostka:
         return _zdjecie_z_archiwum(book, number, target)
     if not target.exists():
+        width = READY_WIDTH_TWO if book.rozkladowki else READY_WIDTH
         query = {"action": "query", "pageids": book.commons_id, "prop": "imageinfo", "iiprop": "url"}
-        query |= {"iiurlwidth": READY_WIDTH, "iiurlparam": f"page{number}-{READY_WIDTH}px"}
+        query |= {"iiurlwidth": width, "iiurlparam": f"page{number}-{width}px"}
         query |= {"format": "json", "formatversion": "2"}
         with _open(API + urllib.parse.urlencode(query)) as answer:
             address = json.load(answer)["query"]["pages"][0]["imageinfo"][0]["thumburl"]
         # for a photograph slightly narrower than asked, the API names a much smaller ready one
-        address = re.sub(r"/page(\d+)-\d+px-", rf"/page\1-{READY_WIDTH}px-", address)
+        address = re.sub(r"/page(\d+)-\d+px-", rf"/page\1-{width}px-", address)
         target.parent.mkdir(parents=True, exist_ok=True)
         with _open(address) as answer:
             target.write_bytes(answer.read())
@@ -129,10 +145,11 @@ def powiekszona(book: Ksiega, number: int) -> Path:
         from PIL import Image
 
         with Image.open(strona(book, number)) as image:
-            if image.width >= READING_WIDTH and book.jednostka:
+            width = READING_WIDTH * 2 if book.rozkladowki else READING_WIDTH
+            if image.width >= width and book.dwie_strony:
                 return strona(book, number)
-            height = round(image.height * READING_WIDTH / image.width)
-            image.resize((READING_WIDTH, height), Image.Resampling.LANCZOS).save(path, quality=90)
+            height = round(image.height * width / image.width)
+            image.resize((width, height), Image.Resampling.LANCZOS).save(path, quality=90)
     return path
 
 

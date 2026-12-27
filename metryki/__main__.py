@@ -45,6 +45,10 @@ def dodaj(options: argparse.Namespace) -> None:
     if problems := sprawdz.bledy(folder):
         shutil.rmtree(folder)
         raise SystemExit("\n".join(problems))
+    if book.grupy():
+        print(f"{book.id}: gotowa do czytania, grup stron: {len(book.grupy())}")
+    else:
+        print(f"{book.id}: potrzebna mapa stron, uv run metryki mapa {book.id}")
 
 
 def _z_archiwum(options: argparse.Namespace) -> dict:
@@ -161,6 +165,8 @@ def main() -> None:
     help_.add_argument("--ile", type=int, default=1, help="ile grup stron")
     help_.add_argument("--gdzie", default="", help="tylko ta parafia albo miejscowość")
     help_.set_defaults(run=lambda options: pomoc.pomoz(options.ile, options.gdzie))
+    left = commands.add_parser("wolne", help="ile grup stron czeka na czytanie")
+    left.set_defaults(run=lambda options: print(pomoc.stan_roboty()))
     find = commands.add_parser("katalog", help="znajdź księgę po nazwie miejscowości")
     find.add_argument("nazwa", nargs="+")
     find.set_defaults(run=lambda options: katalog.pokaz(" ".join(options.nazwa)))
