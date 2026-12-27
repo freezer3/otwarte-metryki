@@ -1,0 +1,227 @@
+{
+ "strony": [6],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "nieznany",
+  "dnia": "2026-12-26"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "22",
+   "str": [6],
+   "margines": "",
+   "kolumny": ["8.", "", "", "", "den 25.ten", "den 19.ten Januar"],
+   "tekst": ["1848.|November", "Abends|10.|Uhr", "Drewce", "Friedrich|Wilhelm", "Serno", "Gottlieb|Berger", "Justine gebr.|Krüger", "Evangelisch", "Einlieger", "Daniel Behnke Käthner|Charlotte Meÿer Frau"],
+   "data": "1848-11-25",
+   "data_aktu": "1849-01-19",
+   "miejsce": "Drzewce",
+   "osoby": [
+    ["dziecko", "Fryderyk Wilhelm", "Berger", "", "", "", ""],
+    ["ojciec", "Bogumił", "Berger", "", "", "komornik", "Drzewce"],
+    ["matka", "Justyna", "Berger", "Krüger", "", "", "Drzewce"],
+    ["chrzestny", "Daniel", "Behnke", "", "", "chałupnik", ""],
+    ["chrzestna", "Szarlotta", "Meÿer", "", "", "mężatka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "23",
+   "str": [6],
+   "margines": "",
+   "kolumny": ["9.", "", "", "", "den 9.ten", "—"],
+   "tekst": ["1849.|Januar", "Früh|2.|Uhr", "Bromberg", "ungetauft ver-|storbener Sohn", "—", "Wilhelm|Kuhnke", "Florentine gebr.|Troschinska", "Evangelisch", "Tischler", "—", "gestorben den 9ten|Januar 1849."],
+   "data": "1849-01-09",
+   "data_aktu": "",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "", "Kuhnke", "", "", "nieochrzczony", ""],
+    ["ojciec", "Wilhelm", "Kuhnke", "", "", "stolarz", "Bydgoszcz"],
+    ["matka", "Florentyna", "Kuhnke", "Troschinska", "", "", "Bydgoszcz"]
+   ],
+   "uwagi": "Dopisek na marginesie: dziecko zmarło 9 stycznia 1849."
+  },
+  {
+   "typ": "U",
+   "nr": "24",
+   "str": [6],
+   "margines": "",
+   "kolumny": ["", "", "12.", "", "den 13.ten", "den 21.ten Januar"],
+   "tekst": ["1848.|December", "Vor-|mittag|10.|Uhr", "Bromberg", "Mathilde|Juliane", "Romberg", "Wilhelm|Spazierath", "Wilhelmine gebr.|Pechmann", "Evangelisch", "Tischler", "Albert Riese Unteroffizier|Caroline Michaelis Frau|Henriette Pechmann Frau|Carl Köppe Gefreiter"],
+   "data": "1848-12-13",
+   "data_aktu": "1849-01-21",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "Matylda Julianna", "Spazierath", "", "", "", ""],
+    ["ojciec", "Wilhelm", "Spazierath", "", "", "stolarz", "Bydgoszcz"],
+    ["matka", "Wilhelmina", "Spazierath", "Pechmann", "", "", "Bydgoszcz"],
+    ["chrzestny", "Albert", "Riese", "", "", "podoficer", ""],
+    ["chrzestna", "Karolina", "Michaelis", "", "", "mężatka", ""],
+    ["chrzestna", "Henrietta", "Pechmann", "", "", "mężatka", ""],
+    ["chrzestny", "Karol", "Köppe", "", "", "gefrajter", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "25",
+   "str": [6],
+   "margines": "",
+   "kolumny": ["10.", "", "", "", "den 22.ten", "den 21.ten Januar"],
+   "tekst": ["1848.|December", "Abends|8.|Uhr", "Murowaniec", "Heinrich|August", "Romberg", "Friedrich|Müller", "Eva Rosine gebr.|Kirst", "Evangelisch", "Käthner", "Carl Marquardt Junggesell|Wilhelmine Schneider Jungfrau"],
+   "data": "1848-12-22",
+   "data_aktu": "1849-01-21",
+   "miejsce": "Murowaniec",
+   "osoby": [
+    ["dziecko", "Henryk August", "Müller", "", "", "", ""],
+    ["ojciec", "Fryderyk", "Müller", "", "", "chałupnik", "Murowaniec"],
+    ["matka", "Ewa Rozyna", "Müller", "Kirst", "", "", "Murowaniec"],
+    ["chrzestny", "Karol", "Marquardt", "", "", "kawaler", ""],
+    ["chrzestna", "Wilhelmina", "Schneider", "", "", "panna", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "26",
+   "str": [6],
+   "margines": "",
+   "kolumny": ["11.", "", "", "", "den 22.ten", "den 21.ten Januar"],
+   "tekst": ["1848.|December", "Abends|9.|Uhr", "Deutsch|Kruschin", "Carl", "Romberg", "Wilhelm|Meÿer", "Susanna gebr.|Timm", "Evangelisch", "Einlieger", "Louise Rütz Jungfrau|Carl Müller Junggesell"],
+   "data": "1848-12-22",
+   "data_aktu": "1849-01-21",
+   "miejsce": "Kruszyn",
+   "osoby": [
+    ["dziecko", "Karol", "Meÿer", "", "", "", ""],
+    ["ojciec", "Wilhelm", "Meÿer", "", "", "komornik", "Kruszyn"],
+    ["matka", "Zuzanna", "Meÿer", "Timm", "", "", "Kruszyn"],
+    ["chrzestna", "Ludwika", "Rütz", "", "", "panna", ""],
+    ["chrzestny", "Karol", "Müller", "", "", "kawaler", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "27",
+   "str": [6],
+   "margines": "",
+   "kolumny": ["", "", "13.", "", "den 26.ten", "den 21.ten Januar"],
+   "tekst": ["1848.|December", "Früh|3.|Uhr", "Groß|Bartelsee", "Maria|Friedericke", "Romberg", "Carl|Tabatt", "Wilhelmine gebr.|Wiese", "Evangelisch", "Schiffer", "Michael Wiese Schiffer|Wilhelm Tabatt Junggesell|Andreas Geschke Schuhmachermeister|Johann Tabatt Käthner"],
+   "data": "1848-12-26",
+   "data_aktu": "1849-01-21",
+   "miejsce": "Bartodzieje Wielkie",
+   "osoby": [
+    ["dziecko", "Maria Fryderyka", "Tabatt", "", "", "", ""],
+    ["ojciec", "Karol", "Tabatt", "", "", "szyper", "Bartodzieje Wielkie"],
+    ["matka", "Wilhelmina", "Tabatt", "Wiese", "", "", "Bartodzieje Wielkie"],
+    ["chrzestny", "Michał", "Wiese", "", "", "szyper", ""],
+    ["chrzestny", "Wilhelm", "Tabatt", "", "", "kawaler", ""],
+    ["chrzestny", "Andrzej", "Geschke", "", "", "mistrz szewski", ""],
+    ["chrzestny", "Jan", "Tabatt", "", "", "chałupnik", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "28",
+   "str": [6],
+   "margines": "",
+   "kolumny": ["", "", "", "2.", "den 2.ten", "den 21.ten Januar"],
+   "tekst": ["1849.|Januar", "Abends|8.|Uhr", "Gorziskowo", "Ottilie|Therese|/: Außerehelich :/", "Romberg", "—", "Louise gebr.|Lange|Dienstmädchen;|deren Vater Arbeitsmann|Johann Lange, ist todt", "—|Evange-|lisch", "—", "August Skork Tischler|Carl Neumann Bedienter|Auguste Müller Frau"],
+   "data": "1849-01-02",
+   "data_aktu": "1849-01-21",
+   "miejsce": "Górzyskowo",
+   "osoby": [
+    ["dziecko", "Otylia Teresa", "Lange", "", "", "nieślubna", ""],
+    ["matka", "Ludwika", "Lange", "Lange", "", "służąca", "Górzyskowo"],
+    ["chrzestny", "August", "Skork", "", "", "stolarz", ""],
+    ["chrzestny", "Karol", "Neumann", "", "", "służący", ""],
+    ["chrzestna", "Augusta", "Müller", "", "", "mężatka", ""]
+   ],
+   "uwagi": "Dziecko nieślubne. Matka była służącą; jej ojciec, robotnik Jan Lange, już nie żył."
+  },
+  {
+   "typ": "U",
+   "nr": "29",
+   "str": [6],
+   "margines": "",
+   "kolumny": ["12.", "", "", "", "den 3.ten", "den 21.ten Januar"],
+   "tekst": ["1849.|Januar", "Mor-|gens|8.|Uhr", "Carolewo", "Emil Leo", "Romberg", "Gottfried|Schmidt", "Auguste gebr.|Wollschläger", "Evangelisch", "Ackerwirth", "Julie Krause Frau|Henriette Lünser Jungfrau|Charlotte Schmidt Jungfrau|Gustav Krüger Junggesell"],
+   "data": "1849-01-03",
+   "data_aktu": "1849-01-21",
+   "miejsce": "Karolewo",
+   "osoby": [
+    ["dziecko", "Emil Leon", "Schmidt", "", "", "", ""],
+    ["ojciec", "Gotfryd", "Schmidt", "", "", "gospodarz", "Karolewo"],
+    ["matka", "Augusta", "Schmidt", "Wollschläger", "", "", "Karolewo"],
+    ["chrzestna", "Julia", "Krause", "", "", "mężatka", ""],
+    ["chrzestna", "Henrietta", "Lünser", "", "", "panna", ""],
+    ["chrzestna", "Szarlotta", "Schmidt", "", "", "panna", ""],
+    ["chrzestny", "Gustaw", "Krüger", "", "", "kawaler", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "30",
+   "str": [6],
+   "margines": "",
+   "kolumny": ["13.", "", "", "", "den 16.ten", "den 21.ten Januar"],
+   "tekst": ["1849.|Januar", "Mor-|gens|8.|Uhr", "Kanalswerder", "Friedrich|August", "Romberg", "Jacob|Kohn", "Wilhelmine gebr.|Block", "Evangelisch", "Einlieger", "Jacob Wosniak Arbeitsmann|Friedrich Block Schmidtgesell|Anna Block Frau|Johanna Abraham Frau", "gestorben den 17ten|Juni 1849."],
+   "data": "1849-01-16",
+   "data_aktu": "1849-01-21",
+   "miejsce": "Bydgoszcz, Kanalswerder",
+   "osoby": [
+    ["dziecko", "Fryderyk August", "Kohn", "", "", "", ""],
+    ["ojciec", "Jakub", "Kohn", "", "", "komornik", "Bydgoszcz, Kanalswerder"],
+    ["matka", "Wilhelmina", "Kohn", "Block", "", "", "Bydgoszcz, Kanalswerder"],
+    ["chrzestny", "Jakub", "Wosniak", "", "", "robotnik", ""],
+    ["chrzestny", "Fryderyk", "Block", "", "", "czeladnik kowalski", ""],
+    ["chrzestna", "Anna", "Block", "", "", "mężatka", ""],
+    ["chrzestna", "Joanna", "Abraham", "", "", "mężatka", ""]
+   ],
+   "uwagi": "Dopisek na marginesie: dziecko zmarło 17 czerwca 1849."
+  },
+  {
+   "typ": "U",
+   "nr": "31",
+   "str": [6],
+   "margines": "",
+   "kolumny": ["14.", "", "", "", "den 17.ten", "den 22.ten Januar"],
+   "tekst": ["1849.|Januar", "Abends|11.|Uhr", "Splittkrug", "Heinrich", "Romberg", "Carl|Trams", "Susanna gebr.|Rohrbeck", "Evangelisch", "Arbeits-|mann", "Florentine Majewska Frau|Johann Maas Junggesell"],
+   "data": "1849-01-17",
+   "data_aktu": "1849-01-22",
+   "miejsce": "Splittkrug",
+   "osoby": [
+    ["dziecko", "Henryk", "Trams", "", "", "", ""],
+    ["ojciec", "Karol", "Trams", "", "", "robotnik", "Splittkrug"],
+    ["matka", "Zuzanna", "Trams", "Rohrbeck", "", "", "Splittkrug"],
+    ["chrzestna", "Florentyna", "Majewska", "", "", "mężatka", ""],
+    ["chrzestny", "Jan", "Maas", "", "", "kawaler", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "32",
+   "str": [6],
+   "margines": "",
+   "kolumny": ["15.", "", "", "", "den 4.ten", "den 28.ten Januar"],
+   "tekst": ["1849.|Januar", "Mor-|gens|7.|Uhr", "Bromberg", "Friedrich|Julius", "Romberg", "Gottlieb Eduard|Reschke", "Maria gebr.|Wegner", "Evangelisch", "Gelbgie-|ßer", "Julie Kielszinska Fräulein|Franz Kuszinski Sattler|Gottlob Hartwig Klempner"],
+   "data": "1849-01-04",
+   "data_aktu": "1849-01-28",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "Fryderyk Juliusz", "Reschke", "", "", "", ""],
+    ["ojciec", "Bogumił Edward", "Reschke", "", "", "odlewnik mosiądzu", "Bydgoszcz"],
+    ["matka", "Maria", "Reschke", "Wegner", "", "", "Bydgoszcz"],
+    ["chrzestna", "Julia", "Kielszinska", "", "", "panna", ""],
+    ["chrzestny", "Franciszek", "Kuszinski", "", "", "siodlarz", ""],
+    ["chrzestny", "Bogusław", "Hartwig", "", "", "blacharz", ""]
+   ],
+   "uwagi": ""
+  }
+ ],
+ "inne": ""
+}

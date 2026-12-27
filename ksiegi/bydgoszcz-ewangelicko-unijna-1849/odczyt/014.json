@@ -1,0 +1,230 @@
+{
+ "strony": [14],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "nieznany",
+  "dnia": "2026-12-26"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "107",
+   "str": [14],
+   "margines": "",
+   "kolumny": ["", "", "39.", "", "den 2.ten", "den 4.ten Maerz"],
+   "tekst": ["Maerz", "Abends|9.|Uhr", "Hopfengarten", "Florentine|Bertha", "Romberg", "Peter|Radler", "Eva gebr.|Janke", "Evangelisch", "Käthner", "Daniel Zinke Einlieger|Louise Ristau Frau|Wilhelmine Zinke Jungfrau"],
+   "data": "1849-03-02",
+   "data_aktu": "1849-03-04",
+   "miejsce": "Brzoza",
+   "osoby": [
+    ["dziecko", "Florentyna Berta", "Radler", "", "", "", ""],
+    ["ojciec", "Piotr", "Radler", "", "", "chałupnik", "Brzoza"],
+    ["matka", "Ewa", "Radler", "Janke", "", "", "Brzoza"],
+    ["chrzestny", "Daniel", "Zinke", "", "", "komornik", ""],
+    ["chrzestna", "Ludwika", "Ristau", "", "", "mężatka", ""],
+    ["chrzestna", "Wilhelmina", "Zinke", "", "", "panna", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "108",
+   "str": [14],
+   "margines": "",
+   "kolumny": ["", "", "40.", "", "den 28.ten", "den 5.ten Maerz"],
+   "tekst": ["Februar", "Früh|2.|Uhr", "Chwalaboga", "Pauline|Hulda", "Nothtaufe", "Wilhelm|Krüger", "Henriette gebr.|Brunk", "Evangelisch", "Ackerwirth", "Johann Schmidt Ackerwirth|Eva Schmidt Frau|Auguste Schmidt Frau", "gestorben den 6. März|1849."],
+   "data": "1849-02-28",
+   "data_aktu": "1849-03-05",
+   "miejsce": "Chwalaboga",
+   "osoby": [
+    ["dziecko", "Paulina Hulda", "Krüger", "", "", "", ""],
+    ["ojciec", "Wilhelm", "Krüger", "", "", "gospodarz", "Chwalaboga"],
+    ["matka", "Henrietta", "Krüger", "Brunk", "", "", "Chwalaboga"],
+    ["chrzestny", "Jan", "Schmidt", "", "", "gospodarz", ""],
+    ["chrzestna", "Ewa", "Schmidt", "", "", "mężatka", ""],
+    ["chrzestna", "Augusta", "Schmidt", "", "", "mężatka", ""]
+   ],
+   "uwagi": "Dopisek na marginesie: dziecko zmarło 6 marca 1849. Chrzest z konieczności (Nothtaufe)."
+  },
+  {
+   "typ": "U",
+   "nr": "109",
+   "str": [14],
+   "margines": "",
+   "kolumny": ["58.", "", "", "", "den 24.ten", "den 8.ten Maerz"],
+   "tekst": ["1848.|December", "Mor-|gens|3.|Uhr", "Grostwo", "Heinrich|Rudolph", "Serno", "Hermann|Fedtke", "Amalie gebr.|Müller", "Evangelisch", "Schlosser-|meister", "Frau Commerzienräthin Knopff|Frau Ober Regierungsräthin Koch|Oekonom Hempel"],
+   "data": "1848-12-24",
+   "data_aktu": "1849-03-08",
+   "miejsce": "Grostwo",
+   "osoby": [
+    ["dziecko", "Henryk Rudolf", "Fedtke", "", "", "", ""],
+    ["ojciec", "Herman", "Fedtke", "", "", "mistrz ślusarski", "Grostwo"],
+    ["matka", "Amalia", "Fedtke", "Müller", "", "", "Grostwo"],
+    ["chrzestna", "", "Knopff", "", "", "żona radcy handlowego", ""],
+    ["chrzestna", "", "Koch", "", "", "żona nadradcy rejencyjnego", ""],
+    ["chrzestny", "", "Hempel", "", "", "ekonom", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "110",
+   "str": [14],
+   "margines": "",
+   "kolumny": ["59.", "", "", "", "den 22.ten", "den 8.ten Maerz"],
+   "tekst": ["1849.|Februar", "Abends|7.|Uhr", "Ottorowo", "Heinrich|Hermann", "Serno", "Jacob|Rosenke", "Wilhelmine gebr.|Rühmer", "Evangelisch", "Acker-|wirth", "Johann Rosenke Junggesell|Maria Rosenke Frau|Emilie Kriewald Jungfrau"],
+   "data": "1849-02-22",
+   "data_aktu": "1849-03-08",
+   "miejsce": "Otorowo",
+   "osoby": [
+    ["dziecko", "Henryk Herman", "Rosenke", "", "", "", ""],
+    ["ojciec", "Jakub", "Rosenke", "", "", "gospodarz", "Otorowo"],
+    ["matka", "Wilhelmina", "Rosenke", "Rühmer", "", "", "Otorowo"],
+    ["chrzestny", "Jan", "Rosenke", "", "", "kawaler", ""],
+    ["chrzestna", "Maria", "Rosenke", "", "", "mężatka", ""],
+    ["chrzestna", "Emilia", "Kriewald", "", "", "panna", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "111",
+   "str": [14],
+   "margines": "",
+   "kolumny": ["", "", "41.", "", "den 1.ten", "den 8.ten Maerz"],
+   "tekst": ["Maerz", "Früh|2.|Uhr", "Przÿlenke", "Florentine", "Serno", "Carl|Knebel", "Susanna gebr.|Buschkewitz", "Evangelisch", "Einlieger", "Wilhelmine Buschkewitz Frau|Eleonore Adam Frau"],
+   "data": "1849-03-01",
+   "data_aktu": "1849-03-08",
+   "miejsce": "Przyłęki",
+   "osoby": [
+    ["dziecko", "Florentyna", "Knebel", "", "", "", ""],
+    ["ojciec", "Karol", "Knebel", "", "", "komornik", "Przyłęki"],
+    ["matka", "Zuzanna", "Knebel", "Buschkewitz", "", "", "Przyłęki"],
+    ["chrzestna", "Wilhelmina", "Buschkewitz", "", "", "mężatka", ""],
+    ["chrzestna", "Eleonora", "Adam", "", "", "mężatka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "112",
+   "str": [14],
+   "margines": "",
+   "kolumny": ["", "", "", "6.", "", "—"],
+   "tekst": ["Maerz", "", "Bromberg", "", "—", "", "", "", "", "", "An der Brahe am 4ten|Maerz 1849 todt gefundenes|neu gebornes Mädchen"],
+   "data": "1849-03-04",
+   "data_aktu": "",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "", "", "", "", "nieznana dziewczynka", ""]
+   ],
+   "uwagi": "Nowo narodzona dziewczynka znaleziona martwa nad Brdą 4 III 1849. Dzień urodzenia, imię i rodzice nie są wpisani; data wpisu to dzień znalezienia."
+  },
+  {
+   "typ": "U",
+   "nr": "113",
+   "str": [14],
+   "margines": "",
+   "kolumny": ["60.", "", "", "", "den 24.ten", "den 9.ten Maerz"],
+   "tekst": ["Januar", "Früh|1.|Uhr", "Cziskowke|Mühlen Colonie", "Hermann|Theodor|Reinhold", "Romberg", "Franz|Haefner", "Amalie gebr.|Rohde", "Evangelisch", "Forst|Respicient", "Alexander Güthe Justiz Actuarius|Hebamme Skork|Küster Dabruck"],
+   "data": "1849-01-24",
+   "data_aktu": "1849-03-09",
+   "miejsce": "Czyżkówko",
+   "osoby": [
+    ["dziecko", "Herman Teodor Reinhold", "Haefner", "", "", "", ""],
+    ["ojciec", "Franciszek", "Haefner", "", "", "dozorca leśny", "Czyżkówko"],
+    ["matka", "Amalia", "Haefner", "Rohde", "", "", "Czyżkówko"],
+    ["chrzestny", "Aleksander", "Güthe", "", "", "aktuariusz sądowy", ""],
+    ["chrzestna", "", "Skork", "", "", "akuszerka", ""],
+    ["chrzestny", "", "Dabruck", "", "", "kościelny", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "114",
+   "str": [14],
+   "margines": "",
+   "kolumny": ["", "", "42.", "", "den 23.ten", "den 11.ten Maerz"],
+   "tekst": ["Januar", "Mor-|gens|6.|Uhr", "Kanal Kolonie|B.", "Auguste|Mathilde", "Romberg", "Daniel|Ross", "Anna Louise gebr.|Spiekermann", "Evangelisch", "Käthner", "Anna Thiel Frau|Caroline Kuckuk Frau|Gottlieb Affeld Junggesell|Friedrich Thiel Ackerwirth"],
+   "data": "1849-01-23",
+   "data_aktu": "1849-03-11",
+   "miejsce": "Canal Colonie B",
+   "osoby": [
+    ["dziecko", "Augusta Matylda", "Ross", "", "", "", ""],
+    ["ojciec", "Daniel", "Ross", "", "", "chałupnik", "Canal Colonie B"],
+    ["matka", "Anna Ludwika", "Ross", "Spiekermann", "", "", "Canal Colonie B"],
+    ["chrzestna", "Anna", "Thiel", "", "", "mężatka", ""],
+    ["chrzestna", "Karolina", "Kuckuk", "", "", "mężatka", ""],
+    ["chrzestny", "Bogumił", "Affeld", "", "", "kawaler", ""],
+    ["chrzestny", "Fryderyk", "Thiel", "", "", "gospodarz", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "115",
+   "str": [14],
+   "margines": "",
+   "kolumny": ["", "", "43.", "", "den 23.ten", "den 11.ten Maerz"],
+   "tekst": ["Januar", "Abends|6.|Uhr", "Bromberg", "Adolphine|Ida", "Romberg", "Gustav Adolph|Theodor|Franskewski", "Henriette gebr.|Haesler", "Evangelisch", "Schuhmacher-|meister", "Madame Müller|— „ — Wenzlow|— „ — Franskewski|Küster Dabruck|Regier: Bote Brandes"],
+   "data": "1849-01-23",
+   "data_aktu": "1849-03-11",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "Adolfina Ida", "Franskewska", "", "", "", ""],
+    ["ojciec", "Gustaw Adolf Teodor", "Franskewski", "", "", "mistrz szewski", "Bydgoszcz"],
+    ["matka", "Henrietta", "Franskewska", "Haesler", "", "", "Bydgoszcz"],
+    ["chrzestna", "", "Müller", "", "", "pani", ""],
+    ["chrzestna", "", "Wenzlow", "", "", "pani", ""],
+    ["chrzestna", "", "Franskewska", "", "", "pani", ""],
+    ["chrzestny", "", "Dabruck", "", "", "kościelny", ""],
+    ["chrzestny", "", "Brandes", "", "", "woźny rejencji", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "116",
+   "str": [14],
+   "margines": "",
+   "kolumny": ["61.", "", "", "", "den 6.ten", "den 11.ten Maerz"],
+   "tekst": ["Februar", "Mor-|gens|9.|Uhr", "Bromberg", "Albert|August|Heinrich", "Romberg", "Carl Julius|Metzler", "Johanna gebr.|Wodtke", "Evangelisch", "Bürsten-|binder", "Friedericke Kersten Madame|Lucie Janke — do —|Stephan Bludau Schuhmacher|Franz Saul Unteroffizier"],
+   "data": "1849-02-06",
+   "data_aktu": "1849-03-11",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "Albert August Henryk", "Metzler", "", "", "", ""],
+    ["ojciec", "Karol Juliusz", "Metzler", "", "", "szczotkarz", "Bydgoszcz"],
+    ["matka", "Joanna", "Metzler", "Wodtke", "", "", "Bydgoszcz"],
+    ["chrzestna", "Fryderyka", "Kersten", "", "", "pani", ""],
+    ["chrzestna", "Łucja", "Janke", "", "", "pani", ""],
+    ["chrzestny", "Szczepan", "Bludau", "", "", "szewc", ""],
+    ["chrzestny", "Franciszek", "Saul", "", "", "podoficer", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "117",
+   "str": [14],
+   "margines": "",
+   "kolumny": ["", "", "44.", "", "den 13.ten", "den 11.ten Maerz"],
+   "tekst": ["Februar", "Mor-|gens|7.|Uhr", "Alt|Belitz", "Bertha|Henriette", "Serno", "Michael|Schröder", "Henriette gebr.|Nickel", "Evangelisch", "Eigenthü-|mer", "Ernst Lehmann Chausseen Aufseher|Christian Guse Schmidtmeister|Julius Koch Bauschreiber|Lisette Pöhlmann Jungfrau", "gestorben den 6.|April 1849"],
+   "data": "1849-02-13",
+   "data_aktu": "1849-03-11",
+   "miejsce": "Stare Bielice",
+   "osoby": [
+    ["dziecko", "Berta Henrietta", "Schröder", "", "", "", ""],
+    ["ojciec", "Michał", "Schröder", "", "", "właściciel", "Stare Bielice"],
+    ["matka", "Henrietta", "Schröder", "Nickel", "", "", "Stare Bielice"],
+    ["chrzestny", "Ernest", "Lehmann", "", "", "dozorca szosowy", ""],
+    ["chrzestny", "Chrystian", "Guse", "", "", "mistrz kowalski", ""],
+    ["chrzestny", "Juliusz", "Koch", "", "", "pisarz budowlany", ""],
+    ["chrzestna", "Lisette", "Pöhlmann", "", "", "panna", ""]
+   ],
+   "uwagi": "Dopisek na marginesie: dziecko zmarło 6 kwietnia 1849."
+  }
+ ],
+ "inne": ""
+}
