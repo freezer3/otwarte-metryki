@@ -88,6 +88,7 @@ def test_a_helper_gives_an_answer_and_the_lists_follow(book, capsys):
         {"data": "1887-02-29"},
         {"data": "\u0661\u0668\u0668\u0667-01-02"},
         {"uwagi": "zobacz WWW.example.com"},
+        {"tekst": ["w-|w=|w.example.com"]},
         {"uwagi": "\ud800"},
         {"str": [3.0]},
         {"nr": 1},
