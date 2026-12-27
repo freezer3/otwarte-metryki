@@ -31,11 +31,25 @@ jobs:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
+          fetch-depth: 2
+      # New readings alone cannot break the code, and the job above checks them.
+      - id: zmiany
+        if: github.event_name == 'pull_request'
+        run: |
+          if git diff --quiet --no-renames HEAD^1 HEAD -- . ':(exclude,glob)ksiegi/*/odczyt/*.json'; then
+            echo "same_odczyty=tak" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-python@v7
+        if: steps.zmiany.outputs.same_odczyty != 'tak'
         with:
           python-version: "3.9"
       - run: python3 -m metryki sprawdz
+        if: steps.zmiany.outputs.same_odczyty != 'tak'
       - run: pip install pytest ruff pillow pypdf
+        if: steps.zmiany.outputs.same_odczyty != 'tak'
       - run: python3 -m pytest -q
+        if: steps.zmiany.outputs.same_odczyty != 'tak'
       - run: node --test testy/*.mjs
+        if: steps.zmiany.outputs.same_odczyty != 'tak'
       - run: ruff check && ruff format --check
+        if: steps.zmiany.outputs.same_odczyty != 'tak'
