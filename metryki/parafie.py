@@ -44,13 +44,13 @@ PAGE = """<!doctype html>
   </form>
   <section>
     <h2>Księgi</h2>
-    <ul class="lata">{books}</ul>
+    {without}<ul class="lata">{books}</ul>
   </section>
   <section>
     <h2>Nazwiska</h2>
-    <p>{surnames_count}, każde wymienione co&nbsp;najmniej {mentions}&nbsp;razy.
-    Liczba mówi, ile razy pada w&nbsp;księgach, także jako nazwisko panieńskie, przy rodzicach i&nbsp;chrzestnych.
-    Rzadszych szukaj w&nbsp;polu wyżej.</p>
+    <p>{surnames_count}, każde co&nbsp;najmniej {mentions}&nbsp;razy. Liczba mówi, przy ilu osobach we&nbsp;wpisach
+    pada nazwisko, także panieńskie. Bez odczytów niepewnych, oznaczonych&nbsp;[?].
+    Pozostałych szukaj w&nbsp;polu wyżej.</p>
     <ul class="spis">{surnames}</ul>
   </section>
   <section>
@@ -66,6 +66,10 @@ PAGE = """<!doctype html>
 </body>
 </html>
 """
+
+
+WITHOUT_MARRIAGES = """<p class="cicho">Bez ślubów, bo są już w&nbsp;<a href="https://geneteka.genealodzy.pl/">Genetece</a>.</p>
+    """
 
 
 def _spis(names: Counter[str], alphabet) -> str:
@@ -94,7 +98,7 @@ def _lata(books: list[Ksiega]) -> str:
 
 def _strona(address: str, books: list[tuple[Ksiega, list[dict]]], odmiana, alphabet) -> str:
     book, everything = books[0][0], [entry for _, entries in books for entry in entries]
-    surnames = _pewne(name for entry in everything for person in entry["osoby"] for name in person[2:4])
+    surnames = _pewne(name for entry in everything for person in entry["osoby"] for name in dict.fromkeys(person[2:4]))
     places = _pewne(entry["miejsce"] for entry in everything)
     frequent = sum(count >= MENTIONS for count in surnames.values())
     years = _lata([one for one, _ in books])
@@ -114,6 +118,7 @@ def _strona(address: str, books: list[tuple[Ksiega, list[dict]]], odmiana, alpha
     lists = {
         "count": count.replace(" ", "&nbsp;"),
         "mentions": MENTIONS,
+        "without": WITHOUT_MARRIAGES if any("M" in one.pomijamy for one, _ in books) else "",
         "books": "".join(
             f'<li><a href="{REPO}{one.id}">{escape(one.lata)}</a> '
             f"<span>{odmiana(len(entries), 'wpis', 'wpisy', 'wpisów')}</span></li>"

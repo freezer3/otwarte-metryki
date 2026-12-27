@@ -22,6 +22,7 @@ def _ksiega(name, year, parish="Wieś, rzymskokatolicka"):
         parafia=parish,
         parafia_dzis="Wieś <b>",
         archiwum="Archiwum",
+        pomijamy="M" if "zgony" in name else "",
     )
 
 
@@ -36,7 +37,7 @@ def _zbuduj(folder, collection):
 @pytest.fixture
 def mala(tmp_path, monkeypatch):
     monkeypatch.setattr(parafie, "ENTRIES", 10)
-    entries = [_wpis("Łoś", "Zając", "Lis", maiden="von Öhm") for _ in range(6)]
+    entries = [_wpis("Łoś", "Zając", "Lis", "von Öhm", maiden="von Öhm") for _ in range(6)]
     (tmp_path / "index.html").write_text("<ul><!-- parafie -->stare<!-- /parafie --></ul>", encoding="utf-8")
     odd = [_wpis("Rzadki", "Lis[?]", "", "~~Lis~~", "[...]", "<script>", place="Wólka Mała") for _ in range(4)]
     _zbuduj(
@@ -57,13 +58,14 @@ def test_a_parish_lists_its_sure_and_frequent_surnames_in_polish_order(mala):
     assert SPIS.findall(page) == [
         ("../../?q=Lis", "Lis", "7"),
         ("../../?q=%C5%81o%C5%9B", "Łoś", "7"),
-        ("../../?q=von%20%C3%96hm", "von Öhm", "21"),
+        ("../../?q=von%20%C3%96hm", "von Öhm", "28"),
         ("../../?q=Zaj%C4%85c", "Zając", "7"),
         ("../../?q=Wie%C5%9B", "Wieś", "7"),
     ]
     assert "<title>Wieś, rzymskokatolicka: stare metryki i nazwiska</title>" in page
     assert "lata 1880, 1885, 1890, słowo" in page
     assert page.index("wies-1885") < page.index("wies-1890")
+    assert "Bez ślubów" in page and "Bez ślubów" not in (mala / "parafia/wies-zydowska/index.html").read_text("utf-8")
     assert "<b>" not in page and "<script" not in page
 
 
