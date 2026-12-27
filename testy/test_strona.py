@@ -96,6 +96,7 @@ def uzyta(tmp_path_factory):
     serwer = functools.partial(Serwer, wynik=wynik, odmowy=["/dane/wies-1887.json"])
     server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), serwer)
     threading.Thread(target=server.serve_forever, daemon=True).start()
+    log = tmp_path_factory.mktemp("log") / "chrome.txt"
     chrome = subprocess.Popen(
         [
             CHROME,
@@ -108,12 +109,12 @@ def uzyta(tmp_path_factory):
             f"http://127.0.0.1:{server.server_port}/",
         ],
         stdout=subprocess.DEVNULL,
-        stderr=subprocess.DEVNULL,
+        stderr=log.open("w"),
     )
     try:
         seen = wynik.get(timeout=60)
     except queue.Empty:
-        pytest.fail("the page did not finish in 60 s")
+        pytest.fail(f"the page did not finish in 60 s, Chrome said: {log.read_text(errors='replace')[-600:]}")
     finally:
         chrome.terminate()
         chrome.wait(timeout=20)
@@ -124,6 +125,7 @@ def uzyta(tmp_path_factory):
 
 def test_the_address_keeps_the_question(uzyta):
     assert uzyta["adres"] == "?q=S%C5%82obodzian&typ=u&od=1880&do=1890"
+    assert uzyta["adres_po_wpisie"] == uzyta["adres"]
     assert uzyta["po_odswiezeniu"] == {"pytanie": ["Słobodzian", "u", "1880", "1890"], "wynikow": 1}
 
 
