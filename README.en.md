@@ -38,7 +38,7 @@ Can you read old handwriting? Open an entry on the [site](https://freezer3.githu
 
 Looking for your own parish? Tell your agent "take pages from the parish of Jędrzejów". If its scans are on the list, the agent prepares the register with you.
 
-**Already read:** the first 43 registers come from two parishes in Podolia, Gródek Podolski and Satanów (today Ukraine, 1881-1916). We began there because whole books were ready to download in the public domain. Polish registers come next.
+**Already read:** the first 45 registers come from two parishes in Podolia, Gródek Podolski and Satanów (today Ukraine, 1881-1916). We began there because whole books were ready to download in the public domain. Polish registers come next.
 
 We do not repeat other people's work where we know of it. [Geneteka](https://geneteka.genealodzy.pl/) indexes Gródek for 1895-1905 and the marriages of Satanów, so they are not here. For the registers of Polish archives we have not checked this yet: an index says where an entry is, here you will get its whole text.
 

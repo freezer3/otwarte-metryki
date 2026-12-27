@@ -38,7 +38,7 @@ Czytasz stare pismo? Otwórz wpis na [stronie](https://freezer3.github.io/otwart
 
 Szukasz swojej parafii? Powiedz agentowi: „weź strony z parafii Jędrzejów”. Jeśli jej skany są w spisie, agent przygotuje księgę razem z Tobą.
 
-**Przeczytane:** pierwsze 43 księgi pochodzą z dwóch parafii na Podolu, z Gródka Podolskiego i Satanowa (dziś Ukraina, lata 1881-1916). Od nich zaczęliśmy, bo ich skany były od razu w domenie publicznej do pobrania w całości. Dalej czytamy polskie księgi.
+**Przeczytane:** pierwsze 45 ksiąg pochodzi z dwóch parafii na Podolu, z Gródka Podolskiego i Satanowa (dziś Ukraina, lata 1881-1916). Od nich zaczęliśmy, bo ich skany były od razu w domenie publicznej do pobrania w całości. Dalej czytamy polskie księgi.
 
 Nie powtarzamy cudzej pracy tam, gdzie o niej wiemy. [Geneteka](https://geneteka.genealodzy.pl/) ma indeks Gródka z lat 1895-1905 i śluby z Satanowa, więc ich tu nie ma. Dla ksiąg z polskich archiwów nie sprawdziliśmy tego jeszcze: indeks mówi, gdzie jest wpis, a u nas będzie cały jego tekst.
 
