@@ -8,7 +8,7 @@ import json
 import re
 from pathlib import Path
 
-from metryki import katalog, ksiega, pomoc, sprawdz
+from metryki import katalog, ksiega, parafie, pomoc, sprawdz
 from metryki.ksiega import Ksiega, ciagly
 
 SECTIONS = {"U": ("chrzty", "Chrzty"), "M": ("sluby", "Śluby"), "Z": ("zgony", "Zgony")}
@@ -215,9 +215,11 @@ def zbuduj_wszystko() -> str:
         old.unlink()
     index: list[list] = []
     books: list[dict] = []
+    collection: list[tuple[Ksiega, list[dict]]] = []
     people = 0
     for number, book in enumerate(ksiega.wszystkie()):
         entries = zbuduj_ksiege(book)
+        collection.append((book, entries))
         groups, done = len(book.grupy()), len(book.odczyty())
         books.append(
             {"id": book.id, "parafia": book.parafia, "rok": book.rok, "lata": book.lata, "wpisow": len(entries)}
@@ -237,6 +239,7 @@ def zbuduj_wszystko() -> str:
             ksiega.pisz(data / f"{book.id}.json", json.dumps(_na_strone(book, entries), ensure_ascii=False))
     ksiega.pisz(data / "ksiegi.json", json.dumps(books, ensure_ascii=False))
     ksiega.pisz(data / "wpisy.json", json.dumps(index, ensure_ascii=False, separators=(",", ":")))
+    parafie.zbuduj(SITE, WWW, collection, odmiana, _alfabet)
     _stan(books)
     totals = _podsumowanie(books, people)
     ready = sum(book["jednostka"] > 0 and book["gotowe"] < book["grup"] for book in books)

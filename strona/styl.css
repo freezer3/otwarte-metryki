@@ -65,3 +65,6 @@ blockquote p { margin: .5rem 0; }
 .lata li { display: flex; gap: .5rem; align-items: baseline; }
 .lata a { font-variant-numeric: tabular-nums; }
 .lata span { font-size: .9rem; }
+.spis { list-style: none; margin: 0; padding: 0; columns: 9.5rem; column-gap: 1rem; }
+.spis li { break-inside: avoid; padding: .15rem 0; }
+.spis span { color: var(--cichy); font-size: .9rem; }
