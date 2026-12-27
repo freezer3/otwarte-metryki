@@ -15,6 +15,8 @@ from metryki.ksiega import PAGE_KINDS, Ksiega, ciagly
 LAST_YEAR = 1920  # a child named in the youngest entry would be over 105 today
 READER = {"model", "effort", "dnia"}
 MARKUP = re.compile(r"<\s*[a-z/!]|https?:|www\.|javascript:|//|\w@[\w-]+\.\w", re.I)
+# Without any of these no form of a text in _postacie can match MARKUP. Most texts have none.
+MAYBE_MARKUP = re.compile(r"[<&@:/\\]|w[-=|\s]*w[-=|\s]*w[-=|\s]*\.", re.I)
 KEYS = {"typ", "nr", "str", "margines", "kolumny", "tekst", "data", "data_aktu", "miejsce", "osoby", "uwagi"}
 TEXTS = KEYS - {"str", "kolumny", "tekst", "osoby"}
 DATE = re.compile(r"(\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01]))?", re.A)
@@ -107,10 +109,15 @@ def _teksty(value: object) -> Iterator[str]:
 def _bledy_tekstu(value: object) -> list[str]:
     texts = list(_teksty(value))
     wrong = []
-    if any(MARKUP.search(form) for text in texts for form in _postacie(text)):  # also a link cut in two lines
+    maybe = [text for text in texts if MAYBE_MARKUP.search(text)]
+    if any(MARKUP.search(form) for text in maybe for form in _postacie(text)):  # also a link cut in two lines
         wrong.append("jest link albo znacznik HTML, a księga ich nie zawiera")
     if any(
-        unicodedata.category(letter) in ("Cc", "Cf", "Cs") for text in texts for letter in text if letter not in "\n\t"
+        unicodedata.category(letter) in ("Cc", "Cf", "Cs")
+        for text in texts
+        if not text.isprintable()  # false for every sign named above
+        for letter in text
+        if letter not in "\n\t"
     ):
         wrong.append("jest niewidoczny znak sterujący")
     return wrong
