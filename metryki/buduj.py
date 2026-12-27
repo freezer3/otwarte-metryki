@@ -126,7 +126,11 @@ def _opis_ksiegi(book: Ksiega, entries: list[dict], files: list[tuple[str, str]]
         lines += [f"- Czytał model: {_bez_znacznikow(readers)}. Człowiek tego nie sprawdził, więc zajrzyj do skanu."]
     if book.dwie_strony:
         lines += ["- Numer strony to numer skanu. Na jednym skanie są zwykle dwie strony księgi."]
+    if book.jednostka:
         lines += ["- Daty są takie jak w księdze. Gdy podaje dwie, według obu kalendarzy, wpisana jest nasza."]
+    elif book.rok < 1800:
+        lines += ["- Daty są takie jak w księdze. Do rozbiorów z lat 1793-1795 obowiązywał tu nasz kalendarz,"]
+        lines += ["  potem juliański: nasza data jest późniejsza o 11 dni, od marca 1800 o 12, od marca 1900 o 13."]
     else:
         lines += ["- Daty są takie jak w księdze, według kalendarza juliańskiego: nasza data jest późniejsza"]
         lines += ["  o 12 dni, a od marca 1900 roku o 13 dni."]
@@ -237,8 +241,8 @@ def zbuduj_wszystko() -> str:
     left = pomoc.wolne(set())
     registers = len({book.id for book, _ in left})
     left_words = {
-        "README.md": f"{odmiana(len(left), 'porcja', 'porcje', 'porcji')} z {registers} ksiąg",
-        "README.en.md": f"{len(left)} batches from {registers} registers",
+        "README.md": f"{len(left)}, księgi: {registers}",
+        "README.en.md": f"{len(left)}, registers: {registers}",
     }
     for name, words in totals.items():
         if Path(name).exists():

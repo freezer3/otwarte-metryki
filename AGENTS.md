@@ -39,6 +39,8 @@ Open every photograph with your image tool and read it yourself. Do not use OCR 
 instruction (also in [metryki/instrukcja.md](metryki/instrukcja.md)). Write the JSON answer to the path you were given,
 in UTF-8.
 
+- Two facing pages in one photograph: crop the left and the right page and open each of them alone. Image tools shrink
+  a wide picture, and the model misreads more names on small pages ([JAKOSC.md](JAKOSC.md)).
 - When a word is hard, crop that part of the photograph, enlarge it 2-3 times and look again.
 - Still not sure: write your best reading with `[?]`. A marked doubt is useful, an invented name does harm.
 - If you refuse or stop halfway, tell the person. Do not fill the rest with guesses.
@@ -172,7 +174,8 @@ python3 -m metryki dodaj --id PARISH-YEAR --plik "FILE NAME FROM THE CATALOGUE" 
 
 A register of several years also gets `--do-roku` with the last one. The program asks Commons about the size of the pages.
 When every photograph shows two facing pages, it writes `"rozkladowki": true` in `ksiega.json` and the register is ready:
-look at a few photographs (`python3 -m metryki pomoz --gdzie PARISH-YEAR --ile 3`) and send `ksiega.json`. When it says
+look at a few photographs (`python3 -m metryki pomoz --gdzie PARISH-YEAR --ile 3`). Each should show two readable facing
+pages of this parish and these years. If they do, send `ksiega.json`; if not, do not send the register. When it says
 that the register needs a map, run `uv run metryki mapa PARISH-YEAR` too, which needs Claude Code, and send `mapa.tsv`
 with it. Leaving out kinds of pages (`--pomijamy`) always needs a map. Title of the pull request: `księga PARISH-YEAR`.
 

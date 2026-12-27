@@ -6,6 +6,7 @@ import json
 import random
 import re
 import urllib.request
+from collections.abc import Iterator
 from datetime import date
 from pathlib import Path
 
@@ -17,6 +18,7 @@ from metryki.ksiega import Ksiega
 REPO = "freezer3/otwarte-metryki"
 BATCH = Path("paczka")
 RESERVED = Path("zajete.txt")
+MANY = 500  # below this the last Polish groups would go to many helpers at the same time
 CHANGE_PAGES = 10  # a hundred open pull requests each
 CLAIM = re.compile(r"([a-z0-9-]+-\d{4}):\s*(całość|\d{3,}(?:\s*,\s*\d{3,})*)")
 WHOLE = 0  # stands for every page group of a book
@@ -36,17 +38,23 @@ def _pobierz(address: str) -> bytes:
         return answer.read()
 
 
+def _tytuly() -> Iterator[str]:
+    """Titles of the open pull requests."""
+    for page in range(1, CHANGE_PAGES + 1):
+        address = f"https://api.github.com/repos/{REPO}/pulls?state=open&per_page=100&page={page}"
+        found = json.loads(_pobierz(address))
+        yield from (change["title"] for change in found)
+        if len(found) < 100:
+            break
+
+
 def otwarte_zmiany() -> set[tuple[str, int]]:
-    changes: list[dict] = []
+    titles: list[str] = []
     try:
-        for page in range(1, CHANGE_PAGES + 1):
-            address = f"https://api.github.com/repos/{REPO}/pulls?state=open&per_page=100&page={page}"
-            changes += (found := json.loads(_pobierz(address)))
-            if len(found) < 100:
-                break
+        titles.extend(_tytuly())
     except (OSError, ValueError) as error:
         print(f"Note: could not read open pull requests ({error}). Someone may already be reading the same pages.")
-    return zajete_w_tytulach([change["title"] for change in changes])
+    return zajete_w_tytulach(titles)
 
 
 def _juz_przyjety(book: Ksiega, pages: list[int]) -> bool:
@@ -75,12 +83,17 @@ def wolne(claimed: set[tuple[str, int]]) -> list[tuple[Ksiega, list[int]]]:
 
 def stan_roboty() -> str:
     """How much is left to read, so that new registers are added before it runs out."""
-    free, unread = wolne(otwarte_zmiany()), wolne(set())
+    unread = wolne(set())
+    try:
+        free = wolne(zajete_w_tytulach(list(_tytuly())))
+        claimed = str(len(unread) - len(free))
+    except (OSError, ValueError) as error:
+        free, claimed = unread, f"nie wiadomo, GitHub nie odpowiada ({error})"
     polish = sum(book.jednostka > 0 for book, _ in free)
     return (
-        f"Wolne grupy stron: {len(free)}, w {len({book.id for book, _ in free})} księgach\n"
+        f"Wolne grupy stron: {len(free)}, księgi: {len({book.id for book, _ in free})}\n"
         f"Z polskich archiwów: {polish}, z Wikimedia Commons: {len(free) - polish}\n"
-        f"Zajęte w otwartych zmianach: {len(unread) - len(free)}"
+        f"Zajęte w otwartych zmianach: {claimed}"
     )
 
 
@@ -96,7 +109,8 @@ def pomoz(count: int, where: str = "") -> None:
             or [pair for pair in free if pasuje(where, pair[0].nazwa_miejsca, pair[0].lata, pair[0].tytul)]
         )
     if not where:  # the registers from Polish archives come first
-        free = [(book, pages) for book, pages in free if book.jednostka] or free
+        polish = [(book, pages) for book, pages in free if book.jednostka]
+        free = polish if len(polish) >= MANY else free
     random.shuffle(free)
     chosen: list[tuple[Ksiega, list[int]]] = []
     while free and len(chosen) < count:

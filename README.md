@@ -19,7 +19,7 @@ Pomóż przepisywać stare metryki: https://github.com/freezer3/otwarte-metryki
 Zacznij od pliku AGENTS.md.
 ```
 
-**Na czytanie czeka <!-- wolne -->9292 porcje z 82 ksiąg<!-- /wolne -->**, więc roboty starczy dla wielu osób naraz.
+**Porcje, które czekają na czytanie: <!-- wolne -->9292, księgi: 82<!-- /wolne -->.** Roboty starczy dla wielu osób naraz.
 
 Agent sam znajdzie wolne strony, przeczyta je, sprawdzi i przygotuje zmianę do wysłania. Najmniejsza porcja to jedno lub dwa zdjęcia księgi, około 100 tysięcy tokenów. Kilka osób naraz sobie nie przeszkadza. Cała instrukcja dla agenta: [AGENTS.md](AGENTS.md). Próbowaliśmy jej w Claude Code, w Codexie jeszcze nie.
 
@@ -34,7 +34,7 @@ Czytasz stare pismo? Otwórz wpis na [stronie](https://freezer3.github.io/otwart
 - <!-- gotowe -->82 księgi<!-- /gotowe --> z polskich archiwów państwowych, gotowe do czytania od zaraz: Kraków, Lublin, Częstochowa, Płock, Białystok, Tarnów, Jędrzejów, Turek, Konin, Szczebrzeszyn i inne. Pełna lista: [STAN.md](STAN.md).
 - Linki do <!-- linki -->6648<!-- /linki --> kolejnych ksiąg w [katalogu](katalog/), z serwisu [Szukaj w Archiwach](https://www.szukajwarchiwach.gov.pl/), każda z linkiem do skanów. Lista rośnie.
 - [Spis <!-- zespoly -->4820<!-- /zespoly --> parafii, gmin i urzędów](katalog/zespoly.tsv), których akta mają tam skany: razem ponad 22 miliony.
-- [Prawie 2000 ksiąg z Kresów](katalog/wikimedia-commons.tsv): Podole, Wołyń, Kijowszczyzna i Galicja, z Wikimedia Commons. Część jest już przygotowana do czytania.
+- [Prawie 2000 ksiąg z Kresów](katalog/wikimedia-commons.tsv): Podole, Wołyń, Kijowszczyzna i Galicja, z Wikimedia Commons.
 
 Szukasz swojej parafii? Powiedz agentowi: „weź strony z parafii Jędrzejów”. Jeśli jej skany są w spisie, agent przygotuje księgę razem z Tobą.
 

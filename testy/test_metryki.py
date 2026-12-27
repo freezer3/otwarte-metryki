@@ -922,6 +922,28 @@ def test_two_pages_in_one_photograph_need_no_map(book):
     assert sprawdz.bledy(wide.folder) == []
     wide.pomijamy = "M"  # only a map can tell which pages hold marriages
     assert wide.grupy() == []
+    wide.zapisz_mape({page: "M" if page == 3 else "T" if page == 1 else "U" for page in range(1, 9)})
+    assert wide.grupy() == [[2], [4], [5], [6], [7], [8]]
+
+
+@pytest.mark.parametrize("year, days", [(1799, "o 11 dni"), (1897, "o 12 dni")])
+def test_a_register_from_commons_warns_of_the_old_calendar(book, year, days):
+    wide = ksiega.Ksiega(**{**BOOK, "id": f"szeroka-{year}", "rok": year, "rozkladowki": True})
+    told = buduj._opis_ksiegi(wide, [], [])
+    assert days in told and "juliański" in told and "numer skanu" in told
+
+
+def test_the_last_polish_groups_do_not_go_to_everybody(book, monkeypatch, capsys):
+    monkeypatch.setattr(commons, "zdjecie_gotowe", lambda book, page, target: target)
+    monkeypatch.setattr(pomoc, "otwarte_zmiany", set)
+    monkeypatch.setattr(pomoc, "_juz_przyjety", lambda book, pages: False)
+    polish = ksiega.Ksiega(**{**BOOK, "id": "polska-1850", "jednostka": 5, "commons_id": 0})
+    pairs = [(polish, [1]), (polish, [2])] + [(book, [page]) for page in range(1, 9)]
+    monkeypatch.setattr(pomoc, "wolne", lambda claimed: list(pairs))
+    for enough, given in [(2, 2), (3, 5)]:
+        monkeypatch.setattr(pomoc, "MANY", enough)
+        pomoc.pomoz(5)
+        assert capsys.readouterr().out.count("\n=== ") == given
 
 
 @pytest.mark.parametrize("changes", [{"rozkladowki": 1}, {"rozkladowki": True, "jednostka": 5, "commons_id": 0}])
@@ -963,9 +985,11 @@ def test_a_photograph_of_two_pages_is_bigger(book, monkeypatch):
 
 
 def test_free_work_is_counted_here_and_in_the_readme(book, monkeypatch):
-    monkeypatch.setattr(pomoc, "otwarte_zmiany", lambda: {("wies-1887", 7)})
-    assert pomoc.stan_roboty().splitlines()[0] == "Wolne grupy stron: 2, w 1 księgach"
+    monkeypatch.setattr(pomoc, "_pobierz", lambda address: b'[{"title": "odczyt wies-1887: 007"}]')
+    assert pomoc.stan_roboty().splitlines()[0] == "Wolne grupy stron: 2, księgi: 1"
     assert pomoc.stan_roboty().endswith("Zajęte w otwartych zmianach: 1")
+    monkeypatch.setattr(pomoc, "_pobierz", lambda address: b"<html>")
+    assert "zmianach: nie wiadomo" in pomoc.stan_roboty()
     ksiega.pisz(Path("README.md"), "Czeka <!-- wolne -->0<!-- /wolne -->.")
     buduj.zbuduj_wszystko()
-    assert Path("README.md").read_text(encoding="utf-8") == "Czeka <!-- wolne -->3 porcje z 1 ksiąg<!-- /wolne -->."
+    assert Path("README.md").read_text(encoding="utf-8") == "Czeka <!-- wolne -->3, księgi: 1<!-- /wolne -->."
