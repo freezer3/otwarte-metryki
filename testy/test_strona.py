@@ -123,8 +123,8 @@ def uzyta(tmp_path_factory):
 
 
 def test_the_address_keeps_the_question(uzyta):
-    assert uzyta["adres"] == "?q=S%C5%82obodzian&typ=u"
-    assert uzyta["po_odswiezeniu"] == {"pytanie": "Słobodzian", "typ": "u", "wynikow": 1}
+    assert uzyta["adres"] == "?q=S%C5%82obodzian&typ=u&od=1880&do=1890"
+    assert uzyta["po_odswiezeniu"] == {"pytanie": ["Słobodzian", "u", "1880", "1890"], "wynikow": 1}
 
 
 def test_an_entry_that_failed_to_load_opens_the_second_time(uzyta):

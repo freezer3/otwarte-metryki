@@ -18,12 +18,12 @@
   };
   const field = (id) => document.getElementById(id);
   const answers = () => document.querySelectorAll("#wyniki details");
+  const question = () => ["pytanie", "typ", "od", "do"].map((id) => field(id).value);
   const parts = (details) => [...details.querySelectorAll(":scope > :not(summary)")].map((part) => part.textContent);
 
   const ask = async () => {
     await until("the collection", () => field("stan").textContent.startsWith("W zbiorze"));
-    field("typ").value = "u";
-    field("pytanie").value = "Słobodzian";
+    for (const [id, value] of Object.entries({ pytanie: "Słobodzian", typ: "u", od: "1880", do: "1890" })) field(id).value = value;
     field("pytanie").dispatchEvent(new Event("input", { bubbles: true }));
     await until("the answer", () => answers().length);
     sessionStorage.setItem("adres", location.search);
@@ -33,7 +33,7 @@
   const look = async () => {
     await until("the collection after a reload", () => !field("stan").textContent.startsWith("Wczytuję"));
     const seen = { adres: sessionStorage.getItem("adres") };
-    seen.po_odswiezeniu = { pytanie: field("pytanie").value, typ: field("typ").value, wynikow: answers().length };
+    seen.po_odswiezeniu = { pytanie: question(), wynikow: answers().length };
     if (!answers().length) return seen;
     const [details] = answers();
     details.open = true;
