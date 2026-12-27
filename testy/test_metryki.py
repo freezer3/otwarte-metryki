@@ -926,10 +926,11 @@ def test_two_pages_in_one_photograph_need_no_map(book):
     assert wide.grupy() == [[2], [4], [5], [6], [7], [8]]
 
 
-@pytest.mark.parametrize("year, days", [(1799, "o 11 dni"), (1897, "o 12 dni")])
+@pytest.mark.parametrize("year, days", [(1800, "o 11 dni"), (1897, "o 12 dni"), (1918, "Od wiosny 1918")])
 def test_a_register_from_commons_warns_of_the_old_calendar(book, year, days):
     wide = ksiega.Ksiega(**{**BOOK, "id": f"szeroka-{year}", "rok": year, "rozkladowki": True})
     told = buduj._opis_ksiegi(wide, [], [])
+    assert ("1918" in told) == (year == 1918)
     assert days in told and "juliański" in told and "numer skanu" in told
 
 

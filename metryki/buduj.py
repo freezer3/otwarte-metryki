@@ -128,12 +128,14 @@ def _opis_ksiegi(book: Ksiega, entries: list[dict], files: list[tuple[str, str]]
         lines += ["- Numer strony to numer skanu. Na jednym skanie są zwykle dwie strony księgi."]
     if book.jednostka:
         lines += ["- Daty są takie jak w księdze. Gdy podaje dwie, według obu kalendarzy, wpisana jest nasza."]
-    elif book.rok < 1800:
+    elif book.rok <= 1800:
         lines += ["- Daty są takie jak w księdze. Do rozbiorów z lat 1793-1795 obowiązywał tu nasz kalendarz,"]
         lines += ["  potem juliański: nasza data jest późniejsza o 11 dni, od marca 1800 o 12, od marca 1900 o 13."]
     else:
         lines += ["- Daty są takie jak w księdze, według kalendarza juliańskiego: nasza data jest późniejsza"]
         lines += ["  o 12 dni, a od marca 1900 roku o 13 dni."]
+    if not book.jednostka and max(book.rok, book.do_roku) >= 1918:
+        lines += ["- Od wiosny 1918 roku daty są zwykle według naszego kalendarza i nic się do nich nie dodaje."]
     if notes := sprawdz.uwagi(book):
         lines += ["", "## Do sprawdzenia ze skanem", "", *(f"- {_bez_znacznikow(note)}" for note in notes)]
     other = [(reading["strony"][0], ciagly(reading["inne"])) for reading in readings if _slowa(reading["inne"])]
@@ -226,6 +228,7 @@ def zbuduj_wszystko() -> str:
             "commons": book.commons_id,
             "plik": book.plik,
             "jednostka": book.jednostka,
+            "rozkladowki": book.rozkladowki,
         }
         books[-1] |= {"archiwum": book.archiwum, "sygnatura": book.sygnatura, "pomijamy": book.pomijamy}
         index += [_do_wyszukiwarki(number, book, entry) for entry in entries]

@@ -182,4 +182,4 @@ with it. Leaving out kinds of pages (`--pomijamy`) always needs a map. Title of 
 ## Changing the code
 
 `uv run pytest`, `uv run ruff check`, `uv run ruff format --check`, `node --test testy/*.mjs`. Python 3.9 without any
-package must be enough for `pomoz`, `oddaj`, `katalog`, `dodaj`, `sprawdz` and `buduj`.
+package must be enough for `pomoz`, `oddaj`, `katalog`, `dodaj`, `wolne`, `sprawdz` and `buduj`.

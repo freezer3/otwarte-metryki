@@ -82,7 +82,7 @@ cd otwarte-metryki
 python3 -m metryki sprawdz
 ```
 
-Polecenia `pomoz`, `oddaj`, `katalog`, `dodaj`, `sprawdz` i `buduj` działają na samym Pythonie 3.9 lub nowszym. `mapa` i `czytaj` potrzebują [uv](https://docs.astral.sh/uv/) i Claude Code.
+Polecenia `pomoz`, `oddaj`, `katalog`, `dodaj`, `wolne`, `sprawdz` i `buduj` działają na samym Pythonie 3.9 lub nowszym. `mapa` i `czytaj` potrzebują [uv](https://docs.astral.sh/uv/) i Claude Code.
 
 ## Licencja
 
