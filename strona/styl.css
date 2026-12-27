@@ -31,7 +31,7 @@ form > label { display: block; font-weight: 600; margin-bottom: .4rem; }
 .wiersz { display: flex; flex-wrap: wrap; gap: .5rem; }
 .wiersz + .wiersz { margin-top: .75rem; }
 input, select, button { font: inherit; color: inherit; background: var(--karta); border: 1px solid var(--cichy); border-radius: 6px; padding: .55rem .7rem; min-height: 44px; }
-#pytanie { flex: 1 1 14rem; min-width: 0; }
+[type=search] { flex: 1 1 14rem; min-width: 0; }
 button { background: var(--atrament); color: var(--na-atramencie); border-color: var(--atrament); font-weight: 600; cursor: pointer; }
 button:hover { filter: brightness(1.1); }
 :focus-visible { outline: 3px solid var(--atrament); outline-offset: 2px; }
@@ -65,6 +65,7 @@ blockquote p { margin: .5rem 0; }
 .lata li { display: flex; gap: .5rem; align-items: baseline; }
 .lata a { font-variant-numeric: tabular-nums; }
 .lata span { font-size: .9rem; }
+.parafie { margin: 0; padding-left: 1.2rem; }
 .spis { list-style: none; margin: 0; padding: 0; columns: 9.5rem; column-gap: 1rem; }
 .spis li { break-inside: avoid; padding: .15rem 0; }
 .spis span { color: var(--cichy); font-size: .9rem; }

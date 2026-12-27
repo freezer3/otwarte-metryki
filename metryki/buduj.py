@@ -302,8 +302,9 @@ def _stan(books: list[dict]) -> None:
 
 
 def _alfabet(name: str) -> str:
-    """Puts Polish letters where a Polish reader looks for them: ł after l, not after z."""
-    return name.casefold().translate({ord(letter): plain + "\uffff" for letter, plain in zip("ąćęłńóśźż", "acelnoszz")})
+    """Puts Polish letters where a Polish reader looks for them: ł after l, not after z. German ä stands with a."""
+    polish = {ord(letter): plain + "\uffff" for letter, plain in zip("ąćęłńóśźż", "acelnoszz")}
+    return name.casefold().translate(polish | str.maketrans("äöüÿ", "aouy"))
 
 
 def _tabela_stanu(books: list[dict]) -> list[str]:
