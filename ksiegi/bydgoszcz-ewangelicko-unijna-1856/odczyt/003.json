@@ -1,0 +1,227 @@
+{
+ "strony": [3],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "nieznany",
+  "dnia": "2026-12-26"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "1",
+   "str": [3],
+   "margines": "",
+   "kolumny": ["1.", "", "", "", "den 22.ten", "den 1.ten Januar"],
+   "tekst": ["1855.|December", "Abends|6|Uhr.", "Glinke", "Julius|Ferdinand", "Romberg", "Julius|Kirschbaum", "Florentine geb.|Breitenfeld", "Evangelisch", "Käthner", "Friedrich Hinz Junggesell|Johann Ruhnke Arbeitsmann"],
+   "data": "1855-12-22",
+   "data_aktu": "1856-01-01",
+   "miejsce": "Glinki",
+   "osoby": [
+    ["dziecko", "Juliusz Ferdynand", "Kirschbaum", "", "", "", ""],
+    ["ojciec", "Juliusz", "Kirschbaum", "", "", "chałupnik", "Glinki"],
+    ["matka", "Florentyna", "Kirschbaum", "Breitenfeld", "", "", "Glinki"],
+    ["chrzestny", "Fryderyk", "Hinz", "", "", "kawaler", ""],
+    ["chrzestny", "Jan", "Ruhnke", "", "", "robotnik", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "2",
+   "str": [3],
+   "margines": "",
+   "kolumny": ["", "", "1.", "", "den 14.ten", "den 1.ten Januar"],
+   "tekst": ["1855.|December", "Abends|½ 7|Uhr.", "Deutsch|Kruschin", "Emilie|Emma", "Romberg", "Heinrich|Glimm", "Louise geb.|Krüger.", "Evangelisch", "Acker-|wirth.", "Henriette Radtke Frau|Ferdinand Radtke Junggesell|Hulda Holz Frau"],
+   "data": "1855-12-14",
+   "data_aktu": "1856-01-01",
+   "miejsce": "Kruszyn",
+   "osoby": [
+    ["dziecko", "Emilia Emma", "Glimm", "", "", "", ""],
+    ["ojciec", "Henryk", "Glimm", "", "", "gospodarz", "Kruszyn"],
+    ["matka", "Ludwika", "Glimm", "Krüger", "", "", "Kruszyn"],
+    ["chrzestna", "Henrietta", "Radtke", "", "", "mężatka", ""],
+    ["chrzestny", "Ferdynand", "Radtke", "", "", "kawaler", ""],
+    ["chrzestna", "Hulda", "Holz", "", "", "mężatka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "3",
+   "str": [3],
+   "margines": "",
+   "kolumny": ["", "", "2.", "", "den 11.ten", "den 1.ten Januar"],
+   "tekst": ["1855.|December", "Morgens|5 Uhr", "Neu|Belitz.", "Henriette|Wilhelmine", "Romberg", "Wilhelm|Raabe", "Wilhelmine geb.|Stüwe", "Evangelisch", "Fuhr-|mann", "Caroline Block Frau|Emilie Müller Jungfrau|Carl Bahr Verwalter|Caroline Stüwe Frau"],
+   "data": "1855-12-11",
+   "data_aktu": "1856-01-01",
+   "miejsce": "Nowe Bielice",
+   "osoby": [
+    ["dziecko", "Henrietta Wilhelmina", "Raabe", "", "", "", ""],
+    ["ojciec", "Wilhelm", "Raabe", "", "", "furman", "Nowe Bielice"],
+    ["matka", "Wilhelmina", "Raabe", "Stüwe", "", "", "Nowe Bielice"],
+    ["chrzestna", "Karolina", "Block", "", "", "mężatka", ""],
+    ["chrzestna", "Emilia", "Müller", "", "", "panna", ""],
+    ["chrzestny", "Karol", "Bahr", "", "", "zarządca", ""],
+    ["chrzestna", "Karolina", "Stüwe", "", "", "mężatka", ""]
+   ],
+   "uwagi": "Przy dacie urodzenia kleks."
+  },
+  {
+   "typ": "U",
+   "nr": "4",
+   "str": [3],
+   "margines": "",
+   "kolumny": ["2.", "", "", "", "den 27.ten", "den 1.ten Januar"],
+   "tekst": ["1855.|December", "Vormit-|tags 9|Uhr.", "Steindorf", "Julius|Ernst.", "Romberg", "Franz|Pollatz", "Maria geb.|Krüger.", "Evangelisch", "Acker-|wirths-|sohn.", "David Klawon Ackerwirth|Maria Eggert Frau"],
+   "data": "1855-12-27",
+   "data_aktu": "1856-01-01",
+   "miejsce": "Steindorf",
+   "osoby": [
+    ["dziecko", "Juliusz Ernest", "Pollatz", "", "", "", ""],
+    ["ojciec", "Franciszek", "Pollatz", "", "", "syn gospodarza", "Steindorf"],
+    ["matka", "Maria", "Pollatz", "Krüger", "", "", "Steindorf"],
+    ["chrzestny", "Dawid", "Klawon", "", "", "gospodarz", ""],
+    ["chrzestna", "Maria", "Eggert", "", "", "mężatka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "5",
+   "str": [3],
+   "margines": "",
+   "kolumny": ["3.", "", "", "", "den 15.ten", "den 1.ten Januar"],
+   "tekst": ["1855.|December", "Früh|2 Uhr.", "Bromberg", "Hermann|Ferdinand", "Romberg", "August|Hackbarth", "Juliane geb.|Müller.", "Evangelisch", "Ziegler-|meister", "Ernestine Sauer Madame|Johanna Horlitz Frau|Gottlieb Horlitz Arbeitsmann"],
+   "data": "1855-12-15",
+   "data_aktu": "1856-01-01",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "Herman Ferdynand", "Hackbarth", "", "", "", ""],
+    ["ojciec", "August", "Hackbarth", "", "", "mistrz ceglarski", "Bydgoszcz"],
+    ["matka", "Julianna", "Hackbarth", "Müller", "", "", "Bydgoszcz"],
+    ["chrzestna", "Ernestyna", "Sauer", "", "", "pani", ""],
+    ["chrzestna", "Joanna", "Horlitz", "", "", "mężatka", ""],
+    ["chrzestny", "Bogumił", "Horlitz", "", "", "robotnik", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "6",
+   "str": [3],
+   "margines": "",
+   "kolumny": ["", "", "3.", "", "den 29.ten", "den 2.ten Januar"],
+   "tekst": ["1855.|December", "Früh|4 Uhr.", "Miedzyn", "Emilie|Amanda.", "Romberg", "Gottlieb|Radatz", "Florentine|geb. Lange.", "Evangelisch", "Arbeits-|mann", "Anna Kajeska Frau|Eduard Lehmann Junggesell"],
+   "data": "1855-12-29",
+   "data_aktu": "1856-01-02",
+   "miejsce": "Miedzyń",
+   "osoby": [
+    ["dziecko", "Emilia Amanda", "Radatz", "", "", "", ""],
+    ["ojciec", "Bogumił", "Radatz", "", "", "robotnik", "Miedzyń"],
+    ["matka", "Florentyna", "Radatz", "Lange", "", "", "Miedzyń"],
+    ["chrzestna", "Anna", "Kajeska", "", "", "mężatka", ""],
+    ["chrzestny", "Edward", "Lehmann", "", "", "kawaler", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "7",
+   "str": [3],
+   "margines": "",
+   "kolumny": ["4.", "", "", "", "den 31.ten", "den 3.ten Januar"],
+   "tekst": ["1855.|December", "Vormit-|tags|11 Uhr.", "Alt|Rohrbruch", "Gustav", "Romberg", "Christian|Böck", "Eva Rosine|geb. Born.", "Evangelisch", "Arbeits-|mann", "Carl Born Ackerwirth|Wilhelmine Born Jungfrau|Anna Elise Ziemke Frau"],
+   "data": "1855-12-31",
+   "data_aktu": "1856-01-03",
+   "miejsce": "Alt Rohrbruch",
+   "osoby": [
+    ["dziecko", "Gustaw", "Böck", "", "", "", ""],
+    ["ojciec", "Chrystian", "Böck", "", "", "robotnik", "Alt Rohrbruch"],
+    ["matka", "Ewa Rozyna", "Böck", "Born", "", "", "Alt Rohrbruch"],
+    ["chrzestny", "Karol", "Born", "", "", "gospodarz", ""],
+    ["chrzestna", "Wilhelmina", "Born", "", "", "panna", ""],
+    ["chrzestna", "Anna Eliza", "Ziemke", "", "", "mężatka", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "8",
+   "str": [3],
+   "margines": "",
+   "kolumny": ["5.", "", "", "", "den 1.ten", "—"],
+   "tekst": ["1856.|Januar", "Abends|11 Uhr.", "Gorziskowo", "todt geborner|Sohn.", "—", "Carl|Voss", "Therese geb.|Gildner.", "Evangelisch", "Invaliden|Unteroffizier.", "—", "todt geboren"],
+   "data": "1856-01-01",
+   "data_aktu": "",
+   "miejsce": "Górzyskowo",
+   "osoby": [
+    ["dziecko", "", "Voss", "", "", "martwo urodzony", ""],
+    ["ojciec", "Karol", "Voss", "", "", "podoficer inwalidów", "Górzyskowo"],
+    ["matka", "Teresa", "Voss", "Gildner", "", "", "Górzyskowo"]
+   ],
+   "uwagi": "Urodzony martwy."
+  },
+  {
+   "typ": "U",
+   "nr": "9",
+   "str": [3],
+   "margines": "",
+   "kolumny": ["", "", "4.", "", "den 6.ten", "—"],
+   "tekst": ["1855.|December", "Morgens|7 Uhr.", "Grostwo", "ungetauft|verstorbene|Tochter.", "—", "Wilhelm|Reimann", "Louise geb.|Czikowska.", "Evangelisch", "Registra-|tor.", "—", "gestorben den|1/1 56."],
+   "data": "1855-12-06",
+   "data_aktu": "",
+   "miejsce": "Grostwo",
+   "osoby": [
+    ["dziecko", "", "Reimann", "", "", "nieochrzczona", ""],
+    ["ojciec", "Wilhelm", "Reimann", "", "", "rejestrator", "Grostwo"],
+    ["matka", "Ludwika", "Reimann", "Czikowska", "", "", "Grostwo"]
+   ],
+   "uwagi": "Zmarła nieochrzczona 1 I 1856."
+  },
+  {
+   "typ": "U",
+   "nr": "10",
+   "str": [3],
+   "margines": "",
+   "kolumny": ["", "", "5.", "", "den 25.ten", "den 5.ten Januar"],
+   "tekst": ["1855.|November", "Morgens|5 ½ Uhr", "Bromberg", "Clara|Martha|Louise", "Romberg", "Eduard Friedrich|Stein von|Kaminski", "Adelheid|Kunigunde|geb. Stier.", "Evangelisch", "Forst-|meister", "Frau Präsident von Schleinitz|Frau Forstinspector Tramnitz|Frau Ober Staatsanwalt Neumann|Frau Medizinal Räthin Behn|Stadtrath Peterson|Syndikus Meyer"],
+   "data": "1855-11-25",
+   "data_aktu": "1856-01-05",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "Klara Marta Ludwika", "Stein von Kaminska", "", "", "", ""],
+    ["ojciec", "Edward Fryderyk", "Stein von Kaminski", "", "", "nadleśniczy", "Bydgoszcz"],
+    ["matka", "Adelajda Kunegunda", "Stein von Kaminska", "Stier", "", "", "Bydgoszcz"],
+    ["chrzestna", "", "von Schleinitz", "", "", "żona prezydenta", ""],
+    ["chrzestna", "", "Tramnitz", "", "", "żona inspektora leśnego", ""],
+    ["chrzestna", "", "Neumann", "", "", "żona nadprokuratora", ""],
+    ["chrzestna", "", "Behn", "", "", "żona radcy medycznego", ""],
+    ["chrzestny", "", "Peterson", "", "", "radca miejski", ""],
+    ["chrzestny", "", "Meyer", "", "", "syndyk", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "11",
+   "str": [3],
+   "margines": "",
+   "kolumny": ["", "", "6.", "", "den 11.ten", "den 6.ten Januar"],
+   "tekst": ["1855.|November", "Morgens|4 Uhr.", "Bromberg.", "Elisabeth|Ida.", "Serno", "Eduard|Buchfinck", "Elisabeth geb.|Jakobi.", "Evangelisch", "Tischler-|meister", "Ernst Müller Locomotivführer|Wilhelmine Wilke Madame|Robert Beske Buchhalter|Emma Buchfinck Fräulein"],
+   "data": "1855-11-11",
+   "data_aktu": "1856-01-06",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "Elżbieta Ida", "Buchfinck", "", "", "", ""],
+    ["ojciec", "Edward", "Buchfinck", "", "", "mistrz stolarski", "Bydgoszcz"],
+    ["matka", "Elżbieta", "Buchfinck", "Jakobi", "", "", "Bydgoszcz"],
+    ["chrzestny", "Ernest", "Müller", "", "", "maszynista kolejowy", ""],
+    ["chrzestna", "Wilhelmina", "Wilke", "", "", "pani", ""],
+    ["chrzestny", "Robert", "Beske", "", "", "buchalter", ""],
+    ["chrzestna", "Emma", "Buchfinck", "", "", "panna", ""]
+   ],
+   "uwagi": ""
+  }
+ ],
+ "inne": ""
+}

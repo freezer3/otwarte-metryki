@@ -1,0 +1,225 @@
+{
+ "strony": [132],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "nieznany",
+  "dnia": "2026-12-26"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "123",
+   "str": [132],
+   "margines": "",
+   "kolumny": ["den 29.ten", "44.", "", "", "", "", "51.", ""],
+   "tekst": ["Februar", "Glinke", "Henriette Nicolai|geb. Musolff", "Ehefrau des|Arbeitsmanns|Adam Nicolai", "—", "—", "—", "innere Krankheit|(: Erkältung)", "der Ehemann", "Hinterl Ehemann|und 1 minoren-|nes Kind"],
+   "data": "1856-02-29",
+   "data_aktu": "",
+   "miejsce": "Glinki",
+   "osoby": [
+    ["zmarła", "Henrietta", "Nicolai", "Musolff", "44 lata", "mężatka", "Glinki"],
+    ["mąż", "Adam", "Nicolai", "", "", "robotnik", ""]
+   ],
+   "uwagi": "Zmarła na chorobę wewnętrzną (przeziębienie); zostawiła męża i jedno małoletnie dziecko."
+  },
+  {
+   "typ": "Z",
+   "nr": "124",
+   "str": [132],
+   "margines": "",
+   "kolumny": ["den 25.ten", "", "9.", "15.", "", "", "52.", ""],
+   "tekst": ["Februar", "Glinke", "Maria Auguste Zühlke|geb. 10/5. 55.", "Tochter", "Arbeitsmann", "Leopold|Zühlke", "Wilhelm|Steinke|ist todt", "Krämpfe", "der Vater"],
+   "data": "1856-02-25",
+   "data_aktu": "",
+   "miejsce": "Glinki",
+   "osoby": [
+    ["zmarła", "Maria Augusta", "Zühlke", "", "9 miesięcy 15 dni", "", "Glinki"],
+    ["ojciec", "Leopold", "Zühlke", "", "", "robotnik", ""]
+   ],
+   "uwagi": "Urodzona 10 V 1855. Zmarła na konwulsje. W rubryce matki wpisano „Wilhelm Steinke ist todt” (nie żyje) - zapewne chodzi o ojca matki; jej imienia nie podano."
+  },
+  {
+   "typ": "Z",
+   "nr": "125",
+   "str": [132],
+   "margines": "",
+   "kolumny": ["den 2.ten", "13.", "11.", "15.", "62.", "", "", ""],
+   "tekst": ["Maerz", "Bromberg", "Friedrich Wilhelm|Lange|geb. 17/3. 42.", "Sohn", "Tischler-|meister", "David|Lange", "Eva geb|Krämer", "Schlagfluss", "der Vater"],
+   "data": "1856-03-02",
+   "data_aktu": "",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["zmarły", "Fryderyk Wilhelm", "Lange", "", "13 lat 11 miesięcy 15 dni", "", "Bydgoszcz"],
+    ["ojciec", "Dawid", "Lange", "", "", "mistrz stolarski", ""],
+    ["matka", "Ewa", "Lange", "Krämer", "", "", ""]
+   ],
+   "uwagi": "Urodzony 17 III 1842. Zmarł na udar."
+  },
+  {
+   "typ": "Z",
+   "nr": "126",
+   "str": [132],
+   "margines": "",
+   "kolumny": ["den 2.ten", "15.", "", "", "63.", "", "", ""],
+   "tekst": ["Maerz", "Bromberg", "Wilhelm Pfennig|aus Landsberg a|w", "Sohn", "Schiffsknecht", "Samuel|Pfennig|in Landsberg a|W", "—", "Schlagfluss", "die Frau Schiffseig-|ner Schubert"],
+   "data": "1856-03-02",
+   "data_aktu": "",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["zmarły", "Wilhelm", "Pfennig", "", "15 lat", "", "Bydgoszcz"],
+    ["ojciec", "Samuel", "Pfennig", "", "", "pomocnik szypra", ""],
+    ["zgłaszający", "", "Schubert", "", "", "żona właściciela statku", ""]
+   ],
+   "uwagi": "Pochodził z Landsberg an der Warthe (Gorzów Wielkopolski), gdzie mieszkał jego ojciec. Zmarł na udar. Zgłosiła żona właściciela statku Schuberta."
+  },
+  {
+   "typ": "Z",
+   "nr": "127",
+   "str": [132],
+   "margines": "",
+   "kolumny": ["den 3.ten", "59.", "", "", "64.", "", "", ""],
+   "tekst": ["Maerz", "Bromberg", "Christoph Pankonin|verheirathet mit Elisabeth geb|Draheim", "Arbeits-|mann", "—", "—", "—", "Wassersucht", "die Ehefrau", "Hinterl: Ehefrau|u 2 Kinder, von|denen 1 minorenn"],
+   "data": "1856-03-03",
+   "data_aktu": "",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["zmarły", "Krzysztof", "Pankonin", "", "59 lat", "robotnik, żonaty", "Bydgoszcz"],
+    ["żona", "Elżbieta", "Pankonin", "Draheim", "", "", ""]
+   ],
+   "uwagi": "Zmarł na puchlinę wodną; zostawił żonę i dwoje dzieci, w tym jedno małoletnie."
+  },
+  {
+   "typ": "Z",
+   "nr": "128",
+   "str": [132],
+   "margines": "",
+   "kolumny": ["den 4.ten", "46.", "", "", "", "", "53.", ""],
+   "tekst": ["Maerz", "Groß|Wilczak", "Wilhelmine Zühlke|geb. Neumann", "Ehefrau|des Arbeits-|manns|Peter Zühlke", "—", "—", "—", "innere Hitze", "der Ehemann", "Hinterl Ehemann|und 2 minorenne|Kinder"],
+   "data": "1856-03-04",
+   "data_aktu": "",
+   "miejsce": "Wilczak",
+   "osoby": [
+    ["zmarła", "Wilhelmina", "Zühlke", "Neumann", "46 lat", "mężatka", "Wilczak"],
+    ["mąż", "Piotr", "Zühlke", "", "", "robotnik", ""]
+   ],
+   "uwagi": "Zmarła na „gorąco wewnętrzne” (gorączkę); zostawiła męża i dwoje małoletnich dzieci."
+  },
+  {
+   "typ": "Z",
+   "nr": "129",
+   "str": [132],
+   "margines": "",
+   "kolumny": ["den 3.ten", "3.", "", "24.", "65.", "", "", ""],
+   "tekst": ["Maerz", "Gorziskowo", "Herrmann Hugo|Albert Szeczinski|geb 7/2. 53", "Sohn", "Zimmerge-|sell", "Friedrich|Szeczinski", "Wilhelmine|geb. Salewska", "Weichselzopf", "der Vater"],
+   "data": "1856-03-03",
+   "data_aktu": "",
+   "miejsce": "Górzyskowo",
+   "osoby": [
+    ["zmarły", "Herman Hugon Albert", "Szeczinski", "", "3 lata 24 dni", "", "Górzyskowo"],
+    ["ojciec", "Fryderyk", "Szeczinski", "", "", "czeladnik ciesielski", ""],
+    ["matka", "Wilhelmina", "Szeczinska", "Salewska", "", "", ""]
+   ],
+   "uwagi": "Urodzony 7 II 1853. Zmarł na kołtun."
+  },
+  {
+   "typ": "Z",
+   "nr": "130",
+   "str": [132],
+   "margines": "",
+   "kolumny": ["den 4.ten", "2.", "", "1.", "66.", "", "", ""],
+   "tekst": ["Maerz", "Deutsch|Kruschin", "Heinrich Kräge|geb. 3/3. 54.", "Sohn", "Käthner", "Michael|Kräge", "Justine geb|Drawanz", "Abzehrung", "die Mutter"],
+   "data": "1856-03-04",
+   "data_aktu": "",
+   "miejsce": "Kruszyn",
+   "osoby": [
+    ["zmarły", "Henryk", "Kräge", "", "2 lata 1 dzień", "", "Kruszyn"],
+    ["ojciec", "Michał", "Kräge", "", "", "chałupnik", ""],
+    ["matka", "Justyna", "Kräge", "Drawanz", "", "", ""]
+   ],
+   "uwagi": "Urodzony 3 III 1854. Zmarł z wyniszczenia."
+  },
+  {
+   "typ": "Z",
+   "nr": "131",
+   "str": [132],
+   "margines": "",
+   "kolumny": ["den 4.ten", "28.", "8.", "", "67.", "", "", ""],
+   "tekst": ["Maerz", "Bromberg", "Daniel Paethner|verheirathet mit Elisabeth|geb. Fege", "Arbeits-|mann", "—", "—", "—", "Lungen-|schwindsucht", "die Ehefrau", "Hinterl. Ehefrau|und 1 minorennes|Kind"],
+   "data": "1856-03-04",
+   "data_aktu": "",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["zmarły", "Daniel", "Paethner", "", "28 lat 8 miesięcy", "robotnik, żonaty", "Bydgoszcz"],
+    ["żona", "Elżbieta", "Paethner", "Fege", "", "", ""]
+   ],
+   "uwagi": "Zmarł na suchoty płucne; zostawił żonę i jedno małoletnie dziecko."
+  },
+  {
+   "typ": "Z",
+   "nr": "132",
+   "str": [132],
+   "margines": "",
+   "kolumny": ["den 3.ten", "2.", "9.", "19.", "", "", "54.", ""],
+   "tekst": ["Maerz", "Bromberg", "Martha Emilie Pauline|Clara Schulz", "Tochter", "Kaufmann", "Julius|Schulz", "Emilie geb|Klingmann", "Krämpfe", "die Mutter"],
+   "data": "1856-03-03",
+   "data_aktu": "",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["zmarła", "Marta Emilia Paulina Klara", "Schulz", "", "2 lata 9 miesięcy 19 dni", "", "Bydgoszcz"],
+    ["ojciec", "Juliusz", "Schulz", "", "", "kupiec", ""],
+    ["matka", "Emilia", "Schulz", "Klingmann", "", "", ""]
+   ],
+   "uwagi": "Zmarła na konwulsje."
+  },
+  {
+   "typ": "Z",
+   "nr": "133",
+   "str": [132],
+   "margines": "",
+   "kolumny": ["den 4.ten", "51.", "4.", "", "68.", "", "", ""],
+   "tekst": ["Maerz", "Kaltwasser.", "Martin Neumann|verheirathet mit Louise|Wilhelmine geb. Erdmann", "Käthner", "—", "—", "—", "Brustschmerzen", "die Ehefrau", "Hinterl. Ehefrau|und 4 minorenne|Kinder 2 aus frühe-|rer Ehe."],
+   "data": "1856-03-04",
+   "data_aktu": "",
+   "miejsce": "Zimne Wody",
+   "osoby": [
+    ["zmarły", "Marcin", "Neumann", "", "51 lat 4 miesiące", "chałupnik, żonaty", "Zimne Wody"],
+    ["żona", "Ludwika Wilhelmina", "Neumann", "Erdmann", "", "", ""]
+   ],
+   "uwagi": "Zmarł na bóle w piersi; zostawił żonę i czworo małoletnich dzieci, w tym dwoje z wcześniejszego małżeństwa."
+  },
+  {
+   "typ": "Z",
+   "nr": "134",
+   "str": [132],
+   "margines": "",
+   "kolumny": ["den 3.ten", "34.", "11.", "", "69.", "", "", ""],
+   "tekst": ["Maerz", "Bromberg.", "Julius Krause|verheirathet mit Julie|geb. Knabe", "Kanzlist", "—", "—", "—", "Schlagfluss", "der Küster Krause", "Hinterl Ehefrau|und 2 minoren-|ne Kinder frü-|herer Ehe"],
+   "data": "1856-03-03",
+   "data_aktu": "",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["zmarły", "Juliusz", "Krause", "", "34 lata 11 miesięcy", "kancelista, żonaty", "Bydgoszcz"],
+    ["żona", "Julia", "Krause", "Knabe", "", "", ""],
+    ["zgłaszający", "", "Krause", "", "", "kościelny", ""]
+   ],
+   "uwagi": "Zmarł na udar; zostawił żonę i dwoje małoletnich dzieci z wcześniejszego małżeństwa. Zgłosił kościelny Krause."
+  },
+  {
+   "typ": "Z",
+   "nr": "135",
+   "str": [132],
+   "margines": "",
+   "kolumny": ["den 5.ten", "55.", "", "", "70.", "", "", ""],
+   "tekst": ["Maerz", "Neu|Belitz", "Heinrich Rauter|verheirathet mit Anna geb|Wegner", "Käthner.", "—", "—", "—", "Lungenschwind-|sucht", "die Ehefrau", "Hinterl Ehefrau|und 2 minoren-|ne Kinder."],
+   "data": "1856-03-05",
+   "data_aktu": "",
+   "miejsce": "Nowe Bielice",
+   "osoby": [
+    ["zmarły", "Henryk", "Rauter", "", "55 lat", "chałupnik, żonaty", "Nowe Bielice"],
+    ["żona", "Anna", "Rauter", "Wegner", "", "", ""]
+   ],
+   "uwagi": "Zmarł na suchoty płucne; zostawił żonę i dwoje małoletnich dzieci."
+  }
+ ],
+ "inne": ""
+}

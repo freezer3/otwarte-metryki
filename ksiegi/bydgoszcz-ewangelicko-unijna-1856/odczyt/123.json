@@ -1,0 +1,243 @@
+{
+ "strony": [123],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "nieznany",
+  "dnia": "2026-12-26"
+ },
+ "wpisy": [
+  {
+   "typ": "Z",
+   "nr": "1",
+   "str": [123],
+   "margines": "",
+   "kolumny": ["den 2.ten", "17.", "5.", "14.", "1.", "", "", ""],
+   "tekst": ["Januar", "Cielle", "Friedrich Wilhelm|Quiram|geb 18/7 38", "Sohn", "Ackerwirth", "Johann|Quiram", "Wilhelmine|geb Lünser", "Lungenentzün-|dung", "der Lehrer Holz."],
+   "data": "1856-01-02",
+   "data_aktu": "",
+   "miejsce": "Ciele",
+   "osoby": [
+    ["zmarły", "Fryderyk Wilhelm", "Quiram", "", "17 lat 5 miesięcy 14 dni", "", "Ciele"],
+    ["ojciec", "Jan", "Quiram", "", "", "gospodarz", ""],
+    ["matka", "Wilhelmina", "Quiram", "Lünser", "", "", ""],
+    ["zgłaszający", "", "Holz", "", "", "nauczyciel", ""]
+   ],
+   "uwagi": "Urodzony 18 VII 1838. Zmarł na zapalenie płuc. Zgłosił nauczyciel Holz."
+  },
+  {
+   "typ": "Z",
+   "nr": "2",
+   "str": [123],
+   "margines": "",
+   "kolumny": ["den 1.ten", "", "", "", "2.", "", "", ""],
+   "tekst": ["Januar", "Gorziskowo", "todt geborner Sohn|Abends 11 Uhr.", "Sohn", "Invaliden|Unteroffizier", "Carl|Voss", "Therese geb|Gildner", "todt geboren", "der Vater"],
+   "data": "1856-01-01",
+   "data_aktu": "",
+   "miejsce": "Górzyskowo",
+   "osoby": [
+    ["zmarły", "", "Voss", "", "", "martwo urodzony", "Górzyskowo"],
+    ["ojciec", "Karol", "Voss", "", "", "podoficer inwalidów", ""],
+    ["matka", "Teresa", "Voss", "Gildner", "", "", ""]
+   ],
+   "uwagi": "Urodzony martwy o 11 wieczorem."
+  },
+  {
+   "typ": "Z",
+   "nr": "3",
+   "str": [123],
+   "margines": "",
+   "kolumny": ["den 1.ten", "85.", "", "", "3.", "", "", ""],
+   "tekst": ["Januar", "Klein|Bartelsee", "Johann Friedrich Ma-|rohn|unverheirathet", "Altsitzer", "—", "—", "—", "Altersschwäche", "der Lehrer Thiede", "Hinterl keine|Lebens erben"],
+   "data": "1856-01-01",
+   "data_aktu": "",
+   "miejsce": "Bartodzieje Małe",
+   "osoby": [
+    ["zmarły", "Jan Fryderyk", "Marohn", "", "85 lat", "dożywotnik, kawaler", "Bartodzieje Małe"],
+    ["zgłaszający", "", "Thiede", "", "", "nauczyciel", ""]
+   ],
+   "uwagi": "Zmarł ze starości; nie zostawił potomstwa. Zgłosił nauczyciel Thiede."
+  },
+  {
+   "typ": "Z",
+   "nr": "4",
+   "str": [123],
+   "margines": "",
+   "kolumny": ["den 2.ten", "", "5.", "24.", "", "", "", "1."],
+   "tekst": ["Januar", "Colonie|Wilczak", "Emilie Brandt|geb 8/7. 55.", "außerehel|Tochter", "—", "—", "Eleonore geb|Brandt", "Geschwüre", "die verehel Arbeits|mann Rettig."],
+   "data": "1856-01-02",
+   "data_aktu": "",
+   "miejsce": "Wilczak",
+   "osoby": [
+    ["zmarła", "Emilia", "Brandt", "", "5 miesięcy 24 dni", "nieślubna", "Wilczak"],
+    ["matka", "Eleonora", "Brandt", "Brandt", "", "", ""],
+    ["zgłaszający", "", "Rettig", "", "", "żona robotnika", ""]
+   ],
+   "uwagi": "Urodzona 8 VII 1855, nieślubna. Zmarła na wrzody. Zgłosiła żona robotnika Rettiga."
+  },
+  {
+   "typ": "Z",
+   "nr": "5",
+   "str": [123],
+   "margines": "",
+   "kolumny": ["den 2.ten", "29.", "", "", "4.", "", "", ""],
+   "tekst": ["Januar", "Grostwo", "Christoph Christokat|unverheirathet|aus Loje[?] Kreis Goldapp", "Dienstknecht", "—", "—", "—", "Wassersucht", "das Schulzen Amt", "Hinterl unbe-|kannt"],
+   "data": "1856-01-02",
+   "data_aktu": "",
+   "miejsce": "Grostwo",
+   "osoby": [
+    ["zmarły", "Krzysztof", "Christokat", "", "29 lat", "parobek, kawaler", "Grostwo"]
+   ],
+   "uwagi": "Pochodził z miejscowości Loje (odczyt niepewny) w powiecie Goldapp (Gołdap). Zmarł na puchlinę wodną; nie wiadomo, kogo zostawił. Zgłosił urząd sołecki."
+  },
+  {
+   "typ": "Z",
+   "nr": "6",
+   "str": [123],
+   "margines": "",
+   "kolumny": ["den 4.ten", "65.", "4.", "26.", "5.", "", "", ""],
+   "tekst": ["Januar", "Cziskowke|Mühle", "Johann Habitz|verheirathet mit Dorothea|geb: Kienitz", "Lumpensamm-|ler", "—", "—", "—", "Altersschwäche", "die Ehefrau", "Hinterl. Ehefrau und|4 Kinder, von denen|3 minorenn"],
+   "data": "1856-01-04",
+   "data_aktu": "",
+   "miejsce": "Czyżkówko",
+   "osoby": [
+    ["zmarły", "Jan", "Habitz", "", "65 lat 4 miesiące 26 dni", "zbieracz szmat, żonaty", "Czyżkówko"],
+    ["żona", "Dorota", "Habitz", "Kienitz", "", "", ""]
+   ],
+   "uwagi": "Zmarł ze starości; zostawił żonę i czworo dzieci, w tym troje małoletnich."
+  },
+  {
+   "typ": "Z",
+   "nr": "7",
+   "str": [123],
+   "margines": "",
+   "kolumny": ["den 5.ten", "", "", "11.", "", "", "1.", ""],
+   "tekst": ["Januar", "Drewce", "Friedricke Royk|geb. 25/12. 55.", "Tochter", "Käthner", "Friedrich|Royk", "Florentine|geb Müller", "Krämpfe", "die Hebamme Choi-|nacka"],
+   "data": "1856-01-05",
+   "data_aktu": "",
+   "miejsce": "Drzewce",
+   "osoby": [
+    ["zmarła", "Fryderyka", "Royk", "", "11 dni", "", "Drzewce"],
+    ["ojciec", "Fryderyk", "Royk", "", "", "chałupnik", ""],
+    ["matka", "Florentyna", "Royk", "Müller", "", "", ""],
+    ["zgłaszający", "", "Choinacka", "", "", "akuszerka", ""]
+   ],
+   "uwagi": "Urodzona 25 XII 1855. Zmarła na konwulsje. Zgłosiła akuszerka Choinacka."
+  },
+  {
+   "typ": "Z",
+   "nr": "8",
+   "str": [123],
+   "margines": "",
+   "kolumny": ["den 1.ten", "", "", "25.", "", "", "2.", ""],
+   "tekst": ["Januar", "Grostwo", "ungetauft verstorbene|Tochter|geb. 6/12. 55 Morgens 7 Uhr.", "Tochter", "Registrator", "Wilhelm|Reimann.", "Louise geb|Czikowska", "Schwäche", "die Hebamme|Choinacka"],
+   "data": "1856-01-01",
+   "data_aktu": "",
+   "miejsce": "Grostwo",
+   "osoby": [
+    ["zmarła", "", "Reimann", "", "25 dni", "nieochrzczona", "Grostwo"],
+    ["ojciec", "Wilhelm", "Reimann", "", "", "rejestrator", ""],
+    ["matka", "Ludwika", "Reimann", "Czikowska", "", "", ""],
+    ["zgłaszający", "", "Choinacka", "", "", "akuszerka", ""]
+   ],
+   "uwagi": "Urodzona 6 XII 1855 o 7 rano. Zmarła z osłabienia. Zgłosiła akuszerka Choinacka."
+  },
+  {
+   "typ": "Z",
+   "nr": "9",
+   "str": [123],
+   "margines": "",
+   "kolumny": ["den 6.ten", "80.", "", "", "6.", "", "", ""],
+   "tekst": ["Januar", "Bromberg.", "Johann Zabel|verheirathet mit Wilhelmine|geb. Burre.", "Wächter der|Verschönerungs|Anlagen", "—", "—", "—", "Altersschwäche", "die Ehefrau", "Hinterl. Ehefrau|ohne Kinder"],
+   "data": "1856-01-06",
+   "data_aktu": "",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["zmarły", "Jan", "Zabel", "", "80 lat", "dozorca zieleńców, żonaty", "Bydgoszcz"],
+    ["żona", "Wilhelmina", "Zabel", "Burre", "", "", ""]
+   ],
+   "uwagi": "Zmarł ze starości; zostawił żonę, bez dzieci."
+  },
+  {
+   "typ": "Z",
+   "nr": "10",
+   "str": [123],
+   "margines": "",
+   "kolumny": ["den 7.ten", "", "", "", "7.", "", "", ""],
+   "tekst": ["Januar", "Okollo", "todt geborner Sohn|Früh 2 Uhr.", "Sohn", "Schlosser", "Heinrich|Koch", "Emilie geb|Behnke", "todt geboren", "der Vater"],
+   "data": "1856-01-07",
+   "data_aktu": "",
+   "miejsce": "Okole",
+   "osoby": [
+    ["zmarły", "", "Koch", "", "", "martwo urodzony", "Okole"],
+    ["ojciec", "Henryk", "Koch", "", "", "ślusarz", ""],
+    ["matka", "Emilia", "Koch", "Behnke", "", "", ""]
+   ],
+   "uwagi": "Urodzony martwy o 2 rano."
+  },
+  {
+   "typ": "Z",
+   "nr": "11",
+   "str": [123],
+   "margines": "",
+   "kolumny": ["den 6.ten", "", "", "1/2.", "", "1.", "", ""],
+   "tekst": ["Januar", "Rupienice", "ungetauft verstorbener Sohn|geb. 6/1 56. Früh 1 Uhr.", "außerehel|Sohn", "—", "—", "Anna geb|Tetzlaff|separirte|Arbeitsmann Müller", "Schwäche", "die Mutter"],
+   "data": "1856-01-06",
+   "data_aktu": "",
+   "miejsce": "Rupienica",
+   "osoby": [
+    ["zmarły", "", "Tetzlaff", "", "pół dnia", "nieochrzczony, nieślubny", "Rupienica"],
+    ["matka", "Anna", "Müller", "Tetzlaff", "", "rozwiedziona", ""]
+   ],
+   "uwagi": "Urodzony 6 I 1856 o 1 w nocy, nieślubny; żył pół dnia. Zmarł z osłabienia. Matka była rozwiedzioną żoną robotnika Müllera."
+  },
+  {
+   "typ": "Z",
+   "nr": "12",
+   "str": [123],
+   "margines": "",
+   "kolumny": ["den 8.ten", "38.", "6.", "", "8.", "", "", ""],
+   "tekst": ["Januar", "Schmukalle", "Stephan Schulz.|verheirathet mit Louise geb.|Domdei", "Käthner", "—", "—", "—", "Nervenfieber", "die Ehefrau.", "Hinterl. Ehefrau|und 6 minorenne|Kinder"],
+   "data": "1856-01-08",
+   "data_aktu": "",
+   "miejsce": "Smukała",
+   "osoby": [
+    ["zmarły", "Szczepan", "Schulz", "", "38 lat 6 miesięcy", "chałupnik, żonaty", "Smukała"],
+    ["żona", "Ludwika", "Schulz", "Domdei", "", "", ""]
+   ],
+   "uwagi": "Zmarł na gorączkę nerwową (tyfus); zostawił żonę i sześcioro małoletnich dzieci."
+  },
+  {
+   "typ": "Z",
+   "nr": "13",
+   "str": [123],
+   "margines": "",
+   "kolumny": ["den 9.ten", "42.", "11.", "", "9.", "", "", ""],
+   "tekst": ["Januar", "Grostwo", "Dr. Georg Salzenberg|verheirathet mit Agnes|geb. Regensberg.", "Telegraphen|Inspector|an der Ostbahn", "—", "—", "—", "gastrisch ner-|vöses Fieber", "der Lehrer Hetzel", "Hinterl. Ehefrau|und 3 minorenne|Kinder"],
+   "data": "1856-01-09",
+   "data_aktu": "",
+   "miejsce": "Grostwo",
+   "osoby": [
+    ["zmarły", "Jerzy", "Salzenberg", "", "42 lata 11 miesięcy", "inspektor telegrafów Kolei Wschodniej, żonaty", "Grostwo"],
+    ["żona", "Agnieszka", "Salzenberg", "Regensberg", "", "", ""],
+    ["zgłaszający", "", "Hetzel", "", "", "nauczyciel", ""]
+   ],
+   "uwagi": "Doktor. Zmarł na gorączkę żołądkowo-nerwową (tyfus); zostawił żonę i troje małoletnich dzieci. Zgłosił nauczyciel Hetzel."
+  },
+  {
+   "typ": "Z",
+   "nr": "14",
+   "str": [123],
+   "margines": "",
+   "kolumny": ["den 8.ten", "70.", "", "", "", "", "3.", ""],
+   "tekst": ["Januar", "Bromberg.", "Caroline Thiem geb|Keller", "verwittwete|Zimmergesell.", "—", "—", "—", "Altersschwäche", "der Magistrat", "Hinterl. keine|Lebens erben."],
+   "data": "1856-01-08",
+   "data_aktu": "",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["zmarła", "Karolina", "Thiem", "Keller", "70 lat", "wdowa po czeladniku ciesielskim", "Bydgoszcz"]
+   ],
+   "uwagi": "Zmarła ze starości; nie zostawiła potomstwa. Zgłosił magistrat."
+  }
+ ],
+ "inne": ""
+}

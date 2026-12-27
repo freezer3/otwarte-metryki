@@ -1,0 +1,213 @@
+{
+ "strony": [13],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "nieznany",
+  "dnia": "2026-12-26"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "106",
+   "str": [13],
+   "margines": "",
+   "kolumny": ["43.", "", "", "", "den 7.ten", "—"],
+   "tekst": ["1856.|Februar", "Morgens|7 Uhr.", "Grostwo", "todt geborner|Sohn", "—", "Carl|Rotzoll.", "Wilhelmine geb.|Manns.", "Evangelisch", "Zimmer-|polier", "—", "todt geboren"],
+   "data": "1856-02-07",
+   "data_aktu": "",
+   "miejsce": "Grostwo",
+   "osoby": [
+    ["dziecko", "", "Rotzoll", "", "", "martwo urodzony", ""],
+    ["ojciec", "Karol", "Rotzoll", "", "", "majster ciesielski", "Grostwo"],
+    ["matka", "Wilhelmina", "Rotzoll", "Manns", "", "", "Grostwo"]
+   ],
+   "uwagi": "Dziecko martwo urodzone."
+  },
+  {
+   "typ": "U",
+   "nr": "107",
+   "str": [13],
+   "margines": "",
+   "kolumny": ["44.", "", "", "", "den 9.ten", "—"],
+   "tekst": ["1856.|Februar", "Nachmit-|tags|2 Uhr.", "Grostwo", "todt geborner|Sohn.", "—", "Heinrich|Gressendorf.", "Hermine geb.|Schmidt.", "Evangelisch", "Registra-|tor.", "—", "todt geboren."],
+   "data": "1856-02-09",
+   "data_aktu": "",
+   "miejsce": "Grostwo",
+   "osoby": [
+    ["dziecko", "", "Gressendorf", "", "", "martwo urodzony", ""],
+    ["ojciec", "Henryk", "Gressendorf", "", "", "rejestrator", "Grostwo"],
+    ["matka", "Hermina", "Gressendorf", "Schmidt", "", "", "Grostwo"]
+   ],
+   "uwagi": "Dziecko martwo urodzone."
+  },
+  {
+   "typ": "U",
+   "nr": "108",
+   "str": [13],
+   "margines": "",
+   "kolumny": ["", "", "55.", "", "den 27.ten", "den 12.ten Februar"],
+   "tekst": ["1855.|December", "Früh|½ 6 Uhr", "Bromberg.", "Clara|Maria|Helene|Emilie|Elise", "Serno", "Georg William|Offermann", "Marie Helene|Louise geb.|Ruffer.", "Evangelisch", "Königl.|Eisenbahn|Director", "Frau Commerzienräthin Ruffer|Major von Gordon|Assessor Eggert"],
+   "data": "1855-12-27",
+   "data_aktu": "1856-02-12",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "Klara Maria Helena Emilia Eliza", "Offermann", "", "", "", ""],
+    ["ojciec", "Jerzy Wilhelm", "Offermann", "", "", "królewski dyrektor kolei", "Bydgoszcz"],
+    ["matka", "Maria Helena Ludwika", "Offermann", "Ruffer", "", "", "Bydgoszcz"],
+    ["chrzestna", "", "Ruffer", "", "", "żona radcy handlowego", ""],
+    ["chrzestny", "", "von Gordon", "", "", "major", ""],
+    ["chrzestny", "", "Eggert", "", "", "asesor", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "109",
+   "str": [13],
+   "margines": "",
+   "kolumny": ["", "", "56.", "", "den 4.ten", "den 13.ten Februar"],
+   "tekst": ["1856.|Februar", "Morgens|6 Uhr", "Langenau.", "Johanna|Amalie", "Serno", "August|Schröder", "Henriette geb.|Schallhorn", "Evangelisch", "Acker-|wirth", "Carl Schallhorn Ackerwirth|Jacob Rohde Wirthssohn|Eva Kosch Frau|Hulda Strehlau Jungfrau"],
+   "data": "1856-02-04",
+   "data_aktu": "1856-02-13",
+   "miejsce": "Łęgnowo",
+   "osoby": [
+    ["dziecko", "Joanna Amalia", "Schröder", "", "", "", ""],
+    ["ojciec", "August", "Schröder", "", "", "gospodarz", "Łęgnowo"],
+    ["matka", "Henrietta", "Schröder", "Schallhorn", "", "", "Łęgnowo"],
+    ["chrzestny", "Karol", "Schallhorn", "", "", "gospodarz", ""],
+    ["chrzestny", "Jakub", "Rohde", "", "", "syn gospodarza", ""],
+    ["chrzestna", "Ewa", "Kosch", "", "", "mężatka", ""],
+    ["chrzestna", "Hulda", "Strehlau", "", "", "panna", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "110",
+   "str": [13],
+   "margines": "",
+   "kolumny": ["45.", "", "", "", "den 10.ten", "den 13.ten Februar"],
+   "tekst": ["1856.|Februar", "Morgens|5 Uhr", "Bromberg", "Emil|Heinrich", "Grüzmacher", "Ernst|Hochstedt.", "Anna Louise|geb. Stutzke.", "Evangelisch", "Arbeits-|mann", "August König Nachtwächter|Henriette Pittelkau Frau", "gestorben den|23/2 56."],
+   "data": "1856-02-10",
+   "data_aktu": "1856-02-13",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "Emil Henryk", "Hochstedt", "", "", "", ""],
+    ["ojciec", "Ernest", "Hochstedt", "", "", "robotnik", "Bydgoszcz"],
+    ["matka", "Anna Ludwika", "Hochstedt", "Stutzke", "", "", "Bydgoszcz"],
+    ["chrzestny", "August", "König", "", "", "stróż nocny", ""],
+    ["chrzestna", "Henrietta", "Pittelkau", "", "", "mężatka", ""],
+    ["ksiądz", "", "Grüzmacher", "", "", "", ""]
+   ],
+   "uwagi": "Zmarł 23 II 1856."
+  },
+  {
+   "typ": "U",
+   "nr": "111",
+   "str": [13],
+   "margines": "",
+   "kolumny": ["", "", "57.", "", "den 26.ten", "den 17.ten Februar"],
+   "tekst": ["1855.|October", "Morgens", "Bromberg", "Elisabeth", "Serno", "Albert|Beckert", "Marie|geb. Stephani", "Evangelisch", "Kauf-|mann", "Rentier Stephani|Gutsbesitzer Beckert|Rendant Erle|Buchhalter Sperling|Kaufmann Breidenbach"],
+   "data": "1855-10-26",
+   "data_aktu": "1856-02-17",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "Elżbieta", "Beckert", "", "", "", ""],
+    ["ojciec", "Albert", "Beckert", "", "", "kupiec", "Bydgoszcz"],
+    ["matka", "Maria", "Beckert", "Stephani", "", "", "Bydgoszcz"],
+    ["chrzestny", "", "Stephani", "", "", "rentier", ""],
+    ["chrzestny", "", "Beckert", "", "", "właściciel majątku", ""],
+    ["chrzestny", "", "Erle", "", "", "rendant", ""],
+    ["chrzestny", "", "Sperling", "", "", "buchalter", ""],
+    ["chrzestny", "", "Breidenbach", "", "", "kupiec", ""]
+   ],
+   "uwagi": "W imieniu matki skreślono „Anna Louise” i nadpisano „Marie”."
+  },
+  {
+   "typ": "U",
+   "nr": "112",
+   "str": [13],
+   "margines": "",
+   "kolumny": ["", "6.", "", "", "den 27.ten", "den 17.ten Februar"],
+   "tekst": ["1855.|December", "—", "Bromberg", "Friedrich|Wilhelm|Richard|(: Außerehelich :)", "Serno", "Johann Carl|Heinrich|Siebern|hat sich persönlich als Vater|des Kindes gemeldet.", "Laura Wilhel-|mine Charlotte|geb. Keitel.", "Evangelisch", "Zündwaaren|Fabrikant", "Kaufmann Hoppe|Seifenfabrikant Böhlke|Fräulein Eberhard|Madame Meyer|Barbier Dittmer"],
+   "data": "1855-12-27",
+   "data_aktu": "1856-02-17",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "Fryderyk Wilhelm Ryszard", "Siebern", "", "", "nieślubny", ""],
+    ["ojciec", "Jan Karol Henryk", "Siebern", "", "", "fabrykant zapałek", "Bydgoszcz"],
+    ["matka", "Laura Wilhelmina Szarlotta", "Keitel", "Keitel", "", "", "Bydgoszcz"],
+    ["chrzestny", "", "Hoppe", "", "", "kupiec", ""],
+    ["chrzestny", "", "Böhlke", "", "", "fabrykant mydła", ""],
+    ["chrzestna", "", "Eberhard", "", "", "panna", ""],
+    ["chrzestna", "", "Meyer", "", "", "pani", ""],
+    ["chrzestny", "", "Dittmer", "", "", "cyrulik", ""]
+   ],
+   "uwagi": "Dziecko nieślubne. Nieślubny; ojciec zgłosił się osobiście."
+  },
+  {
+   "typ": "U",
+   "nr": "113",
+   "str": [13],
+   "margines": "",
+   "kolumny": ["46.", "", "", "", "den 2.ten", "den 17.ten Februar"],
+   "tekst": ["1856.|Januar", "Abends|11 Uhr", "Bromberg", "August|Heinrich", "Serno", "Carl Gottfried|Krause.", "Christiane|Pauline geb.|Wittig.", "Evangelisch", "Schneider-|meister", "Frau Doctor Lüdicke|Schneidermeister Wittig|Schneidermeister Radzewski|Madame Hübner|Kaufmann Fiedler"],
+   "data": "1856-01-02",
+   "data_aktu": "1856-02-17",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "August Henryk", "Krause", "", "", "", ""],
+    ["ojciec", "Karol Gotfryd", "Krause", "", "", "mistrz krawiecki", "Bydgoszcz"],
+    ["matka", "Krystiana Paulina", "Krause", "Wittig", "", "", "Bydgoszcz"],
+    ["chrzestna", "", "Lüdicke", "", "", "żona doktora", ""],
+    ["chrzestny", "", "Wittig", "", "", "mistrz krawiecki", ""],
+    ["chrzestny", "", "Radzewski", "", "", "mistrz krawiecki", ""],
+    ["chrzestna", "", "Hübner", "", "", "pani", ""],
+    ["chrzestny", "", "Fiedler", "", "", "kupiec", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "114",
+   "str": [13],
+   "margines": "",
+   "kolumny": ["", "", "", "5.", "den 9.ten", "den 17.ten Februar"],
+   "tekst": ["1856.|Januar", "Morgens|8 Uhr.", "Bromberg", "Helene|Emilie|Julie", "Spangenberg", "—", "Emilie geb.|Kindermann|Tochter des verstorbenen|Fleischermeisters|Carl Kindermann.", "—|Evan-|gelisch", "—", "Frau Böttchermeister Klausnitz|Auguste Koch Jungfrau"],
+   "data": "1856-01-09",
+   "data_aktu": "1856-02-17",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "Helena Emilia Julia", "Kindermann", "", "", "nieślubna", ""],
+    ["matka", "Emilia", "Kindermann", "Kindermann", "", "", "Bydgoszcz"],
+    ["chrzestna", "", "Klausnitz", "", "", "żona mistrza bednarskiego", ""],
+    ["chrzestna", "Augusta", "Koch", "", "", "panna", ""]
+   ],
+   "uwagi": "Dziecko nieślubne. Nieślubna. Matka była córką zmarłego mistrza rzeźnickiego Karola Kindermanna."
+  },
+  {
+   "typ": "U",
+   "nr": "115",
+   "str": [13],
+   "margines": "",
+   "kolumny": ["", "", "58.", "", "den 11.ten", "den 17.ten Februar"],
+   "tekst": ["1856.|Januar", "Morgens|7 Uhr.", "Bromberg.", "Johanna|Marie|Amalie", "Spangenberg", "Carl Robert|Julius|Riemer", "Hermine Ama-|lie geb. Weydener.", "Evangelisch", "Feldmesser|der Königl|Ostbahn.", "verwittwete Apotheker Caroline Weydener|Stadtrath Miller|Frau Conducteur Lichta|Feldmesser Lehmann|Feldmesser Bernecker|Fräulein Auguste Cederholm"],
+   "data": "1856-01-11",
+   "data_aktu": "1856-02-17",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "Joanna Maria Amalia", "Riemer", "", "", "", ""],
+    ["ojciec", "Karol Robert Juliusz", "Riemer", "", "", "geometra Królewskiej Kolei Wschodniej", "Bydgoszcz"],
+    ["matka", "Hermina Amalia", "Riemer", "Weydener", "", "", "Bydgoszcz"],
+    ["chrzestna", "Karolina", "Weydener", "", "", "wdowa po aptekarzu", ""],
+    ["chrzestny", "", "Miller", "", "", "radca miejski", ""],
+    ["chrzestna", "", "Lichta", "", "", "żona konduktora", ""],
+    ["chrzestny", "", "Lehmann", "", "", "geometra", ""],
+    ["chrzestny", "", "Bernecker", "", "", "geometra", ""],
+    ["chrzestna", "Augusta", "Cederholm", "", "", "panna", ""]
+   ],
+   "uwagi": ""
+  }
+ ],
+ "inne": ""
+}

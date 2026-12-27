@@ -1,0 +1,237 @@
+{
+ "strony": [25],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "nieznany",
+  "dnia": "2026-12-26"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "244",
+   "str": [25],
+   "margines": "",
+   "kolumny": ["118.", "", "", "", "den 22.ten", "den 30.ten Maerz"],
+   "tekst": ["Maerz", "Früh|7 Uhr.", "Bromberg", "August|Julius", "Serno", "Julius|Meilike|ansäßig in Landsberger Holländer", "Amalie geb.|Schneider.", "Evangelisch", "Schiffer", "Michael Meilike Schiffseigner|August Neubauer Schiffseigner|Julius Stellmacher Schiffer"],
+   "data": "1856-03-22",
+   "data_aktu": "1856-03-30",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "August Juliusz", "Meilike", "", "", "", ""],
+    ["ojciec", "Juliusz", "Meilike", "", "", "szyper", "Bydgoszcz"],
+    ["matka", "Amalia", "Meilike", "Schneider", "", "", "Bydgoszcz"],
+    ["chrzestny", "Michał", "Meilike", "", "", "właściciel statku", ""],
+    ["chrzestny", "August", "Neubauer", "", "", "właściciel statku", ""],
+    ["chrzestny", "Juliusz", "Stellmacher", "", "", "szyper", ""]
+   ],
+   "uwagi": "Ojciec, szyper, mieszkał na stałe w Landsberger Holländer."
+  },
+  {
+   "typ": "U",
+   "nr": "245",
+   "str": [25],
+   "margines": "",
+   "kolumny": ["", "", "107.", "", "den 3.ten", "den 30.ten Maerz"],
+   "tekst": ["Maerz", "Früh|2 Uhr.", "Zawadda", "Henriette|Elisabeth", "Grüzmacher", "Michael|Musolf.", "Eva Rosine|geb. Wiese", "Evangelisch", "Einlieger", "Pauline Stöck Jungfrau|Friedrich Hartkopf Junggesell|Florentine Krumm Frau"],
+   "data": "1856-03-03",
+   "data_aktu": "1856-03-30",
+   "miejsce": "Zawada",
+   "osoby": [
+    ["dziecko", "Henrietta Elżbieta", "Musolf", "", "", "", ""],
+    ["ojciec", "Michał", "Musolf", "", "", "komornik", "Zawada"],
+    ["matka", "Ewa Rozyna", "Musolf", "Wiese", "", "", "Zawada"],
+    ["chrzestna", "Paulina", "Stöck", "", "", "panna", ""],
+    ["chrzestny", "Fryderyk", "Hartkopf", "", "", "kawaler", ""],
+    ["chrzestna", "Florentyna", "Krumm", "", "", "mężatka", ""],
+    ["ksiądz", "", "Grüzmacher", "", "", "", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "246",
+   "str": [25],
+   "margines": "",
+   "kolumny": ["", "", "108.", "", "den 9.ten", "den 30.ten Maerz"],
+   "tekst": ["Maerz", "Nachmit-|tags|3 Uhr.", "", "Caroline", "Grüzmacher", "Ludwig|Kison", "Wilhelmine geb.|Ristau", "Evangelisch", "Einlieger", "Wilhelmine Kison Jungfrau|Louise Altenburg Frau|Daniel Ross Junggesell"],
+   "data": "1856-03-09",
+   "data_aktu": "1856-03-30",
+   "miejsce": "",
+   "osoby": [
+    ["dziecko", "Karolina", "Kison", "", "", "", ""],
+    ["ojciec", "Ludwik", "Kison", "", "", "komornik", ""],
+    ["matka", "Wilhelmina", "Kison", "Ristau", "", "", ""],
+    ["chrzestna", "Wilhelmina", "Kison", "", "", "panna", ""],
+    ["chrzestna", "Ludwika", "Altenburg", "", "", "mężatka", ""],
+    ["chrzestny", "Daniel", "Ross", "", "", "kawaler", ""],
+    ["ksiądz", "", "Grüzmacher", "", "", "", ""]
+   ],
+   "uwagi": "Miejsca urodzenia nie wpisano."
+  },
+  {
+   "typ": "U",
+   "nr": "247",
+   "str": [25],
+   "margines": "",
+   "kolumny": ["", "", "109.", "", "den 25.ten", "den 30.ten Maerz"],
+   "tekst": ["Maerz", "Abends|9 Uhr.", "Groß|Schittno", "Marie|Justine", "Grüzmacher", "Christoph|Frase.", "Eva Rosine geb.|Dahm", "Evangelisch", "Käthner|und|Schneider", "Johann Frase Junggesell|Justine Ross Jungfrau|Wilhelmine Mill Frau"],
+   "data": "1856-03-25",
+   "data_aktu": "1856-03-30",
+   "miejsce": "Sitno",
+   "osoby": [
+    ["dziecko", "Maria Justyna", "Frase", "", "", "", ""],
+    ["ojciec", "Krzysztof", "Frase", "", "", "chałupnik i krawiec", "Sitno"],
+    ["matka", "Ewa Rozyna", "Frase", "Dahm", "", "", "Sitno"],
+    ["chrzestny", "Jan", "Frase", "", "", "kawaler", ""],
+    ["chrzestna", "Justyna", "Ross", "", "", "panna", ""],
+    ["chrzestna", "Wilhelmina", "Mill", "", "", "mężatka", ""],
+    ["ksiądz", "", "Grüzmacher", "", "", "", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "248",
+   "str": [25],
+   "margines": "",
+   "kolumny": ["119.", "", "", "", "den 24.ten", "den 30.ten Maerz"],
+   "tekst": ["Maerz", "Morgens|7 Uhr.", "Bromberg", "Adolph|Franz|Eduard.", "Grüzmacher", "Carl|Schewe|ist todt.", "Minna geb.|Perske.", "Evan-|gelisch|Katho-|lisch", "Schuh-|macher", "Wilhelmine Büttner Frau|Emilie Krupka Jungfrau|Eduard Scharlow Klempner|Adolph Döhring Schreiber|Pauline Wiszinska Jungfrau"],
+   "data": "1856-03-24",
+   "data_aktu": "1856-03-30",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "Adolf Franciszek Edward", "Schewe", "", "", "", ""],
+    ["ojciec", "Karol", "Schewe", "", "", "szewc", "Bydgoszcz"],
+    ["matka", "Minna", "Schewe", "Perske", "", "", "Bydgoszcz"],
+    ["chrzestna", "Wilhelmina", "Büttner", "", "", "mężatka", ""],
+    ["chrzestna", "Emilia", "Krupka", "", "", "panna", ""],
+    ["chrzestny", "Edward", "Scharlow", "", "", "blacharz", ""],
+    ["chrzestny", "Adolf", "Döhring", "", "", "pisarz", ""],
+    ["chrzestna", "Paulina", "Wiszinska", "", "", "panna", ""],
+    ["ksiądz", "", "Grüzmacher", "", "", "", ""]
+   ],
+   "uwagi": "Ojciec już nie żył. Ojciec był ewangelikiem, matka katoliczką."
+  },
+  {
+   "typ": "U",
+   "nr": "249",
+   "str": [25],
+   "margines": "",
+   "kolumny": ["", "", "110.", "", "den 29.ten", "den 31.ten Maerz"],
+   "tekst": ["Maerz", "Nach-|mittags|2 Uhr.", "Nimtsch", "Alwine|Ottilie", "Romberg", "Daniel|Potratz.", "Eva Rosine geb.|Bethke.", "Evangelisch", "Käthner", "Friedrich Potratz Käthner|Eva Rosine Potratz Frau", "gestorben den|31/3 56."],
+   "data": "1856-03-29",
+   "data_aktu": "1856-03-31",
+   "miejsce": "Niemcz",
+   "osoby": [
+    ["dziecko", "Alwina Otylia", "Potratz", "", "", "", ""],
+    ["ojciec", "Daniel", "Potratz", "", "", "chałupnik", "Niemcz"],
+    ["matka", "Ewa Rozyna", "Potratz", "Bethke", "", "", "Niemcz"],
+    ["chrzestny", "Fryderyk", "Potratz", "", "", "chałupnik", ""],
+    ["chrzestna", "Ewa Rozyna", "Potratz", "", "", "mężatka", ""]
+   ],
+   "uwagi": "Zmarła 31 III 1856, w dniu chrztu."
+  },
+  {
+   "typ": "U",
+   "nr": "250",
+   "str": [25],
+   "margines": "",
+   "kolumny": ["120.", "", "", "", "den 4.ten", "den 2.ten April"],
+   "tekst": ["Maerz", "Mittags|12 Uhr", "Lochowice", "Julius|Hermann.", "Romberg", "Carl|Kühnass", "Henriette geb.|Radtke.", "Evangelisch", "Arbeits-|mann", "Caroline Grunow Frau|und die Mutter des Kindes."],
+   "data": "1856-03-04",
+   "data_aktu": "1856-04-02",
+   "miejsce": "Łochowice",
+   "osoby": [
+    ["dziecko", "Juliusz Herman", "Kühnass", "", "", "", ""],
+    ["ojciec", "Karol", "Kühnass", "", "", "robotnik", "Łochowice"],
+    ["matka", "Henrietta", "Kühnass", "Radtke", "", "", "Łochowice"],
+    ["chrzestna", "Karolina", "Grunow", "", "", "mężatka", ""]
+   ],
+   "uwagi": "Drugą chrzestną była matka dziecka."
+  },
+  {
+   "typ": "U",
+   "nr": "251",
+   "str": [25],
+   "margines": "",
+   "kolumny": ["121.", "", "", "", "den 25.ten", "den 30.ten Maerz"],
+   "tekst": ["Maerz", "Morgens|5 Uhr", "Pietzke", "Julius|Gottlieb", "Grüzmacher", "Gottlieb|Busse", "Louise geb.|Ristau", "Evangelisch", "Käthner", "Gottfried Kreisel Lehrer|Dorothea Rüstau Frau|Friedrich Bohlmann Junggesell"],
+   "data": "1856-03-25",
+   "data_aktu": "1856-03-30",
+   "miejsce": "Piecki",
+   "osoby": [
+    ["dziecko", "Juliusz Bogumił", "Busse", "", "", "", ""],
+    ["ojciec", "Bogumił", "Busse", "", "", "chałupnik", "Piecki"],
+    ["matka", "Ludwika", "Busse", "Ristau", "", "", "Piecki"],
+    ["chrzestny", "Gotfryd", "Kreisel", "", "", "nauczyciel", ""],
+    ["chrzestna", "Dorota", "Rüstau", "", "", "mężatka", ""],
+    ["chrzestny", "Fryderyk", "Bohlmann", "", "", "kawaler", ""],
+    ["ksiądz", "", "Grüzmacher", "", "", "", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "252",
+   "str": [25],
+   "margines": "",
+   "kolumny": ["", "", "111.", "", "den 25.ten", "den 30.ten Maerz"],
+   "tekst": ["Maerz", "Abends|8 Uhr.", "Bromberg", "Maria|Friedericke", "Serno", "Emanuel|Lehmann", "Caroline geb.|Wiese", "Evangelisch", "Bäcker-|meister", "Juliane Klatkowska Frau|Ernst Jentsch Schneider Werkführer"],
+   "data": "1856-03-25",
+   "data_aktu": "1856-03-30",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "Maria Fryderyka", "Lehmann", "", "", "", ""],
+    ["ojciec", "Emanuel", "Lehmann", "", "", "mistrz piekarski", "Bydgoszcz"],
+    ["matka", "Karolina", "Lehmann", "Wiese", "", "", "Bydgoszcz"],
+    ["chrzestna", "Julianna", "Klatkowska", "", "", "mężatka", ""],
+    ["chrzestny", "Ernest", "Jentsch", "", "", "kierownik warsztatu krawieckiego", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "253",
+   "str": [25],
+   "margines": "",
+   "kolumny": ["122.", "", "", "", "den 24.ten", "den 3.ten April"],
+   "tekst": ["Maerz", "Früh|1 Uhr.", "Colonie|Kruschin", "Carl|Rudolph", "Romberg", "Michael|Schuhr", "Juliane geb.|Specht.", "Evangelisch", "Schneider-|meister", "Carl Böttcher Junggesell|Henriette Krause Wittwe|Friedrich Böttcher Wirth"],
+   "data": "1856-03-24",
+   "data_aktu": "1856-04-03",
+   "miejsce": "Kruszyn",
+   "osoby": [
+    ["dziecko", "Karol Rudolf", "Schuhr", "", "", "", ""],
+    ["ojciec", "Michał", "Schuhr", "", "", "mistrz krawiecki", "Kruszyn"],
+    ["matka", "Julianna", "Schuhr", "Specht", "", "", "Kruszyn"],
+    ["chrzestny", "Karol", "Böttcher", "", "", "kawaler", ""],
+    ["chrzestna", "Henrietta", "Krause", "", "", "wdowa", ""],
+    ["chrzestny", "Fryderyk", "Böttcher", "", "", "gospodarz", ""]
+   ],
+   "uwagi": ""
+  },
+  {
+   "typ": "U",
+   "nr": "254",
+   "str": [25],
+   "margines": "",
+   "kolumny": ["123.", "", "", "", "den 29.ten", "den 3.ten April"],
+   "tekst": ["Maerz", "Früh|4 Uhr.", "Bromberg.", "Heinrich|Albert.", "Romberg", "Martin|Läschke", "Wilhelmine|geb. Döpke", "Evangelisch", "Schiffs-|eigner.", "Executor Spess|Executor Meybauer|Thor Controleur Schick|Chausseeaufseher Jandt|Getreidehändler Pickel|Kaufmann Schubert"],
+   "data": "1856-03-29",
+   "data_aktu": "1856-04-03",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "Henryk Albert", "Läschke", "", "", "", ""],
+    ["ojciec", "Marcin", "Läschke", "", "", "właściciel statku", "Bydgoszcz"],
+    ["matka", "Wilhelmina", "Läschke", "Döpke", "", "", "Bydgoszcz"],
+    ["chrzestny", "", "Spess", "", "", "egzekutor", ""],
+    ["chrzestny", "", "Meybauer", "", "", "egzekutor", ""],
+    ["chrzestny", "", "Schick", "", "", "kontroler bramy miejskiej", ""],
+    ["chrzestny", "", "Jandt", "", "", "dozorca szosowy", ""],
+    ["chrzestny", "", "Pickel", "", "", "handlarz zbożem", ""],
+    ["chrzestny", "", "Schubert", "", "", "kupiec", ""]
+   ],
+   "uwagi": ""
+  }
+ ],
+ "inne": ""
+}

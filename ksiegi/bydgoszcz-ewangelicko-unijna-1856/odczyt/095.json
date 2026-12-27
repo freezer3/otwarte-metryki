@@ -1,0 +1,32 @@
+{
+ "strony": [95],
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "effort": "nieznany",
+  "dnia": "2026-12-26"
+ },
+ "wpisy": [
+  {
+   "typ": "U",
+   "nr": "1028",
+   "str": [95],
+   "margines": "",
+   "kolumny": ["496.", "", "", "", "den 26.ten", "den 31.ten December"],
+   "tekst": ["December", "Vormittags|11 Uhr", "Bromberg", "Robert|Oswald|Hermann", "Romberg", "Hugo Rudolph|Oswald|Scholtz.", "Caroline Floren-|tine geb.|Oestenreich", "Evangelisch", "Buchhalter|bei der|Ostbahn", "Feldmesser Czymkowski[?]|Frau Bäckermeister Geldner|Frau Calculator Kundt|Frau Registrator Stegmann"],
+   "data": "1856-12-26",
+   "data_aktu": "1856-12-31",
+   "miejsce": "Bydgoszcz",
+   "osoby": [
+    ["dziecko", "Robert Oswald Herman", "Scholtz", "", "", "", ""],
+    ["ojciec", "Hugon Rudolf Oswald", "Scholtz", "", "", "buchalter Kolei Wschodniej", "Bydgoszcz"],
+    ["matka", "Karolina Florentyna", "Scholtz", "Oestenreich", "", "", "Bydgoszcz"],
+    ["chrzestny", "", "Czymkowski[?]", "", "", "geometra", ""],
+    ["chrzestna", "", "Geldner", "", "", "żona mistrza piekarskiego", ""],
+    ["chrzestna", "", "Kundt", "", "", "żona rachmistrza", ""],
+    ["chrzestna", "", "Stegmann", "", "", "żona rejestratora", ""]
+   ],
+   "uwagi": ""
+  }
+ ],
+ "inne": "Die völlige Uebereinstimmung dieses Duplicats mit dem Unicat wird hiermit bescheinigt.|Bromberg den 1ten Januar 1857|Der Consistorialrath|Romberg"
+}
