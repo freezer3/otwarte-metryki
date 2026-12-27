@@ -203,7 +203,7 @@ function listBooks() {
   const parishes = new Map();
   for (const book of state.ksiegi) parishes.set(book.parafia, [...(parishes.get(book.parafia) ?? []), book]);
   for (const [parish, books] of parishes) {
-    const links = books.map((book) =>
+    const links = books.sort((one, other) => one.rok - other.rok).map((book) =>
       node("li", {}, node("a", { href: `${REPO}/tree/main/ksiegi/${book.id}` }, book.lata), node("span", {}, bookState(book))));
     const without = books.some((book) => book.pomijamy.includes("M"))
       ? node("p", { class: "cicho" }, "Bez ślubów, bo są już w ", node("a", { href: "https://geneteka.genealodzy.pl/" }, "Genetece"), ".")

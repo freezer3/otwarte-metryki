@@ -940,8 +940,9 @@ def test_the_last_polish_groups_do_not_go_to_everybody(book, monkeypatch, capsys
     polish = ksiega.Ksiega(**{**BOOK, "id": "polska-1850", "jednostka": 5, "commons_id": 0})
     pairs = [(polish, [1]), (polish, [2])] + [(book, [page]) for page in range(1, 9)]
     monkeypatch.setattr(pomoc, "wolne", lambda claimed: list(pairs))
-    for enough, given in [(2, 2), (3, 5)]:
+    for enough, each, given in [(2, 0, 2), (3, 0, 5), (2, 1, 5)]:
         monkeypatch.setattr(pomoc, "MANY", enough)
+        monkeypatch.setattr(pomoc, "EACH", each)
         pomoc.pomoz(5)
         assert capsys.readouterr().out.count("\n=== ") == given
 

@@ -19,6 +19,7 @@ REPO = "freezer3/otwarte-metryki"
 BATCH = Path("paczka")
 RESERVED = Path("zajete.txt")
 MANY = 500  # below this the last Polish groups would go to many helpers at the same time
+EACH = 100  # and a big batch needs that many groups to choose from for each one it takes
 CHANGE_PAGES = 10  # a hundred open pull requests each
 CLAIM = re.compile(r"([a-z0-9-]+-\d{4}):\s*(całość|\d{3,}(?:\s*,\s*\d{3,})*)")
 WHOLE = 0  # stands for every page group of a book
@@ -110,7 +111,7 @@ def pomoz(count: int, where: str = "") -> None:
         )
     if not where:  # the registers from Polish archives come first
         polish = [(book, pages) for book, pages in free if book.jednostka]
-        free = polish if len(polish) >= MANY else free
+        free = polish if len(polish) >= max(MANY, EACH * count) else free
     random.shuffle(free)
     chosen: list[tuple[Ksiega, list[int]]] = []
     while free and len(chosen) < count:
