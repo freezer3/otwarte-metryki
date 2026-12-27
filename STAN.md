@@ -1,6 +1,6 @@
 # Stan ksiąg
 
-## Czekają na czytanie: 84
+## Czekają na czytanie: 82
 
 | Księga | Wpisy | Przeczytane grupy stron |
 |---|--:|--:|
@@ -86,10 +86,8 @@
 | [Włocławek, św. Jana Chrzciciela, rzymskokatolicka, 1822](ksiegi/wloclawek-sw-jana-chrzciciela-1822/) | 0 | 0 z 145 |
 | [Włocławek, św. Jana Chrzciciela, rzymskokatolicka, 1841](ksiegi/wloclawek-sw-jana-chrzciciela-1841/) | 0 | 0 z 124 |
 | [Włocławek, św. Jana Chrzciciela, rzymskokatolicka, 1857](ksiegi/wloclawek-sw-jana-chrzciciela-1857/) | 0 | 0 z 155 |
-| [Satanów, rzymskokatolicka, 1888](ksiegi/satanow-1888/) | 0 | 0 z 72 |
-| [Satanów, rzymskokatolicka, 1889](ksiegi/satanow-1889/) | 0 | 0 z 88 |
 
-## Przeczytane: 43
+## Przeczytane: 45
 
 | Księga | Wpisy | Przeczytane grupy stron |
 |---|--:|--:|
@@ -120,6 +118,8 @@
 | [Satanów, rzymskokatolicka, 1885](ksiegi/satanow-1885/) | 416 | 70 z 70 |
 | [Satanów, rzymskokatolicka, 1886](ksiegi/satanow-1886/) | 418 | 71 z 71 |
 | [Satanów, rzymskokatolicka, 1887](ksiegi/satanow-1887/) | 457 | 80 z 80 |
+| [Satanów, rzymskokatolicka, 1888](ksiegi/satanow-1888/) | 451 | 72 z 72 |
+| [Satanów, rzymskokatolicka, 1889](ksiegi/satanow-1889/) | 436 | 88 z 88 |
 | [Satanów, rzymskokatolicka, 1890](ksiegi/satanow-1890/) | 412 | 83 z 83 |
 | [Satanów, rzymskokatolicka, 1891](ksiegi/satanow-1891/) | 426 | 85 z 85 |
 | [Satanów, rzymskokatolicka, 1892](ksiegi/satanow-1892/) | 458 | 93 z 93 |

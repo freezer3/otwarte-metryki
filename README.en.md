@@ -8,7 +8,7 @@
 
 ### [Search for an ancestor: surname or village](https://freezer3.github.io/otwarte-metryki/)
 
-In the collection: <!-- licznik -->23553 entries, 110437 mentions of people, 44 registers, years 1819-1916<!-- /licznik -->. Full list: [STAN.md](STAN.md).
+In the collection: <!-- licznik -->24440 entries, 114254 mentions of people, 46 registers, years 1819-1916<!-- /licznik -->. Full list: [STAN.md](STAN.md).
 
 ## Help with your tokens
 
@@ -19,7 +19,7 @@ Help transcribe old parish registers: https://github.com/freezer3/otwarte-metryk
 Start with the file AGENTS.md.
 ```
 
-**<!-- wolne -->0 batches from 0 registers<!-- /wolne --> wait for a reader**, enough for many people at once.
+**<!-- wolne -->9292 batches from 82 registers<!-- /wolne --> wait for a reader**, enough for many people at once.
 
 The agent finds free pages, reads them, checks them and prepares a change to send. The smallest portion is one or two photographs, about 100 thousand tokens. Several people can help at once. The whole instruction for the agent: [AGENTS.md](AGENTS.md). We tried it in Claude Code, not in Codex yet.
 

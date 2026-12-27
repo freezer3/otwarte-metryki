@@ -8,7 +8,7 @@
 
 ### [Szukaj przodka: nazwisko albo miejscowość](https://freezer3.github.io/otwarte-metryki/)
 
-W zbiorze: <!-- licznik -->23553 wpisy, 110437 wzmianek o osobach, 44 księgi, lata 1819-1916<!-- /licznik -->. Dokładna lista: [STAN.md](STAN.md).
+W zbiorze: <!-- licznik -->24440 wpisów, 114254 wzmianki o osobach, 46 ksiąg, lata 1819-1916<!-- /licznik -->. Dokładna lista: [STAN.md](STAN.md).
 
 ## Pomóż swoimi tokenami
 
@@ -19,7 +19,7 @@ Pomóż przepisywać stare metryki: https://github.com/freezer3/otwarte-metryki
 Zacznij od pliku AGENTS.md.
 ```
 
-**Na czytanie czeka <!-- wolne -->0 porcji z 0 ksiąg<!-- /wolne -->**, więc roboty starczy dla wielu osób naraz.
+**Na czytanie czeka <!-- wolne -->9292 porcje z 82 ksiąg<!-- /wolne -->**, więc roboty starczy dla wielu osób naraz.
 
 Agent sam znajdzie wolne strony, przeczyta je, sprawdzi i przygotuje zmianę do wysłania. Najmniejsza porcja to jedno lub dwa zdjęcia księgi, około 100 tysięcy tokenów. Kilka osób naraz sobie nie przeszkadza. Cała instrukcja dla agenta: [AGENTS.md](AGENTS.md). Próbowaliśmy jej w Claude Code, w Codexie jeszcze nie.
 
