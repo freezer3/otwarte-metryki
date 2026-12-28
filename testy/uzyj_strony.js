@@ -38,9 +38,9 @@
     }
     const answer = await realFetch(name, ...rest);
     if (!answer.ok) failures++;
-    if (first || name !== "dane/ksiegi.json") return answer;
+    if (first || name !== "dane/ksiegi.json" || rest[0]) return answer;
     await inParallel; // with a question in the address the search data does not wait for the books
-    return Response.json((await answer.json()).map((book) => ({ ...book, osob: undefined }))); // an older file
+    return Response.json((await answer.json()).map((book) => ({ ...book, wpisow: 2, osob: undefined }))); // the file of an older build, until asked for past the cache
   };
 
   const ask = async () => {
@@ -71,6 +71,13 @@
     await until("the question again", () => !location.hash);
     await pause(200);
     seen.czekanie.wstecz = status();
+    const fields = ["pytanie", "typ", "od", "do"];
+    const values = question();
+    for (const id of fields) field(id).value = "";
+    typed();
+    await until("the totals without a number the older file does not have", () => status().startsWith("W zbiorze"));
+    seen.stare_ksiegi = status();
+    fields.forEach((id, index) => (field(id).value = values[index]));
     field("do").value = "1800";
     typed();
     await until("another question", () => location.search.endsWith("1800"));
@@ -100,10 +107,6 @@
     typed();
     await until("the answer after an entry", () => !location.hash);
     seen.adres_po_wpisie = location.search;
-    for (const id of ["pytanie", "typ", "od", "do"]) field(id).value = "";
-    typed();
-    await until("the totals without the older file's missing number", () => status().startsWith("W zbiorze"));
-    seen.stare_ksiegi = status();
     return seen;
   };
 

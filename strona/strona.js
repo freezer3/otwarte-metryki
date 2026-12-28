@@ -1,4 +1,4 @@
-import { GLOWNI, KREWNY, MIEJSCE, OSOBA, PARAFIA, PODOBNA, PODOBNE_MIEJSCE, POCZATEK, przygotuj, RAZEM, szukaj, TA_SAMA, WPIS } from "./szukaj.js";
+import { GLOWNI, KREWNY, MIEJSCE, OSOBA, PARAFIA, PODOBNA, PODOBNE_MIEJSCE, POCZATEK, przygotuj, RAZEM, tenSamZbior, szukaj, TA_SAMA, WPIS } from "./szukaj.js";
 
 const REPO = "https://github.com/freezer3/otwarte-metryki";
 const PAGE = 50;
@@ -16,8 +16,8 @@ function node(tag, attributes = {}, ...children) {
   return made;
 }
 
-async function load(name) {
-  const answer = await fetch(`dane/${name}.json`);
+async function load(name, options) {
+  const answer = await fetch(`dane/${name}.json`, options);
   if (!answer.ok) throw new Error(`${name}: ${answer.status}`);
   return answer.json();
 }
@@ -27,14 +27,19 @@ const books = load("ksiegi"); // small, enough for the totals and the list
 /** The search data is big. It loads once, or again after a failure, and then answers if somebody is waiting. */
 function loadSearch() {
   state.wczytywany ??= Promise.all([load("wpisy"), books])
-    .then(([entries, ksiegi]) => (state.zbior = przygotuj(entries, ksiegi)))
+    // the site may have changed since the page was opened: then both files again, not from the browser cache
+    .then((files) => (tenSamZbior(...files) ? files : Promise.all(["wpisy", "ksiegi"].map((name) => load(name, { cache: "reload" })))))
+    .then((files) => {
+      if (!tenSamZbior(...files)) throw new Error("wpisy.json and ksiegi.json come from two builds");
+      state.zbior = przygotuj(...files);
+      state.ksiegi = files[1];
+    })
     .then(
       () => state.czeka && fromAddress(),
       () => {
         state.wczytywany = null;
         if (!state.czeka) return;
-        element("zbior").hidden = false;
-        element("stan").textContent = "Nie udało się wczytać zbioru. Spróbuj jeszcze raz albo odśwież stronę.";
+        element("stan").textContent = "Nie udało się wczytać zbioru. Zapytaj jeszcze raz albo odśwież stronę.";
       },
     );
 }
@@ -45,7 +50,7 @@ function searchReady() {
   if (state.czeka) {
     element("wyniki").replaceChildren();
     element("wiecej").hidden = true;
-    element("zbior").hidden = true;
+    element("zbior").hidden = false; // something to read in the meantime
     element("stan").textContent = "Wczytuję zbiór…";
     loadSearch();
   }
@@ -182,14 +187,15 @@ function search(ile = PAGE) {
   const od = Number(element("od").value) || 0;
   const doRoku = Number(element("do").value) || 9999;
   const everything = !query && !typ && !od && doRoku === 9999;
-  element("zbior").hidden = !everything;
   if (everything) {
+    element("zbior").hidden = false;
     state.czeka = false;
     state.wyniki = [];
     element("wiecej").hidden = true;
     return summary();
   }
   if (!searchReady()) return;
+  element("zbior").hidden = true;
   state.wyniki = szukaj(state.zbior, query, { typ, od, doRoku });
   const count = (...ranks) => state.wyniki.filter((item) => ranks.includes(item.ocena)).length;
   const parts = [

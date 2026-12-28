@@ -244,7 +244,7 @@ def zbuduj_wszystko() -> str:
         }
         books[-1] |= {"archiwum": book.archiwum, "sygnatura": book.sygnatura, "pomijamy": book.pomijamy}
         index += [_do_wyszukiwarki(number, book, entry) for entry in entries]
-        people += sum(len(entry["osoby"]) for entry in entries)
+        people += books[-1]["osob"]
         parts: dict[int, list[dict]] = {}
         for entry in _na_strone(book, entries):
             parts.setdefault(entry["str"][0] // STRON_W_PLIKU, []).append(entry)

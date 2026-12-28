@@ -43,6 +43,13 @@ export function ocena(asked, word) {
   return changes <= limit ? PODOBNA + (changes - 1) / 10 : null; // one changed letter comes before two
 }
 
+/** Do the entries belong to these books? They name a book by its place in the list, so both must come from one build. */
+export function tenSamZbior(entries, books) {
+  const counts = books.map(() => 0);
+  for (const wpis of entries) counts[wpis[WPIS.ksiega]] = (counts[wpis[WPIS.ksiega]] ?? 0) + 1;
+  return counts.length === books.length && books.every(({ wpisow }, index) => counts[index] === wpisow);
+}
+
 /** Prepares entries once: words of every person and the simplified forms of every different word. */
 export function przygotuj(entries, books) {
   const vocabulary = new Map();
