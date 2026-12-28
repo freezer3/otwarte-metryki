@@ -191,6 +191,7 @@ def _na_strone(book: Ksiega, entries: list[dict]) -> list[dict]:
         {key: entry[key] for key in keys}
         | ({"skany": [scans[page - 1] for page in entry["str"]]} if scans else {})
         | {"tekst": [ciagly(text) for text in [entry["margines"], *entry["tekst"]] if text]}
+        | ({} if entry["osoby"] else {"margines": ciagly(entry["margines"])})  # the page names the entry by it
         for entry in entries
     ]
 
