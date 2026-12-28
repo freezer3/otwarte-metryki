@@ -111,7 +111,12 @@ def _otwarty(path: Path):
 
     if path not in _otwarte:
         _zamknij()
-        _otwarte[path] = PdfReader(path.open("rb"))
+        file = path.open("rb")
+        try:
+            _otwarte[path] = PdfReader(file)
+        except BaseException:
+            file.close()  # a damaged PDF fails again for every page, and open files have a limit
+            raise
     return _otwarte[path]
 
 

@@ -1035,3 +1035,14 @@ def test_a_book_is_opened_once_for_all_its_pages(book, tmp_path, monkeypatch):
     assert len(opened) == 1 and not opened[0].resolved_objects  # no photograph stays in memory
     commons.sprzataj(book)
     assert opened[0].stream.closed and not list(commons.CACHE.iterdir())
+
+
+def test_a_damaged_book_leaves_no_open_file(book, tmp_path, monkeypatch):
+    monkeypatch.setattr(commons, "CACHE", tmp_path / "pamiec")
+    commons.CACHE.mkdir()
+    (commons.CACHE / f"{book.id}.pdf").write_bytes(b"not a PDF")
+    files, reader = [], pypdf.PdfReader
+    monkeypatch.setattr(pypdf, "PdfReader", lambda file: files.append(file) or reader(file))
+    with pytest.raises(pypdf.errors.PyPdfError):
+        commons.strona(book, 1)
+    assert files[0].closed
