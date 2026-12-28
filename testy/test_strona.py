@@ -97,7 +97,7 @@ def uzyta(tmp_path_factory):
         assert not os.environ.get("CI"), "the CI runner has no Google Chrome"
         pytest.skip("needs Google Chrome")
     wynik = queue.Queue()
-    serwer = functools.partial(Serwer, wynik=wynik, odmowy=[PLIK, *["/dane/wpisy.json"] * 2])
+    serwer = functools.partial(Serwer, wynik=wynik, odmowy=[PLIK, PLIK, *["/dane/wpisy.json"] * 2])
     server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), serwer)
     threading.Thread(target=server.serve_forever, daemon=True).start()
     log = tmp_path_factory.mktemp("log") / "chrome.txt"
@@ -147,7 +147,8 @@ def test_the_totals_do_not_wait_for_the_search_data(uzyta):
 
 def test_a_question_waits_for_the_search_data(uzyta):
     waiting = "Wczytuję zbiór…"
-    assert uzyta["czekanie"] == {"pytanie": waiting, "link": waiting, "wstecz": waiting}
+    failed = "Nie udało się wczytać wpisu. Odśwież stronę."
+    assert uzyta["czekanie"] == {"pytanie": waiting, "link": failed, "wstecz": waiting}
     assert uzyta["odpowiedzi"] == ["Znaleziono 1 wpis."]
 
 
@@ -155,3 +156,10 @@ def test_an_entry_that_failed_to_load_opens_the_second_time(uzyta):
     assert uzyta["po_bledzie"] == ["Nie udało się wczytać wpisu. Zamknij i otwórz ponownie."]
     (entry,) = uzyta["po_ponowieniu"]  # nothing left of the failed try
     assert "Tekst aktu" in entry
+
+
+def test_a_link_shows_its_entry_without_the_search_data(uzyta):
+    summary = "Wincenty Słobodzianchrzest, ur. 25.03.1887 · Wieś · Wieś, rzymskokatolicka"
+    assert uzyta["link"] == {"wpis": summary, "wyszukiwarka": False, "zly_klucz": ["Nie ma takiego wpisu.", 0, False]}
+    assert uzyta["spozniony_wpis"] == ["Znaleziono 1 wpis.", 1]
+    assert uzyta["po_linku"] == ["Znaleziono 1 wpis.", "?q=S%C5%82obodzian"]

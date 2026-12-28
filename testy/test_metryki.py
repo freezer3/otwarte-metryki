@@ -67,7 +67,7 @@ def test_the_key_of_an_entry_names_the_small_file_that_holds_it(book):
     data = Path("strona/dane")
     answer(book)
     pomoc.oddaj("wies-1887-003", "some-model", "low")
-    answer(book, "wies-1887-005", typ="Z", str=[5, 6], osoby=[["zmarły", "Jan", "Nowak", "", "", "", ""]])
+    answer(book, "wies-1887-005", typ="Z", str=[5, 6], osoby=[], uwagi="Nieczytelne")
     pomoc.oddaj("wies-1887-005", "some-model", "low")
     ksiega.pisz(data / "wies-1887.json", "[]")  # left by an older build
     ksiega.pisz(data / "dawna-1850" / "7.json", "[]")
@@ -78,6 +78,8 @@ def test_the_key_of_an_entry_names_the_small_file_that_holds_it(book):
         files[found[1]] = f"wies-1887/{page // buduj.STRON_W_PLIKU}.json"
         assert found[1] in [one["klucz"] for one in json.loads((data / files[found[1]]).read_text(encoding="utf-8"))]
     assert files == {"u3-1": "wies-1887/0.json", "z5-1": "wies-1887/1.json"}
+    [named], [nobody] = [json.loads((data / file).read_text(encoding="utf-8")) for file in files.values()]
+    assert "margines" not in named and nobody["margines"] == "Новакъ"
     assert {path.name for path in data.iterdir()} == {"ksiegi.json", "wpisy.json", "wies-1887"}
 
 

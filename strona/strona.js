@@ -18,13 +18,13 @@ function node(tag, attributes = {}, ...children) {
 
 async function load(name, options) {
   const answer = await fetch(`dane/${name}.json`, options);
-  if (!answer.ok) throw new Error(`${name}: ${answer.status}`);
+  if (!answer.ok) throw Object.assign(new Error(`${name}: ${answer.status}`), { status: answer.status });
   return answer.json();
 }
 
 const books = load("ksiegi"); // small, enough for the totals and the list
 
-/** The search data is big. It loads once, or again after a failure, and then answers if somebody is waiting. */
+/** The search data is big and a link to one entry does without it. It loads once, or again after a failure, and then answers if somebody is waiting. */
 function loadSearch() {
   state.wczytywany ??= Promise.all([load("wpisy"), books])
     // the site may have changed since the page was opened: then both files again, not from the browser cache
@@ -64,13 +64,17 @@ function searchReady() {
   return !state.czeka;
 }
 
-/** The key names the file with the entry: u133-16 begins on page 133, so it is in BOOK/26.json. */
-const partName = (book, key) => `${book.id}/${Math.floor(parseInt(key.slice(1), 10) / STRON_W_PLIKU)}`;
-
-const loadPart = (name) => {
-  if (!state.dane.has(name)) state.dane.set(name, load(name));
-  return state.dane.get(name);
-};
+/** The key names the file with the entry: u133-16 begins on page 133, so it is in BOOK/26.json. No file, no such entry. */
+async function loadEntry(book, key) {
+  const part = `${book.id}/${Math.floor(parseInt(key.slice(1), 10) / STRON_W_PLIKU)}`;
+  if (!state.dane.has(part)) state.dane.set(part, load(part));
+  try {
+    return (await state.dane.get(part)).find((entry) => entry.klucz === key);
+  } catch (error) {
+    state.dane.delete(part); // the next try asks again
+    if (error.status !== 404) throw error;
+  }
+}
 
 /** Words crossed out in the book are stored between ~~ and shown crossed out. */
 const crossed = (text) => text.split("~~").map((part, index) => (index % 2 ? node("s", {}, part) : part));
@@ -127,22 +131,23 @@ async function open(details, book, key) {
   for (const old of details.querySelectorAll(":scope > :not(summary)")) old.remove(); // the message of a failed try
   const waiting = node("p", {}, "Wczytuję wpis…");
   details.append(waiting);
-  const part = partName(book, key);
   try {
-    const entry = (await loadPart(part)).find((candidate) => candidate.klucz === key);
+    const entry = await loadEntry(book, key);
     waiting.replaceWith(entry ? wholeEntry(book, entry) : node("p", {}, "Nie ma takiego wpisu."));
   } catch {
     delete details.dataset.loaded;
-    state.dane.delete(part);
     waiting.replaceWith(node("p", {}, "Nie udało się wczytać wpisu. Zamknij i otwórz ponownie."));
   }
 }
 
 const personName = (person) => fullName([null, person[OSOBA.imie], person[OSOBA.nazwisko], person[OSOBA.panienskie]]);
 
+/** The entry as in dane/wpisy.json. Its people have other fields after the names, but result() reads only the names. */
+const row = (book, entry) =>
+  [null, entry.klucz, entry.data || entry.data_aktu || String(book.rok), entry.data_aktu, entry.miejsce, entry.margines, entry.osoby]; // prettier-ignore
+
 /** One found entry: whose it is, then the people who answer the question when they are somebody else. */
-function result({ wpis, osoby }) {
-  const book = state.ksiegi[wpis[WPIS.ksiega]];
+function result({ wpis, osoby }, book = state.ksiegi[wpis[WPIS.ksiega]]) {
   const key = wpis[WPIS.klucz];
   const people = wpis[WPIS.osoby];
   const main = people.filter((person) => GLOWNI.includes(person[OSOBA.rola]));
@@ -269,8 +274,8 @@ function listBooks() {
   }
 }
 
-/** Shows what the address names: one entry, or the search when there is no entry in it. */
-function fromAddress() {
+/** The book and the key of the entry named in the address, or null. */
+function fromLink() {
   let address = "";
   try {
     address = decodeURIComponent(location.hash.slice(1));
@@ -278,17 +283,34 @@ function fromAddress() {
     // a broken address is the same as none
   }
   const [id, key] = address.split("/");
-  if (!id || !key) return search(history.state?.pokazane);
-  if (!searchReady()) return;
-  const found = state.zbior.entries.find(({ wpis }) => wpis[WPIS.klucz] === key && state.ksiegi[wpis[WPIS.ksiega]].id === id);
+  return id && key ? [id, key] : null;
+}
+
+/** Shows what the address names: one entry, or the search when there is no entry in it. */
+async function fromAddress() {
+  const link = fromLink();
+  if (!link) return search(history.state?.pokazane);
+  const [id, key] = link;
+  const asked = location.hash;
+  state.czeka = false;
   element("wiecej").hidden = true;
-  element("zbior").hidden = Boolean(found);
   element("wyniki").replaceChildren();
-  if (!found) {
-    element("stan").textContent = "Nie ma takiego wpisu. Mógł dostać nowy numer po poprawce, poszukaj go po nazwisku.";
+  element("stan").textContent = "Wczytuję wpis…";
+  const book = state.ksiegi.find((candidate) => candidate.id === id);
+  let entry;
+  let missing = "Nie ma takiego wpisu. Mógł dostać nowy numer po poprawce, poszukaj go po nazwisku.";
+  try {
+    entry = book && (await loadEntry(book, key));
+  } catch {
+    missing = "Nie udało się wczytać wpisu. Odśwież stronę.";
+  }
+  if (location.hash !== asked) return; // somebody has gone elsewhere in the meantime
+  element("zbior").hidden = Boolean(entry);
+  if (!entry) {
+    element("stan").textContent = missing;
     return;
   }
-  element("wyniki").append(result({ wpis: found.wpis, osoby: [] }));
+  element("wyniki").replaceChildren(result({ wpis: row(book, entry), osoby: [] }, book));
   element("wyniki").querySelector("details").open = true;
   element("stan").textContent = "Jeden wpis z linku";
 }
@@ -323,7 +345,8 @@ async function start() {
     clearTimeout(timer);
     timer = setTimeout(ask, 250);
   });
-  if (location.search || location.hash) loadSearch(); // somebody waits for answers, so not after the books
+  element("szukaj").addEventListener("focusin", loadSearch);
+  if (location.search && !fromLink()) loadSearch(); // somebody waits for answers, so not after the books
   try {
     state.ksiegi = await books;
   } catch {
@@ -338,7 +361,7 @@ async function start() {
     fromAddress();
   });
   fromAddress();
-  requestAnimationFrame(() => setTimeout(loadSearch)); // after the list is on the screen, because preparing the search holds the page
+  if (!fromLink()) requestAnimationFrame(() => setTimeout(loadSearch)); // after the list is on the screen, because preparing the search holds the page
 }
 
 start();

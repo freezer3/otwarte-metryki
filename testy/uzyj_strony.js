@@ -1,4 +1,4 @@
-// test_strona.py puts this into the page: it asks while the search data fails, reloads, asks before the data comes, then opens an entry twice.
+// test_strona.py puts this into the page: it asks while the search data fails, reloads, asks before the data comes, then opens an entry twice, and at last comes by a link.
 (() => {
   const bledy = JSON.parse(sessionStorage.getItem("bledy") ?? "[]");
   const zapisz = (error) => {
@@ -26,19 +26,24 @@
 
   // The search data comes only after release().
   const first = sessionStorage.getItem("seen") === null;
+  const linked = location.search && location.hash;
+  let searchLoads = false;
   const realFetch = window.fetch;
   let release, searchAsked;
   let failures = 0;
+  let late;
   const held = new Promise((done) => (release = done));
   const inParallel = new Promise((done) => (searchAsked = done));
   window.fetch = async (name, ...rest) => {
     if (name === "dane/wpisy.json") {
+      searchLoads = true;
       searchAsked();
       await held;
     }
+    if (name === "dane/wies-1887/199.json") await new Promise((done) => (late = done));
     const answer = await realFetch(name, ...rest);
     if (!answer.ok) failures++;
-    if (first || name !== "dane/ksiegi.json" || rest[0]) return answer;
+    if (first || linked || name !== "dane/ksiegi.json" || rest[0]) return answer;
     await inParallel; // with a question in the address the search data does not wait for the books
     return Response.json([{ id: "inna-1880", parafia: "Inna", lata: "1880", rok: 1880, pomijamy: "" }, ...(await answer.json()).map((book) => ({ ...book, osob: undefined }))]); // the file of an older build, until asked for past the cache
   };
@@ -107,12 +112,37 @@
     typed();
     await until("the answer after an entry", () => !location.hash);
     seen.adres_po_wpisie = location.search;
+    sessionStorage.setItem("seen", JSON.stringify(seen));
+    location.href = "/?q=Słobodzian#wies-1887/u133-1";
+  };
+
+  const comeByLink = async () => {
+    const seen = JSON.parse(sessionStorage.getItem("seen"));
+    release();
+    await until("the linked entry", () => document.querySelector("#wyniki blockquote"));
+    const wpis = document.querySelector("#wyniki summary").textContent;
+    location.hash = "wies-1887/abc";
+    await until("the message about a bad key", () => status().startsWith("Nie ma"));
+    await pause(300);
+    seen.link = { wpis, wyszukiwarka: searchLoads, zly_klucz: [status().slice(0, 21), answers().length, field("zbior").hidden] };
+    field("pytanie").dispatchEvent(new Event("focusin", { bubbles: true }));
+    await until("the search data", () => searchLoads);
+    typed();
+    await until("the answer after a link", () => answers().length);
+    seen.po_linku = [status(), location.search];
+    location.hash = "wies-1887/u999-1"; // a slow link, and a question before it comes
+    await until("the wait for the entry", () => status() === "Wczytuję wpis…");
+    typed();
+    await until("the answer instead of the entry", () => answers().length);
+    late();
+    await pause(300);
+    seen.spozniony_wpis = [status(), answers().length];
     return seen;
   };
 
   const send = (seen) => fetch("/wynik", { method: "POST", body: JSON.stringify({ ...seen, bledy }) });
   addEventListener("load", () => {
-    const step = first ? ask : look;
+    const step = first ? ask : linked ? comeByLink : look;
     step().then(
       (seen) => seen && send(seen),
       (error) => {
