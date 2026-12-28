@@ -116,11 +116,15 @@
     seen.po_odswiezeniu = { pytanie: question(), wynikow: answers().length, parafia: document.querySelector("#wyniki .gdzie")?.textContent.includes("Wieś, rzymskokatolicka"), ksiag: document.querySelectorAll("#ksiegi h3").length };
     if (!answers().length) return seen;
     const [details] = answers();
-    details.open = true;
-    await until("the message of a failed try", () => parts(details).some((text) => text.startsWith("Nie udało się")));
-    seen.po_bledzie = parts(details);
-    details.open = false;
-    await pause(200);
+    seen.po_bledzie = [];
+    for (const _ of ["no file", "no entry in it"]) {
+      details.open = true;
+      await pause(200); // the message of the try before goes away
+      await until("the message of a failed try", () => parts(details).some((text) => text.startsWith("Nie udało się")));
+      seen.po_bledzie.push(parts(details));
+      details.open = false;
+      await pause(200);
+    }
     details.open = true;
     await until("the entry", () => parts(details).some((text) => text.includes("Tekst aktu")));
     seen.po_ponowieniu = parts(details);

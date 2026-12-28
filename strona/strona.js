@@ -6,7 +6,7 @@ const STRON_W_PLIKU = 5; // pages of a book in one dane/BOOK/N.json, the same nu
 const KINDS = { U: "chrzest", M: "ślub", Z: "zgon" };
 const EVENTS = { U: ["ur.", "chrzest"], M: ["ślub", ""], Z: ["zm.", "pogrzeb"] };
 const element = (id) => document.getElementById(id);
-const state = { ksiegi: [], zbior: null, wczytywany: null, czeka: false, wyniki: [], pokazane: 0, dane: new Map() };
+const state = { ksiegi: [], zbior: null, wczytywany: null, czeka: false, wyniki: [], pokazane: 0, dane: new Map(), nieudane: new Set() };
 
 /** Builds a node from text only: readings come from strangers, so nothing in them becomes markup. */
 function node(tag, attributes = {}, ...children) {
@@ -89,12 +89,18 @@ function searchReady() {
 /** The key names the file with the entry: u133-16 begins on page 133, so it is in BOOK/26.json. No file, no such entry. */
 async function loadEntry(book, key) {
   const part = `${book.id}/${Math.floor(parseInt(key.slice(1), 10) / STRON_W_PLIKU)}`;
-  if (!state.dane.has(part)) state.dane.set(part, load(part));
+  if (!state.dane.has(part)) state.dane.set(part, load(part, state.nieudane.has(part) ? { cache: "reload" } : {}));
+  let found;
   try {
-    return (await state.dane.get(part)).find((entry) => entry.klucz === key);
+    found = (await state.dane.get(part)).find((entry) => entry.klucz === key);
+    return found;
   } catch (error) {
-    state.dane.delete(part); // the next try asks again
     if (error.status !== 404) throw error;
+  } finally {
+    if (!found) {
+      state.dane.delete(part); // the next try asks again, and not the browser cache, which may keep a file of another build
+      state.nieudane.add(part);
+    }
   }
 }
 
@@ -155,10 +161,11 @@ async function open(details, book, key) {
   details.append(waiting);
   try {
     const entry = await loadEntry(book, key);
-    waiting.replaceWith(entry ? wholeEntry(book, entry) : node("p", {}, "Nie ma takiego wpisu."));
+    if (!entry) throw new Error(`${book.id}/${key} is on the list but not in its file`);
+    waiting.replaceWith(wholeEntry(book, entry));
   } catch {
     delete details.dataset.loaded;
-    waiting.replaceWith(node("p", {}, "Nie udało się wczytać wpisu. Zamknij i otwórz ponownie."));
+    waiting.replaceWith(node("p", {}, "Nie udało się wczytać wpisu. Zamknij i otwórz ponownie albo odśwież stronę."));
   }
 }
 
