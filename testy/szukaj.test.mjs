@@ -135,12 +135,6 @@ test("a surname that looks like the parish name never brings the whole parish", 
     [0, "z2-1", "1881", "", "Kupin", "", [["zmarły", "Jan", "Bedrykowski", "", ""]]]], books); // prettier-ignore
   assert.equal(szukaj(other, "Mazur Bedrykowce").length, 1);
 });
-test("entries of another build than the list of books are noticed", () => {
-  const counted = (...counts) => counts.map((wpisow) => ({ wpisow }));
-  assert.ok(tenSamZbior(entries, counted(2, 2)));
-  assert.ok(!tenSamZbior(entries, counted(0, 2, 2)));
-  assert.ok(!tenSamZbior(entries, counted(2, 2, 0).slice(0, 1)));
-});
 test("words for the kind of entry work as a filter", () => {
   for (const word of ["zgon", "ZGONU", "zmarł", "zmarl", "zmarła", "pogrzeb"]) assert.deepEqual(keys(`Słobodzian ${word}`), ["z12-4"], word);
   for (const word of ["ślub", "slub", "małżeństwo", "malzenstwa"]) assert.deepEqual(keys(`Gulka ${word}`), ["m7-1"], word);
@@ -245,4 +239,10 @@ test("filters, also without any word", () => {
   assert.deepEqual(keys("Słobodzian", { od: 1888 }), ["z12-4"]);
   assert.deepEqual(keys("", { typ: "z" }), ["z12-4"]);
   assert.equal(keys("").length, 4);
+});
+test("entries of another build than the list of books are noticed", () => {
+  const counted = (...counts) => counts.map((wpisow) => ({ wpisow }));
+  assert.ok(tenSamZbior(entries, counted(2, 2)));
+  assert.ok(!tenSamZbior(entries, counted(0, 2, 2)));
+  assert.ok(!tenSamZbior(entries, counted(2, 2, 0).slice(0, 1)));
 });
