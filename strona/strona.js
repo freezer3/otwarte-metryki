@@ -2,6 +2,7 @@ import { GLOWNI, KREWNY, MIEJSCE, OSOBA, PARAFIA, PODOBNA, PODOBNE_MIEJSCE, POCZ
 
 const REPO = "https://github.com/freezer3/otwarte-metryki";
 const PAGE = 50;
+const STRON_W_PLIKU = 5; // pages of a book in one dane/BOOK/N.json, the same number as in metryki/buduj.py
 const KINDS = { U: "chrzest", M: "ślub", Z: "zgon" };
 const EVENTS = { U: ["ur.", "chrzest"], M: ["ślub", ""], Z: ["zm.", "pogrzeb"] };
 const element = (id) => document.getElementById(id);
@@ -21,9 +22,12 @@ async function load(name) {
   return answer.json();
 }
 
-const loadBook = (id) => {
-  if (!state.dane.has(id)) state.dane.set(id, load(id));
-  return state.dane.get(id);
+/** The key names the file with the entry: u133-16 begins on page 133, so it is in BOOK/26.json. */
+const partName = (book, key) => `${book.id}/${Math.floor(parseInt(key.slice(1), 10) / STRON_W_PLIKU)}`;
+
+const loadPart = (name) => {
+  if (!state.dane.has(name)) state.dane.set(name, load(name));
+  return state.dane.get(name);
 };
 
 /** Words crossed out in the book are stored between ~~ and shown crossed out. */
@@ -81,12 +85,13 @@ async function open(details, book, key) {
   for (const old of details.querySelectorAll(":scope > :not(summary)")) old.remove(); // the message of a failed try
   const waiting = node("p", {}, "Wczytuję wpis…");
   details.append(waiting);
+  const part = partName(book, key);
   try {
-    const entry = (await loadBook(book.id)).find((candidate) => candidate.klucz === key);
+    const entry = (await loadPart(part)).find((candidate) => candidate.klucz === key);
     waiting.replaceWith(entry ? wholeEntry(book, entry) : node("p", {}, "Nie ma takiego wpisu."));
   } catch {
     delete details.dataset.loaded;
-    state.dane.delete(book.id);
+    state.dane.delete(part);
     waiting.replaceWith(node("p", {}, "Nie udało się wczytać wpisu. Zamknij i otwórz ponownie."));
   }
 }

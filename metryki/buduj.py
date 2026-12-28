@@ -18,6 +18,7 @@ COLUMNS = ["id", "typ", "data", "rola", "imie", "nazwisko", "panienskie", "wiek"
 COLUMNS += ["skan"]
 SITE = Path("strona")
 WWW = "https://freezer3.github.io/otwarte-metryki/"
+STRON_W_PLIKU = 5  # pages of a book in one strona/dane/BOOK/N.json, the same number as in strona/strona.js
 PART = 150  # entries in one file: GitHub does not show texts over 512 KB
 
 
@@ -211,8 +212,10 @@ def _do_wyszukiwarki(number: int, book: Ksiega, entry: dict) -> list:
 def zbuduj_wszystko() -> str:
     """Rebuilds every generated file and returns the totals in words. Running it twice changes nothing."""
     data = SITE / "dane"
-    for old in data.glob("*.json"):
+    for old in [*data.glob("*.json"), *data.glob("*/*.json")]:
         old.unlink()
+        if old.parent != data and not any(old.parent.iterdir()):
+            old.parent.rmdir()
     index: list[list] = []
     books: list[dict] = []
     collection: list[tuple[Ksiega, list[dict]]] = []
@@ -235,8 +238,11 @@ def zbuduj_wszystko() -> str:
         books[-1] |= {"archiwum": book.archiwum, "sygnatura": book.sygnatura, "pomijamy": book.pomijamy}
         index += [_do_wyszukiwarki(number, book, entry) for entry in entries]
         people += sum(len(entry["osoby"]) for entry in entries)
-        if entries:
-            ksiega.pisz(data / f"{book.id}.json", json.dumps(_na_strone(book, entries), ensure_ascii=False))
+        parts: dict[int, list[dict]] = {}
+        for entry in _na_strone(book, entries):
+            parts.setdefault(entry["str"][0] // STRON_W_PLIKU, []).append(entry)
+        for number_of_part, part in parts.items():
+            ksiega.pisz(data / book.id / f"{number_of_part}.json", json.dumps(part, ensure_ascii=False))
     ksiega.pisz(data / "ksiegi.json", json.dumps(books, ensure_ascii=False))
     ksiega.pisz(data / "wpisy.json", json.dumps(index, ensure_ascii=False, separators=(",", ":")))
     parafie.zbuduj(SITE, WWW, collection, odmiana, _alfabet)

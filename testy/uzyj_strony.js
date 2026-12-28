@@ -44,7 +44,7 @@
     details.open = true;
     await until("the entry", () => parts(details).some((text) => text.includes("Tekst aktu")));
     seen.po_ponowieniu = parts(details);
-    location.hash = "wies-1887/u3-1";
+    location.hash = "wies-1887/u133-1";
     await until("the entry from a link", () => field("stan").textContent === "Jeden wpis z linku");
     field("pytanie").dispatchEvent(new Event("input", { bubbles: true }));
     await until("the answer after an entry", () => !location.hash);
