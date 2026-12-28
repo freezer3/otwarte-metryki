@@ -1,4 +1,4 @@
-import { GLOWNI, KREWNY, MIEJSCE, OSOBA, PARAFIA, PODOBNA, PODOBNE_MIEJSCE, POCZATEK, przygotuj, RAZEM, tenSamZbior, szukaj, TA_SAMA, WPIS } from "./szukaj.js";
+import { GLOWNI, KREWNY, MIEJSCE, OSOBA, PARAFIA, PODOBNA, PODOBNE_MIEJSCE, POCZATEK, przygotujPoKolei, RAZEM, tenSamZbior, szukaj, TA_SAMA, WPIS } from "./szukaj.js";
 
 const REPO = "https://github.com/freezer3/otwarte-metryki";
 const PAGE = 50;
@@ -24,14 +24,36 @@ async function load(name, options) {
 
 const books = load("ksiegi"); // small, enough for the totals and the list
 
+const PIECE = 30; // ms
+
+/** Lets the page answer a tap or a key. Not setTimeout, which waits longer, in a hidden tab even a second. */
+const turn = () => new Promise((done) => {
+  const { port1, port2 } = new MessageChannel();
+  port1.onmessage = () => done(port1.close());
+  port2.postMessage(null);
+}); // prettier-ignore
+
+/** Preparing the search takes long, on a phone seconds, so it goes in pieces. */
+async function prepare(entries, books) {
+  const steps = przygotujPoKolei(entries, books);
+  for (;;) {
+    await turn();
+    const end = performance.now() + PIECE;
+    while (performance.now() < end) {
+      const { done, value } = steps.next();
+      if (done) return value;
+    }
+  }
+}
+
 /** The search data is big and a link to one entry does without it. It loads once, or again after a failure, and then answers if somebody is waiting. */
 function loadSearch() {
   state.wczytywany ??= Promise.all([load("wpisy"), books])
     // the site may have changed since the page was opened: then both files again, not from the browser cache
     .then((files) => (tenSamZbior(...files) ? files : Promise.all(["wpisy", "ksiegi"].map((name) => load(name, { cache: "reload" })))))
-    .then((files) => {
+    .then(async (files) => {
       if (!tenSamZbior(...files)) throw new Error("wpisy.json and ksiegi.json come from two builds");
-      state.zbior = przygotuj(...files);
+      state.zbior = await prepare(...files);
       if (state.ksiegi === files[1]) return;
       state.ksiegi = files[1];
       listBooks();

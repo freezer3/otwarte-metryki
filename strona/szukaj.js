@@ -48,6 +48,15 @@ export function tenSamZbior(entries, books) {
 
 /** Prepares entries once: words of every person and the simplified forms of every different word. */
 export function przygotuj(entries, books) {
+  const steps = przygotujPoKolei(entries, books);
+  let step;
+  do step = steps.next();
+  while (!step.done);
+  return step.value;
+}
+
+/** The same, one entry at a time, so that the page can do something else in between. */
+export function* przygotujPoKolei(entries, books) {
   const numbers = new Map(); // word -> its place in the vocabulary
   const vocabulary = [];
   const named = new Set();
@@ -64,7 +73,8 @@ export function przygotuj(entries, books) {
     return found;
   };
   const parishes = books.map((book) => words(book.parafia.split(",")[0]));
-  const prepared = entries.map((wpis, index) => {
+  const prepared = [];
+  for (const [index, wpis] of entries.entries()) {
     const place = words(wpis[WPIS.miejsce]);
     const parish = parishes[wpis[WPIS.ksiega]];
     const margin = words(wpis[WPIS.margines]);
@@ -87,8 +97,9 @@ export function przygotuj(entries, books) {
         }
       }
     }
-    return { wpis, typ: wpis[WPIS.klucz][0], people };
-  });
+    prepared.push({ wpis, typ: wpis[WPIS.klucz][0], people });
+    yield;
+  }
   return { entries: prepared, vocabulary, named, firstNames, towns: new Set(parishes.map(([town]) => town)) };
 }
 
