@@ -12,6 +12,8 @@ from pathlib import Path
 
 import pytest
 
+from metryki import buduj
+
 STRONA = Path(__file__).resolve().parent.parent / "strona"
 UZYJ = Path(__file__).with_name("uzyj_strony.js")
 MAC = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
@@ -33,7 +35,7 @@ KSIEGA = {
     "plik": "a.pdf",
 }
 WPIS = {
-    "klucz": "u3-1",
+    "klucz": "u133-1",
     "typ": "U",
     "nr": "1",
     "miejsce": "Wieś",
@@ -42,12 +44,13 @@ WPIS = {
     "osoby": OSOBY,
     "uwagi": "",
     "tekst": ["Tekst aktu"],
-    "str": [3],
+    "str": [133],
 }
+PLIK = f"/dane/wies-1887/{133 // buduj.STRON_W_PLIKU}.json"
 DANE = {
     "/dane/ksiegi.json": [KSIEGA],
-    "/dane/wpisy.json": [[0, "u3-1", "1887-03-25", "1887-03-29", "Wieś", "", OSOBY]],
-    "/dane/wies-1887.json": [WPIS],
+    "/dane/wpisy.json": [[0, "u133-1", "1887-03-25", "1887-03-29", "Wieś", "", OSOBY]],
+    PLIK: [WPIS],
 }
 
 
@@ -93,7 +96,7 @@ def uzyta(tmp_path_factory):
         assert not os.environ.get("CI"), "the CI runner has no Google Chrome"
         pytest.skip("needs Google Chrome")
     wynik = queue.Queue()
-    serwer = functools.partial(Serwer, wynik=wynik, odmowy=["/dane/wies-1887.json"])
+    serwer = functools.partial(Serwer, wynik=wynik, odmowy=[PLIK])
     server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), serwer)
     threading.Thread(target=server.serve_forever, daemon=True).start()
     log = tmp_path_factory.mktemp("log") / "chrome.txt"

@@ -61,6 +61,24 @@ def test_a_helper_gives_an_answer_and_the_lists_follow(book, capsys):
     assert found[6][1] == ["matka", "Anna", "Nowak", "Lis", ""]
 
 
+def test_the_key_of_an_entry_names_the_small_file_that_holds_it(book):
+    data = Path("strona/dane")
+    answer(book)
+    pomoc.oddaj("wies-1887-003", "some-model", "low")
+    answer(book, "wies-1887-005", typ="Z", str=[5, 6], osoby=[["zmarły", "Jan", "Nowak", "", "", "", ""]])
+    pomoc.oddaj("wies-1887-005", "some-model", "low")
+    ksiega.pisz(data / "wies-1887.json", "[]")  # left by an older build
+    ksiega.pisz(data / "dawna-1850" / "7.json", "[]")
+    buduj.zbuduj_wszystko()
+    files = {}
+    for found in json.loads((data / "wpisy.json").read_text(encoding="utf-8")):
+        page = int(found[1][1:].split("-")[0])  # the rule of partName in strona/strona.js
+        files[found[1]] = f"wies-1887/{page // buduj.STRON_W_PLIKU}.json"
+        assert found[1] in [one["klucz"] for one in json.loads((data / files[found[1]]).read_text(encoding="utf-8"))]
+    assert files == {"u3-1": "wies-1887/0.json", "z5-1": "wies-1887/1.json"}
+    assert {path.name for path in data.iterdir()} == {"ksiegi.json", "wpisy.json", "wies-1887"}
+
+
 @pytest.mark.parametrize(
     "changes",
     [
@@ -430,7 +448,7 @@ def test_a_page_of_a_polish_archive_goes_all_the_way_to_the_website(polish):
     ksiega.pisz(pomoc.BATCH / "leg-1850-001.json", json.dumps({"wpisy": [], "inne": "Akta urodzeń 1850"}))
     pomoc.oddaj("leg-1850-001", "some-model", "low")
     buduj.zbuduj_wszystko()
-    assert json.loads(Path("strona/dane/leg-1850.json").read_text(encoding="utf-8"))[0]["skany"] == ["b" * 64]
+    assert json.loads(Path("strona/dane/leg-1850/0.json").read_text(encoding="utf-8"))[0]["skany"] == ["b" * 64]
     assert "b" * 64 in (polish.folder / "osoby.tsv").read_text(encoding="utf-8")
     assert not any("brak wpisów" in note for note in sprawdz.uwagi(polish))
 
