@@ -166,4 +166,5 @@ def test_a_link_shows_its_entry_without_the_search_data(uzyta):
 
 
 def test_preparing_the_search_lets_a_visible_page_answer(uzyta):
-    assert uzyta["tury"] == {"ukryta": 1, "widoczna": 2}  # one entry: a turn before it and one after
+    # one entry: a turn before it, and after it only when it took long
+    assert uzyta["tury"] == {"szybka": 1, "ukryta": 1, "widoczna": 2}

@@ -48,11 +48,11 @@
     return Response.json([{ id: "inna-1880", parafia: "Inna", lata: "1880", rok: 1880, pomijamy: "" }, ...(await answer.json()).map((book) => ({ ...book, osob: undefined }))]); // the file of an older build, until asked for past the cache
   };
 
-  // Every look at the clock takes longer than a piece of preparing the search.
-  const countTurns = (hidden) => {
+  // Counts how often preparing the search lets the page answer, when every look at the clock takes that long.
+  const countTurns = (hidden, ms) => {
     let clock = 0;
     let turns = 0;
-    performance.now = () => (clock += 1000);
+    performance.now = () => (clock += ms);
     Object.defineProperty(document, "hidden", { get: () => hidden });
     const Channel = MessageChannel;
     window.MessageChannel = function () {
@@ -65,6 +65,7 @@
   const ask = async () => {
     await until("the totals", () => status().startsWith("W zbiorze"));
     const seen = { bez_wyszukiwarki: [status(), document.querySelectorAll("#ksiegi h3").length] };
+    const turns = countTurns(false, 1);
     release();
     await until("the first failure", () => failures);
     await pause(200);
@@ -75,7 +76,7 @@
     seen.blad_wyszukiwarki = status();
     typed();
     await until("the answer", () => answers().length);
-    sessionStorage.setItem("seen", JSON.stringify({ ...seen, adres: location.search }));
+    sessionStorage.setItem("seen", JSON.stringify({ ...seen, tury: { szybka: turns() }, adres: location.search }));
     location.reload();
   };
 
@@ -102,13 +103,13 @@
     await until("another question", () => location.search.endsWith("1800"));
     field("do").value = "1890"; // the answer is to what stands in the fields when the data comes
     const changes = [];
-    const turns = countTurns(true);
+    const turns = countTurns(true, 1000);
     new MutationObserver(() => changes.push(status())).observe(field("stan"), { childList: true });
     release();
     await until("the answer after a reload", () => !status().startsWith("Wczytuję"));
     await pause(400);
     seen.odpowiedzi = [...changes];
-    seen.tury = { ukryta: turns() };
+    seen.tury.ukryta = turns();
     typed();
     await until("the address of the answer", () => location.search.endsWith("1890"));
     await pause(100);
@@ -141,7 +142,7 @@
     await until("the message about a bad key", () => status().startsWith("Nie ma"));
     await pause(300);
     seen.link = { wpis, wyszukiwarka: searchLoads, zly_klucz: [status().slice(0, 21), answers().length, field("zbior").hidden] };
-    const turns = countTurns(false);
+    const turns = countTurns(false, 1000);
     field("pytanie").dispatchEvent(new Event("focusin", { bubbles: true }));
     await until("the search data", () => searchLoads);
     typed();
