@@ -44,6 +44,7 @@ const OLD_GENITIVE = /(?<=.{3})(?:ов|ев|ых|их)ъ$/;
 
 /** Small letters, no Polish signs, Cyrillic turned into Latin. Close to what was typed, so beginnings still fit. */
 export function litery(word) {
+  if (/^[a-z]*$/.test(word)) return word;
   const latin = [...word.toLowerCase()].map((letter) => CYRILLIC[letter] ?? letter).join("");
   return latin.normalize("NFD").replace(/\p{M}/gu, "").replace(/ł/g, "l");
 }
@@ -64,7 +65,8 @@ export function formy(word) {
   const lower = word.toLowerCase().replace(OLD_GENITIVE, "");
   const nasal = lower.replace(/ą(?=[bp])/g, "om").replace(/ę(?=[bp])/g, "em").replace(/ą/g, "on").replace(/ę/g, "en");
   const spelled = litery(lower);
-  const sounds = new Set([dzwieki(spelled), dzwieki(litery(nasal)), dzwieki(litery(lower.replace(/ó/g, "u")))]);
+  const spellings = new Set([spelled, litery(nasal), litery(lower.replace(/ó/g, "u"))]);
+  const sounds = new Set(Array.from(spellings, dzwieki));
   for (const sound of [...sounds]) if (POLISH.has(sound)) sounds.add(POLISH.get(sound));
   // Baranówna, Baranowa, Baranowie and Баранова belong to the Baran family, which the lists give as Baran.
   const family = spelled.match(/^(.{3,}?)(?:owna|ownej|owa|owej|owie|ow)$/);
