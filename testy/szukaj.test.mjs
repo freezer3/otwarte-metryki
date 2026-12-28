@@ -59,6 +59,8 @@ test("every beginning of a name finds it", () => {
 test("distance stops at the limit, short words need the exact beginning", () => {
   assert.equal(roznica("kowal", "kowel", 1), 1);
   assert.equal(roznica("kowal", "nowak", 1), 2);
+  assert.equal(roznica("kowal", "nowak", 2), 2);
+  assert.equal(roznica("wisniewski", "wiszniewsk", 2), 2);
   assert.equal(ocena(formy("jan"), formy("jen")), null);
 });
 test("a Cyrillic question finds names, maiden names and godparents", () => {
@@ -134,6 +136,12 @@ test("a surname that looks like the parish name never brings the whole parish", 
   const other = przygotuj([[0, "z1-1", "1881", "", "Bedrychowce", "", [["zmarły", "Jan", "Mazur", "", ""]]],
     [0, "z2-1", "1881", "", "Kupin", "", [["zmarły", "Jan", "Bedrykowski", "", ""]]]], books); // prettier-ignore
   assert.equal(szukaj(other, "Mazur Bedrykowce").length, 1);
+});
+test("an entry is found by a word from every place, however long the question", () => {
+  const one = przygotuj([[1, "u1-1", "1881", "", "Leśniowa", "Гулька", [["matka", "Tekla", "Baran", "Mazur", "Kupin", "żona Pawła"]]]], books);
+  const places = { first: "Tekla", surname: "Baran", maiden: "Mazur", margin: "Gulka", home: "Kupin", village: "Leśniowa", parish: "Satanów", relative: "Paweł" };
+  for (const [place, word] of Object.entries(places)) assert.equal(szukaj(one, word).length, 1, place);
+  assert.equal(szukaj(one, "Baran ".repeat(300)).length, 1);
 });
 test("words for the kind of entry work as a filter", () => {
   for (const word of ["zgon", "ZGONU", "zmarł", "zmarl", "zmarła", "pogrzeb"]) assert.deepEqual(keys(`Słobodzian ${word}`), ["z12-4"], word);

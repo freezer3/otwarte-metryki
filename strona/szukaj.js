@@ -19,17 +19,13 @@ export const PODOBNE_MIEJSCE = 7;
 /** Number of single-letter changes between two words, or limit + 1 when there are more. */
 export function roznica(a, b, limit) {
   if (Math.abs(a.length - b.length) > limit) return limit + 1;
-  let previous = Array.from({ length: b.length + 1 }, (_, index) => index);
-  for (let row = 1; row <= a.length; row++) {
-    const current = [row];
-    for (let column = 1; column <= b.length; column++) {
-      const change = previous[column - 1] + (a[row - 1] === b[column - 1] ? 0 : 1);
-      current.push(Math.min(change, previous[column] + 1, current[column - 1] + 1));
-    }
-    if (Math.min(...current) > limit) return limit + 1;
-    previous = current;
-  }
-  return previous[b.length];
+  let same = 0; // an equal beginning never needs a change
+  while (same < a.length && a[same] === b[same]) same++;
+  if (same === a.length && same === b.length) return 0;
+  if (!limit) return 1;
+  const [left, right, shorterLeft, shorterRight] = [a.slice(same), b.slice(same), a.slice(same + 1), b.slice(same + 1)];
+  const rest = [[shorterLeft, shorterRight], [shorterLeft, right], [left, shorterRight]]; // changed, dropped or added letter
+  return 1 + Math.min(...rest.map(([one, other]) => roznica(one, other, limit - 1)));
 }
 
 /** How well a known word fits an asked one, null when it does not. Both sides come from formy(). */
@@ -45,16 +41,23 @@ export function ocena(asked, word) {
 
 /** Prepares entries once: words of every person and the simplified forms of every different word. */
 export function przygotuj(entries, books) {
-  const vocabulary = new Map();
+  const numbers = new Map(); // word -> its place in the vocabulary
+  const vocabulary = [];
   const named = new Set();
   const firstNames = new Set();
+  const texts = new Map(); // the same names and villages come back all the time
   const words = (text) => {
-    const found = slowa(text ?? "");
-    for (const word of found) if (!vocabulary.has(word)) vocabulary.set(word, formy(word));
+    let found = texts.get(text);
+    if (found) return found;
+    found = slowa(text ?? "").map((word) => {
+      if (!numbers.has(word)) numbers.set(word, vocabulary.push({ ...formy(word), wpisy: [] }) - 1);
+      return numbers.get(word);
+    });
+    texts.set(text, found);
     return found;
   };
   const parishes = books.map((book) => words(book.parafia.split(",")[0]));
-  const prepared = entries.map((wpis) => {
+  const prepared = entries.map((wpis, index) => {
     const place = words(wpis[WPIS.miejsce]);
     const parish = parishes[wpis[WPIS.ksiega]];
     const margin = words(wpis[WPIS.margines]);
@@ -68,6 +71,15 @@ export function przygotuj(entries, books) {
       const family = !osoba[OSOBA.rola] || RODZINA.includes(osoba[OSOBA.rola]) ? margin : [];
       return { osoba, first, names, family, places: [...words(osoba[OSOBA.miejsce]), ...place], parish, relative: slowa(osoba[OSOBA.krewny] ?? "").slice(1).flatMap((word) => words(mianownik(word).join(" "))) };
     });
+    // Every list that zOsoby() looks into must be here, or the entry is not found by that word.
+    for (const { names, family, places, relative } of people) {
+      for (const list of [names, family, places, parish, relative]) {
+        for (const word of list) {
+          const { wpisy } = vocabulary[word];
+          if (wpisy.at(-1) !== index) wpisy.push(index);
+        }
+      }
+    }
     return { wpis, typ: wpis[WPIS.klucz][0], people };
   });
   return { entries: prepared, vocabulary, named, firstNames, towns: new Set(parishes.map(([town]) => town)) };
@@ -147,29 +159,22 @@ export function daty(query) {
 
 /** Best score of one asked word among some words, null when none fits. */
 function najlepsza(fitting, words) {
-  let best = null;
-  for (const word of words) {
-    const score = fitting.get(word);
-    if (score !== undefined && (best === null || score < best)) best = score;
-  }
-  return best;
+  let best = Infinity;
+  for (const word of words) if (fitting[word] < best) best = fitting[word];
+  return best < Infinity ? best : null;
 }
 
-/** Asked word -> scores of all known words. A single letter is an initial, so it fits first names only. */
+/** Asked words with the scores of all known words, Infinity where one does not fit. A single letter is an initial, so it fits first names only. */
 function pasujace(asked, vocabulary, named, towns) {
   const tokens = asked.map((word) => {
     const token = formy(word);
-    const fitting = new Map();
-    for (const [known, forms] of vocabulary) {
-      const score = ocena(token, forms);
-      if (score !== null) fitting.set(known, score);
-    }
+    const fitting = vocabulary.map((forms) => ocena(token, forms) ?? Infinity);
     // Grodzki and Gudek look like people we have, so a likeness alone never makes them the town the parish is named after.
-    const isName = [...fitting.keys()].some((known) => named.has(known));
+    const isName = fitting.some((score, known) => score < Infinity && named.has(known));
     return { word, fitting, initial: word.length === 1, isName };
   });
   // Podolski alone is a surname. Only next to Gródek is it a part of the parish name.
-  const parish = tokens.some(({ fitting }) => [...towns].some((town) => fitting.get(town) <= POCZATEK));
+  const parish = tokens.some(({ fitting }) => [...towns].some((town) => fitting[town] <= POCZATEK));
   return tokens.map((token) => ({ ...token, parish }));
 }
 
@@ -177,7 +182,7 @@ function zOsoby({ fitting, initial, isName, parish: asked }, { first, names, fam
   if (initial) return najlepsza(fitting, first);
   const name = najlepsza(fitting, names) ?? najlepsza(fitting, family);
   if (name !== null && name <= POCZATEK) return name;
-  const place = najlepsza(fitting, isName ? places.filter((word) => !parish.includes(word) || fitting.get(word) <= POCZATEK) : places);
+  const place = najlepsza(fitting, isName ? places.filter((word) => !parish.includes(word) || fitting[word] <= POCZATEK) : places);
   if (place !== null && place <= POCZATEK) return place;
   if ((najlepsza(fitting, relative) ?? PODOBNA) <= POCZATEK) return KREWNY;
   if ((najlepsza(fitting, asked ? parish : []) ?? PODOBNA) <= POCZATEK) return PARAFIA;
@@ -192,7 +197,7 @@ function wEntry(tokens, people) {
     const each = tokens.map((token) => zOsoby(token, person));
     if (each.includes(null)) continue;
     // Gródek Podolski is the parish of many villages: one word that fits the village itself makes the answer local.
-    const local = tokens.some((token) => zOsoby(token, person) < PARAFIA && najlepsza(token.fitting, person.places) !== null);
+    const local = each.includes(PARAFIA) && tokens.some((token, index) => each[index] < PARAFIA && najlepsza(token.fitting, person.places) !== null);
     let total = Math.max(TA_SAMA, ...each.filter((score) => score !== PARAFIA || !local));
     const called = tokens.some(({ fitting, initial }) => initial || najlepsza(fitting, [...person.names, ...person.family, ...person.relative]) !== null);
     if (!called && total <= POCZATEK) total = MIEJSCE;
@@ -211,6 +216,17 @@ function wEntry(tokens, people) {
   return { ocena: Math.max(RAZEM, ...spread), osoby: named.map(({ osoba }) => osoba) };
 }
 
+/** Entries where every asked word fits something. The others need no closer look. */
+function kandydaci(tokens, entries, vocabulary) {
+  const fits = new Uint16Array(entries.length);
+  tokens.forEach(({ fitting }, turn) => {
+    vocabulary.forEach(({ wpisy }, word) => {
+      if (fitting[word] < Infinity) for (const index of wpisy) if (fits[index] === turn) fits[index]++;
+    });
+  });
+  return entries.filter((_, index) => fits[index] === tokens.length);
+}
+
 /**
  * Finds entries. All words should fit one person: names, maiden name, home, the place or parish of the entry.
  * When no single person fits, words spread over people of one entry count too.
@@ -227,13 +243,16 @@ export function szukaj({ entries, vocabulary, named, firstNames, towns }, query,
   const kinds = new Set(asked.map((word) => rodzaj(word, spans.length > 0)).filter(Boolean));
   const words = asked.filter((word) => !rodzaj(word, false)).filter((word) => (word.length === 1 ? kept.includes(word) || !LINKING.has(litery(word)) : !LINKING.has(litery(word))));
   // Son or Dom alone is a surname, not a word to skip. Born too, but only when somebody here has that name.
-  const isName = (word) => [...named].some((name) => ocena(formy(word), vocabulary.get(name)) === TA_SAMA);
+  const isName = (word) => {
+    const token = formy(word);
+    return [...named].some((name) => ocena(token, vocabulary[name]) === TA_SAMA);
+  };
   const nothing = asked.length > 0 && !words.length && !spans.length && (!kinds.size || asked.every(isName));
   if (nothing) kinds.clear();
   const tokens = pasujace(nothing ? asked : words, vocabulary, named, towns);
   const fitting = (chosen) => {
     const found = [];
-    for (const { wpis, typ: kind, people } of entries) {
+    for (const { wpis, typ: kind, people } of kandydaci(chosen, entries, vocabulary)) {
       if ((typ && kind !== typ) || (kinds.size && !kinds.has(kind))) continue;
       const dates = [wpis[WPIS.data], wpis[WPIS.dataAktu]].filter(Boolean);
       if (!dates.some((date) => Number(date.slice(0, 4)) >= od && Number(date.slice(0, 4)) <= doRoku)) continue;
@@ -246,8 +265,8 @@ export function szukaj({ entries, vocabulary, named, firstNames, towns }, query,
   let found = fitting(tokens);
   let left = [];
   if (!found.length) {
-    const same = (token, some) => [...some].some((word) => token.fitting.get(word) === TA_SAMA);
-    const known = tokens.filter((token) => token.initial || [...token.fitting.values()].some((score) => score <= POCZATEK));
+    const same = (token, some) => [...some].some((word) => token.fitting[word] === TA_SAMA);
+    const known = tokens.filter((token) => token.initial || token.fitting.some((score) => score <= POCZATEK));
     if (known.length < tokens.length && known.some((token) => same(token, named) && !same(token, firstNames))) {
       found = fitting(known);
       left = tokens.filter((token) => !known.includes(token)).map(({ word }) => word);
