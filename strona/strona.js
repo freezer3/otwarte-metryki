@@ -35,6 +35,7 @@ function loadSearch() {
       if (state.ksiegi === files[1]) return;
       state.ksiegi = files[1];
       listBooks();
+      if (!state.czeka && !location.hash) summary(); // no question was answered yet, so the totals are on the page
     })
     .then(
       () => {
