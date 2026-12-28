@@ -91,7 +91,9 @@ async function loadEntry(book, key) {
   const part = `${book.id}/${Math.floor(parseInt(key.slice(1), 10) / STRON_W_PLIKU)}`;
   if (!state.dane.has(part)) state.dane.set(part, load(part));
   try {
-    return (await state.dane.get(part)).find((entry) => entry.klucz === key);
+    const found = (await state.dane.get(part)).find((entry) => entry.klucz === key);
+    if (!found) state.dane.delete(part); // it may come from another build
+    return found;
   } catch (error) {
     state.dane.delete(part); // the next try asks again
     if (error.status !== 404) throw error;
@@ -159,7 +161,7 @@ async function open(details, book, key) {
     waiting.replaceWith(wholeEntry(book, entry));
   } catch {
     delete details.dataset.loaded;
-    waiting.replaceWith(node("p", {}, "Nie udało się wczytać wpisu. Zamknij i otwórz ponownie."));
+    waiting.replaceWith(node("p", {}, "Nie udało się wczytać wpisu. Zamknij i otwórz ponownie albo odśwież stronę."));
   }
 }
 

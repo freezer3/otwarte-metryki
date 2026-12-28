@@ -69,7 +69,8 @@ class Serwer(http.server.SimpleHTTPRequestHandler):
             script = f"<script>{UZYJ.read_text(encoding='utf-8')}</script>"
             return self.odpowiedz("text/html", page.replace("<head>", f"<head>{script}", 1))
         if self.odmowy.get(path):
-            return self.send_error(self.odmowy[path].pop(0))
+            status = self.odmowy[path].pop(0)
+            return self.send_error(status) if status != 200 else self.odpowiedz("application/json", "[]")
         if path in DANE:
             return self.odpowiedz("application/json", json.dumps(DANE[path]))
         return super().do_GET()
@@ -96,7 +97,7 @@ def uzyta(tmp_path_factory):
         assert not os.environ.get("CI"), "the CI runner has no Google Chrome"
         pytest.skip("needs Google Chrome")
     wynik = queue.Queue()
-    serwer = functools.partial(Serwer, wynik=wynik, odmowy={PLIK: [503, 404], "/dane/wpisy.json": [503, 503]})
+    serwer = functools.partial(Serwer, wynik=wynik, odmowy={PLIK: [503, 404, 200], "/dane/wpisy.json": [503, 503]})
     server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), serwer)
     threading.Thread(target=server.serve_forever, daemon=True).start()
     log = tmp_path_factory.mktemp("log") / "chrome.txt"
@@ -152,7 +153,8 @@ def test_a_question_waits_for_the_search_data(uzyta):
 
 
 def test_an_entry_that_failed_to_load_opens_the_second_time(uzyta):
-    assert uzyta["po_bledzie"] == ["Nie udało się wczytać wpisu. Zamknij i otwórz ponownie."]
+    failed = ["Nie udało się wczytać wpisu. Zamknij i otwórz ponownie albo odśwież stronę."]
+    assert uzyta["po_bledzie"] == [failed, failed]  # no file, then a file without the entry
     (entry,) = uzyta["po_ponowieniu"]  # nothing left of the failed try
     assert "Tekst aktu" in entry
 
