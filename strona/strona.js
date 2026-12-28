@@ -32,10 +32,16 @@ function loadSearch() {
     .then((files) => {
       if (!tenSamZbior(...files)) throw new Error("wpisy.json and ksiegi.json come from two builds");
       state.zbior = przygotuj(...files);
+      if (state.ksiegi === files[1]) return;
       state.ksiegi = files[1];
+      listBooks();
     })
     .then(
-      () => state.czeka && fromAddress(),
+      () => {
+        if (!state.czeka) return;
+        fromAddress();
+        element("stan").scrollIntoView({ block: "nearest" }); // somebody may have scrolled down the list, which is gone now
+      },
       () => {
         state.wczytywany = null;
         if (!state.czeka) return;
@@ -245,6 +251,7 @@ function luki(years) {
 }
 
 function listBooks() {
+  element("ksiegi").replaceChildren();
   const parishes = new Map();
   for (const book of state.ksiegi) parishes.set(book.parafia, [...(parishes.get(book.parafia) ?? []), book]);
   for (const [parish, books] of parishes) {

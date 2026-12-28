@@ -40,7 +40,7 @@
     if (!answer.ok) failures++;
     if (first || name !== "dane/ksiegi.json" || rest[0]) return answer;
     await inParallel; // with a question in the address the search data does not wait for the books
-    return Response.json((await answer.json()).map((book) => ({ ...book, wpisow: 2, osob: undefined }))); // the file of an older build, until asked for past the cache
+    return Response.json([{ id: "inna-1880", parafia: "Inna", lata: "1880", rok: 1880, pomijamy: "" }, ...(await answer.json()).map((book) => ({ ...book, osob: undefined }))]); // the file of an older build, until asked for past the cache
   };
 
   const ask = async () => {
@@ -91,7 +91,7 @@
     typed();
     await until("the address of the answer", () => location.search.endsWith("1890"));
     await pause(100);
-    seen.po_odswiezeniu = { pytanie: question(), wynikow: answers().length };
+    seen.po_odswiezeniu = { pytanie: question(), wynikow: answers().length, parafia: document.querySelector("#wyniki .gdzie")?.textContent.includes("Wieś, rzymskokatolicka"), ksiag: document.querySelectorAll("#ksiegi h3").length };
     if (!answers().length) return seen;
     const [details] = answers();
     details.open = true;

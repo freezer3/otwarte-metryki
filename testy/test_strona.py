@@ -130,14 +130,19 @@ def uzyta(tmp_path_factory):
 def test_the_address_keeps_the_question(uzyta):
     assert uzyta["adres"] == "?q=S%C5%82obodzian&typ=u&od=1880&do=1890"
     assert uzyta["adres_po_wpisie"] == uzyta["adres"]
-    assert uzyta["po_odswiezeniu"] == {"pytanie": ["Słobodzian", "u", "1880", "1890"], "wynikow": 1}
+    assert uzyta["po_odswiezeniu"] == {
+        "pytanie": ["Słobodzian", "u", "1880", "1890"],
+        "wynikow": 1,
+        "parafia": True,
+        "ksiag": 1,
+    }
 
 
 def test_the_totals_do_not_wait_for_the_search_data(uzyta):
     totals = "W zbiorze: 1 wpis i 2 wzmianki o osobach, 1 księga."
     assert uzyta["bez_wyszukiwarki"] == [totals, 1, totals]  # also after the search data failed with nobody waiting
     assert uzyta["blad_wyszukiwarki"] == "Nie udało się wczytać zbioru. Zapytaj jeszcze raz albo odśwież stronę."
-    assert uzyta["stare_ksiegi"] == "W zbiorze: 2 wpisy, 1 księga."
+    assert uzyta["stare_ksiegi"] == "W zbiorze: 1 wpis, 1 księga."
 
 
 def test_a_question_waits_for_the_search_data(uzyta):
