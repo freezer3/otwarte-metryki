@@ -59,6 +59,8 @@ def test_a_helper_gives_an_answer_and_the_lists_follow(book, capsys):
     [found] = json.loads(Path("strona/dane/wpisy.json").read_text(encoding="utf-8"))
     assert found[:6] == [0, "u3-1", "1887-01-02", "1887-01-05", "Wieś", "Новакъ"]
     assert found[6][1] == ["matka", "Anna", "Nowak", "Lis", ""]
+    [listed] = json.loads(Path("strona/dane/ksiegi.json").read_text(encoding="utf-8"))
+    assert (listed["wpisow"], listed["osob"]) == (1, 2)
 
 
 def test_the_key_of_an_entry_names_the_small_file_that_holds_it(book):

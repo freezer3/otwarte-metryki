@@ -28,6 +28,7 @@ KSIEGA = {
     "lata": "1887",
     "rok": 1887,
     "wpisow": 1,
+    "osob": 2,
     "gotowe": 1,
     "grup": 1,
     "pomijamy": "",
@@ -55,7 +56,7 @@ DANE = {
 
 
 class Serwer(http.server.SimpleHTTPRequestHandler):
-    """The book answers with an error once, so the page has to recover from a failed try."""
+    """Some files answer with an error at first, so the page has to recover from a failed try."""
 
     def __init__(self, *args, wynik, odmowy, **kwargs):
         self.wynik, self.odmowy = wynik, odmowy
@@ -96,7 +97,7 @@ def uzyta(tmp_path_factory):
         assert not os.environ.get("CI"), "the CI runner has no Google Chrome"
         pytest.skip("needs Google Chrome")
     wynik = queue.Queue()
-    serwer = functools.partial(Serwer, wynik=wynik, odmowy=[PLIK])
+    serwer = functools.partial(Serwer, wynik=wynik, odmowy=[PLIK, *["/dane/wpisy.json"] * 2])
     server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), serwer)
     threading.Thread(target=server.serve_forever, daemon=True).start()
     log = tmp_path_factory.mktemp("log") / "chrome.txt"
@@ -130,6 +131,19 @@ def test_the_address_keeps_the_question(uzyta):
     assert uzyta["adres"] == "?q=S%C5%82obodzian&typ=u&od=1880&do=1890"
     assert uzyta["adres_po_wpisie"] == uzyta["adres"]
     assert uzyta["po_odswiezeniu"] == {"pytanie": ["Słobodzian", "u", "1880", "1890"], "wynikow": 1}
+
+
+def test_the_totals_do_not_wait_for_the_search_data(uzyta):
+    totals = "W zbiorze: 1 wpis i 2 wzmianki o osobach, 1 księga."
+    assert uzyta["bez_wyszukiwarki"] == [totals, 1, totals]  # also after the search data failed with nobody waiting
+    assert uzyta["blad_wyszukiwarki"] == "Nie udało się wczytać zbioru. Spróbuj jeszcze raz albo odśwież stronę."
+    assert uzyta["stare_ksiegi"] == "W zbiorze: 1 wpis, 1 księga."
+
+
+def test_a_question_waits_for_the_search_data(uzyta):
+    waiting = "Wczytuję zbiór…"
+    assert uzyta["czekanie"] == {"pytanie": waiting, "link": waiting, "wstecz": waiting}
+    assert uzyta["odpowiedzi"] == ["Znaleziono 1 wpis."]
 
 
 def test_an_entry_that_failed_to_load_opens_the_second_time(uzyta):

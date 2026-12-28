@@ -225,7 +225,14 @@ def zbuduj_wszystko() -> str:
         collection.append((book, entries))
         groups, done = len(book.grupy()), len(book.odczyty())
         books.append(
-            {"id": book.id, "parafia": book.parafia, "rok": book.rok, "lata": book.lata, "wpisow": len(entries)}
+            {
+                "id": book.id,
+                "parafia": book.parafia,
+                "rok": book.rok,
+                "lata": book.lata,
+                "wpisow": len(entries),
+                "osob": sum(len(entry["osoby"]) for entry in entries),
+            }
         )
         books[-1] |= {
             "grup": groups,

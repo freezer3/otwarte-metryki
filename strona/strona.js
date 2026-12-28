@@ -6,7 +6,7 @@ const STRON_W_PLIKU = 5; // pages of a book in one dane/BOOK/N.json, the same nu
 const KINDS = { U: "chrzest", M: "ślub", Z: "zgon" };
 const EVENTS = { U: ["ur.", "chrzest"], M: ["ślub", ""], Z: ["zm.", "pogrzeb"] };
 const element = (id) => document.getElementById(id);
-const state = { ksiegi: [], zbior: null, wyniki: [], pokazane: 0, wzmianki: 0, dane: new Map() };
+const state = { ksiegi: [], zbior: null, wczytywany: null, czeka: false, wyniki: [], pokazane: 0, dane: new Map() };
 
 /** Builds a node from text only: readings come from strangers, so nothing in them becomes markup. */
 function node(tag, attributes = {}, ...children) {
@@ -20,6 +20,36 @@ async function load(name) {
   const answer = await fetch(`dane/${name}.json`);
   if (!answer.ok) throw new Error(`${name}: ${answer.status}`);
   return answer.json();
+}
+
+const books = load("ksiegi"); // small, enough for the totals and the list
+
+/** The search data is big. It loads once, or again after a failure, and then answers if somebody is waiting. */
+function loadSearch() {
+  state.wczytywany ??= Promise.all([load("wpisy"), books])
+    .then(([entries, ksiegi]) => (state.zbior = przygotuj(entries, ksiegi)))
+    .then(
+      () => state.czeka && fromAddress(),
+      () => {
+        state.wczytywany = null;
+        if (!state.czeka) return;
+        element("zbior").hidden = false;
+        element("stan").textContent = "Nie udało się wczytać zbioru. Spróbuj jeszcze raz albo odśwież stronę.";
+      },
+    );
+}
+
+/** Is the search data here? If not, says so on the page and loads it. */
+function searchReady() {
+  state.czeka = !state.zbior;
+  if (state.czeka) {
+    element("wyniki").replaceChildren();
+    element("wiecej").hidden = true;
+    element("zbior").hidden = true;
+    element("stan").textContent = "Wczytuję zbiór…";
+    loadSearch();
+  }
+  return !state.czeka;
 }
 
 /** The key names the file with the entry: u133-16 begins on page 133, so it is in BOOK/26.json. */
@@ -154,10 +184,12 @@ function search(ile = PAGE) {
   const everything = !query && !typ && !od && doRoku === 9999;
   element("zbior").hidden = !everything;
   if (everything) {
+    state.czeka = false;
     state.wyniki = [];
     element("wiecej").hidden = true;
     return summary();
   }
+  if (!searchReady()) return;
   state.wyniki = szukaj(state.zbior, query, { typ, od, doRoku });
   const count = (...ranks) => state.wyniki.filter((item) => ranks.includes(item.ocena)).length;
   const parts = [
@@ -177,8 +209,10 @@ function search(ile = PAGE) {
 function summary() {
   const read = state.ksiegi.filter((book) => book.wpisow);
   const entries = read.reduce((sum, book) => sum + book.wpisow, 0);
+  const people = read.reduce((sum, book) => sum + book.osob, 0); // not a number when the browser kept an older ksiegi.json
+  const mentions = people ? ` i ${plural(people, "wzmianka", "wzmianki", "wzmianek")} o osobach` : "";
   element("stan").textContent =
-    `W zbiorze: ${plural(entries, "wpis", "wpisy", "wpisów")} i ${plural(state.wzmianki, "wzmianka", "wzmianki", "wzmianek")} o osobach, ${plural(read.length, "księga", "księgi", "ksiąg")}.`;
+    `W zbiorze: ${plural(entries, "wpis", "wpisy", "wpisów")}${mentions}, ${plural(read.length, "księga", "księgi", "ksiąg")}.`;
 }
 
 const bookState = (book) =>
@@ -231,6 +265,7 @@ function fromAddress() {
   }
   const [id, key] = address.split("/");
   if (!id || !key) return search(history.state?.pokazane);
+  if (!searchReady()) return;
   const found = state.zbior.entries.find(({ wpis }) => wpis[WPIS.klucz] === key && state.ksiegi[wpis[WPIS.ksiega]].id === id);
   element("wiecej").hidden = true;
   element("zbior").hidden = Boolean(found);
@@ -259,7 +294,7 @@ function ask() {
   const address = location.pathname + (String(asked) ? `?${asked}` : "");
   if (location.hash) history.pushState(null, "", address);
   else history.replaceState(null, "", address);
-  if (state.zbior) search();
+  if (state.ksiegi.length) search();
 }
 
 async function start() {
@@ -274,11 +309,9 @@ async function start() {
     clearTimeout(timer);
     timer = setTimeout(ask, 250);
   });
+  if (location.search || location.hash) loadSearch(); // somebody waits for answers, so not after the books
   try {
-    const [books, entries] = await Promise.all([load("ksiegi"), load("wpisy")]);
-    state.ksiegi = books;
-    state.wzmianki = entries.reduce((sum, entry) => sum + entry[WPIS.osoby].length, 0);
-    state.zbior = przygotuj(entries, books);
+    state.ksiegi = await books;
   } catch {
     element("stan").textContent = "Nie udało się wczytać zbioru. Odśwież stronę.";
     return;
@@ -291,6 +324,7 @@ async function start() {
     fromAddress();
   });
   fromAddress();
+  requestAnimationFrame(() => setTimeout(loadSearch)); // after the list is on the screen, because preparing the search holds the page
 }
 
 start();

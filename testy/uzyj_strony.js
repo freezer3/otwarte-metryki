@@ -1,4 +1,4 @@
-// test_strona.py puts this into the page: it asks, reloads the page, then opens an entry twice.
+// test_strona.py puts this into the page: it asks while the search data fails, reloads, asks before the data comes, then opens an entry twice.
 (() => {
   const bledy = JSON.parse(sessionStorage.getItem("bledy") ?? "[]");
   const zapisz = (error) => {
@@ -21,18 +21,69 @@
   const question = () => ["pytanie", "typ", "od", "do"].map((id) => field(id).value);
   const parts = (details) => [...details.querySelectorAll(":scope > :not(summary)")].map((part) => part.textContent);
 
+  const status = () => field("stan").textContent;
+  const typed = () => field("pytanie").dispatchEvent(new Event("input", { bubbles: true }));
+
+  // The search data comes only after release().
+  const first = sessionStorage.getItem("seen") === null;
+  const realFetch = window.fetch;
+  let release, searchAsked;
+  let failures = 0;
+  const held = new Promise((done) => (release = done));
+  const inParallel = new Promise((done) => (searchAsked = done));
+  window.fetch = async (name, ...rest) => {
+    if (name === "dane/wpisy.json") {
+      searchAsked();
+      await held;
+    }
+    const answer = await realFetch(name, ...rest);
+    if (!answer.ok) failures++;
+    if (first || name !== "dane/ksiegi.json") return answer;
+    await inParallel; // with a question in the address the search data does not wait for the books
+    return Response.json((await answer.json()).map((book) => ({ ...book, osob: undefined }))); // an older file
+  };
+
   const ask = async () => {
-    await until("the collection", () => field("stan").textContent.startsWith("W zbiorze"));
+    await until("the totals", () => status().startsWith("W zbiorze"));
+    const seen = { bez_wyszukiwarki: [status(), document.querySelectorAll("#ksiegi h3").length] };
+    release();
+    await until("the first failure", () => failures);
+    await pause(200);
+    seen.bez_wyszukiwarki.push(status());
     for (const [id, value] of Object.entries({ pytanie: "Słobodzian", typ: "u", od: "1880", do: "1890" })) field(id).value = value;
-    field("pytanie").dispatchEvent(new Event("input", { bubbles: true }));
+    typed();
+    await until("the message of a failure", () => status().startsWith("Nie udało się"));
+    seen.blad_wyszukiwarki = status();
+    typed();
     await until("the answer", () => answers().length);
-    sessionStorage.setItem("adres", location.search);
+    sessionStorage.setItem("seen", JSON.stringify({ ...seen, adres: location.search }));
     location.reload();
   };
 
   const look = async () => {
-    await until("the collection after a reload", () => !field("stan").textContent.startsWith("Wczytuję"));
-    const seen = { adres: sessionStorage.getItem("adres") };
+    const seen = JSON.parse(sessionStorage.getItem("seen"));
+    await until("the list of books", () => document.querySelector("#ksiegi h3"));
+    seen.czekanie = { pytanie: status() };
+    location.hash = "wies-1887/u133-1";
+    await pause(200);
+    seen.czekanie.link = status();
+    history.back();
+    await until("the question again", () => !location.hash);
+    await pause(200);
+    seen.czekanie.wstecz = status();
+    field("do").value = "1800";
+    typed();
+    await until("another question", () => location.search.endsWith("1800"));
+    field("do").value = "1890"; // the answer is to what stands in the fields when the data comes
+    const changes = [];
+    new MutationObserver(() => changes.push(status())).observe(field("stan"), { childList: true });
+    release();
+    await until("the answer after a reload", () => !status().startsWith("Wczytuję"));
+    await pause(400);
+    seen.odpowiedzi = [...changes];
+    typed();
+    await until("the address of the answer", () => location.search.endsWith("1890"));
+    await pause(100);
     seen.po_odswiezeniu = { pytanie: question(), wynikow: answers().length };
     if (!answers().length) return seen;
     const [details] = answers();
@@ -46,15 +97,19 @@
     seen.po_ponowieniu = parts(details);
     location.hash = "wies-1887/u133-1";
     await until("the entry from a link", () => field("stan").textContent === "Jeden wpis z linku");
-    field("pytanie").dispatchEvent(new Event("input", { bubbles: true }));
+    typed();
     await until("the answer after an entry", () => !location.hash);
     seen.adres_po_wpisie = location.search;
+    for (const id of ["pytanie", "typ", "od", "do"]) field(id).value = "";
+    typed();
+    await until("the totals without the older file's missing number", () => status().startsWith("W zbiorze"));
+    seen.stare_ksiegi = status();
     return seen;
   };
 
   const send = (seen) => fetch("/wynik", { method: "POST", body: JSON.stringify({ ...seen, bledy }) });
   addEventListener("load", () => {
-    const step = sessionStorage.getItem("adres") === null ? ask : look;
+    const step = first ? ask : look;
     step().then(
       (seen) => seen && send(seen),
       (error) => {
