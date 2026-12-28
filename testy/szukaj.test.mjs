@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { formy, mianownik } from "../strona/pisownia.js";
-import { daty, ocena, PODOBNA, KREWNY, MIEJSCE, POCZATEK, PARAFIA, PODOBNE_MIEJSCE, przygotuj, RAZEM, roznica, szukaj, TA_SAMA } from "../strona/szukaj.js";
+import { daty, ocena, PODOBNA, KREWNY, MIEJSCE, POCZATEK, PARAFIA, PODOBNE_MIEJSCE, przygotuj, RAZEM, tenSamZbior, roznica, szukaj, TA_SAMA } from "../strona/szukaj.js";
 
 const books = [{ parafia: "Gródek Podolski, rzymskokatolicka" }, { parafia: "Satanów, rzymskokatolicka" }];
 const entries = [
@@ -247,4 +247,10 @@ test("filters, also without any word", () => {
   assert.deepEqual(keys("Słobodzian", { od: 1888 }), ["z12-4"]);
   assert.deepEqual(keys("", { typ: "z" }), ["z12-4"]);
   assert.equal(keys("").length, 4);
+});
+test("entries of another build than the list of books are noticed", () => {
+  const counted = (...counts) => counts.map((wpisow) => ({ wpisow }));
+  assert.ok(tenSamZbior(entries, counted(2, 2)));
+  assert.ok(!tenSamZbior(entries, counted(0, 2, 2)));
+  assert.ok(!tenSamZbior(entries, counted(2, 2, 0).slice(0, 1)));
 });

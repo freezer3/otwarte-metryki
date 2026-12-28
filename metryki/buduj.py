@@ -225,7 +225,14 @@ def zbuduj_wszystko() -> str:
         collection.append((book, entries))
         groups, done = len(book.grupy()), len(book.odczyty())
         books.append(
-            {"id": book.id, "parafia": book.parafia, "rok": book.rok, "lata": book.lata, "wpisow": len(entries)}
+            {
+                "id": book.id,
+                "parafia": book.parafia,
+                "rok": book.rok,
+                "lata": book.lata,
+                "wpisow": len(entries),
+                "osob": sum(len(entry["osoby"]) for entry in entries),
+            }
         )
         books[-1] |= {
             "grup": groups,
@@ -237,7 +244,7 @@ def zbuduj_wszystko() -> str:
         }
         books[-1] |= {"archiwum": book.archiwum, "sygnatura": book.sygnatura, "pomijamy": book.pomijamy}
         index += [_do_wyszukiwarki(number, book, entry) for entry in entries]
-        people += sum(len(entry["osoby"]) for entry in entries)
+        people += books[-1]["osob"]
         parts: dict[int, list[dict]] = {}
         for entry in _na_strone(book, entries):
             parts.setdefault(entry["str"][0] // STRON_W_PLIKU, []).append(entry)
