@@ -155,7 +155,8 @@ async function open(details, book, key) {
   details.append(waiting);
   try {
     const entry = await loadEntry(book, key);
-    waiting.replaceWith(entry ? wholeEntry(book, entry) : node("p", {}, "Nie ma takiego wpisu."));
+    if (!entry) throw new Error(`${book.id}/${key} is on the list but not in its file`);
+    waiting.replaceWith(wholeEntry(book, entry));
   } catch {
     delete details.dataset.loaded;
     waiting.replaceWith(node("p", {}, "Nie udało się wczytać wpisu. Zamknij i otwórz ponownie."));

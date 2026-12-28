@@ -68,9 +68,8 @@ class Serwer(http.server.SimpleHTTPRequestHandler):
             page = (STRONA / "index.html").read_text(encoding="utf-8")
             script = f"<script>{UZYJ.read_text(encoding='utf-8')}</script>"
             return self.odpowiedz("text/html", page.replace("<head>", f"<head>{script}", 1))
-        if path in self.odmowy:
-            self.odmowy.remove(path)
-            return self.send_error(503)
+        if self.odmowy.get(path):
+            return self.send_error(self.odmowy[path].pop(0))
         if path in DANE:
             return self.odpowiedz("application/json", json.dumps(DANE[path]))
         return super().do_GET()
@@ -97,7 +96,7 @@ def uzyta(tmp_path_factory):
         assert not os.environ.get("CI"), "the CI runner has no Google Chrome"
         pytest.skip("needs Google Chrome")
     wynik = queue.Queue()
-    serwer = functools.partial(Serwer, wynik=wynik, odmowy=[PLIK, PLIK, *["/dane/wpisy.json"] * 2])
+    serwer = functools.partial(Serwer, wynik=wynik, odmowy={PLIK: [503, 404], "/dane/wpisy.json": [503, 503]})
     server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), serwer)
     threading.Thread(target=server.serve_forever, daemon=True).start()
     log = tmp_path_factory.mktemp("log") / "chrome.txt"
