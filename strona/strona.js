@@ -33,16 +33,16 @@ const turn = () => new Promise((done) => {
   port2.postMessage(null);
 }); // prettier-ignore
 
-/** Preparing the search takes long, on a phone seconds, so it goes in pieces. */
+/** Preparing the search takes long, on a phone seconds, so it goes in pieces. In a hidden tab nobody taps and turns come rarely: there in one. */
 async function prepare(entries, books) {
   const steps = przygotujPoKolei(entries, books);
   for (;;) {
     await turn();
     const end = performance.now() + PIECE;
-    while (performance.now() < end) {
+    do {
       const { done, value } = steps.next();
       if (done) return value;
-    }
+    } while (document.hidden || performance.now() < end);
   }
 }
 
@@ -383,7 +383,7 @@ async function start() {
     fromAddress();
   });
   fromAddress();
-  if (!fromLink()) requestAnimationFrame(() => setTimeout(loadSearch)); // after the list is on the screen, because preparing the search holds the page
+  if (!fromLink()) requestAnimationFrame(() => setTimeout(loadSearch)); // after the list is on the screen, because reading the search data holds the page
 }
 
 start();

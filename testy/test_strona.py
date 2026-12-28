@@ -163,3 +163,7 @@ def test_a_link_shows_its_entry_without_the_search_data(uzyta):
     assert uzyta["link"] == {"wpis": summary, "wyszukiwarka": False, "zly_klucz": ["Nie ma takiego wpisu.", 0, False]}
     assert uzyta["spozniony_wpis"] == ["Znaleziono 1 wpis.", 1]
     assert uzyta["po_linku"] == ["Znaleziono 1 wpis.", "?q=S%C5%82obodzian"]
+
+
+def test_preparing_the_search_lets_a_visible_page_answer(uzyta):
+    assert uzyta["tury"] == {"ukryta": 1, "widoczna": 2}  # one entry: a turn before it and one after

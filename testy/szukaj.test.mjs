@@ -255,6 +255,6 @@ test("entries of another build than the list of books are noticed", () => {
   assert.ok(!tenSamZbior(entries, counted(2, 2, 0).slice(0, 1)));
 });
 
-test("preparing stops after every entry, so the page is never held for long", () => {
+test("preparing can stop after every entry", () => {
   assert.equal([...przygotujPoKolei(entries, books)].length, entries.length);
 });
