@@ -161,4 +161,5 @@ def test_an_entry_that_failed_to_load_opens_the_second_time(uzyta):
 def test_a_link_shows_its_entry_without_the_search_data(uzyta):
     summary = "Wincenty Słobodzianchrzest, ur. 25.03.1887 · Wieś · Wieś, rzymskokatolicka"
     assert uzyta["link"] == {"wpis": summary, "wyszukiwarka": False, "zly_klucz": ["Nie ma takiego wpisu.", 0, False]}
+    assert uzyta["spozniony_wpis"] == ["Znaleziono 1 wpis.", 1]
     assert uzyta["po_linku"] == ["Znaleziono 1 wpis.", "?q=S%C5%82obodzian"]

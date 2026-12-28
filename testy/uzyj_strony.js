@@ -31,6 +31,7 @@
   const realFetch = window.fetch;
   let release, searchAsked;
   let failures = 0;
+  let late;
   const held = new Promise((done) => (release = done));
   const inParallel = new Promise((done) => (searchAsked = done));
   window.fetch = async (name, ...rest) => {
@@ -39,6 +40,7 @@
       searchAsked();
       await held;
     }
+    if (name === "dane/wies-1887/199.json") await new Promise((done) => (late = done));
     const answer = await realFetch(name, ...rest);
     if (!answer.ok) failures++;
     if (first || linked || name !== "dane/ksiegi.json" || rest[0]) return answer;
@@ -128,6 +130,13 @@
     typed();
     await until("the answer after a link", () => answers().length);
     seen.po_linku = [status(), location.search];
+    location.hash = "wies-1887/u999-1"; // a slow link, and a question before it comes
+    await until("the wait for the entry", () => status() === "Wczytuję wpis…");
+    typed();
+    await until("the answer instead of the entry", () => answers().length);
+    late();
+    await pause(300);
+    seen.spozniony_wpis = [status(), answers().length];
     return seen;
   };
 
