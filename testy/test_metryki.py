@@ -4,9 +4,12 @@ import json
 import shutil
 import subprocess
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+import pypdf
 import pytest
+from PIL import Image
 
 from metryki import __main__, buduj, commons, czytaj, katalog, ksiega, mapa, pomoc, sprawdz
 from metryki import model as caller
@@ -1017,3 +1020,29 @@ def test_free_work_is_counted_here_and_in_the_readme(book, monkeypatch):
     ksiega.pisz(Path("README.md"), "Czeka <!-- wolne -->0<!-- /wolne -->.")
     buduj.zbuduj_wszystko()
     assert Path("README.md").read_text(encoding="utf-8") == "Czeka <!-- wolne -->3, księgi: 1<!-- /wolne -->."
+
+
+def test_a_book_is_opened_once_for_all_its_pages(book, tmp_path, monkeypatch):
+    monkeypatch.setattr(commons, "CACHE", tmp_path / "pamiec")
+    commons.CACHE.mkdir()
+    pages = [Image.new("RGB", (20 + number, 30)) for number in range(1, 13)]
+    pages[0].save(commons.CACHE / f"{book.id}.pdf", save_all=True, append_images=pages[1:])
+    opened, reader = [], pypdf.PdfReader
+    monkeypatch.setattr(pypdf, "PdfReader", lambda file: opened.append(reader(file)) or opened[-1])
+    with ThreadPoolExecutor(8) as pool:
+        photos = list(pool.map(lambda number: Image.open(commons.strona(book, number)), range(1, 13)))
+    assert [photo.width - 20 for photo in photos] == list(range(1, 13))
+    assert len(opened) == 1 and not opened[0].resolved_objects  # no photograph stays in memory
+    commons.sprzataj(book)
+    assert opened[0].stream.closed and not list(commons.CACHE.iterdir())
+
+
+def test_a_damaged_book_leaves_no_open_file(book, tmp_path, monkeypatch):
+    monkeypatch.setattr(commons, "CACHE", tmp_path / "pamiec")
+    commons.CACHE.mkdir()
+    (commons.CACHE / f"{book.id}.pdf").write_bytes(b"not a PDF")
+    files, reader = [], pypdf.PdfReader
+    monkeypatch.setattr(pypdf, "PdfReader", lambda file: files.append(file) or reader(file))
+    with pytest.raises(pypdf.errors.PyPdfError):
+        commons.strona(book, 1)
+    assert files[0].closed

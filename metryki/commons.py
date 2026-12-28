@@ -7,6 +7,7 @@ import json
 import os
 import re
 import shutil
+import threading
 import time
 import urllib.error
 import urllib.parse
@@ -101,17 +102,40 @@ def pobierz(book: Ksiega) -> Path:
     return path
 
 
+_PDF = threading.Lock()  # pypdf reads one file from one place at a time
+_otwarte: dict = {}  # at most one PDF, opened once for all its pages: it has hundreds of megabytes
+
+
+def _otwarty(path: Path):
+    from pypdf import PdfReader
+
+    if path not in _otwarte:
+        _zamknij()
+        file = path.open("rb")
+        try:
+            _otwarte[path] = PdfReader(file)
+        except BaseException:
+            file.close()  # a damaged PDF fails again for every page, and open files have a limit
+            raise
+    return _otwarte[path]
+
+
+def _zamknij() -> None:
+    while _otwarte:
+        _otwarte.popitem()[1].stream.close()
+
+
 def strona(book: Ksiega, number: int) -> Path:
     """The photograph of one page as JPEG at its own resolution."""
     path = CACHE / book.id / f"{number:03}.jpg"
     if book.jednostka:
         return _zdjecie_z_archiwum(book, number, path)
     if not path.exists():
-        from pypdf import PdfReader
-
         path.parent.mkdir(parents=True, exist_ok=True)
-        photos = PdfReader(pobierz(book)).pages[number - 1].images
-        photo = max(photos, key=lambda image: len(image.data))
+        with _PDF:
+            pdf = _otwarty(pobierz(book))
+            photo = max(pdf.pages[number - 1].images, key=lambda image: len(image.data))
+            pdf.resolved_objects.clear()  # it would keep every photograph in memory
         if photo.image.format == "JPEG":
             path.write_bytes(photo.data)
         else:
@@ -165,5 +189,7 @@ def miniatura(book: Ksiega, number: int, height: int = 560) -> Path:
 
 
 def sprzataj(book: Ksiega) -> None:
+    with _PDF:
+        _zamknij()  # Windows does not delete an open file
     (CACHE / f"{book.id}.pdf").unlink(missing_ok=True)
     shutil.rmtree(CACHE / book.id, ignore_errors=True)
